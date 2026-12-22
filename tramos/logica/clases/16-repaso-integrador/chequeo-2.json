@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Completá la cuenta del tablero de la lectura. ¿Qué factor multiplica a 3 al final?",
+      "explicacion": "Con T(k)=3j+2 queda 4(3j+2)=12j+8=3(4j+2)+2. Dejar 4j pierde el aporte de 8, y sumar 8 dentro del paréntesis lo triplica.\n\nCaso ficticio propio.",
+      "opciones": [
+        "4j",
+        "4j+8",
+        "4j+2"
+      ],
+      "correcta": 2
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Una regla permite pasar de un día válido al de dos días después. El martes inicial pasó. ¿Qué podés anunciar desde ese martes?",
+      "explicacion": "El salto conserva la paridad del índice. Un calendario que alterna éxito y falla satisface los datos. El nombre del día se repite cada siete días y no fija la paridad.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "Valen los días a distancia par. Para cubrir todos falta, por ejemplo, el miércoles inicial."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Se conserva el paso para todo k≥0 y se pierde la prueba de P(0). ¿Qué se deduce solo del paso?",
+      "explicacion": "Si P(1) vale, el salto en 1 da P(2). Una sucesión siempre falsa satisface los pasos sin garantizar el inicio. Con P(0) falsa y el resto verdadero tampoco se puede volver atrás.\n\nCaso ficticio propio.",
+      "opciones": [
+        "P(1) vale por el paso en 0.",
+        "P(1) permite concluir P(2).",
+        "P(1) permite concluir P(0)."
+      ],
+      "correcta": 1
+    }
+  ]
+}

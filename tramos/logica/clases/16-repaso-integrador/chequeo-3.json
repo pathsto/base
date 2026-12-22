@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "abierta",
+      "enunciado": "Dictaminá sobre el cambio del archivo de la lectura y mostrá tu prueba.",
+      "explicacion": "La nueva r→t acaba adentro. La búsqueda revisa esa entrada aun si llegó a t por s. La traza de descubrimientos sola oculta ese costo.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "Desde r siguen r,s,t. Antes se miraban dos flechas y después tres. Sigue habiendo camino a t, ahora también directo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "En el mismo archivo se borra s→t después del agregado. ¿Qué conjunto de nodos queda alcanzable desde s?",
+      "explicacion": "Desde s solo queda s, por el recorrido de longitud cero. Para ir a r habría que invertir r→s. La nueva flecha sale de r.\n\nCaso ficticio propio.",
+      "opciones": [
+        "{s}",
+        "{s,t}",
+        "{r,s,t}"
+      ],
+      "correcta": 0
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "En otro archivo solo hay f→g y f→h. ¿Qué cambia al invertir el orden de las filas desde f?",
+      "explicacion": "En ambas corridas f descubre a los dos vecinos y mira dos entradas. La primera fila determina cuál se visita antes.\n\nCaso ficticio propio.",
+      "opciones": [
+        "El padre de h.",
+        "La cuenta de flechas.",
+        "La segunda marca."
+      ],
+      "correcta": 2
+    }
+  ]
+}

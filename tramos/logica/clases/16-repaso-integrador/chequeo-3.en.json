@@ -1,0 +1,28 @@
+{
+  "original": "8ace20a3fc4e",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Give your verdict on the file change in the reading and show your proof.",
+      "explicacion": "The new r→t ends inside the set. The search checks that entry even if it reached t via s. The discovery trace alone hides that cost.\n\nOriginal fictional case.",
+      "respuesta_modelo": "From r the set remains r,s,t. Two edges were examined before and three after. A path to t remains and now there is a direct one too."
+    },
+    "c3-2": {
+      "enunciado": "In the same file s→t is deleted after the addition. Which set of vertices remains reachable from s?",
+      "explicacion": "From s only s remains, by the zero-length walk. Getting to r would require reversing r→s. The new edge leaves r.\n\nOriginal fictional case.",
+      "opciones": [
+        "{s}",
+        "{s,t}",
+        "{r,s,t}"
+      ]
+    },
+    "c3-3": {
+      "enunciado": "A different file has only f→g and f→h. From f what changes when row order is reversed?",
+      "explicacion": "In both runs f discovers both neighbors and examines two entries. The first row determines which is visited first.\n\nOriginal fictional case.",
+      "opciones": [
+        "The parent of h.",
+        "The edge count.",
+        "The second mark."
+      ]
+    }
+  }
+}

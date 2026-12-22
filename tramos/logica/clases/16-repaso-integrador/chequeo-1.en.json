@@ -1,0 +1,28 @@
+{
+  "original": "4f4461ffe72d",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "At a fair, stalls a and b have recorded deliveries a→x and b→y. What extra fact completes the proof that each stall delivered to exactly one district?",
+      "explicacion": "With a complete list you can exhaust each row. Another delivery to a different district would break uniqueness even with genuine receipts and distinct x and y.\n\nOriginal fictional case.",
+      "opciones": [
+        "Codes x and y name distinct districts.",
+        "The log covers every delivery.",
+        "Both receipts are genuine."
+      ]
+    },
+    "c1-2": {
+      "enunciado": "In the opening, for S(k)=1+⋯+k, what calculation connects consecutive sums for any positive k?",
+      "explicacion": "Adding the new term supplies the general step. The 6 and 10 check only one particular step. Start with S(1)=1.\n\nOriginal fictional case.",
+      "respuesta_modelo": "S(k+1)=S(k)+(k+1). If S(k)=k(k+1)/2, this gives (k+1)(k+2)/2."
+    },
+    "c1-3": {
+      "enunciado": "Removing (A,y) leaves only (A,x) and (B,y) for libraries A and B. What is guaranteed?",
+      "explicacion": "A keeps x and B keeps y. There is exactly one per row and no full column. Losing a match leaves neither row empty.\n\nOriginal fictional case.",
+      "opciones": [
+        "One school per library.",
+        "One school shared by both.",
+        "One library with no school."
+      ]
+    }
+  }
+}

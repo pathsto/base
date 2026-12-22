@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "El sexto marcado tiene por padre al segundo. Reconstruí el supuesto que te permite justificar la ruta al sexto y explicá cómo lo usás.",
+      "explicacion": "Conocer solo el camino al quinto deja sin justificar el prefijo al segundo. La inducción fuerte cubre ese salto y el orden evita repeticiones.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "Para cada posición anterior, los padres dan un camino desde el origen con marcas hasta esa posición. Uso la 2 y agrego la flecha al sexto, que aún no aparecía."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Solo hay h→j, j→h, h→l, l→j y m→h. Desde h, ¿qué trabajo hace la búsqueda de la 13 y qué queda afuera? Justificá.",
+      "explicacion": "Desde h se descubren j y l. Sus listas y la de h suman 1+1+2 entradas, incluidas las que vuelven a marcas. Ninguna sale hacia m. Invertir m→h agregaría una llamada.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "Tres llamadas y cuatro flechas examinadas. Queda afuera m."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "En el archivo con solo h→j, j→h, h→l, l→j y m→h se parte de h y se corta al descubrir j antes de procesar l. ¿Qué firma retirarías y qué conservarías?",
+      "explicacion": "Cortar deja una lista incompleta. La flecha que fijó el padre sigue en el archivo y las llamadas siguen acotadas por las marcas.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "Retiro que se halló todo, pues falta l aunque h→l existe. Conservo el camino h→j y la terminación."
+    }
+  ]
+}

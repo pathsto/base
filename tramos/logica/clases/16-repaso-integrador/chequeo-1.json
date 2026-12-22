@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En una feria, los puestos son a y b. Se registraron entregas a→x y b→y. ¿Qué dato extra cierra la prueba de que cada puesto entregó a un único barrio?",
+      "explicacion": "Si están todas, se puede agotar cada fila. Otra entrega a un barrio distinto rompería la unicidad aunque los recibos fueran auténticos y x e y distintos.\n\nCaso ficticio propio.",
+      "opciones": [
+        "Los códigos x e y indican barrios distintos.",
+        "El registro abarca todos los envíos.",
+        "Los dos recibos son auténticos."
+      ],
+      "correcta": 1
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "En la apertura, para S(k)=1+⋯+k, ¿qué cuenta une las dos sumas consecutivas para cualquier k positivo?",
+      "explicacion": "Agregar el término nuevo da el salto general. El 6 y el 10 solo comprueban un salto particular. Para arrancar, S(1)=1.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "S(k+1)=S(k)+(k+1). Si S(k)=k(k+1)/2, queda (k+1)(k+2)/2."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Se borra (A,y) y quedan solo (A,x) y (B,y) para las bibliotecas A y B. ¿Qué queda garantizado?",
+      "explicacion": "A queda con x y B con y. Hay exactamente una por fila y ninguna columna completa. Perder una coincidencia no deja una fila vacía.\n\nCaso ficticio propio.",
+      "opciones": [
+        "Una escuela por biblioteca.",
+        "Una escuela común a ambas.",
+        "Una biblioteca sin escuela."
+      ],
+      "correcta": 0
+    }
+  ]
+}

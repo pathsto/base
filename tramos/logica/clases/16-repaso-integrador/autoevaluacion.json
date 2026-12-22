@@ -1,0 +1,49 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Una máquina parte de 3 y suma 6 por turno, mostrando solo el resto módulo 9. ¿Puede mostrar 0? ¿Puede mostrar 1? Justificá ambas respuestas para cualquier cantidad de turnos.",
+      "explicacion": "El ciclo 3,0,6,3 vuelve al mismo estado con la misma regla. Un acierto decide la primera pregunta. Para la segunda hace falta cerrar el ciclo o probar el invariante.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "0 aparece al primer turno. 1 nunca aparece. Tanto sumar 6 como restar múltiplos de 9 conserva la divisibilidad por 3, que vale al inicio."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Cada pase de un lote no vacío abre alguna sala. ¿Qué observación refuta que una misma sala sirva para todos?",
+      "explicacion": "Para descartar una sala común, cada sala debe rechazar al menos un pase. Ambos pases podrían abrir también z. Una sala que rechaza a todos tampoco descarta que otra admita a todos.\n\nCaso ficticio propio.",
+      "opciones": [
+        "Un pase abre x y otro abre y. Podrían abrir más salas.",
+        "Una sala rechaza todos los pases.",
+        "Cada sala rechaza algún pase."
+      ],
+      "correcta": 2
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Hay dos grupos disjuntos de k nodos cada uno (k entero, k≥2), A₁,…,Aₖ y B₁,…,Bₖ. Las únicas flechas son una de cada A a cada B y un retorno Bᵢ→Aᵢ por índice. No hay bucles ni flechas repetidas. Ejecutá la búsqueda completa de la clase 13 desde A₁ y repetila desde cero sin los retornos. Usá listas de salidas ya armadas y marcas de costo constante. ¿En qué casos es lineal en k el trabajo? Evaluá el argumento «cada nodo se marca a lo sumo una vez» contando llamadas y entradas examinadas en cada caso.",
+      "explicacion": "Una marca evita otra llamada, pero igual hay que consultar la entrada que lleva a ese vecino. Sumá las longitudes de las listas de los nodos alcanzados. Al quitar los retornos quedan muchas flechas que la búsqueda nunca examina.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "A₁ alcanza a todos los B y cada Bᵢ permite llegar a Aᵢ. Son 2k llamadas y k·k + k·1 = k²+k entradas. El trabajo es cuadrático pese a la marca única. Sin retornos, solo se visitan A₁ y los k nodos B, cuyas listas están vacías. Son k+1 llamadas y k entradas. Solo este caso es lineal."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Se declara una función de {a,b,c} en {0,1}. Solo ves (a,0),(b,0). Repetir un par idéntico no cambia el conjunto. ¿Qué agregado impide completar la función aun si faltan filas?",
+      "explicacion": "Con (b,1), b tiene dos imágenes y agregar filas no lo corrige. Repetir (a,0) todavía permite agregar (c,1), que completa la función.\n\nCaso ficticio propio.",
+      "opciones": [
+        "(a,0)",
+        "(b,1)",
+        "(c,1)"
+      ],
+      "correcta": 1
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "En un mapa finito se asegura que cada estación tiene una salida y que todo recorrido que sigue salidas hasta que no queden termina. Hay al menos una estación. ¿Firmás las dos garantías? Mostrá qué ocurre si se prohíbe repetir estaciones.",
+      "explicacion": "En un ciclo de dos estaciones se ve el conflicto. La finitud limita estaciones distintas, pero una visita no borra flechas. Con la restricción cada salto consume una estación nueva.\n\nCaso ficticio propio.",
+      "respuesta_modelo": "No. Siempre hay otra salida y se puede seguir indefinidamente. Sin repetir, en n estaciones hay a lo sumo n−1 saltos y se para cuando no queda salida permitida."
+    }
+  ]
+}

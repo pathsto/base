@@ -1,0 +1,150 @@
+{
+  "id": "logica/16",
+  "titulo": "Repaso integrador",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "requiere": [
+    "logica/15"
+  ],
+  "minutos": 300,
+  "saber_antes": [
+    "De Lógica 01 a 06, armá tablas, negá reglas y comprobá pares sobre un dominio. De 07 a 10, recuperá las dos inducciones y el cálculo con restos.",
+    "De 11 a 15, leé flechas dirigidas, trazá la búsqueda en profundidad y justificá su costo y su resultado."
+  ],
+  "entender": [
+    "Cómo decidir qué evidencia falta cuando una misma tabla, traza o igualdad acompaña afirmaciones distintas."
+  ],
+  "construir": {
+    "que": "Un dictamen escrito y una defensa oral sobre otra instancia, con predicciones fechadas antes de cada cambio.",
+    "comprobar": "Compará con la solución y aplicá la rúbrica. Si al agregar una flecha conservás el conjunto alcanzable, revisá igual la cuenta de aristas examinadas en el caso B."
+  },
+  "objetivos": [
+    "Elegir y justificar una prueba o una refutación para reclamos mezclados.",
+    "Identificar en inglés la hipótesis inductiva y señalar dónde se usa.",
+    "Defender una decisión sin ayuda, predecir un cambio y comprobarlo en una instancia nueva."
+  ],
+  "bibliografia": [
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Partes II–III y V–VI para verificar una fila y el alcance de una negación."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En §4.5, ejemplo 4.5.3, distinguí el supuesto de lo que se intenta probar. Volvé a §§2.6, 4.6, 5.1–2 y 6.2 para pares, inducción fuerte, conjuntos, funciones y restos."
+    },
+    {
+      "ref": "induccion-khan",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Compará dos cálculos con la afirmación general de la apertura."
+    },
+    {
+      "ref": "erickson-grafos",
+      "grupo": "base",
+      "para_que": "En inglés. En §5.5 seguí las dos direcciones del lema sobre las marcas y compará el trabajo con el de tu traza."
+    },
+    {
+      "ref": "algoritmos",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. En §4.2 compará los pedidos de alcanzar un destino y de minimizar los saltos."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "¿Firmás el informe? · 10 min",
+      "sin_ia": true,
+      "texto": "Caso ficticio. En un taller cada pedido debe llegar a una sola mesa autorizada. Una prueba dejó una ruta válida por pedido. ¿Firmás que el reparto cumple? Escribí sin ayuda qué interpretás por «una sola», dos repartos compatibles con el registro y qué dato pedirías antes de firmar. Guardá tu decisión."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar ni pedir pistas · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Dos cuentas · 2 min",
+      "ref": "induccion-khan",
+      "desde": "00:00",
+      "hasta": "02:00",
+      "para_que": "Audio EN, pistas EN y ES. Anotá qué cambia cuando el docente deja los números concretos. Alternativa textual sin video. Para S(n), suma de 1 a n, se ven S(3)=6 y S(4)=10. Se propone n(n+1)/2 para todo entero positivo, con inicio en 1 y un salto de k a k+1. ¿Qué queda por justificar?"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué afirmación firmás · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "De memoria · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué podés suponer · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "De memoria · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué queda en pie · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "De memoria · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Escrito y ensayo oral · 178 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El acta · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Volvé a la firma · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
