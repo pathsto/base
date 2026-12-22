@@ -1,0 +1,46 @@
+{
+  "original": "a96ea7616591",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional case. In the graph of a test lab, each arrow u → z means “from u a connection to z can be opened.” The rules are: login → api, api → db, api → cache, cache → api, db → backup and informes → db; the machine archivo has no rules. That's 7 nodes and 6 edges. With lists and with a matrix, how much does the search from login cost?",
+      "opciones": [
+        "With lists, 5 calls and 6 edges; with a matrix, 49 cells: the search has to look at everything so as not to miss a reachable node",
+        "With lists, 4 calls and 4 edges; with a matrix, 20 cells: login is the source and doesn't count as a call or as a row",
+        "With lists, 5 calls and 5 edges; with a matrix, 35 cells: it reaches login, api, db, cache and backup, and reads their 5 rows"
+      ],
+      "explicacion": "From login you reach login, api, db, cache and backup: 5 calls. Their lists have 1, 2, 1, 1 and 0 edges: 5 edges looked at, including cache → api, which leads to a marked node. With a matrix, 5 rows of 7 cells: 35. The rule informes → db isn't looked at, because informes isn't reached, and neither is archivo's row. The first option mistakes the search from a source for the full sweep. The second forgets the source's call, which also reads its list or its row.\n\nOur own fictional case."
+    },
+    "final-2": {
+      "enunciado": "In the chain of n nodes, with an edge from each k to k + 1, n separate searches are run, one from each node, erasing the marks before each one. Let T(n) be the total number of calls. Prove by induction that T(n) = n(n + 1)/2 for every n ≥ 1, going from the chain of n nodes to the one of n + 1 by adding a node at the end. How many calls does the full sweep make in the same chain?",
+      "respuesta_modelo": "Base case: with n = 1 there's one search, from node 1, which makes 1 call, and 1 · 2/2 = 1. Step: suppose T(n) = n(n + 1)/2 and add node n + 1 with the edge n → n + 1. Each of the n old searches now also reaches node n + 1, so it makes one more call: n more calls in total. And the new search, from n + 1, makes 1 call. So T(n + 1) = T(n) + n + 1 = n(n + 1)/2 + (n + 1) = (n + 1)(n + 2)/2. The full sweep makes n calls: it starts at node 1, marks all n, and the loop doesn't start any other search.",
+      "explicacion": "The induction doesn't just repeat the sum from Logic 07: the step has to say what happens to each old search when the chain grows. Each one gets one node further, because from any k you follow the chain to the end. The most common mistake is adding only the new search, T(n + 1) = T(n) + 1, forgetting that the old ones change too. The comparison with the sweep shows the difference between the two questions: n(n + 1)/2 isn't O(n), and n is.\n\nOur own fictional case. The form of a proof by induction, with base case and step, is in Wikipedia contributors, [Inducción matemática](https://es.wikipedia.org/w/index.php?title=Inducci%C3%B3n_matem%C3%A1tica&oldid=175294315) (in Spanish), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "A fictional case. A program A takes 5n + 100 steps and a program B takes n²/10 steps, with n the number of nodes. What can you claim?",
+      "opciones": [
+        "5n + 100 is O(n), with c = 6 and n₀ = 100; with n = 10, A takes 150 steps and B 10, so O(n) doesn't say which takes fewer with small n",
+        "B is O(n), because with n = 10 it takes fewer steps than A, and A is O(n); if a program takes fewer steps than another, it inherits its bound",
+        "5n + 100 isn't O(n), because the 100 is added for every n and no constant c can absorb a term that doesn't depend on n"
+      ],
+      "explicacion": "5n + 100 ≤ 6n if and only if n ≥ 100, so c = 6 and n₀ = 100 satisfy the definition; c = 105 and n₀ = 1 also work. With n = 10, A takes 150 and B 10; with n = 100, A takes 600 and B 1000. Big O notation is about how the count grows from some n₀ on, not about which program takes fewer steps in one case. The second option draws a conclusion about growth from a single n: n²/10 isn't O(n), because for any c, as soon as n > 10c it goes above c · n. The third forgets the threshold: from n₀ = 100 on, the 100 stays below n.\n\nOur own case based on Wikipedia contributors, [Cota superior asintótica](https://es.wikipedia.org/w/index.php?title=Cota_superior_asint%C3%B3tica&oldid=172484064) (in Spanish), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "In the test domain you're asked, for each of the 13 nodes, whether it gets to dc-01 or not. What do you do with the least work, and how much does it cost with lists?",
+      "opciones": [
+        "13 separate searches, one from each node, checking whether they mark dc-01: 90 calls and 98 edges looked at in total",
+        "One search from dc-01 in the reversed graph: 11 calls and 13 edges; the marked nodes are the ones that get to dc-01",
+        "The full sweep: 13 calls and 14 edges; the nodes where a search starts are the ones that get to dc-01"
+      ],
+      "explicacion": "The question is who gets to dc-01, the one from Logic 13 that is answered in the reversed graph. From dc-01, 11 nodes are marked, all but eli and pc-viejo, and the reversed edges leaving them are looked at: the 14 minus the one that reaches eli, pc-01 → eli, which in the reversed graph leaves eli. That's 11 calls and 13 edges. The first option answers correctly but does much more work: 90 and 98. The third mistakes the sweep for another question: the nodes where it starts, ana and pc-viejo, depend on the order of nodos.csv and don't say who gets to dc-01; pc-viejo, in fact, doesn't.\n\nOur own fictional case, on the files from Logic 11, with the search in Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), Chapter 6, introduction, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-5": {
+      "enunciado": "A fictional case. A test graph has 50 nodes and 2000 edges. The full sweep has to be run. What can you say about the counts with lists and with a matrix?",
+      "opciones": [
+        "With lists it costs much less: 50 calls and 50 edges looked at, one per node, against the matrix's 2500 cells",
+        "They're similar: with lists, 50 calls and 2000 edges; with a matrix, 50 and 2500 cells, almost the same",
+        "With a matrix it costs less: 50 cells, one per node, because the matrix answers each question with a single cell"
+      ],
+      "explicacion": "The full sweep marks the 50 nodes once: 50 calls. With lists, it looks at each edge once: 2000. With a matrix, it reads each row once: 50 · 50 = 2500 cells. With a maximum of 50 · 49 = 2450 edges without loops, this graph has almost all of them, and that's why the counts are similar. The first option counts one edge per node, as if the graph were a chain. The third mixes two operations: the matrix answers in one cell whether an edge exists, but to go through a node's edges it reads its whole row.\n\nOur own fictional case, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, Table 5.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

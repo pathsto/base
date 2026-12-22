@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu punto 3 del tercer bloque. Con los renglones de nodos.csv en el orden inverso, ¿qué cambia en la salida de python3 costo.py --todo?",
+      "opciones": [
+        "Cambian las cuentas: empieza en más nodos, así que hace más llamadas y mira más aristas que con el orden original",
+        "No cambia nada: el barrido empieza siempre en el primer nodo de nodos.csv que tiene aristas, y ese sigue siendo ana",
+        "Empieza en pc-viejo, dc-01, srv-archivos y ana, en lugar de ana y pc-viejo; las cuentas siguen en 13, 14 y 169"
+      ],
+      "correcta": 2,
+      "explicacion": "Con el orden inverso, el lazo encuentra primero a pc-viejo, que se marca solo; después a dc-01, que tampoco tiene aristas; después a srv-archivos, que marca 10 nodos; y recién al final a ana, que ya no alcanza a nadie sin marcar. Son cuatro búsquedas en lugar de dos, pero cada nodo se sigue marcando una sola vez y cada lista o fila se lee una vez: 13 llamadas, 14 aristas y 169 casillas. La primera opción supone que cada búsqueda nueva empieza de cero; las marcas se conservan. La segunda supone que el lazo salta los nodos sin aristas: los revisa a todos en orden, y empieza una búsqueda en cada uno que no esté marcado.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, con el envoltorio DFSAll de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), figura 6.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu punto 4, con el renglón soporte,pc-02,admin_de repetido al final de aristas.csv, ¿qué cuentas dio la búsqueda desde ana?",
+      "opciones": [
+        "15 aristas con listas y 156 casillas con matriz: la lista guarda el renglón dos veces y la casilla ya tenía un 1",
+        "15 aristas con listas y 157 casillas con matriz: el renglón nuevo agrega una entrada en cada estructura",
+        "14 aristas con listas y 156 casillas con matriz: la búsqueda salta la arista repetida porque pc-02 ya está marcado"
+      ],
+      "correcta": 0,
+      "explicacion": "La lista de soporte pasa a ser pc-02, srv-archivos, pc-02, y la búsqueda mira las tres entradas: 15 aristas miradas. La matriz no tiene dónde guardar un segundo 1: la casilla de la fila de soporte y la columna de pc-02 ya valía 1, y sigue habiendo 12 filas de 13 casillas, 156. La segunda opción imagina que la matriz crece con los renglones: su tamaño depende solo de los nodos. La tercera confunde mirar con seguir: la búsqueda salta la entrada repetida porque pc-02 está marcado, pero para saberlo tuvo que mirarla.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu segundo bloque mostraste qué cuentas son O(n). ¿Cuál de estas afirmaciones sobre la búsqueda desde el nodo 1 es correcta?",
+      "opciones": [
+        "En el grafo todos con todos, con listas, la cuenta n + n(n − 1) es O(n), porque cada nodo se llama una sola vez",
+        "En la cadena, con listas, la cuenta 2n − 1 es O(n), con c = 2 y n₀ = 1; con matriz, n² no es O(n)",
+        "En la cadena, con matriz, la cuenta n² es O(n), con c = n y n₀ = 1, porque n² = n · n para todo n"
+      ],
+      "correcta": 1,
+      "explicacion": "2n − 1 ≤ 2n para todo n ≥ 1, así que con c = 2 y n₀ = 1 se cumple la definición. n² no es O(n): para cualquier c, cualquier n mayor que c y que n₀ da n² > c · n. La primera opción cuenta solo las llamadas: con listas también se miran las n(n − 1) aristas, y n² no es O(n). La tercera usa una «constante» que depende de n; en la definición, c se elige una vez y no puede crecer con n. Es el mismo error del falso teorema 13.7.14 de Mathematics for Computer Science, que se enlaza en la práctica.\n\nCaso propio a partir de colaboradores de Wikipedia, [Cota superior asintótica](https://es.wikipedia.org/w/index.php?title=Cota_superior_asint%C3%B3tica&oldid=172484064), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

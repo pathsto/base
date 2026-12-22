@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En la búsqueda en profundidad de Lógica 13 sobre el grafo del dominio de prueba, desde soporte, ¿cuántas veces se llama a buscar y cuántas aristas se miran, contando también las que llevan a un nodo ya marcado? ¿Y desde diego?",
+      "respuesta_modelo": "Desde soporte se llama 11 veces, una por cada alcanzable, contando a soporte, y se miran 13 aristas: todas las que salen de los nodos alcanzados, que son las 14 menos ana → ventas, porque ana no se alcanza. 10 descubren un nodo y 3 llevan a uno marcado. Desde diego, 3 llamadas y 2 aristas.",
+      "explicacion": "buscar se llama solo para un nodo que no estaba marcado, y lo marca enseguida: una llamada por alcanzable. Dentro de cada llamada se recorre la lista entera de ese nodo, así que se miran todas las aristas que salen de lo alcanzado, se sigan o no. Desde soporte quedan afuera ana y pc-viejo: la única arista que sale de ellos es ana → ventas. El error más común es contar solo las aristas que descubren un nodo, 10, o no contar la llamada del origen. Lo que se mira depende de lo alcanzado, no del tamaño del grafo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, con la búsqueda de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), capítulo 6, introducción, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Un programa recorre una vez la lista de adyacencia de cada nodo del dominio de prueba. ¿Cuántos destinos mira en total? ¿Y si aristas.csv trae además un renglón repetido?",
+      "respuesta_modelo": "14: la suma de los grados de salida, que es la cantidad de aristas. Con un renglón repetido mira 15, porque la lista lo guarda dos veces: la cuenta sigue los renglones, no las aristas distintas.",
+      "explicacion": "Cada renglón de aristas.csv pone un destino en la lista de su origen, así que la suma de los largos de todas las listas es la cantidad de renglones. Es la suma de grados de Lógica 11: cada arista suma uno al grado de salida de su origen. Un renglón repetido aparece dos veces en la lista, y el programa lo mira dos veces, aunque la arista sea la misma. El error más común es contestar 13, uno por nodo, o pensar que el repetido no cambia nada porque la arista ya estaba.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "En un grafo dirigido con nodos 1 a 6, de cada nodo k < 6 sale una arista a k + 1, y del 6 sale una arista al 1. ¿Cuál es el largo del camino más largo? ¿Hay recorridos de largo 20? ¿Qué dice eso sobre una búsqueda que no marca los nodos?",
+      "respuesta_modelo": "El camino más largo tiene largo 5: por ejemplo 1, 2, 3, 4, 5, 6, que pasa por los 6 nodos sin repetir ninguno; un camino de largo 6 tendría 7 nodos y repetiría uno. Sí hay recorridos de largo 20: se dan vueltas al ciclo, 1, 2, 3, 4, 5, 6, 1, 2, … hasta sumar 20 aristas. Una búsqueda que no marca sigue recorridos, no caminos, y como los recorridos no tienen tope, no termina.",
+      "explicacion": "El largo cuenta aristas. Un camino no repite nodos, así que en un grafo de n nodos tiene a lo sumo n nodos y n − 1 aristas, como en Lógica 12. Un recorrido puede repetir, y en un grafo con un ciclo alcanzable no hay un más largo. Por eso el tope de una búsqueda que marca no sale de los caminos, sino de que marca cada nodo una vez. El error más común es contestar 6, contando nodos en lugar de aristas, o decir que no hay recorridos de largo 20 porque el grafo tiene 6 aristas.\n\nCaso propio y ficticio."
+    }
+  ]
+}

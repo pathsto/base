@@ -1,0 +1,32 @@
+{
+  "original": "284f32a0f212",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Check your item 3 of the third block. With the rows of nodos.csv in reverse order, what changes in the output of python3 costo.py --todo?",
+      "opciones": [
+        "The counts change: it starts at more nodes, so it makes more calls and looks at more edges than with the original order",
+        "Nothing changes: the sweep always starts at the first node in nodos.csv that has edges, and that's still ana",
+        "It starts at pc-viejo, dc-01, srv-archivos and ana, instead of ana and pc-viejo; the counts stay at 13, 14 and 169"
+      ],
+      "explicacion": "With the reverse order, the loop first finds pc-viejo, which is marked alone; then dc-01, which has no edges either; then srv-archivos, which marks 10 nodes; and only at the end ana, which no longer reaches anyone unmarked. That's four searches instead of two, but each node is still marked only once and each list or row is read once: 13 calls, 14 edges and 169 cells. The first option assumes each new search starts from scratch; the marks are kept. The second assumes the loop skips nodes with no edges: it checks all of them in order, and starts a search at each one that isn't marked.\n\nOur own fictional case, on the files from Logic 11, with the DFSAll wrapper in Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), Figure 6.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-2": {
+      "enunciado": "In your item 4, with the row soporte,pc-02,admin_de repeated at the end of aristas.csv, what counts did the search from ana give?",
+      "opciones": [
+        "15 edges with lists and 156 cells with a matrix: the list stores the row twice and the cell already had a 1",
+        "15 edges with lists and 157 cells with a matrix: the new row adds an entry to each structure",
+        "14 edges with lists and 156 cells with a matrix: the search skips the repeated edge because pc-02 is already marked"
+      ],
+      "explicacion": "soporte's list becomes pc-02, srv-archivos, pc-02, and the search looks at the three entries: 15 edges looked at. The matrix has nowhere to store a second 1: the cell in soporte's row and pc-02's column was already 1, and there are still 12 rows of 13 cells, 156. The second option imagines that the matrix grows with the rows: its size depends only on the nodes. The third mistakes looking for following: the search skips the repeated entry because pc-02 is marked, but to know that it had to look at it.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "con-3": {
+      "enunciado": "In your second block you showed which counts are O(n). Which of these claims about the search from node 1 is correct?",
+      "opciones": [
+        "In the all-to-all graph, with lists, the count n + n(n − 1) is O(n), because each node is called only once",
+        "In the chain, with lists, the count 2n − 1 is O(n), with c = 2 and n₀ = 1; with a matrix, n² isn't O(n)",
+        "In the chain, with a matrix, the count n² is O(n), with c = n and n₀ = 1, because n² = n · n for every n"
+      ],
+      "explicacion": "2n − 1 ≤ 2n for every n ≥ 1, so with c = 2 and n₀ = 1 the definition holds. n² isn't O(n): for any c, any n greater than c and than n₀ gives n² > c · n. The first option counts only the calls: with lists the n(n − 1) edges are looked at too, and n² isn't O(n). The third uses a “constant” that depends on n; in the definition, c is chosen once and can't grow with n. It's the same mistake as False Theorem 13.7.14 in Mathematics for Computer Science, which is linked in the practice.\n\nOur own case based on Wikipedia contributors, [Cota superior asintótica](https://es.wikipedia.org/w/index.php?title=Cota_superior_asint%C3%B3tica&oldid=172484064) (in Spanish), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

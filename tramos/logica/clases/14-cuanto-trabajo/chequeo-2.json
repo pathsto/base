@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Con la matriz de adyacencia del dominio, de 13 filas y 13 columnas, ¿cuántas casillas mira la búsqueda desde soporte?",
+      "opciones": [
+        "13: las mismas aristas que mira con listas, una casilla por cada una",
+        "169: la matriz entera, porque con matriz se leen todas las filas",
+        "143: 11 filas de 13 casillas, una fila por cada nodo alcanzado"
+      ],
+      "correcta": 2,
+      "explicacion": "Desde soporte se alcanzan 11 nodos, y cada llamada lee la fila entera de su nodo: 11 · 13 = 143. Solo 13 de esas casillas tienen un 1, las mismas 13 aristas que se miran con listas; las otras 130 son ceros que igual hay que leer, porque la matriz no dice dónde están los 1. La primera opción supone que la matriz va directo a los 1, como una lista. La segunda confunde la búsqueda desde un origen con el barrido total: las filas de ana y de pc-viejo no se leen, porque desde soporte no se alcanzan.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Desde diego, la búsqueda mira 2 aristas con listas y 39 casillas con matriz. ¿De dónde sale la diferencia?",
+      "opciones": [
+        "Cada una de las 3 llamadas lee una fila de 13 casillas, también la de dc-01, que no tiene ningún 1",
+        "Con matriz la búsqueda vuelve a leer la fila de un nodo cada vez que encuentra una arista hacia él",
+        "La matriz guarda también las aristas al revés, y la búsqueda las recorre en los dos sentidos"
+      ],
+      "correcta": 0,
+      "explicacion": "Las llamadas son las mismas con las dos estructuras: diego, admins-dominio y dc-01. Con listas, cada una mira su grado de salida, 1 + 1 + 0 = 2. Con matriz, cada una lee su fila completa, 13 + 13 + 13 = 39, aunque la de dc-01 sean todos ceros. La segunda opción describe una búsqueda que no marca: la que marca lee cada fila una sola vez. La tercera confunde la matriz con la del grafo invertido: la casilla de la fila u y la columna z dice solo si está u → z.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Querés saber si la arista carla → pc-01 está en el grafo. ¿Cuántas entradas mirás con listas y cuántas casillas con matriz? ¿Y si lo que querés son todas las aristas que salen de carla?",
+      "respuesta_modelo": "Para carla → pc-01: con listas, la lista de carla es soporte, pc-01, así que miro 2 entradas hasta encontrarla; con matriz, 1 casilla, la de la fila de carla y la columna de pc-01. Para todas las aristas de carla: con listas, las mismas 2 entradas; con matriz, las 13 casillas de su fila.",
+      "explicacion": "Cada estructura es mejor para una operación. La matriz contesta «¿está u → z?» en una casilla, y las listas obligan a recorrer la lista de u. Para listar las aristas de un nodo pasa lo contrario: la lista tiene justo esas, y la fila tiene n casillas. La búsqueda hace la segunda operación una vez por nodo alcanzado y nunca la primera, por eso con listas cuesta menos en un grafo con pocas aristas. El error más común es decir que una estructura es más rápida «en general», sin decir para qué operación.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, tabla 5.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "87aa543843fc",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional case. A directed graph has 1000 nodes and 3000 edges, stored as adjacency lists. From a node u, 5 nodes can be reached, counting u, and 8 edges leave those 5 in total. A search that marks each node and doesn't follow edges to marked nodes starts at u. How many edges does it look at?",
+      "opciones": [
+        "3000: to make sure it doesn't miss any reachable node, it has to check all the edges of the graph",
+        "8: it goes once through the list of each node it reaches, and it doesn't touch the edges leaving the other 995 nodes",
+        "5: one per reached node, the edge by which it got to each one, because edges to marked nodes aren't looked at"
+      ],
+      "explicacion": "The search calls buscar once per reachable node, 5 times, and in each call it goes through that node's whole list: it looks at the 8 edges leaving the 5, including the ones that lead to an already marked node, which it looks at and skips. The lists of the other 995 nodes are never opened, because those nodes aren't marked. The first option mistakes searching from a source for checking the whole graph: to not miss a reachable node it's enough to look at everything leaving what was reached, like the set with no way out from Logic 13. The third gives one edge per reached node, 5, as if the source had also been reached by an edge: the edges that discover a node are 4, because the source isn't discovered by any, and on top of that the ones leading to a marked node are looked at too.\n\nOur own fictional case, based on the analysis in Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-2": {
+      "enunciado": "In the graph of the test domain, with lists, how many calls does the search from pc-02 make and how many edges does it look at?",
+      "opciones": [
+        "4 calls and 3 edges: pc-02, diego and admins-dominio have one edge each, and dc-01 none",
+        "4 calls and 14 edges: to find each node's list, the search reads all the rows of aristas.csv",
+        "3 calls and 3 edges: there's one call for each edge followed, and the source doesn't count as a call"
+      ],
+      "explicacion": "From pc-02 you reach pc-02, diego, admins-dominio and dc-01: 4 calls, counting the source's, which also starts buscar. Their lists have 1, 1, 1 and 0 edges: 3 edges looked at. The second option mixes two jobs: reading aristas.csv to build the lists costs 14 rows, only once, before searching; the search then uses the lists and doesn't go back to the file. If you count the reading, you have to say so separately. The third forgets the source's call: buscar(pc-02) is the first call.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c1-3": {
+      "enunciado": "A classmate counts the search from ana like this: “It looked at 11 edges, the ones that discover a node. The 3 that lead to a marked node aren't followed, so they don't count as work.” What do you answer? Use the rows of aristas.csv.",
+      "respuesta_modelo": "It looked at 14. The edges bruno → ventas, carla → soporte and carla → pc-01 are looked at: the search takes them from the list and asks whether the target is marked; only then does it decide to skip them. That's work. Besides, counting only the ones that discover always gives the number of reachable nodes minus one, 11, and hides what it costs to go through long lists. With the 14, the count is the sum of the out-degrees of the 12 reached nodes.",
+      "explicacion": "What gets counted is each time the line “for each edge” takes an edge. The 11 that discover a node are as many as the calls minus the source's, so they add no information. In a graph where the reached nodes have long lists, the difference is large: in the all-to-all graph of 100 nodes, the search discovers 99 nodes and looks at 9900 edges.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

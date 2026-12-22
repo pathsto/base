@@ -1,0 +1,28 @@
+{
+  "original": "758e15266445",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the MIT OpenCourseWare video, the lecturer puts a loop over all the vertices, with a search inside, and says one could imagine a cost of “vertices times some other number.” In the test domain, how many calls does the full sweep make?",
+      "opciones": [
+        "156: the loop runs 13 rounds and each search inside can mark up to 12 nodes, like ana's",
+        "13: the marks aren't erased between searches, so each node is marked only once in the whole sweep",
+        "90: the sweep adds up what each of the 13 nodes reaches, 12 from ana, 11 from bruno, and so on"
+      ],
+      "explicacion": "The loop checks the 13 nodes, but buscar starts only at the ones that aren't marked: at ana, which marks 12, and at pc-viejo, which marks 1. Each node has a single call in the whole sweep, 13 in total, and each list is gone through once, 14 edges. The first option is the reasoning the video leaves open: multiplying rounds by the cost of one search forgets that the searches inside stop at what's already marked. The third is the count of something else: 13 separate searches, erasing the marks before each one, which is what you need to know where each node gets to.\n\nWhat the MIT OpenCourseWare video raises, which is only linked, applied to the domain with the function WFSAll in Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-2": {
+      "enunciado": "In the chain of 100 nodes, with lists, how much does the search from node 1 cost, and how much from node 100?",
+      "opciones": [
+        "Both cost 100 calls and 99 edges: the search goes through the whole chain, wherever it starts",
+        "From 1, 1 call and 99 edges, because a single call follows the chain to the end; from 100, nothing",
+        "From 1, 100 calls and 99 edges; from 100, 1 call and 0 edges, because no other node can be reached from there"
+      ],
+      "explicacion": "From 1 the 100 nodes can be reached: 100 calls, and each list has one edge except 100's, 99 edges. From 100 only node 100 can be reached, and its list is empty: 1 call and 0 edges. The cost of a search from a source depends on what is reached. The first option mistakes the search from a source for the full sweep, which does cost 100 and 99 in any order. The second forgets that each marked node has its own call: a call only looks at its own node's list.\n\nOur own fictional case."
+    },
+    "c3-3": {
+      "enunciado": "Solve case B of the reading with n = 100: how many calls does the full sweep make in the chain of 100 nodes? How many do the 100 separate searches add up to, one from each node, erasing the marks before each one?",
+      "respuesta_modelo": "The full sweep makes 100 calls: the first search starts at node 1 and marks all 100, and the loop doesn't start any other. The separate searches add up to 100 + 99 + … + 1 = 100 · 101 / 2 = 5050 calls, because from node k you reach nodes k to 100, which are 101 − k. The classmate is right that each search can make up to 100 calls, but the sweep doesn't make 100 · 100 = 10,000: the marks are kept.",
+      "explicacion": "The sweep and the separate searches answer different questions and cost different amounts. The sweep marks each node once: n calls. The separate ones start from scratch each time and add up the reachable nodes of each source; in the chain that's n(n + 1)/2, the sum from Logic 07. 10,000 is an upper bound for the separate ones, not the count. The most common mistake is multiplying the loop's rounds by the worst search without checking what the loop keeps from one round to the next.\n\nOur own fictional case."
+    }
+  }
+}

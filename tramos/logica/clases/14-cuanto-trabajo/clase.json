@@ -1,0 +1,175 @@
+{
+  "id": "logica/14",
+  "titulo": "Cuánto trabajo hace la búsqueda",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 13, recuperá la búsqueda en profundidad que marca cada nodo al entrar y no sigue aristas hacia nodos marcados, el grafo invertido y el programa alcanzables.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
+    "De Lógica 11, recuperá la lista de adyacencia, la matriz de adyacencia con el origen en la fila y la suma de los grados de salida. De Lógica 07, la suma 1 + 2 + ⋯ + n."
+  ],
+  "entender": [
+    "Por qué el trabajo de una búsqueda desde un origen depende de lo que se alcanza desde ahí, y no del tamaño del grafo entero.",
+    "Por qué con una matriz cada nodo alcanzado cuesta una fila entera, y por qué el barrido total cuesta lo mismo que una sola pasada por el grafo y no una búsqueda por nodo."
+  ],
+  "construir": {
+    "que": "Una tabla, hecha a mano, con las llamadas, las aristas miradas con listas y las casillas miradas con matriz de la búsqueda desde ana, desde soporte y desde diego, y del barrido total del dominio de prueba.",
+    "comprobar": "Corré costo.py de la práctica, que cuenta mientras busca y no usa tu tabla: tiene que dar, desde ana, 12 llamadas, 14 aristas miradas y 156 casillas, y para el barrido total 13, 14 y 169. Si desde ana te dio 11 aristas, contaste solo las que descubren un nodo; si te dio 169 casillas, leíste también la fila de pc-viejo, que desde ana no se alcanza. Para el barrido, invertí el orden de los renglones de nodos.csv en una copia: si tu barrido daba más llamadas con otro orden, estabas borrando las marcas entre búsquedas."
+  },
+  "objetivos": [
+    "Contar las llamadas y las aristas miradas por la búsqueda con listas de adyacencia desde un origen, y justificar que cada arista que sale de un nodo alcanzado se mira una sola vez.",
+    "Contar las casillas miradas por la misma búsqueda con matriz de adyacencia, y decidir para qué operación conviene cada estructura.",
+    "Distinguir la búsqueda desde un origen, el barrido total con las marcas conservadas y las búsquedas separadas desde cada nodo, y calcular el costo de cada una en el dominio de prueba y en dos grafos de prueba.",
+    "Mostrar que una cuenta es O(g(n)), o que no lo es, eligiendo una constante y un umbral.",
+    "Dictaminar sobre un informe que confunde un caso rápido o una medición de tiempo con una cuenta de cómo crece el trabajo."
+  ],
+  "requiere": [
+    "logica/13"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "erickson-grafos",
+      "grupo": "base",
+      "para_que": "En inglés. El libro tiene licencia CC BY 4.0; los apuntes del mismo autor, otra más restrictiva. En §5.4, las listas y la matriz de adyacencia y la tabla 5.1, que compara el costo de cada operación; en §5.5, «Analysis», cuántas veces se recorre la lista de cada nodo marcado; en §5.6, «Disconnected Graphs», el envoltorio *WFSAll* que recorre el grafo entero."
+    },
+    {
+      "ref": "erickson-dfs",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo libro, con la misma licencia. En la figura 6.2, el envoltorio *DFSAll*, y en el párrafo que la sigue, por qué en un grafo dirigido la cantidad de búsquedas que empieza depende del orden de los nodos."
+    },
+    {
+      "ref": "dfs-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Entre 26:54 y 29:58, cómo se pasa de una búsqueda desde un origen a un lazo sobre todos los vértices, y la pregunta de si eso multiplica el costo."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En §13.7.2, la definición 13.7.9 de O con una constante y un umbral y la proposición 13.7.10; en §13.7.4, el falso teorema 13.7.14, que suma constantes que dependen de n."
+    },
+    {
+      "ref": "cota-superior",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Big O notation». En la introducción, la definición de O con una constante c y un umbral x₀; en «Ejemplos», una cota cierta pero no ajustada."
+    },
+    {
+      "ref": "lista-adyacencia",
+      "grupo": "base",
+      "para_que": "En inglés. En *Trade-offs*, la misma comparación de la lectura 2: listar los vecinos de un nodo cuesta su grado con listas y la fila entera con matriz, y saber si una arista existe cuesta lo contrario."
+    },
+    {
+      "ref": "induccion-wikipedia",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Mathematical induction». Para la autoevaluación: el caso base y el paso, para contar las búsquedas separadas en la cadena."
+    },
+    {
+      "ref": "notacion-o",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de la clase, leé *Formal definition* y *Example* y compará su definición con la de la lectura 3; después buscá en la tabla *Orders of common functions* dónde quedan n + m y n²."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un dominio mucho más grande · 10 min",
+      "texto": "Caso ficticio. Un equipo tiene que revisar un dominio de prueba mucho más grande que el de las clases anteriores: 10 000 nodos y 30 000 aristas, en archivos como nodos.csv y aristas.csv. Les piden dos cosas: a dónde llega la cuenta de un usuario recién creado y a dónde llega cada uno de los 10 000 nodos. Antes de correr nada, estimá cuánto trabajo le cuesta a la búsqueda de Lógica 13 cada pregunta. ¿Qué contarías para medirlo, en lugar de segundos? ¿Depende de qué usuario sea? Si el grafo se guarda como una tabla de 10 000 filas por 10 000 columnas, ¿cambia tu estimación? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a la búsqueda, los grados y los caminos sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "De un origen a todos los nodos · 3 min",
+      "ref": "dfs-mit",
+      "desde": "26:54",
+      "hasta": "29:58",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). El profesor trabaja con un grafo no dirigido y busca sus «componentes» (*connected components*), los grupos de vértices que se alcanzan entre sí; no hace falta saber más para seguirlo. Anotá qué agrega a la búsqueda para no quedarse en lo que alcanza un solo vértice, y qué cuenta propone para el costo cuando ve un lazo sobre todos los vértices con una búsqueda adentro. El tramo termina antes de la respuesta: escribí si esa cuenta te convence."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué cuenta una búsqueda · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Con una matriz · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Desde un origen o el grafo entero · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Contar el trabajo de la búsqueda · 164 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
