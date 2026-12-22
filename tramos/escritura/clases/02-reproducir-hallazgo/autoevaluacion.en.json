@@ -1,5 +1,5 @@
 {
-  "original": "7cee3f78048e",
+  "original": "98313c0314fb",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A file includes the photo of a shelf and these steps: “1. Look at the spines of the books. 2. Count the red ones. 3. Write down the number.” In the photo, two books have a spine that is half red and half white. Which clarification is needed?",
@@ -29,17 +29,17 @@
       "explicacion": "You saw the page as it was on the 10th. On the 3rd it could have said 8 and changed later, or whoever wrote the report could have misread it. “The opening time changed” sounds cautious, but it also picks one of the two explanations. A screenshot saved with the report, or an archived version from that day, would let you decide."
     },
     "final-4": {
-      "enunciado": "In advisory MFSA 2025-73, the header says “Impact: high.” Below it there are 11 entries, and each has its own *Impact* field: 3 say *high*, 5 *moderate* and 3 *low*. You want to report how many flaws are rated *high*. What do you write?",
+      "enunciado": "In advisory MFSA 2025-73, the header says “Impact: high.” Below it there are 11 entries, and each has its own *Impact* field: 3 say *high*, 5 *moderate* and 3 *low*. You want to report how many entries are rated *high*. What do you write?",
       "opciones": [
         "“11 of 11, according to the Impact field in the header”",
         "“3 of 11, according to the Impact field of each entry”",
         "“4 of 12, according to every Impact field in the advisory”"
       ],
-      "explicacion": "The finding is about flaws, so you count the level of each entry. The 11 gives every flaw the header’s level. The 4 comes from counting every *Impact: high* on the page: it includes the header, which isn’t a flaw. It’s the number a search would give if nobody specifies what is being counted.\n\nSource: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 or later."
+      "explicacion": "The finding is about entries, so you count the level of each entry. The 11 gives every entry the header’s level. The 4 comes from counting every *Impact: high* on the page: it includes the header, which isn’t an entry. It’s the number a search would give if nobody specifies what is being counted.\n\nSource: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 or later."
     },
     "final-5": {
       "enunciado": "Fictional case. On Monday, June 15, 2026, you took a photo of a community garden’s watering log. The “Watered?” column for the previous week says: Monday 8, yes; Tuesday 9, no; Wednesday 10, blank; Thursday 11, yes; Friday 12, no; Saturday 13, yes; Sunday 14, yes. Someone sums it up: “The garden hardly gets watered.” Write the file with its four parts. Add what it doesn’t show and which result from someone else, using the same photo, would make you review your count.",
-      "respuesta_modelo": "Finding: in the week of June 8 to 14, 2026, the log says “no” on 2 of 7 days. Material: photo of the log taken on Monday, June 15. Steps: 1. Look at the “Watered?” column from the 8th to the 14th. 2. Mark the days that say “no.” The blank day is noted separately and doesn’t count as “no.” 3. Count the marked days and the total number of days. Result: 2 of 7, Tuesday 9 and Friday 12; blank, Wednesday 10. It doesn’t show that the garden was actually watered on the days that say “yes,” or what happened on Wednesday. I’d review my count if someone, with the same photo and this rule, got different days or a different total.",
+      "respuesta_modelo": "Finding: in the week of June 8 to 14, 2026, the log says “no” on 2 of 7 days. Material: photo of the log taken on Monday, June 15, and saved with this file. Steps: 1. Look at the “Watered?” column from the 8th to the 14th. 2. Mark the days that say “no.” The blank day is noted separately and doesn’t count as “no.” 3. Count the marked days and the total number of days. Result: 2 of 7, Tuesday 9 and Friday 12; blank, Wednesday 10. It doesn’t show that the garden was actually watered on the days that say “yes,” or what happened on Wednesday. I’d review my count if someone, with the same photo and this rule, got different days or a different total.",
       "explicacion": "Check three things. First, Wednesday: you can count it another way, for example “3 of 7 days without a yes,” but the rule has to be written down. Second, that the result names the days. Third, that you’re talking about the log: it shows what someone wrote down. “Hardly gets watered” doesn’t hold up with 4 of 7 days marked “yes.” A different result from another photo wouldn’t be enough to correct you, because it would be different material."
     }
   }

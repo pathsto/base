@@ -1,5 +1,5 @@
 {
-  "original": "9558a5a7a40a",
+  "original": "d43aec96b194",
   "titulo": "Writing and technical communication",
   "saber_antes": [
     "In Critical thinking and argumentation, identify the source behind a finding in your dossier and what it leaves unresolved."
@@ -30,7 +30,7 @@
     },
     "2": {
       "titulo": "What someone needs to reproduce the finding",
-      "practica": "Read §7.6 of Technical Writing Essentials to locate the parts of a report. Prepare a local file with the sources and the steps to verify a finding of your own from the dossier."
+      "practica": "Read §7.6 of Technical Writing Essentials, 2019 edition, to locate the parts of a report. Prepare a local file with the sources and the steps to verify a finding of your own from the dossier."
     },
     "3": {
       "titulo": "One notice for two audiences",

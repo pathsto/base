@@ -38,7 +38,7 @@
     },
     {
       "id": "final-4",
-      "enunciado": "En el aviso MFSA 2025-73, el encabezado dice «Impact: high». Debajo hay 11 entradas, y cada una tiene su propio campo *Impact*: 3 dicen *high*, 5 *moderate* y 3 *low*. Querés informar cuántas fallas tienen nivel *high*. ¿Qué escribís?",
+      "enunciado": "En el aviso MFSA 2025-73, el encabezado dice «Impact: high». Debajo hay 11 entradas, y cada una tiene su propio campo *Impact*: 3 dicen *high*, 5 *moderate* y 3 *low*. Querés informar cuántas entradas tienen nivel *high*. ¿Qué escribís?",
       "tipo": "opcion",
       "opciones": [
         "«11 de 11, según el campo Impact del encabezado»",
@@ -46,13 +46,13 @@
         "«4 de 12, según todos los campos Impact del aviso»"
       ],
       "correcta": 1,
-      "explicacion": "El hallazgo habla de fallas, así que se cuenta el nivel de cada entrada. El 11 le pasa a todas el nivel del encabezado. El 4 sale de contar todos los *Impact: high* de la página: suma el encabezado, que no es una falla. Es el número que daría un buscador si nadie aclara qué se cuenta.\n\nFuente: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 o posterior."
+      "explicacion": "El hallazgo habla de entradas, así que se cuenta el nivel de cada entrada. El 11 le pasa a todas el nivel del encabezado. El 4 sale de contar todos los *Impact: high* de la página: suma el encabezado, que no es una entrada. Es el número que daría un buscador si nadie aclara qué se cuenta.\n\nFuente: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 o posterior."
     },
     {
       "id": "final-5",
       "enunciado": "Caso ficticio. El lunes 15 de junio de 2026 sacaste una foto del cuaderno de riego de la huerta. La columna «¿Se regó?» de la semana anterior dice: lunes 8, sí; martes 9, no; miércoles 10, en blanco; jueves 11, sí; viernes 12, no; sábado 13, sí; domingo 14, sí. Alguien resume: «La huerta casi no se riega». Escribí el archivo con sus cuatro partes. Agregá qué no demuestra y qué resultado de otra persona, con la misma foto, te haría revisar tu cuenta.",
       "tipo": "abierta",
-      "respuesta_modelo": "Hallazgo: en la semana del 8 al 14 de junio de 2026, el cuaderno dice «no» en 2 de 7 días. Material: foto del cuaderno sacada el lunes 15 de junio. Pasos: 1. Mirar la columna «¿Se regó?» del 8 al 14. 2. Marcar los días que dicen «no». El día en blanco se anota aparte y no se cuenta como «no». 3. Contar los marcados y el total de días. Resultado: 2 de 7, martes 9 y viernes 12; en blanco, miércoles 10. No demuestra que se haya regado los días que dicen «sí», ni qué pasó el miércoles. Revisaría mi cuenta si alguien, con la misma foto y esta regla, obtuviera otros días u otro total.",
+      "respuesta_modelo": "Hallazgo: en la semana del 8 al 14 de junio de 2026, el cuaderno dice «no» en 2 de 7 días. Material: foto del cuaderno sacada el lunes 15 de junio y guardada junto con este archivo. Pasos: 1. Mirar la columna «¿Se regó?» del 8 al 14. 2. Marcar los días que dicen «no». El día en blanco se anota aparte y no se cuenta como «no». 3. Contar los marcados y el total de días. Resultado: 2 de 7, martes 9 y viernes 12; en blanco, miércoles 10. No demuestra que se haya regado los días que dicen «sí», ni qué pasó el miércoles. Revisaría mi cuenta si alguien, con la misma foto y esta regla, obtuviera otros días u otro total.",
       "explicacion": "Revisá tres cosas. Primero, el miércoles: podés contarlo de otra manera, por ejemplo «3 de 7 días sin un sí», pero la regla tiene que estar escrita. Segundo, que el resultado nombre los días. Tercero, que hables del cuaderno: muestra lo que alguien anotó. «Casi no se riega» no se sostiene con 4 días marcados «sí» de 7. Un resultado distinto sobre otra foto no alcanzaría para corregirte, porque sería otro material."
     }
   ]

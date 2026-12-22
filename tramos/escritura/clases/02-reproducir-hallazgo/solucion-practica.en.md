@@ -1,5 +1,5 @@
 ---
-original: 559d8e1edbe6
+original: 513deda489ab
 ---
 # Compare the rule before the number
 
@@ -7,7 +7,7 @@ The files you wrote can have more than one correct result. What has to hold is t
 
 ## Locate the parts of a report
 
-1. “it must allow any reader to perfectly replicate your method.”
+1. “it must allow any reader to perfectly replicate your method.” The book uses *replicate* in the everyday sense of repeating. In The Turing Way, *replicable* means something else: the same steps with different data.
 2. The list of materials and a detailed description of the procedure, in chronological order.
 3. The data goes in *Results* and the interpretation in *Discussion*. The sentence is “In the Results section, you should avoid interpreting or explaining your data, as this belongs in your Discussion section.”
 4. The sentences:
@@ -25,15 +25,17 @@ The files you wrote can have more than one correct result. What has to hold is t
 One possible file:
 
 - **Finding.** Of the 10 tools returned by April 17, 2026, 3 came back after their due date.
-- **Material.** The center’s loan spreadsheet, copied on Friday, April 17, 2026, at closing time, with 12 rows (P01 to P12).
+- **Material.** The center’s loan spreadsheet, copied on Friday, April 17, 2026, at closing time, with 12 rows (P01 to P12). The copy is saved with this file.
 - **Steps.**
   1. Set aside the rows with an empty Returned column. You should have 10 left.
   2. In each row, take the Due date. If the note says it was renewed, use the new date.
   3. Mark the rows where Returned is later than that date. If it’s the same day, don’t mark it.
   4. Count the marked rows and write down their numbers.
-- **Result.** 3 of 10: P02, P06 and P09.
-- **Interpretation.** “Always” doesn’t hold up: 7 of the 10 came back on time.
+- **Result.** 3 of 10: P02, P06 and P09. The other 7 came back on time.
+- **Interpretation.** Maybe the person who said it was remembering the longest delays: the saw, 4 days, and the ladder, 3.
 - **What it doesn’t show.** Why they came back late, or whether the same happens in other months. Nor that the dates were written down correctly.
+
+With that result, “always” doesn’t hold up. The interpretation, on the other hand, is an assumption: the spreadsheet doesn’t show what that person had in mind.
 
 ## Look for another reading
 
@@ -66,14 +68,14 @@ The browser finds 6 matches. If you counted only titles, the extra one is in the
 
 One possible finding: “In MFSA 2026-87, accessed on December 22, 2026, 5 of the 14 entries name use-after-free in the title.”
 
-**What you can’t claim:** that the other 8 or 9 flaws are of another type. Some entries have no description, and two mention memory corruption without saying which kind. The advisory tells you how Mozilla describes the flaws. You didn’t check them in the program.
+**What you can’t claim:** that the other 8 or 9 entries are another type of flaw. Some entries have no description, and two mention memory corruption without saying which kind. The advisory tells you how Mozilla describes the flaws. You didn’t check them in the program.
 
 ## Four people repeat the same file
 
 | Person | What you can say | First difference | Change to the file |
 |---|---|---|---|
 | Bruno | Reproduced the result: same material, same total, same arrivals | None | Their result calls for none |
-| Carla | Didn’t reproduce it, even though the total matches. Included E5 and missed E1 | Step 2 | Write: “Mark arrivals before 9:00 a.m. and after 5:00 p.m. Exactly 9:00 a.m. and exactly 5:00 p.m. are within opening hours” |
+| Carla | Didn’t reproduce it, even though the total matches. Included E5 and missed E1 | Step 2, for E5. E1 was an execution mistake | Write: “Mark arrivals before 9:00 a.m. and after 5:00 p.m. Exactly 9:00 a.m. and exactly 5:00 p.m. are within opening hours” |
 | Darío | Doesn’t contradict Lola. Counted from another version of the logbook | Material | None is essential: the file already said to use the photo. Step 1 could reinforce it: “In the photo, look at the time…” |
 | Elsa | Reproduced the count. The conclusion about opening hours doesn’t come from those steps | None in the result | Separate result and interpretation. Deciding on opening hours would take other data, such as more days or the reasons for the arrivals |
 
@@ -81,4 +83,4 @@ Carla’s case is the most misleading one. E5 arrived at exactly 5:00 p.m., and 
 
 Darío’s result supports a different finding: “With Sunday’s additions, it was 5 of 9.” If the two added times are correct, that one describes Saturday better. Even so, Lola’s still says what was in the photo. It would help to add “according to the logbook, on Saturday at 8:00 p.m.” to the sentence.
 
-> **Sources:** Suzan Last, [Technical Writing Essentials](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/636/6/Technical-Writing-Essentials-1563391799.html), §7.6 (2019), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mozilla, [MFSA 2026-87](https://www.mozilla.org/en-US/security/advisories/mfsa2026-87/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Changes: selection of quotes, count and original analysis.
+> **Sources:** The Turing Way Community, [“Definitions”](https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Suzan Last, [Technical Writing Essentials](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/636/6/Technical-Writing-Essentials-1563391799.html), §7.6 (2019), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mozilla, [MFSA 2026-87](https://www.mozilla.org/en-US/security/advisories/mfsa2026-87/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Changes: selection of quotes, count and original analysis.
