@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá la frase que completaste sobre Firefox en los iPhones del reparto. Escribila entera, para una persona que no conoce los términos técnicos. Después marcá en ella qué pasa, a quién alcanza y en qué condición.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Si alguien entra con Firefox en el iPhone a una página maliciosa, esa página puede abrir una ventana en la que la barra muestra la dirección de otro sitio y el contenido lo controla el atacante». Qué pasa: la dirección que se ve no corresponde a lo que se muestra. A quién alcanza: a quien usa en el iPhone una versión de Firefox anterior a la 155. La frase para quien coordina puede no traer el número, pero la nota tiene que decir qué teléfonos faltan actualizar. Condición: que entre a una página maliciosa.",
+      "explicacion": "Es fácil perder la palabra «maliciosa»: sin ella parece que falla cualquier página. También es fácil agregar un robo de contraseñas. Un engaño así podría usarse para eso, pero el aviso no lo dice.\n\nFuente: Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Aviso ficticio: «A crafted file could crash the app if the preview pane is open». *Crafted* es preparado a propósito, *crash* es que el programa se cierre de golpe y *preview pane* es la vista previa. ¿Qué frase conserva el hecho?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Con la vista previa abierta, cualquier archivo puede cerrar el programa»",
+        "«Un archivo preparado puede cerrar el programa si la vista previa está abierta»",
+        "«Con la vista previa abierta, un archivo preparado puede dañar la computadora»"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera pierde *crafted* y agranda el problema: ahora alcanza a todos los archivos. La tercera conserva la condición y cambia el efecto, porque un programa que se cierra no es una computadora dañada. Compará siempre las tres cosas: qué pasa, a quién alcanza y en qué condición."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. La nota para quien administra los equipos decía «instalá Redactor 7.3.2». Alguien la cambia por «instalá la última versión de Redactor», para que se lea más fácil. ¿Qué problema trae el cambio?",
+      "tipo": "opcion",
+      "opciones": [
+        "Suena menos técnica, y así quien administra confía menos",
+        "No explica qué falla corrige, y así no se puede instalar",
+        "Deja de decir contra qué número comparar cada equipo"
+      ],
+      "correcta": 2,
+      "explicacion": "«La última» cambia con el tiempo y obliga a buscar cuál es. Con 7.3.2 se puede mirar un equipo y saber si ya tiene el arreglo. Qué corrige es un dato útil, pero se puede instalar una versión sin saberlo. Este término técnico se queda porque la persona lo usa para su tarea."
+    }
+  ]
+}

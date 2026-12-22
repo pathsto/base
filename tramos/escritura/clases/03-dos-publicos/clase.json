@@ -1,0 +1,132 @@
+{
+  "id": "escritura/03",
+  "titulo": "Un aviso para dos públicos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: ubicar producto, versión corregida e impacto en un aviso y copiar la condición que los limita.",
+    "De la clase 2: nombrar los elementos de un resultado, además del total, y decir de qué fecha es el material."
+  ],
+  "entender": [
+    "Por qué dos personas necesitan datos distintos del mismo aviso.",
+    "Qué puede cambiar entre una nota y la otra, y qué tiene que seguir igual."
+  ],
+  "construir": {
+    "que": "Dos notas breves por cada aviso de Mozilla: una para quien administra los equipos y otra para quien decide qué hacer.",
+    "comprobar": "Compará cada nota con el aviso y con la lista de equipos: qué pasa, a quién alcanza, en qué condición y qué falta hacer. Después dale cada nota a alguien y preguntale qué haría. Probá con un equipo que no cumple la condición: si una nota lo incluye en el problema y la otra no, hay algo para corregir."
+  },
+  "objetivos": [
+    "Elegir los datos de un aviso según lo que tiene que hacer cada persona que lo va a leer.",
+    "Explicar una falla con palabras corrientes sin cambiar qué pasa, a quién alcanza ni en qué condición.",
+    "Comprobar que dos notas sobre el mismo aviso no se contradigan."
+  ],
+  "requiere": [
+    "escritura/02"
+  ],
+  "minutos": 295,
+  "bibliografia": [
+    {
+      "ref": "avisos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen todos los avisos reales de la clase y la clave «Impact key»."
+    },
+    {
+      "ref": "publicos",
+      "grupo": "base",
+      "para_que": "En inglés. «Write for the reader» recomienda averiguar qué necesita cada público y no mezclar material para públicos distintos. «Avoid jargon» explica cuándo conviene conservar un término técnico."
+    },
+    {
+      "ref": "audiencia",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En «Audience», buscá la lista de tareas que alguien tiene que poder hacer después de leer. Compará esa idea con la primera pregunta de esta clase."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. El horno de una panadería tiene un quemador que a veces se apaga solo. Lo descubriste vos. Escribí dos mensajes de hasta tres frases: uno para la persona que lo va a arreglar y otro para la dueña, que tiene que decidir si mañana se hornea. ¿Qué dato pusiste en los dos? ¿Cuál pusiste en uno solo y por qué?",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿Qué va a hacer con esto? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Otras palabras, el mismo hecho · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Las dos notas coinciden? · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Tres avisos, dos notas por aviso · 175 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las dos notas de la asociación · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El dato que cambió de nota · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

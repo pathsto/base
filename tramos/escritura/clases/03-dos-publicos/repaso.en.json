@@ -1,0 +1,28 @@
+{
+  "original": "25aa87702e10",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A step says: “Count the unanswered messages in the screenshot.” With the same screenshot, one person gets 4 and another gets 5. The difference is a message that only has a thumbs-up. What do you do with the step?",
+      "opciones": [
+        "I ask both people to count again, more slowly",
+        "I say whether or not a thumbs-up counts as an answer",
+        "I say in what order the messages have to be read"
+      ],
+      "explicacion": "Both people counted correctly and made different decisions about the same message. If they count again, they’ll get 4 and 5 again. The order doesn’t change the total either. What’s missing is a rule for the thumbs-up: either one works, as long as it’s written down."
+    },
+    "rep-2": {
+      "enunciado": "Fictional advisory: “Fixed in: Agenda 4.2.1. This issue only affects installations that sync with a shared calendar.” A friend has Agenda 4.1.0, doesn’t know whether it syncs and asks you: “Does my computer have the problem?” Versions 4.1 and 4.2 belong to the same line. Answer in two or three sentences.",
+      "respuesta_modelo": "“I don’t know yet. Your version is earlier than 4.2.1, which has the fix, but the flaw only affects people who sync with a shared calendar. Check the settings to see whether you do. You should update anyway.”",
+      "explicacion": "You need two facts and you have one. The version alone invites you to say yes, and *only* limits it to one group. Saying no would be guessing too. The answer works when it says what’s known, what still has to be found out and where to look."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a building with 40 apartments, a noise complaint has five signatures, from five different apartments. You have to say in one line what that complaint shows. What do you write?",
+      "opciones": [
+        "“The whole building is upset about the noise”",
+        "“Outside five apartments, nobody is complaining”",
+        "“Five of the 40 apartments signed the complaint”"
+      ],
+      "explicacion": "The complaint shows who signed. The first sentence extends it to the whole building and the second assumes the other 35 are satisfied, when they may not have heard about it. Both draw a conclusion that the signatures can’t support. When you summarize, say how many your evidence covers."
+    }
+  }
+}

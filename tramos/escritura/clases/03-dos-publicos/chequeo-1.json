@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. El jueves de 9 a 12 van a cambiar una válvula en un comedor y va a faltar el agua. La directora, que trabajó años como plomera, tiene que decidir si ese día se cocina. ¿Con qué frase empezás la nota para ella?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Se cambia la válvula de media pulgada de la entrada.»",
+        "«La válvula de la entrada pierde desde hace un mes.»",
+        "«El jueves de 9 a 12 no va a haber agua en la cocina.»"
+      ],
+      "correcta": 2,
+      "explicacion": "Tiene que decidir si se cocina, y para eso necesita saber cuándo falta el agua. Entendería perfectamente la medida de la válvula, pero ese dato le sirve a quien la cambia. Lo que una persona sabe te ayuda a elegir las palabras. Lo que tiene que hacer te ayuda a elegir los datos."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "El aviso MFSA 2026-142 trata de una falla *high* que se corrigió en Firefox 162.0.1. Quien administra los equipos recibe esta nota: «Hay que actualizar Firefox por una falla de nivel alto». ¿Qué dato le falta para comprobar que terminó?",
+      "tipo": "opcion",
+      "opciones": [
+        "El número de versión que tiene que quedar instalado",
+        "El nombre de la parte de Firefox que tenía la falla",
+        "El nombre de la persona que le informó la falla a Mozilla"
+      ],
+      "correcta": 0,
+      "explicacion": "Terminar significa que cada equipo tenga la 162.0.1 o una posterior de su línea. Sin ese número no hay contra qué comparar. Los otros dos datos figuran en el aviso y son correctos, pero no sirven para revisar un equipo. Antes de agregar un dato, preguntate qué acción permite.\n\nFuente: Mozilla, [MFSA 2026-142](https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/), CC BY-SA 3.0 o posterior. La nota es ficticia."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá el caso de la biblioteca. ¿Qué tenía que hacer Lucía y qué tenía que decidir Ernesto? Nombrá un dato que va en las dos notas, uno que va en una sola y uno que no va en ninguna. Explicá por qué.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lucía tenía que actualizar las dos computadoras con Linux. Ernesto tenía que elegir cuándo cerrar la sala. En las dos va que el problema alcanza solo a las dos computadoras de la sala. Solo en la de Lucía va la versión 2.16.1, porque la usa para comprobar el resultado. En ninguna van Polkit y D-Bus: no hacen falta para actualizar ni para elegir el horario.",
+      "explicacion": "También sirven otros ejemplos, como el código CVE para la nota de Lucía o qué permite la falla para las dos. Si pusiste Polkit en la nota de Lucía porque es técnico, revisá la pregunta: ¿qué haría distinto con ese dato? Si tuviera que investigar la causa, ahí sí le serviría."
+    }
+  ]
+}

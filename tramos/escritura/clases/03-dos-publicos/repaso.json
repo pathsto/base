@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un paso dice: «Contá los mensajes sin responder de la captura». Con la misma captura, a una persona le da 4 y a otra 5. La diferencia es un mensaje que solo tiene un pulgar arriba. ¿Qué hacés con el paso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pido que los dos vuelvan a contar más despacio",
+        "Aclaro si un pulgar cuenta como respuesta o no",
+        "Aclaro en qué orden hay que leer los mensajes"
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos personas contaron bien y tomaron decisiones distintas sobre el mismo mensaje. Si vuelven a contar, van a llegar otra vez a 4 y a 5. El orden tampoco cambia el total. Lo que falta es una regla para el pulgar: cualquiera de las dos sirve, siempre que esté escrita."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Aviso ficticio: «Fixed in: Agenda 4.2.1. This issue only affects installations that sync with a shared calendar». (*Sync with a shared calendar* es sincronizar con un calendario compartido.) Un amigo tiene Agenda 4.1.0, no sabe si la sincroniza y te pregunta: «¿Mi computadora tiene el problema?». La 4.1 y la 4.2 son de la misma línea. Respondele en dos o tres frases.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Todavía no lo sé. Tu versión es anterior a la 4.2.1, que trae el arreglo, pero la falla alcanza solo a quienes sincronizan con un calendario compartido. Fijate en la configuración si lo hacés. Igual te conviene actualizar».",
+      "explicacion": "Hacen falta dos datos y tenés uno. La versión sola invita a contestar que sí, y *only* lo limita a un grupo. Contestar que no también sería adivinar. La respuesta sirve cuando dice qué se sabe, qué falta averiguar y dónde mirarlo."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En un edificio de 40 departamentos, una nota de queja por el ruido tiene cinco firmas, de cinco departamentos distintos. Tenés que contar en una línea qué muestra esa nota. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El edificio entero está molesto por el ruido»",
+        "«Fuera de cinco departamentos, nadie se queja»",
+        "«Firmaron la queja cinco de 40 departamentos»"
+      ],
+      "correcta": 2,
+      "explicacion": "La nota muestra quiénes firmaron. La primera frase extiende la queja a todo el edificio y la segunda da por conformes a los otros 35, que pueden no haberse enterado. Las dos sacan una conclusión que las firmas no alcanzan a sostener. Al resumir, decí a cuántos alcanza lo que viste."
+    }
+  ]
+}

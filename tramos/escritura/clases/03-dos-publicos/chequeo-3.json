@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso del museo. Escribí en qué difieren las dos notas, qué frase del aviso decide cuál está mal y cómo quedó tu nota para Celia.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Difieren en qué pasa y en qué condición. La de Dante dice que una página maliciosa traba Firefox hasta que se cierra; la de Celia, que los teléfonos quedan inutilizables, sin condición. Las dos hablan de los ocho teléfonos, pero la de Celia no dice que falta actualizarlos. Decide la frase «This could make Firefox for iOS temporarily unusable until the page is closed». Nota para Celia: «Necesito que decidas si hoy prestamos los ocho iPhones o esperamos a que Dante los actualice. Una página maliciosa puede trabar Firefox hasta que alguien la cierra. Mozilla le puso el nivel más bajo de su clave. Recomiendo prestarlos, porque alcanza con cerrar la página, y avisarlo en la visita».",
+      "explicacion": "Tu recomendación puede ser otra: Celia también puede preferir esperar. Lo que tiene que estar es el efecto correcto, la condición, el estado de los ocho teléfonos y la decisión abierta. Un dato que sobra en su nota es CVE-2026-86853. La nota original, además, decidía por Celia sin decirlo.\n\nFuente: Mozilla, [MFSA 2026-89](https://www.mozilla.org/en-US/security/advisories/mfsa2026-89/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una nota para quien administra dice: «Quedan 2 de 9 equipos sin actualizar: caja y depósito». La de la gerenta, que hoy decide si se abre la caja, dice: «Ya actualizamos los equipos». ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Agrego en la nota de la gerenta que faltan caja y depósito",
+        "Dejo las dos así, porque ese detalle es para quien administra",
+        "Pongo en la nota de la gerenta la versión de los 9 equipos"
+      ],
+      "correcta": 0,
+      "explicacion": "La caja es justo lo que la gerenta tiene que decidir, y su nota le hace creer que está lista. Dejarla así esconde un dato que cambia la decisión. Las nueve versiones no contradicen nada, pero le toca a ella descubrir cuáles faltan. Contale lo pendiente con el nombre de cada equipo."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. La nota de quien administra trae el código CVE y el número de versión. La de quien decide no los tiene. Las dos describen el mismo efecto, los mismos equipos, la misma condición y lo mismo por hacer. Alguien dice: «No coinciden, hay que igualarlas». ¿Qué respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tiene razón: a una le faltan dos datos que la otra tiene",
+        "No hace falta: esos datos no cambian lo que se decide",
+        "Tiene razón: sin el CVE no se sabe de qué falla se habla"
+      ],
+      "correcta": 1,
+      "explicacion": "Las cuatro cosas que hay que comparar coinciden. El CVE y la versión sirven para buscar, instalar y revisar, que es tarea de la otra persona. Igualar las notas las volvería a mezclar. Una omisión es un problema cuando le impide a alguien hacer su parte."
+    }
+  ]
+}

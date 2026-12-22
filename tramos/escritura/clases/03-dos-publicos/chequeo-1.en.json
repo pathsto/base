@@ -1,0 +1,28 @@
+{
+  "original": "780a03e6b800",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. On Thursday from 9 to 12 a valve is being replaced at a community kitchen and there will be no water. The director, who worked as a plumber for years, has to decide whether to cook that day. Which sentence do you start the note with?",
+      "opciones": [
+        "“The half-inch valve at the inlet is being replaced.”",
+        "“The inlet valve has been leaking for a month now.”",
+        "“On Thursday from 9 to 12 the kitchen will have no water.”"
+      ],
+      "explicacion": "The director has to decide whether to cook, and for that needs to know when there’s no water. A former plumber would understand the valve size perfectly, but that fact is useful to whoever replaces it. What a person knows helps you choose the words. What they have to do helps you choose the facts."
+    },
+    "c1-2": {
+      "enunciado": "The advisory MFSA 2026-142 is about a *high* flaw that was fixed in Firefox 162.0.1. Whoever administers the devices gets this note: “Firefox has to be updated because of a high-level flaw.” Which fact do they need to check that the job is done?",
+      "opciones": [
+        "The version number that has to end up installed",
+        "The name of the part of Firefox that had the flaw",
+        "The name of the person who reported the flaw to Mozilla"
+      ],
+      "explicacion": "Done means that each device has 162.0.1 or a later version of its line. Without that number there’s nothing to compare against. The other two facts are in the advisory and are correct, but they’re no use for checking a device. Before you add a fact, ask yourself what action it makes possible.\n\nSource: Mozilla, [MFSA 2026-142](https://www.mozilla.org/en-US/security/advisories/mfsa2026-142/), CC BY-SA 3.0 or later. The note is fictional."
+    },
+    "c1-3": {
+      "enunciado": "Remember the library case. What did Lucía have to do and what did Ernesto have to decide? Name one fact that goes in both notes, one that goes in only one and one that doesn’t go in either. Explain why.",
+      "respuesta_modelo": "Lucía had to update the two Linux computers. Ernesto had to choose when to close the reading room. Both notes say that the problem only affects the two computers in the reading room. Only Lucía’s has version 2.16.1, because it’s used to check the result. Polkit and D-Bus don’t go in either: they aren’t needed to update or to choose the time.",
+      "explicacion": "Other examples work too, such as the CVE code for Lucía’s note or what the flaw allows for both. If you put Polkit in Lucía’s note because it’s technical, go back to the question: what would Lucía do differently with that fact? If the job were to investigate the cause, then it would help."
+    }
+  }
+}

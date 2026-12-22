@@ -1,0 +1,46 @@
+{
+  "original": "2972380ad60d",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "The advisory MFSA 2026-139 has a single entry: “Information disclosure in the Toolkit component,” impact *high*, with no description. Whoever decides asks: “Which of our data could be exposed?” What do you write?",
+      "opciones": [
+        "“The saved passwords: that’s why Mozilla rated it *high*”",
+        "“The advisory doesn’t say which; Mozilla rated it *high*”",
+        "“None for now: the advisory doesn’t name specific data”"
+      ],
+      "explicacion": "The title says that information is disclosed and doesn’t say which. The passwords are a guess to make the note more concrete. “None” turns silence into good news. It helps whoever decides to know what’s missing: they can ask for more information or decide with what there is.\n\nSource: Mozilla, [MFSA 2026-139](https://www.mozilla.org/en-US/security/advisories/mfsa2026-139/), CC BY-SA 3.0 or later."
+    },
+    "final-2": {
+      "enunciado": "One of the flaws in MFSA 2025-81, which was fixed in Firefox 144, is in “Copy as cURL,” a tool that copies a web request as a command. It says it “could have been used to trick a user into executing unexpected code on Windows” and that it didn’t affect Firefox on other systems. A fictional team has Firefox 143 on 4 Windows computers and 3 Macs. Which sentence about that flaw do you put in the note for whoever decides?",
+      "opciones": [
+        "“On the 4 with Windows, a trick can lead someone to run unexpected code”",
+        "“On all 7, a trick can lead someone to run unexpected code with Firefox”",
+        "“On the 4 with Windows, code can run without anyone doing anything”"
+      ],
+      "explicacion": "The second one loses the operating system and adds the 3 Macs. The third counts the computers correctly and loses the deception: *trick a user into* means that a person ends up doing something. All 7 have the earlier version and should be updated, but that’s another sentence. When you simplify, check whom it affects and also under what condition.\n\nSource: Mozilla, [MFSA 2025-81](https://www.mozilla.org/en-US/security/advisories/mfsa2025-81/), CC BY-SA 3.0 or later. The team is fictional."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You sent the same message to whoever administers and to the shop’s supervisor. It explains six steps for updating a program and at the end says the shop has to close for an hour on Friday. The supervisor, who decides the hours, replies: “I read it all. So what do I have to do?” What do you send?",
+      "opciones": [
+        "The six steps, with each technical term explained",
+        "The six steps cut down to three, with the same ending",
+        "“Can we close for an hour on Friday?” and the reason"
+      ],
+      "explicacion": "The supervisor read everything and didn’t find their part. Explaining or shortening the steps improves the note for whoever administers, who is someone else. The supervisor’s part is a decision, so it goes first, with the reason needed to make it. The steps can stay in the other message."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. According to the June 3 list, 7 of 12 phones have a version earlier than the fixed one: T1 through T7. A draft for whoever decides whether to lend them says: “Almost all the phones are out of date.” How do you correct it?",
+      "opciones": [
+        "“Many phones, more than half of them, are out of date”",
+        "“As of June 3, 7 of 12 still need updating: T1 to T7”",
+        "“As of June 3, all 12 phones could have had the flaw”"
+      ],
+      "explicacion": "With the numbers and the names, whoever decides can lend the other five. “More than half” is true and doesn’t say which ones. The third gives the date and makes the scope bigger. Writing for someone without technical training doesn’t force you to remove exact facts: you have to leave the ones they use to decide."
+    },
+    "final-5": {
+      "enunciado": "Read this excerpt from MFSA 2025-76. Header: “Impact: moderate. Products: Focus for iOS. Fixed in: Focus for iOS 143.” Description: “Opening links via the contextual menu in Focus iOS for certain URL schemes would fail to load but would not refresh the toolbar correctly, allowing attackers to spoof websites if users were coerced into opening a link explicitly through a long-press.” The *contextual menu* is the one that appears when you press and hold a link (*long-press*). Fictional case: a club lends five iPhones with Focus, a browser. According to today’s list, F1, F2 and F3 have version 142; F4 has 143; and F5 couldn’t be checked. Marta administers them. Julio decides whether they get lent today. Write a note for each one, up to five sentences long. Then write down something the advisory doesn’t say and how you checked that the notes don’t contradict each other.",
+      "respuesta_modelo": "For Marta: “Update Focus for iOS to version 143 on F1, F2 and F3, which have 142, and check F5. F4 already has it. It fixes a moderate flaw: if someone opens a link from the contextual menu, an attacker can pass one site off as another. When you finish, write down the version of all five.” For Julio: “I need you to decide whether we lend all five phones today or only F4, which is already updated. On F1, F2 and F3, an attacker can pass one site off as another if they get someone to press and hold a link and open it from the menu. Those three still need updating and F5 needs checking. I recommend lending only F4 today, because it already has the fix.” The advisory doesn’t say whether there were attacks or which “certain URL schemes” those are. I compared the two notes: same effect, F1 to F3 out of date, F5 not checked, and the same condition, that someone opens the link from the menu.",
+      "explicacion": "Check four things. First, F5: you don’t know whether it has the flaw, so “four phones with the flaw” claims too much. Second, the condition: someone has to open the link from the menu. Third, that each note starts with what that person has to do. Fourth, that the decision stays open: recommending that all of them be lent is valid too, if the facts are there.\n\nSource: Mozilla, [MFSA 2025-76](https://www.mozilla.org/en-US/security/advisories/mfsa2025-76/), CC BY-SA 3.0 or later."
+    }
+  }
+}

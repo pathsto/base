@@ -41,6 +41,7 @@
     {
       "numero": 3,
       "titulo": "Un aviso para dos públicos",
+      "carpeta": "03-dos-publicos",
       "practica": "Comparar las cabeceras de dos avisos de Mozilla Foundation Security Advisories en inglés. Reescribir cada aviso para quien administra el sistema y para quien decide qué hacer."
     },
     {
