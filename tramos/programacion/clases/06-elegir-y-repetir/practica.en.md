@@ -1,5 +1,5 @@
 ---
-original: 3e05d2e0dc8c
+original: e8c6a5001507
 ---
 # Sheets that decide
 
@@ -9,9 +9,9 @@ Use the board with five columns A to E and five rows 1 to 5. You can use the two
 
 **Before moving**, write the complete sheet with its lines numbered, the start, the boxes and the ending you expect: it does the job, it ends without doing the job, it is cut short or it never ends. Write down what result would make you change your mind.
 
-**When checking**, record one row for each question and for each instruction: line, answer or instruction, square and point. Do not fix anything as you go. If you make a correction, keep the old sheet and test again from the start. Close each section with something your tests do not show.
+**When checking**, record one row for each question and for each instruction: line, answer or instruction, square and point. If you use “Repeat”, also write down how many rounds are left. Do not fix anything as you go. If you make a correction, keep the old sheet and test again from the start. Close each section with something your tests do not show.
 
-## 1. From the strip to the sheet (35 min)
+## 1. From the strip to the sheet (30 min)
 
 The track is clear. A cart starts on A5 facing up and has to end on E1.
 
@@ -22,11 +22,11 @@ The track is clear. A cart starts on A5 facing up and has to end on E1.
 
 **To pick up again:** keep the two sheets and the box you chose. Use a clean board.
 
-## 2. A crossing with a box (35 min)
+## 2. A crossing with a box (45 min)
 
 A cart starts on C4 facing up and has to end on C2. No final point is required. If C3 is free, it goes straight. If C3 has a box, it goes around through column D.
 
-- Write a sheet with **only one question** and draw its diagram. Test it on the light blue board, with no boxes, and on the gray one, with a box on C3.
+- Write a sheet with **only one question**, starting with “If you can go forward:”, and draw its diagram. Test it on the light blue board, with no boxes, and on the gray one, with a box on C3.
 - Forecast what happens on the red board, with boxes on C3 and D4. Mark on the diagram the instruction where that ending is decided.
 - Someone copies your sheet and changes the line “Otherwise:” to “If you cannot go forward:”, as a new question. They say it is the same thing written more clearly. Test their copy on the light blue board, on the gray one and on the green one, which has a box on C1. Give your verdict.
 - Add a second question so that the sheet also does the job on the red board. Count the paths that go from the start to the end in the new diagram and next to each one write a board that follows it.
@@ -61,12 +61,12 @@ You are given the corner sheet: “While you cannot go forward: turn right. Forw
 
 - Find the board that makes it fail and show why it never ends.
 - Write a sheet that meets both parts on every board. You can use “Repeat”.
-- Find the smallest number of rounds that is enough. To defend it, show the board that fails with one round fewer.
+- If you used “Repeat”, find the smallest number of rounds that is enough and show the board that fails with one round fewer. If you did not, show the board that forces the last turn.
 - Test your sheet with no boxes, with B3 as the only way out and with all four boxes. Explain why every path in the diagram now reaches the end.
 
 **To pick up again:** mark the corrected sheet and leave next to it the one that never ends. Use a clean sheet for the last job.
 
-## 5. Three good tests (30 min)
+## 5. Three good tests (25 min)
 
 The track is clear and the goal is E3. The cart can start on any square of row 3, always facing right. The team hands over this sheet:
 

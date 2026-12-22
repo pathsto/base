@@ -13,7 +13,7 @@ El diagrama muestra todos los caminos que el papel **permite**. La hoja de prueb
 
 La última necesita una razón, porque nadie puede anotar infinitas filas. La **situación** es la línea que se está por leer, la casilla y la punta. Si las tres se repiten y nadie toca el tablero, la respuesta va a ser la misma, la orden siguiente también, y todo lo que ya pasó vuelve a pasar. Ahí podés dejar de anotar. Repetir solo la casilla no alcanza: con otra punta, lo que sigue puede ser distinto.
 
-«Repetí 2 veces» no tiene ese problema, porque la cantidad de vueltas ya está escrita.
+«Repetí 2 veces» no da vueltas sin fin, porque la cantidad ya está escrita. Por eso, si la hoja usa «Repetí», anotá también cuántas vueltas faltan: es parte de la situación. Si esa cantidad cambió, repetir línea, casilla y punta no prueba que el viaje no termine.
 
 ## Una hoja para firmar
 
@@ -34,7 +34,7 @@ Dibujá el diagrama. Decidí qué firmarías y defendelo en papel con una hoja d
 
 - «Si» pregunta una vez y elige una sola parte. «Mientras» pregunta antes de cada vuelta y puede no cumplir ninguna.
 - Llegar a Fin y cumplir el pedido son dos comprobaciones distintas.
-- Para afirmar que un viaje no termina, mostrá dos filas con la misma línea, la misma casilla y la misma punta.
+- Para afirmar que un viaje no termina, mostrá dos filas con la misma línea, la misma casilla y la misma punta. Si la hoja usa «Repetí», también tienen que faltar las mismas vueltas.
 - Una hoja con preguntas tiene varios caminos. Probá al menos una salida para cada flecha y otra en la que «Mientras» conteste no desde el comienzo.
 
 Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, cajas, preguntas, hojas y pruebas propias.

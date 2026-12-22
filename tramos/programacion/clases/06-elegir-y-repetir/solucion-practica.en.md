@@ -1,5 +1,5 @@
 ---
-original: 1ccb29180534
+original: 80205517c171
 ---
 # How to compare the sheets
 
@@ -120,9 +120,11 @@ As soon as the point faces a free square, the remaining rounds do nothing.
 - **B3 as the only way out**, with boxes on C2, D3 and C4. Three turns: C3 right → C3 down → C3 left. It goes forward and ends on B3.
 - **Four boxes.** Three turns. On line 4 the answer is no and it reaches the end on C3 facing left.
 
-Three is the minimum. With two rounds, if the only way out is B3, the cart is left facing down against the box on C4 and reaches the end without doing the job. With four it also does the job, but one round is extra: the fourth turn happens only when it is surrounded.
+Three is the minimum. With two rounds, if the only way out is B3, the cart is left facing down against the box on C4 and reaches the end without doing the job. With four it also does the job, but one round is extra: the fourth turn happens only when it is surrounded. In that case the cart is back on C3 facing up, as at the start, and it still ends: at the start there were four rounds left and now there are none. The situation is not the same.
 
-Every path reaches the end because “Repeat” has its number written down and the only forward move is behind a question that confirms it is possible. Reaching the end does not say whether it got out or stayed surrounded: to know that, you have to look at the square.
+If you wrote questions inside one another, without “Repeat”, the board that forces the last turn is the same one: boxes on C2, D3 and C4, with B3 as the only way out.
+
+In the sheet above, every path reaches the end because “Repeat” has its number written down and the only forward move is behind a question that confirms it is possible. Reaching the end does not say whether it got out or stayed surrounded: to know that, you have to look at the square.
 
 ## 5. Three good tests
 

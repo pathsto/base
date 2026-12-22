@@ -9,7 +9,7 @@
     },
     {
       "id": "c3-2",
-      "enunciado": "Caso ficticio. Tres personas siguen hojas distintas, sin tocar los tableros, y ninguna llegó a Fin. ¿Qué registro alcanza para anotar «no termina»?",
+      "enunciado": "Caso ficticio. Tres personas siguen hojas distintas, ninguna con «Repetí», sin tocar los tableros, y ninguna llegó a Fin. ¿Qué registro alcanza para anotar «no termina»?",
       "tipo": "opcion",
       "opciones": [
         "Leyó la línea 1 dos veces, en B2 mirando arriba",
@@ -17,7 +17,7 @@
         "Cumplió treinta órdenes, todas en casillas distintas de B2"
       ],
       "correcta": 0,
-      "explicacion": "El primero. Se repiten línea, casilla y punta, con el tablero igual: lo que sigue va a ser idéntico a lo que ya pasó. En el segundo cambió la punta, y con ella puede cambiar la respuesta. En el tercero hay muchas órdenes, pero un viaje largo puede estar por llegar a Fin."
+      "explicacion": "El primero. Se repiten línea, casilla y punta, con el tablero igual y sin vueltas contadas: lo que sigue va a ser idéntico a lo que ya pasó. En el segundo cambió la punta, y con ella puede cambiar la respuesta. En el tercero hay muchas órdenes, pero un viaje largo puede estar por llegar a Fin."
     },
     {
       "id": "c3-3",

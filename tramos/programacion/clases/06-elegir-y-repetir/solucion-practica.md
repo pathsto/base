@@ -117,9 +117,11 @@ En cuanto la punta mira a una casilla libre, las vueltas que quedan no hacen nad
 - **Única salida en B3**, con cajas en C2, D3 y C4. Tres giros: C3 derecha → C3 abajo → C3 izquierda. Avanza y termina en B3.
 - **Cuatro cajas.** Tres giros. En la línea 4 la respuesta es no y llega a Fin en C3 mirando a la izquierda.
 
-Tres es el mínimo. Con dos vueltas, si la única salida es B3, el carrito queda mirando abajo contra la caja de C4 y llega a Fin sin cumplir. Con cuatro también se cumple, pero sobra una vuelta: el cuarto giro solo ocurre cuando está encerrado.
+Tres es el mínimo. Con dos vueltas, si la única salida es B3, el carrito queda mirando abajo contra la caja de C4 y llega a Fin sin cumplir. Con cuatro también se cumple, pero sobra una vuelta: el cuarto giro solo ocurre cuando está encerrado. En ese caso el carrito vuelve a C3 mirando arriba, como en la salida, y aun así termina: al salir faltaban cuatro vueltas y ahora no falta ninguna. La situación no es la misma.
 
-Todos los caminos llegan a Fin porque «Repetí» tiene la cantidad escrita y el único avance está detrás de una pregunta que confirma que se puede. Llegar a Fin no dice si salió o quedó encerrado: para saberlo hay que mirar la casilla.
+Si escribiste preguntas una dentro de otra, sin «Repetí», el tablero que obliga a hacer el último giro es el mismo: cajas en C2, D3 y C4, con B3 como única salida.
+
+En la hoja de arriba, todos los caminos llegan a Fin porque «Repetí» tiene la cantidad escrita y el único avance está detrás de una pregunta que confirma que se puede. Llegar a Fin no dice si salió o quedó encerrado: para saberlo hay que mirar la casilla.
 
 ## 5. Tres pruebas buenas
 

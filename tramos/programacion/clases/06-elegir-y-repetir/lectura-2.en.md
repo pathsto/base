@@ -1,5 +1,5 @@
 ---
-original: 700194ba7c7e
+original: 9b407ddb6530
 ---
 # Asking again
 
@@ -33,14 +33,16 @@ There were two forward moves and three questions. The last question is the one t
 flowchart TD
   accTitle: Diagram of the sheet with a repetition
   accDescr: From Start you go to the question Can you go forward? With yes the cart goes forward and an arrow returns to the same question. With no it turns right and reaches End.
-  ini([Start]) --> p{"1. Can you go forward?"}
-  p -- yes --> a["2. Forward"]
+  a["2. Forward one square"]
+  p{"1. Can you go forward?"}
+  ini([Start]) --> p
+  p -- yes --> a
   a --> p
   p -- no --> g["3. Turn right"]
   g --> fin([4. End])
 ```
 
-The difference from “If” is in one arrow. After going forward, “If” carries on; “While” returns to the diamond.
+Begin at the **Start** oval and follow the arrows: the first thing you meet is the question, before any forward move. The difference from “If” is in one arrow. After going forward, “If” carries on; “While” returns to the diamond.
 
 ## Complete the reason
 

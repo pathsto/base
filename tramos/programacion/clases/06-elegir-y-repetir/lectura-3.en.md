@@ -1,5 +1,5 @@
 ---
-original: ca7937123e52
+original: d0fdb0f7e8df
 ---
 # Where each path ends
 
@@ -16,7 +16,7 @@ The diagram shows every path the paper **allows**. The test sheet shows which on
 
 The last one needs a reason, because nobody can write down infinitely many rows. The **situation** is the line about to be read, the square and the point. If all three repeat and nobody touches the board, the answer will be the same, so will the next instruction, and everything that already happened happens again. There you can stop writing. Repeating only the square is not enough: with another point, what follows may be different.
 
-“Repeat 2 times” does not have that problem, because the number of rounds is already written.
+“Repeat 2 times” does not go round forever, because the number is already written. So if the sheet uses “Repeat”, also write down how many rounds are left: that is part of the situation. If that number changed, repeating line, square and point does not prove that the trip never ends.
 
 ## A sheet to sign
 
@@ -37,7 +37,7 @@ Draw the diagram. Decide what you would sign and defend it on paper with one tes
 
 - “If” asks once and chooses a single part. “While” asks before each round and may not carry out any.
 - Reaching the end and doing the job are two different checks.
-- To claim that a trip never ends, show two rows with the same line, the same square and the same point.
+- To claim that a trip never ends, show two rows with the same line, the same square and the same point. If the sheet uses “Repeat”, the number of rounds left must be the same too.
 - A sheet with questions has several paths. Test at least one start for each arrow and another in which “While” answers no from the beginning.
 
 Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own boxes, questions, sheets and tests.

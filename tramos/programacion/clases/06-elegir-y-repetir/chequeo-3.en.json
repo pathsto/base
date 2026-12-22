@@ -1,5 +1,5 @@
 {
-  "original": "8029d4c1f825",
+  "original": "08f455b24fda",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. The corner sheet is used again, now from E5 facing right:\n\n```\n1  While you cannot go forward:\n2      Turn right\n3  Forward\n4  End\n```\n\nOn one board there is a box on D5. On another there are boxes on D5 and E4. Give a verdict for each board and show the row that decides it.",
@@ -7,13 +7,13 @@
       "explicacion": "With one box it does the job: it turns three times, faces up, answers that it can go forward and ends on E4. With two boxes it never ends: after four turns it is about to read line 1 again on E5 facing right, just as at the start. I would not sign the sheet for both. The same thing happens in corner A1: with the box on B1 it turns twice and leaves to A2; with boxes on B1 and A2 it never ends. The diagram has an arrow that leads to the end in every case. What changes is whether the trip ever gets the answer that opens it."
     },
     "c3-2": {
-      "enunciado": "Fictional case. Three people follow different sheets, without touching the boards, and none has reached the end. Which record is enough to write down “never ends”?",
+      "enunciado": "Fictional case. Three people follow different sheets, none of them with “Repeat”, without touching the boards, and none has reached the end. Which record is enough to write down “never ends”?",
       "opciones": [
         "It read line 1 twice, on B2 facing up",
         "It passed through B2 twice, facing up and down",
         "It carried out thirty instructions, all on squares other than B2"
       ],
-      "explicacion": "The first one. Line, square and point repeat, with the board unchanged: what follows will be identical to what already happened. In the second one the point changed, and the answer may change with it. In the third one there are many instructions, but a long trip may be about to reach the end."
+      "explicacion": "The first one. Line, square and point repeat, with the board unchanged and no rounds being counted: what follows will be identical to what already happened. In the second one the point changed, and the answer may change with it. In the third one there are many instructions, but a long trip may be about to reach the end."
     },
     "c3-3": {
       "enunciado": "Fictional case. The track is clear. A cart starts on B5 facing up and has to end on B2. The sheet says “While you can go forward: forward. End.” How does the trip finish?",

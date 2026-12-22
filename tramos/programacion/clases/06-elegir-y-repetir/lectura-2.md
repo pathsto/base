@@ -30,14 +30,16 @@ Hubo dos avances y tres preguntas. La última pregunta es la que abre la salida.
 flowchart TD
   accTitle: Diagrama de la hoja con una repetición
   accDescr: De Salida se pasa a la pregunta ¿Podés avanzar? Con sí se avanza y una flecha vuelve a la misma pregunta. Con no se gira a la derecha y se llega a Fin.
-  ini([Salida]) --> p{"1. ¿Podés avanzar?"}
-  p -- sí --> a["2. Avanzá"]
+  a["2. Avanzá una casilla"]
+  p{"1. ¿Podés avanzar?"}
+  ini([Salida]) --> p
+  p -- sí --> a
   a --> p
   p -- no --> g["3. Girá a tu derecha"]
   g --> fin([4. Fin])
 ```
 
-La diferencia con «Si» está en una flecha. Después de avanzar, «Si» sigue de largo; «Mientras» vuelve al rombo.
+Empezá en el óvalo **Salida** y seguí las flechas: lo primero que encontrás es la pregunta, antes de cualquier avance. La diferencia con «Si» está en una flecha. Después de avanzar, «Si» sigue de largo; «Mientras» vuelve al rombo.
 
 ## Completá la razón
 
