@@ -22,7 +22,7 @@
   "requiere": [
     "pensamiento-critico/01"
   ],
-  "minutos": 300,
+  "minutos": 247,
   "bibliografia": [
     {
       "ref": "postmortem",
@@ -106,7 +106,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Reconstruí la explicación de una caída · 168 min",
+      "titulo": "Reconstruí la explicación de una caída · 115 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

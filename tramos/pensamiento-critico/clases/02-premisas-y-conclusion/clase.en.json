@@ -1,5 +1,5 @@
 {
-  "original": "dc2f67e02765",
+  "original": "020a89f3d2eb",
   "titulo": "Premises and conclusion",
   "saber_antes": [
     "From class 1, separating what can be checked in a text from what is an opinion."
@@ -43,7 +43,7 @@
     "chequeo-2": { "titulo": "Find what's left unsaid · 5 min" },
     "lectura-3": { "titulo": "What supports what · 8 min" },
     "chequeo-3": { "titulo": "Follow the arrows · 8 min" },
-    "practica": { "titulo": "Reconstruct the explanation of an outage · 168 min" },
+    "practica": { "titulo": "Reconstruct the explanation of an outage · 115 min" },
     "error": {
       "titulo": "A very tidy reconstruction · 20 min",
       "pista": "For each note, ask two things: Does the message say it? Does it give any reason to accept it?"

@@ -23,7 +23,11 @@ Si pusiste «el buscador se cayó» como conclusión, tomaste el hecho que se ex
 - P1 + P2 + P3 + P4 → CI
 - CI + P4 + P5 → C
 
+A las dos flechas todavía les falta una premisa implícita. Están en el punto 3.
+
 La oración 1 trae la conclusión y dos premisas. Por eso no alcanza con decir «la primera es la conclusión y las otras dos son las premisas».
+
+Partirla así es una lectura nuestra: el informe cuenta una causa, no escribe un argumento. Si dejaste la carga y el leak solo dentro de la conclusión, fijate si tu ficha muestra igual de dónde sale cada uno.
 
 P5 muestra que el leak solo, un día cualquiera, no tira el servicio. Es la mitad de lo que hace falta para hablar de combinación.
 
@@ -74,7 +78,9 @@ Que sea débil no la vuelve falsa. Dice qué habría que comprobar.
 
 **La implícita que conviene revisar primero es P4.** Imaginá que a la madrugada los canteros quedan a medio regar. Los tres datos del medidor siguen siendo ciertos, pero los 300 litros de diferencia ya no son agua perdida: son agua que faltó. El medidor cuenta lo que sale, no lo que le llega a la planta.
 
-También vale una implícita en la segunda flecha: regar a esa hora no trae un costo que se coma el ahorro.
+También vale «a los canteros les llega la misma agua en los dos horarios». Es más modesta y sostiene la misma flecha.
+
+En la segunda flecha también hay una implícita: regar a esa hora no trae un costo que se coma el ahorro.
 
 ## Volvé al portón de la pregunta previa
 
@@ -86,4 +92,4 @@ También vale una implícita en la segunda flecha: regar a esa hora no trae un c
 
 Si lo que falla es el motor, P1 y P2 siguen siendo ciertas y dejan de apoyar el cambio de sensor. También sirve «un sensor nuevo aguantaría la lluvia».
 
-> **Fuente:** resolución propia. Los puntos 1 a 4 parafrasean el apéndice D, ficticio, de [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), de Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Las premisas implícitas y las flechas son una lectura nuestra; el libro no las trae.
+> **Fuente:** resolución propia. Los puntos 1 a 4 parafrasean el apéndice D, ficticio, de [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), de Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). La división en premisas, las implícitas y las flechas son una lectura nuestra; el libro no las trae.

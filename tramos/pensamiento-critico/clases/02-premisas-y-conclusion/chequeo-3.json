@@ -5,7 +5,7 @@
       "tipo": "abierta",
       "enunciado": "Escribí de memoria la ficha y las flechas de la panadera ficticia, con una premisa implícita.",
       "respuesta_modelo": "P1. Ayer el pan se terminó antes de las once. P2. Hoy también. CI. La horneada está quedando chica. P3 [implícita]. Mañana van a querer pan tantas personas como estos días. C. Conviene hornear el doble mañana. Flechas: P1 + P2 → CI; CI + P3 → C.",
-      "explicacion": "«Así que» puede tentarte a poner solo dos partes. «La horneada nos está quedando chica» sale de los dos días y a la vez es la razón para hornear más. También vale otra implícita, en la primera flecha: si el pan se termina a esa hora, después queda gente sin pan. Si mañana es un feriado sin clientes, P1 y P2 siguen siendo ciertas y hornear el doble pierde su apoyo."
+      "explicacion": "«Así que» puede tentarte a poner solo dos partes. «La horneada nos está quedando chica» sale de los dos días y a la vez es la razón para hornear más. También vale otra implícita, en la primera flecha: si el pan se termina a esa hora, después queda gente sin pan. Y en la segunda, «con el doble alcanza y no sobra demasiado». Si mañana es un feriado sin clientes, P1 y P2 siguen siendo ciertas y hornear el doble pierde su apoyo."
     },
     {
       "id": "c3-2",

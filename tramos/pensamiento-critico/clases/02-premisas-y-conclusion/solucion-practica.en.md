@@ -1,5 +1,5 @@
 ---
-original: 1f020ac37e20
+original: 44d68968fdbf
 ---
 # A reference reconstruction
 
@@ -26,7 +26,11 @@ If you wrote “the search service went down” as the conclusion, you took the 
 - P1 + P2 + P3 + P4 → IC
 - IC + P4 + P5 → C
 
+Both arrows are still missing an implicit premise. They're in part 3.
+
 Sentence 1 contains the conclusion and two premises. That's why it isn't enough to say “the first one is the conclusion and the other two are the premises.”
+
+Splitting it this way is our reading: the report states a cause, it doesn't write out an argument. If you left the load and the leak only inside the conclusion, check whether your card still shows where each one comes from.
 
 P5 shows that the leak alone, on an ordinary day, doesn't bring the service down. That's half of what it takes to speak of a combination.
 
@@ -77,7 +81,9 @@ Being weak doesn't make it false. It tells you what would need checking.
 
 **The implicit premise to check first is P4.** Imagine that in the early morning the beds are left half watered. The three facts from the meter are still true, but the 300-liter difference is no longer lost water: it's water that was missing. The meter counts what goes out, not what reaches the plant.
 
-An implicit premise in the second arrow works too: watering at that hour doesn't bring a cost that eats up the savings.
+“The same amount of water reaches the beds at both times” works too. It's more modest and supports the same arrow.
+
+The second arrow has an implicit premise too: watering at that hour doesn't bring a cost that eats up the savings.
 
 ## Go back to the gate from the opening question
 
@@ -89,4 +95,4 @@ An implicit premise in the second arrow works too: watering at that hour doesn't
 
 If what fails is the motor, P1 and P2 are still true and stop supporting the replacement of the sensor. “A new sensor would withstand the rain” works too.
 
-> **Source:** our own solution. Parts 1 to 4 paraphrase the fictional appendix D of [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The implicit premises and the arrows are our reading; the book doesn't include them.
+> **Source:** our own solution. Parts 1 to 4 paraphrase the fictional appendix D of [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The split into premises, the implicit ones and the arrows are our reading; the book doesn't include them.

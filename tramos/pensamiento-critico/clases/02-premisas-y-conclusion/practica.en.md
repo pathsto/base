@@ -1,5 +1,5 @@
 ---
-original: b75fa610f120
+original: 2281c5b1462d
 ---
 **Help allowed:** no help. For vocabulary you can use a dictionary and the glossary below. Work on paper and keep every attempt, including the ones you correct.
 
@@ -17,7 +17,7 @@ The story: a service that searches for words in Shakespeare's works stops workin
 | *corpus* | The set of texts it searches in. |
 | *task failures* | Crashes of individual copies of the program that handles searches. |
 
-## 1. Predict and read (30 min)
+## 1. Predict and read (15 min)
 
 Before opening the link, write down what cause you expect to find and why.
 
@@ -30,7 +30,7 @@ Answer:
 
 **To pick up later:** keep your prediction and the three sentences in your own words. When you come back, cover the original and continue with your version.
 
-## 2. Build the card (40 min)
+## 2. Build the card (25 min)
 
 Write the conclusion and the explicit premises, one per line and as claims. Next to each one, note which sentence it comes from. One sentence can contain more than one part.
 
@@ -43,7 +43,7 @@ Check the card in two ways:
 
 **To pick up later:** keep the card with its arrows. When you come back, tell the argument out loud without looking at it.
 
-## 3. Look for what goes unsaid (35 min)
+## 3. Look for what goes unsaid (25 min)
 
 Write at least two implicit premises. A hint: the report talks about a **combination**. What would have to happen with each factor if it acted alone?
 
@@ -69,7 +69,7 @@ Look for them there and fill in:
 
 If you don't find any entry, write “not recorded.” Not being recorded doesn't make it false.
 
-## 5. A new case (38 min)
+## 5. A new case (25 min)
 
 A fictional case. The manager of a plant nursery writes to the owner:
 

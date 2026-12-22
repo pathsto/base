@@ -1,11 +1,11 @@
 ---
-original: 8e1f649f846a
+original: 43ff80a4a0c3
 ---
 # What supports what (8 min)
 
 A fictional case. A building manager leaves this note:
 
-> “According to the log, the water pump started forty times between one and five in the morning. The pump starts when the pressure drops, which means that the pressure dropped forty times in those hours. Let's have the pipes checked.”
+> “According to the log, the water pump started forty times between one and five in the morning. The pump only starts when the pressure drops, which means that the pressure dropped forty times in those hours. Let's have the pipes checked.”
 
 “Which means that” announces a conclusion, but the note doesn't end there. The fact that the pressure dropped is, in turn, a reason to check the pipes. It is an **intermediate conclusion**: it gets support from some premises and gives support to another claim.
 
@@ -19,7 +19,7 @@ A line that gets a yes to both is an intermediate conclusion.
 | | The building card |
 |---|---|
 | P1 | The pump started forty times between one and five. |
-| P2 | The pump starts when the pressure drops. |
+| P2 | The pump only starts when the pressure drops. |
 | IC | The pressure dropped forty times between one and five. |
 | P3 [implicit] | At that hour hardly anyone turns on a tap. |
 | C | It makes sense to have the pipes checked. |
@@ -33,7 +33,7 @@ P3 appears in the second step. If half the building were showering at that hour,
 
 ## Together or separately?
 
-P1 and P2 are joined by “+” because they need each other. Knowing how many times it started tells you nothing about the pressure if you don't know when it starts.
+P1 and P2 are joined by “+” because they need each other. Knowing how many times it started tells you nothing about the pressure if you don't know what makes it start.
 
 In other arguments each premise pushes on its own: “I don't like this bar: it's very noisy and it's far away.” If they turn the music down, the distance still counts. In that case, draw one arrow per premise.
 

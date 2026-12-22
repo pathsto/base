@@ -14,11 +14,11 @@ La historia: un buscador de palabras en las obras de Shakespeare deja de funcion
 | *corpus* | El conjunto de textos en los que busca. |
 | *task failures* | Caídas de cada copia del programa que atiende búsquedas. |
 
-## 1. Predecí y leé (30 min)
+## 1. Predecí y leé (15 min)
 
 Antes de abrir el enlace, anotá qué causa esperás encontrar y por qué.
 
-Abrí el apéndice y leé el encabezado hasta «Root Causes» inclusive. Son tres oraciones. Escribí con tus palabras qué dice cada una y numeralas 1, 2 y 3. Todavía no mires «Timeline».
+Abrí el apéndice y leé el encabezado hasta «Root Causes» inclusive. Esa entrada tiene tres oraciones. Escribí con tus palabras qué dice cada una y numeralas 1, 2 y 3. Todavía no mires «Timeline».
 
 Contestá:
 
@@ -27,7 +27,7 @@ Contestá:
 
 **Para retomar:** guardá tu predicción y las tres oraciones en tus palabras. Al volver, tapá el inglés y seguí con tu versión.
 
-## 2. Armá la ficha (40 min)
+## 2. Armá la ficha (25 min)
 
 Escribí la conclusión y las premisas explícitas, una por renglón y como afirmaciones. Al lado de cada una poné de qué oración sale. Una oración puede traer más de una parte.
 
@@ -40,7 +40,7 @@ Comprobá la ficha de dos maneras:
 
 **Para retomar:** guardá la ficha con sus flechas. Al volver, contá el argumento en voz alta sin mirarla.
 
-## 3. Buscá lo que no se dice (35 min)
+## 3. Buscá lo que no se dice (25 min)
 
 Escribí al menos dos premisas implícitas. Una pista: el informe habla de una **combinación**. ¿Qué tendría que pasar con cada factor si actuara solo?
 
@@ -66,7 +66,7 @@ Buscalos ahí y completá:
 
 Si no encontrás ninguna línea, escribí «no consta». Que no conste no lo vuelve falso.
 
-## 5. Un caso nuevo (38 min)
+## 5. Un caso nuevo (25 min)
 
 Caso ficticio. La encargada de un vivero le escribe a la dueña:
 

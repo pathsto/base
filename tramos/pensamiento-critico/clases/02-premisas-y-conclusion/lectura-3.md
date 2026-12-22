@@ -2,7 +2,7 @@
 
 Caso ficticio. La encargada de un edificio deja esta nota:
 
-> «Según el registro, la bomba de agua arrancó cuarenta veces entre la una y las cinco de la mañana. La bomba arranca cuando baja la presión, de modo que la presión bajó cuarenta veces en esas horas. Hagamos revisar los caños.»
+> «Según el registro, la bomba de agua arrancó cuarenta veces entre la una y las cinco de la mañana. La bomba solo arranca cuando baja la presión, de modo que la presión bajó cuarenta veces en esas horas. Hagamos revisar los caños.»
 
 «De modo que» anuncia una conclusión, pero la nota no termina ahí. Que la presión haya bajado es, a su vez, una razón para revisar los caños. Es una **conclusión intermedia** (*intermediate conclusion*): recibe apoyo de unas premisas y le da apoyo a otra afirmación.
 
@@ -16,7 +16,7 @@ Un renglón que contesta que sí a las dos es una conclusión intermedia.
 | | Ficha del edificio |
 |---|---|
 | P1 | La bomba arrancó cuarenta veces entre la una y las cinco. |
-| P2 | La bomba arranca cuando baja la presión. |
+| P2 | La bomba solo arranca cuando baja la presión. |
 | CI | La presión bajó cuarenta veces entre la una y las cinco. |
 | P3 [implícita] | A esa hora casi nadie abre una canilla. |
 | C | Conviene hacer revisar los caños. |
@@ -30,7 +30,7 @@ P3 aparece en el segundo paso. Si a esa hora medio edificio se estuviera duchand
 
 ## ¿Juntas o por separado?
 
-P1 y P2 van unidas con «+» porque se necesitan. Saber cuántas veces arrancó no dice nada de la presión si no sabés cuándo arranca.
+P1 y P2 van unidas con «+» porque se necesitan. Saber cuántas veces arrancó no dice nada de la presión si no sabés qué la hace arrancar.
 
 En otros argumentos cada premisa empuja sola: «Este bar no me gusta: hay mucho ruido y queda lejos.» Si bajan la música, la distancia sigue contando. Ahí va una flecha por premisa.
 
