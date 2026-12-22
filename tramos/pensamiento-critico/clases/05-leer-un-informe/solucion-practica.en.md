@@ -1,5 +1,5 @@
 ---
-original: e2a5368cb6ae
+original: f0507564cc0c
 ---
 # Three cards to compare
 
@@ -33,7 +33,7 @@ If you wrote “it shows where it comes from” for the cause because of the 15:
 | Question | What it says | Which part it's in | How it knows |
 |---|---|---|---|
 | Impact | Depending on where you were, you may not have been able to open sites that depend on Cloudflare. | “Introduction” | It states it. |
-| Impact | The outage affected 50% of requests, even though those places are 4% of the network. | “Incident timeline and impact,” after the timeline | It states it. The chart shows the drop, but the vertical axis has no numbers. |
+| Impact | The outage affected 50% of requests, even though the 19 data centers that failed are 4% of the network. | “Incident timeline and impact,” after the timeline | It states it. The chart shows the drop, but the vertical axis has no numbers. |
 | Impact | From 06:27 until 07:42 UTC at the latest. In between, they gradually came back. | “Introduction” and timeline | It states it. |
 | Impact | How many people, how many sites and how much money. | Looked for in all four parts | It doesn't say. |
 | Cause | A change to the rules that decide which addresses are advertised to other networks left some lines in the wrong order. An important group stopped being advertised and those places became unreachable. | “Incident timeline and impact,” before the timeline, and “Technical description” | It shows where it comes from: it publishes the lines of the change. |

@@ -6,7 +6,7 @@
 
 ## Por qué las otras están bien
 
-- **La 1** usa el mismo número que la 6 y lo deja pegado a lo que se contó: butacas.
+- **La 1** usa el mismo número que la 6 y lo deja pegado a lo que se contó: butacas. No lleva «Impacto» porque cuenta la falla: qué hizo mal la página. Lo que les pasó a las personas está en la 2.
 - **La 2** acepta el dato con su límite. Una estimación sirve si se anota como estimación.
 - **La 3** habla de cuándo existía el problema, no de cuándo lo notaron. Tampoco dice que haya empezado justo a las 10:12: la página pudo quedar mal antes de vender la primera repetida.
 - **La 5** responde por qué y no da por comprobado lo que el informe solo afirma.

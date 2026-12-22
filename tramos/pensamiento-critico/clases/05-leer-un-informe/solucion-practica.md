@@ -30,7 +30,7 @@ Si en la causa anotaste «muestra de dónde sale» por la línea de las 15:18, t
 | Pregunta | Qué dice | En qué parte está | Cómo lo sabe |
 |---|---|---|---|
 | Impacto | Según dónde estuvieras, quizá no podías entrar a sitios que dependen de Cloudflare. | «Introduction» | Lo afirma. |
-| Impacto | El corte afectó al 50 % de los pedidos, aunque esos lugares son el 4 % de la red. | «Incident timeline and impact», después de la cronología | Lo afirma. El gráfico muestra la caída, pero el eje vertical no tiene números. |
+| Impacto | El corte afectó al 50 % de los pedidos, aunque los 19 *data centers* que fallaron son el 4 % de la red. | «Incident timeline and impact», después de la cronología | Lo afirma. El gráfico muestra la caída, pero el eje vertical no tiene números. |
 | Impacto | Desde las 06:27 hasta, como muy tarde, las 07:42 UTC. En el medio fueron volviendo. | «Introduction» y cronología | Lo afirma. |
 | Impacto | Cuántas personas, cuántos sitios y cuánto dinero. | Buscado en las cuatro partes | No lo dice. |
 | Causa | Un cambio en las reglas que deciden qué direcciones se avisan a otras redes dejó unos renglones en mal orden. Se dejó de avisar un grupo importante y esos lugares quedaron inaccesibles. | «Incident timeline and impact», antes de la cronología, y «Technical description» | Muestra de dónde sale: publica los renglones del cambio. |

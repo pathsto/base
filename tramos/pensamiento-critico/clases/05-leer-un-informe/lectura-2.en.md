@@ -1,5 +1,5 @@
 ---
-original: d263e8a76a0d
+original: 39b5b3e66bc3
 ---
 # Where each fact is (9 min)
 
@@ -11,11 +11,13 @@ Between September 7 and 9, 2022, something small failed on Wikipedia: the sugges
 
 | Question | What the report says | Where |
 |---|---|---|
-| Impact | For 4 to 8 hours, the suggestions were often strange and not very useful. | “Summary,” on the “Impact” line. |
+| Impact | For 4 to 8 hours, people typing in the search box often got strange suggestions that weren't very useful. | “Summary,” on the “Impact” line. |
 | Cause | They were upgrading the search system. On the 7th, the preparation of the data the suggestions come from failed, and nobody found out. On the 8th they moved the traffic to the machines that had that data wrong. | “Timeline,” days 7 and 8. “Summary” only says it was an unexpected effect of the upgrade. |
 | Detection | People who use Wikipedia noticed. The first warning it records is from 01:00 UTC on the 9th. No alarm went off. | “Detection” and “Timeline.” |
 
-At 01:00, those people said they had been seeing it for about an hour. There's no record of when the first one noticed. So, as the detection time, we note the first recorded warning from the people who noticed, even if the team finds out later.
+At 01:00, those people said they had been seeing it for about an hour. The report doesn't give the exact time when the first one noticed. It does say who noticed and when they told others. So, as the detection time, we note that first warning, even if the team finds out later.
+
+It's different if a report only tells something they did once they already knew, such as asking for a repair. That time isn't the detection: it gives the latest time they could have noticed.
 
 Look at three things in that table:
 

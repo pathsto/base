@@ -8,11 +8,13 @@ Entre el 7 y el 9 de septiembre de 2022 falló algo pequeño en Wikipedia: las s
 
 | Pregunta | Qué dice el informe | Dónde |
 |---|---|---|
-| Impacto | Durante 4 a 8 horas, las sugerencias fueron muchas veces raras y poco útiles. | «Summary», en el renglón «Impact». |
+| Impacto | Durante 4 a 8 horas, quienes escribían en el buscador recibieron muchas veces sugerencias raras y poco útiles. | «Summary», en el renglón «Impact». |
 | Causa | Estaban actualizando el buscador. El día 7 falló la preparación de los datos de donde salen las sugerencias, y nadie se enteró. El 8 pasaron el tráfico a las máquinas que tenían esos datos mal. | «Timeline», días 7 y 8. «Summary» solo dice que fue un efecto inesperado de la actualización. |
 | Detección | La notaron personas que usan Wikipedia. El primer aviso que registra es de la 01:00 UTC del día 9. No sonó ninguna alarma. | «Detection» y «Timeline». |
 
-A la 01:00, esas personas contaron que lo veían desde hacía más o menos una hora. No hay un registro de cuándo lo notó la primera. Por eso, como hora de detección anotamos la del primer aviso registrado de quienes lo notaron, aunque el equipo se entere después.
+A la 01:00, esas personas contaron que lo veían desde hacía más o menos una hora. El informe no da la hora exacta en que lo notó la primera. Sí dice quiénes lo notaron y cuándo lo contaron. Por eso, como hora de detección anotamos la de ese primer aviso, aunque el equipo se entere después.
+
+Es distinto si un informe solo cuenta algo que hicieron cuando ya lo sabían, como pedir un arreglo. Esa hora no es la detección: dice hasta cuándo, como muy tarde, pudieron notarlo.
 
 Mirá tres cosas de esa tabla:
 

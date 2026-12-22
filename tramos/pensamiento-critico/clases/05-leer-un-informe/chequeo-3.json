@@ -5,7 +5,7 @@
       "enunciado": "Recuperá tu ficha de la radio: salió del aire a las 14:10, llamaron al técnico a las 14:25, el viento había soltado un cable y calculan unas 500 personas escuchando. ¿Qué pusiste en cada fila y cómo lo sabe el informe?",
       "tipo": "abierta",
       "respuesta_modelo": "Impacto: unas 500 personas se quedaron sin la radio desde las 14:10. Es una estimación y no explica cómo la hicieron. No dice hasta cuándo duró. Causa: el viento soltó un cable de la antena. Lo afirma. Detección: no lo dice. Como muy tarde fue a las 14:25, porque ya llamaban para arreglarla. Preguntaría quién lo notó.",
-      "explicacion": "El error más probable es poner las 14:25 como hora de detección. A esa hora llamaron, así que ya lo sabían, pero pudieron notarlo a las 14:11 o a las 14:24. También es fácil dejar pasar que falta la hora de vuelta: sin ella no se sabe cuánto duró el impacto."
+      "explicacion": "El error más probable es poner las 14:25 como hora de detección. Esa llamada pide el arreglo: el informe no cuenta quién lo notó ni cuándo. Muestra que a esa hora ya lo sabían, y pudieron notarlo a las 14:11 o a las 14:24. También es fácil dejar pasar que falta la hora de vuelta: sin ella no se sabe cuánto duró el impacto."
     },
     {
       "id": "c3-2",

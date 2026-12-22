@@ -1,5 +1,5 @@
 ---
-original: e470d7bb7b17
+original: b39687c17b27
 ---
 # Two notes to correct
 
@@ -9,7 +9,7 @@ original: e470d7bb7b17
 
 ## Why the others are right
 
-- **Note 1** uses the same number as note 6 and keeps it attached to what was counted: seats.
+- **Note 1** uses the same number as note 6 and keeps it attached to what was counted: seats. It isn't labeled “Impact” because it describes the failure: what the website did wrong. What happened to the people is in note 2.
 - **Note 2** accepts the fact with its limit. An estimate is useful if it's noted as an estimate.
 - **Note 3** is about when the problem existed, not when they noticed it. Nor does it say it started exactly at 10:12: the website could have been wrong before it sold the first repeated seat.
 - **Note 5** answers why and doesn't treat as confirmed what the report only states.
