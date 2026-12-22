@@ -75,6 +75,7 @@
     {
       "numero": 6,
       "titulo": "La cronología como evidencia",
+      "carpeta": "06-la-cronologia-como-evidencia",
       "practica": "Seguir «Incident timeline and impact» en el informe de Cloudflare en inglés. Ordenar los hechos en una tabla local y anotar la fuente de cada hora."
     },
     {

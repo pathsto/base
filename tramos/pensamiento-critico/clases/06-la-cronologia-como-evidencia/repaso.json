@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Informe ficticio de un coro: «Cuarenta invitaciones fueron a direcciones viejas. Nadie había actualizado la lista desde marzo. El miércoles las mandamos de nuevo. El martes, al abrir el buzón, la secretaria había encontrado varias devueltas». ¿Qué parte cuenta la detección?",
+      "tipo": "opcion",
+      "opciones": [
+        "El martes la secretaria encontró varias devueltas",
+        "Nadie había actualizado la lista desde marzo",
+        "El miércoles mandaron las invitaciones de nuevo"
+      ],
+      "correcta": 0,
+      "explicacion": "La detección es el momento en que alguien o algo nota el problema. La primera señal que cuenta el informe es que la secretaria encontró invitaciones devueltas, el martes. La lista sin actualizar es la causa. Las cuarenta invitaciones que no llegaron bien son el impacto. El error más probable es elegir el miércoles, porque ahí lo resuelven y el informe lo cuenta antes. Para mandarlas de nuevo ya tenían que saberlo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Querés saber qué prometió una intendenta ayer en la radio. ¿Qué buscás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "La nota de un diario que resume la entrevista",
+        "La opinión de un oyente que la escuchó entera",
+        "La grabación completa de esa entrevista"
+      ],
+      "correcta": 2,
+      "explicacion": "La grabación conserva lo que dijo. El diario eligió y resumió, y el oyente cuenta lo que recuerda. Los dos pueden ayudarte a encontrar el momento, pero están un paso más lejos. El error más probable es quedarse con el diario porque es más serio que un oyente: para esta pregunta, los dos cuentan algo que quedó grabado."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «Desde que pusieron luces en la plaza hay menos robos. Las luces funcionan». ¿Qué podrías comprobar y qué falta para aceptar el final?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Puedo comprobar la fecha de las luces y la cantidad de robos denunciados antes y después. Falta mostrar que bajaron por las luces. Miraría si en ese período también bajaron en plazas parecidas que no recibieron luces, o si cambió otra cosa.",
+      "explicacion": "Hay dos trabajos distintos. Primero, si los datos son ciertos. Después, si alcanzan para la conclusión. Es fácil hacer solo el primero: los robos pueden haber bajado de verdad y por otro motivo. Que una cosa venga después de la otra no dice que sea su efecto."
+    }
+  ]
+}

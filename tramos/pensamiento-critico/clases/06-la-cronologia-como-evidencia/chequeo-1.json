@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. A las 15:30 la empresa de agua publica: «El servicio ya está restablecido». ¿Qué muestra la hora 15:30?",
+      "tipo": "opcion",
+      "opciones": [
+        "Cuándo volvió el agua a las casas",
+        "Cuándo la empresa dijo que había vuelto",
+        "Cuándo terminó el arreglo del caño"
+      ],
+      "correcta": 1,
+      "explicacion": "Es la hora de la publicación. El agua pudo volver antes, y el arreglo también pudo terminar antes. El error más probable es pegarle esa hora al hecho que cuenta el mensaje. Para saber cuándo volvió, mirarías un medidor de presión o preguntarías en las casas."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. La alarma de un depósito guardó 10:05 y su reloj adelanta 8 minutos, según se comprobó ese día. El portero mandó un mensaje a las 10:00 desde un teléfono en hora. ¿Qué pasó primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "La alarma, tres minutos antes",
+        "El mensaje, cinco minutos antes",
+        "El mensaje, trece minutos antes"
+      ],
+      "correcta": 0,
+      "explicacion": "Un reloj que adelanta marca una hora mayor que la real. 10:05 menos 8 minutos son las 9:57, tres minutos antes del mensaje. Si elegiste cinco, comparaste las horas sin corregir. Si elegiste trece, sumaste los 8 minutos en vez de restarlos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Un vecino recuerda el lunes: «El sábado, a eso de las once, se cayó el árbol». Una cámara muestra el árbol en pie a las 22:50 y caído a las 23:10. ¿Qué anotás como hora de la caída y de dónde la sacás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Entre las 22:50 y las 23:10, según la cámara. El vecino dice «a eso de las once», y coincide. Falta saber si la cámara está en hora.",
+      "explicacion": "La cámara no guardó el momento exacto, pero lo encierra entre dos horas. Es más honesto anotar ese intervalo que escribir «23:00». Lo que recuerda el vecino no lo achica: «a eso de las once» abarca todo el intervalo."
+    }
+  ]
+}

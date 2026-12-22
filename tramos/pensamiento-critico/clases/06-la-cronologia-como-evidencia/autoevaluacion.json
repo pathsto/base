@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio, con los dos relojes en hora. Una estación meteorológica guardó el inicio del granizo a las 14:05 UTC. Un vecino de la zona, que usa UTC−3 (tres horas menos), escribió a las 11:20: «Está cayendo granizo». ¿Qué muestra la comparación?",
+      "tipo": "opcion",
+      "opciones": [
+        "El mensaje es 15 minutos posterior al inicio",
+        "El mensaje es casi tres horas anterior al inicio",
+        "El mensaje no se puede comparar con la estación"
+      ],
+      "correcta": 0,
+      "explicacion": "Las 14:05 UTC son las 11:05 del vecino. El mensaje salió 15 minutos después. Si elegiste casi tres horas, restaste 11:20 y 14:05 sin pasarlas a la misma referencia. Los relojes distintos sí se pueden comparar cuando sabés qué huso usa cada uno y que están en hora. Todavía no sabemos cuándo empezó el granizo en la casa del vecino."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En un refugio de montaña, cada grupo anota su salida y su regreso. Un grupo anotó la salida a las 7:00 y no hay ningún regreso anotado. ¿Qué escribís en la cronología?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El grupo no volvió al refugio»",
+        "«El grupo volvió y olvidó anotarse»",
+        "«No consta el regreso del grupo»"
+      ],
+      "correcta": 2,
+      "explicacion": "La planilla muestra que nadie anotó el regreso. Pudieron no volver o no anotarse. Las otras dos opciones eligen una explicación sin prueba. Escribir «no consta» tampoco es quedarse quieto: es una buena razón para llamarlos o salir a buscarlos ya."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. A las 10:00 una imprenta instala un programa nuevo en una máquina. A las 10:12 la máquina se frena. El dueño dice: «Fue el programa, está clarísimo en la cronología». ¿Qué sostiene la cronología, qué no, y qué dato debilitaría la idea del dueño?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sostiene que la máquina se frenó 12 minutos después de instalar el programa. Ese orden permite pensar que fue el programa, pero no lo muestra. Lo debilitaría saber que a las 10:12 también se frenaron otras máquinas que no tienen el programa nuevo.",
+      "explicacion": "Revisá que hayas dicho las dos cosas: el orden deja la idea en pie y no la confirma. El dato que la debilita tiene que apuntar a otra explicación, como una baja de tensión que frenó todo. «Que el programa sea bueno» no sirve, porque un programa bueno también puede frenar una máquina."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. La boletería anotó: «El ferry zarpó a las 9:40». El capitán anotó: «Zarpamos a las 9:43». Los relojes están en hora. ¿Qué hacés primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Averiguar a qué momento llamó «zarpar» cada uno",
+        "Anotar 9:43, porque el capitán estaba a bordo",
+        "Anotar 9:41, que queda entre las dos horas"
+      ],
+      "correcta": 0,
+      "explicacion": "La boletería pudo anotar cuándo se levantó la rampa y el capitán, cuándo el ferry dejó el muelle. Si son dos hechos, las dos horas quedan. Que el capitán estuviera a bordo es una buena razón para escucharlo, pero elegir su hora ahora borra la otra sin saber qué contaba. El promedio es peor: nadie vio nada a las 9:41."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Comunicado ficticio de un depósito: «El registro muestra que el portón se cerró a las 22:00. Por lo tanto, nadie entró después. Fue una noche tranquila». Decí qué frase es comprobable con el registro, cuál es una conclusión que ese registro no alcanza a sostener y cuál es una valoración. Justificá con un caso posible.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El cierre a las 22:00 se comprueba con el registro. «Nadie entró después» es una conclusión y el registro no alcanza: alguien pudo entrar por otra puerta, o el portón pudo abrirse de nuevo. Miraría las aperturas posteriores y las otras entradas. «Tranquila» es una valoración, salvo que digan con qué la miden.",
+      "explicacion": "Acá se mezclan temas y nadie te avisa cuál usar. La hora del cierre no dice cuánto tiempo siguió cerrado. «Nadie entró» también se puede comprobar, y puede ser cierto: lo que falla es que se apoye solo en las 22:00. Si la marcaste como opinión, preguntate si depende de lo que alguien valora o de algo que pasó."
+    }
+  ]
+}

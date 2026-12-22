@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En un parque, el cuaderno de una guardia dice: «6:15, el río empezó a bajar». El de su compañero dice: «6:15, abro la compuerta». Con solo esas dos notas, ¿qué podés concluir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que una de las dos personas anotó mal la hora",
+        "Que no se sabe todavía cómo encajan las dos notas",
+        "Que abrir la compuerta hizo bajar el río"
+      ],
+      "correcta": 1,
+      "explicacion": "Son dos hechos distintos y los dos pudieron pasar a las 6:15. También puede haber una hora mal anotada, o el río pudo empezar a bajar por otro motivo unos segundos antes. Las notas no alcanzan para elegir. El error más probable es saltar de «son distintas» a «una está mal». La compuerta es una explicación razonable, pero que las dos horas coincidan no la prueba. Un medidor del nivel del río y el registro de la compuerta, con segundos, ayudarían."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. La página de un club y su revista, escritas por la misma persona, dicen que el partido empezó a las 17:00. ¿Qué te da esa coincidencia?",
+      "tipo": "opcion",
+      "opciones": [
+        "El club da una versión coherente de la hora",
+        "Hay dos fuentes separadas que la confirman",
+        "La hora queda en duda porque se repite"
+      ],
+      "correcta": 0,
+      "explicacion": "La misma persona escribió las dos. Si se equivocó de hora, el error puede estar en los dos lados. Eso no vuelve dudosa la hora: solo quiere decir que tenés una fuente, no dos. Una segunda fuente sería la planilla del árbitro."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Volvé al ascensor. La portería anotó «10:20, volvió a andar» y el técnico, «10:20, encontré la falla y empiezo el arreglo». Escribí dos maneras en que las dos notas sean ciertas y qué registro mirarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Una: el arreglo fue muy corto y el ascensor arrancó en ese mismo minuto. Otra: arrancó durante una prueba, justo cuando el técnico encontraba la falla. Miraría el registro del motor, que diría cuándo volvió a moverse, y si siguió andando.",
+      "explicacion": "Sirve cualquier manera que se pueda comprobar. Si escribiste «una se equivocó», contestaste otra cosa: eso explica la diferencia, pero no hace ciertas a las dos. Tampoco alcanza con preguntarle a cada persona si está segura. Lo que decide es algo que haya guardado el momento."
+    }
+  ]
+}

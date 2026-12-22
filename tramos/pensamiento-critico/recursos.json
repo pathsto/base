@@ -89,6 +89,50 @@
       "revisado": null
     },
     {
+      "id": "estado-cloudflare",
+      "titulo": "Cloudflare Service Issues, 21 de junio de 2022 (avisos durante el corte)",
+      "autor": "Cloudflare Status",
+      "url": "https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Compará los avisos que la empresa publicó durante el corte con las horas de su informe. Fijate en qué huso los muestra la página.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "registros-nist",
+      "titulo": "Guide to Computer Security Log Management (SP 800-92, 2006)",
+      "autor": "Karen Kent y Murugiah Souppaya, NIST",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "En la sección 2.3.1, leé «Inconsistent Timestamps»: explica cómo un reloj corrido puede dar vuelta el orden de dos hechos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "forense-nist",
+      "titulo": "Guide to Integrating Forensic Techniques into Incident Response (SP 800-86, 2006)",
+      "autor": "Karen Kent, Suzanne Chevalier, Tim Grance y Hung Dang, NIST",
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-86.pdf",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "Buscá en la sección 4 por qué las horas ayudan a reconstruir lo que pasó y tres motivos por los que una hora guardada puede ser inexacta.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "evidencia-rfc",
+      "titulo": "Guidelines for Evidence Collection and Archiving (RFC 3227, 2002)",
+      "autor": "Dominique Brezinski y Tom Killalea, IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc3227.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé la sección 2 para ver qué se anota sobre las horas y los relojes al juntar evidencia de un incidente.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "postmortem",
       "titulo": "Site Reliability Engineering (versión web de 2017)",
       "autor": "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)",

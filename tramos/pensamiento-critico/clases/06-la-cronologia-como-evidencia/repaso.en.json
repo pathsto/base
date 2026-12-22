@@ -1,0 +1,28 @@
+{
+  "original": "69f8a35d0803",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional report from a choir: “Forty invitations went to old addresses. Nobody had updated the list since March. On Wednesday we sent them again. On Tuesday, on opening the mailbox, the secretary had found several returned.” Which part tells the detection?",
+      "opciones": [
+        "On Tuesday the secretary found several returned",
+        "Nobody had updated the list since March",
+        "On Wednesday they sent the invitations again"
+      ],
+      "explicacion": "Detection is the moment when someone or something notices the problem. The first sign the report mentions is the secretary finding returned invitations, on Tuesday. The list nobody updated is the cause. The forty invitations that didn't arrive properly are the impact. The most likely mistake is to choose Wednesday, because that's when they fix it and the report tells it first. To send them again, they already had to know."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. You want to know what a mayor promised on the radio yesterday. What do you look for first?",
+      "opciones": [
+        "A newspaper story that sums up the interview",
+        "The opinion of a listener who heard it all",
+        "The full recording of that interview"
+      ],
+      "explicacion": "The recording keeps what the mayor said. The newspaper chose and summarized, and the listener tells what they remember. Both can help you find the right moment, but they are one step further away. The most likely mistake is to settle for the newspaper because it's more serious than a listener: for this question, both are telling you about something that was recorded."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “Since they put lights in the square there have been fewer robberies. The lights work.” What could you check, and what's missing before you accept the ending?",
+      "respuesta_modelo": "I can check the date of the lights and the number of robberies reported before and after. What's missing is showing that they went down because of the lights. I'd look at whether they also went down in that period in similar squares that got no lights, or whether something else changed.",
+      "explicacion": "There are two separate jobs here. First, whether the facts are true. Then, whether they are enough for the conclusion. It's easy to do only the first: robberies may really have gone down, and for another reason. One thing coming after another doesn't say it's its effect."
+    }
+  }
+}

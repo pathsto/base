@@ -1,0 +1,146 @@
+{
+  "id": "pensamiento-critico/06",
+  "titulo": "La cronología como evidencia",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, decir qué mirarías para saber si una frase es cierta y separar «lo dice el informe» de «lo comprobé».",
+    "Una cosa es haber visto un hecho y otra, contarlo después porque te lo dijeron. Si se rompió un florero, tu hermano lo vio caer; tu tía, que llegó más tarde, solo puede repetir lo que él le contó.",
+    "De la clase 5, ubicar en un informe el impacto, la causa y la detección."
+  ],
+  "entender": [
+    "Por qué una hora vale según de dónde salió, y qué cambia si la anotó un aparato, una persona en el momento o alguien que se acuerda.",
+    "Qué puede sostener el orden de los hechos y qué no: ni la causa, ni lo que nadie anotó."
+  ],
+  "construir": {
+    "que": "Una tabla con los hechos de un corte real en orden, la fuente de cada hora y lo que esa hora no dice.",
+    "comprobar": "Volvé al texto con cada fila y buscá la hora y el hecho. Tu tabla tiene que mostrar dos hechos distintos a las 06:58, cada uno con su fuente. Si quedó uno solo, falta una de las dos partes del informe."
+  },
+  "objetivos": [
+    "Ordenar los hechos de un incidente en una tabla y anotar la fuente de cada hora.",
+    "Decidir si una cronología sostiene una afirmación, la contradice o no alcanza para saberlo.",
+    "Describir una diferencia entre dos fuentes sin inventar cuál tiene razón, y decir qué registro la resolvería."
+  ],
+  "requiere": [
+    "pensamiento-critico/05"
+  ],
+  "minutos": 275,
+  "bibliografia": [
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La introducción y «Incident timeline and impact» dan las horas de la práctica."
+    },
+    {
+      "ref": "estado-cloudflare",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Los avisos que la empresa publicó durante el corte, cada uno con su hora."
+    },
+    {
+      "ref": "registros-nist",
+      "grupo": "base",
+      "para_que": "En inglés. De la sección 2.3.1 sale el problema de los relojes que no coinciden."
+    },
+    {
+      "ref": "forense-nist",
+      "grupo": "base",
+      "para_que": "En inglés. La sección 4 explica para qué sirve reconstruir una cronología y por qué una hora guardada puede ser inexacta."
+    },
+    {
+      "ref": "evidencia-rfc",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. La sección 2 dice qué anotar sobre las horas cuando se junta evidencia de un incidente."
+    }
+  ],
+  "decision": { "paso": "chequeo-3", "pregunta": "c3-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 8 min",
+      "texto": "Caso ficticio. Se inundó la cocina de un club. El sensor de agua guardó una alerta a las 21:14. El cocinero cuenta al día siguiente que «a las nueve ya había agua». La encargada mandó un mensaje a las 21:20: «Cerré la llave de paso». Ordená los hechos y escribí de qué hora confiás más, de cuál menos y por qué.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 6 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "El mismo minuto, dos hechos · 4 min",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "De dónde sale una hora · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué sostiene el orden · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando dos fuentes no dicen lo mismo · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "La cronología de un corte real · 155 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de otra persona · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una fila que cambiaste · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
