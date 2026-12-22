@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tu ficha de la radio: salió del aire a las 14:10, llamaron al técnico a las 14:25, el viento había soltado un cable y calculan unas 500 personas escuchando. ¿Qué pusiste en cada fila y cómo lo sabe el informe?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Impacto: unas 500 personas se quedaron sin la radio desde las 14:10. Es una estimación y no explica cómo la hicieron. No dice hasta cuándo duró. Causa: el viento soltó un cable de la antena. Lo afirma. Detección: no lo dice. Como muy tarde fue a las 14:25, porque ya llamaban para arreglarla. Preguntaría quién lo notó.",
+      "explicacion": "El error más probable es poner las 14:25 como hora de detección. A esa hora llamaron, así que ya lo sabían, pero pudieron notarlo a las 14:11 o a las 14:24. También es fácil dejar pasar que falta la hora de vuelta: sin ella no se sabe cuánto duró el impacto."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Informe ficticio de un taller: «Perdimos 35 turnos, contados uno por uno en la agenda». Solo leíste el informe. ¿Qué anotás sobre los 35?",
+      "tipo": "opcion",
+      "opciones": [
+        "Muestra de dónde sale, y me falta ver la agenda",
+        "Está comprobado, porque los contaron en la agenda",
+        "Es una estimación, porque los contó el propio taller"
+      ],
+      "correcta": 0,
+      "explicacion": "El informe dice qué contó y dónde, así que el dato tiene mejor respaldo que un número suelto. Pero lo contaron ellos: vos tenés su palabra y una pista de qué pedir. Tampoco es una estimación. Quién cuenta no cambia que hayan contado uno por uno."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Informe ficticio de un depósito: «A las 3:05 nos avisó la alarma». No dice nada más sobre el aviso. ¿Qué respaldaría mejor esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "El manual, que explica cuándo suena la alarma",
+        "El mensaje que mandó la alarma, con su hora",
+        "La firma del jefe, que leyó y aprobó el informe"
+      ],
+      "correcta": 1,
+      "explicacion": "El mensaje quedó guardado en el momento y habla de esa noche. Podría mostrar otra hora, y entonces la frase estaría mal. El manual dice qué debería pasar siempre, no qué pasó esa vez. La firma muestra que el jefe aprobó el texto, y quizá él tampoco vio el mensaje."
+    }
+  ]
+}

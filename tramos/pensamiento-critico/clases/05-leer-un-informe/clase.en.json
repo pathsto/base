@@ -1,0 +1,58 @@
+{
+  "original": "cb65d571268b",
+  "titulo": "How to read a technical report",
+  "saber_antes": [
+    "From class 1, separating what the report says from what you checked.",
+    "From class 4, choosing the source according to the question you want to answer. You don't need to know about computers."
+  ],
+  "entender": [
+    "Why the time a failure starts, the time someone notices it and the time its cause is discovered are three different facts.",
+    "How to weigh a fact according to whether the report shows where it comes from, estimates it or just states it, and what to do when it's missing."
+  ],
+  "construir": {
+    "que": "A card with impact, cause and detection for a sample report, a real one and a new case.",
+    "comprobar": "For each fact, go back to the place you noted and find the sentence. Try it with the answering machine case: a card that follows the headings puts detection on Thursday, and the text has an earlier warning."
+  },
+  "objetivos": [
+    "Distinguish impact, cause and detection by the question each fact answers, not by the heading it appears under.",
+    "Locate those three facts in a real report and note which part each one is in.",
+    "Point out what support the report gives each fact and what it leaves unsaid."
+  ],
+  "bibliografia": {
+    "postmortem": {
+      "para_que": "In English, link only. Appendix D is a fictional report that puts impact, cause and detection on lines of their own. It's the first part of the practice."
+    },
+    "incidente": {
+      "para_que": "In English, link only. It's the real report used in the practice. The instructions say which parts to read and which to skip."
+    },
+    "autocompletado-wikipedia": {
+      "para_que": "In English. The real case in the second reading comes from here. Look at “Summary,” “Timeline” and “Detection.”"
+    },
+    "plantilla-incidente": {
+      "para_que": "In English. The questions under “Detection” are the basis for how we define detection."
+    },
+    "postmortem-cultura": {
+      "para_que": "In English, link only. It explains what these reports are written for. Look for the questions a reviewer asks before considering one finished."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three questions before reading · 8 min",
+      "texto": "Fictional case. Someone writes in the school group: “The lunchroom app didn't work yesterday and several kids went without lunch. It's fixed now.” You want to know what happened and whether it could happen again. Without looking anything up, write the three questions you'd ask and what each answer would be useful for. Keep them: you'll review them at the end."
+    },
+    "repaso": { "titulo": "From earlier classes · 8 min" },
+    "lectura": { "titulo": "Three questions for any failure · 8 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-2": { "titulo": "Where each fact is · 9 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-3": { "titulo": "How the report knows · 7 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 5 min" },
+    "practica": { "titulo": "A sample report and a real one · 155 min" },
+    "error": {
+      "titulo": "The Astral cinema card · 20 min",
+      "pista": "For each note, ask two things: does the fact answer that question? Did the report count exactly that?"
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "A fact you moved · 20 min" }
+  }
+}

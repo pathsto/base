@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre el buscador de Wikipedia. ¿Por qué la detección es a la 01:00 y no a las 02:13? ¿Para qué sirve la línea de las 02:13?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A la 01:00 ya hay personas que notaron el problema y lo escribieron. A las 02:13 el aviso llega al equipo que lo puede arreglar. Sirve para saber cuánto tardó en llegarle: una hora y trece minutos.",
+      "explicacion": "Notar un problema y avisarle a quien puede resolverlo son dos momentos. Si pusiste las 02:13, quizá pensaste en cuándo se enteró el equipo. Es un dato útil, pero escribilo con ese nombre, porque si no parece que nadie lo había visto antes."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Informe ficticio, completo: «Por un filtro tapado, doce familias se quedaron sin agua el sábado de 10 a 13». ¿Qué le falta?",
+      "tipo": "opcion",
+      "opciones": [
+        "La causa: solo cuenta qué les pasó a las familias",
+        "La detección: no dice quién lo notó ni cuándo",
+        "El impacto: solo cuenta qué se había roto"
+      ],
+      "correcta": 1,
+      "explicacion": "La frase trae dos datos juntos. «Por un filtro tapado» responde por qué, y «doce familias, de 10 a 13» responde a quiénes y cuánto tiempo. Si le ponés una sola etiqueta a la frase entera, perdés uno de los dos. Nadie cuenta cómo se enteraron, y las 10 es la hora en que empezó el corte."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Informe ficticio. El resumen dice que el corte duró dos horas. En la cronología, empieza a las 10:00 y termina a las 11:15. ¿Qué anotás como duración?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dos horas, porque el resumen se escribe al final",
+        "Una hora y cuarto, porque la cronología es más detallada",
+        "Las dos, con su lugar, y pregunto por qué no coinciden"
+      ],
+      "correcta": 2,
+      "explicacion": "Todavía no sabés cuál está mal. Puede haber un error, o quizá las dos horas incluyen un rato en que el servicio andaba a medias. Que la cronología tenga más detalle la hace más fácil de revisar, pero una hora también se puede anotar mal. Con las dos a la vista, la pregunta queda hecha."
+    }
+  ]
+}

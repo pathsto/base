@@ -1,0 +1,28 @@
+{
+  "original": "3c8e1618b445",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your card about the radio station: it went off the air at 14:10, they called the technician at 14:25, the wind had loosened a cable and they calculate about 500 people listening. What did you put in each row, and how does the report know?",
+      "respuesta_modelo": "Impact: about 500 people were left without the station from 14:10. It's an estimate and it doesn't explain how they made it. It doesn't say how long it lasted. Cause: the wind loosened an antenna cable. It states it. Detection: it doesn't say. It was at 14:25 at the latest, because they were already calling to have it fixed. I'd ask who noticed.",
+      "explicacion": "The most likely mistake is to put 14:25 as the detection time. They called at that time, so they already knew, but they could have noticed at 14:11 or at 14:24. It's also easy to miss that the time it came back is absent: without it you can't know how long the impact lasted."
+    },
+    "c3-2": {
+      "enunciado": "A fictional report from a repair shop: “We lost 35 appointments, counted one by one in the appointment book.” You've only read the report. What do you note about the 35?",
+      "opciones": [
+        "It shows where it comes from, and I still need to see the book",
+        "It's confirmed, because they counted them in the book",
+        "It's an estimate, because the shop itself counted them"
+      ],
+      "explicacion": "The report says what it counted and where, so the fact has better support than a number on its own. But they did the counting: you have their word and a clue about what to ask for. It isn't an estimate either. Who counts doesn't change the fact that they counted one by one."
+    },
+    "c3-3": {
+      "enunciado": "A fictional report from a warehouse: “At 3:05 the alarm alerted us.” It says nothing else about the alert. What would best support that sentence?",
+      "opciones": [
+        "The manual, which explains when the alarm goes off",
+        "The message the alarm sent, with its time",
+        "The manager's signature, after reading and approving the report"
+      ],
+      "explicacion": "The message was saved at the time and is about that night. It could show a different time, and then the sentence would be wrong. The manual says what should always happen, not what happened that time. The signature shows that the manager approved the text, and maybe they didn't see the message either."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "c3ed4f377020",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. You have two sources about a concert: the turnstile log, which adds one each time someone goes in, and an interview in which the organizer says 3,000 people came. Which do you start with if you want to know how many people went in? And if you want to know what figure the organizer gave? Justify your answer.",
+      "respuesta_modelo": "To know how many people went in, I start with the turnstile, because it recorded each entry as it happened. To know what figure the organizer gave, I go to the interview, because that's where they say it.",
+      "explicacion": "The question changed and so did the source. The most likely mistake is to rank the sources from best to worst just once and use that order for everything. The turnstile isn't perfect either: if someone went through twice, it counted them twice. That's why it's also worth noting what each source counts."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. “Since they started playing music, the bakery has been selling more bread. It was the music.” Which fact offers another possible explanation for the increase?",
+      "opciones": [
+        "Two customers don't like that music",
+        "The owner chooses the music every morning",
+        "The neighborhood's other bakery closed that week"
+      ],
+      "explicacion": "If the other bakery closed, its customers may have moved to this one, with or without music. That doesn't show the music had no influence: it shows that “it happened afterwards” isn't enough to know. Two customers not liking it is a fact about their tastes and doesn't explain why sales went up. Neither does who chooses the music."
+    },
+    "rep-3": {
+      "enunciado": "A fictional notice from a gym: “The water cut was brief: it lasted 50 minutes.” You've only read the notice. What do you write down?",
+      "opciones": [
+        "“Brief” is a judgement; the notice says the 50 minutes",
+        "The 50 minutes are confirmed, and they show it was brief",
+        "It's all opinion, because the gym itself wrote it"
+      ],
+      "explicacion": "The 50 minutes can be checked, with the time the water went off and the time it came back, but you haven't done it yet. “Brief” depends on who's looking: for someone covered in soap, maybe it wasn't. The gym having written it is a reason to ask for the record. It doesn't turn a duration into an opinion."
+    }
+  }
+}
