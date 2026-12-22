@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Entran 6 y después 9.\n\n```\n00  INP\n01  STA 10\n02  INP\n03  OUT\n04  ADD 10\n05  HLT\n10  DAT 0\n```\n\n¿Qué número sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "15",
+        "9",
+        "6"
+      ],
+      "correcta": 1,
+      "explicacion": "9. Cuando llega `OUT`, en la 03, el acumulador tiene el 9 que acaba de entrar. La suma se hace después, en la 04, y el 15 queda en el acumulador sin salir. Elegir 15 mira la cuenta del programa y no el orden de las líneas. Elegir 6 supone que el primer número sigue en el acumulador, pero el segundo `INP` lo borró. Para no confundirte, leé el acumulador de la fila anterior a `OUT`."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. En la tabla del medidor, una fila dice: PC 03, `SUB 10`, acumulador 18. Otra persona cumple esa instrucción en el simulador y ve 04 en el PC y 18 en el acumulador. Dice que la tabla está mal. ¿Qué le responderías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que las dos cosas son correctas. La tabla anota de dónde se leyó la instrucción: 03. La máquina suma 1 al PC al leer, así que después de cumplirla muestra 04, que es la fila siguiente.",
+      "explicacion": "Que las dos cosas son correctas. La tabla anota de dónde se leyó la instrucción: 03. La máquina suma 1 al PC al leer, así que después de cumplirla muestra 04, que es la fila siguiente. El error más probable es comparar dos momentos distintos. Antes de decir que un registro está mal, mirá qué momento anota cada columna. Si el simulador mostrara 05, ahí sí habría algo para revisar."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. En el programa del medidor entran 30 y después 12, y sale −18. Alguien dice: «La máquina se equivocó: un consumo no puede ser negativo». ¿Dónde está el problema?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En el orden de las entradas o en el pedido, no en la cuenta. El programa resta el primero al segundo: 12 − 30 = −18. Con esas entradas hizo lo que dicen sus líneas.",
+      "explicacion": "En el orden de las entradas o en el pedido, no en la cuenta. El programa resta el primero al segundo: 12 − 30 = −18. Con esas entradas hizo lo que dicen sus líneas. La máquina no sabe que los números son lecturas de un medidor. Que −18 no tenga sentido como consumo es una señal para la persona: revisá qué entró primero. Este simulador muestra los negativos; la descripción de LMC no define qué hace la calculadora con ellos, así que otra versión puede mostrar otra cosa.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original": "43ab230dd845",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 10\n01  SUB 11\n02  STA 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 20\n11  DAT 5\n```\n\nTomás wrote in the accumulator, row by row: 20, 15, 15, 35, 35, 35. The simulator showed 20, 15, 15, 30, 30, 30. Tomás wants to correct the three rows that do not match. Which one would you start with, and what did they misunderstand?",
+      "respuesta_modelo": "With 03, the first one that differs. They added 20, which was the initial contents of mailbox 10. But 02 had already stored 15 there, so it is 15 + 15 = 30.",
+      "explicacion": "With 03, the first one that differs. They added 20, which was the initial contents of mailbox 10. But 02 had already stored 15 there, so it is 15 + 15 = 30. Rows 04 and 05 have no mistake of their own: they repeat the number they received. If you correct 03, they fix themselves. `DAT` says what is there at the start, not what is always there. To know what a mailbox holds, look for the last row that wrote to it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. In this machine, `ADD 10` is stored as 110 and `SUB 10` as 210. In comes 210.\n\n```\n00  INP\n01  STA 03\n02  LDA 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 40\n```\n\nWhat goes out?",
+      "opciones": [
+        "80",
+        "250",
+        "0"
+      ],
+      "explicacion": "0. `STA 03` writes 210 over line 03. When the PC gets there, `ADD 10` is no longer there: it reads 210 and subtracts 40 from 40. Choosing 80 follows the paper and not what is in the mailbox. Choosing 250 treats the 210 as data to be added, but the PC read it as an instruction. Something similar happens with the program from the reading: if 902 comes in, mailbox 03 becomes `OUT` and 25 goes out twice."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Mailbox 20 holds a 902, the same number as `OUT`.\n\n```\n00  LDA 20\n01  SUB 21\n02  STA 20\n03  HLT\n20  DAT 902\n21  DAT 2\n```\n\nDoes anything go out? What is in mailbox 20 at the end? Someone says: “That mailbox holds an instruction.” What would you answer?",
+      "respuesta_modelo": "Nothing goes out and mailbox 20 ends at 900. Here the 902 is data, because the PC never reaches 20: it stops at 03. It is only used by `LDA`, which copies it, and `STA`, which replaces it.",
+      "explicacion": "Nothing goes out and mailbox 20 ends at 900. Here the 902 is data, because the PC never reaches 20: it stops at 03. It is only used by `LDA`, which copies it, and `STA`, which replaces it. The number does not carry a label saying what it is. Whoever uses it decides: the PC reads it as an instruction; `LDA`, `ADD` and `SUB` use it as data. In the program with input 210 the opposite happened, because the PC did reach the mailbox where it had been stored.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

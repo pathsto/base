@@ -1,0 +1,24 @@
+{
+  "original": "28618d0c1c01",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A sheet moves marbles from one jar to another: “While there are marbles left in jar A: move one to B. End.” At the start there are 6 in A and 2 in B. The final record says “A: 0. B: 6”. Would you sign it? Write a sum with the two quantities that holds each time the question is read.",
+      "respuesta_modelo": "No. A + B is always 8: in each round A goes down by one and B goes up by one. At the end A is 0, so there are 8 in B.",
+      "explicacion": "No. A + B is always 8: in each round A goes down by one and B goes up by one. At the end A is 0, so there are 8 in B. The 6 counts the marbles that were moved and forgets the 2 that were already there. A sum that holds on every row lets you review the ending without repeating the trip. Saying only “B grows” is true, but it is not enough to know how many are left."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The five-by-five track is clear. A cart starts on B4 facing up and has to end on B1. The sheet says: “Repeat 2 times: forward. Turn right. End.”, with the turn not indented. The person in charge reports: “It reached the end and no instruction was impossible. It did the job.” Would you sign it?",
+      "respuesta_modelo": "No. It goes forward to B3 and B2, turns and reaches the end on B2 facing right. It ended without doing the job, because it had to be left on B1.",
+      "explicacion": "No. It goes forward to B3 and B2, turns and reaches the end on B2 facing right. It ended without doing the job, because it had to be left on B1. Reaching the end proves that the trip was not cut short. To know whether it did the job you have to compare the final square with the request. Two rounds are not enough: from B4 it takes three."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A cart starts on B4 facing right with the strip “Forward. Turn left”. Someone copies the same two instructions the other way round: “Turn left. Forward”. How is it left with the copy?",
+      "opciones": [
+        "On B3, facing up",
+        "On C4, facing up",
+        "On B3, facing right"
+      ],
+      "explicacion": "On B3, facing up. First it turns on B4 and is left facing up; then it goes forward to B3. C4 facing up is the ending of the original strip. B3 facing right forgets that the turn changes the point. The instructions are the same, but each one acts on what the one before left. That is why you need to write down how everything is left after each one."
+    }
+  }
+}

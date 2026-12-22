@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 10\n01  SUB 11\n02  STA 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 20\n11  DAT 5\n```\n\nTomás anotó en el acumulador, fila por fila: 20, 15, 15, 35, 35, 35. El simulador mostró 20, 15, 15, 30, 30, 30. Tomás quiere corregir las tres filas que no coinciden. ¿Por cuál empezarías y qué entendió mal?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Por la 03, la primera distinta. Sumó 20, que era el contenido inicial del casillero 10. Pero la 02 ya había guardado 15 ahí, así que es 15 + 15 = 30.",
+      "explicacion": "Por la 03, la primera distinta. Sumó 20, que era el contenido inicial del casillero 10. Pero la 02 ya había guardado 15 ahí, así que es 15 + 15 = 30. Las filas 04 y 05 no tienen un error propio: repiten el número que recibieron. Si corregís la 03, se arreglan solas. El `DAT` dice qué hay al empezar, no qué hay siempre. Para saber qué contiene un casillero, buscá la última fila que escribió en él."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. En esta máquina, `ADD 10` se guarda como 110 y `SUB 10` como 210. Entra 210.\n\n```\n00  INP\n01  STA 03\n02  LDA 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 40\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "80",
+        "250",
+        "0"
+      ],
+      "correcta": 2,
+      "explicacion": "0. `STA 03` escribe 210 sobre la línea 03. Cuando el PC llega, ahí ya no está `ADD 10`: lee 210 y resta 40 a 40. Elegir 80 sigue el papel y no lo que hay en el casillero. Elegir 250 trata el 210 como un dato que se suma, pero el PC lo leyó como instrucción. Con el programa de la lectura pasa algo parecido: si entra 902, el casillero 03 queda como `OUT` y sale 25 dos veces."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. En el casillero 20 hay un 902, el mismo número que `OUT`.\n\n```\n00  LDA 20\n01  SUB 21\n02  STA 20\n03  HLT\n20  DAT 902\n21  DAT 2\n```\n\n¿Sale algo? ¿Qué hay en el casillero 20 al final? Alguien dice: «Ese casillero guarda una instrucción». ¿Qué le responderías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No sale nada y el casillero 20 termina en 900. Acá el 902 es un dato, porque el PC nunca llega al 20: para en el 03. Solo lo usan `LDA`, que lo copia, y `STA`, que lo reemplaza.",
+      "explicacion": "No sale nada y el casillero 20 termina en 900. Acá el 902 es un dato, porque el PC nunca llega al 20: para en el 03. Solo lo usan `LDA`, que lo copia, y `STA`, que lo reemplaza. El número no trae una etiqueta que diga qué es. Lo decide quién lo usa: el PC lo lee como instrucción; `LDA`, `ADD` y `SUB` lo usan como dato. En el programa de la entrada 210 pasaba lo contrario, porque el PC sí llegaba al casillero donde se había guardado.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

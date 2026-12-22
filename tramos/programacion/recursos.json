@@ -100,6 +100,50 @@
       "revisado": null
     },
     {
+      "id": "little-man",
+      "titulo": "Little man computer",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Little_man_computer",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«Ciclo de ejecución» e «Instrucciones» describen qué hace la máquina con cada número. Edición en inglés: https://en.wikipedia.org/wiki/Little_Man_Computer",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "little-man-en",
+      "titulo": "Little Man Computer",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Little_Man_Computer",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "La tabla de instrucciones dice cuáles reemplazan lo que había y cuáles no. También aclara qué resultados no están definidos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contador-programa",
+      "titulo": "Contador de programa",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Contador_de_programa",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "En un párrafo distingue la dirección que se está ejecutando de la próxima. Edición en inglés: https://en.wikipedia.org/wiki/Program_counter",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "von-neumann",
+      "titulo": "Arquitectura de Von Neumann",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Arquitectura_de_Von_Neumann",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "La introducción explica que la memoria guarda datos e instrucciones. Edición en inglés: https://en.wikipedia.org/wiki/Von_Neumann_architecture",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "primm",
       "titulo": "Teaching computer programming with PRIMM",
       "autor": "Sue Sentance, Jane Waite, Maria Kallia",

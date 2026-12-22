@@ -1,0 +1,85 @@
+{
+  "original": "814abe4ae8ab",
+  "titulo": "A machine made of mailboxes",
+  "saber_antes": [
+    "From programming class 7, follow a sheet in a table and write what stays true on each row.",
+    "From programming class 6, follow a numbered sheet without fixing anything as you go and compare the ending with the request.",
+    "From programming class 4, tell several tests that went well apart from a reason that holds for every case.",
+    "Add and subtract integers on paper, also when the result is negative."
+  ],
+  "entender": [
+    "What changes and what stays the same when the machine carries out an instruction.",
+    "Why the number that goes with an instruction says where to look and not which value to use.",
+    "Why a number is lost when its last copy is written over, even if the program reaches the end."
+  ],
+  "construir": {
+    "que": "A Little Man Computer program without branches that receives two numbers and shows their subtraction and their sum, with its table row by row.",
+    "comprobar": "Compare it with the simulator, instruction by instruction. With 9 and 4, 5 and 13 go out; with 4 and 9, −5 and 13. A version that does not load the first number again shows 5 and 9, and with 7 and 0 the failure is not noticed."
+  },
+  "objetivos": [
+    "Follow a program without branches with one row per instruction: program counter, instruction, accumulator and memory that changes.",
+    "Tell the address of a mailbox apart from its contents and predict what each instruction brings.",
+    "Point to the row where a number is lost and correct the program.",
+    "Compare a table with the simulator and explain the first difference.",
+    "Say which inputs a program holds for and defend it with a table of letters."
+  ],
+  "bibliografia": {
+    "lmc": {
+      "para_que": "The class simulator. Open it only when you have the row written on paper."
+    },
+    "little-man": {
+      "para_que": "In Spanish; the English edition is “Little Man Computer”. After the final check, read “Execution cycle” and compare its steps with the diagram in the first reading."
+    },
+    "little-man-en": {
+      "para_que": "After the final check, look in the “Instructions” table for the ones that say “destructive” and what each one erases."
+    },
+    "contador-programa": {
+      "para_que": "In Spanish; the English edition is “Program counter”. After the final check, look for the two things the counter can point to depending on the machine. Which one does your table record, and which one does the simulator show after each step?"
+    },
+    "von-neumann": {
+      "para_que": "In Spanish; the English edition is “Von Neumann architecture”. After the class, read the introduction and look for what is stored in memory besides data. Which program from the class showed it?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "One calculator and many mailboxes (5 min)",
+      "texto": "Fictional case. An office has a calculator that shows a single number and numbered mailboxes. Each mailbox holds only one number. Two numbers arrive through one window, one at a time, and the first minus the second has to go out through another. Whoever works there obeys to the letter and remembers nothing: what is not in the calculator or in a mailbox is lost. Write the orders in your own words. After each one, write down what is in the calculator and in the mailboxes if 40 and 15 arrive. What test would make you change your mind?"
+    },
+    "repaso": {
+      "titulo": "Three reports to review (5 min)"
+    },
+    "apertura": {
+      "titulo": "“Add 11” (5 min)"
+    },
+    "lectura": {
+      "titulo": "One row per instruction (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Which moment each row records (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "The number outside and the number inside (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What stays and what is erased (4 min)"
+    },
+    "lectura-3": {
+      "titulo": "Your table against the machine (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The first difference (5 min)"
+    },
+    "practica": {
+      "titulo": "From the row to the program (160 min)"
+    },
+    "error": {
+      "titulo": "Notes on three programs (20 min)"
+    },
+    "final": {
+      "titulo": "Four new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "The table you defend (25 min)"
+    }
+  }
+}

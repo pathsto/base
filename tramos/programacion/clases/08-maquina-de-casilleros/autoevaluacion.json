@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Una biblioteca guarda dos números.\n\n```\n00  LDA 20\n01  ADD 21\n02  STA 20\n03  ADD 20\n04  OUT\n05  HLT\n20  DAT 21\n21  DAT 5\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "47",
+        "52",
+        "20"
+      ],
+      "correcta": 1,
+      "explicacion": "52. El acumulador pasa por 21, 26, 26 y 52: cuando llega `ADD 20`, el casillero 20 ya guarda 26. Elegir 47 suma 26 y 21, el contenido viejo del casillero 20. Elegir 20 sale de creer que `LDA 20` trae el contenido del casillero 21: 5, 10, 10 y 20. Buscá siempre la última fila que escribió en el casillero que vas a leer."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Entran dos números. El informe dice: «Este programa muestra siempre el doble del primero. Lo probé con 4 y 1, con 5 y 9, y con 0 y 7. Como anduvo las tres veces, anda siempre».\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\n¿Firmarías la conclusión? ¿Y la razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría la conclusión con un límite y con otra razón. Con *a* y *b*, desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*. El segundo número se suma y se resta, así que no influye. Vale mientras *a* + *b* y 2*a* entren en tres cifras.",
+      "explicacion": "Firmaría la conclusión con un límite y con otra razón. Con *a* y *b*, desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*. El segundo número se suma y se resta, así que no influye. Vale mientras *a* + *b* y 2*a* entren en tres cifras. Tres pruebas no cubren todos los pares. La tabla con letras sí, porque cada fila vale para cualquier número. Una conclusión puede ser cierta y estar mal defendida. Rechazar el programa por usar una vuelta innecesaria sería otra discusión: es más largo de lo necesario, pero cumple."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Tres turnos rotan. Lo que está en el casillero 10 tiene que pasar al 11, lo del 11 al 12 y lo del 12 al 10. Te entregan esto:\n\n```\n00  LDA 10\n01  STA 11\n02  LDA 11\n03  STA 12\n04  LDA 12\n05  STA 10\n06  HLT\n10  DAT 4\n11  DAT 9\n12  DAT 2\n```\n\n¿Cómo quedan los tres casilleros? ¿Qué números se pierden y en qué filas? Entregá un programa que cumpla.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Quedan 4, 4 y 4. El 9 se pierde en la 01 y el 2, en la 03. Un programa que cumple usa el 13 como lugar de paso: `LDA 12`, `STA 13`, `LDA 11`, `STA 12`, `LDA 10`, `STA 11`, `LDA 13`, `STA 10`, `HLT`, con `DAT 0` en el 13. Deja 2, 4 y 9.",
+      "explicacion": "Quedan 4, 4 y 4. El 9 se pierde en la 01 y el 2, en la 03. Un programa que cumple usa el 13 como lugar de paso: `LDA 12`, `STA 13`, `LDA 11`, `STA 12`, `LDA 10`, `STA 11`, `LDA 13`, `STA 10`, `HLT`, con `DAT 0` en el 13. Deja 2, 4 y 9. La copia de más se hace una sola vez, aunque haya tres números: alcanza con salvar el primero que se va a borrar. Después, cada casillero se escribe cuando su contenido ya está copiado en otro lado. También vale empezar por otro casillero, si respeta eso. Un programa que acierta solo con tres números iguales no prueba nada."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un programa mostraba la suma de dos entradas y guardaba la primera en el casillero 06, que estaba libre. Alguien lo amplió para que después de la suma muestre también el segundo número:\n\n```\n00  INP\n01  STA 06\n02  INP\n03  ADD 06\n04  OUT\n05  SUB 06\n06  OUT\n07  HLT\n```\n\nCon 902 y 5 salen 907 y 5, y lo aprueban. Con 310 y 40 sale 350 y nada más. En esta máquina, 902 es `OUT` y 310 es `STA 10`. Explicá las dos pruebas y entregá la corrección.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La 01 escribe la primera entrada sobre la línea 06, que ahora es parte del programa. Con 310, la 06 pasa a ser `STA 10`: guarda el 40 y no muestra nada. Con 902 escribe justo el número de `OUT`, y por casualidad la línea queda igual. La corrección es llevar el dato a un casillero al que el PC no llegue: `STA 20`, `ADD 20`, `SUB 20` y `DAT 0` en el 20.",
+      "explicacion": "La 01 escribe la primera entrada sobre la línea 06, que ahora es parte del programa. Con 310, la 06 pasa a ser `STA 10`: guarda el 40 y no muestra nada. Con 902 escribe justo el número de `OUT`, y por casualidad la línea queda igual. La corrección es llevar el dato a un casillero al que el PC no llegue: `STA 20`, `ADD 20`, `SUB 20` y `DAT 0` en el 20. Con la corrección salen 350 y 40, y también 907 y 5. La cuenta estaba bien: 350 − 310 es 40. Lo que falló es dónde vive el dato. Antes de la ampliación, el PC paraba en la 05 y el 06 estaba libre de verdad. Cuando un programa crece, revisá qué casilleros de datos quedaron adentro. La prueba con 902 no sirve porque elige el único número de tres cifras que deja la línea como estaba.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}
