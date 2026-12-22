@@ -1,5 +1,5 @@
 ---
-original: 6c217217b785
+original: d263e8a76a0d
 ---
 # Where each fact is (9 min)
 
@@ -14,6 +14,8 @@ Between September 7 and 9, 2022, something small failed on Wikipedia: the sugges
 | Impact | For 4 to 8 hours, the suggestions were often strange and not very useful. | “Summary,” on the “Impact” line. |
 | Cause | They were upgrading the search system. On the 7th, the preparation of the data the suggestions come from failed, and nobody found out. On the 8th they moved the traffic to the machines that had that data wrong. | “Timeline,” days 7 and 8. “Summary” only says it was an unexpected effect of the upgrade. |
 | Detection | People who use Wikipedia noticed. The first warning it records is from 01:00 UTC on the 9th. No alarm went off. | “Detection” and “Timeline.” |
+
+At 01:00, those people said they had been seeing it for about an hour. There's no record of when the first one noticed. So, as the detection time, we note the first recorded warning from the people who noticed, even if the team finds out later.
 
 Look at three things in that table:
 

@@ -20,7 +20,7 @@
     "Ubicar esos tres datos en un informe real y anotar en qué parte está cada uno.",
     "Señalar qué respaldo da el informe a cada dato y qué deja sin decir."
   ],
-  "requiere": ["pensamiento-critico/04"],
+  "requiere": ["pensamiento-critico/02"],
   "minutos": 275,
   "bibliografia": [
     {

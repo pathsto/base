@@ -29,28 +29,32 @@ Si en la causa anotaste «muestra de dónde sale» por la línea de las 15:18, t
 
 | Pregunta | Qué dice | En qué parte está | Cómo lo sabe |
 |---|---|---|---|
-| Impacto | Quedaron fuera de línea 19 *data centers*. Según dónde estuvieras, quizá no podías entrar a sitios que dependen de Cloudflare. | «Introduction» y la línea de las 06:27 | Lo afirma. |
-| Impacto | Son el 4 % de la red, y el corte afectó al 50 % de los pedidos. | «Incident timeline and impact», después de la cronología | Lo afirma. El gráfico muestra la caída, pero el eje vertical no tiene números. |
-| Impacto | Desde las 06:27 hasta las 07:42 UTC. En el medio fueron volviendo. | «Introduction» y cronología | Lo afirma. |
+| Impacto | Según dónde estuvieras, quizá no podías entrar a sitios que dependen de Cloudflare. | «Introduction» | Lo afirma. |
+| Impacto | El corte afectó al 50 % de los pedidos, aunque esos lugares son el 4 % de la red. | «Incident timeline and impact», después de la cronología | Lo afirma. El gráfico muestra la caída, pero el eje vertical no tiene números. |
+| Impacto | Desde las 06:27 hasta, como muy tarde, las 07:42 UTC. En el medio fueron volviendo. | «Introduction» y cronología | Lo afirma. |
 | Impacto | Cuántas personas, cuántos sitios y cuánto dinero. | Buscado en las cuatro partes | No lo dice. |
 | Causa | Un cambio en las reglas que deciden qué direcciones se avisan a otras redes dejó unos renglones en mal orden. Se dejó de avisar un grupo importante y esos lugares quedaron inaccesibles. | «Incident timeline and impact», antes de la cronología, y «Technical description» | Muestra de dónde sale: publica los renglones del cambio. |
 | Causa | El cambio se aplicaba por etapas, pero los *data centers* del diseño nuevo recién entraban en la última. Por eso no vieron el error antes. | «Technical description», segundo párrafo, y «Process» | Lo afirma. |
 | Detección | Quién o qué lo notó, y a qué hora. | Buscado en las cuatro partes. Tampoco está en el resto. | **No lo dice.** |
+
+**Los 19 *data centers* fuera de línea** son la falla. El impacto es lo que les pasó a quienes querían entrar a esos sitios. Si los anotaste aparte, o al lado del impacto para mostrar el alcance, está bien.
+
+**El 50 %.** Si pusiste «muestra de dónde sale» por el gráfico, también está bien, siempre que hayas anotado su límite: se ve que hubo una caída, pero sin números en el eje vertical no se puede comprobar la cifra.
 
 **La detección.** A las 06:32 la empresa declaró un incidente interno. Para declararlo ya tenía que saber que algo andaba mal. Entonces, si las horas están bien, lo notaron entre las 06:27 y las 06:32. Hasta ahí se puede llegar. El informe no dice si avisó una alarma, alguien del equipo o un cliente. Preguntaría: ¿quién o qué avisó primero, y a qué hora?
 
 Dos respuestas tientan y no sirven:
 
 - **«06:32, detección».** Es la hora en que lo declararon. En el informe de ejemplo viste que esos momentos pueden estar separados: 14:55 y 15:01.
-- **«06:58, porque ahí lo descubrieron».** A las 06:58 encontraron y entendieron la causa. A las 06:51 ya habían hecho un cambio para confirmarla. Las dos horas hablan de la causa.
+- **«06:58, porque ahí lo descubrieron».** A las 06:58 encontraron y entendieron la causa. A las 06:51 ya habían hecho un cambio para confirmarla. En la cronología, las dos horas hablan de la causa. La introducción agrega otro hecho a las 06:58, la vuelta del primer *data center*, y ese dato sirve para el impacto.
 
 **Tres horas posibles.** Si elegiste otras, revisá que la razón sea del mismo tipo.
 
 - **06:27.** Impacto: empieza el corte. También apoya la causa, porque es cuando el cambio llega a esos lugares. Que las dos cosas coincidan no la demuestra por sí solo. La explicación del orden de las reglas es la que une una con otra.
 - **06:32.** Pone un límite a la detección. No demuestra que lo hayan notado en ese minuto ni cómo.
-- **07:42.** Impacto: terminan de deshacer el cambio. No demuestra que cada persona haya recuperado el servicio en ese momento.
+- **07:42.** Impacto: terminan de deshacer el cambio y, según la introducción, a esa hora ya andaban todos los *data centers*. No dice cuándo volvió cada uno.
 
-**Los gráficos.** Apoyan el impacto: se ve cuándo bajan los pedidos y cuándo vuelven. Sin números en el eje vertical, no alcanzan para revisar el 50 %. Tampoco dicen por qué bajaron. Que el segundo tenga marcada la hora del cambio ayuda a comparar, y esa marca la puso la empresa.
+**Los gráficos.** Apoyan el impacto: se ve cuándo bajan los pedidos y cuándo vuelven. No alcanzan para comprobar el 50 % ni dicen por qué bajaron. Que el segundo tenga marcada la hora del cambio ayuda a comparar, y esa marca la puso la empresa.
 
 **La predicción.** No hay una correcta. Si esperabas que lo más flojo fuera la causa, por ser lo más técnico, acá es lo más detallado, y falta algo que parece sencillo. Que una parte esté muy bien explicada no dice nada de las otras.
 

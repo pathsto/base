@@ -4,7 +4,7 @@
       "id": "c2-1",
       "enunciado": "Recuperá tu respuesta sobre el buscador de Wikipedia. ¿Por qué la detección es a la 01:00 y no a las 02:13? ¿Para qué sirve la línea de las 02:13?",
       "tipo": "abierta",
-      "respuesta_modelo": "A la 01:00 ya hay personas que notaron el problema y lo escribieron. A las 02:13 el aviso llega al equipo que lo puede arreglar. Sirve para saber cuánto tardó en llegarle: una hora y trece minutos.",
+      "respuesta_modelo": "A la 01:00 está el primer aviso registrado de personas que notaron el problema. A las 02:13 el aviso llega al equipo que lo puede arreglar. Sirve para saber cuánto tardó en llegarle: una hora y trece minutos.",
       "explicacion": "Notar un problema y avisarle a quien puede resolverlo son dos momentos. Si pusiste las 02:13, quizá pensaste en cuándo se enteró el equipo. Es un dato útil, pero escribilo con ese nombre, porque si no parece que nadie lo había visto antes."
     },
     {

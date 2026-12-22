@@ -1,5 +1,5 @@
 ---
-original: 1d721f2b378e
+original: e2a5368cb6ae
 ---
 # Three cards to compare
 
@@ -32,28 +32,32 @@ If you wrote “it shows where it comes from” for the cause because of the 15:
 
 | Question | What it says | Which part it's in | How it knows |
 |---|---|---|---|
-| Impact | 19 data centers went offline. Depending on where you were, you may not have been able to open sites that depend on Cloudflare. | “Introduction” and the 06:27 line | It states it. |
-| Impact | They are 4% of the network, and the outage affected 50% of requests. | “Incident timeline and impact,” after the timeline | It states it. The chart shows the drop, but the vertical axis has no numbers. |
-| Impact | From 06:27 to 07:42 UTC. In between, they gradually came back. | “Introduction” and timeline | It states it. |
+| Impact | Depending on where you were, you may not have been able to open sites that depend on Cloudflare. | “Introduction” | It states it. |
+| Impact | The outage affected 50% of requests, even though those places are 4% of the network. | “Incident timeline and impact,” after the timeline | It states it. The chart shows the drop, but the vertical axis has no numbers. |
+| Impact | From 06:27 until 07:42 UTC at the latest. In between, they gradually came back. | “Introduction” and timeline | It states it. |
 | Impact | How many people, how many sites and how much money. | Looked for in all four parts | It doesn't say. |
 | Cause | A change to the rules that decide which addresses are advertised to other networks left some lines in the wrong order. An important group stopped being advertised and those places became unreachable. | “Incident timeline and impact,” before the timeline, and “Technical description” | It shows where it comes from: it publishes the lines of the change. |
 | Cause | The change was applied in stages, but the data centers with the new design only came in at the last one. That's why they didn't see the error earlier. | “Technical description,” second paragraph, and “Process” | It states it. |
 | Detection | Who or what noticed, and at what time. | Looked for in all four parts. It isn't in the rest either. | **It doesn't say.** |
+
+**The 19 data centers offline** are the failure. The impact is what happened to people trying to open those sites. If you noted them separately, or next to the impact to show its scope, that's fine.
+
+**The 50%.** If you wrote “it shows where it comes from” because of the chart, that's fine too, as long as you noted its limit: you can see there was a drop, but without numbers on the vertical axis the figure can't be checked.
 
 **Detection.** At 06:32 the company declared an internal incident. To declare it, it already had to know something was wrong. So, if the times are right, they noticed between 06:27 and 06:32. That's as far as you can get. The report doesn't say whether an alarm, someone on the team or a customer raised it. I'd ask: who or what raised it first, and at what time?
 
 Two answers are tempting and don't work:
 
 - **“06:32, detection.”** That's when they declared it. In the sample report you saw that those moments can be apart: 14:55 and 15:01.
-- **“06:58, because that's when they discovered it.”** At 06:58 they found and understood the cause. At 06:51 they had already made a change to confirm it. Both times are about the cause.
+- **“06:58, because that's when they discovered it.”** At 06:58 they found and understood the cause. At 06:51 they had already made a change to confirm it. In the timeline, both times are about the cause. The introduction adds another event at 06:58, the first data center coming back, and that fact is useful for the impact.
 
 **Three possible times.** If you chose others, check that the reason is of the same kind.
 
 - **06:27.** Impact: the outage starts. It also supports the cause, because it's when the change reaches those places. The two things coinciding doesn't prove it on its own. The explanation about the order of the rules is what links one to the other.
 - **06:32.** It puts a limit on detection. It doesn't show that they noticed in that minute, or how.
-- **07:42.** Impact: they finish undoing the change. It doesn't show that every person had the service back at that moment.
+- **07:42.** Impact: they finish undoing the change and, according to the introduction, by then all the data centers were working. It doesn't say when each one came back.
 
-**The charts.** They support the impact: you can see when requests drop and when they come back. Without numbers on the vertical axis, they aren't enough to check the 50%. They don't say why requests dropped either. The second one having the time of the change marked helps you compare, and the company put that mark there.
+**The charts.** They support the impact: you can see when requests drop and when they come back. They aren't enough to check the 50%, and they don't say why requests dropped. The second one having the time of the change marked helps you compare, and the company put that mark there.
 
 **The prediction.** There isn't a right one. If you expected the cause to be the weakest, since it's the most technical, here it's the most detailed, and something that seems simple is missing. One part being very well explained says nothing about the others.
 

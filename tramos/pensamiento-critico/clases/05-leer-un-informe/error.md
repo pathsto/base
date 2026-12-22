@@ -6,7 +6,7 @@
 
 Una persona armó la ficha y la explicó en siete notas. **Dos tienen un error.**
 
-1. Impacto: se vendieron 46 butacas dos veces. El informe muestra de dónde sale, porque las contaron en el registro.
+1. Se vendieron 46 butacas dos veces. El informe muestra de dónde sale el número, porque las contaron en el registro.
 2. Impacto: unas 20 personas no vieron la película. Lo estima, y no explica cómo hicieron el cálculo.
 3. El problema ya existía a las 10:12, porque de esa hora es la primera butaca repetida que figura en el registro.
 4. Detección: a las 21:30, cuando la programadora encontró qué estaba fallando en la página.

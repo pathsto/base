@@ -12,6 +12,8 @@ Entre el 7 y el 9 de septiembre de 2022 falló algo pequeño en Wikipedia: las s
 | Causa | Estaban actualizando el buscador. El día 7 falló la preparación de los datos de donde salen las sugerencias, y nadie se enteró. El 8 pasaron el tráfico a las máquinas que tenían esos datos mal. | «Timeline», días 7 y 8. «Summary» solo dice que fue un efecto inesperado de la actualización. |
 | Detección | La notaron personas que usan Wikipedia. El primer aviso que registra es de la 01:00 UTC del día 9. No sonó ninguna alarma. | «Detection» y «Timeline». |
 
+A la 01:00, esas personas contaron que lo veían desde hacía más o menos una hora. No hay un registro de cuándo lo notó la primera. Por eso, como hora de detección anotamos la del primer aviso registrado de quienes lo notaron, aunque el equipo se entere después.
+
 Mirá tres cosas de esa tabla:
 
 - **La causa no tiene título propio.** Si buscás la palabra *cause*, la encontrás en una frase que felicita a quien la descubrió, y ahí no dice cuál fue. Hay que ir a la cronología.

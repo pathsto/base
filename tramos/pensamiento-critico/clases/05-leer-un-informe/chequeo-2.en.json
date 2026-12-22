@@ -1,9 +1,9 @@
 {
-  "original": "0314eddb1b7e",
+  "original": "0fdc0ee660fe",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to your answer about Wikipedia's search box. Why is detection at 01:00 and not at 02:13? What is the 02:13 line useful for?",
-      "respuesta_modelo": "At 01:00 there are already people who have noticed the problem and written about it. At 02:13 the warning reaches the team that can fix it. It's useful for knowing how long it took to reach them: an hour and thirteen minutes.",
+      "respuesta_modelo": "01:00 is the first recorded warning from people who noticed the problem. At 02:13 the warning reaches the team that can fix it. It's useful for knowing how long it took to reach them: an hour and thirteen minutes.",
       "explicacion": "Noticing a problem and telling whoever can solve it are two moments. If you put 02:13, you may have been thinking of when the team found out. It's a useful fact, but write it under that name, because otherwise it looks as if nobody had seen it before."
     },
     "c2-2": {
