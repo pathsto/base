@@ -1,5 +1,5 @@
 ---
-original: 7caecd0ebaf7
+original: ab77a3c23ff6
 ---
 # What the counts show
 
@@ -9,7 +9,7 @@ Fictional cases. I would correct **L, N and P**.
 
 **J is correct.** The 10 is different and the 4a is equal: two comparisons, place 2 and End. The 4b stayed face down. The paper giving only one place does not mean that there is only one card.
 
-**M is correct.** The 9 is not on any of the five. To reach line 6 they all had to be turned over.
+**M is correct.** The 9 is not on any of the five. To reach line 6 they all had to be turned over. The 8 is in the last place: that is five too, but the trip ends on line 5, with “it is there”.
 
 ## Tuesday’s deck
 

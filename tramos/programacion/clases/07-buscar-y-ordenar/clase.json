@@ -9,7 +9,7 @@
   ],
   "entender": [
     "Qué frase sigue siendo cierta en cada vuelta y por qué permite confiar en el resultado.",
-    "Por qué una cantidad que baja en cada vuelta y tiene un piso asegura que una hoja termina.",
+    "Por qué una cantidad entera que baja en cada vuelta y tiene un piso asegura que una hoja termina.",
     "Por qué duplicar un mazo puede duplicar las comparaciones o hacerlas crecer mucho más."
   ],
   "construir": {
@@ -35,7 +35,7 @@
     {
       "ref": "ordenar-insercion",
       "grupo": "base",
-      "para_que": "Después de la final, compará la introducción con tu hoja: ¿dónde se detiene cada una cuando encuentra una carta igual?"
+      "para_que": "Después de la final, compará la introducción con tus dos hojas de ordenar: según ese texto, ¿el recorrido pasa una carta igual o se detiene? ¿A cuál de las dos se parece?"
     },
     {
       "ref": "insertion-sort",
@@ -46,6 +46,11 @@
       "ref": "busqueda-lineal",
       "grupo": "base",
       "para_que": "Después de la final, compará «En una lista ordenada» con tu tercera hoja de buscar."
+    },
+    {
+      "ref": "guia-canterbury",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, buscá en «Searching» qué pasa al duplicar las cajas y en «Sorting», otra página de la misma carpeta, qué se pide antes de agregar un dato nuevo. Comparalo con la bandeja."
     },
     {
       "ref": "invariante-bucle",

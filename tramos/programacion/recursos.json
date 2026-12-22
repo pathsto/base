@@ -166,6 +166,17 @@
       "revisado": null
     },
     {
+      "id": "guia-canterbury",
+      "titulo": "Computer Science Field Guide · Searching",
+      "autor": "Computer Science Education Research Group · University of Canterbury",
+      "url": "https://github.com/uccser/cs-field-guide/blob/7e323930cf6f0786b8c2aee2da88f1e526284f4e/csfieldguide/chapters/content/en/algorithms/sections/searching.md",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Dice cómo cambia el máximo de comparaciones de una búsqueda cuando se duplica la cantidad de cajas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "invariante-bucle",
       "titulo": "Loop invariant",
       "autor": "Colaboradores de Wikipedia",
@@ -183,7 +194,7 @@
       "url": "https://en.wikipedia.org/wiki/Loop_variant",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "El primer párrafo explica por qué una cantidad que disminuye asegura el final de una repetición.",
+      "por_que": "El primer párrafo explica por qué una cantidad que disminuye y no puede bajar para siempre asegura el final de una repetición.",
       "tipo": "documento",
       "revisado": null
     },

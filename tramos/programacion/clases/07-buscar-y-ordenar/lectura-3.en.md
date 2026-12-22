@@ -1,5 +1,5 @@
 ---
-original: 488f32734967
+original: ce5019d3fffe
 ---
 # What if the deck is twice as big?
 
@@ -39,3 +39,5 @@ In Logic the same question is asked about walks through a graph: how much the co
 - When a deck doubles, the count may double or grow much more. Say which sheet you used, which deck it was and what you counted.
 
 The counts for the sorted deck and the reversed deck are adapted from Wikipedia contributors, [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275), “Best, worst, and average cases”. The one for the search, from [Búsqueda lineal](https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_lineal&oldid=158255513), “Análisis”, in Spanish; the English edition is [Linear search](https://en.wikipedia.org/w/index.php?title=Linear_search&oldid=1379509240). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, exact counts instead of notation and our own decks.
+
+That doubling the list doubles the maximum number of comparisons in the search is adapted from the *Computer Science Field Guide*, Computer Science Education Research Group, University of Canterbury, [“Searching”](https://github.com/uccser/cs-field-guide/blob/7e323930cf6f0786b8c2aee2da88f1e526284f4e/csfieldguide/chapters/content/en/algorithms/sections/searching.md). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary and cards instead of boxes.

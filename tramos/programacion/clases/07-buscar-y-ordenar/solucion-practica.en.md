@@ -1,5 +1,5 @@
 ---
-original: 65d82e922800
+original: ab4f8a3fbfa8
 ---
 # How to compare your tests
 
@@ -62,9 +62,9 @@ In the row 7, 5a, 12, 5b, 3, looking for the 5, that sheet turns over the 7 and 
 
 Total: 12. With the empty deck, lines 1 and 7 are read. With a single card, lines 1, 2, 3, 4, 6, 1 and 7 are read. In both cases there are zero comparisons and the row does the job.
 
-**With “greater than or equal to”**, the 5b also goes to the other side of the 5a and stops at the 4: it makes four comparisons. The final row is 1, 4, 5b, 5a, 9, 12 and the total goes up to 13.
+**The short deck 4, 9, 5a, 5b.** The original sheet ends as 4, 5a, 5b, 9 with 0 + 1 + 2 + 2 = 5 comparisons. With “greater than or equal to”, the 5b also goes to the other side of the 5a and stops at the 4: it makes three. The row ends as 4, 5b, 5a, 9 and the total goes up to 6. If you tested the changed version with the deck of six, the row is 1, 4, 5b, 5a, 9, 12 and the total goes from 12 to 13.
 
-- **First office: authorized.** The row is sorted and no card is missing. It gives the result requested, with some extra comparison when there are equal cards.
+- **First office: authorized.** The row is sorted and no card is missing. It gives the result requested, although it may make some extra comparison when there are equal cards.
 - **Second office: rejected.** The 5a left the deck before the 5b and ended up after it. The original sheet does comply: the finger stops when it finds an equal card.
 
 **The three sentences.** At the start, the empty row is sorted and nothing has left the deck. In each round the new card goes in with all the greater ones on its right and, if there is one left on its left, that one is not greater: the row is still sorted and gains exactly the card that left the deck. At the end, the deck is empty, so the row has all the cards, sorted.
@@ -83,7 +83,7 @@ Total: 12. With the empty deck, lines 1 and 7 are read. With a single card, line
 
 The last two rows are the same situation: same line, same row and same deck. Nothing else affects what comes next, so it repeats forever. The second round contradicts the classmate: the deck had two cards and still has two. A quantity that goes down **sometimes** does not guarantee an ending.
 
-The sheet ends only if the deck was already sorted, with equal cards allowed, or empty. Suppose that a card has a greater one before it. If the greater one enters the row, the smaller one can no longer enter. If the greater one does not enter, that is because the last one in the row is greater still, and it is the one that will not be able to enter. In both cases a card keeps going back to the bottom and the deck is never empty. Notice that the invariant holds all the time: the row is sorted. A true invariant does not prove that the sheet ends.
+The sheet ends only if the deck was already sorted, with equal cards allowed, or empty. Suppose that a card has a greater one before it. If the greater one enters the row, the smaller one can no longer enter. If the greater one does not enter, that is because the last one in the row is greater still, and it is the one that will not be able to enter. In both cases a card keeps going back to the bottom and the deck is never empty. Notice that “the row is sorted” holds all the time and that no card is lost: each one is in the row or in the deck. A true invariant does not prove that the sheet ends.
 
 **Neighbors sheet.** The row 4, 2, 5a, 1 is always sorted with four swaps, whichever pairs you choose. One path is 2, 4, 5a, 1 → 2, 4, 1, 5a → 2, 1, 4, 5a → 1, 2, 4, 5a.
 

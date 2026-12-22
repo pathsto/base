@@ -1,5 +1,5 @@
 ---
-original: 9694e30f5631
+original: 8edd1205d26b
 ---
 # What lets you say “it is not there”
 
@@ -39,7 +39,7 @@ In the last row the answer to line 1 is no. I go on to line 6: “it is not ther
 
 **What decreases.** The face-down cards go down by one in every round and cannot be fewer than zero. With four cards there are at most four rounds. The sheet ends.
 
-Together they let you sign. If I reach line 6, there are no face-down cards left **and** the one I want is not among the face-up ones. So it is not in the row. One of the two reasons alone is not enough.
+Each one does a part. What decreases guarantees that the sheet reaches an End. If I reach line 6, line 1 answered no: there are no face-down cards left. The invariant adds that the one I want is not among the face-up cards. So it is not in the row. Without the invariant I could not sign. Without something that decreases, I would not know whether I will get there.
 
 ## The small cases
 

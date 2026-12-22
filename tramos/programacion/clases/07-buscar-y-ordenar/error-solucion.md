@@ -6,7 +6,7 @@ Casos ficticios. Corregiría **L, N y P**.
 
 **J es correcta.** La 10 es distinta y la 4a es igual: dos comparaciones, lugar 2 y Fin. La 4b quedó tapada. Que el papel diga un solo lugar no significa que haya una sola carta.
 
-**M es correcta.** La 9 no aparece en ninguna de las cinco. Para llegar a la línea 6 hubo que destaparlas todas.
+**M es correcta.** La 9 no aparece en ninguna de las cinco. Para llegar a la línea 6 hubo que destaparlas todas. La 8 está en el último lugar: también son cinco, pero el viaje termina en la línea 5, con «está».
 
 ## El mazo del martes
 

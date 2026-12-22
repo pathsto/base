@@ -59,9 +59,9 @@ En la fila 7, 5a, 12, 5b, 3, buscando la 5, esa hoja destapa la 7 y escribe «no
 
 Total: 12. Con el mazo vacío se leen las líneas 1 y 7. Con una sola carta se leen 1, 2, 3, 4, 6, 1 y 7. En los dos casos hay cero comparaciones y la fila cumple.
 
-**Con «mayor o igual»**, la 5b pasa también al otro lado de la 5a y se detiene en la 4: hace cuatro comparaciones. La fila final es 1, 4, 5b, 5a, 9, 12 y el total sube a 13.
+**El mazo corto 4, 9, 5a, 5b.** La hoja original termina en 4, 5a, 5b, 9 con 0 + 1 + 2 + 2 = 5 comparaciones. Con «mayor o igual», la 5b pasa también al otro lado de la 5a y se detiene en la 4: hace tres. La fila queda 4, 5b, 5a, 9 y el total sube a 6. Si probaste la versión cambiada con el mazo de seis, la fila es 1, 4, 5b, 5a, 9, 12 y el total pasa de 12 a 13.
 
-- **Primera oficina: autorizada.** La fila está ordenada y no falta ninguna carta. Da el mismo resultado pedido, con alguna comparación de más cuando hay iguales.
+- **Primera oficina: autorizada.** La fila está ordenada y no falta ninguna carta. Da el resultado pedido, aunque puede hacer alguna comparación de más cuando hay iguales.
 - **Segunda oficina: rechazada.** La 5a salió antes que la 5b y quedó después. La hoja original sí cumple: el dedo se frena al encontrar una igual.
 
 **Las tres frases.** Al empezar, la fila vacía está ordenada y del mazo no salió nada. En cada vuelta la nueva entra con todas las mayores a su derecha y, si queda alguna a su izquierda, no es mayor: la fila sigue ordenada y suma justo la carta que salió. Al terminar, el mazo está vacío, así que la fila tiene todas las cartas, ordenadas.
@@ -80,7 +80,7 @@ Total: 12. Con el mazo vacío se leen las líneas 1 y 7. Con una sola carta se l
 
 Las dos últimas filas son la misma situación: misma línea, misma fila y mismo mazo. Nada más influye en lo que sigue, así que se repite para siempre. La segunda vuelta contradice al compañero: el mazo tenía dos cartas y sigue teniendo dos. Una cantidad que **a veces** baja no asegura el final.
 
-La hoja termina solamente si el mazo ya venía ordenado, con iguales permitidas, o vacío. Supongamos que una carta tiene antes otra mayor. Si la mayor entra en la fila, la menor ya no puede entrar. Si la mayor no entra, es porque la última de la fila es todavía más grande, y la que no va a poder entrar es ella. En los dos casos una carta vuelve al fondo sin parar y el mazo nunca se vacía. Fijate que el invariante vale todo el tiempo: la fila está ordenada. Un invariante cierto no prueba que la hoja termine.
+La hoja termina solamente si el mazo ya venía ordenado, con iguales permitidas, o vacío. Supongamos que una carta tiene antes otra mayor. Si la mayor entra en la fila, la menor ya no puede entrar. Si la mayor no entra, es porque la última de la fila es todavía más grande, y la que no va a poder entrar es ella. En los dos casos una carta vuelve al fondo sin parar y el mazo nunca se vacía. Fijate que «la fila está ordenada» vale todo el tiempo y que no se pierde ninguna carta: cada una está en la fila o en el mazo. Que un invariante sea cierto no prueba que la hoja termine.
 
 **Hoja de las vecinas.** La fila 4, 2, 5a, 1 se ordena siempre con cuatro intercambios, elijas los pares que elijas. Un recorrido es 2, 4, 5a, 1 → 2, 4, 1, 5a → 2, 1, 4, 5a → 1, 2, 4, 5a.
 

@@ -1,5 +1,5 @@
 ---
-original: 2bf27570c4cd
+original: 57e06350b4d6
 ---
 # Cards on the table
 
@@ -28,7 +28,7 @@ The deck is 9, 4, 5a, 12, 5b, 1.
 
 - Follow the sorting sheet. After each round, copy the row, what is left in the deck and the comparisons for that card.
 - Test it with an empty deck and with one that has a single card. Which lines are read in each case?
-- Change line 4: instead of “it is greater than the new one”, write “it is greater than or equal to the new one”. Follow that version with the same deck.
+- Change line 4: instead of “it is greater than the new one”, write “it is greater than or equal to the new one”. Follow that version with the short deck 4, 9, 5a, 5b or, if you want to check it in full, with the six-card one.
 - Two offices want to use the changed version. The first one only asks for the row to end up sorted. The second one also asks for records with the same number to stay in the order in which they left the deck. Give a verdict for each one.
 - Write the defense of the invariant of the original sheet in three sentences: why it holds at the start, why each round keeps it and what it guarantees at the end.
 
@@ -60,7 +60,7 @@ Another classmate works on a face-up row, with the **neighbors sheet**:
 ```
 
 - Follow it with the row 4, 2, 5a, 1. Then repeat it choosing other pairs. Write down how many swaps you made each time.
-- To defend that it ends, two quantities have been proposed. **First:** how many pairs of **neighbors** are the wrong way round. **Second:** how many pairs of cards, neighbors **or not**, are the wrong way round. Calculate both at each step of the row 3, 1, 2. Decide which one works and defend it for any row.
+- To defend that it ends, two quantities have been proposed. **First:** how many pairs of **neighbors** are the wrong way round. **Second:** how many pairs of cards, neighbors **or not**, are the wrong way round. Calculate both at each step of the row 3, 1, 2. Decide which one works and explain why it goes down by one each time you swap two neighbors. Think about what happens to that pair and to the pairs they form with the rest of the row.
 
 **To pick up again:** keep the quantity you chose. Go back to the sorting sheet for the next section.
 

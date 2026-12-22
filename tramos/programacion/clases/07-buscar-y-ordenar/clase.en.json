@@ -1,5 +1,5 @@
 {
-  "original": "31c70ab23a94",
+  "original": "49aef8e8caf4",
   "titulo": "Searching and sorting cards",
   "saber_antes": [
     "From programming class 6, follow a sheet in pseudocode with “If” and “While”, record each answer and recognize whether the trip does the job, ends without doing it, is cut short or never ends.",
@@ -7,7 +7,7 @@
   ],
   "entender": [
     "Which sentence stays true in every round and why it lets you trust the result.",
-    "Why a quantity that goes down in every round and has a floor guarantees that a sheet ends.",
+    "Why a whole-number quantity that goes down in every round and has a floor guarantees that a sheet ends.",
     "Why doubling a deck can double the comparisons or make them grow much more."
   ],
   "construir": {
@@ -25,13 +25,16 @@
       "para_que": "In Spanish; the English edition is “Linear search”. After the final check, look in the introduction for the point at which the search can stop without having found anything."
     },
     "ordenar-insercion": {
-      "para_que": "In Spanish; the English edition is “Insertion sort”. After the final check, compare the description of the algorithm with your sheet: where does each one stop when it finds an equal card?"
+      "para_que": "In Spanish; the English edition is “Insertion sort”. After the final check, look at the condition `A[j-1] > A[j]` in its pseudocode: does it go past an equal card or stop? Which of your two sorting sheets is it like?"
     },
     "insertion-sort": {
       "para_que": "After the final check, find the sorted input and the reversed input under “Best, worst, and average cases” and compare them with your table."
     },
     "busqueda-lineal": {
       "para_que": "In Spanish; the English edition is “Linear search”. After the final check, compare “In an ordered table” with your third search sheet."
+    },
+    "guia-canterbury": {
+      "para_que": "After the final check, find in “Searching” what happens when the boxes double, and in “Sorting”, another page in the same folder, what is required before adding a new piece of data. Compare it with the tray."
     },
     "invariante-bucle": {
       "para_que": "After the final check, read the introduction and mark at which moments an invariant has to hold. You do not need to follow the code."

@@ -1,5 +1,5 @@
 ---
-original: 79c0a5ed0d4d
+original: cf020d563c8e
 ---
 # Notes from a card table
 
@@ -14,7 +14,7 @@ Fictional cases. The notebook has **three wrong notes**. The search sheet and th
 - **J.** On Monday, the search for the 4 stopped after two comparisons. That trip alone does not say whether there is another 4 in the row.
 - **K.** On Tuesday, the 2b ended up to the right of the 2a because, when they were compared, the answer to “it is greater than the new one” was no.
 - **L.** If both decks on Wednesday had already come sorted, the count for the one with twelve would also have been more than four times the count for the one with six.
-- **M.** On Monday, it took five comparisons to write that the 9 is not there.
+- **M.** On Monday, it took five comparisons to write that the 9 is not there. If they had looked for the 8, it would also have been five.
 - **N.** On Tuesday, after the third round the row was 2a, 8, 11. Since it was already sorted, those three cards did not change places again.
 - **O.** On Wednesday, in both decks, each new card was compared with all those already in the row.
 - **P.** If the deck had been empty on Tuesday, the trip would have been cut short on line 2, because there is no first card to take.

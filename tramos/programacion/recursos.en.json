@@ -1,5 +1,5 @@
 {
-  "original": "4b0e107e9ff4",
+  "original": "2e18ad809673",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -61,13 +61,17 @@
       "titulo": "Insertion sort",
       "por_que": "It says which part is sorted after each round and tells the best case from the worst."
     },
+    "guia-canterbury": {
+      "titulo": "Computer Science Field Guide · Searching",
+      "por_que": "It says how the maximum number of checks in a search changes when the number of boxes doubles."
+    },
     "invariante-bucle": {
       "titulo": "Loop invariant",
       "por_que": "The introduction says at which moments an invariant holds, and the example finds the maximum of a list."
     },
     "variante-bucle": {
       "titulo": "Loop variant",
-      "por_que": "The first paragraph explains why a decreasing quantity guarantees that a repetition ends."
+      "por_que": "The first paragraph explains why a quantity that decreases and cannot go down forever guarantees that a repetition ends."
     },
     "busqueda-binaria": {
       "titulo": "Binary search (in Spanish)",

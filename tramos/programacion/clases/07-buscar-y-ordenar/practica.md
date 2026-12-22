@@ -25,7 +25,7 @@ El mazo es 9, 4, 5a, 12, 5b, 1.
 
 - Seguí la hoja de ordenar. Después de cada vuelta copiá la fila, lo que queda en el mazo y las comparaciones de esa carta.
 - Probala con un mazo vacío y con uno de una sola carta. ¿Qué líneas se leen en cada caso?
-- Cambiá la línea 4: en lugar de «sea mayor que la nueva», escribí «sea mayor o igual que la nueva». Seguí esa versión con el mismo mazo.
+- Cambiá la línea 4: en lugar de «sea mayor que la nueva», escribí «sea mayor o igual que la nueva». Seguí esa versión con el mazo corto 4, 9, 5a, 5b o, si querés comprobarla entera, con el de seis cartas.
 - Dos oficinas quieren usar la versión cambiada. La primera pide solamente que la fila quede ordenada. La segunda pide además que las fichas con el mismo número queden en el orden en que salieron del mazo. Emití un dictamen para cada una.
 - Escribí la defensa del invariante de la hoja original en tres frases: por qué vale al empezar, por qué cada vuelta lo conserva y qué asegura al terminar.
 
@@ -57,7 +57,7 @@ Otra compañera trabaja sobre una fila destapada, con la **hoja de las vecinas**
 ```
 
 - Seguila con la fila 4, 2, 5a, 1. Después repetila eligiendo otros pares. Anotá cuántos intercambios hiciste cada vez.
-- Para defender que termina, hay dos cantidades propuestas. **Primera:** cuántos pares de **vecinas** están al revés. **Segunda:** cuántos pares de cartas, vecinas **o no**, están al revés. Calculá las dos en cada paso de la fila 3, 1, 2. Decidí cuál sirve y defendela para cualquier fila.
+- Para defender que termina, hay dos cantidades propuestas. **Primera:** cuántos pares de **vecinas** están al revés. **Segunda:** cuántos pares de cartas, vecinas **o no**, están al revés. Calculá las dos en cada paso de la fila 3, 1, 2. Decidí cuál sirve y explicá por qué baja en uno cada vez que intercambiás dos vecinas. Pensá qué pasa con ese par y con los pares que forman con el resto de la fila.
 
 **Para retomar:** guardá la cantidad que elegiste. Volvé a la hoja de ordenar para el tramo siguiente.
 

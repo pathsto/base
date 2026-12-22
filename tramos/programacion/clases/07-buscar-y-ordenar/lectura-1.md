@@ -36,7 +36,7 @@ En la última fila la respuesta de la línea 1 es no. Sigo en la línea 6: «no 
 
 **Qué disminuye.** Las cartas tapadas bajan de a una en cada vuelta y no pueden ser menos de cero. Con cuatro cartas hay, como mucho, cuatro vueltas. La hoja termina.
 
-Juntas permiten firmar. Si llego a la línea 6, no queda ninguna tapada **y** la buscada no está entre las destapadas. Entonces no está en la fila. Con una sola de las dos razones no alcanza.
+Cada una hace una parte. Lo que disminuye asegura que la hoja llega a un Fin. Si llego a la línea 6, la línea 1 contestó no: no queda ninguna tapada. El invariante agrega que la buscada no está entre las destapadas. Entonces no está en la fila. Sin el invariante no podría firmar. Sin algo que disminuya, no sabría si voy a llegar.
 
 ## Los casos chicos
 
