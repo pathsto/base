@@ -1,11 +1,11 @@
 {
-  "original": "1ca86dc031ce",
+  "original": "239f77b70d4f",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. Tomorrow you're going to a campsite and an AI assistant tells you two things. A: “The pool is open from 9:30 to 18:45, except on Tuesdays, when it's cleaned.” B: “I think there are barbecues, although I'm not sure.” Both matter to you equally and you have no other information. Which one do you confirm with the campsite before leaving?",
       "opciones": [
         "Only B, because the answer itself warns that it's unsure",
-        "Both, because neither brings anything you can look at",
+        "Both, because all you have for either is the answer",
         "Only A, because so much detail seems made up"
       ],
       "explicacion": "You have the same thing for both: the assistant's word. The most likely mistake is to confirm only B, because the “I think” draws attention and the exact times are reassuring. But an exact time can be wrong, and the barbecues may be there. Distrusting A for being detailed is the same mistake in reverse: the detail doesn't show it's false either."

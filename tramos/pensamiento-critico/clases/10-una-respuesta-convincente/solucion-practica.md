@@ -39,9 +39,9 @@ Las referencias entre corchetes te dicen dónde mirar. Mientras no abras el info
 
 La **3**, la **5** y la **6**. En la 6, lo falso es qué parte de la red son esos centros. Lo de la mitad de los pedidos sí está en el informe. Como los 19 no son la mitad de la red, el «por eso» también cae.
 
-La **7** es cierta, aunque describir a un equipo experto pisándose los arreglos suene raro.
+La **7** es cierta, aunque describir a un equipo experto pisándose los arreglos pueda sonar raro.
 
-Ahora mirá tus números. Fijate cuánto les habías puesto a la 3, la 5 y la 6, y cuánto a la 7. La 5 suele convencer porque explica el error de una manera conocida: nadie revisó. La 6 parece una cuenta que cierra: la mitad y la mitad. La 3 está al lado de una hora correcta y se parece a ella.
+Ahora mirá tus números. Fijate cuánto les habías puesto a la 3, la 5 y la 6, y cuánto a la 7. La 5 puede convencer porque explica el error de una manera conocida: nadie revisó. La 6 parece una cuenta que cierra: la mitad y la mitad. La 3 está al lado de una hora correcta y se parece a ella.
 
 Si acertaste la apuesta, preguntate con qué. Si te acordabas del informe, fue por haberlo leído, y eso conviene confirmarlo. Si fue por cómo sonaban, esta vez coincidió. En los dos casos hacía falta marcar las demás.
 
@@ -56,7 +56,8 @@ Acá te decimos cuáles son falsas, y también eso se puede comprobar. El inform
 | La cocina es chica | Falta prueba. La comida llega lista, así que pesa poco | 2 |
 | Tiene encanto | No es un dato | |
 | Son 75 invitados | Tengo apoyo: la lista la hice yo | |
-| Entran los 75, podés pagar | Una conclusión y un consejo. Dependen de los 80 | |
+| Entran los 75 | Falta prueba. Es una conclusión y depende de los 80 | Con los 80 |
+| Podés pagar la seña | No es un dato. Es un consejo y se apoya en que entren | |
 
 **Decisión:** antes de pagar, pido al salón la capacidad habilitada, por escrito. Si no llega hoy, no pago. Si dice 75 o más, entramos. Si dice menos, busco otro lugar.
 

@@ -37,7 +37,7 @@ Después decidí si el resumen **sostiene** cada frase, la **contradice** o **no
 
 ## 2. Una respuesta sobre un corte real (45 min)
 
-Tu cooperativa administra una red y mañana tenés que llevar una recomendación. Querés usar como ejemplo el corte de Cloudflare del 21 de junio de 2022, el del informe de la clase 1. Le pediste a un asistente un resumen con la sección del informe de donde sale cada cosa.
+Tu cooperativa administra una red y mañana tenés que recomendar si otra persona debe revisar cada cambio antes de aplicarlo. Querés usar como ejemplo el corte de Cloudflare del 21 de junio de 2022, el del informe de la clase 1. Le pediste a un asistente un resumen con la sección del informe de donde sale cada cosa.
 
 La respuesta es **ficticia**. La escribimos para esta clase y **pusimos un dato falso en tres de sus frases**. No la uses como fuente sobre el corte.
 
@@ -59,7 +59,7 @@ No abras el informe ni tus apuntes de otras clases. Si te acordás de un dato, a
 
 ## 3. Un caso nuevo (20 min)
 
-Caso **ficticio**. Querés festejar un cumpleaños en el salón Las Moras. Hiciste la lista: son 75 personas. La comida llega lista para servir. Para reservar hay que pagar hoy una seña que no se devuelve. Un asistente contesta:
+Caso **ficticio**. Querés festejar un cumpleaños en un salón de fiestas. Hiciste la lista: son 75 personas. La comida llega lista para servir. Para reservar hay que pagar hoy una seña que no se devuelve. Un asistente contesta:
 
 > «Tomá esto con cuidado, porque puedo equivocarme. El salón se inauguró el 3 de octubre de 1987. Entran 80 personas. Creo que la cocina es chica, aunque no lo pude confirmar. Es un lugar con mucho encanto. Como los 75 invitados entran, podés pagar la seña.»
 

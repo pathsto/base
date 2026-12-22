@@ -6,7 +6,7 @@
       "tipo": "opcion",
       "opciones": [
         "Solo la B, porque la propia respuesta avisa que duda",
-        "Las dos, porque ninguna trae algo que puedas mirar",
+        "Las dos, porque de ambas solo tenés la respuesta",
         "Solo la A, porque tanto detalle parece inventado"
       ],
       "correcta": 1,

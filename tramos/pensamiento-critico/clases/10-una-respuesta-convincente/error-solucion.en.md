@@ -1,9 +1,9 @@
 ---
-original: 101045cb1b98
+original: 4e40490e2b01
 ---
 # Two notes to correct
 
-**Note 3 treats as false something nobody checked.** The sign contradicts the opening time and says nothing about the toilets. Neither does the measurement. For (c) the club has nothing, either for or against. Correction: “(c): needs proof. Someone goes before Sunday and looks at where the toilets are. Until then, the map doesn't mark them.” The map may end up the same as in the original note. The reason changes, and with it what has to be done: going to look.
+**Note 3 treats as false something nobody checked.** The sign contradicts the opening time and says nothing about the toilets. Neither does the measurement. For (c) the club has nothing, either for or against. The reasoning also fails against a fact in the case: (a) comes from the same answer and matches the measurement. (b) being wrong doesn't make the rest false. That doesn't show that (c) is true. Correction: “(c): needs proof. Someone goes before Sunday and looks at where the toilets are. Until then, the map doesn't mark them.” The map may end up the same as in the original note. The reason changes, and with it what has to be done: going to look.
 
 **Note 4 takes repetition as support.** The same assistant answered both times. In the club's folder there's nothing about the lake. The name of whoever directed the work doesn't help either: it's another fact that only the answer says. Correction: “(d): needs proof, and so does the name. It changes nothing about the race. If we don't check it, it doesn't go in the leaflet.”
 

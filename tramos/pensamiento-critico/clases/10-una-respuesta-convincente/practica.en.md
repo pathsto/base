@@ -1,5 +1,5 @@
 ---
-original: da8fc1a25cbb
+original: bcc33fcd1333
 ---
 # Mark the answer before you believe it (105 min)
 
@@ -40,7 +40,7 @@ Then decide whether the abstract **supports** each sentence, **contradicts** it 
 
 ## 2. An answer about a real outage (45 min)
 
-Your cooperative runs a network and tomorrow you have to bring a recommendation. You want to use as an example the Cloudflare outage of June 21, 2022, the one in the report from class 1. You asked an assistant for a summary with the section of the report each thing comes from.
+Your cooperative runs a network and tomorrow you have to recommend whether another person should review each change before it's applied. You want to use as an example the Cloudflare outage of June 21, 2022, the one in the report from class 1. You asked an assistant for a summary with the section of the report each thing comes from.
 
 The answer is **fictional**. We wrote it for this class and **put a false fact in three of its sentences**. Don't use it as a source about the outage.
 
@@ -62,7 +62,7 @@ Don't open the report or your notes from other classes. If you remember a fact, 
 
 ## 3. A new case (20 min)
 
-A **fictional** case. You want to hold a birthday party at the Las Moras hall. You made the list: it's 75 people. The food arrives ready to serve. To book, you have to pay a non-refundable deposit today. An assistant answers:
+A **fictional** case. You want to hold a birthday party at a party hall. You made the list: it's 75 people. The food arrives ready to serve. To book, you have to pay a non-refundable deposit today. An assistant answers:
 
 > “Take this with care, because I can make mistakes. The hall opened on October 3, 1987. It holds 80 people. I think the kitchen is small, although I couldn't confirm it. It's a place with a lot of charm. Since the 75 guests fit, you can pay the deposit.”
 

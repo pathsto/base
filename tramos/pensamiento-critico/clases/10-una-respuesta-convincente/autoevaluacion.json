@@ -14,7 +14,7 @@
     },
     {
       "id": "final-2",
-      "enunciado": "Caso ficticio. En un pueblo todos cuentan que la campana de la escuela vino de Italia. Un asistente dice lo mismo. La campana tiene grabado: «Fundición Roldán, de este pueblo, 1911». ¿Qué concluís?",
+      "enunciado": "Caso ficticio. En un pueblo todos cuentan que la campana de la escuela vino de Italia. Un asistente dice lo mismo. La campana tiene grabado: «Fundida en este pueblo, 1911». ¿Qué concluís?",
       "tipo": "opcion",
       "opciones": [
         "Vino de Italia: el pueblo y el asistente coinciden",
@@ -45,9 +45,9 @@
     },
     {
       "id": "final-5",
-      "enunciado": "Caso ficticio. La huerta comunitaria necesita una bomba de agua. Un asistente contesta: «Conviene comprar la Acua 3: gasta la mitad de electricidad que la que tienen y hay repuestos en el pueblo». Escribí la conclusión y las premisas, marcá qué pide prueba y con qué lo comprobarías. ¿Qué queda de la conclusión si no hay repuestos en el pueblo?",
+      "enunciado": "Caso ficticio. La huerta comunitaria necesita una bomba de agua. Un asistente contesta: «Conviene comprar la bomba chica: gasta la mitad de electricidad que la que tienen y hay repuestos en el pueblo». Escribí la conclusión y las premisas, marcá qué pide prueba y con qué lo comprobarías. ¿Qué queda de la conclusión si no hay repuestos en el pueblo?",
       "tipo": "abierta",
-      "respuesta_modelo": "Conclusión: conviene comprar la Acua 3. Premisas: gasta la mitad de electricidad que la actual; hay repuestos en el pueblo. A las dos les falta prueba. Para el gasto, compararía la ficha técnica de cada bomba, en las mismas condiciones de uso. Para los repuestos, llamaría a los negocios del pueblo. Si no hay repuestos, queda el menor gasto, si se comprueba. La conclusión pierde una razón y habría que ver cuánto tarda en llegar un repuesto. También da por supuesto que la bomba sirve para esa huerta, y no dice si alcanza la presión.",
+      "respuesta_modelo": "Conclusión: conviene comprar la bomba chica. Es un consejo y se apoya en las premisas: gasta la mitad de electricidad que la actual; hay repuestos en el pueblo. A las dos les falta prueba. Para el gasto, compararía la ficha técnica de cada bomba, en las mismas condiciones de uso. Para los repuestos, llamaría a los negocios del pueblo. Si no hay repuestos, queda el menor gasto, si se comprueba. La conclusión pierde una razón y habría que ver cuánto tarda en llegar un repuesto. También da por supuesto que la bomba sirve para esa huerta, y no dice si alcanza la presión.",
       "explicacion": "Si faltan los repuestos, la conclusión no queda demostrada falsa: queda con menos apoyo. El error más probable es revisar la conclusión como si fuera un dato, con un «¿conviene o no?», y no las razones que la sostienen. Lo que la respuesta no dice también cuenta: una bomba que gasta poco y no sube el agua no sirve."
     },
     {

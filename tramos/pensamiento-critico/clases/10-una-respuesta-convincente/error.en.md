@@ -1,11 +1,11 @@
 ---
-original: 769ef93ff8d0
+original: 0f7d095b8f12
 ---
 # The running club's review (20 min)
 
 **Allowed help: none.** The whole case is **fictional**.
 
-A club is organizing a 10-kilometer race on Sunday in Parque del Este. The start is planned for 7:30. They asked an AI assistant what the park is like:
+A club is organizing a 10-kilometer race on Sunday in the city's park. The start is planned for 7:30. They asked an AI assistant what the park is like:
 
 > (a) The circuit is 2.5 kilometers long. (b) The park opens at 7. (c) The toilets are next to the lake. (d) The lake was built in 1934. (e) It's the nicest park in the city. (f) Four laps of the circuit complete the 10 kilometers.
 

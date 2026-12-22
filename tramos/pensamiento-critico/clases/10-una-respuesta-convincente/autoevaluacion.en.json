@@ -1,5 +1,5 @@
 {
-  "original": "eb03cc546704",
+  "original": "323fd81d2f6c",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. Today you have to send a parcel that you weighed at home: 2 kilos. You leave work at 16:30 and the post office is 15 minutes away. An assistant answers: “The post office closes at 17:00, so you'll make it. It's been there since 1970. Your parcel weighs 2 kilos and the building is a beauty.” What do you check first?",
@@ -11,7 +11,7 @@
       "explicacion": "The closing time needs proof and decides the plan: if it were 16:00, you wouldn't make it. The weight matters, but you measured it, so you already have support. It's the most interesting mistake, because it looks for a fact that counts in the decision and doesn't look at what's behind it. The year needs proof too, and it changes nothing about what you're going to do today."
     },
     "final-2": {
-      "enunciado": "Fictional case. In a town, everyone says the school bell came from Italy. An assistant says the same. The bell is engraved: “Roldán Foundry, of this town, 1911.” What do you conclude?",
+      "enunciado": "Fictional case. In a town, everyone says the school bell came from Italy. An assistant says the same. The bell is engraved: “Cast in this town, 1911.” What do you conclude?",
       "opciones": [
         "It came from Italy: the town and the assistant agree",
         "Nothing can be said: there are two versions against one",
@@ -34,8 +34,8 @@
       "explicacion": "Impact is what happened to the people or the activity. The broken hose says why it happened. The summary misleads because all its words come from the report: the fact is true and it's in the wrong place. It's true that the report doesn't say who noticed. That's detection, and it's missing, but it isn't the impact."
     },
     "final-5": {
-      "enunciado": "Fictional case. The community garden needs a water pump. An assistant answers: “It's best to buy the Acua 3: it uses half as much power as the one you have and there are spare parts in town.” Write the conclusion and the premises, mark what needs proof and what you'd check it with. What's left of the conclusion if there are no spare parts in town?",
-      "respuesta_modelo": "Conclusion: it's best to buy the Acua 3. Premises: it uses half as much power as the current one; there are spare parts in town. Both need proof. For the power, I'd compare each pump's technical sheet, under the same conditions of use. For the spare parts, I'd call the shops in town. If there are no spare parts, the lower power use remains, if it checks out. The conclusion loses one reason and we'd have to see how long a spare part takes to arrive. It also takes for granted that the pump suits that garden, and doesn't say whether the pressure is enough.",
+      "enunciado": "Fictional case. The community garden needs a water pump. An assistant answers: “It's best to buy the small pump: it uses half as much power as the one you have and there are spare parts in town.” Write the conclusion and the premises, mark what needs proof and what you'd check it with. What's left of the conclusion if there are no spare parts in town?",
+      "respuesta_modelo": "Conclusion: it's best to buy the small pump. It's advice and rests on the premises: it uses half as much power as the current one; there are spare parts in town. Both need proof. For the power, I'd compare each pump's technical sheet, under the same conditions of use. For the spare parts, I'd call the shops in town. If there are no spare parts, the lower power use remains, if it checks out. The conclusion loses one reason and we'd have to see how long a spare part takes to arrive. It also takes for granted that the pump suits that garden, and doesn't say whether the pressure is enough.",
       "explicacion": "If the spare parts are missing, the conclusion isn't shown to be false: it's left with less support. The most likely mistake is to review the conclusion as if it were a fact, with a “is it best or not?”, instead of the reasons holding it up. What the answer doesn't say counts too: a pump that uses little power and doesn't lift the water is no use."
     },
     "final-6": {

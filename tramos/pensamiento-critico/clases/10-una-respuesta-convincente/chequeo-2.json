@@ -21,7 +21,7 @@
     },
     {
       "id": "c2-3",
-      "enunciado": "Caso ficticio. Vas a regalarle una planta a alguien que tiene un gato. Un asistente contesta: «La espadilla es fácil de cuidar, la trajeron al país en 1880, florece en primavera y no les hace nada a los gatos». ¿Qué comprobás primero?",
+      "enunciado": "Caso ficticio. Vas a regalarle una planta a alguien que tiene un gato. Le preguntás a un asistente por la que elegiste y contesta: «Es fácil de cuidar, la trajeron al país en 1880, florece en primavera y no les hace nada a los gatos». ¿Qué comprobás primero?",
       "tipo": "opcion",
       "opciones": [
         "Lo de 1880, porque es el dato más preciso",
@@ -29,7 +29,7 @@
         "Lo de los gatos, porque es lo que puede hacer daño"
       ],
       "correcta": 2,
-      "explicacion": "A los tres les falta prueba. El orden sale de lo que pasa si son falsos: con otro año o con flores en otoño, el regalo sigue siendo bueno. Si la planta les hace mal a los gatos, no. El número llama la atención y dan ganas de empezar por ahí. Empezar por lo más fácil también tienta, pero puede dejar sin mirar justo lo que decide. La espadilla es inventada."
+      "explicacion": "A los tres les falta prueba. El orden sale de lo que pasa si son falsos: con otro año o con flores en otoño, el regalo sigue siendo bueno. Si la planta les hace mal a los gatos, no. El número llama la atención y dan ganas de empezar por ahí. Empezar por lo más fácil también tienta, pero puede dejar sin mirar justo lo que decide. El caso no nombra la planta. Con una de verdad, preguntale a una veterinaria antes de regalarla."
     }
   ]
 }

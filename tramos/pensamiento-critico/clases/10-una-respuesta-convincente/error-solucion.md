@@ -1,6 +1,6 @@
 # Dos notas para corregir
 
-**La 3 da por falso lo que nadie comprobó.** El cartel contradice el horario y no dice nada de los baños. La medición tampoco. Para la (c) el club no tiene nada, ni a favor ni en contra. Corrección: «(c): falta prueba. Alguien va antes del domingo y mira dónde están los baños. Hasta entonces, el plano no los marca». El plano puede quedar igual que en la nota original. Cambia la razón, y con ella cambia lo que hay que hacer: ir a mirar.
+**La 3 da por falso lo que nadie comprobó.** El cartel contradice el horario y no dice nada de los baños. La medición tampoco. Para la (c) el club no tiene nada, ni a favor ni en contra. El razonamiento también falla con un dato del caso: la (a) viene de la misma respuesta y coincide con la medición. Que la (b) esté mal no vuelve falso al resto. Eso no muestra que la (c) sea cierta. Corrección: «(c): falta prueba. Alguien va antes del domingo y mira dónde están los baños. Hasta entonces, el plano no los marca». El plano puede quedar igual que en la nota original. Cambia la razón, y con ella cambia lo que hay que hacer: ir a mirar.
 
 **La 4 toma la repetición como apoyo.** Las dos veces contestó el mismo asistente. En la carpeta del club no hay nada sobre el lago. El nombre de quien dirigió la obra tampoco ayuda: es otro dato que solo dice la respuesta. Corrección: «(d): falta prueba, y también falta para el nombre. No cambia nada de la carrera. Si no lo comprobamos, no va en el folleto».
 

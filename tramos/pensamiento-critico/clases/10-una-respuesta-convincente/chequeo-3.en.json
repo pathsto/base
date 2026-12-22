@@ -1,9 +1,9 @@
 {
-  "original": "366f0d22f6c1",
+  "original": "eea6db3b847b",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to your marks for the garage: (A) the rules allow noise until 22:00; (B) they were approved in 2015; (C) there are four musicians; (D) if they finish at 21:30, nobody will be able to complain. What did you give each one and which do you start with?",
-      "respuesta_modelo": "A: needs proof, and it goes first. I'd look at the rules; if it were false, I'd see another time or another rule. B: needs proof, and the year makes no difference to my decision. C: I have support, because I'm the one who knows the band. D: it's a conclusion that rests on A and on something it doesn't say: that the rules have no other limit, for example on instruments or garages. I wouldn't use it until I'd read them in full.",
+      "respuesta_modelo": "A: needs proof, and it goes first. I'd look at the rules; if it were false, I'd see another time or another rule. B: needs proof, and the year makes no difference to my decision. C: I have support, because I'm the one who knows the band. D: needs proof. It's a conclusion that rests on A and on something it doesn't say: that the rules have no other limit, for example on instruments or garages. I wouldn't use it until I'd read them in full.",
       "explicacion": "D is the most reassuring and the one with the least behind it. Even if A is true, there may be another rule. If you gave C “needs proof” because the assistant said it, look at where it came from: you told it. And if B seemed the most serious because of the year, that's the detail doing its job."
     },
     "c3-2": {

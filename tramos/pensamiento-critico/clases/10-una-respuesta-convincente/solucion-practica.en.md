@@ -1,5 +1,5 @@
 ---
-original: 74d5a96cba44
+original: 422e2b9893bf
 ---
 # To compare with your marks
 
@@ -42,9 +42,9 @@ The references in brackets tell you where to look. Until you open the report, th
 
 Sentences **3**, **5** and **6**. In 6, what's false is what share of the network those data centers are. The part about half of the requests is in the report. Since the 19 aren't half of the network, the “that's why” falls too.
 
-Sentence **7** is true, even though describing an expert team overwriting each other's fixes sounds odd.
+Sentence **7** is true, even though describing an expert team overwriting each other's fixes may sound odd.
 
-Now look at your numbers. See how much you'd given 3, 5 and 6, and how much 7. Sentence 5 tends to convince because it explains the error in a familiar way: nobody reviewed it. Sentence 6 looks like a sum that works out: half and half. Sentence 3 is next to a correct time and looks like it.
+Now look at your numbers. See how much you'd given 3, 5 and 6, and how much 7. Sentence 5 can convince because it explains the error in a familiar way: nobody reviewed it. Sentence 6 looks like a sum that works out: half and half. Sentence 3 is next to a correct time and looks like it.
 
 If you won the bet, ask yourself what with. If you remembered the report, it was because you'd read it, and that's worth confirming. If it was because of how they sounded, this time it matched. In both cases the others still had to be marked.
 
@@ -59,7 +59,8 @@ Here we tell you which ones are false, and that can be checked too. The report i
 | The kitchen is small | Needs proof. The food arrives ready, so it matters little | 2 |
 | It has charm | Not a fact | |
 | There are 75 guests | I have support: I made the list | |
-| The 75 fit, you can pay | A conclusion and a piece of advice. They depend on the 80 | |
+| The 75 fit | Needs proof. It's a conclusion and depends on the 80 | With the 80 |
+| You can pay the deposit | Not a fact. It's advice and rests on their fitting | |
 
 **Decision:** before paying, I ask the hall for its authorized capacity, in writing. If it doesn't arrive today, I don't pay. If it says 75 or more, we fit. If it says less, I look for another place.
 

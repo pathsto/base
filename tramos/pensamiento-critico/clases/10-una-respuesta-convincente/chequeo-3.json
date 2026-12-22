@@ -4,7 +4,7 @@
       "id": "c3-1",
       "enunciado": "Recuperá tus marcas del garaje: (A) el reglamento permite ruido hasta las 22; (B) se aprobó en 2015; (C) son cuatro músicos; (D) si terminan a las 21:30, nadie va a poder quejarse. ¿Qué pusiste en cada una y por cuál empezás?",
       "tipo": "abierta",
-      "respuesta_modelo": "A: falta prueba, y va primero. Miraría el reglamento; si fuera falsa, vería otra hora u otra regla. B: falta prueba, y para decidir me da lo mismo el año. C: tengo apoyo, porque a la banda la conozco yo. D: es una conclusión que se apoya en A y en algo que no dice: que el reglamento no tenga otro límite, por ejemplo sobre instrumentos o garajes. No la usaría hasta leerlo entero.",
+      "respuesta_modelo": "A: falta prueba, y va primero. Miraría el reglamento; si fuera falsa, vería otra hora u otra regla. B: falta prueba, y para decidir me da lo mismo el año. C: tengo apoyo, porque a la banda la conozco yo. D: falta prueba. Es una conclusión que se apoya en A y en algo que no dice: que el reglamento no tenga otro límite, por ejemplo sobre instrumentos o garajes. No la usaría hasta leerlo entero.",
       "explicacion": "La D es la que más tranquiliza y la que menos tiene atrás. Aunque la A sea cierta, puede haber otra regla. Si en la C pusiste «falta prueba» porque la dijo el asistente, mirá de dónde salió: se la contaste vos. Y si la B te pareció la más seria por el año, es el detalle haciendo su trabajo."
     },
     {

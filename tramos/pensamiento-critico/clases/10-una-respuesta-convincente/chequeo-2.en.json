@@ -1,5 +1,5 @@
 {
-  "original": "93c35856229f",
+  "original": "34d1cd2c347c",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to your answer about sentence 5: “You don't need to bring water, because there's a tap at the lookout.” What parts does it have, which mark does each one get and where in the order would you put it?",
@@ -16,13 +16,13 @@
       "explicacion": "The support for the 80 is your measurement. The assistant repeating it adds nothing. Only the answer says the 90, so it needs proof, and it's easy to get: you measure the door. The most likely mistake is to accept that it fits, because the comparison is done right. But a correct calculation with an unchecked fact leaves an unchecked result."
     },
     "c2-3": {
-      "enunciado": "Fictional case. You're going to give a plant to someone who has a cat. An assistant answers: “The swordleaf is easy to look after, it was brought to the country in 1880, it flowers in spring and it does cats no harm.” What do you check first?",
+      "enunciado": "Fictional case. You're going to give a plant to someone who has a cat. You ask an assistant about the one you chose and it answers: “It's easy to look after, it was brought to the country in 1880, it flowers in spring and it does cats no harm.” What do you check first?",
       "opciones": [
         "The part about 1880, because it's the most precise fact",
         "The part about spring, because it's the easiest to find out",
         "The part about cats, because it's what could do harm"
       ],
-      "explicacion": "All three need proof. The order comes from what happens if they're false: with another year, or with flowers in autumn, it's still a good present. If the plant harms cats, it isn't. The number draws attention and makes you want to start there. Starting with the easiest is tempting too, but it can leave unchecked the very thing that decides. The swordleaf is invented."
+      "explicacion": "All three need proof. The order comes from what happens if they're false: with another year, or with flowers in autumn, it's still a good present. If the plant harms cats, it isn't. The number draws attention and makes you want to start there. Starting with the easiest is tempting too, but it can leave unchecked the very thing that decides. The case doesn't name the plant. With a real one, ask a vet before giving it."
     }
   }
 }

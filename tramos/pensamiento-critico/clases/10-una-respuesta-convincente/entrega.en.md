@@ -1,11 +1,11 @@
 ---
-original: 2801db911324
+original: 26d61483eb69
 ---
 # A sentence that had convinced you (20 min)
 
 ## Before and after
 
-- Go back to what you wrote about the outing to Cerro Pelado. Which sentence convinced you most and what made it convincing? Is that about how it sounds or about what's known?
+- Go back to what you wrote about the outing to the hill. Which sentence convinced you most and what made it convincing? Is that about how it sounds or about what's known?
 - Choose **a mark or an order you changed**, in the outing or in the practice. Write: before, I put… Now I put… What made me change was…
 - If you didn't change any, choose the one you found hardest and say which alternative you ruled out and why.
 

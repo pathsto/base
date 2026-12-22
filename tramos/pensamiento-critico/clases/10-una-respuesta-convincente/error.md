@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Todo el caso es **ficticio**.
 
-Un club organiza para el domingo una carrera de 10 kilómetros en el Parque del Este. La largada está prevista a las 7:30. Le preguntaron a un asistente de IA cómo es el parque:
+Un club organiza para el domingo una carrera de 10 kilómetros en el parque de la ciudad. La largada está prevista a las 7:30. Le preguntaron a un asistente de IA cómo es el parque:
 
 > (a) El circuito mide 2,5 kilómetros. (b) El parque abre a las 7. (c) Los baños están al lado del lago. (d) El lago se hizo en 1934. (e) Es el parque más lindo de la ciudad. (f) Con cuatro vueltas al circuito se completan los 10 kilómetros.
 

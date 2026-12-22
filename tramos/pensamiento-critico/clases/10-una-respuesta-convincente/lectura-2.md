@@ -2,7 +2,7 @@
 
 Tenés una respuesta y ningún documento a mano. Todavía no podés saber qué es falso. Sí podés marcar **qué te falta comprobar** y por dónde empezar.
 
-Volvamos a la excursión **ficticia** del Cerro Pelado. Son 12 chicos y dos personas adultas, y las contaste vos. La respuesta completa era esta:
+Volvamos a la excursión **ficticia** al cerro. Son 12 chicos y dos personas adultas, y las contaste vos. La respuesta completa era esta:
 
 > «(1) Es un paseo precioso para un grupo de 14. (2) El sendero al mirador tiene 6 kilómetros, ida y vuelta. (3) El último micro vuelve a las 18:10. (4) El refugio se fundó en 1962. (5) No hace falta llevar agua, porque hay una canilla en el mirador.»
 
@@ -13,6 +13,8 @@ Primero cortá cada frase en partes que digan una sola cosa. A cada parte le pon
 - **Falta prueba.** Se puede comprobar, y por ahora solo lo dice la respuesta.
 - **Tengo apoyo.** Además de la respuesta hay algo que lo muestra. Anotá qué es.
 - **No es un dato.** Es una valoración o un consejo. No se comprueba, pero puede apoyarse en datos: anotá en cuáles.
+
+Si una parte sale de otras, es una **conclusión**. Cuando no la comprobaste aparte, ponele «tengo apoyo» solo si lo tienen todos los datos de los que sale y si con ellos alcanza. Si no, «falta prueba».
 
 «Eso lo sabe todo el mundo» no es un apoyo. Lo del espejo también lo decía mucha gente.
 

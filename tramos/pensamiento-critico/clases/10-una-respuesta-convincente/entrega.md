@@ -2,7 +2,7 @@
 
 ## Antes y después
 
-- Recuperá lo que escribiste sobre la excursión al Cerro Pelado. ¿Qué frase te convencía más y qué tenía para convencerte? ¿Eso habla de cómo suena o de lo que se sabe?
+- Recuperá lo que escribiste sobre la excursión al cerro. ¿Qué frase te convencía más y qué tenía para convencerte? ¿Eso habla de cómo suena o de lo que se sabe?
 - Elegí **una marca o un orden que hayas cambiado**, en la excursión o en la práctica. Escribí: antes puse… Ahora pongo… Lo que me hizo cambiar fue…
 - Si no cambiaste ninguno, elegí el que más te costó y contá qué alternativa descartaste y por qué.
 

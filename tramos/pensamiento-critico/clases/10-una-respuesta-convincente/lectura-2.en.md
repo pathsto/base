@@ -1,11 +1,11 @@
 ---
-original: 6061a8413c96
+original: 08877fc4630c
 ---
 # Which facts need proof (8 min)
 
 You have an answer and no document at hand. You can't know yet what's false. You can mark **what you still need to check** and where to start.
 
-Let's go back to the **fictional** outing to Cerro Pelado. It's 12 kids and two adults, and you counted them. The full answer was this:
+Let's go back to the **fictional** outing to the hill. It's 12 kids and two adults, and you counted them. The full answer was this:
 
 > “(1) It's a lovely walk for a group of 14. (2) The trail to the lookout is 6 kilometers, there and back. (3) The last bus back leaves at 18:10. (4) The mountain hut was founded in 1962. (5) You don't need to bring water, because there's a tap at the lookout.”
 
@@ -16,6 +16,8 @@ First cut each sentence into parts that say just one thing. Give each part a mar
 - **Needs proof.** It can be checked, and for now only the answer says it.
 - **I have support.** Besides the answer, there's something that shows it. Note what it is.
 - **Not a fact.** It's a judgement or a piece of advice. It can't be checked, but it may rest on facts: note which ones.
+
+If a part comes from others, it's a **conclusion**. When you haven't checked it separately, give it “I have support” only if all the facts it comes from have it and they're enough. Otherwise, “needs proof.”
 
 “Everyone knows that” isn't support. Many people said the thing about the mirror too.
 
