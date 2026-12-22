@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el caso A, ¿qué búsqueda había que correr para saber quiénes llegan a dc-01, y cuántos nodos llegan, contando a dc-01?",
+      "opciones": [
+        "Desde dc-01 en el grafo invertido: llegan 11 nodos, todos menos eli y pc-viejo",
+        "Desde dc-01 en el grafo dado: llega solo dc-01, así que el informe tiene razón",
+        "Desde diego en el grafo dado: llegan 3, que son diego, admins-dominio y dc-01"
+      ],
+      "correcta": 0,
+      "explicacion": "Quiénes llegan a dc-01 se pregunta siguiendo las flechas al revés desde dc-01. A dc-01 le llega admins-dominio; a admins-dominio, diego; a diego, pc-02; a pc-02, soporte; a soporte, bruno y carla; y desde ahí se suman pc-01, srv-archivos, ventas y ana. No llegan eli, porque de eli no sale ninguna arista, ni pc-viejo, que no tiene ninguna: son 11. La segunda opción es lo que hizo el informe: buscó a dónde llega dc-01, y de dc-01 no sale nada. La tercera mira un solo origen: diego llega a dc-01, pero no es el único. Antes de buscar, escribí la pregunta como «¿a dónde llega…?» o «¿quiénes llegan a…?».\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "En el caso B, la búsqueda desde bruno no marcó a ana, y el informe concluye que desde ana tampoco se llega a bruno. ¿Qué corresponde decir?",
+      "opciones": [
+        "Que la conclusión es cierta: si bruno no llega a ana, ana no llega a bruno, porque las mismas aristas unen a los dos nodos",
+        "Que no se puede saber sin correr la búsqueda desde los 13 nodos, porque una búsqueda desde bruno no dice nada sobre ana",
+        "Que la conclusión es falsa: ana llega a bruno por ana, ventas, pc-01, bruno; alcanzar no es simétrico en un grafo dirigido"
+      ],
+      "correcta": 2,
+      "explicacion": "Las tres aristas ana → ventas, ventas → pc-01 y pc-01 → bruno están en aristas.csv, así que desde ana se llega a bruno. Que bruno no llegue a ana es otra pregunta, con otra respuesta: a ana no le llega ninguna arista. La primera opción trata el grafo como si no fuera dirigido. La segunda tiene razón en que la búsqueda desde bruno no decide la pregunta sobre ana, pero exagera: para decidir si ana llega a bruno alcanza con una búsqueda desde ana, o con el camino que la prueba.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "La búsqueda desde ana no marca a pc-viejo. Un compañero escribe: «pc-viejo no corre ningún riesgo en el dominio». ¿Qué demuestra la búsqueda sobre el grafo, y qué no demuestra sobre el dominio? ¿Cómo justificarías que ningún otro nodo llega a pc-viejo sin correr doce búsquedas?",
+      "respuesta_modelo": "En el grafo, pc-viejo no es alcanzable desde ana, y desde ningún otro nodo: ninguna arista termina en pc-viejo, así que el conjunto de los otros doce nodos no tiene salida hacia él. Eso no demuestra que pc-viejo esté a salvo en el dominio: el grafo tiene solo las relaciones que registró el inventario. Si pc-viejo tiene una cuenta administradora o una sesión que nadie anotó, puede haber un camino que el grafo no muestra.",
+      "explicacion": "Hay dos afirmaciones distintas. Sobre el grafo, la búsqueda prueba el no: los marcados forman un conjunto sin salida, y pc-viejo no está. Para los demás orígenes alcanza con ver que pc-viejo no recibe aristas. Sobre el dominio, el grafo es un modelo: cada arista es una relación registrada, y lo que no se registró no aparece. El error más común es pasar del grafo al dominio sin decir qué falta, en este caso, que el inventario esté completo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "23fa5ee5b94e",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "A procedure goes through a finite directed graph from a node: at each node it gets to, it follows every edge that leaves, one by one, and it doesn't write down which nodes it already went through. From the starting node a cycle can be reached. Does the procedure terminate?",
+      "opciones": [
+        "Yes: the graph has finitely many nodes and edges, so sooner or later the edges to follow run out and the procedure stops",
+        "No: when it enters the cycle it comes back to a node it already went through and, without a note of it, follows the same edges again, round after round",
+        "Yes, but it gives a list with repeats: each node of the cycle shows up twice, once on entering and once on closing the round, and there it stops"
+      ],
+      "explicacion": "Without writing down the visited nodes, nothing prevents following an edge that was already followed. On reaching a node of the cycle, the procedure follows its edges, including the one that continues the cycle, and on coming back to the same node it does exactly the same as the first time: it doesn't terminate. In the test domain, from ana, it would be ventas, pc-01, bruno, ventas, pc-01, bruno, and so on. The first option mistakes finitely many nodes for finitely many walks: a walk can go through the same node as many times as it likes. The third assumes that something stops the second round, and without marks nothing stops it. That's why the search in this class marks each node on entering and doesn't follow an edge to a marked node.\n\nOur own case. The same warning, with another graph, is in Wikipedia contributors, [Búsqueda en profundidad](https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_en_profundidad&oldid=167680009) (in Spanish), section “Ejemplo,” [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "c2-2": {
+      "enunciado": "In the trace of the search from ana, after marking dc-01, which node is marked next?",
+      "opciones": [
+        "eli, because the search goes back to pc-01 and continues with its second edge, pc-01 → eli",
+        "carla, because after dc-01 it looks for the unmarked node with the most edges",
+        "srv-archivos, because the search goes back to soporte and continues with its second edge"
+      ],
+      "explicacion": "No edge leaves dc-01, so buscar(dc-01) finishes and goes back to admins-dominio, which has no other edge; back to diego, which doesn't either; back to pc-02, which doesn't either; and it reaches soporte, whose second edge is soporte → srv-archivos, unmarked. The first option goes back too far: pc-01 resumes its list only when bruno and everything bruno called are done, and soporte still has an edge. The second makes up a rule: the search doesn't choose by number of edges, it follows the order of the list of the node it goes back to. The full order is ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01, srv-archivos, carla, eli.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c2-3": {
+      "enunciado": "With your table of parents from the search from ana, build the path from ana to carla. What's its length? In the trace, which edges are skipped because the target was already marked?",
+      "respuesta_modelo": "padre(carla) = srv-archivos, padre(srv-archivos) = soporte, padre(soporte) = bruno, padre(bruno) = pc-01, padre(pc-01) = ventas and padre(ventas) = ana. Reversed: ana, ventas, pc-01, bruno, soporte, srv-archivos, carla, of length 6. The skipped edges are bruno → ventas, carla → soporte and carla → pc-01. Of the 14 edges, 11 discover a node, 3 are skipped and none leaves pc-viejo, which isn't marked.",
+      "explicacion": "You go up from parent to parent until ana, who has no parent, and reverse the list. Each step is an edge because the parent discovered the child from its own list. The skipped edges are the ones that reach a node already marked: bruno → ventas, when ventas was already marked; carla → soporte, when soporte already was; and carla → pc-01, when pc-01 already was. With 12 marked nodes there are 11 parents, one for each node except the source, and 11 plus 3 gives the 14 edges: the search looked at each edge once. The most common mistake is writing the path backwards, from carla to ana, which doesn't follow the arrows, or forgetting one of the skipped edges.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

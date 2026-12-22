@@ -1,0 +1,190 @@
+{
+  "id": "logica/13",
+  "titulo": "Alcanzabilidad y ciclos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 12, recuperá qué es un recorrido y qué es un camino, por qué el recorrido más corto entre dos nodos distintos es un camino y el programa camino.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
+    "De Lógica 05, recuperá qué son una relación reflexiva, una simétrica y una transitiva."
+  ],
+  "entender": [
+    "Por qué alcanza con mostrar un camino para afirmar que un nodo es alcanzable, y por qué para afirmar que no lo es hace falta revisar todas las aristas que salen de lo alcanzado.",
+    "Por qué una búsqueda que marca cada nodo que visita termina aunque el grafo tenga ciclos, y cómo los padres que anota dan un camino como evidencia."
+  ],
+  "construir": {
+    "que": "Una traza a mano, en una tabla, de la búsqueda en profundidad desde ana sobre el grafo del dominio de prueba, con el orden en que se marca cada nodo y su padre, y la lista de quiénes llegan a dc-01.",
+    "comprobar": "Corré alcanzables.py de la práctica, que lee nodos.csv y aristas.csv y no usa tus notas: tu orden tiene que coincidir con el suyo, renglón por renglón, y tiene que decir «alcanzables, contando el origen: 12». Si te dio 11, olvidaste contar a ana; si marcaste a ventas dos veces, no miraste si ya estaba marcada. Para quiénes llegan a dc-01, corré python3 alcanzables.py dc-01 --invertido: si tu lista tiene solo a dc-01, buscaste a dónde llega dc-01 en lugar de quiénes llegan a él."
+  },
+  "objetivos": [
+    "Decidir si un nodo es alcanzable desde otro, justificando el sí con un camino y el no con un conjunto de nodos del que no sale ninguna arista.",
+    "Escribir en pseudocódigo una búsqueda en profundidad que marca los nodos visitados y anota el padre de cada uno.",
+    "Trazar a mano esa búsqueda sobre aristas.csv, en el orden de sus renglones, y reconstruir con los padres un camino desde el origen.",
+    "Explicar qué pasa con una búsqueda que no marca cuando se llega a un ciclo, y qué devuelve la búsqueda desde un nodo aislado.",
+    "Elegir en qué sentido buscar según la pregunta, a dónde llega un nodo o quiénes llegan a él, y dictaminar sobre un informe que confunde «no encontré» con «no hay»."
+  ],
+  "requiere": [
+    "logica/12"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "erickson-grafos",
+      "grupo": "base",
+      "para_que": "En inglés. El libro tiene licencia CC BY 4.0; los apuntes del mismo autor, otra más restrictiva. En §5.2, la definición de recorrido dirigido y de nodo alcanzable; en §5.5, la búsqueda genérica con una «bolsa», que marca al sacar, y su prueba de que marca todo lo alcanzable y nada más; en §5.6, qué cambia con una pila o con una cola."
+    },
+    {
+      "ref": "erickson-dfs",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo libro, con la misma licencia. En la introducción del capítulo 6, las dos versiones recursivas de la búsqueda en profundidad, la segunda con padres, y reach(v), el conjunto de alcanzables que incluye a v."
+    },
+    {
+      "ref": "dfs-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Entre 7:11 y 10:55, el problema de alcanzabilidad: qué nodos se alcanzan desde un origen, por qué un nodo que no es el origen y tiene todas sus aristas hacia afuera no se alcanza y qué guarda cada nodo para dar un camino como evidencia."
+    },
+    {
+      "ref": "algoritmos",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En §4.2, la definición de *reachable*, que usa *directed path* para lo que no repite aristas, y el problema *Single-source reachability*."
+    },
+    {
+      "ref": "reachability",
+      "grupo": "base",
+      "para_que": "En inglés. En la introducción y en *Definition*, alcanzar como una secuencia de vértices adyacentes, y por qué en un grafo dirigido la relación no tiene por qué ser simétrica."
+    },
+    {
+      "ref": "busqueda-profundidad",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Depth-first search». En «Ejemplo», qué pasa si la búsqueda no recuerda los nodos ya visitados; en «Pseudocódigo», el arreglo de padres."
+    },
+    {
+      "ref": "aritmetica-modular",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Modular arithmetic». Para el repaso y la autoevaluación: la proposición 2 de «Proposiciones básicas», para calcular restos de sumas y de productos."
+    },
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso: en el apéndice B, §B.3, la inducción que supone la afirmación para todos los números menores."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. Para la autoevaluación: en §2.6, las definiciones de relación reflexiva, simétrica y transitiva."
+    },
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Para la autoevaluación: en §23.4, que negar un «para todo» da un «existe» con la negación adentro."
+    },
+    {
+      "ref": "busqueda-anchura",
+      "grupo": "profundizar",
+      "para_que": "En castellano; en inglés está como «Breadth-first search». Después de la clase, compará su procedimiento con la búsqueda con cola de la práctica, y anotá qué guarda además de los marcados."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "A dónde llega bruno · 10 min",
+      "texto": "Caso ficticio. En el grafo del dominio de prueba de las clases anteriores te piden la lista completa de los nodos a los que se puede llegar desde la cuenta de bruno, siguiendo las flechas. Describí, en pasos que otra persona pueda seguir sin pensar, cómo armarías esa lista. ¿Cómo sabrías que terminaste y que no te falta ninguno? ¿Qué harías si, siguiendo flechas, volvés a un nodo por el que ya pasaste? Si tu lista no incluye a ana, ¿cómo convencerías a alguien de que desde bruno no se llega a ana? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a los caminos, los restos y la inducción sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Qué nodos se alcanzan · 4 min",
+      "ref": "dfs-mit",
+      "desde": "7:11",
+      "hasta": "10:55",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). Anotá qué pregunta el problema de alcanzabilidad (*reachability*), por qué el nodo rojo, arriba a la izquierda, no se alcanza desde el origen aunque tenga aristas, y qué guarda cada nodo para poder dar un camino como evidencia (*certificate*). Ojo con las palabras: en ese curso, *path* es lo que en Lógica 12 llamamos recorrido, y *simple path*, lo que llamamos camino. El tramo termina antes de que se presente el algoritmo."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Hasta dónde se llega · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una búsqueda que recuerda · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "En qué sentido buscar · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Buscar en el dominio de prueba · 163 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Un procedimiento recorre un grafo dirigido finito desde un nodo: en cada nodo al que llega, sigue una por una todas las aristas que salen, y no anota por qué nodos ya pasó. Desde el nodo de partida se puede llegar a un ciclo. ¿Termina el procedimiento?",
+      "opciones": [
+        "Sí: el grafo tiene finitos nodos y aristas, así que tarde o temprano se acaban las aristas por seguir y el procedimiento se detiene",
+        "No: cuando entra en el ciclo vuelve a un nodo por el que ya pasó y, sin anotarlo, sigue otra vez las mismas aristas, una vuelta tras otra",
+        "Sí, pero da una lista con repetidos: cada nodo del ciclo aparece dos veces, una al entrar y otra al cerrar la vuelta, y ahí se detiene"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin anotar los nodos visitados, nada impide volver a seguir una arista ya seguida. Al llegar a un nodo del ciclo, el procedimiento sigue sus aristas, entre ellas la que continúa el ciclo, y al volver al mismo nodo hace exactamente lo mismo que la primera vez: no termina. En el dominio de prueba, desde ana, sería ventas, pc-01, bruno, ventas, pc-01, bruno, y así. La primera opción confunde finitos nodos con finitos recorridos: un recorrido puede pasar por el mismo nodo cuantas veces quiera. La tercera supone que algo detiene la segunda vuelta, y sin marcas no hay nada que la detenga. Por eso la búsqueda de esta clase marca cada nodo al entrar y no sigue una arista hacia un nodo marcado.\n\nCaso propio. La misma advertencia, con otro grafo, está en colaboradores de Wikipedia, [Búsqueda en profundidad](https://es.wikipedia.org/w/index.php?title=B%C3%BAsqueda_en_profundidad&oldid=167680009), sección «Ejemplo», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "En la traza de la búsqueda desde ana, después de marcar dc-01, ¿cuál es el próximo nodo que se marca?",
+      "opciones": [
+        "eli, porque la búsqueda vuelve hasta pc-01 y sigue con su segunda arista, pc-01 → eli",
+        "carla, porque después de dc-01 se busca el nodo con más aristas que todavía no está marcado",
+        "srv-archivos, porque la búsqueda vuelve hasta soporte y sigue con su segunda arista"
+      ],
+      "correcta": 2,
+      "explicacion": "De dc-01 no sale ninguna arista, así que buscar(dc-01) termina y vuelve a admins-dominio, que no tiene otra; vuelve a diego, que tampoco; vuelve a pc-02, que tampoco; y llega a soporte, cuya segunda arista es soporte → srv-archivos, sin marcar. La primera opción vuelve demasiado atrás: pc-01 retoma su lista recién cuando terminen bruno y todo lo que bruno llamó, y soporte todavía tiene una arista. La segunda inventa una regla: la búsqueda no elige por cantidad de aristas, sigue el orden de la lista del nodo al que vuelve. El orden completo es ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01, srv-archivos, carla, eli.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Con tu tabla de padres de la búsqueda desde ana, armá el camino de ana a carla. ¿Qué largo tiene? En la traza, ¿qué aristas se saltan porque el destino ya estaba marcado?",
+      "respuesta_modelo": "padre(carla) = srv-archivos, padre(srv-archivos) = soporte, padre(soporte) = bruno, padre(bruno) = pc-01, padre(pc-01) = ventas y padre(ventas) = ana. Dado vuelta: ana, ventas, pc-01, bruno, soporte, srv-archivos, carla, de largo 6. Se saltan bruno → ventas, carla → soporte y carla → pc-01. De las 14 aristas, 11 descubren un nodo, 3 se saltan y ninguna sale de pc-viejo, que no se marca.",
+      "explicacion": "Se sube de padre en padre hasta ana, que no tiene padre, y se da vuelta la lista. Cada paso es una arista porque el padre descubrió al hijo desde su lista. Las aristas que se saltan son las que llegan a un nodo ya marcado: bruno → ventas, cuando ventas ya estaba; carla → soporte, cuando soporte ya estaba; y carla → pc-01, cuando pc-01 ya estaba. Con 12 nodos marcados hay 11 padres, uno por cada nodo menos el origen, y 11 más 3 da las 14 aristas: la búsqueda miró cada arista una vez. El error más común es escribir el camino al revés, de carla a ana, que no sigue las flechas, u olvidar alguna arista saltada.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "original": "3c57a728ce00",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "In a directed graph with nodes 0 to 8, a single edge leaves each node k, to the node 3k mod 9. Which nodes are reachable from 1, counting 1?",
+      "opciones": [
+        "1, 3 and 0: 3 · 1 = 3, 3 · 3 = 9 leaves remainder 0, and an edge leaves 0 to itself",
+        "1, 3 and 9: you multiply by 3 at each step, and 9 is the next one after 3",
+        "All of them: multiplying by 3 and taking the remainder sooner or later goes through every node"
+      ],
+      "explicacion": "From 1: 3 · 1 = 3; 3 · 3 = 9, which leaves remainder 0 when divided by 9; and 3 · 0 = 0, so an edge leaves 0 to itself. The set {1, 3, 0} contains the source and its three edges end inside it: that's 3 nodes. The second option forgets to take the remainder; node 9 doesn't exist. The third assumes that multiplying by a number and taking the remainder goes through every node, and here it doesn't: after the first step everything is a multiple of 3. Notice that from 2 you get to 2, 6 and 0: 0 is reachable from all of them, and from 0 only 0 is reachable.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section “Proposiciones básicas,” Proposition 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "Negate the statement “every node of the test domain reaches dc-01.” Then decide which of the two is true and show the evidence.",
+      "respuesta_modelo": "The negation is “there is a node of the test domain that doesn't reach dc-01.” The negation is true: eli doesn't reach dc-01, because no edge leaves eli, so {eli} is a set with no way out that doesn't contain dc-01. pc-viejo doesn't reach it either.",
+      "explicacion": "Negating a “for all” gives an “exists” with the negation inside: not “no node reaches dc-01,” which is too strong and also false, because ana reaches it. To show that the negation is true an example is enough, and for the example you need to justify a no: the set {eli} contains eli and has no way out. The reversed search from dc-01 also works, which leaves eli and pc-viejo unmarked. The most common mistake is justifying with a sequence that fails, like eli, pc-01, which also follows an arrow backwards.\n\nOur own fictional case. That negating a “for all” gives an “exists” with the negation inside is in P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "On the set of nodes of the test domain, consider the relation “u reaches z,” with the definitions of this class. Which properties does it have?",
+      "opciones": [
+        "It's transitive and symmetric, but not reflexive: a node doesn't reach itself unless it's on a cycle, and if u reaches z, z reaches u",
+        "It's reflexive and transitive, but not symmetric: every node is reached through the path of length 0, and ana reaches ventas but ventas doesn't reach ana",
+        "It's reflexive, symmetric and transitive: the domain has cycles, and on a cycle all nodes reach each other, in both directions"
+      ],
+      "explicacion": "Reflexive: with this class's convention, every node reaches itself with the path of length 0. Transitive: two walks that meet are merged. Not symmetric: ana reaches ventas through `ana,ventas` and no edge reaches ana. The first option uses the convention of texts that don't count the source, and also claims symmetry, which fails with ana. The third generalizes from the cycles: inside a cycle there's a way there and back, but not all nodes are on cycles. To refute a property that talks about all pairs, one pair is enough.\n\nOur own case based on Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), which is only linked."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. In the graph of a test network, each arrow u → z means “from u a connection to z can be opened.” The rules are: web → app, app → cola, cola → app, cola → bd, monitor → bd, and the machine respaldo has no rules. Which nodes are reachable from web, counting web? Which nodes get to bd, counting bd? Does a search without marks from web terminate? And from monitor? Justify each answer.",
+      "respuesta_modelo": "From web: web, app, cola and bd, 4 nodes; no rule leaves {web, app, cola, bd} toward the outside, because none leaves bd. Getting to bd: bd, cola, monitor, app and web, 5 nodes. In the given graph, the rules that end at bd leave cola and monitor; the one that ends at cola leaves app; and the ones that end at app leave web and cola. The search in the reversed graph follows those rules backwards: bd → cola, bd → monitor, cola → app, app → web; in the reversed graph no arrow comes into bd. respaldo isn't on either of the two lists: it only reaches itself. Without marks, from web it doesn't terminate: it enters the cycle app, cola, app and goes around it again and again. From monitor it does terminate: monitor, bd, and nothing leaves bd.",
+      "explicacion": "The two questions ask for searches in opposite directions: where web gets to, in the given graph, and who gets to bd, in the reversed one. The lists don't match: monitor gets to bd but web doesn't get to monitor. For termination without marks, what matters is whether a cycle can be reached from the source, not whether the graph has one: from monitor the cycle app, cola, app can't be reached. The most common mistake is answering the second question by searching from bd in the given graph, which gives only bd, or thinking that respaldo, being alone, doesn't count as a node; it's a node no other node gets to, and it reaches itself through the path of length 0.\n\nOur own fictional case."
+    },
+    "final-5": {
+      "enunciado": "Two programs search from the same node of a finite directed graph. One uses a stack and the other a queue, and both mark each node only once and don't follow edges to marked nodes. What can you claim without running them?",
+      "opciones": [
+        "That they mark the same nodes, though maybe in another order and with other parents: both mark exactly the nodes reachable from the source",
+        "That they mark the same nodes in the same order, because the order is decided by the edges of the graph and not by the structure holding the candidates",
+        "That the queue one may mark fewer nodes, because it advances by layers and doesn't get as far as the stack one, which follows each branch to the end"
+      ],
+      "explicacion": "With a stack or a queue, the search marks a node only if it got to it by edges from the source, and it doesn't end while an edge from a marked node is left unchecked: at the end, the marked nodes are exactly the reachable ones. What can change is the order in which they're marked and some parents. In the four-node graph of the practice only the order changed: the stack marked 1, 3, 4, 2 and the queue 1, 2, 3, 4, with the same parents. The second option ignores that the stack takes out the last thing that went in and the queue the first. The third mistakes order for reach: the queue gets just as far, by layers.\n\nOur own case based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5 and §5.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

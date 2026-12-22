@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video de MIT OpenCourseWare, el nodo rojo tiene aristas que lo tocan y, aun así, no se alcanza desde el origen. ¿Por qué, y qué guarda cada nodo para poder mostrar cómo se llega a él?",
+      "opciones": [
+        "Porque está lejos del origen y la búsqueda se detiene antes de llegar; cada nodo guarda su distancia al origen, y con ella se reconstruye el camino",
+        "Porque todas sus aristas salen de él y ninguna le llega; cada nodo alcanzado guarda el anterior de algún recorrido desde el origen",
+        "Porque sus aristas tocan nodos que no se alcanzan; cada nodo guarda la lista completa de los que lo alcanzan, para elegir el más corto"
+      ],
+      "correcta": 1,
+      "explicacion": "En el video, el nodo rojo solo tiene aristas que salen hacia otros nodos: para alcanzarlo haría falta una arista que le llegue, y no hay ninguna. Que una arista lo toque no alcanza; importa el sentido. Para dar un camino como evidencia, cada nodo alcanzado guarda el anterior en algún recorrido desde el origen, su padre; desde el destino se siguen los padres hasta el origen y se da vuelta la lista. La primera opción confunde no alcanzable con lejano: en un grafo finito, una búsqueda que revisa todo no se detiene por la distancia. La tercera guarda mucho más de lo necesario, y el video aclara que para alcanzar no hace falta que el camino sea el más corto. En el dominio de prueba, ana está en la misma situación que el nodo rojo.\n\nLo que muestra el video de MIT OpenCourseWare, que solo se enlaza, con las opciones propias."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En el grafo del dominio de prueba, ¿cuántos nodos son alcanzables desde pc-02, contando a pc-02?",
+      "opciones": [
+        "4: pc-02, diego, admins-dominio y dc-01; de ese conjunto no sale ninguna arista",
+        "3: diego, admins-dominio y dc-01, porque pc-02 es el origen y no se alcanza a sí mismo",
+        "11: los mismos que desde soporte, porque soporte administra pc-02 y comparten el camino"
+      ],
+      "correcta": 0,
+      "explicacion": "De pc-02 sale una sola arista, la de la sesión de diego; de diego, una a admins-dominio; de admins-dominio, una a dc-01; y de dc-01, ninguna. El conjunto {pc-02, diego, admins-dominio, dc-01} tiene al origen y no tiene salida: son 4. La segunda opción no cuenta el origen, y en esta clase se cuenta por el camino de largo 0; si una fuente no lo cuenta, diría 3, y hay que decirlo al comparar. La tercera sigue una flecha al revés: soporte llega a pc-02, pero eso no le da a pc-02 lo que alcanza soporte.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Un compañero afirma: «Desde ana se llega solo a ana, ventas, pc-01, bruno y eli. Lo comprobé: ana, ventas, pc-01, eli se corta en eli, y ana, ventas, pc-01, bruno, ventas vuelve a un nodo que ya tenía». Revisá la afirmación con un conjunto sin salida.",
+      "respuesta_modelo": "No es cierta. El conjunto {ana, ventas, pc-01, bruno, eli} tiene salida: la arista bruno → soporte termina afuera. Siguiendo esa salida se agregan soporte, pc-02, srv-archivos, diego, carla, admins-dominio y dc-01, y desde ana se llega a 12 nodos, todos menos pc-viejo. Las dos secuencias que probó son recorridos, pero no revisan todas las aristas que salen de cada nodo.",
+      "explicacion": "Para afirmar que no se llega a un nodo hay que mostrar un conjunto que tenga al origen y del que no salga ninguna arista. El compañero miró solo una arista de bruno, la que vuelve a ventas, y no la de soporte. El error más común es parar en la primera vuelta: volver a un nodo ya visto cierra ese recorrido, no la búsqueda. Para revisar un conjunto, recorré cada nodo y cada arista que sale de él en aristas.csv.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

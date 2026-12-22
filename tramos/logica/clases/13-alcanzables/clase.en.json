@@ -1,0 +1,104 @@
+{
+  "original": "de421a2eb3e5",
+  "titulo": "Reachability and cycles",
+  "objetivos": [
+    "Decide whether a node is reachable from another, justifying a yes with a path and a no with a set of nodes that no edge leaves.",
+    "Write in pseudocode a depth-first search that marks the visited nodes and records each one's parent.",
+    "Trace that search by hand over aristas.csv, in the order of its rows, and rebuild a path from the source with the parents.",
+    "Explain what happens to a search that doesn't mark when it reaches a cycle, and what the search from an isolated node returns.",
+    "Choose which direction to search in according to the question, where a node gets to or who gets to it, and write a verdict on a report that mistakes “I didn't find one” for “there is none.”"
+  ],
+  "saber_antes": [
+    "From Logic 12, recall what a walk and a path are, why the shortest walk between two different nodes is a path, and the program camino.py, with the files nodos.csv and aristas.csv from Logic 11.",
+    "From Logic 05, recall what a reflexive, a symmetric and a transitive relation are."
+  ],
+  "entender": [
+    "Why showing a path is enough to claim that a node is reachable, and why claiming that it isn't requires checking every edge that leaves what was reached.",
+    "Why a search that marks every node it visits terminates even if the graph has cycles, and how the parents it records give a path as evidence."
+  ],
+  "construir": {
+    "que": "A hand trace, in a table, of the depth-first search from ana over the graph of the test domain, with the order in which each node is marked and its parent, and the list of who gets to dc-01.",
+    "comprobar": "Run alcanzables.py from the practice, which reads nodos.csv and aristas.csv and doesn't use your notes: your order must match its own, line by line, and it must say “alcanzables, contando el origen: 12” (reachable, counting the source: 12). If you got 11, you forgot to count ana; if you marked ventas twice, you didn't check whether it was already marked. For who gets to dc-01, run python3 alcanzables.py dc-01 --invertido: if your list has only dc-01, you searched where dc-01 gets to instead of who gets to it."
+  },
+  "bibliografia": {
+    "erickson-grafos": {
+      "para_que": "In English. The book is licensed CC BY 4.0; the same author's lecture notes have a more restrictive license. In §5.2, the definition of a directed walk and of a reachable node; in §5.5, the generic search with a “bag,” which marks when taking out, and its proof that it marks everything reachable and nothing else; in §5.6, what changes with a stack or with a queue."
+    },
+    "erickson-dfs": {
+      "para_que": "In English, from the same book, with the same license. In the introduction to Chapter 6, the two recursive versions of depth-first search, the second one with parents, and reach(v), the set of reachable vertices, which includes v."
+    },
+    "dfs-mit": {
+      "para_que": "In English, with English subtitles. Between 7:11 and 10:55, the reachability problem: which nodes can be reached from a source, why a node that isn't the source and has all its edges pointing outward can't be reached, and what each node stores to give a path as evidence."
+    },
+    "algoritmos": {
+      "para_que": "In English, only linked. In §4.2, the definition of *reachable*, which uses *directed path* for what doesn't repeat edges, and the *Single-source reachability* problem."
+    },
+    "reachability": {
+      "para_que": "In English. In the introduction and in *Definition*, reaching as a sequence of adjacent vertices, and why in a directed graph the relation doesn't have to be symmetric."
+    },
+    "busqueda-profundidad": {
+      "para_que": "In Spanish; in English it's “Depth-first search.” In “Ejemplo,” what happens if the search doesn't remember the nodes it already visited; in “Pseudocódigo,” the array of parents."
+    },
+    "aritmetica-modular": {
+      "para_que": "In Spanish; in English it's “Modular arithmetic.” For the review and the self-assessment: Proposition 2 of “Proposiciones básicas,” to compute remainders of sums and products."
+    },
+    "slc": {
+      "para_que": "In English. For the review: in Appendix B, §B.3, the induction that assumes the statement for all smaller numbers."
+    },
+    "discreta": {
+      "para_que": "In English. For the self-assessment: in §2.6, the definitions of reflexive, symmetric and transitive relations."
+    },
+    "forallx": {
+      "para_que": "In English. For the self-assessment: in §23.4, that negating a “for all” gives an “exists” with the negation inside."
+    },
+    "busqueda-anchura": {
+      "para_que": "In Spanish; in English it's “Breadth-first search.” After the class, compare its procedure with the queue-based search of the practice, and write down what it stores besides the marked nodes."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Where bruno gets to · 10 min",
+      "texto": "Fictional case. In the graph of the test domain from the previous classes, you're asked for the complete list of nodes that can be reached from bruno's account by following the arrows. Describe, in steps someone else could follow without thinking, how you would build that list. How would you know you're done and that none is missing? What would you do if, following arrows, you come back to a node you already went through? If your list doesn't include ana, how would you convince someone that bruno doesn't get to ana? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Go back to paths, remainders and induction without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Which nodes can be reached · 4 min",
+      "para_que": "In English, with English subtitles (⚙). Write down what the reachability problem asks, why the red node, at the upper left, can't be reached from the source even though it has edges, and what each node stores so that a path can be given as evidence (*certificate*). Watch the words: in that course, *path* is what we called a walk in Logic 12, and *simple path* is what we called a path. The segment ends before the algorithm is presented."
+    },
+    "lectura": {
+      "titulo": "How far you can get · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "lectura-2": {
+      "titulo": "A search that remembers · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "lectura-3": {
+      "titulo": "Which direction to search in · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "Searching the test domain · 163 min"
+    },
+    "contraste": {
+      "titulo": "Check your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}

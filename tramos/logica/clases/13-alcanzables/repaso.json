@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En el grafo del dominio de prueba, ¿a qué nodos se llega desde soporte siguiendo flechas? ¿Y desde diego? ¿Se puede volver a soporte después de salir de soporte? Contá también el nodo de partida, con el recorrido de largo 0.",
+      "respuesta_modelo": "Desde soporte se llega a 11 nodos: soporte, pc-02, srv-archivos, diego, carla, admins-dominio, pc-01, dc-01, bruno, eli y ventas. No se llega a ana ni a pc-viejo. Sí se vuelve a soporte, por soporte, srv-archivos, carla, soporte. Desde diego se llega a 3: diego, admins-dominio y dc-01.",
+      "explicacion": "Se avanza de a un paso: de soporte salen flechas a pc-02 y a srv-archivos; de ahí, a diego y a carla; de carla, a pc-01 (la flecha a soporte vuelve al principio); de diego, a admins-dominio; de pc-01, a bruno y a eli; de admins-dominio, a dc-01; y de bruno, a ventas. De ventas solo se va a pc-01, que ya estaba, y de eli y dc-01 no sale nada: no aparece ningún nodo nuevo, y ahí se termina. ana no está porque no le llega ninguna flecha, y pc-viejo no tiene ninguna. Desde diego, la cadena diego, admins-dominio, dc-01 se corta porque de dc-01 no sale nada. El error más común es no contar el nodo de partida, que da 10 y 2: un solo nodo es un camino de largo 0, así que soporte se alcanza a sí mismo. Otro es seguir una flecha al revés, por ejemplo de soporte a bruno. Llegar quiere decir que hay un recorrido, y entonces también un camino.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "En un grafo dirigido con nodos 0 a 11, de cada nodo k sale una sola arista, al nodo (k + 4) mod 12. ¿A qué nodos se llega desde 1, contando el 1? ¿Se llega al 2? Si no, explicá por qué no, sin probar secuencias una por una.",
+      "respuesta_modelo": "Desde 1 se llega a 1, 5 y 9: 1 + 4 = 5, 5 + 4 = 9 y 9 + 4 = 13 deja resto 1, así que se vuelve a 1. Al 2 no se llega: los tres nodos 1, 5 y 9 dejan resto 1 al dividirlos por 4, y sumar 4 y tomar el resto módulo 12 no cambia el resto módulo 4, porque 12 es múltiplo de 4. De {1, 5, 9} no sale ninguna arista a un nodo de afuera, y 2 deja resto 2.",
+      "explicacion": "Para el sí alcanza con mostrar la secuencia. Para el no, mostrar que 1, 5, 9, 1 no pasa por 2 no basta, porque podría haber otra; hay que mostrar que el conjunto al que se llega no tiene salida. Acá cada nodo tiene una sola arista, y las tres de 1, 5 y 9 terminan adentro del conjunto: 1 → 5, 5 → 9, 9 → 1. El error más común es olvidar el resto y decir que 9 → 13; el nodo 13 no existe. Otro es pensar que, como 1 y 2 están cerca, se llega de uno al otro: los saltos son de 4.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "En un grafo dirigido cuyos nodos son los números naturales 0, 1, 2, 3, …, de cada nodo k salen dos aristas: a k + 2 y a k + 3. ¿A qué nodos se llega desde 0? Justificá a cuáles sí y a cuáles no.",
+      "respuesta_modelo": "Se llega a todos menos al 1. Al 0, con el recorrido de largo 0; al 2 y al 3, con una arista. Para n ≥ 4, supongamos que se llega a todos los m con 2 ≤ m < n; como n − 2 ≥ 2, se llega a n − 2, y la arista de n − 2 a n completa el recorrido. Al 1 no: cada arista suma al menos 2, así que cualquier recorrido de largo positivo desde 0 termina en un número mayor o igual que 2.",
+      "explicacion": "Es una inducción fuerte con dos casos base, 2 y 3: el paso usa n − 2, que tiene que ser uno de los casos ya resueltos, y desde 4 lo es. Si arrancaras solo con 2, el paso no llega al 3, porque 3 − 2 = 1 no se alcanza. El 1 es el que no entra, y la razón no es haber probado algunas secuencias, sino que ninguna arista baja ni suma 1. El error más común es decir «todos», sin mirar el 1, o «todos desde 2», olvidando el 0.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

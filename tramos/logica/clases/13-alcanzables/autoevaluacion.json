@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "En un grafo dirigido con nodos 0 a 8, de cada nodo k sale una sola arista, al nodo 3k mod 9. ¿Qué nodos son alcanzables desde 1, contando el 1?",
+      "opciones": [
+        "1, 3 y 0: 3 · 1 = 3, 3 · 3 = 9 deja resto 0, y de 0 sale una arista a sí mismo",
+        "1, 3 y 9: se multiplica por 3 en cada paso, y 9 es el siguiente después de 3",
+        "Todos: al multiplicar por 3 y tomar el resto se pasa tarde o temprano por cada nodo"
+      ],
+      "correcta": 0,
+      "explicacion": "Desde 1: 3 · 1 = 3; 3 · 3 = 9, que deja resto 0 al dividirlo por 9; y 3 · 0 = 0, así que de 0 sale una arista a sí mismo. El conjunto {1, 3, 0} tiene al origen y sus tres aristas terminan adentro: son 3 nodos. La segunda opción olvida tomar el resto; el nodo 9 no existe. La tercera supone que multiplicar por un número y tomar el resto pasa por todos los nodos, y acá no pasa: después del primer paso todo es múltiplo de 3. Fijate que desde 2 se llega a 2, 6 y 0: el 0 es alcanzable desde todos, y desde 0 solo se alcanza el 0.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Negá la afirmación «todo nodo del dominio de prueba alcanza a dc-01». Después decidí cuál de las dos es verdadera y mostrá la evidencia.",
+      "respuesta_modelo": "La negación es «existe un nodo del dominio de prueba que no alcanza a dc-01». Es verdadera la negación: eli no alcanza a dc-01, porque de eli no sale ninguna arista, así que {eli} es un conjunto sin salida que no contiene a dc-01. pc-viejo tampoco lo alcanza.",
+      "explicacion": "Negar un «para todo» da un «existe» con la negación adentro: no «ningún nodo alcanza a dc-01», que es demasiado fuerte y además falso, porque ana lo alcanza. Para mostrar que la negación es verdadera alcanza con un ejemplo, y para el ejemplo hace falta justificar un no: el conjunto {eli} contiene a eli y no tiene salida. También sirve la búsqueda invertida desde dc-01, que deja sin marcar a eli y a pc-viejo. El error más común es justificar con una secuencia que falla, como eli, pc-01, que además sigue una flecha al revés.\n\nCaso propio y ficticio. Que negar un «para todo» da un «existe» con la negación adentro está en P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "En el conjunto de nodos del dominio de prueba, considerá la relación «u alcanza a z», con las definiciones de esta clase. ¿Qué propiedades tiene?",
+      "opciones": [
+        "Es transitiva y simétrica, pero no reflexiva: un nodo no se alcanza a sí mismo salvo que esté en un ciclo, y si u alcanza a z, z alcanza a u",
+        "Es reflexiva y transitiva, pero no simétrica: todo nodo se alcanza por el camino de largo 0, y ana alcanza a ventas pero ventas no alcanza a ana",
+        "Es reflexiva, simétrica y transitiva: el dominio tiene ciclos y en un ciclo todos los nodos se alcanzan entre sí, en los dos sentidos"
+      ],
+      "correcta": 1,
+      "explicacion": "Reflexiva: con la convención de esta clase, todo nodo se alcanza a sí mismo con el camino de largo 0. Transitiva: dos recorridos que se tocan se juntan. No simétrica: ana alcanza a ventas por `ana,ventas` y a ana no le llega ninguna arista. La primera opción usa la convención de los textos que no cuentan el origen, y además afirma la simetría, que falla con ana. La tercera generaliza a partir de los ciclos: dentro de un ciclo sí hay ida y vuelta, pero no todos los nodos están en ciclos. Para refutar una propiedad que habla de todos los pares alcanza con un par.\n\nCaso propio a partir de Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), que solo se enlaza."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En el grafo de una red de prueba, cada flecha u → z quiere decir «desde u se puede abrir una conexión a z». Las reglas son: web → app, app → cola, cola → app, cola → bd, monitor → bd, y la máquina respaldo no tiene reglas. ¿Qué nodos son alcanzables desde web, contando a web? ¿Qué nodos llegan a bd, contando a bd? ¿Termina una búsqueda sin marcas desde web? ¿Y desde monitor? Justificá cada respuesta.",
+      "respuesta_modelo": "Desde web: web, app, cola y bd, 4 nodos; de {web, app, cola, bd} no sale ninguna regla hacia afuera, porque de bd no sale ninguna. Llegan a bd: bd, cola, monitor, app y web, 5 nodos. En el grafo dado, las reglas que terminan en bd salen de cola y de monitor; la que termina en cola sale de app; y las que terminan en app salen de web y de cola. La búsqueda en el grafo invertido sigue esas reglas al revés: bd → cola, bd → monitor, cola → app, app → web; en el invertido no entra ninguna flecha en bd. respaldo no está en ninguna de las dos listas: solo se alcanza a sí mismo. Sin marcas, desde web no termina: entra en el ciclo app, cola, app y lo recorre una y otra vez. Desde monitor sí termina: monitor, bd, y de bd no sale nada.",
+      "explicacion": "Las dos preguntas piden búsquedas en sentidos opuestos: a dónde llega web, en el grafo dado, y quiénes llegan a bd, en el invertido. Las listas no coinciden: monitor llega a bd pero web no llega a monitor. Para la terminación sin marcas importa si desde el origen se llega a un ciclo, no si el grafo tiene uno: desde monitor no se llega al ciclo app, cola, app. El error más común es contestar la segunda pregunta buscando desde bd en el grafo dado, que da solo bd, o pensar que respaldo, por estar solo, no cuenta como nodo; es un nodo al que no llega ningún otro nodo, y que se alcanza a sí mismo por el camino de largo 0.\n\nCaso propio y ficticio."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Dos programas buscan desde el mismo nodo de un grafo dirigido finito. Uno usa una pila y el otro una cola, y los dos marcan cada nodo una sola vez y no siguen aristas hacia nodos marcados. ¿Qué podés afirmar sin correrlos?",
+      "opciones": [
+        "Que marcan los mismos nodos, aunque quizás en otro orden y con otros padres: los dos marcan exactamente los alcanzables desde el origen",
+        "Que marcan los mismos nodos en el mismo orden, porque el orden lo deciden las aristas del grafo y no la estructura que guarda los candidatos",
+        "Que la de cola puede marcar menos nodos, porque avanza por capas y no llega tan lejos como la de pila, que sigue cada rama hasta el final"
+      ],
+      "correcta": 0,
+      "explicacion": "Con pila o con cola, la búsqueda marca un nodo solo si llegó a él por aristas desde el origen, y no termina mientras quede una arista sin mirar desde un nodo marcado: al final, los marcados son exactamente los alcanzables. Lo que puede cambiar es el orden en que se los marca y algunos padres. En el grafo de cuatro nodos de la práctica cambió solo el orden: la pila marcó 1, 3, 4, 2 y la cola 1, 2, 3, 4, con los mismos padres. La segunda opción ignora que la pila saca lo último que entró y la cola lo primero. La tercera confunde el orden con el alcance: la cola llega igual de lejos, por capas.\n\nCaso propio a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5 y §5.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    }
+  ]
+}
