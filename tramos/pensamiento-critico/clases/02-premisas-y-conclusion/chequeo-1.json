@@ -22,10 +22,10 @@
     {
       "id": "c1-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. «El vivero perdió los plantines porque heló.» Todos vieron los plantines quemados, pero una socia duda de que haya sido la helada. ¿Qué afirmación necesita premisas?",
+      "enunciado": "Caso ficticio. «La quinta perdió los duraznos porque heló.» Todos vieron los duraznos quemados, pero una socia duda de que haya sido la helada. ¿Qué afirmación necesita premisas?",
       "opciones": [
-        "Que se perdieron los plantines",
-        "Que los plantines eran valiosos",
+        "Que se perdieron los duraznos",
+        "Que los duraznos eran valiosos",
         "Que la helada causó la pérdida"
       ],
       "correcta": 2,

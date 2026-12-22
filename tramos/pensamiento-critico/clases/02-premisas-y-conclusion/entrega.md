@@ -1,6 +1,6 @@
 # Tu reconstrucción
 
-## El ascensor, otra vez
+## El portón, otra vez
 
 Copiá tu respuesta a la pregunta previa. Al lado, escribí la ficha: conclusión, premisas explícitas e implícita, con sus flechas.
 

@@ -6,11 +6,11 @@ Vas a leer unas pocas líneas del [apéndice D de *Site Reliability Engineering*
 
 La historia: un buscador de palabras en las obras de Shakespeare deja de funcionar durante 66 minutos el día en que aparece un soneto desconocido.
 
-| En el texto | Qué quiere decir acá |
+| Término | Qué quiere decir acá |
 |---|---|
-| *cascading failure* | Falla en cascada: cae una parte, las demás reciben su trabajo y van cayendo también. |
+| *cascading failure* | Cae una parte, las demás reciben su trabajo y van cayendo también. |
 | *load* | Carga: cuánto trabajo recibe el sistema en un momento. |
-| *resource leak* | Fuga de recursos: el programa toma algo limitado de la máquina y no lo devuelve. |
+| *resource leak* | El programa toma algo limitado de la máquina y no lo devuelve. Se le dice también *leak*. |
 | *corpus* | El conjunto de textos en los que busca. |
 | *task failures* | Caídas de cada copia del programa que atiende búsquedas. |
 
@@ -76,4 +76,4 @@ Entregá la ficha completa, las flechas y la premisa implícita que revisarías 
 
 Antes de abrir la solución, anotá en qué renglón de los dos casos tenés menos confianza. Después compará y marcá la primera diferencia. Tu redacción puede ser otra: lo que importa es qué sostiene a qué.
 
-> **Fuente:** el caso de los puntos 1 a 4 es el apéndice D de [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), de Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.), © 2017 Google, Inc., [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Se enlaza y se cuenta con palabras propias; no se copia ni se traduce. La idea de falla en cascada sigue al [capítulo 22](https://sre.google/sre-book/addressing-cascading-failures/) del mismo libro. El caso del vivero es propio.
+> **Fuente:** el caso de los puntos 1 a 4 es el apéndice D de [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), de Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.), © 2017 Google, Inc., [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Se enlaza y se cuenta con palabras propias; no se copia ni se traduce. La idea de *cascading failure* sigue al [capítulo 22](https://sre.google/sre-book/addressing-cascading-failures/) del mismo libro. El caso del vivero es propio.

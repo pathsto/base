@@ -1,5 +1,5 @@
 ---
-original: 1ddfb44f2395
+original: b75fa610f120
 ---
 **Help allowed:** no help. For vocabulary you can use a dictionary and the glossary below. Work on paper and keep every attempt, including the ones you correct.
 
@@ -9,11 +9,11 @@ You're going to read a few lines of [appendix D of *Site Reliability Engineering
 
 The story: a service that searches for words in Shakespeare's works stops working for 66 minutes on the day an unknown sonnet turns up.
 
-| In the text | What it means here |
+| Term | What it means here |
 |---|---|
 | *cascading failure* | One part goes down, the others get its work, and they start going down too. |
 | *load* | How much work the system receives at a given moment. |
-| *resource leak* | The program takes something limited from the machine and doesn't give it back. |
+| *resource leak* | The program takes something limited from the machine and doesn't give it back. Also just called a *leak*. |
 | *corpus* | The set of texts it searches in. |
 | *task failures* | Crashes of individual copies of the program that handles searches. |
 

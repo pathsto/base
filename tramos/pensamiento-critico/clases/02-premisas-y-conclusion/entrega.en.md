@@ -1,9 +1,9 @@
 ---
-original: 9d21ed40201a
+original: 1b4bce260ea3
 ---
 # Your reconstruction
 
-## The elevator, again
+## The gate, again
 
 Copy your answer to the opening question. Next to it, write the card: conclusion, explicit premises and implicit premise, with their arrows.
 

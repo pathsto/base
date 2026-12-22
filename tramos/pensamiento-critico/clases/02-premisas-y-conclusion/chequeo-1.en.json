@@ -1,5 +1,5 @@
 {
-  "original": "71479ae22de7",
+  "original": "6b58ed0050d0",
   "preguntas": {
     "c1-1": {
       "enunciado": "A fictional case. “Don't leave the bikes in the hallway: the inspection is tomorrow and there's a fine for every blocked exit.” What is the conclusion, written as a claim?",
@@ -16,10 +16,10 @@
       "explicacion": "The question isn't waiting for an answer: it claims that painting now makes no sense. If you leave it as a question, nobody can say whether it's true or whether it follows from the premise. Here “when” introduces the reason, like “since.”"
     },
     "c1-3": {
-      "enunciado": "A fictional case. “The nursery lost its seedlings because of the frost.” Everyone saw the burnt seedlings, but one partner doubts it was the frost. Which claim needs premises?",
+      "enunciado": "A fictional case. “The orchard lost its peaches because of the frost.” Everyone saw the burnt peaches, but one partner doubts it was the frost. Which claim needs premises?",
       "opciones": [
-        "That the seedlings were lost",
-        "That the seedlings were valuable",
+        "That the peaches were lost",
+        "That the peaches were valuable",
         "That the frost caused the loss"
       ],
       "explicacion": "The loss is already accepted. What's in doubt is the cause, and that is what needs support, for example from that night's temperature. The most common mistake is to take whatever comes before “because” as the conclusion without asking whether anyone disputes it."

@@ -16,16 +16,16 @@ Si pusiste «el buscador se cayó» como conclusión, tomaste el hecho que se ex
 | P2 | El soneto nuevo tenía una palabra que no aparecía en ninguna obra anterior. | 2 |
 | P3 | Esa era la palabra que la gente buscaba. | 2 |
 | P4 | La carga fue excepcionalmente alta. | 1 |
-| P5 | En condiciones normales, las caídas por esa fuga son tan pocas que no se notan. | 3 |
-| CI [implícita] | Ese día, muchísimas búsquedas activaron la fuga. | |
-| C | La caída en cascada se debió a la combinación de la carga excepcional y la fuga. | 1 |
+| P5 | En condiciones normales, las caídas por ese leak son tan pocas que no se notan. | 3 |
+| CI [implícita] | Ese día, muchísimas búsquedas activaron el leak. | |
+| C | El cascading failure se debió a la combinación de la carga excepcional y el leak. | 1 |
 
 - P1 + P2 + P3 + P4 → CI
 - CI + P4 + P5 → C
 
 La oración 1 trae la conclusión y dos premisas. Por eso no alcanza con decir «la primera es la conclusión y las otras dos son las premisas».
 
-P5 muestra que la fuga sola, un día cualquiera, no tira el servicio. Es la mitad de lo que hace falta para hablar de combinación.
+P5 muestra que el leak solo, un día cualquiera, no tira el servicio. Es la mitad de lo que hace falta para hablar de combinación.
 
 Si no escribiste la conclusión intermedia, tu ficha puede estar bien igual. Fijate si explicaste cómo se pasa de «una palabra rara» a «muchas fallas».
 
@@ -33,12 +33,12 @@ Si no escribiste la conclusión intermedia, tu ficha puede estar bien igual. Fij
 
 | Candidata | Si fuera falsa… | Decisión |
 |---|---|---|
-| Cuando la gente empezó a buscar, el soneto todavía no estaba en el corpus. | La palabra se habría encontrado, y esas búsquedas no habrían activado la fuga. Se cae la primera flecha. | Va. |
-| Sin la fuga, el servicio habría aguantado esa carga. | La carga sola habría alcanzado para tirarlo, y no haría falta hablar de combinación. Se cae la segunda flecha. | Va. |
+| Cuando la gente empezó a buscar, el soneto todavía no estaba en el corpus. | La palabra se habría encontrado, y esas búsquedas no habrían activado el leak. Se cae la primera flecha. | Va. |
+| Sin el leak, el servicio habría aguantado esa carga. | La carga sola habría alcanzado para tirarlo, y no haría falta hablar de combinación. Se cae la segunda flecha. | Va. |
 | Cualquier palabra nueva tira abajo cualquier buscador. | El argumento sigue en pie: habla de este buscador y de ese día. | No va, dice de más. |
 | El buscador se usa en varios países. | Nada cambia. | No va. |
 
-La segunda parece la más débil. P5 habla de la fuga sin carga excepcional, pero las tres oraciones no dicen nada de la carga sin fuga. Elegir otra también vale si mostrás qué flecha se cae y qué parte del texto falta.
+La segunda parece la más débil. P5 habla del leak sin carga excepcional, pero las tres oraciones no dicen nada de la carga sin leak. Elegir otra también vale si mostrás qué flecha se cae y qué parte del texto falta.
 
 Que sea débil no la vuelve falsa. Dice qué habría que comprobar.
 
@@ -46,10 +46,10 @@ Que sea débil no la vuelve falsa. Dice qué habría que comprobar.
 
 | Renglón | Línea | Qué no demuestra |
 |---|---|---|
-| P1, la fuga | 15:18. Encuentran en los registros que se agotó un recurso y confirman en el código que la fuga existe si se busca una palabra que no está. | Que la fuga sola alcance para tirar el servicio. |
-| P4, la carga | 14:53. El tráfico aumenta 88 veces. | Que el servicio hubiera aguantado sin la fuga. |
+| P1, el leak | 15:18. Encuentran en los logs que se agotó un recurso y confirman en el código que el leak existe si se busca una palabra que no está. | Que el leak solo alcance para tirar el servicio. |
+| P4, la carga | 14:53. El tráfico aumenta 88 veces. | Que el servicio hubiera aguantado sin el leak. |
 | Implícita, el soneto no estaba cargado | 14:53. La misma línea aclara que todavía no lo tenían. A las 15:10 lo suman y empiezan a armar el índice nuevo. | Que todas las búsquedas fueran de esa palabra. |
-| Implícita, sin la fuga habría aguantado | No consta. A las 15:36 ya está el índice nuevo en todos lados, pero en esos minutos también cambian el reparto del tráfico y la cantidad de copias. | Cuál de los cambios ayudó, ni cuánto. |
+| Implícita, sin el leak habría aguantado | No consta. A las 15:36 ya está el índice nuevo en todos lados, pero en esos minutos también cambian el reparto del tráfico y la cantidad de instancias. | Cuál de los cambios ayudó, ni cuánto. |
 
 ## 5. El vivero
 
@@ -76,14 +76,14 @@ Que sea débil no la vuelve falsa. Dice qué habría que comprobar.
 
 También vale una implícita en la segunda flecha: regar a esa hora no trae un costo que se coma el ahorro.
 
-## Volvé al ascensor de la pregunta previa
+## Volvé al portón de la pregunta previa
 
-- P1. El ascensor se trabó dos veces esta semana.
-- P2. Las dos veces había saltado la tensión en la cuadra.
-- P3 [implícita]. Lo que falla cuando salta la tensión es el tablero.
-- C. Conviene cambiar el tablero.
+- P1. El portón se trabó dos veces esta semana.
+- P2. Las dos veces había llovido.
+- P3 [implícita]. Lo que falla con la lluvia es el sensor.
+- C. Conviene cambiar el sensor.
 - P1 + P2 + P3 → C
 
-Si lo que falla es el motor, P1 y P2 siguen siendo ciertas y dejan de apoyar el cambio de tablero. También sirve «un tablero nuevo aguantaría esos saltos».
+Si lo que falla es el motor, P1 y P2 siguen siendo ciertas y dejan de apoyar el cambio de sensor. También sirve «un sensor nuevo aguantaría la lluvia».
 
 > **Fuente:** resolución propia. Los puntos 1 a 4 parafrasean el apéndice D, ficticio, de [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), de Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). Las premisas implícitas y las flechas son una lectura nuestra; el libro no las trae.

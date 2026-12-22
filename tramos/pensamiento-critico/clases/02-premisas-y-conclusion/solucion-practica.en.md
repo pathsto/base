@@ -1,5 +1,5 @@
 ---
-original: 58c5f854a5a5
+original: 1f020ac37e20
 ---
 # A reference reconstruction
 
@@ -52,7 +52,7 @@ Being weak doesn't make it false. It tells you what would need checking.
 | P1, the leak | 15:18. They find in the logs that a resource ran out and confirm in the code that the leak exists when someone searches for a word that isn't there. | That the leak alone is enough to bring the service down. |
 | P4, the load | 14:53. Traffic increases 88 times. | That the service would have coped without the leak. |
 | Implicit, the sonnet wasn't loaded | 14:53. The same entry notes that they didn't have it yet. At 15:10 they add it and start building the new index. | That every search was for that word. |
-| Implicit, it would have coped without the leak | Not recorded. By 15:36 the new index is everywhere, but in those minutes they also change how traffic is distributed and the number of copies. | Which of the changes helped, or how much. |
+| Implicit, it would have coped without the leak | Not recorded. By 15:36 the new index is everywhere, but in those minutes they also change how traffic is distributed and the number of instances. | Which of the changes helped, or how much. |
 
 ## 5. The nursery
 
@@ -79,14 +79,14 @@ Being weak doesn't make it false. It tells you what would need checking.
 
 An implicit premise in the second arrow works too: watering at that hour doesn't bring a cost that eats up the savings.
 
-## Go back to the elevator from the opening question
+## Go back to the gate from the opening question
 
-- P1. The elevator got stuck twice this week.
-- P2. Both times there had been a power surge on the block.
-- P3 [implicit]. What fails when there's a surge is the control panel.
-- C. It makes sense to replace the control panel.
+- P1. The gate got stuck twice this week.
+- P2. Both times it had rained.
+- P3 [implicit]. What fails in the rain is the sensor.
+- C. It makes sense to replace the sensor.
 - P1 + P2 + P3 → C
 
-If what fails is the motor, P1 and P2 are still true and stop supporting the replacement of the panel. “A new panel would withstand those surges” works too.
+If what fails is the motor, P1 and P2 are still true and stop supporting the replacement of the sensor. “A new sensor would withstand the rain” works too.
 
 > **Source:** our own solution. Parts 1 to 4 paraphrase the fictional appendix D of [*Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), by Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). The implicit premises and the arrows are our reading; the book doesn't include them.

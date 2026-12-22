@@ -53,9 +53,9 @@
     {
       "id": "previa",
       "tipo": "pregunta_previa",
-      "titulo": "El ascensor trabado · 10 min",
+      "titulo": "El portón trabado · 10 min",
       "sin_ia": true,
-      "texto": "Caso ficticio. En el grupo del edificio alguien escribe: «Pidan que cambien el tablero del ascensor. Se trabó dos veces esta semana, y las dos veces había saltado la tensión en la cuadra.» Sin buscar nada, contestá: ¿de qué quiere convencer?, ¿qué razones da?, ¿qué tendría que ser cierto, aunque no lo diga, para que esas razones sirvan? Guardá tu respuesta: la vas a revisar al final."
+      "texto": "Caso ficticio. En el grupo del edificio alguien escribe: «Pidan que cambien el sensor del portón del garaje. Se trabó dos veces esta semana, y las dos veces había llovido.» Sin buscar nada, contestá: ¿de qué quiere convencer?, ¿qué razones da?, ¿qué tendría que ser cierto, aunque no lo diga, para que esas razones sirvan? Guardá tu respuesta: la vas a revisar al final."
     },
     {
       "id": "repaso",
