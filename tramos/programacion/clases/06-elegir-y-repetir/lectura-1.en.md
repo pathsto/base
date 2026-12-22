@@ -1,5 +1,5 @@
 ---
-original: 45128110c08c
+original: a13daaeba3d2
 ---
 # One question, two ways out
 
@@ -40,7 +40,7 @@ The sheet works for both boards. On each trip **only one** of the two parts is c
 
 ## The same plan, drawn
 
-In a **flowchart**, the oval marks the start or the end, the rectangle an instruction and the diamond a question. Two arrows leave the diamond, one for each answer.
+In a **flowchart**, the oval marks the start or the end, the rectangle an instruction and the diamond a question. Two arrows leave the diamond, one for each answer. The numbers are those of the lines on the sheet: line 3, “Otherwise:”, has no box because it is the no arrow.
 
 ```mermaid
 flowchart TD
