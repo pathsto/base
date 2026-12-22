@@ -1,0 +1,24 @@
+{
+  "original": "544d80a09d72",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. The row is 3, 5, 8, 12 and the new card is the 7. With the sorting sheet, how many comparisons does that card make?",
+      "opciones": [
+        "2",
+        "3",
+        "4"
+      ],
+      "explicacion": "Three: with the 12, with the 8 and with the 5. The first two are greater and the finger goes past them. The 5 is not greater and stops it. Two counts the moves of the finger and forgets the comparison that stops it. Four would mean going on to the 3, which no longer needs looking at: it is to the left of the 5 in a sorted row."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The deck is 4, 7, 9, 1. After the third round someone says: “The row is sorted, so these three cards are already in their final place. Only the last one is left to fit in.” Use the invariant to say which part is true and which is not. Then complete the three reasons you left on paper during the reading.",
+      "respuesta_modelo": "It is true that 4, 7, 9 is sorted. It is not true that this is their final place: the 1 comes in and all three move along. The reasons: it holds at the start because the empty row is sorted and no card has left the deck; it is kept because the cards to the right of the finger are greater than the new one and those on the left, if any, are less than or equal to it; when the deck is empty, the row has all the cards and is sorted.",
+      "explicacion": "It is true that 4, 7, 9 is sorted. It is not true that this is their final place: the 1 comes in and all three move along. The reasons: it holds at the start because the empty row is sorted and no card has left the deck; it is kept because the cards to the right of the finger are greater than the new one and those on the left, if any, are less than or equal to it; when the deck is empty, the row has all the cards and is sorted. The invariant is about the cards that have left the deck. It says nothing about the ones still to come. In the inner repetition, the cards to the left of the finger go down: each time the finger goes past one, there is one fewer, and there cannot be fewer than zero."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Another sheet for the same request says:\n\n```\n1  While there are cards in the deck:\n2      Take the first card from the deck: it is the new one\n3      If the row is empty or the last card in the row is not greater than the new one:\n4          Put the new one at the end of the row\n5      Otherwise:\n6          Leave the new one in a separate pile\n7  End\n```\n\nWhoever wrote it says: “The deck goes down by one card and the row is sorted in every round. So it does the job.” Test it with the deck 3, 8, 5, 9 and answer.",
+      "respuesta_modelo": "It does not do the job. The row ends as 3, 8, 9 and the 5 is in the separate pile. Both things they say are true: it ends and the row is sorted. The other part of the invariant is missing, that the row has all the cards that left the deck.",
+      "explicacion": "It does not do the job. The row ends as 3, 8, 9 and the 5 is in the separate pile. Both things they say are true: it ends and the row is sorted. The other part of the invariant is missing, that the row has all the cards that left the deck. It breaks in the third round, when the 5 goes to the pile. An empty row is sorted too: that half alone can be met without doing the work. When you review a procedure, also ask whether anything was lost or added.\n\nSources for this block · Adapted from Wikipedia contributors, [Ordenamiento por inserción](https://es.wikipedia.org/w/index.php?title=Ordenamiento_por_inserci%C3%B3n&oldid=172584751), in Spanish, and [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and questions."
+    }
+  }
+}

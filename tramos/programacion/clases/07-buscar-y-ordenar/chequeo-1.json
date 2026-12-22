@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. La fila tapada es 7, 2, 7, 9, 4. Se sigue la hoja de buscar para la 7. ¿Cuántas comparaciones hace hasta Fin?",
+      "tipo": "opcion",
+      "opciones": [
+        "1",
+        "3",
+        "5"
+      ],
+      "correcta": 0,
+      "explicacion": "Una. La primera carta es igual a la buscada: escribe el lugar 1 y termina en la línea 5. Tres sale de seguir hasta la otra 7 y cinco, de destapar todo. La hoja promete un lugar donde está la carta. No promete decir cuántas veces está."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. A la hoja de buscar le agregaron un atajo: «Si la carta destapada es mayor que la buscada, escribí “no está” y Fin». Lo probaron buscando la 6 en la fila 2, 5, 8, 12. Contestó bien y destapó tres cartas en lugar de cuatro. ¿Firmarías el atajo para cualquier fila? Mostrá una prueba y decí cuándo sí lo firmarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No para cualquier fila. En 9, 4, 6, buscando la 4, destapa la 9 y escribe «no está», pero la 4 está en el lugar 2. Lo firmaría si la fila está ordenada de menor a mayor: ahí todas las que siguen son iguales o mayores que la que frenó.",
+      "explicacion": "No para cualquier fila. En 9, 4, 6, buscando la 4, destapa la 9 y escribe «no está», pero la 4 está en el lugar 2. Lo firmaría si la fila está ordenada de menor a mayor: ahí todas las que siguen son iguales o mayores que la que frenó. Cualquier fila desordenada con la buscada detrás de una mayor sirve como prueba. Al frenar, sigue siendo cierto que la buscada no está entre las destapadas. De las tapadas no se sabe nada, salvo que haya otra razón, y el orden es esa razón. La fila de la prueba estaba ordenada y por eso no mostró el problema."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Hay seis cartas tapadas y una de ellas es la 5. Otra hoja dice: «Mientras no hayas visto la 5: elegí cualquier carta, mirala y volvé a dejarla tapada en su lugar. Fin». No dice cómo elegir ni pide anotar cuáles se miraron. ¿Qué podés asegurar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Termina en seis vueltas como máximo",
+        "No puede terminar",
+        "Puede terminar, pero la hoja no fija un máximo de vueltas"
+      ],
+      "correcta": 2,
+      "explicacion": "Puede terminar, pero la hoja no fija un máximo. Si eligen la 5 en la primera vuelta, termina. Si vuelven a elegir una ya mirada, nada disminuyó: siguen siendo seis tapadas. El máximo de seis vale en la hoja de la lectura, porque ahí cada vuelta deja una carta menos por mirar.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Algoritmo de búsqueda](https://es.wikipedia.org/w/index.php?title=Algoritmo_de_b%C3%BAsqueda&oldid=168530372), «Búsqueda secuencial». [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Casos y preguntas propios."
+    }
+  ]
+}

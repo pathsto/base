@@ -1,0 +1,20 @@
+{
+  "original": "828dbc63824d",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. The five-by-five track is clear. A cart starts on D2 facing left with the sheet “While you can go forward: forward. Turn left. End.”, with the turn not indented. Someone reported: “It answered the question three times.” Would you sign it? Say also how the cart is left.",
+      "respuesta_modelo": "I would not sign it. It answers four times: yes on D2, C2 and B2, and no on A2. It is left on A2 facing down.",
+      "explicacion": "I would not sign it. It answers four times: yes on D2, C2 and B2, and no on A2. It is left on A2 facing down. Three is the number of forward moves. The answer that opens the way out is missing, and it is given too. In this class you will count comparisons and the same thing happens: the last one, the one that stops you, counts."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The track is clear. A cart starts on C3 facing up with this sheet:\n\n```\n1  Repeat 5 times:\n2      Turn right\n3  Forward\n4  End\n```\n\nThe record shows line 1 twice, on C3 and facing up: before the first round and after the fourth. Someone wrote: “Repeated situation, it never ends.” What would you answer?",
+      "respuesta_modelo": "That it ends. It is not the same situation: the first time there were five rounds left and the second time, one. It turns once more, faces right, goes forward to D3 and reaches the end.",
+      "explicacion": "That it ends. It is not the same situation: the first time there were five rounds left and the second time, one. It turns once more, faces right, goes forward to D3 and reaches the end. Repeating line, square and point is enough when the sheet does not use “Repeat”. If it does, the same number of rounds must be left too, because what follows depends on that number. A situation repeats only if everything that affects the rest of the trip matches."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A bakery puts orders together with bags of 4 and 5 rolls. A sign promises: “We prepare any whole number from 12 up.” As proof it shows 12 = 4 + 4 + 4, 13 = 4 + 4 + 5 and 14 = 4 + 5 + 5, and adds: “From there on, we add a bag of 4.” Is the promise true? Is the proof complete?",
+      "respuesta_modelo": "The promise is true and the proof is incomplete. Adding 4 to 12, 13 and 14 gives 16, 17 and 18, but nobody showed 15. What is missing is 15 = 5 + 5 + 5. With four numbers in a row, adding 4 gives the next four, with no gaps.",
+      "explicacion": "The promise is true and the proof is incomplete. Adding 4 to 12, 13 and 14 gives 16, 17 and 18, but nobody showed 15. What is missing is 15 = 5 + 5 + 5. With four numbers in a row, adding 4 gives the next four, with no gaps. A reason that goes from one case to the next needs a start that is enough for that step. If the step is 4, you need four starts in a row. Our own case."
+    }
+  }
+}

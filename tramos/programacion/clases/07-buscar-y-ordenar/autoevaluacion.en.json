@@ -1,0 +1,33 @@
+{
+  "original": "6fb1f054c1c1",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Using the sheet of this class, a person sorted a box of 50 cards, all different, that came in reverse order. It took them 20 minutes. Tomorrow they get a box of 100, also in reverse order. Assume that the time depends only on the number of comparisons. Which estimate is closest?",
+      "opciones": [
+        "40 minutes",
+        "60 minutes",
+        "80 minutes"
+      ],
+      "explicacion": "80 minutes. With 50 there are 0 + 1 + … + 49 = 1225 comparisons and with 100, 0 + 1 + … + 99 = 4950: a little more than four times. Forty assumes that doubling the cards doubles the work. Sixty recognizes that the second half costs more, but falls short: each of those 50 cards is compared with the first 50 and also with those of its own half that are already in. The estimate holds for reversed boxes. With a box that is already sorted it would be 49 and 99."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A 7 is written on a piece of paper. The sheet says: “While the number is not 0: subtract 2 and write the result in its place. End.” Negative numbers can be written. How does the trip end?",
+      "opciones": [
+        "It reaches End with the number 1",
+        "It never ends",
+        "It reaches End with the number 0"
+      ],
+      "explicacion": "It never ends. It goes through 7, 5, 3, 1, −1, −3… and is never 0, so the answer is always yes. The number goes down in every round, but it can go down forever. To guarantee an ending you need both things: that it always goes down and that it has a floor. The cards in a deck have one, because there cannot be fewer than zero. Here no situation repeats either, because each number is new: the proof is that no odd number reaches 0 by subtracting 2. Our own case."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A front desk sorts envelopes by number with this sheet:\n\n```\n1  While there are envelopes in the pile:\n2      Take the first one from the pile: it is the new one\n3      If the row is empty or the last one in the row is not greater than the new one:\n4          Put the new one at the end\n5      Otherwise:\n6          Put the new one just before the last one\n7  End\n```\n\nIt was tested with the piles 1, 2, 3; 2, 1, 3 and 4, 4, 9. All three times the row ended up sorted. The report says: “Three tests, repeated numbers included: it is proved that it sorts any pile.” Give your verdict: a test that decides it, which part of the invariant breaks and which parts do not, and the correction.",
+      "respuesta_modelo": "I reject it. With 3, 2, 1 the row goes through 3; then 2, 3; and ends as 2, 1, 3, unsorted. “The row is sorted” breaks. “It has all the envelopes that left the pile” does not break, and the sheet ends because the pile goes down by one. Correction: keep comparing towards the left while there is a greater envelope, and put the new one down only there.",
+      "explicacion": "I reject it. With 3, 2, 1 the row goes through 3; then 2, 3; and ends as 2, 1, 3, unsorted. “The row is sorted” breaks. “It has all the envelopes that left the pile” does not break, and the sheet ends because the pile goes down by one. Correction: keep comparing towards the left while there is a greater envelope, and put the new one down only there. Any pile in which an envelope has to go past two or more works as a test. In the three tests, none had to go past more than one. Three successes say nothing about every pile: for that you need a reason that holds in each round, and here the round asks once where it had to ask again."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A weather station wrote down these temperatures: 12, 30, 7, 30, 18. A sheet looks for the highest one:\n\n```\n1  Write down the first number on the list\n2  While there are unread numbers:\n3      Read the next one\n4      If it is greater than the one written down:\n5          Cross out the one written down and write this one\n6  End\n```\n\nWrite a sentence that holds every time line 2 is about to be read, what decreases, and how many comparisons it makes with this list. How many would it make with ten temperatures? What happens with an empty list?",
+      "respuesta_modelo": "Sentence: “the number written down is the greatest of those read”. The unread numbers decrease, one at a time. It makes four comparisons and ends with 30. With ten temperatures it makes nine, whatever order they are in. With an empty list it is cut short on line 1: there is no first number.",
+      "explicacion": "Sentence: “the number written down is the greatest of those read”. The unread numbers decrease, one at a time. It makes four comparisons and ends with 30. With ten temperatures it makes nine, whatever order they are in. With an empty list it is cut short on line 1: there is no first number. At the start it holds because only one number was read and it is the one written down. Each round keeps it: if the new one is greater, it replaces it; if not, the one written down is still the greatest. The second 30 is not greater than the first and changes nothing. From five to ten numbers you go from four to nine comparisons: one more than double. The search sheet coped with the empty row because it asked before taking a card. This one takes first and asks later.\n\nSources for this block · Adapted from Wikipedia contributors, [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275) and [Loop invariant](https://en.wikipedia.org/w/index.php?title=Loop_invariant&oldid=1374771716), “Informal example”. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and questions."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "original": "1a85410310ae",
+  "original": "4b0e107e9ff4",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -44,6 +44,34 @@
     "parsons": {
       "titulo": "Parsons Programming Puzzles",
       "por_que": "Link only. At the start of the README distinguish ordering lines from choosing indentation. MIT for code."
+    },
+    "busqueda": {
+      "titulo": "Search algorithm (in Spanish)",
+      "por_que": "“Búsqueda secuencial” explains when you can claim that an element is there and when that it is not. Closest English edition: https://en.wikipedia.org/wiki/Linear_search"
+    },
+    "busqueda-lineal": {
+      "titulo": "Linear search (in Spanish)",
+      "por_que": "“En una lista ordenada” shows when you can stop early and “Análisis” counts the comparisons. English edition: https://en.wikipedia.org/wiki/Linear_search"
+    },
+    "ordenar-insercion": {
+      "titulo": "Insertion sort (in Spanish)",
+      "por_que": "The introduction describes the procedure with a deck of cards. English edition: https://en.wikipedia.org/wiki/Insertion_sort"
+    },
+    "insertion-sort": {
+      "titulo": "Insertion sort",
+      "por_que": "It says which part is sorted after each round and tells the best case from the worst."
+    },
+    "invariante-bucle": {
+      "titulo": "Loop invariant",
+      "por_que": "The introduction says at which moments an invariant holds, and the example finds the maximum of a list."
+    },
+    "variante-bucle": {
+      "titulo": "Loop variant",
+      "por_que": "The first paragraph explains why a decreasing quantity guarantees that a repetition ends."
+    },
+    "busqueda-binaria": {
+      "titulo": "Binary search (in Spanish)",
+      "por_que": "It shows what a sorted row lets you rule out with each comparison. English edition: https://en.wikipedia.org/wiki/Binary_search"
     },
     "python": {
       "titulo": "The Python Tutorial (3.14)",

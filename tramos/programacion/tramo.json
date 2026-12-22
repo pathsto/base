@@ -66,7 +66,8 @@
     {
       "numero": 7,
       "titulo": "Buscar y ordenar cartas",
-      "practica": "Buscar en un mazo y ordenarlo por inserción. Marcar qué queda ordenado tras cada paso (invariante) y qué disminuye hasta terminar. Repasar complejidad con Lógica: contar las comparaciones al duplicar el mazo."
+      "practica": "Buscar en un mazo y ordenarlo por inserción. Marcar qué queda ordenado tras cada paso (invariante) y qué disminuye hasta terminar. Repasar complejidad con Lógica: contar las comparaciones al duplicar el mazo.",
+      "carpeta": "07-buscar-y-ordenar"
     },
     {
       "numero": 8,

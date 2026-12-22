@@ -1,0 +1,160 @@
+{
+  "id": "programacion/07",
+  "titulo": "Buscar y ordenar cartas",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 6 de Programación, seguí una hoja en pseudocódigo con «Si» y «Mientras», anotá cada respuesta y reconocé si el viaje cumple, termina sin cumplir, se corta o no termina.",
+    "De la clase 4 de Programación, distinguí varias pruebas que salieron bien de una razón que vale para todos los casos."
+  ],
+  "entender": [
+    "Qué frase sigue siendo cierta en cada vuelta y por qué permite confiar en el resultado.",
+    "Por qué una cantidad que baja en cada vuelta y tiene un piso asegura que una hoja termina.",
+    "Por qué duplicar un mazo puede duplicar las comparaciones o hacerlas crecer mucho más."
+  ],
+  "construir": {
+    "que": "Dos hojas en pseudocódigo, una para buscar una carta y otra para ordenar un mazo por inserción, con su invariante, lo que disminuye y la cuenta de comparaciones.",
+    "comprobar": "Ejecutalas con papelitos sobre un mazo vacío, uno de una carta y uno con repetidas. Con ocho cartas al revés, la hoja de ordenar hace 28 comparaciones. Una hoja que deja aparte las cartas que no encajan muestra una fila ordenada y pierde cartas."
+  },
+  "objetivos": [
+    "Ejecutar a mano una búsqueda y un ordenamiento por inserción, también con mazo vacío, de una carta y con repetidas.",
+    "Escribir el invariante de una repetición y defenderlo al empezar, en cada vuelta y al salir.",
+    "Señalar qué cantidad disminuye hasta terminar y rechazar una que no baja siempre.",
+    "Contar comparaciones y explicar qué pasa al duplicar el mazo, según cómo venga."
+  ],
+  "requiere": [
+    "programacion/06"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "busqueda",
+      "grupo": "base",
+      "para_que": "Después de la final, leé el primer párrafo de «Búsqueda secuencial» y buscá la frase que dice cuándo se puede asegurar que algo no está."
+    },
+    {
+      "ref": "ordenar-insercion",
+      "grupo": "base",
+      "para_que": "Después de la final, compará la introducción con tu hoja: ¿dónde se detiene cada una cuando encuentra una carta igual?"
+    },
+    {
+      "ref": "insertion-sort",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, buscá en «Best, worst, and average cases» el mazo ya ordenado y el mazo al revés, y comparalos con tu tabla."
+    },
+    {
+      "ref": "busqueda-lineal",
+      "grupo": "base",
+      "para_que": "Después de la final, compará «En una lista ordenada» con tu tercera hoja de buscar."
+    },
+    {
+      "ref": "invariante-bucle",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, leé la introducción y marcá en qué momentos tiene que valer un invariante. No hace falta seguir el código."
+    },
+    {
+      "ref": "variante-bucle",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, leé el primer párrafo y buscá qué asegura la cantidad que disminuye. Lo demás usa matemática que no hace falta acá."
+    },
+    {
+      "ref": "busqueda-binaria",
+      "grupo": "profundizar",
+      "para_que": "Después de la clase, leé la introducción. ¿Qué gana esta búsqueda con una fila ordenada y qué cantidad disminuye en cada paso?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Diez cartas mezcladas (5 min)",
+      "texto": "Caso ficticio. Diez cartas con números están mezcladas en un mazo tapado. Alguien que obedece al pie de la letra tiene que dejarlas en fila, de menor a mayor. Puede mirar las cartas, pero para decidir solo puede comparar dos por vez. Escribí con tus palabras una hoja de órdenes para esa persona. Después anotá cómo sabría que terminó, si con veinte cartas haría el doble de comparaciones, menos o más, y qué prueba te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Tres firmas pendientes (5 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "¿Cuándo le creés a quien dice «no está»? (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué te permite decir «no está» (7 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Buscar y poder firmar (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Ordenar una carta por vez (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué promete la fila (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Y si el mazo es el doble? (7 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuentas que crecen (4 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cartas sobre la mesa (175 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas de una mesa de cartas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El procedimiento que defendés (30 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
