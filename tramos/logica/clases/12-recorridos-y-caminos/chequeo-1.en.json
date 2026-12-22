@@ -1,0 +1,28 @@
+{
+  "original": "0d89eaf23f0a",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the MIT OpenCourseWare video, the walk in the example starts at the black vertex and goes on through red, blue, yellow, red and blue again. With the video's rule, what length does it have, and why?",
+      "opciones": [
+        "6, because the length of a walk is the number of vertices it goes through, counting each visit to a vertex",
+        "5, because the length counts the edges the walk follows, and six consecutive vertices give five edges",
+        "3, because repeated vertices don't count and the length is the number of different vertices minus one"
+      ],
+      "explicacion": "The video says the length of a walk isn't how many vertices you went through but how many edges. The example goes through six vertices, counting the repeats, and between six consecutive vertices there are five steps: length 5. The first option counts vertices, which is exactly what the video rules out; that difference of one is easy to forget. The third mixes up two things: a walk can repeat vertices, and each time it comes back to one it follows one more edge, which also counts. To avoid mistakes, count the arrows, not the dots.\n\nWhat the MIT OpenCourseWare video shows, which is only linked, with our own count and options."
+    },
+    "c1-2": {
+      "enunciado": "In the graph of the test domain, what is the sequence bruno, soporte, pc-02, diego?",
+      "opciones": [
+        "A path of length 4: it goes through four nodes and doesn't repeat any",
+        "It isn't a walk: pc-02 → diego is backwards, because diego opened the session",
+        "A path of length 3: all three steps are in aristas.csv and it doesn't repeat nodes"
+      ],
+      "explicacion": "The three steps are rows of aristas.csv in that order: bruno,soporte,miembro_de; soporte,pc-02,admin_de; and pc-02,diego,sesion_de. Three edges, length 3, and no repeated node: it's a path. The first option counts nodes, not edges. The second reads the session by the order of the sentence again: whoever controls pc-02 can pull diego's credentials, so the edge goes from pc-02 to diego, in the direction the sequence follows it. Before saying that a step is backwards, look for the row in the file.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c1-3": {
+      "enunciado": "Write, in the graph of the test domain, a walk from ana to soporte that is a path and another walk from ana to soporte that isn't. Give the length of each.",
+      "respuesta_modelo": "Path: ana, ventas, pc-01, bruno, soporte, of length 4. Walk that isn't a path: ana, ventas, pc-01, bruno, ventas, pc-01, bruno, soporte, of length 7; it goes through ventas, pc-01 and bruno twice.",
+      "explicacion": "To reach soporte from ana you have to go through bruno: soporte only receives edges from bruno and carla, and you can't reach carla without going through soporte first. The path follows ana → ventas → pc-01 → bruno → soporte, four rows of aristas.csv. For it not to be a path, one detour is enough: from bruno you can go back to ventas, and from there to pc-01 and bruno again. Each detour adds 3 to the length. The most common mistake is counting nodes, which gives 5 and 8. Another is writing pc-01 → ventas to make the detour: that edge doesn't exist.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

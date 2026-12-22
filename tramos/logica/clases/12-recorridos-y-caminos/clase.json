@@ -1,0 +1,185 @@
+{
+  "id": "logica/12",
+  "titulo": "Qué cuenta como camino",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 11, recuperá el grafo del dominio de prueba: los archivos nodos.csv y aristas.csv que guardaste, y la regla de la flecha, «si controlo el origen, consigo el destino».",
+    "De Lógica 05, recuperá qué es una relación transitiva: si a se relaciona con b y b con c, entonces a se relaciona con c."
+  ],
+  "entender": [
+    "Por qué una secuencia de nodos que pasa dos veces por el mismo nodo se puede acortar hasta que no repita ninguno, y por qué el recorrido más corto entre dos nodos distintos es siempre un camino.",
+    "Qué demuestra un camino de ataque válido en el grafo y qué no demuestra sobre el dominio."
+  ],
+  "construir": {
+    "que": "Un camino de ataque de ana a dc-01 en el grafo del dominio de prueba, con cada paso justificado por un renglón de aristas.csv, y el atajo de un recorrido que repite nodos.",
+    "comprobar": "Pasá tu secuencia por el programa camino.py de la práctica, que lee nodos.csv y aristas.csv y no usa tus notas: tiene que decir «camino» y «largo: 8». Si en tus notas pusiste largo 9, contaste nodos en lugar de aristas; si el programa marca un paso que no es arista, buscá ese par en aristas.csv: puede ser una flecha al revés o un paso que el inventario no registra."
+  },
+  "objetivos": [
+    "Comprobar si una secuencia de nodos es un recorrido en un grafo dirigido, paso por paso contra la lista de aristas, y señalar el primer paso que no es una arista.",
+    "Clasificar una secuencia como recorrido, camino, recorrido cerrado o ciclo, y calcular su largo contando aristas.",
+    "Acortar un recorrido que repite un nodo sacando el tramo entre las dos pasadas, y explicar por qué el recorrido más corto entre dos nodos distintos es un camino.",
+    "Comparar las definiciones de recorrido y camino de dos fuentes que usan palabras distintas, y traducir un enunciado de una a la otra.",
+    "Dictaminar sobre un informe de caminos de ataque y decir qué demuestra un camino válido en el grafo y qué no demuestra sobre el dominio."
+  ],
+  "requiere": [
+    "logica/11"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "matematica",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo curso que el video. En §9.2, la definición 9.2.1 de recorrido (*walk*), su largo y la de camino (*path*), recorrido cerrado y ciclo; el lema 9.2.2 sobre el largo de dos recorridos juntados, el teorema 9.2.3 con su demostración y la definición 9.2.4 de distancia. Practicá con el problema 9.7, parte (a). El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "digrafos-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Hasta 2:01, qué es un grafo dirigido, por qué la arista de v a w no es la de w a v, qué puede repetir un recorrido y por qué su largo cuenta aristas y no vértices. El tramo corta antes de que el narrador cuente las aristas del ejemplo."
+    },
+    {
+      "ref": "camino-grafos",
+      "grupo": "base",
+      "para_que": "En castellano. En la «Definición formal», la longitud como cantidad de aristas; en «Tipos de trayectorias relacionadas», qué palabra usa para cada tipo, que no es la de esta clase."
+    },
+    {
+      "ref": "path-graph",
+      "grupo": "base",
+      "para_que": "En inglés. En *Walk, trail, and path* y *Directed walk, directed trail, and directed path*, las tres definiciones y la aclaración de que algunos autores llaman *path* a cualquier recorrido y *simple path* al que no repite nodos."
+    },
+    {
+      "ref": "teoria-grafos-bloodhound",
+      "grupo": "base",
+      "para_que": "En inglés. En *Basic Attack Graph Vocabulary and Design Theory*, qué es un camino que une dos nodos no adyacentes y la imagen de las calles de una sola mano."
+    },
+    {
+      "ref": "aristas-bloodhound",
+      "grupo": "base",
+      "para_que": "En inglés. La página *HasSession* dice qué permite una sesión registrada y por qué no garantiza que las credenciales estén en el equipo."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso y la autoevaluación: en §2.6, la definición 2.6.10 de relación transitiva y el ejemplo 2.6.13, que termina preguntando cuándo la relación de las aristas de un grafo es transitiva."
+    },
+    {
+      "ref": "aritmetica-modular",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Modular arithmetic». Para el repaso y la autoevaluación: las proposiciones 2 y 3 de «Proposiciones básicas», para calcular restos de sumas y de potencias."
+    },
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Para la autoevaluación: en §23.4, que negar un «para todo» da un «existe» con la negación adentro."
+    },
+    {
+      "ref": "algoritmos",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de la clase, leé en §4.2 las definiciones de *directed path*, *simple* y *directed cycle*: ese libro llama *directed path* al recorrido que no repite aristas y *simple* al que tampoco repite nodos. Armá una tabla con las palabras de esta clase, las de Mathematics for Computer Science y las de Algorithms. La búsqueda que sigue en esa página es de la clase siguiente."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un camino de ataque en un informe · 10 min",
+      "texto": "Caso ficticio. Un informe sobre el dominio de prueba de la clase anterior dice: «Encontramos un camino de ataque de ana a dc-01: ana, ventas, pc-01, bruno, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01». Las flechas del grafo van en el sentido «si controlo el origen, consigo el destino». ¿Qué revisarías para aceptar que es un camino? ¿Cuántos pasos tiene? ¿Se puede acortar, y cómo te darías cuenta? Si fuera válido, ¿qué te diría sobre la cuenta de ana y qué no? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a las flechas, los restos y las relaciones sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Seguir flechas, con y sin repetir · 2 min",
+      "ref": "digrafos-mit",
+      "desde": "0:00",
+      "hasta": "2:01",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). Los primeros 90 segundos repasan el grafo dirigido de la clase anterior. Desde 1:32, anotá qué puede repetir un recorrido (*walk*) según el video y cómo se mide su largo. Anotá también los colores del ejemplo, en orden, empezando por el vértice negro, y calculá su largo con la regla del video. El tramo termina antes de que el narrador cuente las aristas y antes de la definición de camino (*path*), que leés en la lectura."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Seguir las flechas · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Vueltas y atajos · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Revisar un camino de ataque · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Caminos en el dominio de prueba · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

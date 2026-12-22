@@ -1,0 +1,20 @@
+{
+  "original": "d265a98b899a",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "In the graph of the test domain from Logic 11, which of these sequences can be followed arrow by arrow, in the direction of the arrows? How many arrows does each one use? Does any of them go through the same node twice? (a) ana, ventas, pc-01, eli; (b) ana, ventas, pc-01, bruno, ventas; (c) eli, pc-01, bruno.",
+      "respuesta_modelo": "(a) It can be followed: ana,ventas; ventas,pc-01; and pc-01,eli are in aristas.csv. It uses 3 arrows and doesn't repeat nodes. (b) It can be followed: all four arrows are there, including bruno,ventas. It uses 4 arrows and goes through ventas twice. (c) It can't be followed: (eli, pc-01) isn't an edge, because the session goes from pc-01 to eli; no arrow leaves eli.",
+      "explicacion": "Each step is decided with the rule of the arrow from Logic 11: if I control the source, I get the target. eli's session on pc-01 goes from pc-01 to eli, because whoever controls pc-01 can pull eli's credentials; that's why (c) breaks at the first step. The most common mistake is counting nodes instead of arrows: (a) has four nodes and three arrows. Another is accepting (c) because eli and pc-01 appear together in a row: the row is an ordered pair. In this class, a sequence like (a) is called a path, one like (b), a walk that isn't a path, and the number of arrows, its length.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "rep-2": {
+      "enunciado": "In a directed graph with nodes 0 to 6, from each node k there's an edge to the node 2k mod 7. Follow the arrows from 1. Which nodes do you go through, and when do you get back to 1? And if you start at 3?",
+      "respuesta_modelo": "From 1: 1 → 2 → 4 → 1, and you're back at 1 after 3 arrows, because 2 · 4 = 8 leaves remainder 1. From 3: 3 → 6 → 5 → 3, because 2 · 3 = 6, 2 · 6 = 12 leaves remainder 5 and 2 · 5 = 10 leaves remainder 3; you also get back after 3 arrows.",
+      "explicacion": "Each step multiplies by 2 and takes the remainder: after n steps from k you reach the remainder of 2ⁿ · k. Since 2³ = 8 ≡ 1 (mod 7), three steps multiply by something congruent to 1 and you get back to where you started, wherever you start, except at 0, which has an edge to itself. The most common mistake is multiplying without taking the remainder, or taking the remainder of the exponent instead of that of the power. The round trips you found are going to be called cycles in this class: 1, 2, 4, 1 is one of length 3.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Propositions 2 and 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "On the set {1, 2, 3, 4}, let S = {(1, 2), (2, 3), (3, 4)}. Is S transitive? If it isn't, which pairs would you have to add, at the very least, to make it transitive?",
+      "respuesta_modelo": "It isn't transitive: (1, 2) and (2, 3) are in S, and (1, 3) isn't. You have to add (1, 3), (2, 4) and (1, 4). With the three pairs added, S is transitive: whenever there's a pair (a, b) and a pair (b, c), (a, c) is there.",
+      "explicacion": "A relation is transitive if, whenever a is related to b and b to c, a is related to c. To check it, look for each pair that ends where another one starts: (1, 2) with (2, 3) requires (1, 3), and (2, 3) with (3, 4) requires (2, 4). The most common mistake is stopping there: once you add (1, 3), (1, 3) with (3, 4) shows up, which requires (1, 4). Drawn with arrows, S is a row 1 → 2 → 3 → 4, and the missing pairs join each node to all the ones you reach following arrows. In this class you'll see that “there's a walk from u to z” is a transitive relation, and that “there's an edge from u to z” doesn't have to be.\n\nOur own case based on Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), Definition 2.6.10, which is only linked."
+    }
+  }
+}

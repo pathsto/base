@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de Mathematics for Computer Science. En el grafo de la figura 9.1, con aristas (a, b), (a, d), (b, c), (b, d), (c, b) y (d, c), ¿qué podés decir de la distancia de c a a?",
+      "opciones": [
+        "Que es 2, igual que la de a a c, porque las dos distancias usan los mismos nodos en orden inverso",
+        "Que no hay camino de c a a, porque ninguna arista llega a a: la distancia no está definida",
+        "Que es 3, por c, b, d, a: el camino más largo cuenta cuando no hay uno corto en ese sentido"
+      ],
+      "correcta": 1,
+      "explicacion": "a tiene grado de entrada 0: ningún par de la lista termina en a. Entonces ningún recorrido de largo positivo termina en a, y no hay camino de c a a. El libro define la distancia como el largo del camino más corto, que acá no existe; algunos textos dicen que es infinita. La primera opción supone que la distancia es simétrica, como en el plano: en un grafo dirigido no lo es, porque recorrer al revés es seguir flechas al revés. La tercera inventa la arista (d, a), que no está. Antes de calcular una distancia, fijate si al nodo de llegada le llega alguna arista.\n\nA partir de la figura 9.1 y la definición 9.2.4 de Eric Lehman, F. Thomson Leighton y Albert R. Meyer, [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/), que solo se enlaza."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu lista de ciclos del dominio de prueba, ¿cuántos ciclos distintos hay, contando cada uno una sola vez sin importar por qué nodo empieza?",
+      "opciones": [
+        "Dos: bruno, ventas, pc-01, bruno y soporte, srv-archivos, carla, soporte, las dos vueltas de Lógica 11",
+        "Cuatro: los dos de largo 3 y, además, los dos que se arman juntándolos en bruno y en carla",
+        "Tres: los dos de largo 3 y bruno, soporte, srv-archivos, carla, pc-01, bruno, de largo 5"
+      ],
+      "correcta": 2,
+      "explicacion": "Además de las dos vueltas de Lógica 11, hay un ciclo de largo 5 que pasa por bruno y por carla: bruno → soporte → srv-archivos → carla → pc-01 → bruno. Usa la arista carla → pc-01, que no está en ninguna de las otras dos vueltas. La primera opción se queda con las vueltas que ya conocías. La segunda cuenta como ciclos a recorridos cerrados que repiten nodos: juntar dos ciclos que comparten un nodo da un recorrido cerrado que pasa dos veces por ese nodo, y eso no es un ciclo. Para no perder ninguno, sacá primero los nodos que no pueden estar en un ciclo, los que no tienen aristas que lleguen o que salgan, y revisá lo que queda.\n\nCaso propio y ficticio, comprobado con un programa que recorre todos los caminos del grafo."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen, sobre la afirmación (iii): sin mirar las aristas, sabiendo solo que el grafo tiene 13 nodos, ¿cuál es la menor cota superior para el largo de un camino que se puede deducir y que vale para cualquier grafo dirigido de 13 nodos?",
+      "opciones": [
+        "12: un camino no repite nodos, y 13 nodos distintos dan a lo sumo 12 pasos",
+        "8: es el largo del camino de ana a dc-01 que encontraste en la práctica y comprobaste",
+        "14: un camino no repite aristas, y el archivo aristas.csv tiene 14 renglones"
+      ],
+      "correcta": 0,
+      "explicacion": "Un camino de largo k pasa por k + 1 nodos distintos, y hay 13: k + 1 ≤ 13, así que k ≤ 12: 12 es una cota superior del largo. Es la menor cota superior que sale solo de los 13 nodos: una fila de 13 nodos con 12 flechas en el mismo sentido es un grafo de 13 nodos con un camino de largo 12, así que ninguna cota menor vale para todos. El 14 también es una cota superior de los caminos de este grafo, porque un camino no repite aristas y el archivo tiene 14, pero no es ajustada: es mayor que 12 y además necesita mirar las aristas. El 8 no es una cota universal, sino el máximo real de este grafo, y para saberlo no alcanza con contar nodos. Enumerar los caminos basta, aunque no es la única forma de probarlo. Hay exactamente dos de largo 8: ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01 y srv-archivos, carla, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01. Comparten los seis pasos desde pc-01, y ninguno se puede alargar: a ana y a srv-archivos solo se llega desde nodos que ya están en el camino, o desde ninguno, y de dc-01 no sale nada. El de la práctica es uno de los dos caminos más largos; la práctica no pide probar que no hay otro más largo. Como un camino no puede dar vueltas, porque repetiría nodos, una búsqueda que solo arma caminos tiene una cantidad finita de candidatos, aunque el grafo tenga ciclos.\n\nCaso propio y ficticio."
+    }
+  ]
+}

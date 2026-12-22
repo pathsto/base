@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "En un grafo dirigido con nodos 0 a 5, de cada nodo k salen dos aristas: una al nodo (k + 2) mod 6 y otra al nodo (k + 3) mod 6. ¿Cuál de estas secuencias es un camino de 0 a 1?",
+      "opciones": [
+        "0, 3, 1: de 0 se va a 3 porque 0 + 3 = 3, y de 3 a 1 porque 3 − 2 = 1",
+        "0, 4, 1: de 0 se llega a 4 con dos saltos de 2, y 4 + 3 = 7 deja resto 1",
+        "0, 2, 4, 1: 0 + 2 = 2, 2 + 2 = 4 y 4 + 3 = 7 deja resto 1"
+      ],
+      "correcta": 2,
+      "explicacion": "De 0 salen aristas a 2 y a 3; de 2, a 4 y a 5; de 4, a 0 y a 1, porque 4 + 2 = 6 deja resto 0 y 4 + 3 = 7 deja resto 1. Entonces 0, 2, 4, 1 sigue tres aristas y no repite nodos: es un camino de largo 3. La primera opción resta en lugar de sumar: de 3 salen aristas a 5 y a 0, y la que va de 1 a 3 apunta al revés. La segunda empieza con un paso que no existe: de 0 no sale ninguna arista a 4. Otro camino de largo 3 es 0, 3, 5, 1. No hay ninguno más corto: en dos pasos, desde 0 se llega a 4, 5 y 0, no a 1. Para revisar una secuencia en un grafo dado por una regla, calculá los destinos de cada nodo antes de mirar el siguiente.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Un grafo dirigido tiene 6 nodos y al menos un ciclo. ¿Qué podés decir del largo de sus caminos y del de sus recorridos?",
+      "opciones": [
+        "Ningún camino pasa de largo 5, y hay recorridos tan largos como se quiera",
+        "Ningún camino ni recorrido tiene largo mayor que 6, porque hay 6 nodos para pasar",
+        "Puede haber caminos tan largos como se quiera, porque el ciclo deja seguir dando vueltas"
+      ],
+      "correcta": 0,
+      "explicacion": "Un camino de largo k pasa por k + 1 nodos distintos, así que con 6 nodos k ≤ 5. Un recorrido puede repetir nodos: si entra en el ciclo, puede darle tantas vueltas como quiera, y cada vuelta suma el largo del ciclo. La segunda opción trata a los recorridos como caminos y además cuenta nodos en lugar de aristas. La tercera atribuye a los caminos lo que solo pueden hacer los recorridos: dar una vuelta repite el nodo de partida del ciclo. Esta diferencia es la que hace que una búsqueda que solo arma caminos tenga una cantidad finita de candidatos.\n\nCaso propio a partir de Mathematics for Computer Science, §9.2, que solo se enlaza."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Negá la afirmación «todo recorrido cerrado de largo positivo del dominio de prueba es un ciclo». Después decidí cuál de las dos es verdadera y mostrá la evidencia.",
+      "respuesta_modelo": "La negación es «hay al menos un recorrido cerrado de largo positivo del dominio de prueba que no es un ciclo». Es verdadera: bruno, ventas, pc-01, bruno, ventas, pc-01, bruno da dos veces la vuelta del ciclo de largo 3. Sus seis pasos son aristas de aristas.csv, empieza y termina en bruno, y repite ventas, pc-01 y bruno en el medio, así que no es un ciclo. La afirmación original es falsa.",
+      "explicacion": "Negar un «para todo» da un «existe» con la propiedad negada: «hay un recorrido cerrado de largo positivo que no es un ciclo». Para mostrar que la negación es verdadera alcanza un ejemplo, y el más simple es dar dos veces la misma vuelta. El error más común es negar solo la segunda parte y escribir «ningún recorrido cerrado es un ciclo», que es más fuerte y también falso: bruno, ventas, pc-01, bruno es un ciclo. Otro error es dar como ejemplo un recorrido que no es cerrado, como bruno, ventas, pc-01, eli: tiene que empezar y terminar en el mismo nodo. Lo que sí vale es que el recorrido cerrado más corto de largo positivo que pasa por un nodo es un ciclo, por la misma razón que el teorema de la clase.\n\nCaso propio y ficticio. Que negar un «para todo» da un «existe» con la negación adentro está en P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "En el dominio de prueba, considerá dos relaciones en el conjunto de nodos: «hay una arista de u a z» y «hay un recorrido de u a z». ¿Cuál es transitiva?",
+      "opciones": [
+        "Las dos: si de u se va a b y de b a z, en los dos casos se llega de u a z, en uno o en dos pasos",
+        "Solo «hay un recorrido»: ana, ventas, pc-01 se recorre, y (ana, pc-01) no es una arista",
+        "Solo «hay una arista»: un recorrido de u a b juntado con uno de b a z puede repetir nodos y entonces no cuenta"
+      ],
+      "correcta": 1,
+      "explicacion": "Para que una relación sea transitiva, cada vez que relaciona a u con b y a b con z tiene que relacionar a u con z. Con las aristas falla: (ana, ventas) y (ventas, pc-01) están, y (ana, pc-01) no. Con los recorridos siempre vale: un recorrido de u a b y uno de b a z se juntan en un recorrido de u a z, de largo igual a la suma. La primera opción confunde «se llega» con «hay una arista»: llegar en dos pasos no es tener una arista. La tercera olvida que un recorrido puede repetir nodos; y aunque se pidiera un camino, por el teorema de la clase lo hay. La relación «hay un recorrido» es la que importa para un ataque: dice a dónde se llega, no a dónde se llega en un paso.\n\nCaso propio y ficticio, con la definición 2.6.10 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), que solo se enlaza."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En el grafo de una red de prueba, cada flecha u → z quiere decir «desde u se puede abrir una conexión a z». Las reglas son: admin → web, web → app, app → bd y monitor → app. Un informe dice: «Desde bd se llega a admin por bd, app, web, admin». ¿Qué corresponde decir?",
+      "opciones": [
+        "Que no es un recorrido: cada par está, pero al revés; leída al revés, va de admin a bd",
+        "Que es un camino de largo 3: las cuatro máquinas están conectadas entre sí por las reglas y no se repite ninguna",
+        "Que es un recorrido que no es camino, porque app tiene dos flechas que llegan, desde web y desde monitor"
+      ],
+      "correcta": 0,
+      "explicacion": "El primer paso, de bd a app, no es una regla: la regla es app → bd. Lo mismo pasa con los otros dos. La secuencia leída al revés, admin, web, app, bd, sí es un camino de largo 3, y dice lo contrario de lo que afirma el informe. Además, de bd no sale ninguna flecha, así que desde bd no se llega a ningún lado. La segunda opción trata las reglas como si fueran en los dos sentidos, como en un grafo no dirigido. La tercera confunde repetir un nodo con que a un nodo lleguen varias flechas: el grado de entrada de app no dice nada sobre esta secuencia. En cualquier grafo nuevo, primero leé qué dice una flecha y después revisá cada paso en ese sentido.\n\nCaso propio y ficticio, con la misma regla de revisión que los caminos de ataque."
+    }
+  ]
+}

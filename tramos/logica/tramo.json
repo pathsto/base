@@ -95,6 +95,7 @@
     {
       "numero": 12,
       "titulo": "Qué cuenta como camino",
+      "carpeta": "12-recorridos-y-caminos",
       "practica": "Distinguir recorrido y camino en Mathematics for Computer Science en inglés, §9.2. Comprobar dos secuencias de nodos y justificar dónde una deja de ser válida."
     },
     {
