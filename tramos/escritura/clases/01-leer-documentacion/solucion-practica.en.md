@@ -1,5 +1,5 @@
 ---
-original: 16614c6f0893
+original: 12af7fd4c438
 ---
 # Compare sentence by sentence
 
@@ -26,7 +26,7 @@ The last one is titled “Denial-of-service in the PDF Viewer component.” It m
 |---|---|---|
 | CVE-2026-113866 | “When setting up an account” | It happens when setting up an account. The server lookup sent the username and password unencrypted, and someone on the network could obtain the password. |
 | CVE-2026-113867 | “This bug only affects Thunderbird’s chat feature with XMPP accounts.” | It only affects people who use the chat with XMPP accounts. In that group, the person doesn’t need to do anything: “without any interaction.” |
-| CVE-2026-113868 | “This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.” | There are two conditions. It affects accounts with NTLM or GSSAPI, two ways of signing in. The memory leak only happens with NTLM. |
+| CVE-2026-113868 | “This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.” | There are two conditions. It affects accounts with NTLM or GSSAPI, two ways of signing in. The memory disclosure, which exposes data from memory, only happens with NTLM. |
 | CVE-2026-113470 | “even if RemoteSettings is disabled by policy or otherwise unavailable” | The update includes the list of blocked certificates. That way it also reaches computers that don’t get it through RemoteSettings, the channel Mozilla used earlier. |
 
 *Only*, *when*, *even if* and *without* go under “stops me.” *Stanza*, *heap* and *base64* can wait: they name internal parts and don’t change who the flaw affects. NTLM and XMPP also stop you, even if you don’t fully understand them. You need to find out whether the account uses them.
@@ -53,8 +53,8 @@ The higher-number rule fails, for example, with Firefox ESR 128.3.0. It’s high
 | Claim | Verdict | Quote and section | What would reverse it |
 |---|---|---|---|
 | 1 | Incorrect | “Because a read-only field cannot be changed, `required` does not have any effect on inputs with the `readonly` attribute also specified.” *Attribute interactions* | Removing `readonly` |
-| 2 | Incorrect | “a radio button in that group must be checked, although it doesn’t have to be the one on which the attribute is applied” Introduction | If they were *checkbox* fields |
-| 3 | Incorrect | “only the checkboxes with the `required` attribute are required” Introduction | If they were *radio* buttons |
+| 2 | Incorrect | “a radio button in that group must be checked, although it doesn’t have to be the one on which the attribute is applied” Introduction | If they were *checkboxes* |
+| 3 | Incorrect | “only the checkboxes with the `required` attribute are required” Introduction | If they were *radio buttons* |
 | 4 | Correct | “The attribute is not supported on, or relevant to, range and color input types, as both have default values.” Introduction | If it were a text field |
 
 For the first one, the start of the page seems to give the answer: with `required`, the person “must specify a value.” The exception is several paragraphs further down. Anyone who stops after the first pass misses it. In the second and third, the situation is almost the same and the rule changes with the type of field.

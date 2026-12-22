@@ -11,9 +11,9 @@ La [página de avisos de Mozilla](https://www.mozilla.org/en-US/security/advisor
 | *Critical* | «Vulnerability can be used to run attacker code and install software, requiring no user interaction beyond normal browsing.» | Permite ejecutar código del atacante e instalar programas, sin que la persona haga nada más que navegar como siempre. |
 | *High* | «Vulnerability can be used to gather sensitive data from sites in other windows or inject data or code into those sites, requiring no more than normal browsing actions.» | Permite juntar datos sensibles de sitios abiertos en otras ventanas, o meter datos o código en ellos, con acciones normales de navegación. |
 | *Moderate* | «Vulnerabilities that would otherwise be High or Critical except they only work in uncommon non-default configurations or require the user to perform complicated and/or unlikely steps.» | Serían altas o críticas, salvo que solo funcionan con configuraciones poco comunes, distintas de las que vienen de fábrica, o piden pasos complicados o improbables. |
-| *Low* | «Minor security vulnerabilities such as Denial of Service attacks, minor data leaks, or spoofs.» | Fallas menores: hacer que algo deje de responder, filtraciones pequeñas o imitaciones engañosas. |
+| *Low* | «Minor security vulnerabilities such as Denial of Service attacks, minor data leaks, or spoofs.» | Fallas menores: *denial of service* (hacer que algo deje de responder), *data leaks* pequeños (datos que se escapan) o *spoofs* (imitaciones para engañar). |
 
-*Low* sigue con una excepción: imitar de manera indetectable las señales de una conexión segura (*SSL indicia*) tendría impacto *High*.
+*Low* sigue con una excepción: un *spoof* indetectable de las señales de una conexión segura (*SSL indicia*) tendría impacto *High*.
 
 Fijate en *Moderate*. *Would otherwise be* significa «sería, si no fuera por lo que sigue». El nivel baja porque la falla exige circunstancias más difíciles. La frase no promete un daño pequeño.
 
@@ -27,7 +27,7 @@ Volvamos al aviso [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisor
 
 > «Firefox for iOS could autofill saved credentials into a new page **if** cross-origin navigation occurred **while** the saved-login UI was open.»
 
-*Autofill saved credentials* es completar solo el usuario y la contraseña guardados. *Cross-origin navigation* es, a grandes rasgos, pasar a una página de otro sitio. *Saved-login UI* es la ventanita que ofrece los datos guardados.
+*Autofill* es completar automáticamente un campo; acá, con las credenciales guardadas (usuario y contraseña). *Cross-origin navigation* es, a grandes rasgos, pasar a una página de otro sitio. *Saved-login UI* es la parte de la interfaz que ofrece esas credenciales.
 
 Completá en tu hoja: «El nivel *moderate* es compatible con la clave porque la frase que empieza con *if* pide que ______».
 

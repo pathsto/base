@@ -55,15 +55,15 @@ Antes de abrirlo, anotá cuántas versiones corregidas esperás encontrar.
 
 ## Otro tipo de documento (40 min)
 
-Este tramo no tiene preguntas guía. Usá las dos pasadas para decidir.
+Este tramo no tiene preguntas guía. Usá las dos pasadas para decidir. Un *radio button* es una opción de un grupo en el que se elige una sola. Un *checkbox* es una casilla que se marca o no.
 
 Un formulario web ficticio pide datos para inscribirse en un club. Quien lo armó usó `required`, un atributo que marca un campo como obligatorio. Un **atributo** es una palabra que se le agrega a un campo para cambiar cómo se comporta. No necesitás saber programar: la respuesta está en la documentación de [`required` en MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required).
 
 Decidí si cada afirmación es correcta:
 
 1. «El campo Número de socio tiene `required` y también `readonly`, que impide cambiarlo. Está vacío, así que el formulario no se va a poder enviar.»
-2. «Hay tres turnos en un grupo de botones *radio* con el mismo nombre. Solo Mañana tiene `required`. Entonces hay que elegir Mañana.»
-3. «Hay tres casillas *checkbox* con el mismo nombre. Solo Acepto las reglas tiene `required`. Con marcar cualquiera de las tres alcanza.»
+2. «Hay tres turnos en un grupo de *radio buttons* con el mismo nombre. Solo Mañana tiene `required`. Entonces hay que elegir Mañana.»
+3. «Hay tres *checkboxes* con el mismo nombre. Solo Acepto las reglas tiene `required`. Con marcar cualquiera de los tres alcanza.»
 4. «El color de la camiseta se elige en un campo de tipo *color*. Ponerle `required` no agrega ninguna exigencia.»
 
 Entregá un dictamen por afirmación, con la cita, la sección donde está y un cambio en el caso que daría vuelta tu respuesta.

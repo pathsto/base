@@ -23,7 +23,7 @@ La última se titula «Denial-of-service in the PDF Viewer component». Coincide
 |---|---|---|
 | CVE-2026-113866 | «When setting up an account» | Ocurre al configurar una cuenta. La búsqueda del servidor mandaba usuario y contraseña sin cifrar, y alguien en la red podía obtener la contraseña. |
 | CVE-2026-113867 | «This bug only affects Thunderbird's chat feature with XMPP accounts.» | Alcanza solo a quien usa el chat con cuentas XMPP. En ese grupo no hace falta que la persona haga nada: «without any interaction». |
-| CVE-2026-113868 | «This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.» | Hay dos condiciones. Alcanza a cuentas con NTLM o GSSAPI, dos formas de iniciar sesión. La filtración de memoria ocurre solo con NTLM. |
+| CVE-2026-113868 | «This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.» | Hay dos condiciones. Alcanza a cuentas con NTLM o GSSAPI, dos formas de iniciar sesión. El *memory disclosure*, que expone datos de la memoria, ocurre solo con NTLM. |
 | CVE-2026-113470 | «even if RemoteSettings is disabled by policy or otherwise unavailable» | La actualización incluye la lista de certificados bloqueados. Así también la reciben los equipos a los que no les llega por RemoteSettings, el canal que Mozilla usó antes. |
 
 *Only*, *when*, *even if* y *without* van en «me frena». *Stanza*, *heap* y *base64* pueden esperar: nombran piezas internas y no cambian a quién alcanza la falla. NTLM y XMPP también frenan, aunque no los entiendas del todo. Hay que averiguar si la cuenta los usa.
@@ -50,8 +50,8 @@ La regla del número mayor falla, por ejemplo, con Firefox ESR 128.3.0. Es mayor
 | Afirmación | Dictamen | Cita y sección | Qué lo daría vuelta |
 |---|---|---|---|
 | 1 | Incorrecta | «Because a read-only field cannot be changed, `required` does not have any effect on inputs with the `readonly` attribute also specified.» *Attribute interactions* | Sacar `readonly` |
-| 2 | Incorrecta | «a radio button in that group must be checked, although it doesn't have to be the one on which the attribute is applied» Introducción | Que fueran casillas *checkbox* |
-| 3 | Incorrecta | «only the checkboxes with the `required` attribute are required» Introducción | Que fueran botones *radio* |
+| 2 | Incorrecta | «a radio button in that group must be checked, although it doesn't have to be the one on which the attribute is applied» Introducción | Que fueran *checkboxes* |
+| 3 | Incorrecta | «only the checkboxes with the `required` attribute are required» Introducción | Que fueran *radio buttons* |
 | 4 | Correcta | «The attribute is not supported on, or relevant to, range and color input types, as both have default values.» Introducción | Que fuera un campo de texto |
 
 En la primera, el comienzo de la página parece dar la respuesta: con `required`, la persona «must specify a value». La excepción está varios párrafos más abajo. Quien se queda con la primera pasada la pierde. En la segunda y la tercera, la situación es casi igual y la regla cambia según el tipo de campo.

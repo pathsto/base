@@ -1,5 +1,5 @@
 ---
-original: ce8720d90281
+original: 6426657fbee3
 ---
 # Four readings with evidence
 
@@ -58,15 +58,15 @@ Before opening it, write down how many fixed versions you expect to find.
 
 ## Another kind of document (40 min)
 
-This part has no guiding questions. Use both passes to decide.
+This part has no guiding questions. Use both passes to decide. A *radio button* is an option in a group where only one can be chosen. A *checkbox* is a box you tick or leave blank.
 
 A fictional web form asks for details to join a club. Whoever built it used `required`, an attribute that marks a field as mandatory. An **attribute** is a word added to a field to change how it behaves. You don’t need to know how to program: the answer is in the [MDN documentation for `required`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required).
 
 Decide whether each claim is correct:
 
 1. “The Member number field has `required` and also `readonly`, which prevents changing it. It’s empty, so it won’t be possible to submit the form.”
-2. “There are three shifts in a group of *radio* buttons with the same name. Only Morning has `required`. So you have to choose Morning.”
-3. “There are three *checkbox* fields with the same name. Only I accept the rules has `required`. Ticking any of the three is enough.”
+2. “There are three shifts in a group of *radio buttons* with the same name. Only Morning has `required`. So you have to choose Morning.”
+3. “There are three *checkboxes* with the same name. Only I accept the rules has `required`. Ticking any of the three is enough.”
 4. “The shirt color is chosen in a *color* field. Adding `required` to it doesn’t add any requirement.”
 
 Submit a verdict for each claim, with the quote, the section it’s in and a change to the case that would reverse your answer.

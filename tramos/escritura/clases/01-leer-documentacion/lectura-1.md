@@ -30,7 +30,7 @@ Recorro la página en este orden.
 
 1. **Título.** Dice de qué producto y de qué versión se trata.
 2. **Campos.** Copio producto, versión e impacto sin traducir los nombres propios. *Fixed in* nombra la versión que **trae el arreglo**. Leerlo como «la falla está en 157.1» da vuelta el sentido.
-3. **Títulos de las entradas.** Más abajo hay dos, y cada una empieza con un código como `CVE-2026-103418`. Ese código identifica una falla. Cada entrada tiene su propio *Impact*: la primera dice *high* y la segunda, *moderate* (moderado).
+3. **Títulos de las entradas.** Más abajo hay dos, y cada una empieza con un CVE, como `CVE-2026-103418`: el código que identifica esa falla. Cada entrada tiene su propio *Impact*: la primera dice *high* y la segunda, *moderate* (moderado).
 
 El tercer paso agrega algo que el encabezado no mostraba. El *high* de arriba no vale para las dos fallas. En este aviso coincide con el nivel más alto de sus entradas, aunque la página no explica cómo se elige.
 

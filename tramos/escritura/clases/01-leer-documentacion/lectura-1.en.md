@@ -1,5 +1,5 @@
 ---
-original: db19e3265343
+original: d41d3a113948
 ---
 # Where is each fact?
 
@@ -33,7 +33,7 @@ I go through the page in this order.
 
 1. **Title.** It tells me which product and version the notice is about.
 2. **Fields.** I copy the product, version and impact exactly. *Fixed in* names the version that **has the fix**. Reading it as “the flaw is in 157.1” reverses the meaning.
-3. **Entry titles.** There are two further down, and each starts with a code such as `CVE-2026-103418`. That code identifies a flaw. Each entry has its own *Impact*: the first says *high* and the second says *moderate*.
+3. **Entry titles.** There are two further down, and each starts with a CVE, such as `CVE-2026-103418`: the code that identifies that flaw. Each entry has its own *Impact*: the first says *high* and the second says *moderate*.
 
 The third step adds something the header didn’t show. The *high* at the top doesn’t apply to both flaws. In this notice it matches the highest level among the entries, although the page doesn’t explain how it is chosen.
 

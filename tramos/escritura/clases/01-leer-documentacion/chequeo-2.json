@@ -10,14 +10,14 @@
         "Low, por las pocas personas que la activaron"
       ],
       "correcta": 1,
-      "explicacion": "El daño es el de *Critical*, pero la clave usa *Moderate* cuando una falla «would otherwise be High or Critical» y solo funciona en configuraciones poco comunes, distintas de las de fábrica. Quien elige *Critical* leyó el daño y pasó por alto la condición. *Low* describe otra clase de fallas, como filtraciones menores.\n\nFuente: Mozilla, [Impact key](https://www.mozilla.org/en-US/security/advisories/), CC BY-SA 3.0 o posterior. El caso es propio."
+      "explicacion": "El daño es el de *Critical*, pero la clave usa *Moderate* cuando una falla «would otherwise be High or Critical» y solo funciona en configuraciones poco comunes, distintas de las de fábrica. Quien elige *Critical* leyó el daño y pasó por alto la condición. *Low* describe otra clase de fallas, como *data leaks* menores.\n\nFuente: Mozilla, [Impact key](https://www.mozilla.org/en-US/security/advisories/), CC BY-SA 3.0 o posterior. El caso es propio."
     },
     {
       "id": "c2-2",
       "enunciado": "Recuperá la frase que completaste sobre las contraseñas guardadas. ¿Qué tenía que pasar para que ocurriera la falla y por qué eso es compatible con *moderate*?",
       "tipo": "abierta",
-      "respuesta_modelo": "La página tenía que cambiar a otro sitio mientras estaba abierta la ventanita de datos guardados. Es una coincidencia de momentos poco probable, y la clave nombra los pasos «complicated and/or unlikely». El aviso no explica por qué le asignaron ese nivel.",
-      "explicacion": "La condición tiene dos partes: *if* (si hubo un cambio de sitio) y *while* (mientras la ventanita estaba abierta). Si anotaste solo una, la falla parece más fácil de lo que dice el texto. Que sea «poco probable» es nuestra interpretación al comparar con la clave.\n\nFuente: Mozilla, [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisories/mfsa2026-105/), CC BY-SA 3.0 o posterior."
+      "respuesta_modelo": "Tenía que haber una *cross-origin navigation*, un paso a otro sitio, mientras estaba abierta la *saved-login UI*. Es una coincidencia de momentos poco probable, y la clave nombra los pasos «complicated and/or unlikely». El aviso no explica por qué le asignaron ese nivel.",
+      "explicacion": "La condición tiene dos partes: *if* (si hubo un cambio de sitio) y *while* (mientras la *saved-login UI* estaba abierta). Si anotaste solo una, la falla parece más fácil de lo que dice el texto. Que sea «poco probable» es nuestra interpretación al comparar con la clave.\n\nFuente: Mozilla, [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisories/mfsa2026-105/), CC BY-SA 3.0 o posterior."
     },
     {
       "id": "c2-3",

@@ -1,5 +1,5 @@
 ---
-original: c158c879d2e3
+original: a8e7638a103e
 ---
 # Which condition changes the fact?
 
@@ -14,9 +14,9 @@ On the second pass, you go back to the facts you located and read the sentences 
 | *Critical* | “Vulnerability can be used to run attacker code and install software, requiring no user interaction beyond normal browsing.” | It lets an attacker run their code and install programs while the person just browses as usual. |
 | *High* | “Vulnerability can be used to gather sensitive data from sites in other windows or inject data or code into those sites, requiring no more than normal browsing actions.” | It lets an attacker collect sensitive data from sites open in other windows, or put data or code into them, through normal browsing. |
 | *Moderate* | “Vulnerabilities that would otherwise be High or Critical except they only work in uncommon non-default configurations or require the user to perform complicated and/or unlikely steps.” | They would be high or critical, but they only work with unusual settings that aren’t the factory ones, or they need complicated or unlikely steps. |
-| *Low* | “Minor security vulnerabilities such as Denial of Service attacks, minor data leaks, or spoofs.” | Minor flaws: making something stop responding, small leaks or deceptive imitations. |
+| *Low* | “Minor security vulnerabilities such as Denial of Service attacks, minor data leaks, or spoofs.” | Minor flaws: denial of service (making something stop responding), small data leaks (data that gets out) or spoofs (imitations meant to deceive). |
 
-*Low* goes on to give an exception: an undetectable imitation of the signs of a secure connection (*SSL indicia*) would have *High* impact.
+*Low* goes on to give an exception: an undetectable spoof of the signs of a secure connection (*SSL indicia*) would have *High* impact.
 
 Look at *Moderate*. *Would otherwise be* means “would be, if it weren’t for what follows.” The level is lower because the flaw needs less likely circumstances. The sentence doesn’t promise that the damage will be small.
 
@@ -30,7 +30,7 @@ Let’s go back to [MFSA 2026-105](https://www.mozilla.org/en-US/security/adviso
 
 > “Firefox for iOS could autofill saved credentials into a new page **if** cross-origin navigation occurred **while** the saved-login UI was open.”
 
-*Autofill saved credentials* means filling in the saved username and password automatically. *Cross-origin navigation* is, roughly, moving to a page on another site. *Saved-login UI* is the small window that offers the saved details.
+*Autofill* means completing a field automatically; here, with the saved credentials (username and password). *Cross-origin navigation* is, roughly, moving to a page on another site. *Saved-login UI* is the part of the interface that offers those credentials.
 
 Complete this on paper: “The *moderate* level is consistent with the key because the clause starting with *if* requires ______.”
 
