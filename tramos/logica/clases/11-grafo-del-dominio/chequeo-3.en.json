@@ -1,0 +1,28 @@
+{
+  "original": "ed9ff21c7311",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In case A, the colleague counts 12 different names in aristas.csv and concludes that nodos.csv, with 13 lines, has a repeated one or a node that doesn't exist. What can you say?",
+      "explicacion": "The edge list only names the nodes that have some edge. An isolated node, with in-degree and out-degree 0, is part of the graph and doesn't appear in any line of aristas.csv. The difference between 12 and 13 says that there is a name in nodos.csv that isn't among the edges; to decide whether it is an error, you have to find which one it is and check in the inventory that it really has no edges. The second option confuses being in the domain with having an edge. The third uses a count that doesn't look at nodes without edges: an isolated node adds 0 to both columns. To count nodes, count in the node list.\n\nOur own fictional case.",
+      "opciones": [
+        "That it doesn't follow: a node without edges doesn't appear in aristas.csv; you have to find which one is missing and check it",
+        "That he's right: in an attack graph every node is in some edge, because otherwise it wouldn't be part of the domain",
+        "That he's right if the sum of the in-degrees and the sum of the out-degrees give the lines in aristas.csv"
+      ]
+    },
+    "c3-2": {
+      "enunciado": "In case B, a colleague pastes at the end of aristas.csv the lines of sesiones.csv, which have the columns usuario,equipo, as if they were origen,destino. Which edges are left with the line “bruno,pc-01”? Does the sum of the degrees change? Which check detects it?",
+      "explicacion": "Reversing an edge changes the degrees of both nodes, but not the sum: the out-degree pc-01 loses, bruno gains, and the other way round with the in-degree. That is why the degree count checks the work done by hand and not the direction of the lines. The most common mistake is to accept the file because “the counts add up.” What gives the line away is the node type in each column: a rule about which type can go as origin and which as destination can be checked line by line, by hand or with a program.\n\nOur own fictional case. The types of each relation follow, simplified, SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), section *Edge Schema*, documentation under the Apache 2.0 license that is linked.",
+      "respuesta_modelo": "The edge (bruno, pc-01) is left, which says that whoever controls bruno's account gets pc-01: it is the session edge backwards, and the data doesn't support it. If the correct line pc-01,bruno is also still there, the graph has both. The sums don't detect anything: each line adds 1 to an in-degree and 1 to an out-degree, whatever its direction, so both columns still give the number of lines. The type check detects it: sesion_de has to go from a computer to a user, and bruno is a user. So does the direction check, reading the line out loud."
+    },
+    "c3-3": {
+      "enunciado": "With the type rules of the domain (miembro_de, from a user or a group to a group; admin_de, from a user or a group to a computer; sesion_de, from a computer to a user), which of these lines of an origen,destino,relacion file is written wrong?",
+      "explicacion": "admin_de has to end at a computer, and admins-dominio is a group; besides, the origin dc-01 is a computer. The line has the columns backwards: the data is that the group admins-dominio administers dc-01, which is written admins-dominio,dc-01,admin_de. The first line goes from a computer to a user, as sesion_de requires: whoever controls pc-02 can take diego's credentials. The second goes from a user to a group, as miembro_de requires. The most common mistake is to trust that a line “sounds right” because it names things that are related; the type check is done column by column.\n\nOur own fictional case, with the simplified type rules from SpecterOps, [AdminTo](https://bloodhound.specterops.io/resources/edges/admin-to), section *Edge Schema*, documentation under the Apache 2.0 license that is linked.",
+      "opciones": [
+        "pc-02,diego,sesion_de",
+        "diego,admins-dominio,miembro_de",
+        "dc-01,admins-dominio,admin_de"
+      ]
+    }
+  }
+}

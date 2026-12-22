@@ -1,5 +1,5 @@
 {
-  "original": "7d2c876944b3",
+  "original": "2a2dda918ba1",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -96,6 +96,30 @@
     "criterio-divisibilidad": {
       "titulo": "Criterio de divisibilidad",
       "por_que": "Explain each divisibility rule in base 10 with the remainder that 10, 100 or 1000 leaves when divided by the number."
+    },
+    "digrafos-mit": {
+      "titulo": "2.5.1 Digraphs: Walks & Paths: Video",
+      "por_que": "Compare how an edge is written as an ordered pair with how it is put in the adjacency matrix, and decide why the edge going one way and the one coming back are different."
+    },
+    "aristas-bloodhound": {
+      "titulo": "About BloodHound Edges",
+      "por_que": "Check why in an attack graph the direction of each edge is that of the attack or of the privilege, and between which node types each kind of edge goes."
+    },
+    "grafo-dirigido": {
+      "titulo": "Grafo dirigido",
+      "por_que": "Compare the definition of a directed graph with ordered pairs with that of an undirected graph, and count how many edges it can have at most, with loops and without them."
+    },
+    "directed-graph": {
+      "titulo": "Directed graph",
+      "por_que": "Compute in-degrees and out-degrees, recognize sources and sinks and check with the degree sum formula."
+    },
+    "matriz-adyacencia": {
+      "titulo": "Adjacency matrix",
+      "por_que": "Compare the two conventions for the matrix of a directed graph and decide, with each one, in which rows and columns the degrees are read."
+    },
+    "lista-adyacencia": {
+      "titulo": "Adjacency list",
+      "por_que": "Compare the adjacency list with the adjacency matrix and decide which question about a graph each one answers faster."
     }
   }
 }

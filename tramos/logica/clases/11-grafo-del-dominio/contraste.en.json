@@ -1,0 +1,32 @@
+{
+  "original": "09012dd53c2c",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Go over your Mathematics for Computer Science block. In the divisibility graph on {1, 2, …, 12}, with an edge from a to b when a divides b, what is the in-degree of 12?",
+      "explicacion": "The edges that arrive at 12 leave from its divisors: 1, 2, 3, 4, 6 and 12 itself, because of the loop. There are 6. The first option counts what leaves 12, its out-degree: the only multiple of 12 between 1 and 12 is 12. The second forgets the loop, which is also an edge with destination 12. To avoid mixing them up, write the edge with its origin and its destination before counting it: “from 4 to 12, because 4 divides 12.”\n\nBased on Figure 9.5 of Eric Lehman, F. Thomson Leighton and Albert R. Meyer, [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/), which is only linked.",
+      "opciones": [
+        "1: only the loop that goes from 12 to itself leaves 12",
+        "5: the numbers less than 12 that divide it, 1, 2, 3, 4 and 6",
+        "6: the divisors of 12 between 1 and 12, counting the loop at 12"
+      ]
+    },
+    "con-2": {
+      "enunciado": "In your matrix of the six-node graph (bruno, carla, eli, ventas, soporte and pc-01, with the edges that go between them), what in-degree does carla have?",
+      "explicacion": "In the whole domain a single edge arrives at carla, (srv-archivos, carla). srv-archivos isn't among the six nodes, so that edge doesn't belong to this graph and the column of carla stays at zero. The second option gives the degree in the whole domain, not in the six-node graph. The third adds up the row, which gives the out-degree: carla is a member of soporte and administers pc-01. The degrees depend on the graph you look at; when you cut out nodes, the edges that went to or came from them are lost.\n\nOur own fictional case.",
+      "opciones": [
+        "0: the only edge that arrives at carla leaves from srv-archivos, which was left out",
+        "1: in the domain, the edge of the session that srv-archivos keeps arrives at carla",
+        "2: the row of carla has two ones, in the columns of soporte and of pc-01"
+      ]
+    },
+    "con-3": {
+      "enunciado": "In your verdict, on statement (ii): which line added to aristas.csv would make the sum of the in-degrees stop matching the number of lines?",
+      "explicacion": "The sum of the in-degrees counts lines, one by one, by their destination. A repeated line adds 1 more to ventas and also 1 more to the number of lines; a reversed line adds 1 to the in-degree of pc-01 and 1 to the lines. Both sums stay equal to the lines. That is why the count checks a table made by hand, and not the contents of the file. To find a repeated line you have to look for identical lines, and for a reversed one, check the node types of each line.\n\nOur own fictional case, checked with the program grados.py on copies of the file with a repeated line and with a reversed one.",
+      "opciones": [
+        "A repeated line, such as a second ana,ventas,miembro_de, because that edge would be counted twice",
+        "None: each line adds 1 to an in-degree and 1 to an out-degree, whether it is right, repeated or reversed",
+        "A reversed line, such as bruno,pc-01,sesion_de, because bruno would gain an outgoing edge he didn't have"
+      ]
+    }
+  }
+}

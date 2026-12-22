@@ -1,0 +1,46 @@
+{
+  "original": "7eb9e829cb47",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional case. A team builds a dependency graph of a test system, in which each arrow u → z means “a flaw in u reaches z.” Their inventory says: “the web application uses the logging library.” If the library has a flaw, the application that uses it is exposed. Which edge goes in the graph?",
+      "explicacion": "The rule of the graph says what the arrow means: a flaw in the origin reaches the destination. A flaw in the library reaches the application, so the edge is library → application. The second option follows the order of the sentence, the same mistake as writing a session from the user to the computer. The third adds an edge the data doesn't support: a flaw in the application doesn't have to reach the library. With any new graph, first write what an arrow says and then ask, for each piece of data, what the origin gets or reaches.\n\nOur own fictional case, with the same question that decides the direction in attack graphs.",
+      "opciones": [
+        "library → application, because a flaw in the library reaches the application that uses it",
+        "application → library, because the sentence names the application first, which is the one that uses it",
+        "Both, application → library and library → application, because using something joins the two"
+      ]
+    },
+    "final-2": {
+      "enunciado": "Can there be a directed graph with four nodes whose out-degrees are 2, 2, 1 and 0 and whose in-degrees are 1, 1, 1 and 1?",
+      "explicacion": "Each edge adds 1 to an out-degree and 1 to an in-degree, so in every directed graph both sums are equal to the number of edges. Here they would give 5 edges on one side and 4 on the other: no graph is possible. The first option looks at each node separately and not at the total count. The third is wrong about loops: a loop (u, u) adds 1 to the out-degree and 1 to the in-degree of the same node. Before drawing a graph from its degrees, add up the two lists: if they don't match, there's no need to try.\n\nOur own case based on Wikipedia contributors, [Directed graph](https://en.wikipedia.org/w/index.php?title=Directed_graph&oldid=1351816889), section *Indegree and outdegree*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "opciones": [
+        "Yes: an edge arrives at each node, so none is left isolated and the graph can be drawn without trouble",
+        "No: the out-degrees add up to 5 and the in-degrees to 4, and both sums have to give the number of edges",
+        "Yes, if loops are allowed: a loop adds 1 to the out-degree of a node without adding to its in-degree"
+      ]
+    },
+    "final-3": {
+      "enunciado": "In a directed graph with nodes 0 to 5, from each node k an edge goes to the node 2k mod 6. What do its degrees say about the rule k ↦ 2k mod 6, as a function from {0, …, 5} to itself?",
+      "explicacion": "The edges are 0 → 0, 1 → 2, 2 → 4, 3 → 0, 4 → 2 and 5 → 4. Exactly one leaves each node: that says the rule is a function. The ones from 0 and 3 arrive at 0, the ones from 1 and 4 at 2, and the ones from 2 and 5 at 4: two nodes go to the same one, so it isn't injective. None arrives at 1, 3 and 5: it isn't surjective. The second option carries over what happened with 3k mod 7: there 3 and 7 are coprime (their only common positive divisor is 1), and here 2 and 6 have the common divisor 2. The third confuses what a function requires, a single arrow leaving each node, with what an injective one requires. In the graph of a function, the out-degree says whether it is a function, and the in-degree, whether it is injective or surjective.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "opciones": [
+        "That it is a function that is neither injective nor surjective: two edges arrive at 0, 2 and 4, and none at 1, 3 and 5",
+        "That it is bijective: a single edge leaves each node, so a single one arrives at each node, as with 3k mod 7",
+        "That it isn't a function: two edges arrive at 0, the one from 0 and the one from 3, and a function can't join two arrows"
+      ]
+    },
+    "final-4": {
+      "enunciado": "Negate the statement “every user of the test domain has at least one outgoing edge.” Then, with the files from the practice, decide which of the two is true and show the evidence.",
+      "explicacion": "Negating a “for all” gives a “there exists” with the property negated, and negating “at least one edge” gives “no edge.” The most common mistake is to negate only the second part and write “every user has no outgoing edges,” which is much stronger and also false: one leaves ana. Another mistake is to look at the users that have edges and forget the ones that don't appear as an origin. To decide, it is enough to find one user with no outgoing edges; for the original statement you would have to check all five.\n\nOur own fictional case. That negating a “for all” gives a “there exists” with the negation inside is in P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "respuesta_modelo": "The negation is “there is at least one user of the test domain from whom no edge leaves.” It is true: no edge leaves eli, because eli doesn't appear as an origin in any line of aristas.csv; eli only appears as a destination, in pc-01,eli,sesion_de. That is why the original statement is false, and eli is the counterexample."
+    },
+    "final-5": {
+      "enunciado": "In a directed graph with nodes 0 to 9, from each node k an edge goes to the node k² mod 10. Which nodes have in-degree 0?",
+      "explicacion": "The remainders of k² when divided by 10, with k from 0 to 9, are 0, 1, 4, 9, 6, 5, 6, 9, 4 and 1. Edges arrive at 0, 1, 4, 5, 6 and 9, and none arrives at 2, 3, 7 and 8. The first option assumes the rule is bijective; here 2 and 8 both go to 4, and what is extra at one node is missing at another, because both degree sums give 10. The second doesn't count loops as arriving edges: 0 → 0, 1 → 1, 5 → 5 and 6 → 6 have their destination at their own node, so those nodes have in-degree at least 1. To find the sources of a graph given by a rule, compute all the images and see which ones don't appear.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section “Proposiciones básicas,” Proposition 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "opciones": [
+        "None: an edge leaves each node, so one arrives at each node",
+        "0, 1, 5 and 6, as well as 2, 3, 7 and 8: their edges go to themselves",
+        "2, 3, 7 and 8: no square leaves those remainders when divided by 10"
+      ]
+    }
+  }
+}
