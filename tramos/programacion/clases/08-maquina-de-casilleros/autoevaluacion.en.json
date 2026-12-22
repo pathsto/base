@@ -1,5 +1,5 @@
 {
-  "original": "ca1eab537121",
+  "original": "e639a96af6df",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A library stores two numbers.\n\n```\n00  LDA 20\n01  ADD 21\n02  STA 20\n03  ADD 20\n04  OUT\n05  HLT\n20  DAT 21\n21  DAT 5\n```\n\nWhat goes out?",
@@ -11,9 +11,9 @@
       "explicacion": "52. The accumulator goes through 21, 26, 26 and 52: when `ADD 20` arrives, mailbox 20 already holds 26. Choosing 47 adds 26 and 21, the old contents of mailbox 20. Choosing 20 comes from believing that `LDA 20` brings the contents of mailbox 21: 5, 10, 10 and 20. Always look for the last row that wrote to the mailbox you are about to read."
     },
     "final-2": {
-      "enunciado": "Fictional case. Two numbers come in. The report says: “This program always shows twice the first one. I tested it with 4 and 1, with 5 and 9, and with 0 and 7. Since it worked all three times, it always works.”\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\nWould you sign the conclusion? And the reason?",
-      "respuesta_modelo": "I would sign the conclusion with a limit and with another reason. With *a* and *b*, from 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*. The second number is added and subtracted, so it has no effect. It holds as long as *a* + *b* and 2*a* fit in three digits.",
-      "explicacion": "I would sign the conclusion with a limit and with another reason. With *a* and *b*, from 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*. The second number is added and subtracted, so it has no effect. It holds as long as *a* + *b* and 2*a* fit in three digits. Three tests do not cover every pair. The table with letters does, because each row holds for any number. A conclusion can be true and badly defended. Rejecting the program for taking an unnecessary detour would be another discussion: it is longer than it needs to be, but it does the job."
+      "enunciado": "Fictional case. Two numbers come in. The report says: “With 4 and 1, with 5 and 9, and with 0 and 7, twice the first one went out. But line 04 adds the second number, so the output depends on both, even if every result fits in three digits.”\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\nWhich part would you sign, and what would you write instead of the rest?",
+      "respuesta_modelo": "I would sign the three tests, not the conclusion. From 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*: 05 subtracts what 04 added. If the results fit in three digits, twice the first one always goes out. The table with letters guarantees it, not the three tests.",
+      "explicacion": "I would sign the three tests, not the conclusion. From 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*: 05 subtracts what 04 added. If the results fit in three digits, twice the first one always goes out. The table with letters guarantees it, not the three tests. The report stops at 04. An instruction using a number does not prove that the output depends on it: you have to follow it up to `OUT`. Answering that the three tests went well is not enough either, because they do not cover every pair. Each row with letters does hold for any number that respects the limit."
     },
     "final-3": {
       "enunciado": "Fictional case. Three shifts rotate. What is in mailbox 10 has to go to 11, what is in 11 to 12 and what is in 12 to 10. You are given this:\n\n```\n00  LDA 10\n01  STA 11\n02  LDA 11\n03  STA 12\n04  LDA 12\n05  STA 10\n06  HLT\n10  DAT 4\n11  DAT 9\n12  DAT 2\n```\n\nHow are the three mailboxes left? Which numbers are lost, and on which rows? Hand over a program that does the job.",

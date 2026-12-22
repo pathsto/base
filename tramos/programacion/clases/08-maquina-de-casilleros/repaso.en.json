@@ -1,5 +1,5 @@
 {
-  "original": "28618d0c1c01",
+  "original": "40bf1039dd0f",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A sheet moves marbles from one jar to another: “While there are marbles left in jar A: move one to B. End.” At the start there are 6 in A and 2 in B. The final record says “A: 0. B: 6”. Would you sign it? Write a sum with the two quantities that holds each time the question is read.",
@@ -12,13 +12,13 @@
       "explicacion": "No. It goes forward to B3 and B2, turns and reaches the end on B2 facing right. It ended without doing the job, because it had to be left on B1. Reaching the end proves that the trip was not cut short. To know whether it did the job you have to compare the final square with the request. Two rounds are not enough: from B4 it takes three."
     },
     "rep-3": {
-      "enunciado": "Fictional case. A cart starts on B4 facing right with the strip “Forward. Turn left”. Someone copies the same two instructions the other way round: “Turn left. Forward”. How is it left with the copy?",
+      "enunciado": "Fictional case. A cart starts on C2 facing down with the strip “Forward. Turn right. Forward”. Someone copies the order wrong: “Turn right. Forward. Forward”. How is it left with the copy?",
       "opciones": [
-        "On B3, facing up",
-        "On C4, facing up",
-        "On B3, facing right"
+        "On A2, facing left",
+        "On B3, facing left",
+        "On E2, facing right"
       ],
-      "explicacion": "On B3, facing up. First it turns on B4 and is left facing up; then it goes forward to B3. C4 facing up is the ending of the original strip. B3 facing right forgets that the turn changes the point. The instructions are the same, but each one acts on what the one before left. That is why you need to write down how everything is left after each one."
+      "explicacion": "On A2, facing left. First it turns on C2: the right of a cart facing down points to the left of the sheet. Then it goes forward to B2 and A2. B3 facing left is the ending of the original strip, which goes forward to C3 before turning. E2 facing right uses the right of the sheet and not the cart’s. The instructions are the same, but each one acts on what the one before left. That is why you need to write down how everything is left after each one."
     }
   }
 }

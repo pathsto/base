@@ -1,5 +1,5 @@
 ---
-original: 357703daca94
+original: ee2ecfbaade1
 ---
 # What the tables show
 
@@ -101,7 +101,7 @@ The pair 5 and 5 does not tell anything apart: swapping two equal numbers and lo
 
 ## 4. Subtraction and addition
 
-Both numbers are needed until the last calculation. If the second one stays only in the accumulator, it is lost when the first one is loaded.
+In this program, both numbers are needed until the last calculation. If the second one stays only in the accumulator, it is lost when the first one is loaded.
 
 ```
 00  INP
@@ -157,10 +157,11 @@ I would set a condition. The swap is well reasoned. With letters:
 
 The limit is on row 02: the sum has to fit in a mailbox. The three tests add up to 11, 10 and 6, so none of them puts it in doubt. With 600 and 500 the sum is 1100, which has four digits. **In this simulator it works all the same**: it shows 1100, stores it and ends with 500 and 600. But the description of LMC does not define what happens with a sum of more than three digits, so another version may do something else.
 
-I would sign one of these two:
+I would sign any of these three:
 
 - “It holds if the sum of the two numbers is 999 or less. In this simulator it also worked with 600 and 500, but that does not guarantee that it works in others.”
 - “For any pair, I use the program from section 3 with mailbox 12.” It never adds: it only copies numbers that already fitted.
+- “Authorized for any pair from 000 to 999, only in this simulator.” It is backed by the table with letters and a test with 999 and 999, the largest sum: it reaches 1998 and the swap works. It says nothing about other versions.
 
 Rejecting it can also be defended, because the report promises any pair on any LMC. What does not hold up is rejecting it by saying the swap is badly done, or approving the whole sentence because of three tests with small numbers.
 

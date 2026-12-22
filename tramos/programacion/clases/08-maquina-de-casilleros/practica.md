@@ -6,7 +6,7 @@
 
 **Al comparar**, marcá la primera fila distinta y escribí qué habías entendido. No borres tu predicción. Después de corregir, volvé a empezar con *Assemble*. Cerrá cada tramo con algo que tus pruebas no demuestran.
 
-Para cambiar un programa, reescribí las filas de instrucciones que se mueven. No uses la tecla de borrar fila del simulador: también corre los `DAT` y cambia sus direcciones.
+Para cambiar un programa, reescribí las filas de instrucciones que se mueven. No uses las teclas de borrar ni de insertar fila del simulador: también corren los `DAT` y cambian sus direcciones.
 
 ## 1. Tres entradas (30 min)
 
@@ -37,7 +37,7 @@ Entran 40, 15 y 30, en ese orden. Copiá la tabla, completá los espacios y segu
 
 - Compará con el simulador, fila por fila.
 - El dueño abre el casillero 20 al final y dice que el programa sumó mal. ¿Qué número encontró y por qué?
-- Agregá una sola instrucción para que el total también quede en el casillero 20. Decí qué otra línea se mueve y comprobalo.
+- Agregá una sola instrucción para que el total también quede en el casillero 20. Decí qué líneas se mueven y comprobalo.
 - Predecí la salida y el casillero 20 del programa **original** si entran 30, 15 y 40. ¿Cuál de los dos cambia?
 
 **Para retomar:** guardá la tabla con sus correcciones. Abrí de nuevo la página del simulador.
@@ -92,7 +92,7 @@ Entran dos números, de a uno. El programa tiene que mostrar primero **el primer
 
 - Escribí el plan en palabras: qué número necesitás guardar y hasta cuándo.
 - Escribí el programa y hacé la tabla con 9 y 4. Después comprobá con 9 y 4, con 4 y 9, y con 6 y 6.
-- Repetí la tabla con letras: al primer número llamalo *a* y al segundo, *b*. Usala para defender que la salida es la pedida con cualquier par.
+- Repetí la tabla con letras: al primer número llamalo *a* y al segundo, *b*. Usala para decir con qué pares la salida es la pedida, y defendelo.
 - Este es el final del programa de otra persona. En el casillero 20 está *a* y en el 21, *b*:
 
 ```

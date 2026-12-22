@@ -28,7 +28,7 @@ Se nota más cuando el contenido de un casillero parece otra dirección.
 
 - Leer un casillero con `LDA`, `ADD` o `SUB` lo deja como estaba.
 - `STA` copia: después, el número está en el casillero **y** en el acumulador.
-- Todo lo que llega a un lugar borra lo que había. `STA` borra el contenido anterior del casillero. `LDA` e `INP` borran el acumulador.
+- Todo lo que llega a un lugar borra lo que había. `STA` borra el contenido anterior del casillero. `LDA` e `INP` borran el acumulador. `ADD` y `SUB` lo reemplazan por el resultado.
 
 Un número se pierde cuando se borra la **última** copia que quedaba.
 
@@ -40,6 +40,6 @@ Hacé en papel las filas 03, 04 y 05. Después completá:
 - El 41 no se perdió, porque ____.
 - Al terminar, el casillero 11 guarda ____, aunque se usó dos veces.
 
-Ahora sacá con el dedo la línea 02, como si no estuviera. ¿Cambia la salida? ¿Qué número ya no podrías recuperar?
+Ahora sacá con el dedo la línea 02, como si no estuviera. ¿Cambia la salida? ¿Qué número ya no quedaría guardado en ningún lado?
 
 La máquina, su ciclo y sus instrucciones son una adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programa, reglas de copia y ejemplo propios.

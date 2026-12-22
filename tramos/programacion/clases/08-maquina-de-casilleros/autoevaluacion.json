@@ -14,10 +14,10 @@
     },
     {
       "id": "final-2",
-      "enunciado": "Caso ficticio. Entran dos números. El informe dice: «Este programa muestra siempre el doble del primero. Lo probé con 4 y 1, con 5 y 9, y con 0 y 7. Como anduvo las tres veces, anda siempre».\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\n¿Firmarías la conclusión? ¿Y la razón?",
+      "enunciado": "Caso ficticio. Entran dos números. El informe dice: «Con 4 y 1, con 5 y 9, y con 0 y 7 salió el doble del primero. Pero la línea 04 suma el segundo número, así que la salida depende de los dos, aunque todas las cuentas entren en tres cifras».\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\n¿Qué parte firmarías y qué escribirías en lugar del resto?",
       "tipo": "abierta",
-      "respuesta_modelo": "Firmaría la conclusión con un límite y con otra razón. Con *a* y *b*, desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*. El segundo número se suma y se resta, así que no influye. Vale mientras *a* + *b* y 2*a* entren en tres cifras.",
-      "explicacion": "Firmaría la conclusión con un límite y con otra razón. Con *a* y *b*, desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*. El segundo número se suma y se resta, así que no influye. Vale mientras *a* + *b* y 2*a* entren en tres cifras. Tres pruebas no cubren todos los pares. La tabla con letras sí, porque cada fila vale para cualquier número. Una conclusión puede ser cierta y estar mal defendida. Rechazar el programa por usar una vuelta innecesaria sería otra discusión: es más largo de lo necesario, pero cumple."
+      "respuesta_modelo": "Firmaría las tres pruebas, no la conclusión. Desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*: la 05 resta lo que sumó la 04. Si las cuentas entran en tres cifras, sale siempre el doble del primero. Lo asegura la tabla con letras, no las tres pruebas.",
+      "explicacion": "Firmaría las tres pruebas, no la conclusión. Desde la 03 el acumulador pasa por *b*, *b* + *a*, *a* y 2*a*: la 05 resta lo que sumó la 04. Si las cuentas entran en tres cifras, sale siempre el doble del primero. Lo asegura la tabla con letras, no las tres pruebas. El informe se detiene en la 04. Que una instrucción use un número no prueba que la salida dependa de él: hay que seguir hasta `OUT`. Tampoco alcanza con contestar que las tres pruebas salieron bien, porque no cubren todos los pares. Cada fila con letras sí vale para cualquier número que respete el límite."
     },
     {
       "id": "final-3",

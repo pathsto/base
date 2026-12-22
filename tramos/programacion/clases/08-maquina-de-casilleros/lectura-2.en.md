@@ -1,5 +1,5 @@
 ---
-original: fcd26cfc0fd0
+original: 3e62dad111e2
 ---
 # The number outside and the number inside
 
@@ -31,7 +31,7 @@ It is easier to notice when the contents of one mailbox look like another addres
 
 - Reading a mailbox with `LDA`, `ADD` or `SUB` leaves it as it was.
 - `STA` copies: afterwards, the number is in the mailbox **and** in the accumulator.
-- Whatever arrives in a place erases what was there. `STA` erases the previous contents of the mailbox. `LDA` and `INP` erase the accumulator.
+- Whatever arrives in a place erases what was there. `STA` erases the previous contents of the mailbox. `LDA` and `INP` erase the accumulator. `ADD` and `SUB` replace it with the result.
 
 A number is lost when the **last** copy of it is erased.
 
@@ -43,6 +43,6 @@ Work out rows 03, 04 and 05 on paper. Then complete:
 - The 41 was not lost, because ____.
 - At the end, mailbox 11 holds ____, even though it was used twice.
 
-Now cover line 02 with your finger, as if it were not there. Does the output change? Which number could you no longer recover?
+Now cover line 02 with your finger, as if it were not there. Does the output change? Which number would no longer be stored anywhere?
 
 The machine, its cycle and its instructions are adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own program, copying rules and example.

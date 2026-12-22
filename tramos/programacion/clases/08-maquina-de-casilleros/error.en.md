@@ -1,5 +1,5 @@
 ---
-original: 67c9b32c0e26
+original: 67952d836689
 ---
 # Notes on three programs
 
@@ -53,10 +53,10 @@ Fictional cases. The notebook has **four wrong notes**. The three programs were 
 - **J.** In the bakery, line 00 leaves 25 in the accumulator, because mailbox 10 holds an 11 and mailbox 11 holds a 25.
 - **K.** In the hardware store 36 goes out, and at the end the accumulator also holds 36.
 - **L.** In the post office, if 211 comes in, 100 goes out.
-- **M.** In the hardware store, mailboxes 20 and 21 end with the same number.
-- **N.** In the bakery, mailbox 11 ends with 25, even though line 01 used it to add.
+- **M.** In the hardware store, mailboxes 20 and 21 end with the same number, because line 07 stores in 20 what line 06 brought from 21.
+- **N.** In the bakery, mailbox 11 ends with 25, because adding a mailbox does not change what it holds.
 - **O.** In the hardware store, if 50 and then 14 come in, 36 goes out too, because the same two numbers are being subtracted.
-- **P.** In the bakery, if line 03 is removed and the three that follow move up one place, the output does not change with any pair of numbers in mailboxes 10 and 11.
+- **P.** In the bakery, if line 03 is removed and the three that follow move up one place, the output does not change with any pair of numbers in mailboxes 10 and 11 that add up to 999 or less.
 - **Q.** In the post office, if 902 comes in, 140 goes out only once, because the 902 is data and data are not carried out.
 - **R.** In the hardware store, after carrying out `HLT` the simulator shows 09 in the PC, even though nobody read mailbox 09.
 

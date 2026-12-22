@@ -50,10 +50,10 @@ Casos ficticios. El cuaderno tiene **cuatro notas equivocadas**. Los tres progra
 - **J.** En la panadería, la línea 00 deja 25 en el acumulador, porque en el casillero 10 hay un 11 y en el 11 hay un 25.
 - **K.** En la ferretería sale 36, y al terminar el acumulador también tiene 36.
 - **L.** En el correo, si entra 211, sale 100.
-- **M.** En la ferretería, los casilleros 20 y 21 terminan con el mismo número.
-- **N.** En la panadería, el casillero 11 termina con 25, aunque la línea 01 lo usó para sumar.
+- **M.** En la ferretería, los casilleros 20 y 21 terminan con el mismo número, porque la línea 07 guarda en el 20 lo que la 06 trajo del 21.
+- **N.** En la panadería, el casillero 11 termina con 25, porque sumar un casillero no cambia lo que guarda.
 - **O.** En la ferretería, si entran 50 y después 14, también sale 36, porque se restan los mismos dos números.
-- **P.** En la panadería, si se saca la línea 03 y las tres que siguen suben un lugar, la salida no cambia con ningún par de números en los casilleros 10 y 11.
+- **P.** En la panadería, si se saca la línea 03 y las tres que siguen suben un lugar, la salida no cambia con ningún par de números en los casilleros 10 y 11 que sumen 999 o menos.
 - **Q.** En el correo, si entra 902, sale 140 una sola vez, porque el 902 es un dato y los datos no se cumplen.
 - **R.** En la ferretería, después de cumplir `HLT` el simulador muestra 09 en el PC, aunque nadie leyó el casillero 09.
 

@@ -98,7 +98,7 @@ El par 5 y 5 no distingue nada: intercambiar dos números iguales y perder uno d
 
 ## 4. Resta y suma
 
-Los dos números hacen falta hasta la última cuenta. Si el segundo se queda solo en el acumulador, se pierde al cargar el primero.
+En este programa, los dos números hacen falta hasta la última cuenta. Si el segundo se queda solo en el acumulador, se pierde al cargar el primero.
 
 ```
 00  INP
@@ -154,10 +154,11 @@ Pondría una condición. El intercambio está bien razonado. Con letras:
 
 El límite está en la fila 02: la suma tiene que entrar en un casillero. Las tres pruebas suman 11, 10 y 6, así que ninguna lo pone en duda. Con 600 y 500 la suma es 1100, que tiene cuatro cifras. **En este simulador igual funciona**: muestra 1100, lo guarda y termina con 500 y 600. Pero la descripción de LMC no define qué pasa con una suma de más de tres cifras, así que otra versión puede hacer otra cosa.
 
-Firmaría una de estas dos:
+Firmaría cualquiera de estas tres:
 
 - «Vale si la suma de los dos números es 999 o menos. En este simulador también anduvo con 600 y 500, pero eso no asegura que ande en otros».
 - «Para cualquier par, uso el programa del tramo 3 con el casillero 12». Nunca suma: solo copia números que ya entraban.
+- «Autorizado para cualquier par de 000 a 999, solo en este simulador». Lo sostienen la tabla con letras y una prueba con 999 y 999, la suma más grande: llega a 1998 y el intercambio sale bien. No dice nada de otras versiones.
 
 Rechazarlo también se defiende, porque el informe promete cualquier par en cualquier LMC. Lo que no se sostiene es rechazarlo diciendo que el intercambio está mal hecho, ni aprobar la frase completa por tres pruebas con números chicos.
 

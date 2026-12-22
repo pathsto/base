@@ -16,15 +16,15 @@
     },
     {
       "id": "rep-3",
-      "enunciado": "Caso ficticio. Un carrito sale de B4 mirando a la derecha con la tira «Avanzá. Girá a tu izquierda». Alguien copia las mismas dos órdenes al revés: «Girá a tu izquierda. Avanzá». ¿Cómo queda con la copia?",
+      "enunciado": "Caso ficticio. Un carrito sale de C2 mirando abajo con la tira «Avanzá. Girá a tu derecha. Avanzá». Alguien copia mal el orden: «Girá a tu derecha. Avanzá. Avanzá». ¿Cómo queda con la copia?",
       "tipo": "opcion",
       "opciones": [
-        "En B3, mirando arriba",
-        "En C4, mirando arriba",
-        "En B3, mirando a la derecha"
+        "En A2, mirando a la izquierda",
+        "En B3, mirando a la izquierda",
+        "En E2, mirando a la derecha"
       ],
       "correcta": 0,
-      "explicacion": "En B3, mirando arriba. Primero gira en B4 y queda mirando arriba; después avanza a B3. C4 mirando arriba es el final de la tira original. B3 mirando a la derecha olvida que el giro cambia la punta. Las órdenes son las mismas, pero cada una actúa sobre lo que dejó la anterior. Por eso hace falta anotar cómo queda todo después de cada una."
+      "explicacion": "En A2, mirando a la izquierda. Primero gira en C2: la derecha del carrito que mira abajo apunta a la izquierda de la hoja. Después avanza a B2 y a A2. B3 mirando a la izquierda es el final de la tira original, que avanza a C3 antes de girar. E2 mirando a la derecha usa la derecha de la hoja y no la del carrito. Las órdenes son las mismas, pero cada una actúa sobre lo que dejó la anterior. Por eso hace falta anotar cómo queda todo después de cada una."
     }
   ]
 }

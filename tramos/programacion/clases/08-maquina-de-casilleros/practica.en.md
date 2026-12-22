@@ -1,5 +1,5 @@
 ---
-original: 74c6d653c84c
+original: 2375b5979f5e
 ---
 # From the row to the program
 
@@ -9,7 +9,7 @@ original: 74c6d653c84c
 
 **When comparing**, mark the first row that differs and write what you had understood. Do not erase your prediction. After a correction, start again with *Assemble*. Close each section with something your tests do not show.
 
-To change a program, rewrite the instruction rows that move. Do not use the simulator’s key for deleting a row: it also shifts the `DAT` rows and changes their addresses.
+To change a program, rewrite the instruction rows that move. Do not use the simulator’s keys for deleting or inserting a row: they also shift the `DAT` rows and change their addresses.
 
 ## 1. Three inputs (30 min)
 
@@ -40,7 +40,7 @@ In come 40, 15 and 30, in that order. Copy the table, fill in the blanks and go 
 
 - Compare with the simulator, row by row.
 - The owner opens mailbox 20 at the end and says the program added wrong. What number did they find and why?
-- Add a single instruction so that the total is also left in mailbox 20. Say which other line moves and check it.
+- Add a single instruction so that the total is also left in mailbox 20. Say which lines move and check it.
 - Predict the output and mailbox 20 of the **original** program if 30, 15 and 40 come in. Which of the two changes?
 
 **To pick up again:** keep the table with its corrections. Open the simulator page again.
@@ -95,7 +95,7 @@ Two numbers come in, one at a time. The program has to show first **the first mi
 
 - Write the plan in words: which number you need to store and until when.
 - Write the program and work out the table with 9 and 4. Then check with 9 and 4, with 4 and 9, and with 6 and 6.
-- Repeat the table with letters: call the first number *a* and the second one *b*. Use it to defend that the output is the requested one with any pair.
+- Repeat the table with letters: call the first number *a* and the second one *b*. Use it to say for which pairs the output is the requested one, and defend it.
 - This is the end of someone else’s program. Mailbox 20 holds *a* and mailbox 21 holds *b*:
 
 ```

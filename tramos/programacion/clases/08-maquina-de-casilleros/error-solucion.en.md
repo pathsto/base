@@ -1,5 +1,5 @@
 ---
-original: 422a2850538a
+original: 6fd175942f83
 ---
 # What the rows show
 
@@ -43,7 +43,7 @@ Fictional cases. I would correct **J, K, O and Q**.
 
 **N is correct:** reading does not change the mailbox. Mailbox 11 does not appear in the memory column on any row.
 
-**P is correct:** after `STA 12`, the accumulator and mailbox 12 hold the same number. Loading it again changes nothing, whatever it is. That is a reason for every pair, not a single test. Removing line 06 from the hardware store would not be the same: there the accumulator holds 36 and mailbox 21 holds 50.
+**P is correct:** the sum fits in the mailbox, so after `STA 12` the accumulator and mailbox 12 hold the same number. Loading it again changes nothing. That is a reason for all those pairs, not a single test. With larger sums this simulator also shows the same, but another version may store another number. Removing line 06 from the hardware store would not be the same: there the accumulator holds 36 and mailbox 21 holds 50.
 
 ## Post office
 

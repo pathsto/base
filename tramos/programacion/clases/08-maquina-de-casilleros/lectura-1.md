@@ -6,9 +6,9 @@ Caso ficticio. Un medidor de agua marcaba 12 y ahora marca 30. Una máquina reci
 
 **Little Man Computer** (LMC) es un modelo de computadora hecho para enseñar. Imaginá a una persona encerrada en una oficina, que cumple órdenes al pie de la letra. Tiene:
 
-- **Casilleros** (*mailboxes*), numerados de 00 a 99. Son la memoria. Cada uno guarda un número de hasta tres cifras.
+- **Casilleros** (*mailboxes*), numerados de 00 a 99. Son la memoria. El modelo define que cada uno guarda un número de 000 a 999, es decir, de hasta tres cifras. Un simulador puede aceptar otros.
 - Un **acumulador** (*accumulator*): la pizarra de la apertura. Muestra un solo número. Ahí se suma y se resta.
-- Un **program counter** (PC): un contador que dice de qué casillero hay que leer la próxima instrucción. Empieza en 00.
+- Un **program counter** (PC, «contador de programa» en español): dice de qué casillero hay que leer la próxima instrucción. Empieza en 00.
 - Una **entrada** y una **salida**, para recibir y mostrar números.
 
 El programa también está en los casilleros: una instrucción en el 00, otra en el 01 y así. Estas son las que vas a usar.

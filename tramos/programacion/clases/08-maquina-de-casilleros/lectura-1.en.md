@@ -1,5 +1,5 @@
 ---
-original: 4a9e9b2883a1
+original: bdda362a251f
 ---
 # One row per instruction
 
@@ -9,7 +9,7 @@ Fictional case. A water meter read 12 and now reads 30. A machine receives the t
 
 **Little Man Computer** (LMC) is a model of a computer made for teaching. Imagine a person shut in an office who carries out instructions to the letter. It has:
 
-- **Mailboxes**, numbered from 00 to 99. They are the memory. Each one holds a number of up to three digits.
+- **Mailboxes**, numbered from 00 to 99. They are the memory. The model defines that each one holds a number from 000 to 999, that is, of up to three digits. A simulator may accept others.
 - An **accumulator**: the board from the opening. It shows a single number. Adding and subtracting happen there.
 - A **program counter** (PC): a counter that says which mailbox the next instruction has to be read from. It starts at 00.
 - An **input** and an **output**, to receive and show numbers.

@@ -40,7 +40,7 @@ Casos ficticios. Corregiría **J, K, O y Q**.
 
 **N es correcta:** leer no cambia el casillero. En ninguna fila aparece el 11 en la columna de la memoria.
 
-**P es correcta:** después de `STA 12`, el acumulador y el casillero 12 tienen el mismo número. Volver a cargarlo no cambia nada, sea cual sea. Es una razón para todos los pares, no una prueba suelta. Sacar la línea 06 de la ferretería no sería lo mismo: ahí el acumulador tiene 36 y el casillero 21 tiene 50.
+**P es correcta:** la suma entra en el casillero, así que después de `STA 12` el acumulador y el casillero 12 tienen el mismo número. Volver a cargarlo no cambia nada. Es una razón para todos esos pares, no una prueba suelta. Con sumas más grandes este simulador también muestra lo mismo, pero otra versión puede guardar otro número. Sacar la línea 06 de la ferretería no sería lo mismo: ahí el acumulador tiene 36 y el casillero 21 tiene 50.
 
 ## Correo
 
