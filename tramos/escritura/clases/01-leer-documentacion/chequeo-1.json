@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "El aviso MFSA 2026-117 dice «Fixed in: Firefox for iOS 156.1». ¿Qué podés anotar en la primera pasada?",
+      "tipo": "opcion",
+      "opciones": [
+        "La versión 156.1 tiene la falla y hay que evitarla.",
+        "La versión 156.1 incluye la corrección de la falla.",
+        "La versión 156.1 es la primera que tuvo la falla."
+      ],
+      "correcta": 1,
+      "explicacion": "*Fixed in* significa «corregido en». La línea nombra la versión que trae el arreglo. El error más común es asociar cualquier versión que aparece en un aviso con la falla. Tampoco dice en qué versión empezó el problema: eso habría que buscarlo en otra parte.\n\nFuente: Mozilla, [MFSA 2026-117](https://www.mozilla.org/en-US/security/advisories/mfsa2026-117/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "En ese mismo aviso, el encabezado dice «Impact: moderate». Abajo hay dos entradas y solo leíste el encabezado. ¿Qué escribís sobre el impacto de cada falla?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que las dos son moderadas, porque el encabezado las resume.",
+        "Que el promedio de las dos es moderado, según el encabezado.",
+        "Que falta mirar el campo Impact de cada una de las entradas."
+      ],
+      "correcta": 2,
+      "explicacion": "El nivel de arriba corresponde al aviso y cada entrada tiene el suyo. En este caso una dice *moderate* y la otra *low*. El encabezado no menciona un promedio ni avisa que haya diferencias. Para no equivocarte, terminá la primera pasada con los títulos y niveles de todas las entradas.\n\nFuente: Mozilla, [MFSA 2026-117](https://www.mozilla.org/en-US/security/advisories/mfsa2026-117/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Una ficha dice solamente «versión corregida: 157.1». ¿Qué le agregarías para que otra persona pueda revisarla, y para qué sirve?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Agrego el producto (Firefox for iOS), la cita «Fixed in Firefox for iOS 157.1», su lugar (el encabezado) y el enlace al aviso MFSA 2026-105. Así otra persona encuentra la frase y ve si la leí bien.",
+      "explicacion": "El número solo no dice de qué producto es ni de dónde salió. Con la cita y el lugar, un error de lectura se puede encontrar. Si te faltó el producto, pensá que otro programa podría tener el mismo número de versión."
+    }
+  ]
+}

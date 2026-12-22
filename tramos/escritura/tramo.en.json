@@ -14,7 +14,7 @@
   },
   "objetivo": "Write findings that another person can reproduce and that whoever decides understands.",
   "contenidos": [
-    "Reading technical documentation in English",
+    "Reading technical documentation",
     "Reproducible findings",
     "Technical report",
     "Executive summary",
@@ -25,8 +25,8 @@
   "evaluacion_sin_ia": "Write a report live and without assistance from evidence handed over on the spot. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. The oral exam includes questions from two previous stages.",
   "clases": {
     "1": {
-      "titulo": "How to read documentation in English",
-      "practica": "Read, in English, a notice from Mozilla Foundation Security Advisories in two passes: skim the headings to locate the product and the fixed version, and then check the impact against «Impact key»."
+      "titulo": "How to read technical documentation",
+      "practica": "Read an advisory from Mozilla Foundation Security Advisories in two passes: skim the headings to locate the product and the fixed version, and then check the impact against «Impact key»."
     },
     "2": {
       "titulo": "What whoever reproduces the finding needs",

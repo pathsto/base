@@ -1,0 +1,130 @@
+{
+  "id": "pensamiento-critico/01",
+  "titulo": "Qué afirma el informe",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase del tramo y no hace falta saber de informática. Probá contar con tus palabras qué dice que pasó una noticia corta."
+  ],
+  "entender": [
+    "Por qué una frase falsa puede ser comprobable y una frase con números puede ser una opinión.",
+    "Qué diferencia hay entre que algo se pueda comprobar y que ya esté comprobado."
+  ],
+  "construir": {
+    "que": "Una tabla que separa, oración por oración, lo que se puede comprobar y lo que es opinión en la introducción de un informe real.",
+    "comprobar": "Contrastá cada fila con el texto original. En cada parte comprobable tiene que figurar qué mirarías y qué resultado la mostraría falsa. Si no podés completar eso, revisá la marca."
+  },
+  "objetivos": [
+    "Clasificar una frase como comprobable u opinión según qué habría que mirar para saber si es cierta.",
+    "Separar en partes una frase que mezcla un dato con una valoración.",
+    "Distinguir lo que un informe afirma de lo que comprobaste por tu cuenta."
+  ],
+  "requiere": [],
+  "minutos": 210,
+  "bibliografia": [
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés. El informe de la práctica. Leé la introducción completa y buscá en el resto solo lo que pide la consigna."
+    },
+    {
+      "ref": "hecho-opinion",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale la definición de la clase. En «Implications» están los ejemplos de afirmaciones falsas y de casos dudosos."
+    },
+    {
+      "ref": "pew-hecho-opinion",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Clasificá las diez frases del cuestionario y compará tus respuestas con las del estudio."
+    },
+    {
+      "ref": "limites-hecho-opinion",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Un filósofo discute esta misma distinción. Buscá una frase que tu regla no sepa clasificar."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 8 min",
+      "texto": "Mensaje ficticio de una heladería: «Ayer cerramos dos horas por un corte de luz. Fue un día terrible, pero reaccionamos rápido». ¿Qué partes podrías comprobar y cuáles no? Escribí cómo te diste cuenta en cada una.",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Un corte que se notó en muchos lados · 5 min",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué mirarías para saberlo · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 4 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Dos cosas en una frase · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 4 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Se puede comprobar, ¿pero ya se comprobó? · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 4 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Nueve oraciones de un informe real · 100 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el análisis de otra persona · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una marca que cambiaste · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

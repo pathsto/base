@@ -76,6 +76,28 @@
       "por_que": "Leé «Impact key» y las cabeceras de los avisos en inglés para comunicar el riesgo sin alarmar. Identificá el producto, la versión corregida y el impacto antes de escribir para cada público.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "encabezados",
+      "titulo": "Plain Language Guide Series: Headings (sin edición indicada)",
+      "autor": "Digital.gov, U.S. General Services Administration",
+      "url": "https://digital.gov/guides/plain-language/design/headings",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "Compará los encabezados específicos con los de una sola palabra. Fijate cuáles te dejan encontrar un dato sin leer la página entera.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "atributos",
+      "titulo": "HTML attribute reference (MDN, consulta de 2026)",
+      "autor": "MDN contributors",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes",
+      "licencia": "CC-BY-SA-2.5-or-later",
+      "idioma": "en",
+      "por_que": "Practicá la lectura en dos pasadas con documentación de referencia. En «required» y «maxlength», buscá la excepción que cambia la regla del primer párrafo.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

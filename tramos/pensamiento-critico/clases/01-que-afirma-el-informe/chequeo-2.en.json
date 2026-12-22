@@ -1,0 +1,28 @@
+{
+  "original": "116a730420f8",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about “Most residents were badly affected.” How do you check “most,” and what is missing from “badly affected”?",
+      "respuesta_modelo": "To check “most,” I count the people affected and see whether they are more than half of the total. “Badly affected” doesn't say what counts as being affected. I'd change it to “had to use the stairs more than once that morning.” I'm proposing that measure; the notice doesn't give it.",
+      "explicacion": "The two parts depend on each other: until “affected” is defined, you don't know who to count. Your measure can differ from the one in the example. What matters is that another person could count with it and that you don't attribute it to the management."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case: “Unfortunately, the move took six hours.” How do you label it?",
+      "opciones": [
+        "Mixed: the duration can be measured and the regret can't",
+        "Opinion: the first word judges what happened",
+        "Checkable: it gives an exact duration in hours"
+      ],
+      "explicacion": "It needs to be cut. The six hours can be checked with the start and end times. “Unfortunately” is a judgement: someone paid by the hour may not have thought it a pity. Labelling it all as opinion throws away a useful fact. Labelling it all as checkable lets the judgement through as if it had been measured."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case: “I waited a long time for the bus.” Which of these versions replaces “a long time” with something checkable, without adding a judgement?",
+      "opciones": [
+        "“I give that wait a 2 out of 10.”",
+        "“I waited 35 minutes, which is unacceptable.”",
+        "“I waited longer than the sign says.”"
+      ],
+      "explicacion": "The one about the sign has no number at all and can still be checked: I compare my wait with the time it shows. The 2 out of 10 is a personal score. The 35 minutes can be measured, but “unacceptable” adds a judgement. A number isn't enough to make the whole sentence checkable."
+    }
+  }
+}
