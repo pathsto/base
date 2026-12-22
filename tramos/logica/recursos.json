@@ -468,6 +468,28 @@
       "idioma": "en",
       "revisado": null,
       "por_que": "Compará la definición formal de O con la de una constante y un umbral, y ubicá en la tabla de órdenes comunes las cuentas de una búsqueda con listas y con matriz."
+    },
+    {
+      "id": "buen-orden",
+      "titulo": "Principio de buena ordenación",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Principio_de_buena_ordenaci%C3%B3n",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Usá el enunciado para justificar que, si algún nodo de un recorrido no está marcado, hay un primero sin marcar, y decidí qué conjunto de números naturales lo garantiza."
+    },
+    {
+      "id": "depth-first-search",
+      "titulo": "Depth-first search",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Depth-first_search",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará lo que el artículo dice de la búsqueda en profundidad, si siempre encuentra lo alcanzable y si da caminos más cortos, con lo que demostraste, y decidí qué afirmaciones necesitan una demostración y cuáles un contraejemplo."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "original": "7b61abd1abc4",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. On a graph with 50 nodes and cycles, the search marks on entry, keeps the marks and only calls buscar on unmarked nodes. Which bound on calls always holds?",
+      "opciones": [
+        "None, since two edges can lead to the same node",
+        "50, since each call adds a distinct mark",
+        "49, since a path has at most 49 edges"
+      ],
+      "explicacion": "Each call marks a new node. Even if another edge leads there, the mark prevents another call. A path of 49 edges can join 50 nodes, and the initial call counts too.\n\nOur own fictional case, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-2": {
+      "enunciado": "If the search ignores marks, where does it terminate on the domain graph?",
+      "opciones": [
+        "Nowhere, because the graph has cycles",
+        "Everywhere, because the lists are finite",
+        "From admins-dominio, because it only reaches dc-01"
+      ],
+      "explicacion": "From admins-dominio there are two calls and dc-01 has no outgoing edges. What matters is whether the source reaches a cycle. From ana it does, so calls repeat even though each list is finite.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c1-3": {
+      "enunciado": "What does the lecturer use for induction in the opening clip? Which two bounds prove termination?",
+      "respuesta_modelo": "Distance from the source. There are at most n calls and each scans a finite list.",
+      "explicacion": "Distance helps prove that every reachable node gets marked. A call can lead back to a closer node. Marks bound the number of calls and finite lists bound the local work of each call.\n\nOur own case, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, “Analysis”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "c6f7282bc812",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Why choose the first unmarked node on the walk from u to z?",
+      "opciones": [
+        "Its predecessor is marked and scanned the edge between them",
+        "The first unmarked node is always the target z",
+        "From that point on there can be no repetitions"
+      ],
+      "explicacion": "The source is marked. The first missing node has a marked predecessor that scanned its entire list and had to discover it. Choosing z directly gives no such guarantee. Repetitions do not affect the argument.\n\nOur own case."
+    },
+    "c3-2": {
+      "enunciado": "With the stack of pairs from ana, what bounds the number of pops?",
+      "opciones": [
+        "15 pairs, one initial pair and one per edge scanned",
+        "13 pairs, one per node in the domain",
+        "12 pairs, one per mark in this run"
+      ],
+      "explicacion": "Only the first mark of a node adds the pairs from its finite list. The stack takes in and releases 1 + 14 pairs. There are 12 marks and three discards because ventas, pc-01 and soporte each enter twice.\n\nOur own fictional case, on the files from Logic 11, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, “Analysis”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "After appending ana → soporte to the file, compare the parent path from ana to soporte with the shortest one. Which guarantee fails?",
+      "respuesta_modelo": "ana → ventas → pc-01 → bruno → soporte has length 4. The direct edge gives length 1. No guarantee fails.",
+      "explicacion": "The search finishes the ventas branch before checking the new edge. By then soporte already has a parent. Avoiding repeated nodes does not guarantee a shortest path.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

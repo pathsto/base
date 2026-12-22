@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una búsqueda en un grafo dirigido con ciclos marca cada nodo al visitarlo, nunca borra una marca y anota como padre de cada nodo el nodo ya marcado desde cuya lista lo descubrió. Al terminar, se empieza en un nodo marcado y se sube de padre en padre. ¿Puede repetirse un nodo en esa subida?",
+      "opciones": [
+        "Sí: si el nodo está en un ciclo, la subida puede dar la vuelta al ciclo por los padres y volver a pasar por él",
+        "No: cada padre se marcó antes que su hijo, así que el orden de marcado baja en cada paso y no vuelve atrás",
+        "No, pero solo porque la búsqueda devuelve el camino más corto, y un camino más corto no repite ningún nodo"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada padre se marcó antes que su hijo. Al subir, las posiciones bajan estrictamente hasta el origen, el único sin padre. Una arista que cierra un ciclo hacia un marcado no cambia su padre. La búsqueda en profundidad puede dar un camino más largo que el mínimo.\n\nCaso propio y ficticio, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, demostración del lema, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "En el paso inductivo, v es el k-ésimo nodo marcado y su padre es p. ¿Por qué p → v es una arista de aristas.csv?",
+      "opciones": [
+        "Porque v es alcanzable y a todo alcanzable le llega una arista desde un marcado",
+        "Porque p se marcó justo antes que v y dos marcas consecutivas siempre siguen una arista",
+        "Porque buscar(p) anota padre(v) al recorrer la arista p → v de su lista"
+      ],
+      "correcta": 2,
+      "explicacion": "La asignación se hace al leer p → v. La primera opción presupone lo que se intenta probar para v, que es alcanzable. Tampoco identifica a p y un origen aislado es alcanzable sin aristas entrantes. Dos marcas consecutivas pueden pertenecer a ramas distintas.\n\nCaso propio, sobre el pseudocódigo de Lógica 13, adaptado de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), capítulo 6, introducción, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Desde soporte, carla se marca 7.ª, pc-01 8.º y ventas 10.º. Solo carla y ventas tienen aristas a pc-01. ¿Quién es su padre? Para eli (11.º), hijo de pc-01, ¿qué P(j) usás?",
+      "respuesta_modelo": "carla es el padre de pc-01. Para eli uso P(8).",
+      "explicacion": "Traer el padre de la corrida desde ana daría ventas, que acá aún no estaba marcado. La cadena desde eli baja por eli (11), pc-01 (8), carla (7), srv-archivos (6) y soporte (1). Con esta P, usar solo P(k − 1) daría P(10) para eli. La inducción fuerte incluye P(8). También sirve la ordinaria sobre la conjunción de todos los casos hasta cada posición.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

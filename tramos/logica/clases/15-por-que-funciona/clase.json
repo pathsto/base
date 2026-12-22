@@ -1,0 +1,165 @@
+{
+  "id": "logica/15",
+  "titulo": "Por qué funciona la búsqueda",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 13, recuperá la búsqueda en profundidad que marca cada nodo al entrar, no sigue aristas hacia nodos marcados y anota padres, el conjunto sin salida y el grafo invertido. De Lógica 14, la cuenta de llamadas y aristas miradas. De Lógica 11 y Lógica 12, los archivos nodos.csv y aristas.csv y el programa camino.py.",
+    "De Lógica 03, la negación de un enunciado con «para todo». De Lógica 08, la inducción fuerte. De Lógica 12, la diferencia entre recorrido y camino."
+  ],
+  "entender": [
+    "Por qué la búsqueda termina en cualquier grafo finito aunque tenga ciclos, y por qué puede no terminar si no marca o si marca demasiado tarde.",
+    "Por qué los nodos que marca la búsqueda son exactamente los alcanzables, y qué promete y qué no promete el camino que dan los padres."
+  ],
+  "construir": {
+    "que": "Las tres demostraciones de la búsqueda de Lógica 13, escritas en pasos numerados, y una revisión con verificar.py de los dos certificados que deja en el dominio de prueba: el camino de los padres de cada nodo marcado y que ninguna arista salga de los marcados.",
+    "comprobar": "Corré python3 verificar.py, que revisa los certificados sin usar tus demostraciones: tiene que dar 77 caminos válidos de 77 y 0 aristas que salen en los 13 orígenes. Después corré las copias padre_mal.py y lista_corta.py de la práctica: la primera tiene que fallar solo en los caminos, 1 de 11 desde ana, y la segunda solo en las aristas que salen, 1 desde ana. Si en tu demostración de que todo alcanzable queda marcado no usaste que cada llamada recorre su lista entera, lista_corta.py es el contraejemplo: con ese cambio, tu demostración seguiría valiendo y la búsqueda deja alcanzables sin marcar."
+  },
+  "objetivos": [
+    "Demostrar que la búsqueda de Lógica 13 termina en cualquier grafo dirigido finito, acotando las llamadas con las marcas y el trabajo de cada llamada con su lista, y explicar por qué sin marcas puede no terminar.",
+    "Demostrar por inducción fuerte en el orden de marcado que los padres dan un camino desde el origen hasta cada nodo marcado.",
+    "Demostrar por contradicción, con el primer nodo sin marcar de un recorrido, que todo nodo alcanzable queda marcado.",
+    "Decidir qué demostración se conserva y en qué paso falla la que no, en una variante de la búsqueda: marcar al sacar de una pila, marcar al salir, cortar al encontrar un destino o buscar en el grafo invertido.",
+    "Comprobar con un programa los dos certificados de la búsqueda en el dominio de prueba y dictaminar sobre un informe que toma corridas exitosas por una demostración."
+  ],
+  "requiere": [
+    "logica/14"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "erickson-grafos",
+      "grupo": "base",
+      "para_que": "En inglés. El libro tiene licencia CC BY 4.0; los apuntes del mismo autor, otra más restrictiva. En §5.5, el lema que sigue al algoritmo con pares y su demostración en dos partes, por inducción en la distancia y en el orden de marcado; en «Analysis», cuántas veces entra cada par a la bolsa; en los ejercicios, el de Epprich y Goodstein, que marcan antes de meter en la bolsa."
+    },
+    {
+      "ref": "erickson-dfs",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo libro, con la misma licencia. En la introducción del capítulo 6, la versión de la búsqueda en profundidad que mira si el destino está marcado antes de seguirlo y anota el padre: es la que demuestra la clase."
+    },
+    {
+      "ref": "dfs-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Entre 14:12 y 18:10, qué afirma el profesor que hay que probar de la búsqueda en profundidad y cómo plantea la inducción en la distancia, hasta antes de cerrar el paso."
+    },
+    {
+      "ref": "algoritmos",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En §4.2, el problema *Single-source reachability*, el de los caminos más cortos y el algoritmo *Mark-and-sweep*, que libera lo que la búsqueda no marcó; en §4.1, la proposición sobre DFS, que la página enuncia sin demostrar."
+    },
+    {
+      "ref": "buen-orden",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Well-ordering principle». En «Enunciado», por qué en todo conjunto no vacío de números naturales hay un mínimo: es el primer nodo sin marcar de la demostración por contradicción."
+    },
+    {
+      "ref": "depth-first-search",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de la clase, mirá en el cuadro del principio qué dice el artículo de *complete* y de *optimal*, y decidí qué demostración de la clase respalda cada una y cuál de las dos la clase no promete."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Probado no es demostrado · 10 min",
+      "texto": "Caso ficticio. Un equipo entrega un programa que busca caminos de ataque con la búsqueda de Lógica 13. Lo corrieron desde los 13 orígenes del dominio de prueba y en 200 grafos inventados, con ciclos y nodos aislados, y en todos coincidió con lo que calcularon a mano. Su informe dice: «Está demostrado que funciona». Antes de leer nada, escribí qué tres cosas tendría que cumplir la búsqueda en cualquier grafo para decir que funciona. Para cada una, ¿qué argumento darías que no dependa de probar casos? ¿Cuál te parece más difícil de justificar, y por qué? ¿Qué podría pasar en el grafo 201? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé al dominio sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Lo que hay que probar · 4 min",
+      "ref": "dfs-mit",
+      "desde": "14:12",
+      "hasta": "18:10",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). El profesor ya escribió la búsqueda en profundidad, que marca dando un padre a cada vértice. Anotá qué afirma que hay que probar, sobre qué número hace la inducción y qué vértice u elige en el paso. El tramo corta antes de que cierre el paso: escribí cómo seguirías vos, y si su plan sirve también para mostrar que la búsqueda termina."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Por qué termina · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Por qué los padres dan un camino · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Por qué no se escapa ningún alcanzable · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 3 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Demostrar que la búsqueda funciona · 166 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

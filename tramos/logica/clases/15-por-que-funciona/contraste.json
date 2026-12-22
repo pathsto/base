@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu predicción del punto 2 del tercer bloque. Al correr python3 verificar.py sin argumentos, sobre los 13 orígenes, ¿cuántos caminos revisa en total y cuántos rechaza?",
+      "opciones": [
+        "77 y 0: uno por cada nodo marcado distinto de su origen, 90 marcados menos los 13 orígenes, y todos pasan",
+        "90 y 0: uno por cada nodo marcado, contando el origen, que da el camino de largo 0, y todos pasan",
+        "77 y 3, porque rechaza las tres aristas que se saltan desde ana aunque aparezcan desde otros orígenes"
+      ],
+      "correcta": 0,
+      "explicacion": "De las 90 marcas se descuentan los 13 orígenes. Pasan los 77 caminos. Una arista que se salta no fija padre en esa misma corrida. Desde ana se saltan bruno → ventas, carla → soporte y carla → pc-01. Desde bruno la primera fija padre y desde carla lo hacen las otras dos. Las 13 corridas solo comprueban este grafo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu punto 4, con padre[w] = origen en lugar de padre[w] = v, ¿qué dijo padre_mal.py desde ana?",
+      "opciones": [
+        "12 marcados, caminos válidos: 1 de 11, aristas que salen de los marcados: 0",
+        "12 marcados, caminos válidos: 11 de 11, aristas que salen de los marcados: 10",
+        "1 marcado, caminos válidos: 0 de 0, aristas que salen de los marcados: 1"
+      ],
+      "correcta": 0,
+      "explicacion": "El cambio no toca qué se marca: la condición «si w no está en padre» y las llamadas siguen igual, así que se marcan los mismos 12 nodos y no sale ninguna arista. Lo que se rompe es el padre: cada cadena es ana y el nodo, y solo ana → ventas es una arista; los otros 10 se rechazan. Falla el paso (i) de la demostración del segundo bloque, que dice que padre → hijo es una arista; la demostración del tercer bloque no usa los padres y sigue valiendo. La segunda opción pone el error en el control equivocado: lo que cambió son los padres, no las marcas. La tercera es la salida de lista_corta.py, el punto 5.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11 y el programa de la práctica."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En tu punto 5, lista_corta.py no mira el último renglón de cada lista. Desde ana marca 1 nodo y dice «caminos válidos: 0 de 0». ¿Por qué ese control pasa y qué control detecta el error? ¿Qué paso de qué demostración falla?",
+      "respuesta_modelo": "El control de caminos pasa porque no hay caminos que revisar: el único marcado es ana, el origen. Lo detecta «aristas que salen de los marcados: 1», ana → ventas. Falla el paso 4 de la demostración del tercer bloque: la llamada de un nodo marcado ya no recorre su lista entera, así que una arista de un marcado a uno sin marcar puede quedar sin mirar. La terminación y los padres siguen valiendo.",
+      "explicacion": "Un control que no encuentra nada que revisar no prueba nada: «0 de 0» pasa también con una búsqueda que no busca. Cada control respalda una demostración distinta: los caminos, la de los padres; las aristas que salen, la de que no se escapa ningún alcanzable. El error más común es leer «0 de 0» como éxito. Desde dc-01, eli y pc-viejo el programa no muestra el error, porque no tienen aristas: tampoco ahí una corrida sin error prueba que la búsqueda esté bien.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

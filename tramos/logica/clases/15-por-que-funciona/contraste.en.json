@@ -1,0 +1,28 @@
+{
+  "original": "db23b7c59e7b",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Check your prediction for item 2 of the third block. When you run python3 verificar.py with no arguments, on the 13 sources, how many paths does it check in total and how many does it reject?",
+      "opciones": [
+        "77 and 0: one for each marked node other than its source, 90 marked minus the 13 sources, and all of them pass",
+        "90 and 0: one for each marked node, counting the source, which gives the path of length 0, and all of them pass",
+        "77 and 3, because it rejects the three edges skipped from ana even when they occur from other sources"
+      ],
+      "explicacion": "Subtract the 13 sources from the 90 marks. All 77 paths pass. A skipped edge cannot assign a parent in that same run. From ana the search skips bruno → ventas, carla → soporte and carla → pc-01. From bruno the first assigns a parent, and from carla the other two do. The 13 runs only check this graph.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "con-2": {
+      "enunciado": "In your item 4, with padre[w] = origen instead of padre[w] = v, what did padre_mal.py say from ana?",
+      "opciones": [
+        "12 marked, valid paths: 1 out of 11, edges leaving the marked nodes: 0",
+        "12 marked, valid paths: 11 out of 11, edges leaving the marked nodes: 10",
+        "1 marked, valid paths: 0 out of 0, edges leaving the marked nodes: 1"
+      ],
+      "explicacion": "The change doesn't touch what gets marked: the condition “if w is not in padre” and the calls stay the same, so the same 12 nodes are marked and no edge leaves. What breaks is the parent: each chain is ana and the node, and only ana → ventas is an edge; the other 10 are rejected. Step (i) of the proof in the second block fails, the one that says parent → child is an edge; the proof in the third block doesn't use the parents and still holds. The second option puts the error in the wrong check: what changed is the parents, not the marks. The third is the output of lista_corta.py, item 5.\n\nOur own fictional case, on the files from Logic 11 and the practice program."
+    },
+    "con-3": {
+      "enunciado": "In your item 5, lista_corta.py doesn't look at the last row of each list. From ana it marks 1 node and says “valid paths: 0 out of 0”. Why does that check pass, and which check detects the error? Which step of which proof fails?",
+      "respuesta_modelo": "The paths check passes because there are no paths to check: the only marked node is ana, the source. It's detected by “edges leaving the marked nodes: 1”, ana → ventas. Step 4 of the proof in the third block fails: the call of a marked node no longer goes through its whole list, so an edge from a marked node to an unmarked one can be left unlooked at. Termination and the parents still hold.",
+      "explicacion": "A check that finds nothing to check proves nothing: “0 out of 0” also passes with a search that doesn't search. Each check backs a different proof: the paths, the one about parents; the edges leaving, the one that no reachable node gets away. The most common mistake is reading “0 out of 0” as success. From dc-01, eli and pc-viejo the program doesn't show the error, because they have no edges: there too, a run without errors doesn't prove the search is right.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "original": "9ad77aa2e95d",
+  "titulo": "Why the search works",
+  "objetivos": [
+    "Prove that the search from Logic 13 terminates on any finite directed graph, bounding the calls with the marks and the work of each call with its list, and explain why without marks it may not terminate.",
+    "Prove by strong induction on the marking order that the parents give a path from the source to each marked node.",
+    "Prove by contradiction, with the first unmarked node of a walk, that every reachable node ends up marked.",
+    "Decide which proof is kept and at which step the other one fails, in a variant of the search: marking when taking out of a stack, marking on the way out, stopping when a target is found or searching in the reversed graph.",
+    "Check with a program the two certificates of the search on the test domain and write a verdict on a report that takes successful runs for a proof."
+  ],
+  "saber_antes": [
+    "From Logic 13, recall the depth-first search that marks each node on entering, doesn't follow edges to marked nodes and records parents, the set with no way out and the reversed graph. From Logic 14, the count of calls and edges looked at. From Logic 11 and Logic 12, the files nodos.csv and aristas.csv and the program camino.py.",
+    "From Logic 03, the negation of a statement with “for all”. From Logic 08, strong induction. From Logic 12, the difference between a walk and a path."
+  ],
+  "entender": [
+    "Why the search terminates on any finite graph even if it has cycles, and why it may fail to terminate if it doesn't mark or if it marks too late.",
+    "Why the nodes the search marks are exactly the reachable ones, and what the path given by the parents promises and doesn't promise."
+  ],
+  "construir": {
+    "que": "The three proofs about the search from Logic 13, written in numbered steps, and a check with verificar.py of the two certificates it leaves on the test domain: the parents' path of each marked node and that no edge leaves the marked nodes.",
+    "comprobar": "Run python3 verificar.py, which checks the certificates without using your proofs: it has to give 77 valid paths out of 77 and 0 edges leaving in the 13 sources. Then run the copies padre_mal.py and lista_corta.py from the practice: the first has to fail only on the paths, 1 out of 11 from ana, and the second only on the edges leaving, 1 from ana. If your proof that every reachable node ends up marked didn't use that each call goes through its whole list, lista_corta.py is the counterexample: with that change, your proof would still hold and the search leaves reachable nodes unmarked."
+  },
+  "bibliografia": {
+    "erickson-grafos": {
+      "para_que": "In English. The book is licensed CC BY 4.0; the same author's lecture notes have a more restrictive license. In §5.5, the lemma after the algorithm with pairs and its two-part proof, by induction on the distance and on the marking order; in “Analysis”, how many times each pair goes into the bag; in the exercises, the one about Epprich and Goodstein, who mark before putting into the bag."
+    },
+    "erickson-dfs": {
+      "para_que": "In English, from the same book, with the same license. In the introduction to Chapter 6, the version of depth-first search that checks whether the target is marked before following it and records the parent: it's the one the class proves."
+    },
+    "dfs-mit": {
+      "para_que": "In English, with English subtitles. Between 14:12 and 18:10, what the lecturer says has to be proved about depth-first search and how he sets up the induction on the distance, until just before he closes the step."
+    },
+    "algoritmos": {
+      "para_que": "In English, linked only. In §4.2, the *Single-source reachability* problem, the shortest-paths one and the *Mark-and-sweep* algorithm, which frees what the search didn't mark; in §4.1, the proposition about DFS, which the page states without proof."
+    },
+    "buen-orden": {
+      "para_que": "In Spanish; in English it's “Well-ordering principle”. In “Enunciado”, why every nonempty set of natural numbers has a minimum: it's the first unmarked node in the proof by contradiction."
+    },
+    "depth-first-search": {
+      "para_que": "In English. After the class, look in the box at the top at what the article says about *complete* and *optimal*, and decide which proof from the class backs each one and which of the two the class doesn't promise."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Tested isn't proved · 10 min",
+      "texto": "Fictional case. A team hands in a program that looks for attack paths with the search from Logic 13. They ran it from the 13 sources of the test domain and on 200 made-up graphs, with cycles and isolated nodes, and in all of them it matched what they had worked out by hand. Their report says: “It's proved that it works”. Before reading anything, write down which three things the search would have to satisfy on any graph to say it works. For each one, what argument would you give that doesn't depend on testing cases? Which one seems hardest to justify, and why? What could happen on graph 201? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Recall the domain without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "What has to be proved · 4 min",
+      "para_que": "In English, with English subtitles (⚙). The lecturer has already written depth-first search, which marks by giving each vertex a parent. Write down what he says has to be proved, which number he does the induction on and which vertex u he picks in the step. The clip ends before he closes the step: write how you would go on, and whether his plan also works to show that the search terminates."
+    },
+    "lectura": {
+      "titulo": "Why it terminates · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 3 min"
+    },
+    "lectura-2": {
+      "titulo": "Why the parents give a path · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 3 min"
+    },
+    "lectura-3": {
+      "titulo": "Why no reachable node gets away · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 3 min"
+    },
+    "practica": {
+      "titulo": "Proving that the search works · 166 min"
+    },
+    "contraste": {
+      "titulo": "Check your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}

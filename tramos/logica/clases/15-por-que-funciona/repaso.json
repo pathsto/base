@@ -1,0 +1,31 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En la búsqueda de Lógica 13 sobre el grafo del dominio de prueba, desde carla, ¿cuántas veces se llama a buscar y cuántas aristas se miran? Sin hacer ninguna otra búsqueda, ¿cuántas llamadas puede haber como máximo desde cualquier origen del dominio, aunque el grafo tenga ciclos? ¿Y si la búsqueda no marcara?",
+      "respuesta_modelo": "Desde carla hay 11 llamadas y se miran 13 aristas: se alcanzan todos menos ana y pc-viejo, y se miran todas las aristas que salen de los alcanzados, las 14 menos ana → ventas. Desde cualquier origen hay a lo sumo 13 llamadas, una por nodo, porque cada llamada es para un nodo sin marcar y lo marca enseguida, y las marcas no se borran. Sin marcas no hay tope: desde carla, el ciclo carla → soporte → srv-archivos → carla haría que las llamadas se repitan sin fin.",
+      "explicacion": "Llamadas = alcanzables, contando el origen; aristas miradas = suma de los grados de salida de los alcanzables, como en Lógica 14. carla está en el ciclo de soporte y srv-archivos, así que alcanza lo mismo que soporte. El tope de 13 no depende de los ciclos sino de las marcas: los ciclos solo hacen que algunas aristas lleven a nodos ya marcados, que se miran y se saltan. El error más común es creer que los ciclos agregan llamadas, o contar 10 aristas, solo las que descubren un nodo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Al terminar la búsqueda desde pc-02 quedan sin marcar 9 nodos, entre ellos carla. ¿Cómo justificás que desde pc-02 no se llega a carla, sin probar secuencias de nodos?",
+      "respuesta_modelo": "Con el conjunto de los marcados, pc-02, diego, admins-dominio y dc-01: contiene a pc-02, no contiene a carla y de él no sale ninguna arista, porque las aristas que salen de esos nodos son pc-02 → diego, diego → admins-dominio y admins-dominio → dc-01, y dc-01 no tiene. Todo recorrido que empieza en pc-02 sigue aristas que terminan adentro del conjunto, así que, por inducción en el largo, nunca sale: no llega a carla.",
+      "explicacion": "El conjunto de Lógica 13 contiene al origen, excluye al destino y no tiene salidas. Es cierto que falta la arista pc-02 → carla. El error sería descartar por eso los caminos de varios pasos. Por ejemplo, tampoco hay arista directa de pc-02 a dc-01 y sí hay un camino por diego y admins-dominio.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Para demostrar por contradicción la afirmación «todo nodo alcanzable desde u queda marcado», ¿qué se supone al empezar?",
+      "opciones": [
+        "Que ningún nodo alcanzable desde u queda marcado",
+        "Que existe un nodo marcado que no es alcanzable desde u",
+        "Que existe un nodo alcanzable desde u que no queda marcado",
+        "Que ningún nodo sin marcar es alcanzable desde u"
+      ],
+      "correcta": 2,
+      "explicacion": "La afirmación es «para todo nodo, si es alcanzable, queda marcado». Su negación, como en Lógica 03, es «existe un nodo alcanzable que no queda marcado»: el «para todo» pasa a «existe» y se niega la implicación. La primera opción niega el «para todo» como si fuera «ninguno». La segunda niega otra afirmación, la recíproca: «todo marcado es alcanzable». La cuarta es una forma equivalente de la misma afirmación, la contrarrecíproca, no su negación: suponerla sería suponer lo que se quiere demostrar.\n\nCaso propio."
+    }
+  ]
+}

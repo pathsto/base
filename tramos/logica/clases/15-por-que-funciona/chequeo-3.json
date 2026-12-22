@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "¿Por qué elegir el primer nodo sin marcar en el recorrido desde u hasta z?",
+      "opciones": [
+        "Su anterior está marcado y examinó la arista que los une",
+        "El primer nodo sin marcar siempre es el destino z",
+        "Desde ese punto ya no puede haber repeticiones"
+      ],
+      "correcta": 0,
+      "explicacion": "El origen está marcado. Antes del primer ausente hay un marcado que revisó toda su lista y tuvo que descubrirlo. Elegir z directamente no garantiza ese anterior marcado. Las repeticiones no afectan el argumento.\n\nCaso propio."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Con la pila de pares desde ana, ¿qué acota las extracciones?",
+      "opciones": [
+        "15 pares, uno inicial y uno por arista examinada",
+        "13 pares, uno por cada nodo del dominio",
+        "12 pares, uno por cada marca de la corrida"
+      ],
+      "correcta": 0,
+      "explicacion": "Solo la primera marca de un nodo agrega los pares de su lista finita. Entran y salen 1 + 14 pares. Hay 12 marcas y tres descartes porque ventas, pc-01 y soporte entran dos veces.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, «Analysis», [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Al agregar ana → soporte al final del archivo, compará el camino de padres desde ana hasta soporte con el mínimo. ¿Qué garantía falla?",
+      "respuesta_modelo": "ana → ventas → pc-01 → bruno → soporte mide 4. La arista directa mide 1. No falla ninguna garantía.",
+      "explicacion": "La búsqueda agota la rama de ventas antes de mirar la arista nueva. Para entonces soporte ya tiene padre. Que un camino no repita nodos no garantiza que sea mínimo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}
