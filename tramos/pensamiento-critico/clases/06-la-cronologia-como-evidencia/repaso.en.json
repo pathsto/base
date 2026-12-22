@@ -1,0 +1,28 @@
+{
+  "original": "ad1eaf7b5d2e",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional report from a greengrocer's: “The freezer stopped cooling at 3:00. At 7:30 the manager saw the thermometer at 9 degrees. A cable had come loose. We threw away 20 kilos of fruit.” Which part tells the detection?",
+      "opciones": [
+        "The freezer stopped cooling at 3:00",
+        "The manager saw the thermometer at 7:30",
+        "A cable in the freezer had come loose"
+      ],
+      "explicacion": "Detection is the moment when someone or something notices the problem: 7:30. It started at 3:00, and the loose cable is the cause. The 20 kilos are the impact. The most likely mistake is to take the start for the detection. Four and a half hours went by between the two."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. You want to know what a mayor promised on the radio yesterday. What do you look for first?",
+      "opciones": [
+        "A newspaper story that sums up the interview",
+        "The opinion of a listener who heard it all",
+        "The full recording of that interview"
+      ],
+      "explicacion": "The recording keeps what the mayor said. The newspaper chose and summarized, and the listener tells what they remember. Both can help you find the right moment, but they are one step further away. The most likely mistake is to settle for the newspaper because it's more serious than a listener: for this question, both are telling you about something that was recorded."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “Since they put lights in the square there have been fewer robberies. The lights work.” What could you check, and what's missing before you accept the ending?",
+      "respuesta_modelo": "I can check the date of the lights and the number of robberies reported before and after. What's missing is showing that they went down because of the lights. I'd look at whether they also went down in that period in similar squares that got no lights, or whether something else changed.",
+      "explicacion": "There are two separate jobs here. First, whether the facts are true. Then, whether they are enough for the conclusion. It's easy to do only the first: robberies may really have gone down, and for another reason. One thing coming after another doesn't say it's its effect."
+    }
+  }
+}

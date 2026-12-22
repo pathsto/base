@@ -1,0 +1,28 @@
+{
+  "original": "4d14b3b48b9d",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. At 15:30 the water company posts: “Service has now been restored.” What does the time 15:30 show?",
+      "opciones": [
+        "When the water came back to the homes",
+        "When the company said it had come back",
+        "When the repair of the pipe was finished"
+      ],
+      "explicacion": "It's the time of the post. The water may have come back earlier, and the repair may have finished earlier too. The most likely mistake is to attach that time to the event the message talks about. To find out when it came back, you'd look at a pressure gauge or ask in the homes."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A warehouse alarm stored 10:05, and its clock is 8 minutes fast, as was checked that day. The doorman sent a message at 10:00 from a phone with the right time. What happened first?",
+      "opciones": [
+        "The alarm, three minutes earlier",
+        "The message, five minutes earlier",
+        "The message, thirteen minutes earlier"
+      ],
+      "explicacion": "A fast clock shows a later time than the real one. 10:05 minus 8 minutes is 9:57, three minutes before the message. If you chose five, you compared the times without correcting them. If you chose thirteen, you added the 8 minutes instead of subtracting them."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. On Monday a neighbor remembers: “On Saturday, around eleven at night, the tree fell.” A camera shows the tree standing at 22:50 and down at 23:10. What do you write as the time of the fall, and where do you get it from?",
+      "respuesta_modelo": "Between 22:50 and 23:10, according to the camera. The neighbor says “around eleven,” and that agrees. I still need to know whether the camera's clock is right.",
+      "explicacion": "The camera didn't store the exact moment, but it traps it between two times. Writing that interval is more honest than writing “23:00.” What the neighbor remembers doesn't narrow it: “around eleven” covers the whole interval."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "b2998658928b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In a park, one ranger's notebook says: “6:15, the river started to go down.” A colleague's says: “6:15, opening the floodgate.” With only those two notes, what can you conclude?",
+      "opciones": [
+        "That one of the two people noted the wrong time",
+        "That it isn't known yet how the two notes fit",
+        "That opening the floodgate made the river go down"
+      ],
+      "explicacion": "They are two different events, and both may have happened at 6:15. A time may also be noted wrong, or the river may have started to go down for another reason a few seconds earlier. The notes aren't enough to choose. The most likely mistake is to jump from “they're different” to “one is wrong.” The floodgate is a reasonable explanation, but the two times matching doesn't prove it. A river level gauge and the floodgate's log, with seconds, would help."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A club's website and its magazine, written by the same person, say the match started at 17:00. What does that agreement give you?",
+      "opciones": [
+        "The club gives a consistent version of the time",
+        "There are two separate sources confirming it",
+        "The time is in doubt because it's repeated"
+      ],
+      "explicacion": "The same person wrote both. If they got the time wrong, the mistake may be in both places. That doesn't make the time doubtful: it only means you have one source, not two. A second source would be the referee's sheet."
+    },
+    "c3-3": {
+      "enunciado": "Go back to the elevator. The front desk noted “10:20, working again” and the technician, “10:20, found the fault and starting the repair.” Write two ways in which both notes are true, and which record you'd look at.",
+      "respuesta_modelo": "One: the repair was very short and the elevator started within that same minute. Another: it started during a test, just as the technician was finding the fault. I'd look at the motor's log, which would say when it moved again, and whether it kept running.",
+      "explicacion": "Any way that can be checked will do. If you wrote “one of them got it wrong,” you answered something else: that explains the difference, but it doesn't make both true. Asking each person whether they're sure isn't enough either. What decides is something that stored the moment."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "original": "1bbc90351bab",
+  "original": "344af034a3f4",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -32,6 +32,22 @@
     "incidente": {
       "titulo": "Cloudflare outage on June 21, 2022 (original report)",
       "por_que": "Read the technical report as a primary source. In «Incident timeline and impact», look for the time and the scope that support each claim."
+    },
+    "estado-cloudflare": {
+      "titulo": "Cloudflare Service Issues, June 21, 2022 (notices during the outage)",
+      "por_que": "Compare the notices the company published during the outage with the times in its report. Check which time zone the page uses."
+    },
+    "registros-nist": {
+      "titulo": "Guide to Computer Security Log Management (SP 800-92, 2006)",
+      "por_que": "In section 2.3.1, read “Inconsistent Timestamps”: it explains how a clock that is off can swap the order of two events."
+    },
+    "forense-nist": {
+      "titulo": "Guide to Integrating Forensic Techniques into Incident Response (SP 800-86, 2006)",
+      "por_que": "Look in section 4 for why times help reconstruct what happened, and for three reasons a stored time can be inaccurate."
+    },
+    "evidencia-rfc": {
+      "titulo": "Guidelines for Evidence Collection and Archiving (RFC 3227, 2002)",
+      "por_que": "Read section 2 to see what gets written down about times and clocks when collecting evidence of an incident."
     },
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",

@@ -1,0 +1,81 @@
+{
+  "original": "c6f4c8dfd803",
+  "titulo": "The timeline as evidence",
+  "saber_antes": [
+    "From class 1, saying what you'd look at to find out whether a sentence is true, and separating “the report says so” from “I checked it.”",
+    "From class 4, recognizing who observed an event and who tells it afterwards.",
+    "From class 5, finding the impact, the cause and the detection in a report."
+  ],
+  "entender": [
+    "Why a time is worth as much as where it came from, and what changes if it was noted by a device, by a person at the moment or by someone remembering.",
+    "What the order of events can support and what it can't: neither the cause nor what nobody wrote down."
+  ],
+  "construir": {
+    "que": "A table with the events of a real outage in order, the source of each time and what that time doesn't say.",
+    "comprobar": "Go back to the text with each row and find the time and the event. Your table must show two different events at 06:58, each with its source. If there is only one, one of the two parts of the report is missing."
+  },
+  "objetivos": [
+    "Put the events of an incident in order in a table and note the source of each time.",
+    "Decide whether a timeline supports a claim, contradicts it or isn't enough to know.",
+    "Describe a difference between two sources without making up which one is right, and say which record would settle it."
+  ],
+  "bibliografia": {
+    "incidente": {
+      "para_que": "In English, link only. The introduction and “Incident timeline and impact” give the times for the practice."
+    },
+    "estado-cloudflare": {
+      "para_que": "In English, link only. The notices the company published during the outage, each with its time."
+    },
+    "registros-nist": {
+      "para_que": "In English. The problem of clocks that don't match comes from section 2.3.1."
+    },
+    "forense-nist": {
+      "para_que": "In English. Section 4 explains what reconstructing a timeline is for and why a stored time can be inaccurate."
+    },
+    "evidencia-rfc": {
+      "para_que": "In English, link only. Section 2 says what to write down about times when collecting evidence of an incident."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before reading, without help · 8 min",
+      "texto": "Fictional case. A club's kitchen flooded. The water sensor stored an alert at 21:14. The next day the cook says that “at nine there was already water.” The manager sent a message at 21:20: “I've shut off the main valve.” Put the events in order and write which time you trust most, which least, and why."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 6 min"
+    },
+    "apertura": {
+      "titulo": "The same minute, two events · 4 min"
+    },
+    "lectura": {
+      "titulo": "Where a time comes from · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "What the order supports · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "When two sources don't say the same thing · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "practica": {
+      "titulo": "The timeline of a real outage · 155 min"
+    },
+    "error": {
+      "titulo": "Review someone else's notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "A row you changed · 20 min"
+    }
+  }
+}

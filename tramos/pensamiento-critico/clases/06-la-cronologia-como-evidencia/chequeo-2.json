@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "La encargada de la cochera escribe: «Tardamos 45 minutos en arreglarlo». El portón se trabó a las 18:25 y a las 19:10 avisó que ya funcionaba. ¿Entre qué hechos hay 45 minutos y por qué no alcanza para saber cuánto duró el arreglo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Entre que se trabó, 18:25, y el mensaje de las 19:10. No alcanza porque no sé cuándo empezaron a arreglarlo ni cuándo volvió a andar: el mensaje solo muestra que a las 19:10 ya andaba.",
+      "explicacion": "La cuenta está bien y la frase dice otra cosa. Lo más probable es dar por buena la frase porque la resta da justo. Revisá siempre los dos extremos: qué hecho abre el intervalo y qué hecho lo cierra."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. La planilla de un gimnasio anota cada ingreso. El martes no figura ninguna entrada de Lucía. Hay una puerta lateral sin planilla. ¿Qué podés afirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que Lucía no fue al gimnasio el martes",
+        "Que Lucía entró por la puerta lateral",
+        "Que su ingreso no quedó en la planilla"
+      ],
+      "correcta": 2,
+      "explicacion": "La planilla muestra lo que se anotó. Lucía pudo faltar, entrar por el costado o pasar sin que la anotaran. El error más probable es leer el silencio de un registro como «no pasó». Para acercarte a eso tendrías que saber que el registro anota todos los ingresos, sin excepción."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. A las 8:00 una escuela estrena timbre. A las 8:30 se corta la luz en la escuela. Alguien dice: «Lo causó el timbre». Con esas dos horas, ¿qué respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "El orden lo permite, y falta mostrar cómo",
+        "El orden lo confirma, porque fue primero",
+        "El orden lo descarta, porque pasó media hora"
+      ],
+      "correcta": 0,
+      "explicacion": "Una causa tiene que venir antes, y el timbre vino antes. Eso deja la idea en pie, nada más. Media hora tampoco la descarta: un cable puede tardar en calentarse. Ayudaría saber si se cortó la luz en toda la cuadra. Si fue así, el timbre pierde fuerza como explicación."
+    }
+  ]
+}

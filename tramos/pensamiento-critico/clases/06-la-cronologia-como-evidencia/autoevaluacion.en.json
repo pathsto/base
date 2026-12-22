@@ -1,0 +1,42 @@
+{
+  "original": "ec50f87b9b69",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case, with both clocks right. A weather station stored the start of the hail at 14:05 UTC. A neighbor in the area, who uses UTC−3 (three hours less), wrote at 11:20: “It's hailing.” What does the comparison show?",
+      "opciones": [
+        "The message is 15 minutes later than the start",
+        "The message is almost three hours before the start",
+        "The message can't be compared with the station"
+      ],
+      "explicacion": "14:05 UTC is 11:05 for the neighbor. The message went out 15 minutes later. If you chose almost three hours, you subtracted 11:20 and 14:05 without converting them to the same reference. Different clocks can be compared when you know which time zone each one uses and that they're right. We still don't know when the hail started at the neighbor's home."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. At a mountain hut, each group notes its departure and its return. One group noted its departure at 7:00 and no return is noted. What do you write in the timeline?",
+      "opciones": [
+        "“The group did not return to the hut”",
+        "“The group returned and forgot to sign in”",
+        "“There is no record of the group's return”"
+      ],
+      "explicacion": "The sheet shows that nobody noted the return. They may not have come back, or not have signed in. The other two options pick an explanation without evidence. Writing “there is no record” isn't doing nothing either: it's a good reason to call them or go out looking for them right away."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. At 10:00 a print shop installs a new program on a machine. At 10:12 the machine stops. The owner says: “It was the program, it's crystal clear in the timeline.” What does the timeline support, what doesn't it, and what fact would weaken the owner's idea?",
+      "respuesta_modelo": "It supports that the machine stopped 12 minutes after the program was installed. That order lets us think it was the program, but it doesn't show it. The idea would be weakened by learning that at 10:12 other machines without the new program stopped too.",
+      "explicacion": "Check that you said both things: the order keeps the idea standing and doesn't confirm it. The fact that weakens it has to point to another explanation, such as a voltage drop that stopped everything. “The program is good” doesn't work, because a good program can also stop a machine."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. The ticket office noted: “The ferry departed at 9:40.” The captain noted: “We departed at 9:43.” The clocks are right. What do you do first?",
+      "opciones": [
+        "Find out which moment each one called “departed”",
+        "Write 9:43, because the captain was on board",
+        "Write 9:41, which falls between the two times"
+      ],
+      "explicacion": "The ticket office may have noted when the ramp went up, and the captain, when the ferry left the dock. If they are two events, both times stay. The captain being on board is a good reason to listen to them, but choosing their time now erases the other without knowing what it was about. The average is worse: nobody saw anything at 9:41."
+    },
+    "final-5": {
+      "enunciado": "A fictional statement from a warehouse: “The log shows the gate closed at 22:00. Therefore, nobody came in afterwards. It was a quiet night.” Say which sentence can be checked with the log, which is a conclusion that doesn't follow and which is a judgement. Justify it with a possible case.",
+      "respuesta_modelo": "The closing at 22:00 is checked with the log. “Nobody came in afterwards” is a conclusion and it doesn't follow: someone may have come in through another door, or the gate may have opened again. I'd look at later openings and the other entrances. “Quiet” is a judgement, unless they say how they measure it.",
+      "explicacion": "Topics are mixed here and nobody tells you which one to use. The time of closing doesn't say how long it stayed closed. “Nobody came in” can also be checked, and it may be true: what fails is resting it only on the 22:00. If you marked it as an opinion, ask yourself whether it depends on what someone values or on something that happened."
+    }
+  }
+}

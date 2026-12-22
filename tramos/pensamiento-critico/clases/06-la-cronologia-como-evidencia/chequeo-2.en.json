@@ -1,0 +1,28 @@
+{
+  "original": "35a5eab5b7f4",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The garage manager writes: “It took us 45 minutes to fix it.” The gate got stuck at 18:25, and at 19:10 the manager said it was working. Which events are 45 minutes apart, and why isn't that enough to know how long the repair took?",
+      "respuesta_modelo": "The gate getting stuck, 18:25, and the 19:10 message. It isn't enough because I don't know when they started fixing it or when it worked again: the message only shows that by 19:10 it was working.",
+      "explicacion": "The arithmetic is right and the sentence says something else. The most likely mistake is to accept the sentence because the subtraction comes out exactly. Always check both ends: which event opens the interval and which one closes it."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A gym's sheet notes every entry. On Tuesday there is no entry for Lucía. There is a side door with no sheet. What can you state?",
+      "opciones": [
+        "That Lucía didn't go to the gym on Tuesday",
+        "That Lucía came in through the side door",
+        "That no entry of hers is on the sheet"
+      ],
+      "explicacion": "The sheet shows what was written down. Lucía may have stayed away, come in through the side or walked past without being noted. The most likely mistake is to read a record's silence as “it didn't happen.” To get closer to that, you'd have to know that the record notes every entry, without exception."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. At 8:00 a school starts using a new bell. At 8:30 the power goes out at the school. Someone says: “The bell caused it.” With those two times, what do you answer?",
+      "opciones": [
+        "The order allows it, and how is still to be shown",
+        "The order confirms it, because the bell came first",
+        "The order rules it out, because half an hour passed"
+      ],
+      "explicacion": "A cause has to come first, and the bell came first. That keeps the idea standing, nothing more. Half an hour doesn't rule it out either: a cable can take time to heat up. It would help to know whether the power went out on the whole block. If it did, the bell gets weaker as an explanation."
+    }
+  }
+}

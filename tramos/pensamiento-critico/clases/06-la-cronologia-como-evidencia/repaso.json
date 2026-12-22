@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Informe ficticio de una verdulería: «El freezer dejó de enfriar a las 3:00. A las 7:30 la encargada vio el termómetro en 9 grados. Se había soltado un cable. Tiramos 20 kilos de fruta». ¿Qué parte cuenta la detección?",
+      "tipo": "opcion",
+      "opciones": [
+        "El freezer dejó de enfriar a las 3:00",
+        "La encargada vio el termómetro a las 7:30",
+        "Se había soltado un cable del freezer"
+      ],
+      "correcta": 1,
+      "explicacion": "La detección es el momento en que alguien o algo nota el problema: las 7:30. A las 3:00 empezó, y el cable suelto es la causa. Los 20 kilos son el impacto. El error más probable es tomar el inicio como detección. Entre uno y otra pasaron cuatro horas y media."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Querés saber qué prometió una intendenta ayer en la radio. ¿Qué buscás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "La nota de un diario que resume la entrevista",
+        "La opinión de un oyente que la escuchó entera",
+        "La grabación completa de esa entrevista"
+      ],
+      "correcta": 2,
+      "explicacion": "La grabación conserva lo que dijo. El diario eligió y resumió, y el oyente cuenta lo que recuerda. Los dos pueden ayudarte a encontrar el momento, pero están un paso más lejos. El error más probable es quedarse con el diario porque es más serio que un oyente: para esta pregunta, los dos cuentan algo que quedó grabado."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «Desde que pusieron luces en la plaza hay menos robos. Las luces funcionan». ¿Qué podrías comprobar y qué falta para aceptar el final?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Puedo comprobar la fecha de las luces y la cantidad de robos denunciados antes y después. Falta mostrar que bajaron por las luces. Miraría si en ese período también bajaron en plazas parecidas que no recibieron luces, o si cambió otra cosa.",
+      "explicacion": "Hay dos trabajos distintos. Primero, si los datos son ciertos. Después, si alcanzan para la conclusión. Es fácil hacer solo el primero: los robos pueden haber bajado de verdad y por otro motivo. Que una cosa venga después de la otra no dice que sea su efecto."
+    }
+  ]
+}
