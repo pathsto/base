@@ -1,0 +1,28 @@
+{
+  "original": "0fdc0ee660fe",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about Wikipedia's search box. Why is detection at 01:00 and not at 02:13? What is the 02:13 line useful for?",
+      "respuesta_modelo": "01:00 is the first recorded warning from people who noticed the problem. At 02:13 the warning reaches the team that can fix it. It's useful for knowing how long it took to reach them: an hour and thirteen minutes.",
+      "explicacion": "Noticing a problem and telling whoever can solve it are two moments. If you put 02:13, you may have been thinking of when the team found out. It's a useful fact, but write it under that name, because otherwise it looks as if nobody had seen it before."
+    },
+    "c2-2": {
+      "enunciado": "A fictional report, complete: “Because of a clogged filter, twelve families had no water on Saturday from 10 to 13.” What is it missing?",
+      "opciones": [
+        "The cause: it only tells what happened to the families",
+        "The detection: it doesn't say who noticed or when",
+        "The impact: it only tells what had broken"
+      ],
+      "explicacion": "The sentence brings two facts together. “Because of a clogged filter” answers why, and “twelve families, from 10 to 13” answers who and for how long. If you put a single label on the whole sentence, you lose one of the two. Nobody says how they found out, and 10 is the time the cut started."
+    },
+    "c2-3": {
+      "enunciado": "A fictional report. The summary says the outage lasted two hours. In the timeline, it starts at 10:00 and ends at 11:15. What do you note as the duration?",
+      "opciones": [
+        "Two hours, because the summary is written at the end",
+        "An hour and a quarter, because the timeline is more detailed",
+        "Both, with their place, and I ask why they don't match"
+      ],
+      "explicacion": "You don't know yet which one is wrong. There may be an error, or perhaps the two hours include a while when the service was half working. The timeline having more detail makes it easier to review, but a time can also be written down wrong. With both in view, the question is already asked."
+    }
+  }
+}

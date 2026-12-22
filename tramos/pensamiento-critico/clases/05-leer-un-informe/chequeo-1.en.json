@@ -1,0 +1,28 @@
+{
+  "original": "dc258bf5291c",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional report from a corner shop: “At 9 the fridge stopped cooling. At 11 a customer told us the soda was warm. At 12 we saw that the cable had been cut.” At what time was the problem detected?",
+      "opciones": [
+        "At 9, when the fridge stopped cooling",
+        "At 11, when the customer told them",
+        "At 12, when they saw the cut cable"
+      ],
+      "explicacion": "At 11 someone notices for the first time that something is wrong, even without knowing what. At 9 the failure started, but the report doesn't say anyone noticed then. At 12 they found the cause. That's the most common confusion, because only then does everything make sense. Detecting is knowing there's a problem, not knowing why."
+    },
+    "c1-2": {
+      "enunciado": "A fictional report from a gym. Which of these sentences tells the impact?",
+      "opciones": [
+        "“The booking program kept closing by itself.”",
+        "“The computer's disk had filled up.”",
+        "“Forty members couldn't book their class.”"
+      ],
+      "explicacion": "The forty members without a booking are people for whom the failure changed something. The program closing is the failure: if it happens at 4 in the morning and nobody is using it, it may not affect any member. The full disk answers why, so it goes under cause."
+    },
+    "c1-3": {
+      "enunciado": "Write the three questions from memory. Then use them on this fictional notice: “The building had no hot water because the burner got clogged. Eight apartments showered in cold water on Monday. The neighbor on the third floor told us, on Monday at 6.”",
+      "respuesta_modelo": "Impact: what happened to the people, how many and for how long? Eight apartments without hot water on Monday. Cause: why did it fail? The burner got clogged. Detection: who or what noticed first, and when? The neighbor on the third floor, on Monday at 6.",
+      "explicacion": "In the notice, the cause comes before the impact. The order of the text doesn't tell you what each thing is: the question it answers does. If under impact you wrote only “there was no hot water,” you still need who it happened to and when."
+    }
+  }
+}

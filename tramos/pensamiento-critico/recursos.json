@@ -100,6 +100,39 @@
       "revisado": null
     },
     {
+      "id": "autocompletado-wikipedia",
+      "titulo": "Incidents/2022-09-09 Elastic Autocomplete Missing",
+      "autor": "Comunidad de Wikitech, Wikimedia",
+      "url": "https://wikitech.wikimedia.org/wiki/Incidents/2022-09-09_Elastic_Autocomplete_Missing",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé un informe real y corto en el que la falla la notaron las personas y no una alarma. La página figura como borrador.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "plantilla-incidente",
+      "titulo": "Incident response/Full report template",
+      "autor": "Comunidad de Wikitech, Wikimedia",
+      "url": "https://wikitech.wikimedia.org/wiki/Incident_response/Full_report_template",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Mirá qué le pide un equipo real a quien escribe un informe de incidente. La página avisa que este formato ya fue reemplazado por otro.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "postmortem-cultura",
+      "titulo": "Site Reliability Engineering, cap. 15, Postmortem Culture (versión web de 2017)",
+      "autor": "John Lunney y Sue Lueder",
+      "url": "https://sre.google/sre-book/postmortem-culture/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "por_que": "Leé para qué se escribe un postmortem y qué se revisa antes de darlo por terminado. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "truthfulqa",
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",
       "autor": "Stephanie Lin, Jacob Hilton y Owain Evans",

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Tenés dos fuentes sobre un recital: el registro del molinete, que suma uno cada vez que alguien entra, y una entrevista en la que el organizador dice que fueron 3000 personas. ¿Con cuál empezás si querés saber cuánta gente entró? ¿Y si querés saber qué cifra dio el organizador? Justificá.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para saber cuánta gente entró, empiezo por el molinete, porque registró cada entrada en el momento. Para saber qué cifra dio el organizador, voy a la entrevista, porque ahí la dice.",
+      "explicacion": "Cambió la pregunta y cambió la fuente. El error más probable es ordenar las fuentes de mejor a peor una sola vez y usar ese orden para todo. El molinete tampoco es perfecto: si alguien pasó dos veces, lo contó dos veces. Por eso también conviene anotar qué cuenta cada fuente."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. «Desde que pusieron música, la panadería vende más pan. Fue por la música.» ¿Qué dato ofrece otra explicación posible del aumento?",
+      "tipo": "opcion",
+      "opciones": [
+        "A dos clientes no les gusta esa música",
+        "La música la elige la dueña cada mañana",
+        "Esa semana cerró la otra panadería del barrio"
+      ],
+      "correcta": 2,
+      "explicacion": "Si cerró la otra panadería, sus clientes pudieron pasarse a esta, con música o sin ella. Eso no demuestra que la música no haya influido: muestra que «pasó después» no alcanza para saberlo. Que a dos clientes no les guste es un dato sobre sus gustos y no explica por qué subió la venta. Quién elige la música tampoco."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Parte ficticio de un gimnasio: «El corte de agua fue breve: duró 50 minutos». Solo leíste el parte. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Breve» es una valoración; los 50 minutos los dice el parte",
+        "Los 50 minutos están comprobados, y muestran que fue breve",
+        "Todo es opinión, porque lo escribió el propio gimnasio"
+      ],
+      "correcta": 0,
+      "explicacion": "Los 50 minutos se pueden comprobar, con la hora del corte y la de vuelta, pero todavía no lo hiciste. «Breve» depende de quién mira: para alguien enjabonado, quizá no lo fue. Que lo haya escrito el gimnasio es una razón para pedir el registro. No convierte una duración en una opinión."
+    }
+  ]
+}
