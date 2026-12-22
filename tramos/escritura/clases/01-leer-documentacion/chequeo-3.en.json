@@ -1,0 +1,28 @@
+{
+  "original": "e468ac420103",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Someone uses Firefox on a Windows computer. They receive a Mozilla notice titled “fixed in Firefox for Android 158.0.2.” Further down, the same notice says “Products: Firefox.” What should they do first?",
+      "opciones": [
+        "Look for 158.0.2 for Windows, because the product listed is Firefox.",
+        "Check other notices to see if the same flaw was fixed in their Firefox.",
+        "Dismiss the notice, because the title only mentions Android."
+      ],
+      "explicacion": "The two parts of the notice don’t give the same scope, so neither is enough by itself. The flaw has a code, CVE-2026-113470, that lets you look for it in other notices. It appears in MFSA 2026-111, titled “Firefox 158.0.1” with no mention of Android, with a different fixed version: 158.0.1. If you rely only on *Products*, you look for a number that this notice presents for Android. If you rely only on the title, you miss a flaw that was also fixed in another version of Firefox.\n\nSource: Mozilla, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/) and [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), CC BY-SA 3.0 or later."
+    },
+    "c3-2": {
+      "enunciado": "Notice MFSA 2026-104 has a single entry: a title, who reported it, *moderate* impact and a reference. It has no description. What can you write about real attacks using that flaw?",
+      "opciones": [
+        "The notice doesn’t say if there were attacks.",
+        "There were none, or they’d be listed there.",
+        "There were few, given the moderate level."
+      ],
+      "explicacion": "No sentence mentions attacks, so the right label is “doesn’t say.” Silence doesn’t prove there weren’t any. You can’t work it out from the level either: the impact key is about what a flaw allows and how difficult it is, not how many times it was used.\n\nSource: Mozilla, [MFSA 2026-104](https://www.mozilla.org/en-US/security/advisories/mfsa2026-104/), CC BY-SA 3.0 or later."
+    },
+    "c3-3": {
+      "enunciado": "From memory, explain what you do on each pass and what mistake someone who only does the first one could miss.",
+      "respuesta_modelo": "On the first pass I locate the product, fixed version and impact, and write down where they are. On the second I read the sentences that explain them in full and look for conditions. With the first pass alone, I might say a flaw affects everyone when a sentence with “only” limits it to one system.",
+      "explicacion": "The passes answer different questions: where the fact is and what limits it. Any example works if it shows a correctly copied fact that changes when you read its condition. If your example is a misunderstood word, look for another: that mistake can happen on either pass."
+    }
+  }
+}
