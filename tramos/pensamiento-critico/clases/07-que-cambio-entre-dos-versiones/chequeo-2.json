@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un diario dice que un recital empezó a las 21:00, según el teatro. Hoy, la página del teatro dice que empezó a las 21:30. Con eso solo, ¿qué podés concluir?",
+      "tipo": "opcion",
+      "opciones": [
+        "El diario copió mal, porque el teatro es quien sabe",
+        "El teatro cambió la hora después de salir la nota",
+        "No se sabe todavía de dónde sale la diferencia"
+      ],
+      "correcta": 2,
+      "explicacion": "Falta saber qué decía el teatro cuando se escribió la nota. Si decía 21:00, el diario copió bien. Si siempre dijo 21:30, falló la nota o alguien les pasó otra hora. Lo más tentador es darle la razón al teatro porque es la fuente. Es una buena razón para mirar ahí primero, pero la página de hoy no muestra la de ese día. Que la hayan cambiado es posible y también habría que mostrarlo, por ejemplo con una copia guardada."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Volvé a la feria. Copia de las 14:20: «abre a las 9». Diario de las 15:00: «abre a las 9, según el municipio». Copia de las 17:00: «abre a las 10». ¿Entre qué horas cambió la página, qué muestra la primera copia sobre el diario y qué no muestran las copias?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cambió entre las 14:20 y las 17:00. La primera copia muestra que el diario dio la misma hora que la página tenía 40 minutos antes. Las copias no muestran por qué cambió ni a qué hora abrió la feria.",
+      "explicacion": "Si escribiste «cambió después de las 15:00», supusiste que el diario leyó la página justo al publicar. Pudo leerla a las 14:30 y el cambio ser a las 14:45. También es fácil agregar que la hora correcta es la última. Es probable, y las copias solas no lo muestran."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. La copia de ayer y la página de hoy dicen lo mismo. ¿Qué sabés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las dos versiones que viste son iguales",
+        "La página no cambió entre ayer y hoy",
+        "El dato de la página está comprobado"
+      ],
+      "correcta": 0,
+      "explicacion": "Viste dos momentos. En el medio pudo cambiar y volver a como estaba. El error más probable es llenar ese hueco con «no cambió». Y que un dato siga escrito no lo comprueba: solo muestra que estaba ahí las dos veces que miraste."
+    }
+  ]
+}

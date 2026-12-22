@@ -1,0 +1,153 @@
+{
+  "id": "pensamiento-critico/07",
+  "titulo": "Qué cambió entre dos versiones",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 5, distinguir el comienzo de una falla, su detección y el hallazgo de la causa.",
+    "De la clase 6, pasar horas a una misma referencia, separar la hora de un hecho de la hora en que se publicó y guardar las dos versiones cuando dos fuentes no dicen lo mismo."
+  ],
+  "entender": [
+    "Por qué una noticia y un informe pueden dar horas distintas sin que ninguno haya copiado mal.",
+    "Qué muestra una copia vieja de una página y qué no: qué decía en ese momento, pero no quién la cambió ni por qué."
+  ],
+  "construir": {
+    "que": "Dos fichas sobre un corte real: una coincidencia y una diferencia entre versiones, con la fecha de cada una y lo que queda sin saber.",
+    "comprobar": "Volvé a cada versión y buscá la frase que anotaste. Probá con las 4:06AM ET de la noticia: pasadas a UTC tienen que dar la hora en que se publicó un aviso de la página de estado, y no una hora de la cronología del informe."
+  },
+  "objetivos": [
+    "Comparar una hora de una noticia con una cronología después de comprobar que hablen del mismo hecho y usen la misma referencia.",
+    "Encontrar qué cambió entre dos versiones de una página y decir entre qué momentos pudo cambiar.",
+    "Documentar una coincidencia o una diferencia sin decidir de antemano cuál versión está mal."
+  ],
+  "requiere": ["pensamiento-critico/06"],
+  "minutos": 272,
+  "bibliografia": [
+    {
+      "ref": "noticia-corte",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es la noticia de la práctica. Tiene tres párrafos y un aviso de actualización al final."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La cronología de «Incident timeline and impact», como se lee hoy."
+    },
+    {
+      "ref": "informe-archivado",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El mismo informe, como estaba el día en que se publicó."
+    },
+    {
+      "ref": "estado-cloudflare",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Los avisos que la noticia usa como fuente."
+    },
+    {
+      "ref": "horas-nist",
+      "grupo": "base",
+      "para_que": "En inglés. La tabla dice cuántas horas hay entre la hora del Este de Estados Unidos y UTC, en invierno y en verano."
+    },
+    {
+      "ref": "archivo-web",
+      "grupo": "base",
+      "para_que": "En inglés. Explica cómo leer la fecha en la dirección de una copia archivada."
+    },
+    {
+      "ref": "medicion-kentik",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Otra empresa midió el tráfico durante el mismo corte y da una duración distinta. Buscá qué midió antes de compararla."
+    }
+  ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 8 min",
+      "texto": "Caso ficticio. Un diario contó que una fábrica apagó su horno a las 14:00, «según la empresa». Hoy entrás a la página de la empresa y el comunicado dice 13:00. ¿Qué pensás que pasó? Escribí tu explicación, cuánta seguridad le tenés y qué mirarías para comprobarla.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 6 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Un renglón distinto · 3 min",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿Hablan de lo mismo? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una página también cambia · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Escribir la diferencia · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Una noticia y un informe, en dos versiones · 150 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El apagón de la feria · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una explicación que dejaste abierta · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

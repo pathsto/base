@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio, misma ciudad. Una nota dice que el partido terminó «cerca de las 22». La planilla del árbitro dice 21:57. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Difieren por tres minutos, y la nota está mal",
+        "Coinciden, con el detalle que da la nota",
+        "Coinciden, y el partido terminó a las 22 en punto"
+      ],
+      "correcta": 1,
+      "explicacion": "Es el mismo hecho, y «cerca de» deja lugar para tres minutos. El error más probable es contar esos minutos como una falla de la nota, que nunca prometió la hora exacta. Tampoco podés usar la nota para mover la planilla: el dato más preciso sigue siendo 21:57."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio, misma ciudad. Un diario dice: «El museo reabrió a las 10:00». El cuaderno del encargado dice: «10:00, terminamos de limpiar las salas». ¿Qué resultado ponés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Coinciden, porque los dos textos dan las 10:00",
+        "Difieren, porque el museo no abre mientras limpian",
+        "Son hechos distintos, aunque la hora sea la misma"
+      ],
+      "correcta": 2,
+      "explicacion": "Terminar de limpiar y abrir la puerta son dos cosas. Pudieron pasar en el mismo minuto, así que tampoco hay una contradicción. El error más probable es mirar solo el número. El cuaderno no confirma la hora de apertura: para eso buscarías la primera entrada vendida o a quien abrió la puerta."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Un diario de una ciudad que usa UTC−5 dice: «El puente se cerró a las 8:15». El registro de la obra, en UTC, dice: «13:40, colocamos las vallas». Pasá las horas a UTC y elegí un resultado. ¿Qué preguntarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las 8:15 son las 13:15 UTC. Hay 25 minutos hasta las vallas. No alcanza para comparar, porque «cerrar» puede ser dar la orden, frenar el tránsito o poner las vallas. Preguntaría a qué llamó «cerró» el diario.",
+      "explicacion": "Para pasar de UTC−5 a UTC se suman cinco horas. Si restaste, te dieron las 3:15. Si pusiste «difieren», revisá si comprobaste que fuera el mismo hecho. El tránsito pudo cortarse a las 13:15 y las vallas llegar después."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "d85c4e824fe2",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A newspaper says a concert started at 21:00, according to the theater. Today, the theater's page says it started at 21:30. With that alone, what can you conclude?",
+      "opciones": [
+        "The newspaper copied it wrong, because the theater knows",
+        "The theater changed the time after the story came out",
+        "It isn't known yet where the difference comes from"
+      ],
+      "explicacion": "What's missing is what the theater said when the story was written. If it said 21:00, the newspaper copied it correctly. If it always said 21:30, the story got it wrong or someone gave them another time. The most tempting answer is to side with the theater because it's the source. That's a good reason to look there first, but today's page doesn't show that day's page. A change is possible, and it would also have to be shown, for example with a saved copy."
+    },
+    "c2-2": {
+      "enunciado": "Go back to the fair. 14:20 copy: “opens at 9.” 15:00 newspaper: “opens at 9, according to the town hall.” 17:00 copy: “opens at 10.” Between which times did the page change, what does the first copy show about the newspaper, and what don't the copies show?",
+      "respuesta_modelo": "It changed between 14:20 and 17:00. The first copy shows that the newspaper gave the same time the page had 40 minutes earlier. The copies don't show why it changed or what time the fair opened.",
+      "explicacion": "If you wrote “it changed after 15:00,” you assumed the newspaper read the page just as it published. It may have read it at 14:30 and the change may have come at 14:45. It's also easy to add that the correct time is the latest one. That's likely, and the copies alone don't show it."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Yesterday's copy and today's page say the same thing. What do you know?",
+      "opciones": [
+        "The two versions you saw are the same",
+        "The page didn't change between yesterday and today",
+        "The fact on the page has been checked"
+      ],
+      "explicacion": "You saw two moments. In between it may have changed and gone back. The most likely mistake is to fill that gap with “it didn't change.” And a fact still being there doesn't check it: it only shows that it was there both times you looked."
+    }
+  }
+}

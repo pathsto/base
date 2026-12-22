@@ -1,0 +1,28 @@
+{
+  "original": "5ead09e48396",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case, same city. A story says the game ended “around 22:00.” The referee's sheet says 21:57. What do you note?",
+      "opciones": [
+        "They differ by three minutes, and the story is wrong",
+        "They match, given the detail in the story",
+        "They match, and the game ended at exactly 22:00"
+      ],
+      "explicacion": "It's the same event, and “around” leaves room for three minutes. The most likely mistake is to count those minutes as a fault in the story, which never promised the exact time. Nor can you use the story to shift the sheet: the more precise fact is still 21:57."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case, same city. A newspaper says: “The museum reopened at 10:00.” The manager's notebook says: “10:00, finished cleaning the rooms.” Which result do you choose?",
+      "opciones": [
+        "They match, because both texts give 10:00",
+        "They differ, because the museum doesn't open during cleaning",
+        "They're different events, even if the time is the same"
+      ],
+      "explicacion": "Finishing the cleaning and opening the door are two things. They may have happened within the same minute, so there's no contradiction either. The most likely mistake is to look only at the number. The notebook doesn't confirm the opening time: for that you'd look for the first ticket sold or ask whoever opened the door."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A newspaper in a city that uses UTC−5 says: “The bridge was closed at 8:15.” The construction log, in UTC, says: “13:40, barriers placed.” Convert the times to UTC and choose a result. What would you ask?",
+      "respuesta_modelo": "8:15 is 13:15 UTC. There are 25 minutes until the barriers. Not enough to compare, because “closed” may mean giving the order, stopping the traffic or placing the barriers. I'd ask what the newspaper meant by “closed.”",
+      "explicacion": "To go from UTC−5 to UTC you add five hours. If you subtracted, you got 3:15. If you wrote “they differ,” check whether you made sure it was the same event. Traffic may have been stopped at 13:15 and the barriers may have arrived later."
+    }
+  }
+}

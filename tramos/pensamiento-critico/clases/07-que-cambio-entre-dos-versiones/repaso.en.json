@@ -1,0 +1,28 @@
+{
+  "original": "27310fc167ec",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A newspaper publishes at 12:40: “The bridge has reopened.” What do you note about the reopening time?",
+      "opciones": [
+        "The bridge reopened at 12:40",
+        "The bridge reopened shortly before 12:40",
+        "The bridge reopened at 12:40 or earlier"
+      ],
+      "explicacion": "At 12:40 the newspaper was already saying it was open. That's the time of the story. The most likely mistake is to use it as the time of the event. “Shortly before” adds something too: it may have opened in the morning and the newspaper found out late. A camera or the traffic report would give the time."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A neighbor noted: “6:40, the garbage truck went by.” The truck's log says: “6:40, left the depot.” It's a 15-minute drive from the depot to that home. What do you do with the two notes, and what would you find out?",
+      "respuesta_modelo": "I keep both, each with its source. If they're about the same truck and the clocks are right, they can't both be true, and I don't know yet which one is wrong. I'd find out whether it was that truck and compare the clocks.",
+      "explicacion": "The most likely mistake is to keep the log because it looks more official. Another truck may also have gone by, and then both notes would be true."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “The figure was in Thursday's newspaper, so it's a figure from Thursday.” Which unstated premise does that argument need?",
+      "opciones": [
+        "Thursday's newspaper is a serious one",
+        "Old figures are no longer useful to anyone",
+        "The figures in a newspaper are from that same day"
+      ],
+      "explicacion": "Without that premise, the day of publication doesn't tell you when the figure is from. Once you say it out loud, you can see it often fails: Thursday's newspaper can report something measured on Tuesday. The newspaper being serious helps you trust it, but doesn't give the date of the figure either."
+    }
+  }
+}

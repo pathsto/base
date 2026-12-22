@@ -1,5 +1,5 @@
 {
-  "original": "55b8a114b5d5",
+  "original": "a13a4d93b100",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -48,6 +48,26 @@
     "evidencia-rfc": {
       "titulo": "Guidelines for Evidence Collection and Archiving (RFC 3227, 2002)",
       "por_que": "Read section 2 to see what gets written down about times and clocks when collecting evidence of an incident."
+    },
+    "noticia-corte": {
+      "titulo": "A Cloudflare outage broke large swathes of the internet (June 21, 2022)",
+      "por_que": "Read a short news story written during the outage and updated afterwards. Check which time zone it uses and where it says the times come from."
+    },
+    "informe-archivado": {
+      "titulo": "Cloudflare outage on June 21, 2022 (copy from the day it was published)",
+      "por_que": "Compare its timeline with the one on the current page, line by line."
+    },
+    "horas-nist": {
+      "titulo": "Local Time FAQs",
+      "por_que": "Find Eastern Time (ET) and see how many hours separate it from UTC in winter and in summer."
+    },
+    "archivo-web": {
+      "titulo": "Help:Using the Wayback Machine",
+      "por_que": "See how to look for an old copy of a page and how to read its date in the address."
+    },
+    "medicion-kentik": {
+      "titulo": "Cloudflare suffers 30 minute outage (2022)",
+      "por_que": "Read how long the outage lasted according to a company that measured traffic from outside, and compare what it takes as the start and the end."
     },
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",

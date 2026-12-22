@@ -1,0 +1,28 @@
+{
+  "original": "301335d795d4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A magazine and a radio station say the hail lasted 20 minutes. Which fact would give that match more weight?",
+      "opciones": [
+        "The magazine says it took the figure from the radio station",
+        "Each one timed it with its own clock",
+        "Both published it that same afternoon"
+      ],
+      "explicacion": "If each one timed it, there are two observations. If the magazine took it from the radio station, there's only one, even if it appears twice. Publishing on the same afternoon doesn't say where each one got the figure. The most likely mistake is to count how many texts say it instead of how many observed it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A story says a project cost “12 million, according to the report.” The report, read today, says 11.6 million. What do you write?",
+      "opciones": [
+        "The story rounded, because 11.6 is close to 12",
+        "The report lowered the figure after the story came out",
+        "It may be rounding; that day's version is missing"
+      ],
+      "explicacion": "Rounding fits very well, and that's why it's tempting to take it as a fact. It also fits that the report said 12 that day. An old copy or the update date would help tell them apart. Until then, write the explanation as a possibility."
+    },
+    "c3-3": {
+      "enunciado": "Go back to your card about the club. Today the page says registration opened on Monday at 9:00 and closed on Friday at 18:00. Saturday's newspaper, from the same city, says 9:00 and 19:00, “according to the club.” Write the result, two explanations with a fact that supports or weakens each one, and what isn't known.",
+      "respuesta_modelo": "They differ by one hour about the closing. One: on Saturday the page said 19:00 and then changed; a copy from that day would support it. Another: the newspaper copied it wrong; a Saturday copy that already said 18:00 would support it. What time it closed isn't known: the registration log would say.",
+      "explicacion": "Exactly one hour makes you think of time zones. Here that loses strength: it's the same city and the other time, 9:00, matches. If you included it, check whether you noted that against it. “Closed” in two senses also works, such as closing the desk and closing the page. If you wrote only one explanation, look for another that fits the same facts."
+    }
+  }
+}

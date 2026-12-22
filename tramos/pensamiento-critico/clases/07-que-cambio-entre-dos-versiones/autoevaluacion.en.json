@@ -1,0 +1,42 @@
+{
+  "original": "6bf7dc6578ec",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Three pairs of fictional texts, all with clocks that are right and in the same city. Which one has a difference about the same event?",
+      "opciones": [
+        "“It closed at 18:00” and “At 18:05 they announced it had closed”",
+        "“The final whistle blew at 17:50” and “The final whistle blew at 17:58”",
+        "“It started around 9” and “It started at 8:58”"
+      ],
+      "explicacion": "Both texts are about the final whistle and neither says “around”: eight minutes don't fit. In the first pair there are two events, closing and announcing. In the third, “around” leaves room for two minutes. The size of the difference doesn't decide on its own: look at the event and the detail first. You still don't know which of the two whistle texts is wrong."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. The 11:00 copy of a page says “200 tickets left.” The 16:00 one says “150 left.” A newspaper published at 13:00: “150 tickets left, according to the page.” What's the most precise thing you can say?",
+      "opciones": [
+        "The page changed after 13:00, because the new copy is from 16:00",
+        "The newspaper got ahead of the page, so it had the figure from somewhere else",
+        "The page changed before 16:00, and perhaps before 13:00"
+      ],
+      "explicacion": "The copies give the two limits. The newspaper adds a clue: if it read 150 on the page, the change was already there by 13:00. It's a clue and not a copy, because you depend on it having quoted correctly. The most likely mistake is to take the time of the copy as the time of the change. The 16:00 copy only shows that by then it already said 150."
+    },
+    "final-3": {
+      "enunciado": "Fictional report from a toll road: “At 6:00 booth 3 started overcharging. At 6:20 a driver noticed and told us.” A story says: “The toll road detected the failure at 6:00.” What do you note?",
+      "opciones": [
+        "The story calls the time the failure started the detection",
+        "The story and the report match, because both give 6:00",
+        "The driver's clock is twenty minutes behind the booth's"
+      ],
+      "explicacion": "The report puts the start at 6:00 and the first warning at 6:20. The story took a number that's in the report and attached it to another event. It's a case where two equal times aren't a match. Nothing in the text suggests a clock that's off. It isn't known either whether the story had another version of the report: it would be worth finding out before asking for a change."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A magazine published on Monday: “The drill lasted 25 minutes, according to the school.” The school's report says today: “Updated on Tuesday. The drill lasted 35 minutes, from the alarm until we went back to the classrooms.” Write the card: versions, result, two explanations with a fact for each, and what isn't known.",
+      "respuesta_modelo": "Monday's magazine: 25. Report updated on Tuesday: 35, with the start and the end made clear. Not enough to compare, because the magazine doesn't say from when to when it counts. One explanation: on Monday the report said 25; a copy from that day would support it. Another: the magazine counted until everyone was out in the yard; asking what it measured would support it. What changed on Tuesday isn't known.",
+      "explicacion": "“They differ in the duration they report” also works, if you made clear that it isn't known whether they measure the same thing. “Updated on Tuesday” shows that something changed after the magazine, and doesn't say what: it may have been a photo. The most likely mistake is to join the two facts and write “the school changed 25 to 35” as if you'd seen it."
+    },
+    "final-5": {
+      "enunciado": "A fictional post: “Yesterday's copy of the company's page said the outage started at 8:00. Today it says 9:00 and they don't mention the change. Therefore, they wanted to hide an hour of outage.” What can be checked, which unstated premise does it use, and which fact would cast doubt on it?",
+      "respuesta_modelo": "What can be checked is what yesterday's copy said, what it says today and whether there's a notice. The unstated premise is that whoever changes a time without saying so does it to hide something. It would be cast into doubt by, for example, a company log showing that the service worked properly until 9:00.",
+      "explicacion": "The change is true and the intention has been added. It may have been a careless correction. You can't say they weren't trying to hide anything either: with these facts it isn't known. Asking them to explain the change is reasonable and doesn't require accusing them. If you said the whole post is false, separate it again: the first part can be shown."
+    }
+  }
+}
