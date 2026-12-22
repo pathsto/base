@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Alguien asegura: «Anoche el último tren pasó a las 23:15». El registro de la estación muestra que pasó a las 23:40. ¿Qué era esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una opinión, porque el registro la contradice",
+        "Una afirmación comprobable, y además falsa",
+        "Un dato, hasta que apareció el registro"
+      ],
+      "correcta": 1,
+      "explicacion": "Es comprobable y falsa. Se pudo mirar un registro y el registro dijo otra cosa. El error más probable es pasar a «opinión» todo lo que resulta equivocado. Una opinión no se equivoca de hora: depende de lo que alguien valora. Tampoco cambió de tipo cuando apareció el registro. Desde el principio había una manera de averiguarlo."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Reseña ficticia de un bar. ¿Cuál de estas frases es una opinión?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El sábado atendieron a 40 mesas.»",
+        "«La atención merece un 4 sobre 10.»",
+        "«En todo el año no cerraron ni un día.»"
+      ],
+      "correcta": 1,
+      "explicacion": "El 4 sobre 10 es una opinión, aunque traiga números: otra persona, con la misma atención, podría poner un 8 y ningún registro lo resolvería. Las 40 mesas se cuentan en los tickets. «Ni un día» suena exagerado, pero un solo día cerrado la mostraría falsa, así que es comprobable."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Escribí de memoria la pregunta en dos partes que sirve para decidir. Después aplicala a «La vereda de la escuela está rota en tres lugares».",
+      "tipo": "abierta",
+      "respuesta_modelo": "¿Qué miraría para saber si es cierto y qué vería si fuera falso? Recorrería la vereda y contaría las roturas. Si encuentro otra cantidad, la frase es falsa. Es comprobable.",
+      "explicacion": "La segunda parte es la que más se olvida. Si solo pensás qué te daría la razón, casi cualquier frase parece comprobable. Imaginar qué verías si fuera falsa te obliga a buscar algo que pueda decir que no."
+    }
+  ]
+}

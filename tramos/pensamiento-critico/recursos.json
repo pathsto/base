@@ -87,6 +87,39 @@
       "por_que": "Consultá gratis «Being cautious when explaining results» para expresar incertidumbre al distinguir una explicación posible de una causa comprobada.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "hecho-opinion",
+      "titulo": "Fact-opinion differentiation (2024)",
+      "autor": "Matthew Mettler y Jeffery J. Mondak, HKS Misinformation Review",
+      "url": "https://misinforeview.hks.harvard.edu/article/fact-opinion-differentiation/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Define qué separa una afirmación comprobable de una opinión y explica por qué una afirmación falsa sigue siendo comprobable. La nota sobre casos dudosos ayuda con las predicciones y las palabras sin medida.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "pew-hecho-opinion",
+      "titulo": "Quiz: How well can you tell factual from opinion statements? (2018)",
+      "autor": "Pew Research Center",
+      "url": "https://www.pewresearch.org/quiz/news-statements-quiz/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Probá tu criterio con diez frases de una encuesta a 5035 personas adultas de Estados Unidos. El cuestionario enlaza el estudio completo, que suma dos frases dudosas.",
+      "tipo": "practica",
+      "revisado": null
+    },
+    {
+      "id": "limites-hecho-opinion",
+      "titulo": "The Fact/Opinion Distinction",
+      "autor": "John Corvino, The Philosophers' Magazine",
+      "url": "https://philosophersmag.com/the-fact-opinion-distinction/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé una crítica a la división entre hechos y opiniones para ver con qué frases deja de funcionar.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tus respuestas sobre las tres frases del aviso: los cables sanos, la empresa «poco seria» y el próximo corte. Decí qué tipo de frase es cada una y qué tenés si solo leíste el aviso.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los cables: comprobable, pero solo tengo lo que dice el aviso. Pediría el parte del técnico. «Poco seria»: opinión. Podría cambiarla por algo comprobable, como «faltó a dos de las últimas cuatro visitas», si eso figurara en algún lado. El próximo corte: es una predicción. Hoy no se puede comprobar; cuando haya otro corte, comparo las duraciones.",
+      "explicacion": "Si marcaste los cables como «comprobado», revisá qué viste vos: leíste una frase, no el parte. Si marcaste la predicción como opinión, pensá si va a haber algo que mirar. Lo va a haber, pero todavía no."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una fábrica informa: «El filtro estaba limpio cuando empezó el humo». Nadie de afuera pudo entrar. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Opinión: nadie de afuera puede verificarlo",
+        "Comprobado: lo informa quien estuvo adentro",
+        "Comprobable: falta ver el parte de limpieza"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay algo que mirar: el parte, el filtro, una foto con fecha. Que vos no puedas verlo hoy no la vuelve una opinión. Que la fábrica haya estado adentro tampoco alcanza para darla por comprobada, porque lo único que tenés es su palabra. Anotá qué falta y a quién pedírselo."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. El folleto de un museo dice que tiene seis salas. ¿Cuándo podés pasar de «lo dice el folleto» a «lo comprobé»?",
+      "tipo": "opcion",
+      "opciones": [
+        "Cuando recorro el museo y cuento las salas",
+        "Cuando también lo leo en la web del museo",
+        "Cuando me lo dice quien vende las entradas"
+      ],
+      "correcta": 0,
+      "explicacion": "Contar las salas es mirar el hecho. La web y el folleto son del mismo museo: si uno está mal, es probable que la otra repita el error. Quien vende las entradas puede saberlo, pero seguís teniendo la palabra de alguien. En los dos casos anotá quién lo dice, no «lo comprobé»."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "original": "5d99c8588cb1",
+  "titulo": "What the report claims",
+  "saber_antes": [
+    "This is the first class of the stage and you don't need to know about computers. Try saying in your own words what a short news story says happened."
+  ],
+  "entender": [
+    "Why a false sentence can be checkable and a sentence with numbers can be an opinion.",
+    "The difference between something that can be checked and something that has already been checked."
+  ],
+  "construir": {
+    "que": "A table that separates, sentence by sentence, what can be checked and what is opinion in the introduction of a real report.",
+    "comprobar": "Compare each row with the original text. Each checkable part must say what you'd look at and what result would show it's false. If you can't complete that, review the label."
+  },
+  "objetivos": [
+    "Classify a sentence as checkable or opinion according to what you'd have to look at to find out whether it's true.",
+    "Separate into parts a sentence that mixes a fact with a judgement.",
+    "Distinguish what a report claims from what you checked for yourself."
+  ],
+  "bibliografia": {
+    "incidente": {
+      "para_que": "In English. The report used in the practice. Read the whole introduction and look in the rest only for what the instructions ask."
+    },
+    "hecho-opinion": {
+      "para_que": "In English. The definition in this class comes from here. “Implications” has the examples of false claims and doubtful cases."
+    },
+    "pew-hecho-opinion": {
+      "para_que": "In English. Classify the quiz's ten statements and compare your answers with the study's."
+    },
+    "limites-hecho-opinion": {
+      "para_que": "In English. A philosopher challenges this very distinction. Look for a sentence your rule can't classify."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before reading, without help · 8 min",
+      "texto": "A fictional message from an ice cream shop: “Yesterday we closed for two hours because of a power cut. It was a terrible day, but we reacted quickly.” Which parts could you check and which couldn't you? Write how you could tell for each one."
+    },
+    "apertura": {
+      "titulo": "An outage felt in many places · 5 min"
+    },
+    "lectura": {
+      "titulo": "What you'd look at to find out · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 4 min"
+    },
+    "lectura-2": {
+      "titulo": "Two things in one sentence · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 4 min"
+    },
+    "lectura-3": {
+      "titulo": "It can be checked, but has it been? · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 4 min"
+    },
+    "practica": {
+      "titulo": "Nine sentences from a real report · 100 min"
+    },
+    "error": {
+      "titulo": "Review someone else's analysis · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "A label you changed · 20 min"
+    }
+  }
+}
