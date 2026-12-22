@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "abierta",
+      "enunciado": "Volvé al kiosco ficticio: «estaba cerrado a las nueve, así que hoy no abre». Escribí la premisa implícita y contá qué pasa si es falsa.",
+      "respuesta_modelo": "Implícita: si hoy fuera a abrir, a las nueve ya estaría abierto. Si es falsa, por ejemplo porque los feriados abre a las diez, sigue siendo cierto que estaba cerrado a las nueve, pero eso ya no apoya que no abra en todo el día.",
+      "explicacion": "Vale cualquier versión que una «cerrado a las nueve» con «no abre en todo el día». Si escribiste «el kiosco está cerrado», repetiste P1. Si escribiste «los kioscos nunca abren después de las nueve», dijiste más de lo que hace falta: alcanza con este."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «La luz del local está apagada, así que no hay nadie adentro.» ¿Qué frase necesita el argumento, aunque no la diga?",
+      "opciones": [
+        "Con gente adentro, la luz está prendida",
+        "Desde afuera, la luz se ve apagada",
+        "Sin clientes, el local cierra temprano"
+      ],
+      "correcta": 0,
+      "explicacion": "Imaginá que es falsa: hay alguien durmiendo la siesta a oscuras. La luz sigue apagada y ya no podés concluir que no hay nadie. «Se ve apagada» vuelve a decir la premisa que ya estaba. El horario de cierre habla del local, pero podés cambiarlo sin que el argumento se mueva."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «Todos los turnos de la tarde se dieron por teléfono. El de Nadia es de la tarde. Por lo tanto, el de Nadia se dio por teléfono.» ¿Qué premisa implícita falta?",
+      "opciones": [
+        "Que Nadia haya llamado ella misma",
+        "Que el teléfono ande por la tarde",
+        "Ninguna, las dos ya lo conectan"
+      ],
+      "correcta": 2,
+      "explicacion": "Si aceptás las dos premisas, la conclusión ya está conectada. Que haya llamado otra persona no cambia nada: el turno igual se dio por teléfono. Buscar lo implícito es una prueba, no una obligación. Que no falte nada tampoco dice que las premisas sean ciertas."
+    }
+  ]
+}

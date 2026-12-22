@@ -1,0 +1,47 @@
+{
+  "original": "ccc6616f080b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional case. “Let's come back tomorrow. The attendant has already switched off the machines, which means that the laundromat is about to close.” What role does “the laundromat is about to close” play?",
+      "opciones": [
+        "A premise the message gives without reasons",
+        "The final conclusion everything points to",
+        "A step between a reason and a conclusion"
+      ],
+      "explicacion": "It comes from the switched-off machines and supports “we should come back tomorrow,” which is the final conclusion even though it comes first. “Which means that” marks a conclusion; it doesn't say which one. Read it with “therefore” at each step: she switched off the machines; therefore, it's about to close; therefore, we should come back tomorrow."
+    },
+    "final-2": {
+      "enunciado": "A fictional case. “Marta didn't answer the message, so she's angry.” Write the complete card and a situation that leaves the explicit premise standing and the conclusion without support.",
+      "respuesta_modelo": "P1. Marta didn't answer the message. P2 [implicit]. If she weren't angry, she would have answered. C. Marta is angry. Situation: her battery died.",
+      "explicacion": "The situation makes the implicit premise false and doesn't touch P1. It doesn't prove that Marta is happy: it only shows that silence isn't enough to know. If your implicit premise was “Marta gets angry often,” test it: even if it were false, today's silence could still come from anger."
+    },
+    "final-3": {
+      "enunciado": "A fictional case. “The plumber sent two quotes and the second was outrageously expensive. Let's find another plumber.” Which premise requires agreeing on a criterion before checking it?",
+      "opciones": [
+        "That he sent two quotes",
+        "That the second was outrageous",
+        "Both of them to the same degree"
+      ],
+      "explicacion": "You can count the quotes. “Outrageously expensive” is a value judgment with no measure: you'd have to agree on what to compare it with. It's still a premise, because the message uses it as a reason. Being an opinion doesn't take a reason off the card; it tells you what still has to be pinned down."
+    },
+    "final-4": {
+      "enunciado": "A fictional case. “The new printer isn't to blame. The jams started on Monday and we installed it on Wednesday. Besides, doesn't the old one jam with that paper too?” Reconstruct the argument with its arrows. What is left if someone shows that the old one doesn't jam?",
+      "respuesta_modelo": "P1. The jams started on Monday. P2. The new printer was installed on Wednesday. P3. The old printer also jams with that paper. P4 [implicit]. The jams in both come from the same thing, the paper. C. The new printer isn't the cause of the jams. Arrows: P1 + P2 → C; P3 + P4 → C. If P3 falls, the first arrow still stands.",
+      "explicacion": "The final question claims that the old one jams too, so you rewrite it. The dates need each other, and the old printer is a separate reason. The first arrow also assumes that something can't cause what started before it was there; that's so widely accepted that you can leave it unwritten. If you joined everything with “+,” when P3 fell you would have thrown out the dates too."
+    },
+    "final-5": {
+      "enunciado": "A fictional case. “Both times we used the small room there were chairs left over. Let's book the small one for Thursday's meeting.” Which is the most modest implicit premise that does the job?",
+      "opciones": [
+        "About as many people will come on Thursday",
+        "No meeting of the group fills the large room",
+        "Both times the small room had spare chairs"
+      ],
+      "explicacion": "It connects what already happened with Thursday, and nothing more. The one about the large room covers every meeting: it's harder to support and it isn't needed. The one about the chairs is stated in the message. If three times as many people signed up, the first one falls and the two earlier experiences no longer help with Thursday."
+    },
+    "final-6": {
+      "enunciado": "A fictional case. “The forecast says sun, so let's not bring the tent.” You find out that the tent is also used to shade the instruments. Which line of the card changes, which stays the same, and what happens to the conclusion?",
+      "respuesta_modelo": "The explicit premise stays the same: the forecast says sun. The implicit one falls: the tent is only needed if it rains. The conclusion is left without support.",
+      "explicacion": "Being left without support isn't the same as being false: there could be another reason not to bring it, such as shade at the venue. The most common mistake is to argue about the forecast, which nobody questioned."
+    }
+  }
+}

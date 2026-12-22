@@ -53,6 +53,7 @@
     {
       "numero": 2,
       "titulo": "Premisas y conclusión",
+      "carpeta": "02-premisas-y-conclusion",
       "practica": "Buscar «Root Causes» en el apéndice D de Site Reliability Engineering en inglés y reconstruir en papel las premisas y la conclusión del ejemplo ficticio."
     },
     {
