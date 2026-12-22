@@ -1,5 +1,5 @@
 {
-  "original": "2b31de8ecea2",
+  "original": "df561f065d22",
   "recursos": {
     "escritura": {
       "titulo": "Technical Writing Essentials (2nd edition, 2026)",
@@ -12,6 +12,18 @@
     "reproduccion": {
       "titulo": "Cómo informar de fallos de forma efectiva (How to Report Bugs Effectively, 2006 revision)",
       "por_que": "In Spanish (the card opens the Spanish translation; the original is in English, How to Report Bugs Effectively). To document a reproducible finding, consult «Enséñame a mostrar por mí mismo» (“Show me how to show myself”) and check whether another person can repeat your steps. Link only."
+    },
+    "escritura-2019": {
+      "titulo": "Technical Writing Essentials (1st edition, 2019)",
+      "por_que": "In §7.6, “Lab Reports,” find which part of a report has to let someone else repeat the work. The whole book is on a single page: search for “Typical Elements of a Lab Report.”"
+    },
+    "reproducible": {
+      "titulo": "The Turing Way: Definitions (accessed in 2026)",
+      "por_que": "Look up the definition of a reproducible result: same data, same steps, same answer. Notice how it differs from “replicable,” which uses different data."
+    },
+    "bugzilla": {
+      "titulo": "Bug Writing Guidelines (no edition stated)",
+      "por_que": "See “Writing precise steps to reproduce” to compare precise and imprecise steps and to separate the expected result from the actual one. Link only: the page doesn’t state its license."
     },
     "riesgo": {
       "titulo": "Crisis & Emergency Risk Communication Manual (2024 table of contents)",

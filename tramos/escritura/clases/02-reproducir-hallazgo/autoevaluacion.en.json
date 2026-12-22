@@ -1,0 +1,46 @@
+{
+  "original": "7cee3f78048e",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A file includes the photo of a shelf and these steps: “1. Look at the spines of the books. 2. Count the red ones. 3. Write down the number.” In the photo, two books have a spine that is half red and half white. Which clarification is needed?",
+      "opciones": [
+        "Whether to start counting from the left or from the right",
+        "Whether the ones that are red and white count as red",
+        "Whether to write the number in digits or in words"
+      ],
+      "explicacion": "With the two-colored books included, the number goes up by two. It’s a valid reading that changes the result. Starting from one side or the other leads to the same number, and so does writing it in words. Test each clarification with the same question: would anyone reach a different result without it?"
+    },
+    "final-2": {
+      "enunciado": "Fictional case. Ivo reports “2 of 6 pots are dry: B and F.” With the same photo and the same steps, you get “2 of 6: B and D.” What do you write?",
+      "opciones": [
+        "“I reproduced the result: we both get 2 of 6”",
+        "“Ivo’s result is false: it was D, not F”",
+        "“The total matches; D and F need another look”"
+      ],
+      "explicacion": "The total matches and the pots don’t, so the count wasn’t reproduced. You also don’t know who got it right: the step may not say what a dry pot is. The difference is in two specific pots, and that’s where to look first. If the report only said “2 of 6,” you wouldn’t have seen it."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A report from August 3 says that, according to its web page, the pool opens at 8. It only includes the link. On August 10 you open the page and it says the pool opens at 9. What can you claim?",
+      "opciones": [
+        "That today it says 9; there’s no copy from the 3rd",
+        "That the time changed between the 3rd and the 10th",
+        "That the report miscopied the time on the 3rd"
+      ],
+      "explicacion": "You saw the page as it was on the 10th. On the 3rd it could have said 8 and changed later, or whoever wrote the report could have misread it. “The opening time changed” sounds cautious, but it also picks one of the two explanations. A screenshot saved with the report, or an archived version from that day, would let you decide."
+    },
+    "final-4": {
+      "enunciado": "In advisory MFSA 2025-73, the header says “Impact: high.” Below it there are 11 entries, and each has its own *Impact* field: 3 say *high*, 5 *moderate* and 3 *low*. You want to report how many flaws are rated *high*. What do you write?",
+      "opciones": [
+        "“11 of 11, according to the Impact field in the header”",
+        "“3 of 11, according to the Impact field of each entry”",
+        "“4 of 12, according to every Impact field in the advisory”"
+      ],
+      "explicacion": "The finding is about flaws, so you count the level of each entry. The 11 gives every flaw the header’s level. The 4 comes from counting every *Impact: high* on the page: it includes the header, which isn’t a flaw. It’s the number a search would give if nobody specifies what is being counted.\n\nSource: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 or later."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. On Monday, June 15, 2026, you took a photo of a community garden’s watering log. The “Watered?” column for the previous week says: Monday 8, yes; Tuesday 9, no; Wednesday 10, blank; Thursday 11, yes; Friday 12, no; Saturday 13, yes; Sunday 14, yes. Someone sums it up: “The garden hardly gets watered.” Write the file with its four parts. Add what it doesn’t show and which result from someone else, using the same photo, would make you review your count.",
+      "respuesta_modelo": "Finding: in the week of June 8 to 14, 2026, the log says “no” on 2 of 7 days. Material: photo of the log taken on Monday, June 15. Steps: 1. Look at the “Watered?” column from the 8th to the 14th. 2. Mark the days that say “no.” The blank day is noted separately and doesn’t count as “no.” 3. Count the marked days and the total number of days. Result: 2 of 7, Tuesday 9 and Friday 12; blank, Wednesday 10. It doesn’t show that the garden was actually watered on the days that say “yes,” or what happened on Wednesday. I’d review my count if someone, with the same photo and this rule, got different days or a different total.",
+      "explicacion": "Check three things. First, Wednesday: you can count it another way, for example “3 of 7 days without a yes,” but the rule has to be written down. Second, that the result names the days. Third, that you’re talking about the log: it shows what someone wrote down. “Hardly gets watered” doesn’t hold up with 4 of 7 days marked “yes.” A different result from another photo wouldn’t be enough to correct you, because it would be different material."
+    }
+  }
+}

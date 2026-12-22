@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un archivo trae la foto de un estante y estos pasos: «1. Mirá los lomos de los libros. 2. Contá los rojos. 3. Anotá el número». En la foto hay dos libros con el lomo mitad rojo y mitad blanco. ¿Qué aclaración hace falta?",
+      "tipo": "opcion",
+      "opciones": [
+        "Si se empieza a contar desde la izquierda o la derecha",
+        "Si los que son rojos y blancos cuentan como rojos",
+        "Si se anota el número en cifras o se escribe en letras"
+      ],
+      "correcta": 1,
+      "explicacion": "Con los dos bicolores adentro, el número sube en dos. Es una lectura válida que cambia el resultado. Empezar por un lado o por el otro lleva al mismo número, y escribirlo en letras también. Probá cada aclaración con la misma pregunta: ¿alguien llegaría a otro resultado sin ella?"
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Ivo informa «2 de 6 macetas secas: la B y la F». Con la misma foto y los mismos pasos, a vos te da «2 de 6: la B y la D». ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Reproduje el resultado: a los dos nos da 2 de 6»",
+        "«El resultado de Ivo es falso: era la D, no la F»",
+        "«El total coincide; hay que revisar la D y la F»"
+      ],
+      "correcta": 2,
+      "explicacion": "El total coincide y las macetas no, así que la cuenta no se reprodujo. Tampoco sabés quién acertó: puede que el paso no diga qué es una maceta seca. La diferencia está en dos macetas concretas y ahí conviene mirar primero. Si el informe dijera solo «2 de 6», no lo habrías visto."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un informe del 3 de agosto dice que, según su página web, la pileta abre a las 8. Solo trae el enlace. El 10 de agosto abrís la página y dice que abre a las 9. ¿Qué podés afirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que hoy dice 9; para el día 3 falta una copia",
+        "Que el horario cambió entre el 3 y el 10",
+        "Que el informe copió mal el horario del día 3"
+      ],
+      "correcta": 0,
+      "explicacion": "Viste la página del día 10. La del día 3 pudo decir 8 y cambiar después, o quien escribió el informe pudo leer mal. «El horario cambió» parece prudente, pero también elige una de las dos explicaciones. Una captura guardada con el informe, o una versión archivada de ese día, permitiría decidir."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "En el aviso MFSA 2025-73, el encabezado dice «Impact: high». Debajo hay 11 entradas, y cada una tiene su propio campo *Impact*: 3 dicen *high*, 5 *moderate* y 3 *low*. Querés informar cuántas fallas tienen nivel *high*. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«11 de 11, según el campo Impact del encabezado»",
+        "«3 de 11, según el campo Impact de cada entrada»",
+        "«4 de 12, según todos los campos Impact del aviso»"
+      ],
+      "correcta": 1,
+      "explicacion": "El hallazgo habla de fallas, así que se cuenta el nivel de cada entrada. El 11 le pasa a todas el nivel del encabezado. El 4 sale de contar todos los *Impact: high* de la página: suma el encabezado, que no es una falla. Es el número que daría un buscador si nadie aclara qué se cuenta.\n\nFuente: Mozilla, [MFSA 2025-73](https://www.mozilla.org/en-US/security/advisories/mfsa2025-73/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. El lunes 15 de junio de 2026 sacaste una foto del cuaderno de riego de la huerta. La columna «¿Se regó?» de la semana anterior dice: lunes 8, sí; martes 9, no; miércoles 10, en blanco; jueves 11, sí; viernes 12, no; sábado 13, sí; domingo 14, sí. Alguien resume: «La huerta casi no se riega». Escribí el archivo con sus cuatro partes. Agregá qué no demuestra y qué resultado de otra persona, con la misma foto, te haría revisar tu cuenta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Hallazgo: en la semana del 8 al 14 de junio de 2026, el cuaderno dice «no» en 2 de 7 días. Material: foto del cuaderno sacada el lunes 15 de junio. Pasos: 1. Mirar la columna «¿Se regó?» del 8 al 14. 2. Marcar los días que dicen «no». El día en blanco se anota aparte y no se cuenta como «no». 3. Contar los marcados y el total de días. Resultado: 2 de 7, martes 9 y viernes 12; en blanco, miércoles 10. No demuestra que se haya regado los días que dicen «sí», ni qué pasó el miércoles. Revisaría mi cuenta si alguien, con la misma foto y esta regla, obtuviera otros días u otro total.",
+      "explicacion": "Revisá tres cosas. Primero, el miércoles: podés contarlo de otra manera, por ejemplo «3 de 7 días sin un sí», pero la regla tiene que estar escrita. Segundo, que el resultado nombre los días. Tercero, que hables del cuaderno: muestra lo que alguien anotó. «Casi no se riega» no se sostiene con 4 días marcados «sí» de 7. Un resultado distinto sobre otra foto no alcanzaría para corregirte, porque sería otro material."
+    }
+  ]
+}

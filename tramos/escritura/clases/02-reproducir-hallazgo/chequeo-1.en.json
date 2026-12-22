@@ -1,0 +1,28 @@
+{
+  "original": "f59288a3807a",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Ana counted 7 broken chairs in the club’s hall and asks you to confirm the number. Which fact do you need most to do the same count?",
+      "opciones": [
+        "What Ana looked at to decide that a chair is broken",
+        "What Ana thinks broke the chairs in that hall",
+        "How much experience Ana has checking those chairs"
+      ],
+      "explicacion": "If a wobbly chair is broken for Ana and not for you, you’ll count different things even though you’re looking at the same chairs. The cause may matter later, but it doesn’t change how many there are. Experience may give you more confidence in Ana, and you still don’t know what to count. To repeat a count you need the rule."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Four different files could end with “4 of the 15 lamps are burned out.” Which addition lets someone else discover that they counted a different four?",
+      "opciones": [
+        "“That’s more than a quarter of the total.”",
+        "“Hallway, bathroom, kitchen and patio.”",
+        "“I checked them twice in a row.”"
+      ],
+      "explicacion": "With the locations you can compare lamp by lamp. “More than a quarter” repeats the same fact in other words. Checking twice helps get the count right, but it doesn’t tell anyone which ones they were. If you chose that one, think about what the other person could compare."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A message says: “On Thursday the 5th at 9 I took a photo of the key board. There were 6 keys hanging on 10 hooks. I bet someone took four without telling anyone.” Separate material, result and interpretation. Then say what the result is missing so that it can be compared.",
+      "respuesta_modelo": "Material: the photo of the key board from Thursday the 5th at 9. Result: 6 keys on 10 hooks. Interpretation: that someone took four without telling anyone. The result is missing which hooks were empty.",
+      "explicacion": "The last sentence is the easiest one to mistake for a result, because it uses the same number. The photo shows empty hooks. It doesn’t show who took the keys, whether they told anyone, or whether those hooks held a key before."
+    }
+  }
+}
