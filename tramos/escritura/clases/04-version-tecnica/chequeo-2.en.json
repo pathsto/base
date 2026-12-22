@@ -1,0 +1,28 @@
+{
+  "original": "64176c06d9ff",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Recall the step 2 you completed for Selva. Write it out in full. Then say which part is the check and why it doesn’t give away the result.",
+      "respuesta_modelo": "“In the Phone column, keep only the cells that are empty. A cell with a hyphen isn’t kept, because it means that the person said they don’t have a phone. In the members left, that column should look completely empty.” The check is the last sentence. It says what the filter looks like when it’s done right and doesn’t say how many members are left.",
+      "explicacion": "If you wrote “you should be left with 2 members,” that’s the result: Selva would know which number to look for. If you missed the hyphen, think about what the writer knows and Selva doesn’t. Selva could quite reasonably keep S4, because “doesn’t have a phone” describes that member too."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A report asks for a count of the broken seats visible in a photo of the theater. There are several similar photos. Which check do you add after “Open the photo `sala-3.jpg`”?",
+      "opciones": [
+        "“You should see rows A, B and C, and the aisle”",
+        "“You should see five broken seats in two rows”",
+        "“You should see the photo needed for counting”"
+      ],
+      "explicacion": "The rows and the aisle let someone recognize the photo before counting. The five seats identify it too, but they tell the person how many to find. The third doesn’t help: someone who opened another photo may think it’s the one needed. A check names something you can look at and doesn’t give away the ending."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A step says: “Go into the dashboard, find the May log and download it.” The person following it writes to you: “It didn’t work.” Which change will let you know where the next person got stuck?",
+      "opciones": [
+        "Add at the end: “If it doesn’t work, try again later”",
+        "Explain at the beginning what that log is needed for",
+        "Split it into three steps and say what to see in each"
+      ],
+      "explicacion": "The step combines three actions, and “it didn’t work” could be any of them. Once they’re separate and have checks, the person can answer “I got into the dashboard and I don’t see May.” Trying again may help if it was a passing failure, and you still wouldn’t know which one. What the log is for is useful to know, but it doesn’t show where the person stopped."
+    }
+  }
+}

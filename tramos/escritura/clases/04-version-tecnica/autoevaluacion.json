@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Dos personas van a repetir la misma revisión de un botón de emergencia, por separado y sin hablar entre ellas. Dana la hace todos los meses. Leo nunca vio ese botón. Vas a mandar un solo informe. ¿Cuál?",
+      "tipo": "opcion",
+      "opciones": [
+        "El que le alcanza a Leo, aunque a Dana le sobren frases",
+        "El que le alcanza a Dana, porque es quien más sabe del tema",
+        "Uno intermedio, que explique la mitad de lo que le falta a Leo"
+      ],
+      "correcta": 0,
+      "explicacion": "Dana puede leer una frase que ya conoce y llegar a lo mismo. Leo no puede adivinar la que falta, y tampoco puede preguntarle a Dana. El intermedio parece justo y deja a Leo sin la otra mitad. Con un solo texto para varias personas, el punto de partida es quien menos conoce el tema."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un informe dice: «1. Abrí la carpeta Actas. 2. Abrí el acta de mayo. 3. Contá las firmas». En la carpeta están `mayo.pdf` y `mayo-corregida.pdf`, las dos con firmas. ¿En qué paso hace más falta agregar un control?",
+      "tipo": "opcion",
+      "opciones": [
+        "En el 1: si no se abre la carpeta, no se puede hacer nada",
+        "En el 2: con el acta equivocada se puede contar igual",
+        "En el 3: es el paso donde se obtiene el resultado"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien abre la otra acta cuenta firmas y no se entera. Si la carpeta no se abre, la persona lo nota sin que se lo avises. En el 3, un control sobre las firmas contaría el resultado. Sirve algo como «Tenés que ver la palabra *Corregida* debajo de la fecha», si esa es el acta que usaste."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Comparás tu registro con el de Ada. Paso 1: ordenó la lista por nombre, algo que el texto no pedía, y le quedaron las mismas 20 filas que a vos. Paso 2: les quedaron las mismas 14. Paso 3: a vos te quedaron 9 y a Ada, 11. Paso 4: a vos te dio 3 y a Ada, 5. ¿Qué paso revisás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "El 1: ahí hizo algo que el texto no le pedía",
+        "El 4: ahí le dio un resultado distinto del tuyo",
+        "El 3: ahí le quedaron otras filas que a vos"
+      ],
+      "correcta": 2,
+      "explicacion": "Ordenar la lista no cambió ninguna fila, así que ese paso no necesita nada. El 4 trabaja con lo que dejó el 3, y todavía no sabés si está bien o mal. La primera diferencia que importa es la que cambia lo que queda. Recién ahí preguntate si el texto permitía lo que hizo Ada."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Tu informe cuenta entradas de una página web. Guardaste una copia, y el paso 1 dice: «Abrí la copia. Tienen que verse 13 entradas». Alguien te avisa: «Entré a la página y veo 14, así que paré». ¿Qué le pedís primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que abra la copia y mire cuántas entradas tiene",
+        "Que siga con las 14, porque son las más nuevas",
+        "Que cambie el 13 por un 14 y vuelva a empezar"
+      ],
+      "correcta": 0,
+      "explicacion": "Usó la página y el paso pedía la copia: es otro material. La página pudo cambiar después de que la guardaste. Seguir con 14 contesta otra pregunta, y cambiar el número tapa la diferencia sin explicarla. El control funcionó, porque paró antes de contar. Si la copia también tiene 14, ahí hay que revisar tu cuenta."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una escuela copió el viernes 6 de noviembre de 2026 la planilla de su estacionamiento de bicicletas. Cada fila trae entrada, retiro y si tenía candado:\n\nB1: entró el 2, salió el 2, con candado. B2: entró el 2, salió el 2, sin candado. B3: entró el 2, salió el 3, sin candado. B4: entró el 3, salió el 4, con candado. B5: entró el 3, salió el 5, sin candado. B6: entró el 4, retiro vacío, sin candado. B7: entró el 5, salió el 5, sin candado.\n\nRetiro vacío quiere decir que la bicicleta seguía ahí al copiar la planilla. Se quiere saber cuántas pasaron al menos una noche sin candado. El borrador dice: «1. Abrí la planilla. Tienen que verse 7 filas. 2. Marcá las que quedaron. 3. De las marcadas, contá las que no tenían candado y anotá sus códigos». Lo siguió Amparo, portera nueva, que usa planillas y no conoce esta. En el paso 2 marcó solo B6, «la única que sigue acá», y le dio 1 de 7.\n\nEscribí para quién es el informe, qué paso corregís primero y por qué, cómo queda, qué hacés con el paso 3, cuál es el resultado y cómo lo volverías a probar si no hay nadie más.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para quién: para alguien que usa planillas y nunca vio esta. Corrijo primero el paso 2. «Las que quedaron» puede ser las que siguen ahí o las que pasaron una noche, y el texto permitía lo que hizo Amparo. Queda así: «2. Marcá las filas en las que la fecha de retiro es posterior a la de entrada, o está vacía. Vacía quiere decir que la bicicleta seguía ahí el 6 de noviembre. En las marcadas no puede haber dos fechas iguales». El paso 3 lo dejo: Amparo lo aplicó bien a la única fila que tenía. Resultado, en otra hoja: 3 de 7, B3, B5 y B6. Para probarlo sin nadie, dejo pasar un rato, sigo el texto desde el paso 2 al pie de la letra y anoto lo que hago y el paso no dice. En el informe aclaro que lo probé yo y que falta otra persona.",
+      "explicacion": "Revisá cuatro cosas. Primero, que tu paso 2 marque B3, B4, B5 y B6: si te falta B6, no explicaste el retiro vacío. Segundo, que el control no diga cuántas son. Tercero, que no hayas cambiado el paso 3 por el 1 de 7, que venía del paso anterior. Cuarto, que no des por probado el texto porque a vos te salió. También sirve otra redacción, si alguien que no conoce la planilla llega a las mismas filas."
+    }
+  ]
+}

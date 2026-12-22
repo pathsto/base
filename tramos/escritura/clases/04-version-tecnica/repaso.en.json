@@ -1,0 +1,28 @@
+{
+  "original": "aafe12c9c3ea",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Two people count a building’s broken windows in the same photo, and both write down 3. One names three at the front. The other names two at the front and one on the side. What do you write?",
+      "opciones": [
+        "“Both of them counted 3, so the figure is confirmed”",
+        "“The total matches, but some windows need checking”",
+        "“One of them miscounted, so the figure is no use”"
+      ],
+      "explicacion": "The total matches and the windows don’t, so the result hasn’t been reproduced yet. You don’t know that anyone miscounted, either: they may have used different rules for calling a window broken. Look at the windows that differ and at what each person decided about them."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The neighborhood newsletter has to be printed today. The note for whoever repairs the printer says: “It prints, but the cartridge we have left isn’t enough for the newsletter.” The note for whoever decides whether to print today says: “The printer has been fixed.” What do you change, and why?",
+      "respuesta_modelo": "I change the note for whoever decides: “The printer works now, but the cartridge we have left isn’t enough for the newsletter. To print it today we have to get another one.” The first version leaves out exactly the fact that changes the decision.",
+      "explicacion": "The two notes can carry different facts, and “has been fixed” is true. The problem is that, with that sentence alone, the person would send the newsletter to print. To review an omission, ask what someone who had read only that note would do."
+    },
+    "rep-3": {
+      "enunciado": "Fictional advisory: “A crafted link could close the app if notifications are enabled.” *Crafted* means prepared on purpose. Which summary says the same thing?",
+      "opciones": [
+        "“With notifications turned on, absolutely any link can close the app”",
+        "“A specially prepared link can close the app, with or without notifications”",
+        "“With notifications turned on, a specially prepared link can close the app”"
+      ],
+      "explicacion": "The advisory sets two limits: the link is prepared on purpose and notifications are on. The first sentence loses one and the second loses the other. Both make the problem bigger. When you summarize, count the conditions in the original and look for each one in your sentence."
+    }
+  }
+}

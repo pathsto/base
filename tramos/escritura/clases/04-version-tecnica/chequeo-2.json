@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá el paso 2 que completaste para Selva. Escribilo entero. Después decí qué parte es el control y por qué no adelanta el resultado.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«En la columna Teléfono, dejá solo las celdas vacías. Una celda con un guion no se deja, porque quiere decir que la persona avisó que no tiene teléfono. En los socios que queden, esa columna tiene que verse toda vacía». El control es la última frase. Dice cómo se ve el filtro bien hecho y no dice cuántos socios quedan.",
+      "explicacion": "Si escribiste «tienen que quedar 2 socios», eso es el resultado: Selva sabría qué número buscar. Si te faltó el guion, pensá qué sabe quien escribió y no sabe ella. Podría dejar a S4 con toda razón, porque «no tiene teléfono» también lo describe."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un informe pide contar las butacas rotas que se ven en una foto del teatro. Hay varias fotos parecidas. ¿Qué control agregás después de «Abrí la foto `sala-3.jpg`»?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Se tienen que ver las filas A, B y C, y el pasillo»",
+        "«Se tienen que ver cinco butacas rotas en dos filas»",
+        "«Se tiene que ver la foto que hace falta para contar»"
+      ],
+      "correcta": 0,
+      "explicacion": "Las filas y el pasillo permiten reconocer la foto antes de contar. Las cinco butacas también la identifican, pero le dicen a la persona cuánto tiene que encontrar. La tercera no ayuda: quien abrió otra foto puede creer que es la que hacía falta. Un control nombra algo que se puede mirar y no cuenta el final."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un paso dice: «Entrá al panel, buscá el registro de mayo y descargalo». Quien lo sigue te escribe: «No me salió». ¿Qué cambio te permite saber dónde se trabó la próxima persona?",
+      "tipo": "opcion",
+      "opciones": [
+        "Agregar al final: «Si no te sale, volvé a probar más tarde»",
+        "Explicar al principio para qué hace falta ese registro",
+        "Separarlo en tres pasos y decir qué se ve en cada uno"
+      ],
+      "correcta": 2,
+      "explicacion": "El paso junta tres acciones y «no me salió» puede ser cualquiera. Separadas y con su control, la persona puede contestar «entré al panel y no veo mayo». Volver a probar puede servir si fue una falla pasajera, y seguirías sin saber cuál. Para qué hace falta el registro es un dato útil, pero no muestra dónde se detuvo."
+    }
+  ]
+}
