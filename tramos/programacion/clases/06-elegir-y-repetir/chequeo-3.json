@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. La hoja de la esquina vuelve a usarse, ahora desde E5 mirando a la derecha:\n\n```\n1  Mientras no puedas avanzar:\n2      Girá a tu derecha\n3  Avanzá\n4  Fin\n```\n\nEn un tablero hay una caja en D5. En otro hay cajas en D5 y en E4. Emití un dictamen para cada tablero y mostrá la fila que lo decide.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con una caja cumple: gira tres veces, queda mirando arriba, contesta que puede avanzar y termina en E4. Con dos cajas no termina: después de cuatro giros está otra vez por leer la línea 1 en E5 mirando a la derecha, igual que en la salida.",
+      "explicacion": "Con una caja cumple: gira tres veces, queda mirando arriba, contesta que puede avanzar y termina en E4. Con dos cajas no termina: después de cuatro giros está otra vez por leer la línea 1 en E5 mirando a la derecha, igual que en la salida. No firmaría la hoja para los dos. En la esquina A1 pasa lo mismo: con la caja en B1 gira dos veces y sale a A2; con cajas en B1 y A2 no termina. En el diagrama hay una flecha que lleva a Fin en todos los casos. Lo que cambia es si el viaje recibe alguna vez la respuesta que la abre."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Tres personas siguen hojas distintas, sin tocar los tableros, y ninguna llegó a Fin. ¿Qué registro alcanza para anotar «no termina»?",
+      "tipo": "opcion",
+      "opciones": [
+        "Leyó la línea 1 dos veces, en B2 mirando arriba",
+        "Pasó dos veces por B2, mirando arriba y abajo",
+        "Cumplió treinta órdenes, todas en casillas distintas de B2"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero. Se repiten línea, casilla y punta, con el tablero igual: lo que sigue va a ser idéntico a lo que ya pasó. En el segundo cambió la punta, y con ella puede cambiar la respuesta. En el tercero hay muchas órdenes, pero un viaje largo puede estar por llegar a Fin."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. La pista está libre. Un carrito sale de B5 mirando arriba y tiene que terminar en B2. La hoja dice «Mientras puedas avanzar: avanzá. Fin». ¿Cómo acaba el viaje?",
+      "tipo": "opcion",
+      "opciones": [
+        "Cumple",
+        "Se corta",
+        "No termina",
+        "Termina sin cumplir"
+      ],
+      "correcta": 3,
+      "explicacion": "Termina sin cumplir. Pasa por B2, donde todavía puede avanzar, y sigue hasta B1. Ahí contesta no y llega a Fin. No se corta, porque nunca intenta una orden imposible. Pasar por la casilla pedida no detiene el viaje: la pregunta habla del borde, no de la meta.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, cajas, preguntas, hojas y pruebas propias."
+    }
+  ]
+}

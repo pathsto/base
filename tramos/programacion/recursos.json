@@ -263,6 +263,39 @@
       "por_que": "Las orientaciones de la página impresa 19 distinguen motivos para revisar una instrucción. Solo enlace. Licencia en la página 3 del PDF.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "estructurada",
+      "titulo": "Programación estructurada",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Programaci%C3%B3n_estructurada",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«Estructuras de control» resume secuencia, selección e iteración. Edición en inglés: https://en.wikipedia.org/wiki/Structured_programming",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "diagrama-flujo",
+      "titulo": "Diagrama de flujo",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Diagrama_de_flujo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "La tabla «Formas comunes» dice qué representa cada figura. Edición en inglés: https://en.wikipedia.org/wiki/Flowchart",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "bucle-infinito",
+      "titulo": "Bucle infinito",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Bucle_infinito",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Separa la repetición que no termina por error de la que se escribe así a propósito. Edición en inglés: https://en.wikipedia.org/wiki/Infinite_loop",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

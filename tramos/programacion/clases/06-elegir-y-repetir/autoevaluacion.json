@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Una ficha está en el 2 de una recta. La hoja dice: «Mientras la ficha esté en un número menor que 10: avanzá 3 lugares. Fin». ¿En qué número queda?",
+      "tipo": "opcion",
+      "opciones": [
+        "8",
+        "11",
+        "10"
+      ],
+      "correcta": 1,
+      "explicacion": "11. Pasa por 2, 5 y 8. En 8 la respuesta todavía es sí, así que avanza a 11 y recién ahí contesta no. Elegir 8 supone que la hoja evita pasarse, pero la pregunta mira dónde está la ficha, no dónde va a caer. Elegir 10 confunde el límite de la pregunta con una parada: desde 2, de a tres, nunca cae en 10. Caso propio."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En una pista libre de cinco por cinco, la hoja «Mientras puedas avanzar: avanzá. Fin» se probó desde A1, B2 y C3, siempre mirando a la derecha. Las tres veces terminó en la columna E. El informe dice: «Como anduvo las tres veces, desde cualquier casilla y mirando a la derecha termina en la columna E». ¿Firmarías la conclusión? ¿Y la razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría la conclusión con otra razón. Tres pruebas no cubren las 25 salidas. Lo que sí las cubre es esto: cada avance pasa a la columna siguiente sin cambiar de fila, y en una pista libre la respuesta solo es no en la columna E. Hay como mucho cuatro avances.",
+      "explicacion": "Firmaría la conclusión con otra razón. Tres pruebas no cubren las 25 salidas. Lo que sí las cubre es esto: cada avance pasa a la columna siguiente sin cambiar de fila, y en una pista libre la respuesta solo es no en la columna E. Hay como mucho cuatro avances. Una conclusión puede ser cierta y estar mal defendida. La razón también muestra el límite: con una caja en el camino, la respuesta puede ser no antes de la columna E."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En un edificio, cada sala tiene un cartel. A: «Andá a B». B: «Andá a C». C: «Si la puerta verde está abierta, andá a D. Si no, volvé a B». D: «Llegaste». Una persona empieza en A y obedece los carteles. La puerta verde está cerrada y nadie la va a tocar. El plano muestra una flecha de C a D, y por eso el guardia dice que en algún momento llega. ¿Tiene razón? ¿Qué dos anotaciones del recorrido usarías como prueba? ¿Qué cambiaría si alguien abriera la puerta más tarde?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No tiene razón. El recorrido es A, B, C, B, C… Uso las dos primeras visitas a B: desde B, con la puerta cerrada, siempre se va a C y se vuelve a B. Si alguien abriera la puerta, en la siguiente visita a C iría a D y terminaría.",
+      "explicacion": "No tiene razón. El recorrido es A, B, C, B, C… Uso las dos primeras visitas a B: desde B, con la puerta cerrada, siempre se va a C y se vuelve a B. Si alguien abriera la puerta, en la siguiente visita a C iría a D y terminaría. La flecha dice qué permite el plano, no qué respuesta se obtiene. Acá alcanza con repetir la sala, porque ningún cartel depende de hacia dónde mira la persona. Con el robot hacía falta también la punta. Y la prueba vale mientras la puerta no cambie: si puede cambiar, su estado es parte de la situación. Caso propio."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un carro limpia la fila 2. Sale de A2 mirando a la derecha, tiene que ir hasta la última casilla a la que pueda llegar en línea recta y quedar ahí mirando abajo. Hoja celeste:\n\n```\n1  Si podés avanzar:\n2      Avanzá\n3  Girá a tu derecha\n4  Fin\n```\n\nHoja ocre:\n\n```\n1  Mientras puedas avanzar:\n2      Avanzá\n3      Girá a tu derecha\n4  Fin\n```\n\nUn operario dice que las dos se arreglan igual: hay que cambiar la primera palabra. Emití un dictamen para cada hoja en la pista libre, con sus pruebas. Entregá la versión que firmarías y probala también con una caja en D2 y con una en B2.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El operario acierta solo con la celeste. Celeste: A2 derecha → B2 derecha → B2 abajo → Fin. Termina sin cumplir; cambiando «Si» por «Mientras» se arregla. Ocre: avanza y gira en cada vuelta, B2 abajo → B3 izquierda → A3 arriba → A2 derecha, y vuelve a leer la línea 1 como en la salida. No termina; hay que sacar el giro de la vuelta. Firmo: «Mientras puedas avanzar: avanzá», y después, sin correr, «Girá a tu derecha. Fin».",
+      "explicacion": "El operario acierta solo con la celeste. Celeste: A2 derecha → B2 derecha → B2 abajo → Fin. Termina sin cumplir; cambiando «Si» por «Mientras» se arregla. Ocre: avanza y gira en cada vuelta, B2 abajo → B3 izquierda → A3 arriba → A2 derecha, y vuelve a leer la línea 1 como en la salida. No termina; hay que sacar el giro de la vuelta. Firmo: «Mientras puedas avanzar: avanzá», y después, sin correr, «Girá a tu derecha. Fin». Con la versión firmada, en la pista libre termina en E2 mirando abajo; con la caja en D2, en C2 mirando abajo; con la caja en B2, no avanza y queda en A2 mirando abajo. En la ocre, cambiar «Mientras» por «Si» haría que terminara en B2: llegaría a Fin sin cumplir. Dos hojas pueden corregirse hasta quedar iguales aunque tuvieran defectos distintos.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, cajas, preguntas, hojas y pruebas propias."
+    }
+  ]
+}

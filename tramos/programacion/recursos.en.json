@@ -1,5 +1,5 @@
 {
-  "original": "290e83755b29",
+  "original": "1a85410310ae",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -96,6 +96,18 @@
     "programar-pie-letra": {
       "titulo": "Activities for learning to Program.AR · Everything to the letter (in Spanish)",
       "por_que": "The guidance on printed page 19 sets apart reasons for reviewing an instruction. Link only. License on page 3 of the PDF."
+    },
+    "estructurada": {
+      "titulo": "Structured programming (in Spanish)",
+      "por_que": "“Estructuras de control” sums up sequence, selection and iteration. English edition: https://en.wikipedia.org/wiki/Structured_programming"
+    },
+    "diagrama-flujo": {
+      "titulo": "Flowchart (in Spanish)",
+      "por_que": "The table “Formas comunes” says what each shape stands for. English edition: https://en.wikipedia.org/wiki/Flowchart"
+    },
+    "bucle-infinito": {
+      "titulo": "Infinite loop (in Spanish)",
+      "por_que": "It separates a repetition that never ends by mistake from one written that way on purpose. English edition: https://en.wikipedia.org/wiki/Infinite_loop"
     }
   }
 }

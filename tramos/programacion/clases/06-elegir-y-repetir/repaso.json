@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un carro en D2 mira abajo. Tiene que terminar en E2. Su tira dice «Girá a tu derecha. Avanzá». El encargado pide que escribas el lado con más claridad. ¿Qué devolverías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Devolvería «Girá a tu izquierda. Avanzá». La derecha del carro que mira abajo apunta a la izquierda de la hoja y el avance lleva a C2. Con el giro a la izquierda queda mirando a la derecha de la hoja y llega a E2.",
+      "explicacion": "Devolvería «Girá a tu izquierda. Avanzá». La derecha del carro que mira abajo apunta a la izquierda de la hoja y el avance lleva a C2. Con el giro a la izquierda queda mirando a la derecha de la hoja y llega a E2. El texto original ya indicaba un único lado: era preciso y fallaba. Aclarar las palabras no cambia la llegada."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Una cámara en C3 mira arriba. Su papel dice «Girá un cuarto de vuelta». Una foto del piso confirma que la cámara sigue en C3. ¿Qué orientación pondrías en el informe?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Pondría que no se puede saber: puede mirar a la izquierda o a la derecha de la hoja. Los dos giros cumplen el papel y los dos la dejan en C3.",
+      "explicacion": "Pondría que no se puede saber: puede mirar a la izquierda o a la derecha de la hoja. Los dos giros cumplen el papel y los dos la dejan en C3. La foto prueba la casilla, no el lado del giro. Para decidir hace falta un registro de la punta o una orden que nombre el lado."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un museo tiene cuatro salas: P, Q, R y T. Hay pasillos entre P y Q, P y R, Q y R, Q y T, y R y T. Alguien fue de P a T usando dos pasillos. Querés saber por qué sala pasó en el medio. ¿Qué dato, agregado solo, lo resuelve?",
+      "tipo": "opcion",
+      "opciones": [
+        "No repitió ninguna sala",
+        "El primer pasillo fue el de P y R",
+        "No usó el pasillo de Q y R"
+      ],
+      "correcta": 1,
+      "explicacion": "El primer pasillo. Con dos pasillos solo hay dos recorridos: P, Q, T y P, R, T. Si el primero une P con R, pasó por R. Los otros datos son ciertos en los dos recorridos, así que no los distinguen. Un dato sirve cuando separa los casos que siguen siendo posibles. Caso propio."
+    }
+  ]
+}
