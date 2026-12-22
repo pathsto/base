@@ -1,5 +1,5 @@
 {
-  "original": "8bd2a65c9413",
+  "original": "38baf5d4f0ef",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -156,6 +156,14 @@
     "busqueda-anchura": {
       "titulo": "Búsqueda en anchura",
       "por_que": "Compare the queue-based search with depth-first search and decide what changes in the order of visits and what doesn't in what is reached."
+    },
+    "cota-superior": {
+      "titulo": "Cota superior asintótica",
+      "por_que": "Choose a constant and a threshold to show that one count is O of another, and decide whether a true bound says everything that can be said about the growth."
+    },
+    "notacion-o": {
+      "titulo": "Big O notation",
+      "por_que": "Compare the formal definition of O with the one using a constant and a threshold, and place in the table of common orders the counts of a search with lists and with a matrix."
     }
   }
 }

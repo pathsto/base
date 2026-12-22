@@ -107,6 +107,7 @@
     {
       "numero": 14,
       "titulo": "Cuánto trabajo hace la búsqueda",
+      "carpeta": "14-cuanto-trabajo",
       "practica": "Leer la notación asintótica en Mathematics for Computer Science en inglés, §13.7. Contar nodos y aristas examinados en dos grafos y comparar cómo crece el costo."
     },
     {

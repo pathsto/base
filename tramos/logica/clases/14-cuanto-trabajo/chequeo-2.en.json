@@ -1,0 +1,28 @@
+{
+  "original": "db667356ecfc",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "With the domain's adjacency matrix, of 13 rows and 13 columns, how many cells does the search from soporte look at?",
+      "opciones": [
+        "13: the same edges it looks at with lists, one cell for each",
+        "169: the whole matrix, because with a matrix all the rows are read",
+        "143: 11 rows of 13 cells, one row for each reached node"
+      ],
+      "explicacion": "From soporte, 11 nodes can be reached, and each call reads its node's whole row: 11 · 13 = 143. Only 13 of those cells have a 1, the same 13 edges looked at with lists; the other 130 are zeros that still have to be read, because the matrix doesn't say where the 1s are. The first option assumes the matrix goes straight to the 1s, like a list. The second mistakes the search from a source for the full sweep: the rows of ana and pc-viejo aren't read, because they can't be reached from soporte.\n\nOur own fictional case, on the files from Logic 11, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-2": {
+      "enunciado": "From diego, the search looks at 2 edges with lists and 39 cells with a matrix. Where does the difference come from?",
+      "opciones": [
+        "Each of the 3 calls reads a row of 13 cells, also dc-01's, which has no 1 at all",
+        "With a matrix the search reads a node's row again each time it finds an edge to it",
+        "The matrix also stores the edges backwards, and the search goes through them both ways"
+      ],
+      "explicacion": "The calls are the same with both structures: diego, admins-dominio and dc-01. With lists, each one looks at its out-degree, 1 + 1 + 0 = 2. With a matrix, each one reads its full row, 13 + 13 + 13 = 39, even though dc-01's is all zeros. The second option describes a search that doesn't mark: the one that marks reads each row only once. The third mistakes the matrix for the one of the reversed graph: the cell in row u and column z only says whether u → z is there.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c2-3": {
+      "enunciado": "You want to know whether the edge carla → pc-01 is in the graph. How many entries do you look at with lists and how many cells with a matrix? And if what you want is all the edges leaving carla?",
+      "respuesta_modelo": "For carla → pc-01: with lists, carla's list is soporte, pc-01, so I look at 2 entries until I find it; with a matrix, 1 cell, the one in carla's row and pc-01's column. For all of carla's edges: with lists, the same 2 entries; with a matrix, the 13 cells of her row.",
+      "explicacion": "Each structure is better for one operation. The matrix answers “is u → z there?” in one cell, and lists make you go through u's list. To list a node's edges it's the other way round: the list has exactly those, and the row has n cells. The search does the second operation once per reached node and never the first, which is why with lists it costs less in a graph with few edges. The most common mistake is saying a structure is faster “in general,” without saying for which operation.\n\nOur own fictional case, on the files from Logic 11, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, Table 5.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

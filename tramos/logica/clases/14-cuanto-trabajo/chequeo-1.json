@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un grafo dirigido tiene 1000 nodos y 3000 aristas, guardado como listas de adyacencia. Desde un nodo u se alcanzan 5 nodos, contando a u, y de esos 5 salen en total 8 aristas. Una búsqueda que marca cada nodo y no sigue aristas hacia nodos marcados empieza en u. ¿Cuántas aristas mira?",
+      "opciones": [
+        "3000: para asegurarse de que no se le escapa ningún nodo alcanzable, tiene que revisar todas las aristas del grafo",
+        "8: recorre una vez la lista de cada nodo que alcanza, y las aristas que salen de los otros 995 nodos no las toca",
+        "5: una por nodo alcanzado, la arista por la que llegó a cada uno, porque las aristas hacia marcados no se miran"
+      ],
+      "correcta": 1,
+      "explicacion": "La búsqueda llama a buscar una vez por nodo alcanzable, 5 veces, y en cada llamada recorre la lista entera de ese nodo: mira las 8 aristas que salen de los 5, incluidas las que llevan a un nodo ya marcado, que mira y salta. Las listas de los otros 995 nodos no se abren nunca, porque esos nodos no se marcan. La primera opción confunde buscar desde un origen con revisar el grafo entero: para no perder un alcanzable alcanza con mirar todo lo que sale de lo alcanzado, como el conjunto sin salida de Lógica 13. La tercera da una arista por nodo alcanzado, 5, como si también al origen se hubiera llegado por una arista: las que descubren un nodo son 4, porque el origen no se descubre por ninguna, y además las que llevan a un nodo marcado también se miran.\n\nCaso propio y ficticio, a partir del análisis de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En el grafo del dominio de prueba, con listas, ¿cuántas llamadas hace y cuántas aristas mira la búsqueda desde pc-02?",
+      "opciones": [
+        "4 llamadas y 3 aristas: pc-02, diego y admins-dominio tienen una arista cada uno, y dc-01 ninguna",
+        "4 llamadas y 14 aristas: para encontrar la lista de cada nodo, la búsqueda lee todos los renglones de aristas.csv",
+        "3 llamadas y 3 aristas: hay una llamada por cada arista que se sigue, y el origen no cuenta como llamada"
+      ],
+      "correcta": 0,
+      "explicacion": "Desde pc-02 se alcanzan pc-02, diego, admins-dominio y dc-01: 4 llamadas, contando la del origen, que también empieza buscar. Sus listas tienen 1, 1, 1 y 0 aristas: 3 aristas miradas. La segunda opción mezcla dos trabajos: leer aristas.csv para armar las listas cuesta 14 renglones, una sola vez, antes de buscar; la búsqueda después usa las listas y no vuelve al archivo. Si se cuenta la lectura, hay que decirlo aparte. La tercera olvida la llamada del origen: buscar(pc-02) es la primera llamada.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Un compañero cuenta así la búsqueda desde ana: «Miró 11 aristas, las que descubren un nodo. Las 3 que llevan a un nodo marcado no se siguen, así que no cuentan como trabajo». ¿Qué le contestás? Usá los renglones de aristas.csv.",
+      "respuesta_modelo": "Miró 14. Las aristas bruno → ventas, carla → soporte y carla → pc-01 se miran: la búsqueda las toma de la lista y pregunta si el destino está marcado; recién ahí decide saltarlas. Eso es trabajo. Además, contar solo las que descubren da siempre la cantidad de alcanzables menos uno, 11, y esconde lo que cuesta recorrer listas largas. Con las 14, la cuenta es la suma de los grados de salida de los 12 alcanzados.",
+      "explicacion": "Lo que se cuenta es cada vez que la línea «para cada arista» toma una arista. Las 11 que descubren un nodo son tantas como las llamadas menos la del origen, así que no agregan información. En un grafo donde los nodos alcanzados tienen listas largas, la diferencia es grande: en el grafo todos con todos de 100 nodos, la búsqueda descubre 99 nodos y mira 9900 aristas.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

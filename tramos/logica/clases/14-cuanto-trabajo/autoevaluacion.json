@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En el grafo de un laboratorio de prueba, cada flecha u → z quiere decir «desde u se puede abrir una conexión a z». Las reglas son: login → api, api → db, api → cache, cache → api, db → backup e informes → db; la máquina archivo no tiene reglas. Son 7 nodos y 6 aristas. Con listas y con matriz, ¿cuánto cuesta la búsqueda desde login?",
+      "opciones": [
+        "Con listas, 5 llamadas y 6 aristas; con matriz, 49 casillas: la búsqueda tiene que mirar todo para no perderse un alcanzable",
+        "Con listas, 4 llamadas y 4 aristas; con matriz, 20 casillas: login es el origen y no cuenta como llamada ni como fila",
+        "Con listas, 5 llamadas y 5 aristas; con matriz, 35 casillas: llega a login, api, db, cache y backup, y lee sus 5 filas"
+      ],
+      "correcta": 2,
+      "explicacion": "Desde login se alcanzan login, api, db, cache y backup: 5 llamadas. Sus listas tienen 1, 2, 1, 1 y 0 aristas: 5 aristas miradas, incluida cache → api, que lleva a un nodo marcado. Con matriz, 5 filas de 7 casillas: 35. La regla informes → db no se mira, porque informes no se alcanza, y la fila de archivo tampoco. La primera opción confunde la búsqueda desde un origen con el barrido total. La segunda olvida la llamada del origen, que también lee su lista o su fila.\n\nCaso propio y ficticio."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "En la cadena de n nodos, con una arista de cada k a k + 1, se hacen n búsquedas separadas, una desde cada nodo, borrando las marcas antes de cada una. Sea T(n) el total de llamadas. Demostrá por inducción que T(n) = n(n + 1)/2 para todo n ≥ 1, pasando de la cadena de n nodos a la de n + 1 agregando un nodo al final. ¿Cuántas llamadas hace el barrido total en la misma cadena?",
+      "respuesta_modelo": "Caso base: con n = 1 hay una búsqueda, desde el nodo 1, que hace 1 llamada, y 1 · 2/2 = 1. Paso: supongamos T(n) = n(n + 1)/2 y agreguemos el nodo n + 1 con la arista n → n + 1. Cada una de las n búsquedas viejas alcanza ahora también al nodo n + 1, así que hace una llamada más: n llamadas más en total. Y la búsqueda nueva, desde n + 1, hace 1 llamada. Entonces T(n + 1) = T(n) + n + 1 = n(n + 1)/2 + (n + 1) = (n + 1)(n + 2)/2. El barrido total hace n llamadas: empieza en el nodo 1, marca los n, y el lazo no empieza ninguna otra búsqueda.",
+      "explicacion": "La inducción no repite la suma de Lógica 07 tal cual: el paso tiene que decir qué le pasa a cada búsqueda vieja cuando la cadena crece. Cada una llega un nodo más lejos, porque desde cualquier k se sigue por la cadena hasta el final. El error más común es sumar solo la búsqueda nueva, T(n + 1) = T(n) + 1, olvidando que las viejas también cambian. La comparación con el barrido muestra la diferencia entre las dos preguntas: n(n + 1)/2 no es O(n), y n sí.\n\nCaso propio y ficticio. La forma de una demostración por inducción, con caso base y paso, está en colaboradores de Wikipedia, [Inducción matemática](https://es.wikipedia.org/w/index.php?title=Inducci%C3%B3n_matem%C3%A1tica&oldid=175294315), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un programa A da 5n + 100 pasos y un programa B da n²/10 pasos, con n la cantidad de nodos. ¿Qué podés afirmar?",
+      "opciones": [
+        "5n + 100 es O(n), con c = 6 y n₀ = 100; con n = 10, A da 150 pasos y B 10, así que O(n) no dice cuál da menos con n chico",
+        "B es O(n), porque con n = 10 da menos pasos que A, y A es O(n); si un programa da menos pasos que otro, hereda su cota",
+        "5n + 100 no es O(n), porque el 100 se suma para todo n y ninguna constante c puede absorber un término que no depende de n"
+      ],
+      "correcta": 0,
+      "explicacion": "5n + 100 ≤ 6n si y solo si n ≥ 100, así que c = 6 y n₀ = 100 cumplen la definición; también sirven c = 105 y n₀ = 1. Con n = 10, A da 150 y B 10; con n = 100, A da 600 y B 1000. La notación O habla de cómo crece la cuenta desde algún n₀, no de qué programa da menos en un caso. La segunda opción saca una conclusión sobre el crecimiento a partir de un solo n: n²/10 no es O(n), porque para cualquier c, en cuanto n > 10c pasa de c · n. La tercera olvida el umbral: desde n₀ = 100, el 100 queda debajo de n.\n\nCaso propio a partir de colaboradores de Wikipedia, [Cota superior asintótica](https://es.wikipedia.org/w/index.php?title=Cota_superior_asint%C3%B3tica&oldid=172484064), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "En el dominio de prueba te piden, para cada uno de los 13 nodos, si llega o no a dc-01. ¿Qué hacés con menos trabajo, y cuánto cuesta con listas?",
+      "opciones": [
+        "13 búsquedas separadas, una desde cada nodo, mirando si marcan a dc-01: 90 llamadas y 98 aristas miradas en total",
+        "Una búsqueda desde dc-01 en el grafo invertido: 11 llamadas y 13 aristas; los marcados son los que llegan a dc-01",
+        "El barrido total: 13 llamadas y 14 aristas; los nodos en los que empieza una búsqueda son los que llegan a dc-01"
+      ],
+      "correcta": 1,
+      "explicacion": "La pregunta es quiénes llegan a dc-01, la de Lógica 13 que se contesta en el grafo invertido. Desde dc-01 se marcan 11 nodos, todos menos eli y pc-viejo, y se miran las aristas invertidas que salen de ellos: las 14 menos la que llega a eli, pc-01 → eli, que en el invertido sale de eli. Son 11 llamadas y 13 aristas. La primera opción contesta bien pero hace mucho más trabajo: 90 y 98. La tercera confunde el barrido con otra pregunta: los nodos donde empieza, ana y pc-viejo, dependen del orden de nodos.csv y no dicen quién llega a dc-01; pc-viejo, de hecho, no llega.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11, con la búsqueda de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), capítulo 6, introducción, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un grafo de prueba tiene 50 nodos y 2000 aristas. Hay que hacer el barrido total. ¿Qué podés decir de las cuentas con listas y con matriz?",
+      "opciones": [
+        "Con listas cuesta mucho menos: 50 llamadas y 50 aristas miradas, una por nodo, contra 2500 casillas de la matriz",
+        "Son parecidas: con listas, 50 llamadas y 2000 aristas; con matriz, 50 y 2500 casillas, casi lo mismo",
+        "Con matriz cuesta menos: 50 casillas, una por nodo, porque la matriz contesta cada pregunta con una sola casilla"
+      ],
+      "correcta": 1,
+      "explicacion": "El barrido total marca los 50 nodos una vez: 50 llamadas. Con listas, mira cada arista una vez: 2000. Con matriz, lee cada fila una vez: 50 · 50 = 2500 casillas. Con un máximo de 50 · 49 = 2450 aristas sin bucles, este grafo tiene casi todas, y por eso las cuentas se parecen. La primera opción cuenta una arista por nodo, como si el grafo fuera una cadena. La tercera mezcla dos operaciones: la matriz contesta en una casilla si una arista existe, pero para recorrer las aristas de un nodo lee su fila entera.\n\nCaso propio y ficticio, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.4, tabla 5.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    }
+  ]
+}

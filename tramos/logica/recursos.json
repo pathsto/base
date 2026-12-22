@@ -446,6 +446,28 @@
       "idioma": "es",
       "revisado": null,
       "por_que": "Compará la búsqueda con cola con la búsqueda en profundidad y decidí qué cambia en el orden de visita y qué no en lo que se alcanza."
+    },
+    {
+      "id": "cota-superior",
+      "titulo": "Cota superior asintótica",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Cota_superior_asint%C3%B3tica",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Elegí una constante y un umbral para mostrar que una cuenta es O de otra, y decidí si una cota cierta dice todo lo que se puede decir del crecimiento."
+    },
+    {
+      "id": "notacion-o",
+      "titulo": "Big O notation",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_O_notation",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará la definición formal de O con la de una constante y un umbral, y ubicá en la tabla de órdenes comunes las cuentas de una búsqueda con listas y con matriz."
     }
   ]
 }

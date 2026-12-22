@@ -1,0 +1,20 @@
+{
+  "original": "2cfb05e2ed91",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "In the depth-first search of Logic 13 on the graph of the test domain, from soporte, how many times is buscar called and how many edges are looked at, also counting the ones that lead to an already marked node? And from diego?",
+      "respuesta_modelo": "From soporte it's called 11 times, once for each reachable node, counting soporte, and 13 edges are looked at: all the ones leaving the reached nodes, which are the 14 minus ana → ventas, because ana isn't reached. 10 discover a node and 3 lead to a marked one. From diego, 3 calls and 2 edges.",
+      "explicacion": "buscar is called only for a node that wasn't marked, and it marks it right away: one call per reachable node. Inside each call that node's whole list is gone through, so all the edges leaving what was reached are looked at, whether they're followed or not. From soporte, ana and pc-viejo are left out: the only edge leaving them is ana → ventas. The most common mistake is counting only the edges that discover a node, 10, or not counting the source's call. What gets looked at depends on what is reached, not on the size of the graph.\n\nOur own fictional case, on the files from Logic 11, with the search in Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), Chapter 6, introduction, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "A program goes once through the adjacency list of each node in the test domain. How many targets does it look at in total? And if aristas.csv also has a repeated row?",
+      "respuesta_modelo": "14: the sum of the out-degrees, which is the number of edges. With a repeated row it looks at 15, because the list stores it twice: the count follows the rows, not the distinct edges.",
+      "explicacion": "Each row of aristas.csv puts a target in its source's list, so the sum of the lengths of all the lists is the number of rows. It's the degree sum from Logic 11: each edge adds one to its source's out-degree. A repeated row appears twice in the list, and the program looks at it twice, even though the edge is the same. The most common mistake is answering 13, one per node, or thinking the repeated one changes nothing because the edge was already there.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "rep-3": {
+      "enunciado": "In a directed graph with nodes 1 to 6, an edge leaves each node k < 6 to k + 1, and an edge leaves 6 to 1. What is the length of the longest path? Are there walks of length 20? What does that say about a search that doesn't mark nodes?",
+      "respuesta_modelo": "The longest path has length 5: for example 1, 2, 3, 4, 5, 6, which goes through the 6 nodes without repeating any; a path of length 6 would have 7 nodes and would repeat one. Yes, there are walks of length 20: you go around the cycle, 1, 2, 3, 4, 5, 6, 1, 2, … until you add up 20 edges. A search that doesn't mark follows walks, not paths, and since walks have no limit, it doesn't terminate.",
+      "explicacion": "Length counts edges. A path doesn't repeat nodes, so in a graph of n nodes it has at most n nodes and n − 1 edges, as in Logic 12. A walk can repeat, and in a graph with a reachable cycle there's no longest one. That's why the limit on a search that marks doesn't come from paths, but from marking each node once. The most common mistake is answering 6, counting nodes instead of edges, or saying there are no walks of length 20 because the graph has 6 edges.\n\nOur own fictional case."
+    }
+  }
+}
