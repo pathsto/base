@@ -1,9 +1,9 @@
 {
-  "original": "cb65d571268b",
+  "original": "4c2c49b13ed0",
   "titulo": "How to read a technical report",
   "saber_antes": [
     "From class 1, separating what the report says from what you checked.",
-    "From class 4, choosing the source according to the question you want to answer. You don't need to know about computers."
+    "You choose the source according to the question: to find out what time someone was born, you look at the birth certificate; to find out why they were given that name, you ask the family. You don't need to know about computers."
   ],
   "entender": [
     "Why the time a failure starts, the time someone notices it and the time its cause is discovered are three different facts.",
@@ -40,7 +40,7 @@
       "titulo": "Three questions before reading · 8 min",
       "texto": "Fictional case. Someone writes in the school group: “The lunchroom app didn't work yesterday and several kids went without lunch. It's fixed now.” You want to know what happened and whether it could happen again. Without looking anything up, write the three questions you'd ask and what each answer would be useful for. Keep them: you'll review them at the end."
     },
-    "repaso": { "titulo": "From earlier classes · 8 min" },
+    "repaso": { "titulo": "Getting started · 8 min" },
     "lectura": { "titulo": "Three questions for any failure · 8 min" },
     "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
     "lectura-2": { "titulo": "Where each fact is · 9 min" },
