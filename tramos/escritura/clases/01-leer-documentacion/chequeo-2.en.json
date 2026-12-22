@@ -12,11 +12,11 @@
     },
     "c2-2": {
       "enunciado": "Recall the sentence you completed about saved passwords. What had to happen for the flaw to occur, and why is that consistent with *moderate*?",
-      "respuesta_modelo": "There had to be a *cross-origin navigation*, a move to another site, while the *saved-login UI* was open. That’s an unlikely coincidence in timing, and the key mentions “complicated and/or unlikely” steps. The notice doesn’t explain why it was given that level.",
+      "respuesta_modelo": "There had to be a *cross-origin navigation*, a move to another site, while the *saved-login UI* was open. That’s an unlikely coincidence in timing, and the key mentions “complicated and/or unlikely” steps. The advisory doesn’t explain why it was given that level.",
       "explicacion": "The condition has two parts: *if* (there was a change of site) and *while* (the *saved-login UI* was open). If you wrote down only one, the flaw seems easier to trigger than the text says. That it’s “unlikely” is our interpretation from comparing it with the key.\n\nSource: Mozilla, [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisories/mfsa2026-105/), CC BY-SA 3.0 or later."
     },
     "c2-3": {
-      "enunciado": "You read “This bug affects all users unless automatic updates are enabled” in a fictional notice. You’re in a hurry and take in everything except *unless*. Can you move on?",
+      "enunciado": "You read “This bug affects all users unless automatic updates are enabled” in a fictional advisory. You’re in a hurry and take in everything except *unless*. Can you move on?",
       "opciones": [
         "Yes, because the rest is enough to know that it affects everyone.",
         "Yes, because it’s a short word and doesn’t name any part of the program.",

@@ -93,7 +93,7 @@
       "titulo": "HTML attribute reference (MDN, consulta de 2026)",
       "autor": "MDN contributors",
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes",
-      "licencia": "CC-BY-SA-2.5",
+      "licencia": "CC-BY-SA-2.5-or-later",
       "idioma": "en",
       "por_que": "Practicá la lectura en dos pasadas con documentación de referencia. En «required» y «maxlength», buscá la excepción que cambia la regla del primer párrafo.",
       "tipo": "documento",

@@ -3,13 +3,13 @@ original: d41d3a113948
 ---
 # Where is each fact?
 
-A **security advisory** is a notice that says which flaw was fixed in a program. You don’t need to understand every line to get started. On the first pass, you only look for where each fact is and copy it exactly as it appears.
+A **security advisory** is a document that says which flaw was fixed in a program. You don’t need to understand every line to get started. On the first pass, you only look for where each fact is and copy it exactly as it appears.
 
 That’s what headings and field names are for: they let you scan the page and stop where the information you need is.
 
 ## A worked example
 
-This is the beginning of Mozilla’s notice [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisories/mfsa2026-105/), accessed on December 22, 2026.
+This is the beginning of Mozilla’s advisory [MFSA 2026-105](https://www.mozilla.org/en-US/security/advisories/mfsa2026-105/), accessed on December 22, 2026.
 
 > **Security Vulnerabilities fixed in Firefox for iOS 157.1**
 >
@@ -21,21 +21,21 @@ This is the beginning of Mozilla’s notice [MFSA 2026-105](https://www.mozilla.
 >
 > **Fixed in** Firefox for iOS 157.1
 
-You’ll see these field names in every notice in this class.
+You’ll see these field names in every advisory in this class.
 
 | On the page | What it tells you | What I write down |
 |---|---|---|
-| *Products* | Which programs the notice covers | Firefox for iOS |
+| *Products* | Which programs the advisory covers | Firefox for iOS |
 | *Fixed in* | Which version has the fix | Firefox for iOS 157.1 |
-| *Impact* | How severe the flaw is rated | high |
+| *Impact* | The level given to the advisory as a whole | high |
 
 I go through the page in this order.
 
-1. **Title.** It tells me which product and version the notice is about.
+1. **Title.** It tells me which product and version the advisory is about.
 2. **Fields.** I copy the product, version and impact exactly. *Fixed in* names the version that **has the fix**. Reading it as “the flaw is in 157.1” reverses the meaning.
 3. **Entry titles.** There are two further down, and each starts with a CVE, such as `CVE-2026-103418`: the code that identifies that flaw. Each entry has its own *Impact*: the first says *high* and the second says *moderate*.
 
-The third step adds something the header didn’t show. The *high* at the top doesn’t apply to both flaws. In this notice it matches the highest level among the entries, although the page doesn’t explain how it is chosen.
+The third step adds something the header didn’t show. The *high* at the top doesn’t apply to both flaws. In this advisory it matches the highest level among the entries, although the page doesn’t explain how it is chosen.
 
 ## What goes in the record
 

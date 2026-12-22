@@ -6,21 +6,21 @@
     "Reading everyday English. You don’t need a technical background: in the second round of the practice you can look up unfamiliar terms."
   ],
   "entender": [
-    "Why the header of a notice helps you locate facts but isn’t enough to decide.",
+    "Why the header of an advisory helps you locate facts but isn’t enough to decide.",
     "How a condition, or something the text leaves out, changes what you can claim."
   ],
   "construir": {
-    "que": "Reading records for three Mozilla notices and one MDN page, with a quote and a location to support each fact.",
+    "que": "Reading records for three Mozilla advisories and one MDN page, with a quote and a location to support each fact.",
     "comprobar": "Find each quote on the original page and compare it with your record. Test a computer on a different version line: if your record only checks which number is higher, it will give the wrong recommendation."
   },
   "objetivos": [
-    "Read a technical notice in two passes, using the first to locate the product, the fixed version and the impact.",
+    "Read a technical advisory in two passes, using the first to locate the product, the fixed version and the impact.",
     "Use a second pass to check which conditions limit each fact.",
     "Separate what a document states, what it makes conditional and what it doesn’t say, with a quote for each case."
   ],
   "bibliografia": {
     "avisos": {
-      "para_que": "The source of the notices in this class and of the “Impact key” at the top of the page."
+      "para_que": "The source of the advisories in this class and of the “Impact key” at the top of the page."
     },
     "encabezados": {
       "para_que": "Explains how headings help readers find a fact and why an overly general one can confuse them."
@@ -35,13 +35,13 @@
   "pasos": {
     "previa": {
       "titulo": "Before you read, on your own · 10 min",
-      "texto": "Fictional situation. Someone forwards you a security notice that is long and full of technical terms you don’t know. You have five minutes to say whether a computer needs updating. Which three facts would you look for first, and where on the page? What sentence further down would change your answer?"
+      "texto": "Fictional situation. Someone forwards you a security advisory that is long and full of technical terms you don’t know. You have five minutes to say whether a computer needs updating. Which three facts would you look for first, and where on the page? What sentence further down would change your answer?"
     },
     "lectura": { "titulo": "First pass: locate · 8 min" },
     "chequeo-1": { "titulo": "Recall without looking · 5 min" },
     "lectura-2": { "titulo": "Second pass: check · 9 min" },
     "chequeo-2": { "titulo": "Recall without looking · 5 min" },
-    "lectura-3": { "titulo": "What the notice doesn’t say · 8 min" },
+    "lectura-3": { "titulo": "What the advisory doesn’t say · 8 min" },
     "chequeo-3": { "titulo": "Recall without looking · 5 min" },
     "practica": { "titulo": "Four readings with evidence · 165 min" },
     "error": { "titulo": "Review the summary · 20 min" },

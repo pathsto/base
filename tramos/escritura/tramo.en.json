@@ -14,7 +14,7 @@
   },
   "objetivo": "Write findings that another person can reproduce and that whoever decides understands.",
   "contenidos": [
-    "Reading technical documentation in English",
+    "Reading technical documentation",
     "Reproducible findings",
     "Technical report",
     "Executive summary",
@@ -26,7 +26,7 @@
   "clases": {
     "1": {
       "titulo": "How to read technical documentation",
-      "practica": "Read a notice from Mozilla Foundation Security Advisories in two passes: skim the headings to locate the product and the fixed version, and then check the impact against «Impact key»."
+      "practica": "Read an advisory from Mozilla Foundation Security Advisories in two passes: skim the headings to locate the product and the fixed version, and then check the impact against «Impact key»."
     },
     "2": {
       "titulo": "What whoever reproduces the finding needs",

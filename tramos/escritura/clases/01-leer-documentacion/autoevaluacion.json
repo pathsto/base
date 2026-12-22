@@ -46,7 +46,7 @@
         "Ninguno, porque el valor no es válido"
       ],
       "correcta": 2,
-      "explicacion": "La primera frase pide un número entero (*integer*). «veinte» es una palabra, así que el valor es inválido. La segunda dice qué pasa en ese caso: el campo no tiene largo máximo. Quien elige cero toma el mínimo permitido como si fuera el valor de reemplazo, algo que el texto no dice. Hacían falta las dos frases.\n\nFuente: MDN contributors, [HTML attribute: maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). El caso es propio."
+      "explicacion": "La primera frase pide un número entero (*integer*). «veinte» es una palabra, así que el valor es inválido. La segunda dice qué pasa en ese caso: el campo no tiene largo máximo. Quien elige cero toma el mínimo permitido como si fuera el valor de reemplazo, algo que el texto no dice. Hacían falta las dos frases.\n\nFuente: MDN contributors, [HTML attribute: maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength), [CC BY-SA 2.5 o posterior](https://creativecommons.org/licenses/by-sa/2.5/). El caso es propio."
     },
     {
       "id": "final-5",

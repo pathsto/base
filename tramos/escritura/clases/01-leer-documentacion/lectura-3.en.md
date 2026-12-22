@@ -1,5 +1,5 @@
 ---
-original: 39b52f1ec10a
+original: 73ee30b77619
 ---
 # Does it say so, make it conditional or not say?
 
@@ -11,11 +11,11 @@ After both passes, classify each claim you want to make.
 | **Conditional** | It only holds in certain cases | The quote with its full condition |
 | **Doesn’t say** | You looked and it isn’t there | Where you looked and what other source you’d need |
 
-“Doesn’t say” is a result of your reading. If a notice doesn’t mention attacks, that doesn’t prove there weren’t any.
+“Doesn’t say” is a result of your reading. If an advisory doesn’t mention attacks, that doesn’t prove there weren’t any.
 
 ## A case to decide
 
-Do both passes on this complete notice, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/).
+Do both passes on this complete advisory, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/).
 
 > **Security Vulnerabilities fixed in Firefox for Android 158.0.2**
 >
@@ -35,12 +35,12 @@ Do both passes on this complete notice, [MFSA 2026-116](https://www.mozilla.org/
 >
 > **References** Bug 2084311
 
-Someone who uses Firefox on a Windows computer asks you whether this notice applies to them. Write down:
+Someone who uses Firefox on a Windows computer asks you whether this advisory applies to them. Write down:
 
 1. The product, fixed version and impact, with the location of each.
-2. One difference between two parts of the notice.
-3. One claim for each label in the table.
-4. What you’d look for next, and which word or code you’d search for.
+2. One difference between two parts of the advisory.
+3. One claim the advisory states and one it doesn’t. Is any claim conditional? Give your reason.
+4. What you’d look for next, and which fact would confirm that it’s the same flaw.
 
 Don’t look further down until you’ve finished. Then go on to the check.
 

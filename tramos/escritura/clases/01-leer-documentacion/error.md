@@ -7,7 +7,7 @@ Antes de abrir el aviso, marcá las dos afirmaciones que revisarías primero y p
 1. El aviso nombra dos productos, Firefox y Firefox ESR, y una versión corregida para cada una de tres líneas.
 2. Firefox ESR 115.21.1 figura entre las corregidas, aunque su número sea menor que 128.8.1.
 3. Mozilla informa que CVE-2025-2857 ya se estaba usando en ataques reales cuando publicó el aviso.
-4. En una computadora con Windows y Firefox ESR 128.8.0, corresponde pasar a 128.8.1 o a otra versión corregida.
+4. En una computadora con Windows y Firefox ESR 128.8.0, corresponde pasar a 128.8.1.
 5. El encabezado limita la falla a Windows, así que la primera pasada alcanza para descartar una Mac.
 6. El nivel es *critical* tanto en el encabezado como en la única entrada del aviso.
 

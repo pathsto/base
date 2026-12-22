@@ -19,14 +19,14 @@ La última se titula «Denial-of-service in the PDF Viewer component». Coincide
 
 **Producto:** Thunderbird. **Versión corregida:** 153.5.1. **Impacto:** *high* en el encabezado y en las cuatro entradas.
 
-| Entrada | Cita que limita | Qué significa |
+| Entrada | Cita clave | Qué significa |
 |---|---|---|
 | CVE-2026-113866 | «When setting up an account» | Ocurre al configurar una cuenta. La búsqueda del servidor mandaba usuario y contraseña sin cifrar, y alguien en la red podía obtener la contraseña. |
 | CVE-2026-113867 | «This bug only affects Thunderbird's chat feature with XMPP accounts.» | Alcanza solo a quien usa el chat con cuentas XMPP. En ese grupo no hace falta que la persona haga nada: «without any interaction». |
 | CVE-2026-113868 | «This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.» | Hay dos condiciones. Alcanza a cuentas con NTLM o GSSAPI, dos formas de iniciar sesión. El *memory disclosure*, que expone datos de la memoria, ocurre solo con NTLM. |
-| CVE-2026-113470 | «even if RemoteSettings is disabled by policy or otherwise unavailable» | La actualización incluye la lista de certificados bloqueados. Así también la reciben los equipos a los que no les llega por RemoteSettings, el canal que Mozilla usó antes. |
+| CVE-2026-113470 | «even if RemoteSettings is disabled by policy or otherwise unavailable» | El aviso **no dice** en qué situación se aprovecha la falla ni limita a quién alcanza. *Even if* (aunque) no es una condición: amplía. La actualización trae la lista de certificados bloqueados también para los equipos que no la reciben por RemoteSettings, el canal que Mozilla usó antes. |
 
-*Only*, *when*, *even if* y *without* van en «me frena». *Stanza*, *heap* y *base64* pueden esperar: nombran piezas internas y no cambian a quién alcanza la falla. NTLM y XMPP también frenan, aunque no los entiendas del todo. Hay que averiguar si la cuenta los usa.
+*Only*, *when*, *even if* y *without* van en «me frena», aunque no todas limiten: hay que leerlas para saber si achican o amplían el alcance. *Stanza*, *heap* y *base64* pueden esperar: nombran piezas internas y no cambian a quién alcanza la falla. NTLM y XMPP también frenan, aunque no los entiendas del todo. Hay que averiguar si la cuenta los usa.
 
 **La nota.** Dice «**Many** of these flaws cannot be exploited through email», o sea, muchas. No dice todas. Además, la explicación habla de lo que pasa «when reading mail», al leer correo. CVE-2026-113866 ocurre al configurar una cuenta. La conclusión «ninguna me toca» no se sostiene.
 
@@ -58,4 +58,4 @@ En la primera, el comienzo de la página parece dar la respuesta: con `required`
 
 La página describe la regla. No comprobaste cómo se comporta un navegador en particular; para eso habría que probar el formulario.
 
-> **Fuentes:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/), [2024-52](https://www.mozilla.org/en-US/security/advisories/mfsa2024-52/) e [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Cambios: selección de citas, traducción y análisis propio.
+> **Fuentes:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/), [2024-52](https://www.mozilla.org/en-US/security/advisories/mfsa2024-52/) e [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5 o posterior](https://creativecommons.org/licenses/by-sa/2.5/). Cambios: selección de citas, traducción y análisis propio.

@@ -36,8 +36,8 @@ Una persona usa Firefox en una computadora con Windows y te pregunta si este avi
 
 1. Producto, versión corregida e impacto, con el lugar de cada uno.
 2. Una diferencia entre dos partes del aviso.
-3. Una afirmación por cada etiqueta de la tabla.
-4. Qué buscarías después y con qué palabra o código.
+3. Una afirmación que el aviso dice y otra que no dice. ¿Hay alguna que condicione? Justificá.
+4. Qué buscarías después y qué dato te confirmaría que se trata de la misma falla.
 
 No mires más abajo hasta terminar. Después pasá al chequeo.
 

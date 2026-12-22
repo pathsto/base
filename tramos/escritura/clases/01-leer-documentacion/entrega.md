@@ -14,9 +14,9 @@ Recuperá lo que escribiste en la pregunta previa.
 Elegí un aviso de la práctica e incluí:
 
 - Producto, versión corregida e impacto, cada uno con cita y lugar.
-- Una condición, con la frase completa y su explicación en tus palabras.
+- Una condición, con la frase completa y su explicación en tus palabras. Si el aviso no trae ninguna, decilo y anotá dónde buscaste.
 - Algo que el aviso **no dice** y qué fuente consultarías para averiguarlo.
-- Una recomendación de una o dos frases para una persona que tiene una versión anterior. Tiene que respetar la condición que anotaste.
+- Una recomendación de una o dos frases para una persona que tiene una versión anterior. Tiene que respetar la condición que anotaste, si la hay.
 
 ## Informe de verificación
 

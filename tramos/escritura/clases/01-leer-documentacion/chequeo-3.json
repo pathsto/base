@@ -10,7 +10,7 @@
         "Descartar el aviso, porque el título habla solamente de Android."
       ],
       "correcta": 1,
-      "explicacion": "Las dos partes del aviso no dan el mismo alcance, así que ninguna alcanza sola. La falla tiene un código, CVE-2026-113470, que permite buscarla en otros avisos. Aparece en MFSA 2026-111, titulado «Firefox 158.0.1» sin nombrar Android, con otra versión corregida: 158.0.1. Quien se guía solo por *Products* busca un número que este aviso presenta para Android. Quien se guía solo por el título deja pasar una falla que también se corrigió en otra versión de Firefox.\n\nFuente: Mozilla, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/) y [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), CC BY-SA 3.0 o posterior."
+      "explicacion": "Las dos partes del aviso no dan el mismo alcance, así que ninguna alcanza sola. El aviso no trae una frase que condicione la falla: lo que hay es un desacuerdo entre el título y *Products*. Conviene abrir los avisos de Firefox de esos días y buscar adentro el mismo CVE, CVE-2026-113470. Aparece en MFSA 2026-111, titulado «Firefox 158.0.1» sin nombrar Android, con otra versión corregida: 158.0.1. Quien se guía solo por *Products* busca un número que este aviso presenta para Android. Quien se guía solo por el título deja pasar una falla que también se corrigió en otra versión de Firefox.\n\nFuente: Mozilla, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/) y [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), CC BY-SA 3.0 o posterior."
     },
     {
       "id": "c3-2",

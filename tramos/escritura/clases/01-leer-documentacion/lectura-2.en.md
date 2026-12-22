@@ -34,7 +34,7 @@ Let’s go back to [MFSA 2026-105](https://www.mozilla.org/en-US/security/adviso
 
 Complete this on paper: “The *moderate* level is consistent with the key because the clause starting with *if* requires ______.”
 
-We write “is consistent” because the notice doesn’t say why Mozilla chose that level. The comparison with the key is our own reading.
+We write “is consistent” because the advisory doesn’t say why Mozilla chose that level. The comparison with the key is our own reading.
 
 ## When a word stops you
 

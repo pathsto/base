@@ -1,5 +1,5 @@
 ---
-original: 12af7fd4c438
+original: 00636c7c757b
 ---
 # Compare sentence by sentence
 
@@ -22,14 +22,14 @@ The last one is titled “Denial-of-service in the PDF Viewer component.” It m
 
 **Product:** Thunderbird. **Fixed version:** 153.5.1. **Impact:** *high* in the header and in all four entries.
 
-| Entry | Limiting quote | What it means |
+| Entry | Key quote | What it means |
 |---|---|---|
 | CVE-2026-113866 | “When setting up an account” | It happens when setting up an account. The server lookup sent the username and password unencrypted, and someone on the network could obtain the password. |
 | CVE-2026-113867 | “This bug only affects Thunderbird’s chat feature with XMPP accounts.” | It only affects people who use the chat with XMPP accounts. In that group, the person doesn’t need to do anything: “without any interaction.” |
 | CVE-2026-113868 | “This affected accounts configured to use NTLM or GSSAPI authentication. The uninitialized memory disclosure only affected NTLM.” | There are two conditions. It affects accounts with NTLM or GSSAPI, two ways of signing in. The memory disclosure, which exposes data from memory, only happens with NTLM. |
-| CVE-2026-113470 | “even if RemoteSettings is disabled by policy or otherwise unavailable” | The update includes the list of blocked certificates. That way it also reaches computers that don’t get it through RemoteSettings, the channel Mozilla used earlier. |
+| CVE-2026-113470 | “even if RemoteSettings is disabled by policy or otherwise unavailable” | The advisory **doesn’t say** in what situation the flaw is exploited, and it doesn’t limit who it affects. *Even if* isn’t a condition: it widens the scope. The update also brings the list of blocked certificates to computers that don’t get it through RemoteSettings, the channel Mozilla used earlier. |
 
-*Only*, *when*, *even if* and *without* go under “stops me.” *Stanza*, *heap* and *base64* can wait: they name internal parts and don’t change who the flaw affects. NTLM and XMPP also stop you, even if you don’t fully understand them. You need to find out whether the account uses them.
+*Only*, *when*, *even if* and *without* go under “stops me,” although not all of them set a limit: you have to read them to know whether they narrow or widen the scope. *Stanza*, *heap* and *base64* can wait: they name internal parts and don’t change who the flaw affects. NTLM and XMPP also stop you, even if you don’t fully understand them. You need to find out whether the account uses them.
 
 **The note.** It says “**Many** of these flaws cannot be exploited through email.” It doesn’t say all. Also, the explanation is about what happens “when reading mail.” CVE-2026-113866 occurs when setting up an account. The conclusion “none of them affect me” doesn’t hold.
 
@@ -42,9 +42,9 @@ The last one is titled “Denial-of-service in the PDF Viewer component.” It m
 | C · Firefox ESR 115.15.0 | Move to 115.16.1 | “Firefox ESR 115.16.1” |
 | D · Thunderbird 128.3.0 | MFSA 2024-51 doesn’t mention Thunderbird. MFSA 2024-52 does: move to 128.3.1 | “Thunderbird 128.3.1,” under *Fixed in*, and the same code, CVE-2024-9680 |
 
-For C, version 128.3.1 also has the fix, but it means switching lines. That’s a separate decision, and the notice doesn’t ask for it. For A and C, the notice doesn’t state “this version has the flaw.” It shows that the installed version is earlier than the fixed one in its own line, and that’s enough to recommend the update.
+For C, version 128.3.1 also has the fix, but it means switching lines. That’s a separate decision, and the advisory doesn’t ask for it. For A and C, the advisory doesn’t state “this version has the flaw.” It shows that the installed version is earlier than the fixed one in its own line, and that’s enough to recommend the update.
 
-“We have had reports of this vulnerability being exploited in the wild” communicates that they received reports of real attacks using this flaw. The notice doesn’t say how many, against whom or since when.
+“We have had reports of this vulnerability being exploited in the wild” communicates that they received reports of real attacks using this flaw. The advisory doesn’t say how many, against whom or since when.
 
 The higher-number rule fails, for example, with Firefox ESR 128.3.0. It’s higher than 115.16.1 but earlier than 128.3.1, the fixed version in its line.
 
@@ -61,4 +61,4 @@ For the first one, the start of the page seems to give the answer: with `require
 
 The page describes the rule. You haven’t checked how a particular browser behaves; for that you’d have to test the form.
 
-> **Sources:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/), [2024-52](https://www.mozilla.org/en-US/security/advisories/mfsa2024-52/) and [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Changes: selection of quotes, explanations in plain words and our own analysis.
+> **Sources:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/), [2024-52](https://www.mozilla.org/en-US/security/advisories/mfsa2024-52/) and [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5 or later](https://creativecommons.org/licenses/by-sa/2.5/). Changes: selection of quotes, explanations in plain words and our own analysis.

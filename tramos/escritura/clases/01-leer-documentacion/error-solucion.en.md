@@ -5,13 +5,13 @@ original: fe6e91a94132
 
 **Claim 3 is incorrect.** The description says “The **original** vulnerability was being exploited in the wild.” To find out which one is the original, you have to go back to the start of the paragraph: “Following the recent Chrome sandbox escape (CVE-2025-2783), various Firefox developers identified a similar pattern.” The flaw used in attacks was Chrome’s, CVE-2025-2783. It led them to a similar pattern in Firefox, CVE-2025-2857.
 
-Correction: “Mozilla reports that the Chrome flaw that led to finding this one was being used in attacks. The notice doesn’t say whether CVE-2025-2857 was used.”
+Correction: “Mozilla reports that the Chrome flaw that led to finding this one was being used in attacks. The advisory doesn’t say whether CVE-2025-2857 was used.”
 
 To notice this, you had to ask what *original* refers to. The summary correctly picks up *exploited in the wild* but assigns it to a different flaw.
 
 **Claim 5 is incorrect.** The Mac can be ruled out, but the header doesn’t say so. It lists “Firefox, Firefox ESR” and the versions, with no operating system. The limit is in the description: “This only affects Firefox on Windows. Other operating systems are unaffected.”
 
-Correction: “The description limits the flaw to Windows; you need the second pass to rule out a Mac.” The conclusion was correct and its evidence didn’t exist. Anyone who repeats that method with another notice will miss the scope.
+Correction: “The description limits the flaw to Windows; you need the second pass to rule out a Mac.” The conclusion was correct and its evidence didn’t exist. Anyone who repeats that method with another advisory will miss the scope.
 
 **The rest hold up.**
 

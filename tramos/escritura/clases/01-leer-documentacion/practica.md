@@ -27,11 +27,11 @@ Abrí [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026
 Abrí [MFSA 2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/). Es un aviso de Thunderbird, un programa de correo.
 
 1. Primera pasada: producto, versión corregida, impacto y lista de entradas.
-2. Segunda pasada: para cada una de las cuatro entradas, copiá la frase que indica **en qué situación** ocurre la falla o **a quién** alcanza. Si una entrada tiene dos condiciones distintas, separalas.
+2. Segunda pasada: para cada una de las cuatro entradas, copiá la frase que indica **en qué situación** ocurre la falla o **a quién** alcanza. Si una entrada tiene dos condiciones distintas, separalas. Si una entrada no lo dice, anotalo.
 3. Mientras leés, armá dos columnas de palabras desconocidas: «me frena» y «puede esperar». Una palabra va en la primera si cambia quién, qué versión o en qué condición. Buscá en el diccionario solo esas.
 4. Debajo del encabezado hay una nota que empieza con *Many of these flaws*. Alguien la lee y dice: «Entonces, si solo uso el correo, ninguna de estas fallas me toca». Respondé con una cita de la nota y otra de una entrada.
 
-**Para retomar**, guardá las cuatro condiciones. Al volver, tapá las citas y explicá una con tus palabras. Después compará.
+**Para retomar**, guardá lo que anotaste de las cuatro entradas. Al volver, tapá las citas y explicá una con tus palabras. Después compará.
 
 ## Elegir la versión (40 min)
 
@@ -47,7 +47,7 @@ Antes de abrirlo, anotá cuántas versiones corregidas esperás encontrar.
 | D | Thunderbird 128.3.0 |
 
 1. Para cada equipo, escribí qué versión corregida le corresponde según el aviso, o por qué el aviso no alcanza. Agregá la cita.
-2. Si el aviso no alcanza para alguno, buscá el código de la falla en los avisos de los días siguientes, dentro de la [lista de Mozilla](https://www.mozilla.org/en-US/security/advisories/). Abrí el que corresponda y completá la fila.
+2. Si el aviso no alcanza para alguno, buscá ese programa en los títulos de los avisos de los días siguientes, dentro de la [lista de Mozilla](https://www.mozilla.org/en-US/security/advisories/). Abrí el que corresponda, confirmá que trae el mismo CVE y completá la fila.
 3. Encontrá la frase con *in the wild*. Es una expresión hecha: traducila por lo que comunica. Después anotá qué dato sobre los ataques te gustaría tener y el aviso no da.
 4. Probá la regla «si mi número es mayor que alguno de los corregidos, ya estoy bien». Inventá una versión que la haga fallar.
 
@@ -57,7 +57,7 @@ Antes de abrirlo, anotá cuántas versiones corregidas esperás encontrar.
 
 Este tramo no tiene preguntas guía. Usá las dos pasadas para decidir. Un *radio button* es una opción de un grupo en el que se elige una sola. Un *checkbox* es una casilla que se marca o no.
 
-Un formulario web ficticio pide datos para inscribirse en un club. Quien lo armó usó `required`, un atributo que marca un campo como obligatorio. Un **atributo** es una palabra que se le agrega a un campo para cambiar cómo se comporta. No necesitás saber programar: la respuesta está en la documentación de [`required` en MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required).
+Un formulario web ficticio pide datos para inscribirse en un club. Quien lo armó usó `required`, un atributo que marca un campo como obligatorio. Un **atributo** es una palabra que se le agrega a un campo para cambiar cómo se comporta. En MDN, casi todos los campos de un formulario aparecen como `input`. No necesitás saber programar: la respuesta está en la documentación de [`required` en MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required).
 
 Decidí si cada afirmación es correcta:
 
@@ -74,4 +74,4 @@ Entregá un dictamen por afirmación, con la cita, la sección donde está y un 
 
 Antes de abrir la resolución, anotá en qué fila esperás encontrar una diferencia. En el campo de práctica dejá las fichas de los tres avisos, la tabla de equipos y los cuatro dictámenes. Después compará. Si algo difiere, buscá la primera frase que leíste de otra manera. Si todo coincide, elegí una cita y comprobá que esté palabra por palabra en la página.
 
-> **Fuentes:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [MFSA 2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [MFSA 2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/) e [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Páginas consultadas el 22 de diciembre de 2026. Los equipos, el formulario y las consignas son propios.
+> **Fuentes:** Mozilla, [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), [MFSA 2026-115](https://www.mozilla.org/en-US/security/advisories/mfsa2026-115/), [MFSA 2024-51](https://www.mozilla.org/en-US/security/advisories/mfsa2024-51/) e [Impact key](https://www.mozilla.org/en-US/security/advisories/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). MDN contributors, [HTML attribute: required](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/required), [CC BY-SA 2.5 o posterior](https://creativecommons.org/licenses/by-sa/2.5/). Páginas consultadas el 22 de diciembre de 2026. Los equipos, el formulario y las consignas son propios.
