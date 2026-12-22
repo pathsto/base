@@ -1,0 +1,24 @@
+{
+  "original": "6a53358c9d06",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. The track is clear. A cart starts on D3 facing left with this sheet:\n\n```\n1  If you can go forward:\n2      Forward\n3  Otherwise:\n4      Turn right\n5  Forward\n6  End\n```\n\nOn which square does it end?",
+      "opciones": [
+        "C3",
+        "D2",
+        "B3"
+      ],
+      "explicacion": "B3. The answer is yes and line 2 takes it to C3. Line 5 is not indented: it is read with either answer and takes it to B3. C3 comes from believing that line 5 is part of “Otherwise”. D2 comes from following the no part. To avoid the mix-up, check which lines are indented under each answer."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. It is the same sheet, but now there is a box on C3:\n\n```\n1  If you can go forward:\n2      Forward\n3  Otherwise:\n4      Turn right\n5  Forward\n6  End\n```\n\nThe cart starts again on D3 facing left. Where does it end? Someone suggests indenting line 5, under the turn. Would the change show with the box? And without it?",
+      "respuesta_modelo": "It ends on D2 facing up. With the box it would not show: it turns on D3 and goes forward to D2 with both versions. Without the box it would: the original sheet ends on B3 and the changed one on C3.",
+      "explicacion": "It ends on D2 facing up. With the box it would not show: it turns on D3 and goes forward to D2 with both versions. Without the box it would: the original sheet ends on B3 and the changed one on C3. A test that goes through the no part leaves the yes part unchecked. You need one board for each answer."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A sheet says: “If you can go forward: forward. Otherwise: turn left and forward. End.” From C4 facing up, a record shows C4 up → C3 up → C3 left → B3 left. Would you approve it as a test of that sheet?",
+      "respuesta_modelo": "I would not approve it. If it could go forward to C3, the answer was yes and the trip had to reach the end on C3 facing up. The turn and the second forward move belong to the other part.",
+      "explicacion": "I would not approve it. If it could go forward to C3, the answer was yes and the trip had to reach the end on C3 facing up. The turn and the second forward move belong to the other part. The record follows the lines from top to bottom as if they were a single strip. The answer was not written down: with that row, the mistake shows at once.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own boxes, questions, sheets and tests."
+    }
+  }
+}

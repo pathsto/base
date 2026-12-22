@@ -1,0 +1,24 @@
+{
+  "original": "dcdd0ab1b781",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A cart on D2 faces down. It has to end on E2. Its strip says “Turn right. Forward.” The person in charge asks you to write the side more clearly. What would you send back?",
+      "respuesta_modelo": "I would send back “Turn left. Forward.” The right of a cart that faces down points to the left of the sheet, and the forward move leads to C2. With the left turn it faces the right of the sheet and reaches E2.",
+      "explicacion": "I would send back “Turn left. Forward.” The right of a cart that faces down points to the left of the sheet, and the forward move leads to C2. With the left turn it faces the right of the sheet and reaches E2. The original text already named a single side: it was precise and it failed. Clearer words do not change the arrival."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A camera on C3 faces up. Its paper says “Turn 90 degrees.” A photo of the floor confirms that the camera is still on C3. What direction would you put in the report?",
+      "respuesta_modelo": "I would write that it cannot be known: it may face the left or the right of the sheet. Both turns follow the paper and both leave it on C3.",
+      "explicacion": "I would write that it cannot be known: it may face the left or the right of the sheet. Both turns follow the paper and both leave it on C3. The photo proves the square, not the side of the turn. To decide you need a record of the point or an instruction that names the side."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A museum has four rooms: P, Q, R and T. There are hallways between P and Q, P and R, Q and R, Q and T, and R and T. Someone went from P to T using two hallways. You want to know which room they passed through in between. Which piece of data, added on its own, settles it?",
+      "opciones": [
+        "They did not repeat any room",
+        "The first hallway was the one between P and R",
+        "They did not use the hallway between Q and R"
+      ],
+      "explicacion": "The first hallway. With two hallways there are only two walks: P, Q, T and P, R, T. If the first one joins P and R, they passed through R. The other facts are true of both walks, so they do not tell them apart. A piece of data helps when it separates the cases that are still possible. Our own case."
+    }
+  }
+}

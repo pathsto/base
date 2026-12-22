@@ -1,0 +1,28 @@
+{
+  "original": "b57843f6471d",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. There are three dirty plates in a kitchen. A note says: “If there is a dirty plate left, wash one and put it away. Then turn off the light.” Someone follows the note exactly as written, once. How many dirty plates are left when they turn off the light?",
+      "opciones": [
+        "None",
+        "Two",
+        "Three"
+      ],
+      "explicacion": "Two. The note asks once, one plate gets washed and then comes the light. Nothing on the paper says to look at the sink again. “None” is probably what was meant: for that, the note would have to say “While there is a dirty plate left”. “Three” would mean not carrying out the yes part."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The track is clear. A cart starts on A1 facing down with the sheet “While you can go forward: forward. End.” How many times does it answer the question before it reaches the end?",
+      "opciones": [
+        "1",
+        "4",
+        "5"
+      ],
+      "explicacion": "Five. It answers yes on A1, A2, A3 and A4, and no on A5. Four is the number of forward moves: the question that opens the way out is missing. A single answer is what happens with “If”. That is why, in the reading, changing “While” to “If” does not show from D3, where one forward move is enough, and it does show from C3, where the cart stays on D3."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. The track is clear and the cart starts on A5 facing right. Green sheet:\n\n```\n1  While you can go forward:\n2      Forward\n3  Turn right\n4  End\n```\n\nLilac sheet:\n\n```\n1  While you can go forward:\n2      Forward\n3      Turn right\n4  End\n```\n\nThey have the same words in the same order. Where does each one end? Show the moment when they split.",
+      "respuesta_modelo": "The green one ends on E5 facing down; the lilac one, on B5 facing down. Both go forward to B5. There, the green one asks again facing right and keeps going. The lilac one turns before asking again: it faces down, it is against the edge, it answers no and reaches the end.",
+      "explicacion": "The green one ends on E5 facing down; the lilac one, on B5 facing down. Both go forward to B5. There, the green one asks again facing right and keeps going. The lilac one turns before asking again: it faces down, it is against the edge, it answers no and reaches the end. Indenting a line puts it inside the round. In the green sheet the turn happens once, after the last answer. In the lilac one it happens in every round and changes what the next question sees.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own boxes, questions, sheets and tests."
+    }
+  }
+}

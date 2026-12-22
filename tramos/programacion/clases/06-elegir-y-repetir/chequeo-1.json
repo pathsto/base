@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. La pista está libre. Un carrito sale de D3 mirando a la izquierda con esta hoja:\n\n```\n1  Si podés avanzar:\n2      Avanzá\n3  Si no:\n4      Girá a tu derecha\n5  Avanzá\n6  Fin\n```\n\n¿En qué casilla termina?",
+      "tipo": "opcion",
+      "opciones": [
+        "C3",
+        "D2",
+        "B3"
+      ],
+      "correcta": 2,
+      "explicacion": "B3. La respuesta es sí y la línea 2 lo lleva a C3. La línea 5 no está corrida hacia la derecha: se lee con cualquiera de las dos respuestas y lo lleva a B3. C3 sale de creer que la línea 5 es parte de «Si no». D2 sale de seguir la parte del no. Para no confundirte, mirá qué renglones están corridos debajo de cada respuesta."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Es la misma hoja, pero ahora hay una caja en C3:\n\n```\n1  Si podés avanzar:\n2      Avanzá\n3  Si no:\n4      Girá a tu derecha\n5  Avanzá\n6  Fin\n```\n\nEl carrito vuelve a salir de D3 mirando a la izquierda. ¿Dónde termina? Alguien propone correr la línea 5 hacia la derecha, debajo del giro. ¿Con caja se notaría el cambio? ¿Y sin caja?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Termina en D2 mirando arriba. Con caja no se notaría: gira en D3 y avanza a D2 con las dos versiones. Sin caja sí: la hoja original termina en B3 y la cambiada en C3.",
+      "explicacion": "Termina en D2 mirando arriba. Con caja no se notaría: gira en D3 y avanza a D2 con las dos versiones. Sin caja sí: la hoja original termina en B3 y la cambiada en C3. Una prueba que pasa por la parte del no deja sin revisar lo que ocurre con el sí. Hace falta un tablero para cada respuesta."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Una hoja dice: «Si podés avanzar: avanzá. Si no: girá a tu izquierda y avanzá. Fin». Desde C4 mirando arriba, un registro muestra C4 arriba → C3 arriba → C3 izquierda → B3 izquierda. ¿Lo aprobarías como prueba de esa hoja?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo aprobaría. Si pudo avanzar a C3, la respuesta fue sí y el viaje tenía que llegar a Fin en C3 mirando arriba. El giro y el segundo avance son de la otra parte.",
+      "explicacion": "No lo aprobaría. Si pudo avanzar a C3, la respuesta fue sí y el viaje tenía que llegar a Fin en C3 mirando arriba. El giro y el segundo avance son de la otra parte. El registro sigue los renglones de arriba abajo como si fueran una sola tira. Faltaba anotar la respuesta: con esa fila, el error se ve enseguida.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, cajas, preguntas, hojas y pruebas propias."
+    }
+  ]
+}

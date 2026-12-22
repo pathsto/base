@@ -1,0 +1,155 @@
+{
+  "id": "programacion/06",
+  "titulo": "Elegir y repetir",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 5 de Programación, seguí una tira con una ficha con punta y registrá casilla y punta después de cada orden.",
+    "De la clase 3 de Programación, dibujá una red con puntos y conexiones y seguí un recorrido con el lápiz."
+  ],
+  "entender": [
+    "Por qué una misma hoja puede dar recorridos distintos según lo que encuentra el robot.",
+    "En qué se diferencian preguntar una vez y preguntar antes de cada vuelta.",
+    "Por qué llegar a Fin, cumplir el pedido y no terminar nunca necesitan pruebas distintas."
+  ],
+  "construir": {
+    "que": "Una hoja en pseudocódigo, con su diagrama, que lleve al carrito a E1 desde cualquier casilla de una pista libre si sale mirando arriba.",
+    "comprobar": "Seguila con la ficha desde A5, A3 y E1 y compará cada final con el pedido. Una hoja que repite cuatro avances llega bien desde A5 y se corta desde A3."
+  },
+  "objetivos": [
+    "Escribir en pseudocódigo una ruta con secuencia, decisión y repetición, y seguirla en papel anotando cada respuesta.",
+    "Dibujar el diagrama de una hoja y marcar dónde termina cada camino.",
+    "Distinguir un viaje que cumple de otro que termina sin cumplir, se corta o no termina, con la fila que lo prueba.",
+    "Corregir una hoja que falla y comprobar la corrección en los tableros que la ponen en duda."
+  ],
+  "requiere": [
+    "programacion/05"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "kidbots",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, buscá en los pasos 2 a 5 las tres órdenes del robot y pensá qué pregunta agregarías si pusieras obstáculos."
+    },
+    {
+      "ref": "estructurada",
+      "grupo": "base",
+      "para_que": "Después de la final, compará los nombres de «Estructuras de control» con las tres formas que usaste: secuencia, decisión y repetición."
+    },
+    {
+      "ref": "diagrama-flujo",
+      "grupo": "base",
+      "para_que": "Después de la final, buscá en «Formas comunes» el óvalo, el rectángulo y el rombo y revisá tus diagramas."
+    },
+    {
+      "ref": "red-puentes",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, compará el ejemplo 4.0.1 con tus diagramas: ¿qué representa cada punto y qué agrega el sentido de las flechas?"
+    },
+    {
+      "ref": "bucle-infinito",
+      "grupo": "profundizar",
+      "para_que": "Después de la clase, leé la introducción y «Excepción de error». ¿Cuándo conviene que una repetición no termine?"
+    },
+    {
+      "ref": "cs50x",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En las notas de la semana 0, leé el pseudocódigo de la guía telefónica y marcá qué renglones preguntan y cuáles hacen volver atrás."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un pasillo sin medir (5 min)",
+      "texto": "Caso ficticio. Un carrito está en un pasillo recto y mira hacia el fondo. No sabés cuántas casillas libres tiene por delante: pueden ser muchas, una o ninguna. Tiene que quedar en la última casilla sin intentar pasarse. Escribí con tus palabras una sola hoja de órdenes para alguien que no puede preguntarte nada. Anotá qué haría tu hoja si el carrito ya estuviera en el fondo y qué prueba te haría cambiarla.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Tres informes para completar (5 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "¿Cuál es la última orden? (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una pregunta, dos salidas (6 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué renglones se leen (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Volver a preguntar (6 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Una vez o cada vez (4 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Dónde termina cada camino (6 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Finales para firmar (4 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Hojas que deciden (180 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas de cuatro viajes (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La hoja que defendés (30 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

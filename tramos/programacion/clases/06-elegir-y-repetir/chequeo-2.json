@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. En una cocina hay tres platos sucios. Una nota dice: «Si queda un plato sucio, lavá uno y guardalo. Después apagá la luz». Alguien cumple la nota tal como está escrita, una sola vez. ¿Cuántos platos sucios quedan cuando apaga la luz?",
+      "tipo": "opcion",
+      "opciones": [
+        "Ninguno",
+        "Dos",
+        "Tres"
+      ],
+      "correcta": 1,
+      "explicacion": "Dos. La nota pregunta una vez, se lava un plato y se sigue con la luz. Nada en el papel manda a volver a mirar la pileta. «Ninguno» es lo que probablemente se quiso pedir: para eso la nota tendría que decir «Mientras quede un plato sucio». «Tres» sería no cumplir la parte del sí."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. La pista está libre. Un carrito sale de A1 mirando abajo con la hoja «Mientras puedas avanzar: avanzá. Fin». ¿Cuántas veces contesta la pregunta hasta llegar a Fin?",
+      "tipo": "opcion",
+      "opciones": [
+        "1",
+        "4",
+        "5"
+      ],
+      "correcta": 2,
+      "explicacion": "Cinco. Contesta sí en A1, A2, A3 y A4, y no en A5. Cuatro es la cantidad de avances: falta la pregunta que abre la salida. Una sola respuesta sería lo que pasa con «Si». Por eso, en la lectura, cambiar «Mientras» por «Si» no se nota desde D3, donde alcanza con un avance, y sí desde C3, donde el carrito se queda en D3."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. La pista está libre y el carrito sale de A5 mirando a la derecha. Hoja verde:\n\n```\n1  Mientras puedas avanzar:\n2      Avanzá\n3  Girá a tu derecha\n4  Fin\n```\n\nHoja lila:\n\n```\n1  Mientras puedas avanzar:\n2      Avanzá\n3      Girá a tu derecha\n4  Fin\n```\n\nTienen las mismas palabras en el mismo orden. ¿Dónde termina cada una? Mostrá en qué momento se separan.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La verde termina en E5 mirando abajo; la lila, en B5 mirando abajo. Las dos avanzan a B5. Ahí la verde vuelve a preguntar mirando a la derecha y sigue. La lila gira antes de volver a preguntar: mira abajo, está contra el borde, contesta no y llega a Fin.",
+      "explicacion": "La verde termina en E5 mirando abajo; la lila, en B5 mirando abajo. Las dos avanzan a B5. Ahí la verde vuelve a preguntar mirando a la derecha y sigue. La lila gira antes de volver a preguntar: mira abajo, está contra el borde, contesta no y llega a Fin. Correr un renglón hacia la derecha lo mete en la vuelta. En la verde el giro ocurre una vez, después de la última respuesta. En la lila ocurre en cada vuelta y cambia lo que ve la pregunta siguiente.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, cajas, preguntas, hojas y pruebas propias."
+    }
+  ]
+}
