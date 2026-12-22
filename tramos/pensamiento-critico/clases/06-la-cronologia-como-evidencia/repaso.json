@@ -2,15 +2,15 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Informe ficticio de un invernadero: «A las 23:00 se cerró sola la válvula del riego. A las 6:15 una vecina avisó que las plantas estaban caídas. A las 7:00 llamamos a quien arregla el riego. Perdimos 80 plantines». ¿Qué parte cuenta la detección?",
+      "enunciado": "Informe ficticio de un coro: «Cuarenta invitaciones fueron a direcciones viejas. Nadie había actualizado la lista desde marzo. El miércoles las mandamos de nuevo. El martes, al abrir el buzón, la secretaria había encontrado varias devueltas». ¿Qué parte cuenta la detección?",
       "tipo": "opcion",
       "opciones": [
-        "A las 23:00 se cerró sola la válvula",
-        "A las 6:15 avisó una vecina",
-        "A las 7:00 llamaron para el arreglo"
+        "El martes la secretaria encontró varias devueltas",
+        "Nadie había actualizado la lista desde marzo",
+        "El miércoles mandaron las invitaciones de nuevo"
       ],
-      "correcta": 1,
-      "explicacion": "La detección es el momento en que alguien o algo nota el problema. El primer aviso que cuenta el informe es el de la vecina, a las 6:15. A las 23:00 empezó, y la válvula cerrada es la causa. Los 80 plantines son el impacto. El error más probable es elegir las 7:00, porque ahí empiezan a ocuparse. Para llamar ya tenían que saberlo."
+      "correcta": 0,
+      "explicacion": "La detección es el momento en que alguien o algo nota el problema. La primera señal que cuenta el informe es que la secretaria encontró invitaciones devueltas, el martes. La lista sin actualizar es la causa. Las cuarenta invitaciones que no llegaron bien son el impacto. El error más probable es elegir el miércoles, porque ahí lo resuelven y el informe lo cuenta antes. Para mandarlas de nuevo ya tenían que saberlo."
     },
     {
       "id": "rep-2",

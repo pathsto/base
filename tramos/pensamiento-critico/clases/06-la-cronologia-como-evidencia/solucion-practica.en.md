@@ -1,5 +1,5 @@
 ---
-original: 75e903d200c5
+original: c23a3c34d89b
 ---
 # A worked answer to compare with
 
@@ -58,9 +58,9 @@ It may also be that one of the two times is rounded or misplaced. **With what th
 
 1. **Contradicts it.** At 03:56 the change affected nobody. The incident started at 06:27.
 2. **Supports it.** From 06:27 to 07:42 there are 75 minutes.
-3. **Isn't enough.** At 06:32 they declared the incident. They may have noticed earlier and taken a while to declare it. If the times are right, they took five minutes at most.
+3. **Isn't enough.** At 06:32 they declared the incident. They may have noticed earlier and taken a while to declare it. If 06:27 and 06:32 are right, they took about five minutes at most. Without seconds, you can't be more exact.
 4. **Contradicts it.** It's the event without a time: the problem reappeared now and then. If you left it out of the table, this sentence will have seemed true or doubtful to you.
-5. **Isn't enough.** The 07:20 notice says they applied a fix, without saying in how many locations. At 07:42 they finished undoing the last change, and the introduction says that by then, at the latest, all of them were working. No row says when each one came back, so you can't tell whether any was still down at 07:20.
+5. **Isn't enough.** The 07:20 notice says they applied a fix, without saying in how many locations. At 07:42 they finished undoing the last change, and the introduction says that by then, at the latest, all of them were working. No row says when each one came back, so you can't tell whether any was still down at 07:20. If you wrote “contradicts it” because at 07:20 there was still something left to undo, try this case: all 19 were working at that time, then someone undid a fix, one data center failed again and they solved it at 07:42. No row changes.
 6. **Isn't enough.** The order is the one there would have to be if the change was the cause. To support that, the report explains separately how the change cut those locations off. That explanation does the work the time alone can't do.
 
 ## The Los Ceibos pool (fictional case)

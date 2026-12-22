@@ -1,14 +1,14 @@
 {
-  "original": "544d85853e79",
+  "original": "69f8a35d0803",
   "preguntas": {
     "rep-1": {
-      "enunciado": "A fictional report from a greenhouse: “At 23:00 the irrigation valve closed by itself. At 6:15 a neighbor told us the plants were drooping. At 7:00 we called the irrigation repairer. We lost 80 seedlings.” Which part tells the detection?",
+      "enunciado": "A fictional report from a choir: “Forty invitations went to old addresses. Nobody had updated the list since March. On Wednesday we sent them again. On Tuesday, on opening the mailbox, the secretary had found several returned.” Which part tells the detection?",
       "opciones": [
-        "At 23:00 the valve closed by itself",
-        "At 6:15 a neighbor told them",
-        "At 7:00 they called for the repair"
+        "On Tuesday the secretary found several returned",
+        "Nobody had updated the list since March",
+        "On Wednesday they sent the invitations again"
       ],
-      "explicacion": "Detection is the moment when someone or something notices the problem. The first warning the report mentions is the neighbor's, at 6:15. It started at 23:00, and the closed valve is the cause. The 80 seedlings are the impact. The most likely mistake is to choose 7:00, because that's when they start dealing with it. To make the call, they already had to know."
+      "explicacion": "Detection is the moment when someone or something notices the problem. The first sign the report mentions is the secretary finding returned invitations, on Tuesday. The list nobody updated is the cause. The forty invitations that didn't arrive properly are the impact. The most likely mistake is to choose Wednesday, because that's when they fix it and the report tells it first. To send them again, they already had to know."
     },
     "rep-2": {
       "enunciado": "Fictional case. You want to know what a mayor promised on the radio yesterday. What do you look for first?",
