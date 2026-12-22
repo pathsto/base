@@ -33,8 +33,8 @@
       "practica": "Read §7.6 of Technical Writing Essentials, 2019 edition, to locate the parts of a report. Prepare a local file with the sources and the steps to verify a finding of your own from the dossier."
     },
     "3": {
-      "titulo": "One notice for two audiences",
-      "practica": "Compare the headers of two notices from Mozilla Foundation Security Advisories, in English. Rewrite each notice for whoever administers the system and for whoever decides what to do."
+      "titulo": "One advisory for two audiences",
+      "practica": "Compare the headers of two advisories from Mozilla Foundation Security Advisories. Rewrite each advisory for whoever administers the system and for whoever decides what to do."
     },
     "4": {
       "titulo": "The technical version",

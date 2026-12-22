@@ -122,6 +122,17 @@
       "revisado": null
     },
     {
+      "id": "publicos",
+      "titulo": "Plain Language Guide Series: Principles (sin edición indicada)",
+      "autor": "Digital.gov, U.S. General Services Administration",
+      "url": "https://digital.gov/guides/plain-language/principles",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "En «Write for the reader», fijate por qué recomienda escribir por separado para públicos distintos. En «Avoid jargon», distinguí un término técnico necesario de uno que se puede cambiar por palabras corrientes.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "atributos",
       "titulo": "HTML attribute reference (MDN, consulta de 2026)",
       "autor": "MDN contributors",

@@ -1,5 +1,5 @@
 {
-  "original": "f0b514b9b865",
+  "original": "4f5a26ab38ef",
   "recursos": {
     "escritura": {
       "titulo": "Technical Writing Essentials (2nd edition, 2026)",
@@ -39,11 +39,15 @@
     },
     "avisos": {
       "titulo": "Mozilla Foundation Security Advisories (no edition stated)",
-      "por_que": "Read «Impact key» and the headers of the notices in English to communicate risk without alarming. Identify the product, the fixed version and the impact before writing for each audience."
+      "por_que": "Read «Impact key» and the headers of the advisories to communicate risk without alarming. Identify the product, the fixed version and the impact before writing for each audience."
     },
     "encabezados": {
       "titulo": "Plain Language Guide Series: Headings (no edition stated)",
       "por_que": "Compare specific headings with one-word ones. Notice which ones let you find a fact without reading the whole page."
+    },
+    "publicos": {
+      "titulo": "Plain Language Guide Series: Principles (no edition stated)",
+      "por_que": "In “Write for the reader,” notice why it recommends writing separately for different audiences. In “Avoid jargon,” tell a necessary technical term from one that can be replaced with everyday words."
     },
     "atributos": {
       "titulo": "HTML attribute reference (MDN, accessed in 2026)",

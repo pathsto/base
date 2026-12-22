@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "El aviso MFSA 2026-139 tiene una sola entrada: «Information disclosure in the Toolkit component», de impacto *high*, sin descripción. *Information disclosure* es que queda expuesta información. Quien decide pregunta: «¿Qué datos nuestros pueden quedar expuestos?». ¿Qué le escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Las contraseñas guardadas: por eso Mozilla le puso *high*»",
+        "«El aviso no dice cuáles; Mozilla le puso el nivel *high*»",
+        "«Ninguno por ahora: el aviso no nombra datos concretos»"
+      ],
+      "correcta": 1,
+      "explicacion": "El título dice que se expone información y no aclara cuál. Las contraseñas son una suposición para que la nota quede más concreta. «Ninguno» convierte un silencio en una buena noticia. A quien decide le sirve saber qué falta: puede pedir más datos o decidir con lo que hay.\n\nFuente: Mozilla, [MFSA 2026-139](https://www.mozilla.org/en-US/security/advisories/mfsa2026-139/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Una de las fallas de MFSA 2025-81, corregido en Firefox 144, está en «Copy as cURL», una herramienta que copia un pedido web como comando. Dice que «could have been used to trick a user into executing unexpected code on Windows» y que no afectó a Firefox en otros sistemas. *Trick* es engañar. Un equipo ficticio tiene Firefox 143 en 4 computadoras con Windows y 3 Mac. ¿Qué frase sobre esa falla ponés en la nota para quien decide?",
+      "tipo": "opcion",
+      "opciones": [
+        "«En las 4 con Windows, un engaño puede llevar a ejecutar código inesperado»",
+        "«En las 7, un engaño puede llevar a ejecutar código inesperado con Firefox»",
+        "«En las 4 con Windows, se puede ejecutar código sin que nadie intervenga»"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda pierde el sistema operativo y suma las 3 Mac. La tercera cuenta bien las computadoras y pierde el engaño: *trick a user into* significa que una persona termina haciendo algo. Las 7 tienen la versión anterior y conviene actualizarlas, pero esa es otra frase. Al simplificar, revisá a quién alcanza y también en qué condición.\n\nFuente: Mozilla, [MFSA 2025-81](https://www.mozilla.org/en-US/security/advisories/mfsa2025-81/), CC BY-SA 3.0 o posterior. El equipo es ficticio."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Mandaste el mismo mensaje a quien administra y al encargado del local. Explica seis pasos para actualizar un programa y al final dice que hay que cerrar el viernes una hora. El encargado, que decide los horarios, responde: «Leí todo. ¿Y yo qué tengo que hacer?». ¿Qué le mandás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Los seis pasos, con cada término técnico explicado",
+        "Los seis pasos resumidos en tres, con el mismo final",
+        "«¿Podemos cerrar una hora el viernes?», y el motivo"
+      ],
+      "correcta": 2,
+      "explicacion": "Leyó todo y no encontró su parte. Explicar o acortar los pasos mejora la nota de quien administra, que es otra persona. Lo que le toca al encargado es una decisión, así que va primero, con el motivo para poder tomarla. Los pasos pueden quedar en el otro mensaje."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Según la lista del 3 de junio, 7 de 12 teléfonos tienen una versión anterior a la corregida: del T1 al T7. Un borrador para quien decide si se prestan dice: «Casi todos los teléfonos están desactualizados». ¿Cómo lo corregís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Muchos teléfonos, más de la mitad, están desactualizados»",
+        "«Al 3 de junio faltan actualizar 7 de 12: del T1 al T7»",
+        "«Al 3 de junio, los 12 teléfonos podían tener la falla»"
+      ],
+      "correcta": 1,
+      "explicacion": "Con los números y los nombres, quien decide puede prestar los otros cinco. «Más de la mitad» es cierto y no dice cuáles. La tercera trae la fecha y agranda el alcance. Escribir para alguien sin formación técnica no obliga a sacar los datos exactos: hay que dejar los que usa para decidir."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Leé este extracto de MFSA 2025-76. Cabecera: «Impact: moderate. Products: Focus for iOS. Fixed in: Focus for iOS 143». Descripción: «Opening links via the contextual menu in Focus iOS for certain URL schemes would fail to load but would not refresh the toolbar correctly, allowing attackers to spoof websites if users were coerced into opening a link explicitly through a long-press». *Contextual menu* es el menú que aparece al mantener apretado un enlace (*long-press*), *toolbar* es la barra del navegador, *spoof* es imitar y *coerced* es presionado o llevado a hacer algo. Caso ficticio: un club presta cinco iPhones con Focus, un navegador. Según la lista de hoy, F1, F2 y F3 tienen la versión 142; F4, la 143; y F5 no se pudo revisar. Marta los administra. Julio decide si se prestan hoy. Escribí una nota para cada uno, de hasta cinco frases. Después anotá algo que el aviso no dice y cómo comprobaste que las notas no se contradicen.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para Marta: «Actualizá Focus for iOS a la versión 143 en F1, F2 y F3, que tienen la 142, y revisá F5. F4 ya la tiene. Corrige una falla de nivel moderate: si alguien abre un enlace desde el menú contextual, un atacante puede hacer pasar un sitio por otro. Al terminar, anotá la versión de los cinco». Para Julio: «Necesito que decidas si hoy prestamos los cinco teléfonos o solo F4, que ya está actualizado. En F1, F2 y F3, un atacante puede hacer pasar un sitio por otro si logra que alguien mantenga apretado un enlace y lo abra desde el menú. Falta actualizar esos tres y revisar F5. Recomiendo prestar hoy solo F4». El aviso no dice si hubo ataques ni cuáles son esos «certain URL schemes». Comparé las dos notas: mismo efecto, F1 a F3 atrasados, F5 sin revisar, y la misma condición, que alguien abra el enlace desde el menú.",
+      "explicacion": "Revisá cuatro cosas. Primero, F5: no sabés si tiene la falla, así que «cuatro teléfonos con la falla» afirma de más. Segundo, la condición: hace falta que alguien abra el enlace desde el menú. Tercero, que cada nota empiece por lo que esa persona tiene que hacer. Cuarto, que la decisión quede abierta: recomendar que se presten todos también vale, si los hechos están.\n\nFuente: Mozilla, [MFSA 2025-76](https://www.mozilla.org/en-US/security/advisories/mfsa2025-76/), CC BY-SA 3.0 o posterior."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "514f425cf605",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the museum case. Write how the two notes differ, which sentence in the advisory decides which one is wrong and how your note for Celia turned out.",
+      "respuesta_modelo": "They differ in what happens and under what condition. Dante’s says that a malicious page locks up Firefox until it’s closed; Celia’s says that the phones become unusable, with no condition. The sentence that decides is “This could make Firefox for iOS temporarily unusable until the page is closed.” Note for Celia: “I need you to decide whether we lend the eight iPhones today or wait for Dante to update them. A malicious page can lock up Firefox until someone closes it. Mozilla gave it the lowest level in its key. I recommend lending them and telling the tour that, if Firefox locks up, they should close the page.”",
+      "explicacion": "Your recommendation can be different: Celia may also prefer to wait. What has to be there is the correct effect, the condition, the state of the eight phones and the open decision. One fact that isn’t needed in Celia’s note is CVE-2026-86853. The original note also made the decision for Celia without saying so.\n\nSource: Mozilla, [MFSA 2026-89](https://www.mozilla.org/en-US/security/advisories/mfsa2026-89/), CC BY-SA 3.0 or later."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A note for whoever administers says: “2 of 9 devices still need updating: register and storeroom.” The one for the manager, who decides today whether to open the register, says: “We’ve updated the devices.” What do you do?",
+      "opciones": [
+        "I add to the manager’s note that the register and storeroom are pending",
+        "I leave both as they are, because that detail is for whoever administers",
+        "I put the version of all 9 devices in the manager’s note"
+      ],
+      "explicacion": "The register is exactly what the manager has to decide about, and the note makes it look ready. Leaving it as it is hides a fact that changes the decision. The nine versions don’t contradict anything, but the manager would have to work out which ones are pending. Say what’s left to do, naming each device."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. The note for whoever administers has the CVE code and the version number. The one for whoever decides doesn’t. Both describe the same effect, the same devices, the same condition and the same things left to do. Someone says: “They don’t agree, we have to make them equal.” What do you answer?",
+      "opciones": [
+        "They’re right: one is missing two facts that the other has",
+        "There’s no need: those facts don’t change what gets decided",
+        "They’re right: without the CVE you can’t tell which flaw it is"
+      ],
+      "explicacion": "The four things you have to compare agree. The CVE and the version are for looking things up, installing and checking, which is the other person’s task. Making the notes equal would mix them again. An omission is a problem when it keeps someone from doing their part."
+    }
+  }
+}

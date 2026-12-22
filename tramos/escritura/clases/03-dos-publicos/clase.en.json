@@ -1,0 +1,71 @@
+{
+  "original": "3d4163e22be9",
+  "titulo": "One advisory for two audiences",
+  "saber_antes": [
+    "From class 1 of this stage: locating the product, fixed version and impact in an advisory and copying the condition that limits them.",
+    "From class 2: naming the items in a result as well as the total, and saying what date the material is from."
+  ],
+  "entender": [
+    "Why two people need different facts from the same advisory.",
+    "What can change between one note and the other, and what has to stay the same."
+  ],
+  "construir": {
+    "que": "Two short notes for each Mozilla advisory: one for whoever administers the devices and another for whoever decides what to do.",
+    "comprobar": "Compare each note with the advisory and the device list: what happens, whom it affects, under what condition and what’s left to do. Then give each note to someone and ask what they’d do. Test it with a device that doesn’t meet the condition: if one note includes it in the problem and the other doesn’t, something needs correcting."
+  },
+  "objetivos": [
+    "Choose the facts from an advisory according to what each person who will read it has to do.",
+    "Explain a flaw in everyday words without changing what happens, whom it affects or under what condition.",
+    "Check that two notes about the same advisory don’t contradict each other."
+  ],
+  "bibliografia": {
+    "avisos": {
+      "para_que": "The source of all the real advisories in the class and of the “Impact key.”"
+    },
+    "publicos": {
+      "para_que": "“Write for the reader” recommends finding out what each audience needs and not mixing material for different audiences. “Avoid jargon” explains when it makes sense to keep a technical term."
+    },
+    "audiencia": {
+      "para_que": "In “Audience,” look for the list of tasks someone should be able to do after reading. Compare that idea with the first question in this class."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. A bakery’s oven has a burner that sometimes goes out on its own. You’re the one who noticed. Write two messages of up to three sentences: one for the person who will fix it and another for the owner, who has to decide whether to bake tomorrow. Which fact did you put in both? Which one did you put in only one, and why?"
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "What will they do with this? · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Different words, same fact · 8 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Do the two notes agree? · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "Three advisories, two notes for each · 175 min"
+    },
+    "error": {
+      "titulo": "The association’s two notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "The fact that moved to another note · 20 min"
+    }
+  }
+}
