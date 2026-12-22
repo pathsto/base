@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Reseña ficticia de un recital. ¿Cuál de estas frases es comprobable?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Fue uno de los tres mejores del año.»",
+        "«Cobraron la entrada más de lo que valía.»",
+        "«Ninguna de las canciones era nueva.»"
+      ],
+      "correcta": 2,
+      "explicacion": "Miro la lista de canciones y la fecha en que salió cada una. Una sola canción estrenada esa noche la mostraría falsa. «Uno de los tres mejores» trae un número, pero el orden depende del gusto. «Más de lo que valía» habla de plata y parece una cuenta. El precio se puede mirar; cuánto valía el recital para cada persona, no."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Una ingeniera firma: «Este puente va a seguir en uso dentro de diez años». ¿Qué anotás hoy?",
+      "tipo": "opcion",
+      "opciones": [
+        "Es una opinión: habla de algo que no pasó",
+        "Está abierta: se va a poder mirar en diez años",
+        "Está comprobada: la firma alguien que sabe"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una predicción. Dentro de diez años va a alcanzar con ir a ver si el puente se usa. Hoy no se puede. Decir que es una opinión borra esa diferencia: no depende de los gustos de la ingeniera. Su firma puede ser una razón para confiar, pero no reemplaza lo que todavía no pasó."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Parte ficticio de una veterinaria: «El sábado atendimos a 26 animales. Lamentablemente, la espera fue larga. No rechazamos a ninguno». Separá las partes, marcá cada una, decí qué mirarías y qué tenés si solo leíste el parte. Si falta una medida, proponé una.",
+      "tipo": "abierta",
+      "respuesta_modelo": "26 animales: comprobable, con las fichas del sábado; sería falso si hay otra cantidad. «Lamentablemente»: valoración. «La espera fue larga»: le falta medida. Propongo «la espera promedio pasó los 45 minutos», y miraría la hora de llegada y la de atención. Esa medida es mía. No rechazaron a ninguno: comprobable, con el registro de llegadas; sería falso si alguien llegó y no fue atendido. De todo esto solo tengo lo que dice el parte.",
+      "explicacion": "Revisá tres cosas. Si cortaste la segunda oración, porque mezcla un lamento con una palabra sin medida. Si aclaraste que la medida es tuya. Y si no diste nada por comprobado: las fichas no las viste. La última frase confunde porque dice que algo no pasó, pero un solo caso la mostraría falsa."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Nota ficticia: «7 de cada 10 pasajeros encuestados dicen que el viaje es agotador». Conseguís todas las encuestas y la cuenta da bien. ¿Qué comprobaste?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que esa proporción respondió eso",
+        "Que el viaje es agotador para la mayoría",
+        "Nada, porque son todas opiniones"
+      ],
+      "correcta": 0,
+      "explicacion": "Comprobaste qué respondieron los encuestados. Cada respuesta es una opinión, pero que la hayan dado es un hecho que se puede contar. De ahí no sale que el viaje sea agotador, ni que piense lo mismo quien no fue encuestado. «Que el viaje es agotador» es la opción más tentadora porque usa las mismas palabras que la nota."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Dos vecinas discuten sobre la plaza nueva. Primero: «La terminaron en marzo». «No, en mayo». Después: «Quedó hermosa». «Quedó fría». ¿Alguna de las dos discusiones se puede cerrar mirando algo? ¿Que haya desacuerdo dice de qué tipo de frase se trata? Justificá.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La primera sí: miro el acta de fin de obra o fotos con fecha. Una de las dos se equivoca, o se equivocan las dos. La segunda no se cierra así, porque pueden mirar la misma plaza y valorar cosas distintas. El desacuerdo no dice de qué tipo es la frase: lo hay en los dos casos.",
+      "explicacion": "Es fácil llamar «cuestión de opinión» a todo lo que se discute. Las dos vecinas discuten la fecha con la misma fuerza que la belleza, pero solo la fecha tiene un documento que puede decir que no. Para decidir, buscá qué mirarías, no cuánto se discute. Si respondiste que «fría» se mide con un termómetro, fijate en el contexto: acá se opone a «hermosa»."
+    }
+  ]
+}

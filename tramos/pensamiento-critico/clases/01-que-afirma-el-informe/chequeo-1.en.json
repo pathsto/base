@@ -1,0 +1,28 @@
+{
+  "original": "c665c55784f0",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Someone insists: “Last night the last train came through at 23:15.” The station's log shows it came through at 23:40. What was that sentence?",
+      "opciones": [
+        "An opinion, because the log contradicts it",
+        "A checkable claim, and a false one",
+        "A fact, until the log turned up"
+      ],
+      "explicacion": "It's checkable and false. There was a log to look at, and the log said something else. The most likely mistake is to move everything that turns out wrong to “opinion.” An opinion doesn't get a time wrong: it depends on what someone values. Nor did the sentence change type when the log turned up. From the start there was a way to find out."
+    },
+    "c1-2": {
+      "enunciado": "A fictional review of a bar. Which of these sentences is an opinion?",
+      "opciones": [
+        "“On Saturday they served 40 tables.”",
+        "“The service deserves a 4 out of 10.”",
+        "“They didn't close a single day all year.”"
+      ],
+      "explicacion": "The 4 out of 10 is an opinion, even though it has numbers: another person, given the same service, could say 8 and no record would settle it. The 40 tables can be counted from the receipts. “Not a single day” sounds exaggerated, but just one day closed would show it's false, so it's checkable."
+    },
+    "c1-3": {
+      "enunciado": "Write from memory the two-part question that helps you decide. Then apply it to “The sidewalk outside the school is broken in three places.”",
+      "respuesta_modelo": "What would I look at to find out whether it's true, and what would I see if it were false? I'd walk along the sidewalk and count the breaks. If I find only one, or none, the sentence is false. It's checkable.",
+      "explicacion": "The second part is the easiest one to forget. If you only think about what would prove you right, almost any sentence seems checkable. Imagining what you'd see if it were false forces you to look for something that can say no."
+    }
+  }
+}

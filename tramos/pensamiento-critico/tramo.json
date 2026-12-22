@@ -47,6 +47,7 @@
     {
       "numero": 1,
       "titulo": "Qué afirma el informe",
+      "carpeta": "01-que-afirma-el-informe",
       "practica": "Leer en inglés la introducción del informe de Cloudflare del 21 de junio de 2022 y separar las afirmaciones comprobables de las opiniones."
     },
     {

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre «La mayoría de los vecinos quedó muy afectada». ¿Cómo se comprueba «la mayoría» y qué le falta a «muy afectada»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "«La mayoría» se comprueba si cuento a los afectados y son más de la mitad del total. «Muy afectada» no dice qué cuenta como estar afectado. La cambiaría por «tuvo que usar la escalera más de una vez esa mañana». Esa medida la propongo yo; el aviso no la da.",
+      "explicacion": "Las dos partes dependen una de la otra: hasta que no se define «afectada», no se sabe a quién contar. Tu medida puede ser distinta de la del ejemplo. Lo que importa es que otra persona pueda contar con ella y que no se la atribuyas a la administración."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio: «Lamentablemente, la mudanza duró seis horas». ¿Cómo la marcás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Mezcla: la duración se mide y el lamento no",
+        "Opinión: la primera palabra valora lo que pasó",
+        "Comprobable: da una duración exacta en horas"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay que cortarla. Las seis horas se comprueban con la hora de inicio y la de fin. «Lamentablemente» es una valoración: a quien cobra por hora quizá no le pareció una pena. Marcar todo como opinión tira un dato útil. Marcar todo como comprobable deja pasar la valoración como si estuviera medida."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio: «Esperé mucho el colectivo». ¿Cuál de estas versiones cambia «mucho» por algo comprobable, sin agregar una valoración?",
+      "tipo": "opcion",
+      "opciones": [
+        "«A esa espera le pongo un 2 sobre 10.»",
+        "«Esperé 35 minutos, que es inaceptable.»",
+        "«Esperé más de lo que indica el cartel.»"
+      ],
+      "correcta": 2,
+      "explicacion": "La del cartel no tiene ningún número y aun así se comprueba: comparo mi espera con el tiempo que indica. El 2 sobre 10 es un puntaje personal. Los 35 minutos se pueden medir, pero «inaceptable» agrega una valoración. Un número no alcanza para que toda la frase sea comprobable."
+    }
+  ]
+}

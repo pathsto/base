@@ -1,0 +1,28 @@
+{
+  "original": "292e1cab55c7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your answers about the three sentences in the notice: the sound cables, the “unprofessional” company and the next breakdown. Say what kind of statement each one is and what you have if you've only read the notice.",
+      "respuesta_modelo": "The cables: checkable, but all I have is what the notice says. I'd ask for the technician's report. “Unprofessional”: opinion. I could change it to something checkable, such as “it missed two of the last four visits,” if that were recorded somewhere. The next breakdown: it's a prediction. It can't be checked today; when there is another breakdown, I'll compare how long they lasted.",
+      "explicacion": "If you labelled the cables “checked,” review what you actually saw: you read a sentence, not the technician's report. If you labelled the prediction an opinion, think about whether there will be something to look at. There will be, but not yet."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A factory reports: “The filter was clean when the smoke started.” Nobody from outside was able to go in. What do you write down?",
+      "opciones": [
+        "Opinion: nobody from outside can verify it",
+        "Checked: it comes from people who were inside",
+        "Checkable: we still need the cleaning record"
+      ],
+      "explicacion": "There is something to look at: the record, the filter, a dated photo. The fact that you can't see it today doesn't make it an opinion. Nor is the factory having been inside enough to treat it as checked, because all you have is its word. Write down what's missing and who to ask for it."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A museum's brochure says it has six rooms. When can you move from “the brochure says so” to “I checked it”?",
+      "opciones": [
+        "When I walk through the museum and count the rooms",
+        "When I also read it on the museum's website",
+        "When the person selling tickets tells me so"
+      ],
+      "explicacion": "Counting the rooms is looking at the fact itself. The website and the brochure belong to the same museum: if one is wrong, the other is likely to repeat the mistake. The person selling tickets may know, but you still have someone's word. In both cases, write down who says so, not “I checked it.”"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "original": "5269ae45d21b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional concert review. Which of these sentences is checkable?",
+      "opciones": [
+        "“It was one of the three best of the year.”",
+        "“They charged more for the ticket than it was worth.”",
+        "“None of the songs was new.”"
+      ],
+      "explicacion": "I look at the list of songs and the date each one came out. A single song played for the first time that night would show it's false. “One of the three best” has a number, but the ranking depends on taste. “More than it was worth” is about money and looks like arithmetic. The price can be looked up; what the concert was worth to each person can't."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An engineer signs: “This bridge will still be in use ten years from now.” What do you write down today?",
+      "opciones": [
+        "It's an opinion: it's about something that hasn't happened",
+        "It's open: we'll be able to look in ten years",
+        "It's checked: someone who knows signed it"
+      ],
+      "explicacion": "It's a prediction. Ten years from now it will be enough to go and see whether the bridge is in use. Today that isn't possible. Calling it an opinion erases that difference: it doesn't depend on the engineer's tastes. The signature may be a reason to trust it, but it doesn't replace what hasn't happened yet."
+    },
+    "final-3": {
+      "enunciado": "A fictional report from a veterinary clinic: “On Saturday we treated 26 animals. Unfortunately, the wait was long. We didn't turn any away.” Separate the parts, label each one, and say what you'd look at and what you have if you've only read the report. If a measure is missing, propose one.",
+      "respuesta_modelo": "26 animals: checkable, with Saturday's files; it would be false if there is a different number. “Unfortunately”: judgement. “The wait was long”: it lacks a measure. I propose “the average wait was over 45 minutes,” and I'd look at arrival and treatment times. That measure is mine. They didn't turn any away: checkable, with the arrivals log; it would be false if one arrived and wasn't treated. For all of this I only have what the report says.",
+      "explicacion": "Review three things. Whether you cut the second sentence, because it mixes a regret with a word without a measure. Whether you made clear that the measure is yours. And whether you avoided treating anything as checked: you haven't seen the files. The last sentence is confusing because it says something did not happen, but a single case would show it's false."
+    },
+    "final-4": {
+      "enunciado": "A fictional news story: “7 out of 10 passengers surveyed say the trip is exhausting.” You get hold of all the surveys and the count is right. What did you check?",
+      "opciones": [
+        "That this proportion gave that answer",
+        "That the trip is exhausting for most people",
+        "Nothing, because they are all opinions"
+      ],
+      "explicacion": "You checked what the people surveyed answered. Each answer is an opinion, but the fact that they gave it can be counted. It doesn't follow that the trip is exhausting, or that people who weren't surveyed think the same. “That the trip is exhausting” is the most tempting option because it uses the same words as the story."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Two neighbors argue about the new square. First: “They finished it in March.” “No, in May.” Then: “It turned out beautiful.” “It turned out cold.” Can either argument be settled by looking at something? Does the fact that they disagree tell you what kind of statement it is? Justify your answer.",
+      "respuesta_modelo": "The first can: I look at the completion certificate or dated photos. One of them is wrong, or both are. The second can't be settled that way, because they can look at the same square and value different things. The disagreement doesn't tell you what kind of statement it is: there is disagreement in both cases.",
+      "explicacion": "It's easy to call everything people argue about “a matter of opinion.” The two neighbors argue about the date as hard as about the beauty, but only the date has a document that can say no. To decide, look for what you'd look at, not how much people argue. If you answered that “cold” can be measured with a thermometer, look at the context: here it's the opposite of “beautiful.”"
+    }
+  }
+}

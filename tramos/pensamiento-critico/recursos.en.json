@@ -1,5 +1,5 @@
 {
-  "original": "70992ab387d2",
+  "original": "f1dd1b755254",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -32,6 +32,18 @@
     "cautela": {
       "titulo": "Academic Phrasebank: Being cautious (no edition stated)",
       "por_que": "Consult «Being cautious when explaining results», free of charge, to express uncertainty when distinguishing a possible explanation from a proven cause."
+    },
+    "hecho-opinion": {
+      "titulo": "Fact-opinion differentiation (2024)",
+      "por_que": "Defines what separates a checkable claim from an opinion and explains why a false claim is still checkable. The note on borderline cases helps with predictions and words without a measure."
+    },
+    "pew-hecho-opinion": {
+      "titulo": "Distinguishing Between Factual and Opinion Statements in the News (2018)",
+      "por_que": "Test your criterion on the twelve statements from a survey of 5,035 U.S. adults. Two are borderline on purpose."
+    },
+    "limites-hecho-opinion": {
+      "titulo": "The Fact/Opinion Distinction",
+      "por_que": "Read a critique of the split between facts and opinions to see which sentences it stops working for."
     }
   }
 }
