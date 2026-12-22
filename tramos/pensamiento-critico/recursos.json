@@ -101,13 +101,13 @@
     },
     {
       "id": "pew-hecho-opinion",
-      "titulo": "Distinguishing Between Factual and Opinion Statements in the News (2018)",
-      "autor": "Amy Mitchell y otros, Pew Research Center",
-      "url": "https://www.pewresearch.org/journalism/2018/06/18/distinguishing-between-factual-and-opinion-statements-in-the-news/",
+      "titulo": "Quiz: How well can you tell factual from opinion statements? (2018)",
+      "autor": "Pew Research Center",
+      "url": "https://www.pewresearch.org/quiz/news-statements-quiz/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Probá tu criterio con las doce frases de una encuesta a 5035 personas adultas de Estados Unidos. Dos son dudosas a propósito.",
-      "tipo": "documento",
+      "por_que": "Probá tu criterio con diez frases de una encuesta a 5035 personas adultas de Estados Unidos. El cuestionario enlaza el estudio completo, que suma dos frases dudosas.",
+      "tipo": "practica",
       "revisado": null
     },
     {

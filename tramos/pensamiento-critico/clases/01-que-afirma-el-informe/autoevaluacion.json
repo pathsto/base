@@ -6,11 +6,11 @@
       "tipo": "opcion",
       "opciones": [
         "«Fue uno de los tres mejores del año.»",
-        "«Cobraron la entrada más de lo que valía.»",
-        "«Ninguna de las canciones era nueva.»"
+        "«La entrada fue cara para lo que ofrecieron.»",
+        "«No estrenaron ninguna canción.»"
       ],
       "correcta": 2,
-      "explicacion": "Miro la lista de canciones y la fecha en que salió cada una. Una sola canción estrenada esa noche la mostraría falsa. «Uno de los tres mejores» trae un número, pero el orden depende del gusto. «Más de lo que valía» habla de plata y parece una cuenta. El precio se puede mirar; cuánto valía el recital para cada persona, no."
+      "explicacion": "Miro la lista de canciones y la fecha en que salió cada una. Una sola canción estrenada esa noche la mostraría falsa. «Uno de los tres mejores» trae un número, pero el orden depende del gusto. «Cara para lo que ofrecieron» habla de plata y parece una cuenta. El precio se puede mirar; si lo que ofrecieron lo valía, depende de cada persona."
     },
     {
       "id": "final-2",
@@ -28,7 +28,7 @@
       "id": "final-3",
       "enunciado": "Parte ficticio de una veterinaria: «El sábado atendimos a 26 animales. Lamentablemente, la espera fue larga. No rechazamos a ninguno». Separá las partes, marcá cada una, decí qué mirarías y qué tenés si solo leíste el parte. Si falta una medida, proponé una.",
       "tipo": "abierta",
-      "respuesta_modelo": "26 animales: comprobable, con las fichas del sábado; sería falso si hay otra cantidad. «Lamentablemente»: valoración. «La espera fue larga»: le falta medida. Propongo «la espera promedio pasó los 45 minutos», y miraría la hora de llegada y la de atención. Esa medida es mía. No rechazaron a ninguno: comprobable, con el registro de llegadas; sería falso si alguien llegó y no fue atendido. De todo esto solo tengo lo que dice el parte.",
+      "respuesta_modelo": "26 animales: comprobable, con las fichas del sábado; sería falso si hay otra cantidad. «Lamentablemente»: valoración. «La espera fue larga»: le falta medida. Propongo «la espera promedio pasó los 45 minutos», y miraría la hora de llegada y la de atención. Esa medida es mía. No rechazaron a ninguno: comprobable, con el registro de llegadas; sería falso si ahí figura que a alguno lo mandaron a otro lado. De todo esto solo tengo lo que dice el parte.",
       "explicacion": "Revisá tres cosas. Si cortaste la segunda oración, porque mezcla un lamento con una palabra sin medida. Si aclaraste que la medida es tuya. Y si no diste nada por comprobado: las fichas no las viste. La última frase confunde porque dice que algo no pasó, pero un solo caso la mostraría falsa."
     },
     {

@@ -4,7 +4,7 @@
 
 ## Leer sin marcar (15 min)
 
-Abrí el informe [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) y leé solo la parte que se llama «Introduction». Son tres párrafos, con cinco, dos y dos oraciones. Numeralas del 1 al 9 en tu hoja y escribí al lado, con tus palabras, qué dice cada una.
+Abrí el informe [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) y leé solo la introducción: los tres primeros párrafos, antes de «Background». Tienen cinco, dos y dos oraciones. Numeralas del 1 al 9 en tu hoja y escribí al lado, con tus palabras, qué dice cada una.
 
 Antes de clasificar, anotá tu predicción: **¿en cuántas de las nueve vas a encontrar una opinión o una valoración?**
 
@@ -41,7 +41,7 @@ Comunicado **ficticio** del club de remo El Junco:
 
 > Ayer suspendimos la regata a las 15:20. En la hora anterior, el viento había pasado los 40 km/h. La decisión fue correcta. En la encuesta que hicimos al terminar, 18 de los 20 remeros dijeron que el club los cuida bien. Nadie se lastimó.
 
-Decidí qué se puede comprobar y qué no, y justificá cada marca.
+Decidí qué se puede comprobar y qué no. Justificá cada marca con las mismas columnas de la tabla anterior.
 
 ## Contrastar (10 min)
 

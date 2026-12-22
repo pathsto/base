@@ -28,7 +28,7 @@
       "id": "c1-3",
       "enunciado": "Escribí de memoria la pregunta en dos partes que sirve para decidir. Después aplicala a «La vereda de la escuela está rota en tres lugares».",
       "tipo": "abierta",
-      "respuesta_modelo": "¿Qué miraría para saber si es cierto y qué vería si fuera falso? Recorrería la vereda y contaría las roturas. Si encuentro una sola, o ninguna, la frase es falsa. Es comprobable.",
+      "respuesta_modelo": "¿Qué miraría para saber si es cierto y qué vería si fuera falso? Recorrería la vereda y contaría las roturas. Si encuentro otra cantidad, la frase es falsa. Es comprobable.",
       "explicacion": "La segunda parte es la que más se olvida. Si solo pensás qué te daría la razón, casi cualquier frase parece comprobable. Imaginar qué verías si fuera falsa te obliga a buscar algo que pueda decir que no."
     }
   ]

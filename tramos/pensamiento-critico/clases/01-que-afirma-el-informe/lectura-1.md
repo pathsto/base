@@ -1,6 +1,6 @@
 # ¿Qué mirarías para saberlo? (7 min)
 
-Una **afirmación comprobable** (*statement of fact*) se puede mostrar verdadera o falsa con evidencia que cualquiera podría revisar: un registro, una medición, una cuenta. Una **opinión** (*statement of opinion*) depende de lo que valora o prefiere quien habla. Dos personas pueden ver exactamente lo mismo y seguir en desacuerdo.
+Una **afirmación comprobable** (*statement of fact*) se puede mostrar verdadera o falsa con evidencia que no cambia según quién la mire: un registro, una medición, una cuenta. Una **opinión** (*statement of opinion*) depende de lo que valora o prefiere quien habla. Dos personas pueden ver exactamente lo mismo y seguir en desacuerdo.
 
 Para distinguirlas, hacete una pregunta: **¿qué miraría para saber si es cierto, y qué vería si fuera falso?** Si podés responder las dos partes, la frase es comprobable.
 
@@ -12,7 +12,7 @@ Aviso ficticio de la administración de un edificio:
 
 | Frase | Qué miraría | Qué vería si fuera falsa | Marca |
 |---|---|---|---|
-| El ascensor dejó de andar el martes a las 9:10. | El registro del ascensor o la cámara del pasillo. | El ascensor en marcha a las 9:30. | Comprobable |
+| El ascensor dejó de andar el martes a las 9:10. | El registro del ascensor o la cámara del pasillo. | El registro muestra que a las 9:10 seguía andando, o que se detuvo a otra hora. | Comprobable |
 | Fue una mañana insoportable. | No hay nada que mirar que lo decida. Quien vive en el piso 1 quizá ni se enteró. | No sé qué lo mostraría. | Opinión |
 | El edificio tiene 12 pisos. | Cuento los pisos. | Otra cantidad. | Comprobable |
 

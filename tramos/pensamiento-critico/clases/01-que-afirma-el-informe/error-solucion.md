@@ -2,7 +2,7 @@
 
 **La 4 empieza bien y termina mal.** Contar las respuestas comprueba qué contestaron los socios. No comprueba la edad de la cámara. Para refutarla alcanza con imaginar un caso posible: 31 personas la creen vieja porque hace ruido, y la factura dice que se compró el año pasado. Las respuestas serían reales y la cámara, nueva. Corrección: «Se comprueba que 31 de 40 respondieron eso. Para saber cuántos años tiene la cámara, miro la factura. Y falta decir desde cuántos años es "vieja"».
 
-**La 5 confunde el tipo de frase con lo que tenemos.** Que alguien haya entrado o no es algo que pasó o no pasó, y no depende de lo que valore quien escribe. Podría haber evidencia: el registro de la cerradura, las llaves, otra persona que haya estado ahí. Una sola entrada registrada mostraría que la frase es falsa. Si no apareciera nada, la frase quedaría sin comprobar y seguiría sin ser una opinión. Corrección: «Comprobable, sin comprobar. Lo dice el informe».
+**La 5 confunde el tipo de frase con lo que tenemos.** Que alguien haya entrado o no es algo que pasó o no pasó, y no depende de lo que valore quien escribe. Podría haber evidencia: el registro de la cerradura, las llaves, otra persona que haya estado ahí. Una sola entrada registrada esa noche mostraría que la frase es falsa. Si no apareciera nada, la frase quedaría sin comprobar y seguiría sin ser una opinión. Corrección: «Comprobable, sin comprobar. Lo dice el informe».
 
 ## Por qué las otras están bien
 

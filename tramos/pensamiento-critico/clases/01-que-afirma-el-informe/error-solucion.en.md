@@ -1,11 +1,11 @@
 ---
-original: 4dfb4563f05f
+original: 6d2ddfbf60b5
 ---
 # Two notes to correct
 
 **Note 4 starts well and ends badly.** Counting the answers checks what the members answered. It doesn't check the age of the cold room. To refute it, it's enough to imagine a possible case: 31 people think it's old because it's noisy, and the invoice says it was bought last year. The answers would be real and the cold room, new. Correction: “It can be checked that 31 of 40 gave that answer. To find out how old the cold room is, I look at the invoice. And we still need to say how many years count as ‘old.’”
 
-**Note 5 confuses the kind of statement with what we have.** Whether someone went in is something that happened or didn't, and it doesn't depend on what the writer values. There could be evidence: the lock's log, the keys, another person who was there. A single recorded entry would show that the sentence is false. If nothing turned up, the sentence would remain unchecked and still wouldn't be an opinion. Correction: “Checkable, unchecked. The report says so.”
+**Note 5 confuses the kind of statement with what we have.** Whether someone went in is something that happened or didn't, and it doesn't depend on what the writer values. There could be evidence: the lock's log, the keys, another person who was there. A single entry recorded that night would show that the sentence is false. If nothing turned up, the sentence would remain unchecked and still wouldn't be an opinion. Correction: “Checkable, unchecked. The report says so.”
 
 ## Why the others are right
 

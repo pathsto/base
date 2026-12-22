@@ -1,5 +1,5 @@
 ---
-original: bfb8dd792917
+original: 45b90aedac9e
 ---
 # Nine sentences from a real report (100 min)
 
@@ -7,7 +7,7 @@ original: bfb8dd792917
 
 ## Read without labelling (15 min)
 
-Open the report [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) and read only the part called “Introduction.” It has three paragraphs, with five, two and two sentences. Number them 1 to 9 on your sheet and write next to each, in your own words, what it says.
+Open the report [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) and read only the introduction: the first three paragraphs, before “Background.” They have five, two and two sentences. Number them 1 to 9 on your sheet and write next to each, in your own words, what it says.
 
 Before classifying, write down your prediction: **in how many of the nine will you find an opinion or a judgement?**
 
@@ -44,7 +44,7 @@ A **fictional** statement from the El Junco rowing club:
 
 > Yesterday we called off the regatta at 15:20. In the hour before, the wind had gone above 40 km/h. The decision was right. In the survey we ran at the end, 18 of the 20 rowers said the club takes good care of them. Nobody was hurt.
 
-Decide what can be checked and what can't, and justify each label.
+Decide what can be checked and what can't. Justify each label using the same columns as the previous table.
 
 ## Compare (10 min)
 

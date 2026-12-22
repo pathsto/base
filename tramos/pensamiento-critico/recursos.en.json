@@ -1,5 +1,5 @@
 {
-  "original": "f1dd1b755254",
+  "original": "21a01efa05d5",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -38,8 +38,8 @@
       "por_que": "Defines what separates a checkable claim from an opinion and explains why a false claim is still checkable. The note on borderline cases helps with predictions and words without a measure."
     },
     "pew-hecho-opinion": {
-      "titulo": "Distinguishing Between Factual and Opinion Statements in the News (2018)",
-      "por_que": "Test your criterion on the twelve statements from a survey of 5,035 U.S. adults. Two are borderline on purpose."
+      "titulo": "Quiz: How well can you tell factual from opinion statements? (2018)",
+      "por_que": "Test your criterion on ten statements from a survey of 5,035 U.S. adults. The quiz links to the full study, which adds two borderline statements."
     },
     "limites-hecho-opinion": {
       "titulo": "The Fact/Opinion Distinction",

@@ -1,9 +1,9 @@
 ---
-original: c71df52bed85
+original: cb43397df5fe
 ---
 # What would you look at to find out? (7 min)
 
-A **statement of fact**, or checkable claim, can be shown to be true or false with evidence that anyone could review: a record, a measurement, a count. A **statement of opinion** depends on what the speaker values or prefers. Two people can see exactly the same thing and still disagree.
+A **statement of fact**, or checkable claim, can be shown to be true or false with evidence that doesn't change depending on who looks at it: a record, a measurement, a count. A **statement of opinion** depends on what the speaker values or prefers. Two people can see exactly the same thing and still disagree.
 
 To tell them apart, ask yourself one question: **what would I look at to find out whether it's true, and what would I see if it were false?** If you can answer both parts, the claim is checkable.
 
@@ -15,7 +15,7 @@ A fictional notice from the management of an apartment building:
 
 | Sentence | What I'd look at | What I'd see if it were false | Label |
 |---|---|---|---|
-| The elevator stopped working on Tuesday at 9:10. | The elevator's log or the hallway camera. | The elevator running at 9:30. | Checkable |
+| The elevator stopped working on Tuesday at 9:10. | The elevator's log or the hallway camera. | The log shows it was still running at 9:10, or that it stopped at another time. | Checkable |
 | It was an unbearable morning. | There is nothing to look at that would settle it. Someone on the first floor may not even have noticed. | I don't know what would show it. | Opinion |
 | The building has 12 floors. | I count the floors. | A different number. | Checkable |
 

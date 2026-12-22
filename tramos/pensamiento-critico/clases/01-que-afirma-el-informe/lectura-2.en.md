@@ -1,5 +1,5 @@
 ---
-original: 77201db6d89d
+original: 9afdbacf5efc
 ---
 # Two things in one sentence (7 min)
 
@@ -27,7 +27,7 @@ The order we followed:
 
 Another sentence from the same notice: “Most residents were badly affected.”
 
-Write on paper: “**Most** can be checked if ______. **Badly affected** can't be checked yet because ______. I would change it to ______.”
+Write on paper: “To check **most**, I'd look at ______. **Badly affected** can't be checked yet because ______. I would change it to ______.”
 
 Keep your answer for the check.
 

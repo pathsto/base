@@ -1,5 +1,5 @@
 {
-  "original": "c665c55784f0",
+  "original": "68c5a7d7c6b3",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. Someone insists: “Last night the last train came through at 23:15.” The station's log shows it came through at 23:40. What was that sentence?",
@@ -21,7 +21,7 @@
     },
     "c1-3": {
       "enunciado": "Write from memory the two-part question that helps you decide. Then apply it to “The sidewalk outside the school is broken in three places.”",
-      "respuesta_modelo": "What would I look at to find out whether it's true, and what would I see if it were false? I'd walk along the sidewalk and count the breaks. If I find only one, or none, the sentence is false. It's checkable.",
+      "respuesta_modelo": "What would I look at to find out whether it's true, and what would I see if it were false? I'd walk along the sidewalk and count the breaks. If I find a different number, the sentence is false. It's checkable.",
       "explicacion": "The second part is the easiest one to forget. If you only think about what would prove you right, almost any sentence seems checkable. Imagining what you'd see if it were false forces you to look for something that can say no."
     }
   }

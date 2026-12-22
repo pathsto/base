@@ -24,7 +24,7 @@ El orden que usamos:
 
 Otra frase del mismo aviso: «La mayoría de los vecinos quedó muy afectada».
 
-Escribí en papel: «**La mayoría** se comprueba si ______. **Muy afectada** todavía no se puede comprobar porque ______. La cambiaría por ______».
+Escribí en papel: «Para comprobar **la mayoría**, miraría ______. **Muy afectada** todavía no se puede comprobar porque ______. La cambiaría por ______».
 
 Guardá tu respuesta para el chequeo.
 
