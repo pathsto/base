@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "El aviso MFSA 2025-48 dice «Products: Mozilla VPN 2.28.0» y «Fixed in: Mozilla VPN 2.28.0 (macOS)». El título de su única entrada termina en «Mozilla VPN clients for macOS v2.27.0 and below» (y anteriores). ¿Qué anotás sobre la versión 2.28.0 en macOS?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tiene la falla, porque está en la lista de productos.",
+        "Trae el arreglo, y la falla llega hasta la 2.27.0.",
+        "Trae el arreglo, pero la falla sigue en esa versión."
+      ],
+      "correcta": 1,
+      "explicacion": "*Fixed in* nombra la versión con el arreglo y *and below* marca hasta dónde llega la falla: 2.27.0 y anteriores. En este aviso, el campo *Products* incluye un número de versión y eso puede hacerte creer que es la afectada. Cuando un campo admite dos lecturas, buscá otra frase del documento que decida.\n\nFuente: Mozilla, [MFSA 2025-48](https://www.mozilla.org/en-US/security/advisories/mfsa2025-48/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "El aviso MFSA 2026-11 dice «Fixed in: Thunderbird 140.7.2, Thunderbird 147.0.2». En un equipo ficticio está instalado Thunderbird 147.0.1. ¿Qué recomendás según el aviso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pasar a la 147.0.2, la corregida de su línea",
+        "Dejar la 147.0.1, posterior a la 140.7.2",
+        "Pasar a la 140.7.2, la primera de la lista"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay una versión corregida en cada línea. La 147.0.1 es anterior a la 147.0.2, así que le falta esa corrección según la lista. Que supere a 140.7.2 no ayuda: ese arreglo se publicó en otra línea. Compará primero el comienzo del número y después el final.\n\nFuente: Mozilla, [MFSA 2026-11](https://www.mozilla.org/en-US/security/advisories/mfsa2026-11/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "La descripción de CVE-2023-5217 en MFSA 2023-44, un aviso de Firefox y Thunderbird, termina así: «We are aware of this issue being exploited in other products in the wild.» ¿Qué frase la resume sin agregar nada?",
+      "tipo": "opcion",
+      "opciones": [
+        "Mozilla sabe de ataques con esta falla en Firefox y en otros productos.",
+        "Mozilla sabe que otros productos tienen la falla, pero no de ataques.",
+        "Mozilla sabe de ataques con esta falla y los ubica en otros productos."
+      ],
+      "correcta": 2,
+      "explicacion": "*In other products* indica dónde se conocen los ataques. La frase no dice que haya habido ataques contra Firefox, y tampoco lo niega. La primera opción agrega ese dato. La segunda pierde *being exploited*, que significa que la falla se estaba usando. Al resumir, comprobá que cada parte de la frase siga ahí.\n\nFuente: Mozilla, [MFSA 2023-44](https://www.mozilla.org/en-US/security/advisories/mfsa2023-44/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "La documentación de MDN sobre `maxlength`, que fija el largo máximo de un campo, dice: «The attribute must have an integer value of 0 or higher.» Y más abajo: «If no maxlength is specified, or an invalid value is specified, the input has no maximum length.» En un formulario ficticio alguien escribió `maxlength=\"veinte\"`. ¿Qué límite tiene el campo según esas frases?",
+      "tipo": "opcion",
+      "opciones": [
+        "Veinte, porque se entiende el valor",
+        "Cero, porque es el menor valor válido",
+        "Ninguno, porque el valor no es válido"
+      ],
+      "correcta": 2,
+      "explicacion": "La primera frase pide un número entero (*integer*). «veinte» es una palabra, así que el valor es inválido. La segunda dice qué pasa en ese caso: el campo no tiene largo máximo. Quien elige cero toma el mínimo permitido como si fuera el valor de reemplazo, algo que el texto no dice. Hacían falta las dos frases.\n\nFuente: MDN contributors, [HTML attribute: maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength), [CC BY-SA 2.5 o posterior](https://creativecommons.org/licenses/by-sa/2.5/). El caso es propio."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Leé este extracto de MFSA 2024-45. Encabezado: «Impact: high. Products: Firefox for Android. Fixed in: Firefox for Android 130.0.1». Descripción: «Under certain conditions, an attacker with the ability to redirect users to a malicious site via an open redirect on a trusted site, may be able to spoof the address bar contents. […] This bug only affects Firefox for Android. Other versions of Firefox are unaffected.» *Spoof* es imitar o falsear; *address bar* es la barra de direcciones. Una compañera propone corregir el nivel a *low*, porque la clave de Mozilla menciona *spoofs* en *Low*. Escribí la ficha (producto, versión corregida, impacto y condición) y respondé a la propuesta. Agregá algo que el extracto no dice.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Producto: Firefox for Android. Versión corregida: 130.0.1. Impacto: high. Los tres están en el encabezado. Condición: el atacante tiene que poder redirigir a la persona desde un sitio de confianza («with the ability to redirect users»), y solo «under certain conditions». No alcanza a otras versiones de Firefox. No cambio el nivel: el aviso dice high. La clave pone los spoofs en Low, pero reserva High para los spoofs indetectables de las señales de conexión segura. El extracto no explica si se aplicó esa excepción. Anoto high y dejo la duda. Tampoco dice cuáles son las «certain conditions» ni si hubo ataques.",
+      "explicacion": "Revisá tres cosas. Primero, que la condición incluya al atacante que puede redirigir: «permite falsear la barra» a secas es más amplio que el texto. Segundo, que conserves *high*: podés preguntar por qué se asignó, pero no reemplazar un dato de la fuente por tu deducción. Tercero, que hayas recordado la excepción de *Low*; sin ella, la propuesta parece irrefutable. *May be able to* expresa posibilidad, así que «siempre lo logra» también sería un error.\n\nFuente: Mozilla, [MFSA 2024-45](https://www.mozilla.org/en-US/security/advisories/mfsa2024-45/) e [Impact key](https://www.mozilla.org/en-US/security/advisories/), CC BY-SA 3.0 o posterior."
+    }
+  ]
+}

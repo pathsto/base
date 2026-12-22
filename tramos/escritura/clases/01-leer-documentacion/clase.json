@@ -1,0 +1,128 @@
+{
+  "id": "escritura/01",
+  "titulo": "Cómo leer documentación en inglés",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase del tramo. Probá señalar, en una noticia cualquiera, qué frase respalda un dato y qué deja sin responder.",
+    "Reconocer palabras sueltas en inglés. No hace falta leer de corrido: en la segunda vuelta de la práctica podés usar un diccionario."
+  ],
+  "entender": [
+    "Por qué el encabezado de un aviso sirve para ubicar datos y no alcanza para decidir.",
+    "Cómo una condición o un silencio del texto cambian lo que podés afirmar."
+  ],
+  "construir": {
+    "que": "Fichas de lectura de tres avisos de Mozilla y de una página de MDN, con cada dato respaldado por su cita y su lugar.",
+    "comprobar": "Buscá cada cita en la página original y comparala con tu ficha. Probá con un equipo que use otra línea de versiones: si tu ficha solo mira cuál número es mayor, va a dar una recomendación equivocada."
+  },
+  "objetivos": [
+    "Ubicar producto, versión corregida e impacto en un aviso en inglés durante una primera pasada.",
+    "Comprobar en una segunda pasada qué condiciones limitan cada dato.",
+    "Separar lo que un documento dice, lo que condiciona y lo que no dice, con una cita para cada caso."
+  ],
+  "requiere": [],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "avisos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen los avisos de la clase y la clave «Impact key», al comienzo de la página."
+    },
+    {
+      "ref": "encabezados",
+      "grupo": "base",
+      "para_que": "En inglés. Explica cómo ayudan los encabezados a encontrar un dato y por qué uno demasiado general puede confundir."
+    },
+    {
+      "ref": "atributos",
+      "grupo": "base",
+      "para_que": "En inglés. Abrí las páginas «required» y «maxlength» para comprobar el último tramo de la práctica y una pregunta final."
+    },
+    {
+      "ref": "audiencia",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En «Audience», fijate cómo decide quien escribe qué puede dar por sabido. Te ayuda a reconocer qué te falta cuando un texto te frena."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 10 min",
+      "texto": "Situación ficticia. Te reenvían un aviso de seguridad en inglés, largo y lleno de palabras que no conocés. Tenés cinco minutos para decir si hay que actualizar una computadora. ¿Qué tres datos buscarías primero y en qué parte de la página? ¿Qué frase, si apareciera más abajo, te haría cambiar la respuesta?",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Primera pasada: ubicar · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Segunda pasada: comprobar · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Lo que el aviso no dice · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cuatro lecturas con evidencia · 165 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el resumen · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 35 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La frase que cambió tu decisión · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

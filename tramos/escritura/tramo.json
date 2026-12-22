@@ -29,6 +29,7 @@
     {
       "numero": 1,
       "titulo": "Cómo leer documentación en inglés",
+      "carpeta": "01-leer-documentacion",
       "practica": "Leer en inglés un aviso de Mozilla Foundation Security Advisories en dos pasadas: recorrer los encabezados para localizar producto y versión corregida y después cotejar el impacto con «Impact key»."
     },
     {

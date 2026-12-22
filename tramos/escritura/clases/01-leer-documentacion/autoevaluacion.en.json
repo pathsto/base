@@ -1,0 +1,46 @@
+{
+  "original": "3d49dbe69041",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Advisory MFSA 2025-48 says “Products: Mozilla VPN 2.28.0” and “Fixed in: Mozilla VPN 2.28.0 (macOS).” The title of its only entry ends with “Mozilla VPN clients for macOS v2.27.0 and below.” What do you write down about version 2.28.0 on macOS?",
+      "opciones": [
+        "It has the flaw, because it’s in the list of products.",
+        "It has the fix, and the flaw goes up to 2.27.0.",
+        "It has the fix, but the flaw is still in that version."
+      ],
+      "explicacion": "*Fixed in* names the version with the fix, and *and below* marks how far the flaw goes: 2.27.0 and earlier. In this advisory, the *Products* field includes a version number, which can make you think it’s the affected one. When a field can be read two ways, look for another sentence in the document that settles it.\n\nSource: Mozilla, [MFSA 2025-48](https://www.mozilla.org/en-US/security/advisories/mfsa2025-48/), CC BY-SA 3.0 or later."
+    },
+    "final-2": {
+      "enunciado": "Advisory MFSA 2026-11 says “Fixed in: Thunderbird 140.7.2, Thunderbird 147.0.2.” A fictional computer has Thunderbird 147.0.1 installed. What do you recommend according to the advisory?",
+      "opciones": [
+        "Move to 147.0.2, the fixed version in its line",
+        "Keep 147.0.1, which is later than 140.7.2",
+        "Move to 140.7.2, the first one on the list"
+      ],
+      "explicacion": "There’s a fixed version in each line. 147.0.1 is earlier than 147.0.2, so going by the list it lacks that fix. Being higher than 140.7.2 doesn’t help: that fix was released in another line. Compare the start of the number first and then the end.\n\nSource: Mozilla, [MFSA 2026-11](https://www.mozilla.org/en-US/security/advisories/mfsa2026-11/), CC BY-SA 3.0 or later."
+    },
+    "final-3": {
+      "enunciado": "The description of CVE-2023-5217 in MFSA 2023-44, an advisory about Firefox and Thunderbird, ends like this: “We are aware of this issue being exploited in other products in the wild.” Which sentence sums it up without adding anything?",
+      "opciones": [
+        "Mozilla knows of attacks using this flaw in Firefox and in other products.",
+        "Mozilla knows that other products have the flaw, but not of any attacks.",
+        "Mozilla knows of attacks using this flaw and places them in other products."
+      ],
+      "explicacion": "*In other products* says where the attacks are known. The sentence doesn’t say there were attacks against Firefox, and it doesn’t deny it either. The first option adds that fact. The second loses *being exploited*, which means the flaw was being used. When you summarize, check that each part of the sentence is still there.\n\nSource: Mozilla, [MFSA 2023-44](https://www.mozilla.org/en-US/security/advisories/mfsa2023-44/), CC BY-SA 3.0 or later."
+    },
+    "final-4": {
+      "enunciado": "MDN’s documentation for `maxlength`, which sets the maximum length of a field, says: “The attribute must have an integer value of 0 or higher.” And further down: “If no maxlength is specified, or an invalid value is specified, the input has no maximum length.” In a fictional form, someone wrote `maxlength=\"twenty\"`. What limit does the field have according to those sentences?",
+      "opciones": [
+        "Twenty, because the value is clear",
+        "Zero, because it’s the lowest valid value",
+        "None, because the value isn’t valid"
+      ],
+      "explicacion": "The first sentence asks for an integer, a whole number. “twenty” is a word, so the value is invalid. The second says what happens then: the field has no maximum length. If you chose zero, you treated the lowest allowed value as if it were the fallback, which the text doesn’t say. You needed both sentences.\n\nSource: MDN contributors, [HTML attribute: maxlength](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/maxlength), [CC BY-SA 2.5 or later](https://creativecommons.org/licenses/by-sa/2.5/). The case is our own."
+    },
+    "final-5": {
+      "enunciado": "Read this excerpt from MFSA 2024-45. Header: “Impact: high. Products: Firefox for Android. Fixed in: Firefox for Android 130.0.1.” Description: “Under certain conditions, an attacker with the ability to redirect users to a malicious site via an open redirect on a trusted site, may be able to spoof the address bar contents. […] This bug only affects Firefox for Android. Other versions of Firefox are unaffected.” To *spoof* is to imitate or fake something. A colleague suggests correcting the level to *low*, because Mozilla’s key mentions *spoofs* under *Low*. Write the record (product, fixed version, impact and condition) and reply to the suggestion. Add something the excerpt doesn’t say.",
+      "respuesta_modelo": "Product: Firefox for Android. Fixed version: 130.0.1. Impact: high. All three are in the header. Condition: the attacker has to be able to redirect the person from a trusted site (“with the ability to redirect users”), and only “under certain conditions.” Other versions of Firefox aren’t affected. I don’t change the level: the advisory says high. The key puts spoofs under Low, but reserves High for undetectable spoofs of the signs of a secure connection. The excerpt doesn’t explain whether that exception was applied. I write down high and note the question. It also doesn’t say what the “certain conditions” are or whether there were attacks.",
+      "explicacion": "Check three things. First, that the condition includes an attacker who can redirect: “it allows faking the address bar” alone is broader than the text. Second, that you kept *high*: you can ask why it was assigned, but not replace a fact from the source with your own deduction. Third, that you remembered the exception under *Low*; without it, the suggestion seems impossible to refute. *May be able to* expresses possibility, so “it always works” would also be a mistake.\n\nSource: Mozilla, [MFSA 2024-45](https://www.mozilla.org/en-US/security/advisories/mfsa2024-45/) and [Impact key](https://www.mozilla.org/en-US/security/advisories/), CC BY-SA 3.0 or later."
+    }
+  }
+}

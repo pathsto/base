@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Una persona usa Firefox en una computadora con Windows. Recibe un aviso de Mozilla titulado «fixed in Firefox for Android 158.0.2» (corregido en Firefox para Android 158.0.2). Más abajo, el mismo aviso dice «Products: Firefox» (Productos: Firefox). ¿Qué le conviene hacer primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Buscar la 158.0.2 para Windows, porque el producto que figura es Firefox.",
+        "Buscar en otros avisos si la misma falla se corrigió en su Firefox.",
+        "Descartar el aviso, porque el título habla solamente de Android."
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos partes del aviso no dan el mismo alcance, así que ninguna alcanza sola. El aviso no trae una frase que condicione la falla: lo que hay es un desacuerdo entre el título y *Products*. Conviene abrir los avisos de Firefox de esos días y buscar adentro el mismo CVE, CVE-2026-113470. Aparece en MFSA 2026-111, titulado «Firefox 158.0.1» sin nombrar Android, con otra versión corregida: 158.0.1. Quien se guía solo por *Products* busca un número que este aviso presenta para Android. Quien se guía solo por el título deja pasar una falla que también se corrigió en otra versión de Firefox.\n\nFuente: Mozilla, [MFSA 2026-116](https://www.mozilla.org/en-US/security/advisories/mfsa2026-116/) y [MFSA 2026-111](https://www.mozilla.org/en-US/security/advisories/mfsa2026-111/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "El aviso MFSA 2026-104 trae una sola entrada: título, quién la informó, impacto *moderate* y una referencia. No tiene descripción. ¿Qué podés escribir sobre ataques reales con esa falla?",
+      "tipo": "opcion",
+      "opciones": [
+        "El aviso no dice si hubo ataques.",
+        "No hubo ataques, o figurarían ahí.",
+        "Hubo pocos, por el nivel moderado."
+      ],
+      "correcta": 0,
+      "explicacion": "No hay ninguna frase sobre ataques, así que corresponde la etiqueta «no dice». El silencio no prueba que no existan. Tampoco sirve deducirlos del nivel: la clave de impacto habla de qué permite una falla y con qué dificultad, no de cuántas veces se usó.\n\nFuente: Mozilla, [MFSA 2026-104](https://www.mozilla.org/en-US/security/advisories/mfsa2026-104/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "De memoria, explicá qué hacés en cada pasada y qué error puede dejar pasar alguien que hace solo la primera.",
+      "tipo": "abierta",
+      "respuesta_modelo": "En la primera ubico producto, versión corregida e impacto, y anoto dónde están. En la segunda leo completas las frases que los explican y busco condiciones. Con la primera sola puedo decir que una falla afecta a todas las personas cuando una frase con «only» la limita a un sistema.",
+      "explicacion": "Las pasadas responden preguntas distintas: dónde está el dato y qué lo limita. Cualquier ejemplo sirve si muestra un dato bien copiado que cambia al leer su condición. Si tu ejemplo es una palabra mal traducida, buscá otro: ese error puede aparecer en las dos."
+    }
+  ]
+}
