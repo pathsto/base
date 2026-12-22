@@ -1,0 +1,28 @@
+{
+  "original": "5b910e77f4ea",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the MIT OpenCourseWare video, the red node has edges touching it and, even so, it can't be reached from the source. Why, and what does each node store so you can show how to get to it?",
+      "opciones": [
+        "Because it's far from the source and the search stops before getting there; each node stores its distance to the source, and with it the path is rebuilt",
+        "Because all its edges leave it and none reaches it; each reached node stores the previous node of some walk from the source",
+        "Because its edges touch nodes that can't be reached; each node stores the full list of those that reach it, to pick the shortest"
+      ],
+      "explicacion": "In the video, the red node only has edges leaving toward other nodes: to reach it you'd need an edge coming into it, and there's none. An edge touching it isn't enough; the direction matters. To give a path as evidence, each reached node stores the previous node in some walk from the source, its parent; from the target you follow the parents back to the source and reverse the list. The first option mistakes unreachable for far away: in a finite graph, a search that checks everything doesn't stop because of distance. The third stores much more than needed, and the video makes clear that for reachability the path doesn't need to be the shortest. In the test domain, ana is in the same situation as the red node.\n\nWhat the MIT OpenCourseWare video shows, which is only linked, with our own options."
+    },
+    "c1-2": {
+      "enunciado": "In the graph of the test domain, how many nodes are reachable from pc-02, counting pc-02?",
+      "opciones": [
+        "4: pc-02, diego, admins-dominio and dc-01; no edge leaves that set",
+        "3: diego, admins-dominio and dc-01, because pc-02 is the source and doesn't reach itself",
+        "11: the same ones as from soporte, because soporte administers pc-02 and they share the path"
+      ],
+      "explicacion": "A single edge leaves pc-02, the one for diego's session; from diego, one to admins-dominio; from admins-dominio, one to dc-01; and from dc-01, none. The set {pc-02, diego, admins-dominio, dc-01} contains the source and has no way out: that's 4. The second option doesn't count the source, and in this class it's counted, through the path of length 0; if a text doesn't count it, it would say 3, and you have to say so when comparing. The third follows an arrow backwards: soporte gets to pc-02, but that doesn't give pc-02 what soporte reaches.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c1-3": {
+      "enunciado": "A classmate claims: “From ana you only get to ana, ventas, pc-01, bruno and eli. I checked it: ana, ventas, pc-01, eli stops at eli, and ana, ventas, pc-01, bruno, ventas comes back to a node I already had.” Review the claim with a set that has no way out.",
+      "respuesta_modelo": "It isn't true. The set {ana, ventas, pc-01, bruno, eli} has a way out: the edge bruno → soporte ends outside it. Following that way out you add soporte, pc-02, srv-archivos, diego, carla, admins-dominio and dc-01, and from ana you get to 12 nodes, all except pc-viejo. The two sequences tried are walks, but they don't check every edge that leaves each node.",
+      "explicacion": "To claim that you don't get to a node, you have to show a set that contains the source and that no edge leaves. The classmate looked at only one edge from bruno, the one going back to ventas, and not the one to soporte. The most common mistake is stopping the first time you come back to a node: coming back to a node already seen closes that walk, not the search. To check a set, go through each node and each edge leaving it in aristas.csv.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "d35205d78fd1",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In case A, which search should have been run to know who gets to dc-01, and how many nodes get to it, counting dc-01?",
+      "opciones": [
+        "From dc-01 in the reversed graph: 11 nodes get there, all except eli and pc-viejo",
+        "From dc-01 in the given graph: only dc-01 gets there, so the report is right",
+        "From diego in the given graph: 3 get there, which are diego, admins-dominio and dc-01"
+      ],
+      "explicacion": "Who gets to dc-01 is asked by following the arrows backwards from dc-01. admins-dominio reaches dc-01; diego reaches admins-dominio; pc-02 reaches diego; soporte reaches pc-02; bruno and carla reach soporte; and from there pc-01, srv-archivos, ventas and ana are added. eli doesn't get there, because no edge leaves eli, nor does pc-viejo, which has none: that's 11. The second option is what the report did: it searched where dc-01 gets to, and nothing leaves dc-01. The third looks at a single source: diego gets to dc-01, but it isn't the only one. Before searching, write the question as “where does … get to?” or “who gets to …?”.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c3-2": {
+      "enunciado": "In case B, the search from bruno didn't mark ana, and the report concludes that from ana you don't get to bruno either. What's the right thing to say?",
+      "opciones": [
+        "That the conclusion is true: if bruno doesn't get to ana, ana doesn't get to bruno, because the same edges join both nodes",
+        "That it can't be known without running the search from all 13 nodes, because a search from bruno says nothing about ana",
+        "That the conclusion is false: ana gets to bruno by ana, ventas, pc-01, bruno; reaching isn't symmetric in a directed graph"
+      ],
+      "explicacion": "The three edges ana → ventas, ventas → pc-01 and pc-01 → bruno are in aristas.csv, so from ana you get to bruno. That bruno doesn't get to ana is another question, with another answer: no edge reaches ana. The first option treats the graph as if it weren't directed. The second is right that the search from bruno doesn't settle the question about ana, but it exaggerates: to decide whether ana gets to bruno, one search from ana is enough, or the path that proves it.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c3-3": {
+      "enunciado": "The search from ana doesn't mark pc-viejo. A classmate writes: “pc-viejo runs no risk in the domain.” What does the search prove about the graph, and what doesn't it prove about the domain? How would you justify that no other node gets to pc-viejo without running twelve searches?",
+      "respuesta_modelo": "In the graph, pc-viejo isn't reachable from ana, or from any other node: no edge ends at pc-viejo, so the set of the other twelve nodes has no way out toward it. That doesn't prove pc-viejo is safe in the domain: the graph has only the relations the inventory recorded. If pc-viejo has an administrator account or a session nobody wrote down, there can be a path the graph doesn't show.",
+      "explicacion": "There are two different claims. About the graph, the search proves the no: the marked nodes form a set with no way out, and pc-viejo isn't in it. For the other sources it's enough to see that pc-viejo receives no edges. About the domain, the graph is a model: each edge is a recorded relation, and what wasn't recorded doesn't appear. The most common mistake is going from the graph to the domain without saying what's missing, in this case, that the inventory is complete.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}

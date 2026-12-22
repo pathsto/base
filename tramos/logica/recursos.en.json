@@ -1,5 +1,5 @@
 {
-  "original": "4e51960402c6",
+  "original": "8bd2a65c9413",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -132,6 +132,30 @@
     "teoria-grafos-bloodhound": {
       "titulo": "OpenGraph Graph Theory",
       "por_que": "Check why an attack graph is useful for finding paths between nodes that have no edge between them, and what happens if the edges don't form chains."
+    },
+    "erickson-grafos": {
+      "titulo": "Algorithms, Chapter 5: Basic Graph Algorithms",
+      "por_que": "Compare the generic search of §5.5, which marks when taking out of a bag, with the one that marks on entering, and decide what changes in the order and what doesn't in the set of reachable nodes. It's the book, licensed CC BY 4.0; the same author's lecture notes have another license."
+    },
+    "erickson-dfs": {
+      "titulo": "Algorithms, Chapter 6: Depth-First Search",
+      "por_que": "Follow the recursive version of depth-first search with parents and check that the marked nodes are exactly the reachable ones, with the source included."
+    },
+    "dfs-mit": {
+      "titulo": "10. Depth-First Search",
+      "por_que": "Write down what the reachability problem asks and what a search has to store to give a path as evidence, before seeing how it's solved."
+    },
+    "reachability": {
+      "titulo": "Reachability",
+      "por_que": "Compare the definition of reaching as a sequence of adjacent vertices with the one in this class, and notice why in a directed graph the relation doesn't have to be symmetric."
+    },
+    "busqueda-profundidad": {
+      "titulo": "Búsqueda en profundidad",
+      "por_que": "Decide what happens to a search that doesn't remember the visited nodes in a graph with a cycle, and compare its pseudocode with parents with the one in the class."
+    },
+    "busqueda-anchura": {
+      "titulo": "Búsqueda en anchura",
+      "por_que": "Compare the queue-based search with depth-first search and decide what changes in the order of visits and what doesn't in what is reached."
     }
   }
 }

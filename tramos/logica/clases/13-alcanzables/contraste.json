@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque del libro de Erickson. En el grafo de cuatro nodos, con aristas 1 → 2, 1 → 3, 2 → 3, 3 → 1 y 3 → 4, la búsqueda de §5.5 con pila, que marca al sacar, ¿cuántas veces pone al nodo 3 en la bolsa y cuántas lo marca?",
+      "opciones": [
+        "Una vez y lo marca una vez: la búsqueda no pone en la bolsa un nodo que ya vio, y por eso nunca descarta nada",
+        "Dos veces y lo marca dos veces: cada vez que sale de la bolsa se marca, y por eso el 3 aparece dos veces en el orden",
+        "Dos veces, desde 1 y desde 2, y lo marca una sola: la segunda vez que sale, ya está marcado y se descarta"
+      ],
+      "correcta": 2,
+      "explicacion": "En la versión de §5.5, cada nodo que se marca pone en la bolsa todas sus aristas, sin mirar si el destino ya está marcado; el control se hace al sacar. El 3 entra desde 1, con (1, 3), y desde 2, con (2, 3). Con pila sale primero (1, 3) y se marca; cuando sale (2, 3), el 3 ya está marcado y el par se descarta. La primera opción describe la búsqueda de la lectura 2, que mira antes de seguir la arista, no la de §5.5. La segunda olvida el control al sacar: sin él, un nodo se marcaría varias veces y la búsqueda no terminaría en un grafo con ciclos. En total entran 6 pares, el inicial y uno por arista.\n\nCaso propio sobre la búsqueda de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu paso 6, sin_marcas.py terminó desde diego y no terminó desde ana. ¿Cuál es la razón?",
+      "opciones": [
+        "Desde diego se alcanzan pocos nodos, y Python corta la búsqueda solo cuando hay muchos nodos alcanzables desde el origen",
+        "Desde diego no se llega a ningún ciclo; desde ana se llega al de bruno, ventas y pc-01, y sin marcas se lo recorre sin fin",
+        "ana es miembro de un grupo que administra un equipo y diego no, y los grupos que administran equipos generan las vueltas"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin marcas, la búsqueda vuelve a seguir una arista cada vez que llega a su origen. Si desde el origen no se llega a ningún ciclo, cada recorrido se termina en un nodo sin salida y la búsqueda termina, aunque pueda visitar un nodo más de una vez. Desde diego se llega a admins-dominio y a dc-01, y de ahí no se vuelve. Desde ana se entra en el ciclo de ventas, pc-01 y bruno, y cada vuelta abre tres llamadas más. La primera opción confunde la causa con el síntoma: Python corta por la cantidad de llamadas abiertas, que crece sin fin por el ciclo. La tercera es falsa en los datos: diego es miembro de admins-dominio, que administra dc-01. Lo que decide no es el tipo de relación, sino si desde el origen se llega a un ciclo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen, sobre la afirmación (v): ¿cuántos nodos llegan a pc-01, contando a pc-01, y por qué la búsqueda del informe dio 11?",
+      "opciones": [
+        "7: los que llegan a pc-01 se buscan en el grafo invertido; el informe buscó a dónde llega pc-01, que da 11",
+        "11: el informe tiene razón, porque en un ciclo los nodos se alcanzan entre sí y pc-01 está en dos ciclos",
+        "12: todos menos pc-viejo, porque desde ana se llega a 12 nodos y ana llega a pc-01 pasando por ventas"
+      ],
+      "correcta": 0,
+      "explicacion": "Quiénes llegan a pc-01 se busca desde pc-01 en el grafo invertido, que sigue al revés las aristas del grafo dado. En el grafo dado, a pc-01 le llegan aristas desde ventas y desde carla; a ventas, desde ana y desde bruno; a carla, desde srv-archivos; a srv-archivos, desde soporte; a bruno, desde pc-01, que ya está; y a soporte, desde bruno y desde carla, que ya están. En el invertido eso es pc-01 → ventas, pc-01 → carla, ventas → ana, ventas → bruno, carla → srv-archivos y srv-archivos → soporte; de ana no sale ninguna. Son 7. La búsqueda del informe siguió las flechas en su sentido y contestó a dónde llega pc-01. La segunda opción es cierta solo para los nodos de los ciclos: diego, admins-dominio, dc-01, pc-02 y eli son alcanzables desde pc-01 y no llegan a él. La tercera confunde lo que alcanza ana con lo que llega a pc-01.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}

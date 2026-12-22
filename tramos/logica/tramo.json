@@ -101,6 +101,7 @@
     {
       "numero": 13,
       "titulo": "Alcanzabilidad y ciclos",
+      "carpeta": "13-alcanzables",
       "practica": "Buscar la definición de alcanzabilidad en Algorithms en inglés, §4.2. Describir la búsqueda de caminos en pseudocódigo y hacer una traza a mano sobre el grafo dado. Probar qué pasa con un ciclo y con un nodo aislado."
     },
     {

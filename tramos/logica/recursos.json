@@ -378,6 +378,74 @@
       "idioma": "en",
       "revisado": null,
       "por_que": "Revisá por qué un grafo de ataque sirve para encontrar caminos entre nodos que no tienen una arista entre ellos, y qué pasa si las aristas no forman cadenas."
+    },
+    {
+      "id": "erickson-grafos",
+      "titulo": "Algorithms, capítulo 5: Basic Graph Algorithms",
+      "autor": "Jeff Erickson",
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf",
+      "tipo": "documento",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará la búsqueda genérica de §5.5, que marca al sacar de una bolsa, con la que marca al entrar, y decidí qué cambia en el orden y qué no en el conjunto de alcanzables. Es el libro, con licencia CC BY 4.0; los apuntes del mismo autor tienen otra licencia."
+    },
+    {
+      "id": "erickson-dfs",
+      "titulo": "Algorithms, capítulo 6: Depth-First Search",
+      "autor": "Jeff Erickson",
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf",
+      "tipo": "documento",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Seguí la versión recursiva de la búsqueda en profundidad con padres y comprobá que los nodos marcados son exactamente los alcanzables, con el origen incluido."
+    },
+    {
+      "id": "dfs-mit",
+      "titulo": "10. Depth-First Search",
+      "autor": "MIT OpenCourseWare (6.006, primavera de 2020, Justin Solomon)",
+      "url": "https://www.youtube.com/watch?v=IBfWDYSffUU",
+      "tipo": "video",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Anotá qué pregunta el problema de alcanzabilidad y qué tiene que guardar una búsqueda para dar un camino como evidencia, antes de ver cómo se resuelve."
+    },
+    {
+      "id": "reachability",
+      "titulo": "Reachability",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reachability",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará la definición de alcanzar como secuencia de vértices adyacentes con la de esta clase, y fijate por qué en un grafo dirigido la relación no tiene por qué ser simétrica."
+    },
+    {
+      "id": "busqueda-profundidad",
+      "titulo": "Búsqueda en profundidad",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/B%C3%BAsqueda_en_profundidad",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Decidí qué le pasa a una búsqueda que no recuerda los nodos visitados en un grafo con un ciclo, y compará su pseudocódigo con padres con el de la clase."
+    },
+    {
+      "id": "busqueda-anchura",
+      "titulo": "Búsqueda en anchura",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/B%C3%BAsqueda_en_anchura",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Compará la búsqueda con cola con la búsqueda en profundidad y decidí qué cambia en el orden de visita y qué no en lo que se alcanza."
     }
   ]
 }
