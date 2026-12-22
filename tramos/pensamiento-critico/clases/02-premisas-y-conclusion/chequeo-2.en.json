@@ -1,0 +1,28 @@
+{
+  "original": "074e633d08c6",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the fictional newsstand: “it was closed at nine, so it isn't opening today.” Write the implicit premise and say what happens if it's false.",
+      "respuesta_modelo": "Implicit: if it were going to open today, it would already be open at nine. If that's false, for example because it opens at ten on holidays, it's still true that it was closed at nine, but that no longer supports its staying closed all day.",
+      "explicacion": "Any version that connects “closed at nine” with “not opening all day” is fine. If you wrote “the newsstand is closed,” you repeated P1. If you wrote “newsstands never open after nine,” you said more than you need: this one newsstand is enough."
+    },
+    "c2-2": {
+      "enunciado": "A fictional case. “The light in the shop is off, so there's nobody inside.” Which sentence does the argument need, even though it doesn't say it?",
+      "opciones": [
+        "With people inside, the light is on",
+        "From outside, the light looks off",
+        "Without customers, the shop closes early"
+      ],
+      "explicacion": "Imagine it's false: someone is taking a nap in the dark. The light is still off, and you can no longer conclude that nobody is there. “Looks off” restates the premise you already had. Closing time is about the shop, but you can change it without moving the argument."
+    },
+    "c2-3": {
+      "enunciado": "A fictional case. “Every afternoon appointment was made by phone. Nadia's is in the afternoon. Therefore, Nadia's was made by phone.” Which implicit premise is missing?",
+      "opciones": [
+        "That Nadia made the call herself",
+        "That the phone works in the afternoon",
+        "None, the two already connect it"
+      ],
+      "explicacion": "If you accept both premises, the conclusion is already connected. If someone else made the call, nothing changes: the appointment was still made by phone. Looking for what's implicit is a test, not an obligation. And the fact that nothing is missing doesn't say the premises are true."
+    }
+  }
+}

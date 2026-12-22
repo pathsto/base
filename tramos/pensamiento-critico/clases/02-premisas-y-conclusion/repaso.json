@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Tres frases de un cartel sobre la pileta del barrio. ¿Cuál se puede comprobar sin acordar antes qué significa alguna palabra?",
+      "opciones": [
+        "El arreglo de la pileta demoró demasiado",
+        "La reapertura fue un alivio para el barrio",
+        "El agua estaba a 27 grados al reabrir"
+      ],
+      "correcta": 2,
+      "explicacion": "La temperatura se compara con un termómetro o con el registro de ese día. «Demasiado» no dice cuánto, y «un alivio» depende de lo que valora cada persona. El error más común es fijarse en si uno está de acuerdo. Lo que hay que preguntar es qué mirarías y qué verías si la frase fuera falsa."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «La pileta cerró once días, una exageración.» Separá lo comprobable de la valoración. ¿Con qué comprobarías lo primero y qué habría que acordar para discutir lo segundo?",
+      "respuesta_modelo": "Comprobable: la pileta cerró once días. Miraría el registro de apertura y cierre; si da otra cantidad de días, es falso. Valoración: once días es una exageración. Habría que acordar con qué se compara, por ejemplo con lo que tardó un arreglo parecido.",
+      "explicacion": "Una misma oración puede traer las dos cosas. Si la tratás como un bloque, el dato cierto hace pasar la valoración sin que nadie la revise. Separalas en dos renglones. Acordar una comparación ordena la discusión, pero que once días sea una exageración sigue dependiendo de quien lo valora."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. El cartel dice «cambiamos el agua el lunes», y la página de la pileta dice lo mismo. No viste nada más. ¿Qué tenés?",
+      "opciones": [
+        "Un dato comprobado en dos lugares",
+        "Algo comprobable y sin comprobar",
+        "Una opinión publicada dos veces"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay algo que mirar, como el parte de limpieza del lunes, así que es comprobable. Todavía no lo miraste: el cartel y la página repiten la palabra de la misma pileta. El error más común es contar dos avisos como dos comprobaciones. Llamarla opinión tampoco sirve, porque no depende de lo que alguien valora."
+    }
+  ]
+}

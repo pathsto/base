@@ -1,0 +1,28 @@
+{
+  "original": "7a82ec842465",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Advisory MFSA 2026-117 says “Fixed in: Firefox for iOS 156.1.” What can you write down on the first pass?",
+      "opciones": [
+        "Version 156.1 has the flaw and should be avoided.",
+        "Version 156.1 includes the fix for the flaw.",
+        "Version 156.1 is the first one that had the flaw."
+      ],
+      "explicacion": "The line names the version that has the fix. The most common mistake is to link any version mentioned in an advisory with the flaw. It doesn’t say which version the problem started in either: you’d have to look for that elsewhere.\n\nSource: Mozilla, [MFSA 2026-117](https://www.mozilla.org/en-US/security/advisories/mfsa2026-117/), CC BY-SA 3.0 or later."
+    },
+    "c1-2": {
+      "enunciado": "In the same advisory, the header says “Impact: moderate.” There are two entries below and you’ve only read the header. What do you write about the impact of each flaw?",
+      "opciones": [
+        "That both are moderate, because the header sums them up.",
+        "That the average of the two is moderate, going by the header.",
+        "That you still need to check the Impact field of each entry."
+      ],
+      "explicacion": "The level at the top belongs to the advisory, and each entry has its own. Here one says *moderate* and the other *low*. The header doesn’t mention an average or warn you about differences. To avoid the mistake, finish the first pass with the titles and levels of all the entries.\n\nSource: Mozilla, [MFSA 2026-117](https://www.mozilla.org/en-US/security/advisories/mfsa2026-117/), CC BY-SA 3.0 or later."
+    },
+    "c1-3": {
+      "enunciado": "A record just says “fixed version: 157.1.” What would you add so that someone else can check it, and what is that for?",
+      "respuesta_modelo": "I add the product (Firefox for iOS), the quote “Fixed in Firefox for iOS 157.1,” its location (the header) and the link to advisory MFSA 2026-105. That way someone else can find the sentence and see whether I read it correctly.",
+      "explicacion": "The number alone doesn’t say which product it belongs to or where it came from. With the quote and the location, a reading mistake can be found. If you left out the product, remember that another program could have the same version number."
+    }
+  }
+}

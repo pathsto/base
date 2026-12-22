@@ -1,0 +1,29 @@
+{
+  "original": "5486381519c6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A token is on 2 on a number line. The sheet says: “While the token is on a number less than 10: move forward 3 places. End.” On which number does it stop?",
+      "opciones": [
+        "8",
+        "11",
+        "10"
+      ],
+      "explicacion": "11. It goes through 2, 5 and 8. On 8 the answer is still yes, so it moves to 11 and only there answers no. Choosing 8 assumes that the sheet avoids going past, but the question looks at where the token is, not where it will land. Choosing 10 mistakes the limit in the question for a stop: from 2, three at a time, it never lands on 10. Our own case."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. On a clear five-by-five track, the sheet “While you can go forward: forward. End.” was tested from A1, B2 and C3, always facing right. All three times it ended in column E. The report says: “Since it worked all three times, from any square and facing right it ends in column E.” Would you sign the conclusion? And the reason?",
+      "respuesta_modelo": "I would sign the conclusion with another reason. Three tests do not cover the 25 starts. This does: each forward move goes to the next column without changing the row, and on a clear track the answer is no only in column E. There are at most four forward moves.",
+      "explicacion": "I would sign the conclusion with another reason. Three tests do not cover the 25 starts. This does: each forward move goes to the next column without changing the row, and on a clear track the answer is no only in column E. There are at most four forward moves. A conclusion can be true and poorly defended. The reason also shows the limit: with a box in the way, the answer can be no before column E."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In a building, each room has a sign. A: “Go to B.” B: “Go to C.” C: “If the green door is open, go to D. Otherwise, go back to B.” D: “You have arrived.” A person starts in A and obeys the signs. The green door is closed and nobody is going to touch it. The floor plan shows an arrow from C to D, so the guard says that they will arrive at some point. Is the guard right? Which two notes from the walk would you use as proof? What would change if someone opened the door later?",
+      "respuesta_modelo": "The guard is wrong. The walk is A, B, C, B, C… I use the first two visits to B: from B, with the door closed, you always go to C and back to B. If someone opened the door, the next visit to C would lead to D and the walk would end.",
+      "explicacion": "The guard is wrong. The walk is A, B, C, B, C… I use the first two visits to B: from B, with the door closed, you always go to C and back to B. If someone opened the door, the next visit to C would lead to D and the walk would end. The arrow says what the floor plan allows, not which answer you get. Here repeating the room is enough, because no sign depends on which way the person faces. With the robot you also needed the point. And the proof holds as long as the door does not change: if it can change, its state is part of the situation. Our own case."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A cart cleans row 2. It starts on A2 facing right, has to go to the last square it can reach in a straight line and stay there facing down. Light blue sheet:\n\n```\n1  If you can go forward:\n2      Forward\n3  Turn right\n4  End\n```\n\nOchre sheet:\n\n```\n1  While you can go forward:\n2      Forward\n3      Turn right\n4  End\n```\n\nAn operator says both are fixed the same way: change the first word. Give a verdict for each sheet on the clear track, with its tests. Hand over the version you would sign, and test it with a box on D2 and with one on B2 too.",
+      "respuesta_modelo": "The operator is right only about the light blue one. Light blue: A2 right → B2 right → B2 down → End. It ends without doing the job; changing “If” to “While” fixes it. Ochre: it goes forward and turns in every round, B2 down → B3 left → A3 up → A2 right, and reads line 1 again just as at the start. It never ends; the turn has to come out of the round. I sign: “While you can go forward: forward”, and then, not indented, “Turn right. End.”",
+      "explicacion": "The operator is right only about the light blue one. Light blue: A2 right → B2 right → B2 down → End. It ends without doing the job; changing “If” to “While” fixes it. Ochre: it goes forward and turns in every round, B2 down → B3 left → A3 up → A2 right, and reads line 1 again just as at the start. It never ends; the turn has to come out of the round. I sign: “While you can go forward: forward”, and then, not indented, “Turn right. End.” With the signed version, on the clear track it ends on E2 facing down; with the box on D2, on C2 facing down; with the box on B2, it does not move forward and stays on A2 facing down. In the ochre sheet, changing “While” to “If” would make it end on B2: it would reach the end without doing the job. Two sheets can be corrected until they are the same even if they had different defects.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own boxes, questions, sheets and tests."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «Volvamos mañana. La empleada ya apagó las máquinas, de modo que la lavandería está por cerrar.» ¿Qué papel cumple «la lavandería está por cerrar»?",
+      "opciones": [
+        "Premisa que el mensaje da sin razones",
+        "Conclusión final a la que apunta todo",
+        "Paso entre una razón y otra conclusión"
+      ],
+      "correcta": 2,
+      "explicacion": "Sale de las máquinas apagadas y sostiene «conviene volver mañana», que es la final aunque esté primera. «De modo que» marca una conclusión, no dice cuál. Leelo con «por lo tanto» en cada paso: apagó las máquinas; por lo tanto, está por cerrar; por lo tanto, conviene volver mañana."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «Marta no contestó el mensaje, así que está enojada.» Escribí la ficha completa y una situación que deje la premisa explícita en pie y a la conclusión sin apoyo.",
+      "respuesta_modelo": "P1. Marta no contestó el mensaje. P2 [implícita]. Si no estuviera enojada, habría contestado. C. Marta está enojada. Situación: se quedó sin batería.",
+      "explicacion": "La situación hace falsa la implícita y no toca P1. No demuestra que Marta esté contenta: solo muestra que el silencio no alcanza para saberlo. Si escribiste como implícita «Marta suele enojarse», probala: aunque fuera falsa, el silencio de hoy podría seguir siendo de enojo."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «El plomero pasó dos presupuestos y el segundo era carísimo. Busquemos otro plomero.» ¿Qué premisa pide acordar un criterio antes de comprobarla?",
+      "opciones": [
+        "Que pasó dos presupuestos",
+        "Que el segundo era carísimo",
+        "Las dos en la misma medida"
+      ],
+      "correcta": 1,
+      "explicacion": "Los presupuestos se cuentan. «Carísimo» es una valoración y no trae medida: habría que acordar con qué se compara. Igual es una premisa, porque el mensaje la usa como razón. Que una razón sea una opinión no la saca de la ficha; te avisa qué falta precisar."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «La impresora nueva no es la culpable. Los atascos empezaron el lunes y la instalamos el miércoles. Además, ¿no se atasca también la vieja con ese papel?» Reconstruí el argumento con sus flechas. ¿Qué queda si alguien demuestra que la vieja no se atasca?",
+      "respuesta_modelo": "P1. Los atascos empezaron el lunes. P2. La impresora nueva se instaló el miércoles. P3. La impresora vieja también se atasca con ese papel. P4 [implícita]. Los atascos de las dos vienen de lo mismo, el papel. C. La impresora nueva no es la causa de los atascos. Flechas: P1 + P2 → C; P3 + P4 → C. Si P3 cae, queda en pie la primera flecha.",
+      "explicacion": "La pregunta final afirma que la vieja también se atasca, así que se reescribe. Las fechas se necesitan entre sí, y la impresora vieja es otra razón. En la primera flecha también se supone que algo no puede causar lo que empezó antes de que estuviera; es tan aceptado que se puede dejar sin escribir. Si uniste todo con «+», al caer P3 habrías descartado también las fechas."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «Las dos veces que usamos la sala chica sobraron sillas. Reservemos la chica para la reunión del jueves.» ¿Cuál es la premisa implícita más modesta que alcanza?",
+      "opciones": [
+        "El jueves irá una cantidad parecida de gente",
+        "Ninguna reunión del grupo llena la sala grande",
+        "En la sala chica sobraron sillas las dos veces"
+      ],
+      "correcta": 0,
+      "explicacion": "Conecta lo que ya pasó con el jueves, y nada más. La de la sala grande habla de todas las reuniones: es más difícil de sostener y no hace falta. La de las sillas está dicha en el mensaje. Si se anotó el triple de gente, cae la primera y las dos experiencias anteriores ya no sirven para el jueves."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «El pronóstico da sol, así que no llevemos la carpa.» Te enterás de que la carpa también se usa para dar sombra a los instrumentos. ¿Qué renglón de la ficha cambia, cuál queda igual y qué pasa con la conclusión?",
+      "respuesta_modelo": "Queda igual la premisa explícita: el pronóstico da sol. Cae la implícita: la carpa solo hace falta si llueve. La conclusión se queda sin apoyo.",
+      "explicacion": "Quedarse sin apoyo no es lo mismo que ser falsa: podría haber otra razón para no llevarla, como que hay sombra en el lugar. El error más común es discutir el pronóstico, que nadie puso en duda."
+    }
+  ]
+}

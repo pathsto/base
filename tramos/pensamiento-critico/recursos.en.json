@@ -1,5 +1,5 @@
 {
-  "original": "21a01efa05d5",
+  "original": "1bbc90351bab",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -12,6 +12,18 @@
     "argumento": {
       "titulo": "Management Communication for Undergraduates (MIT 15.279, 2012)",
       "por_que": "In session 6, «Persuasion», locate the premises and the conclusion with «Constructing a Logical Argument». PDFs marked [T] are third-party material and fall outside the course's general license. Link only."
+    },
+    "forallx-argumentos": {
+      "titulo": "forall x: Calgary, ch. 1, Arguments (fall 2025)",
+      "por_que": "Read how the premises are separated from the conclusion and try the examples that put the conclusion at the start and in the middle."
+    },
+    "metodos-logica": {
+      "titulo": "Fundamental Methods of Logic (2017)",
+      "por_que": "Use §1.3 to find premises the text doesn't state and to tell an argument from an explanation. In §1.5, follow with arrows what supports what."
+    },
+    "argumentacion-sep": {
+      "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
+      "por_que": "In section 1, compare two ways of defining an argument: as a structure of premises and conclusion, and as something people do when they speak. Link only."
     },
     "fuentes": {
       "titulo": "Writing Guide with Handbook (2021)",

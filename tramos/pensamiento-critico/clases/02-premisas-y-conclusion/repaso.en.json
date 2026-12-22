@@ -1,0 +1,28 @@
+{
+  "original": "a517658cebf5",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional case. Three sentences from a sign about the neighborhood pool. Which one can be checked without first agreeing on what a word means?",
+      "opciones": [
+        "The pool repair took far too long",
+        "The reopening was a relief for the neighborhood",
+        "The water was at 27 degrees on reopening"
+      ],
+      "explicacion": "You can compare the temperature with a thermometer or with that day's log. “Far too long” doesn't say how long, and “a relief” depends on what each person values. The most common mistake is to go by whether you agree. What to ask is what you'd look at and what you'd see if the sentence were false."
+    },
+    "rep-2": {
+      "enunciado": "A fictional case. “The pool was closed for eleven days, which is outrageous.” Separate what can be checked from the value judgment. What would you check the first part with, and what would have to be agreed on to discuss the second?",
+      "respuesta_modelo": "Checkable: the pool was closed for eleven days. I'd look at the record of openings and closures; if it gives a different number of days, it's false. Value judgment: eleven days is outrageous. You'd have to agree on what to compare it with, for example how long a similar repair took.",
+      "explicacion": "A single sentence can contain both. If you treat it as one block, the true fact lets the value judgment through without anyone checking it. Put them on two lines. Agreeing on a comparison gives the discussion some order, but whether eleven days is outrageous still depends on who is judging."
+    },
+    "rep-3": {
+      "enunciado": "A fictional case. The sign says “we changed the water on Monday,” and the pool's website says the same. You haven't seen anything else. What do you have?",
+      "opciones": [
+        "A fact that was checked in two places",
+        "Something checkable, not yet checked",
+        "An opinion that was published twice"
+      ],
+      "explicacion": "There is something to look at, such as Monday's cleaning log, so it's checkable. You haven't looked at it yet: the sign and the website both repeat the word of the same pool. The most common mistake is to count two notices as two checks. Calling it an opinion doesn't work either, because it doesn't depend on what someone values."
+    }
+  }
+}

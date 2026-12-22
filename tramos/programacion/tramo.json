@@ -60,7 +60,8 @@
     {
       "numero": 6,
       "titulo": "Elegir y repetir",
-      "practica": "Expresar la ruta en pseudocódigo o diagrama: secuencia, decisión y repetición. Retomar el grafo y marcar dónde termina cada camino."
+      "practica": "Expresar la ruta en pseudocódigo o diagrama: secuencia, decisión y repetición. Retomar el grafo y marcar dónde termina cada camino.",
+      "carpeta": "06-elegir-y-repetir"
     },
     {
       "numero": 7,

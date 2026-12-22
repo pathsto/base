@@ -1,0 +1,85 @@
+{
+  "original": "cb918710fb57",
+  "titulo": "Choosing and repeating",
+  "saber_antes": [
+    "From programming class 5, follow a strip with a token that has a point and record the square and the point after each instruction.",
+    "From programming class 3, draw a network with points and connections and follow a walk with your pencil."
+  ],
+  "entender": [
+    "Why the same sheet can give different paths depending on what the robot finds.",
+    "How asking once differs from asking before every round.",
+    "Why reaching the end, doing the job and never ending need different proofs."
+  ],
+  "construir": {
+    "que": "A sheet in pseudocode, with its diagram, that takes the cart to E1 from any square on a clear track if it starts facing up.",
+    "comprobar": "Follow it with the token from A5, A3 and E1 and compare each ending with the request. A sheet that repeats four forward moves works from A5 and is cut short from A3."
+  },
+  "objetivos": [
+    "Write a route in pseudocode with sequence, decision and repetition, and follow it on paper recording each answer.",
+    "Draw the diagram of a sheet and mark where each path ends.",
+    "Tell a trip that does the job apart from one that ends without doing it, is cut short or never ends, with the row that proves it.",
+    "Fix a sheet that fails and test the fix on the boards that challenge it."
+  ],
+  "bibliografia": {
+    "kidbots": {
+      "para_que": "After the final check, find the robot’s three instructions in Steps 2 to 5 and think about which question you would add if you put obstacles on the grid."
+    },
+    "estructurada": {
+      "para_que": "In Spanish; the English edition is “Structured programming”. After the final check, compare the names under “Control structures” with the three forms you used: sequence, decision and repetition."
+    },
+    "diagrama-flujo": {
+      "para_que": "In Spanish; the English edition is “Flowchart”. After the final check, look under “Common symbols” for the oval, the rectangle and the diamond, and review your diagrams."
+    },
+    "red-puentes": {
+      "para_que": "After the final check, compare Example 4.0.1 with your diagrams: what does each point stand for, and what does the direction of the arrows add?"
+    },
+    "bucle-infinito": {
+      "para_que": "In Spanish; the English edition is “Infinite loop”. After the class, read the introduction and look for a case in which it is useful for a repetition not to end."
+    },
+    "cs50x": {
+      "para_que": "In the Week 0 notes, read the phone book pseudocode and mark which lines ask a question and which ones send you back."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A hallway nobody measured (5 min)",
+      "texto": "Fictional case. A cart is in a straight hallway, facing the far end. You do not know how many free squares it has ahead: there may be many, one or none. It has to stop on the last square without trying to go past it. In your own words, write a single sheet of instructions for someone who cannot ask you anything. Write down what your sheet would do if the cart were already at the far end and what test would make you change it."
+    },
+    "repaso": {
+      "titulo": "Three reports to complete (5 min)"
+    },
+    "apertura": {
+      "titulo": "Which is the last instruction? (5 min)"
+    },
+    "lectura": {
+      "titulo": "One question, two ways out (6 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Which lines get read (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "Asking again (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Once or every time (4 min)"
+    },
+    "lectura-3": {
+      "titulo": "Where each path ends (6 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Endings to sign (4 min)"
+    },
+    "practica": {
+      "titulo": "Sheets that decide (180 min)"
+    },
+    "error": {
+      "titulo": "Notes from four trips (20 min)"
+    },
+    "final": {
+      "titulo": "Four new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "The sheet you defend (30 min)"
+    }
+  }
+}

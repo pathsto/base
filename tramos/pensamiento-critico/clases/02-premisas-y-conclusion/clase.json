@@ -1,0 +1,137 @@
+{
+  "id": "pensamiento-critico/02",
+  "titulo": "Premisas y conclusión",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, separar en un texto lo que se puede comprobar de lo que es una opinión."
+  ],
+  "entender": [
+    "Por qué la conclusión se reconoce por lo que el texto quiere hacerte aceptar, y no por el lugar ni por la palabra que la acompaña.",
+    "Qué da por supuesto un argumento y cómo descubrirlo imaginando que es falso."
+  ],
+  "construir": {
+    "que": "Una ficha con premisas, conclusión y flechas de un informe ficticio y de un caso nuevo.",
+    "comprobar": "Volvé al texto original y buscá la frase de la que sale cada renglón. Probá con el caso del vivero: una ficha que siga solo las palabras pone como conclusión final la frase que empieza con «por lo tanto», y ahí se equivoca."
+  },
+  "objetivos": [
+    "Reconstruir un argumento separando la conclusión, cada premisa explícita y al menos una implícita.",
+    "Comprobar si una premisa implícita forma parte del argumento, imaginando que es falsa.",
+    "Distinguir una conclusión intermedia de la final y mostrar con flechas qué sostiene a qué."
+  ],
+  "requiere": [
+    "pensamiento-critico/01"
+  ],
+  "minutos": 247,
+  "bibliografia": [
+    {
+      "ref": "postmortem",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El apéndice D, un informe ficticio, trae en «Root Causes» la explicación que se reconstruye en la práctica."
+    },
+    {
+      "ref": "forallx-argumentos",
+      "grupo": "base",
+      "para_que": "En inglés. El capítulo 1 define argumento, premisa y conclusión, y muestra que la conclusión puede ir en cualquier lugar."
+    },
+    {
+      "ref": "metodos-logica",
+      "grupo": "base",
+      "para_que": "En inglés. De §1.3 salen las premisas implícitas y la diferencia entre argumentar y explicar; de §1.5, las flechas."
+    },
+    {
+      "ref": "argumentacion-sep",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. La introducción y la sección 1 comparan maneras de entender qué es un argumento."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El portón trabado · 10 min",
+      "sin_ia": true,
+      "texto": "Caso ficticio. En el grupo del edificio alguien escribe: «Pidan que cambien el sensor del portón del garaje. Se trabó dos veces esta semana, y las dos veces había llovido.» Sin buscar nada, contestá: ¿de qué quiere convencer?, ¿qué razones da?, ¿qué tendría que ser cierto, aunque no lo diga, para que esas razones sirvan? Guardá tu respuesta: la vas a revisar al final."
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo comprobable y lo opinable · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿De qué te quieren convencer? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Encontrá la conclusión · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Lo que el argumento no dice · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Encontrá lo que falta decir · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué sostiene a qué · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Seguí las flechas · 8 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Reconstruí la explicación de una caída · 115 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Una reconstrucción muy prolija · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada nota, preguntá dos cosas: ¿el mensaje lo dice?, ¿da alguna razón para aceptarlo?",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu reconstrucción · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

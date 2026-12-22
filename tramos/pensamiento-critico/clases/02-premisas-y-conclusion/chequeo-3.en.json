@@ -1,0 +1,28 @@
+{
+  "original": "cc656d2e6250",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "From memory, write the fictional baker's card and arrows, with one implicit premise.",
+      "respuesta_modelo": "P1. Yesterday the bread ran out before eleven. P2. So did today's. IC. The batch is getting too small. P3 [implicit]. As many people will want bread tomorrow as in these two days. C. It makes sense to bake twice as much tomorrow. Arrows: P1 + P2 → IC; IC + P3 → C.",
+      "explicacion": "“So” may tempt you to write only two parts. “Our batch is getting too small” comes from the two days and is also the reason to bake more. Another implicit premise works too, in the first arrow: if the bread runs out at that hour, people who come later go without. And in the second, “twice as much is enough and not too much is left over.” If tomorrow is a holiday with no customers, P1 and P2 are still true and baking more loses its support."
+    },
+    "c3-2": {
+      "enunciado": "A fictional case. “Let's charge today's orders again. The scale shows two kilos with an empty tray, which means that it weighs too much.” What role does “the scale weighs too much” play?",
+      "opciones": [
+        "A starting premise of the message",
+        "An intermediate conclusion of it",
+        "The final conclusion of the message"
+      ],
+      "explicacion": "It has a reason (two kilos with an empty tray) and it is also the reason to charge again. The final conclusion is at the start and it's a request. If you chose the final one, you went by “which means that” and by position: after finding a conclusion, ask whether it serves as a reason for something else."
+    },
+    "c3-3": {
+      "enunciado": "A fictional case. “Let's change venues: the current one has no ramp, and besides, the roof leaks.” They fix the roof. What happens to the missing ramp as a reason?",
+      "opciones": [
+        "It still counts on its own",
+        "It stops counting without the other",
+        "It becomes the conclusion"
+      ],
+      "explicacion": "The two premises push separately, so each gets its own arrow. Fixing the roof removes one and leaves the other as it was. It would be different if they needed each other, like “the bar closes on Mondays” and “today is Monday”: without one, the other says nothing about today."
+    }
+  }
+}
