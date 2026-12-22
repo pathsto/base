@@ -18,16 +18,23 @@ Si sumaste cinco, el comienzo te quedó a las 07:30. A esa hora, según la pági
 
 | Noticia, en UTC | Mi tabla | ¿Mismo hecho? | Resultado |
 |---|---|---|---|
-| Cerca de las 06:30, empiezan los avisos de problemas | 06:27, empieza el incidente (informe) | No exactamente. Uno cuenta avisos de usuarios y el otro, la falla. | Son hechos distintos, y encajan: los avisos vienen después. |
-| 08:06, resuelto | 07:42, se deshace el último cambio (informe) | No. | Son hechos distintos. |
+| Cerca de las 06:30, empiezan los avisos de problemas | 06:27, empieza el incidente (informe) | No exactamente. Uno cuenta avisos de usuarios y el otro, la falla. | Son hechos distintos, y encajan: es esperable que los avisos lleguen después de la falla. «Cerca de» no alcanza para mostrar el orden. |
+| 08:06, resuelto | 07:42, se deshace el último cambio (informe) | No, si «resuelto» cuenta el aviso. | Son hechos distintos. |
 | 08:06, resuelto | 08:00, se cierra el incidente (informe de hoy) | No se sabe. «Resuelto» puede querer decir «cerrado» o «avisamos que está resuelto». | No alcanza para comparar. |
-| 08:06, resuelto | 08:06, se publica «resolved» (página de estado) | Sí: la noticia cuenta ese aviso. | Coinciden. |
+| 08:06, resuelto | 08:06, se publica «resolved» (página de estado) | Sí, si la frase cuenta ese aviso, que es el que enlaza. | Coinciden. |
 
-En la primera fila también vale «coinciden», si aclaraste que tomás los avisos como señal del comienzo y que «cerca de» deja lugar para tres minutos. En la tercera también vale «son hechos distintos», si leíste la frase como la hora del aviso. Lo que no vale es «la noticia se equivocó por tres minutos» o «por seis».
+Las cuatro filas admiten otro resultado, si diste la razón:
 
-1. **De dónde sale.** La noticia enlaza la página de estado. La coincidencia muestra que copió bien la hora. No es una segunda medición del final.
+- **La primera.** También vale «coinciden», si tomás los avisos como señal del comienzo: «cerca de» deja lugar para tres minutos.
+- **La segunda.** También vale «difieren» o «no alcanza para comparar», si leíste «resuelto» como el momento en que todo volvió a andar. La noticia no aclara a qué llama así.
+- **La tercera.** También vale «son hechos distintos», si leíste la frase como la hora del aviso. En la clase 6 comparaste el cierre con el aviso y eran dos hechos. Acá comparás el cierre con una frase que se puede leer de dos maneras.
+- **La cuarta.** También vale «no alcanza para comparar» o «son hechos distintos», si leíste que el problema se resolvió a las 4:06. El aviso dice cuándo se publicó, no cuándo se resolvió.
+
+Lo que no vale es «la noticia se equivocó por tres minutos» o «por seis».
+
+1. **De dónde sale.** La noticia enlaza la página de estado. Que las horas sean iguales encaja con que la haya tomado de ahí. No es una segunda medición del final. Además, la frase puede leerse como la hora en que se resolvió, y el aviso no da esa hora.
 2. **Las duraciones.** De 2:30 a 4:06 hay unos 96 minutos. De 06:27 a 07:42 hay 75. La primera cuenta va hasta un aviso; la segunda, hasta que se deshizo el último cambio. Ninguna de las dos es «la» duración del corte para cada persona.
-3. **No pudo usarlo**, si esos datos están bien. La actualización dice 08:36 UTC y el informe salió unas cuatro horas después.
+3. **No pudo usarlo para esta frase**, si esos datos están bien. El informe salió a las 12:38 UTC. La actualización dice 08:36, y una copia de las 09:07 ya trae las 4:06AM.
 
 ## 3. La noticia, antes y después
 
@@ -55,12 +62,16 @@ Con esto no se puede elegir. Ayudaría una copia de la página de estado de ese 
 | Copia del 21 de junio de 2022, 12:40 UTC | 09:00, incidente cerrado |
 | Copia del 21 de junio de 2022, 17:31 UTC, y página de hoy | 08:00, incidente cerrado |
 
-Cambió **entre las 12:40 y las 17:31 UTC**. El minuto no se sabe.
+Cambió **entre las 12:40 y las 17:31 UTC**.
 
-Dos explicaciones posibles. Las dos son de esta clase; el informe no dice nada:
+Si abriste otras copias, podés dar un rango menor: la [de las 16:06](https://web.archive.org/web/20220621160621/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) todavía dice 09:00 y la [de las 16:43](https://web.archive.org/web/20220621164322/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) ya dice 08:00. Los datos de la página en esa última copia ponen una modificación a las 16:23. Es una pista: no dicen qué se modificó.
+
+Dos explicaciones posibles. Las dos son de esta clase: en las copias y en la página de hoy no vimos que se explique el cambio.
 
 - **Un huso horario.** Alguien pudo anotar el cierre en la hora de un lugar con UTC+1, donde las 08:00 UTC son las 09:00. A favor: la diferencia es de una hora justa. En contra: los otros siete renglones no se movieron, así que tendría que haber pasado solo en ese.
-- **Un número mal escrito**, al principio o al cambiarlo. La apoyaría un registro interno con otra hora.
+- **Un número mal escrito**, al principio o al cambiarlo. La apoyaría un borrador o una nota de los autores con una hora distinta de la que se publicó, las dos en UTC. La debilitaría una nota que diga «09:00, hora local» en un lugar con UTC+1: eso apoyaría el huso.
+
+El registro del cierre diría qué hora es la correcta, pero solo no separa estas dos explicaciones.
 
 También puede ser que hayan cambiado qué llamaban «cerrar».
 
@@ -73,18 +84,18 @@ Si pusiste «la versión de hoy es la correcta porque la corrigieron», revisá 
 **Una coincidencia**
 
 1. *The Verge*, versión actualizada a las 08:36 UTC del 21 de junio de 2022: la empresa informó que resolvió el problema a las 4:06AM ET. Página de estado de Cloudflare: aviso *Resolved* publicado a las 08:06 UTC.
-2. Coinciden: las 4:06AM ET de junio son las 08:06 UTC.
-3. Explicaciones: la noticia tomó la hora de esa página, o vio el aviso al publicarse.
-4. La primera la apoya que la noticia enlace la página. Para la segunda haría falta una nota de quien escribió.
+2. Coinciden la hora de la noticia y la del aviso: las 4:06AM ET de junio son las 08:06 UTC. El aviso no dice a qué hora se resolvió.
+3. Explicaciones: la noticia tomó la hora de la página de estado, o del tuit de la empresa que se ve en la copia del 22 de junio.
+4. La primera la apoya que esa frase enlace la página. La segunda la apoyaría que el tuit tenga la misma hora, y la debilitaría que tenga otra.
 5. No se sabe por esta vía cuándo volvió el servicio para cada persona. Lo diría una medición del tráfico hecha por otros.
 
 **Una diferencia**
 
 1. Informe de Cloudflare, copia de las 12:40 UTC del 21 de junio de 2022: incidente cerrado a las 09:00. El mismo informe, copia de las 17:31 UTC y página de hoy: cerrado a las 08:00.
-2. Difieren en una hora sobre el mismo hecho.
+2. Difieren en una hora en el mismo renglón, «incidente cerrado». Tomo que las dos versiones llaman «cerrar» a lo mismo.
 3. Explicaciones: una hora anotada en otro huso, o un número mal escrito.
-4. La primera la debilita que no se haya movido ninguna otra hora. La segunda la apoyaría un registro interno distinto de alguna de las versiones.
-5. No se sabe cuál es la hora correcta ni por qué cambió. Lo resolvería el registro del cierre o un aviso de los autores.
+4. La primera la debilita que no se haya movido ninguna otra hora; la apoyaría una nota con «09:00, hora local» en UTC+1. La segunda la apoyaría un borrador en UTC con una hora distinta de la publicada.
+5. No se sabe cuál es la hora correcta ni por qué cambió. La hora la diría el registro del cierre. El motivo, los autores.
 
 ## 6. Villa Quebracho (caso ficticio)
 

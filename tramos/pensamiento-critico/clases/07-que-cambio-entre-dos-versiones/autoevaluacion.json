@@ -26,12 +26,12 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Informe ficticio de una panadería: «A las 6:00 el horno empezó a perder calor. A las 6:20 el panadero notó el pan crudo y nos avisó». Una nota dice: «La panadería detectó la falla a las 6:00». ¿Qué anotás?",
+      "enunciado": "Informe ficticio de una autopista: «A las 6:00 la cabina 3 empezó a cobrar de más. A las 6:20 un conductor lo notó y nos avisó». Una nota dice: «La autopista detectó la falla a las 6:00». ¿Qué anotás?",
       "tipo": "opcion",
       "opciones": [
         "La nota llama detección a la hora en que empezó la falla",
         "La nota y el informe coinciden, porque los dos dan las 6:00",
-        "El reloj del panadero atrasa veinte minutos respecto del horno"
+        "El reloj del conductor atrasa veinte minutos respecto del de la cabina"
       ],
       "correcta": 0,
       "explicacion": "El informe pone el comienzo a las 6:00 y el primer aviso a las 6:20. La nota tomó un número que está en el informe y lo pegó a otro hecho. Es el caso en que dos horas iguales no son una coincidencia. Nada en el texto habla de un reloj corrido. Tampoco se sabe si la nota tuvo otra versión del informe: convendría averiguarlo antes de pedir que la cambien."

@@ -15,7 +15,7 @@ Tené a mano tu tabla de la clase 6. Si no la guardaste, volvé a copiar del [in
 
 ## 1. Leer la noticia (20 min)
 
-Abrí [A Cloudflare outage broke large swathes of the internet](https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton), de Jon Porter, en *The Verge*. Si no podés leerla sin cuenta, usá esta [copia del 22 de junio](https://web.archive.org/web/20220622025606/https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton).
+Abrí [A Cloudflare outage broke large swathes of the internet](https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton), de Jon Porter, en *The Verge*. Si no podés leerla sin cuenta, usá esta [copia del 22 de junio](https://web.archive.org/web/20220622025606/https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton). (Si el archivo no abre, usá el resumen del final de la práctica.)
 
 Copiá las dos horas que da sobre el corte y la hora del aviso de actualización. Pasalas a UTC. Es junio: decidí si restás cuatro o cinco horas para ir de UTC a ET, y escribí por qué.
 
@@ -28,11 +28,11 @@ Después anotá tu predicción: **¿cuáles de esas horas van a coincidir con tu
 | Qué dice la noticia | En UTC | Fila de mi tabla más parecida | ¿Mismo hecho? | Resultado |
 |---|---|---|---|---|
 
-Hacé una fila para el comienzo. Para el final, hacé tres: comparalo con las 07:42 y las 08:00 del informe, y con las 08:06 de la página de estado. Usá los cuatro resultados: coinciden, difieren, son hechos distintos o no alcanza para comparar.
+Hacé una fila para el comienzo. Para el final, hacé tres: comparalo con las 07:42 y las 08:00 del informe, y con las 08:06 de la página de estado. Usá los cuatro resultados: coinciden, difieren, son hechos distintos o no alcanza para comparar. Si el resultado de una fila depende de cómo leés la frase, anotá qué supusiste.
 
 Después contestá:
 
-1. ¿De dónde dice la noticia que sacó la hora del final? ¿Qué vale entonces esa coincidencia?
+1. ¿De dónde dice la noticia que sacó la hora del final? ¿Qué vale entonces que esa hora sea igual a la de un aviso?
 2. Si alguien resta las dos horas de la noticia, ¿cuánto le da? ¿Y del comienzo a las 07:42 del informe? ¿Por qué no miden lo mismo?
 3. El informe se publicó a las 12:38 UTC, según los datos de la página. ¿Pudo usarlo quien escribió la noticia?
 
@@ -40,7 +40,7 @@ Después contestá:
 
 ## 3. La noticia, antes (20 min)
 
-La noticia avisa que se actualizó. Abrí la [copia de las 07:50 UTC](https://web.archive.org/web/20220621075059/https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton) y leé el primer párrafo al lado del actual.
+La noticia avisa que se actualizó. Abrí la [copia de las 07:50 UTC](https://web.archive.org/web/20220621075059/https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton) y leé el primer párrafo al lado del actual. (Si el archivo no abre, usá el resumen del final de la práctica.)
 
 1. Anotá qué cambió en cada frase con horas.
 2. La versión anterior da una hora que ya no está. Pasala a UTC y buscá en tu tabla el aviso que cita. ¿Coinciden? Escribí **dos explicaciones posibles**.
@@ -52,7 +52,7 @@ La noticia avisa que se actualizó. Abrí la [copia de las 07:50 UTC](https://we
 
 Vas a buscar el renglón de la apertura. Antes de abrir nada, predecí: **¿en cuál de las ocho horas esperás el cambio?**
 
-Abrí la [copia de las 12:40 UTC](https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) y compará su cronología con la de hoy, renglón por renglón.
+Abrí la [copia de las 12:40 UTC](https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) y compará su cronología con la de hoy, renglón por renglón. (Si el archivo no abre, usá el resumen del final de la práctica.)
 
 1. Escribí las dos versiones del renglón, cada una con su fecha.
 2. Mirá la [copia de las 17:31 UTC](https://web.archive.org/web/20220621173116/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Con las dos copias, ¿entre qué momentos cambió?
@@ -88,6 +88,7 @@ En el sitio, pegá o resumí tus tablas, las dos fichas y el caso nuevo. Antes d
 
 A veces Internet Archive no responde. Podés seguir con este resumen y anotar que no viste la copia:
 
+- **Noticia, copia del 22 de junio.** Dice que los avisos de problemas empezaron cerca de las 2:30AM ET. Dice que la empresa informó que resolvió el problema a las 4:06AM ET, y enlaza la página de estado. Al final avisa que se actualizó a las 4:36AM ET, con la confirmación de que se resolvió.
 - **Noticia, copia de las 07:50 UTC.** Habla en presente. Dice que los problemas parecen haber empezado cerca de las 2:30AM ET. Dice que, a las 3:20AM ET, la empresa informa que «a fix is being implemented». No da hora de final.
 - **Informe, copia de las 12:40 UTC.** Las ocho horas son 03:56, 06:17, 06:27, 06:32, 06:51, 06:58, 07:42 y 09:00. Cada una cuenta el mismo hecho que en la versión de hoy.
 - **Informe, copia de las 17:31 UTC.** La cronología es igual a la de hoy.

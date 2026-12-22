@@ -1,11 +1,11 @@
 ---
-original: 18c951af0a63
+original: eab064a0f87b
 ---
 # One line that's different (3 min)
 
 In class 6 you built a table with the times in Cloudflare's report on the outage of June 21, 2022. You copied them from the page as it reads today.
 
-The Internet Archive kept a copy of that same page from the day it was published. When we compared the text of the report with today's, we found only one line that's different. It's in the timeline. On today's page we saw no notice saying it had changed.
+The Internet Archive kept a copy of that same page from the day it was published. When we compared the text of the report with today's, we found only one line that's different. It's in the timeline. On today's page we saw no notice saying it had changed. That doesn't prove it wasn't announced somewhere else.
 
 Imagine someone quoted that line that midday. If you compare it with today's page, it looks as if they copied it wrong.
 

@@ -1,5 +1,5 @@
 ---
-original: 87efebcb0cb9
+original: 6f30fc89c62b
 ---
 # A worked answer to compare with
 
@@ -21,16 +21,23 @@ If you added five, your start came out at 07:30. By then, according to the statu
 
 | News story, in UTC | My table | Same event? | Result |
 |---|---|---|---|
-| Around 06:30, reports of problems start | 06:27, the incident starts (report) | Not exactly. One tells of users' reports and the other, of the failure. | They're different events, and they fit: the reports come afterwards. |
-| 08:06, resolved | 07:42, the last change is undone (report) | No. | They're different events. |
+| Around 06:30, reports of problems start | 06:27, the incident starts (report) | Not exactly. One tells of users' reports and the other, of the failure. | They're different events, and they fit: reports would be expected to come after the failure. “Around” isn't enough to show the order. |
+| 08:06, resolved | 07:42, the last change is undone (report) | No, if “resolved” is telling about the notice. | They're different events. |
 | 08:06, resolved | 08:00, the incident is closed (today's report) | Not known. “Resolved” may mean “closed” or “we're announcing that it's resolved.” | Not enough to compare. |
-| 08:06, resolved | 08:06, “resolved” is published (status page) | Yes: the news story is telling about that notice. | They match. |
+| 08:06, resolved | 08:06, “resolved” is published (status page) | Yes, if the sentence is telling about that notice, which is the one it links to. | They match. |
 
-In the first row, “they match” is also valid if you explained that you take the reports as a sign of the start and that “around” leaves room for three minutes. In the third, “they're different events” is also valid if you read the sentence as the time of the notice. What isn't valid is “the news story was wrong by three minutes” or “by six.”
+All four rows allow another result, if you gave the reason:
 
-1. **Where it comes from.** The news story links to the status page. The match shows that it copied the time correctly. It isn't a second measurement of the end.
+- **The first.** “They match” is also valid if you take the reports as a sign of the start: “around” leaves room for three minutes.
+- **The second.** “They differ” or “not enough to compare” is also valid if you read “resolved” as the moment everything was working again. The news story doesn't say what it means by it.
+- **The third.** “They're different events” is also valid if you read the sentence as the time of the notice. In class 6 you compared the closing with the notice, and they were two events. Here you're comparing the closing with a sentence that can be read in two ways.
+- **The fourth.** “Not enough to compare” or “they're different events” is also valid if you read that the problem was resolved at 4:06. The notice says when it was published, not when the problem was resolved.
+
+What isn't valid is “the news story was wrong by three minutes” or “by six.”
+
+1. **Where it comes from.** The news story links to the status page. The times being equal fits with it having taken the time from there. It isn't a second measurement of the end. Besides, the sentence can be read as the time the problem was resolved, and the notice doesn't give that time.
 2. **The durations.** From 2:30 to 4:06 there are about 96 minutes. From 06:27 to 07:42 there are 75. The first count runs up to a notice; the second, up to the undoing of the last change. Neither is “the” duration of the outage for each person.
-3. **It couldn't have been used**, if those data are right. The update says 08:36 UTC and the report came out about four hours later.
+3. **It couldn't have been used for this sentence**, if those data are right. The report came out at 12:38 UTC. The update says 08:36, and a copy from 09:07 already has 4:06AM.
 
 ## 3. The news story, before and after
 
@@ -58,12 +65,16 @@ There's no way to choose with this. A copy of the status page from that minute, 
 | Copy from June 21, 2022, 12:40 UTC | 09:00, incident closed |
 | Copy from June 21, 2022, 17:31 UTC, and today's page | 08:00, incident closed |
 
-It changed **between 12:40 and 17:31 UTC**. The minute isn't known.
+It changed **between 12:40 and 17:31 UTC**.
 
-Two possible explanations. Both are this class's own; the report says nothing:
+If you opened other copies, you can give a narrower range: the [16:06 one](https://web.archive.org/web/20220621160621/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) still says 09:00 and the [16:43 one](https://web.archive.org/web/20220621164322/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) already says 08:00. The page's data in that last copy record a modification at 16:23. It's a clue: they don't say what was modified.
+
+Two possible explanations. Both are this class's own: in the copies and on today's page we didn't see the change explained.
 
 - **A time zone.** Someone may have noted the closing in the time of a place at UTC+1, where 08:00 UTC is 09:00. In favor: the difference is exactly one hour. Against: the other seven lines didn't move, so it would have had to happen only in that one.
-- **A mistyped number**, at first or when it was changed. An internal log with another time would support it.
+- **A mistyped number**, at first or when it was changed. A draft or note from the authors with a different time from the published one, both in UTC, would support it. A note saying “09:00, local time” in a place at UTC+1 would weaken it: that would support the time zone.
+
+The record of the closing would say which time is correct, but on its own it doesn't separate these two explanations.
 
 They may also have changed what they meant by “closing.”
 
@@ -76,18 +87,18 @@ If you wrote “today's version is the correct one because they corrected it,”
 **A match**
 
 1. *The Verge*, version updated at 08:36 UTC on June 21, 2022: the company reported that it resolved the problem at 4:06AM ET. Cloudflare's status page: *Resolved* notice published at 08:06 UTC.
-2. They match: 4:06AM ET in June is 08:06 UTC.
-3. Explanations: the news story took the time from that page, or the writer saw the notice as it was published.
-4. The first is supported by the news story linking to the page. The second would need a note from the writer.
+2. The time in the news story and the time of the notice match: 4:06AM ET in June is 08:06 UTC. The notice doesn't say at what time the problem was resolved.
+3. Explanations: the news story took the time from the status page, or from the company's tweet shown in the June 22 copy.
+4. The first is supported by that sentence linking to the page. The second would be supported by the tweet having the same time, and weakened by it having another.
 5. This doesn't tell us when service came back for each person. A traffic measurement made by others would.
 
 **A difference**
 
 1. Cloudflare's report, copy from 12:40 UTC on June 21, 2022: incident closed at 09:00. The same report, copy from 17:31 UTC and today's page: closed at 08:00.
-2. They differ by one hour about the same event.
+2. They differ by one hour in the same line, “incident closed.” I'm assuming both versions mean the same thing by “closed.”
 3. Explanations: a time noted in another time zone, or a mistyped number.
-4. The first is weakened by no other time having moved. The second would be supported by an internal log that differs from one of the versions.
-5. Which time is correct isn't known, nor why it changed. The record of the closing or a note from the authors would settle it.
+4. The first is weakened by no other time having moved; a note with “09:00, local time” at UTC+1 would support it. The second would be supported by a draft in UTC with a different time from the published one.
+5. Which time is correct isn't known, nor why it changed. The record of the closing would give the time. The authors would give the reason.
 
 ## 6. Villa Quebracho (fictional case)
 

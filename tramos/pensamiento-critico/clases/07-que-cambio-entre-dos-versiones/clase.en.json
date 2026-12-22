@@ -1,5 +1,5 @@
 {
-  "original": "94fed481e824",
+  "original": "8355840ba2fa",
   "titulo": "What changed between two versions",
   "saber_antes": [
     "From class 5, telling apart the start of a failure, its detection and the discovery of its cause.",
@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "Two cards about a real outage: one match and one difference between versions, with the date of each version and what remains unknown.",
-    "comprobar": "Go back to each version and find the sentence you noted. Try it with the news story's 4:06AM ET: converted to UTC, it must match a notice on the status page, and not the end of the report's timeline."
+    "comprobar": "Go back to each version and find the sentence you noted. Try it with the news story's 4:06AM ET: converted to UTC, it must give the time a notice was published on the status page, and not a time in the report's timeline."
   },
   "objetivos": [
     "Compare a time in a news story with a timeline after checking that they're about the same event and use the same reference.",
@@ -20,7 +20,7 @@
   ],
   "bibliografia": {
     "noticia-corte": {
-      "para_que": "In English, link only. It's the news story used in the practice. It has two paragraphs and an update notice at the end."
+      "para_que": "In English, link only. It's the news story used in the practice. It has three paragraphs and an update notice at the end."
     },
     "incidente": {
       "para_que": "In English, link only. The timeline in “Incident timeline and impact,” as it reads today."

@@ -29,7 +29,7 @@
         "El dato de la página está comprobado"
       ],
       "correcta": 0,
-      "explicacion": "Viste dos momentos. En el medio pudo cambiar y volver a como estaba. El error más probable es llenar ese hueco con «no cambió». Y que un dato siga escrito no lo comprueba: solo muestra que nadie lo había cambiado cuando miraste."
+      "explicacion": "Viste dos momentos. En el medio pudo cambiar y volver a como estaba. El error más probable es llenar ese hueco con «no cambió». Y que un dato siga escrito no lo comprueba: solo muestra que estaba ahí las dos veces que miraste."
     }
   ]
 }

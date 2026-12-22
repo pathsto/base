@@ -14,7 +14,7 @@ El archivo de internet (*Wayback Machine*, de Internet Archive) guarda copias de
 
 **Una copia muestra** qué decía la página en ese momento. Con dos copias que dicen cosas distintas, sabés que cambió **entre una y otra**.
 
-**No muestra** el minuto del cambio, quién lo hizo ni por qué. Tampoco cuál de las dos versiones es la correcta. La última suele ser la que el autor prefiere, y puede tener un error nuevo.
+**Comparar los textos no muestra** el minuto del cambio, quién lo hizo ni por qué. Tampoco cuál de las dos versiones es la correcta. La última suele ser la que el autor prefiere, y puede tener un error nuevo.
 
 Si no hay ninguna copia, tampoco podés decir que la página nunca cambió.
 

@@ -1,19 +1,19 @@
 {
-  "original": "b570e25728a1",
+  "original": "27310fc167ec",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A newspaper publishes at 12:40: “The bridge has reopened.” What do you note about the reopening time?",
       "opciones": [
         "The bridge reopened at 12:40",
-        "The bridge reopened at 12:40 or earlier",
-        "The bridge reopened shortly before 12:40"
+        "The bridge reopened shortly before 12:40",
+        "The bridge reopened at 12:40 or earlier"
       ],
       "explicacion": "At 12:40 the newspaper was already saying it was open. That's the time of the story. The most likely mistake is to use it as the time of the event. “Shortly before” adds something too: it may have opened in the morning and the newspaper found out late. A camera or the traffic report would give the time."
     },
     "rep-2": {
-      "enunciado": "Fictional case. A door's log shows no openings between 2 and 5. A guard says they entered the building at 3. Is someone lying? Justify your answer and say what you'd find out.",
-      "respuesta_modelo": "It can't be concluded. They may have come in through another door, the log may have failed, or the guard may be mixing up the time. I'd find out what that log records and what other entrances there are.",
-      "explicacion": "The most likely mistake is to choose one version and erase the other. Both can be true if there's another entrance. “This log doesn't show it” and “they didn't come in” are different things."
+      "enunciado": "Fictional case. A neighbor noted: “6:40, the garbage truck went by.” The truck's log says: “6:40, left the depot.” It's a 15-minute drive from the depot to that home. What do you do with the two notes, and what would you find out?",
+      "respuesta_modelo": "I keep both, each with its source. If they're about the same truck and the clocks are right, they can't both be true, and I don't know yet which one is wrong. I'd find out whether it was that truck and compare the clocks.",
+      "explicacion": "The most likely mistake is to keep the log because it looks more official. Another truck may also have gone by, and then both notes would be true."
     },
     "rep-3": {
       "enunciado": "Fictional case. “The figure was in Thursday's newspaper, so it's a figure from Thursday.” Which unstated premise does that argument need?",

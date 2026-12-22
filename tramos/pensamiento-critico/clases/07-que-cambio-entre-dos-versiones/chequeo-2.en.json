@@ -1,5 +1,5 @@
 {
-  "original": "fc1b8fdff072",
+  "original": "d85c4e824fe2",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. A newspaper says a concert started at 21:00, according to the theater. Today, the theater's page says it started at 21:30. With that alone, what can you conclude?",
@@ -8,7 +8,7 @@
         "The theater changed the time after the story came out",
         "It isn't known yet where the difference comes from"
       ],
-      "explicacion": "What's missing is what the theater said when the story was written. If it said 21:00, the newspaper copied it correctly. If it always said 21:30, the story failed or someone gave them another time. The most tempting answer is to side with the theater because it's the source. That's a good reason to look there first, but today's page doesn't show that day's page. A change is possible, and it would also have to be shown, for example with a saved copy."
+      "explicacion": "What's missing is what the theater said when the story was written. If it said 21:00, the newspaper copied it correctly. If it always said 21:30, the story got it wrong or someone gave them another time. The most tempting answer is to side with the theater because it's the source. That's a good reason to look there first, but today's page doesn't show that day's page. A change is possible, and it would also have to be shown, for example with a saved copy."
     },
     "c2-2": {
       "enunciado": "Go back to the fair. 14:20 copy: “opens at 9.” 15:00 newspaper: “opens at 9, according to the town hall.” 17:00 copy: “opens at 10.” Between which times did the page change, what does the first copy show about the newspaper, and what don't the copies show?",
@@ -22,7 +22,7 @@
         "The page didn't change between yesterday and today",
         "The fact on the page has been checked"
       ],
-      "explicacion": "You saw two moments. In between it may have changed and gone back. The most likely mistake is to fill that gap with “it didn't change.” And a fact still being there doesn't check it: it only shows that it was still unchanged when you looked."
+      "explicacion": "You saw two moments. In between it may have changed and gone back. The most likely mistake is to fill that gap with “it didn't change.” And a fact still being there doesn't check it: it only shows that it was there both times you looked."
     }
   }
 }

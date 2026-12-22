@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "Dos fichas sobre un corte real: una coincidencia y una diferencia entre versiones, con la fecha de cada una y lo que queda sin saber.",
-    "comprobar": "Volvé a cada versión y buscá la frase que anotaste. Probá con las 4:06AM ET de la noticia: pasadas a UTC tienen que coincidir con un aviso de la página de estado, y no con el final de la cronología del informe."
+    "comprobar": "Volvé a cada versión y buscá la frase que anotaste. Probá con las 4:06AM ET de la noticia: pasadas a UTC tienen que dar la hora en que se publicó un aviso de la página de estado, y no una hora de la cronología del informe."
   },
   "objetivos": [
     "Comparar una hora de una noticia con una cronología después de comprobar que hablen del mismo hecho y usen la misma referencia.",
@@ -26,7 +26,7 @@
     {
       "ref": "noticia-corte",
       "grupo": "base",
-      "para_que": "En inglés, solo enlace. Es la noticia de la práctica. Tiene dos párrafos y un aviso de actualización al final."
+      "para_que": "En inglés, solo enlace. Es la noticia de la práctica. Tiene tres párrafos y un aviso de actualización al final."
     },
     {
       "ref": "incidente",

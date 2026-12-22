@@ -1,5 +1,5 @@
 {
-  "original": "ac96177ce528",
+  "original": "6bf7dc6578ec",
   "preguntas": {
     "final-1": {
       "enunciado": "Three pairs of fictional texts, all with clocks that are right and in the same city. Which one has a difference about the same event?",
@@ -20,11 +20,11 @@
       "explicacion": "The copies give the two limits. The newspaper adds a clue: if it read 150 on the page, the change was already there by 13:00. It's a clue and not a copy, because you depend on it having quoted correctly. The most likely mistake is to take the time of the copy as the time of the change. The 16:00 copy only shows that by then it already said 150."
     },
     "final-3": {
-      "enunciado": "Fictional report from a bakery: “At 6:00 the oven started losing heat. At 6:20 the baker noticed the bread was raw and told us.” A story says: “The bakery detected the failure at 6:00.” What do you note?",
+      "enunciado": "Fictional report from a toll road: “At 6:00 booth 3 started overcharging. At 6:20 a driver noticed and told us.” A story says: “The toll road detected the failure at 6:00.” What do you note?",
       "opciones": [
         "The story calls the time the failure started the detection",
         "The story and the report match, because both give 6:00",
-        "The baker's clock is twenty minutes behind the oven's"
+        "The driver's clock is twenty minutes behind the booth's"
       ],
       "explicacion": "The report puts the start at 6:00 and the first warning at 6:20. The story took a number that's in the report and attached it to another event. It's a case where two equal times aren't a match. Nothing in the text suggests a clock that's off. It isn't known either whether the story had another version of the report: it would be worth finding out before asking for a change."
     },

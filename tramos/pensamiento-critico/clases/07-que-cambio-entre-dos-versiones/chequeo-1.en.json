@@ -2,11 +2,11 @@
   "original": "5ead09e48396",
   "preguntas": {
     "c1-1": {
-      "enunciado": "Fictional case, same city. A story says the match ended “around 22:00.” The referee's sheet says 21:57. What do you note?",
+      "enunciado": "Fictional case, same city. A story says the game ended “around 22:00.” The referee's sheet says 21:57. What do you note?",
       "opciones": [
         "They differ by three minutes, and the story is wrong",
         "They match, given the detail in the story",
-        "They match, and the match ended at exactly 22:00"
+        "They match, and the game ended at exactly 22:00"
       ],
       "explicacion": "It's the same event, and “around” leaves room for three minutes. The most likely mistake is to count those minutes as a fault in the story, which never promised the exact time. Nor can you use the story to shift the sheet: the more precise fact is still 21:57."
     },

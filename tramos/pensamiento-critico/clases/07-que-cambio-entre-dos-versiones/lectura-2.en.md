@@ -1,5 +1,5 @@
 ---
-original: 32fab84ecd9f
+original: 389a9c48c189
 ---
 # Pages change too (8 min)
 
@@ -17,7 +17,7 @@ The Internet Archive's *Wayback Machine* saves copies of many pages. The date is
 
 **A copy shows** what the page said at that moment. With two copies that say different things, you know it changed **between one and the other**.
 
-**It doesn't show** the minute of the change, who made it or why. Nor which of the two versions is correct. The latest is usually the one the author prefers, and it may contain a new mistake.
+**Comparing the texts doesn't show** the minute of the change, who made it or why. Nor which of the two versions is correct. The latest is usually the one the author prefers, and it may contain a new mistake.
 
 If there are no copies, you can't say the page never changed either.
 

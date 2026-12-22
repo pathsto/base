@@ -6,18 +6,18 @@
       "tipo": "opcion",
       "opciones": [
         "El puente se reabrió a las 12:40",
-        "El puente se reabrió a las 12:40 o antes",
-        "El puente se reabrió poco antes de las 12:40"
+        "El puente se reabrió poco antes de las 12:40",
+        "El puente se reabrió a las 12:40 o antes"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "A las 12:40 el diario ya decía que estaba abierto. Esa es la hora de la nota. El error más probable es usarla como hora del hecho. «Poco antes» también agrega algo: pudo abrir a la mañana y el diario enterarse tarde. Una cámara o el parte de tránsito darían la hora."
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. El registro de una puerta no muestra aperturas entre las 2 y las 5. Un guardia dice que entró al edificio a las 3. ¿Alguien miente? Justificá y decí qué averiguarías.",
+      "enunciado": "Caso ficticio. Una vecina anotó: «6:40, pasó el camión de la basura». La planilla del camión dice: «6:40, salimos del depósito». Del depósito a esa casa hay 15 minutos de viaje. ¿Qué hacés con las dos notas y qué averiguarías?",
       "tipo": "abierta",
-      "respuesta_modelo": "No se puede concluir. Pudo entrar por otra puerta, el registro pudo fallar o el guardia puede confundir la hora. Averiguaría qué anota ese registro y qué otras entradas hay.",
-      "explicacion": "El error más probable es elegir una versión y borrar la otra. Las dos pueden ser ciertas si hay otra entrada. «No consta en este registro» y «no entró» son cosas distintas."
+      "respuesta_modelo": "Guardo las dos, cada una con su fuente. Si hablan del mismo camión y los relojes están en hora, no pueden ser ciertas las dos, y todavía no sé cuál falla. Averiguaría si era ese camión y compararía los relojes.",
+      "explicacion": "El error más probable es quedarse con la planilla porque parece más oficial. También puede haber pasado otro camión, y entonces las dos notas serían ciertas."
     },
     {
       "id": "rep-3",
