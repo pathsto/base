@@ -1,5 +1,5 @@
 {
-  "original": "38baf5d4f0ef",
+  "original": "73df17d11558",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -164,6 +164,14 @@
     "notacion-o": {
       "titulo": "Big O notation",
       "por_que": "Compare the formal definition of O with the one using a constant and a threshold, and place in the table of common orders the counts of a search with lists and with a matrix."
+    },
+    "buen-orden": {
+      "titulo": "Principio de buena ordenación",
+      "por_que": "Use the statement to justify that, if some node of a walk isn't marked, there is a first unmarked one, and decide which set of natural numbers guarantees it."
+    },
+    "depth-first-search": {
+      "titulo": "Depth-first search",
+      "por_que": "Compare what the article says about depth-first search, whether it always finds what is reachable and whether it gives shortest paths, with what you proved, and decide which claims need a proof and which a counterexample."
     }
   }
 }

@@ -1,0 +1,42 @@
+{
+  "original": "762eb92f1979",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "To find out who gets to dc-01, you run the search on the reversed graph, from dc-01. What do the three proofs from the class say about that search?",
+      "opciones": [
+        "The one about parents has to be redone: in the reversed graph, parent → child is a row of aristas.csv turned around, so step (i) no longer holds",
+        "They hold as they are, because the reversed graph is also a directed graph: it terminates, the parents give paths and the 11 that get there end up marked",
+        "Only the termination one holds: in the reversed graph, a node can get to dc-01 without ending up marked, because the cycles are gone through backwards"
+      ],
+      "explicacion": "The proofs hold for any finite directed graph and any source, and the reversed graph is one. It terminates; each parent → child is an edge of the reversed graph, so, going up from parent to parent from a node, the list that comes out, just as you write it, is a path from that node to dc-01 in the given graph; and every node reachable from dc-01 in the reversed graph, that is, every node that gets to dc-01 in the given one, ends up marked: there are 11, counting dc-01. The first option measures step (i) against the wrong graph: the edge belongs to the reversed graph. The third is confused: a cycle turned around is still a cycle, and the proof in the third block doesn't depend on which way the cycles point.\n\nOur own fictional case, on the files from Logic 11 and the reversed graph from Logic 13."
+    },
+    "final-2": {
+      "enunciado": "Our own case. A graph has the nodes 0 to 9 and an edge from each k to (k + 4) mod 10. The search from the class starts at 1. How many calls does it make and how many edges does it look at? Why does it terminate, if the graph has a cycle? Also use a closed set with no edges leaving it to show that 2 is unreachable from 1 independently of the search result.",
+      "respuesta_modelo": "The search marks 1, 5, 9, 3 and 7. It makes 5 calls and scans 5 edges. Each call adds a permanent mark and examines just one edge. The odd numbers include 1 and exclude 2. Adding 4 and, if needed, subtracting 10 preserves parity, so no edge leaves the set.",
+      "explicacion": "Counting 6 calls would add one per edge to the initial call. The last edge, 7 → 1, finds 1 already marked. Completeness also lets you conclude that 2 is unreachable because it remains unmarked at the end. The question asks for a separate proof independent of the run, using parity as in Logic 09 and 10."
+    },
+    "final-3": {
+      "enunciado": "From bruno the first marks are bruno, ventas, pc-01, eli and soporte. The incoming edges of soporte come from bruno and carla. Which case do you use to extend the parent’s path to soporte?",
+      "opciones": [
+        "P(4) for eli, the last node marked before soporte",
+        "P(1) for bruno, which discovers soporte from its list",
+        "P(3) for pc-01, where the call on eli returns"
+      ],
+      "explicacion": "carla is still unmarked. After eli returns, the calls on pc-01 and ventas also return. The next edge from bruno discovers soporte. Extend the zero-length path in P(1) with bruno → soporte. Neither the last mark nor the first return identifies the parent.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A program does the search from the class, but marks each node at the end of buscar(v), after going through its list, and still doesn't enter marked nodes. On the domain graph, from ana, what happens?",
+      "opciones": [
+        "It terminates all the same, with 12 calls: what matters is that each node is marked only once, not when it gets marked",
+        "It terminates, but marks fewer nodes: the nodes on a cycle never reach the end of their call and are left unmarked",
+        "It doesn't terminate: ventas is only marked when its call ends, so bruno → ventas calls ventas again, and the loop repeats"
+      ],
+      "explicacion": "While buscar(ventas) waits for the calls inside it, ventas is still unmarked. From ana: ventas, pc-01, bruno, and bruno → ventas finds ventas unmarked and calls it again; the loop ventas, pc-01, bruno is never cut. Step 1 of the termination proof fails: a call has to mark its node before making other calls. From diego it would terminate, because no cycle is reached from there. The first option forgets that the moment matters: the proof uses that the mark is in place before the calls inside. The second assumes the search terminates; it doesn't.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A lab network has the nodes rec, pc-a, srv and bkp, and these edges, in this order: rec → pc-a, pc-a → srv, srv → bkp, rec → srv. What path do the parents give from rec to bkp in the search from rec? Is it the shortest? A report says: “The search is wrong, because it doesn't give the shortest one”. Is it right?",
+      "respuesta_modelo": "The search marks rec, pc-a, srv and bkp, in that order; when it comes back to rec, rec → srv leads to a marked node and is skipped. The parents give rec, pc-a, srv, bkp, of length 3. The shortest is rec, srv, bkp, of length 2. The report isn't right: the search does what was proved, it terminates, gives a valid path and marks every reachable node; what it doesn't promise is the shortest. If that's needed, you have to use another search, with a queue.",
+      "explicacion": "A search is wrong if something it promises fails. The three proofs promise a path, not the shortest one: if the report needs the shortest, depth-first search isn't the tool, but it isn't wrong either. Erickson, in §5.6, says that with a queue the parents give shortest paths. The most common mistake is expecting the shortest because the search doesn't repeat nodes.\n\nOur own fictional case, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.6, “Queue: Breadth-First”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

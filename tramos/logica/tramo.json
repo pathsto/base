@@ -113,6 +113,7 @@
     {
       "numero": 15,
       "titulo": "Por qué funciona la búsqueda",
+      "carpeta": "15-por-que-funciona",
       "practica": "Releer en inglés el criterio de alcanzabilidad de Algorithms, §4.2. Demostrar que cada camino devuelto es válido, que se detectan los destinos alcanzables y que la búsqueda termina."
     },
     {

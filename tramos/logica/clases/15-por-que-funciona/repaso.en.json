@@ -1,0 +1,25 @@
+{
+  "original": "f0b38e9754cd",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "In the search from Logic 13 on the graph of the test domain, from carla, how many times is buscar called and how many edges are looked at? Without doing any other search, how many calls can there be at most from any source in the domain, even though the graph has cycles? And if the search didn't mark?",
+      "respuesta_modelo": "From carla there are 11 calls and 13 edges are looked at: every node except ana and pc-viejo is reached, and all the edges leaving the reached nodes are looked at, the 14 minus ana → ventas. From any source there are at most 13 calls, one per node, because each call is for an unmarked node and marks it right away, and marks are never erased. Without marks there's no limit: from carla, the cycle carla → soporte → srv-archivos → carla would make the calls repeat endlessly.",
+      "explicacion": "Calls = reachable nodes, counting the source; edges looked at = sum of the out-degrees of the reachable nodes, as in Logic 14. carla is on the cycle with soporte and srv-archivos, so it reaches the same as soporte. The limit of 13 doesn't depend on the cycles but on the marks: the cycles only make some edges lead to already marked nodes, which are looked at and skipped. The most common mistake is believing that cycles add calls, or counting 10 edges, only the ones that discover a node.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "rep-2": {
+      "enunciado": "When the search from pc-02 finishes, 9 nodes are left unmarked, carla among them. How do you justify that you can't get from pc-02 to carla, without trying sequences of nodes?",
+      "respuesta_modelo": "With the set of marked nodes, pc-02, diego, admins-dominio and dc-01: it contains pc-02, doesn't contain carla, and no edge leaves it, because the edges leaving those nodes are pc-02 → diego, diego → admins-dominio and admins-dominio → dc-01, and dc-01 has none. Every walk starting at pc-02 follows edges that end inside the set, so, by induction on the length, it never leaves: it doesn't get to carla.",
+      "explicacion": "The set from Logic 13 contains the source, excludes the target and has no outgoing edges to other nodes outside the set. The edge pc-02 → carla is indeed missing. That alone cannot rule out longer paths. For instance, there is no direct edge from pc-02 to dc-01 either, yet a path runs through diego and admins-dominio.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "rep-3": {
+      "enunciado": "To prove by contradiction the statement “every node reachable from u ends up marked”, what do you assume at the start?",
+      "opciones": [
+        "That no node reachable from u ends up marked",
+        "That there is a marked node that isn't reachable from u",
+        "That there is a node reachable from u that doesn't end up marked",
+        "That no unmarked node is reachable from u"
+      ],
+      "explicacion": "The statement is “for every node, if it's reachable, it ends up marked”. Its negation, as in Logic 03, is “there is a reachable node that doesn't end up marked”: the “for all” becomes “there is” and the implication is negated. The first option negates the “for all” as if it were “none”. The second negates another statement, the converse: “every marked node is reachable”. The fourth is an equivalent form of the same statement, the contrapositive, not its negation: assuming it would mean assuming what you want to prove.\n\nOur own case."
+    }
+  }
+}

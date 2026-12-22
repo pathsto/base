@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Para saber quiénes llegan a dc-01, se corre la búsqueda en el grafo invertido, desde dc-01. ¿Qué dicen las tres demostraciones de la clase sobre esa búsqueda?",
+      "opciones": [
+        "Hay que rehacer la de los padres: en el invertido, padre → hijo es un renglón de aristas.csv dado vuelta, así que el paso (i) ya no vale",
+        "Valen tal cual, porque el invertido también es un grafo dirigido: termina, los padres dan caminos y quedan marcados los 11 que llegan",
+        "Solo vale la de terminación: en el invertido, un nodo puede llegar a dc-01 sin quedar marcado, porque los ciclos se recorren al revés"
+      ],
+      "correcta": 1,
+      "explicacion": "Las demostraciones valen para cualquier grafo dirigido finito y cualquier origen, y el invertido lo es. Termina; cada padre → hijo es una arista del invertido, así que, subiendo de padre en padre desde un nodo, la lista que sale, tal como se la escribe, es un camino de ese nodo hasta dc-01 en el grafo dado; y todo nodo alcanzable desde dc-01 en el invertido, es decir, todo nodo que llega a dc-01 en el dado, queda marcado: son 11, contando a dc-01. La primera opción mide el paso (i) con el grafo equivocado: la arista es del invertido. La tercera confunde: un ciclo dado vuelta sigue siendo un ciclo, y la demostración del tercer bloque no depende de hacia dónde apunten los ciclos.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11 y el grafo invertido de Lógica 13."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso propio. Un grafo tiene los nodos 0 a 9 y una arista de cada k a (k + 4) mod 10. La búsqueda de la clase empieza en 1. ¿Cuántas llamadas hace y cuántas aristas mira? ¿Por qué termina, si el grafo tiene un ciclo? Justificá además que 2 no es alcanzable desde 1 con un conjunto sin salida, sin usar el resultado de la búsqueda.",
+      "respuesta_modelo": "Se marcan 1, 5, 9, 3 y 7. Son 5 llamadas y 5 aristas examinadas. Cada llamada agrega una marca permanente y examina una sola arista. Los impares contienen a 1 y excluyen a 2. Sumar 4 y, si hace falta, restar 10 conserva la paridad, así que ninguna arista sale del conjunto.",
+      "explicacion": "Contar 6 llamadas sería sumar a la inicial una por cada arista. La última, 7 → 1, encuentra a 1 marcado. Por completitud también podés concluir que 2 es inalcanzable al quedar sin marcar al final. La consigna pide otra prueba, independiente de la ejecución, que usa la paridad como en Lógica 09 y 10."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Desde bruno se marcan primero bruno, ventas, pc-01, eli y soporte. Las aristas que llegan a soporte salen de bruno y carla. Para extender el camino del padre hasta soporte, ¿qué caso se usa?",
+      "opciones": [
+        "P(4) para eli, porque es el último marcado antes de soporte",
+        "P(1) para bruno, porque descubre a soporte desde su lista",
+        "P(3) para pc-01, porque la llamada de eli vuelve a pc-01"
+      ],
+      "correcta": 1,
+      "explicacion": "carla aún no está marcada. Al volver de eli se cierran también las llamadas de pc-01 y ventas. La siguiente arista de bruno descubre a soporte. Se extiende el camino de largo cero de P(1) con bruno → soporte. Ni el último marcado ni el primer retorno identifican al padre.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un programa hace la búsqueda de la clase, pero marca cada nodo al final de buscar(v), después de recorrer su lista, y sigue sin entrar a nodos marcados. En el grafo del dominio, desde ana, ¿qué pasa?",
+      "opciones": [
+        "Termina igual, con 12 llamadas: lo que importa es que cada nodo se marque una sola vez, no en qué momento se lo marca",
+        "Termina, pero marca menos nodos: los nodos que están en un ciclo nunca llegan al final de su llamada y quedan sin marcar",
+        "No termina: ventas recién se marca cuando su llamada acaba, así que bruno → ventas vuelve a llamar a ventas, y la vuelta se repite"
+      ],
+      "correcta": 2,
+      "explicacion": "Mientras buscar(ventas) espera a las llamadas de adentro, ventas sigue sin marcar. Desde ana: ventas, pc-01, bruno, y bruno → ventas encuentra a ventas sin marcar y lo vuelve a llamar; la vuelta ventas, pc-01, bruno no se corta nunca. Falla el paso 1 de la demostración de terminación: una llamada tiene que marcar su nodo antes de hacer otras. Desde diego terminaría, porque desde ahí no se alcanza ningún ciclo. La primera opción olvida que el momento importa: la demostración usa que la marca está puesta antes de las llamadas de adentro. La segunda supone que la búsqueda termina; no termina.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una red de laboratorio tiene los nodos rec, pc-a, srv y bkp, y estas aristas, en este orden: rec → pc-a, pc-a → srv, srv → bkp, rec → srv. ¿Qué camino dan los padres de rec a bkp en la búsqueda desde rec? ¿Es el más corto? Un informe dice: «La búsqueda está mal, porque no da el más corto». ¿Tiene razón?",
+      "respuesta_modelo": "La búsqueda marca rec, pc-a, srv y bkp, en ese orden; cuando vuelve a rec, rec → srv lleva a un marcado y se salta. Los padres dan rec, pc-a, srv, bkp, de largo 3. El más corto es rec, srv, bkp, de largo 2. El informe no tiene razón: la búsqueda cumple lo que se demostró, termina, da un camino válido y marca todos los alcanzables; lo que no promete es el más corto. Si se necesita, hay que usar otra búsqueda, con cola.",
+      "explicacion": "Una búsqueda está mal si falla algo de lo que promete. Las tres demostraciones prometen un camino, no el más corto: si el informe necesita el más corto, la búsqueda en profundidad no es la herramienta, pero tampoco está equivocada. Erickson, en §5.6, dice que con una cola los padres dan caminos más cortos. El error más común es esperar el más corto porque la búsqueda no repite nodos.\n\nCaso propio y ficticio, a partir de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.6, «Queue: Breadth-First», [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+    }
+  ]
+}

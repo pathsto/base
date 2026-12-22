@@ -1,0 +1,28 @@
+{
+  "original": "c8e5d66af7b4",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A search on a directed graph with cycles marks each node when it visits it, never erases a mark and records as each node's parent the already marked node from whose list it discovered it. When it's done, you start at a marked node and go up from parent to parent. Can a node repeat on the way up?",
+      "opciones": [
+        "Yes: if the node is on a cycle, the way up can go around the cycle through the parents and pass through it again",
+        "No: each parent was marked before its child, so the marking order goes down at each step and never goes back",
+        "No, but only because the search returns the shortest path, and a shortest path doesn't repeat any node"
+      ],
+      "explicacion": "Each parent was marked before its child. Positions strictly decrease on the way up to the source, the only node without a parent. An edge closing a cycle back to a marked node cannot change its parent. Depth-first search can give a path longer than the shortest one.\n\nOur own fictional case, based on Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.5, proof of the lemma, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-2": {
+      "enunciado": "In the inductive step, v is the k-th marked node and its parent is p. Why is p → v an edge in aristas.csv?",
+      "opciones": [
+        "Because v is reachable and every reachable node has an incoming edge from a marked node",
+        "Because p was marked just before v and consecutive marks always follow an edge",
+        "Because buscar(p) records the parent of v while scanning p → v in its list"
+      ],
+      "explicacion": "The assignment happens when the search reads p → v. The first option assumes the very claim being proved for v, that it is reachable. It also fails to identify p, and an isolated source is reachable with no incoming edges. Consecutive marks can belong to different branches.\n\nOur own case, on the pseudocode from Logic 13, adapted from Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf), Chapter 6, introduction, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-3": {
+      "enunciado": "From soporte, carla is marked 7th, pc-01 8th and ventas 10th. Only carla and ventas have edges to pc-01. Who is its parent? For eli (11th), a child of pc-01, which P(j) do you use?",
+      "respuesta_modelo": "carla is the parent of pc-01. For eli I use P(8).",
+      "explicacion": "Copying the parent from the run starting at ana would give ventas, still unmarked here. The chain runs through eli (11), pc-01 (8), carla (7), srv-archivos (6) and soporte (1). With this P, using only P(k − 1) gives P(10) for eli. Strong induction includes P(8). Ordinary induction also works on the conjunction of all cases through each position.\n\nOur own fictional case, on the files from Logic 11."
+    }
+  }
+}
