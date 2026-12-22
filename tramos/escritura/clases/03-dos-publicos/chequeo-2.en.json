@@ -1,17 +1,17 @@
 {
-  "original": "a265f1141965",
+  "original": "70a163968560",
   "preguntas": {
     "c2-1": {
       "enunciado": "Recall the sentence you completed about Firefox on the delivery group’s iPhones. Write it out in full, for someone who doesn’t know the technical terms. Then mark in it what happens, whom it affects and under what condition.",
-      "respuesta_modelo": "“If someone uses Firefox on the iPhone to open a malicious page, that page can open a window where the bar shows the address of another site and the content is controlled by the attacker.” What happens: the address you see doesn’t correspond to what’s shown. Whom it affects: anyone using Firefox on the iPhone. Condition: opening a malicious page.",
-      "explicacion": "What gets lost most often is the word “malicious”: without it, it sounds as if any page fails. Password theft also tends to show up. A deception like this could be used for that, but the advisory doesn’t say so.\n\nSource: Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), CC BY-SA 3.0 or later."
+      "respuesta_modelo": "“If someone uses Firefox on the iPhone to open a malicious page, that page can open a window where the bar shows the address of another site and the content is controlled by the attacker.” What happens: the address you see doesn’t correspond to what’s shown. Whom it affects: anyone using a version of Firefox earlier than 155 on the iPhone. The sentence for the coordinator can leave out the number, but the note has to say which phones still need updating. Condition: opening a malicious page.",
+      "explicacion": "It’s easy to lose the word “malicious”: without it, it sounds as if any page fails. It’s also easy to add password theft. A deception like this could be used for that, but the advisory doesn’t say so.\n\nSource: Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), CC BY-SA 3.0 or later."
     },
     "c2-2": {
       "enunciado": "Fictional advisory: “A crafted file could crash the app if the preview pane is open.” *Crafted* means prepared on purpose. Which sentence keeps the fact?",
       "opciones": [
         "“With the preview open, any file can make the program close”",
-        "“A file made for it can close the program if the preview is open”",
-        "“With the preview open, a file made for it can damage the computer”"
+        "“A file prepared on purpose can close the program if the preview is open”",
+        "“With the preview open, a file prepared on purpose can damage the computer”"
       ],
       "explicacion": "The first one loses *crafted* and makes the problem bigger: now it covers every file. The third keeps the condition and changes the effect, because a program that closes isn’t a damaged computer. Always compare the three things: what happens, whom it affects and under what condition."
     },

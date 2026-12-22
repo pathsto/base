@@ -1,5 +1,5 @@
 {
-  "original": "fcf8cff94b67",
+  "original": "780a03e6b800",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. On Thursday from 9 to 12 a valve is being replaced at a community kitchen and there will be no water. The director, who worked as a plumber for years, has to decide whether to cook that day. Which sentence do you start the note with?",
@@ -11,7 +11,7 @@
       "explicacion": "The director has to decide whether to cook, and for that needs to know when there’s no water. A former plumber would understand the valve size perfectly, but that fact is useful to whoever replaces it. What a person knows helps you choose the words. What they have to do helps you choose the facts."
     },
     "c1-2": {
-      "enunciado": "The advisory MFSA 2026-142 fixes a *high* flaw in Firefox 162.0.1. Whoever administers the devices gets this note: “Firefox has to be updated because of a high-level flaw.” Which fact do they need to check that the job is done?",
+      "enunciado": "The advisory MFSA 2026-142 is about a *high* flaw that was fixed in Firefox 162.0.1. Whoever administers the devices gets this note: “Firefox has to be updated because of a high-level flaw.” Which fact do they need to check that the job is done?",
       "opciones": [
         "The version number that has to end up installed",
         "The name of the part of Firefox that had the flaw",

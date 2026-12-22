@@ -6,11 +6,11 @@ Para quien decide, muchas veces hay que cambiar un término técnico por palabra
 2. **¿Qué pasa, visto desde afuera?** Escribí eso en lugar del nombre de la falla.
 3. **Volvé al aviso y compará tres cosas:** qué pasa, a quién alcanza y en qué condición.
 
-El tercer paso es el que más se saltea. Una frase puede ser fácil de leer y decir otra cosa.
+Es fácil saltear el tercer paso. Una frase puede ser fácil de leer y decir otra cosa.
 
 ## Un caso para completar
 
-El aviso real [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/) corrige una falla *moderate* en Firefox for iOS 155. La descripción dice:
+El aviso real [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/) trata de una falla *moderate* que se corrigió en la versión 155 de Firefox for iOS. La descripción dice:
 
 > «A malicious webpage could stall a popup's cross-origin navigation after commit, causing the address bar to display the destination origin while continuing to render attacker-controlled content.»
 
@@ -32,8 +32,8 @@ Guardá tu frase para el chequeo.
 
 ## Cuándo dejar el término técnico
 
-Para quien administra, «Firefox for iOS 155» no se simplifica. Es el número contra el que va a comparar. Cambiarlo por «la última versión» parece más claro y saca justo el dato que necesita: la última de hoy no va a ser la misma dentro de un mes.
+Para quien administra, «Firefox for iOS 155» no se simplifica. Es el número contra el que va a comparar. Cambiarlo por «la última versión» parece más claro y saca justo el dato que necesita: la última de hoy puede no ser la misma dentro de un mes.
 
 Tampoco agregues un término para sonar preciso. Si la nota para quien decide dice *cross-origin*, esa persona tiene que averiguar qué significa antes de poder decidir.
 
-> **Fuentes:** Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Cambios: traducción de términos, intentos propios y frase para completar. La recomendación de conservar los términos necesarios y explicarlos donde se usan se adaptó de Digital.gov, [Avoid jargon](https://digital.gov/guides/plain-language/principles/avoid-jargon), dominio público.
+> **Fuentes:** Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Cambios: traducción de términos, intentos propios y frase para completar. La recomendación de conservar los términos necesarios y explicarlos donde se usan se adaptó de Digital.gov, [Avoid jargon](https://digital.gov/guides/plain-language/principles/avoid-jargon), [dominio público en EE. UU., según las políticas de GSA](https://www.gsa.gov/website-information/website-policies). Cambios: traducción, resumen y aplicación a avisos de seguridad.

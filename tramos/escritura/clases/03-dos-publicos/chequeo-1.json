@@ -14,7 +14,7 @@
     },
     {
       "id": "c1-2",
-      "enunciado": "El aviso MFSA 2026-142 corrige una falla *high* en Firefox 162.0.1. Quien administra los equipos recibe esta nota: «Hay que actualizar Firefox por una falla de nivel alto». ¿Qué dato le falta para comprobar que terminó?",
+      "enunciado": "El aviso MFSA 2026-142 trata de una falla *high* que se corrigió en Firefox 162.0.1. Quien administra los equipos recibe esta nota: «Hay que actualizar Firefox por una falla de nivel alto». ¿Qué dato le falta para comprobar que terminó?",
       "tipo": "opcion",
       "opciones": [
         "El número de versión que tiene que quedar instalado",

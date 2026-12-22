@@ -1,5 +1,5 @@
 ---
-original: 838b3ad2ab0a
+original: 9da42e1ccc1b
 ---
 # Three advisories, two notes for each
 
@@ -22,7 +22,7 @@ Before you open them, write down which facts you expect to find in the header an
 
 ## First advisory: the register computer (45 min)
 
-A sewing workshop has five computers. Rosa administers them. Omar coordinates the workshop and decides when each one can be interrupted. It’s the morning of Wednesday, July 15, 2026. This is Rosa’s list:
+A sewing workshop has five computers. Rosa administers them. Omar coordinates the workshop and decides when the register can be interrupted. The other computers can be updated at any time. It’s the morning of Wednesday, July 15, 2026. This is Rosa’s list:
 
 | Device | Use | Firefox |
 |---|---|---|
@@ -60,7 +60,7 @@ A translation studio receives some emails encrypted with OpenPGP: their content 
 Use [MFSA 2026-08](https://www.mozilla.org/en-US/security/advisories/mfsa2026-08/). The description is one long idea: split it at the words *when*, *if* and *and*.
 
 1. List everything that has to happen for the content of the email to be extracted. Next to each item, copy the part of the sentence that says it.
-2. Before you look at the device table, write down how many you expect to meet every condition. Then check them one by one.
+2. Without going back to the device table, write down how many you expect to meet every condition. Then check them one by one.
 3. Write both notes, up to six sentences each.
 4. Take the sentence in Iván’s note that describes the flaw. Write one version that makes it bigger and another that makes it smaller. Say which word in each one changed the fact.
 5. Put the four things from both notes side by side: what happens, whom it affects, under what condition and what’s left to do.

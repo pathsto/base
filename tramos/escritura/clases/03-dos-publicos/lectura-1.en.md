@@ -1,9 +1,9 @@
 ---
-original: cddbb1093e1e
+original: d270fb0cd327
 ---
 # What will they do with this? (8 min)
 
-A **security advisory** is published once and used by people who have to do different things. Before you rewrite it, answer one question for each person who will read it:
+The same **security advisory** is used by people who have to do different things. Before you rewrite it, answer one question for each person who will read it:
 
 **What do they have to do after reading?**
 
@@ -49,4 +49,4 @@ The **facts chosen**, the **order** and the **words** changed. Each note starts 
 
 What happens and whom it affects didn’t change. Both notes talk about the same two computers.
 
-> **Sources:** Mozilla, [MFSA 2023-39](https://www.mozilla.org/en-US/security/advisories/mfsa2023-39/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Changes: selection and original notes. The idea of finding out what each audience needs and writing to each one separately is adapted from Digital.gov, [Write for the reader](https://digital.gov/guides/plain-language/principles/write-for-reader), public domain. The library and its notes are fictional.
+> **Sources:** Mozilla, [MFSA 2023-39](https://www.mozilla.org/en-US/security/advisories/mfsa2023-39/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Changes: selection and original notes. The idea of finding out what each audience needs and writing to each one separately is adapted from Digital.gov, [Write for the reader](https://digital.gov/guides/plain-language/principles/write-for-reader), [public domain in the U.S., according to GSA’s policies](https://www.gsa.gov/website-information/website-policies). Changes: summary and application to security advisories. The library and its notes are fictional.

@@ -1,5 +1,5 @@
 ---
-original: 7941533ce25e
+original: 674337d8974d
 ---
 # Compare the facts before the words
 
@@ -16,7 +16,7 @@ Your notes can have a different order, tone and recommendation. What has to matc
 Facts missing from the headers:
 
 - **2026-67:** “We are aware that exploit code for this is public however we are not aware of any attacks in the wild abusing this flaw.” There’s public code for exploiting the flaw, and Mozilla doesn’t know of any attacks.
-- **2026-08:** “If the user had additionally allowed loading of the remote content.” Besides decrypting the email, the person has to have allowed remote content.
+- **2026-08:** “If the user had additionally allowed loading of the remote content.” Besides decrypting the email, the person has to have allowed remote content. Another condition from the description works too, such as the person having to ask to decrypt the message.
 
 Question 4 has two valid answers. The 2026-08 header doesn’t show that the flaw only affects people who do certain things, and someone could stop the whole team. The 2026-67 header doesn’t say that the code is already public, and someone could leave it for another day. Your answer works if it names the decision that would change.
 
@@ -34,13 +34,15 @@ Rosa has to update C1, C2 and C4 and check C5. Omar has to decide what time the 
 | Component names | No | No | They don’t change the update or the time |
 | Ten minutes with Firefox closed | Yes | Yes | It’s what the decision costs |
 
+Other marks are valid too if you explain what that person would use the fact for. Omar’s note can’t leave out the time needed, the possible times, what could happen and both parts of the description.
+
 **Note for Rosa**
 
 > Update Firefox to version 152.0.6 on C1, C2 and C4, and check which version C5 has. C3 is already up to date. Version 152.0.6 fixes CVE-2026-15718 and CVE-2026-15719, both *critical*, the level for flaws that allow an attacker’s code to run. Mozilla says there’s public code for exploiting them and that it doesn’t know of any attacks. Start with C2 and C4; for C1, the register, wait for Omar’s time. When you finish, write down the version on each device.
 
 **Note for Omar**
 
-> I need you to choose when to close the register for ten minutes: today at 1 p.m. or after 6 p.m. Firefox has to be updated because it has two flaws at Mozilla’s highest level. According to its key, flaws at that level allow an attacker’s code to run and programs to be installed just from normal browsing. There’s already public code for exploiting them, and Mozilla says it doesn’t know of any attacks. The register is one of the three out-of-date computers; one more still has to be checked. I recommend doing it at 1 p.m.
+> I need you to choose when to close the register for ten minutes: today at 1 p.m. or after 6 p.m. Firefox has to be updated because it has two flaws at Mozilla’s highest level. According to its key, flaws at that level allow an attacker’s code to run and programs to be installed just from normal browsing. There’s already public code for exploiting them, and Mozilla says it doesn’t know of any attacks. The register is one of the three out-of-date computers; one more still has to be checked. I recommend doing it at 1 p.m., because the code is already public.
 
 The *Description* has two parts joined by *however*. With only the first, the note is too alarming. With only the second, it’s too reassuring. Writing “there were no attacks” would also be a mistake: Mozilla says it doesn’t know of any.
 
@@ -72,13 +74,13 @@ All four have to happen together. The first two can go in a single row. What mat
 
 **Note for Iván**
 
-> I need you to decide whether T1 stops opening encrypted emails until first thing tomorrow, when Nadia updates it. An email prepared by its sender can expose what was encrypted. For that to happen, the person has to decrypt it and also allow the email to load content from the internet. Today only T1 combines that use with the version that lacks the fix. The rest of the team can keep opening them. I recommend that T1 wait or, until the update, not allow that content.
+> I need you to decide whether T1 stops opening encrypted emails until first thing tomorrow, when Nadia updates it. An email prepared by its sender can expose what was encrypted. For that to happen, the person has to decrypt it and also allow the email to load content from the internet. Today only T1 combines that use with the version that lacks the fix. T2 and T4 can keep opening them; T3 doesn’t decrypt them today and shouldn’t start until it’s updated. I recommend that T1 wait, because the update is tomorrow, or not allow that content until then.
 
-The second option comes from the condition: the description makes remote content a requirement. The advisory doesn’t present it as a solution, so the note offers it as its own recommendation.
+The second option comes from the condition: the description makes remote content a requirement. The advisory doesn’t present it as a solution, so the note offers it as its own recommendation. You can also defend recommending just one of the two options for T1, if the note keeps the same facts. With either one, T3 doesn’t start decrypting emails until it’s updated.
 
 **Bigger:** “Any encrypted email can be exposed.” *Any* erases the conditions and would stop T2 and T4 from working. **Smaller:** “Some encrypted emails may display with different formatting.” *Formatting* replaces the effect, which is extracting the secret content.
 
-The four things agree in both notes: decrypted content is extracted, today it affects T1, with remote content allowed, and three devices still need updating. Iván’s note names only T1. Saying “three” there would be correct if it makes clear that the other two can keep working.
+The four things agree in both notes: decrypted content is extracted, today it affects T1, with remote content allowed, and three devices still need updating. Iván’s note doesn’t say there are three, because the decision is about T1. Saying “three” there would be correct if it makes clear that T2 can carry on as before and that T3 shouldn’t start decrypting emails before it’s updated.
 
 ## Third advisory: Thursday’s outing
 

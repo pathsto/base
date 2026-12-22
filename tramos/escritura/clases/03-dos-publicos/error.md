@@ -4,20 +4,20 @@
 
 Es el 1 de julio de 2026. La asociación tiene cinco computadoras con Thunderbird 140.12.0. Las dos de Secretaría buscan direcciones en un servidor LDAP, una libreta de direcciones compartida en la red. Las otras tres no la usan. Ninguna de las cinco tiene configurado el chat de Thunderbird. Pilar administra los equipos y Rubén decide en qué horario se actualizan.
 
-Alguien escribió estas notas y numeró las frases. **Dos tienen un error.**
+Alguien escribió estas notas y numeró las frases. **Dos tienen un error.** Una frase tiene un error si el aviso o los datos de la asociación la desmienten. Que se le pueda agregar un dato no alcanza.
 
 **Para Pilar**
 
 1. Actualizá Thunderbird a la versión 140.12.1 en las cinco computadoras: hoy tienen la 140.12.0.
-2. Una de las fallas, CVE-2026-57962, permite que un servidor LDAP malicioso mande datos hasta agotar la memoria y que Thunderbird se cierre.
-3. La otra, CVE-2026-57963, permite que alguien meta contenido falso y enlaces engañosos en la ventana del chat, con un mensaje de chat o con un correo en HTML.
-4. La cabecera dice *high*, y ese nivel no es el de las dos entradas.
+2. Una de las fallas, CVE-2026-57962, permite que un servidor LDAP malicioso le mande datos a Thunderbird sin parar, hasta que se queda sin memoria y se cierra.
+3. La otra, CVE-2026-57963, permite meter contenido falso y enlaces engañosos en la ventana del chat, con un mensaje de chat o un correo en HTML.
+4. La cabecera dice *high*, pero solo una de las dos entradas tiene ese nivel.
 
 **Para Rubén**
 
 5. Necesito que elijas un horario para actualizar Thunderbird en las cinco computadoras.
 6. Una de las fallas puede hacer que Thunderbird se cierre en cualquiera de las cinco, si el servidor de la libreta de direcciones es malicioso.
-7. El nivel más alto que Mozilla les puso a estas dos fallas es *high*.
+7. El nivel más alto que Mozilla les puso a estas dos fallas es *high*: es el de la falla del chat, que ninguna de las cinco computadoras tiene configurado.
 8. El aviso no dice si alguien ya aprovechó estas fallas.
 
 Marcá primero las dos frases que revisarías antes y por qué. Después compará las ocho con el aviso y con los datos de la asociación. Para cada error, copiá **la frase o el dato que lo refuta** y escribí la corrección. Para las demás, anotá qué las respalda.

@@ -1,5 +1,5 @@
 ---
-original: e1c044bfc393
+original: f38270f52daf
 ---
 # One route too many and three computers too many
 
@@ -21,7 +21,7 @@ The sentence keeps one condition, “if the server is malicious,” and that mak
 - **2.** It matches “until it crashes due to memory exhaustion.” It doesn’t say how many computers query that server. It would help to add that they’re the two in the front office, but what it claims is correct.
 - **4.** CVE-2026-57962 says *medium* and CVE-2026-57963 says *high*. Mozilla’s key uses *moderate*; here the page says *medium*.
 - **5.** All five need the update, and choosing the time is Rubén’s part.
-- **7.** It’s the level of CVE-2026-57963. The note would benefit from adding that this flaw is in the chat and that no computer has it set up. No sentence says otherwise, so that’s an improvement and not an error.
+- **7.** It’s the level of CVE-2026-57963, and the facts about the association say that no computer has chat set up.
 - **8.** There’s no sentence about attacks in the opening note or in either entry. The sentence reports that silence without turning it into “there were none.”
 
 > **Source:** Mozilla, [MFSA 2026-64](https://www.mozilla.org/en-US/security/advisories/mfsa2026-64/), [CC BY-SA 3.0 or later](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Changes: selection, bold and original analysis.

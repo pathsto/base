@@ -1,6 +1,6 @@
 # ¿Qué va a hacer con esto? (8 min)
 
-Un aviso de seguridad (*security advisory*) se publica una sola vez y lo usan personas que tienen que hacer cosas distintas. Antes de reescribirlo, contestá una pregunta por cada persona que va a leer:
+Un mismo aviso de seguridad (*security advisory*) lo usan personas que tienen que hacer cosas distintas. Antes de reescribirlo, contestá una pregunta por cada persona que va a leer:
 
 **¿Qué tiene que hacer después de leer?**
 
@@ -46,4 +46,4 @@ Cambiaron los **datos elegidos**, el **orden** y las **palabras**. Cada nota emp
 
 No cambió lo que pasa ni a quién alcanza. Las dos notas hablan de las mismas dos computadoras.
 
-> **Fuentes:** Mozilla, [MFSA 2023-39](https://www.mozilla.org/en-US/security/advisories/mfsa2023-39/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Cambios: selección, traducción y notas propias. La idea de averiguar qué necesita cada público y escribirle por separado se adaptó de Digital.gov, [Write for the reader](https://digital.gov/guides/plain-language/principles/write-for-reader), dominio público. La biblioteca y sus notas son ficticias.
+> **Fuentes:** Mozilla, [MFSA 2023-39](https://www.mozilla.org/en-US/security/advisories/mfsa2023-39/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Cambios: selección, traducción y notas propias. La idea de averiguar qué necesita cada público y escribirle por separado se adaptó de Digital.gov, [Write for the reader](https://digital.gov/guides/plain-language/principles/write-for-reader), [dominio público en EE. UU., según las políticas de GSA](https://www.gsa.gov/website-information/website-policies). Cambios: traducción, resumen y aplicación a avisos de seguridad. La biblioteca y sus notas son ficticias.

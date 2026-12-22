@@ -19,7 +19,7 @@ Antes de abrirlos, anotá qué datos esperás encontrar en la cabecera y cuál c
 
 ## Primer aviso: la computadora de la caja (45 min)
 
-Un taller de costura tiene cinco computadoras. Rosa las administra. Omar coordina el taller y decide cuándo se puede interrumpir cada una. Es la mañana del miércoles 15 de julio de 2026. Esta es la lista de Rosa:
+Un taller de costura tiene cinco computadoras. Rosa las administra. Omar coordina el taller y decide cuándo se puede interrumpir la caja. Las otras computadoras se pueden actualizar en cualquier momento. Es la mañana del miércoles 15 de julio de 2026. Esta es la lista de Rosa:
 
 | Equipo | Uso | Firefox |
 |---|---|---|
@@ -57,7 +57,7 @@ Un estudio de traducción recibe algunos correos cifrados con OpenPGP: su conten
 Usá [MFSA 2026-08](https://www.mozilla.org/en-US/security/advisories/mfsa2026-08/). La descripción es una sola idea larga: separala por las palabras *when*, *if* y *and*.
 
 1. Hacé una lista de todo lo que tiene que pasar para que se pueda extraer el contenido del correo. Al lado, copiá la parte de la frase que lo dice.
-2. Antes de mirar la tabla de equipos, anotá cuántos esperás que cumplan todo. Después revisalos uno por uno.
+2. Sin volver a la tabla de equipos, anotá cuántos esperás que cumplan todo. Después revisalos uno por uno.
 3. Escribí las dos notas, de hasta seis frases cada una.
 4. Tomá la frase de la nota de Iván que cuenta la falla. Escribí una versión que la agrande y otra que la achique. Decí qué palabra de cada una cambió el hecho.
 5. Poné lado a lado las cuatro cosas de las dos notas: qué pasa, a quién alcanza, en qué condición y qué falta hacer.

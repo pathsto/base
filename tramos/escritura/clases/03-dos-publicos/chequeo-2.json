@@ -4,8 +4,8 @@
       "id": "c2-1",
       "enunciado": "Recuperá la frase que completaste sobre Firefox en los iPhones del reparto. Escribila entera, para una persona que no conoce los términos técnicos. Después marcá en ella qué pasa, a quién alcanza y en qué condición.",
       "tipo": "abierta",
-      "respuesta_modelo": "«Si alguien entra con Firefox en el iPhone a una página maliciosa, esa página puede abrir una ventana en la que la barra muestra la dirección de otro sitio y el contenido lo controla el atacante». Qué pasa: la dirección que se ve no corresponde a lo que se muestra. A quién alcanza: a quien usa Firefox en el iPhone. Condición: que entre a una página maliciosa.",
-      "explicacion": "Lo que más se pierde es la palabra «maliciosa»: sin ella parece que falla cualquier página. También suele aparecer un robo de contraseñas. Un engaño así podría usarse para eso, pero el aviso no lo dice.\n\nFuente: Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), CC BY-SA 3.0 o posterior."
+      "respuesta_modelo": "«Si alguien entra con Firefox en el iPhone a una página maliciosa, esa página puede abrir una ventana en la que la barra muestra la dirección de otro sitio y el contenido lo controla el atacante». Qué pasa: la dirección que se ve no corresponde a lo que se muestra. A quién alcanza: a quien usa en el iPhone una versión de Firefox anterior a la 155. La frase para quien coordina puede no traer el número, pero la nota tiene que decir qué teléfonos faltan actualizar. Condición: que entre a una página maliciosa.",
+      "explicacion": "Es fácil perder la palabra «maliciosa»: sin ella parece que falla cualquier página. También es fácil agregar un robo de contraseñas. Un engaño así podría usarse para eso, pero el aviso no lo dice.\n\nFuente: Mozilla, [MFSA 2026-81](https://www.mozilla.org/en-US/security/advisories/mfsa2026-81/), CC BY-SA 3.0 o posterior."
     },
     {
       "id": "c2-2",

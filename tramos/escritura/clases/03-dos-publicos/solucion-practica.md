@@ -13,7 +13,7 @@ Tus notas pueden tener otro orden, otro tono y otra recomendación. Lo que tiene
 Datos que faltan en las cabeceras:
 
 - **2026-67:** «We are aware that exploit code for this is public however we are not aware of any attacks in the wild abusing this flaw». Hay código público para aprovechar la falla y Mozilla no tiene noticia de ataques.
-- **2026-08:** «If the user had additionally allowed loading of the remote content». Además de descifrar el correo, la persona tiene que haber permitido el contenido remoto.
+- **2026-08:** «If the user had additionally allowed loading of the remote content». Además de descifrar el correo, la persona tiene que haber permitido el contenido remoto. También sirve otra condición de la descripción, como que la persona tenga que pedir descifrar el mensaje.
 
 La pregunta 4 admite las dos respuestas. La cabecera de 2026-08 no muestra que la falla alcanza solo a quien hace ciertas cosas, y alguien podría frenar a todo el equipo. La de 2026-67 no dice que el código ya es público, y alguien podría dejarlo para otro día. Tu respuesta sirve si nombra la decisión que cambiaría.
 
@@ -31,13 +31,15 @@ Rosa tiene que actualizar C1, C2 y C4 y revisar C5. Omar tiene que decidir a qu�
 | Nombres de los componentes | No | No | No cambian la actualización ni el horario |
 | Diez minutos con Firefox cerrado | Sí | Sí | Es lo que cuesta la decisión |
 
+Otras marcas también valen si explicás para qué usaría el dato esa persona. En la nota de Omar no pueden faltar el tiempo, los horarios posibles, qué puede pasar y las dos partes de la descripción.
+
 **Nota para Rosa**
 
 > Actualizá Firefox a la versión 152.0.6 en C1, C2 y C4, y revisá qué versión tiene C5. C3 ya está al día. La 152.0.6 corrige CVE-2026-15718 y CVE-2026-15719, las dos *critical*, el nivel de las fallas que permiten ejecutar código de un atacante. Mozilla dice que hay código público para aprovecharlas y que no tiene noticia de ataques. Empezá por C2 y C4; para C1, la caja, esperá el horario de Omar. Cuando termines, anotá la versión de cada equipo.
 
 **Nota para Omar**
 
-> Necesito que elijas cuándo cerrar la caja diez minutos: hoy a las 13 o después de las 18. Hay que actualizar Firefox porque tiene dos fallas del nivel más alto de Mozilla. Según su clave, las fallas de ese nivel permiten ejecutar código de un atacante e instalar programas con solo navegar. Ya hay código público para aprovecharlas, y Mozilla dice que no tiene noticia de ataques. La caja es una de las tres computadoras atrasadas; queda una más por revisar. Recomiendo hacerlo a las 13.
+> Necesito que elijas cuándo cerrar la caja diez minutos: hoy a las 13 o después de las 18. Hay que actualizar Firefox porque tiene dos fallas del nivel más alto de Mozilla. Según su clave, las fallas de ese nivel permiten ejecutar código de un atacante e instalar programas con solo navegar. Ya hay código público para aprovecharlas, y Mozilla dice que no tiene noticia de ataques. La caja es una de las tres computadoras atrasadas; queda una más por revisar. Recomiendo hacerlo a las 13, porque el código ya es público.
 
 La *Description* tiene dos partes unidas por *however* (sin embargo). Con la primera sola, la nota asusta de más. Con la segunda sola, tranquiliza de más. También sería un error escribir «no hubo ataques»: Mozilla dice que no sabe de ninguno.
 
@@ -69,13 +71,13 @@ Las cuatro tienen que darse juntas. Las dos primeras pueden ir en una sola fila.
 
 **Nota para Iván**
 
-> Necesito que decidas si T1 deja de abrir correos cifrados hasta mañana a primera hora, cuando Nadia la actualice. Un correo preparado por quien lo envía puede dejar al descubierto lo que estaba cifrado. Para eso, la persona tiene que descifrarlo y además permitir que el correo cargue contenido de internet. Hoy solo T1 combina ese uso con la versión sin el arreglo. El resto del equipo puede seguir abriéndolos. Recomiendo que T1 espere o que, hasta la actualización, no permita ese contenido.
+> Necesito que decidas si T1 deja de abrir correos cifrados hasta mañana a primera hora, cuando Nadia la actualice. Un correo preparado por quien lo envía puede dejar al descubierto lo que estaba cifrado. Para eso, la persona tiene que descifrarlo y además permitir que el correo cargue contenido de internet. Hoy solo T1 combina ese uso con la versión sin el arreglo. T2 y T4 pueden seguir abriéndolos; T3 no los descifra hoy y no tiene que empezar hasta que esté actualizada. Recomiendo que T1 espere, porque la actualización es mañana, o que hasta entonces no permita ese contenido.
 
-La segunda opción sale de la condición: la descripción pone el contenido remoto como requisito. El aviso no la presenta como solución, así que la nota la ofrece como recomendación propia.
+La segunda opción sale de la condición: la descripción pone el contenido remoto como requisito. El aviso no la presenta como solución, así que la nota la ofrece como recomendación propia. También se puede defender recomendar una sola de las dos opciones para T1, si la nota conserva los mismos hechos. Con cualquiera de ellas, T3 no empieza a descifrar correos hasta estar actualizada.
 
 **Agrandada:** «Cualquier correo cifrado puede quedar al descubierto». *Cualquier* borra las condiciones y dejaría sin trabajar a T2 y T4. **Achicada:** «Algunos correos cifrados pueden verse con otro formato». *Formato* reemplaza el efecto, que es extraer el contenido secreto.
 
-Las cuatro cosas coinciden en las dos notas: se extrae contenido descifrado, hoy alcanza a T1, con contenido remoto permitido, y falta actualizar tres equipos. La nota de Iván nombra solo T1. Decir «tres» ahí sería correcto si aclara que las otras dos pueden seguir trabajando.
+Las cuatro cosas coinciden en las dos notas: se extrae contenido descifrado, hoy alcanza a T1, con contenido remoto permitido, y falta actualizar tres equipos. La nota de Iván no dice que son tres, porque lo que tiene que decidir es sobre T1. Decir «tres» ahí sería correcto si aclara que T2 puede seguir como hasta ahora y que T3 no tiene que empezar a descifrar correos antes de actualizarse.
 
 ## Tercer aviso: la salida del jueves
 

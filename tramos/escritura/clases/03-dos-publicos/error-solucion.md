@@ -2,7 +2,7 @@
 
 **La 3 tiene un error.** El aviso dice «An attacker who can send HTML **chat messages** (via Matrix or XMPP)». Matrix y XMPP son dos sistemas de chat. El correo en HTML no aparece como camino para esta falla.
 
-Corrección: «La otra, CVE-2026-57963, permite que alguien meta contenido falso y enlaces engañosos en la ventana del chat, con un mensaje enviado por Matrix o XMPP».
+Corrección: «La otra, CVE-2026-57963, permite meter contenido falso y enlaces engañosos en la ventana del chat, con un mensaje enviado por Matrix o XMPP».
 
 Es fácil dejarlo pasar porque Thunderbird es un programa de correo y el aviso también dice HTML. La palabra que decide es *chat*. Con el error, Pilar podría salir a revisar correos que el aviso no menciona.
 
@@ -18,7 +18,7 @@ La frase conserva una condición, «si el servidor es malicioso», y eso la hace
 - **2.** Coincide con «until it crashes due to memory exhaustion». No dice cuántas computadoras consultan ese servidor. Convendría agregar que son las dos de Secretaría, pero lo que afirma es correcto.
 - **4.** CVE-2026-57962 dice *medium* y CVE-2026-57963, *high*. La clave de Mozilla usa *moderate*; acá la página escribe *medium*.
 - **5.** Las cinco necesitan la actualización, y elegir el horario es lo que le toca a Rubén.
-- **7.** Es el nivel de CVE-2026-57963. A la nota le vendría bien agregar que esa falla está en el chat y que ninguna computadora lo tiene configurado. Ninguna frase dice lo contrario, así que es una mejora y no un error.
+- **7.** Es el nivel de CVE-2026-57963, y los datos de la asociación dicen que ninguna computadora tiene configurado el chat.
 - **8.** No hay ninguna frase sobre ataques en la nota inicial ni en las dos entradas. La frase cuenta ese silencio sin convertirlo en «no hubo».
 
 > **Fuente:** Mozilla, [MFSA 2026-64](https://www.mozilla.org/en-US/security/advisories/mfsa2026-64/), [CC BY-SA 3.0 o posterior](https://www.mozilla.org/en-US/foundation/licensing/website-content/). Cambios: selección, negrita, traducción y análisis propio.

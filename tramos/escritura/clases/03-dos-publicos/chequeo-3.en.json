@@ -1,9 +1,9 @@
 {
-  "original": "514f425cf605",
+  "original": "21fa694d914d",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to the museum case. Write how the two notes differ, which sentence in the advisory decides which one is wrong and how your note for Celia turned out.",
-      "respuesta_modelo": "They differ in what happens and under what condition. Dante’s says that a malicious page locks up Firefox until it’s closed; Celia’s says that the phones become unusable, with no condition. The sentence that decides is “This could make Firefox for iOS temporarily unusable until the page is closed.” Note for Celia: “I need you to decide whether we lend the eight iPhones today or wait for Dante to update them. A malicious page can lock up Firefox until someone closes it. Mozilla gave it the lowest level in its key. I recommend lending them and telling the tour that, if Firefox locks up, they should close the page.”",
+      "respuesta_modelo": "They differ in what happens and under what condition. Dante’s says that a malicious page locks up Firefox until it’s closed; Celia’s says that the phones become unusable, with no condition. Both talk about the eight phones, but Celia’s doesn’t say that they still need updating. The sentence that decides is “This could make Firefox for iOS temporarily unusable until the page is closed.” Note for Celia: “I need you to decide whether we lend the eight iPhones today or wait for Dante to update them. A malicious page can lock up Firefox until someone closes it. Mozilla gave it the lowest level in its key. I recommend lending them, because closing the page is enough, and telling the tour about it.”",
       "explicacion": "Your recommendation can be different: Celia may also prefer to wait. What has to be there is the correct effect, the condition, the state of the eight phones and the open decision. One fact that isn’t needed in Celia’s note is CVE-2026-86853. The original note also made the decision for Celia without saying so.\n\nSource: Mozilla, [MFSA 2026-89](https://www.mozilla.org/en-US/security/advisories/mfsa2026-89/), CC BY-SA 3.0 or later."
     },
     "c3-2": {
