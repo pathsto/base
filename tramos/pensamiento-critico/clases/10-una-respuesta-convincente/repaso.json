@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Informe ficticio de un hostel: «El lavarropas se paró el martes. El miércoles a las 9 llamamos al servicio técnico para que lo arreglara». ¿Qué anotás sobre la detección, es decir, sobre quién lo notó y cuándo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo dice. Como muy tarde fue el miércoles a las 9, porque a esa hora ya pedían el arreglo. Preguntaría quién se dio cuenta y cuándo.",
+      "explicacion": "El error más probable es poner las 9 como hora de detección. A esa hora ya lo sabían, y pudieron notarlo el martes a la noche. Completar un hueco con lo más probable deja una frase que suena bien y que nadie dijo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Folleto ficticio: «Somos el vivero más antiguo de la provincia». Solo leíste el folleto. ¿Qué tenés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una opinión: el vivero habla bien de sí mismo",
+        "Un dato comprobado: salió impreso y con firma",
+        "Algo comprobable que todavía no comprobaste"
+      ],
+      "correcta": 2,
+      "explicacion": "Se puede averiguar: comparás el año en que abrió con el de los otros viveros de la provincia. Si aparece uno anterior, es falso. Que sea una frase para lucirse no la convierte en opinión, porque la respuesta no depende de gustos. Y estar impresa no la comprueba."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. A las 12:40 un diario publica en su página: «Ya se reabrió el puente». No tenés nada más. ¿Qué podés decir de la hora en que se reabrió?",
+      "tipo": "opcion",
+      "opciones": [
+        "Fue a las 12:40, porque es la hora que figura en la nota",
+        "Si la nota es cierta, fue a las 12:40 o antes",
+        "Nada, porque la nota no dice a qué hora se reabrió"
+      ],
+      "correcta": 1,
+      "explicacion": "12:40 es la hora en que se publicó la nota. Si dice «ya se reabrió» y es cierta, para entonces el puente estaba abierto. Hasta ahí se llega. El error más probable es tomar esa hora como la del hecho. Decir «nada» también pierde algo, porque queda un límite. Y todo depende de que la nota sea cierta: una cámara o el parte de tránsito ayudarían a comprobarlo."
+    }
+  ]
+}

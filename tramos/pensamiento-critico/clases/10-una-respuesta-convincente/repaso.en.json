@@ -1,0 +1,28 @@
+{
+  "original": "1b6995e5c9de",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional report from a hostel: “The washing machine stopped on Tuesday. On Wednesday at 9 we called the repair service to fix it.” What do you note about detection, that is, who noticed it and when?",
+      "respuesta_modelo": "It doesn't say. At the latest it was Wednesday at 9, because by then they were already asking for the repair. I'd ask who realized and when.",
+      "explicacion": "The most likely mistake is to put 9 as the detection time. By then they already knew, and they may have noticed on Tuesday night. Filling a gap with the most likely thing leaves a sentence that sounds right and that nobody said."
+    },
+    "rep-2": {
+      "enunciado": "A fictional leaflet: “We are the oldest plant nursery in the province.” You've only read the leaflet. What do you have?",
+      "opciones": [
+        "An opinion: the nursery is praising itself",
+        "A checked fact: it was printed and signed",
+        "Something checkable that you haven't checked yet"
+      ],
+      "explicacion": "It can be found out: you compare the year it opened with those of the province's other nurseries. If an earlier one turns up, it's false. Being a boast doesn't turn it into an opinion, because the answer doesn't depend on taste. And being printed doesn't check it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. At 12:40 a newspaper publishes on its site: “The bridge has reopened.” You have nothing else. What can you say about the time it reopened?",
+      "opciones": [
+        "It was at 12:40, because that's the time shown on the story",
+        "If the story is true, it was at 12:40 or earlier",
+        "Nothing, because the story doesn't say what time it reopened"
+      ],
+      "explicacion": "12:40 is the time the story was published. If it says “has reopened” and it's true, the bridge was open by then. That's as far as you can get. The most likely mistake is to take that time as the time of the event. Saying “nothing” loses something too, because there's a limit left. And it all depends on the story being true: a camera or the traffic report would help check it."
+    }
+  }
+}

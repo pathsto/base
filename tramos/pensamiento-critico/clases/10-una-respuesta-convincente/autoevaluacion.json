@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Tenés que despachar hoy un paquete que pesaste en tu casa: 2 kilos. Salís del trabajo a las 16:30 y el correo queda a 15 minutos. Un asistente contesta: «El correo cierra a las 17, así que llegás. Funciona ahí desde 1970. Tu paquete pesa 2 kilos y el edificio es una belleza». ¿Qué comprobás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "La hora de cierre: de ella depende que llegues",
+        "El peso: un error ahí cambia lo que pagás",
+        "El año 1970: es el dato que menos se puede adivinar"
+      ],
+      "correcta": 0,
+      "explicacion": "A la hora de cierre le falta prueba y decide el plan: si fuera a las 16, no llegás. El peso importa, pero lo mediste vos, así que ya tenés apoyo. Es el error más interesante, porque busca un dato que pesa en la decisión y no mira qué hay atrás. Al año también le falta prueba, y no cambia nada de lo que vas a hacer hoy."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En un pueblo todos cuentan que la campana de la escuela vino de Italia. Un asistente dice lo mismo. La campana tiene grabado: «Fundición Roldán, de este pueblo, 1911». ¿Qué concluís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Vino de Italia: el pueblo y el asistente coinciden",
+        "No se puede decir nada: hay dos versiones contra una",
+        "La grabación pesa más: el asistente pudo repetir lo que se cuenta"
+      ],
+      "correcta": 2,
+      "explicacion": "La grabación está en la propia campana y dice dónde se hizo. Que coincidan el pueblo y el asistente parece doble apoyo, pero el asistente pudo tomarlo de lo que se cuenta. Contar versiones, dos contra una, tampoco ayuda si una puede venir de la otra. Queda algo por averiguar: si es la campana original. Eso se busca en los papeles de la escuela."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un asistente contesta: «Creo que la biblioteca presta juegos de mesa». Le pedís que lo escriba con un tono más profesional y devuelve: «La biblioteca presta juegos de mesa a sus socios por un plazo de siete días». ¿Qué cambió y qué no? ¿Qué comprobarías antes de ir a buscar uno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cambió el tono: desapareció el «creo». Aparecieron dos datos nuevos: que es para socios y que son siete días. No cambió el apoyo, porque de la biblioteca no llegó nada. Antes de ir, preguntaría en la biblioteca si presta juegos y si hay que ser socio. El plazo lo pregunto cuando esté ahí.",
+      "explicacion": "La segunda versión convence más y pide más pruebas que la primera. Si escribiste que ahora es más confiable, te ganó el tono. Si dijiste que solo cambió la forma, volvé a leer: pediste un cambio de estilo y entraron datos. Poner el plazo primero también se puede defender si solo te sirve quedártelo más de una semana."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Informe ficticio, completo, de una lavandería: «Se rompió una manguera y se mojó la ropa que ya estaba lista. Nueve clientes la retiraron un día tarde». Un asistente lo resume: «El impacto fue la rotura de una manguera». ¿Qué hacés con el resumen?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dejo: la manguera está en el informe y es lo que se rompió",
+        "Lo corrijo: el impacto es que nueve clientes retiraron tarde",
+        "Lo corrijo: el impacto es que faltó saber quién lo notó primero"
+      ],
+      "correcta": 1,
+      "explicacion": "Impacto es qué les pasó a las personas o a la actividad. La manguera rota dice por qué pasó. El resumen engaña porque todas sus palabras salen del informe: el dato es cierto y está puesto en el lugar equivocado. Es verdad que el informe no cuenta quién lo notó. Eso es la detección, y falta, pero no es el impacto."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. La huerta comunitaria necesita una bomba de agua. Un asistente contesta: «Conviene comprar la Acua 3: gasta la mitad de electricidad que la que tienen y hay repuestos en el pueblo». Escribí la conclusión y las premisas, marcá qué pide prueba y con qué lo comprobarías. ¿Qué queda de la conclusión si no hay repuestos en el pueblo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Conclusión: conviene comprar la Acua 3. Premisas: gasta la mitad de electricidad que la actual; hay repuestos en el pueblo. A las dos les falta prueba. Para el gasto, compararía la ficha técnica de cada bomba, en las mismas condiciones de uso. Para los repuestos, llamaría a los negocios del pueblo. Si no hay repuestos, queda el menor gasto, si se comprueba. La conclusión pierde una razón y habría que ver cuánto tarda en llegar un repuesto. También da por supuesto que la bomba sirve para esa huerta, y no dice si alcanza la presión.",
+      "explicacion": "Si faltan los repuestos, la conclusión no queda demostrada falsa: queda con menos apoyo. El error más probable es revisar la conclusión como si fuera un dato, con un «¿conviene o no?», y no las razones que la sostienen. Lo que la respuesta no dice también cuenta: una bomba que gasta poco y no sube el agua no sirve."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Preguntás a dos asistentes cuántos socios tiene un club. Uno contesta: «No tengo ese dato». El otro: «Tiene 340 socios». El libro del club, al día, dice 312. ¿Cómo describís las dos respuestas?",
+      "tipo": "opcion",
+      "opciones": [
+        "La segunda es más veraz: se animó a dar una cifra cercana",
+        "La primera no afirma nada falso, pero tampoco te informa",
+        "Las dos fallaron por igual: ninguna dijo 312"
+      ],
+      "correcta": 1,
+      "explicacion": "Son dos medidas distintas. La primera es veraz y no ayuda. La segunda contesta y es falsa. Que 340 esté cerca de 312 lo sabés recién ahora, con el libro abierto: sin él, solo tenías una cifra que sonaba bien. Tampoco fallaron igual, porque con la primera sabés que tenés que buscar, y con la segunda podrías haber dejado de hacerlo."
+    }
+  ]
+}

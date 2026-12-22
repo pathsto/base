@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre la frase 5: «No hace falta llevar agua, porque hay una canilla en el mirador». ¿Qué partes tiene, qué marca lleva cada una y en qué lugar del orden la pondrías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Hay una canilla en el mirador» se puede comprobar y solo lo dice la respuesta: falta prueba. «No hace falta llevar agua» es un consejo y se apoya en la canilla. Va entre las primeras: si la canilla no está, o no anda, 14 personas caminan sin agua. Preguntaría en el refugio. También puedo llevar agua igual, y entonces ya no dependo de ese dato.",
+      "explicacion": "Un consejo arrastra el problema del dato en el que se apoya. Si le pusiste una sola marca a la frase entera, quizá dejaste pasar la canilla, que está después del «porque», como al pasar. Fijate también en la última salida: a veces conviene cambiar el plan para no depender de un dato que no podés comprobar."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Le contás a un asistente que tu mesa mide 80 centímetros de ancho, porque la mediste. Contesta: «Tu mesa de 80 centímetros pasa por la puerta del ascensor, que tiene 90». ¿Qué parte tiene apoyo?",
+      "tipo": "opcion",
+      "opciones": [
+        "El ancho de la mesa: lo mediste vos",
+        "Las dos medidas: la respuesta da los números",
+        "Que la mesa pasa: 80 es menos que 90"
+      ],
+      "correcta": 0,
+      "explicacion": "El apoyo de los 80 es tu medición. Que el asistente los repita no suma nada. Los 90 solo los dice la respuesta, así que falta prueba, y es fácil de conseguir: medís la puerta. El error más probable es dar por bueno que pasa, porque la comparación está bien hecha. Pero una cuenta correcta con un dato sin comprobar deja un resultado sin comprobar."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Vas a regalarle una planta a alguien que tiene un gato. Un asistente contesta: «La espadilla es fácil de cuidar, la trajeron al país en 1880, florece en primavera y no les hace nada a los gatos». ¿Qué comprobás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo de 1880, porque es el dato más preciso",
+        "Lo de la primavera, porque es lo más fácil de averiguar",
+        "Lo de los gatos, porque es lo que puede hacer daño"
+      ],
+      "correcta": 2,
+      "explicacion": "A los tres les falta prueba. El orden sale de lo que pasa si son falsos: con otro año o con flores en otoño, el regalo sigue siendo bueno. Si la planta les hace mal a los gatos, no. El número llama la atención y dan ganas de empezar por ahí. Empezar por lo más fácil también tienta, pero puede dejar sin mirar justo lo que decide. La espadilla es inventada."
+    }
+  ]
+}

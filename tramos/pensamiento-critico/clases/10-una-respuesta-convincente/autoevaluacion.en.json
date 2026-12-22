@@ -1,0 +1,51 @@
+{
+  "original": "eb03cc546704",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Today you have to send a parcel that you weighed at home: 2 kilos. You leave work at 16:30 and the post office is 15 minutes away. An assistant answers: “The post office closes at 17:00, so you'll make it. It's been there since 1970. Your parcel weighs 2 kilos and the building is a beauty.” What do you check first?",
+      "opciones": [
+        "The closing time: whether you make it depends on it",
+        "The weight: an error there changes what you pay",
+        "The year 1970: it's the hardest fact to guess"
+      ],
+      "explicacion": "The closing time needs proof and decides the plan: if it were 16:00, you wouldn't make it. The weight matters, but you measured it, so you already have support. It's the most interesting mistake, because it looks for a fact that counts in the decision and doesn't look at what's behind it. The year needs proof too, and it changes nothing about what you're going to do today."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. In a town, everyone says the school bell came from Italy. An assistant says the same. The bell is engraved: “Roldán Foundry, of this town, 1911.” What do you conclude?",
+      "opciones": [
+        "It came from Italy: the town and the assistant agree",
+        "Nothing can be said: there are two versions against one",
+        "The engraving weighs more: the assistant may be repeating what people say"
+      ],
+      "explicacion": "The engraving is on the bell itself and says where it was made. The town and the assistant agreeing looks like double support, but the assistant may have taken it from what people say. Counting versions, two against one, doesn't help either if one may come from the other. There's something left to find out: whether it's the original bell. You look for that in the school's papers."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An assistant answers: “I think the library lends board games.” You ask it to write that in a more professional tone and it returns: “The library lends board games to its members for a period of seven days.” What changed and what didn't? What would you check before going to pick one up?",
+      "respuesta_modelo": "The tone changed: the “I think” disappeared. Two new facts appeared: that it's for members and that it's seven days. The support didn't change, because nothing came from the library. Before going, I'd ask the library whether it lends games and whether you have to be a member. I'll ask about the period when I'm there.",
+      "explicacion": "The second version convinces more and needs more proof than the first. If you wrote that it's more reliable now, the tone won you over. If you said that only the form changed, read it again: you asked for a change of style and facts came in. Putting the period first can also be defended if it's only useful to you to keep it for more than a week."
+    },
+    "final-4": {
+      "enunciado": "A complete fictional report from a laundry: “A hose broke and the clothes that were already done got wet. Nine customers picked them up a day late.” An assistant summarizes it: “The impact was the breaking of a hose.” What do you do with the summary?",
+      "opciones": [
+        "I leave it: the hose is in the report and it's what broke",
+        "I correct it: the impact is that nine customers picked up late",
+        "I correct it: the impact is not knowing who noticed it first"
+      ],
+      "explicacion": "Impact is what happened to the people or the activity. The broken hose says why it happened. The summary misleads because all its words come from the report: the fact is true and it's in the wrong place. It's true that the report doesn't say who noticed. That's detection, and it's missing, but it isn't the impact."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. The community garden needs a water pump. An assistant answers: “It's best to buy the Acua 3: it uses half as much power as the one you have and there are spare parts in town.” Write the conclusion and the premises, mark what needs proof and what you'd check it with. What's left of the conclusion if there are no spare parts in town?",
+      "respuesta_modelo": "Conclusion: it's best to buy the Acua 3. Premises: it uses half as much power as the current one; there are spare parts in town. Both need proof. For the power, I'd compare each pump's technical sheet, under the same conditions of use. For the spare parts, I'd call the shops in town. If there are no spare parts, the lower power use remains, if it checks out. The conclusion loses one reason and we'd have to see how long a spare part takes to arrive. It also takes for granted that the pump suits that garden, and doesn't say whether the pressure is enough.",
+      "explicacion": "If the spare parts are missing, the conclusion isn't shown to be false: it's left with less support. The most likely mistake is to review the conclusion as if it were a fact, with a “is it best or not?”, instead of the reasons holding it up. What the answer doesn't say counts too: a pump that uses little power and doesn't lift the water is no use."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. You ask two assistants how many members a club has. One answers: “I don't have that information.” The other: “It has 340 members.” The club's register, up to date, says 312. How do you describe the two answers?",
+      "opciones": [
+        "The second is more truthful: it dared to give a close figure",
+        "The first states nothing false, but doesn't inform you either",
+        "Both failed equally: neither said 312"
+      ],
+      "explicacion": "They're two different measures. The first is truthful and doesn't help. The second answers and is false. You only know now, with the register open, that 340 is close to 312: without it, all you had was a figure that sounded right. They didn't fail equally either, because with the first you know you have to look, and with the second you might have stopped looking."
+    }
+  }
+}
