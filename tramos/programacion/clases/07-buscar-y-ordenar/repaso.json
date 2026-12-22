@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. La pista de cinco por cinco está libre. Un carrito sale de D2 mirando a la izquierda con la hoja «Mientras puedas avanzar: avanzá. Girá a tu izquierda. Fin», con el giro sin correr hacia la derecha. Alguien informó: «Contestó la pregunta tres veces». ¿Lo firmarías? Decí también cómo queda el carrito.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo firmaría. Contesta cuatro veces: sí en D2, C2 y B2, y no en A2. Queda en A2 mirando abajo.",
+      "explicacion": "No lo firmaría. Contesta cuatro veces: sí en D2, C2 y B2, y no en A2. Queda en A2 mirando abajo. Tres es la cantidad de avances. Falta la respuesta que abre la salida, que también se da. En esta clase vas a contar comparaciones y pasa lo mismo: la última, la que frena, se cuenta."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. La pista está libre. Un carrito sale de C3 mirando arriba con esta hoja:\n\n```\n1  Repetí 5 veces:\n2      Girá a tu derecha\n3  Avanzá\n4  Fin\n```\n\nEl registro muestra dos veces la línea 1, en C3 y mirando arriba: antes de la primera vuelta y después de la cuarta. Alguien anotó: «Situación repetida, no termina». ¿Qué responderías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que termina. No es la misma situación: la primera vez faltaban cinco vueltas y la segunda, una. Gira una vez más, queda mirando a la derecha, avanza a D3 y llega a Fin.",
+      "explicacion": "Que termina. No es la misma situación: la primera vez faltaban cinco vueltas y la segunda, una. Gira una vez más, queda mirando a la derecha, avanza a D3 y llega a Fin. Repetir línea, casilla y punta alcanza cuando la hoja no usa «Repetí». Si lo usa, también tienen que faltar las mismas vueltas, porque de esa cantidad depende lo que sigue. Una situación se repite solo si coincide todo lo que influye en el resto del viaje."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Una panadería arma pedidos con bolsas de 4 y de 5 panes. Un cartel promete: «Preparamos cualquier cantidad entera desde 12». Como prueba muestra 12 = 4 + 4 + 4, 13 = 4 + 4 + 5 y 14 = 4 + 5 + 5, y agrega: «De ahí en más, sumamos una bolsa de 4». ¿La promesa es cierta? ¿La prueba está completa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La promesa es cierta y la prueba está incompleta. Sumando 4 desde 12, 13 y 14 se llega a 16, 17 y 18, pero nadie mostró el 15. Falta 15 = 5 + 5 + 5. Con cuatro cantidades seguidas, sumar 4 da las cuatro siguientes, sin huecos.",
+      "explicacion": "La promesa es cierta y la prueba está incompleta. Sumando 4 desde 12, 13 y 14 se llega a 16, 17 y 18, pero nadie mostró el 15. Falta 15 = 5 + 5 + 5. Con cuatro cantidades seguidas, sumar 4 da las cuatro siguientes, sin huecos. Una razón que pasa de un caso al siguiente necesita un comienzo que alcance para ese paso. Si el paso es de 4, hacen falta cuatro comienzos seguidos. Caso propio."
+    }
+  ]
+}

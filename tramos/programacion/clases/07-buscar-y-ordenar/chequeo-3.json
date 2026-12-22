@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En una reunión de 5 personas, cada una saluda una vez a cada una de las demás: son 10 saludos en total. ¿Cuántos saludos hay en una reunión de 10 personas?",
+      "tipo": "opcion",
+      "opciones": [
+        "20",
+        "40",
+        "45"
+      ],
+      "correcta": 2,
+      "explicacion": "45. La segunda persona que llega saluda a una, la tercera a dos, y así hasta la décima, que saluda a nueve: 1 + 2 + … + 9 = 45. Veinte supone que el doble de personas da el doble de saludos. Cuarenta se acerca, pero son más: los dos grupos de 5 tienen 10 saludos cada uno y entre un grupo y otro hay 5 × 5 = 25. Es la misma cuenta que ordenar con la hoja de la clase un mazo que viene al revés, donde cada carta se compara con todas las anteriores."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un informe sobre la hoja de ordenar dice: «Con 8 cartas hicimos 7 comparaciones y con 16 hicimos 15. Ordenar cuesta más o menos una comparación por carta, venga como venga el mazo». Las cuentas están bien hechas. ¿Qué parte del informe firmarías y con qué cuentas discutirías el resto?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría las dos cuentas para esos dos mazos. No firmaría «venga como venga». Con 8 cartas al revés son 28 comparaciones y con 16 al revés son 120.",
+      "explicacion": "Firmaría las dos cuentas para esos dos mazos. No firmaría «venga como venga». Con 8 cartas al revés son 28 comparaciones y con 16 al revés son 120. Siete y 15 son las cuentas más bajas posibles con esos tamaños: cada carta después de la primera hizo una sola comparación. Pasa con un mazo ordenado y también si solo las dos primeras vienen cambiadas. Dos ejemplos del mismo tipo no hablan de los demás. Alcanzaba con probar un mazo al revés."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Se pasa de 40 a 80 cartas. ¿Cuál de estas cuentas de comparaciones se duplica exactamente?",
+      "tipo": "opcion",
+      "opciones": [
+        "Buscar una carta que no está en la fila",
+        "Ordenar un mazo que ya venía ordenado",
+        "Ordenar un mazo que venía al revés"
+      ],
+      "correcta": 0,
+      "explicacion": "La búsqueda: 40 y 80, una comparación por carta. El mazo ya ordenado pasa de 39 a 79, porque la primera carta no se compara: casi el doble, con una de más. El mazo al revés pasa de 0 + 1 + … + 39 = 780 a 0 + 1 + … + 79 = 3160, más de cuatro veces.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275), «Best, worst, and average cases», en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Casos y preguntas propios."
+    }
+  ]
+}

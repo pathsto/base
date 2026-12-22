@@ -122,6 +122,94 @@
       "revisado": null
     },
     {
+      "id": "busqueda",
+      "titulo": "Algoritmo de búsqueda",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Algoritmo_de_b%C3%BAsqueda",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«Búsqueda secuencial» explica cuándo se puede asegurar que un elemento está y cuándo que no está. Edición en inglés más cercana: https://en.wikipedia.org/wiki/Linear_search",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "busqueda-lineal",
+      "titulo": "Búsqueda lineal",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/B%C3%BAsqueda_lineal",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«En una lista ordenada» muestra cuándo se puede parar antes y «Análisis» cuenta las comparaciones. Edición en inglés: https://en.wikipedia.org/wiki/Linear_search",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ordenar-insercion",
+      "titulo": "Ordenamiento por inserción",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Ordenamiento_por_inserci%C3%B3n",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "La introducción describe el procedimiento con un mazo de cartas. Edición en inglés: https://en.wikipedia.org/wiki/Insertion_sort",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "insertion-sort",
+      "titulo": "Insertion sort",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Insertion_sort",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Dice qué parte queda ordenada después de cada vuelta y separa el mejor caso del peor.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "guia-canterbury",
+      "titulo": "Computer Science Field Guide · Searching",
+      "autor": "Computer Science Education Research Group · University of Canterbury",
+      "url": "https://github.com/uccser/cs-field-guide/blob/7e323930cf6f0786b8c2aee2da88f1e526284f4e/csfieldguide/chapters/content/en/algorithms/sections/searching.md",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Dice cómo cambia el máximo de comparaciones de una búsqueda cuando se duplica la cantidad de cajas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "invariante-bucle",
+      "titulo": "Loop invariant",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Loop_invariant",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "La introducción dice en qué momentos vale un invariante y el ejemplo busca el mayor de una lista.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "variante-bucle",
+      "titulo": "Loop variant",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Loop_variant",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "El primer párrafo explica por qué una cantidad que disminuye y no puede bajar para siempre asegura el final de una repetición.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "busqueda-binaria",
+      "titulo": "Búsqueda binaria",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/B%C3%BAsqueda_binaria",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Muestra qué permite descartar una fila ordenada en cada comparación. Edición en inglés: https://en.wikipedia.org/wiki/Binary_search",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python",
       "titulo": "El tutorial de Python (3.14)",
       "autor": "Python Software Foundation",
