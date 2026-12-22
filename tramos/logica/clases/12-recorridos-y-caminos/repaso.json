@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En el grafo del dominio de prueba de Lógica 11, ¿cuáles de estas secuencias se pueden seguir flecha por flecha, en el sentido de las flechas? ¿Cuántas flechas usa cada una? ¿Alguna pasa dos veces por el mismo nodo? (a) ana, ventas, pc-01, eli; (b) ana, ventas, pc-01, bruno, ventas; (c) eli, pc-01, bruno.",
+      "respuesta_modelo": "(a) Se puede seguir: ana,ventas; ventas,pc-01; y pc-01,eli están en aristas.csv. Usa 3 flechas y no repite nodos. (b) Se puede seguir: las cuatro flechas están, también bruno,ventas. Usa 4 flechas y pasa dos veces por ventas. (c) No se puede seguir: (eli, pc-01) no es una arista, porque la sesión va de pc-01 a eli; de eli no sale ninguna flecha.",
+      "explicacion": "Cada paso se decide con la regla de la flecha de Lógica 11: si controlo el origen, consigo el destino. La sesión de eli en pc-01 va de pc-01 a eli, porque quien controla pc-01 puede sacar sus credenciales; por eso (c) se corta en el primer paso. El error más común es contar nodos en lugar de flechas: (a) tiene cuatro nodos y tres flechas. Otro es dar (c) por buena porque eli y pc-01 aparecen juntos en un renglón: el renglón es un par ordenado. En esta clase, una secuencia como (a) se llama camino, una como (b), recorrido que no es camino, y el número de flechas, su largo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "En un grafo dirigido con nodos 0 a 6, de cada nodo k sale una arista al nodo 2k mod 7. Seguí las flechas desde 1. ¿Por qué nodos pasás y cuándo volvés a 1? ¿Y si empezás en 3?",
+      "respuesta_modelo": "Desde 1: 1 → 2 → 4 → 1, y se vuelve a 1 después de 3 flechas, porque 2 · 4 = 8 deja resto 1. Desde 3: 3 → 6 → 5 → 3, porque 2 · 3 = 6, 2 · 6 = 12 deja resto 5 y 2 · 5 = 10 deja resto 3; también se vuelve después de 3 flechas.",
+      "explicacion": "Cada paso multiplica por 2 y toma el resto: después de n pasos desde k se llega al resto de 2ⁿ · k. Como 2³ = 8 ≡ 1 (mod 7), tres pasos multiplican por algo congruente con 1 y se vuelve al punto de partida, empieces donde empieces, salvo en 0, que tiene una arista a sí mismo. El error más común es multiplicar sin tomar el resto, o tomar el resto del exponente en lugar del de la potencia. Las vueltas que encontraste se van a llamar ciclos en esta clase: 1, 2, 4, 1 es uno de largo 3.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposiciones 2 y 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "En el conjunto {1, 2, 3, 4}, sea S = {(1, 2), (2, 3), (3, 4)}. ¿Es S transitiva? Si no lo es, ¿qué pares habría que agregar, como mínimo, para que lo sea?",
+      "respuesta_modelo": "No es transitiva: (1, 2) y (2, 3) están en S, y (1, 3) no. Hay que agregar (1, 3), (2, 4) y (1, 4). Con los tres pares agregados, S es transitiva: cada vez que hay un par (a, b) y un par (b, c), está (a, c).",
+      "explicacion": "Una relación es transitiva si, siempre que a se relaciona con b y b con c, a se relaciona con c. Para revisarlo, buscá cada par que termina donde empieza otro: (1, 2) con (2, 3) pide (1, 3), y (2, 3) con (3, 4) pide (2, 4). El error más común es parar ahí: al agregar (1, 3), aparece (1, 3) con (3, 4), que pide (1, 4). Dibujada con flechas, S es una fila 1 → 2 → 3 → 4, y los pares que faltan unen cada nodo con todos los que se alcanzan siguiendo flechas. En esta clase vas a ver que «hay un recorrido de u a z» es una relación transitiva, y que «hay una arista de u a z» no tiene por qué serlo.\n\nCaso propio a partir de Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), definición 2.6.10, que solo se enlaza."
+    }
+  ]
+}

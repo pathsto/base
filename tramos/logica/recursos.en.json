@@ -1,5 +1,5 @@
 {
-  "original": "2a2dda918ba1",
+  "original": "4e51960402c6",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -120,6 +120,18 @@
     "lista-adyacencia": {
       "titulo": "Adjacency list",
       "por_que": "Compare the adjacency list with the adjacency matrix and decide which question about a graph each one answers faster."
+    },
+    "camino-grafos": {
+      "titulo": "Camino (teoría de grafos)",
+      "por_que": "Compare what it calls a walk, one that doesn't repeat edges and one that doesn't repeat nodes with the words of another text, before using one of its definitions."
+    },
+    "path-graph": {
+      "titulo": "Path (graph theory)",
+      "por_que": "Tell apart walk, walk with no repeated edges and path in a directed graph, and notice which authors call any walk a path."
+    },
+    "teoria-grafos-bloodhound": {
+      "titulo": "OpenGraph Graph Theory",
+      "por_que": "Check why an attack graph is useful for finding paths between nodes that have no edge between them, and what happens if the edges don't form chains."
     }
   }
 }

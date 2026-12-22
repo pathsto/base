@@ -1,0 +1,46 @@
+{
+  "original": "a7876e58510c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "In a directed graph with nodes 0 to 5, two edges leave each node k: one to the node (k + 2) mod 6 and another to the node (k + 3) mod 6. Which of these sequences is a path from 0 to 1?",
+      "opciones": [
+        "0, 3, 1: from 0 you go to 3 because 0 + 3 = 3, and from 3 to 1 because 3 − 2 = 1",
+        "0, 4, 1: from 0 you reach 4 with two jumps of 2, and 4 + 3 = 7 leaves remainder 1",
+        "0, 2, 4, 1: 0 + 2 = 2, 2 + 2 = 4 and 4 + 3 = 7 leaves remainder 1"
+      ],
+      "explicacion": "From 0, edges leave to 2 and 3; from 2, to 4 and 5; from 4, to 0 and 1, because 4 + 2 = 6 leaves remainder 0 and 4 + 3 = 7 leaves remainder 1. So 0, 2, 4, 1 follows three edges and doesn't repeat nodes: it's a path of length 3. The first option subtracts instead of adding: from 3, edges leave to 5 and 0, and the one from 1 to 3 points the other way. The second starts with a step that doesn't exist: no edge leaves 0 to 4. Another path of length 3 is 0, 3, 5, 1. There's none shorter: in two steps, from 0 you reach 4, 5 and 0, not 1. To check a sequence in a graph given by a rule, compute the targets of each node before looking at the next one.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Proposition 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "A directed graph has 6 nodes and at least one cycle. What can you say about the length of its paths and of its walks?",
+      "opciones": [
+        "No path goes beyond length 5, and there are walks as long as you like",
+        "No path or walk has length greater than 6, because there are 6 nodes to go through",
+        "There can be paths as long as you like, because the cycle lets you keep going around"
+      ],
+      "explicacion": "A path of length k goes through k + 1 different nodes, so with 6 nodes k ≤ 5. A walk can repeat nodes: if it enters the cycle, it can go around it as many times as it likes, and each time around adds the length of the cycle. The second option treats walks like paths and also counts nodes instead of edges. The third attributes to paths what only walks can do: going around repeats the cycle's starting node. This difference is what makes a search that only builds paths have a finite number of candidates.\n\nOur own case based on Mathematics for Computer Science, §9.2, which is only linked."
+    },
+    "final-3": {
+      "enunciado": "Negate the statement “every closed walk of positive length in the test domain is a cycle.” Then decide which of the two is true and show the evidence.",
+      "respuesta_modelo": "The negation is “there is at least one closed walk of positive length in the test domain that isn't a cycle.” It's true: bruno, ventas, pc-01, bruno, ventas, pc-01, bruno goes around the cycle of length 3 twice. Its six steps are edges of aristas.csv, it starts and ends at bruno, and it repeats ventas, pc-01 and bruno in the middle, so it isn't a cycle. The original statement is false.",
+      "explicacion": "Negating a “for all” gives a “there exists” with the property negated: “there's a closed walk of positive length that isn't a cycle.” To show that the negation is true one example is enough, and the simplest is going around the same cycle twice. The most common mistake is negating only the second part and writing “no closed walk is a cycle,” which is stronger and also false: bruno, ventas, pc-01, bruno is a cycle. Another mistake is giving as an example a walk that isn't closed, like bruno, ventas, pc-01, eli: it has to start and end at the same node. What does hold is that the shortest closed walk of positive length through a node is a cycle, for the same reason as the theorem of the class.\n\nOur own fictional case. That negating a “for all” gives a “there exists” with the negation inside is in P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "In the test domain, consider two relations on the set of nodes: “there's an edge from u to z” and “there's a walk from u to z.” Which one is transitive?",
+      "opciones": [
+        "Both: if you go from u to b and from b to z, in both cases you get from u to z, in one step or in two",
+        "Only “there's a walk”: ana, ventas, pc-01 can be walked, and (ana, pc-01) isn't an edge",
+        "Only “there's an edge”: a walk from u to b merged with one from b to z can repeat nodes and then it doesn't count"
+      ],
+      "explicacion": "For a relation to be transitive, whenever it relates u to b and b to z it has to relate u to z. With edges it fails: (ana, ventas) and (ventas, pc-01) are there, and (ana, pc-01) isn't. With walks it always holds: a walk from u to b and one from b to z merge into a walk from u to z, with length equal to the sum. The first option confuses “you get there” with “there's an edge”: getting there in two steps isn't having an edge. The third forgets that a walk can repeat nodes; and even if a path were required, by the theorem of the class there is one. The relation “there's a walk” is the one that matters for an attack: it says where you can get, not where you can get in one step.\n\nOur own fictional case, with Definition 2.6.10 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), which is only linked."
+    },
+    "final-5": {
+      "enunciado": "A fictional case. In the graph of a test network, each arrow u → z means “from u you can open a connection to z.” The rules are: admin → web, web → app, app → bd and monitor → app. A report says: “From bd you reach admin through bd, app, web, admin.” What should be said?",
+      "opciones": [
+        "That it isn't a walk: each pair is there, but backwards; read backwards, it goes from admin to bd",
+        "That it's a path of length 3: the four machines are connected to each other by the rules and none repeats",
+        "That it's a walk that isn't a path, because app has two arrows coming in, from web and from monitor"
+      ],
+      "explicacion": "The first step, from bd to app, isn't a rule: the rule is app → bd. The same happens with the other two. The sequence read backwards, admin, web, app, bd, is a path of length 3, and it says the opposite of what the report claims. Besides, no arrow leaves bd, so from bd you don't get anywhere. The second option treats the rules as if they went both ways, as in an undirected graph. The third confuses repeating a node with a node receiving several arrows: the in-degree of app says nothing about this sequence. In any new graph, first read what an arrow says and then check each step in that direction.\n\nOur own fictional case, with the same checking rule as attack paths."
+    }
+  }
+}

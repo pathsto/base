@@ -1,0 +1,28 @@
+{
+  "original": "7170659cbeaa",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In case A, the report says: “Attack path from carla to eli, of length 6: carla, soporte, srv-archivos, carla, pc-01, eli.” What should be written?",
+      "opciones": [
+        "That it's a path of length 5: all five steps are in aristas.csv, and the report counted nodes instead of edges",
+        "That it's a walk of length 5 that repeats carla; without the detour it's carla, pc-01, eli, of length 2",
+        "That it isn't a walk, because you can't go back from srv-archivos to carla: carla doesn't administer srv-archivos"
+      ],
+      "explicacion": "All five steps are in aristas.csv: carla,soporte; soporte,srv-archivos; srv-archivos,carla; carla,pc-01; and pc-01,eli. Six nodes give length 5, not 6. Besides, carla appears twice: it's a walk, not a path. The detour carla, soporte, srv-archivos, carla is removed and what's left is carla, pc-01, eli, a path of length 2. The first option fixes the length but skips the check for repeats. The third reads the session as if it were administration: the edge srv-archivos → carla exists because carla has a session open on srv-archivos. The correct report says: “path from carla to eli, of length 2: carla, pc-01, eli.”\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c3-2": {
+      "enunciado": "In case B, the report says that diego reaches srv-archivos through diego, pc-02, soporte, carla, srv-archivos, and that all four relationships are in aristas.csv. Is it a walk? What does the sequence say read backwards? Has it been proved that diego doesn't reach srv-archivos?",
+      "respuesta_modelo": "It isn't a walk: the first step, from diego to pc-02, isn't there; the file has pc-02,diego. The other three are also backwards. Read backwards, srv-archivos, carla, soporte, pc-02, diego is a path of length 4: whoever controls srv-archivos pulls carla's credentials, with them has the privileges of soporte, administers pc-02 and there can pull diego's. That this sequence fails doesn't prove that diego doesn't reach srv-archivos: for that you have to look at all the edges leaving diego and the nodes you can reach. In this graph, from diego you only reach admins-dominio and dc-01, so diego doesn't reach it, but that comes from checking everything, not from one sequence.",
+      "explicacion": "That two nodes are related in the file doesn't say in which direction you can follow the relationship. Each row is an ordered pair, and a walk has to take it in that order: on a one-way street you don't drive in through the exit. The report read all four edges in the opposite direction and drew the opposite conclusion from what they say. The most common mistake is accepting the sequence because “all the relationships exist”; the other, concluding that diego doesn't reach it because that sequence failed. Showing that there's no path at all requires checking every option, and how to do it in an orderly way is the search of the next class.\n\nOur own fictional case, on the files from Logic 11."
+    },
+    "c3-3": {
+      "enunciado": "A tool finds in the graph of the test domain the path ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01, and each step is in aristas.csv. What does it prove?",
+      "opciones": [
+        "That whoever steals ana's account gets dc-01: the path is valid, so each step of the attack works",
+        "That it's the shortest path from ana to dc-01, because a tool that searches for paths returns the shortest one",
+        "That the inventory records eight chained possibilities, two of them sessions that may not be there"
+      ],
+      "explicacion": "The path is valid in the graph: eight edges, in their direction, with no repeated nodes. That says what the inventory recorded. Two steps are sessions, pc-01 → bruno and pc-02 → diego, and a session says that the credentials may be on the computer, not that they are; besides, the inventory is from when it was taken. The first option turns possibilities into facts. The second assumes something about the tool that nobody checked: to know whether it's the shortest you have to compare it with the other paths from ana to dc-01. In this graph it's the only one, but that comes from checking the graph, not from the tool. An attack path is a hypothesis to check, along with what each edge doesn't guarantee.\n\nOur own fictional case. That a session doesn't guarantee the credentials comes from SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), documentation under the Apache 2.0 license, which is linked."
+    }
+  }
+}

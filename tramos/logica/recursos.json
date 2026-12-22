@@ -345,6 +345,39 @@
       "idioma": "en",
       "revisado": null,
       "por_que": "Compará la lista de adyacencia con la matriz de adyacencia y decidí qué pregunta sobre un grafo contesta más rápido cada una."
+    },
+    {
+      "id": "camino-grafos",
+      "titulo": "Camino (teoría de grafos)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Camino_(teor%C3%ADa_de_grafos)",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Compará cómo llama a un recorrido, a uno que no repite aristas y a uno que no repite nodos con las palabras de otro texto, antes de usar una de sus definiciones."
+    },
+    {
+      "id": "path-graph",
+      "titulo": "Path (graph theory)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Path_(graph_theory)",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Distinguí recorrido, recorrido sin aristas repetidas y camino en un grafo dirigido, y fijate qué autores llaman camino a cualquier recorrido."
+    },
+    {
+      "id": "teoria-grafos-bloodhound",
+      "titulo": "OpenGraph Graph Theory",
+      "autor": "SpecterOps",
+      "url": "https://bloodhound.specterops.io/opengraph/developer/graph-theory",
+      "tipo": "documento",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Revisá por qué un grafo de ataque sirve para encontrar caminos entre nodos que no tienen una arista entre ellos, y qué pasa si las aristas no forman cadenas."
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "original": "e5a1caa2d4d0",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "In the graph of the test domain, what is bruno, ventas, pc-01, bruno, soporte, srv-archivos, carla, pc-01, bruno?",
+      "opciones": [
+        "A closed walk of length 8, not a cycle: it repeats pc-01, and bruno also in the middle",
+        "A cycle of length 8: it starts and ends at bruno, and all its steps are in aristas.csv",
+        "It isn't a walk: there's no edge from carla to pc-01, because carla is a user"
+      ],
+      "explicacion": "All eight steps are in aristas.csv, including carla,pc-01,admin_de: carla administers pc-01. It starts and ends at bruno, so it's a closed walk of length 8. To be a cycle it couldn't repeat any node except the first one at the end, and it repeats pc-01, which appears twice, and bruno, which also appears in the middle. The second option only looks at the ends. The third forgets that a user can administer a computer. This walk is the union of two cycles that share nodes: bruno, ventas, pc-01, bruno and bruno, soporte, srv-archivos, carla, pc-01, bruno, of length 5. To decide whether something is a cycle, cross out the last node and check whether what's left has repeats.\n\nOur own fictional case, with the definition of cycle from Mathematics for Computer Science, §9.2, which is only linked."
+    },
+    "c2-2": {
+      "enunciado": "In a directed graph, a sequence of arrows goes from a node u to another, different node z, and goes through the same node b twice. Is there certainly a way to get from u to z following arrows without repeating any node?",
+      "opciones": [
+        "Not always: it can happen that the only way to reach z forces you to go through b twice, because of how the arrows are",
+        "Yes: you remove the stretch from b to b and what's left follows the arrows; repeating that, you get one with no repeats",
+        "Only if the graph has no cycles: if it has one, a sequence that enters the cycle has to go all the way around it"
+      ],
+      "explicacion": "What comes before the first visit to b ends at b, and what comes after the second starts at b: they can be joined, and the stretch from b to b is extra. If b is z, there's no step after the second visit and what's left ends at the first; if b is u, the same happens at the start. What's left follows the arrows, goes from u to z and is shorter. If it still repeats some node, you cut again; since the length goes down each time, at some point there's nothing left to cut. The first option imagines that going through b twice is good for something, but whatever you can do from b the second time you could do the first time. The third confuses what the graph allows with what it forces: a cycle lets you go around, it never requires it. This is the theorem of the block: the shortest walk between two different nodes is a path.\n\nOur own case based on Theorem 9.2.3 of Mathematics for Computer Science, which is only linked."
+    },
+    "c2-3": {
+      "enunciado": "Complete the proof in the reading: p is a walk from u to z of minimum length that goes through b twice. Why, when you remove the detour from b to b, is what's left still a walk from u to z? Why is it shorter than p? What contradiction shows up, and what has been proved?",
+      "respuesta_modelo": "The first stretch, from u to b, ends at b, and the third, from b to z, starts at b: they can be merged. If b is u, the first stretch is b alone, of length 0; if b is z, the third is b alone, and the result is the first stretch. In every case, each step of the result was a step of p, because the join happens at b without adding arrows: it's an edge. Its length is the length of the first stretch plus that of the third, and p also had the detour, of positive length: the result is shorter than p. That contradicts p being the shortest from u to z. So p doesn't repeat nodes: the shortest walk from u to z is a path.",
+      "explicacion": "The key is that merging two walks only requires the first to end where the second starts, and that the length of the result is the sum of the lengths. The detour must have positive length: if it had length 0, removing it wouldn't shorten anything, and there'd be no contradiction. The most common mistake is saying only “because it's shorter” without saying why what's left is still a walk: if a step of the result weren't an edge, it wouldn't be a walk from u to z and it wouldn't contradict anything. Another is taking for granted that there's one more step after the second visit to b: if b is z, the third stretch is b alone, of length 0, and the proof still holds. And another is forgetting that u and z have to be different to talk about a path of positive length; if u = z, the shortest path is the node alone, of length 0. Mathematics for Computer Science gives this proof after Theorem 9.2.3: compare it with yours in the practice.\n\nOur own case based on Mathematics for Computer Science, Lemma 9.2.2 and Theorem 9.2.3, which is only linked."
+    }
+  }
+}

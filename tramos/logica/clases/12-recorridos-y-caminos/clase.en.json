@@ -1,0 +1,101 @@
+{
+  "original": "04395bebf12c",
+  "titulo": "What counts as a path",
+  "objetivos": [
+    "Check whether a sequence of nodes is a walk in a directed graph, step by step against the edge list, and point out the first step that isn't an edge.",
+    "Classify a sequence as a walk, a path, a closed walk or a cycle, and compute its length by counting edges.",
+    "Shorten a walk that repeats a node by removing the stretch between the two visits, and explain why the shortest walk between two different nodes is a path.",
+    "Compare the definitions of walk and path in two sources that use different words, and translate a statement from one into the other.",
+    "Write a verdict on a report of attack paths and say what a valid path in the graph proves and what it doesn't prove about the domain."
+  ],
+  "saber_antes": [
+    "From Logic 11, recall the graph of the test domain: the files nodos.csv and aristas.csv you saved, and the rule of the arrow, “if I control the source, I get the target.”",
+    "From Logic 05, recall what a transitive relation is: if a is related to b and b to c, then a is related to c."
+  ],
+  "entender": [
+    "Why a sequence of nodes that goes through the same node twice can be shortened until it repeats none, and why the shortest walk between two different nodes is always a path.",
+    "What a valid attack path in the graph proves and what it doesn't prove about the domain."
+  ],
+  "construir": {
+    "que": "An attack path from ana to dc-01 in the graph of the test domain, with each step justified by a row of aristas.csv, and the shortcut of a walk that repeats nodes.",
+    "comprobar": "Run your sequence through the program camino.py from the practice, which reads nodos.csv and aristas.csv and doesn't use your notes: it must say “camino” (path) and “largo: 8” (length 8). If your notes say length 9, you counted nodes instead of edges; if the program flags a step that isn't an edge, look for that pair in aristas.csv: it may be an arrow written backwards or a step the inventory doesn't record."
+  },
+  "bibliografia": {
+    "matematica": {
+      "para_que": "In English, from the same course as the video. In §9.2, Definition 9.2.1 of a walk, its length and the definitions of path, closed walk and cycle; Lemma 9.2.2 on the length of two merged walks, Theorem 9.2.3 with its proof and Definition 9.2.4 of distance. Practice with Problem 9.7, part (a). The book doesn't publish solutions to its problems."
+    },
+    "digrafos-mit": {
+      "para_que": "In English, with English subtitles. Up to 2:01, what a directed graph is, why the edge from v to w isn't the one from w to v, what a walk can repeat and why its length counts edges and not vertices. The segment stops before the narrator counts the edges of the example."
+    },
+    "camino-grafos": {
+      "para_que": "In Spanish. In “Definición formal,” the length as the number of edges; in “Tipos de trayectorias relacionadas,” which word it uses for each kind, which isn't the one this class uses."
+    },
+    "path-graph": {
+      "para_que": "In English. In *Walk, trail, and path* and *Directed walk, directed trail, and directed path*, the three definitions and the note that some authors call any walk a *path* and one that doesn't repeat nodes a *simple path*."
+    },
+    "teoria-grafos-bloodhound": {
+      "para_que": "In English. In *Basic Attack Graph Vocabulary and Design Theory*, what a path joining two non-adjacent nodes is and the picture of one-way streets."
+    },
+    "aristas-bloodhound": {
+      "para_que": "In English. The *HasSession* page says what a recorded session allows and why it doesn't guarantee that the credentials are on the computer."
+    },
+    "discreta": {
+      "para_que": "In English. For the review and the self-assessment: in §2.6, Definition 2.6.10 of a transitive relation and Example 2.6.13, which ends by asking when the edge relation of a graph is transitive."
+    },
+    "aritmetica-modular": {
+      "para_que": "In Spanish; the English edition is “Modular arithmetic.” For the review and the self-assessment: Propositions 2 and 3 of “Proposiciones básicas,” to compute remainders of sums and powers."
+    },
+    "forallx": {
+      "para_que": "In English. For the self-assessment: in §23.4, that negating a “for all” gives a “there exists” with the negation inside."
+    },
+    "algoritmos": {
+      "para_que": "In English. After the class, read in §4.2 the definitions of *directed path*, *simple* and *directed cycle*: that book calls a walk that doesn't repeat edges a *directed path* and one that doesn't repeat nodes either *simple*. Make a table with the words of this class, those of Mathematics for Computer Science and those of Algorithms. The search that comes next on that page belongs to the next class."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "An attack path in a report · 10 min",
+      "texto": "A fictional case. A report on the test domain from the previous class says: “We found an attack path from ana to dc-01: ana, ventas, pc-01, bruno, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01.” The arrows of the graph go in the direction “if I control the source, I get the target.” What would you check before accepting that it's a path? How many steps does it have? Can it be shortened, and how would you notice? If it were valid, what would it tell you about ana's account, and what wouldn't it? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to arrows, remainders and relations, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Following arrows, with and without repeating · 2 min",
+      "para_que": "In English, with English subtitles (⚙). The first 90 seconds review the directed graph from the previous class. From 1:32, write down what a walk can repeat according to the video and how its length is measured. Also write down the colors of the example, in order, starting at the black vertex, and compute its length with the video's rule. The segment ends before the narrator counts the edges and before the definition of a path, which you'll find in the reading."
+    },
+    "lectura": {
+      "titulo": "Following the arrows · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Detours and shortcuts · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Checking an attack path · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "practica": {
+      "titulo": "Paths in the test domain · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}

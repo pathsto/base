@@ -1,0 +1,32 @@
+{
+  "original": "299a33b7d5e3",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Go over your block on Mathematics for Computer Science. In the graph of Figure 9.1, with edges (a, b), (a, d), (b, c), (b, d), (c, b) and (d, c), what can you say about the distance from c to a?",
+      "opciones": [
+        "That it's 2, the same as from a to c, because both distances use the same nodes in reverse order",
+        "That there's no path from c to a, because no edge reaches a: the distance isn't defined",
+        "That it's 3, through c, b, d, a: the longer path counts when there's no short one in that direction"
+      ],
+      "explicacion": "a has in-degree 0: no pair in the list ends at a. So no walk of positive length ends at a, and there's no path from c to a. The book defines distance as the length of the shortest path, which doesn't exist here; some texts say it's infinite. The first option assumes distance is symmetric, as in the plane: in a directed graph it isn't, because going backwards means following arrows backwards. The third makes up the edge (d, a), which isn't there. Before computing a distance, check whether any edge reaches the target node.\n\nBased on Figure 9.1 and Definition 9.2.4 of Eric Lehman, F. Thomson Leighton and Albert R. Meyer, [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/), which is only linked."
+    },
+    "con-2": {
+      "enunciado": "In your list of cycles of the test domain, how many different cycles are there, counting each one only once regardless of which node it starts at?",
+      "opciones": [
+        "Two: bruno, ventas, pc-01, bruno and soporte, srv-archivos, carla, soporte, the two cycles from Logic 11",
+        "Four: the two of length 3 and also the two you build by merging them at bruno and at carla",
+        "Three: the two of length 3 and bruno, soporte, srv-archivos, carla, pc-01, bruno, of length 5"
+      ],
+      "explicacion": "Besides the two cycles from Logic 11, there's a cycle of length 5 that goes through bruno and carla: bruno → soporte → srv-archivos → carla → pc-01 → bruno. It uses the edge carla → pc-01, which isn't in either of the other two cycles. The first option sticks with the cycles you already knew. The second counts as cycles closed walks that repeat nodes: merging two cycles that share a node gives a closed walk that goes through that node twice, and that isn't a cycle. To avoid missing any, first remove the nodes that can't be on a cycle, those with no edges coming in or going out, and check what's left.\n\nOur own fictional case, checked with a program that goes through all the paths of the graph."
+    },
+    "con-3": {
+      "enunciado": "In your verdict, on claim (iii): without looking at the edges, knowing only that the graph has 13 nodes, what's the smallest upper bound on the length of a path that you can deduce and that holds for every directed graph with 13 nodes?",
+      "opciones": [
+        "12: a path doesn't repeat nodes, and 13 different nodes give at most 12 steps",
+        "8: it's the length of the path from ana to dc-01 you found and checked in the practice",
+        "14: a path doesn't repeat edges, and the file aristas.csv has 14 rows"
+      ],
+      "explicacion": "A path of length k goes through k + 1 different nodes, and there are 13: k + 1 ≤ 13, so k ≤ 12: 12 is an upper bound on the length. It's the smallest upper bound that comes from the 13 nodes alone: a row of 13 nodes with 12 arrows in the same direction is a graph with 13 nodes and a path of length 12, so no smaller bound holds for all of them. 14 is also an upper bound on the paths of this graph, because a path doesn't repeat edges and the file has 14, but it isn't tight: it's larger than 12 and it also needs the edges. 8 isn't a universal bound but the actual maximum of this graph, and counting nodes isn't enough to know it. Enumerating the paths is enough, though it isn't the only way to prove it. There are exactly two of length 8: ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01 and srv-archivos, carla, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01. They share the six steps from pc-01, and neither can be extended: ana and srv-archivos are reached only from nodes already on the path, or from none, and nothing leaves dc-01. The one in the practice is one of the two longest paths; the practice doesn't ask you to prove there's no longer one. Since a path can't go around, because it would repeat nodes, a search that only builds paths has a finite number of candidates, even if the graph has cycles.\n\nOur own fictional case."
+    }
+  }
+}

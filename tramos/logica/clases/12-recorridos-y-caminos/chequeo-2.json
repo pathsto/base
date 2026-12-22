@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "En el grafo del dominio de prueba, ¿qué es bruno, ventas, pc-01, bruno, soporte, srv-archivos, carla, pc-01, bruno?",
+      "opciones": [
+        "Un recorrido cerrado de largo 8, no un ciclo: repite pc-01, y bruno también en el medio",
+        "Un ciclo de largo 8: empieza y termina en bruno, y todos sus pasos están en aristas.csv",
+        "No es un recorrido: de carla no sale ninguna arista a pc-01, porque carla es un usuario"
+      ],
+      "correcta": 0,
+      "explicacion": "Los ocho pasos están en aristas.csv, también carla,pc-01,admin_de: carla administra pc-01. Empieza y termina en bruno, así que es un recorrido cerrado de largo 8. Para ser un ciclo no tendría que repetir ningún nodo salvo el primero al final, y repite pc-01, que aparece dos veces, y bruno, que aparece también en el medio. La segunda opción mira solo los extremos. La tercera olvida que un usuario puede administrar un equipo. Este recorrido es la unión de dos ciclos que comparten nodos: bruno, ventas, pc-01, bruno y bruno, soporte, srv-archivos, carla, pc-01, bruno, de largo 5. Para decidir si algo es un ciclo, tachá el último nodo y fijate si en lo que queda hay repetidos.\n\nCaso propio y ficticio, con la definición de ciclo de Mathematics for Computer Science, §9.2, que solo se enlaza."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "En un grafo dirigido, una secuencia de flechas va de un nodo u a otro nodo z, distinto, y pasa dos veces por el mismo nodo b. ¿Hay seguro una forma de ir de u a z siguiendo flechas sin repetir ningún nodo?",
+      "opciones": [
+        "No siempre: puede pasar que la única forma de llegar a z obligue a pasar dos veces por b, por cómo están las flechas",
+        "Sí: se saca el tramo que va de b a b y lo que queda sigue las flechas; repitiendo eso, se llega a una sin repetidos",
+        "Solo si el grafo no tiene ciclos: si tiene uno, una secuencia que entra en el ciclo tiene que dar la vuelta completa"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que viene antes de la primera pasada por b termina en b, y lo que viene después de la segunda empieza en b: se pueden pegar, y el tramo de b a b sobra. Si b es z, después de la segunda pasada no hay ningún paso y lo que queda termina en la primera; si b es u, pasa lo mismo al principio. Lo que queda sigue las flechas, va de u a z y es más corto. Si todavía repite algún nodo, se vuelve a cortar; como el largo baja cada vez, en algún momento no queda nada que cortar. La primera opción imagina que pasar dos veces por b sirve para algo, pero lo que se puede hacer desde b la segunda vez se podía hacer la primera. La tercera confunde lo que el grafo permite con lo que obliga: un ciclo deja dar vueltas, nunca las exige. Es el teorema del bloque: el recorrido más corto entre dos nodos distintos es un camino.\n\nCaso propio a partir del teorema 9.2.3 de Mathematics for Computer Science, que solo se enlaza."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Completá la demostración de la lectura: p es un recorrido de u a z de largo mínimo que pasa dos veces por b. ¿Por qué, al sacar la vuelta de b a b, lo que queda sigue siendo un recorrido de u a z? ¿Por qué es más corto que p? ¿Qué contradicción aparece y qué queda demostrado?",
+      "respuesta_modelo": "El primer tramo, de u a b, termina en b, y el tercero, de b a z, empieza en b: se pueden juntar. Si b es u, el primer tramo es b solo, de largo 0; si b es z, el tercero es b solo, y el resultado es el primer tramo. En todos los casos, cada paso del resultado era un paso de p, porque se pega en b sin agregar flechas: es una arista. Su largo es el del primer tramo más el del tercero, y p tenía además la vuelta, de largo positivo: el resultado es más corto que p. Eso contradice que p fuera el más corto de u a z. Entonces p no repite nodos: el recorrido más corto de u a z es un camino.",
+      "explicacion": "La clave es que juntar dos recorridos solo pide que el primero termine donde empieza el segundo, y que el largo del resultado es la suma de los largos. La vuelta tiene que tener largo positivo: si tuviera largo 0, sacarla no acortaría nada, y no habría contradicción. El error más común es decir solo «porque es más corto» sin decir por qué lo que queda sigue siendo un recorrido: si un paso del resultado no fuera una arista, no sería un recorrido de u a z y no contradiría nada. Otro error es dar por hecho que después de la segunda pasada por b hay un paso más: si b es z, el tercer tramo es b solo, de largo 0, y la demostración sigue valiendo. Y otro es olvidar que u y z tienen que ser distintos para hablar de un camino de largo positivo; si u = z, el camino más corto es el nodo solo, de largo 0. Mathematics for Computer Science da esta demostración después del teorema 9.2.3: comparala con la tuya en la práctica.\n\nCaso propio a partir de Mathematics for Computer Science, lema 9.2.2 y teorema 9.2.3, que solo se enlaza."
+    }
+  ]
+}

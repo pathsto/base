@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el caso A, el informe dice: «Camino de ataque de carla a eli, de largo 6: carla, soporte, srv-archivos, carla, pc-01, eli». ¿Qué corresponde escribir?",
+      "opciones": [
+        "Que es un camino de largo 5: los cinco pasos están en aristas.csv, y el informe contó nodos en lugar de aristas",
+        "Que es un recorrido de largo 5 que repite carla; sin la vuelta queda carla, pc-01, eli, de largo 2",
+        "Que no es un recorrido, porque de srv-archivos no se puede volver a carla: carla no administra srv-archivos"
+      ],
+      "correcta": 1,
+      "explicacion": "Los cinco pasos están en aristas.csv: carla,soporte; soporte,srv-archivos; srv-archivos,carla; carla,pc-01; y pc-01,eli. Seis nodos dan largo 5, no 6. Además carla aparece dos veces: es un recorrido, no un camino. La vuelta carla, soporte, srv-archivos, carla se saca y queda carla, pc-01, eli, un camino de largo 2. La primera opción corrige el largo pero se salta el control de los repetidos. La tercera lee la sesión como si fuera una administración: la arista srv-archivos → carla existe porque carla tiene una sesión abierta en srv-archivos. El informe correcto dice: «camino de carla a eli, de largo 2: carla, pc-01, eli».\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "En el caso B, el informe dice que diego llega a srv-archivos por diego, pc-02, soporte, carla, srv-archivos, y que las cuatro relaciones están en aristas.csv. ¿Es un recorrido? ¿Qué dice la secuencia leída al revés? ¿Queda demostrado que diego no llega a srv-archivos?",
+      "respuesta_modelo": "No es un recorrido: el primer paso, de diego a pc-02, no está; el archivo tiene pc-02,diego. Los otros tres también están al revés. Leída al revés, srv-archivos, carla, soporte, pc-02, diego, es un camino de largo 4: quien controla srv-archivos saca las credenciales de carla, con ellas tiene los privilegios de soporte, administra pc-02 y ahí puede sacar las de diego. Que esta secuencia falle no demuestra que diego no llegue a srv-archivos: para eso hay que mirar todas las aristas que salen de diego y de los nodos a los que se llega. En este grafo, de diego solo se llega a admins-dominio y a dc-01, así que no llega, pero eso sale de revisar todo, no de una secuencia.",
+      "explicacion": "Que dos nodos estén relacionados en el archivo no dice en qué sentido se puede seguir la relación. Cada renglón es un par ordenado, y un recorrido tiene que tomarlo en ese orden: en una calle de una sola mano no se entra por la salida. El informe leyó las cuatro aristas en sentido contrario y sacó la conclusión opuesta a la que dicen. El error más común es aceptar la secuencia porque «todas las relaciones existen»; el otro, concluir que diego no llega porque esa secuencia falló. Mostrar que no hay ningún camino pide revisar todas las opciones, y cómo hacerlo con orden es la búsqueda de la clase siguiente.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Una herramienta encuentra en el grafo del dominio de prueba el camino ana, ventas, pc-01, bruno, soporte, pc-02, diego, admins-dominio, dc-01, y cada paso está en aristas.csv. ¿Qué demuestra?",
+      "opciones": [
+        "Que quien robe la cuenta de ana consigue dc-01: el camino es válido, así que cada paso del ataque funciona",
+        "Que es el camino más corto de ana a dc-01, porque una herramienta que busca caminos devuelve el más corto",
+        "Que el inventario registra ocho posibilidades encadenadas, dos de ellas sesiones que pueden no estar"
+      ],
+      "correcta": 2,
+      "explicacion": "El camino es válido en el grafo: ocho aristas, en su sentido, sin repetir nodos. Eso dice lo que registró el inventario. Dos pasos son sesiones, pc-01 → bruno y pc-02 → diego, y una sesión dice que las credenciales pueden estar en el equipo, no que estén; además, el inventario es de cuando se tomó. La primera opción convierte posibilidades en hechos. La segunda supone algo de la herramienta que nadie comprobó: para saber si es el más corto hay que compararlo con los demás caminos de ana a dc-01. En este grafo es el único, pero eso sale de revisar el grafo, no de la herramienta. Un camino de ataque es una hipótesis para comprobar, con lo que cada arista no garantiza.\n\nCaso propio y ficticio. Que una sesión no garantiza las credenciales sale de SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), documentación con licencia Apache 2.0 que se enlaza."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video de MIT OpenCourseWare, el recorrido del ejemplo empieza en el vértice negro y sigue por rojo, azul, amarillo, rojo y otra vez azul. Con la regla del video, ¿qué largo tiene, y por qué?",
+      "opciones": [
+        "6, porque el largo de un recorrido es la cantidad de vértices por los que pasa, contando cada pasada por un vértice",
+        "5, porque el largo cuenta las aristas que sigue el recorrido, y seis vértices seguidos dan cinco aristas",
+        "3, porque los vértices repetidos no cuentan y el largo es la cantidad de vértices distintos menos uno"
+      ],
+      "correcta": 1,
+      "explicacion": "El video dice que el largo de un recorrido no es cuántos vértices se recorrieron sino cuántas aristas. El ejemplo pasa por seis vértices, contando las repeticiones, y entre seis vértices seguidos hay cinco pasos: largo 5. La primera opción cuenta vértices, que es justamente lo que el video descarta; esa diferencia de uno es fácil de olvidar. La tercera mezcla dos cosas: un recorrido puede repetir vértices, y cada vez que vuelve a uno sigue una arista más, que también cuenta. Para no confundirte, contá las flechas, no los puntos.\n\nLo que muestra el video de MIT OpenCourseWare, que solo se enlaza, con la cuenta y las opciones propias."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En el grafo del dominio de prueba, ¿qué es la secuencia bruno, soporte, pc-02, diego?",
+      "opciones": [
+        "Un camino de largo 4: pasa por cuatro nodos y no repite ninguno",
+        "No es un recorrido: pc-02 → diego está al revés, porque la sesión la abrió diego",
+        "Un camino de largo 3: los tres pasos están en aristas.csv y no repite nodos"
+      ],
+      "correcta": 2,
+      "explicacion": "Los tres pasos son renglones de aristas.csv en ese orden: bruno,soporte,miembro_de; soporte,pc-02,admin_de; y pc-02,diego,sesion_de. Tres aristas, largo 3, y ningún nodo repetido: es un camino. La primera opción cuenta nodos, no aristas. La segunda vuelve a leer la sesión por el orden de la frase: quien controla pc-02 puede sacar las credenciales de diego, así que la arista va de pc-02 a diego, en el sentido en que la sigue la secuencia. Antes de decir que un paso está al revés, buscá el renglón en el archivo.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí, en el grafo del dominio de prueba, un recorrido de ana a soporte que sea un camino y otro de ana a soporte que no lo sea. Da el largo de cada uno.",
+      "respuesta_modelo": "Camino: ana, ventas, pc-01, bruno, soporte, de largo 4. Recorrido que no es camino: ana, ventas, pc-01, bruno, ventas, pc-01, bruno, soporte, de largo 7; pasa dos veces por ventas, pc-01 y bruno.",
+      "explicacion": "Para llegar a soporte desde ana hay que pasar por bruno: soporte solo recibe aristas de bruno y de carla, y a carla no se llega sin pasar antes por soporte. El camino sigue ana → ventas → pc-01 → bruno → soporte, cuatro renglones de aristas.csv. Para que no sea un camino alcanza con dar una vuelta: de bruno se puede volver a ventas, y de ahí otra vez a pc-01 y a bruno. Cada vuelta suma 3 al largo. El error más común es contar nodos, que da 5 y 8. Otro es escribir pc-01 → ventas para dar la vuelta: esa arista no existe.\n\nCaso propio y ficticio, sobre los archivos de Lógica 11."
+    }
+  ]
+}
