@@ -2,15 +2,15 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Informe ficticio de una verdulería: «El freezer dejó de enfriar a las 3:00. A las 7:30 la encargada vio el termómetro en 9 grados. Se había soltado un cable. Tiramos 20 kilos de fruta». ¿Qué parte cuenta la detección?",
+      "enunciado": "Informe ficticio de un invernadero: «A las 23:00 se cerró sola la válvula del riego. A las 6:15 una vecina avisó que las plantas estaban caídas. A las 7:00 llamamos a quien arregla el riego. Perdimos 80 plantines». ¿Qué parte cuenta la detección?",
       "tipo": "opcion",
       "opciones": [
-        "El freezer dejó de enfriar a las 3:00",
-        "La encargada vio el termómetro a las 7:30",
-        "Se había soltado un cable del freezer"
+        "A las 23:00 se cerró sola la válvula",
+        "A las 6:15 avisó una vecina",
+        "A las 7:00 llamaron para el arreglo"
       ],
       "correcta": 1,
-      "explicacion": "La detección es el momento en que alguien o algo nota el problema: las 7:30. A las 3:00 empezó, y el cable suelto es la causa. Los 20 kilos son el impacto. El error más probable es tomar el inicio como detección. Entre uno y otra pasaron cuatro horas y media."
+      "explicacion": "La detección es el momento en que alguien o algo nota el problema. El primer aviso que cuenta el informe es el de la vecina, a las 6:15. A las 23:00 empezó, y la válvula cerrada es la causa. Los 80 plantines son el impacto. El error más probable es elegir las 7:00, porque ahí empiezan a ocuparse. Para llamar ya tenían que saberlo."
     },
     {
       "id": "rep-2",

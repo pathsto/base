@@ -1,14 +1,14 @@
 {
-  "original": "ad1eaf7b5d2e",
+  "original": "544d85853e79",
   "preguntas": {
     "rep-1": {
-      "enunciado": "A fictional report from a greengrocer's: “The freezer stopped cooling at 3:00. At 7:30 the manager saw the thermometer at 9 degrees. A cable had come loose. We threw away 20 kilos of fruit.” Which part tells the detection?",
+      "enunciado": "A fictional report from a greenhouse: “At 23:00 the irrigation valve closed by itself. At 6:15 a neighbor told us the plants were drooping. At 7:00 we called the irrigation repairer. We lost 80 seedlings.” Which part tells the detection?",
       "opciones": [
-        "The freezer stopped cooling at 3:00",
-        "The manager saw the thermometer at 7:30",
-        "A cable in the freezer had come loose"
+        "At 23:00 the valve closed by itself",
+        "At 6:15 a neighbor told them",
+        "At 7:00 they called for the repair"
       ],
-      "explicacion": "Detection is the moment when someone or something notices the problem: 7:30. It started at 3:00, and the loose cable is the cause. The 20 kilos are the impact. The most likely mistake is to take the start for the detection. Four and a half hours went by between the two."
+      "explicacion": "Detection is the moment when someone or something notices the problem. The first warning the report mentions is the neighbor's, at 6:15. It started at 23:00, and the closed valve is the cause. The 80 seedlings are the impact. The most likely mistake is to choose 7:00, because that's when they start dealing with it. To make the call, they already had to know."
     },
     "rep-2": {
       "enunciado": "Fictional case. You want to know what a mayor promised on the radio yesterday. What do you look for first?",

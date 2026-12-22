@@ -7,10 +7,10 @@ original: 5d3c0885a4d8
 
 | Time | Event | Where it comes from |
 |---|---|---|
-| 18:05 | The last reader leaves. | Front desk notebook, noted at the moment with the phone's time |
+| 18:05 | The last reader leaves. | Front desk notebook, noted at the time using the phone's clock |
 | 18:20 | The basement sensor detects water. | The sensor's log |
 | 18:32 | The doorkeeper calls the plumber. | The phone's log |
-| 18:50 | The plumber shuts the main valve. | The plumber's worksheet, noted at the moment |
+| 18:50 | The plumber shuts the main valve. | The plumber's worksheet, noted at the time |
 | “Around 19:00” | A neighbor hears water running. | Told two days later |
 
 An employee wrote eight notes. **Two contain an error.**

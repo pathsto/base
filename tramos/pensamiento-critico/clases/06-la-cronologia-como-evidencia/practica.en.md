@@ -1,5 +1,5 @@
 ---
-original: 93398064ae64
+original: 78ca9ec0b7cf
 ---
 # The timeline of a real outage (155 min)
 
@@ -69,8 +69,8 @@ For each sentence, write whether your table **supports it**, **contradicts it** 
 2. “75 minutes passed between the start of the outage and the end of the reverts.”
 3. “The company took five minutes to notice.”
 4. “Once they started undoing the change, the problem didn't come back.”
-5. “The 07:20 notice shows that by then all 19 centers were already fixed.”
-6. “The change arriving at 06:27 is enough to demonstrate that it caused the outage.”
+5. “By 07:20 all 19 data centers were working.”
+6. “The 06:27 change caused the outage.” Decide using only the order of the times.
 
 ## A new case (20 min)
 

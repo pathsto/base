@@ -66,8 +66,8 @@ Para cada frase, escribí si tu tabla **la sostiene**, **la contradice** o **no 
 2. «Entre el inicio del corte y el final de los reverts pasaron 75 minutos».
 3. «La empresa tardó cinco minutos en darse cuenta».
 4. «Una vez que empezaron a deshacer el cambio, el problema no volvió».
-5. «El aviso de las 07:20 muestra que a esa hora ya estaban arreglados los 19 centros».
-6. «Que el cambio llegara a las 06:27 alcanza para demostrar que causó el corte».
+5. «A las 07:20 ya funcionaban los 19 centros».
+6. «El cambio de las 06:27 causó el corte». Decidilo solo con el orden de las horas.
 
 ## Un caso nuevo (20 min)
 

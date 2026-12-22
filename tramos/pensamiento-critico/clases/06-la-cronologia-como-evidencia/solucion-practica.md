@@ -55,9 +55,9 @@ También puede ser que una de las dos horas esté redondeada o mal puesta. **Con
 
 1. **La contradice.** A las 03:56 el cambio no afectó a nadie. El incidente empezó a las 06:27.
 2. **La sostiene.** De 06:27 a 07:42 hay 75 minutos.
-3. **No alcanza.** A las 06:32 declararon el incidente. Pudieron notarlo antes y tardar un poco en declararlo.
+3. **No alcanza.** A las 06:32 declararon el incidente. Pudieron notarlo antes y tardar un poco en declararlo. Si las horas están bien, tardaron cinco minutos como mucho.
 4. **La contradice.** Es el hecho sin hora: el problema reapareció por momentos. Si lo dejaste afuera de la tabla, esta frase te habrá parecido cierta o dudosa.
-5. **No alcanza.** El aviso dice que aplicaron un arreglo, sin decir en cuántos lugares. La cronología pone el final a las 07:42, pero habla del último cambio deshecho, no de cuándo volvió cada centro. Si pusiste «la contradice» por esa fila, tu razón tiene peso; fijate si distinguiste esos dos hechos.
+5. **No alcanza.** El aviso de las 07:20 dice que aplicaron un arreglo, sin decir en cuántos lugares. A las 07:42 terminaron de deshacer el último cambio, y la introducción dice que, como muy tarde a esa hora, todos funcionaban. Ninguna fila dice cuándo volvió cada uno, así que no se sabe si a las 07:20 faltaba alguno.
 6. **No alcanza.** El orden es el que tendría que haber si el cambio fue la causa. Para sostenerla, el informe explica aparte cómo el cambio dejó sin conexión a esos lugares. Esa explicación hace el trabajo que la hora sola no puede hacer.
 
 ## La pileta Los Ceibos (caso ficticio)
