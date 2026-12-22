@@ -1,0 +1,28 @@
+{
+  "original": "0dd978c9345a",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "In the video, there is an edge that goes from the black vertex to the red one. Where does the 1 go in the adjacency matrix?",
+      "explicacion": "The video says that for the edge from black to red a 1 goes “in the black row, in the red column,” and the same with the one from black to green. It is the convention in the reading: the row is the origin and the column, the destination. The first option is the other convention, which exists and some texts use, but it isn't the video's. The second describes the matrix of an undirected graph, which is symmetric; the matrix of a directed graph doesn't have to be, because an edge going one way doesn't bring the one coming back. Before reading or writing a matrix, write at the top what the row is and what the column is.\n\nWhat the MIT OpenCourseWare video shows, which is only linked. The two conventions are in Wikipedia contributors, [Adjacency matrix](https://en.wikipedia.org/w/index.php?title=Adjacency_matrix&oldid=1384538875), section *Directed graphs*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "opciones": [
+        "In the red row and the black column, because the column is the vertex the edge leaves from",
+        "In both cells, the one in the black row and the one in the red row, because the edge joins the two",
+        "In the black row and the red column, because the row is the vertex the edge leaves from"
+      ]
+    },
+    "c2-2": {
+      "enunciado": "Complete the reasoning in the reading: why, in every finite directed graph, is the sum of the in-degrees equal to the number of edges? And the sum of the out-degrees? What happens with an edge from a node to itself?",
+      "explicacion": "The idea is to count the edges in two ways: grouped by destination or grouped by origin. Each edge falls into a single group in each grouping, so both totals give |E|. The most common mistake is to think that a node with many outgoing edges counts them twice, or that a loop counts double: in a directed graph, a loop is a single edge, with an origin and a destination that coincide. Mathematics for Computer Science asks you to prove the same thing by induction on the number of edges, in Problem 9.1: that is left for the practice.\n\nOur own case based on Wikipedia contributors, [Directed graph](https://en.wikipedia.org/w/index.php?title=Directed_graph&oldid=1351816889), section *Indegree and outdegree*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "respuesta_modelo": "Each edge (u, z) has exactly one destination, z, so it adds 1 to the in-degree of z and to no other. When you add up the in-degrees of all the nodes, each edge is counted only once: the sum is |E|. The same happens with the out-degrees, because each edge has exactly one origin, u. A loop (u, u) adds 1 to the in-degree of u and 1 to its out-degree, and the count still adds up."
+    },
+    "c2-3": {
+      "enunciado": "This is the adjacency matrix of the graph you get by taking from the domain only the nodes carla, soporte, srv-archivos and pc-02, with the edges that go between them. The row is the origin and the column, the destination.\n\n$$\n\\begin{array}{c|cccc}\n & \\text{carla} & \\text{soporte} & \\text{srv-archivos} & \\text{pc-02} \\\\ \\hline\n\\text{carla} & 0 & 1 & 0 & 0 \\\\\n\\text{soporte} & 0 & 0 & 1 & 1 \\\\\n\\text{srv-archivos} & 1 & 0 & 0 & 0 \\\\\n\\text{pc-02} & 0 & 0 & 0 & 0\n\\end{array}\n$$\n\nIn this four-node graph, what degrees does soporte have?",
+      "explicacion": "With the row as the origin, the sum of the row of soporte is its out-degree: the ones under srv-archivos and pc-02 are the edges (soporte, srv-archivos) and (soporte, pc-02). The sum of its column is its in-degree: the only 1 is in the row of carla, the edge (carla, soporte). The first option reads the matrix with the opposite convention to the one the question states. The third looks at the whole domain, where bruno is also a member of soporte, but bruno isn't in this four-node graph: the degree depends on the graph you are looking at. Notice also the row of pc-02, all zeros: in this graph it is a sink.\n\nOur own fictional case, with the convention from Wikipedia contributors, [Adjacency matrix](https://en.wikipedia.org/w/index.php?title=Adjacency_matrix&oldid=1384538875), section *Directed graphs*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "opciones": [
+        "Out-degree 1 and in-degree 2: the row counts what comes in and the column what goes out",
+        "Out-degree 2 and in-degree 1: the row of soporte has two ones and its column, one",
+        "Out-degree 2 and in-degree 2: an edge from bruno also arrives at soporte"
+      ]
+    }
+  }
+}

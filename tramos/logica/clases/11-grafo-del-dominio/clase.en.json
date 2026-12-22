@@ -1,0 +1,114 @@
+{
+  "original": "19da57ff5086",
+  "titulo": "From the test domain to the graph",
+  "objetivos": [
+    "Translate data from a test domain (memberships, computer administration and open sessions) into directed edges, choosing the direction by what you get by controlling the origin.",
+    "Write a directed graph as G = (N, E), with E ⊆ N × N, and explain why it is a relation on the set of nodes.",
+    "Compute the in-degree and the out-degree of each node, and justify that each sum gives the number of edges.",
+    "Turn a graph from an edge list into an adjacency list and an adjacency matrix, and read the degrees in the rows and the columns.",
+    "Check an edge file for isolated nodes that don't appear, reversed lines and counts that don't add up, and say what each check doesn't detect."
+  ],
+  "saber_antes": [
+    "From Logic 05, recall what a relation on a set is: a set of ordered pairs, and that in an ordered pair it matters which one comes first.",
+    "From Logic 10, recall how to compute the remainder of a product, such as 3k mod 7: the review builds a graph with that rule."
+  ],
+  "entender": [
+    "Why the direction of each arrow in an attack graph comes from what you get by controlling the origin, and not from the order of the words in the data.",
+    "Why the sum of the in-degrees and the sum of the out-degrees both give the number of edges, and which errors in an edge file that count doesn't detect."
+  ],
+  "construir": {
+    "que": "A table with the in-degree and the out-degree of each node of the test domain graph, built by hand from the files nodos.csv and aristas.csv.",
+    "comprobar": "Check each row against the program grados.py from the practice, which reads the same files and doesn't use your table. The two columns must add up to 14, the lines in aristas.csv. If pc-viejo is missing from your table, or if eli has out-degree 1, you read one node too few or an arrow backwards."
+  },
+  "bibliografia": {
+    "matematica": {
+      "para_que": "In English, from the same course as the video. In Chapter 9, Definition 9.0.1 (the origin and destination of an edge, which the book calls *tail* and *head*, and the notation ⟨u→z⟩), §9.1 with Definition 9.1.1 of the degrees and Lemma 9.1.2, and §9.3 with the adjacency matrix of the graph in Figure 9.1. Practice with Problem 9.1. The book doesn't publish solutions to its problems. For the next class, §9.2."
+    },
+    "digrafos-mit": {
+      "para_que": "In English, with English subtitles. From 0:00 to 1:32, what a directed graph is and why it is a binary relation; from 2:47 to the end, how the adjacency matrix is built. The middle part, on walks and paths, belongs to the next class."
+    },
+    "aristas-bloodhound": {
+      "para_que": "In English. That the direction of each edge shows the direction of the attack or of the privilege comes from “About BloodHound Edges.” What each edge type in the class means, and between which node types it goes, comes from the pages *MemberOf*, *AdminTo* and *HasSession*, section *Edge Schema*."
+    },
+    "grafo-dirigido": {
+      "para_que": "In Spanish; the English edition is “Directed graph.” The definition with ordered pairs comes from the section “Definición formal,” and the maximum number of edges, from “Propiedades.”"
+    },
+    "directed-graph": {
+      "para_que": "In English. The in-degrees and out-degrees, sources, sinks and the degree sum formula come from the section *Indegree and outdegree*."
+    },
+    "matriz-adyacencia": {
+      "para_que": "In English; the Spanish edition is “Matriz de adyacencia,” without the part on directed graphs. The two conventions for the matrix of a directed graph, and in which rows and columns the degrees are read with each one, come from the section *Directed graphs*."
+    },
+    "lista-adyacencia": {
+      "para_que": "In English. What an adjacency list is comes from the introduction and from *Implementation details*."
+    },
+    "discreta": {
+      "para_que": "In English. In §2.6, in *Relations Generally*, Definition 2.6.3 of a binary relation and Example 2.6.5, the relation “is a multiple of” drawn with directed edges."
+    },
+    "aritmetica-modular": {
+      "para_que": "In Spanish; the English edition is “Modular arithmetic.” For the review: Proposition 2 in “Proposiciones básicas,” to compute 3k mod 7 with remainders."
+    },
+    "relacion-equivalencia": {
+      "para_que": "In Spanish. For the review: congruence modulo n as an equivalence relation and its classes, in the section “Ejemplos.”"
+    },
+    "slc": {
+      "para_que": "In English. For the review and the self-assessment: Definitions 3.8 and 3.9 in §3.2, on injective and surjective functions. The book doesn't publish solutions to its problems."
+    },
+    "forallx": {
+      "para_que": "In English. For the self-assessment: in §23.4, that “not all” can be written as “there is some that isn't.”"
+    },
+    "algoritmos": {
+      "para_que": "In English. After the class, look in §4.2 at the test file tinyDG.txt, with which the book loads a directed graph (first the number of nodes and of edges, then one pair per line), and compare what that format stores and what nodos.csv and aristas.csv store."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A map of the domain in a file · 10 min",
+      "texto": "A fictional case. A security team has a test domain with users, groups and computers, and an inventory with data like this: “ana is a member of the group ventas,” “the group ventas is an administrator of pc-01” and “bruno has an open session on pc-01.” They want to store everything in a file so that a program can later look for where someone who stole an account could move next. How would you store each piece of data? Does it matter in which order you write the two names? With the session data: if someone controls pc-01, what do they get? And if they control bruno's account? Is there anything about the domain that would be lost if you store only a list of pairs? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to remainders, relations and functions, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Points, arrows and ordered pairs · 2 min",
+      "para_que": "In English, with English subtitles (⚙). Up to 1:32, write down with which two sets a directed graph is described and how an edge is written. Also write down what the video says about an edge that goes from one vertex to another compared with the one that goes the other way, and with which object from the previous classes it identifies a directed graph."
+    },
+    "lectura": {
+      "titulo": "From the inventory to the edges · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "What comes in and what goes out · 5 min"
+    },
+    "matriz-video": {
+      "titulo": "The adjacency matrix · 1 min",
+      "para_que": "In English, with English subtitles (⚙). Write down what the rows and what the columns of the matrix in the video represent, and in which cell the 1 goes for the edge that goes from the black vertex to the red one. Compare with the convention in the reading."
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "A graph stored in files · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "practica": {
+      "titulo": "The test domain graph · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
