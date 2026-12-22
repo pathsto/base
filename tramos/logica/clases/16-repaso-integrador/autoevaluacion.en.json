@@ -1,0 +1,38 @@
+{
+  "original": "d524b169e455",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A machine starts at 3 and adds 6 per turn, displaying only the remainder modulo 9. Can it show 0? Can it show 1? Justify both answers over all turn counts.",
+      "explicacion": "The cycle 3,0,6,3 returns to the same state under the same rule. One hit settles the first question. The second requires closing the cycle or proving the invariant.\n\nOriginal fictional case.",
+      "respuesta_modelo": "0 appears on turn one. 1 never appears. Adding 6 and subtracting multiples of 9 preserve divisibility by 3, which holds initially."
+    },
+    "final-2": {
+      "enunciado": "Each pass in a nonempty batch opens some room. Which observation refutes the claim that one room works for everyone?",
+      "explicacion": "To rule out a shared room, every room must reject at least one pass. Both passes might also open z. One room rejecting everyone still allows another to admit everyone.\n\nOriginal fictional case.",
+      "opciones": [
+        "One pass opens x and another opens y. They may open other rooms too.",
+        "One room rejects every pass.",
+        "Each room rejects some pass."
+      ]
+    },
+    "final-3": {
+      "enunciado": "Two disjoint groups each have k vertices (integer k≥2), A₁,…,Aₖ and B₁,…,Bₖ. The only directed edges are one from each A to each B and one return edge Bᵢ→Aᵢ per index. There are no loops or duplicate edges. Run the full search from lesson 13 starting at A₁, then start over without the return edges. Assume prebuilt outgoing lists and constant-time mark operations. When is the work linear in k? Assess the argument “each vertex is marked at most once” by counting calls and list entries examined in each case.",
+      "explicacion": "A mark prevents another call, but the search still checks the entry pointing to that neighbor. Sum the list lengths of reachable vertices. Removing the return edges leaves many edges the search never examines.\n\nOriginal fictional case.",
+      "respuesta_modelo": "A₁ reaches every B and each Bᵢ leads to Aᵢ. That gives 2k calls and k·k + k·1 = k²+k entries. Work is quadratic despite marking each vertex once. Without returns, only A₁ and the k vertices in B are visited. All B lists are empty. That gives k+1 calls and k entries. Only this case is linear."
+    },
+    "final-4": {
+      "enunciado": "A function from {a,b,c} to {0,1} is claimed. Only (a,0),(b,0) are visible. Repeating an identical pair leaves the set unchanged. Which addition makes completion impossible even if rows are missing?",
+      "explicacion": "With (b,1), b has two images and adding rows cannot fix it. Repeating (a,0) still allows you to add (c,1), which completes the function.\n\nOriginal fictional case.",
+      "opciones": [
+        "(a,0)",
+        "(b,1)",
+        "(c,1)"
+      ]
+    },
+    "final-5": {
+      "enunciado": "On a finite map every station supposedly has an outgoing edge and every walk following edges until none remain terminates. There is at least one station. Would you sign both guarantees? Show what changes if revisiting stations is forbidden.",
+      "explicacion": "A two-station cycle shows the conflict. Finiteness limits distinct stations, but visits do not erase edges. With the restriction each hop uses a new station.\n\nOriginal fictional case.",
+      "respuesta_modelo": "No. There is always another edge and one can continue indefinitely. Without repeats, n stations allow at most n−1 hops and you stop when no allowed edge remains."
+    }
+  }
+}

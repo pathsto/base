@@ -119,6 +119,7 @@
     {
       "numero": 16,
       "titulo": "Repaso integrador",
+      "carpeta": "16-repaso-integrador",
       "practica": "Reconocer la hipótesis de una demostración por inducción en Discrete Mathematics de Levin en inglés, §4.5. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }
   ],

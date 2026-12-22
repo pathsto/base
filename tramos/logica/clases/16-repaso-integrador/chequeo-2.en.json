@@ -1,0 +1,28 @@
+{
+  "original": "347b71151678",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Complete the board calculation from the reading. What factor multiplies 3 at the end?",
+      "explicacion": "With T(k)=3j+2 we get 4(3j+2)=12j+8=3(4j+2)+2. Using 4j loses the contribution from 8, and adding 8 inside the parentheses triples it.\n\nOriginal fictional case.",
+      "opciones": [
+        "4j",
+        "4j+8",
+        "4j+2"
+      ]
+    },
+    "c2-2": {
+      "enunciado": "A rule takes you from a valid day to the day two days later. The first Tuesday passed. What can you announce from that Tuesday onward?",
+      "explicacion": "The step preserves index parity. Alternating passes and failures fit the data. Weekday names repeat every seven days and do not determine parity.\n\nOriginal fictional case.",
+      "respuesta_modelo": "Days at even offsets pass. To cover all days you also need, for example, the first Wednesday."
+    },
+    "c2-3": {
+      "enunciado": "The step holds for all k≥0 but the proof of P(0) is lost. What follows from the step alone?",
+      "explicacion": "If P(1) holds, stepping at 1 gives P(2). An always-false sequence satisfies the steps without guaranteeing a start. With P(0) false and the rest true you cannot go backward either.\n\nOriginal fictional case.",
+      "opciones": [
+        "P(1) holds by the step at 0.",
+        "P(1) lets us conclude P(2).",
+        "P(1) lets us conclude P(0)."
+      ]
+    }
+  }
+}

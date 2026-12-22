@@ -1,0 +1,80 @@
+{
+  "original": "93d217335874",
+  "titulo": "Integrative review",
+  "objetivos": [
+    "Choose and justify a proof or a refutation for mixed claims.",
+    "Identify the inductive hypothesis in English and show where it is used.",
+    "Defend a decision unaided, predict a change and check it on a fresh instance."
+  ],
+  "saber_antes": [
+    "From Logic 01–06, build tables, negate rules and check pairs over a domain. From 07–10, recall both forms of induction and arithmetic with remainders.",
+    "From 11–15, read directed edges, trace depth-first search and justify its cost and result."
+  ],
+  "entender": [
+    "How to tell what evidence is missing when the same table, trace or equation accompanies different claims."
+  ],
+  "construir": {
+    "que": "A written verdict and an oral defense on a different instance, with predictions time-stamped before each change.",
+    "comprobar": "Compare with the solution and apply the rubric. Even if adding an edge preserves the reachable set, recheck the edge count in case B."
+  },
+  "bibliografia": {
+    "forallx": {
+      "para_que": "In English. Parts II–III and V–VI for checking a row and the scope of negation."
+    },
+    "discreta": {
+      "para_que": "In English, link only. In §4.5, Example 4.5.3, distinguish the assumption from the goal. Revisit §§2.6, 4.6, 5.1–2 and 6.2 for pairs, strong induction, sets, functions and remainders."
+    },
+    "induccion-khan": {
+      "para_que": "In English, link only. Compare two calculations with the general claim in the opening."
+    },
+    "erickson-grafos": {
+      "para_que": "In English. In §5.5 follow both directions of the marking lemma and compare the work with your trace."
+    },
+    "algoritmos": {
+      "para_que": "In English, link only. In §4.2 compare reaching a target with minimizing the number of hops."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Would you sign? · 10 min",
+      "texto": "Fictional case. In a workshop each order must reach exactly one authorized bench. A test recorded one valid route per order. Would you sign off? Without help, write what “exactly one” means to you, give two distributions consistent with the log and name the evidence you would request before signing. Save your decision."
+    },
+    "repaso": {
+      "titulo": "From memory, no hints · 5 min"
+    },
+    "apertura": {
+      "titulo": "Two calculations · 2 min",
+      "para_que": "English audio, English and Spanish captions. Note what changes when the speaker leaves specific numbers behind. Text alternative. For S(n), the sum from 1 to n, we see S(3)=6 and S(4)=10. The proposed formula is n(n+1)/2 for every positive integer, starting at 1 and going from k to k+1. What remains to justify?"
+    },
+    "lectura": {
+      "titulo": "Which claim would you sign? · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "From memory · 3 min"
+    },
+    "lectura-2": {
+      "titulo": "What can you assume? · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "From memory · 3 min"
+    },
+    "lectura-3": {
+      "titulo": "What still holds? · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "From memory · 3 min"
+    },
+    "practica": {
+      "titulo": "Written work and mock oral · 178 min"
+    },
+    "error": {
+      "titulo": "The minutes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Reconsider your signature · 30 min"
+    }
+  }
+}

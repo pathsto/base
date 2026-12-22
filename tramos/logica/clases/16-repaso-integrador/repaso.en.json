@@ -1,0 +1,20 @@
+{
+  "original": "a2088ba0aefc",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "The sixth vertex marked has the second as its parent. Reconstruct the assumption that lets you justify the route to the sixth and explain how you use it.",
+      "explicacion": "Knowing only the path to the fifth leaves the prefix to the second unjustified. Strong induction covers that gap and the order prevents repeats.\n\nOriginal fictional case.",
+      "respuesta_modelo": "For each earlier position the parents give a path from the source using marks up to that position. Use position 2 and append the edge to the sixth vertex, which was absent."
+    },
+    "rep-2": {
+      "enunciado": "The only edges are h→j, j→h, h→l, l→j and m→h. From h, what work does the search from 13 do and what stays out? Justify.",
+      "explicacion": "From h you discover j and l. Their lists and the list for h total 1+1+2 entries, including edges back to marked vertices. None leads to m. Reversing m→h would add a call.\n\nOriginal fictional case.",
+      "respuesta_modelo": "Three calls and four edges examined. Vertex m stays out."
+    },
+    "rep-3": {
+      "enunciado": "With only h→j, j→h, h→l, l→j and m→h start at h and stop upon discovering j before processing l. Which guarantee would you withdraw and which would you keep?",
+      "explicacion": "Stopping leaves a list unfinished. The parent edge is still in the file and marks still bound calls.\n\nOriginal fictional case.",
+      "respuesta_modelo": "Withdraw completeness because l is missing despite h→l. Keep the path h→j and termination."
+    }
+  }
+}
