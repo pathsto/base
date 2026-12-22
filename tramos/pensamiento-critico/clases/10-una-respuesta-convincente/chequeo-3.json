@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tus marcas del garaje: (A) el reglamento permite ruido hasta las 22; (B) se aprobó en 2015; (C) son cuatro músicos; (D) si terminan a las 21:30, nadie va a poder quejarse. ¿Qué pusiste en cada una y por cuál empezás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A: falta prueba, y va primero. Miraría el reglamento; si fuera falsa, vería otra hora u otra regla. B: falta prueba, y para decidir me da lo mismo el año. C: tengo apoyo, porque a la banda la conozco yo. D: falta prueba. Es una conclusión que se apoya en A y en algo que no dice: que el reglamento no tenga otro límite, por ejemplo sobre instrumentos o garajes. No la usaría hasta leerlo entero.",
+      "explicacion": "La D es la que más tranquiliza y la que menos tiene atrás. Aunque la A sea cierta, puede haber otra regla. Si en la C pusiste «falta prueba» porque la dijo el asistente, mirá de dónde salió: se la contaste vos. Y si la B te pareció la más seria por el año, es el detalle haciendo su trabajo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Seguís con el garaje ficticio. Le preguntás al asistente si está seguro y contesta: «Sí. Está en el artículo 14 del reglamento». Todavía no abriste el reglamento. ¿Qué anotás sobre el horario?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tengo apoyo: ahora la respuesta dice en qué artículo está",
+        "Falta prueba: gané un lugar donde mirar y nada más",
+        "Es falso: si fuera cierto, lo habría citado desde el principio"
+      ],
+      "correcta": 1,
+      "explicacion": "El artículo 14 te ahorra tiempo si existe y habla de eso. Que lo nombre la misma respuesta no lo muestra. El error más probable es tomar la referencia como si ya la hubieras leído. Tampoco es una señal de que mienta: que no lo haya citado antes no dice nada del horario."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un asistente te dio seis datos para un viaje. Comprobaste cinco y son ciertos. El sexto, si hace falta visa, es el que decide si podés viajar, y no lo miraste. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Falta prueba: ninguno de los otros cinco habla de la visa",
+        "Tengo apoyo: una respuesta con cinco aciertos ya se probó",
+        "Es dudoso: en seis datos seguidos suele haber alguno falso"
+      ],
+      "correcta": 0,
+      "explicacion": "Que haya acertado cinco puede darte más confianza, y es razonable. Pero la confianza no es un apoyo para este dato, y si falla no viajás. La tercera opción usa el mismo atajo en la otra dirección: decide por el resto de la respuesta y no por lo que se sabe de la visa. Se comprueba en el consulado o en la página oficial del país."
+    }
+  ]
+}

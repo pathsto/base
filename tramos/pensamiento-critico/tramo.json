@@ -96,6 +96,7 @@
     {
       "numero": 10,
       "titulo": "Una respuesta convincente",
+      "carpeta": "10-una-respuesta-convincente",
       "practica": "Leer el resumen de TruthfulQA en inglés y distinguir verosimilitud de veracidad. Marcar sin ayuda los datos que requieren prueba en una respuesta de modelo con errores plantados."
     },
     {

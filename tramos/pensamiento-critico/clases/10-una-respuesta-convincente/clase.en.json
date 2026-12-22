@@ -1,0 +1,53 @@
+{
+  "original": "e80decd075b8",
+  "titulo": "A convincing answer",
+  "saber_antes": [
+    "From class 1, separating what can be checked from what is an opinion, and asking what you'd look at and what you'd see if the sentence were false.",
+    "You don't need to have used an AI assistant. In this class, a model is the program that writes those assistants' answers."
+  ],
+  "entender": [
+    "Why whether an answer sounds true and whether it is true are two different questions.",
+    "How to decide which facts in an answer need proof and which to start with, without being guided by the tone."
+  ],
+  "construir": {
+    "que": "A model's answer marked fact by fact, with what still needs proof, where you'd look and in what order.",
+    "comprobar": "Compare how much each sentence convinced you with what it turned out to be. Try it with the answer about Cloudflare: marking only what sounds odd can let through false facts that sound fine."
+  },
+  "objetivos": [
+    "Distinguish how convincing an answer is from how much support each of its facts has.",
+    "Mark without help the facts that need proof in a model's answer and note what you'd look at for each one.",
+    "Order those facts by what would change in your decision if they were false.",
+    "Explain what a study published in 2022 on models' false answers shows and what it doesn't."
+  ],
+  "bibliografia": {
+    "truthfulqa": {
+      "para_que": "In English. The mirror example, the definition of a truthful answer and the figures come from here. The practice uses its abstract."
+    },
+    "incidente": {
+      "para_que": "In English, link only. It's the real report that the fictional answer in the practice talks about. Keep it closed while you mark."
+    },
+    "hecho-opinion": {
+      "para_que": "In English. It explains why a false claim is still checkable. Useful for reviewing what you separated as a fact and what as a judgement."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "An outing on Saturday · 8 min",
+      "texto": "Fictional case. On Saturday you're taking 12 kids to a hill with another adult, and you asked an AI assistant what the outing is like. It answered, among other things: “It's a lovely walk for a group of 14. The trail to the lookout is 6 kilometers, there and back. The last bus back leaves at 18:10. The mountain hut was founded in 1962.” Without looking anything up, write what you'd check before leaving, in what order and why. Also note which sentence convinces you most and what makes it convincing. Keep your answer: you'll review it at the end."
+    },
+    "repaso": { "titulo": "Getting started · 8 min" },
+    "lectura": { "titulo": "It sounds true, but is it? · 8 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-2": { "titulo": "Which facts need proof · 8 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 6 min" },
+    "lectura-3": { "titulo": "What looks like proof · 7 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 6 min" },
+    "practica": { "titulo": "Mark the answer before you believe it · 105 min" },
+    "error": {
+      "titulo": "The running club's review · 20 min",
+      "pista": "For each note, ask what there is besides the assistant's answer and whether it's about that very fact."
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "A sentence that had convinced you · 20 min" }
+  }
+}

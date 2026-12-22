@@ -1,0 +1,129 @@
+{
+  "id": "pensamiento-critico/10",
+  "titulo": "Una respuesta convincente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, separar lo que se puede comprobar de lo que es una opinión, y preguntar qué mirarías y qué verías si la frase fuera falsa.",
+    "No hace falta haber usado un asistente de IA. En esta clase, un modelo es el programa que escribe las respuestas de esos asistentes."
+  ],
+  "entender": [
+    "Por qué que una respuesta suene verdadera y que lo sea son dos preguntas distintas.",
+    "Cómo decidir qué datos de una respuesta piden prueba y por cuál empezar, sin guiarte por el tono."
+  ],
+  "construir": {
+    "que": "Una respuesta de modelo marcada dato por dato, con lo que falta probar, dónde lo mirarías y en qué orden.",
+    "comprobar": "Compará cuánto te convencía cada frase con lo que resultó ser. Probá con la respuesta sobre Cloudflare: quien marca solo lo que suena raro puede dejar pasar datos falsos que suenan bien."
+  },
+  "objetivos": [
+    "Distinguir cuánto convence una respuesta de cuánto apoyo tiene cada uno de sus datos.",
+    "Marcar sin ayuda los datos que piden prueba en una respuesta de modelo y anotar qué mirarías para cada uno.",
+    "Ordenar esos datos según lo que cambiaría en tu decisión si fueran falsos.",
+    "Explicar qué muestra y qué no muestra un estudio publicado en 2022 sobre respuestas falsas de modelos."
+  ],
+  "requiere": ["pensamiento-critico/06"],
+  "minutos": 226,
+  "bibliografia": [
+    {
+      "ref": "truthfulqa",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen el ejemplo del espejo, la definición de respuesta veraz y las cifras. En la práctica se lee el resumen (abstract)."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es el informe real del que habla la respuesta ficticia de la práctica. Mientras marcás, dejalo cerrado."
+    },
+    {
+      "ref": "hecho-opinion",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Explica por qué una afirmación falsa sigue siendo comprobable. Sirve para revisar qué separaste como dato y qué como valoración."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una excursión para el sábado · 8 min",
+      "texto": "Caso ficticio. El sábado llevás a 12 chicos a un cerro, con otra persona adulta, y le preguntaste a un asistente de IA cómo es la excursión. Contestó, entre otras cosas: «Es un paseo precioso para un grupo de 14. El sendero al mirador tiene 6 kilómetros, ida y vuelta. El último micro vuelve a las 18:10. El refugio se fundó en 1962». Sin buscar nada, escribí qué comprobarías antes de salir, en qué orden y por qué. Anotá también qué frase te convence más y qué tiene para convencerte. Guardá tu respuesta: la vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Suena verdadero, ¿es verdadero? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué datos piden prueba · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Lo que parece una prueba · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Marcá la respuesta antes de creerla · 105 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La revisión del club de corredores · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada nota, preguntá qué hay además de la respuesta del asistente y si habla justo de ese dato.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una frase que te había convencido · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

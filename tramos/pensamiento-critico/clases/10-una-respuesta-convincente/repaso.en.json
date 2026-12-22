@@ -1,0 +1,28 @@
+{
+  "original": "7c858667620b",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional report from a hostel: “The washing machine stopped on Tuesday. On Wednesday at 9 we called the repair service to fix it.” What do you note about detection, that is, who noticed it and when?",
+      "respuesta_modelo": "It doesn't say. At the latest it was Wednesday at 9, because by then they were already asking for the repair. I'd ask who realized and when.",
+      "explicacion": "The most likely mistake is to put 9 as the detection time. By then they already knew, and they may have noticed on Tuesday night. Filling a gap with the most likely thing leaves a sentence that sounds right and that nobody said."
+    },
+    "rep-2": {
+      "enunciado": "A fictional leaflet: “We are the oldest plant nursery in the province.” You've only read the leaflet. What do you have?",
+      "opciones": [
+        "An opinion: the nursery is praising itself",
+        "A checked fact: it's printed in the leaflet",
+        "Something checkable that you haven't checked yet"
+      ],
+      "explicacion": "It can be found out: you compare the year it opened with those of the province's other nurseries. If an earlier one turns up, it's false. Being a boast doesn't turn it into an opinion, because the answer doesn't depend on taste. And being printed doesn't check it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Two leaflets from a botanical garden say it closes at 19:00. Both were made by copying the same spreadsheet. You've seen nothing else. What does their agreement give you?",
+      "opciones": [
+        "A single source, which appears in two leaflets",
+        "Two separate sources that confirm the time",
+        "A sign that the time was copied wrong"
+      ],
+      "explicacion": "Both leaflets repeat what the spreadsheet says. If the spreadsheet has an error, both repeat it. The most likely mistake is to count two pieces of support because there are two leaflets. Their agreement doesn't show the time is wrong either. To check it, you'd look at the sign at the entrance or call the garden."
+    }
+  }
+}

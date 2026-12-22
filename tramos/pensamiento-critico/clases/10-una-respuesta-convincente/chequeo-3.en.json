@@ -1,0 +1,28 @@
+{
+  "original": "eea6db3b847b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your marks for the garage: (A) the rules allow noise until 22:00; (B) they were approved in 2015; (C) there are four musicians; (D) if they finish at 21:30, nobody will be able to complain. What did you give each one and which do you start with?",
+      "respuesta_modelo": "A: needs proof, and it goes first. I'd look at the rules; if it were false, I'd see another time or another rule. B: needs proof, and the year makes no difference to my decision. C: I have support, because I'm the one who knows the band. D: needs proof. It's a conclusion that rests on A and on something it doesn't say: that the rules have no other limit, for example on instruments or garages. I wouldn't use it until I'd read them in full.",
+      "explicacion": "D is the most reassuring and the one with the least behind it. Even if A is true, there may be another rule. If you gave C “needs proof” because the assistant said it, look at where it came from: you told it. And if B seemed the most serious because of the year, that's the detail doing its job."
+    },
+    "c3-2": {
+      "enunciado": "You're still on the fictional garage. You ask the assistant if it's sure and it answers: “Yes. It's in article 14 of the rules.” You haven't opened the rules yet. What do you note about the time limit?",
+      "opciones": [
+        "I have support: now the answer says which article it's in",
+        "Needs proof: I've gained a place to look and nothing more",
+        "It's false: if it were true, it would have cited it from the start"
+      ],
+      "explicacion": "Article 14 saves you time if it exists and is about that. The same answer naming it doesn't show that. The most likely mistake is to take the reference as if you'd already read it. It isn't a sign that it's lying either: not having cited it before says nothing about the time limit."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. An assistant gave you six facts for a trip. You checked five and they're true. The sixth, whether you need a visa, is the one that decides if you can travel, and you haven't looked at it. What do you note?",
+      "opciones": [
+        "Needs proof: none of the other five is about the visa",
+        "I have support: an answer with five hits has proved itself",
+        "It's doubtful: in six facts in a row, one is usually false"
+      ],
+      "explicacion": "Getting five right may give you more confidence, and that's reasonable. But confidence isn't support for this fact, and if it fails you don't travel. The third option uses the same shortcut in the other direction: it decides by the rest of the answer and not by what's known about the visa. You check it at the consulate or on the country's official site."
+    }
+  }
+}

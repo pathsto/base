@@ -1,0 +1,28 @@
+{
+  "original": "34d1cd2c347c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about sentence 5: “You don't need to bring water, because there's a tap at the lookout.” What parts does it have, which mark does each one get and where in the order would you put it?",
+      "respuesta_modelo": "“There's a tap at the lookout” can be checked and only the answer says it: needs proof. “You don't need to bring water” is advice and rests on the tap. It goes among the first: if the tap isn't there, or doesn't work, 14 people walk without water. I'd ask at the hut. I can also bring water anyway, and then I no longer depend on that fact.",
+      "explicacion": "Advice carries along the problem of the fact it rests on. If you gave the whole sentence a single mark, you may have let the tap through, tucked in after the “because” as if in passing. Notice the last way out too: sometimes it's better to change the plan so as not to depend on a fact you can't check."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You tell an assistant that your table is 80 centimeters wide, because you measured it. It answers: “Your 80-centimeter table fits through the elevator door, which is 90.” Which part has support?",
+      "opciones": [
+        "The width of the table: you measured it",
+        "Both measurements: the answer gives the numbers",
+        "That the table fits: 80 is less than 90"
+      ],
+      "explicacion": "The support for the 80 is your measurement. The assistant repeating it adds nothing. Only the answer says the 90, so it needs proof, and it's easy to get: you measure the door. The most likely mistake is to accept that it fits, because the comparison is done right. But a correct calculation with an unchecked fact leaves an unchecked result."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. You're going to give a plant to someone who has a cat. You ask an assistant about the one you chose and it answers: “It's easy to look after, it was brought to the country in 1880, it flowers in spring and it does cats no harm.” What do you check first?",
+      "opciones": [
+        "The part about 1880, because it's the most precise fact",
+        "The part about spring, because it's the easiest to find out",
+        "The part about cats, because it's what could do harm"
+      ],
+      "explicacion": "All three need proof. The order comes from what happens if they're false: with another year, or with flowers in autumn, it's still a good present. If the plant harms cats, it isn't. The number draws attention and makes you want to start there. Starting with the easiest is tempting too, but it can leave unchecked the very thing that decides. The case doesn't name the plant. With a real one, ask a vet before giving it."
+    }
+  }
+}

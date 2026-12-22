@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Informe ficticio de un hostel: «El lavarropas se paró el martes. El miércoles a las 9 llamamos al servicio técnico para que lo arreglara». ¿Qué anotás sobre la detección, es decir, sobre quién lo notó y cuándo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo dice. Como muy tarde fue el miércoles a las 9, porque a esa hora ya pedían el arreglo. Preguntaría quién se dio cuenta y cuándo.",
+      "explicacion": "El error más probable es poner las 9 como hora de detección. A esa hora ya lo sabían, y pudieron notarlo el martes a la noche. Completar un hueco con lo más probable deja una frase que suena bien y que nadie dijo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Folleto ficticio: «Somos el vivero más antiguo de la provincia». Solo leíste el folleto. ¿Qué tenés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una opinión: el vivero habla bien de sí mismo",
+        "Un dato comprobado: está impreso en el folleto",
+        "Algo comprobable que todavía no comprobaste"
+      ],
+      "correcta": 2,
+      "explicacion": "Se puede averiguar: comparás el año en que abrió con el de los otros viveros de la provincia. Si aparece uno anterior, es falso. Que sea una frase para lucirse no la convierte en opinión, porque la respuesta no depende de gustos. Y estar impresa no la comprueba."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Dos folletos de un jardín botánico dicen que cierra a las 19. Los dos se armaron copiando la misma planilla. No viste nada más. ¿Qué te da que coincidan?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una sola fuente, que aparece en dos folletos",
+        "Dos fuentes separadas que confirman la hora",
+        "Una señal de que la hora está mal copiada"
+      ],
+      "correcta": 0,
+      "explicacion": "Los dos folletos repiten lo que dice la planilla. Si la planilla tiene un error, los dos lo repiten. El error más probable es contar dos apoyos porque hay dos papeles. Que coincidan tampoco muestra que la hora esté mal. Para comprobarla, mirarías el cartel de la entrada o llamarías al jardín."
+    }
+  ]
+}
