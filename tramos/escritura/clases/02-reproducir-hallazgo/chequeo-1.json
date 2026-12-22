@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Ana contó 7 sillas rotas en el salón del club y te pide que confirmes el número. ¿Qué dato te hace más falta para hacer la misma cuenta?",
+      "tipo": "opcion",
+      "opciones": [
+        "Qué tuvo en cuenta para decir que una silla está rota",
+        "Qué piensa ella que rompió las sillas de ese salón",
+        "Cuánta experiencia tiene ella en revisar esas sillas"
+      ],
+      "correcta": 0,
+      "explicacion": "Si para Ana una silla floja está rota y para vos no, van a contar cosas distintas aunque miren las mismas sillas. La causa puede importar después, pero no cambia cuántas hay. La experiencia puede darte más confianza en ella, y vos seguís sin saber qué contar. Para repetir una cuenta hace falta la regla."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Cuatro archivos distintos podrían terminar con «hay 4 lámparas quemadas de 15». ¿Qué agregado le permite a otra persona descubrir que contó otras cuatro?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Es más de un cuarto del total.»",
+        "«Pasillo, baño, cocina y patio.»",
+        "«Las revisé dos veces seguidas.»"
+      ],
+      "correcta": 1,
+      "explicacion": "Con los lugares se compara lámpara por lámpara. «Más de un cuarto» repite el mismo dato con otras palabras. Revisar dos veces ayuda a que la cuenta esté bien, pero no le dice a nadie cuáles eran. Si elegiste esa, pensá qué podría comparar la otra persona."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Un mensaje dice: «El jueves 5 a las 9 saqué una foto del tablero de llaves. Había 6 llaves colgadas en 10 ganchos. Seguro que alguien se llevó cuatro sin avisar». Separá material, resultado e interpretación. Después decí qué le falta al resultado para poder compararlo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Material: la foto del tablero del jueves 5 a las 9. Resultado: 6 llaves en 10 ganchos. Interpretación: que alguien se llevó cuatro sin avisar. Al resultado le falta decir qué ganchos estaban vacíos.",
+      "explicacion": "La última frase es la que más se confunde con un resultado, porque usa el mismo número. La foto muestra ganchos vacíos. No muestra quién se llevó las llaves, ni si avisó, ni si esos ganchos tenían una llave antes."
+    }
+  ]
+}

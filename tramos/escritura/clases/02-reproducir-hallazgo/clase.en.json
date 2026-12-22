@@ -1,0 +1,77 @@
+{
+  "original": "20e26aca3586",
+  "titulo": "What someone needs to reproduce the finding",
+  "saber_antes": [
+    "From class 1 of this stage: quoting a fact with its location on the page and writing down what the document doesn’t say.",
+    "From Critical thinking: telling what a report says from what you checked. If you haven’t written your dossier yet, the practice includes an example finding."
+  ],
+  "entender": [
+    "Why a matching total isn’t enough to say that a finding was reproduced.",
+    "When a step is missing a decision and when it’s fine for it to leave something out."
+  ],
+  "construir": {
+    "que": "Two files with finding, material, steps and result: one about a spreadsheet and another about a Mozilla advisory or a finding from your dossier.",
+    "comprobar": "Cover the result and follow your steps from scratch, or ask someone else to do it. Compare the items as well as the total. Test an edge case, such as a tool returned on the day it’s due: if two readings of the step give different results, a rule is missing."
+  },
+  "objetivos": [
+    "Write a finding with its material, steps and result so that someone else can repeat it without asking you.",
+    "Detect a step that allows two readings and correct it only if it changes the result.",
+    "Decide what can be claimed when someone else repeats the steps and gets the same result or a different one."
+  ],
+  "bibliografia": {
+    "escritura-2019": {
+      "para_que": "§7.6 lists the parts of a lab report. The separation between materials, procedure, results and interpretation comes from there."
+    },
+    "reproducible": {
+      "para_que": "Defines when a result is reproducible and compares it with similar terms."
+    },
+    "reproduccion": {
+      "para_que": "The card opens the Spanish translation; the readings link to the English original. Read “Show me how to show myself” and “Works for me. So what goes wrong?” to see what someone is missing when they can’t repeat what you described."
+    },
+    "avisos": {
+      "para_que": "The source of the advisory in the practice and of the ones in two questions."
+    },
+    "bugzilla": {
+      "para_que": "Compare the precise and imprecise examples of steps to reproduce a bug. Notice how it separates the actual result from the expected one."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. A colleague writes to you: “I checked the club’s spreadsheet and a ton of payments are missing.” Tomorrow you have to confirm it without them. What would you ask them for today? Write down up to four things and what you’d use each one for. If you got a different number, what would you think first?"
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "The four parts · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "One step, two readings · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Did it come out the same? · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "A file someone else can follow · 180 min"
+    },
+    "error": {
+      "titulo": "The fridge review · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "The step you had to correct · 20 min"
+    }
+  }
+}

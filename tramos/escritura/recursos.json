@@ -7,7 +7,7 @@
       "url": "https://pressbooks.bccampus.ca/technicalwriting2ed/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Revisá qué incluir en un informe técnico en §7.6. En §8.3, «Using Visual Aids», fijate cómo explicar durante la exposición oral qué muestra un gráfico y por qué importa.",
+      "por_que": "En «Using Visual Aids», §8.3, fijate cómo explicar durante la exposición oral qué muestra un gráfico y por qué importa.",
       "tipo": "documento",
       "revisado": null
     },
@@ -31,6 +31,39 @@
       "idioma": "es",
       "por_que": "Para documentar un hallazgo reproducible, consultá «Enséñame a mostrar por mí mismo» y comprobá si otra persona puede repetir tus pasos. Solo enlace.",
       "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "escritura-2019",
+      "titulo": "Technical Writing Essentials (1.ª edición, 2019)",
+      "autor": "Suzan Last, Candice Neveu y Monika Smith",
+      "url": "https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/636/6/Technical-Writing-Essentials-1563391799.html",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Ubicá en el §7.6, «Lab Reports», qué parte de un informe tiene que permitir que otra persona repita el trabajo. Es el libro completo en una sola página: buscá «Typical Elements of a Lab Report».",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "reproducible",
+      "titulo": "The Turing Way: Definitions (consulta de 2026)",
+      "autor": "The Turing Way Community",
+      "url": "https://book.the-turing-way.org/reproducible-research/overview/overview-definitions/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Consultá la definición de resultado reproducible: mismos datos, mismos pasos y misma respuesta. Fijate en qué se diferencia de «replicable», que usa otros datos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "bugzilla",
+      "titulo": "Bug Writing Guidelines (sin edición indicada)",
+      "autor": "Mozilla",
+      "url": "https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá «Writing precise steps to reproduce» para comparar pasos precisos e imprecisos y separar el resultado esperado del obtenido. Solo enlace: la página no indica su licencia.",
+      "tipo": "documento",
       "revisado": null
     },
     {

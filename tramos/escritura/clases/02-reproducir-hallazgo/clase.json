@@ -1,0 +1,142 @@
+{
+  "id": "escritura/02",
+  "titulo": "Qué necesita quien reproduce el hallazgo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: citar un dato con su lugar en la página y anotar lo que el documento no dice.",
+    "De Pensamiento crítico: distinguir lo que dice un informe de lo que comprobaste. Si todavía no escribiste tu dossier, la práctica trae un hallazgo de ejemplo."
+  ],
+  "entender": [
+    "Por qué un mismo total no alcanza para decir que un hallazgo se reprodujo.",
+    "Cuándo a un paso le falta una decisión y cuándo está bien que calle algo."
+  ],
+  "construir": {
+    "que": "Dos archivos con hallazgo, material, pasos y resultado: uno sobre una planilla y otro sobre un aviso de Mozilla o un hallazgo de tu dossier.",
+    "comprobar": "Tapá el resultado y seguí tus pasos desde cero, o pedile a otra persona que lo haga. Compará los elementos además del total. Probá con un caso del borde, como una herramienta devuelta el mismo día que vence: si dos lecturas del paso dan resultados distintos, falta una regla."
+  },
+  "objetivos": [
+    "Escribir un hallazgo con su material, sus pasos y su resultado para que otra persona lo repita sin preguntarte.",
+    "Detectar un paso que admite dos lecturas y corregirlo solo si cambia el resultado.",
+    "Decidir qué se puede afirmar cuando otra persona repite los pasos y obtiene lo mismo o algo distinto."
+  ],
+  "requiere": [
+    "escritura/01"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "escritura-2019",
+      "grupo": "base",
+      "para_que": "En inglés. En el §7.6 están las partes de un informe de laboratorio. De ahí sale la separación entre materiales, procedimiento, resultados e interpretación."
+    },
+    {
+      "ref": "reproducible",
+      "grupo": "base",
+      "para_que": "En inglés. Define cuándo un resultado es reproducible y lo compara con otros términos parecidos."
+    },
+    {
+      "ref": "reproduccion",
+      "grupo": "base",
+      "para_que": "Leé «Enséñame a mostrar por mí mismo» y «A mí me funciona. ¿Qué está mal?» para ver qué le falta a quien no logra repetir lo que contaste."
+    },
+    {
+      "ref": "avisos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen el aviso de la práctica y los de dos preguntas."
+    },
+    {
+      "ref": "bugzilla",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Compará los ejemplos precisos e imprecisos de pasos para reproducir una falla. Fijate cómo separa el resultado obtenido del esperado."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. Una compañera te escribe: «Revisé la planilla del club y faltan un montón de pagos». Mañana tenés que confirmarlo sin ella. ¿Qué le pedirías hoy? Anotá hasta cuatro cosas y para qué usarías cada una. Si a vos te diera otro número, ¿qué pensarías primero?",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Las cuatro partes · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Un paso, dos lecturas · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Dio lo mismo? · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un archivo que otra persona pueda seguir · 180 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La revisión de la heladera · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El paso que tuviste que corregir · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
