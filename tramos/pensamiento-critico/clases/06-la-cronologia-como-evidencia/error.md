@@ -21,4 +21,4 @@ Un empleado escribió ocho notas. **Dos tienen un error.**
 7. Lo que oyó el vecino no prueba que la pérdida siguiera después de las 18:50, porque la hora es aproximada y la contó dos días más tarde.
 8. La llave se cerró a las 18:50 según el plomero. Si el medidor de agua guarda el consumo por minuto, serviría para comprobarlo.
 
-Para cada nota, escribí si la aceptás y por qué. En las dos que tienen un error, señalá qué parte está mal, **qué caso posible, compatible con la tabla, muestra que la nota no se sigue** y cómo la corregirías. Antes de abrir la solución, anotá cuál te hizo dudar más.
+Para cada nota, escribí si la aceptás y por qué. En las dos que tienen un error, señalá qué parte está mal, **qué caso posible, compatible con la tabla, muestra que la nota afirma de más** y cómo la corregirías. Antes de abrir la solución, anotá cuál te hizo dudar más.

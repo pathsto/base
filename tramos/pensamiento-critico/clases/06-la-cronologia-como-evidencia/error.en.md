@@ -1,5 +1,5 @@
 ---
-original: 5d3c0885a4d8
+original: 3c665fb79003
 ---
 # Water in the basement (20 min)
 
@@ -24,4 +24,4 @@ An employee wrote eight notes. **Two contain an error.**
 7. What the neighbor heard doesn't prove that the leak continued after 18:50, because the time is approximate and was told two days later.
 8. The valve was shut at 18:50 according to the plumber. If the water meter stores usage by the minute, it would help to check that.
 
-For each note, write whether you accept it and why. For the two that contain an error, point out which part is wrong, **what possible case, compatible with the table, shows that the note doesn't follow** and how you'd correct it. Before opening the solution, write down which one made you hesitate most.
+For each note, write whether you accept it and why. For the two that contain an error, point out which part is wrong, **what possible case, compatible with the table, shows that the note claims too much** and how you'd correct it. Before opening the solution, write down which one made you hesitate most.

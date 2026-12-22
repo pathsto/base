@@ -1,0 +1,28 @@
+{
+  "original": "196c515dddee",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Recall what you filled in about step 3 of the workshop, “Divide by the total number of classes.” The list had 6 classes, one of them canceled, and 2 of the classes that were held had fewer than 10 people present. Write the two readings, their results and the corrected step.",
+      "respuesta_modelo": "Someone may divide by the 6 classes on the list and someone else by the 5 that were held. One gets 2 of 6 and the other 2 of 5. I’d write it like this: “Divide by the classes that were held, without the canceled one. There should be 5.”",
+      "explicacion": "Choosing 6 also works if the finding is about scheduled classes. What doesn’t work is leaving “the total” without saying which one. If you corrected step 2 to leave out the canceled class, it’s easy to assume step 3 leaves it out too. Readers shouldn’t have to work that out."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A file says “Measure the table” and doesn’t give the result. The table is rectangular, 120 by 80 cm. One person writes down 120 and another, 80. Which change resolves the difference?",
+      "opciones": [
+        "“Measure the table with a tape measure”",
+        "“Measure the table twice and write it down”",
+        "“Measure the longest side of the table”"
+      ],
+      "explicacion": "Both measured correctly, but they measured different sides. The tape measure and the second measurement make each number more reliable and don’t say which side to take: they would still write down 120 and 80. Before adding care to a step, check whether it’s missing a decision."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A step says “Add up the amounts on the 5 receipts in the photo.” All five are easy to read. Someone suggests specifying the order in which to add them. What do you answer?",
+      "opciones": [
+        "It’s needed: each person may start with a different one",
+        "It isn’t needed: any order gives the same total",
+        "It’s needed: a step has to specify everything"
+      ],
+      "explicacion": "It’s true that each person can start with a different receipt, but the sum doesn’t change. A step doesn’t have to say everything: it has to close off the readings that lead to a different result. Specifying what doesn’t matter makes it harder to find what does."
+    }
+  }
+}

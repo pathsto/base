@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá lo que completaste sobre el paso 3 del taller, «Dividí por el total de clases». Había 6 clases en la lista, una suspendida, y 2 clases dadas con menos de 10 presentes. Escribí las dos lecturas, sus resultados y el paso corregido.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Alguien puede dividir por las 6 clases de la lista y otra persona por las 5 que se dieron. A una le da 2 de 6 y a la otra 2 de 5. Lo escribiría así: «Dividí por las clases dadas, sin la suspendida. Tienen que ser 5».",
+      "explicacion": "También sirve elegir 6, si el hallazgo habla de las clases programadas. Lo que no sirve es dejar «el total» sin decir cuál. Si corregiste el paso 2 para sacar la suspendida, es fácil dar por hecho que el 3 también la saca. Quien lee no tiene por qué deducirlo."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un archivo dice «Medí la mesa» y no da el resultado. La mesa es rectangular, de 120 por 80 cm. Una persona anota 120 y otra, 80. ¿Qué cambio resuelve la diferencia?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Medí la mesa con una cinta métrica»",
+        "«Medí la mesa dos veces y anotá»",
+        "«Medí el lado más largo de la mesa»"
+      ],
+      "correcta": 2,
+      "explicacion": "Las dos midieron bien, pero midieron lados distintos. La cinta y la segunda medición hacen más confiable cada número y no dicen qué lado tomar: seguirían anotando 120 y 80. Antes de agregar cuidado a un paso, fijate si falta una decisión."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un paso dice «Sumá los importes de los 5 tickets de la foto». Los cinco se leen bien. Alguien propone aclarar en qué orden sumarlos. ¿Qué respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Hace falta: cada persona puede empezar por otro",
+        "No hace falta: en cualquier orden da lo mismo",
+        "Hace falta: un paso tiene que aclararlo todo"
+      ],
+      "correcta": 1,
+      "explicacion": "Es cierto que cada persona puede empezar por otro ticket, pero la suma no cambia. Un paso no tiene que decirlo todo: tiene que cerrar las lecturas que llevan a otro resultado. Aclarar lo que no importa hace más difícil encontrar lo que sí."
+    }
+  ]
+}

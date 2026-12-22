@@ -1,0 +1,91 @@
+{
+  "original": "49aef8e8caf4",
+  "titulo": "Searching and sorting cards",
+  "saber_antes": [
+    "From programming class 6, follow a sheet in pseudocode with “If” and “While”, record each answer and recognize whether the trip does the job, ends without doing it, is cut short or never ends.",
+    "From programming class 4, tell several tests that went well apart from a reason that holds for every case."
+  ],
+  "entender": [
+    "Which sentence stays true in every round and why it lets you trust the result.",
+    "Why a whole-number quantity that goes down in every round and has a floor guarantees that a sheet ends.",
+    "Why doubling a deck can double the comparisons or make them grow much more."
+  ],
+  "construir": {
+    "que": "Two sheets in pseudocode, one to search for a card and another to sort a deck by insertion, with their invariant, what decreases and the count of comparisons.",
+    "comprobar": "Run them with slips of paper on an empty deck, one with a single card and one with repeated cards. With eight cards in reverse order, the sorting sheet makes 28 comparisons. A sheet that sets aside the cards that do not fit shows a sorted row and loses cards."
+  },
+  "objetivos": [
+    "Run a search and an insertion sort by hand, also with an empty deck, a single card and repeated cards.",
+    "Write the invariant of a repetition and defend it at the start, in each round and on leaving.",
+    "Point out which quantity decreases until the end and reject one that does not always go down.",
+    "Count comparisons and explain what happens when the deck doubles, depending on how it comes."
+  ],
+  "bibliografia": {
+    "busqueda": {
+      "para_que": "In Spanish; the English edition is “Linear search”. After the final check, look in the introduction for the point at which the search can stop without having found anything."
+    },
+    "ordenar-insercion": {
+      "para_que": "In Spanish; the English edition is “Insertion sort”. After the final check, look at the condition `A[j-1] > A[j]` in its pseudocode: does it go past an equal card or stop? Which of your two sorting sheets is it like?"
+    },
+    "insertion-sort": {
+      "para_que": "After the final check, find the sorted input and the reversed input under “Best, worst, and average cases” and compare them with your table."
+    },
+    "busqueda-lineal": {
+      "para_que": "In Spanish; the English edition is “Linear search”. After the final check, compare “In an ordered table” with your third search sheet."
+    },
+    "guia-canterbury": {
+      "para_que": "After the final check, find in “Searching” what happens when the boxes double, and in “Sorting”, another page in the same folder, what is required before adding a new piece of data. Compare it with the tray."
+    },
+    "invariante-bucle": {
+      "para_que": "After the final check, read the introduction and mark at which moments an invariant has to hold. You do not need to follow the code."
+    },
+    "variante-bucle": {
+      "para_que": "After the final check, read the first paragraph and find what the decreasing quantity guarantees. The rest uses mathematics that is not needed here."
+    },
+    "busqueda-binaria": {
+      "para_que": "In Spanish; the English edition is “Binary search”. After the class, read the introduction. What does this search gain from a sorted row, and which quantity decreases at each step?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Ten shuffled cards (5 min)",
+      "texto": "Fictional case. Ten numbered cards are shuffled in a face-down deck. Someone who follows instructions literally has to leave them in a row, from smallest to largest. They can look at the cards, but to decide they can only compare two at a time. In your own words, write a sheet of instructions for that person. Then write down how they would know they had finished, whether with twenty cards they would make twice as many comparisons, fewer or more, and what test would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Three pending signatures (5 min)"
+    },
+    "apertura": {
+      "titulo": "When do you believe someone who says “it is not there”? (5 min)"
+    },
+    "lectura": {
+      "titulo": "What lets you say “it is not there” (7 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Searching and being able to sign (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "Sorting one card at a time (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What the row promises (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "What if the deck is twice as big? (7 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Counts that grow (4 min)"
+    },
+    "practica": {
+      "titulo": "Cards on the table (175 min)"
+    },
+    "error": {
+      "titulo": "Notes from a card table (20 min)"
+    },
+    "final": {
+      "titulo": "Four new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "The procedure you defend (30 min)"
+    }
+  }
+}

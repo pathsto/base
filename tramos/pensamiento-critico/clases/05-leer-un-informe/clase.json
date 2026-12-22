@@ -1,0 +1,138 @@
+{
+  "id": "pensamiento-critico/05",
+  "titulo": "Cómo leer un informe técnico",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, separar lo que el informe dice de lo que comprobaste.",
+    "La fuente se elige según la pregunta: para saber qué día nació alguien, mirás la partida de nacimiento; para saber por qué le pusieron ese nombre, le preguntás a la familia. No hace falta saber de informática."
+  ],
+  "entender": [
+    "Por qué la hora en que empieza una falla, la hora en que alguien la nota y la hora en que se descubre la causa son tres datos distintos.",
+    "Cómo pesar un dato según si el informe muestra de dónde sale, lo estima o solo lo afirma, y qué hacer cuando falta."
+  ],
+  "construir": {
+    "que": "Una ficha de impacto, causa y detección para un informe de ejemplo, uno real y un caso nuevo.",
+    "comprobar": "Para cada dato, volvé al lugar que anotaste y buscá la frase. Probá con el caso del contestador: una ficha que siga los títulos pone la detección el jueves, y el texto trae un aviso anterior."
+  },
+  "objetivos": [
+    "Distinguir impacto, causa y detección por la pregunta que responde cada dato, y no por el título bajo el que aparece.",
+    "Ubicar esos tres datos en un informe real y anotar en qué parte está cada uno.",
+    "Señalar qué respaldo da el informe a cada dato y qué deja sin decir."
+  ],
+  "requiere": ["pensamiento-critico/02"],
+  "minutos": 275,
+  "bibliografia": [
+    {
+      "ref": "postmortem",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El apéndice D es un informe ficticio que separa impacto, causa y detección en renglones propios. Es la primera parte de la práctica."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es el informe real de la práctica. La consigna dice qué partes leer y cuáles saltear."
+    },
+    {
+      "ref": "autocompletado-wikipedia",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale el caso real de la segunda lectura. Mirá «Summary», «Timeline» y «Detection»."
+    },
+    {
+      "ref": "plantilla-incidente",
+      "grupo": "base",
+      "para_que": "En inglés. Las preguntas de «Detection» son la base de cómo definimos la detección."
+    },
+    {
+      "ref": "postmortem-cultura",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Explica para qué se escriben estos informes. Buscá qué preguntas se hace quien revisa uno antes de darlo por terminado."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres preguntas antes de leer · 8 min",
+      "texto": "Caso ficticio. En el grupo de la escuela escriben: «Ayer no anduvo la app del comedor y varios chicos se quedaron sin almuerzo. Ya está arreglado». Querés saber qué pasó y si puede volver a pasar. Sin buscar nada, escribí las tres preguntas que harías y para qué te serviría cada respuesta. Guardalas: las vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Tres preguntas para cualquier falla · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Dónde está cada dato · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cómo lo sabe el informe · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un informe de ejemplo y uno real · 155 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La ficha del cine Astral · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada nota, preguntá dos cosas: ¿el dato responde esa pregunta?, ¿el informe contó justamente eso?",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Un dato que cambiaste de lugar · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

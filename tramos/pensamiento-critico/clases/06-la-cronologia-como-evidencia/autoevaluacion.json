@@ -45,9 +45,9 @@
     },
     {
       "id": "final-5",
-      "enunciado": "Comunicado ficticio de un depósito: «El registro muestra que el portón se cerró a las 22:00. Por lo tanto, nadie entró después. Fue una noche tranquila». Decí qué frase es comprobable con el registro, cuál es una conclusión que no se sigue y cuál es una valoración. Justificá con un caso posible.",
+      "enunciado": "Comunicado ficticio de un depósito: «El registro muestra que el portón se cerró a las 22:00. Por lo tanto, nadie entró después. Fue una noche tranquila». Decí qué frase es comprobable con el registro, cuál es una conclusión que ese registro no alcanza a sostener y cuál es una valoración. Justificá con un caso posible.",
       "tipo": "abierta",
-      "respuesta_modelo": "El cierre a las 22:00 se comprueba con el registro. «Nadie entró después» es una conclusión y no se sigue: alguien pudo entrar por otra puerta, o el portón pudo abrirse de nuevo. Miraría las aperturas posteriores y las otras entradas. «Tranquila» es una valoración, salvo que digan con qué la miden.",
+      "respuesta_modelo": "El cierre a las 22:00 se comprueba con el registro. «Nadie entró después» es una conclusión y el registro no alcanza: alguien pudo entrar por otra puerta, o el portón pudo abrirse de nuevo. Miraría las aperturas posteriores y las otras entradas. «Tranquila» es una valoración, salvo que digan con qué la miden.",
       "explicacion": "Acá se mezclan temas y nadie te avisa cuál usar. La hora del cierre no dice cuánto tiempo siguió cerrado. «Nadie entró» también se puede comprobar, y puede ser cierto: lo que falla es que se apoye solo en las 22:00. Si la marcaste como opinión, preguntate si depende de lo que alguien valora o de algo que pasó."
     }
   ]

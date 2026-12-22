@@ -1,0 +1,28 @@
+{
+  "original": "8f08faba3b96",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. The face-down row is 7, 2, 7, 9, 4. The search sheet is followed for the 7. How many comparisons does it make until End?",
+      "opciones": [
+        "1",
+        "3",
+        "5"
+      ],
+      "explicacion": "One. The first card equals the one you want: it writes place 1 and ends on line 5. Three comes from going on to the other 7, and five from turning over everything. The sheet promises one place where the card is. It does not promise to say how many times it is there."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A shortcut was added to the search sheet: “If the card you turned over is greater than the one you want, write ‘it is not there’ and End.” It was tested by looking for the 6 in the row 2, 5, 8, 12. It answered correctly and turned over three cards instead of four. Would you sign the shortcut for any row? Show a test and say when you would sign it.",
+      "respuesta_modelo": "Not for any row. In 9, 4, 6, looking for the 4, it turns over the 9 and writes “it is not there”, but the 4 is in place 2. I would sign it if the row is sorted from smallest to largest: then all those that follow are equal to or greater than the one that stopped it.",
+      "explicacion": "Not for any row. In 9, 4, 6, looking for the 4, it turns over the 9 and writes “it is not there”, but the 4 is in place 2. I would sign it if the row is sorted from smallest to largest: then all those that follow are equal to or greater than the one that stopped it. Any unsorted row with the wanted card behind a greater one works as a test. On stopping, it is still true that the card you want is not among the face-up ones. Nothing is known about the face-down ones, unless there is another reason, and the order is that reason. The row in the test was sorted, and that is why it did not show the problem."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. There are six face-down cards and one of them is the 5. Another sheet says: “While you have not seen the 5: choose any card, look at it and put it back face down in its place. End.” It does not say how to choose or ask you to note which ones were looked at. What can you guarantee?",
+      "opciones": [
+        "It ends in at most six rounds",
+        "It cannot end",
+        "It can end, but the sheet sets no maximum number of rounds"
+      ],
+      "explicacion": "It can end, but the sheet sets no maximum. If they choose the 5 in the first round, it ends. If they choose again one they have already looked at, nothing decreased: there are still six face down. The maximum of six holds for the sheet in the reading, because there each round leaves one card fewer to look at.\n\nSources for this block · Adapted from Wikipedia contributors, [Algoritmo de búsqueda](https://es.wikipedia.org/w/index.php?title=Algoritmo_de_b%C3%BAsqueda&oldid=168530372), “Búsqueda secuencial”, in Spanish. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and questions."
+    }
+  }
+}

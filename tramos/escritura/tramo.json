@@ -35,7 +35,8 @@
     {
       "numero": 2,
       "titulo": "Qué necesita quien reproduce el hallazgo",
-      "practica": "Leer en inglés el §7.6 de Technical Writing Essentials para ubicar las partes de un informe. Preparar un archivo local con las fuentes y los pasos para verificar un hallazgo propio del dossier."
+      "carpeta": "02-reproducir-hallazgo",
+      "practica": "Leer en inglés el §7.6 de Technical Writing Essentials, edición de 2019, para ubicar las partes de un informe. Preparar un archivo local con las fuentes y los pasos para verificar un hallazgo propio del dossier."
     },
     {
       "numero": 3,

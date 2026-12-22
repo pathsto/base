@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Informe ficticio de una empresa de colectivos. ¿Cuál de estas frases responde a la pregunta por la causa?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Al actualizar la app, alguien subió el archivo del año pasado.»",
+        "«La app mostró durante toda la mañana horarios que ya no existen.»",
+        "«Subimos el archivo correcto y los horarios volvieron a estar bien.»"
+      ],
+      "correcta": 0,
+      "explicacion": "Subir el archivo viejo explica por qué la app mostraba cualquier cosa. La segunda frase describe la falla. La tercera cuenta el arreglo, y es la más tentadora: si se arregló con otro archivo, uno imagina que el problema era ese. Pero ahí la causa la estás deduciendo vos. La primera la dice."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Informe ficticio de una casa de comidas: «Perdimos cerca de 200 pedidos. Lo calculamos comparando con los pedidos del jueves anterior a la misma hora». ¿Cómo anotás el 200?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo muestra: los pedidos están contados en la lista del jueves",
+        "Lo estima: dice cómo, y supone que los dos jueves eran parecidos",
+        "Lo afirma: un cálculo sin una lista de pedidos no explica nada"
+      ],
+      "correcta": 1,
+      "explicacion": "Los pedidos que no llegaron no se pueden contar uno por uno, así que compararon con otro día. Es una estimación con método, y por eso podés revisarla: ¿el jueves anterior fue feriado?, ¿había una promoción? Lo contado es el otro jueves, no los pedidos perdidos. Y decir cómo se calculó no es lo mismo que soltar el número sin explicación."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Informe ficticio de un vacunatorio: «A las 3:10 sonó la alarma de temperatura de la heladera de vacunas. La puerta no cerraba bien porque el burlete estaba roto. A las 3:40 la cerramos con cinta y la temperatura volvió a lo normal». Hacé la ficha: impacto, causa y detección, con cómo lo sabe. ¿Qué preguntarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Impacto: no lo dice. Sabemos que la temperatura se salió de lo normal al menos entre las 3:10 y las 3:40, pero no qué pasó con las vacunas ni con quienes las esperaban. Causa: el burlete roto no dejaba cerrar la puerta; lo afirma. Detección: sonó la alarma a las 3:10; lo afirma. Preguntaría cuánto subió, durante cuánto tiempo y si hubo que tirar vacunas o cambiar turnos.",
+      "explicacion": "Un informe con alarma, causa y arreglo parece completo. Si escribiste «no hubo impacto», lo agregaste vos: que la temperatura haya vuelto a lo normal no dice qué pasó con lo que estaba adentro. Si pusiste la temperatura como impacto, anotaste la falla. Falta qué les pasó a las personas o al servicio de vacunación."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Una biblioteca cambió el logo de su página a las 9:55 y a las 10:00 la página dejó de abrir. El informe dice que fue por el logo. ¿Qué dato apoyaría más esa causa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Entre las 9:55 y las 10:00 nadie avisó de otro problema en la página",
+        "El logo anterior estuvo cinco años en la página y nunca hubo una caída",
+        "Sacaron el logo y volvió a abrir; lo pusieron otra vez y dejó de abrir"
+      ],
+      "correcta": 2,
+      "explicacion": "Al sacar y volver a poner el logo, la falla se va y vuelve con él. Es más fuerte que saber que una cosa pasó después de la otra. Los cinco años sin caídas muestran que el logo anterior no molestaba, pero no dicen si este fue el problema. Que nadie haya avisado de otro problema en cinco minutos ayuda poco: pudo haber otro cambio que nadie vio. Ni siquiera la mejor opción explica por qué el logo tira la página. Eso todavía habría que mirarlo."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. El informe de una empresa de internet dice: «Detectamos el problema a las 11:30». El registro de su línea de atención, que anota cada llamada al recibirla, tiene a las 11:05 a un cliente que avisa de esa misma falla. ¿Qué anotás como primer aviso que consta?",
+      "tipo": "opcion",
+      "opciones": [
+        "11:30, porque el informe se escribió después, con todos los datos",
+        "11:05, y pregunto a qué llama «detectar» el informe",
+        "Ninguno, porque dos documentos de la empresa se contradicen"
+      ],
+      "correcta": 1,
+      "explicacion": "Para saber cuándo llegó un aviso, el registro de llamadas es la fuente más directa: lo anotó en el momento. El informe pudo usar «detectar» para otra cosa, como el momento en que el equipo técnico lo confirmó. Por eso va la pregunta y no una acusación. Tampoco hay que tirar los dos datos: 11:05 y 11:30 pueden ser ciertos y responder preguntas distintas. Y pudo haber alguien que lo notara antes y no llamara."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Un banco publica un informe con diez páginas de gráficos sobre la causa de una caída. Del resto dice: «El impacto fue mínimo y nuestros sistemas lo detectaron rápido». Una amiga opina que, con tanto detalle, el informe es confiable en todo. ¿Qué le contestás? Decí qué falta y qué pedirías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que el detalle está en la causa, y cada dato se pesa por separado. «Mínimo» y «rápido» no tienen medida. Pediría cuántos clientes no pudieron operar y entre qué horas, y a qué hora empezó la falla y a qué hora llegó el primer aviso, con el registro de ese aviso. Mientras tanto anoto: impacto y detección, lo afirma, sin cifras.",
+      "explicacion": "Las diez páginas pueden ser excelentes y no decir nada de los clientes. Si contestaste que el informe miente, también fuiste más lejos de lo que tenés: falta información, y eso no prueba que sea falsa. Fijate si pediste datos que puedan mostrar que «mínimo» o «rápido» no eran ciertos."
+    }
+  ]
+}

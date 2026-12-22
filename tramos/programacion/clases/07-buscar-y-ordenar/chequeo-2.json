@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. La fila es 3, 5, 8, 12 y la carta nueva es la 7. Con la hoja de ordenar, ¿cuántas comparaciones hace esa carta?",
+      "tipo": "opcion",
+      "opciones": [
+        "2",
+        "3",
+        "4"
+      ],
+      "correcta": 1,
+      "explicacion": "Tres: con la 12, con la 8 y con la 5. Las dos primeras son mayores y el dedo pasa. La 5 no es mayor y lo frena. Dos cuenta los movimientos del dedo y olvida la comparación que frena. Cuatro sería seguir hasta la 3, que ya no hace falta mirar: está a la izquierda de la 5 en una fila ordenada."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. El mazo es 4, 7, 9, 1. Después de la tercera vuelta alguien dice: «La fila está ordenada, así que estas tres cartas ya están en su lugar definitivo. Falta acomodar la última». Usá el invariante para decir qué parte es cierta y qué parte no. Después completá las tres razones que dejaste en papel durante la lectura.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Es cierto que 4, 7, 9 está ordenada. No es cierto que sea su lugar definitivo: entra la 1 y las tres se corren. Las razones: vale al empezar porque la fila vacía está ordenada y del mazo no salió ninguna carta; se conserva porque a la derecha del dedo quedan cartas mayores que la nueva y a la izquierda, si hay, menores o iguales; cuando el mazo se vacía, la fila tiene todas las cartas y está ordenada.",
+      "explicacion": "Es cierto que 4, 7, 9 está ordenada. No es cierto que sea su lugar definitivo: entra la 1 y las tres se corren. Las razones: vale al empezar porque la fila vacía está ordenada y del mazo no salió ninguna carta; se conserva porque a la derecha del dedo quedan cartas mayores que la nueva y a la izquierda, si hay, menores o iguales; cuando el mazo se vacía, la fila tiene todas las cartas y está ordenada. El invariante habla de las cartas que ya salieron del mazo. De las que faltan no dice nada. En la repetición de adentro bajan las cartas que hay a la izquierda del dedo: cada vez que el dedo pasa una, queda una menos, y no pueden ser menos de cero."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Otra hoja para el mismo pedido dice:\n\n```\n1  Mientras queden cartas en el mazo:\n2      Tomá la primera del mazo: es la nueva\n3      Si la fila está vacía o la última de la fila no es mayor que la nueva:\n4          Poné la nueva al final de la fila\n5      Si no:\n6          Dejá la nueva en una pila aparte\n7  Fin\n```\n\nQuien la escribió dice: «El mazo baja de a una carta y la fila está ordenada en todas las vueltas. Entonces cumple». Probala con el mazo 3, 8, 5, 9 y respondé.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No cumple. La fila queda 3, 8, 9 y la 5 está en la pila aparte. Las dos cosas que dice son ciertas: termina y la fila está ordenada. Falta la otra parte del invariante, que la fila tenga todas las cartas que salieron del mazo.",
+      "explicacion": "No cumple. La fila queda 3, 8, 9 y la 5 está en la pila aparte. Las dos cosas que dice son ciertas: termina y la fila está ordenada. Falta la otra parte del invariante, que la fila tenga todas las cartas que salieron del mazo. Se rompe en la tercera vuelta, cuando la 5 va a la pila. Una fila vacía también está ordenada: esa mitad sola se puede cumplir sin hacer el trabajo. Al revisar un procedimiento, preguntá además si no se perdió ni se agregó nada.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Ordenamiento por inserción](https://es.wikipedia.org/w/index.php?title=Ordenamiento_por_inserci%C3%B3n&oldid=172584751) e [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Casos y preguntas propios."
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "estado": "borrador",
   "saber_antes": [
     "De la clase 1, decir qué mirarías para saber si una frase es cierta y separar «lo dice el informe» de «lo comprobé».",
-    "De la clase 4, reconocer quién observó un hecho y quién lo cuenta después.",
+    "Una cosa es haber visto un hecho y otra, contarlo después porque te lo dijeron. Si se rompió un florero, tu hermano lo vio caer; tu tía, que llegó más tarde, solo puede repetir lo que él le contó.",
     "De la clase 5, ubicar en un informe el impacto, la causa y la detección."
   ],
   "entender": [
@@ -22,7 +22,7 @@
     "Describir una diferencia entre dos fuentes sin inventar cuál tiene razón, y decir qué registro la resolvería."
   ],
   "requiere": [
-    "pensamiento-critico/02"
+    "pensamiento-critico/05"
   ],
   "minutos": 275,
   "bibliografia": [

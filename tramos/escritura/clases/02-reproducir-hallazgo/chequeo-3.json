@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso de la cartelera. Vera informó 5 turnos sin responsable el lunes 4 a las 18:00. Nico siguió los mismos pasos el miércoles 6 y encontró 3. No hay copia del lunes. ¿Qué puede escribir Nico?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Vera contó mal: los turnos libres eran 3»",
+        "«Entre el lunes y el miércoles se ocuparon 2»",
+        "«El miércoles hay 3; me falta ver el lunes»"
+      ],
+      "correcta": 2,
+      "explicacion": "Nico vio el miércoles, y nada más. Que se hayan ocupado dos turnos es una buena explicación, pero no la comprobó: también pudieron ocuparse tres y liberarse uno, o Vera pudo contar mal. Para decidir necesita ver cómo estaba la cartelera el lunes, con una captura o un historial de cambios."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Escribí dos cambios para el archivo de Vera. Uno tiene que resolver la diferencia con Nico y el otro, ayudar a comparar los resultados.",
+      "tipo": "abierta",
+      "respuesta_modelo": "En Material: guardar una captura de la cartelera de mayo del lunes 4 a las 18:00 junto con el archivo, y usar esa captura en los pasos. En Resultado: nombrar los 5 turnos, con día y horario.",
+      "explicacion": "El primer cambio fija el material: la cartelera se mueve y la captura no. El segundo permite ver cuáles de los cinco siguen libres. Poner solo la fecha y la hora no alcanza, porque Nico no puede volver al lunes. Pedir que lo cuenten dos veces tampoco explica la diferencia."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un informe dice: «4 de las 20 visitas están sin firma porque la lapicera no andaba». Usás la misma foto del cuaderno, seguís los pasos y encontrás las mismas 4. ¿Qué podés decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Se repite la cuenta; la causa sigue sin prueba",
+        "Se confirma el informe: la cuenta dio lo mismo",
+        "No se confirma nada mientras falte la causa"
+      ],
+      "correcta": 0,
+      "explicacion": "Repetiste la cuenta sobre la foto y obtuviste las mismas visitas. Eso respalda la primera mitad de la frase. La foto no muestra por qué falta una firma, así que la lapicera sigue siendo una suposición. Tampoco hay que descartar todo: cada parte se apoya en una evidencia distinta."
+    }
+  ]
+}

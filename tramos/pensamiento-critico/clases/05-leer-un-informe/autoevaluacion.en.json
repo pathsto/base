@@ -1,0 +1,51 @@
+{
+  "original": "736d0ebf4058",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional report from a bus company. Which of these sentences answers the question about the cause?",
+      "opciones": [
+        "“When updating the app, someone uploaded last year's file.”",
+        "“All morning the app showed times that no longer exist.”",
+        "“We uploaded the correct file and the times were right again.”"
+      ],
+      "explicacion": "Uploading the old file explains why the app was showing nonsense. The second sentence describes the failure. The third tells the fix, and it's the most tempting: if another file fixed it, you imagine that was the problem. But there you're the one deducing the cause. The first sentence says it."
+    },
+    "final-2": {
+      "enunciado": "A fictional report from a takeaway restaurant: “We lost around 200 orders. We calculated it by comparing with the previous Thursday's orders at the same time.” How do you note the 200?",
+      "opciones": [
+        "It shows it: the orders are counted in Thursday's list",
+        "It estimates it: it says how, and assumes the two Thursdays were alike",
+        "It states it: a calculation without a list of orders explains nothing"
+      ],
+      "explicacion": "Orders that never arrived can't be counted one by one, so they compared with another day. It's an estimate with a method, and that's why you can review it: was the previous Thursday a holiday? Was there a special offer? What was counted is the other Thursday, not the lost orders. And saying how it was calculated isn't the same as giving the number without an explanation."
+    },
+    "final-3": {
+      "enunciado": "A fictional report from a vaccination center: “At 3:10 the temperature alarm on the vaccine fridge went off. The door wasn't closing properly because the seal was broken. At 3:40 we taped it shut and the temperature went back to normal.” Make the card: impact, cause and detection, with how it knows. What would you ask?",
+      "respuesta_modelo": "Impact: it doesn't say. We know the temperature was outside the normal range at least between 3:10 and 3:40, but not what happened to the vaccines or to the people waiting for them. Cause: the broken seal kept the door from closing; it states it. Detection: the alarm went off at 3:10; it states it. I'd ask how much it rose, for how long, and whether vaccines had to be thrown away or appointments changed.",
+      "explicacion": "A report with an alarm, a cause and a fix looks complete. If you wrote “there was no impact,” you added that: the temperature going back to normal doesn't say what happened to what was inside. If you put the temperature as the impact, you noted the failure. What's missing is what happened to the people or to the vaccination service."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A library changed the logo on its website at 9:55, and at 10:00 the site stopped opening. The report says it was because of the logo. Which fact would give that cause the most support?",
+      "opciones": [
+        "Between 9:55 and 10:00 nobody reported another problem on the site",
+        "The previous logo was on the site for five years and it never went down",
+        "They removed the logo and it opened; they put it back and it stopped opening"
+      ],
+      "explicacion": "When the logo is removed and put back, the failure leaves and returns with it. That's stronger than knowing that one thing happened after the other. Five years without outages show that the previous logo wasn't a problem, but don't say whether this one was. Nobody reporting another problem in five minutes helps little: there could have been another change nobody saw. Not even the best option explains why the logo brings the site down. That would still need looking into."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An internet company's report says: “We detected the problem at 11:30.” The log of its help line, which notes each call as it comes in, has a customer reporting that same failure at 11:05. What do you note as the first warning on record?",
+      "opciones": [
+        "11:30, because the report was written later, with all the facts",
+        "11:05, and I ask what the report means by “detected”",
+        "None, because two documents from the company contradict each other"
+      ],
+      "explicacion": "To know when a warning came in, the call log is the most direct source: it noted it at the time. The report may have used “detected” for something else, such as the moment the technical team confirmed it. That's why you write a question and not an accusation. There's no need to throw both facts away either: 11:05 and 11:30 can both be true and answer different questions. And someone may have noticed earlier and not called."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A bank publishes a report with ten pages of charts about the cause of an outage. About the rest it says: “The impact was minimal and our systems detected it quickly.” A friend thinks that, with so much detail, the report is reliable about everything. What do you answer? Say what's missing and what you'd ask for.",
+      "respuesta_modelo": "That the detail is in the cause, and each fact is weighed separately. “Minimal” and “quickly” have no measure. I'd ask how many customers couldn't make transactions and between what times, and what time the failure started and what time the first warning came in, with the record of that warning. Meanwhile I note: impact and detection, it states them, without figures.",
+      "explicacion": "The ten pages can be excellent and say nothing about the customers. If you answered that the report is lying, you also went further than what you have: information is missing, and that doesn't prove it's false. Check whether you asked for facts that could show that “minimal” or “quickly” weren't true."
+    }
+  }
+}

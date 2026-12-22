@@ -1,5 +1,5 @@
 {
-  "original": "ec50f87b9b69",
+  "original": "eaf60c6e8f75",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case, with both clocks right. A weather station stored the start of the hail at 14:05 UTC. A neighbor in the area, who uses UTC−3 (three hours less), wrote at 11:20: “It's hailing.” What does the comparison show?",
@@ -34,8 +34,8 @@
       "explicacion": "The ticket office may have noted when the ramp went up, and the captain, when the ferry left the dock. If they are two events, both times stay. The captain being on board is a good reason to listen to them, but choosing their time now erases the other without knowing what it was about. The average is worse: nobody saw anything at 9:41."
     },
     "final-5": {
-      "enunciado": "A fictional statement from a warehouse: “The log shows the gate closed at 22:00. Therefore, nobody came in afterwards. It was a quiet night.” Say which sentence can be checked with the log, which is a conclusion that doesn't follow and which is a judgement. Justify it with a possible case.",
-      "respuesta_modelo": "The closing at 22:00 is checked with the log. “Nobody came in afterwards” is a conclusion and it doesn't follow: someone may have come in through another door, or the gate may have opened again. I'd look at later openings and the other entrances. “Quiet” is a judgement, unless they say how they measure it.",
+      "enunciado": "A fictional statement from a warehouse: “The log shows the gate closed at 22:00. Therefore, nobody came in afterwards. It was a quiet night.” Say which sentence can be checked with the log, which is a conclusion that log isn't enough to support and which is a judgement. Justify it with a possible case.",
+      "respuesta_modelo": "The closing at 22:00 is checked with the log. “Nobody came in afterwards” is a conclusion and the log isn't enough: someone may have come in through another door, or the gate may have opened again. I'd look at later openings and the other entrances. “Quiet” is a judgement, unless they say how they measure it.",
       "explicacion": "Topics are mixed here and nobody tells you which one to use. The time of closing doesn't say how long it stayed closed. “Nobody came in” can also be checked, and it may be true: what fails is resting it only on the 22:00. If you marked it as an opinion, ask yourself whether it depends on what someone values or on something that happened."
     }
   }

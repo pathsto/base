@@ -1,5 +1,5 @@
 {
-  "original": "344af034a3f4",
+  "original": "55b8a114b5d5",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -52,6 +52,18 @@
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",
       "por_que": "Separate impact, cause and timeline when reading a technical report. Appendix D is a fictional example, not a source about the real incident."
+    },
+    "autocompletado-wikipedia": {
+      "titulo": "Incidents/2022-09-09 Elastic Autocomplete Missing",
+      "por_que": "Read a short, real report in which the failure was noticed by people and not by an alarm. The page is marked as a draft."
+    },
+    "plantilla-incidente": {
+      "titulo": "Incident response/Full report template",
+      "por_que": "See what a real team asks of whoever writes an incident report. The page warns that this format has been replaced by another."
+    },
+    "postmortem-cultura": {
+      "titulo": "Site Reliability Engineering, ch. 15, Postmortem Culture (2017 web version)",
+      "por_que": "Read what a postmortem is written for and what gets reviewed before it is considered finished. Link only."
     },
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",

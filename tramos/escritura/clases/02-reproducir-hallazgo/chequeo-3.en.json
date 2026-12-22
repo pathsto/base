@@ -1,0 +1,28 @@
+{
+  "original": "68cc988fc8ec",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the case of the web board. Vera reported 5 shifts with nobody assigned on Monday the 4th at 6:00 p.m. Nico followed the same steps on Wednesday the 6th and found 3. There’s no copy from Monday. What can Nico write?",
+      "opciones": [
+        "“Vera miscounted: there were 3 open shifts”",
+        "“Between Monday and Wednesday, 2 were filled”",
+        "“On Wednesday there are 3; I still need to see Monday”"
+      ],
+      "explicacion": "Nico saw Wednesday, and nothing else. Two shifts being filled is a good explanation, but Nico didn’t check it: three could have been filled and one freed up, or Vera could have miscounted. To decide, Nico needs to see what the board looked like on Monday, with a screenshot or a change history."
+    },
+    "c3-2": {
+      "enunciado": "Write two changes to Vera’s file. One has to resolve the difference with Nico and the other has to help compare the results.",
+      "respuesta_modelo": "Under Material: save a screenshot of the May board from Monday the 4th at 6:00 p.m. with the file, and use that screenshot in the steps. Under Result: name the 5 shifts, with their day and time.",
+      "explicacion": "The first change fixes the material in place: the board moves and the screenshot doesn’t. The second shows which of the five are still open. Adding only the date and time isn’t enough, because Nico can’t go back to Monday. Asking them to count twice doesn’t explain the difference either."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A report says: “4 of the 20 visits are unsigned because the pen wasn’t working.” You use the same photo of the logbook, follow the steps and find the same 4. What can you say?",
+      "opciones": [
+        "The count can be repeated; the cause is still unproven",
+        "The report is confirmed: the count came out the same",
+        "Nothing is confirmed as long as the cause is missing"
+      ],
+      "explicacion": "You repeated the count on the photo and got the same visits. That supports the first half of the sentence. The photo doesn’t show why a signature is missing, so the pen is still an assumption. There’s no need to throw everything out either: each part rests on different evidence."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "95e277363cb1",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. At a meeting of 5 people, each one greets each of the others once: that makes 10 greetings in total. How many greetings are there at a meeting of 10 people?",
+      "opciones": [
+        "20",
+        "40",
+        "45"
+      ],
+      "explicacion": "45. The second person to arrive greets one, the third greets two, and so on up to the tenth, who greets nine: 1 + 2 + … + 9 = 45. Twenty assumes that twice the people makes twice the greetings. Forty comes close, but there are more: the two groups of 5 have 10 greetings each, and between one group and the other there are 5 × 5 = 25. It is the same count as sorting a reversed deck with the sheet of this class, where each card is compared with all the previous ones."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A report on the sorting sheet says: “With 8 cards we made 7 comparisons and with 16 we made 15. Sorting costs about one comparison per card, however the deck comes.” The counts are right. Which part of the report would you sign, and with which counts would you argue against the rest?",
+      "respuesta_modelo": "I would sign the two counts for those two decks. I would not sign “however the deck comes”. With 8 cards in reverse order there are 28 comparisons and with 16 in reverse order there are 120.",
+      "explicacion": "I would sign the two counts for those two decks. I would not sign “however the deck comes”. With 8 cards in reverse order there are 28 comparisons and with 16 in reverse order there are 120. Seven and 15 are the lowest possible counts for those sizes: each card after the first made a single comparison. It happens with a sorted deck and also if only the first two come swapped. Two examples of the same kind say nothing about the others. Testing one reversed deck was enough."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You go from 40 to 80 cards. Which of these comparison counts doubles exactly?",
+      "opciones": [
+        "Searching for a card that is not in the row",
+        "Sorting a deck that was already sorted",
+        "Sorting a deck that came in reverse order"
+      ],
+      "explicacion": "The search: 40 and 80, one comparison per card. The already sorted deck goes from 39 to 79, because the first card is not compared: almost double, with one extra. The reversed deck goes from 0 + 1 + … + 39 = 780 to 0 + 1 + … + 79 = 3160, more than four times.\n\nSources for this block · Adapted from Wikipedia contributors, [Insertion sort](https://en.wikipedia.org/w/index.php?title=Insertion_sort&oldid=1376135275), “Best, worst, and average cases”. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and questions."
+    }
+  }
+}

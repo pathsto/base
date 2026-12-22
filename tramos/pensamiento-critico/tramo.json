@@ -69,6 +69,7 @@
     {
       "numero": 5,
       "titulo": "Cómo leer un informe técnico",
+      "carpeta": "05-leer-un-informe",
       "practica": "Distinguir impacto, causa y detección en el apéndice D de Site Reliability Engineering en inglés. Ubicar esos datos en un informe real."
     },
     {

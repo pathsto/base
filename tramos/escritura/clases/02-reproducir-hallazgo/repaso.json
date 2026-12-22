@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "El aviso MFSA 2026-10 dice «Fixed in: Firefox 147.0.4, Firefox ESR 115.32.1, Firefox ESR 140.7.1». En un equipo ficticio está instalado Firefox ESR 140.7.0. ¿Qué recomendás según el aviso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejarlo así: 140.7.0 es mayor que 115.32.1",
+        "Pasar a 140.7.1, la corregida de su línea",
+        "Pasar a 147.0.4, la de número más alto"
+      ],
+      "correcta": 1,
+      "explicacion": "La 140.7.0 es anterior a la 140.7.1, que es la corregida de su línea. Compararla con 115.32.1 no sirve, porque ese arreglo salió en otra línea. Pasar a 147.0.4 implicaría además cambiar de ESR a Firefox común, algo que el aviso no pide. Buscá primero la línea y después compará.\n\nFuente: Mozilla, [MFSA 2026-10](https://www.mozilla.org/en-US/security/advisories/mfsa2026-10/), CC BY-SA 3.0 o posterior."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Leíste un aviso de seguridad completo y no menciona ataques. Tu jefa te pide una línea para el informe: «¿Hubo ataques o no?». Escribila.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«El aviso no dice si hubo ataques. Busqué en el encabezado y en todas las descripciones. Para saberlo habría que consultar otra fuente, como el proveedor».",
+      "explicacion": "Que un documento no diga algo no lo niega. «No hubo ataques» agrega un dato que no leíste. La línea sirve si dice qué falta, dónde buscaste y dónde seguirías. Ese «dónde buscaste» también le permite a otra persona repetir tu búsqueda."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. El acta de una asamblea dice «votaron 31 personas». Leíste el acta y nada más. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Está comprobado que votaron 31: figura en el acta",
+        "Es una opinión de quien redactó el acta",
+        "Según el acta votaron 31; no conté las firmas"
+      ],
+      "correcta": 2,
+      "explicacion": "La cantidad se puede comprobar, por ejemplo, contando las firmas. Todavía no lo hiciste: tenés lo que dice el acta. El error más común es anotar «comprobado» porque la fuente es formal. Decir de dónde salió el dato deja claro hasta dónde llegaste."
+    }
+  ]
+}

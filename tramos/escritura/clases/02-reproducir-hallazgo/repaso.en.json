@@ -1,0 +1,28 @@
+{
+  "original": "916d13e32a34",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Advisory MFSA 2026-10 says “Fixed in: Firefox 147.0.4, Firefox ESR 115.32.1, Firefox ESR 140.7.1.” A fictional computer has Firefox ESR 140.7.0 installed. What do you recommend according to the advisory?",
+      "opciones": [
+        "Leave it alone: 140.7.0 is higher than 115.32.1",
+        "Move to 140.7.1, the fixed version in its line",
+        "Move to 147.0.4, the one with the highest number"
+      ],
+      "explicacion": "140.7.0 is earlier than 140.7.1, the fixed version in its line. Comparing it with 115.32.1 doesn’t help, because that fix was released in another line. Moving to 147.0.4 would also mean switching from ESR to regular Firefox, which the advisory doesn’t ask for. Find the line first and then compare.\n\nSource: Mozilla, [MFSA 2026-10](https://www.mozilla.org/en-US/security/advisories/mfsa2026-10/), CC BY-SA 3.0 or later."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. You read an entire security advisory and it doesn’t mention attacks. Your manager asks you for one line for the report: “Were there attacks or not?” Write it.",
+      "respuesta_modelo": "“The advisory doesn’t say whether there were attacks. I looked in the header and in every description. To find out, we’d have to check another source, such as the vendor.”",
+      "explicacion": "A document that doesn’t say something isn’t denying it. “There were no attacks” adds a fact you didn’t read. The line works if it says what’s missing, where you looked and where you’d look next. That “where you looked” also lets someone else repeat your search."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. The minutes of a meeting say “31 people voted.” You read the minutes and nothing else. What do you write down?",
+      "opciones": [
+        "It’s verified that 31 people voted: it’s in the minutes",
+        "It’s an opinion of the person who wrote the minutes",
+        "The minutes say 31 voted; I didn’t count signatures"
+      ],
+      "explicacion": "The number can be checked, for example by counting the signatures. You haven’t done that yet: what you have is what the minutes say. The most common mistake is to write “verified” because the source is formal. Saying where the fact came from makes clear how far you got."
+    }
+  }
+}

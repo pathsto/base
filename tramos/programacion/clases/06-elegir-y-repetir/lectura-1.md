@@ -37,7 +37,7 @@ La hoja sirve para los dos tableros. En cada viaje se cumple **una sola** de las
 
 ## El mismo plan, dibujado
 
-En un **diagrama de flujo** (*flowchart*) el óvalo marca el comienzo o el final, el rectángulo una orden y el rombo una pregunta. Del rombo salen dos flechas, una por respuesta.
+En un **diagrama de flujo** (*flowchart*) el óvalo marca el comienzo o el final, el rectángulo una orden y el rombo una pregunta. Del rombo salen dos flechas, una por respuesta. Los números son los de las líneas de la hoja: la 3, «Si no:», no tiene caja porque es la flecha del no.
 
 ```mermaid
 flowchart TD
