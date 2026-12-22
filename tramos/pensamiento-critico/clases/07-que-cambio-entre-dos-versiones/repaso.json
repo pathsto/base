@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un diario publica a las 12:40: «Ya se reabrió el puente». ¿Qué anotás sobre la hora de reapertura?",
+      "tipo": "opcion",
+      "opciones": [
+        "El puente se reabrió a las 12:40",
+        "El puente se reabrió a las 12:40 o antes",
+        "El puente se reabrió poco antes de las 12:40"
+      ],
+      "correcta": 1,
+      "explicacion": "A las 12:40 el diario ya decía que estaba abierto. Esa es la hora de la nota. El error más probable es usarla como hora del hecho. «Poco antes» también agrega algo: pudo abrir a la mañana y el diario enterarse tarde. Una cámara o el parte de tránsito darían la hora."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. El registro de una puerta no muestra aperturas entre las 2 y las 5. Un guardia dice que entró al edificio a las 3. ¿Alguien miente? Justificá y decí qué averiguarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se puede concluir. Pudo entrar por otra puerta, el registro pudo fallar o el guardia puede confundir la hora. Averiguaría qué anota ese registro y qué otras entradas hay.",
+      "explicacion": "El error más probable es elegir una versión y borrar la otra. Las dos pueden ser ciertas si hay otra entrada. «No consta en este registro» y «no entró» son cosas distintas."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «El dato salió en el diario del jueves, así que es un dato del jueves». ¿Qué premisa no dicha necesita ese argumento?",
+      "tipo": "opcion",
+      "opciones": [
+        "El diario del jueves es un diario serio",
+        "Los datos viejos ya no le sirven a nadie",
+        "Los datos de un diario son de ese mismo día"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin esa premisa, el día de publicación no dice de cuándo es el dato. Dicha en voz alta, se ve que suele fallar: un diario del jueves puede contar algo que se midió el martes. Que el diario sea serio ayuda a creerle, pero tampoco dice la fecha del dato."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Tres pares de textos ficticios, todos con relojes en hora y en la misma ciudad. ¿En cuál hay una diferencia sobre el mismo hecho?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Cerró a las 18:00» y «A las 18:05 avisaron que había cerrado»",
+        "«Sonó el silbato final a las 17:50» y «Sonó el silbato final a las 17:58»",
+        "«Largó cerca de las 9» y «Largó a las 8:58»"
+      ],
+      "correcta": 1,
+      "explicacion": "Los dos textos hablan del silbato final y ninguno dice «cerca de»: ocho minutos no encajan. En el primer par hay dos hechos, cerrar y avisar. En el tercero, «cerca de» deja lugar para dos minutos. El tamaño de la diferencia no decide solo: primero mirá el hecho y el detalle. Todavía no sabés cuál de los dos textos del silbato está mal."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. La copia de las 11:00 de una página dice «quedan 200 entradas». La de las 16:00 dice «quedan 150». Un diario publicó a las 13:00: «Quedan 150 entradas, según la página». ¿Qué es lo más preciso que podés decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "La página cambió después de las 13:00, porque la copia nueva es de las 16:00",
+        "El diario se adelantó a la página, así que tuvo el dato por otro lado",
+        "La página cambió antes de las 16:00, y quizá antes de las 13:00"
+      ],
+      "correcta": 2,
+      "explicacion": "Las copias dan los dos límites. El diario agrega una pista: si leyó 150 en la página, el cambio ya estaba a las 13:00. Es una pista y no una copia, porque dependés de que haya citado bien. El error más probable es tomar la hora de la copia como hora del cambio. La copia de las 16:00 solo muestra que a esa hora ya decía 150."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Informe ficticio de una panadería: «A las 6:00 el horno empezó a perder calor. A las 6:20 el panadero notó el pan crudo y nos avisó». Una nota dice: «La panadería detectó la falla a las 6:00». ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "La nota llama detección a la hora en que empezó la falla",
+        "La nota y el informe coinciden, porque los dos dan las 6:00",
+        "El reloj del panadero atrasa veinte minutos respecto del horno"
+      ],
+      "correcta": 0,
+      "explicacion": "El informe pone el comienzo a las 6:00 y el primer aviso a las 6:20. La nota tomó un número que está en el informe y lo pegó a otro hecho. Es el caso en que dos horas iguales no son una coincidencia. Nada en el texto habla de un reloj corrido. Tampoco se sabe si la nota tuvo otra versión del informe: convendría averiguarlo antes de pedir que la cambien."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Una revista publicó el lunes: «El simulacro duró 25 minutos, según la escuela». El informe de la escuela dice hoy: «Actualizado el martes. El simulacro duró 35 minutos, desde la alarma hasta que volvimos a las aulas». Hacé la ficha: versiones, resultado, dos explicaciones con un dato para cada una y qué no se sabe.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Revista del lunes: 25. Informe actualizado el martes: 35, con el comienzo y el final aclarados. No alcanza para comparar, porque la revista no dice desde cuándo ni hasta cuándo cuenta. Una explicación: el lunes el informe decía 25; la apoyaría una copia de ese día. Otra: la revista contó hasta que todos salieron al patio; la apoyaría preguntarle qué midió. No se sabe qué cambió el martes.",
+      "explicacion": "También sirve «difieren en la duración que informan», si aclaraste que falta saber si miden lo mismo. «Actualizado el martes» muestra que algo cambió después de la revista, y no dice qué: pudo ser una foto. El error más probable es unir los dos datos y escribir «la escuela cambió 25 por 35» como si lo hubieras visto."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Publicación ficticia: «La copia de ayer de la página de la empresa decía que el corte empezó a las 8:00. Hoy dice 9:00 y no avisan del cambio. Por lo tanto, quisieron ocultar una hora de corte». ¿Qué se puede comprobar, qué premisa no dicha usa y qué dato la pondría en duda?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se comprueba qué decía la copia de ayer, qué dice hoy y si hay un aviso. La premisa no dicha es que quien cambia una hora sin avisar lo hace para ocultar algo. La pondría en duda, por ejemplo, un registro de la empresa que muestre que el servicio andaba bien hasta las 9:00.",
+      "explicacion": "El cambio es cierto y la intención está agregada. Pudo ser una corrección hecha sin cuidado. Tampoco podés afirmar que no quisieron ocultar nada: con estos datos no se sabe. Pedirles que expliquen el cambio es razonable y no obliga a acusarlos. Si dijiste que la publicación es falsa entera, separá otra vez: la primera parte se puede mostrar."
+    }
+  ]
+}

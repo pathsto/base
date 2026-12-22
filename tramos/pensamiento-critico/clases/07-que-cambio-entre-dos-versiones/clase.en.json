@@ -1,0 +1,62 @@
+{
+  "original": "94fed481e824",
+  "titulo": "What changed between two versions",
+  "saber_antes": [
+    "From class 5, telling apart the start of a failure, its detection and the discovery of its cause.",
+    "From class 6, converting times to a single reference, separating the time of an event from the time it was published, and keeping both versions when two sources don't say the same thing."
+  ],
+  "entender": [
+    "Why a news story and a report can give different times without either having copied wrong.",
+    "What an old copy of a page shows and what it doesn't: what the page said at that moment, but not who changed it or why."
+  ],
+  "construir": {
+    "que": "Two cards about a real outage: one match and one difference between versions, with the date of each version and what remains unknown.",
+    "comprobar": "Go back to each version and find the sentence you noted. Try it with the news story's 4:06AM ET: converted to UTC, it must match a notice on the status page, and not the end of the report's timeline."
+  },
+  "objetivos": [
+    "Compare a time in a news story with a timeline after checking that they're about the same event and use the same reference.",
+    "Find what changed between two versions of a page and say between which moments it may have changed.",
+    "Document a match or a difference without deciding beforehand which version is wrong."
+  ],
+  "bibliografia": {
+    "noticia-corte": {
+      "para_que": "In English, link only. It's the news story used in the practice. It has two paragraphs and an update notice at the end."
+    },
+    "incidente": {
+      "para_que": "In English, link only. The timeline in “Incident timeline and impact,” as it reads today."
+    },
+    "informe-archivado": {
+      "para_que": "In English, link only. The same report, as it was on the day it was published."
+    },
+    "estado-cloudflare": {
+      "para_que": "In English, link only. The notices the news story uses as its source."
+    },
+    "horas-nist": {
+      "para_que": "In English. The table says how many hours there are between US Eastern Time and UTC, in winter and in summer."
+    },
+    "archivo-web": {
+      "para_que": "In English. It explains how to read the date in the address of an archived copy."
+    },
+    "medicion-kentik": {
+      "para_que": "In English, link only. Another company measured traffic during the same outage and gives a different duration. Find out what it measured before comparing it."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before reading, without help · 8 min",
+      "texto": "Fictional case. A newspaper said a factory shut down its furnace at 14:00, “according to the company.” Today you visit the company's page and the statement says 13:00. What do you think happened? Write your explanation, how sure you are of it and what you'd look at to check it."
+    },
+    "repaso": { "titulo": "Review of earlier classes · 6 min" },
+    "apertura": { "titulo": "One line that's different · 3 min" },
+    "lectura": { "titulo": "Are they about the same thing? · 8 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-2": { "titulo": "Pages change too · 8 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-3": { "titulo": "Writing down the difference · 8 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 6 min" },
+    "practica": { "titulo": "A news story and a report, in two versions · 150 min" },
+    "error": { "titulo": "The blackout at the fair · 20 min" },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "An explanation you left open · 20 min" }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "b570e25728a1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A newspaper publishes at 12:40: “The bridge has reopened.” What do you note about the reopening time?",
+      "opciones": [
+        "The bridge reopened at 12:40",
+        "The bridge reopened at 12:40 or earlier",
+        "The bridge reopened shortly before 12:40"
+      ],
+      "explicacion": "At 12:40 the newspaper was already saying it was open. That's the time of the story. The most likely mistake is to use it as the time of the event. “Shortly before” adds something too: it may have opened in the morning and the newspaper found out late. A camera or the traffic report would give the time."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A door's log shows no openings between 2 and 5. A guard says they entered the building at 3. Is someone lying? Justify your answer and say what you'd find out.",
+      "respuesta_modelo": "It can't be concluded. They may have come in through another door, the log may have failed, or the guard may be mixing up the time. I'd find out what that log records and what other entrances there are.",
+      "explicacion": "The most likely mistake is to choose one version and erase the other. Both can be true if there's another entrance. “This log doesn't show it” and “they didn't come in” are different things."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “The figure was in Thursday's newspaper, so it's a figure from Thursday.” Which unstated premise does that argument need?",
+      "opciones": [
+        "Thursday's newspaper is a serious one",
+        "Old figures are no longer useful to anyone",
+        "The figures in a newspaper are from that same day"
+      ],
+      "explicacion": "Without that premise, the day of publication doesn't tell you when the figure is from. Once you say it out loud, you can see it often fails: Thursday's newspaper can report something measured on Tuesday. The newspaper being serious helps you trust it, but doesn't give the date of the figure either."
+    }
+  }
+}

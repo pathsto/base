@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Una revista y una radio dicen que el granizo duró 20 minutos. ¿Qué dato le daría más peso a esa coincidencia?",
+      "tipo": "opcion",
+      "opciones": [
+        "La revista aclara que tomó el dato de la radio",
+        "Cada una lo midió con su propio reloj",
+        "Las dos lo publicaron la misma tarde"
+      ],
+      "correcta": 1,
+      "explicacion": "Si cada una lo midió, son dos observaciones. Si la revista lo tomó de la radio, hay una sola, aunque aparezca dos veces. Publicar la misma tarde no dice de dónde sacó el dato cada una. El error más probable es contar cuántos textos lo dicen en vez de cuántos lo observaron."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una nota dice que una obra costó «12 millones, según el informe». El informe, leído hoy, dice 11,6 millones. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "La nota redondeó, porque 11,6 queda cerca de 12",
+        "El informe bajó la cifra después de salir la nota",
+        "Pudo ser un redondeo; falta la versión de ese día"
+      ],
+      "correcta": 2,
+      "explicacion": "El redondeo encaja muy bien, y por eso tienta darlo por hecho. También encaja que aquel día el informe dijera 12. Una copia vieja o la fecha de actualización ayudarían a separar las dos. Hasta entonces, escribí la explicación como posible."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Recuperá tu ficha del club. Hoy la página dice que la inscripción abrió el lunes a las 9:00 y cerró el viernes a las 18:00. El diario del sábado, de la misma ciudad, dice 9:00 y 19:00, «según el club». Escribí el resultado, dos explicaciones con un dato que apoye o debilite cada una, y qué no se sabe.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Difieren en una hora sobre el cierre. Una: el sábado la página decía 19:00 y después cambió; la apoyaría una copia de ese día. Otra: el diario copió mal; la apoyaría una copia del sábado que ya dijera 18:00. No se sabe a qué hora cerró: lo diría el registro de las inscripciones.",
+      "explicacion": "Una hora justa hace pensar en el huso horario. Acá pierde fuerza: es la misma ciudad y la otra hora, las 9:00, coincide. Si la pusiste, fijate si anotaste eso en contra. También sirve «cerró» en dos sentidos, como cerrar la ventanilla y cerrar la página. Si escribiste una sola explicación, buscá otra que encaje con los mismos datos."
+    }
+  ]
+}

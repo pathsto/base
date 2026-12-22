@@ -133,6 +133,61 @@
       "revisado": null
     },
     {
+      "id": "noticia-corte",
+      "titulo": "A Cloudflare outage broke large swathes of the internet (21 de junio de 2022)",
+      "autor": "Jon Porter, The Verge",
+      "url": "https://www.theverge.com/2022/6/21/23176519/cloudflare-outage-june-2022-discord-shopify-fitbit-peleton",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé una noticia corta escrita durante el corte y actualizada después. Fijate en qué huso da las horas y de dónde dice que las sacó.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "informe-archivado",
+      "titulo": "Cloudflare outage on June 21, 2022 (copia del día de su publicación)",
+      "autor": "Tom Strickx y Jeremy Hartman, Cloudflare; copia de Internet Archive",
+      "url": "https://web.archive.org/web/20220621124002/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Compará su cronología con la de la página actual, renglón por renglón.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "horas-nist",
+      "titulo": "Local Time FAQs",
+      "autor": "NIST",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/local-time-faqs",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "Buscá la hora del Este (ET) y mirá cuántas horas la separan de UTC en invierno y en verano.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "archivo-web",
+      "titulo": "Help:Using the Wayback Machine",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Help:Using_the_Wayback_Machine",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Mirá cómo se busca una copia vieja de una página y cómo se lee su fecha en la dirección.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "medicion-kentik",
+      "titulo": "Cloudflare suffers 30 minute outage (2022)",
+      "autor": "Doug Madory, Kentik",
+      "url": "https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé cuánto duró el corte según una empresa que midió el tráfico desde afuera, y compará qué toma como comienzo y como final.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "postmortem",
       "titulo": "Site Reliability Engineering (versión web de 2017)",
       "autor": "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)",

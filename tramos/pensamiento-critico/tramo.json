@@ -81,6 +81,7 @@
     {
       "numero": 7,
       "titulo": "Qué cambió entre dos versiones",
+      "carpeta": "07-que-cambio-entre-dos-versiones",
       "practica": "Contrastar una noticia con la cronología de Cloudflare en inglés y documentar una discrepancia o una coincidencia."
     },
     {
