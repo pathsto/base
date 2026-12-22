@@ -1,0 +1,28 @@
+{
+  "original": "6198d7bfc870",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional case. Three sentences from a sign about the neighborhood pool. Which one can be checked without first agreeing on what a word means?",
+      "opciones": [
+        "The pool repair took far too long",
+        "The reopening was a relief for the neighborhood",
+        "The water was at 27 degrees on reopening"
+      ],
+      "explicacion": "You can compare the temperature with a thermometer or with that day's log. “Far too long” and “a relief” are value judgments: before checking them you have to agree on what will be counted and for whom. The most common mistake is to go by whether you agree. What to look at is which record would settle it."
+    },
+    "rep-2": {
+      "enunciado": "A fictional case. “The pool was closed for eleven days, which is outrageous.” Separate what can be checked from the value judgment. What would you check the first part with, and what would have to be agreed on to discuss the second?",
+      "respuesta_modelo": "Checkable: the pool was closed for eleven days. I'd check it against the record of openings and closures. Value judgment: eleven days is outrageous. You'd have to agree on what to compare it with, for example how long a similar repair took.",
+      "explicacion": "A single sentence can contain both. If you treat it as one block, the true fact lets the value judgment through without anyone checking it. Put them on two lines and ask what would settle each one."
+    },
+    "rep-3": {
+      "enunciado": "A fictional case. The sign says “the pool has three lanes.” You go, count, and there are four. What was the sentence on the sign?",
+      "opciones": [
+        "An opinion of whoever wrote the sign",
+        "A checkable claim that is false",
+        "A claim that is impossible to check"
+      ],
+      "explicacion": "You checked it by counting, so it was checkable, and it turned out to be false. Checkable doesn't mean true: it means there is a way to find out. Calling a wrong fact an “opinion” is the most common mistake here."
+    }
+  }
+}

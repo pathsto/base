@@ -1,0 +1,28 @@
+{
+  "original": "71479ae22de7",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional case. “Don't leave the bikes in the hallway: the inspection is tomorrow and there's a fine for every blocked exit.” What is the conclusion, written as a claim?",
+      "opciones": [
+        "The building is being inspected tomorrow",
+        "The bikes should be moved out of the hallway",
+        "Every blocked exit means paying a fine"
+      ],
+      "explicacion": "The message wants you to move the bikes. It says so as a request, so you have to rewrite it as a claim. The inspection and the fine are the reasons. If you chose one of them, you may have looked for the first sentence that was already written as a claim: the question that decides is what they want to convince you of."
+    },
+    "c1-2": {
+      "enunciado": "A fictional case. “Why would we paint that wall now, when they're knocking it down in March?” Write the premise and the conclusion as claims.",
+      "respuesta_modelo": "P1. They're knocking that wall down in March. C. Therefore, it doesn't make sense to paint it now.",
+      "explicacion": "The question isn't waiting for an answer: it claims that painting now makes no sense. If you leave it as a question, nobody can say whether it's true or whether it follows from the premise. Here “when” introduces the reason, like “since.”"
+    },
+    "c1-3": {
+      "enunciado": "A fictional case. “The nursery lost its seedlings because of the frost.” Everyone saw the burnt seedlings, but one partner doubts it was the frost. Which claim needs premises?",
+      "opciones": [
+        "That the seedlings were lost",
+        "That the seedlings were valuable",
+        "That the frost caused the loss"
+      ],
+      "explicacion": "The loss is already accepted. What's in doubt is the cause, and that is what needs support, for example from that night's temperature. The most common mistake is to take whatever comes before “because” as the conclusion without asking whether anyone disputes it."
+    }
+  }
+}

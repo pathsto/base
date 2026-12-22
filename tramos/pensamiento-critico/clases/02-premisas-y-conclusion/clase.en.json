@@ -1,0 +1,54 @@
+{
+  "original": "a31421ca2718",
+  "titulo": "Premises and conclusion",
+  "saber_antes": [
+    "From class 1, separating what can be checked in a text from what is an opinion."
+  ],
+  "entender": [
+    "Why you recognize the conclusion by what the text wants you to accept, not by its position or the word next to it.",
+    "What an argument takes for granted, and how to uncover it by imagining it's false."
+  ],
+  "construir": {
+    "que": "A card with the premises, conclusion and arrows of a fictional report and of a new case.",
+    "comprobar": "Go back to the original text and find the sentence each line comes from. Try it on the nursery case: a card that only follows the words makes the sentence starting with “therefore” the final conclusion, and that's where it goes wrong."
+  },
+  "objetivos": [
+    "Reconstruct an argument by separating the conclusion, each explicit premise and at least one implicit premise.",
+    "Check whether an implicit premise is part of the argument by imagining that it's false.",
+    "Tell an intermediate conclusion from the final one and use arrows to show what supports what."
+  ],
+  "bibliografia": {
+    "postmortem": {
+      "para_que": "In English, link only. “Root Causes” in appendix D, a fictional report, contains the explanation reconstructed in the practice."
+    },
+    "forallx-argumentos": {
+      "para_que": "In English. Chapter 1 defines argument, premise and conclusion, and shows that the conclusion can come anywhere."
+    },
+    "metodos-logica": {
+      "para_que": "In English. Implicit premises and the difference between arguing and explaining come from §1.3; the arrows, from §1.5."
+    },
+    "argumentacion-sep": {
+      "para_que": "In English, link only. The introduction and section 1 compare ways of understanding what an argument is."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The stuck elevator · 10 min",
+      "texto": "A fictional case. In the building's group chat someone writes: “Ask them to replace the elevator's control panel. It got stuck twice this week, and both times there had been a power surge on the block.” Without looking anything up, answer: What do they want to convince you of? What reasons do they give? What would have to be true, even though they don't say it, for those reasons to work? Save your answer: you'll review it at the end."
+    },
+    "repaso": { "titulo": "What can be checked and what is opinion · 5 min" },
+    "lectura": { "titulo": "What do they want to convince you of? · 8 min" },
+    "chequeo-1": { "titulo": "Find the conclusion · 5 min" },
+    "lectura-2": { "titulo": "What the argument leaves unsaid · 8 min" },
+    "chequeo-2": { "titulo": "Find what's left unsaid · 5 min" },
+    "lectura-3": { "titulo": "What supports what · 8 min" },
+    "chequeo-3": { "titulo": "Follow the arrows · 8 min" },
+    "practica": { "titulo": "Reconstruct the explanation of an outage · 168 min" },
+    "error": {
+      "titulo": "A very tidy reconstruction · 20 min",
+      "pista": "For each note, ask two things: Does the message say it? Does it give any reason to accept it?"
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "Your reconstruction · 30 min" }
+  }
+}

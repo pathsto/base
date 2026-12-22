@@ -34,6 +34,39 @@
       "revisado": null
     },
     {
+      "id": "forallx-argumentos",
+      "titulo": "forall x: Calgary, cap. 1, Arguments (otoño de 2025)",
+      "autor": "P. D. Magnus, Tim Button, Robert Trueman y Richard Zach",
+      "url": "https://forallx.openlogicproject.org/html/Ch1.html",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé cómo se separan las premisas de la conclusión y probá con los ejemplos que ponen la conclusión al principio y en el medio.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "metodos-logica",
+      "titulo": "Fundamental Methods of Logic (2017)",
+      "autor": "Matthew Knachel, University of Wisconsin-Milwaukee",
+      "url": "https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Usá §1.3 para encontrar premisas que el texto no dice y para distinguir un argumento de una explicación. En §1.5, seguí con flechas qué sostiene a qué.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "argumentacion-sep",
+      "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
+      "autor": "Catarina Dutilh Novaes",
+      "url": "https://plato.stanford.edu/entries/argument/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Compará en la sección 1 dos maneras de definir un argumento: como estructura de premisas y conclusión, y como algo que las personas hacen al hablar. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "fuentes",
       "titulo": "Writing Guide with Handbook (2021)",
       "autor": "Michelle Bachelor Robinson y Maria Jerskey, con Toby Fulwiler, OpenStax",

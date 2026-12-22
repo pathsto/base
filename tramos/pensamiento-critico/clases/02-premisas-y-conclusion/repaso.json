@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Tres frases de un cartel sobre la pileta del barrio. ¿Cuál se puede comprobar sin acordar antes qué significa alguna palabra?",
+      "opciones": [
+        "El arreglo de la pileta demoró demasiado",
+        "La reapertura fue un alivio para el barrio",
+        "El agua estaba a 27 grados al reabrir"
+      ],
+      "correcta": 2,
+      "explicacion": "La temperatura se compara con un termómetro o con el registro de ese día. «Demasiado» y «un alivio» son valoraciones: antes de comprobarlas hay que acordar qué se va a contar y para quién. El error más común es fijarse en si uno está de acuerdo. Lo que hay que mirar es qué registro la resolvería."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «La pileta cerró once días, una exageración.» Separá lo comprobable de la valoración. ¿Con qué comprobarías lo primero y qué habría que acordar para discutir lo segundo?",
+      "respuesta_modelo": "Comprobable: la pileta cerró once días. Lo comprobaría con el registro de apertura y cierre. Valoración: once días es una exageración. Habría que acordar con qué se compara, por ejemplo con lo que tardó un arreglo parecido.",
+      "explicacion": "Una misma oración puede traer las dos cosas. Si la tratás como un bloque, el dato cierto hace pasar la valoración sin que nadie la revise. Separalas en dos renglones y preguntá por cada una qué la resolvería."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. El cartel dice «la pileta tiene tres andariveles». Vas, contás y hay cuatro. ¿Qué era la frase del cartel?",
+      "opciones": [
+        "Una opinión de quien escribió el cartel",
+        "Una afirmación comprobable y falsa",
+        "Una afirmación imposible de comprobar"
+      ],
+      "correcta": 1,
+      "explicacion": "La comprobaste contando, así que era comprobable, y resultó falsa. Comprobable no quiere decir verdadera: quiere decir que hay una manera de averiguarlo. Llamar «opinión» a un dato equivocado es el error más común acá."
+    }
+  ]
+}
