@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. En una pared hay dos pizarras. La izquierda dice 7 y la derecha dice 2. En cada una entra un solo número, y para escribir uno nuevo se borra el anterior. Alguien cumple dos órdenes, en este orden: «Copiá en la derecha lo que dice la izquierda. Copiá en la izquierda lo que dice la derecha». ¿Qué dicen al final?",
+      "tipo": "opcion",
+      "opciones": [
+        "La izquierda 7 y la derecha 7",
+        "La izquierda 2 y la derecha 7",
+        "La izquierda 2 y la derecha 2"
+      ],
+      "correcta": 0,
+      "explicacion": "Las dos dicen 7. La primera orden borra el 2 de la derecha, que era la única copia. Cuando se cumple la segunda, la derecha ya dice 7. Elegir 2 y 7 supone que las dos órdenes miran cómo estaban las pizarras al principio, pero cada una mira cómo están en ese momento. Elegir 2 y 2 las cumple al revés. Para no perder un número, hay que copiarlo en otro lado antes de escribir encima."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 10\n01  ADD 11\n02  STA 11\n03  OUT\n04  HLT\n10  DAT 11\n11  DAT 40\n```\n\n¿Qué sale y qué guardan los casilleros 10 y 11 al terminar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale 51. El casillero 10 sigue en 11 y el casillero 11 termina en 51.",
+      "explicacion": "Sale 51. El casillero 10 sigue en 11 y el casillero 11 termina en 51. `LDA 10` trae el 11 que está adentro del 10. `ADD 11` suma el contenido del casillero 11, que es 40. Contestar 22 es sumar la dirección en lugar del contenido. Contestar 80 es seguir viaje desde el 11 hasta el casillero 11 y cargar 40. `STA 11` borra el 40, y el 10 no cambia porque nadie escribió ahí. En el programa de la lectura pasaba lo mismo: salía 30, y el 41 seguía guardado en el casillero 12. Sin la línea 02 también saldría 30, pero el 41 no quedaría guardado: habría que volver a sumar."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Este programa tiene que mostrar la suma de los dos números que entran.\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 10\n04  ADD 10\n05  OUT\n06  HLT\n10  DAT 0\n```\n\nLo probaron con 8 y 8, salió 16 y lo aprobaron. ¿Qué sale con 5 y 8? ¿En qué fila se decide? ¿Por qué la prueba con 8 y 8 no lo mostró?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale 16, no 13. Se decide en la 03: `STA 10` borra el 5, que era la única copia. Después el programa suma el 8 consigo mismo. Con 8 y 8, el doble del segundo y la suma de los dos dan lo mismo.",
+      "explicacion": "Sale 16, no 13. Se decide en la 03: `STA 10` borra el 5, que era la única copia. Después el programa suma el 8 consigo mismo. Con 8 y 8, el doble del segundo y la suma de los dos dan lo mismo. Dos entradas iguales esconden cuál se usó. Para probar algo con dos entradas, elegí números distintos. El arreglo más corto es sacar la línea 03 y subir las que siguen: el segundo número ya está en el acumulador.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

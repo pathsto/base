@@ -1,0 +1,24 @@
+{
+  "original": "30c63a536396",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. In come 6 and then 9.\n\n```\n00  INP\n01  STA 10\n02  INP\n03  OUT\n04  ADD 10\n05  HLT\n10  DAT 0\n```\n\nWhat number goes out?",
+      "opciones": [
+        "15",
+        "9",
+        "6"
+      ],
+      "explicacion": "9. When `OUT` arrives, on 03, the accumulator holds the 9 that has just come in. The addition is done later, on 04, and the 15 stays in the accumulator without going out. Choosing 15 looks at the program’s calculation and not at the order of the lines. Choosing 6 assumes that the first number is still in the accumulator, but the second `INP` erased it. To avoid the mix-up, read the accumulator on the row before `OUT`."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. In the meter table, one row says: PC 03, `SUB 10`, accumulator 18. Another person carries out that instruction in the simulator and sees 04 in the PC and 18 in the accumulator. They say the table is wrong. What would you answer?",
+      "respuesta_modelo": "That both things are correct. The table records where the instruction was read from: 03. The machine adds 1 to the PC when it reads, so after carrying it out it shows 04, which is the next row.",
+      "explicacion": "That both things are correct. The table records where the instruction was read from: 03. The machine adds 1 to the PC when it reads, so after carrying it out it shows 04, which is the next row. The most likely mistake is comparing two different moments. Before saying that a record is wrong, look at which moment each column records. If the simulator showed 05, then there would be something to review."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In the meter program 30 and then 12 come in, and −18 goes out. Someone says: “The machine made a mistake: consumption cannot be negative.” Where is the problem?",
+      "respuesta_modelo": "In the order of the inputs or in the request, not in the calculation. The program subtracts the first from the second: 12 − 30 = −18. With those inputs it did what its lines say.",
+      "explicacion": "In the order of the inputs or in the request, not in the calculation. The program subtracts the first from the second: 12 − 30 = −18. With those inputs it did what its lines say. The machine does not know that the numbers are meter readings. The fact that −18 makes no sense as consumption is a signal for the person: review what came in first. This simulator shows negative numbers; the description of LMC does not define what the calculator does with them, so another version may show something else.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "original": "e639a96af6df",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A library stores two numbers.\n\n```\n00  LDA 20\n01  ADD 21\n02  STA 20\n03  ADD 20\n04  OUT\n05  HLT\n20  DAT 21\n21  DAT 5\n```\n\nWhat goes out?",
+      "opciones": [
+        "47",
+        "52",
+        "20"
+      ],
+      "explicacion": "52. The accumulator goes through 21, 26, 26 and 52: when `ADD 20` arrives, mailbox 20 already holds 26. Choosing 47 adds 26 and 21, the old contents of mailbox 20. Choosing 20 comes from believing that `LDA 20` brings the contents of mailbox 21: 5, 10, 10 and 20. Always look for the last row that wrote to the mailbox you are about to read."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. Two numbers come in. The report says: “With 4 and 1, with 5 and 9, and with 0 and 7, twice the first one went out. But line 04 adds the second number, so the output depends on both, even if every result fits in three digits.”\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 11\n04  ADD 10\n05  SUB 11\n06  ADD 10\n07  OUT\n08  HLT\n10  DAT 0\n11  DAT 0\n```\n\nWhich part would you sign, and what would you write instead of the rest?",
+      "respuesta_modelo": "I would sign the three tests, not the conclusion. From 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*: 05 subtracts what 04 added. If the results fit in three digits, twice the first one always goes out. The table with letters guarantees it, not the three tests.",
+      "explicacion": "I would sign the three tests, not the conclusion. From 03 on the accumulator goes through *b*, *b* + *a*, *a* and 2*a*: 05 subtracts what 04 added. If the results fit in three digits, twice the first one always goes out. The table with letters guarantees it, not the three tests. The report stops at 04. An instruction using a number does not prove that the output depends on it: you have to follow it up to `OUT`. Answering that the three tests went well is not enough either, because they do not cover every pair. Each row with letters does hold for any number that respects the limit."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Three shifts rotate. What is in mailbox 10 has to go to 11, what is in 11 to 12 and what is in 12 to 10. You are given this:\n\n```\n00  LDA 10\n01  STA 11\n02  LDA 11\n03  STA 12\n04  LDA 12\n05  STA 10\n06  HLT\n10  DAT 4\n11  DAT 9\n12  DAT 2\n```\n\nHow are the three mailboxes left? Which numbers are lost, and on which rows? Hand over a program that does the job.",
+      "respuesta_modelo": "They are left at 4, 4 and 4. The 9 is lost on 01 and the 2, on 03. A program that does the job uses 13 as a stopover: `LDA 12`, `STA 13`, `LDA 11`, `STA 12`, `LDA 10`, `STA 11`, `LDA 13`, `STA 10`, `HLT`, with `DAT 0` in 13. It leaves 2, 4 and 9.",
+      "explicacion": "They are left at 4, 4 and 4. The 9 is lost on 01 and the 2, on 03. A program that does the job uses 13 as a stopover: `LDA 12`, `STA 13`, `LDA 11`, `STA 12`, `LDA 10`, `STA 11`, `LDA 13`, `STA 10`, `HLT`, with `DAT 0` in 13. It leaves 2, 4 and 9. The extra copy is made only once, even with three numbers: it is enough to save the first one that is going to be erased. After that, each mailbox is written when its contents have already been copied somewhere else. Starting with another mailbox is also valid, if it respects that. A program that is right only with three equal numbers proves nothing."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A program showed the sum of two inputs and stored the first one in mailbox 06, which was free. Someone extended it so that after the sum it also shows the second number:\n\n```\n00  INP\n01  STA 06\n02  INP\n03  ADD 06\n04  OUT\n05  SUB 06\n06  OUT\n07  HLT\n```\n\nWith 902 and 5, 907 and 5 go out, and it is approved. With 310 and 40, 350 goes out and nothing else. In this machine, 902 is `OUT` and 310 is `STA 10`. Explain both tests and hand over the correction.",
+      "respuesta_modelo": "Line 01 writes the first input over line 06, which is now part of the program. With 310, line 06 becomes `STA 10`: it stores the 40 and shows nothing. With 902 it writes exactly the number for `OUT`, and by chance the line stays the same. The correction is to move the data to a mailbox the PC does not reach: `STA 20`, `ADD 20`, `SUB 20` and `DAT 0` in 20.",
+      "explicacion": "Line 01 writes the first input over line 06, which is now part of the program. With 310, line 06 becomes `STA 10`: it stores the 40 and shows nothing. With 902 it writes exactly the number for `OUT`, and by chance the line stays the same. The correction is to move the data to a mailbox the PC does not reach: `STA 20`, `ADD 20`, `SUB 20` and `DAT 0` in 20. With the correction, 350 and 40 go out, and also 907 and 5. The calculation was right: 350 − 310 is 40. What failed is where the data live. Before the extension, the PC stopped at 05 and 06 really was free. When a program grows, check which data mailboxes ended up inside it. The test with 902 is no use because it picks the only three-digit number that leaves the line as it was.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

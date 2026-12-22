@@ -1,0 +1,24 @@
+{
+  "original": "6ff615ed1799",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. There are two boards on a wall. The left one says 7 and the right one says 2. Each one holds a single number, and to write a new one you erase the one before. Someone carries out two orders, in this order: “Copy onto the right one what the left one says. Copy onto the left one what the right one says.” What do they say at the end?",
+      "opciones": [
+        "Left 7 and right 7",
+        "Left 2 and right 7",
+        "Left 2 and right 2"
+      ],
+      "explicacion": "Both say 7. The first order erases the 2 on the right, which was the only copy. When the second one is carried out, the right board already says 7. Choosing 2 and 7 assumes that both orders look at how the boards were at the start, but each one looks at how they are at that moment. Choosing 2 and 2 carries them out the other way round. To avoid losing a number, you have to copy it somewhere else before writing over it."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 10\n01  ADD 11\n02  STA 11\n03  OUT\n04  HLT\n10  DAT 11\n11  DAT 40\n```\n\nWhat goes out, and what do mailboxes 10 and 11 hold at the end?",
+      "respuesta_modelo": "51 goes out. Mailbox 10 is still at 11 and mailbox 11 ends at 51.",
+      "explicacion": "51 goes out. Mailbox 10 is still at 11 and mailbox 11 ends at 51. `LDA 10` brings the 11 that is inside 10. `ADD 11` adds the contents of mailbox 11, which is 40. Answering 22 is adding the address instead of the contents. Answering 80 is travelling on from the 11 to mailbox 11 and loading 40. `STA 11` erases the 40, and 10 does not change because nobody wrote there. The same thing happened in the program from the reading: 30 went out, and the 41 was still stored in mailbox 12. Without line 02, 30 would go out too, but the 41 would not be stored: you would have to add again."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. This program has to show the sum of the two numbers that come in.\n\n```\n00  INP\n01  STA 10\n02  INP\n03  STA 10\n04  ADD 10\n05  OUT\n06  HLT\n10  DAT 0\n```\n\nThey tested it with 8 and 8, 16 went out and they approved it. What goes out with 5 and 8? On which row is it decided? Why did the test with 8 and 8 not show it?",
+      "respuesta_modelo": "16 goes out, not 13. It is decided on 03: `STA 10` erases the 5, which was the only copy. Then the program adds the 8 to itself. With 8 and 8, twice the second number and the sum of the two are the same.",
+      "explicacion": "16 goes out, not 13. It is decided on 03: `STA 10` erases the 5, which was the only copy. Then the program adds the 8 to itself. With 8 and 8, twice the second number and the sum of the two are the same. Two equal inputs hide which one was used. To test something with two inputs, choose different numbers. The shortest fix is to remove line 03 and move up the ones that follow: the second number is already in the accumulator.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

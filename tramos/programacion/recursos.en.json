@@ -1,5 +1,5 @@
 {
-  "original": "2e18ad809673",
+  "original": "f9aad4cbdafb",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -36,6 +36,22 @@
     "lmc": {
       "titulo": "Little Man Computer",
       "por_que": "Open the simulator and compare your table with Next. GPLv3 covers code only; examples and graphics are not redistributed."
+    },
+    "little-man": {
+      "titulo": "Little Man Computer (in Spanish)",
+      "por_que": "“Ciclo de ejecución” and “Instrucciones” describe what the machine does with each number. English edition: https://en.wikipedia.org/wiki/Little_Man_Computer"
+    },
+    "little-man-en": {
+      "titulo": "Little Man Computer",
+      "por_que": "The table of instructions says which ones replace what was there and which do not. It also makes clear which results are not defined."
+    },
+    "contador-programa": {
+      "titulo": "Program counter (in Spanish)",
+      "por_que": "In one paragraph it tells the address being executed apart from the next one. English edition: https://en.wikipedia.org/wiki/Program_counter"
+    },
+    "von-neumann": {
+      "titulo": "Von Neumann architecture (in Spanish)",
+      "por_que": "The introduction explains that memory holds both data and instructions. English edition: https://en.wikipedia.org/wiki/Von_Neumann_architecture"
     },
     "primm": {
       "titulo": "Teaching computer programming with PRIMM",

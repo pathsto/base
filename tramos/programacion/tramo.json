@@ -72,7 +72,8 @@
     {
       "numero": 8,
       "titulo": "Una máquina de casilleros",
-      "practica": "Seguir instrucciones de Little Man Computer de Wellingborough (wellingborough.github.io/LMC/). Antes de cada paso del simulador libre, completar una fila en papel: contador de programa, instrucción, acumulador y memoria que cambia."
+      "practica": "Seguir instrucciones de Little Man Computer de Wellingborough (wellingborough.github.io/LMC/). Antes de cada paso del simulador libre, completar una fila en papel: program counter (PC), instrucción, acumulador y memoria que cambia.",
+      "carpeta": "08-maquina-de-casilleros"
     },
     {
       "numero": 9,

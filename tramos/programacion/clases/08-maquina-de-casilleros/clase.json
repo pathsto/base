@@ -1,0 +1,153 @@
+{
+  "id": "programacion/08",
+  "titulo": "Una máquina de casilleros",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 7 de Programación, seguí una hoja en una tabla y escribí qué sigue siendo cierto en cada fila.",
+    "De la clase 6 de Programación, seguí una hoja numerada sin arreglar nada sobre la marcha y compará el final con el pedido.",
+    "De la clase 4 de Programación, distinguí varias pruebas que salieron bien de una razón que vale para todos los casos.",
+    "Sumá y restá números enteros en papel, también cuando el resultado es negativo."
+  ],
+  "entender": [
+    "Qué cambia y qué queda igual cuando la máquina cumple una instrucción.",
+    "Por qué el número que acompaña a una instrucción dice dónde buscar y no qué valor usar.",
+    "Por qué un número se pierde al escribir encima de su última copia, aunque el programa llegue al final."
+  ],
+  "construir": {
+    "que": "Un programa de Little Man Computer sin saltos que recibe dos números y muestra su resta y su suma, con su tabla fila por fila.",
+    "comprobar": "Comparalo con el simulador, instrucción por instrucción. Con 9 y 4 salen 5 y 13; con 4 y 9, −5 y 13. Una versión que no vuelve a cargar el primer número muestra 5 y 9, y con 7 y 0 no se nota la falla."
+  },
+  "objetivos": [
+    "Seguir un programa sin saltos con una fila por instrucción: program counter, instrucción, acumulador y memoria que cambia.",
+    "Distinguir la dirección de un casillero de su contenido y predecir qué trae cada instrucción.",
+    "Señalar la fila en la que se pierde un número y corregir el programa.",
+    "Comparar una tabla con el simulador y explicar la primera diferencia.",
+    "Decir para qué entradas vale un programa y defenderlo con una tabla de letras."
+  ],
+  "requiere": [
+    "programacion/07"
+  ],
+  "minutos": 280,
+  "bibliografia": [
+    {
+      "ref": "lmc",
+      "grupo": "base",
+      "para_que": "En inglés. El simulador de la clase. Abrilo recién cuando tengas la fila escrita en papel."
+    },
+    {
+      "ref": "little-man",
+      "grupo": "base",
+      "para_que": "Después de la final, leé «Ciclo de ejecución» y compará sus pasos con el diagrama de la primera lectura."
+    },
+    {
+      "ref": "little-man-en",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, buscá en la tabla de «Instructions» cuáles dicen «destructive» y qué borra cada una."
+    },
+    {
+      "ref": "contador-programa",
+      "grupo": "base",
+      "para_que": "Después de la final, buscá las dos cosas que puede indicar el contador según la máquina. ¿Cuál anota tu tabla y cuál muestra el simulador después de cada paso?"
+    },
+    {
+      "ref": "von-neumann",
+      "grupo": "profundizar",
+      "para_que": "Después de la clase, leé la introducción y buscá qué se guarda en la memoria además de los datos. ¿Qué programa de la clase lo mostró?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una calculadora y muchos casilleros (5 min)",
+      "texto": "Caso ficticio. En una oficina hay una calculadora que muestra un solo número y casilleros numerados. En cada casillero entra un solo número. Por una ventanilla llegan dos números, de a uno, y por otra tiene que salir el primero menos el segundo. Quien trabaja ahí obedece al pie de la letra y no recuerda nada: lo que no está en la calculadora ni en un casillero se pierde. Escribí con tus palabras las órdenes. Después de cada una, anotá qué hay en la calculadora y en los casilleros si llegan 40 y 15. ¿Qué prueba te haría cambiar de idea?",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Tres informes para revisar (5 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "«Sumá 11» (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una fila por instrucción (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué momento anota cada fila (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "El número de afuera y el de adentro (6 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué queda y qué se borra (4 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Tu tabla contra la máquina (8 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "La primera diferencia (5 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la fila al programa (160 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas de tres programas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La tabla que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

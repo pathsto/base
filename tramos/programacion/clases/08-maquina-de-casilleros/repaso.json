@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Una hoja pasa bolitas de un frasco a otro: «Mientras queden bolitas en el frasco A: pasá una a B. Fin». Al empezar hay 6 en A y 2 en B. El registro final dice «A: 0. B: 6». ¿Lo firmarías? Escribí una cuenta con las dos cantidades que valga cada vez que se lee la pregunta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. A + B vale siempre 8: en cada vuelta A baja uno y B sube uno. Al terminar A es 0, así que en B hay 8.",
+      "explicacion": "No. A + B vale siempre 8: en cada vuelta A baja uno y B sube uno. Al terminar A es 0, así que en B hay 8. El 6 cuenta las bolitas que se pasaron y olvida las 2 que ya estaban. Una cuenta que vale en todas las filas permite revisar el final sin repetir el viaje. Decir solo «B crece» es cierto, pero no alcanza para saber cuántas quedan."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. La pista de cinco por cinco está libre. Un carrito sale de B4 mirando arriba y tiene que terminar en B1. La hoja dice: «Repetí 2 veces: avanzá. Girá a tu derecha. Fin», con el giro sin correr hacia la derecha. El encargado informa: «Llegó a Fin y ninguna orden fue imposible. Cumplió». ¿Lo firmarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Avanza a B3 y a B2, gira y llega a Fin en B2 mirando a la derecha. Terminó sin cumplir, porque tenía que quedar en B1.",
+      "explicacion": "No. Avanza a B3 y a B2, gira y llega a Fin en B2 mirando a la derecha. Terminó sin cumplir, porque tenía que quedar en B1. Llegar a Fin prueba que el viaje no se cortó. Para saber si cumplió hay que comparar la casilla final con el pedido. Con dos vueltas no alcanza: desde B4 hacen falta tres."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un carrito sale de C2 mirando abajo con la tira «Avanzá. Girá a tu derecha. Avanzá». Alguien copia mal el orden: «Girá a tu derecha. Avanzá. Avanzá». ¿Cómo queda con la copia?",
+      "tipo": "opcion",
+      "opciones": [
+        "En A2, mirando a la izquierda",
+        "En B3, mirando a la izquierda",
+        "En E2, mirando a la derecha"
+      ],
+      "correcta": 0,
+      "explicacion": "En A2, mirando a la izquierda. Primero gira en C2: la derecha del carrito que mira abajo apunta a la izquierda de la hoja. Después avanza a B2 y a A2. B3 mirando a la izquierda es el final de la tira original, que avanza a C3 antes de girar. E2 mirando a la derecha usa la derecha de la hoja y no la del carrito. Las órdenes son las mismas, pero cada una actúa sobre lo que dejó la anterior. Por eso hace falta anotar cómo queda todo después de cada una."
+    }
+  ]
+}
