@@ -22,7 +22,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 
 **Qué dice el informe.** El chico pasó de 100 a 70 puestos: 30 % menos. En el grande, el sector A pasó de 90 a 63 y el B, de 60 a 42: también 30 % menos cada uno.
 
-**Qué decidir.** La corrijo: el estacionamiento no hace falta para explicar una baja de ese tamaño, porque hubo una igual donde no se cobra. Tampoco queda descartado. El sector C, que está al lado del estacionamiento, no se contó, y es donde más se podría notar. También valen «la dejo» y «todavía no sé», si las apoyaste en esos datos y no dijiste que el estacionamiento no influyó. «La mantengo» no: el dato en contra es del mismo conteo que muestra la baja.
+**Qué decidir.** La corrijo: el estacionamiento no hace falta para explicar una baja de ese tamaño, porque hubo una igual donde no se cobra. Tampoco queda descartado. El sector C, que está al lado del estacionamiento, no se contó, y es donde más se podría notar. También valen «la abandono» y «todavía no sé», si las apoyaste en esos datos y no dijiste que el estacionamiento no influyó. «La mantengo» no: el dato en contra es del mismo conteo que muestra la baja.
 
 **Los dos mensajes.**
 
@@ -41,7 +41,7 @@ Ninguno decide. El del vecino da una idea para buscar: los conteos de otros año
 | Frase | Marca | Pasaje |
 | --- | --- | --- |
 | 1. 200 en octubre | Lo dice | Sección 2: 90 + 60 + 50 = 200 |
-| 2. 105 en todo el mercado grande | Lo contradice | Los 105 son A y B: 63 + 42. El sector C figura «sin contar» |
+| 2. 105 en todo el mercado grande | Lo contradice, o no lo dice | Los 105 son A y B: 63 + 42. El sector C figura «sin contar», así que el informe no da un total. Valen las dos marcas si dijiste eso |
 | 3. Se fueron por el estacionamiento | No lo dice | La 4 dice desde cuándo se cobra. La 5: «No estudiamos las causas de los cambios» |
 | 4. El alquiler subió 800 pesos | Lo dice | 4.800 − 4.000 = 800. Está en la sección 3, no en la 1 |
 | 5. C no se contó porque no tenía puestos | Lo contradice | Sección 5: «porque se enfermó la persona que lo tenía a cargo» |

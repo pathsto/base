@@ -29,6 +29,7 @@ El cuaderno del club se escribe todos los días. Tomalo como cierto:
 - Toda afirmación que el mensaje apoya con razones y que después usa como razón figura como conclusión intermedia.
 - Está cada razón que da el mensaje, también las flojas, unida a lo que apoya. Una razón que falta solo vale si expliqué por qué la dejé afuera.
 - Lo que agregué está marcado como implícito. Las exclamaciones quedan afuera.
+- Si el mensaje permite unir una razón a más de una conclusión, vale cualquiera de las dos.
 - Vale juntar o separar renglones, y vale poner o no el hecho que se quiere explicar.
 
 **2. Encontré lo que no se dice.** Está logrado si escribí por lo menos una premisa que el mensaje no dice, que hace falta para pasar a la conclusión final, y si expliqué qué pasa cuando es falsa: las razones dichas siguen en pie y la propuesta queda sin apoyo. No vale una premisa que ya está dicha ni una que no cambia nada.
@@ -36,14 +37,14 @@ El cuaderno del club se escribe todos los días. Tomalo como cierto:
 **3. Cada flecha tiene su veredicto.** Está logrado si se cumple todo esto:
 
 - Hay un veredicto correcto para cada flecha de mi ficha, con su porqué.
-- Donde digo que no se sostiene, muestro un caso posible según el cuaderno, con las razones ciertas y la conclusión falsa, o nombro la opción que falta en una lista. El nombre de una falacia, solo, no alcanza.
+- Donde digo que no se sostiene, muestro un caso posible según el cuaderno, con las razones ciertas y la conclusión falsa, o nombro la opción que falta en una lista. En una flecha que elige de una lista también vale decir que el paso se sigue y que la lista está incompleta. El nombre de una falacia, solo, no alcanza.
 - Si una razón no tiene que ver con lo que quiere apoyar, digo por qué.
 - No digo que una conclusión es falsa solo porque el argumento falla.
 - En la última flecha vale decir que el paso se sigue pero que una de sus razones llega sin apoyo, y vale decir que no se sostiene por eso.
 
 **4. El arreglo llega justo.** Está logrado si se cumple todo esto:
 
-- El mensaje, de 80 palabras como máximo, dice lo que el cuaderno muestra y deja abierto lo que no muestra. No da por probada ninguna causa ni propone tirar nada.
+- El mensaje dice lo que el cuaderno muestra y deja abierto lo que no muestra. No da por probada ninguna causa ni propone tirar nada.
 - La prueba cambia **una sola cosa** respecto de lo que el club usa hoy, y usa cosas que tiene.
 - Digo qué concluiría si las chapitas salen derechas y qué si salen torcidas, sin decir más de lo que ese resultado muestra. Si hay más de una prueba, cada una cumple esto.
 
@@ -63,7 +64,7 @@ Hacela antes de validar. No me la muestres.
 
 ## Cómo validás
 
-Compará mi trabajo con los criterios, no con tu redacción. Contá las palabras del mensaje. Para la prueba, escribí qué cosas usa el club hoy y qué usaría en la prueba, y contá las diferencias.
+Compará mi trabajo con los criterios, no con tu redacción. No cuentes las palabras del mensaje: eso lo compruebo yo. Para la prueba, escribí qué cosas usa el club hoy y qué usaría en la prueba, y contá las diferencias.
 
 Estos ejemplos son de otro caso ficticio: «El lunes estrenamos la alfombra y el martes Rita estornudó todo el día. Es la alfombra».
 

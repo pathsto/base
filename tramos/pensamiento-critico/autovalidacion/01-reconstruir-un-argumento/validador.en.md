@@ -1,5 +1,5 @@
 ---
-original: c6eadc575cc9
+original: 503b3f20605e
 ---
 
 Act as the **validator** of a critical thinking exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence of mine shows it. Do not give me the solution: if something is missing, tell me where to look, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -33,6 +33,7 @@ The club's notebook is written up every day. Take it as true:
 - Every statement that the message supports with reasons and then uses as a reason appears as an intermediate conclusion.
 - Each reason the message gives is there, the weak ones too, joined to what it supports. A missing reason is only acceptable if I explained why I left it out.
 - What I added is marked as implicit. Exclamations are left out.
+- If the message allows a reason to be joined to more than one conclusion, either one is fine.
 - It is fine to join or split lines, and it is fine to include or leave out the fact that is being explained.
 
 **2. I found what is left unsaid.** It is achieved if I wrote at least one premise that the message does not state, that is needed to get to the final conclusion, and if I explained what happens when it is false: the stated reasons still stand and the proposal is left without support. A premise that is already stated does not count, nor does one that changes nothing.
@@ -40,14 +41,14 @@ The club's notebook is written up every day. Take it as true:
 **3. Each arrow has its verdict.** It is achieved if all of this is true:
 
 - There is a correct verdict for each arrow on my card, with its reason.
-- Where I say it does not hold up, I show a case that is possible according to the notebook, with the reasons true and the conclusion false, or I name the option missing from a list. The name of a fallacy, on its own, is not enough.
+- Where I say it does not hold up, I show a case that is possible according to the notebook, with the reasons true and the conclusion false, or I name the option missing from a list. For an arrow that chooses from a list, it is also fine to say that the step follows and that the list is incomplete. The name of a fallacy, on its own, is not enough.
 - If a reason has nothing to do with what it is meant to support, I say why.
 - I do not say a conclusion is false just because the argument fails.
 - For the last arrow, it is fine to say that the step follows but one of its reasons arrives without support, and it is fine to say that it does not hold up because of that.
 
 **4. The repair goes just far enough.** It is achieved if all of this is true:
 
-- The message, 80 words at most, says what the notebook shows and leaves open what it does not show. It does not treat any cause as proven and does not propose throwing anything away.
+- The message says what the notebook shows and leaves open what it does not show. It does not treat any cause as proven and does not propose throwing anything away.
 - The test changes **one thing only** compared with what the club uses today, and uses things the club has.
 - I say what I would conclude if the badges come out straight and what if they come out crooked, without saying more than that result shows. If there is more than one test, each of them meets this.
 
@@ -67,7 +68,7 @@ Do this before validating. Do not show it to me.
 
 ## How you validate
 
-Compare my work with the criteria, not with your wording. Count the words of the message. For the test, write down what the club uses today and what it would use in the test, and count the differences.
+Compare my work with the criteria, not with your wording. Do not count the words of the message: I check that myself. For the test, write down what the club uses today and what it would use in the test, and count the differences.
 
 These examples are from another fictional case: “On Monday we put down the new rug and on Tuesday Rita sneezed all day. It is the rug”.
 

@@ -38,7 +38,7 @@ Todo es ficticio, también la respuesta del asistente, que tiene errores puestos
 
 ## Lo que me pidieron
 
-- **A. Tu explicación, a prueba.** Completá: «Si no fuera por el estacionamiento, se notaría en ______». Buscalo en el informe, copiá el dato y decidí: la mantengo, la corrijo, la dejo o todavía no sé, y por qué. Después, para cada uno de los dos mensajes: de dónde sale, cuántos casos cuenta y si habla de la cantidad de puestos. Decí cuánto pesa cada uno.
+- **A. Tu explicación, a prueba.** Completá: «Si no fuera por el estacionamiento, se notaría en ______». Buscalo en el informe, copiá el dato y decidí: la mantengo, la corrijo, la abandono o todavía no sé, y por qué. Después, para cada uno de los dos mensajes: de dónde sale, cuántos casos cuenta y si habla de la cantidad de puestos. Decí cuánto pesa cada uno.
 - **B. El cotejo.** Para las frases 1 a 6: lo dice, lo contradice o no lo dice, con el pasaje o con lo que leíste para buscarlo. Si la sección citada está mal, corregila. Para la 7, en qué frase se apoya y qué le pasa. Al final, qué dato del informe no aparece en la respuesta y cambia la recomendación.
 - **C. La cifra.** Cuántos puestos pondrías para el mercado grande el 14 de noviembre, con la cuenta y lo que supone. También podés dar solo lo que está contado.
 - **D. La nota al municipio.** De 80 a 130 palabras. Van a leer solo eso. Tiene que decir qué está confirmado y de dónde sale, por lo menos dos dudas con su razón, y qué conviene averiguar antes de decidir sobre el estacionamiento.
@@ -54,7 +54,7 @@ Todo es ficticio, también la respuesta del asistente, que tiene errores puestos
 
 **2. Cotejé la respuesta con la fuente.** Está logrado si se cumple todo esto:
 
-- Las seis marcas son correctas. «Lo contradice» va cuando la frase y el informe no pueden ser ciertos a la vez. «No lo dice» va cuando el informe no la sostiene ni la contradice.
+- Las seis marcas son correctas. «Lo contradice» va cuando la frase y el informe no pueden ser ciertos a la vez. «No lo dice» va cuando el informe no la sostiene ni la contradice. Si una frase admite las dos marcas según cómo se lea, vale cualquiera con una razón correcta.
 - Cada marca trae su pasaje, o las secciones que leí. Si la sección citada estaba mal, está corregida.
 - Digo en qué frase se apoya la 7 y que esa frase no tiene apoyo en el informe.
 - Encontré un dato del informe que la respuesta no cuenta y que cambia la recomendación, y digo por qué la cambia.
@@ -68,7 +68,7 @@ No está logrado si la cifra sale de la radio o de promediar con ella, si no hay
 
 **4. La nota separa lo confirmado de lo dudoso.** Está logrado si se cumple todo esto:
 
-- Tiene de 80 a 130 palabras y se entiende sin ver el resto.
+- Se entiende sin ver el resto.
 - Lo que el conteo muestra está afirmado sin rodeos y dice de dónde sale.
 - Hay por lo menos dos dudas. Cada una dice sobre qué es y por qué queda abierta.
 - No da por cierta ninguna causa, tampoco el alquiler. Puede decir que una es posible, con su razón.
@@ -92,7 +92,7 @@ Hacela antes de validar. No me la muestres.
 
 ## Cómo validás
 
-Hacé cada cuenta de nuevo. Contá las palabras de la nota y decime cuántas son. Si no podés contarlas con seguridad, decilo y no bajes el objetivo solo por eso. Leé la nota como si no conocieras el caso.
+Hacé cada cuenta de nuevo. No cuentes las palabras de la nota: eso lo compruebo yo. Leé la nota como si no conocieras el caso.
 
 Estos ejemplos son de otro caso ficticio, sobre una caldera que falla:
 

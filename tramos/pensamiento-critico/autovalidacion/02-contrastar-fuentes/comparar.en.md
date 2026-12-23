@@ -1,5 +1,5 @@
 ---
-original: 1bd40ab26abf
+original: c44a57055b3b
 ---
 
 # For comparison · Contrast sources and reports about an incident
@@ -29,7 +29,7 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 | 11:06 | The motor saves “high temperature” | A | 14:02 − 3 h + 4 min |
 | 11:24 | The motor stops and the bridge gets stuck | A. Also C, D and E | 14:20 − 3 h + 4 min |
 | 11:26 | The office answers a driver who reports it | B | None |
-| 11:30 | The company finds out, according to the company | D | None. It does not fit with B |
+| 11:33 | The company finds out, according to the company | D | None. It does not fit with B |
 | 12:35 | The motor starts running again | A. Also C and D | 15:31 − 3 h + 4 min |
 | 12:50 | They reopen the crossing | D | None |
 
@@ -41,11 +41,11 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 | --- | --- | --- | --- |
 | Impact | 38 vehicles could not cross. The bridge went 71 minutes without moving and the crossing reopened after 86. | D counts the vehicles on the recording: it shows where it comes from. The “about 20” in C is an estimate. The 71 minutes come from A. D states 12:50. | D is primary for the count, because the company did it. A is primary for the motor's times. |
 | Cause | A worn part made the motor overheat, according to the workshop. | D states it and names the workshop. It does not show the workshop's report. The warning at 11:06 fits, and does not prove it. | D is secondary: the one who checked the motor was the workshop. |
-| Detection | At 11:06 the motor recorded high temperature. There is no record of anyone seeing it. At 11:26 the office answered the first report from a person that is on record. | A and B were saved automatically, at the time. D says “we found out at 11:30” and does not show where that comes from. | A and B are primary. |
+| Detection | At 11:06 the motor recorded high temperature. There is no record of anyone seeing it. At 11:26 the office answered the first report from a person that is on record. | A and B were saved automatically, at the time. D says “we found out at 11:33” and does not show where that comes from. | A and B are primary. |
 
-11:30 does not fit with B: the company's own office had answered a report four minutes earlier. Maybe D is talking about another person or another moment. It does not say.
+11:33 does not fit with B: the company's own office had answered a report seven minutes earlier. Maybe D is talking about another person or another moment. It does not say.
 
-**Objective 2 is “achieved”** if your card has all three facts, names who observed each one and does not give 11:30 as the first report. Choosing 11:06 or 11:26 is fine, if you said what each one noticed. Another label is also fine if your reason is correct: for example, that for the count the most direct source is the recording.
+**Objective 2 is “achieved”** if your card has all three facts, names who observed each one and does not give 11:33 as the first report. Choosing 11:06, 11:24 or 11:26 is fine, if you said what was noticed at each one. Another label is also fine if your reason is correct: for example, that for the count the most direct source is the recording.
 
 ## 4. The difference
 
@@ -55,7 +55,7 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 4. **Which fact would help.** The workshop's report, with its date, would support the first. A measurement of the wind at 11:24 would support or weaken the second.
 5. **What is not known.** Where they got the part about the wind, why they changed the page and at what moment the cause changed. The copy shows it was after Saturday at 18:00.
 
-**Objective 3 is “achieved”** if you have both versions, “they differ”, two explanations with their fact and something that is not known. “They wanted to hide that they were not looking after the motor” is a possibility nobody showed: if you wrote it as a fact, correct it.
+**Objective 3 is “achieved”** if you have both versions, “they differ”, two explanations with their fact and something that is not known. “They wanted to hide that they were not looking after the motor” is a possibility nobody showed: if you wrote it as a fact, correct it. “They changed it on Tuesday the 17th” is not proven either: the notice does not say which part changed that day.
 
 ## 5. The five sentences
 

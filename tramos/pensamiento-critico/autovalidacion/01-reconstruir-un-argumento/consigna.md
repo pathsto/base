@@ -1,6 +1,6 @@
 # Desafío 1 · Reconstruir un argumento y detectar una falacia
 
-**Estado: borrador.** Cubre las clases 1 a 3 y se resuelve con lo visto hasta la 3.
+Cubre las clases 1 a 3 y se resuelve con lo visto hasta la 3.
 
 Recibís un mensaje que quiere convencer a un grupo de tirar algo. Lo desarmás, decidís qué partes se sostienen y lo escribís de nuevo. Después validás tu trabajo con un agente o con una respuesta para comparar. No hace falta esperar a nadie.
 
@@ -55,8 +55,9 @@ Hacelas en ese orden. Reconstruir no es juzgar: en la parte A escribí lo que el
 
 - Pedile dos cosas: **tu frase exacta** y **el dato exacto del caso** en que se apoya. Hacelo también cuando diga «logrado».
 - Buscá las dos. Si una no está en tu trabajo o en esta página, esa parte de su respuesta no vale.
-- **Un veredicto** lo comprobás con la prueba de la clase 3: aceptá las razones y fijate si el caso que rompe la flecha es posible según el cuaderno.
+- **Un veredicto** lo comprobás con la prueba de la clase 3: aceptá las razones y fijate si el caso que rompe la flecha es posible según el cuaderno. Si la flecha elige de una lista, fijate si falta una opción.
 - **La prueba** la comprobás contando qué cosas cambian respecto de lo que el club usa hoy.
+- **Las 80 palabras** del mensaje las contás vos: el agente no lo hace.
 - Si no coincide con lo que dijo, vale lo que comprobaste. Mostrale el dato y pedile que revise. Que cambie de opinión solo porque insististe no prueba nada.
 - Si inventa datos, te da la solución o sigue confundido, empezá un chat nuevo o validate sin agente.
 

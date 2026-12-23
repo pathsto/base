@@ -24,7 +24,7 @@ Pegada al registro hay una nota de la técnica, del domingo 15: «Comparé este 
 
 **D. La misma página, como se lee hoy.**
 
-> Actualizado el martes 17. El sábado 14, el puente se trabó a las 11:24. Nos enteramos a las 11:30. El taller que revisó el motor el domingo encontró una pieza gastada, que lo hizo recalentar y detenerse. No pudieron cruzar 38 vehículos: los contamos en la grabación de nuestra cámara. El puente volvió a moverse a las 12:35 y a las 12:50 reabrimos el paso.
+> Actualizado el martes 17. El sábado 14, el puente se trabó a las 11:24. Nos enteramos a las 11:33. El taller que revisó el motor el domingo encontró una pieza gastada, que lo hizo recalentar y detenerse. No pudieron cruzar 38 vehículos: los contamos en la grabación de nuestra cámara. El puente volvió a moverse a las 12:35 y a las 12:50 reabrimos el paso.
 
 **E. Nota de un diario de la ciudad, sábado 14, 19:30, hora local.**
 
@@ -56,7 +56,7 @@ Pegada al registro hay una nota de la técnica, del domingo 15: «Comparé este 
 
 - El impacto dice a cuántos vehículos afectó y durante cuánto tiempo, y aclara qué número es una estimación y cuál un recuento.
 - La causa dice de quién viene ese dato. No la doy por comprobada.
-- La detección tiene en cuenta todos los documentos que dan una hora en la que alguien o algo lo notó, y no repite la hora de la empresa sin compararla. Puedo elegir el primer aviso de un aparato o el primer aviso de una persona, si digo cuál es y qué no consta. Un testimonio sin hora puede estar o no: que falte no baja el objetivo.
+- La detección tiene en cuenta todos los documentos que dan una hora en la que alguien o algo lo notó, y no repite la hora de la empresa sin compararla. Puedo elegir el primer aviso de un aparato, el primer registro de la falla o el primer aviso de una persona, si digo cuál es y qué no consta. Un testimonio sin hora puede estar o no: que falte no baja el objetivo.
 - Cada fila dice cómo se sabe y si el documento es primario o secundario para ese dato, con una razón que nombra quién lo vio, lo midió, lo contó o lo repitió. Vale más de una etiqueta si la razón es correcta.
 
 **3. La diferencia está contada sin adivinar.** Está logrado si se cumple todo esto:
@@ -64,7 +64,7 @@ Pegada al registro hay una nota de la técnica, del domingo 15: «Comparé este 
 - Digo qué causa da cada versión y cuándo se leía cada una.
 - El resultado es el que corresponde, y sale de comparar el mismo hecho.
 - Hay dos explicaciones distintas que los documentos permiten, cada una con un dato que la apoyaría o la debilitaría.
-- Digo algo que no se sabe. No afirmo por qué cambiaron la página ni digo que mintieron.
+- Digo algo que no se sabe. No afirmo por qué cambiaron la página ni digo que mintieron. No doy por sabido qué día cambió la causa: un aviso de actualización no dice qué parte cambió.
 
 **4. Las cinco frases tienen su respuesta.** Está logrado si las cinco están bien resueltas y cada una nombra el documento, la cuenta o el dato que falta. «No alcanzan» no vale si un documento la decide.
 

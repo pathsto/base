@@ -1,5 +1,5 @@
 ---
-original: b588f2f9b4e9
+original: 6f090eb3b31a
 ---
 
 # For comparison · Recognize biases and verify a plausible answer
@@ -45,7 +45,7 @@ Neither of them decides. The neighbor's gives an idea of what to look for: the c
 | Sentence | Mark | Passage |
 | --- | --- | --- |
 | 1. 200 in October | Says it | Section 2: 90 + 60 + 50 = 200 |
-| 2. 105 in the whole large market | Contradicts it | The 105 are A and B: 63 + 42. Section C appears as “not counted” |
+| 2. 105 in the whole large market | Contradicts it, or doesn't say it | The 105 are A and B: 63 + 42. Section C appears as “not counted”, so the report gives no total. Either mark is fine if you said that |
 | 3. They left because of the parking | Doesn't say it | Section 4 says since when there is a charge. Section 5: “We did not study the causes of the changes” |
 | 4. The rent went up by 800 pesos | Says it | 4,800 − 4,000 = 800. It is in section 3, not in section 1 |
 | 5. C was not counted because it had no stalls | Contradicts it | Section 5: “because the person in charge of it was ill” |

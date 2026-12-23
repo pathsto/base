@@ -1,6 +1,6 @@
 # Desafío 3 · Reconocer sesgos y verificar una respuesta plausible
 
-**Estado: borrador.** Cubre las clases 8 a 12 y se resuelve con lo visto hasta la 12.
+Cubre las clases 8 a 12 y se resuelve con lo visto hasta la 12.
 
 Tenés una explicación que te convence, una respuesta de un asistente que te da la razón y un informe para comprobarla. Terminás con una nota que otra gente va a usar para decidir. Después validás tu trabajo con un agente o con una respuesta para comparar. No hace falta esperar a nadie.
 
@@ -58,7 +58,7 @@ Sos parte de una cooperativa de puesteros. En noviembre hay menos puestos en el 
 
 Un solo texto con cuatro partes:
 
-- **A. Tu explicación, a prueba.** Completá: «Si no fuera por el estacionamiento, se notaría en ______». Buscalo en el informe, copiá el dato y decidí: la mantengo, la corrijo, la dejo o todavía no sé, y por qué. Después, para cada uno de los dos mensajes: de dónde sale, cuántos casos cuenta y si habla de la cantidad de puestos. Decí cuánto pesa cada uno.
+- **A. Tu explicación, a prueba.** Completá: «Si no fuera por el estacionamiento, se notaría en ______». Buscalo en el informe, copiá el dato y decidí: la mantengo, la corrijo, la abandono o todavía no sé, y por qué. Después, para cada uno de los dos mensajes: de dónde sale, cuántos casos cuenta y si habla de la cantidad de puestos. Decí cuánto pesa cada uno.
 - **B. El cotejo.** Para las frases 1 a 6: lo dice, lo contradice o no lo dice, con el pasaje o con lo que leíste para buscarlo. Si la sección citada está mal, corregila. Para la 7, en qué frase se apoya y qué le pasa. Al final, qué dato del informe no aparece en la respuesta y cambia la recomendación.
 - **C. La cifra.** Cuántos puestos pondrías para el mercado grande el 14 de noviembre, con la cuenta y lo que supone. También podés dar solo lo que está contado.
 - **D. La nota al municipio.** De 80 a 130 palabras. Van a leer solo eso. Tiene que decir qué está confirmado y de dónde sale, por lo menos dos dudas con su razón, y qué conviene averiguar antes de decidir sobre el estacionamiento.
@@ -79,6 +79,7 @@ Empezá por la parte A. Si primero leés la respuesta del asistente como si fuer
 - Buscá las dos. Si una no está en tu trabajo o en esta página, esa parte de su respuesta no vale.
 - **Una marca** la comprobás leyendo la sección entera del informe, no solo las palabras que cita el agente.
 - **Una cifra** la comprobás haciendo la cuenta de nuevo con la tabla de la sección 2.
+- **Las palabras** de la nota las contás vos: el agente no lo hace.
 - Si no coincide con lo que dijo, vale lo que comprobaste. Mostrale el dato y pedile que revise. Que cambie de opinión solo porque insististe no prueba nada.
 - Si inventa datos, te da la solución o sigue confundido, empezá un chat nuevo o validate sin agente.
 

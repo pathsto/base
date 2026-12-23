@@ -1,5 +1,5 @@
 ---
-original: 21fe4beb8127
+original: b68036e33b48
 ---
 
 Act as the **validator** of a critical thinking exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence of mine shows it. Do not give me the solution: if something is missing, tell me where to look, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -28,7 +28,7 @@ Attached to the log is a note from the technician, dated Sunday the 15th: “I c
 
 **D. The same page, as it reads today.**
 
-> Updated on Tuesday the 17th. On Saturday the 14th, the bridge got stuck at 11:24. We found out at 11:30. The workshop that checked the motor on Sunday found a worn part, which made it overheat and stop. 38 vehicles could not cross: we counted them on the recording from our camera. The bridge started moving again at 12:35 and at 12:50 we reopened the crossing.
+> Updated on Tuesday the 17th. On Saturday the 14th, the bridge got stuck at 11:24. We found out at 11:33. The workshop that checked the motor on Sunday found a worn part, which made it overheat and stop. 38 vehicles could not cross: we counted them on the recording from our camera. The bridge started moving again at 12:35 and at 12:50 we reopened the crossing.
 
 **E. Story in a local newspaper, Saturday the 14th, 19:30, local time.**
 
@@ -60,7 +60,7 @@ Attached to the log is a note from the technician, dated Sunday the 15th: “I c
 
 - The impact says how many vehicles were affected and for how long, and makes clear which number is an estimate and which is a count.
 - The cause says who that fact comes from. I do not treat it as checked.
-- Detection takes into account all the documents that give a time when someone or something noticed it, and does not repeat the company's time without comparing it. I can choose the first warning from a device or the first report from a person, if I say which one it is and what is not on record. A statement without a time may be there or not: leaving it out does not lower the objective.
+- Detection takes into account all the documents that give a time when someone or something noticed it, and does not repeat the company's time without comparing it. I can choose the first warning from a device, the first record of the failure or the first report from a person, if I say which one it is and what is not on record. A statement without a time may be there or not: leaving it out does not lower the objective.
 - Each row says how it is known and whether the document is primary or secondary for that fact, with a reason that names who saw it, measured it, counted it or repeated it. More than one label is fine if the reason is correct.
 
 **3. The difference is told without guessing.** It is achieved if all of this is true:
@@ -68,7 +68,7 @@ Attached to the log is a note from the technician, dated Sunday the 15th: “I c
 - I say which cause each version gives and when each one could be read.
 - The result is the right one, and comes from comparing the same event.
 - There are two different explanations that the documents allow, each with a fact that would support or weaken it.
-- I say something that is not known. I do not claim to know why they changed the page and I do not say they lied.
+- I say something that is not known. I do not claim to know why they changed the page and I do not say they lied. I do not state as known the day the cause changed: an update notice does not say which part changed.
 
 **4. The five sentences have their answer.** It is achieved if all five are solved correctly and each one names the document, the calculation or the fact that is missing. “They aren't enough” does not count if a document decides it.
 

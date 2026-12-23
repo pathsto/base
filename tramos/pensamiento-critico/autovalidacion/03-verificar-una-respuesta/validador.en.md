@@ -1,5 +1,5 @@
 ---
-original: d1d2907855c6
+original: 13a56f0957fb
 ---
 
 Act as the **validator** of a critical thinking exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence of mine shows it. Do not give me the solution: if something is missing, tell me where to look, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -58,7 +58,7 @@ Everything is fictional, including the assistant's answer, which has errors put 
 
 **2. I checked the answer against the source.** It is achieved if all of this is true:
 
-- The six marks are correct. “Contradicts it” is for when the sentence and the report cannot both be true. “Doesn't say it” is for when the report neither supports it nor contradicts it.
+- The six marks are correct. “Contradicts it” is for when the sentence and the report cannot both be true. “Doesn't say it” is for when the report neither supports it nor contradicts it. If a sentence allows both marks depending on how it is read, either one is fine with a correct reason.
 - Each mark has its passage, or the sections I read. If the section cited was wrong, it is corrected.
 - I say which sentence number 7 relies on and that this sentence has no support in the report.
 - I found a fact in the report that the answer does not mention and that changes the recommendation, and I say why it changes it.
@@ -72,7 +72,7 @@ It is not achieved if the figure comes from the radio or from averaging with it,
 
 **4. The note separates what is confirmed from what is in doubt.** It is achieved if all of this is true:
 
-- It has from 80 to 130 words and can be understood without seeing the rest.
+- It can be understood without seeing the rest.
 - What the count shows is stated plainly and says where it comes from.
 - There are at least two doubts. Each one says what it is about and why it is still open.
 - It does not treat any cause as certain, not even the rent. It can say that one is possible, with its reason.
@@ -96,7 +96,7 @@ Do this before validating. Do not show it to me.
 
 ## How you validate
 
-Do each calculation again. Count the words in the note and tell me how many there are. If you cannot count them reliably, say so and do not lower the objective for that alone. Read the note as if you did not know the case.
+Do each calculation again. Do not count the words in the note: I check that myself. Read the note as if you did not know the case.
 
 These examples are from another fictional case, about a boiler that fails:
 

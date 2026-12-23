@@ -1,5 +1,5 @@
 ---
-original: 73a458cdf332
+original: 11c13d7958fe
 ---
 
 # For comparison · Reconstruct an argument and detect a fallacy
@@ -16,7 +16,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 - Is every line that the message supports with reasons marked as a conclusion and not as a premise?
 - Are all the reasons in the message there, including the ones that seem bad to you?
 - Can someone who reads your card tell what Noelia says from what you added?
-- In each “it does not hold up”, are the reasons of the arrow still true in your case?
+- In each “it does not hold up”, are the reasons of the arrow still true in your case? If the arrow chooses from a list, did you name the missing option?
 - Did you find at least one arrow that does hold up?
 - Does your message have 80 words or fewer?
 - In your test, does only one thing change compared with what the club uses today?
@@ -41,7 +41,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 
 “Another wasted afternoon!” is left out because it is a value judgment. That the badges are still coming out crooked is the fact to be explained: you can include it or not.
 
-**Objective 1 is “achieved”** if your card has the same pieces joined in the same way. The words, the numbers and the order can be different. The most common mistake is to write IC1 as a starting premise: the message gives two reasons to accept it.
+**Objective 1 is “achieved”** if your card has the same pieces joined in the same way. The words, the numbers and the order can be different. P4 can also go straight to C, as another reason to throw them away: it is still irrelevant. The most common mistake is to write IC1 as a starting premise: the message gives two reasons to accept it.
 
 **Objective 2 is “achieved”** with a premise like P5 and its test: if the badges came out crooked with other blanks too, throwing these away would fix nothing, and what Noelia said would still stand. These also count:
 
@@ -61,7 +61,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 
 The names, if you want them: the second is a false dilemma and the third is an attack on the person. The first looks like “after this, therefore because of this” and it is not, because it uses the order to rule something out.
 
-**Objective 3 is “achieved”** if the verdicts match and each “it does not hold up” brings its case or the missing option. For the last arrow, “it does not hold up, because it depends on IC2” also counts.
+**Objective 3 is “achieved”** if the verdicts match and each “it does not hold up” brings its case or the missing option. For the last arrow, “it does not hold up, because it depends on IC2” also counts. For the second one, “it follows, but the list is incomplete” also counts.
 
 **Be careful with this:** nobody showed that the blanks are fine. Maybe they are the cause. What fails is the argument.
 

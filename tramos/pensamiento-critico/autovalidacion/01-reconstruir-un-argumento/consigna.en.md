@@ -1,10 +1,10 @@
 ---
-original: b577325f92a8
+original: 87b8debff4cd
 ---
 
 # Challenge 1 · Reconstruct an argument and detect a fallacy
 
-**Status: draft.** It covers classes 1 to 3 and can be solved with what you have seen up to class 3.
+It covers classes 1 to 3 and can be solved with what you have seen up to class 3.
 
 You get a message that wants to convince a group to throw something away. You take it apart, decide which parts hold up and write it again. Then you validate your work with an agent or with an answer for comparison. You do not have to wait for anyone.
 
@@ -59,8 +59,9 @@ Do them in that order. Reconstructing is not judging: in part A, write what the 
 
 - Ask it for two things: **your exact sentence** and **the exact fact in the case** it relies on. Do that when it says “achieved” too.
 - Look for both. If one of them is not in your work or on this page, that part of its answer does not count.
-- You check **a verdict** with the test from class 3: accept the reasons and see whether the case that breaks the arrow is possible according to the notebook.
+- You check **a verdict** with the test from class 3: accept the reasons and see whether the case that breaks the arrow is possible according to the notebook. If the arrow chooses from a list, see whether an option is missing.
 - You check **the test** by counting how many things change compared with what the club uses today.
+- You count **the 80 words** of the message yourself: the agent does not do it.
 - If it does not match what the agent said, what you checked is what counts. Show it the fact and ask it to review its answer. If it changes its mind only because you insisted, that proves nothing.
 - If it makes up facts, gives you the solution or stays confused, start a new chat or validate without an agent.
 

@@ -1,6 +1,6 @@
 # Desafío 2 · Contrastar fuentes e informes de un incidente
 
-**Estado: borrador.** Cubre las clases 4 a 7 y se resuelve con lo visto hasta la 7.
+Cubre las clases 4 a 7 y se resuelve con lo visto hasta la 7.
 
 Recibís cinco documentos sobre un mismo incidente. No usan el mismo reloj, no cuentan lo mismo y uno cambió. Armás la cronología, la ficha y la comparación. Después validás tu trabajo con un agente o con una respuesta para comparar. No hace falta esperar a nadie.
 
@@ -35,7 +35,7 @@ Pegada al registro hay una nota de la técnica, del domingo 15: «Comparé este 
 
 **D. La misma página, como se lee hoy.**
 
-> Actualizado el martes 17. El sábado 14, el puente se trabó a las 11:24. Nos enteramos a las 11:30. El taller que revisó el motor el domingo encontró una pieza gastada, que lo hizo recalentar y detenerse. No pudieron cruzar 38 vehículos: los contamos en la grabación de nuestra cámara. El puente volvió a moverse a las 12:35 y a las 12:50 reabrimos el paso.
+> Actualizado el martes 17. El sábado 14, el puente se trabó a las 11:24. Nos enteramos a las 11:33. El taller que revisó el motor el domingo encontró una pieza gastada, que lo hizo recalentar y detenerse. No pudieron cruzar 38 vehículos: los contamos en la grabación de nuestra cámara. El puente volvió a moverse a las 12:35 y a las 12:50 reabrimos el paso.
 
 **E. Nota de un diario de la ciudad, sábado 14, 19:30, hora local.**
 

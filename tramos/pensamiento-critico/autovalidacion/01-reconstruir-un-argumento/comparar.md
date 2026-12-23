@@ -12,7 +12,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 - ¿Está anotado como conclusión, y no como premisa, cada renglón que el mensaje apoya con razones?
 - ¿Aparecen todas las razones del mensaje, también las que te parecen malas?
 - ¿Alguien que lea tu ficha puede distinguir lo que dice Noelia de lo que agregaste vos?
-- En cada «no se sostiene», ¿las razones de la flecha siguen siendo ciertas en tu caso?
+- En cada «no se sostiene», ¿las razones de la flecha siguen siendo ciertas en tu caso? Si la flecha elige de una lista, ¿nombraste la opción que falta?
 - ¿Encontraste por lo menos una flecha que sí se sostiene?
 - ¿Tu mensaje tiene 80 palabras o menos?
 - En tu prueba, ¿cambia una sola cosa respecto de lo que el club usa hoy?
@@ -37,7 +37,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 
 «¡Otra tarde perdida!» queda afuera porque es una valoración. Que las chapitas siguen saliendo torcidas es el hecho que se quiere explicar: podés ponerlo o no.
 
-**El objetivo 1 queda en «logrado»** si tu ficha tiene las mismas piezas unidas de la misma manera. Las palabras, los números y el orden pueden ser otros. El error más común es anotar CI1 como premisa de partida: el mensaje da dos razones para aceptarla.
+**El objetivo 1 queda en «logrado»** si tu ficha tiene las mismas piezas unidas de la misma manera. Las palabras, los números y el orden pueden ser otros. P4 también puede ir directo a C, como otro motivo para tirarlas: sigue sin tener que ver. El error más común es anotar CI1 como premisa de partida: el mensaje da dos razones para aceptarla.
 
 **El objetivo 2 queda en «logrado»** con una premisa como P5 y su prueba: si las chapitas salieran torcidas también con otras bases, tirarlas no arreglaría nada, y lo que dijo Noelia seguiría en pie. También valen estas:
 
@@ -57,7 +57,7 @@ No vale «las bases son nuevas», que ya está dicho, ni «la máquina es manual
 
 Los nombres, si los querés: la segunda es un falso dilema y la tercera, un ataque a la persona. La primera se parece a «después de esto, entonces por esto» y no lo es, porque usa el orden para descartar.
 
-**El objetivo 3 queda en «logrado»** si coinciden los veredictos y cada «no se sostiene» trae su caso o la opción que falta. En la última flecha también vale «no se sostiene, porque depende de CI2».
+**El objetivo 3 queda en «logrado»** si coinciden los veredictos y cada «no se sostiene» trae su caso o la opción que falta. En la última flecha también vale «no se sostiene, porque depende de CI2». En la segunda también vale «se sigue, pero la lista está incompleta».
 
 **Cuidado con esto:** nadie mostró que las bases estén bien. Quizá son ellas. Lo que falla es el argumento.
 

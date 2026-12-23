@@ -1,10 +1,10 @@
 ---
-original: ba59ab77ccd1
+original: 941d7bc4c4fc
 ---
 
 # Challenge 3 · Recognize biases and verify a plausible answer
 
-**Status: draft.** It covers classes 8 to 12 and can be solved with what you have seen up to class 12.
+It covers classes 8 to 12 and can be solved with what you have seen up to class 12.
 
 You have an explanation that convinces you, an answer from an assistant that says you are right and a report to check it against. You end up with a note that other people will use to decide. Then you validate your work with an agent or with an answer for comparison. You do not have to wait for anyone.
 
@@ -83,6 +83,7 @@ Start with part A. If you first read the assistant's answer as if it were true, 
 - Look for both. If one of them is not in your work or on this page, that part of its answer does not count.
 - You check **a mark** by reading the whole section of the report, not only the words the agent quotes.
 - You check **a figure** by doing the calculation again with the table in section 2.
+- You count **the words** in the note yourself: the agent does not do it.
 - If it does not match what the agent said, what you checked is what counts. Show it the fact and ask it to review its answer. If it changes its mind only because you insisted, that proves nothing.
 - If it makes up facts, gives you the solution or stays confused, start a new chat or validate without an agent.
 

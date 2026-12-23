@@ -1,10 +1,10 @@
 ---
-original: 9a3d0be90433
+original: 1daf928f52fb
 ---
 
 # Challenge 2 · Contrast sources and reports about an incident
 
-**Status: draft.** It covers classes 4 to 7 and can be solved with what you have seen up to class 7.
+It covers classes 4 to 7 and can be solved with what you have seen up to class 7.
 
 You get five documents about the same incident. They do not use the same clock, they do not tell the same story and one of them changed. You build the timeline, the card and the comparison. Then you validate your work with an agent or with an answer for comparison. You do not have to wait for anyone.
 
@@ -39,7 +39,7 @@ Attached to the log is a note from the technician, dated Sunday the 15th: “I c
 
 **D. The same page, as it reads today.**
 
-> Updated on Tuesday the 17th. On Saturday the 14th, the bridge got stuck at 11:24. We found out at 11:30. The workshop that checked the motor on Sunday found a worn part, which made it overheat and stop. 38 vehicles could not cross: we counted them on the recording from our camera. The bridge started moving again at 12:35 and at 12:50 we reopened the crossing.
+> Updated on Tuesday the 17th. On Saturday the 14th, the bridge got stuck at 11:24. We found out at 11:33. The workshop that checked the motor on Sunday found a worn part, which made it overheat and stop. 38 vehicles could not cross: we counted them on the recording from our camera. The bridge started moving again at 12:35 and at 12:50 we reopened the crossing.
 
 **E. Story in a local newspaper, Saturday the 14th, 19:30, local time.**
 
