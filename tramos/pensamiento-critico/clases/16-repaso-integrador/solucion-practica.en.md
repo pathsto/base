@@ -1,5 +1,5 @@
 ---
-original: d2f23690121e
+original: 43d1c11ba4ab
 ---
 # To review your closing work
 
@@ -39,7 +39,7 @@ No action tries to get people to search less. The trigger was out of their contr
 | The objection | It's in its strongest version and the answer weakens it, or the card changed. | The answer is true and the objection is the same as before. |
 | The finding | It names who it matters to, and its limit is about this finding. | The limit would do for any piece of work. |
 | The help | It says what was asked for, what was ruled out and why, and how what was accepted was checked. | It says “I used help” and nothing more. |
-| The review | It says who reviewed it, or that nobody did. | It suggests that it has been approved. |
+| The review | It says what you validated it with and what you couldn't check. | It suggests that someone else approved it. |
 
 Three verdicts that are the same aren't a problem. Neither is it that none could be decided.
 
@@ -81,7 +81,7 @@ Check a line only if you can copy next to it the sentence you said.
 - [ ] **I decided, predicted and checked.** I justified the decision with facts from the case. I gave numbers before looking. Then I said whether I got it right, why, and what the fact doesn't prove.
 - [ ] **I finished in 20 minutes or less,** and I know where I got stuck.
 
-The first five follow the criteria in the [stage checklist](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.en.md), in a shorter form. Compared with the recording or with what you noted, it shows what you said. It doesn't show what you'd answer if someone asked you something you didn't expect.
+The first five follow the criteria in the [stage checklist](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.en.md), in a shorter form. Compared with the recording or with what you noted, it shows what you said. To find what you missed, ask a question against your best sentence and answer it.
 
 ### One possible answer
 

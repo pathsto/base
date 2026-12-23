@@ -36,7 +36,7 @@ Ninguna acción intenta que la gente busque menos. El trigger estaba fuera de su
 | La objeción | Está en su versión más fuerte y la respuesta le quita fuerza, o la ficha cambió. | La respuesta es cierta y la objeción sigue igual. |
 | El hallazgo | Nombra a quién le importa, y su límite habla de este hallazgo. | El límite sirve para cualquier trabajo. |
 | La ayuda | Dice qué se pidió, qué se descartó y por qué, y cómo se comprobó lo aceptado. | Dice «usé ayuda» y nada más. |
-| La revisión | Dice quién lo revisó, o que nadie lo revisó. | Da a entender que está aprobado. |
+| La revisión | Dice con qué lo validaste y qué no pudiste comprobar. | Da a entender que otra persona lo aprobó. |
 
 Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido decidir.
 
@@ -78,7 +78,7 @@ Marcá un renglón solo si podés copiar al lado la frase que dijiste.
 - [ ] **Decidí, predije y comprobé.** Justifiqué la decisión con datos del caso. Di números antes de mirar. Después dije si acerté, por qué, y qué no demuestra el dato.
 - [ ] **Terminé en 20 minutos o menos,** y sé dónde me trabé.
 
-Los cinco primeros siguen los criterios de la [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.md), más cortos. Comparada con la grabación o con lo que anotaste, muestra lo que dijiste. No muestra qué contestarías si alguien te repregunta algo que no esperabas.
+Los cinco primeros siguen los criterios de la [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.md), más cortos. Comparada con la grabación o con lo que anotaste, muestra lo que dijiste. Para encontrar lo que se te pasó, hacele una pregunta en contra a tu mejor frase y contestala.
 
 ### Una respuesta posible
 

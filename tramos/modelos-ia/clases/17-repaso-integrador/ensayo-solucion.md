@@ -36,10 +36,10 @@ También vale proponer una tabla que mire los dos últimos tokens. Con este text
 | Una decisión propia y qué la cambiaría | |
 | La respuesta a una repregunta, con su razón | |
 
-Los renglones vacíos te dicen qué ensayar de nuevo. Para eso necesitás un caso que no conozcas: pedile a alguien que escriba una línea de ocho palabras con solo dos palabras distintas, y armá la tabla.
+Los renglones vacíos te dicen qué ensayar de nuevo. Para eso necesitás un caso que no conozcas. Podés armarlo con una moneda.
 
-Si no tenés a quién, tirá una moneda ocho veces para el entrenamiento y cuatro más para un texto que el modelo no vio. Cerrá los dos con `<fin>`. Si algún par del segundo nunca apareció en el primero, decí por qué no podés promediar. Para el punto 3, usá la regla «nunca tres iguales seguidos» y fijate si la tabla puede romperla, y si el entrenamiento ya la rompía. Para el 4, sumá una línea de dos palabras. Elegí la repregunta con el dado.
+Tirá una moneda ocho veces para el entrenamiento y cuatro más para un texto que el modelo no vio. Cerrá los dos con `<fin>`. Si algún par del segundo nunca apareció en el primero, decí por qué no podés promediar. Para el punto 3, usá la regla «nunca tres iguales seguidos» y fijate si la tabla puede romperla, y si el entrenamiento ya la rompía. Para el 4, sumá una línea de dos palabras. Elegí la repregunta con el dado.
 
-Una lista completa tampoco reemplaza el oral.
+Con la lista completa, seguí con un caso de la evaluación del tramo.
 
 Todo el material es propio.

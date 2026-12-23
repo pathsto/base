@@ -1,5 +1,5 @@
 ---
-original: 5b31bd7449cc
+original: 45fc6dcd0806
 ---
 # One answer for the rehearsal
 
@@ -39,10 +39,10 @@ Proposing a table that looks at the last two tokens is valid too. With this text
 | A decision of your own and what would change it | |
 | The answer to a follow-up question, with its reason | |
 
-The empty lines tell you what to rehearse again. For that you need a case you do not know: ask someone to write a line of eight words using only two different words, and build the table.
+The empty lines tell you what to rehearse again. For that you need a case you do not know. You can make one with a coin.
 
-If you have nobody to ask, toss a coin eight times for the training text and four more for a text the model did not see. Close both with `<end>`. If some pair in the second never appeared in the first, say why you cannot average. For point 3, use the rule “never three the same in a row” and check whether the table can break it, and whether the training text already did. For point 4, add a line of two words. Choose the follow-up question with the die.
+Toss a coin eight times for the training text and four more for a text the model did not see. Close both with `<end>`. If some pair in the second never appeared in the first, say why you cannot average. For point 3, use the rule “never three the same in a row” and check whether the table can break it, and whether the training text already did. For point 4, add a line of two words. Choose the follow-up question with the die.
 
-A complete checklist does not replace the oral either.
+With the checklist complete, go on to a case from the stage assessment.
 
 All the material is our own.

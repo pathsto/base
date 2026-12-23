@@ -5,7 +5,7 @@ En cada hoja, **antes de comprobar**, escribí qué esperás ver y qué lo refut
 ## Calibrar los finales (30 min)
 
 1. **Anticipá (5 min).** Considerá restos, no pedidos nuevos: 0, 4, 6, 7 y 9. Para cada uno predecí qué pasará si todavía valen los dos tipos y si solo vale el 3.
-2. **Dibujá (15 min).** Hacé una fila por resto con las dos situaciones lado a lado. Dibujá las salidas posibles y anotá qué agregás en cada éxito. En cada descarte mostrale a otra persona, en papel, por qué no quedan opciones.
+2. **Dibujá (15 min).** Hacé una fila por resto con las dos situaciones lado a lado. Dibujá las salidas posibles y anotá qué agregás en cada éxito. En cada descarte escribí por qué no quedan opciones, como si se lo mostraras a otra persona.
 3. **Contrastá (10 min).** Marcá qué filas cambian al quitar el 7. Distinguí no necesitar nada de necesitar algo que no podés dar. Probá la diferencia al volver por un paso en el que ya apartaste un 7.
 
 Guardá las cinco filas. Para retomar, tapá tus conclusiones y reconstruí las de 0 y 4 a partir de los dibujos.

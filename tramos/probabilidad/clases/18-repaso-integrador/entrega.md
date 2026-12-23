@@ -47,10 +47,10 @@ Copiá y completá con «listo», «falta» o «todavía no». Si no empezaste, 
 | Una explicación alternativa | |
 | El repositorio, con la hoja o el programa | |
 | El informe de verificación, con todas las comparaciones que probé | |
-| La revisión de dos pares y de quien mantiene el camino | |
-| Los cuatro desafíos, el examen escrito y el oral con otra persona | |
+| Mi validación, con [el prompt o su lista corta](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/validar-proyecto.md) | |
+| La [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/README.md): un caso, su variante otro día y el examen de verdadero o falso | |
 
-Esta clase no completa los dos últimos renglones, aunque la hayas hecho entera.
+Los dos últimos renglones se hacen después de esta clase, y los validás vos. Los desafíos son para practicar y no frenan nada.
 
 ## Informe de verificación (3 min)
 

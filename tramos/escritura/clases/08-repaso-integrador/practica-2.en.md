@@ -1,11 +1,11 @@
 ---
-original: e4ebd663dc09
+original: 8978943a121b
 ---
 # A live report
 
 **Help allowed: no help.** No assistants, no notes, no earlier classes. Paper or a text file, and a clock. **The evidence is further down: don’t read it until you start the clock.**
 
-In the assessment, someone else hands it to you. Here you uncover it yourself. If there’s someone with you, ask them to keep time.
+The stage’s assessment works the same way: you open the case with the clock running.
 
 ## Read and write (35 min)
 

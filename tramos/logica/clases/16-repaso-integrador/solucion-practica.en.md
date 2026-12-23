@@ -1,5 +1,5 @@
 ---
-original: 8944abaaf767
+original: 6c82ef888a23
 ---
 # Review your evidence
 
@@ -46,7 +46,7 @@ Cards. Every train skips at least one stop, for example train A only at x and tr
 
 ## Mock oral rubric
 
-Give each row 2 if complete, 1 if only the first part is done and 0 if the first is absent or contradicted by the evidence. Record the statement or calculation supporting each score. Retry every row below 2 in a few days by drawing from the other two cases. A wrong prediction can earn full credit if you justified it before calculating and checked it correctly afterward. The total out of 10 guides review and does not certify a pass. To pass the stage you need all its challenges, the project, the written exam of proofs and the oral exam. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. The plan includes three and none have been published yet, so nobody can pass the stage yet.
+Give each row 2 if complete, 1 if only the first part is done and 0 if the first is absent or contradicted by the evidence. Record the statement or calculation supporting each score. Retry every row below 2 in a few days by drawing from the other two cases. A wrong prediction can earn full credit if you justified it before calculating and checked it correctly afterward. The total out of 10 guides review and does not certify a pass. To close the stage you have your project and the [assessment](https://github.com/pathsto/base/blob/main/tramos/logica/evaluacion/README.en.md) left. You validate both yourself. The challenges are for practice and don't hold anything back.
 
 - Correct initial result and reasoning covering all required cases.
 - Explicit decision and evidence addressing an objection.

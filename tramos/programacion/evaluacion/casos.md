@@ -18,7 +18,7 @@ Calculá alrededor de una hora y cuarto para responder y media hora más para co
 
 Si después tenés Python a mano, podés correr tu función con las pruebas de «Para comparar». No hace falta.
 
-Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con problemas nuevos y no decide si aprobaste.
+Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con problemas nuevos y no decide si aprobaste. Todavía no lo probamos en ningún asistente.
 
 ---
 

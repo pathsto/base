@@ -60,7 +60,7 @@ Tus respuestas van a ser distintas. Estos son dos ejemplos de lo que puede apare
 
 Si te preguntaron cómo contaste, alcanza con decir qué listas comparaste y de qué fecha son. Los pasos siguen en el informe.
 
-Si lo contestaste vos, el resultado orienta y no reemplaza a otra persona: ya conocías el caso. Anotalo en la entrega.
+Si lo contestaste vos, el resultado orienta: ya conocías el caso y pudiste completar algo de memoria. Anotalo en la entrega.
 
 ## La noche de la feria
 

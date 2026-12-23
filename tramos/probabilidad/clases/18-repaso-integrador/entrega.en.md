@@ -1,5 +1,5 @@
 ---
-original: 948009032dde
+original: ecec84279943
 ---
 # Closing the stage (20 min)
 
@@ -50,10 +50,10 @@ Copy this and fill it in with “done”, “missing” or “not yet”. If you
 | An alternative explanation | |
 | The repository, with the spreadsheet or the program | |
 | The verification report, with all the comparisons I tried | |
-| The review by two peers and by the person who maintains the path | |
-| The four challenges, the written exam and the oral with another person | |
+| My validation, with [the prompt or its short checklist](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/validar-proyecto.en.md) | |
+| The [stage assessment](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/README.en.md): a case, its variant on another day and the true-or-false exam | |
 
-This class doesn't complete the last two rows, even if you've done all of it.
+The last two lines are done after this class, and you validate them yourself. The challenges are for practice and don't hold anything back.
 
 ## Verification report (3 min)
 

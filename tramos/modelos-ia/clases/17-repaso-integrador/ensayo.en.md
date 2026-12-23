@@ -1,11 +1,11 @@
 ---
-original: 8b6f405ebfeb
+original: 6b6a617c75c1
 ---
 # The oral rehearsal
 
 **Allowed help: no help.** You can use paper, a calculator and the surprise table from class 5. Do not read “The case” until you have the clock ready. It is fictional.
 
-It is a rehearsal. It shows you where you get stuck and it does not count as the stage’s oral, not even if you do it with another person. It does not include the challenges or the questions from two other stages either. For those, on another day, choose one question from the final self-assessment of two stages you have already taken and answer it out loud.
+It is a rehearsal. It shows you where you get stuck before you do a case from the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/casos.en.md). To review other stages, on another day, choose one question from the final self-assessment of two you have already taken and answer it out loud.
 
 ## Get ready (5 min)
 
@@ -15,7 +15,7 @@ Choose how you will do it:
 - **Without another person.** Talk out loud all the same, as if you were explaining it to someone. Do not write it beforehand. If you can, record yourself to compare later, and delete the recording when you finish. At the end, answer one follow-up question.
 - **If you do not speak or cannot do it out loud right now.** Choose one of the two above and do it the way you always communicate: with signs, with an app that reads what you type or writing without stopping. If your way takes longer, go on until you finish and write down how long you used.
 
-This way of dividing the time is ours. Whoever gives you the oral may use another.
+This way of dividing the time is ours. You can use another.
 
 | Minutes | What you do |
 | --- | --- |

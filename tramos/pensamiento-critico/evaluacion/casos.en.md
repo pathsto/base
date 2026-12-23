@@ -1,5 +1,5 @@
 ---
-original: 2ec61418e96b
+original: f442fc089710
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -13,7 +13,7 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 3. **Compare and tick.** Read “To compare”, which also has the new data for question 5, and tick the [checklist](lista.en.md) with your sentence next to each box.
 4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It measures the same things with a different situation: don't expect the same answer.
 
-If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed.
+If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed. We haven't tested it in any assistant yet.
 
 Each case has the same five questions, one per criterion. The fifth has two stages: first you decide and predict, and then, in “To compare”, you look at the new data and check.
 

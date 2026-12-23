@@ -1,5 +1,5 @@
 {
-  "original": "2c7334b3d928",
+  "original": "581816c3e0fe",
   "preguntas": {
     "c3-1": {
       "enunciado": "Compare with what you kept about Ramiro and the hair salon. What does the explanation look like now and which test did you propose?",
@@ -16,9 +16,9 @@
       "explicacion": "A prediction is said before. What Abril has is a good explanation of something already seen, and it is useful, but it does not show that it can be anticipated. The exact number is not needed: saying which way it moves and why is enough, if it can be compared afterwards."
     },
     "c3-3": {
-      "enunciado": "Fictional case. Eugenia published a project with its card and its report, and rehearsed the oral with a friend who never took the stage. Everything came out right. What is still missing to pass? What was the rehearsal good for?",
-      "respuesta_modelo": "Still missing: having two peers who have already passed the stage and the person who maintains the path review the project, taking the oral and passing the four challenges. The rehearsal was good for seeing what can be explained without help and where it gets stuck.",
-      "explicacion": "Still missing: having two peers who have already passed the stage and the person who maintains the path review the project, taking the oral and passing the four challenges. The rehearsal was good for seeing what can be explained without help and where it gets stuck. The most likely mistake is to count the rehearsal as the oral because there was another person. Having the friend read the project is not enough either: the reviewers must have passed first."
+      "enunciado": "Fictional case. Eugenia published a project with its card and its report, and rehearsed the oral with a friend who never took the stage. Everything came out right. What is left to close the stage? What was the rehearsal good for?",
+      "respuesta_modelo": "Still left: validating the project, with the prompt or the short checklist, and doing the stage assessment: a new case, its variant on another day and the true-or-false exam. The rehearsal was good for seeing what can be explained without help and where it gets stuck.",
+      "explicacion": "Still left: validating the project, with the prompt or the short checklist, and doing the stage assessment: a new case, its variant on another day and the true-or-false exam. The rehearsal was good for seeing what can be explained without help and where it gets stuck. The most likely mistake is to count the rehearsal as the assessment because everything came out right: the case was already prepared and was done only once. Everything that is left can be done without another person."
     }
   }
 }

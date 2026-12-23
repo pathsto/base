@@ -13,7 +13,7 @@ Calculá alrededor de una hora y cuarto para responder y otra media hora para co
 
 Tus textos no tienen que parecerse a los de «Para comparar». Tienen que coincidir los hechos. El orden, las palabras y la recomendación pueden ser otros.
 
-Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con un caso nuevo y no decide si aprobaste.
+Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con un caso nuevo y no decide si aprobaste. Todavía no lo probamos en ningún asistente.
 
 ---
 

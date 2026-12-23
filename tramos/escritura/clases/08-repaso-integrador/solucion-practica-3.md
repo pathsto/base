@@ -40,6 +40,6 @@ Si predijiste 4 en el primero, lo más probable es que hayas dejado afuera a P4 
 
 El ensayo sirve si terminás sabiendo qué movimiento te cuesta más. No hace falta que haya salido bien.
 
-Si ensayaste a solas, anotá que nadie te repreguntó. En el oral puede pasar en cualquier momento, y es lo que esta práctica no te puede dar.
+Si ensayaste a solas, elegí la respuesta que te salió más fácil y hacele una pregunta en contra. Contestala. Suele aparecer algo que habías dado por hecho.
 
 > **Fuente:** el caso y su análisis son propios.

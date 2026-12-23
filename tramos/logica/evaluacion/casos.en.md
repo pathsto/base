@@ -1,5 +1,5 @@
 ---
-original: e7ded0c0e3ca
+original: 4a6307d15c86
 ---
 
 # Cases to check yourself in Logic and discrete mathematics
@@ -19,7 +19,7 @@ Set aside between 60 and 90 minutes per case. That is an estimate nobody has tes
 
 **Your proof can be different from the one written here.** “To compare” shows one or two ways. Yours is valid if it covers everything the question claims and each line follows from the previous ones, from a definition or from the data in the case. **Must be there** marks the step where an argument most often breaks: look for it in yours, in other words or with another calculation. If your argument takes another route and is complete, that step may not appear. Finding it isn't enough either if another line doesn't follow.
 
-If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed.
+If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed. We haven't tested it in any assistant yet.
 
 **Notation.** It is the one used in the classes: ¬, ∧, ∨, →, ∀ and ∃. “Walk” and “path” have the meaning given in class 12, and the length is the number of edges. Every node is reachable from itself, with length 0.
 

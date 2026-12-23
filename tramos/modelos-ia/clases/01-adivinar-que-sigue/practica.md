@@ -17,7 +17,7 @@
 3. Poné la tarjeta sobre el tercer renglón y recién entonces bajá la hoja un renglón. La tarjeta tapa ese renglón y la hoja, todo lo de abajo.
 4. Para destapar una palabra, corré la tarjeta hacia la derecha. Al terminar el renglón, repetí el paso 3 con el siguiente.
 
-Si leés con un lector de pantalla, no hacen falta papeles: avanzá de a una palabra. Si no podés mover los papeles, pedile a alguien que destape.
+Si leés con un lector de pantalla, no hacen falta papeles: avanzá de a una palabra. Si no podés mover los papeles, hacelo así también, o pedile a alguien que destape.
 
 **El juego (30 min).** Son 20 palabras. Copiá esta tabla. La fila de ejemplo es inventada: el contexto era «El tren llegó».
 

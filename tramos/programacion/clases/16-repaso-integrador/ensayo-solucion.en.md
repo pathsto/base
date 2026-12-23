@@ -1,5 +1,5 @@
 ---
-original: cbbc3e973c22
+original: a23b55577f0f
 ---
 # One answer for the rehearsal
 
@@ -63,6 +63,6 @@ print(longest_rest(["Eva", "Raúl", "Noé", "Eva", "Raúl", "Raúl"]), 3)
 | With which lists the change goes unnoticed | |
 | The answer to a follow-up question, with its reason | |
 
-The empty lines tell you what to rehearse again. For that you need a case you do not know: ask someone to make one for you. A complete checklist does not replace the oral either, because nobody asked you about what did not occur to you.
+The empty lines tell you what to rehearse again. For that you need a case you do not know: use one from the stage assessment or ask your assistant to make one for you, without the solution.
 
 All the material is our own.

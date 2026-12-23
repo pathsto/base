@@ -15,7 +15,7 @@ Reservá entre 60 y 90 minutos por caso. Es una estimación que todavía nadie p
 
 **Tu demostración puede ser distinta de la que está escrita.** «Para comparar» muestra una o dos maneras. La tuya vale si cubre todo lo que afirma la pregunta y cada renglón se sigue de los anteriores, de una definición o de los datos del caso. **No puede faltar** marca el paso donde más se corta un argumento: buscalo en el tuyo, con otras palabras o con otra cuenta. Si tu argumento va por otro camino y es completo, ese paso puede no aparecer. Que aparezca tampoco alcanza si otro renglón no se sigue.
 
-Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con casos nuevos y no decide si aprobaste.
+Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con casos nuevos y no decide si aprobaste. Todavía no lo probamos en ningún asistente.
 
 **Notación.** Es la de las clases: ¬, ∧, ∨, →, ∀ y ∃. «Recorrido» y «camino» tienen el sentido de la clase 12, y el largo es la cantidad de aristas. Todo nodo es alcanzable desde sí mismo, con largo 0.
 

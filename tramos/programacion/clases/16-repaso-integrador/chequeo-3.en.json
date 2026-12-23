@@ -1,5 +1,5 @@
 {
-  "original": "7cc053739a86",
+  "original": "4776cb84d981",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. Dani tells you: “Yesterday I ran the function with `[5, 1]` and it gave 3”. The request expects 2. Today you run it with `[5, 1]` and it gives 2. You did not see what Dani did. What do you write down?",
@@ -17,8 +17,8 @@
     },
     "c3-3": {
       "enunciado": "Fictional case. Vera wants to close the project. Vera has the plan on paper, the program, the look back and five tests that match, and wrote the expected result of each test by copying what the program showed. Two friends who have not taken the stage read everything and understood it. Vera rehearsed the oral in front of the mirror. What is missing and what can Vera do now?",
-      "respuesta_modelo": "The predictions made before the code, the review by two peers who have passed the stage and by the person who maintains the path, the assessment without assistance (explain the plan, trace someone else’s code and write a variant) and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. The stage’s four challenges are missing too. None have been published yet, so nobody can pass the stage yet.",
-      "explicacion": "The predictions made before the code, the review by two peers who have passed the stage and by the person who maintains the path, the assessment without assistance (explain the plan, trace someone else’s code and write a variant) and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. The stage’s four challenges are missing too. None have been published yet, so nobody can pass the stage yet. The five tests cannot show a mistake, because the expected results came from the program. Giving them an earlier date would be inventing evidence. The friends’ reading is useful to know whether it can be understood, and the mirror, to find where Vera gets stuck. Neither is what the plan asks for."
+      "respuesta_modelo": "The predictions made before the code are missing, and so is the stage assessment, which is done without assistance and with new cases. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. Then Vera validates the project with the prompt or the short checklist.",
+      "explicacion": "The predictions made before the code are missing, and so is the stage assessment, which is done without assistance and with new cases. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. Then Vera validates the project with the prompt or the short checklist. The five tests cannot show a mistake, because the expected results came from the program. Giving them an earlier date would be inventing evidence. The friends’ reading is useful to know whether it can be understood, and the mirror, to find where Vera gets stuck. Neither is what the plan asks for."
     }
   }
 }
