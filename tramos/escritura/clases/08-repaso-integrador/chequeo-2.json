@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá las dos celdas de las notebooks que completaste. ¿Cómo se comprobó que 3 de las 5 encienden con otro cargador? ¿Qué no demuestra?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se enchufaron las cinco con un cargador que funcionaba en las otras, y encendieron 3. No demuestra si el problema es el cargador propio o la batería: nadie probó sus cargadores ni abrió las notebooks. Tampoco qué tienen las otras 2.",
+      "explicacion": "Lo más común es escribir «tienen mal la batería» o «tienen mal el cargador». Las dos causas explican lo que se vio, y con esa prueba no se separan. Si pusiste que Nina repitió esta parte, revisá el caso: repitió la primera cuenta."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Publicaste en un repositorio una planilla con teléfonos de personas reales. Una hora después la borraste con otro commit. ¿En qué situación estás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Está resuelto: la planilla ya no figura en la carpeta y nadie más la puede abrir desde ahí",
+        "Falta poco: alcanza con pedir que un buscador deje de mostrar la dirección de la planilla",
+        "Sigue en un commit anterior: hay que limpiar el historial y avisar a quien corresponda"
+      ],
+      "correcta": 2,
+      "explicacion": "Un commit nuevo cambia la carpeta de hoy y deja la versión anterior en el historial. Además, en una hora alguien pudo copiarla. La primera opción es el error más probable, porque en la pantalla el archivo desapareció. La segunda se ocupa de un buscador y deja el archivo donde estaba."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En tu informe cambiaste los nombres por códigos. Quedó esta frase: «P7, la única enfermera del turno noche, llegó tarde 3 veces». El informe trata sobre los horarios de todo el equipo. ¿Qué hacés antes de publicarlo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejo la frase como está, porque el código ya ocupa el lugar del nombre",
+        "Dejo el código y saco lo que dice de su puesto y de su turno",
+        "Dejo la descripción y saco el código, que es lo que identifica a la persona"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien trabaja ahí sabe quién es la única enfermera de la noche. El código reemplaza el nombre, y la descripción la señala igual. La tercera opción saca justo lo que no identifica a nadie. Si en un equipo chico «P7» y las tres veces también alcanzaran para reconocerla, habría que contar los datos de todos juntos."
+    }
+  ]
+}

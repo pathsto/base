@@ -175,6 +175,17 @@
       "por_que": "Practicá la lectura en dos pasadas con documentación de referencia. En «required» y «maxlength», buscá la excepción que cambia la regla del primer párrafo.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "datos-repositorio",
+      "titulo": "Removing sensitive data from a repository (GitHub Docs, consulta de 2026)",
+      "autor": "GitHub",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Fijate por qué un archivo borrado sigue en los commits anteriores y qué se hace primero con una contraseña que ya se publicó. No hace falta seguir los comandos.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

@@ -1,0 +1,155 @@
+{
+  "id": "escritura/08",
+  "titulo": "Repaso integrador",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de este tramo: ubicar en un aviso en inglés el producto, la versión corregida y la condición que limita cada dato.",
+    "De la clase 3: escribir dos notas sobre un mismo aviso sin que se contradigan.",
+    "De las clases 2 y 4: escribir un informe técnico con su material, sus pasos, su resultado y lo que no demuestra.",
+    "De las clases 5 y 6: escribir la versión ejecutiva y corregirla contra la técnica, con el límite que cambia la decisión.",
+    "De la clase 7: explicar un hallazgo en voz alta y contestar una objeción.",
+    "Si no tenés un hallazgo propio, la clase trae uno preparado."
+  ],
+  "entender": [
+    "Por qué a cuántos llega un problema y qué les pasa son dos preguntas distintas.",
+    "Qué le falta a un informe para que otra persona lo compruebe y se pueda publicar sin exponer a nadie.",
+    "Qué muestra un ensayo hecho a solas y qué solo puede mostrar otra persona."
+  ],
+  "construir": {
+    "que": "El informe cerrado de un hallazgo, con su versión técnica, su versión ejecutiva y su informe de verificación, y otro informe escrito con reloj a partir de evidencia nueva.",
+    "comprobar": "Seguí los pasos de tu informe técnico y compará el resultado con el de la ejecutiva. Después buscá en la carpeta, y en su historial, un dato que señale a una persona real: si borraste un archivo con un commit nuevo, todavía está. En el informe en vivo, compará cada número con la evidencia."
+  },
+  "objetivos": [
+    "Distinguir el alcance y el impacto en un aviso de seguridad en inglés, y resumirlo para quien administra y para quien decide.",
+    "Cerrar las dos versiones de un informe con una fila de verificación por resultado, y sacar lo que no se puede publicar.",
+    "Redactar sin ayuda y con reloj un informe a partir de evidencia que no viste antes.",
+    "Resolver un caso en voz alta o por escrito, explicar una decisión, predecir el efecto de un cambio y comprobarlo.",
+    "Elegir en casos nuevos qué criterio del tramo hace falta."
+  ],
+  "requiere": [
+    "escritura/07"
+  ],
+  "minutos": 329,
+  "bibliografia": [
+    {
+      "ref": "avisos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen el aviso MFSA 2025-79, que se lee en la práctica, y la clave que explica qué quiere decir cada nivel de impacto."
+    },
+    {
+      "ref": "datos-repositorio",
+      "grupo": "base",
+      "para_que": "En inglés y en español. Explica por qué un dato borrado sigue en el historial de un repositorio y qué hacer primero si ya se publicó."
+    },
+    {
+      "ref": "reproducible",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Separa repetir los pasos con los mismos datos de hacerlo con datos nuevos. Sirve para decir qué comprobó quien repitió tu informe."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. El sistema de un club cometió dos errores. A 300 socios les mandó un recordatorio que dice que la reunión empieza a las 19, y empieza a las 19:30. A 2 socios les borró la inscripción al torneo, que cierra hoy. En quince minutos hablás con quien decide. ¿Cuál contás primero y por qué? Escribí hasta cuatro frases. Después anotá qué mirarías antes de publicar ese informe en internet.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Alcance e impacto · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cerrar un informe · 11 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Con la evidencia en la mano · 12 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "El aviso y tu informe · 105 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "practica-2",
+      "tipo": "practica",
+      "titulo": "Un informe en vivo · 45 min",
+      "archivo": "practica-2.md",
+      "entrega": true,
+      "solucion": "solucion-practica-2.md"
+    },
+    {
+      "id": "practica-3",
+      "tipo": "practica",
+      "titulo": "Ensayo del oral · 40 min",
+      "archivo": "practica-3.md",
+      "entrega": true,
+      "solucion": "solucion-practica-3.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las notas antes de publicar · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos de todo el tramo · 35 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu informe cerrado, y lo que falta · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

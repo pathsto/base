@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. En un gráfico de barras, el eje va de 60 a 80. Una barra llega a 65 y la otra, a 75. ¿Qué va a creer quien lo mire unos segundos? ¿Qué cambiás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que la segunda es el triple, porque por encima de 60 una mide 5 y la otra 15. En realidad son 65 y 75. Lo dibujo de nuevo con el eje desde cero y escribo las cantidades.",
+      "explicacion": "En las barras comparamos el largo. Si el eje no empieza en cero, el largo deja de mostrar la proporción. Es común agregar los números arriba y dejar el dibujo igual: ayuda, y la primera impresión sigue siendo «el triple»."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. La versión técnica dice: «Este mes nadie avisó de goteras. El techo no se revisó». La ejecutiva dice: «El techo no tiene goteras». ¿Qué frase cuenta todo lo que se sabe?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Es probable que el techo no tenga goteras este mes»",
+        "«Nadie avisó de goteras y el techo no se revisó»",
+        "«El techo puede tener goteras y nadie lo revisó»"
+      ],
+      "correcta": 1,
+      "explicacion": "La ejecutiva convirtió «nadie avisó» en «no hay». La segunda frase cuenta lo que se sabe y el límite. «Es probable» suena prudente y sigue sin apoyo: nadie miró. La tercera no es falsa, pero calla que no hubo avisos, que es el único dato que tenés."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. El proyector de un salón tarda tres minutos en encender. La charla empieza a las 18 y el salón se abre a las 17:30. Alguien escribió: «Impacto: el proyector tarda». ¿Qué le falta y qué pondrías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Repite el hallazgo y no dice qué cambia. Con esos datos: «Para la charla no cambia nada, si se enciende antes de las 18: el salón se abre media hora antes».",
+      "explicacion": "El impacto sale de unir el hallazgo con un dato del lugar. A veces la respuesta es que no cambia casi nada, y también sirve para decidir. Si escribiste «la charla va a empezar tarde», fijate en la hora a la que se abre el salón."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "b822d444777c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Recall the kiosk case. Write the result, what you did with the 5, your prediction for “5 or more” with what came out, and your answer to “there’s a line at half of the year’s breaks.”",
+      "respuesta_modelo": "There was a line at 3 of 6 breaks: 8, 6 and 9. The 5 doesn’t count, because the rule says “more than 5.” With “5 or more” there would be 4, because that break comes in. To the sentence: “There was a line at 3 of the 6 that were written down. We don’t know whether the year’s other breaks are like these.”",
+      "explicacion": "If you had counted 4 from the start, you read “more than 5” as “5 or more,” and your prediction couldn’t change. If you wrote the prediction after counting, try again with the rule “more than 7”: it gives 2, the 8 and the 9."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. In a rehearsal you predicted that with a new rule there would be 4 orders left. You count and there are 6. What do you say?",
+      "opciones": [
+        "“I expected 4 and there are 6: I forgot that the new rule also adds Saturday’s”",
+        "“There are 6. The prediction was a rough idea, and with the new rule the number went up”",
+        "“There are 6, as could be expected: the new rule also adds the orders from Saturday”"
+      ],
+      "explicacion": "The first one says what you expected, what came out and which part of the reasoning failed. That shows you understand the rule. The second plays down the number and doesn’t explain the difference. The third gives the right reason and hides that you had said something else. Getting a prediction wrong doesn’t make the rehearsal worth less."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You’re writing a report against the clock and there are five minutes left. The summary says 8 and the technical report says 9. You haven’t written the recommendation yet. What do you do?",
+      "opciones": [
+        "I write the recommendation, which is what the person deciding uses most, and leave the numbers",
+        "I change the summary to say 9, because the technical report is the one with the count in it",
+        "I count again in the evidence and correct whichever number is wrong before going on"
+      ],
+      "explicacion": "If you don’t know which one is right, the recommendation may rest on a false number. Copying the 9 makes the two parts match, and they can match in the error: you have to look at the evidence. With whatever time is left, a one-line recommendation is enough."
+    }
+  }
+}

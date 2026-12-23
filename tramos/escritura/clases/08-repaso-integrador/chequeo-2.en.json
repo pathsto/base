@@ -1,0 +1,28 @@
+{
+  "original": "1fdd91ce2d80",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Recall the two cells about the laptops that you filled in. How was it checked that 3 of the 5 turn on with another charger? What doesn’t it show?",
+      "respuesta_modelo": "All five were plugged into a charger that worked with the others, and 3 turned on. It doesn’t show whether the problem is their own charger or the battery: nobody tested their chargers or opened the laptops. Nor what’s wrong with the other 2.",
+      "explicacion": "The most common thing is to write “the battery is bad” or “the charger is bad.” Both causes explain what was seen, and that test doesn’t separate them. If you wrote that Nina repeated this part, look at the case again: they repeated the first count."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You published a spreadsheet with real people’s phone numbers in a repository. An hour later you deleted it with another commit. Where do you stand?",
+      "opciones": [
+        "It’s solved: the spreadsheet is no longer in the folder and nobody else can open it from there",
+        "It’s almost solved: asking a search engine to stop showing the spreadsheet’s address is enough",
+        "It’s still in an earlier commit: the history has to be cleaned and the right people told"
+      ],
+      "explicacion": "A new commit changes today’s folder and leaves the earlier version in the history. Also, someone could have copied it in an hour. The first option is the most likely mistake, because on screen the file is gone. The second deals with a search engine and leaves the file where it was."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. In your report you replaced the names with codes. This sentence was left: “P7, the only nurse on the night shift, was late 3 times.” The report is about the whole team’s schedules. What do you do before publishing it?",
+      "opciones": [
+        "I leave the sentence as it is, because the code already stands in for the name",
+        "I keep the code and take out what it says about their job and shift",
+        "I keep the description and take out the code, which is what identifies the person"
+      ],
+      "explicacion": "Anyone who works there knows who the only night nurse is. The code replaces the name, and the description points to them all the same. The third option takes out precisely what doesn’t identify anyone. If in a small team “P7” and the three times were also enough to recognize them, you’d have to report everyone’s data together."
+    }
+  }
+}

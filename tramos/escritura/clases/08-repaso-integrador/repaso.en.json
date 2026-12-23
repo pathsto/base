@@ -1,0 +1,24 @@
+{
+  "original": "b717270248cf",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In a bar chart, the axis goes from 60 to 80. One bar reaches 65 and the other, 75. What will someone who looks at it for a few seconds believe? What do you change?",
+      "respuesta_modelo": "That the second is three times the first, because above 60 one measures 5 and the other 15. They’re really 65 and 75. I draw it again with the axis starting at zero and write the amounts.",
+      "explicacion": "With bars we compare length. If the axis doesn’t start at zero, the length stops showing the proportion. People often add the numbers on top and leave the drawing as it is: that helps, and the first impression is still “three times as much.”"
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The technical version says: “This month nobody reported leaks. The roof wasn’t checked.” The executive version says: “The roof has no leaks.” Which sentence tells everything that’s known?",
+      "opciones": [
+        "“The roof probably doesn’t have leaks this month”",
+        "“Nobody reported leaks and the roof wasn’t checked”",
+        "“The roof may have leaks and nobody checked it”"
+      ],
+      "explicacion": "The executive version turned “nobody reported” into “there are none.” The second sentence says what’s known and the limit. “Probably” sounds careful and still has no support: nobody looked. The third isn’t false, but it leaves out that there were no reports, which is the only fact you have."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. The projector in a hall takes three minutes to turn on. The talk starts at 6 p.m. and the hall opens at 5:30. Someone wrote: “Impact: the projector is slow.” What’s missing, and what would you write?",
+      "respuesta_modelo": "It repeats the finding and doesn’t say what changes. With those facts: “For the talk nothing changes, if it’s turned on before 6: the hall opens half an hour earlier.”",
+      "explicacion": "The impact comes from joining the finding with a fact about the place. Sometimes the answer is that almost nothing changes, and that’s useful for deciding too. If you wrote “the talk will start late,” look at the time the hall opens."
+    }
+  }
+}

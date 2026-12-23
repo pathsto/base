@@ -1,0 +1,65 @@
+{
+  "original": "5428b559e27d",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional advisory, for a notes program: “Fixed in: 5.3. Version 4.x is not affected unless the import feature is enabled.” A team has 4.9 with importing turned on. What do you write down?",
+      "opciones": [
+        "It’s reached: it has a version 4 and meets the condition after *unless*",
+        "It isn’t reached: the advisory says that versions 4 aren’t affected",
+        "It isn’t known: the advisory doesn’t name 4.9 or say since when"
+      ],
+      "explicacion": "*Unless* opens an exception: versions 4 are left out, except if importing is turned on. This team has it on. The most likely mistake is to stop reading at “not affected.” The third option asks for a fact that’s already there: “4.x” includes 4.9."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A report says: “Material: the attendance sheet. Steps: 1. Open the sheet. 2. Count the boxes with an F. Result: 14.” A month later someone else follows the steps on the same sheet and gets 19. Both counted correctly. What was the report missing?",
+      "opciones": [
+        "A rule that says which boxes count as an absence",
+        "The name of the person who made the first count",
+        "The sheet’s date and a copy from that day"
+      ],
+      "explicacion": "The sheet kept growing. Without a date or a copy, the second person counted different material. The rule is already there: “boxes with an F.” Knowing who counted lets you ask them, and the report has to be enough without questions. A different result doesn’t prove that the first one was wrong."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. At a club, one water heater supplies the showers and another, the kitchen. The note for whoever does the repair says: “Change the valve on the kitchen one. The shower one works.” The note for whoever decides whether to open today says: “There’s no hot water at the club today.” What do you do?",
+      "opciones": [
+        "I leave both: each person gets what they need, in their own words",
+        "I correct the second: the kitchen has no hot water and the showers do",
+        "I add to the second which valve has to be changed, so that they match"
+      ],
+      "explicacion": "The notes can have different facts. Here they contradict each other: one says the showers work and the other, that there’s no hot water anywhere. Whoever decides could close for no reason. Adding the valve puts in a fact they don’t use and leaves the error. To know which one to correct, you go back to what was checked."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Today is Tuesday. Of 30 pairs of headphones, 6 have no sound. On Friday there’s a workshop with 26 people and each one needs a pair. If they’re bought, they take two days to arrive. Write one sentence with the impact and another with what has to be decided and by when.",
+      "respuesta_modelo": "That leaves 24 pairs for 26 people: if two more aren’t found, two people won’t be able to do the workshop. By Wednesday at the latest, someone has to decide whether to buy two pairs or borrow them, because they take two days to arrive.",
+      "explicacion": "“There are six broken pairs of headphones” repeats the finding. “The workshop can’t be held” says too much. The deadline isn’t written down: it comes from taking the two days off Friday. If you wrote Thursday, they’d arrive on Saturday. If you wrote today, that works too: it leaves a day to spare."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. 3,000 notices were sent because an exam was moved up to tomorrow. 30 people didn’t get one. Which sentence is useful to whoever decides whether people need to be called?",
+      "opciones": [
+        "“30 of 3,000 people didn’t get it, and the exam is tomorrow”",
+        "“99% of the notices got there: only a tiny part of them failed”",
+        "“Many people may miss tomorrow’s exam because of this”"
+      ],
+      "explicacion": "The first one gives the amount, the total and why it matters today. The 99% is correct and, with “only a tiny part,” reassures too much: they’re 30 people who may be absent tomorrow. “Many” causes worry without saying how many, and with 30 calls the problem can be solved."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. You present that with the new schedule fewer people arrive late: in May, 15 of 60 people; in June, 6 of 60. Someone says: “In June they stopped listing the people who come on the 8 o’clock bus, which always runs late, and added people who live nearby.” It’s true. What do you answer? Say what still stands, what falls and how you’d find out.",
+      "respuesta_modelo": "“You’re right: they aren’t the same people, so I take back that it was because of the schedule. The numbers are still those: 15 of 60 and 6 of 60. To find out, we can compare only the people who were listed in both months.”",
+      "explicacion": "The total is 60 in both months, and that’s why the comparison looks fair. What changed is who they are. People often defend themselves with “the data is right”: it is, and it isn’t enough for that conclusion. You can’t claim the opposite either, that the schedule didn’t help. Taking back one part and saying how to go on is a good answer."
+    },
+    "final-7": {
+      "enunciado": "Fictional case, no help. A workshop takes registrations through a form. Someone ran 50 tests: 30 from a computer and 20 from a phone. In 4 of the 20 from the phone, “Done” appeared and the registration wasn’t saved. From the computer they were all saved. It isn’t known why. Today is Monday and registration closes on Friday. There are 140 people registered. Irene decides whether something is done before it closes.\n\n1. Write the scope and the impact.\n2. Write Irene a summary of up to five sentences.\n3. What do you do with each of these before publishing the report: the table of the 50 tests, done with made-up names; a screenshot where Irene’s email can be seen; the list of the 140 people?",
+      "respuesta_modelo": "1. Scope: 4 of 20 tests from a phone and 0 of 30 from a computer. Impact: the person thinks they’ve registered, isn’t on the list and may be left without a place. 2. “Irene, I need you to decide today whether we tell people and give them another way to register before Friday. In 4 of 20 tests from a phone, the form said ‘Done’ and didn’t save the registration. From a computer, all 30 were saved. We don’t know how many people it happened to or why: anyone who wasn’t saved doesn’t show up among the 140. I recommend posting a notice today so that everyone confirms whether they’re registered, and taking registrations by phone call too until it’s fixed.” 3. The table gets published, saying that the names are made up. The screenshot gets cropped or taken again. The list doesn’t get published.",
+      "explicacion": "You can’t leave out that it fails from the phone, out of how many tests, and that the person sees “Done.” Nor that it isn’t known how many real people it happened to. “4 of 50” is correct and hides where the problem is. “20% of registrations were lost” takes a test as if it were what happened to people. Checking the 140 isn’t enough: those are precisely the ones that were saved. Recommending a longer registration period works too."
+    },
+    "final-8": {
+      "enunciado": "Fictional case. Three newspapers report that a bridge was closed because of a crack. All three quote the same statement from the city, and none sent anyone to look. What do you write?",
+      "opciones": [
+        "“Three different sources confirm that the bridge was closed because of a crack”",
+        "“There’s no information at all about the reason why the bridge was closed”",
+        "“The city says it was because of a crack; the three newspapers repeat it”"
+      ],
+      "explicacion": "The three newspapers draw on the same statement: there’s a single origin, counted three times. The first option counts articles and not observations. The second goes to the other extreme: there’s one fact, what the city said. Naming who says it lets you look later for the report by whoever inspected the bridge."
+    }
+  }
+}
