@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un modelo de pares se entrenó con «Ana vive en Luna» y «Beto vive en Olmo», que son dos pueblos. Le agregan otra frase cierta: «Caro trabaja en Luna». Cada persona está en un solo pueblo. ¿Cuántas frases falsas podía generar antes y cuántas después? Con sorteo, ¿las falsas salen más seguido que antes?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Antes 2 y después 3: se suma «Caro trabaja en Olmo». Pero salen un poco menos seguido: antes la mitad de las veces y después 4 de cada 9.",
+      "explicacion": "Antes 2 y después 3: se suma «Caro trabaja en Olmo». Pero salen un poco menos seguido: antes la mitad de las veces y después 4 de cada 9. Ahora `en` lleva a Luna 2 de cada 3 veces y a Olmo 1 de cada 3. «Ana vive en Olmo» sale 1/3 × 1/3 = 1/9; «Beto vive en Luna», 1/3 × 2/3 = 2/9; «Caro trabaja en Olmo», 1/9. Suman 4/9. El error más probable es contestar las dos preguntas con el mismo número. Cuántas hay y cada cuánto salen son cosas distintas, y pueden moverse al revés."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Un examen tiene cinco opciones por pregunta. Cada acierto suma 1, cada error descuenta 1/4 y dejar en blanco suma 0. En una pregunta lográs descartar dos opciones y entre las otras tres no tenés ninguna pista. ¿Qué conviene, en promedio?",
+      "tipo": "opcion",
+      "opciones": [
+        "Marcar una de las tres",
+        "Dejarla en blanco",
+        "Da lo mismo"
+      ],
+      "correcta": 0,
+      "explicacion": "Marcar una de las tres. Acertás 1 de cada 3. En 3 preguntas así, sumás 1 y descontás 2/4: queda 1/2 a favor. Con ese descuento da lo mismo si acertás 1 de cada 5, que es elegir a ciegas entre las cinco. Contestar «da lo mismo» es olvidar que ya descartaste dos. Contestar «en blanco» es mirar que vas a fallar más de lo que acertás: con este descuento, eso no alcanza para callarse."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un archivo tiene 200 respuestas guardadas de un asistente. Una empleada prueba diez reglas del tipo «contestá solo si declaraste más de tanto», con un descuento de 3 por error. La mejor es «más de 90», que suma 61 puntos en esas 200. Escribe: «Con esta regla vamos a sumar unos 61 puntos cada 200 consultas». ¿Qué falta para poder firmarlo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Medir la regla en respuestas que no se usaron para elegirla y que sean del tipo de consultas que van a llegar. Los 61 puntos son los de la ganadora en los mismos datos con los que se la eligió.",
+      "explicacion": "Medir la regla en respuestas que no se usaron para elegirla y que sean del tipo de consultas que van a llegar. Los 61 puntos son los de la ganadora en los mismos datos con los que se la eligió. Entre diez reglas, la que queda primera puede deberle algo a la suerte de esas 200. Es el mismo problema que medir un modelo con su texto de entrenamiento. El error más probable es revisar si 61 está bien calculado: puede estarlo, y aun así no decir cuánto va a sumar con consultas nuevas."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. A un asistente le pegan el folleto de un museo y le preguntan qué día cierra. Contesta «los martes». El museo cierra los lunes. El equipo concluye: «Inventó, como hacen todos los modelos. Hay que descontarle puntos». Tenés el prompt completo que recibió. ¿Qué mirarías primero? ¿Qué harías según lo que encuentres?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el prompt y se buscan otras causas.",
+      "explicacion": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el prompt y se buscan otras causas. También puede pasar que el folleto no diga nada del cierre. La prueba más chica es cambiar solo el día del folleto y ver si cambia la respuesta. El error más probable es aceptar «inventó» como causa: describe el resultado, no de dónde salió. Descontar puntos tampoco corrige un folleto."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. En 100 respuestas, un asistente declaró siempre 70 % y acertó 70. Alguien dice: «Está calibrado, así que su confidence nos sirve para elegir qué respuestas revisar». Un error descuenta 3. ¿Está calibrado en esas 100? ¿Sirve para elegir? ¿Lo dejarías contestar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sí, en esas 100 lo declarado coincide con lo acertado. No sirve para elegir, porque todas dicen lo mismo. No lo dejaría: 70 − 3 × 30 = −20, y hace falta acertar más de 75 %.",
+      "explicacion": "Sí, en esas 100 lo declarado coincide con lo acertado. No sirve para elegir, porque todas dicen lo mismo. No lo dejaría: 70 − 3 × 30 = −20, y hace falta acertar más de 75 %. El nivel y el orden son dos cosas: acá el nivel es bueno y no hay orden. El error más probable es tomar «calibrado» por «confiable». Calibrado quiere decir que avisa bien cuánto falla, y puede fallar mucho."
+    }
+  ]
+}
