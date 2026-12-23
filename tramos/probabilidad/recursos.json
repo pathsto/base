@@ -1,0 +1,312 @@
+{
+  "recursos": [
+    {
+      "id": "irizarry-probabilidad",
+      "titulo": "Introducción a la ciencia de datos, capítulo 13: Probabilidad",
+      "url": "https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html",
+      "tipo": "documento",
+      "autor": "Rafael A. Irizarry",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clases 1, 3 y 4. Leé la frecuencia relativa en §13.1.1, la independencia y las condicionales en §§13.3 a 13.5.2 y la regla de la adición en §13.5.3. El código está en R y se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
+    },
+    {
+      "id": "im-casos",
+      "titulo": "Grado 7, unidad 8, lección 8: ¿Cómo podemos llevar un registro de todos los resultados posibles?",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/8/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 2. En la actividad 8.2, compará la lista, la tabla y el árbol: los tres tienen que dar los mismos casos. En la 8.3, contá los pares de vegetales: lechuga y tomate es el mismo par que tomate y lechuga. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
+    },
+    {
+      "id": "cumpleanos",
+      "titulo": "Paradoja del cumpleaños",
+      "url": "https://es.wikipedia.org/wiki/Paradoja_del_cumplea%C3%B1os",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 4. «Estimación de la probabilidad» calcula primero que nadie coincida y después resta de uno. Edición en inglés: https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    {
+      "id": "frecuencia-base",
+      "titulo": "Falacia de la frecuencia base",
+      "url": "https://es.wikipedia.org/wiki/Falacia_de_la_frecuencia_base",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 5. El ejemplo de los alcoholímetros llega al resultado contando conductores y después con la fórmula. Edición en inglés: https://en.wikipedia.org/wiki/Base_rate_fallacy"
+    },
+    {
+      "id": "bayes",
+      "titulo": "Teorema de Bayes",
+      "url": "https://es.wikipedia.org/wiki/Teorema_de_Bayes",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 6. En «Teorema», ubicá qué se sabía antes y qué se sabe después del dato. La historia es optativa. Edición en inglés: https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    },
+    {
+      "id": "poldrack-bayes",
+      "titulo": "Statistical Thinking for the 21st Century, en español, capítulo 11: Estadística bayesiana",
+      "url": "https://statsthinking21.github.io/statsthinking21-core-spanish-site/bayesian-statistics.html",
+      "tipo": "documento",
+      "autor": "Russell A. Poldrack",
+      "licencia": "CC-BY-NC-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 6. En §11.3, una valija da tres avisos en la misma máquina y la probabilidad a posteriori de un análisis pasa a ser la a priori del siguiente. Multiplica como si las tres pruebas fueran independientes y no lo discute: qué pasa cuando el detector repite el mismo error es desarrollo propio, a partir de las clases 3 y 5. El código y las fórmulas se pueden saltear. Solo enlace. Edición en inglés: https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html"
+    },
+    {
+      "id": "grinstead-snell",
+      "titulo": "Introduction to Probability (versión del 4 de julio de 2006)",
+      "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+      "tipo": "documento",
+      "autor": "Charles M. Grinstead y J. Laurie Snell",
+      "licencia": "GFDL",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clases 7 y 10. En §6.1, el juego del dado compara el promedio simulado con el valor esperado. En §3.2, mirá cómo cambia la forma de la binomial con n y p. Es más avanzado que el tramo. Solo enlace."
+    },
+    {
+      "id": "irizarry-variables",
+      "titulo": "Introducción a la ciencia de datos, capítulo 14: Variables aleatorias",
+      "url": "https://rafalab.dfci.harvard.edu/dslibro/variables-aleatorias.html",
+      "tipo": "documento",
+      "autor": "Rafael A. Irizarry",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clases 7, 10 y 12. El ejemplo de la ruleta separa cuánto se espera ganar (§14.6) de cuánto puede variar. Para la clase 12, en §14.8 buscá por qué el promedio varía menos con más datos. §14.7 se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html"
+    },
+    {
+      "id": "sensibilidad",
+      "titulo": "Sensibilidad y especificidad",
+      "url": "https://es.wikipedia.org/wiki/Sensibilidad_y_especificidad",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 8. «Punto de corte» muestra cuándo conviene preferir un tipo de error al otro. Ojo: el 80 % que da como bueno no sirve para todo; depende de la tasa base y del costo. No cuenta errores con varios umbrales: esa cuenta es desarrollo propio, a partir de la clase 7. Edición en inglés: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    {
+      "id": "irizarry-robustos",
+      "titulo": "Introducción a la ciencia de datos, capítulo 11: Resúmenes robustos",
+      "url": "https://rafalab.dfci.harvard.edu/dslibro/robust-summaries.html",
+      "tipo": "documento",
+      "autor": "Rafael A. Irizarry",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 9. En §§11.1 a 11.4, un solo dato mal cargado cambia el promedio y no la mediana. Solo enlace. Edición en inglés, §§12.1 a 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
+    },
+    {
+      "id": "anscombe",
+      "titulo": "Cuarteto de Anscombe",
+      "url": "https://es.wikipedia.org/wiki/Cuarteto_de_Anscombe",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 9. Cuatro conjuntos con los mismos resúmenes y gráficos muy distintos. Edición en inglés: https://en.wikipedia.org/wiki/Anscombe%27s_quartet"
+    },
+    {
+      "id": "ims-diseno",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 2: Study design",
+      "url": "https://openintro-ims.netlify.app/data-design",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clases 11 y 17. En §2.1, buscá cómo se cuela un sesgo aunque nadie lo busque. En §§2.2 y 2.3, compará qué permite concluir un experimento y qué un estudio observacional."
+    },
+    {
+      "id": "im-muestreo",
+      "titulo": "Grado 7, unidad 8, lección 14: Muestreo de manera imparcial",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/14/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 11. El resumen compara sacar 5 nombres de una bolsa con tomar a los 5 primeros que entran, y dice a quién deja afuera lo segundo. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+    },
+    {
+      "id": "im-muestras",
+      "titulo": "Grado 7, unidad 8, lección 17: Más sobre la variabilidad del muestreo",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/17/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 12. En el resumen, compará las medias de 20 muestras de 5 galletas con las de 20 muestras de 10. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/17/index.html"
+    },
+    {
+      "id": "ims-intervalos",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 12: Confidence intervals with bootstrapping",
+      "url": "https://openintro-ims.netlify.app/foundations-bootstrapping",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 13. En §12.1, seguí cómo se vuelve a muestrear una bolsa con los propios datos y por qué el intervalo no alcanza para darle la razón a la asesora. §12.3 resume el método."
+    },
+    {
+      "id": "poldrack-remuestreo",
+      "titulo": "Statistical Thinking for the 21st Century, en español, capítulo 8: Remuestreo y simulación",
+      "url": "https://statsthinking21.github.io/statsthinking21-core-spanish-site/resampling-and-simulation.html",
+      "tipo": "documento",
+      "autor": "Russell A. Poldrack",
+      "licencia": "CC-BY-NC-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. En §8.5 se vuelven a muestrear los propios datos, devolviendo cada uno antes de sacar el siguiente. Buscá qué supone el método y por qué falla más con muestras chicas. El código y las fórmulas se pueden saltear. Solo enlace. Edición en inglés: https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html"
+    },
+    {
+      "id": "irizarry-inferencia",
+      "titulo": "Introducción a la ciencia de datos, capítulo 15: Inferencia estadística",
+      "url": "https://rafalab.dfci.harvard.edu/dslibro/inference.html",
+      "tipo": "documento",
+      "autor": "Rafael A. Irizarry",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. §15.6.2 dice qué afirma el 95 % y qué frase es incorrecta: lo que cambia de una muestra a otra es el intervalo. Calcula el intervalo con otra fórmula, que se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
+    },
+    {
+      "id": "regla-del-tres",
+      "titulo": "Rule of three (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Rule_of_three_(statistics)",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 13. La introducción dice qué se puede afirmar cuando algo no pasó ninguna vez en n pruebas, y desde qué n la aproximación es buena."
+    },
+    {
+      "id": "ims-azar",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 11: Hypothesis testing with randomization",
+      "url": "https://openintro-ims.netlify.app/foundations-randomization",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 14. En §11.2 se mezclan tarjetas para ver qué diferencias da el azar. El ejemplo cuenta las diferencias en un solo sentido; la clase cuenta los dos. En §11.3, copiá la definición de valor p y marcá la condición."
+    },
+    {
+      "id": "poldrack-azar",
+      "titulo": "Statistical Thinking for the 21st Century, en español, capítulo 9: Prueba de hipótesis",
+      "url": "https://statsthinking21.github.io/statsthinking21-core-spanish-site/hypothesis-testing.html",
+      "tipo": "documento",
+      "autor": "Russell A. Poldrack",
+      "licencia": "CC-BY-NC-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clases 14 y 16. En §9.3.5.4 se revuelven las etiquetas de dos grupos de 5; usa el estadístico t y un solo sentido, pero en la clase alcanza con la diferencia, contada en los dos. En §9.3.7, qué no significa un valor p. En §9.4, qué pasa al hacer muchas pruebas. Ojo: habla de un millón, pero sus 500 falsos hallazgos corresponden a 10.000 pruebas. El código y las fórmulas se pueden saltear. Solo enlace. Edición en inglés: https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html"
+    },
+    {
+      "id": "ims-dos-proporciones",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 17: Inference for comparing two proportions",
+      "url": "https://openintro-ims.netlify.app/inference-two-props",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 15. En §17.2 se vuelve a muestrear cada grupo por separado para armar el intervalo de la diferencia. Su primer ejemplo es del 90 %; para uno del 95 %, dejá afuera el 2,5 % de cada punta."
+    },
+    {
+      "id": "poldrack-efecto",
+      "titulo": "Statistical Thinking for the 21st Century, en español, capítulo 10: Cuantificar efectos y diseñar estudios",
+      "url": "https://statsthinking21.github.io/statsthinking21-core-spanish-site/ci-effect-size-power.html",
+      "tipo": "documento",
+      "autor": "Russell A. Poldrack",
+      "licencia": "CC-BY-NC-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clases 13 y 15. §10.1.4 arma un intervalo volviendo a muestrear. §10.2 separa que una diferencia se note de que importe. §10.3 dice de qué depende que un estudio la encuentre. El código y las fórmulas se pueden saltear. Solo enlace. Edición en inglés: https://statsthinking21.github.io/statsthinking21-core-site/ci-effect-size-power.html"
+    },
+    {
+      "id": "sdw-valor-p",
+      "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
+      "url": "https://www.statisticsdonewrong.com/p-value.html",
+      "tipo": "documento",
+      "autor": "Alex Reinhart",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 16. El ejemplo de los cien remedios une la tasa base con el valor p: contá cuántos de los hallazgos son falsos."
+    },
+    {
+      "id": "sdw-potencia",
+      "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",
+      "url": "https://www.statisticsdonewrong.com/power.html",
+      "tipo": "documento",
+      "autor": "Alex Reinhart",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 15. Con la moneda tirada 10, 100 y 1000 veces se ve por qué «no encontramos diferencia» no quiere decir «no hay». Ojo: no copies el 20 % de las 10 tiradas; la cuenta exacta da cerca de 5 %."
+    },
+    {
+      "id": "irizarry-causa",
+      "titulo": "Introducción a la ciencia de datos, capítulo 19: La correlación no implica causalidad",
+      "url": "https://rafalab.dfci.harvard.edu/dslibro/la-correlaci%C3%B3n-no-implica-causalidad.html",
+      "tipo": "documento",
+      "autor": "Rafael A. Irizarry",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clases 16 y 17. §19.1 muestra qué pasa al elegir el mejor resultado entre muchos. En §§19.3 y 19.4, distinguí la causa invertida del factor de confusión. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html"
+    },
+    {
+      "id": "simpson",
+      "titulo": "Paradoja de Simpson",
+      "url": "https://es.wikipedia.org/wiki/Paradoja_de_Simpson",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 17. En la tabla de los cálculos de riñón, compará los tratamientos por tamaño y después en total. Edición en inglés: https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+    },
+    {
+      "id": "regresion-media",
+      "titulo": "Regresión a la media",
+      "url": "https://es.wikipedia.org/wiki/Regresi%C3%B3n_a_la_media",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 17. En «Antecedentes conceptuales», el examen contestado al azar muestra por qué los mejores bajan la segunda vez, y el de los dos días, por qué los peores suben, sin que nadie haga nada. Edición en inglés: https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+    },
+    {
+      "id": "pinguinos",
+      "titulo": "palmerpenguins: datos de pingüinos del archipiélago Palmer",
+      "url": "https://allisonhorst.github.io/palmerpenguins/",
+      "tipo": "documento",
+      "autor": "Allison Horst, Alison Hill y Kristen Gorman",
+      "licencia": "CC0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 9 y ensayo del proyecto. Es una tabla real y chica, sin datos de personas. En la página, buscá quién midió, dónde y con qué licencia. Tabla para la hoja de cálculo: https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv. Los datos que faltan dicen NA y los decimales llevan punto: al importarla, elegí inglés como idioma."
+    }
+  ]
+}
