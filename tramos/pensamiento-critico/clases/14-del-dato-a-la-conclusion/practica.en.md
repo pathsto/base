@@ -1,5 +1,5 @@
 ---
-original: becfe7f71439
+original: 23824c3f56e2
 ---
 # Look for the evidence and write the verdicts (130 min)
 
@@ -31,17 +31,17 @@ For each one, note which verdict you expect and why. Don't change “Would suppo
 
 ## 2. What is the report for your question? (15 min)
 
-Open [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), from the Ohio State library. It's the same page as in class 4. Now you're going back to it for something else: knowing what to put on your cards when the record you're looking for can't be seen. If you didn't do class 4, what's indicated here is enough.
+Open [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), from the Ohio State library. It's the same page as in class 4. Now you're going back to it for something else: knowing what to put on your cards when the record you're looking for can't be seen. If you didn't do class 4, what's indicated here is enough. If you did, start reading after the example of the movie reviews and answer 2 from memory: it's a review.
 
 Read the paragraph that starts with “Primary Sources” and then “The Details Are Tricky,” paying attention to what comes after the example of the movie reviews. Answer on paper:
 
 1. What can be used as a primary source when the data can't be shared? Why?
-2. Apply it. The [Cloudflare report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) was written by the company after the outage. What is it for the question “what did the company say”? And for “what did the company do that morning”?
+2. Apply it. The [Cloudflare report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) was written by the company after the outage. Using the definition of a primary source from reading 1, what is it for the question “what did the company say”? And for “what did the company do that morning”?
 3. Choose one of your three cards. Which record would be more direct than the report, and what would it let you see? If you don't find it, what will you put in “Source”?
 
-If the page doesn't open, answer 2 and 3 with what you read in the class.
+If the page doesn't open, use the [copy from December 16, 2024](https://web.archive.org/web/20241216075847/https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/). If that doesn't open either, skip 1, note it down and answer 2 and 3 with what you read in the class.
 
-**To pick up again:** keep the cards, what you expect and the three answers.
+**To pick up again:** keep the cards, what you expect and your answers.
 
 ## 3. Look for it (45 min)
 

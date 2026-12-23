@@ -20,8 +20,10 @@ Elegiste tus afirmaciones, así que tus fichas van a ser distintas. Revisalas pr
 ## La lectura de Ohio State
 
 1. El artículo que cuenta la investigación, porque es lo más cercano a los datos que existe para quien lee.
-2. **Es una fuente primaria para las dos preguntas.** Para «qué dijo la empresa», porque son sus palabras. Para «qué hizo la empresa esa mañana», porque lo cuenta quien lo hizo. Anotá que es una parte contando lo suyo, y que lo escribió después. Los registros de ese momento serían más directos. Si contestaste que para la segunda lo primario son solo los registros, corregí esa parte: que haya algo más directo no vuelve secundario al informe.
-3. Depende de tu ficha. Para «a las 06:32 UTC declararon un incidente interno», sería el registro del incidente: dejaría ver la hora que se guardó al declararlo. Si no lo encontrás, en «Fuente» va el informe, que es una fuente primaria y es lo más cercano que podés leer, y al lado qué registro buscaste. El veredicto dirá «según la empresa».
+2. **Es una fuente primaria para las dos preguntas.** Para «qué dijo la empresa», porque son sus palabras. Para «qué hizo la empresa esa mañana», porque lo cuenta quien lo hizo. Anotá que es una parte contando lo suyo, y que lo escribió después. También vale si dijiste que es primaria porque es lo más cercano que se puede leer.
+
+   Los registros de ese momento también son primarios, y serían más directos. Si contestaste eso, está bien. Si contestaste que son la única fuente primaria, vale si dijiste en qué te apoyaste: la página cuenta que algunas disciplinas llaman primarios solo a los datos. Con la definición de la clase, el informe también lo es, porque que haya algo más directo no lo vuelve secundario. En tus fichas usá esa.
+3. Depende de tu ficha. Para «a las 06:32 UTC declararon un incidente interno», sería el registro del incidente: dejaría ver la hora que se guardó al declararlo. Si no lo encontrás, en «Fuente» va lo más cercano que hayas podido leer, y al lado qué registro buscaste. Por ahora es el informe, que es una fuente primaria. En la parte 3 puede aparecer otra, como un aviso escrito en el momento. Si lo único que tenés es la palabra de la empresa, el veredicto lleva «según la empresa». Si tu afirmación habla de algo que el informe muestra, o de algo que no llegó a pasar, vale contestar que no hay un registro más directo y decir por qué.
 
 ## Según lo que elegiste
 
@@ -61,7 +63,7 @@ Si pusiste «se sostiene, con dos minutos de diferencia», vale si antes de busc
 | Renglón | Qué va |
 |---|---|
 | Afirmación | El corte afectó al 50 % de los pedidos que atiende Cloudflare. |
-| Fuente | El informe de la empresa. Es una fuente primaria: habla de su propio servicio. La cuenta de pedidos sería más directa. No la encontré. Aparte, la medición de Kentik, que es otra empresa. |
+| Fuente | El informe de la empresa, del 21 de junio de 2022. Es una fuente primaria: la empresa atiende esos pedidos y da su propia cifra. La cuenta de pedidos sería más directa. No la encontré. Aparte, la medición de Kentik, que es otra empresa. |
 | Pasaje | Informe: «impacted 50% of total requests». Kentik: «52% drop in traffic volume». |
 | Veredicto | No se pudo decidir. Según la empresa, fue el 50 %. |
 | Por qué | Kentik mide volumen de tráfico en las redes que observa. La afirmación habla de pedidos, en todo Cloudflare. Bajar un archivo enorme puede ser un solo pedido y muchísimo tráfico. |
@@ -74,7 +76,7 @@ El 50 y el 52 invitan a escribir «confirmado». Fijate qué cuenta cada uno. Si
 | Renglón | Qué va |
 |---|---|
 | Afirmación | El plan por etapas dejó los *data centers* del diseño nuevo para el último paso. |
-| Fuente | El informe de la empresa. Es una fuente primaria: cuenta lo que hizo. El plan del cambio sería más directo. No lo encontré. |
+| Fuente | El informe de la empresa, del 21 de junio de 2022. Es una fuente primaria: la empresa cuenta lo que hizo. El plan del cambio sería más directo. No lo encontré. |
 | Pasaje | «not include an MCP data center until the final step» |
 | Veredicto | No se pudo decidir. Según la empresa, fue así. |
 | Por qué | La cronología del informe cuenta que esos *data centers* fueron los últimos en recibir el cambio. Es de la misma empresa, y muestra el orden que siguió, no el plan escrito. |

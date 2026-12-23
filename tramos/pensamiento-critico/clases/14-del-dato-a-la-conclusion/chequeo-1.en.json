@@ -1,5 +1,5 @@
 {
-  "original": "be6a78bea9bd",
+  "original": "b16764a854f0",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A club says: “On Monday, the skating rink was closed to the public all day.” You get the complete entrance record. It says that on that Monday the public came in from 18:00 to 18:20. What happens to the sentence?",
@@ -22,7 +22,7 @@
         "A magazine story that sums up what Elvira wrote down",
         "The sheet where Elvira wrote down the steps she follows"
       ],
-      "explicacion": "You're asking how Elvira knits, and on the sheet she tells it herself. The most likely mistake is choosing the grandfather's instructions, because they're the original ones. They're the primary source for finding out how he did it. The magazine story takes the steps from the sheet. And that same sheet is second-hand for finding out how the grandfather came up with it: her mother told her that."
+      "explicacion": "You're asking how Elvira knits, and on the sheet she tells it herself. The most likely mistake is choosing the grandfather's instructions, because they're the original ones. They're the primary source for finding out how he did it. The magazine story takes the steps from the sheet. And that same sheet is secondary for finding out how the grandfather came up with it: her mother told her that."
     }
   }
 }

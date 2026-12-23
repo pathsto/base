@@ -28,17 +28,17 @@ Para cada una, anotá qué veredicto esperás y por qué. No cambies «La sosten
 
 ## 2. ¿Qué es el informe para tu pregunta? (15 min)
 
-Abrí [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de la biblioteca de Ohio State. Es la misma página de la clase 4. Ahora volvés a ella para otra cosa: saber qué poner en tus fichas cuando el registro que buscás no se puede ver. Si no hiciste la clase 4, alcanza con lo que se indica acá.
+Abrí [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de la biblioteca de Ohio State. Es la misma página de la clase 4. Ahora volvés a ella para otra cosa: saber qué poner en tus fichas cuando el registro que buscás no se puede ver. Si no hiciste la clase 4, alcanza con lo que se indica acá. Si la hiciste, empezá a leer después del ejemplo de las reseñas y contestá la 2 de memoria: es un repaso.
 
 Leé el párrafo que empieza con «Primary Sources» y después «The Details Are Tricky», con atención a lo que viene después del ejemplo de las reseñas de películas. Contestá en papel:
 
 1. ¿Qué se puede usar como fuente primaria cuando los datos no se pueden compartir? ¿Por qué?
-2. Aplicalo. El [informe de Cloudflare](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) lo escribió la empresa después del corte. ¿Qué es para la pregunta «qué dijo la empresa»? ¿Y para «qué hizo la empresa esa mañana»?
+2. Aplicalo. El [informe de Cloudflare](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) lo escribió la empresa después del corte. Con la definición de fuente primaria de la lectura 1, ¿qué es para la pregunta «qué dijo la empresa»? ¿Y para «qué hizo la empresa esa mañana»?
 3. Elegí una de tus tres fichas. ¿Qué registro sería más directo que el informe, y qué te dejaría ver? Si no lo encontrás, ¿qué vas a poner en «Fuente»?
 
-Si la página no abre, contestá la 2 y la 3 con lo que leíste en la clase.
+Si la página no abre, usá la [copia del 16 de diciembre de 2024](https://web.archive.org/web/20241216075847/https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/). Si tampoco abre, salteá la 1, anotalo y contestá la 2 y la 3 con lo que leíste en la clase.
 
-**Para retomar:** guardá las fichas, lo que esperás y las tres respuestas.
+**Para retomar:** guardá las fichas, lo que esperás y las respuestas.
 
 ## 3. Buscar (45 min)
 
