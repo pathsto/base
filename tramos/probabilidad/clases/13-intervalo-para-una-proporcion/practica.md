@@ -1,6 +1,6 @@
 # Doce de cuarenta, y cero de cuarenta (155 min)
 
-**Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra. Si la hacés en dos sesiones, un buen corte es el final de la parte 2.
 
 **El caso.** Una línea de colectivos hizo miles de viajes el mes pasado. Alguien sorteó 40 y miró el registro: **12 llegaron tarde**, el 30 %. Querés decir algo sobre todos los viajes del mes.
 
@@ -44,7 +44,7 @@ Escribimos las fórmulas con punto y coma entre los datos y coma decimal. Según
 | D5 | `=SI(ALEATORIO.ENTRE(1;$B$2)<=$B$1;1;0)` | `=IF(RANDBETWEEN(1;$B$2)<=$B$1;1;0)` |
 | A5 | `=SUMA(D5:AQ5)` | `=SUM(D5:AQ5)` |
 
-La fórmula de D5 saca un papelito de tu bolsa: elige un entero del 1 al 40, que son tus 40 viajes, y escribe 1 si es 12 o menos, o sea, si ese viaje llegó tarde. Si no, escribe 0. Cada celda elige otra vez entre los 40, y eso equivale a devolver el papelito. Los signos `$` hacen que siempre mire B1 y B2 cuando la copies.
+La fórmula de D5 saca un papelito de tu propia muestra, la bolsa de la parte 1: elige un entero del 1 al 40, que son tus 40 viajes, y escribe 1 si es 12 o menos, o sea, si ese viaje llegó tarde. Si no, escribe 0. Cada celda elige otra vez entre los 40, y eso equivale a devolver el papelito cada vez. Los signos `$` hacen que siempre mire B1 y B2 cuando la copies.
 
 1. Copiá D5. En el **cuadro de nombre**, a la izquierda de la barra de fórmulas, escribí `D5:AQ1004`, apretá Enter y pegá. Quedan 40 columnas por 1000 filas: cada fila es una remuestra.
 2. Copiá A5 y pegala en `A5:A1004`. La columna A tiene los 1000 conteos.

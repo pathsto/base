@@ -48,7 +48,7 @@ Elegí una vía: la A usa la hoja de cálculo y la B, papel. Las dos terminan en
 
 ### Vía A: hoja de cálculo
 
-Las fórmulas están con los nombres en español y, al lado, en inglés. Llevan **coma decimal** y **punto y coma** entre los datos de una función. Si tu programa usa punto decimal, escribí `0.6`. Si no acepta el punto y coma, probá con coma. En LibreOffice se elige en las opciones de Calc, en Fórmula, Separadores. Si marca un error de nombre, probá con el nombre en inglés.
+Las fórmulas están con los nombres en español y, al lado, en inglés. Llevan **coma decimal** y **punto y coma** entre los datos de una función. Si tu programa usa punto decimal, escribí `0.6`. Si no acepta el punto y coma, probá con coma. En LibreOffice se elige en las opciones de Calc, en Fórmula, Separadores. Si marca un error de nombre, probá con el nombre en inglés. Si el error es con `DESVEST.P`, probá `DESVESTP` o `STDEV.P`. La primera vez con una hoja de cálculo, esta vía puede llevar un poco más de una hora. Está bien cortar antes de «Comparar» y seguir otro día.
 
 Si ya armaste la hoja de la clase 9, abrí una pestaña nueva en ese archivo. Si no, empezá con un archivo vacío: los pasos son los mismos.
 

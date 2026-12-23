@@ -1,9 +1,9 @@
 ---
-original: 2018cd0cb683
+original: 250b40388dd8
 ---
 # Twelve out of forty, and zero out of forty (155 min)
 
-**Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts.
+**Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts. If you do it in two sessions, a good place to stop is the end of part 2.
 
 **The case.** A bus line made thousands of trips last month. Someone drew 40 at random and looked at the records: **12 arrived late**, 30%. You want to say something about all the month's trips.
 
@@ -47,7 +47,7 @@ We write the formulas with commas between the arguments and a decimal point. Dep
 | D5 | `=IF(RANDBETWEEN(1,$B$2)<=$B$1,1,0)` |
 | A5 | `=SUM(D5:AQ5)` |
 
-The formula in D5 draws a slip from your bag: it picks a whole number from 1 to 40, which are your 40 trips, and writes 1 if it's 12 or less, that is, if that trip arrived late. Otherwise it writes 0. Each cell picks again from all 40, and that's the same as putting the slip back. The `$` signs make it always look at B1 and B2 when you copy it.
+The formula in D5 draws a slip from your own sample, the bag from part 1: it picks a whole number from 1 to 40, which are your 40 trips, and writes 1 if it's 12 or less, that is, if that trip arrived late. Otherwise it writes 0. Each cell picks again from all 40, and that's the same as putting the slip back each time. The `$` signs make it always look at B1 and B2 when you copy it.
 
 1. Copy D5. In the **Name Box**, to the left of the formula bar, type `D5:AQ1004`, press Enter and paste. You get 40 columns by 1,000 rows: each row is a resample.
 2. Copy A5 and paste it into `A5:A1004`. Column A has the 1,000 counts.

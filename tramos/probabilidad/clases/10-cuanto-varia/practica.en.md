@@ -1,5 +1,5 @@
 ---
-original: b03c75146034
+original: 7657e0a5aeaf
 ---
 # Four calls, two hundred times (145 min)
 
@@ -51,7 +51,7 @@ Choose a route: A uses the spreadsheet and B, paper. Both end at “Compare”.
 
 ### Route A: spreadsheet
 
-The formulas use the function names in English, with a **decimal point** and a **semicolon** between the values of a function. If your program uses a decimal comma, write `0,6`. If it doesn't accept the semicolon, try a comma. In LibreOffice this is chosen in the Calc options, under Formula, Separators. If your program is in another language and reports a name error, look up the function's name in that language.
+The formulas use the function names in English, with a **decimal point** and a **semicolon** between the values of a function. If your program uses a decimal comma, write `0,6`. If it doesn't accept the semicolon, try a comma. In LibreOffice this is chosen in the Calc options, under Formula, Separators. If your program is in another language and reports a name error, look up the function's name in that language. If the error is with `STDEV.P`, try `STDEVP`. The first time with a spreadsheet, this route can take a little over an hour. It's fine to stop before “Compare” and go on another day.
 
 If you already built the spreadsheet from class 9, open a new tab in that file. If not, start with an empty file: the steps are the same.
 
