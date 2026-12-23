@@ -21,7 +21,7 @@
     "Señalar cuándo un documento no responde la pregunta y cuándo los datos no alcanzan para clasificarlo.",
     "Explicar por qué una fuente primaria puede estar equivocada y una secundaria puede tener mejor respaldo."
   ],
-  "requiere": ["pensamiento-critico/02"],
+  "requiere": ["pensamiento-critico/03"],
   "minutos": 236,
   "bibliografia": [
     {
