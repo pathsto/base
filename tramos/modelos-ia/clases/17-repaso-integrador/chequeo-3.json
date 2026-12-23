@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Compará con lo que guardaste sobre Ramiro y la peluquería. ¿Cómo queda la explicación y qué prueba propusiste?",
+      "tipo": "abierta",
+      "respuesta_modelo": "«En su tabla, `color` fue lo que más vino después de `y`, o salió en el sorteo». Prueba: cambiar solo lo de antes, por ejemplo «lavado y» en vez de «corte y». Si mira solo la última palabra, las probabilidades después de `y` son las mismas; si usa las anteriores, pueden cambiar.",
+      "explicacion": "«En su tabla, `color` fue lo que más vino después de `y`, o salió en el sorteo». Prueba: cambiar solo lo de antes, por ejemplo «lavado y» en vez de «corte y». Si mira solo la última palabra, las probabilidades después de `y` son las mismas; si usa las anteriores, pueden cambiar. El error más probable es cambiar la última palabra: con las dos causas puede cambiar la salida. Comparar solo la palabra que sale tampoco alcanza si se sortea. Hay que comparar probabilidades o elegir siempre la más probable con varios comienzos."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "En un ensayo, Abril corre el programa con temperatura 1/2, ve que la opción más probable pasó de 0.6 a 0.78 y explica bien por qué subió. Quiere anotarlo como «predicción acertada». ¿Qué le decís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que sí: la explicación es correcta y coincide con el número que salió",
+        "Que no: tendría que haber calculado el 0.78 exacto antes de correr",
+        "Que no: lo dijo después de verlo; que prediga otro cambio antes de correrlo"
+      ],
+      "correcta": 2,
+      "explicacion": "Una predicción se dice antes. Lo de Abril es una buena explicación de algo que ya vio, y sirve, pero no muestra que pueda anticiparlo. No hace falta el número exacto: alcanza con decir hacia dónde se mueve y por qué, si después se puede comparar."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Eugenia publicó su proyecto con la ficha y el informe, y ensayó el oral con una amistad que nunca cursó el tramo. Le salió todo. ¿Qué le falta para aprobar? ¿Para qué le sirvió el ensayo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le falta que dos pares que ya aprobaron el tramo y quien mantiene el camino revisen el proyecto, rendir el oral y aprobar los cuatro desafíos. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba.",
+      "explicacion": "Le falta que dos pares que ya aprobaron el tramo y quien mantiene el camino revisen el proyecto, rendir el oral y aprobar los cuatro desafíos. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba. El error más probable es contar el ensayo como oral porque hubo otra persona. Tampoco alcanza con que la amistad lea el proyecto: quienes lo revisan tienen que haber aprobado antes."
+    }
+  ]
+}

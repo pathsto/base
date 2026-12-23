@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Después de `barrilete`, una tabla da `sube` 0.4, `baja` 0.35 y `<fin>` 0.25, en ese orden. ¿Qué sale si se elige siempre la más probable? ¿Y si se sortea y toca 0.40?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La más probable es `sube`. Con 0.40 sale `baja`: las sumas acumuladas son 0.4, 0.75 y 1, y gana la primera que sea mayor que el número.",
+      "explicacion": "La más probable es `sube`. Con 0.40 sale `baja`: las sumas acumuladas son 0.4, 0.75 y 1, y gana la primera que sea mayor que el número. El error más probable es contestar `sube` en las dos, porque 0.40 está justo en su borde. El borde es de la opción siguiente."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Un modelo de atención termina de responder. De estos números, ¿cuáles quedan guardados para el próximo texto y cuáles se calculan de nuevo: la tabla de keys, los pesos de atención, los umbrales de las unidades, las probabilidades de salida?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Quedan guardados la tabla de keys y los umbrales: son parámetros. Los pesos de atención y las probabilidades se calculan de nuevo con cada texto.",
+      "explicacion": "Quedan guardados la tabla de keys y los umbrales: son parámetros. Los pesos de atención y las probabilidades se calculan de nuevo con cada texto. El error más probable es contar los pesos de atención como parámetros por el nombre. Dependen de qué tokens haya: con otro texto son otros."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un modelo marca si una foto de un club de canotaje es apta para el folleto. En 50 fotos acierta 44. De esas 50, 43 no eran aptas y 7 sí. ¿Le gana a decir siempre «no apta»? ¿Cuántas de las 7 aptas pudo marcar bien, como mínimo y como máximo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le gana por una: decir siempre «no apta» acierta 43. De las 7 aptas pudo marcar bien entre 1 y 7. Si acertó las 43 no aptas, le queda 1; si acertó las 7, le quedan 37 entre las otras.",
+      "explicacion": "Le gana por una: decir siempre «no apta» acierta 43. De las 7 aptas pudo marcar bien entre 1 y 7. Si acertó las 43 no aptas, le queda 1; si acertó las 7, le quedan 37 entre las otras. El error más probable es contestar que marcó bien una sola, porque la diferencia es 1. Con el total no alcanza: para saber si encuentra las aptas hay que pedir los aciertos de cada grupo."
+    }
+  ]
+}

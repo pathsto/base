@@ -1,0 +1,24 @@
+{
+  "original": "5b1579065d8e",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Compare with what you kept about the ice cream shop’s model. What would you measure in the 6 copies and what shape would the result have with each cause?",
+      "respuesta_modelo": "The average surprise on the same messages it did not see, copy by copy. If it fitted its text too closely, it goes down in the first passes and then goes up to 3. If it never did well, it stays high from the start, with no clear drop.",
+      "explicacion": "The average surprise on the same messages it did not see, copy by copy. If it fitted its text too closely, it goes down in the first passes and then goes up to 3. If it never did well, it stays high from the start, with no clear drop. The most likely mistake is to look only at the surprise on its own text: it can go down in both cases and does not separate them. Comparing just the best copy with the last one is valid too, if you said what you expect with each cause."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A model completes “high tide at” and writes `six`; it was at nine. The output is drawn. Cause 1: in its row the most likely one is `nine` and another option came out. Cause 2: in its row the most likely one is `six`. Which test separates them?",
+      "opciones": [
+        "Drawing once more with the same text and seeing if `six` comes out again",
+        "Looking at the probabilities in that row and seeing which option has the highest",
+        "Looking up in the harbor’s tide table what time high tide was"
+      ],
+      "explicacion": "With cause 1 the highest is `nine`; with cause 2, `six`. One more draw can give either thing with both causes. The harbor’s table says whether the answer is true, and that was already known: it does not say where the mistake came from."
+    },
+    "c2-3": {
+      "enunciado": "You did a test and got what cause 1 predicted and not what cause 2 predicted. What do you write about cause 1? What are you missing?",
+      "respuesta_modelo": "That it explains better what was seen and that cause 2 is left weaker. You still have to say which other cause would give the same and which result would bring cause 1 down.",
+      "explicacion": "That it explains better what was seen and that cause 2 is left weaker. You still have to say which other cause would give the same and which result would bring cause 1 down. The most likely mistake is to write “it is proven”. The test compared two causes; the ones nobody wrote down are still standing."
+    }
+  }
+}

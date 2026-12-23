@@ -1,0 +1,28 @@
+{
+  "original": "ed9599fa1b1d",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A bakery’s assistant confirms “cake with nuts” and the order said “no nuts”. The person checking it sends the same order again, unchanged, and “with nuts” comes out again. What can you say now?",
+      "opciones": [
+        "It was trained on wrong orders: if it were chance, it would not repeat",
+        "The error repeats with that order; where it comes from is not known yet",
+        "It was bad luck both times: the third one should come out right"
+      ],
+      "explicacion": "You know that the error repeats with that text. It may come from the training data, from “no nuts” not reaching the model or from that option being the most likely one for another reason. All of them give the same when you repeat. The first option jumps from “it does not look like chance” to a specific cause. The third assumes a draw that nobody checked, and a draw does not make up for earlier mistakes."
+    },
+    "c1-2": {
+      "enunciado": "With the aquarium model, these 4 tokens go in: `octopus shift afternoon menu`. The keys are 3, −1, −1 and 1, and the places add 0, 1, 2 and 0. What weight does `octopus` have?",
+      "respuesta_modelo": "0.615. The comparisons are 3, 0, 1 and 1; the powers, 8, 1, 2 and 2, which add up to 13; and 8/13 = 0.615.",
+      "explicacion": "0.615. The comparisons are 3, 0, 1 and 1; the powers, 8, 1, 2 and 2, which add up to 13; and 8/13 = 0.615. The most likely mistake is to divide 3 by the sum of the comparisons, 5. Before sharing out you have to go to powers of 2."
+    },
+    "c1-3": {
+      "enunciado": "A model gives 0.92 to `Thursday` and writes “The rehearsal is on Thursday”. You want to know whether it is true. What do you look at?",
+      "opciones": [
+        "The whole row: if the second option is far behind, the fact is firm",
+        "The average surprise on texts it did not see: if it is low, the fact is good",
+        "The rehearsal schedule: the probability does not say whether it is true"
+      ],
+      "explicacion": "Whether the rehearsal is on Thursday is in the schedule. The row tells you how much probability the model gave each token, and the average surprise, how it did with other texts. Both are useful for other questions and neither says when this rehearsal is."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "original": "89f4fb0a74c9",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A laundry’s model reads a note and writes the program for the **last** item written down: wool gets `gentle` and the towel, `strong`. With `wool towel wash`, always choosing the most likely one, `gentle` comes out. Propose two causes, a test that changes only the text and what you expect with each one.",
+      "respuesta_modelo": "Cause 1: `towel` is not in the vocabulary, goes in as `<unknown>` and the wool decides. Cause 2: both are there, but the first item gets more weight. Test: `towel wool wash`, also with the most likely one. With 1, `gentle` still comes out; with 2, it changes to `strong`.",
+      "explicacion": "Cause 1: `towel` is not in the vocabulary, goes in as `<unknown>` and the wool decides. Cause 2: both are there, but the first item gets more weight. Test: `towel wool wash`, also with the most likely one. With 1, `gentle` still comes out; with 2, it changes to `strong`. If `strong` comes out, the unknown word is not enough to explain it. Other causes are valid if your test gives something different with each one. The most likely mistake is to repeat the same note: with both, `gentle` comes out."
+    },
+    "final-2": {
+      "enunciado": "A row gives `reddish` 0.55, `gray` 0.35 and `brown` 0.1, in that order. You get 0.62. What comes out with temperature 1? And with 1/2? Did anything change in the model’s parameters?",
+      "respuesta_modelo": "With 1, `gray` comes out: the totals are 0.55, 0.9 and 1. With 1/2, the squares are 0.3025, 0.1225 and 0.01, which add up to 0.435; `reddish` is at 0.695 and `reddish` comes out. The parameters do not change.",
+      "explicacion": "With 1, `gray` comes out: the totals are 0.55, 0.9 and 1. With 1/2, the squares are 0.3025, 0.1225 and 0.01, which add up to 0.435; `reddish` is at 0.695 and `reddish` comes out. The parameters do not change. The most likely mistake is forgetting to divide again after squaring: the last total would be 0.435 and the 0.62 would fall to none of them."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. On 50 new messages, the East model gets 29 right and the West one, 21. When those 50 are drawn with repetition, East stops winning in 32 out of 1000. The rule written beforehand was to prefer one only if it stops winning in 25 or fewer. What do you sign?",
+      "opciones": [
+        "I prefer East: 32 is almost 25 and it is also ahead by 8 right answers",
+        "By the written rule it is not enough; I measure more messages without changing it",
+        "They are equally good: by the written rule neither one could be preferred"
+      ],
+      "explicacion": "32 is more than 25, so the rule says that it is not enough, even if it is close. If the bar is moved after seeing the number, it is no longer a rule. And not being able to prefer one does not show that they are equal: 50 messages may be too few to see it. East is ahead; more has to be measured."
+    },
+    "final-4": {
+      "enunciado": "Two models give these probabilities to the token that really came next in three places. One: 1/2, 1/8 and 1/8. Two: 1/4, 1/4 and 1/8. Which has the lower average surprise? Is it enough to know which one is right more often if the most likely one is always chosen?",
+      "respuesta_modelo": "They tie at 2.33 bits: (1 + 3 + 3) / 3 and (2 + 2 + 3) / 3. It is not enough: to know whether it is right you have to see the other options in each row. With 1/4 it may be the most likely one or not.",
+      "explicacion": "They tie at 2.33 bits: (1 + 3 + 3) / 3 and (2 + 2 + 3) / 3. It is not enough: to know whether it is right you have to see the other options in each row. With 1/4 it may be the most likely one or not. The most likely mistake is to average the probabilities, 0.25 and 0.208, and conclude that One wins."
+    },
+    "final-5": {
+      "enunciado": "A unit gets three signals with weights 1, 1 and −2, and its threshold is 0.5. Each signal is 1 if it is there and 0 if not. It gives how much it went over the threshold, or 0. What does it give with the first two? And with all three? Tell it without saying that the unit “notices” anything.",
+      "respuesta_modelo": "With the first two, 1 + 1 = 2 and it goes over by 1.5. With all three, 1 + 1 − 2 = 0, it does not reach the threshold and gives 0. The third takes away what the other two add.",
+      "explicacion": "With the first two, 1 + 1 = 2 and it goes over by 1.5. With all three, 1 + 1 − 2 = 0, it does not reach the threshold and gives 0. The third takes away what the other two add. The most likely mistake is to answer that it gives 2 in the first case: the threshold still has to be subtracted."
+    }
+  }
+}

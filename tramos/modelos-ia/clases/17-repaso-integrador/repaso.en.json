@@ -1,0 +1,20 @@
+{
+  "original": "3d13e0181c47",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. After `kite`, a table gives `rises` 0.4, `falls` 0.35 and `<end>` 0.25, in that order. What comes out if the most likely one is always chosen? And if you draw and get 0.40?",
+      "respuesta_modelo": "The most likely one is `rises`. With 0.40, `falls` comes out: the running totals are 0.4, 0.75 and 1, and the first one greater than the number wins.",
+      "explicacion": "The most likely one is `rises`. With 0.40, `falls` comes out: the running totals are 0.4, 0.75 and 1, and the first one greater than the number wins. The most likely mistake is to answer `rises` for both, because 0.40 is right on its border. The border belongs to the next option."
+    },
+    "rep-2": {
+      "enunciado": "An attention model finishes answering. Of these numbers, which ones are stored for the next text and which are calculated again: the table of keys, the attention weights, the thresholds of the units, the output probabilities?",
+      "respuesta_modelo": "The table of keys and the thresholds are stored: they are parameters. The attention weights and the probabilities are calculated again with each text.",
+      "explicacion": "The table of keys and the thresholds are stored: they are parameters. The attention weights and the probabilities are calculated again with each text. The most likely mistake is to count the attention weights as parameters because of their name. They depend on which tokens are there: with another text they are different."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A model marks whether a photo from a canoe club is fit for the leaflet. It gets 44 out of 50 photos right. Of those 50, 43 were not fit and 7 were. Does it beat always saying “not fit”? How many of the 7 fit ones could it have marked right, at least and at most?",
+      "respuesta_modelo": "It beats it by one: always saying “not fit” gets 43 right. Of the 7 fit ones, it could have marked between 1 and 7 right. If it got the 43 unfit ones right, 1 is left; if it got the 7 right, 37 are left among the others.",
+      "explicacion": "It beats it by one: always saying “not fit” gets 43 right. Of the 7 fit ones, it could have marked between 1 and 7 right. If it got the 43 unfit ones right, 1 is left; if it got the 7 right, 37 are left among the others. The most likely mistake is to answer that it marked just one right, because the difference is 1. The total is not enough: to know whether it finds the fit ones you have to ask for the right answers in each group."
+    }
+  }
+}

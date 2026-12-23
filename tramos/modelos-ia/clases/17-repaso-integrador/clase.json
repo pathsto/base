@@ -1,0 +1,147 @@
+{
+  "id": "modelos-ia/17",
+  "titulo": "Repaso integrador",
+  "version": "0.1.1",
+  "estado": "borrador",
+  "saber_antes": [
+    "Hiciste las clases 1 a 16 de este tramo. Si alguna no te quedó firme, la última parte de la práctica te dice a cuál volver.",
+    "Del tramo de Programación, seguí una función con un `for`, un `while`, una lista y un diccionario.",
+    "No hace falta haber guardado archivos de otras clases. Tené a mano la tabla de sorpresas de la clase 5."
+  ],
+  "entender": [
+    "Por qué conviene elegir la herramienta a partir de lo que querés saber.",
+    "Por qué una prueba ayuda a elegir entre dos causas solo si con cada una esperás un resultado distinto.",
+    "Qué falta para aprobar el tramo y qué parte se puede ensayar hoy."
+  ],
+  "construir": {
+    "que": "Una predicción seguida a mano, desde un texto nuevo hasta la elección, y una tabla con tres errores, dos causas para cada uno y la prueba que las separa.",
+    "comprobar": "Compará tu hoja con el programa, número por número. Para cada prueba, corré las dos causas: la salida tiene que ser distinta. Si sale igual con las dos, la prueba no separa. En la práctica hay una prueba así: tenés que encontrarla."
+  },
+  "objetivos": [
+    "Seguir una predicción desde los tokens hasta la elección, a mano, y comprobarla con un programa.",
+    "Elegir qué cuenta responde una pregunta cuando nadie dice cuál es.",
+    "Proponer dos causas para un error y una prueba que dé un resultado distinto con cada una.",
+    "Explicar una predicción sin ayuda y anticipar el efecto de un cambio.",
+    "Nombrar qué clase repasar a partir de lo que falló."
+  ],
+  "requiere": [],
+  "minutos": 320,
+  "bibliografia": [
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. En §7.6, mirá la figura con cuatro palabras y sus puntajes: rehacé el paso de puntajes a elección y decí qué cambia si se sortea."
+    },
+    {
+      "ref": "d2l-posicion",
+      "grupo": "base",
+      "para_que": "En inglés. Leé solo el comienzo de §10.4: ¿qué les pasa a dos frases con las mismas palabras en otro orden si no hay posición? Compará con el error 3."
+    },
+    {
+      "ref": "google-datos",
+      "grupo": "base",
+      "para_que": "En inglés. Buscá el ejemplo de los correos repetidos: ¿qué resultado parecía bueno y qué prueba mostró por qué?"
+    },
+    {
+      "ref": "por-que-inventan",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En la introducción, elegí una causa de respuestas falsas y escribí qué prueba la separaría de un sorteo poco probable."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La torta con nueces (7 min)",
+      "texto": "Caso ficticio. Una panadería usa un asistente que lee el pedido y escribe la confirmación. Un pedido muy largo empieza con «sin nueces». La confirmación sale «torta con nueces». Alguien dice: «Lo entrenaron con datos malos». Escribí otra causa posible, una prueba que ayude a elegir entre las dos y qué esperás ver con cada una. Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un barrilete, cuatro números y 50 fotos (7 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿Qué cuenta hace falta? (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué mirar primero (8 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una prueba que separe dos causas (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Elegir la prueba (8 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decirlo sin ayuda y cerrar el tramo (8 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Explicar y predecir (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la pizarra a la causa (155 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe sobre el asistente del coro (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "ensayo",
+      "tipo": "practica",
+      "titulo": "El ensayo del oral (40 min)",
+      "archivo": "ensayo.md",
+      "entrega": true,
+      "solucion": "ensayo-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos mezclados (28 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu diagnóstico y lo que falta (15 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

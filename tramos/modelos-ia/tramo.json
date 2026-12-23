@@ -131,6 +131,7 @@
     {
       "numero": 17,
       "titulo": "Repaso integrador",
+      "carpeta": "17-repaso-integrador",
       "practica": "Tomar un modelo chico ya entrenado y un texto nuevo, y seguir una predicción desde los tokens hasta la elección, con las cuentas a mano. Intercalar preguntas de las cuatro unidades, proponer la causa probable de tres errores y la prueba que la distinguiría de otra, y ensayar el oral sin ayuda con otra instancia."
     }
   ],

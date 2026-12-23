@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Compará con lo que guardaste sobre el modelo de la heladería. ¿Qué medirías en las 6 copias y qué forma tendría el resultado con cada causa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La sorpresa promedio en los mismos mensajes que no vio, copia por copia. Si se ajustó de más, baja en las primeras vueltas y después sube hasta 3. Si nunca le fue bien, se queda alta desde el comienzo, sin una baja clara.",
+      "explicacion": "La sorpresa promedio en los mismos mensajes que no vio, copia por copia. Si se ajustó de más, baja en las primeras vueltas y después sube hasta 3. Si nunca le fue bien, se queda alta desde el comienzo, sin una baja clara. El error más probable es mirar solo la sorpresa en su propio texto: puede bajar en los dos casos y no los separa. También vale comparar solo la mejor copia con la última, si dijiste qué esperás con cada causa."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un modelo completa «marea alta a las» y escribe `seis`; era a las nueve. Se sortea. Causa 1: en su fila lo más probable es `nueve` y salió otra opción. Causa 2: en su fila lo más probable es `seis`. ¿Qué prueba las separa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sortear una vez más con el mismo texto y ver si vuelve a salir `seis`",
+        "Mirar las probabilidades de esa fila y ver cuál opción tiene la más alta",
+        "Buscar en la tabla de mareas del puerto a qué hora fue la marea alta"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la causa 1 la más alta es `nueve`; con la 2, `seis`. Un sorteo más puede dar cualquiera de las dos cosas con las dos causas. La tabla del puerto dice si la respuesta es cierta, y eso ya se sabía: no dice de dónde salió el error."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Hiciste una prueba y salió lo que predecía la causa 1 y no lo que predecía la 2. ¿Qué escribís sobre la causa 1? ¿Qué te falta?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que explica mejor lo que se vio y que la 2 queda más débil. Falta decir qué otra causa daría lo mismo y qué resultado haría caer la 1.",
+      "explicacion": "Que explica mejor lo que se vio y que la 2 queda más débil. Falta decir qué otra causa daría lo mismo y qué resultado haría caer la 1. El error más probable es escribir «queda demostrada». La prueba comparó dos causas; las que nadie escribió siguen en pie."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original": "2c7334b3d928",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Compare with what you kept about Ramiro and the hair salon. What does the explanation look like now and which test did you propose?",
+      "respuesta_modelo": "“In its table, `color` was what came most often after `and`, or it came out in the draw”. Test: change only what comes before, for instance “wash and” instead of “cut and”. If it looks only at the last word, the probabilities after `and` are the same; if it uses the earlier ones, they may change.",
+      "explicacion": "“In its table, `color` was what came most often after `and`, or it came out in the draw”. Test: change only what comes before, for instance “wash and” instead of “cut and”. If it looks only at the last word, the probabilities after `and` are the same; if it uses the earlier ones, they may change. The most likely mistake is to change the last word: with both causes the output may change. Comparing only the word that comes out is not enough either if you draw. You have to compare probabilities, or always choose the most likely one with several beginnings."
+    },
+    "c3-2": {
+      "enunciado": "In a rehearsal, Abril runs the program with temperature 1/2, sees that the most likely option went from 0.6 to 0.78 and explains well why it went up. Abril wants to write it down as “prediction got right”. What do you say?",
+      "opciones": [
+        "Yes: the explanation is correct and it matches the number that came out",
+        "No: the exact 0.78 had to be calculated before running it",
+        "No: it was said after seeing it; predict another change before running it"
+      ],
+      "explicacion": "A prediction is said before. What Abril has is a good explanation of something already seen, and it is useful, but it does not show that it can be anticipated. The exact number is not needed: saying which way it moves and why is enough, if it can be compared afterwards."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Eugenia published a project with its card and its report, and rehearsed the oral with a friend who never took the stage. Everything came out right. What is still missing to pass? What was the rehearsal good for?",
+      "respuesta_modelo": "Still missing: having two peers who have already passed the stage and the person who maintains the path review the project, taking the oral and passing the four challenges. The rehearsal was good for seeing what can be explained without help and where it gets stuck.",
+      "explicacion": "Still missing: having two peers who have already passed the stage and the person who maintains the path review the project, taking the oral and passing the four challenges. The rehearsal was good for seeing what can be explained without help and where it gets stuck. The most likely mistake is to count the rehearsal as the oral because there was another person. Having the friend read the project is not enough either: the reviewers must have passed first."
+    }
+  }
+}

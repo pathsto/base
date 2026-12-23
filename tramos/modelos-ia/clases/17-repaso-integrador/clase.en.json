@@ -1,0 +1,81 @@
+{
+  "original": "839dc3edb032",
+  "titulo": "Integrative review",
+  "saber_antes": [
+    "You have done classes 1 to 16 of this stage. If one of them is still shaky, the last part of the practice tells you which one to go back to.",
+    "From the programming stage, follow a function with a `for`, a `while`, a list and a dictionary.",
+    "You do not need to have saved files from other classes. Keep the surprise table from class 5 at hand."
+  ],
+  "entender": [
+    "Why it helps to choose the tool starting from what you want to know.",
+    "Why a test helps you choose between two causes only if you expect a different result with each one.",
+    "What is missing to pass the stage and which part can be rehearsed today."
+  ],
+  "construir": {
+    "que": "A prediction followed by hand, from a new text to the choice, and a table with three errors, two causes for each one and the test that separates them.",
+    "comprobar": "Compare your sheet with the program, number by number. For each test, run both causes: the output has to be different. If it is the same with both, the test does not separate them. There is one like that in the practice: you have to find it."
+  },
+  "objetivos": [
+    "Follow a prediction from the tokens to the choice, by hand, and check it with a program.",
+    "Choose which calculation answers a question when nobody says which one it is.",
+    "Propose two causes for an error and a test that gives a different result with each one.",
+    "Explain a prediction without help and anticipate the effect of a change.",
+    "Name which class to review based on what failed."
+  ],
+  "bibliografia": {
+    "slp3": {
+      "para_que": "In §7.6, look at the figure with four words and their scores: redo the step from scores to choice and say what changes if you draw."
+    },
+    "d2l-posicion": {
+      "para_que": "Read only the start of §10.4: what happens to two sentences with the same words in another order if there is no position? Compare with error 3."
+    },
+    "google-datos": {
+      "para_que": "Look for the example with the repeated emails: which result looked good and which check showed why?"
+    },
+    "por-que-inventan": {
+      "para_que": "In the introduction, choose one cause of false answers and write which test would separate it from an unlikely draw."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The cake with nuts (7 min)",
+      "texto": "Fictional case. A bakery uses an assistant that reads the order and writes the confirmation. A very long order begins with “no nuts”. The confirmation says “cake with nuts”. Someone says: “It was trained on bad data”. Write another possible cause, a test that helps to choose between the two and what you expect to see with each one. Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A kite, four numbers and 50 photos (7 min)"
+    },
+    "lectura": {
+      "titulo": "Which calculation do you need? (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What to look at first (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "A test that separates two causes (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Choosing the test (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "Saying it without help and closing the stage (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Explaining and predicting (7 min)"
+    },
+    "practica": {
+      "titulo": "From the board to the cause (155 min)"
+    },
+    "error": {
+      "titulo": "The report on the choir’s assistant (20 min)"
+    },
+    "ensayo": {
+      "titulo": "The oral rehearsal (40 min)"
+    },
+    "final": {
+      "titulo": "Five mixed cases (28 min)"
+    },
+    "entrega": {
+      "titulo": "Your diagnosis and what is missing (15 min)"
+    }
+  }
+}

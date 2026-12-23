@@ -1,5 +1,5 @@
 {
-  "original": "253bd1b51998",
+  "original": "f95084cb5617",
   "titulo": "Measuring a model",
   "saber_antes": [
     "From the programming stage, follow a short program with functions, a `for`, a `while`, a list of lists and a dictionary.",
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "A Python program, with no libraries to install, that marks saved answers from two models, counts by group and draws the cases; and a model’s card summarized in four columns.",
-    "comprobar": "Mark the first ten problems by hand and compare with the first line of the program: 4, 2 and 0. Then change the cases for ten where neither model is the only one to be right, five that both get right and five that neither does: the 1000 draws have to give a tie. A program that draws each model’s right answers separately does not always give a tie and fails. Last, draw with seed 16 a list of 19 cases both got right and, at the end, one only B got right: it has to give 0, 342 and 658. A program that only looks at the first ten always gives a tie and fails."
+    "comprobar": "Mark the first ten problems by hand and compare with the first line of the program: 4, 2 and 0. Then change the cases for ten where neither model is the only one to be right, five that both get right and five that neither does: the 1000 draws have to give a tie. A program that draws each model’s right answers separately does not always give a tie and fails. Last, draw with seed 16 a list of 19 cases both got right and, at the end, one only B got right: it has to give 0, 342 and 658. A program that only looks at the first ten always gives a tie and fails. If you draw in another way, the numbers change a little: A has to give 0 and the ties, about 358: between 320 and 400 is to be expected."
   },
   "objetivos": [
     "Mark saved answers and compare them with a baseline chosen before seeing the test, overall and by group.",

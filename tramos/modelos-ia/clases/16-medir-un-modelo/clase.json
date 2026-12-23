@@ -1,7 +1,7 @@
 {
   "id": "modelos-ia/16",
   "titulo": "Medir un modelo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "Del tramo de Programación, seguí un programa corto con funciones, un `for`, un `while`, una lista de listas y un diccionario.",
@@ -16,7 +16,7 @@
   ],
   "construir": {
     "que": "Un programa de Python, sin bibliotecas para instalar, que corrige respuestas guardadas de dos modelos, cuenta por grupo y sortea los casos; y la ficha de un modelo resumida en cuatro columnas.",
-    "comprobar": "Corregí a mano los diez primeros problemas y compará con la primera línea del programa: 4, 2 y 0. Después cambiá los casos por diez donde ningún modelo acierte solo, cinco que acierten los dos y cinco que no acierte ninguno: los 1000 sorteos tienen que dar empate. Un programa que sortea por separado los aciertos de cada modelo no da siempre empate y falla. Por último, sorteá con la semilla 16 una lista de 19 casos que acertaron los dos y, al final, uno que acertó solo B: tienen que salir 0, 342 y 658. Un programa que solo mira los diez primeros da siempre empate y falla."
+    "comprobar": "Corregí a mano los diez primeros problemas y compará con la primera línea del programa: 4, 2 y 0. Después cambiá los casos por diez donde ningún modelo acierte solo, cinco que acierten los dos y cinco que no acierte ninguno: los 1000 sorteos tienen que dar empate. Un programa que sortea por separado los aciertos de cada modelo no da siempre empate y falla. Por último, sorteá con la semilla 16 una lista de 19 casos que acertaron los dos y, al final, uno que acertó solo B: tienen que salir 0, 342 y 658. Un programa que solo mira los diez primeros da siempre empate y falla. Si sorteás de otra forma, los números cambian un poco: A tiene que dar 0 y los empates, cerca de 358: entre 320 y 400 es lo esperable."
   },
   "objetivos": [
     "Corregir respuestas guardadas y compararlas con una referencia elegida antes de ver la prueba, en total y por grupo.",
