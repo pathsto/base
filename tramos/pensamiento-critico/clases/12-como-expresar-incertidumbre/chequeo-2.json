@@ -4,8 +4,8 @@
       "id": "c2-1",
       "enunciado": "Recuperá tu respuesta sobre el micro que llegó 40 minutos tarde. ¿Qué pusiste como confirmado, qué palabra elegiste para el corte de la avenida y por qué queda abierto?",
       "tipo": "abierta",
-      "respuesta_modelo": "Está confirmado que llegó 40 minutos tarde. Es probable que se haya demorado por el corte de la avenida, porque lo cuenta el chofer y había obras anunciadas para ese día. Queda abierto porque nadie miró el recorrido que guardó el micro.",
-      "explicacion": "Hay dos cosas que apuntan a lo mismo: el chofer y el anuncio. Por eso «es probable» tiene apoyo. Si elegiste «es posible», también se sostiene si explicaste qué te frena: el anuncio dice que habría obras, no que el micro haya pasado por ahí. Lo que no va es «se demoró por el corte» sin más, ni un «quizás llegó tarde»."
+      "respuesta_modelo": "Está confirmado que llegó 40 minutos tarde. Es probable que se haya demorado por el corte de la avenida, porque el chofer dice que estaba cortada y había obras anunciadas para ese día. Queda abierto porque nadie miró el recorrido que guardó el micro.",
+      "explicacion": "Hay dos datos que apuntan a lo mismo: lo que dice el chofer y el anuncio. Por eso va «es probable». Que nadie haya mirado el recorrido es lo que falta descartar, y no alcanza para bajar a «es posible». Esa palabra iría si otra explicación tuviera el mismo apoyo, y en el caso no hay ninguna. Tampoco va es «se demoró por el corte» sin más, ni un «quizás llegó tarde»."
     },
     {
       "id": "c2-2",

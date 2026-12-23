@@ -5,7 +5,7 @@
       "enunciado": "Fictional case. A club's cupboard had 12 balls on Friday. On Monday there are 10 and the padlock is broken. Nobody saw anything. What message do you leave for the committee?",
       "opciones": [
         "Two balls were stolen from the cupboard over the weekend and the padlock was forced",
-        "Two balls are missing from the cupboard and the padlock is broken; we don't know if it was theft",
+        "Two balls are missing and the padlock is broken; we don't know if it was theft",
         "Some balls may be missing and perhaps something has happened with the padlock"
       ],
       "explicacion": "That two are missing and the padlock is broken can be seen. That it was theft is an explanation, and nobody saw anything: someone may have borrowed them and the padlock may have broken for another reason. The most likely mistake is the first, because it builds a story that adds up. The third seems the most careful, but it casts doubt on what's been counted and doesn't tell the committee what's missing."
@@ -19,7 +19,7 @@
       "enunciado": "Fictional case. A post office scale showed 3.2 kilos. They tested it that morning with a reference weight and it was right. How do you write it?",
       "opciones": [
         "The package weighs 3.2 kilos, according to the post office scale",
-        "The package would weigh some 3 kilos, though it remains to be seen",
+        "The package seems to weigh about 3 kilos, though that's yet to be seen",
         "The package perhaps weighs 3.2 kilos, if the scale isn't failing"
       ],
       "explicacion": "You have a fact that speaks about that very thing and no reason for distrust: they tested the scale that same morning. The third is the most tempting, because any device can fail. But that doubt holds for every scale and says nothing about this one. If they'd found it badly calibrated, then the doubt would go in, with its reason."

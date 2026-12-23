@@ -2,7 +2,7 @@
 
 **La 3 dice de menos.** La planilla anotó los puestos uno por uno: son 42. La frase los vuelve dudosos, con «alrededor de» y «no está confirmado», y no da ninguna razón. Quien la lea va a creer que nadie los contó. Corrección: «Hubo 42 puestos, según la planilla de ingreso».
 
-**La 6 dice de más.** Dos personas sintieron olor cerca del tablero, y nadie lo revisó. Que hubiera una falla ahí es una explicación, no algo que se haya visto. Corrección: «Dos personas contaron que a las 16:50 sintieron olor a quemado cerca del tablero. No sabemos de dónde venía, porque nadie lo revisó». También sirve «es posible que viniera del tablero», con la misma razón.
+**La 6 dice de más.** Dos personas sintieron olor cerca del tablero, y nadie lo revisó. Que hubiera una falla ahí es una explicación, no algo que se haya visto. Al lado había otra: el puesto que graba madera a fuego. Corrección: «Dos personas contaron que a las 16:50 sintieron olor a quemado cerca del tablero. No sabemos si venía de ahí o del puesto que graba madera, porque nadie revisó el tablero». También sirve «es posible que viniera del tablero», si nombrás el puesto. Con «es probable» faltaría un dato que ponga al tablero por delante.
 
 Los dos errores van en direcciones opuestas. En la 3 la prueba es más fuerte que la frase. En la 6, la frase es más fuerte que la prueba.
 

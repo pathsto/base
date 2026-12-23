@@ -42,6 +42,6 @@ En papel, corregí las dos frases. Guardalo para el chequeo.
 - Afirmá sin rodeos lo que muestran tus datos.
 - Cada duda dice sobre qué es y por qué queda abierta.
 - Poné la duda pegada a lo que dudás.
-- La fuerza de la palabra sigue a la prueba. «Probable» no es un porcentaje.
+- La fuerza de la palabra sigue a la prueba: «es probable» si los datos ponen una explicación por delante; «es posible» si no. «Probable» no es un porcentaje.
 
 > **Fuente:** qué es el condicional de rumor y por qué se desaconseja está adaptado de [condicional de rumor](https://www.fundeu.es/recomendacion/condicional-de-rumor-179/), de FundéuRAE, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: resumen y ejemplos propios. El resto es propio.

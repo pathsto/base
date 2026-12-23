@@ -8,7 +8,7 @@ Una feria de artesanías tenía que cerrar a las 20 y cerró antes. La organizac
 - Aviso de la empresa eléctrica: «Corte en la zona de 17:05 a 19:20». No informa la causa.
 - Planilla de ingreso: 42 puestos, anotados uno por uno al llegar.
 - Consulta a 10 de esos puestos, el lunes: 8 dijeron que habían vendido menos que en la feria anterior.
-- Dos personas de los puestos contaron que a las 16:50 sintieron olor a quemado cerca del tablero de luz. Nadie revisó el tablero.
+- Dos personas de los puestos contaron que a las 16:50 sintieron olor a quemado cerca del tablero de luz. Al lado hay un puesto que graba madera a fuego. Nadie revisó el tablero.
 - Cuaderno de la feria: «Llovió de 11 a 15».
 
 Con eso, una persona escribió un informe de siete frases. **Dos tienen un error.**

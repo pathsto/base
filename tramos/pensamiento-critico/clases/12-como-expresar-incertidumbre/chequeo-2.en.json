@@ -1,10 +1,10 @@
 {
-  "original": "13713237b595",
+  "original": "d095fd3435cb",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to your answer about the bus that arrived 40 minutes late. What did you put as confirmed, which word did you choose for the closure of the avenue and why does it stay open?",
-      "respuesta_modelo": "It's confirmed that it arrived 40 minutes late. It's likely that it was delayed by the closure of the avenue, because the driver says so and works had been announced for that day. It stays open because nobody looked at the route the bus recorded.",
-      "explicacion": "Two things point the same way: the driver and the announcement. That's why “it's likely” has support. If you chose “it's possible,” that holds too if you explained what's holding you back: the announcement says there would be works, not that the bus went that way. What doesn't work is “it was delayed by the closure” and nothing more, or “perhaps it arrived late.”"
+      "respuesta_modelo": "It's confirmed that it arrived 40 minutes late. It's likely that it was delayed by the closure of the avenue, because the driver says it was closed and works had been announced for that day. It stays open because nobody looked at the route the bus recorded.",
+      "explicacion": "Two facts point the same way: what the driver says and the announcement. That's why “it's likely” fits. Nobody having looked at the route is what's left to rule out, and it isn't enough to go down to “it's possible.” That would fit if another explanation had the same support, and the case has none. What doesn't work either is “it was delayed by the closure” and nothing more, or “perhaps it arrived late.”"
     },
     "c2-2": {
       "enunciado": "Fictional case. You searched all of a club's minutes for a vote on the shirt color. It isn't there. What do you write?",

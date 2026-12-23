@@ -8,8 +8,8 @@ Caso **ficticio**. En una panadería cooperativa hubo un problema el sábado. Es
 
 - Los 40 panes de la primera horneada salieron crudos.
 - El registro del horno muestra 120 grados desde las 5:00 hasta las 5:40. La receta pide 200.
-- El lunes, una técnica encontró floja la perilla de la temperatura.
-- El sábado nadie revisó la perilla.
+- El lunes, una técnica encontró dos fallas: la perilla de la temperatura estaba floja y la puerta no cerraba bien. Cualquiera de las dos puede bajar la temperatura.
+- El sábado nadie revisó el horno.
 
 Tres personas escriben la conclusión:
 
@@ -17,9 +17,9 @@ Tres personas escriben la conclusión:
 
 > **Versión 2.** El sábado podría haber habido algún inconveniente que quizás afectó a una parte del pan. No se puede asegurar nada.
 
-> **Versión 3.** El sábado, los 40 panes de la primera horneada salieron crudos. El horno estuvo a 120 grados, en vez de 200, desde las 5:00 hasta las 5:40. El lunes, la técnica encontró floja la perilla de la temperatura. Es posible que eso haya bajado la temperatura, pero no sabemos si ya estaba floja el sábado, porque ese día nadie la revisó.
+> **Versión 3.** El sábado, los 40 panes de la primera horneada salieron crudos. El horno estuvo a 120 grados, en vez de 200, desde las 5:00 hasta las 5:40. El lunes, la técnica encontró floja la perilla y mal cerrada la puerta. Es posible que cualquiera de las dos haya bajado la temperatura. No sabemos cuál falló el sábado, porque ese día nadie revisó el horno.
 
-**La 1 dice de más.** Da por hecho que la perilla ya estaba floja el sábado y que esa fue la causa. Los datos no llegan hasta ahí.
+**La 1 dice de más.** Da por hecho que la perilla ya estaba floja el sábado, y la elige como causa sin nombrar la puerta. Los datos no llegan hasta ahí.
 
 **La 2 dice de menos.** Lo de los 40 panes y los 120 grados se sabe, y ella lo cubre con un «podría» y un «quizás». Después de leerla no sabés qué pasó ni qué falta averiguar. Suena prudente y esconde lo que sí se sabe.
 
@@ -27,8 +27,8 @@ Tres personas escriben la conclusión:
 
 | Pregunta | En la versión 3 |
 |---|---|
-| ¿Sobre qué es la duda? | Si la perilla ya estaba floja el sábado. |
-| ¿Por qué queda abierta? | Porque ese día nadie la revisó. |
+| ¿Sobre qué es la duda? | Cuál de las dos fallas bajó la temperatura el sábado. |
+| ¿Por qué queda abierta? | Porque ese día nadie revisó el horno. |
 
 Si a una duda le falta la primera respuesta, quien lee no sabe de qué desconfiar. Si le falta la segunda, no sabe si es una precaución de costumbre o un hueco de verdad.
 

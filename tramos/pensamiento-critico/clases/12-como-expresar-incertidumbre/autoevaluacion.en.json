@@ -1,5 +1,5 @@
 {
-  "original": "4c9d904d5752",
+  "original": "a81f33e167fc",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A choir had 80 members and now has 64, according to its lists. The fee went up and the schedule changed too. Which sentence do you write?",
@@ -17,12 +17,12 @@
         "Nothing about the evidence: it doesn't say what it relies on",
         "That 22:00 is a false fact and that's why it softens it"
       ],
-      "explicacion": "“Probable” is useful when the writer has facts in its favor and shows them. Here there's only the word, and it sounds careful. The most likely mistake is to take it as a measure of how much backing there is. The third goes too far the other way: an answer with doubts can be correct. To find out, you call the pharmacy."
+      "explicacion": "“Probably” is useful when the writer has facts that put that answer ahead, and shows them. Here there's only the word, and it sounds careful. The most likely mistake is to take it as a measure of how much backing there is. The third goes too far the other way: an answer with doubts can be correct. To find out, you call the pharmacy."
     },
     "final-3": {
       "enunciado": "Fictional case. You have to correct this conclusion: “Apparently, there may have been delays in delivering the meals. They were due to the new kitchen being slower.” The facts: on Thursday, 14 of the 60 meals went out after 13:00, according to the delivery sheet. That day the new kitchen was used for the first time and one of the three people who cook was absent. Rewrite it in two or three sentences and explain what you changed.",
       "respuesta_modelo": "“On Thursday, 14 of the 60 meals went out after 13:00, according to the sheet. The new kitchen, used for the first time that day, may have played a part, but one of the three people who cook was also absent. With facts from a single day we don't know which of the two things counted.” I replaced “apparently, there may have been” with the number, and turned the cause into a doubt with its reason.",
-      "explicacion": "Your version can be different. What can't be missing: 14 of 60, without “apparently”; that the cause is open; and why, which is that two things changed that day. It can't claim that the kitchen is slower or that it was because of the absence. If you only added “perhaps” to the second sentence, the reason is missing. If you deleted the cause and left what's confirmed, the conclusion is correct and shorter, but the reader doesn't find out that there's something left to look into."
+      "explicacion": "Your version can be different. What can't be missing: 14 of 60, without “apparently”; that the cause is open; and why, which is that two things changed that day. It can't claim that the kitchen is slower or that it was because of the absence. With “it was probably the kitchen,” a fact putting it ahead of the absence would be missing. If you only added “perhaps” to the second sentence, the reason is missing. If you deleted the cause and left what's confirmed, the conclusion is correct and shorter, but the reader doesn't find out that there's something left to look into."
     },
     "final-4": {
       "enunciado": "A fictional report: “We read a book aloud in a class of 20 children. 14 finished it later at home. Reading aloud may have helped, but we didn't compare with another class.” Which headline says only what the report supports?",
@@ -36,7 +36,7 @@
     "final-5": {
       "enunciado": "Fictional case. A camera takes a photo every half hour. The one from 3:00 shows a gate closed and the one from 3:30, open. The night guard says the wind opened it, but didn't see it. Write a conclusion of two or three sentences for the owner: what's confirmed, what isn't, and why.",
       "respuesta_modelo": "“At 3:00 the gate was closed and at 3:30 it was open, according to the photos. We don't know what time it opened, because there are no photos between those two. We don't know why either: the guard thinks it was the wind, but didn't see it.”",
-      "explicacion": "What can't be missing is the margin between the two photos and that the wind is the guard's idea. It can't claim that it opened at 3:30: that's the time of the photo that already shows it open. Nor that it was the wind, or that it wasn't. If you wrote “it's possible that it was the wind, although nobody saw it,” that's fine. With “it's likely” a fact would be missing, for example how windy it was."
+      "explicacion": "What can't be missing is the margin between the two photos and that the wind is the guard's idea. It can't claim that it opened at 3:30: that's the time of the photo that already shows it open. Nor that it was the wind, or that it wasn't. If you wrote “it's possible that it was the wind, although nobody saw it,” that's fine. With “it's likely,” a fact putting the wind ahead would be missing, for example that it blew hard that night."
     },
     "final-6": {
       "enunciado": "Fictional case. “The elevator got stuck three times in May, according to the complaints book. It was because of the heat. The motor has to be replaced.” Nobody has inspected the elevator. Which change improves the conclusion most?",

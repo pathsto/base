@@ -1,5 +1,5 @@
 ---
-original: 676be0ed6650
+original: 676f7c661622
 ---
 # Caution that says nothing (7 min)
 
@@ -45,6 +45,6 @@ On paper, correct both sentences. Keep it for the check.
 - State plainly what your facts show.
 - Each doubt says what it's about and why it stays open.
 - Put the doubt right next to what you doubt.
-- The strength of the word follows the evidence. “Probable” isn't a percentage.
+- The strength of the word follows the evidence: “it's likely” if the facts put one explanation ahead; “it's possible” if they don't. “Likely” and “probable” aren't percentages.
 
 > **Source:** what the rumor conditional is and why it's advised against is adapted from [condicional de rumor](https://www.fundeu.es/recomendacion/condicional-de-rumor-179/), by FundéuRAE, in Spanish, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: summary, translation and our own examples. The rest is our own.

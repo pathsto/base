@@ -1,5 +1,5 @@
 ---
-original: 2f6eb39fcd5e
+original: 34fde06e03a4
 ---
 # Write as far as the evidence goes (95 min)
 
@@ -20,11 +20,11 @@ Open [Being cautious](https://www.phrasebank.manchester.ac.uk/using-cautious-lan
 
 Before reading the list, write down your prediction: **will the doubt fall on the result or on its explanation?**
 
-1. Sort the phrases into three groups: those that present an explanation as **possible**, those that give it as **more likely** and those that say there are **several explanations or that one can't be ruled out**. If one fits in two groups, note it.
+1. Sort the phrases into three groups: those that present an explanation as **possible**, those that use a **stronger** word, for or against an explanation, and those that say there are **several explanations or that one can't be ruled out**. If one fits in two groups, note it in both.
 2. Compare with your prediction. Look at the phrases that name a result: do they question it?
 3. Only one phrase in the list gives the reason it relies on. Which one? Which word introduces it?
-4. The others lack something to meet the two questions from reading 1. What do they lack?
-5. Go back to the **fictional** oven. Write two sentences about why the loaves came out raw: one with “probably” or “it's likely” and the other with “may” or “it's possible.” Each with its reason. Don't copy a model phrase: write it the way you'd say it to someone at the bakery.
+4. Go back to the two questions from reading 1. Which one does none of the phrases answer, not even the one in point 3?
+5. Go back to the **fictional** oven. Write two sentences, each with its reason: one with “probably” or “it's likely,” about why the loaves came out raw, and another with “may” or “it's possible,” about why the temperature dropped. Don't copy a model phrase: write it the way you'd say it to someone at the bakery.
 
 If the page doesn't open, continue with part 2 and come back later: you don't need it for what follows.
 
@@ -43,7 +43,9 @@ These are the facts, summarized from the [company's report](https://blog.cloudfl
 | C | The cause was that change: some rules ended up in a different order and the network stopped announcing how to reach some addresses. It publishes the lines of the change. |
 | D | By 07:42 all the data centers were working. |
 | E | Undoing the change was delayed because some engineers overwrote others' fixes. It doesn't say how much time was lost. |
-| F | The 19 data centers are 4% of the network. The outage affected 50% of requests. A request is each time a page or an app asks for something over the internet. It doesn't say how many people it affected. |
+| F | The 19 data centers are 4% of Cloudflare's network. The outage affected 50% of the requests the company handles, not of the whole internet. A request is each time a page or an app asks for something. It doesn't say how many people it affected. |
+
+In this part, “confirmed” means the report says it clearly. That's why your paragraph has to say whose report it is.
 
 A **fictional** draft, written for this class, says:
 

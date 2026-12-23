@@ -17,11 +17,11 @@ Abrí [Being cautious](https://www.phrasebank.manchester.ac.uk/using-cautious-la
 
 Antes de leer la lista, anotá tu predicción: **¿la duda va a caer sobre el resultado o sobre su explicación?**
 
-1. Separá las frases en tres grupos: las que presentan una explicación como **posible**, las que la dan como **más probable** y las que dicen que hay **varias explicaciones o que una no se puede descartar**. Si una entra en dos grupos, anotalo.
+1. Separá las frases en tres grupos: las que presentan una explicación como **posible**, las que usan una palabra **más fuerte**, a favor o en contra de una explicación, y las que dicen que hay **varias explicaciones o que una no se puede descartar**. Si una entra en dos grupos, anotala en los dos.
 2. Compará con tu predicción. Mirá las frases que nombran un resultado: ¿lo ponen en duda?
 3. Una sola frase de la lista trae la razón en la que se apoya. ¿Cuál es? ¿Qué palabra la introduce?
-4. A las demás les falta algo para cumplir con las dos preguntas de la lectura 1. ¿Qué les falta?
-5. Volvé al horno **ficticio**. Escribí en español dos frases sobre por qué salieron crudos los panes: una con «es probable» y otra con «puede que» o «es posible que». Cada una con su razón. No traduzcas palabra por palabra: escribila como se la dirías a alguien de la panadería.
+4. Volvé a las dos preguntas de la lectura 1. ¿Cuál no contesta ninguna de las frases, tampoco la del punto 3?
+5. Volvé al horno **ficticio**. Escribí en español dos frases, cada una con su razón: una con «es probable», sobre por qué salieron crudos los panes, y otra con «puede que» o «es posible que», sobre por qué bajó la temperatura. No traduzcas palabra por palabra: escribila como se la dirías a alguien de la panadería.
 
 Si la página no abre, seguí con la parte 2 y volvé después: no la necesitás para lo que sigue.
 
@@ -40,7 +40,9 @@ Estos son los datos, resumidos del [informe de la empresa](https://blog.cloudfla
 | C | La causa fue ese cambio: unas reglas quedaron en otro orden y la red dejó de avisar cómo llegar a algunas direcciones. Publica los renglones del cambio. |
 | D | A las 07:42 ya funcionaban todos los centros. |
 | E | Deshacer el cambio se demoró porque unos ingenieros pisaron los arreglos de otros. No dice cuánto tiempo se perdió. |
-| F | Los 19 centros son el 4 % de la red. El corte afectó al 50 % de los pedidos. Un pedido es cada vez que una página o una app pide algo por internet. No dice a cuántas personas afectó. |
+| F | Los 19 centros son el 4 % de la red de Cloudflare. El corte afectó al 50 % de los pedidos que atiende la empresa, no de todo internet. Un pedido es cada vez que una página o una app pide algo. No dice a cuántas personas afectó. |
+
+En esta parte, «confirmado» quiere decir que el informe lo dice con claridad. Por eso tu párrafo tiene que nombrar de quién es el informe.
 
 Un borrador **ficticio**, escrito para esta clase, dice:
 

@@ -22,14 +22,14 @@
         "Que las 22 es un dato falso y por eso lo suaviza"
       ],
       "correcta": 1,
-      "explicacion": "«Probable» sirve cuando quien escribe tiene datos a favor y los muestra. Acá solo está la palabra, y suena cuidadosa. El error más probable es tomarla como una medida de cuánto respaldo hay. La tercera va demasiado lejos para el otro lado: una respuesta con dudas puede ser correcta. Para saberlo, llamás a la farmacia."
+      "explicacion": "«Probable» sirve cuando quien escribe tiene datos que ponen esa respuesta por delante, y los muestra. Acá solo está la palabra, y suena cuidadosa. El error más probable es tomarla como una medida de cuánto respaldo hay. La tercera va demasiado lejos para el otro lado: una respuesta con dudas puede ser correcta. Para saberlo, llamás a la farmacia."
     },
     {
       "id": "final-3",
       "enunciado": "Caso ficticio. Tenés que corregir esta conclusión: «Al parecer, habría habido demoras en la entrega de viandas. Se debieron a que la cocina nueva es más lenta». Los datos: el jueves, 14 de las 60 viandas salieron después de las 13, según la planilla de entrega. Ese día se estrenó la cocina y faltó una de las tres personas que cocinan. Reescribila en dos o tres frases y explicá qué cambiaste.",
       "tipo": "abierta",
       "respuesta_modelo": "«El jueves, 14 de las 60 viandas salieron después de las 13, según la planilla. Pudo influir la cocina nueva, que se estrenó ese día, pero también faltó una de las tres personas que cocinan. Con los datos de un solo día no sabemos cuál de las dos cosas pesó.» Cambié «al parecer, habría habido» por el número, y convertí la causa en una duda con su razón.",
-      "explicacion": "Tu versión puede ser distinta. No puede faltar: 14 de 60, sin «al parecer»; que la causa está abierta; y por qué, que es que ese día cambiaron dos cosas. No puede afirmar que la cocina sea más lenta ni que haya sido por la ausencia. Si solo agregaste «quizás» a la segunda frase, falta la razón. Si borraste la causa y dejaste lo confirmado, la conclusión es correcta y más corta, pero quien lee no se entera de que hay algo por averiguar."
+      "explicacion": "Tu versión puede ser distinta. No puede faltar: 14 de 60, sin «al parecer»; que la causa está abierta; y por qué, que es que ese día cambiaron dos cosas. No puede afirmar que la cocina sea más lenta ni que haya sido por la ausencia. Con «es probable que haya sido la cocina» faltaría un dato que la ponga por delante de la ausencia. Si solo agregaste «quizás» a la segunda frase, falta la razón. Si borraste la causa y dejaste lo confirmado, la conclusión es correcta y más corta, pero quien lee no se entera de que hay algo por averiguar."
     },
     {
       "id": "final-4",
@@ -48,7 +48,7 @@
       "enunciado": "Caso ficticio. Una cámara saca una foto cada media hora. La de las 3:00 muestra un portón cerrado y la de las 3:30, abierto. El sereno dice que lo abrió el viento, pero no lo vio. Escribí una conclusión de dos o tres frases para el dueño: qué está confirmado, qué no, y por qué.",
       "tipo": "abierta",
       "respuesta_modelo": "«A las 3:00 el portón estaba cerrado y a las 3:30 estaba abierto, según las fotos. No sabemos a qué hora se abrió, porque no hay fotos entre esas dos. Tampoco sabemos por qué: el sereno cree que fue el viento, pero no lo vio.»",
-      "explicacion": "No puede faltar el margen entre las dos fotos ni que lo del viento es una idea del sereno. No puede afirmar que se abrió a las 3:30: esa es la hora de la foto que ya lo muestra abierto. Tampoco que fue el viento, ni que no lo fue. Si escribiste «es posible que haya sido el viento, aunque nadie lo vio», está bien. Con «es probable» faltaría un dato, por ejemplo cuánto viento hubo."
+      "explicacion": "No puede faltar el margen entre las dos fotos ni que lo del viento es una idea del sereno. No puede afirmar que se abrió a las 3:30: esa es la hora de la foto que ya lo muestra abierto. Tampoco que fue el viento, ni que no lo fue. Si escribiste «es posible que haya sido el viento, aunque nadie lo vio», está bien. Con «es probable» faltaría un dato que ponga al viento por delante, por ejemplo que esa noche sopló fuerte."
     },
     {
       "id": "final-6",

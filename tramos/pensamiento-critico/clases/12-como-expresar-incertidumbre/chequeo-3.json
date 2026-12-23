@@ -13,7 +13,7 @@
       "tipo": "opcion",
       "opciones": [
         "Este total fue calculado con mucho cuidado, aunque puede tener algún error",
-        "El total es de 5 talonarios; falta sumar el sexto, que no entregaron",
+        "El total corresponde a 5 talonarios; falta sumar el sexto, que no entregaron",
         "El total sería más o menos el que figura, salvo algún imprevisto"
       ],
       "correcta": 1,

@@ -1,5 +1,5 @@
 ---
-original: ebd96ddee3ed
+original: 18ab7ecece5f
 ---
 # The fair's report (20 min)
 
@@ -11,7 +11,7 @@ A craft fair was due to close at 20:00 and closed early. The organizers gathered
 - Notice from the electricity company: “Outage in the area from 17:05 to 19:20.” It doesn't report the cause.
 - Entry sheet: 42 stalls, written down one by one as they arrived.
 - Question put to 10 of those stalls, on Monday: 8 said they had sold less than at the previous fair.
-- Two people from the stalls said that at 16:50 they noticed a burning smell near the electrical panel. Nobody checked the panel.
+- Two people from the stalls said that at 16:50 they noticed a burning smell near the electrical panel. Next to it there's a stall that burns designs into wood. Nobody checked the panel.
 - The fair's notebook: “It rained from 11 to 15.”
 
 With that, someone wrote a report of seven sentences. **Two have a mistake.**

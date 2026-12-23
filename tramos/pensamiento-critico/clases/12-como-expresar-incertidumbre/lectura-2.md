@@ -1,6 +1,6 @@
-# La palabra que le toca a cada prueba (9 min)
+# La palabra que le toca a cada prueba (10 min)
 
-Sigue el caso **ficticio** del horno. Ahora hay dos datos más: el panadero cuenta que la masa estaba como siempre, y en el cuaderno de la panadería, donde se anotan los arreglos, no hay nada sobre la perilla.
+Sigue el caso **ficticio** del horno. Ahora hay dos datos más: el panadero cuenta que la masa estaba como siempre, y en el cuaderno de la panadería, donde se anotan los arreglos, no hay nada sobre la perilla ni sobre la puerta.
 
 Cada forma de escribir le dice algo distinto a quien lee:
 
@@ -9,15 +9,24 @@ Cada forma de escribir le dice algo distinto a quien lee:
 | Un dato que lo muestra | La frase, sin nada que la debilite | «El horno estuvo a 120 grados.» |
 | La palabra de alguien | «Según…», «cuenta que…» | «Según el panadero, la masa estaba como siempre.» |
 | Datos que apoyan una explicación más que las otras, y algo sin descartar | «Es probable que…» | «Es probable que los panes hayan salido crudos por la temperatura.» |
-| Una explicación que encaja, igual que otras | «Puede que…», «es posible que…» | «Es posible que la perilla se haya aflojado con el uso.» |
-| Buscaste y no está | «No consta en…», «no sabemos…» | «En el cuaderno no consta ningún arreglo de la perilla.» |
+| Una explicación que encaja, sin más apoyo que otras | «Puede que…», «es posible que…» | «Es posible que la temperatura haya bajado por la perilla, y también por la puerta.» |
+| Buscaste y no está | «No consta en…», «no sabemos…» | «En el cuaderno no consta ningún arreglo del horno.» |
 
 Las palabras de la tabla son ejemplos. También podés escribir «con estos datos, no alcanza para saber si…». Lo que importa es que la fuerza de la frase siga a la prueba.
 
-Dos cuidados:
+## ¿Probable o posible?
+
+Preguntá si tus datos ponen una explicación **por delante de las otras**.
+
+- **La temperatura va por delante de la masa.** El horno estuvo 80 grados abajo, y de la masa solo se sabe que estaba como siempre. Por eso, «es probable». Falta descartar que la masa tuviera un problema, y eso no la baja a «es posible»: «probable» ya admite que queda algo sin descartar.
+- **La perilla no va por delante de la puerta.** La técnica encontró las dos fallas y ningún dato señala a una más que a la otra. Por eso, «es posible».
+
+Si elegís «es posible», tenés que poder decir cuál es la otra explicación, o qué dato falta para poner la tuya adelante.
+
+## Dos cuidados
 
 - **«No consta» no es «no pasó».** Dice que buscaste en un lugar y no lo encontraste. Por eso lleva el lugar.
-- **«Según» no es una duda.** Dice quién lo sostiene, y así quien lee puede decidir cuánto pesa.
+- **«Según» no es una duda.** Dice quién lo sostiene, y así quien lee puede decidir cuánto pesa. También sirve para nombrar un registro: «según la planilla, son 42». Ahí el dato sigue confirmado, y quien lee sabe de dónde sale.
 
 ## Dónde va la duda
 

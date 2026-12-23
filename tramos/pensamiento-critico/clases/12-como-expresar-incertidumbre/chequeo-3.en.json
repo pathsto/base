@@ -1,5 +1,5 @@
 {
-  "original": "7d4e238eac9d",
+  "original": "3424c9f281b2",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to your correction about the cooking workshop: 30 enrolled, 12 answered the survey and 9 of them prefer the evening. How did the two sentences turn out?",
@@ -10,8 +10,8 @@
       "enunciado": "Fictional case. You counted the money from a raffle, but one ticket book still hasn't been handed in. Which of these notes is most useful to whoever is going to use the number?",
       "opciones": [
         "This total was worked out with great care, although it may contain some error",
-        "The total is for 5 ticket books; the sixth, not handed in, is still to be added",
-        "The total would be more or less the one shown, barring something unforeseen"
+        "The total covers 5 ticket books; the sixth, not handed in, is still to be added",
+        "The total should be more or less the one shown, barring something unforeseen"
       ],
       "explicacion": "The second says what's counted, what's missing and why. With that, the reader knows the number may go up. The first sounds honest, but it holds for any count and hides that you know exactly what's missing. The third puts the doubt on what you did count."
     },

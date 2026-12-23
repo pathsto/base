@@ -1,5 +1,5 @@
 ---
-original: c6ff62abaaa9
+original: 0d22177f6f8e
 ---
 # To compare your conclusions
 
@@ -11,25 +11,25 @@ The list had 11 phrases when this class was prepared, in December 2026. If there
 
 1. **The groups.**
    - **Possible:** seven. They use *may*, *might*, *could* or *possible*.
-   - **More likely:** two. One talks about *likely* causes and the other says something is *probably* not the cause.
+   - **A stronger word:** two. One talks about *likely* causes, for an explanation. The other says something is *probably* not the cause, against one.
    - **Several, or one not ruled out:** two. One says there are several explanations and the other, that something can't be ruled out.
 
-   The one about *likely* causes mentions two of them, so it also fits in the third group.
+   Three of them fit in two groups. The one about *likely* causes mentions two causes, so it also goes in the third. The two in the third use the word *possible*, so they also count in the first. If you noted them in both, that's fine.
 2. **The doubt falls on the explanation.** The ones that name a result take it as seen: there's a difference, an increase, something that doesn't match. What they question is why it happened. If you predicted the opposite, that's the confusion in version 2 of the oven.
 3. **The one that starts with *Since*,** which here means “given that.” It relies on the difference not having been found elsewhere.
-4. **They lack why it stays open.** They're templates: they give you the form and you supply the reason. Copying the template without completing it leaves a caution that says nothing.
+4. **None says why it stays open.** The one with *Since* says what it relies on, which is something else. If you counted “there are several explanations” as a reason, you're on the right track, but it still has to say which ones. They're templates: they give you the form and you supply the reason. Copying the template without completing it leaves a caution that says nothing.
 5. **Two possible sentences:**
-   - “They probably came out raw because of the temperature: the oven was 80 degrees too low for the whole batch. It isn't certain, because only the baker saw the dough.”
-   - “The loose knob may have lowered the temperature, but nobody looked at it on Saturday.”
+   - “They probably came out raw because of the temperature: the oven was at 120 degrees, instead of 200, from 5:00 to 5:40. It isn't certain, because all we have about the dough is what the baker says.”
+   - “The temperature may have dropped because of the loose knob or because of the door, which didn't close properly. We don't know which, because nobody checked the oven on Saturday.”
 
-   Yours can use another explanation. Check that “probably” has a fact in its favor and that both say what's still unknown.
+   Yours can use other words. Check that “probably” shows the fact that puts that explanation ahead, that “it's possible” doesn't pick one of the two faults and that both say what's still unknown.
 
 ## 2. The Cloudflare outage
 
 | Sentence | What's wrong with it | What fact there is | What stays open and why |
 |---|---|---|---|
 | 1 | Says too little | A: 19 data centers offline from 06:27 | Nothing. The outage is reported with its time and scope. |
-| 2 | Says too much | F: 50% of requests | How many people. The report counts requests, and one person makes many. |
+| 2 | Says too much | F: 50% of the requests Cloudflare handles | How many people. The report counts requests, and one person makes many. |
 | 3 | Says too much | B: by 06:32 they had already declared it | Who or what noticed, and when. The report doesn't say. |
 | 4 | Says too little | C: the cause, with the lines of the change | Nothing that forces you to say “it could be.” You do have to say who reports it. |
 | 5 | Says too much | E: there was a delay | How long that delay was. The report gives no minutes. |
@@ -39,7 +39,7 @@ Sentence 2 makes two leaps: it goes from requests to people and from Cloudflare'
 
 **What can't be missing:**
 
-- That the outage happened, with its scope (19 data centers, half of the requests or both) and its duration or its times.
+- That the outage happened, with its scope (19 data centers, half of the requests Cloudflare handles or both) and its duration or its times.
 - The cause, stated without “could,” and that the one reporting it is the company itself.
 - At least two doubts, with their reason. The most useful are who noticed, how many people were affected and how much the delay added.
 
@@ -51,9 +51,9 @@ Sentence 2 makes two leaps: it goes from requests to people and from Cloudflare'
 
 **An example:**
 
-> According to Cloudflare's report, on June 21, 2022 a change to its network's rules took 19 data centers offline from 06:27 UTC. By 07:42 they were all working. Those data centers are 4% of the network, and the outage affected half of the requests. We don't know how many people that was, because the report counts requests. We don't know who or what noticed the failure either: by 06:32 they had already declared it, but the report doesn't say how they found out. Undoing the change was delayed because some engineers overwrote others' fixes, and there's no record of how much time was lost. All the facts are the company's; we didn't compare them with another source.
+> According to Cloudflare's report, on June 21, 2022 a change to its network's rules took 19 data centers offline from 06:27 UTC. By 07:42 they were all working. Those data centers are 4% of the network, and the outage affected half of the requests the company handles. We don't know how many people that was, because the report counts requests. We don't know who or what noticed the failure either: by 06:32 they had already declared it, but the report doesn't say how they found out. Undoing the change was delayed because some engineers overwrote others' fixes, and the report doesn't say how much time was lost. All the facts are the company's; we didn't compare them with another source.
 
-**Other choices that work:** leaving out the delay or the 4%, if they're no use to the reader. Removing a sentence with no support is as good as turning it into a doubt, as long as two well-written doubts remain. You can also write the cause with more distance, “the company maintains that…”, if you explain that it's the only source. What doesn't work is an “it could be” with no reason.
+**Other choices that work:** leaving out the delay or the 4%, if they're no use to the reader. Removing a sentence with no support is as good as turning it into a doubt, as long as two well-written doubts remain. You can also write the cause with more distance, “the company maintains that…”, if you explain that it's the only source. You can also say it was noticed between 06:27 and 06:32, if you make clear that you infer it from those two times. What doesn't work is an “it could be” with no reason.
 
 ## 3. The garden (fictional case)
 
@@ -74,7 +74,7 @@ Sentence 2 makes two leaps: it goes from requests to people and from Cloudflare'
 
 > On Friday the 50 tomato seedlings were healthy. On Monday we found 31 dried up. The automatic watering logged nothing on Saturday or Sunday, so they probably lacked water. We can't confirm it, because nobody analyzed a plant. An agronomist who saw a photo believes it was a fungus, and with what we have we can't rule it out. There are 19 healthy seedlings left.
 
-**The word for each explanation.** For the lack of water, both “probably” and “possibly” work, if you show the watering fact. “Probably” relies on a log that matches those days. “Possibly” can be defended too: we don't know whether 31 seedlings dry up in two days without water.
+**The word for each explanation.** For the lack of water, use “probably”: the log matches those days and puts it ahead of the others. We don't know whether 31 seedlings dry up in two days without water, but that's what hasn't been ruled out, and “probably” already allows for it. “It's possible” works only if you explain why the facts don't put it ahead of the fungus; for example, because you give the same weight to what the agronomist saw in the photo.
 
 For the fungus, “it's possible” or “according to an agronomist who saw a photo.” It's the most confident sentence of all, with its “without any doubt,” and it comes from someone who knows the subject. But that confidence is hers, and what she looked at was a photo. Your conclusion carries the strength of the evidence. Leaving it out completely is worse than telling it with its limit, because the explanation is still open. If you ran out of room, it's enough to say there's another explanation that hasn't been ruled out.
 

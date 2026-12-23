@@ -25,7 +25,7 @@
   "requiere": [
     "pensamiento-critico/10"
   ],
-  "minutos": 217,
+  "minutos": 218,
   "bibliografia": [
     {
       "ref": "cautela",
@@ -93,7 +93,7 @@
     {
       "id": "lectura-2",
       "tipo": "lectura",
-      "titulo": "La palabra que le toca a cada prueba · 9 min",
+      "titulo": "La palabra que le toca a cada prueba · 10 min",
       "archivo": "lectura-2.md"
     },
     {
