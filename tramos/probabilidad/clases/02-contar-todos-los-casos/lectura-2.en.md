@@ -12,6 +12,8 @@ You can't answer yet. Two facts are missing:
 
 There's a short test for the second: swap the two people and see whether anything changed in the situation. If Ana opens the club and Beto closes it, swapping them changes who gets up early. If Ana and Beto run a table together, swapping them changes nothing.
 
+You need both questions when you choose more than once from the same group. In the canteen menu, the dish and the drink come from different groups: there's nothing to repeat or swap.
+
 ## The same table, different questions
 
 This table has every pair, with the first person in the row and the second in the column. It uses only the initials.
@@ -29,7 +31,7 @@ This table has every pair, with the first person in the row and the second in th
 
 **No repeats and order doesn't matter.** Two different people run a table together. AB and BA are the same pair, so in the 12 cells each pair is there **twice**. That leaves 12 ÷ 2 = 6: AB, AC, AD, BC, BD and CD.
 
-Answering 12 in the last case is the most common mistake in this class: each pair was counted twice. The total doesn't show it. You see it when you write out the cases and find both AB and BA.
+If you answer 12 in the last case, you counted each pair twice. The total doesn't show it. You see it when you write out the cases and find both AB and BA.
 
 ## Complete the missing one
 

@@ -2,16 +2,18 @@
 
 # Contar a mano y comprobar
 
-En cada caso anotá, en este orden: qué total esperás, si se puede repetir, si importa el orden, los casos escritos y el total. Después comprobalo de otra manera: si hiciste una lista, armá la tabla o el árbol. Si los dos totales no coinciden, no elijas uno: buscá qué caso falta o está dos veces. Conservá los intentos aunque los corrijas.
+En cada caso anotá, en este orden: qué total esperás, si se puede repetir y si importa el orden (o por qué esas preguntas no corresponden), los casos escritos y el total. Después comprobalo de otra manera: si hiciste una lista, armá la tabla o el árbol. Si los dos totales no coinciden, no elijas uno: buscá qué caso falta o está dos veces. Conservá los intentos aunque los corrijas.
+
+La práctica lleva 145 minutos. Podés hacerla en dos o tres sesiones y cortar al terminar cualquier parte: cada una dice qué guardar para retomar.
 
 ## 1. Lista, tabla y árbol (30 min)
 
 Abrí la [lección 8 de Illustrative Mathematics](https://im.kendallhunt.com/MS_ES/students/2/8/8/index.html). Si no carga, hacé lo mismo con los datos que figuran acá. La página no trae las respuestas: están en la solución de esta práctica. Donde la página dice que esperes a tu profesor, seguí.
 
 1. **Actividad 8.2.** Se tira una moneda y después un dado. Compará la lista, la tabla y el árbol. ¿Cómo te das cuenta, en cada uno, de que no falta ningún resultado? Elegí el que usarías y decí por qué.
-2. **Tres monedas.** Se tiran una moneda de diez, una de cinco y una de un centavo, y se anota cara o sello en cada una. Escribí todos los resultados. ¿Por qué la tabla es incómoda acá?
-3. **Actividad 8.3.** Un sándwich lleva un pan (hay 3), una proteína (hay 4), una opción de queso (hay 4, contando «sin queso») y dos vegetales de 5: lechuga, tomate, pimiento, cebolla y pepinillo. La consigna no aclara si los dos vegetales pueden ser el mismo. Suponé que son distintos y que no importa cuál se nombra primero. Escribí los pares de vegetales y después contá los sándwiches.
-4. Andre quiere jamón, lechuga y tomate, con cualquier pan y cualquier queso. ¿Cuántos sándwiches le sirven? Si cada opción se elige al azar, ¿qué probabilidad hay de que salga uno de esos? Escribí qué estás suponiendo.
+2. **Tres monedas.** Se tiran una moneda de diez, una de cinco y una de un centavo, y se anota cara o ceca en cada una (la página le dice «sello»). Escribí todos los resultados. ¿Por qué la tabla es incómoda acá?
+3. **Actividad 8.3.** Un sándwich lleva un pan (hay 3), una proteína (hay 4), una opción de queso (hay 4, contando «sin queso») y dos vegetales de 5: lechuga, tomate, pimiento, cebolla y pepinillo. La consigna no aclara si los dos vegetales pueden ser el mismo. Suponé que son distintos y que no importa cuál se nombra primero. Escribí los pares de vegetales y después contá los sándwiches. No hace falta escribir los sándwiches uno por uno: mostrá la cuenta y por qué se puede multiplicar.
+4. Andre quiere jamón, lechuga y tomate. Le sirve cualquier pan y cualquiera de las cuatro opciones de queso, también «sin queso». ¿Cuántos sándwiches le sirven? Si cada opción se elige al azar, ¿qué probabilidad hay de que salga uno de esos? Escribí qué estás suponiendo.
 
 **Para retomar**, guardá la lista de pares de vegetales. Al volver, explicá sin mirar por qué no son 20.
 
@@ -41,7 +43,7 @@ Casos ficticios. Una empresa de micros tiene cinco choferes: Ema, Fede, Gabi, Hu
 Necesitás dos dados, o uno que se tira dos veces. Sin dados, escribí del 1 al 6 en seis papelitos iguales, metelos en una bolsa, sacá uno sin mirar, anotalo, **devolvelo**, mezclá y sacá otro. Si tampoco podés, usá la tanda ya sorteada que está al final de esta parte y tapala hasta el punto 5.
 
 1. Armá en tu hoja la tabla de 6 por 6 con las sumas, sin mirar la lectura.
-2. Con la tabla, contá las casillas y calculá estas probabilidades.
+2. Con la tabla, y suponiendo que los dados son parejos y que uno no influye en el otro, contá las casillas y calculá estas probabilidades.
    - La suma es 7.
    - La suma es 9 o más.
    - Los dos dados muestran lo mismo.
@@ -60,7 +62,7 @@ Necesitás dos dados, o uno que se tira dos veces. Sin dados, escribí del 1 al 
 | 2-2 | 2-1 | 2-3 | 2-2 | 5-5 | 3-5 | 6-5 | 2-4 | 4-6 |
 | 5-3 | 5-3 | 3-4 | 2-4 | 6-6 | 4-6 | 5-2 | 4-3 | 4-5 |
 
-**Para retomar**, guardá la tabla y la lista de las 36 tiradas. Al volver, contá en tu lista cuántas veces la suma fue 8.
+**Para retomar**, guardá la tabla y la lista de las 36 tiradas. Al volver, sin mirarlas, decí cuántas casillas suman 8 y por qué se divide por 36 y no por 21. Después contá en tu lista cuántas veces salió 8.
 
 ## 4. Las cajas del depósito (30 min)
 

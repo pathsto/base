@@ -45,7 +45,7 @@ Antes del chequeo, volvé al cartel de la feria de la pregunta previa. Buscá en
 ## Para llevarte
 
 - Un orden fijo (lista, tabla o árbol) le da a cada caso un solo lugar. Multiplicá solo si de todas las ramas sale la misma cantidad.
-- Antes de contar, preguntá si se puede repetir y si importa el orden.
+- Si elegís varias veces del mismo grupo, preguntá antes de contar si se puede repetir y si importa el orden.
 - Si no importa el orden, buscá el caso que contaste dos veces.
 - Dividir casos favorables por casos totales vale solo si todos pesan igual. Escribí por qué lo suponés.
 

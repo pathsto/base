@@ -5,9 +5,9 @@ Si tu total coincide pero tu lista no, buscá la diferencia igual: se puede olvi
 ## 1. Lista, tabla y árbol
 
 1. Son 12 resultados: 2 caras de la moneda por 6 del dado. En la lista, cada cara de la moneda tiene que tener seis números. En la tabla, no puede quedar una casilla vacía. En el árbol, de cada rama de la moneda salen seis. Cualquiera de los tres sirve si dijiste cómo se controla.
-2. Son 8, con C para cara y S para sello: CCC, CCS, CSC, CSS, SCC, SCS, SSC y SSS. La tabla tiene dos lados, uno para cada elección, y acá hay tres elecciones.
-3. Los pares de vegetales son 10: lechuga con tomate, pimiento, cebolla o pepinillo (4), tomate con los tres que siguen (3), pimiento con los dos que siguen (2) y cebolla con pepinillo (1). Con 5 × 4 = 20, cada par está dos veces. Sándwiches: 3 × 4 × 4 × 10 = 480. Si hubieras supuesto que se puede poner dos veces el mismo vegetal, habría 15 pares y 720 sándwiches. También es una lectura posible de la consigna, pero no la que se pidió acá.
-4. Le sirven 3 panes × 4 opciones de queso = 12. La probabilidad es 12/480 = 1/40, o sea 2,5 de cada 100. Supone que cada pan, cada proteína y cada queso tienen la misma chance que los de su grupo, que los 10 pares de vegetales también, y que ninguna elección influye en otra. En un negocio de verdad la gente no elige al azar, así que ese número no sirve para saber cuántos pedidos así va a haber.
+2. Son 8, con C para cara y S para ceca, que la página llama «sello»: CCC, CCS, CSC, CSS, SCC, SCS, SSC y SSS. La cara se puede repetir y el orden importa, porque cada moneda es distinta: CCS no es CSC. La tabla tiene dos lados, uno para cada elección, y acá hay tres elecciones.
+3. Los pares de vegetales son 10: lechuga con tomate, pimiento, cebolla o pepinillo (4), tomate con los tres que siguen (3), pimiento con los dos que siguen (2) y cebolla con pepinillo (1). Con 5 × 4 = 20, cada par está dos veces. Sándwiches: 3 × 4 × 4 × 10 = 480. Se puede multiplicar porque, elijas lo que elijas, quedan las mismas opciones para lo que sigue. Si hubieras supuesto que se puede poner dos veces el mismo vegetal, habría 15 pares y 720 sándwiches. También es una lectura posible de la consigna, pero no la que se pidió acá.
+4. Le sirven 3 panes × 4 opciones de queso, contando «sin queso», = 12. La probabilidad es 12/480 = 1/40, o sea 2,5 de cada 100. Supone que cada pan, cada proteína y cada queso tienen la misma chance que los de su grupo, que los 10 pares de vegetales también, y que ninguna elección influye en otra. En un negocio de verdad la gente no elige al azar, así que ese número no sirve para saber cuántos pedidos así va a haber.
 
 ## 2. Turnos y menús
 
@@ -43,6 +43,8 @@ Probabilidades, redondeadas al entero más cercano cuando se dicen de cada 100:
 En «el más alto es 6» la fila del 6 tiene 6 casillas y la columna del 6 también, pero la casilla 6-6 está en las dos. Son 6 + 6 − 1 = 11. Si te dio 12, la contaste dos veces.
 
 Con la lista de 21 pares sin orden, los dobles dan 6/21, unas 29 de cada 100. Esa cuenta no vale: los pares como «3 y 4» salen de dos casillas y los dobles de una, así que los 21 no pesan igual. Vale 6/36, si los dados son parejos y uno no influye en el otro.
+
+**Para retomar.** El 8 sale de 5 casillas: 2-6, 3-5, 4-4, 5-3 y 6-2. Se divide por 36 porque las casillas pesan igual y los 21 pares, no.
 
 **Tu tanda.** En 36 tiradas, con dados parejos, unas 98 de cada 100 tandas tienen entre 2 y 11 sumas de 7, y lo mismo vale para los dobles. Para «9 o más», unas 96 de cada 100 tienen entre 5 y 15. Para «el más alto es 6», unas 97 de cada 100 tienen entre 6 y 17. Los calculamos con un programa. Si uno de tus números quedó afuera, no está mal: pasa a veces, y más si mirás cuatro cosas a la vez. Revisá si contaste bien y, si contaste bien, dejalo como salió.
 

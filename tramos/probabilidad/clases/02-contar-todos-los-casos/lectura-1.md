@@ -2,7 +2,7 @@
 
 Cantina ficticia. El menú del día lleva **un plato y una bebida**. Los platos son guiso, tarta o milanesa, y las bebidas, agua o jugo. ¿Cuántos menús distintos se pueden pedir?
 
-Podés ir diciendo combinaciones a medida que se te ocurren. Con seis quizás alcance. Con veinte vas a saltear alguna o a decir otra dos veces, y no te vas a dar cuenta. Hace falta un orden que avise cuando falta una.
+Podés ir diciendo combinaciones a medida que se te ocurren. Con seis quizás alcance. Con veinte es fácil saltear alguna o decir otra dos veces sin darte cuenta. Hace falta un orden que avise cuando falta una.
 
 ## Un caso resuelto
 

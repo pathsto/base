@@ -8,9 +8,9 @@ If your total matches but your list doesn't, look for the difference anyway: you
 ## 1. List, table and tree
 
 1. There are 12 outcomes: 2 sides of the coin times 6 of the die. In the list, each side of the coin has to have six numbers. In the table, no cell can be empty. In the tree, six branches leave each coin branch. Any of the three works if you said how to check it.
-2. There are 8, with H for heads and T for tails: HHH, HHT, HTH, HTT, THH, THT, TTH and TTT. The table has two sides, one for each choice, and here there are three choices.
-3. There are 10 pairs of vegetables: lettuce with tomato, pepper, onion or pickle (4), tomato with the three that follow (3), pepper with the two that follow (2) and onion with pickle (1). With 5 × 4 = 20, each pair is there twice. Sandwiches: 3 × 4 × 4 × 10 = 480. If you'd assumed the same vegetable can go in twice, there would be 15 pairs and 720 sandwiches. That's also a possible reading of the instructions, but not the one requested here.
-4. 3 breads × 4 cheese options = 12 suit him. The probability is 12/480 = 1/40, or 2.5 out of every 100. It assumes that each bread, each protein and each cheese has the same chance as the others in its group, that the 10 pairs of vegetables do too, and that no choice influences another. In a real shop people don't choose at random, so that number doesn't tell you how many orders like this there will be.
+2. There are 8, with H for heads and T for tails: HHH, HHT, HTH, HTT, THH, THT, TTH and TTT. Heads can repeat and order matters, because each coin is different: HHT isn't HTH. The table has two sides, one for each choice, and here there are three choices.
+3. There are 10 pairs of vegetables: lettuce with tomato, pepper, onion or pickle (4), tomato with the three that follow (3), pepper with the two that follow (2) and onion with pickle (1). With 5 × 4 = 20, each pair is there twice. Sandwiches: 3 × 4 × 4 × 10 = 480. You can multiply because, whatever you choose, the same options are left for what comes next. If you'd assumed the same vegetable can go in twice, there would be 15 pairs and 720 sandwiches. That's also a possible reading of the instructions, but not the one requested here.
+4. 3 breads × 4 cheese options, counting “none,” = 12 suit him. The probability is 12/480 = 1/40, or 2.5 out of every 100. It assumes that each bread, each protein and each cheese has the same chance as the others in its group, that the 10 pairs of vegetables do too, and that no choice influences another. In a real shop people don't choose at random, so that number doesn't tell you how many orders like this there will be.
 
 ## 2. Shifts and menus
 
@@ -46,6 +46,8 @@ Probabilities, rounded to the nearest whole number when given out of 100:
 For “the higher one is 6,” the row for 6 has 6 cells and so does the column for 6, but cell 6-6 is in both. That's 6 + 6 − 1 = 11. If you got 12, you counted it twice.
 
 With the list of 21 unordered pairs, doubles give 6/21, about 29 out of 100. That calculation isn't valid: pairs like “3 and 4” come from two cells and doubles from one, so the 21 don't carry the same weight. The valid one is 6/36, if the dice are fair and one doesn't influence the other.
+
+**To pick up again.** The 8 comes from 5 cells: 2-6, 3-5, 4-4, 5-3 and 6-2. You divide by 36 because the cells carry the same weight and the 21 pairs don't.
 
 **Your batch.** In 36 rolls with fair dice, about 98 out of every 100 batches have between 2 and 11 sums of 7, and the same goes for doubles. For “9 or more,” about 96 out of 100 have between 5 and 15. For “the higher one is 6,” about 97 out of 100 have between 6 and 17. We calculated these with a program. If one of your numbers fell outside, it isn't wrong: it happens sometimes, and more so when you look at four things at once. Check your counting and, if it's right, leave it as it came out.
 

@@ -8,7 +8,7 @@
     "Pasar una fracción a «tantas de cada 100», por ejemplo 1/4 a 25 de cada 100."
   ],
   "entender": [
-    "Por qué un conteo necesita dos datos, si se puede repetir y si importa el orden, y por qué sin ellos la consigna tiene más de una respuesta.",
+    "Por qué, al elegir varias veces del mismo grupo, hace falta saber si se puede repetir y si importa el orden, y por qué sin esos datos la consigna tiene más de una respuesta.",
     "Por qué dividir casos favorables por casos totales da mal cuando los casos no son igual de probables, como las sumas de dos dados."
   ],
   "construir": {
@@ -32,7 +32,7 @@
     {
       "ref": "espacio-muestral",
       "grupo": "base",
-      "para_que": "En castellano; la edición en inglés, «Sample space», trae además los 36 pares de dos dados y sus sumas, de donde sale la lectura 3. En la castellana, mirá el ejemplo de las dos monedas y «Espacio probabilístico discreto equiprobable»."
+      "para_que": "En castellano. Mirá el ejemplo de las dos monedas, «Espacio probabilístico discreto equiprobable» y, en «Ejemplos», los dos espacios posibles para la suma de dos dados. La edición en inglés, «Sample space», agrega que los 36 pares son igual de probables y calcula la probabilidad de algunas sumas: de ahí sale la lectura 3."
     },
     {
       "ref": "im-varios-pasos",

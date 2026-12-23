@@ -5,7 +5,9 @@ original: 92ea6de58390
 
 # Count by hand and check
 
-For each case write down, in this order: what total you expect, whether there can be repeats, whether order matters, the cases written out and the total. Then check it another way: if you made a list, build the table or the tree. If the two totals don't match, don't just pick one: look for the case that's missing or there twice. Keep your attempts even if you correct them.
+For each case write down, in this order: what total you expect, whether there can be repeats and whether order matters (or why those questions don't apply), the cases written out and the total. Then check it another way: if you made a list, build the table or the tree. If the two totals don't match, don't just pick one: look for the case that's missing or there twice. Keep your attempts even if you correct them.
+
+The practice takes 145 minutes. You can split it across two or three sessions and stop at the end of any part: each one says what to save so you can pick up again.
 
 ## 1. List, table and tree (30 min)
 
@@ -13,8 +15,8 @@ Open [lesson 8 from Illustrative Mathematics](https://im.kendallhunt.com/MS/stud
 
 1. **Activity 8.2.** A coin is flipped and then a die is rolled. Compare the list, the table and the tree. In each one, how can you tell that no outcome is missing? Choose the one you'd use and say why.
 2. **Three coins.** A dime, a nickel and a penny are flipped, and you record heads or tails for each. Write all the outcomes. Why is the table awkward here?
-3. **Activity 8.3.** A sandwich has one bread (there are 3), one protein (there are 4), one cheese option (there are 4, counting “none”) and two vegetables out of 5: lettuce, tomato, pepper, onion and pickle. The instructions don't say whether the two vegetables can be the same. Assume they're different and that it doesn't matter which is named first. Write the pairs of vegetables and then count the sandwiches.
-4. Andre wants ham, lettuce and tomato, with any bread and any cheese. How many sandwiches suit him? If each option is chosen at random, what's the probability of getting one of those? Write down what you're assuming.
+3. **Activity 8.3.** A sandwich has one bread (there are 3), one protein (there are 4), one cheese option (there are 4, counting “none”) and two vegetables out of 5: lettuce, tomato, pepper, onion and pickle. The instructions don't say whether the two vegetables can be the same. Assume they're different and that it doesn't matter which is named first. Write the pairs of vegetables and then count the sandwiches. You don't need to write out every sandwich: show the calculation and why you can multiply.
+4. Andre wants ham, lettuce and tomato. Any bread suits him, and so does any of the four cheese options, including “none.” How many sandwiches suit him? If each option is chosen at random, what's the probability of getting one of those? Write down what you're assuming.
 
 **To pick up again**, save the list of vegetable pairs. When you come back, explain without looking why there aren't 20.
 
@@ -44,7 +46,7 @@ Fictional cases. A bus company has five drivers: Ema, Fede, Gabi, Hugo and Inés
 You need two dice, or one that you roll twice. Without dice, write 1 to 6 on six identical slips of paper, put them in a bag, draw one without looking, write it down, **put it back**, mix and draw another. If you can't do that either, use the batch already drawn at the end of this part, and cover it until step 5.
 
 1. On your sheet, build the 6 by 6 table with the sums, without looking at the reading.
-2. Using the table, count the cells and compute these probabilities.
+2. Using the table, and assuming the dice are fair and neither influences the other, count the cells and compute these probabilities.
    - The sum is 7.
    - The sum is 9 or more.
    - Both dice show the same number.
@@ -63,7 +65,7 @@ You need two dice, or one that you roll twice. Without dice, write 1 to 6 on six
 | 2-2 | 2-1 | 2-3 | 2-2 | 5-5 | 3-5 | 6-5 | 2-4 | 4-6 |
 | 5-3 | 5-3 | 3-4 | 2-4 | 6-6 | 4-6 | 5-2 | 4-3 | 4-5 |
 
-**To pick up again**, save the table and the list of 36 rolls. When you come back, count in your list how many times the sum was 8.
+**To pick up again**, save the table and the list of 36 rolls. When you come back, without looking at them, say how many cells add up to 8 and why you divide by 36 and not by 21. Then count in your list how many times 8 came up.
 
 ## 4. The boxes in the storeroom (30 min)
 

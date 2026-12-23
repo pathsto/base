@@ -9,6 +9,8 @@ Todavía no se puede contestar. Faltan dos datos:
 
 Para la segunda hay una prueba corta: intercambiá las dos personas y fijate si cambió algo en la situación. Si Ana abre el club y Beto lo cierra, darlo vuelta cambia quién madruga. Si Ana y Beto llevan juntos una mesa, darlo vuelta no cambia nada.
 
+Las dos preguntas hacen falta cuando elegís varias veces del mismo grupo. En el menú de la cantina, el plato y la bebida salen de grupos distintos: no hay nada que repetir ni que dar vuelta.
+
 ## La misma tabla, distintas preguntas
 
 Esta tabla tiene todos los pares, con la primera persona en la fila y la segunda en la columna. Usa solo las iniciales.
@@ -26,7 +28,7 @@ Esta tabla tiene todos los pares, con la primera persona en la fila y la segunda
 
 **No se puede repetir y no importa el orden.** Dos personas distintas llevan juntas una mesa. AB y BA son la misma pareja, así que en las 12 casillas cada pareja está **dos veces**. Quedan 12 ÷ 2 = 6: AB, AC, AD, BC, BD y CD.
 
-Contestar 12 en el último caso es el error más común de esta clase: cada pareja se contó dos veces. No se nota en el total. Se nota cuando escribís los casos y encontrás AB y BA.
+Si contestás 12 en el último caso, contaste cada pareja dos veces. No se nota en el total. Se nota cuando escribís los casos y encontrás AB y BA.
 
 ## Completá el que falta
 

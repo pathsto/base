@@ -58,7 +58,7 @@
     {
       "id": "final-6",
       "tipo": "abierta",
-      "enunciado": "Una rifa ficticia tiene cinco números y Nora compró el 1 y el 2. Se sacan dos papelitos al azar, y el primero no vuelve a la bolsa. ¿Cuál es la probabilidad de que salga al menos un número de Nora? Después predecí si sube o baja cuando el primer papelito vuelve a la bolsa, y contalo.",
+      "enunciado": "Una rifa ficticia tiene cinco números y Nora compró el 1 y el 2. Se sacan dos papelitos al azar, y el primero no vuelve a la bolsa. (1) ¿Cuál es la probabilidad de que salga al menos un número de Nora? (2) Si el primer papelito volviera a la bolsa, ¿subiría o bajaría? Predecilo antes de contar. (3) Contalo.",
       "respuesta_modelo": "Sin devolver hay 10 parejas y solo 3 no tienen números de Nora: 3-4, 3-5 y 4-5. Son 7 de 10, 70 de cada 100. Con orden da 14 de 20, lo mismo. Si el papelito vuelve, hay 5 × 5 = 25 casos y 9 no tienen números de Nora: 16 de 25, 64 de cada 100. Baja.",
       "explicacion": "Primero, ¿se repite? En el sorteo original, no. ¿Importa el orden? No para Nora, y las 10 parejas pesan igual, así que podés usar 10 o 20 mientras cuentes igual arriba y abajo. Al devolver el papelito, un número de otra persona puede salir dos veces, y Nora pierde más seguido. En ese caso no uses las 15 parejas sin orden: 3-3 sale de un caso y 3-4 de dos. Si te dio 8 de 10, sumaste 4 parejas con el 1 y 4 con el 2, y contaste dos veces la 1-2. Todo esto supone papelitos iguales y mezclados."
     }

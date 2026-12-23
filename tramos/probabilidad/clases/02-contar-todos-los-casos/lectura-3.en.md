@@ -48,7 +48,7 @@ Before the check, go back to the fair's sign in the opening question. Find the w
 ## Key points
 
 - A fixed order (list, table or tree) gives each case exactly one place. Multiply only if every branch splits into the same number.
-- Before counting, ask whether there can be repeats and whether order matters.
+- If you choose more than once from the same group, ask before counting whether there can be repeats and whether order matters.
 - If order doesn't matter, look for the case you counted twice.
 - Dividing favorable cases by total cases is valid only if they all carry the same weight. Write down why you assume so.
 

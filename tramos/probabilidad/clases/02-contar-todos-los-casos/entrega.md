@@ -1,6 +1,6 @@
 # Tu decisión y el caso que la cambió
 
-- **El cartel de la feria.** Volvé a lo que escribiste en la pregunta previa. ¿Jugarías? Escribí qué contó el cartel, cuántas casillas ganan y cuál es la probabilidad. ¿Qué decidiste al principio, qué decidís ahora y qué caso concreto te hizo cambiar? Si no cambiaste, mostrale a alguien que dude por qué 6 de 11 no sirve.
+- **El cartel de la feria.** Volvé a lo que escribiste en la pregunta previa. ¿Jugarías? Escribí qué contó el cartel, cuántas casillas ganan, cuál es la probabilidad y qué suponés sobre los dados. ¿Qué decidiste al principio, qué decidís ahora y qué caso concreto te hizo cambiar? Si no cambiaste, mostrale a alguien que dude por qué 6 de 11 no sirve.
 - **Un caso contado dos veces.** Elegí uno de tus conteos en el que hayas repetido o salteado un caso. Decí cuál era y qué orden usaste para encontrarlo. Si no te pasó, usá el 20 del caso B.
 - **La nota del depósito.** Transcribila. Subrayá la frase que dice qué supone tu número.
 - **Tu propio conteo.** Inventá una situación de tu día con dos elecciones. Escribila de modo que quede claro si se puede repetir y si importa el orden. Contá los casos. Después cambiá una sola palabra o frase para que el total sea otro, y contalo de nuevo.

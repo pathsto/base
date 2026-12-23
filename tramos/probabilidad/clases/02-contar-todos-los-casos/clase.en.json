@@ -12,7 +12,7 @@
     "Turn a fraction into “so many out of 100,” for example 1/4 into 25 out of 100."
   ],
   "entender": [
-    "Why a count needs two facts, whether there can be repeats and whether order matters, and why without them the question has more than one answer.",
+    "Why, when you choose more than once from the same group, you need to know whether there can be repeats and whether order matters, and why without those facts the question has more than one answer.",
     "Why dividing favorable cases by total cases goes wrong when the cases aren't equally likely, like the sums of two dice."
   ],
   "construir": {
@@ -24,7 +24,7 @@
       "para_que": "In Spanish; there's an English edition. The comparison of the list, the table and the tree in reading 1 comes from activity 8.2, and the first part of the practice uses activities 8.2 and 8.3."
     },
     "espacio-muestral": {
-      "para_que": "In Spanish; the English edition, “Sample space,” also has the 36 pairs of two dice and their sums, which reading 3 is based on. In the Spanish one, look at the example with two coins and the section on equally likely outcomes."
+      "para_que": "In Spanish. Look at the example with two coins, the section “Espacio probabilístico discreto equiprobable” (equally likely outcomes) and, under “Ejemplos,” the two possible sample spaces for the sum of two dice. The English edition, “Sample space,” adds that the 36 pairs are equally likely and computes the probability of some sums: reading 3 is based on it."
     },
     "im-varios-pasos": {
       "para_que": "In Spanish; there's an English edition. After the class, solve 9.4: drawing two cards out of five without putting the first one back. The page doesn't include the answers: check your list with a 5 by 5 table without the diagonal."

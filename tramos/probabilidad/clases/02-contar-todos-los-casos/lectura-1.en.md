@@ -5,7 +5,7 @@ original: 8b035251667c
 
 A fictional canteen. The daily menu includes **one dish and one drink**. The dishes are stew, quiche or schnitzel, and the drinks are water or juice. How many different menus can you order?
 
-You could name combinations as they come to mind. With six, that may be enough. With twenty, you'll skip one or say another one twice, and you won't notice. You need an order that warns you when one is missing.
+You could name combinations as they come to mind. With six, that may be enough. With twenty, it's easy to skip one or say another one twice without noticing. You need an order that warns you when one is missing.
 
 ## A worked example
 
