@@ -1,5 +1,5 @@
 ---
-original: b59417f2277a
+original: 05e74d63a891
 ---
 # Notes on a tokenizer
 
