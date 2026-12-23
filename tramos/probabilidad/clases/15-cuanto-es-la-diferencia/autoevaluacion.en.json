@@ -1,0 +1,43 @@
+{
+  "original": "caeba0d712c2",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A bicycle workshop drew lots between two ways of changing a tire and measured the minutes. It subtracted new minus old and the 95% interval went from −9 to −2. Beforehand it had written that saving at least 5 minutes mattered to it. Which way takes less time? What do we know about the saving?",
+      "respuesta_modelo": "The new one takes less time: between 2 and 9 minutes less, with 95% confidence. We don't know whether the saving reaches 5, because the interval has values on both sides.",
+      "explicacion": "The sign depends on the order of the subtraction. With times, a negative new minus old means that the new one is faster. Saving 5 minutes corresponds to −5, which is between −9 and −2. Using the new one and continuing to measure is reasonable if it costs nothing; saying that it saves 5 isn't."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A chain tested the same poster, with lots drawn, in two branches. In the northern one, the improvement goes from 1 to 15 points. In the southern one, from −1 to 13. Someone concludes: “It works in the north and not in the south, so the customers in the north are different”. What's wrong?",
+      "opciones": [
+        "Nothing: in the north the interval leaves 0 outside and in the south it contains it",
+        "That the southern one contains 0, so the posters don't work in the north either",
+        "That one branch wasn't compared with the other, and the two improvements may be almost the same"
+      ],
+      "explicacion": "The two intervals are almost the same and ended up just on either side of a border. To say that the branches differ you'd have to build the interval for that difference: the north's improvement minus the south's. Comparing “here it does” with “there it doesn't” isn't a substitute. And the south needing more data doesn't erase what was seen in the north."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A message reminds people of their appointments and gets more of them to come: between 2.4 and 4.6 more people out of every 100, with 95% confidence. Sending it costs 120 pesos per appointment. Each no-show costs a hairdresser's 2,000 pesos; a doctor's office, 8,000. Suppose the interval holds for both. Is it worth it for each one?",
+      "respuesta_modelo": "Not for the hairdresser's: 120 ÷ 2,000 = 6 out of every 100, and the whole interval falls below that. For the doctor's office, yes: 120 ÷ 8,000 = 1.5 out of every 100, and the whole interval falls above that.",
+      "explicacion": "The improvement is the same; what changes is how much it's worth to avoid a no-show. That's why “too small” depends on for whom. The calculation assumes that money is all that matters and that both places' appointments are like the ones in the test, which in reality would have to be checked."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A city government wants to know how much more bikes are used downtown than on the outskirts. It posted a survey on its website and 2,500 people from each area answered. The 95% interval for the difference goes from 18 to 24 points. What do you tell them?",
+      "opciones": [
+        "That the difference between the areas is well measured, because the interval is narrow",
+        "That the difference belongs to those who answered, and may not be the areas'",
+        "That more data are needed: with more answers on the website the real difference would be known"
+      ],
+      "explicacion": "Whoever wanted to answered, and people who ride bikes may be keener to do so, perhaps more in one area than in the other. The resamples come from those same answers and don't show it. The narrow interval says that there are many answers, not that they're well chosen. Collecting more in the same way narrows it without correcting it: lots have to be drawn among households in each area."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A school laboratory tested two glues with 12 parts each. With the first, 3 came unstuck; with the second, none. The bootstrap gives from 0 to 50 points. The report says: “The second glue never fails and the interval confirms it”. What do the 1,000 resamples of the second group do? What do you correct?",
+      "respuesta_modelo": "They give 0 unstuck every time, because there's none in that bag to draw. The interval doesn't confirm that it doesn't fail: it takes it for granted. I'd say that out of 12 parts none came unstuck, that this doesn't rule out failures and that the interval may miss more often than it promises. I'd ask for more parts.",
+      "explicacion": "If the second glue failed on 20 out of every 100 parts, a sample of 12 with none unstuck would come up in about 7 out of every 100 tests: 0.8 multiplied by itself 12 times. It isn't impossible. That group's uncertainty didn't get into the interval for the difference."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A neighborhood cinema drew lots to announce a schedule change in two ways to 600 people, 300 and 300. With the new way 255 found out; with the old one, 234. The p-value is 3 out of every 100, the 95% interval for the difference goes from 1 to 13 points and beforehand they had written that 5 mattered to them. Write four or five sentences for the owner, who doesn't know statistics: what happened, what the 3 means, what the interval says and what you'd do.",
+      "respuesta_modelo": "With the new way 85% found out and with the old one, 78%: 7 more people out of every 100. If both did the same, a difference like that or larger would come up in about 3 out of every 100 draws. With the data we have, the improvement may be from 1 to 13 people out of every 100, with 95% confidence. We don't know whether it reaches the 5 you were looking for. I'd use the new one if it costs about the same, and I'd keep counting.",
+      "explicacion": "Check that the difference, the condition on the 3, both ends and the 5 are there. The p-value says that the data don't fit well with “they do the same”; the interval says how big the improvement may be. Neither decides on its own. Waiting for more data is also valid if the new way is expensive. If you wrote “there's a 97% probability that it works”, you reversed the condition."
+    }
+  }
+}

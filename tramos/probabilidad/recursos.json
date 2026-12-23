@@ -383,7 +383,7 @@
       "licencia": "MPL-2.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 13. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos, se recalcula siempre y se puede dejar fijo con Pegado especial. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+      "por_que": "Clases 13 y 15. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos, se recalcula siempre y se puede dejar fijo con Pegado especial. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
     },
     {
       "id": "ayuda-calc-percentil",
@@ -394,7 +394,7 @@
       "licencia": "MPL-2.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 13. Buscá PERCENTIL: el segundo dato va de 0 a 1, así que el percentil 2,5 se pide con 0,025. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
+      "por_que": "Clases 13 y 15. Buscá PERCENTIL: el segundo dato va de 0 a 1, así que el percentil 2,5 se pide con 0,025. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     {
       "id": "regla-del-tres",
@@ -441,6 +441,17 @@
       "por_que": "Clase 15. En §17.2 se vuelve a muestrear cada grupo por separado para armar el intervalo de la diferencia. Su primer ejemplo es del 90 %; para uno del 95 %, dejá afuera el 2,5 % de cada punta."
     },
     {
+      "id": "ims-dos-promedios",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 20: Inference for comparing two independent means",
+      "url": "https://openintro-ims.netlify.app/inference-two-means",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 15. El comienzo de §20.2 vuelve a muestrear cada grupo por separado para comparar dos promedios. Buscá por qué cinco datos casi nunca alcanzan."
+    },
+    {
       "id": "poldrack-efecto",
       "titulo": "Statistical Thinking for the 21st Century, en español, capítulo 10: Cuantificar efectos y diseñar estudios",
       "url": "https://statsthinking21.github.io/statsthinking21-core-spanish-site/ci-effect-size-power.html",
@@ -471,7 +482,18 @@
       "licencia": "CC-BY-4.0",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clase 15. Con la moneda tirada 10, 100 y 1000 veces se ve por qué «no encontramos diferencia» no quiere decir «no hay». Ojo: no copies el 20 % de las 10 tiradas; la cuenta exacta da cerca de 5 %."
+      "por_que": "Clase 15. Con la moneda tirada 10, 100 y 1000 veces se ve por qué «no encontramos diferencia» no quiere decir «no hay». El 20 % de las 10 tiradas usa un límite más flojo que el 5 % que anuncia; con ese 5 %, da cerca de 5 %."
+    },
+    {
+      "id": "sdw-superposicion",
+      "titulo": "Statistics Done Wrong: When differences in significance aren’t significant differences",
+      "url": "https://www.statisticsdonewrong.com/significant-differences.html",
+      "tipo": "documento",
+      "autor": "Alex Reinhart",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 15. Dos intervalos se superponen y aun así hay una diferencia: por eso no alcanza con compararlos a ojo. Al principio, por qué que un grupo dé un resultado y otro no tampoco los compara."
     },
     {
       "id": "irizarry-causa",

@@ -518,6 +518,17 @@
       "revisado": null
     },
     {
+      "id": "respuestas-beck",
+      "titulo": "llm-calibration-eval (2026)",
+      "autor": "Jonathan Beck",
+      "url": "https://github.com/JonathanBeck1/llm-calibration-eval",
+      "licencia": "MIT",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Trae 7000 respuestas guardadas de cinco modelos, de julio de 2026, con el prompt, la confidence que declararon y si acertaron. El nombre de cada modelo es el que se pidió: no se puede confirmar cuál respondió. Leé la tabla de resultados, en inglés. Es el trabajo de una persona, sin revisión de una revista. Incluye el texto de los problemas, así que los aciertos se pueden volver a contar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "google-datos",
       "titulo": "Machine Learning Crash Course · Dividing the original dataset",
       "autor": "Google for Developers",
@@ -568,7 +579,7 @@
       "url": "https://github.com/openai/grade-school-math",
       "licencia": "MIT",
       "idioma": "en",
-      "por_que": "Para la clase 16. Trae problemas de matemática escolar para entrenar y para probar, y las respuestas guardadas de cuatro modelos de 2021 a cada problema de prueba. Es un repositorio archivado: no se actualiza.",
+      "por_que": "Para las clases 15 y 16. En la 15, los problemas de aritmética con su solución paso a paso, en inglés: se resuelven a mano, así que podés comprobar vos si una respuesta guardada está bien. Para la 16, trae problemas de matemática escolar para entrenar y para probar, y las respuestas guardadas de cuatro modelos de 2021 a cada problema de prueba. Es un repositorio archivado: no se actualiza.",
       "tipo": "documento",
       "revisado": null
     },

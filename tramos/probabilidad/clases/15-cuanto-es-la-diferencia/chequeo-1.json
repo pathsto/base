@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un gimnasio sorteó dos folletos entre 120 personas, 60 y 60. Para estudiar la diferencia, alguien pone las 120 respuestas en una sola bolsa, las mezcla y arma dos grupos nuevos de 60. ¿Qué muestran las diferencias que obtiene?",
+      "opciones": [
+        "Qué diferencias saldrían si los dos folletos dieran lo mismo",
+        "Cuánto puede moverse la diferencia que hubo entre los folletos",
+        "Lo mismo que con dos bolsas, porque son las mismas 120 respuestas"
+      ],
+      "correcta": 0,
+      "explicacion": "Al juntar todo se borra qué folleto recibió cada persona, y las diferencias giran alrededor de 0. Sirve para preguntar si pudo ser azar. Para saber de cuánto es la diferencia hay que dejar cada grupo en su bolsa: ahí giran alrededor de la que hubo. Las respuestas son las mismas, pero la pregunta es otra."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Con un cartel nuevo compraron 28 de 50 personas; con el viejo, 21 de 50. En 1000 remuestras de la diferencia, nuevo menos viejo, 19 dieron −8 puntos o menos y 11 dieron −6. En la otra punta, 15 dieron 36 o más y 17 dieron 34. ¿Qué intervalo del 95 % queda y qué quiere decir su extremo de abajo?",
+      "respuesta_modelo": "De −6 a 34 puntos. El −6 quiere decir que los datos también son compatibles con que el cartel nuevo logre 6 compras menos de cada 100.",
+      "explicacion": "Hay que sacar 25 de cada punta. Abajo, 19 no alcanzan y con las 11 que dan −6 se llega a 30. Arriba, 15 no alcanzan y con las 17 que dan 34 se llega a 32. Si contestaste «de 6 a 34», perdiste el signo, y con él, que el 0 está adentro."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En una prueba con sorteo, terminó un curso el 40 % de quienes estudiaron por su cuenta y el 50 % de quienes estudiaron en pareja. ¿Cómo se describe lo que pasó en la prueba?",
+      "opciones": [
+        "En pareja terminaron 10 personas más de cada 100",
+        "En pareja terminó un 10 % más de gente que por su cuenta",
+        "Estudiar en pareja hace que terminen 10 personas más de cada 100"
+      ],
+      "correcta": 0,
+      "explicacion": "La diferencia es de 10 puntos. «Un 10 % más de gente» sería pasar de 40 a 44; de 40 a 50 hay un 25 % más. La tercera toma el número de la muestra como si fuera el de todas las personas: para eso hace falta el intervalo."
+    }
+  ]
+}

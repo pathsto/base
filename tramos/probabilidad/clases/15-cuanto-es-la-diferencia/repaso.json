@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 80 envíos sorteados, 20 llegaron con la caja abierta. El intervalo del 95 % va de 16 % a 35 %. Alguien escribe: «Hay un 95 % de probabilidad de que el porcentaje real esté entre 16 % y 35 %». ¿Cómo lo corregís?",
+      "respuesta_modelo": "El porcentaje real es un número fijo: está entre 16 % y 35 % o no está. El 95 % es del método: cerca de 95 de cada 100 intervalos hechos así, con muestras sorteadas, contienen el valor real.",
+      "explicacion": "Lo que cambia de una muestra a otra es el intervalo. También vale escribir «con un 95 % de confianza, entre el 16 % y el 35 % de los envíos», si queda dicho que la confianza es en el método."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos afiches se sortean entre 24 personas. Si los afiches dieran lo mismo, una diferencia como la que hubo, o más grande, saldría en 60 de cada 100 sorteos. ¿Se puede escribir «los afiches funcionan igual»?",
+      "respuesta_modelo": "No. Una diferencia así es común si dan lo mismo, y también puede serlo si uno es algo mejor y hay pocas personas.",
+      "explicacion": "El 60 es un valor p y se calcula suponiendo que los afiches dan lo mismo, así que no puede probarlo. Se puede escribir que con 24 personas no se los distingue."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un seguro de pantalla cuesta 900 pesos. Arreglar la pantalla cuesta 15.000, y se rompe en 4 de cada 100 celulares por año. Mirando solo la plata, ¿cuánto se espera gastar por año sin seguro? ¿Desde qué porcentaje de roturas convendría pagarlo?",
+      "respuesta_modelo": "0,04 × 15.000 = 600 pesos por año en promedio, menos que los 900. Convendría desde 6 %, porque 900 ÷ 15.000 = 0,06.",
+      "explicacion": "Nadie gasta 600: se gasta 0 o 15.000, y 600 es el promedio de muchos celulares. En 6 % las dos opciones cuestan lo mismo. Alguien que no pueda pagar 15.000 de golpe puede preferir el seguro igual."
+    }
+  ]
+}

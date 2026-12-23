@@ -1,0 +1,34 @@
+{
+  "original": "a1286b689c7a",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A model of pairs was trained with “Ana lives in Luna” and “Beto lives in Olmo”, which are two villages. Another true sentence is added: “Caro works in Luna”. Each person is in only one village. How many false sentences could it generate before and how many after? By drawing, do the false ones come out more often than before?",
+      "respuesta_modelo": "Before 2 and after 3: “Caro works in Olmo” is added. But they come out a little less often: before, half of the time, and after, 4 out of 9.",
+      "explicacion": "Before 2 and after 3: “Caro works in Olmo” is added. But they come out a little less often: before, half of the time, and after, 4 out of 9. Now `in` leads to Luna 2 out of 3 times and to Olmo 1 out of 3. “Ana lives in Olmo” comes out 1/3 × 1/3 = 1/9; “Beto lives in Luna”, 1/3 × 2/3 = 2/9; “Caro works in Olmo”, 1/9. They add up to 4/9. The most likely mistake is to answer both questions with the same number. How many there are and how often they come out are different things, and they can move in opposite directions."
+    },
+    "final-2": {
+      "enunciado": "An exam has five options per question. Each right answer adds 1, each mistake takes away 1/4 and leaving it blank adds 0. On one question you manage to rule out two options, and among the other three you have no clue. What is the better choice, on average?",
+      "opciones": [
+        "Marking one of the three",
+        "Leaving it blank",
+        "It makes no difference"
+      ],
+      "explicacion": "Marking one of the three. You get 1 out of 3 right. In 3 questions like that, you add 1 and lose 2/4: 1/2 is left in your favour. With that penalty it makes no difference if you get 1 out of 5 right, which is choosing blindly among the five. Answering “it makes no difference” is forgetting that you already ruled out two. Answering “blank” is looking at the fact that you will be wrong more often than right: with this penalty, that is not enough reason not to answer."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A file has 200 saved answers from an assistant. An employee tries ten rules of the type “answer only if you stated more than so much”, with a penalty of 3 per mistake. The best one is “more than 90”, which adds up to 61 points in those 200. She writes: “With this rule we will add about 61 points every 200 queries”. What is missing before it can be signed?",
+      "respuesta_modelo": "Measuring the rule on answers that were not used to choose it and that are of the type of queries that will arrive. The 61 points are the winner's in the same data it was chosen with.",
+      "explicacion": "Measuring the rule on answers that were not used to choose it and that are of the type of queries that will arrive. The 61 points are the winner's in the same data it was chosen with. Among ten rules, the one that comes first may owe something to the luck of those 200. It is the same problem as measuring a model with its training text. The most likely mistake is to review whether 61 is well calculated: it may be, and still not say how much it will add with new queries."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A museum leaflet is pasted into an assistant and it is asked which day the museum closes. It answers “on Tuesdays”. The museum closes on Mondays. The team concludes: “It made it up, as all models do. We have to take points off”. You have the complete prompt it got. What would you look at first? What would you do depending on what you find?",
+      "respuesta_modelo": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the prompt and look for other causes.",
+      "explicacion": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the prompt and look for other causes. It may also happen that the leaflet says nothing about closing. The smallest test is to change only the day in the leaflet and see whether the answer changes. The most likely mistake is to accept “it made it up” as a cause: it describes the result, not where it came from. Taking points off does not correct a leaflet either."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. In 100 answers, an assistant always stated 70% and got 70 right. Someone says: “It is calibrated, so its confidence is useful for choosing which answers to review”. A mistake takes away 3. Is it calibrated in those 100? Is it useful for choosing? Would you let it answer?",
+      "respuesta_modelo": "Yes, in those 100 what it stated matches what it got right. It is not useful for choosing, because they all say the same. I would not let it: 70 − 3 × 30 = −20, and it has to get more than 75% right.",
+      "explicacion": "Yes, in those 100 what it stated matches what it got right. It is not useful for choosing, because they all say the same. I would not let it: 70 − 3 × 30 = −20, and it has to get more than 75% right. The level and the order are two things: here the level is good and there is no order. The most likely mistake is to take “calibrated” for “reliable”. Calibrated means that it warns well about how much it fails, and it can fail a lot."
+    }
+  }
+}

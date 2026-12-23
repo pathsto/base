@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un asistente contesta: «El parque tiene bicicletero, está al lado de la entrada». El reglamento del parque habla de horarios, perros y fogones. ¿El reglamento respalda la respuesta, la contradice o no dice nada? ¿Qué harías antes de publicarla?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No dice nada. Buscaría otra fuente que hable del bicicletero, por ejemplo un plano o alguien que esté en el parque. Hasta entonces, no la publicaría como cierta.",
+      "explicacion": "No dice nada. Buscaría otra fuente que hable del bicicletero, por ejemplo un plano o alguien que esté en el parque. Hasta entonces, no la publicaría como cierta. El error más probable es contestar que la contradice porque no lo nombra. Para contradecir, el reglamento tendría que decir algo que no pueda ser cierto a la vez. Que la respuesta suene precisa, con lugar y todo, no agrega respaldo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un modelo sortea palabra por palabra. La mitad de las veces empieza con «Hoy». Después de «Hoy», una de cada cuatro veces sigue «llueve». Si escribe 80 frases, ¿cuántas esperás que empiecen con «Hoy llueve»? ¿Van a ser exactamente esas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Unas 10: la mitad de 80 es 40, y un cuarto de 40 es 10. Es 1/2 × 1/4 = 1/8 de las frases. Como es un sorteo, pueden ser algunas más o menos.",
+      "explicacion": "Unas 10: la mitad de 80 es 40, y un cuarto de 40 es 10. Es 1/2 × 1/4 = 1/8 de las frases. Como es un sorteo, pueden ser algunas más o menos. El error más probable es sumar 1/2 y 1/4. La segunda proporción se toma sobre las que ya empezaron con «Hoy», así que es una parte de una parte: se multiplica. En esta clase vas a hacer esa cuenta con frases enteras."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. A una tabla de pares que solo continuaba texto le suman ejemplos de pregunta y respuesta de un gimnasio. Ahora, a cualquier pregunta que termina en `?`, contesta «a las siete». ¿Qué aprendió y qué no? ¿Por qué contesta siempre lo mismo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Aprendió que después de una pregunta viene la forma de una respuesta. No aprendió cuál va con cada una: mira solo el último token, que es el mismo en todas.",
+      "explicacion": "Aprendió que después de una pregunta viene la forma de una respuesta. No aprendió cuál va con cada una: mira solo el último token, que es el mismo en todas. El error más probable es decir que le faltan ejemplos. Con más ejemplos puede cambiar cuál contesta, pero sigue sin mirar qué se preguntó."
+    }
+  ]
+}
