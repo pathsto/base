@@ -95,6 +95,7 @@ Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado�
 ## Si te trabás
 
 - **Todas tus pruebas coinciden con el programa recibido.** Tomá las reglas de a una y preguntate: si el programa rompiera esta, ¿con qué lista se notaría? Volvé a la [lectura 2 de la clase 14](../../clases/14-pruebas-que-buscan-contraejemplos/lectura-2.md).
+- **Descubrís las fallas del programa, pero se te escapa otra versión.** Tomá una lista tuya y cambiá una sola cosa: el orden, el `largo` o qué corte viene después de uno que no entra.
 - **Una prueba falla y no sabés por qué.** Escribí qué tendría que valer `queda` al terminar cada vuelta y buscá la primera diferencia. Volvé a la [lectura 2 de la clase 15](../../clases/15-depurar-por-hipotesis/lectura-2.md).
 - **Arreglaste algo y falla una prueba que antes pasaba.** Revisá lo esperado con el pedido antes de deshacer nada. Volvé a la [lectura 3 de la clase 15](../../clases/15-depurar-por-hipotesis/lectura-3.md).
 - **Python se detiene con un error.** Leé la última línea y revisá los dos puntos y los espacios de la línea que marca.

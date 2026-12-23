@@ -1,5 +1,5 @@
 ---
-original: 158b173e7526
+original: 28c1a13b1cb7
 ---
 
 # For comparison · Test and debug loops and functions
@@ -33,7 +33,7 @@ If one does not match, work it out on paper with the rules and look for the firs
 - `changes` returns the number with `return` and has no `print`.
 - It does not modify the list it receives.
 - It has no answers written in by hand for one list, such as `if cuts == [6, 6, 6]:`.
-- You can say what `left` is at the end of any round, with any list. Eleven cases do not prove it on their own.
+- You can say how much paper is left on the roll at the end of any round, with any list. Eleven cases do not prove it on their own.
 
 ## 2. Your tests
 

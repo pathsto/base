@@ -1,5 +1,5 @@
 ---
-original: c1075cfdc1c1
+original: d769064279c5
 ---
 
 # Challenge 4 · Test and debug loops and functions
@@ -99,6 +99,7 @@ You decide. It is complete when **all three objectives are “achieved”** and,
 ## If you get stuck
 
 - **All your tests match with the program you got.** Take the rules one at a time and ask yourself: if the program broke this one, which list would show it? Go back to [reading 2 of class 14](../../clases/14-pruebas-que-buscan-contraejemplos/lectura-2.en.md).
+- **You uncover the program’s faults, but another version gets past you.** Take a list of yours and change one thing only: the order, the `length`, or which cut comes after one that does not fit.
 - **A test fails and you do not know why.** Write down what `left` should be at the end of each round and look for the first difference. Go back to [reading 2 of class 15](../../clases/15-depurar-por-hipotesis/lectura-2.en.md).
 - **You fixed something and a test that used to pass now fails.** Check the expected result against the request before undoing anything. Go back to [reading 3 of class 15](../../clases/15-depurar-por-hipotesis/lectura-3.en.md).
 - **Python stops with an error.** Read the last line and check the colons and the spaces of the line it marks.

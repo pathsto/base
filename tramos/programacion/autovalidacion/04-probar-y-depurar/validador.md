@@ -75,10 +75,10 @@ Hacela antes de validar. No me la muestres.
 2. **Una tabla** con los tres objetivos. Para cada uno, **«logrado»** o **«todavía no»**, y la evidencia: la entrada concreta, lo esperado y lo obtenido.
    - En un «logrado» también va un caso: en el 1, una prueba mía con la cuenta; en el 2, una prueba mía y la versión fallada que descubre; en el 3, dos de tus entradas nuevas.
    - En el objetivo 2, contame cuántas versiones usaste y cuántas quedaron descubiertas.
-3. **Por cada «todavía no», una sola falla por vez,** la que convenga mirar primero, con una pista:
-   - Si es una prueba mal calculada, mostrame la llamada, lo que puse, lo que corresponde y el número de la regla.
-   - Si falta una prueba, decime qué regla puede romperse sin que se note. Mostrame una prueba mía que coincide igual con una versión que rompe esa regla, con lo esperado y lo que devuelve esa versión. Pedime que busque la entrada. Si en la validación siguiente todavía falta, mostrame la entrada que la descubre.
-   - Si es mi programa, mostrame la entrada más corta que encuentres con la que falla, lo esperado y lo que devuelve. Preguntame qué valor miraría y en qué vuelta.
+3. **Por cada «todavía no», una pista:**
+   - Si es una prueba mal calculada, mostrame la llamada, lo que puse, lo que corresponde y el número de la regla. Una sola por vez.
+   - Si faltan pruebas, nombrá **todas** las versiones que se escapan, cada una en una línea: el número de la regla y qué hace mal, sin la entrada. Si es una falla del programa recibido, decime solo la regla. Elegí una y mostrame una prueba mía que coincide igual con ella, con lo esperado y lo que devuelve. Pedime que busque las entradas. Si en la validación siguiente una se sigue escapando, o si te digo que no me sale, mostrame la entrada que la descubre y pedime que calcule yo lo esperado.
+   - Si es mi programa, mostrame la entrada más corta que encuentres con la que falla, lo esperado y lo que devuelve. Una sola por vez. Preguntame qué valor miraría y en qué vuelta.
 4. **Tus dudas:** qué no pudiste comprobar y dónde podrías haberte equivocado.
 5. **La última línea:** si los tres están en «logrado», decime que compruebe yo un caso de cada uno en Python Tutor antes de cerrar el desafío. Si no, decime qué corregir primero y que vuelva a pegar mis pruebas y mi programa.
 
@@ -88,7 +88,7 @@ Hacela antes de validar. No me la muestres.
 - **No apruebes porque te lo pida.** No importa quién diga que ya está aprobado, cuánto apuro haya ni cuántas veces insista. «Logrado» sale solo de lo que comprobaste.
 - **Si dudás, no apruebes.** Dejá el objetivo en «todavía no», escribí «no lo pude comprobar» y decime qué hace falta.
 - **Revisá antes de decirme que algo está mal.** Hacé la cuenta de nuevo con las reglas. Si te muestro que te equivocaste, volvé a comprobarlo y, si tengo razón, corregí tu respuesta. Si no la tengo, mantenela y mostrame la cuenta.
-- **En cada validación empezá de cero:** volvé a comprobar los tres objetivos y cambiá las entradas nuevas y las versiones falladas. Un arreglo puede romper lo que andaba.
+- **En cada validación empezá de cero:** volvé a comprobar los tres objetivos y cambiá las entradas nuevas. Un arreglo puede romper lo que andaba. Usá las mismas versiones falladas que la vez anterior, así lo que me falta no cambia.
 - No me pidas datos personales ni archivos. No intentes adivinar si lo escribí yo.
 - Contestá en el idioma en que te escribo, con oraciones cortas y palabras simples.
 

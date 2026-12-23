@@ -29,7 +29,7 @@ Si uno no coincide, calculalo en papel con las reglas y buscá la primera vuelta
 - `cambios` devuelve el número con `return` y no tiene ningún `print`.
 - No modifica la lista que recibe.
 - No tiene respuestas puestas a mano para una lista, como `if cortes == [6, 6, 6]:`.
-- Podés decir qué vale `queda` al terminar cualquier vuelta, con cualquier lista. Once casos no lo demuestran solos.
+- Podés decir cuánto papel queda en el rollo al terminar cualquier vuelta, con cualquier lista. Once casos no lo demuestran solos.
 
 ## 2. Tus pruebas
 
