@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un asistente dice que una farmacia atiende las 24 horas y te da la dirección. Pasaste por la puerta y la dirección es correcta. No miraste nada más. ¿Qué anotás sobre el horario?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tengo apoyo: la respuesta acertó con la dirección",
+        "Falta prueba: la dirección no dice nada del horario",
+        "Es falso: si fuera cierto, lo habrías visto al pasar"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada dato se apoya por separado. El error más probable es extender el acierto de la dirección al horario. Tampoco sirve descartarlo: el caso dice que no miraste nada más. Lo comprobarías con el cartel de la puerta o con un llamado."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. En un faro, quien quiere firma el cuaderno de visitas. El 3 de mayo no hay ninguna firma. Una guía escribe: «Ese día no vino nadie». ¿El cuaderno lo muestra? ¿Qué escribirías vos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo muestra. Firmar es optativo, así que pudo venir gente y no firmar. Escribiría: «El 3 de mayo no hay firmas en el cuaderno». Para saber si vino alguien, buscaría otro registro, como las entradas vendidas.",
+      "explicacion": "«No está anotado» y «no pasó» son dos cosas distintas. El error más probable es leer el renglón vacío como si dijera «cero visitas». Sería otra cosa si cada persona tuviera que firmar para entrar y alguien lo controlara."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «Compremos la carpa usada: está sana y cuesta la mitad que una nueva». La abrís y tiene un tajo en el techo. El precio es el que decían. ¿Qué pasa con la conclusión?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pierde una de sus dos razones y hay que volver a pensarla",
+        "Queda demostrado que comprar la carpa es una mala idea",
+        "Sigue igual de firme, porque el precio era el correcto"
+      ],
+      "correcta": 0,
+      "explicacion": "Una premisa cayó y la otra sigue en pie. Quizá convenga igual, si el arreglo es barato, pero ya no por las razones que daba el argumento. El error más probable es pasar de «esta razón es falsa» a «la conclusión es falsa»."
+    }
+  ]
+}

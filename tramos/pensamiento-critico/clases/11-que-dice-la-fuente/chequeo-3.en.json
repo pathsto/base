@@ -1,0 +1,28 @@
+{
+  "original": "cf564dcb0e2a",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your marks for the pitch: (A) if it rains, they give you your money back; (B) the club lends the bibs; (C) there are changing rooms with showers; (D) you can stay another half hour without paying. What did you put for each one and with which passage?",
+      "respuesta_modelo": "A: contradicts it, “Money is not refunded.” B: says it, “The club lends the bibs,” but it's in rule 3 and not in rule 2. C: doesn't say it; I read all four rules. D: doesn't say it; the condition is missing, “If nobody has booked the next one,” and the rule doesn't tell you what happens if someone has. In full it would be: “If nobody has booked the next slot, you can stay another half hour without paying.”",
+      "explicacion": "D is the most misleading, because all its words are in rule 1. If you put “says it,” go back to the sentence and look at how it starts. If C seemed false to you, look for the rule that clashes with it: none does. And if you ruled out B because of the reference, you lost a fact that was useful."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. The conditions of a ticket are in English and take up nine pages. An assistant says you can bring a bicycle. You search for “bicicleta,” the word in Spanish, and it doesn't appear. What do you write for now?",
+      "opciones": [
+        "“I didn't find it”: I still have to search in English and read the baggage part",
+        "“Doesn't say it”: the search went through all nine pages with no results",
+        "“Contradicts it”: if you could bring one, the conditions would make it clear"
+      ],
+      "explicacion": "The search went through everything, but it looked for a Spanish word in a text in English. The most likely mistake is to take “zero results” as if you'd read the nine pages. It may be there as *bicycle*, *bike* or *sports equipment*. The third option gets a ban out of a silence."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. An answer comes with six citations. You checked five and all five support their sentence. The sixth is the one that decides your plan. What do you do with it?",
+      "opciones": [
+        "I accept it: five out of five is better than the study's average",
+        "I open it and read it: the other five don't show what that one says",
+        "I take it out: the study shows that some citation always fails"
+      ],
+      "explicacion": "The five good ones give you more confidence in the answer, and that's reasonable. But each citation is checked with its passage, and the plan depends on this one. Comparing with the study's average doesn't help: those are other products and other questions. Nor does it say that every answer has to have a bad citation."
+    }
+  }
+}

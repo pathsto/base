@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tus marcas de la cancha: (A) si llueve, te devuelven la plata; (B) el club presta las pecheras; (C) hay vestuarios con ducha; (D) pueden quedarse media hora más sin pagar. ¿Qué pusiste en cada una y con qué pasaje?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A: lo contradice, «No se devuelve la plata». B: lo dice, «El club presta las pecheras», pero está en la regla 3 y no en la 2. C: no lo dice; leí las cuatro reglas. D: no lo dice; falta la condición, «Si nadie reservó el siguiente», y la regla no cuenta qué pasa si alguien lo reservó. Completa sería: «Si nadie reservó el turno siguiente, pueden quedarse media hora más sin pagar».",
+      "explicacion": "La D es la más engañosa, porque todas sus palabras están en la regla 1. Si pusiste «lo dice», volvé a la oración y mirá cómo empieza. Si la C te pareció falsa, buscá qué regla choca con ella: ninguna. Y si descartaste la B por la referencia, perdiste un dato que servía."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Las condiciones de un pasaje están en inglés y ocupan nueve páginas. Un asistente dice que podés llevar una bicicleta. Buscás la palabra «bicicleta» y no aparece. ¿Qué escribís por ahora?",
+      "tipo": "opcion",
+      "opciones": [
+        "«No lo encontré»: falta buscar en inglés y leer la parte de equipaje",
+        "«No lo dice»: el buscador recorrió las nueve páginas sin resultados",
+        "«Lo contradice»: si se pudiera llevar, las condiciones lo aclararían"
+      ],
+      "correcta": 0,
+      "explicacion": "El buscador recorrió todo, pero buscó una palabra en español dentro de un texto en inglés. El error más probable es tomar «cero resultados» como si hubieras leído las nueve páginas. Puede estar como *bicycle*, *bike* o *sports equipment*. La tercera opción saca una prohibición de un silencio."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Una respuesta trae seis citas. Cotejaste cinco y las cinco sostienen su frase. La sexta es la que decide tu plan. ¿Qué hacés con ella?",
+      "tipo": "opcion",
+      "opciones": [
+        "La acepto: cinco de cinco es mejor que el promedio del estudio",
+        "La abro y la leo: las otras cinco no muestran qué dice esa",
+        "La saco: el estudio muestra que siempre falla alguna cita"
+      ],
+      "correcta": 1,
+      "explicacion": "Las cinco buenas dan más confianza en la respuesta, y es razonable. Pero cada cita se comprueba con su pasaje, y de esta depende el plan. Comparar con el promedio del estudio no ayuda: son otros productos y otras preguntas. Tampoco dice que en cada respuesta tenga que haber una cita mala."
+    }
+  ]
+}

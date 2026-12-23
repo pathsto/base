@@ -1,0 +1,130 @@
+{
+  "id": "pensamiento-critico/11",
+  "titulo": "Qué dice en realidad la fuente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 10, cortar una respuesta en partes y separar los datos que piden prueba de los consejos.",
+    "De la clase 2, que una conclusión se apoya en premisas y pierde apoyo si una de ellas cae.",
+    "No hace falta leer inglés con soltura. La práctica trae las palabras que necesitás y te dice en qué parte del informe buscar."
+  ],
+  "entender": [
+    "Por qué una cita al lado de una frase no muestra que la fuente la diga.",
+    "Qué separa a una fuente que contradice una frase de una que no habla de eso."
+  ],
+  "construir": {
+    "que": "Una respuesta cotejada frase por frase con el informe real, con el pasaje que sostiene o refuta cada una, y una versión corregida.",
+    "comprobar": "Volvé al informe con cada pasaje que copiaste y leé la oración entera. Probá con la frase 2 de la respuesta: las palabras citadas están en el informe, y la oración completa dice otra cosa."
+  },
+  "objetivos": [
+    "Encontrar en una fuente el pasaje que corresponde a cada cita de una respuesta.",
+    "Decidir si la fuente dice una frase, la contradice o no la dice, y copiar el pasaje que lo muestra.",
+    "Reconocer citas recortadas, condiciones que faltan y referencias a la sección equivocada.",
+    "Corregir una respuesta y explicar qué pasa con el consejo que se apoyaba en un dato refutado."
+  ],
+  "requiere": ["pensamiento-critico/10"],
+  "minutos": 236,
+  "bibliografia": [
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es la fuente contra la que se coteja la respuesta ficticia de la práctica."
+    },
+    {
+      "ref": "fever",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale la idea de las tres marcas y la de guardar el pasaje que las justifica."
+    },
+    {
+      "ref": "citas-buscadores",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen las cifras sobre citas que no sostienen su frase. Alcanza con el resumen (abstract)."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Las bases del torneo · 8 min",
+      "texto": "Caso ficticio. Querés anotarte en un torneo de ajedrez. Un asistente de IA te contesta con la base de donde sale cada cosa: «(1) Podés anotarte el mismo día del torneo [base 3]. (2) Tenés que llevar tu reloj [base 5]. (3) Hay un premio para menores de 12 [base 7]». Abrís las bases y las leés completas. La 3 dice: «Si quedan lugares, se puede anotar gente el mismo día». La 5 dice: «La organización pone los tableros y los relojes». La 7 habla de qué pasa si llueve. Ninguna habla de premios. Escribí qué hacés con cada una de las tres frases y con qué palabras de las bases lo justificás. Guardá tu respuesta: la vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una cita no es el pasaje · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Leer la oración entera · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Buscar antes de decir que no está · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cotejá la respuesta con el informe · 115 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El préstamo de la guitarra · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota, leé la regla entera y fijate si habla justo de lo que dice la frase.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El pasaje que decidió · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

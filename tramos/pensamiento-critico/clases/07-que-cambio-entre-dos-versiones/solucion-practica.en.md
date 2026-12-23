@@ -1,5 +1,5 @@
 ---
-original: 0b299ac4b489
+original: e02e142f30ed
 ---
 # A worked answer to compare with
 
@@ -33,7 +33,7 @@ All four rows allow another result, if you gave the reason:
 - **The third.** “They're different events” is also valid if you read the sentence as the time of the notice. In class 6 you compared the closing with the notice, and they were two events. Here you're comparing the closing with a sentence that can be read in two ways.
 - **The fourth.** “Not enough to compare” or “they're different events” is also valid if you read that the problem was resolved at 4:06. The notice says when it was published, not when the problem was resolved.
 
-What isn't valid is “the news story was wrong by three minutes” or “by six.”
+In no row is a result valid without its reason, nor is “the news story was wrong” by three, six or twenty-four minutes. “The problem was resolved at 08:06, because the times match” isn't valid either.
 
 1. **Where it comes from.** The news story links to the status page. The times being equal fits with it having taken the time from there. It isn't a second measurement of the end. Besides, the sentence can be read as the time the problem was resolved, and the notice doesn't give that time.
 2. **The durations.** From 2:30 to 4:06 there are about 96 minutes. From 06:27 to 07:42 there are 75. The first count runs up to a notice; the second, up to the undoing of the last change. Neither is “the” duration of the outage for each person.
@@ -89,7 +89,7 @@ If you wrote “today's version is the correct one because they corrected it,”
 1. *The Verge*, version updated at 08:36 UTC on June 21, 2022: the company reported that it resolved the problem at 4:06AM ET. Cloudflare's status page: *Resolved* notice published at 08:06 UTC.
 2. The time in the news story and the time of the notice match: 4:06AM ET in June is 08:06 UTC. The notice doesn't say at what time the problem was resolved.
 3. Explanations: the news story took the time from the status page, or from the company's tweet shown in the June 22 copy.
-4. The first is supported by that sentence linking to the page. The second would be supported by the tweet having the same time, and weakened by it having another.
+4. The first is supported by that sentence linking to the page. The second would be weakened if the tweet had another time. If it had the same one, it would still be possible, but that doesn't separate it from the first.
 5. This doesn't tell us when service came back for each person. A traffic measurement made by others would.
 
 **A difference**

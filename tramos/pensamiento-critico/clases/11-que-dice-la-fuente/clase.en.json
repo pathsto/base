@@ -1,0 +1,54 @@
+{
+  "original": "95f58f1ce2a1",
+  "titulo": "What the source really says",
+  "saber_antes": [
+    "From class 10, cutting an answer into parts and separating the facts that need proof from the advice.",
+    "From class 2, that a conclusion rests on premises and loses support if one of them falls.",
+    "You don't need to read English fluently. The practice gives you the words you need and tells you which part of the report to look in."
+  ],
+  "entender": [
+    "Why a citation next to a sentence doesn't show that the source says it.",
+    "What separates a source that contradicts a sentence from one that doesn't talk about it."
+  ],
+  "construir": {
+    "que": "An answer checked sentence by sentence against the real report, with the passage that supports or refutes each one, and a corrected version.",
+    "comprobar": "Go back to the report with each passage you copied and read the whole sentence. Try it with sentence 2 of the answer: the quoted words are in the report, and the full sentence says something else."
+  },
+  "objetivos": [
+    "Find in a source the passage that corresponds to each citation in an answer.",
+    "Decide whether the source says a sentence, contradicts it or doesn't say it, and copy the passage that shows it.",
+    "Recognize trimmed quotes, missing conditions and references to the wrong section.",
+    "Correct an answer and explain what happens to the advice that rested on a refuted fact."
+  ],
+  "bibliografia": {
+    "incidente": {
+      "para_que": "In English, link only. It's the source that the fictional answer in the practice is checked against."
+    },
+    "fever": {
+      "para_que": "In English. The idea of the three marks, and of keeping the passage that justifies them, comes from here."
+    },
+    "citas-buscadores": {
+      "para_que": "In English. The figures on citations that don't support their sentence come from here. The abstract is enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The tournament rules · 8 min",
+      "texto": "Fictional case. You want to enter a chess tournament. An AI assistant answers with the rule each thing comes from: “(1) You can sign up on the day of the tournament [rule 3]. (2) You have to bring your own clock [rule 5]. (3) There's a prize for under-12s [rule 7].” You open the rules and read them in full. Rule 3 says: “If there are places left, people can sign up on the day.” Rule 5 says: “The organizers provide the boards and the clocks.” Rule 7 is about what happens if it rains. None of them mentions prizes. Write what you do with each of the three sentences and which words in the rules justify it. Keep your answer: you'll review it at the end."
+    },
+    "repaso": { "titulo": "Getting started · 8 min" },
+    "lectura": { "titulo": "A citation isn't the passage · 8 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-2": { "titulo": "Read the whole sentence · 8 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 6 min" },
+    "lectura-3": { "titulo": "Search before saying it isn't there · 7 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 6 min" },
+    "practica": { "titulo": "Check the answer against the report · 115 min" },
+    "error": {
+      "titulo": "The guitar loan · 20 min",
+      "pista": "For each note, read the whole rule and see whether it's about exactly what the sentence says."
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "The passage that decided · 20 min" }
+  }
+}

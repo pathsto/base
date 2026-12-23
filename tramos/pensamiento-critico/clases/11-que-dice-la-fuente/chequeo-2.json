@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre la frase (d): «Si el juego no les gusta, el negocio lo cambia». La sección citada dice: «Si falta una pieza, el negocio cambia el juego». ¿Qué marca pusiste y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo dice. La fuente habla de un juego al que le falta una pieza y la frase habla de uno que no gusta. No dice que en ese caso lo cambien ni que no. Antes de contar con el cambio, preguntaría en el negocio.",
+      "explicacion": "Hay dos errores probables. Uno es poner «lo dice» porque la sección habla de cambios y casi todas las palabras coinciden. El otro es poner «lo contradice», como si el texto dijera «solo si falta una pieza». Esa palabra no está. Puede que el negocio tampoco lo cambie, pero eso ya no sale del reglamento."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Reseña ficticia, completa: «La obra es entretenida los primeros diez minutos. Después me quise ir. No la recomiendo». Un asistente la resume: «La reseña recomienda la obra: dice que “es entretenida”». ¿Qué marca lleva el resumen?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dice: las palabras entre comillas están en la reseña",
+        "No lo dice: una reseña da opiniones y no se puede cotejar",
+        "Lo contradice: la reseña termina con «No la recomiendo»"
+      ],
+      "correcta": 2,
+      "explicacion": "La cita es textual y está recortada: faltan los diez minutos y el final. El error más probable es comprobar que las palabras existan y parar ahí. Si la obra es buena o no es una opinión. Qué dice la reseña, en cambio, se coteja leyéndola."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un asistente dice: «El curso empieza el 4 de marzo [programa, página 3]». La página 3 trae los precios. La página 1 dice: «Primera clase: 4 de marzo». ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Uso la fecha y corrijo la cita: está en la página 1",
+        "Descarto la fecha: la página citada no la trae",
+        "Dejo todo como está: el programa dice esa fecha"
+      ],
+      "correcta": 0,
+      "explicacion": "El programa sostiene la fecha, y la referencia lleva a otro lado. El error más probable es descartar el dato porque no estaba en la página citada. Dejarlo como está también trae un problema: quien quiera comprobarlo va a ir a la página 3 y no lo va a encontrar."
+    }
+  ]
+}

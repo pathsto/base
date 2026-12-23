@@ -1,0 +1,51 @@
+{
+  "original": "f98dbf1f1988",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. It's July. An assistant says: “The committee approved buying the goalposts [minutes, item 4].” Item 4 says: “The committee approved buying the goalposts if the city pays half. The city will answer in August.” The minutes say nothing else about the goalposts. Which mark does the sentence get, as it's written?",
+      "opciones": [
+        "Says it: the minutes use the same words as the answer",
+        "Doesn't say it: the minutes set a condition the sentence leaves out",
+        "Contradicts it: the minutes show that they won't be bought"
+      ],
+      "explicacion": "The minutes approve the purchase if something happens that isn't known yet. The sentence tells it as decided. The most likely mistake is to compare word by word and stop before the “if.” They don't contradict it either: the minutes don't tell you what happens if the city says no. In full it would be: “It approved buying the goalposts if the city pays half.”"
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An assistant says: “There's a discount on Thursdays [cinema sign].” The sign says: “Discounts only on Mondays and Wednesdays.” Which mark does the sentence get?",
+      "opciones": [
+        "Contradicts it: the sign leaves out the other days",
+        "Doesn't say it: the sign doesn't mention Thursdays",
+        "Says it: the sign confirms that there are discounts"
+      ],
+      "explicacion": "The word that decides is “only.” It closes the list, and Thursday is left out even though it isn't mentioned. The most likely mistake is to apply from memory “if it isn't there, it doesn't say it.” With “Discounts on Mondays and Wednesdays,” without the “only,” the mark would be “doesn't say it.”"
+    },
+    "final-3": {
+      "enunciado": "Complete fictional rules of a pottery workshop: “1. We fire on Fridays. 2. Pieces more than 30 centimeters tall don't fit in the kiln. 3. The glaze is included. The clay is bought separately.” An assistant answers: “(a) The clay is included [rule 3]. (b) They fire on Fridays [rule 1]. (c) Pieces are collected on Mondays [rule 1]. Bring your 40-centimeter-tall vase on Thursday, so it goes into the next firing.” Mark the three sentences with their passage. What do you do with the advice?",
+      "respuesta_modelo": "(a) Contradicts it: “The clay is bought separately.” (b) Says it: “We fire on Fridays.” (c) Doesn't say it: I read the three rules and none is about collecting pieces. I don't follow the advice, because it assumes the vase fits in the kiln. Rule 2 says pieces more than 30 centimeters tall don't fit. I'd ask whether there's another kiln, or make a shorter piece.",
+      "explicacion": "The passage that overturns the advice isn't cited anywhere in the answer. If you only checked rules 1 and 3, you may not have seen it. The most likely mistake is to accept the advice because (b), which is true, seems to support it. It also needs a premise nobody stated: that the vase fits."
+    },
+    "final-4": {
+      "enunciado": "A club's complete fictional report: “At 17 the manager found the broken pipe. At 16 a player had told them that no water was coming out of the hose.” An assistant sums it up: “Until 17, nobody had reported that anything was wrong [report, first sentence].” Which mark does the summary get?",
+      "opciones": [
+        "Says it: at 17 the manager found the broken pipe",
+        "Doesn't say it: the sentence cited isn't about reports",
+        "Contradicts it: at 16 a player had already reported it"
+      ],
+      "explicacion": "The player reported at 16 that no water was coming out of the hose. If that's true, it can't be that nobody had reported anything until 17. The most likely mistake is to stay with the sentence cited, which has the time and isn't about reports. The one that decides is the next."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An assistant says: “The museum closes on Mondays [leaflet, page 1].” You get hold of the leaflet, printed six years ago. Page 1 says: “Mondays, closed.” What do you have?",
+      "opciones": [
+        "A checked fact: the answer and the leaflet say the same",
+        "A correct citation, and I still need to know if the hours are the same",
+        "A citation that's no use: an old leaflet doesn't support the sentence"
+      ],
+      "explicacion": "The mark is “says it”: the answer reports correctly what's in the leaflet. What happens at the museum today is another question, and the hours may have changed in six years. The most likely mistake is to take “the source says it” as “it's so now.” It isn't true that the leaflet is no use either: it shows what the hours were when it was printed."
+    },
+    "final-6": {
+      "enunciado": "A complete fictional report on a book fair: “340 people came, twenty more than last year. There weren't enough tables.” An assistant writes: “According to the report, ‘the fair was a resounding success’.” Which mark do you give that quote and why? What could you write instead?",
+      "respuesta_modelo": "Doesn't say it. I read the whole report and those words aren't there, so the quotation marks can't stay. “Resounding success” is a judgement the report doesn't make. I'd write: “According to the report, 340 people came, twenty more than last year, and there weren't enough tables.”",
+      "explicacion": "Quotation marks promise the exact words. The most likely mistake is to accept them because more people came and the idea seems reasonable. That would be your conclusion, and it can be discussed. If you want to use it, it goes without quotation marks and in your own name. If you left out the missing tables, look again: that's also part of what it says."
+    }
+  }
+}

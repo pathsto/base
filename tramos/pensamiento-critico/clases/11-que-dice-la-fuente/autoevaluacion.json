@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Es julio. Un asistente dice: «La comisión aprobó comprar los arcos [acta, punto 4]». El punto 4 dice: «La comisión aprobó comprar los arcos si el municipio paga la mitad. El municipio contesta en agosto». El acta no dice nada más sobre los arcos. ¿Qué marca lleva la frase, tal como está escrita?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dice: el acta usa las mismas palabras que la respuesta",
+        "No lo dice: el acta pone una condición que la frase no cuenta",
+        "Lo contradice: el acta muestra que no se van a comprar"
+      ],
+      "correcta": 1,
+      "explicacion": "El acta aprueba la compra si pasa algo que todavía no se sabe. La frase la cuenta como decidida. El error más probable es comparar palabra por palabra y parar antes del «si». Tampoco la contradice: el acta no cuenta qué pasa si el municipio dice que no. Completa sería: «Aprobó comprar los arcos si el municipio paga la mitad»."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un asistente dice: «Los jueves hay descuento [cartel del cine]». El cartel dice: «Hay descuento solamente los lunes y los miércoles». ¿Qué marca lleva la frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo contradice: el cartel deja afuera los demás días",
+        "No lo dice: el cartel no nombra los jueves",
+        "Lo dice: el cartel confirma que hay descuentos"
+      ],
+      "correcta": 0,
+      "explicacion": "La palabra que decide es «solamente». Cierra la lista, y el jueves queda afuera aunque no esté nombrado. El error más probable es aplicar de memoria «si no aparece, no lo dice». Con «Hay descuento los lunes y los miércoles», sin el «solamente», la marca sería «no lo dice»."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Reglas ficticias y completas de un taller de cerámica: «1. Horneamos los viernes. 2. No entran en el horno piezas de más de 30 centímetros de alto. 3. El esmalte está incluido. La arcilla se compra aparte». Un asistente contesta: «(a) La arcilla está incluida [regla 3]. (b) Hornean los viernes [regla 1]. (c) Las piezas se retiran los lunes [regla 1]. Traé tu jarrón de 40 centímetros de alto el jueves, así entra en la próxima horneada». Marcá las tres frases con su pasaje. ¿Qué hacés con el consejo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "(a) Lo contradice: «La arcilla se compra aparte». (b) Lo dice: «Horneamos los viernes». (c) No lo dice: leí las tres reglas y ninguna habla de retirar piezas. El consejo no lo sigo, porque da por hecho que el jarrón entra en el horno. La regla 2 dice que no entran piezas de más de 30 centímetros de alto. Preguntaría si hay otro horno o haría una pieza más baja.",
+      "explicacion": "El pasaje que voltea el consejo no está citado en ninguna parte de la respuesta. Si revisaste solo las reglas 1 y 3, quizá no lo viste. El error más probable es dar el consejo por bueno porque la (b), que es cierta, parece sostenerlo. También necesita una premisa que nadie dijo: que el jarrón entra."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Parte ficticio, completo, de un club: «A las 17 el encargado encontró el caño roto. A las 16 una jugadora le había avisado que la manguera no tiraba agua». Un asistente resume: «Hasta las 17, nadie había avisado que algo andaba mal [parte, primera oración]». ¿Qué marca lleva el resumen?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dice: a las 17 el encargado encontró el caño roto",
+        "No lo dice: la oración citada no habla de avisos",
+        "Lo contradice: a las 16 una jugadora ya lo había avisado"
+      ],
+      "correcta": 2,
+      "explicacion": "La jugadora avisó a las 16 que la manguera no tiraba agua. Si eso es cierto, no puede ser que nadie hubiera avisado hasta las 17. El error más probable es quedarse con la oración citada, que tiene la hora y no habla de avisos. La que decide es la siguiente."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un asistente dice: «El museo cierra los lunes [folleto, página 1]». Conseguís el folleto, impreso hace seis años. La página 1 dice: «Lunes, cerrado». ¿Qué tenés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Un dato comprobado: la respuesta y el folleto dicen lo mismo",
+        "Una cita correcta, y falta saber si el horario sigue igual",
+        "Una cita que no sirve: un folleto viejo no sostiene la frase"
+      ],
+      "correcta": 1,
+      "explicacion": "La marca es «lo dice»: la respuesta cuenta bien lo que está en el folleto. Lo que pasa hoy en el museo es otra pregunta, y el horario pudo cambiar en seis años. El error más probable es tomar «lo dice la fuente» como «es así ahora». Tampoco es cierto que el folleto no sirva: muestra qué horario tenía cuando se imprimió."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Informe ficticio, completo, de una feria del libro: «Vinieron 340 personas, veinte más que el año pasado. Faltaron mesas». Un asistente escribe: «Según el informe, “la feria fue un éxito rotundo”». ¿Qué marca le ponés a esa cita y por qué? ¿Qué podrías escribir en su lugar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo dice. Leí el informe entero y esas palabras no están, así que las comillas no pueden quedar. «Éxito rotundo» es una valoración que el informe no hace. Escribiría: «Según el informe, vinieron 340 personas, veinte más que el año pasado, y faltaron mesas».",
+      "explicacion": "Las comillas prometen palabras textuales. El error más probable es aceptarlas porque vino más gente y la idea parece razonable. Esa sería tu conclusión, y se puede discutir. Si querés usarla, va sin comillas y a tu nombre. Si dejaste afuera las mesas que faltaron, volvé a mirar: también es parte de lo que dice."
+    }
+  ]
+}

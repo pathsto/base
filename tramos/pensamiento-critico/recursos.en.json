@@ -1,5 +1,5 @@
 {
-  "original": "c5d69e734d26",
+  "original": "8edb6c2402ea",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -88,6 +88,14 @@
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",
       "por_que": "Read the abstract and the introduction to distinguish a plausible but false model answer from a claim supported by evidence."
+    },
+    "fever": {
+      "titulo": "FEVER: a Large-scale Dataset for Fact Extraction and VERification (NAACL 2018)",
+      "por_que": "Read the abstract and section 3.2 to see how to decide whether a source supports a claim, refutes it or doesn't give enough information."
+    },
+    "citas-buscadores": {
+      "titulo": "Evaluating Verifiability in Generative Search Engines (Findings of EMNLP 2023)",
+      "por_que": "Read the abstract to see how many citations from four model-based search engines supported their sentence in early 2023."
     },
     "cautela": {
       "titulo": "Academic Phrasebank: Being cautious (no edition stated)",
