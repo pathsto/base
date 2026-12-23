@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé a P y Q: en 200 preguntas de horarios, P le gana a Q y deja de ganar en 9 de 1000 sorteos. Lo quieren usar para contestar reclamos. ¿Qué podés afirmar y qué falta medir?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con la regla de 25, P es preferible a Q para preguntas de horarios como esas. Sobre reclamos no se sabe nada: hay que juntar reclamos con su respuesta correcta y medir a los dos ahí.",
+      "explicacion": "Con la regla de 25, P es preferible a Q para preguntas de horarios como esas. Sobre reclamos no se sabe nada: hay que juntar reclamos con su respuesta correcta y medir a los dos ahí. El 9 habla de cuánto depende la ventaja de cuáles de esas 200 preguntas tocaron. En la bolsa no había ningún reclamo, así que ningún sorteo lo tuvo en cuenta. El error más probable es leer «9 de 1000» como una garantía general. También falta una referencia simple: P puede ganarle a Q y aun así acertar poco."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. En 90 preguntas, un modelo acierta 52 y otro, 46. El primero deja de ganar en 191 de 1000 sorteos. La regla pide 25 o menos. ¿Qué hacés para poder decidir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Hacer 100.000 sorteos con las mismas 90, para que el resultado sea más firme",
+        "Juntar más preguntas del mismo tipo y volver a medir a los dos",
+        "Subir la regla a 200, porque la ventaja de 6 aciertos es clara"
+      ],
+      "correcta": 1,
+      "explicacion": "Faltan preguntas, no sorteos. Con 100.000 sorteos de estas mismas 90, la proporción quedaría cerca de la que ya viste: el número se afina y la duda queda. Cambiar la regla después de ver el 191 es elegir la respuesta y acomodar la prueba. Con más preguntas la ventaja puede confirmarse o desaparecer; antes de juntarlas no se sabe."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. En 8 preguntas, un modelo acierta 5 y otro, 2. Las 2 del segundo también las acertó el primero. En 1000 sorteos, el segundo no gana ninguno. ¿Por qué?",
+      "tipo": "opcion",
+      "opciones": [
+        "Porque en las 8 no hay ninguna que haya acertado solo el segundo",
+        "Porque 1000 sorteos son suficientes para mostrar que es peor",
+        "Porque 5 es más del doble de 2"
+      ],
+      "correcta": 0,
+      "explicacion": "El sorteo solo repite lo que hay en la bolsa. Sin un caso que acierte solo el segundo, lo mejor que le puede pasar es empatar. Con 8 preguntas, esa falta puede ser casualidad: otras 8 podrían traer alguno. Que 5 sea más del doble de 2 no alcanza para explicarlo: con otras 2 respuestas acertadas, que el primero hubiera fallado, el segundo ganaría en algunos sorteos."
+    }
+  ]
+}

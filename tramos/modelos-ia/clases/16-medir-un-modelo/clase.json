@@ -1,0 +1,173 @@
+{
+  "id": "modelos-ia/16",
+  "titulo": "Medir un modelo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Programación, seguí un programa corto con funciones, un `for`, un `while`, una lista de listas y un diccionario.",
+    "Calculá un porcentaje a partir de una cuenta y su total.",
+    "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta.",
+    "No hace falta haber guardado archivos de otras clases ni saber estadística: el sorteo con repetición se explica acá, primero a mano."
+  ],
+  "entender": [
+    "Por qué un porcentaje de aciertos no dice nada sin una referencia simple, la cantidad de casos y los grupos.",
+    "Cómo se buscan los casos que ya estaban en el entrenamiento y qué copias se le escapan a cada búsqueda.",
+    "Qué muestra sortear los mismos casos con repetición y por qué no habla de casos de otro tipo."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que corrige respuestas guardadas de dos modelos, cuenta por grupo y sortea los casos; y la ficha de un modelo resumida en cuatro columnas.",
+    "comprobar": "Corregí a mano los diez primeros problemas y compará con la primera línea del programa: 4, 2 y 0. Después cambiá los casos por diez donde ningún modelo acierte solo, cinco que acierten los dos y cinco que no acierte ninguno: los 1000 sorteos tienen que dar empate. Un programa que sortea por separado los aciertos de cada modelo no da siempre empate y falla. Por último, sorteá con la semilla 16 una lista de 19 casos que acertaron los dos y, al final, uno que acertó solo B: tienen que salir 0, 342 y 658. Un programa que solo mira los diez primeros da siempre empate y falla."
+  },
+  "objetivos": [
+    "Corregir respuestas guardadas y compararlas con una referencia elegida antes de ver la prueba, en total y por grupo.",
+    "Encontrar casos de prueba que ya estaban en el entrenamiento y rehacer la cuenta sin ellos para todos los modelos.",
+    "Contar en cuántos sorteos con repetición el modelo que ganaba deja de ganar, y decidir con una regla escrita antes.",
+    "Decir sobre qué casos no se puede concluir nada con una medida.",
+    "Anotar qué afirma la ficha de un modelo, con qué prueba y de qué fecha."
+  ],
+  "requiere": [],
+  "minutos": 305,
+  "bibliografia": [
+    {
+      "ref": "gsm8k",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen los problemas y las respuestas guardadas. Leé «View Model Solutions»: ¿qué advierte sobre las respuestas y a cuántas afecta?"
+    },
+    {
+      "ref": "contaminacion",
+      "grupo": "base",
+      "para_que": "En inglés. En la sección 5.1 está cómo se busca una prueba en un entrenamiento público. ¿Qué cambia en la 5.2, cuando ese texto no se puede ver?"
+    },
+    {
+      "ref": "ims-sorteos",
+      "grupo": "base",
+      "para_que": "En inglés. En la sección 12.1, seguí la figura de la bolsa con bolitas: ¿por qué cada una vuelve a la bolsa?"
+    },
+    {
+      "ref": "fichas",
+      "grupo": "base",
+      "para_que": "En inglés. En la introducción, buscá por qué piden mostrar los resultados por grupo y no solo el total."
+    },
+    {
+      "ref": "ficha-granite",
+      "grupo": "base",
+      "para_que": "En inglés. La ficha de la parte 6 de la práctica. Si la abrís, fijate si cambió desde la versión que recortamos."
+    },
+    {
+      "ref": "google-datos",
+      "grupo": "base",
+      "para_que": "En inglés. Leé qué tiene que cumplir una buena prueba y por qué no puede traer casos del entrenamiento."
+    },
+    {
+      "ref": "d2l-cambio",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé el comienzo de la sección 3.6, hasta el caso del banco y los zapatos: ¿por qué lo que servía con los registros viejos dejó de servir?"
+    },
+    {
+      "ref": "python-random",
+      "grupo": "profundizar",
+      "para_que": "Buscá `random.choices`: sortea con repetición en una sola línea. ¿Qué parte de tu función `sortear` reemplaza?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Veinte a dieciocho (5 min)",
+      "texto": "Dos modelos contestaron los mismos 60 problemas de matemática. Uno acertó 20 y el otro, 18. Te piden elegir uno para usar todos los días. ¿Qué contestás? Anotá qué otro dato pedirías antes de decidir y qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Copiar, contestar y sortear (8 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Corregir y comparar con algo simple (7 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué dice un porcentaje (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Casos que el modelo ya había visto (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Rehacer la cuenta (8 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Y si hubieran tocado otros casos? (8 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué muestra un sorteo (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-4",
+      "tipo": "lectura",
+      "titulo": "Leer la ficha de un modelo (7 min)",
+      "archivo": "lectura-4.md"
+    },
+    {
+      "id": "chequeo-4",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo que la ficha trae (6 min)",
+      "archivo": "chequeo-4.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "¿Alcanza para preferir uno? (170 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de las sesenta consultas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco medidas nuevas (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión, con su límite (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

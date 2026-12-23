@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo de juguete mira tres palabras de contexto. En las notas con que se entrenó tiene una sorpresa promedio de 0,9 bits; en notas que no vio, de 4,6. El mismo modelo con una palabra de contexto da 1,8 y 2,9. ¿Cuál usarías con notas nuevas del mismo tipo? ¿Qué está haciendo el otro?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El de una palabra: en lo que no vio tiene menos sorpresa, 2,9 contra 4,6. El de tres copia el entrenamiento: baja a 0,9 ahí y falla en lo nuevo.",
+      "explicacion": "El de una palabra: en lo que no vio tiene menos sorpresa, 2,9 contra 4,6. El de tres copia el entrenamiento: baja a 0,9 ahí y falla en lo nuevo. La sorpresa mide cuánto le costó al modelo lo que de verdad siguió: menos es mejor. Si elegiste el de tres por el 0,9, premiaste lo que ya tenía anotado. Hoy vas a contar aciertos en lugar de sorpresa, y la misma trampa aparece de otra forma: preguntas de la prueba que estaban en el entrenamiento."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un modelo se siguió entrenando con pares de pregunta y respuesta. Antes contestaba una pregunta con otra pregunta. Ahora, de 20 preguntas, las 20 respuestas tienen forma de respuesta. ¿Podés decir que acierta 20 de 20? ¿Qué harías para saberlo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Eso cuenta la forma, no si son ciertas. Compararía cada una con una respuesta correcta conseguida en otra fuente y contaría cuántas coinciden.",
+      "explicacion": "No. Eso cuenta la forma, no si son ciertas. Compararía cada una con una respuesta correcta conseguida en otra fuente y contaría cuántas coinciden. Seguir entrenando con respuestas enseña qué viene después de una pregunta. Que lo que viene sea cierto se mide aparte. El error más probable es tomar una respuesta clara y ordenada por una correcta. Hoy vas a corregir así: respuesta guardada contra respuesta correcta."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Para elegir la próxima palabra por sorteo, un programa arma tramos: `sol` va de 0 a 0,5, `nube` de 0,5 a 0,8 y `lluvia` de 0,8 a 1. Salen los números 0,62, 0,1 y 0,62. ¿Qué palabras elige? ¿Puede salir dos veces la misma? Si otra persona usa la misma semilla, ¿qué le sale?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Elige `nube`, `sol` y `nube`. Sí, puede repetirse: cada número se sortea de nuevo entre todos los tramos. Con la misma semilla y el mismo programa salen los mismos números, así que elige lo mismo.",
+      "explicacion": "Elige `nube`, `sol` y `nube`. Sí, puede repetirse: cada número se sortea de nuevo entre todos los tramos. Con la misma semilla y el mismo programa salen los mismos números, así que elige lo mismo. Elegir una palabra no la saca del sorteo. El error más probable es creer que `nube` ya no puede salir. Hoy vas a sortear preguntas en vez de palabras, con la misma idea: cada una vuelve a la bolsa."
+    }
+  ]
+}

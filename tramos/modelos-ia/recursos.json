@@ -529,17 +529,6 @@
       "revisado": null
     },
     {
-      "id": "gsm8k",
-      "titulo": "GSM8K: Grade School Math (2021)",
-      "autor": "Karl Cobbe y otros (OpenAI)",
-      "url": "https://github.com/openai/grade-school-math",
-      "licencia": "MIT",
-      "idioma": "en",
-      "por_que": "Para la clase 15. Problemas de aritmética con enunciado y su solución paso a paso, en inglés. Se resuelven a mano, así que podés comprobar vos si una respuesta guardada está bien.",
-      "tipo": "documento",
-      "revisado": null
-    },
-    {
       "id": "google-datos",
       "titulo": "Machine Learning Crash Course · Dividing the original dataset",
       "autor": "Google for Developers",
@@ -581,6 +570,28 @@
       "idioma": "en",
       "por_que": "Para la clase 16 y para el proyecto. La introducción, en inglés, propone acompañar cada modelo con una ficha que diga para qué sirve y cómo se midió en distintos grupos.",
       "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "gsm8k",
+      "titulo": "GSM8K: Grade School Math",
+      "autor": "Karl Cobbe y otros (OpenAI)",
+      "url": "https://github.com/openai/grade-school-math",
+      "licencia": "MIT",
+      "idioma": "en",
+      "por_que": "Para las clases 15 y 16. En la 15, los problemas de aritmética con su solución paso a paso, en inglés: se resuelven a mano, así que podés comprobar vos si una respuesta guardada está bien. Para la 16, trae problemas de matemática escolar para entrenar y para probar, y las respuestas guardadas de cuatro modelos de 2021 a cada problema de prueba. Es un repositorio archivado: no se actualiza.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ficha-granite",
+      "titulo": "Granite-4.2-8B: ficha del modelo (25 de agosto de 2026)",
+      "autor": "Granite Team, IBM",
+      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "por_que": "Para la clase 16. Es la ficha de un modelo publicado: la práctica recorta unas líneas para anotar qué afirma, con qué prueba y de qué fecha. La página puede cambiar.",
+      "tipo": "documento",
       "revisado": null
     }
   ]

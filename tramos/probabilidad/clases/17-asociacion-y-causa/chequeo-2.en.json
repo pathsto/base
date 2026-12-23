@@ -1,0 +1,28 @@
+{
+  "original": "66e107765135",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A supermarket compares how long people take, from joining the line until they finish paying, at two types of checkout: with a cashier and self-service. Each customer chooses which one to go to. Which fact is it best to split by, to compare better?",
+      "opciones": [
+        "By how many products they had when they reached the checkouts",
+        "By whether they complained about the delay after paying",
+        "By how long they waited in line until they were served"
+      ],
+      "explicacion": "The number of products was already there before choosing, and it can influence which checkout is chosen and also how long it takes. The complaint comes afterwards and depends on the delay: splitting by it mixes the cause with the result. The wait in line is part of what you want to measure: splitting by it erases precisely the difference that matters."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. In a building, the floors that called the exterminator most often are the ones with the most ants. Someone concludes that spraying attracts them. Which fact helps most to review that conclusion?",
+      "opciones": [
+        "How many ants each floor has today, counted again",
+        "How many times the floors with ants called in total",
+        "How many ants each floor had before the first call"
+      ],
+      "explicacion": "What's in doubt is what happened first. If those floors already had more ants before calling, the simplest explanation is that the ants caused the calls. Counting today's ants again confirms the fact you already had, and so does adding up calls. Neither one says what came first."
+    },
+    "c2-3": {
+      "enunciado": "Two tables have exactly the same numbers. In both, one treatment wins in the total and loses in each row. Can it be that in one you have to believe the total and in the other the rows? Explain it with an example of each.",
+      "respuesta_modelo": "Yes. It depends on what the rows are. If it's something that was already there, matters for the result and ended up spread differently, like the size of the kidney stone, it's best to look at the rows. If it's something that happened afterwards and that the treatment moved, like confirming the appointment, it's best to look at the total.",
+      "explicacion": "The numbers don't say what came first. You know that from how things were done. Other examples are valid if you make two points clear: when the fact in the rows appears and what influences what. If you answered “always the rows, because they give more detail”, go back to the hair salon case. The cart case works the same way: it was filled after seeing the design, the design could influence that, and you look at the total."
+    }
+  }
+}

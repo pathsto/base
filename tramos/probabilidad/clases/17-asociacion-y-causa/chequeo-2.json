@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un supermercado compara cuánto tarda la gente, desde que llega a la fila hasta que termina de pagar, en dos tipos de caja: con cajero y de autoservicio. Cada cliente elige a cuál ir. ¿Por qué dato conviene separar para comparar mejor?",
+      "opciones": [
+        "Por cuántos productos llevaba al llegar a las cajas",
+        "Por si se quejó de la demora al terminar de pagar",
+        "Por cuánto esperó en la fila hasta que lo atendieron"
+      ],
+      "correcta": 0,
+      "explicacion": "La cantidad de productos ya estaba antes de elegir, puede influir en qué caja se elige y también en cuánto se tarda. La queja viene después y depende de la demora: separar por ella mezcla la causa con el resultado. La espera en la fila es parte de lo que se quiere medir: si se separa por ella, se borra justo la diferencia que importa."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un edificio, los pisos que más llamaron al fumigador son los que tienen más hormigas. Alguien concluye que fumigar las atrae. ¿Qué dato ayuda más a revisar esa conclusión?",
+      "opciones": [
+        "Cuántas hormigas tiene hoy cada piso, contadas otra vez",
+        "Cuántas veces llamaron en total los pisos con hormigas",
+        "Cuántas hormigas tenía cada piso antes del primer llamado"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que está en duda es qué pasó primero. Si esos pisos ya tenían más hormigas antes de llamar, lo más simple es que las hormigas causaron los llamados. Contar otra vez las de hoy confirma el dato que ya se tenía, y sumar llamados también. Ninguno de los dos dice qué vino antes."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Dos tablas tienen exactamente los mismos números. En las dos, un tratamiento gana en el total y pierde en cada fila. ¿Puede ser que en una haya que creerle al total y en la otra a las filas? Explicalo con un ejemplo de cada una.",
+      "respuesta_modelo": "Sí. Depende de qué son las filas. Si es algo que ya estaba, importa para el resultado y quedó repartido distinto, como el tamaño del cálculo de riñón, conviene mirar las filas. Si es algo que pasó después y que el tratamiento movió, como confirmar el turno, conviene mirar el total.",
+      "explicacion": "Los números no dicen qué vino antes. Eso se sabe por cómo se hicieron las cosas. Valen otros ejemplos si aclarás dos puntos: cuándo aparece el dato de las filas y qué influye en qué. Si contestaste «siempre las filas, porque dan más detalle», volvé al caso de la peluquería. En el del carrito pasa lo mismo: se llenó después de ver el diseño, el diseño pudo influir en eso y se mira el total."
+    }
+  ]
+}

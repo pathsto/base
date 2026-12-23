@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un programa marca facturas con error. En 200 facturas, 170 están bien y 30 tienen un error. El programa acierta 176 de 200: 168 de las que están bien y 8 de las que tienen error. ¿Cuánto acierta decir siempre «está bien»? Compará también por grupo. ¿Qué le dirías a quien lo quiere usar para encontrar errores?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Decir siempre «está bien» acierta 170 de 200: 170 de las buenas y 0 de las que tienen error. El programa le gana por 6 en el total. Encuentra 8 de los 30 errores y se le escapan 22, y además marca mal 2 buenas. Para encontrar errores sirve de ayuda, no para dejar de revisar.",
+      "explicacion": "Decir siempre «está bien» acierta 170 de 200: 170 de las buenas y 0 de las que tienen error. El programa le gana por 6 en el total. Encuentra 8 de los 30 errores y se le escapan 22, y además marca mal 2 buenas. Para encontrar errores sirve de ayuda, no para dejar de revisar. El total de 176, un 88 %, casi no muestra esto, porque la mayoría de las facturas está bien. La referencia y los grupos contestan preguntas distintas: si aporta algo y dónde. El error más probable es quedarse con uno de los dos números: «le gana a la referencia» o «se le escapan 22». Van juntos."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un modelo completa la última palabra. En su entrenamiento están «el gato duerme en la silla», «la nena pinta una casa» y «el tren llega a la estación». La prueba trae cinco frases, y acertó las cuatro primeras:\n\n1. «El gato duerme en la silla.»\n2. «la nena pinta una casa»\n3. «el tren llega a la terminal»\n4. «mi tía hornea un pan»\n5. «el perro cruza la calle»\n\n¿Cuáles son copias después de sacar mayúsculas y signos? ¿Cuánto acierta sin ellas? ¿Qué hacés con la 3, si la regla escrita antes es que cinco palabras seguidas iguales ya es casi copia?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La 1 y la 2 son copias. Sin ellas acierta 2 de 3: la 3 y la 4. Con la regla, la 3 también sale: comparte «el tren llega a la». Queda 1 de 2, la 4.",
+      "explicacion": "La 1 y la 2 son copias. Sin ellas acierta 2 de 3: la 3 y la 4. Con la regla, la 3 también sale: comparte «el tren llega a la». Queda 1 de 2, la 4. Pasa de 4 de 5 a 2 de 3 y a 1 de 2. La 3 es un caso interesante: el final es otro, así que el modelo no pudo copiar la última palabra de esa frase. Igual se saca, porque la regla se escribió antes; si te parece demasiado amplia, se cambia para la próxima prueba y se avisa. El error más probable es decidir frase por frase, después de ver cuál acertó. Con dos casos, de todos modos, no se puede concluir casi nada."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio, con números inventados. En 500 recetas de cocina, el modelo 1 le gana al 2 y deja de ganar en 4 de 1000 sorteos. Después se descubre que 60 de las 500 estaban en el entrenamiento del modelo 1. ¿Qué hacés con el «4 de 1000»?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dejo de usar: saco las 60 para los dos, vuelvo a contar y a sortear",
+        "Lo mantengo: con 4 de 1000 hay margen de sobra para 60 recetas",
+        "Le resto las 60 al modelo 1 y vuelvo a sortear"
+      ],
+      "correcta": 0,
+      "explicacion": "El sorteo se hizo con las 60 adentro y no avisa que estaban repetidas. Puede que el 1 siga ganando con las 440 o que no: hay que rehacer la cuenta. «Hay margen» es una suposición: si el 1 ganaba por 45 y sacó de ahí toda su ventaja, no queda nada. Restarle las 60 solo al 1 hace que los modelos rindan pruebas distintas."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Dos modelos completaron cuatro palabras y los dos acertaron 3 de 4. A lo que de verdad seguía, el modelo 1 le daba 1/2, 1/2, 1/2 y 1/16. El modelo 2, 1/2, 1/2, 1/2 y 1/4. La sorpresa es cuántas veces hay que partir 1 al medio para llegar a esa probabilidad. Calculá la sorpresa promedio de cada uno. ¿Qué muestra que el conteo de aciertos no mostraba? ¿Alcanza para preferir uno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Modelo 1: 1, 1, 1 y 4, promedio 1,75. Modelo 2: 1, 1, 1 y 2, promedio 1,25. En la que fallaron, el 2 le daba más probabilidad a lo correcto. No alcanza para preferirlo: toda la diferencia sale de una palabra.",
+      "explicacion": "Modelo 1: 1, 1, 1 y 4, promedio 1,75. Modelo 2: 1, 1, 1 y 2, promedio 1,25. En la que fallaron, el 2 le daba más probabilidad a lo correcto. No alcanza para preferirlo: toda la diferencia sale de una palabra. Contar aciertos trata igual a un error por poco y a uno por mucho. La sorpresa los distingue, pero necesita las probabilidades, y las respuestas guardadas no siempre las traen. El error más probable es promediar las probabilidades en lugar de las sorpresas. Y cambiar de medida no arregla que sean cuatro casos."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un comercio va a elegir un modelo para contestar consultas sobre garantías. Tiene la ficha de uno: «Supera a la versión anterior: 91 contra 88 en una prueba de cultura general. Marzo de 2026». Tenés una tarde y 80 consultas viejas con su respuesta correcta. Escribí qué afirma la ficha y con qué prueba, y cuatro pasos para decidir con las 80 consultas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Afirma que supera a la versión anterior y lo respalda con 91 contra 88 en cultura general; no dice cuántas preguntas ni nada de garantías. Pasos: escribir la regla antes; guardar lo que contestan el modelo y una alternativa, con versión y fecha; corregir y comparar con una referencia simple y por tipo de consulta, anotando que no se pudo revisar si las consultas estaban en el entrenamiento; sortear los casos con repetición y decidir, aclarando que vale para consultas como esas.",
+      "explicacion": "Afirma que supera a la versión anterior y lo respalda con 91 contra 88 en cultura general; no dice cuántas preguntas ni nada de garantías. Pasos: escribir la regla antes; guardar lo que contestan el modelo y una alternativa, con versión y fecha; corregir y comparar con una referencia simple y por tipo de consulta, anotando que no se pudo revisar si las consultas estaban en el entrenamiento; sortear los casos con repetición y decidir, aclarando que vale para consultas como esas. Otro orden también vale si la regla va antes de mirar los resultados. La ficha sirve para saber qué se midió y cuándo; la decisión sale de casos parecidos a los del comercio. El error más probable es sumar argumentos de la ficha, como el 91, en lugar de medir la tarea. Si con 80 consultas no alcanza para preferir uno, esa también es una respuesta: hacen falta más casos, o decidir por otra razón, como el costo, y decirlo."
+    }
+  ]
+}

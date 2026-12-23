@@ -1,0 +1,20 @@
+{
+  "original": "19828f7956f2",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A toy model looks at three words of context. On the notes it was trained with it has an average surprise of 0.9 bits; on notes it did not see, 4.6. The same model with one word of context gives 1.8 and 2.9. Which one would you use with new notes of the same kind? What is the other one doing?",
+      "respuesta_modelo": "The one with one word: on what it did not see it has less surprise, 2.9 against 4.6. The one with three copies the training text: it goes down to 0.9 there and fails on anything new.",
+      "explicacion": "The one with one word: on what it did not see it has less surprise, 2.9 against 4.6. The one with three copies the training text: it goes down to 0.9 there and fails on anything new. Surprise measures how much what really came next cost the model: less is better. If you chose the one with three because of the 0.9, you rewarded what it had already written down. Today you will count right answers instead of surprise, and the same trap shows up in another form: test questions that were in the training text."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A model was trained further with pairs of question and answer. Before, it replied to a question with another question. Now, out of 20 questions, all 20 replies have the form of an answer. Can you say it gets 20 out of 20 right? What would you do to find out?",
+      "respuesta_modelo": "No. That counts the form, not whether they are true. I would compare each one with a correct answer obtained from another source and count how many match.",
+      "explicacion": "No. That counts the form, not whether they are true. I would compare each one with a correct answer obtained from another source and count how many match. Training further with answers teaches what comes after a question. Whether what comes is true is measured separately. The most likely mistake is taking a clear, tidy answer for a correct one. Today you will mark this way: saved answer against correct answer."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. To choose the next word by a draw, a program sets up stretches: `sun` goes from 0 to 0.5, `cloud` from 0.5 to 0.8 and `rain` from 0.8 to 1. The numbers 0.62, 0.1 and 0.62 come up. Which words does it choose? Can the same one come up twice? If someone else uses the same seed, what do they get?",
+      "respuesta_modelo": "It chooses `cloud`, `sun` and `cloud`. Yes, it can repeat: each number is drawn again among all the stretches. With the same seed and the same program the same numbers come up, so it chooses the same.",
+      "explicacion": "It chooses `cloud`, `sun` and `cloud`. Yes, it can repeat: each number is drawn again among all the stretches. With the same seed and the same program the same numbers come up, so it chooses the same. Choosing a word does not take it out of the draw. The most likely mistake is to think that `cloud` can no longer come up. Today you will draw questions instead of words, with the same idea: each one goes back in the bag."
+    }
+  }
+}

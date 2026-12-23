@@ -1,0 +1,28 @@
+{
+  "original": "658dc32e28f9",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Two bus companies, one red and one gray, run the same two trips: a short one and a mountain one. On the short one, the red company arrives on time more often than the gray one. On the mountain one, too. Can the gray one arrive on time more often in the total?",
+      "opciones": [
+        "No: if the red company wins on both trips, it has to win in the total",
+        "Yes, if the gray one mostly runs the trip that is easier for both",
+        "Yes, but only if one of the two made very few trips"
+      ],
+      "explicacion": "Each company's total also depends on how many trips of each type it made. If the gray one runs almost all the short ones and the red company almost all the mountain ones, the red company's total goes down even though it wins on both. The trips don't have to be few: it can happen with thousands. The most common mistake is to think that the total is a simple average of the rows."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Two boat lines note their on-time departures. Blue: 45 out of 50 on calm days and 90 out of 150 on windy days. Green: 120 out of 150 on calm days and 25 out of 50 on windy days. Calculate the totals and then compare with the same mix: 100 departures on calm days and 100 on windy days.",
+      "respuesta_modelo": "Totals: Blue, 135 out of 200 (67.5%); Green, 145 out of 200 (72.5%). With the same mix: Blue, 90 + 60 = 150 out of 200 (75%); Green, 80 + 50 = 130 out of 200 (65%).",
+      "explicacion": "First you get the percentage for each cell and then you apply it to the same number of cases. Green won in the total because it got many more calm days. The calculation assumes that each line would keep its percentage with more departures of each type. If you divided 150 by 100, you added up the cases and forgot to add up the departures."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A report compares two methods for removing stains. It splits the fabrics into light and dark, and method 1 wins in both. The fabrics weren't assigned by a draw. What's missing to say that method 1 is better?",
+      "opciones": [
+        "Nothing: by separating the colors, the groups became equal in everything else",
+        "Knowing whether one method's stains were older than the other's",
+        "Method 1 also winning in the total of light and dark fabrics"
+      ],
+      "explicacion": "Splitting by color takes color out of the way. If one method got older stains, that difference is still inside each row. The last option asks for something that isn't needed: the total can go the other way just because of the mix of colors."
+    }
+  }
+}

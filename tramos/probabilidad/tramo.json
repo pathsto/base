@@ -128,6 +128,7 @@
     {
       "numero": 17,
       "titulo": "Se mueven juntos: ¿uno causa el otro?",
+      "carpeta": "17-asociacion-y-causa",
       "practica": "Leer los §§19.3 y 19.4 de Ciencia de datos, de Irizarry, y la tabla de los cálculos de riñón en «Paradoja de Simpson» de Wikipedia. Rehacer una comparación ficticia separando por un tercer factor. En tres titulares ficticios, reconocer cuál se explica por un tercer factor, cuál por causa invertida y cuál por regresión a la media, y decir qué dato o qué sorteo lo mostraría."
     },
     {

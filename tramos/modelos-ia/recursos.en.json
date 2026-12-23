@@ -1,5 +1,5 @@
 {
-  "original": "c45e54116986",
+  "original": "d40f944e3398",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -193,10 +193,6 @@
       "titulo": "llm-calibration-eval (2026)",
       "por_que": "For class 15. It has 7000 saved answers from five models, from July 2026, with the prompt, the confidence they stated and whether they were right. The name of each model is the one that was requested: it cannot be confirmed which one answered. Read the table of results. It is one person's work, not reviewed by a journal. It includes the text of the problems, so the right answers can be counted again."
     },
-    "gsm8k": {
-      "titulo": "GSM8K: Grade School Math (2021)",
-      "por_que": "For class 15. Arithmetic word problems with a step-by-step solution. They can be solved by hand, so you can check for yourself whether a saved answer is right."
-    },
     "google-datos": {
       "titulo": "Machine Learning Crash Course · Dividing the original dataset",
       "por_que": "For classes 8 and 16. It shows how cases repeated between training and test inflate a result and why a test wears out when it is used many times."
@@ -212,6 +208,14 @@
     "fichas": {
       "titulo": "Model Cards for Model Reporting (2019)",
       "por_que": "For class 16 and the project. The introduction proposes giving each model a card that says what it is for and how it was measured across different groups."
+    },
+    "gsm8k": {
+      "titulo": "GSM8K: Grade School Math",
+      "por_que": "For classes 15 and 16. In 15, the arithmetic word problems with a step-by-step solution: they can be solved by hand, so you can check for yourself whether a saved answer is right. For 16, it has school math problems for training and for testing, and the saved answers of four 2021 models to each test problem. It is an archived repository: it is not updated."
+    },
+    "ficha-granite": {
+      "titulo": "Granite-4.2-8B: model card (August 25, 2026)",
+      "por_que": "For class 16. It is the card of a published model: the practice takes a few lines to write down what it claims, with what evidence and from what date. The page may change."
     }
   }
 }
