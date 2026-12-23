@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "0efff3372ff1",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -40,6 +40,10 @@
     "google-paso": {
       "titulo": "Machine Learning Crash Course · Hyperparameters",
       "por_que": "For class 6. The part on the learning rate uses curves to show what happens with a step that is too small or too large. There the step depends on the slope and can bounce; in the class version it stops."
+    },
+    "python-math": {
+      "titulo": "math: mathematical functions in Python",
+      "por_que": "For class 6. Look up `math.log2`, the base-2 logarithm used to calculate the surprise. The link opens the Spanish edition; English edition: https://docs.python.org/3.14/library/math.html"
     },
     "d2l-softmax": {
       "titulo": "Dive into Deep Learning · Softmax Regression",

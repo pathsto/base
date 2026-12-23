@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Tres ajustes de la misma fila, desde el mismo lugar. La proporción contada es 0,714.\n\n| Ajuste | Paso | Frena en | Movimientos | Sorpresa promedio |\n| --- | --- | --- | --- | --- |\n| R | 0,25 | 0,60 | 2 | 0,904 |\n| S | 0,05 | 0,70 | 12 | 0,864 |\n| T | 0,01 | 0,71 | 61 | 0,863 |\n\nHay que ajustar 1000 filas parecidas, con un tope de 20 movimientos por fila. De los ajustes que entran en el tope, se quiere el de menos sorpresa. ¿Cuál elegís?",
+      "tipo": "opcion",
+      "opciones": [
+        "R",
+        "S",
+        "T"
+      ],
+      "correcta": 1,
+      "explicacion": "S. T tiene la menor sorpresa, pero 61 movimientos no entran en el tope. Entre R y S, que sí entran, S da 0,864 contra 0,904. Elegir T es mirar solo el error. Elegir R es mirar solo el costo, cuando el tope ya deja lugar para algo mejor. La diferencia entre S y T es de 0,001. En las otras filas los números van a cambiar: antes de ajustar las 1000, conviene probar el paso en unas cuantas."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Después de «punto» vino «final» 1 vez y «seguido» 6 veces. p es la probabilidad de «final», empieza en 0,3 y el paso es 0,1. Hacé el ajuste a mano hasta que frene. Decí cuánto da cada lugar, qué vecino no se prueba y a qué distancia queda de la proporción contada.\n\n| Probabilidad | 0,1 | 0,2 | 0,3 | 0,4 | 0,6 | 0,7 | 0,8 | 0,9 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Sorpresa | 3,322 | 2,322 | 1,737 | 1,322 | 0,737 | 0,515 | 0,322 | 0,152 |",
+      "tipo": "abierta",
+      "respuesta_modelo": "0,3 da 0,690 y 0,4 da 0,821. Va a 0,2, que da 0,608, y después a 0,1, que da 0,605. Desde ahí, el 0 no se prueba y 0,2 da más: frena en 0,1 con 2 movimientos. La proporción es 1 de 7, 0,143, y queda a 0,043.",
+      "explicacion": "0,3 da 0,690 y 0,4 da 0,821. Va a 0,2, que da 0,608, y después a 0,1, que da 0,605. Desde ahí, el 0 no se prueba y 0,2 da más: frena en 0,1 con 2 movimientos. La proporción es 1 de 7, 0,143, y queda a 0,043. Las cuentas son (1,737 + 6 × 0,515) ÷ 7, (1,322 + 6 × 0,737) ÷ 7, (2,322 + 6 × 0,322) ÷ 7 y (3,322 + 6 × 0,152) ÷ 7. Si frenaste en 0,2 porque «ya está cerca de 0,143», decidiste con la proporción y no con la sorpresa. Vale una diferencia de 1 en el último decimal."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En su versión de `ajustar`, alguien escribió la línea del `for` así:\n\n```python\nfor vecino in [round(p + paso, 4)]:\n```\n\nLa probó con una fila de 2 y 1, desde 0,5 con paso 0,1. Dio `[0.7, 2]`, lo mismo que la original, y la dio por buena. ¿Qué cambió? Escribí una llamada con la misma fila que muestre la falla, con lo que devuelve cada versión.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Solo prueba el vecino de arriba, así que p nunca baja. Con `ajustar(0.9, 0.1, 2, 1)` esa versión da `[0.9, 0]` y la original, `[0.7, 2]`.",
+      "explicacion": "Solo prueba el vecino de arriba, así que p nunca baja. Con `ajustar(0.9, 0.1, 2, 1)` esa versión da `[0.9, 0]` y la original, `[0.7, 2]`. Sirve cualquier salida que esté un paso o más por encima de donde frena la original, como 0,8. La prueba que hizo empezaba por debajo de la proporción, y ahí alcanza con subir. Para probar un ajuste hacen falta al menos dos salidas, una de cada lado. Que dos versiones coincidan en un caso no dice que hagan lo mismo."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. En un texto, después de «hace» vino «frío» las 3 veces. Un ajuste desde 0,5 con paso 0,01 dio `[0.99, 49]`, con sorpresa promedio 0,014. El informe dice: «El modelo casi no se equivoca, y aprendió de los datos que «calor» sigue a «hace» el 1 % de las veces». ¿Qué afirmaciones apoyan los datos? Proponé una prueba para cada una.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Ninguna de las dos. La sorpresa 0,014 se midió en los mismos 3 casos con los que se ajustó: falta medirla en un texto que no vio. El 1 % sale del paso y del borde, no de los datos, donde «calor» no aparece: con paso 0,05 el mismo ajuste frena en 0,95 y le deja 5 %.",
+      "explicacion": "Ninguna de las dos. La sorpresa 0,014 se midió en los mismos 3 casos con los que se ajustó: falta medirla en un texto que no vio. El 1 % sale del paso y del borde, no de los datos, donde «calor» no aparece: con paso 0,05 el mismo ajuste frena en 0,95 y le deja 5 %. Lo que sí apoyan los datos es más corto: en esos 3 casos siempre siguió «frío», y el ajuste llegó al último lugar que podía probar. El error más probable es aceptar el 1 % porque es un número chico y parece prudente. Un número que cambia cuando cambiás el paso no es algo que dijeron los datos."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un ajuste va de 0,1 a 0,7, y siempre frena justo en 0,7. Con paso 0,1 hace 6 movimientos y con paso 0,05 hace 12. Predecí cuántos hace con 0,01 y con 0,005. ¿Cómo crece el trabajo cada vez que el paso se parte a la mitad?",
+      "tipo": "abierta",
+      "respuesta_modelo": "60 y 120. Hay que recorrer la misma distancia, 0,6, así que los movimientos son 0,6 dividido el paso. Con la mitad del paso, el doble de movimientos.",
+      "explicacion": "60 y 120. Hay que recorrer la misma distancia, 0,6, así que los movimientos son 0,6 dividido el paso. Con la mitad del paso, el doble de movimientos. El error más probable es sumar siempre 6, como si fuera 6, 12, 18 y 24. Eso mira la diferencia entre las dos primeras filas y no de dónde sale. Es la pregunta de cómo crece el trabajo: cada decimal más de precisión multiplica los movimientos por 10. Por eso partir el paso recién cuando hace falta ahorra tanto."
+    }
+  ]
+}

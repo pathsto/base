@@ -1,0 +1,24 @@
+{
+  "original": "63f2fc87f598",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A program looks for the number between 0 and 1 that gives the least error. It starts at any one, tries 0.1 more and 0.1 less, moves if either gives less error and repeats. It stopped at 0.7 because neither 0.6 nor 0.8 gives less. What can you say?",
+      "opciones": [
+        "0.7 is the number with the least error between 0 and 1",
+        "With steps of 0.2 it will find another with less error",
+        "Between 0.6 and 0.8 there may be another with less error"
+      ],
+      "explicacion": "Between 0.6 and 0.8 there may be another with less error. From 0.7 only those two were measured, and neither improves. Nothing is known about 0.67 or 0.74, because they were not tried. Choosing that 0.7 is the one with the least error is taking “it stopped” for “it got there”. Choosing steps of 0.2 is assuming that jumping further helps, and nothing guarantees it. It is what happens in the covered row from the opening: with step 2 you stop at place 4, and 5, which is lower, is left without looking."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Go back to the case you completed: after “rains”, “hard” came 1 time and “lightly” 2 times, p is the probability of “hard”, it starts at 0.50 and the step is 0.15. Where does it stop and how much do its two neighbors give? Between which numbers is the bottom of the valley?",
+      "respuesta_modelo": "It stops at 0.35, which gives 0.919. The neighbors give more: 0.50 gives 1.000 and 0.20 gives 0.989. The bottom is between 0.20 and 0.50.",
+      "explicacion": "It stops at 0.35, which gives 0.919. The neighbors give more: 0.50 gives 1.000 and 0.20 gives 0.989. The bottom is between 0.20 and 0.50. The calculations: at 0.35, (1.515 + 2 × 0.621) ÷ 3; at 0.20, (2.322 + 2 × 0.322) ÷ 3. At 0.65, which is measured at the start, it gives 1.217. From 0.35 only 0.20 was left to measure, because you were coming from 0.50. The counted proportion is 1 out of 3, 0.333, and it is inside that interval. The most likely mistake is writing that the bottom is at 0.35: it is the best of the places tried, not of all of them."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. After “good”, “night” came all 5 times. p is the probability of “night”, it starts at 0.75 and the step is 0.2. The surprise of 0.75 is 0.415 and that of 0.95 is 0.074. Where does it stop? Someone says: “It should be allowed to try 1, which gives surprise 0”. What are they right about and what problem does it bring?",
+      "respuesta_modelo": "It stops at 0.95: the neighbor above would be 1.15 and it is not tried, and the one below gives more. They are right that, for those 5 cases, 1 gives surprise 0. The problem is that any other word would be left with 0, and if it appears there is no surprise to calculate.",
+      "explicacion": "It stops at 0.95: the neighbor above would be 1.15 and it is not tried, and the one below gives more. They are right that, for those 5 cases, 1 gives surprise 0. The problem is that any other word would be left with 0, and if it appears there is no surprise to calculate. By halving 1 you never reach 0. That something did not come up in 5 cases does not mean it cannot come up. The most likely mistake is saying that p reaches 1 because the counted proportion is 1.\n\nSources for this block · Our own rules, cases and calculations."
+    }
+  }
+}

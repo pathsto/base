@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un programa busca el número entre 0 y 1 que da menos error. Empieza en uno cualquiera, prueba 0,1 más y 0,1 menos, se muda si alguno da menos error y repite. Frenó en 0,7 porque ni 0,6 ni 0,8 dan menos. ¿Qué se puede decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "0,7 es el número con menos error entre 0 y 1",
+        "Con pasos de 0,2 va a encontrar otro con menos error",
+        "Entre 0,6 y 0,8 puede haber otro con menos error"
+      ],
+      "correcta": 2,
+      "explicacion": "Entre 0,6 y 0,8 puede haber otro con menos error. Desde 0,7 se midieron solo esos dos, y ninguno mejora. De 0,67 o de 0,74 no se sabe nada, porque no se probaron. Elegir que 0,7 es el de menos error es tomar «frenó» por «llegó». Elegir pasos de 0,2 es suponer que saltar más lejos ayuda, y nada lo asegura. Es lo que pasa en la fila tapada de la apertura: con paso 2 frenás en el lugar 4, y el 5, que es más bajo, queda sin mirar."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Volvé al caso que completaste: después de «llueve» vino «mucho» 1 vez y «poco» 2 veces, p es la probabilidad de «mucho», empieza en 0,50 y el paso es 0,15. ¿Dónde frena y cuánto dan sus dos vecinos? ¿Entre qué números está el fondo del valle?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Frena en 0,35, que da 0,919. Los vecinos dan más: 0,50 da 1,000 y 0,20 da 0,989. El fondo está entre 0,20 y 0,50.",
+      "explicacion": "Frena en 0,35, que da 0,919. Los vecinos dan más: 0,50 da 1,000 y 0,20 da 0,989. El fondo está entre 0,20 y 0,50. Las cuentas: en 0,35, (1,515 + 2 × 0,621) ÷ 3; en 0,20, (2,322 + 2 × 0,322) ÷ 3. En 0,65, que se mide al principio, da 1,217. Desde 0,35 faltaba medir solo 0,20, porque de 0,50 ya venías. La proporción contada es 1 de 3, 0,333, y está adentro de ese intervalo. El error más probable es escribir que el fondo está en 0,35: es el mejor de los lugares probados, no de todos."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Después de «buenas» vino «noches» las 5 veces. p es la probabilidad de «noches», empieza en 0,75 y el paso es 0,2. La sorpresa de 0,75 es 0,415 y la de 0,95 es 0,074. ¿Dónde frena? Alguien dice: «Hay que dejar que pruebe el 1, que da sorpresa 0». ¿En qué tiene razón y qué problema trae?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Frena en 0,95: el vecino de arriba sería 1,15 y no se prueba, y el de abajo da más. Tiene razón en que, para esos 5 casos, 1 da sorpresa 0. El problema es que a cualquier otra palabra le quedaría 0, y si aparece no hay sorpresa para calcular.",
+      "explicacion": "Frena en 0,95: el vecino de arriba sería 1,15 y no se prueba, y el de abajo da más. Tiene razón en que, para esos 5 casos, 1 da sorpresa 0. El problema es que a cualquier otra palabra le quedaría 0, y si aparece no hay sorpresa para calcular. Partiendo 1 al medio nunca se llega a 0. Que algo no haya salido en 5 casos no quiere decir que no pueda salir. El error más probable es decir que p llega a 1 porque la proporción contada es 1.\n\nFuentes del bloque · Reglas, casos y cuentas propios."
+    }
+  ]
+}

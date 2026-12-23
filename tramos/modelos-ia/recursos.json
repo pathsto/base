@@ -111,6 +111,17 @@
       "revisado": null
     },
     {
+      "id": "python-math",
+      "titulo": "math: funciones matemáticas en Python",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/math.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 6. Consultá `math.log2`, el logaritmo en base 2 con el que se calcula la sorpresa. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/math.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "d2l-softmax",
       "titulo": "Dive into Deep Learning · Softmax Regression",
       "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",

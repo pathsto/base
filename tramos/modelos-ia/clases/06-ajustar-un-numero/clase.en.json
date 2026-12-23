@@ -1,0 +1,82 @@
+{
+  "original": "af4ecf919599",
+  "titulo": "Adjusting a number using the error",
+  "saber_antes": [
+    "From programming class 13, write a function with parameters that returns a result with `return`.",
+    "From programming class 12, follow a `while` and say why it ends, and look up a value in a dictionary by its key.",
+    "From logic class 14, compare how the work grows when the data change size.",
+    "You do not need to bring anything done from this stage: the counted proportion, the surprise and the piece of the table that is used are recalled in the first reading."
+  ],
+  "entender": [
+    "How a program can get close to a proportion without calculating it, just by measuring whether a slightly larger or slightly smaller number is less wrong.",
+    "What it guarantees that an adjustment has stopped and what it does not: with that step it does not improve, but there may be a better number between the ones it tried.",
+    "What you gain and lose with a large step and with a small one."
+  ],
+  "construir": {
+    "que": "A Python program that adjusts a probability with two possible results: it tries a bit more and a bit less, keeps whatever lowers the average surprise and says where it stopped and in how many moves.",
+    "comprobar": "With 5 cases of one result and 1 of the other, from 0.5 and with step 0.05, it has to give 0.85 in 7 moves, and the first five have to match the table you made by hand. Also test it from 0.95 with the same row: it gives 0.85 in 2 moves. A version that only tries upwards is right in the first case and in the second it stays at 0.95."
+  },
+  "objetivos": [
+    "Calculate by hand the average surprise of a row with two results and decide which way the probability moves.",
+    "Make five moves with the surprise table and check that a program gives the same ones.",
+    "Calculate the surprise with `math.log2` and verify it against known values before using it.",
+    "Predict where an adjustment stops according to the step and the edge, and say how far away the counted proportion can be.",
+    "Rule on a report that compares two steps and say which test is missing."
+  ],
+  "bibliografia": {
+    "google-descenso": {
+      "para_que": "Read the list of four steps at the beginning and find which one replaces “trying both sides”. It measures the error in another way, and the part with derivatives can be skipped."
+    },
+    "google-paso": {
+      "para_que": "In “Learning rate”, compare the curve for a very small step with the one for a very large step. Why can it bounce there and not in the class?"
+    },
+    "python-math": {
+      "para_que": "Look for `math.log2`. Why does it recommend using it instead of `math.log(x, 2)`?"
+    },
+    "slp3": {
+      "para_que": "With formulas. The end of §3.7 introduces *cross-entropy* and says why, between two models, the one with the lower value predicts better."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A dial and five mornings (5 min)",
+      "texto": "Fictional case. You do not need to write any program. On five mornings, after “feels”, “cold” came 4 times and “hot” 1. A program has a dial with the probability it gives to “cold”. It is at 0.50 and each click moves it 0.05, up or down. The program does not calculate the proportion: it can only measure how wrong it is on those five cases with the dial in one place. How would you choose which way to click it? When would you stop clicking? At which number do you think it would end up? Also write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Two models, a row and a stop (6 min)"
+    },
+    "apertura": {
+      "titulo": "A covered row and two steps (6 min)"
+    },
+    "lectura": {
+      "titulo": "A bit more, a bit less (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What to look up in the table (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "When it stops (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Stopping is not getting there (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "The program and the size of the step (12 min)"
+    },
+    "chequeo-3": {
+      "titulo": "A sign and two steps (7 min)"
+    },
+    "practica": {
+      "titulo": "Five moves by hand and many with a program (145 min)"
+    },
+    "error": {
+      "titulo": "Notes on a row for “is” (20 min)"
+    },
+    "final": {
+      "titulo": "Five new adjustments (25 min)"
+    },
+    "entrega": {
+      "titulo": "The adjustment you defend (22 min)"
+    }
+  }
+}

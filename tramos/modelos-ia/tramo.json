@@ -60,6 +60,7 @@
     {
       "numero": 6,
       "titulo": "Ajustar un número con el error",
+      "carpeta": "06-ajustar-un-numero",
       "practica": "Ajustar una sola probabilidad a fuerza de empujoncitos: probar un poco más y un poco menos, y quedarse con lo que baja la sorpresa promedio. Hacer cinco pasos a mano con la tabla de sorpresas de la clase 5, seguir con un programa, para el que se aprende a calcular la sorpresa con el logaritmo en base 2 que trae Python, y comparar un paso grande, que frena lejos, con uno chico, que tarda más. Contrastar el final con la proporción contada."
     },
     {

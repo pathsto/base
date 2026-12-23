@@ -1,0 +1,146 @@
+{
+  "id": "modelos-ia/06",
+  "titulo": "Ajustar un número con el error",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 13 de Programación, escribí una función con parámetros que devuelva un resultado con `return`.",
+    "De la clase 12 de Programación, seguí un `while` y decí por qué termina, y buscá un valor en un diccionario por su clave.",
+    "De la clase 14 de Lógica, compará cómo crece el trabajo cuando los datos cambian de tamaño.",
+    "No hace falta traer nada hecho de este tramo: la proporción contada, la sorpresa y el pedazo de tabla que se usa se recuerdan en la primera lectura."
+  ],
+  "entender": [
+    "Cómo un programa puede acercarse a una proporción sin calcularla, solo midiendo si un número un poco más grande o un poco más chico se equivoca menos.",
+    "Qué asegura que un ajuste haya frenado y qué no: con ese paso no mejora, pero puede haber un número mejor entre los que probó.",
+    "Qué se gana y qué se pierde con un paso grande y con uno chico."
+  ],
+  "construir": {
+    "que": "Un programa de Python que ajusta una probabilidad con dos resultados posibles: prueba un poco más y un poco menos, se queda con lo que baja la sorpresa promedio y dice dónde frenó y con cuántos movimientos.",
+    "comprobar": "Con 5 casos de un resultado y 1 del otro, desde 0,5 y con paso 0,05, tiene que dar 0,85 en 7 movimientos, y los cinco primeros tienen que coincidir con tu tabla hecha a mano. Probalo también desde 0,95 con la misma fila: da 0,85 en 2 movimientos. Una versión que solo prueba hacia arriba acierta en el primer caso y en el segundo se queda en 0,95."
+  },
+  "objetivos": [
+    "Calcular a mano la sorpresa promedio de una fila con dos resultados y decidir para qué lado se mueve la probabilidad.",
+    "Hacer cinco movimientos con la tabla de sorpresas y comprobar que un programa da los mismos.",
+    "Calcular la sorpresa con `math.log2` y verificarla contra valores conocidos antes de usarla.",
+    "Predecir dónde frena un ajuste según el paso y el borde, y decir a qué distancia puede quedar la proporción contada.",
+    "Dictaminar sobre un informe que compara dos pasos y decir qué prueba falta."
+  ],
+  "requiere": [],
+  "minutos": 282,
+  "bibliografia": [
+    {
+      "ref": "google-descenso",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la lista de cuatro pasos del comienzo y buscá cuál reemplaza a «probar los dos lados». Mide el error de otra manera, y la parte con derivadas se puede saltear."
+    },
+    {
+      "ref": "google-paso",
+      "grupo": "base",
+      "para_que": "En inglés. En «Learning rate», compará la curva de un paso muy chico con la de uno muy grande. ¿Por qué ahí puede rebotar y en la clase no?"
+    },
+    {
+      "ref": "python-math",
+      "grupo": "base",
+      "para_que": "Buscá `math.log2`. ¿Por qué recomienda usarla en lugar de `math.log(x, 2)`?"
+    },
+    {
+      "ref": "slp3",
+      "grupo": "profundizar",
+      "para_que": "En inglés y con fórmulas. El final de §3.7 presenta la *cross-entropy* y dice por qué, entre dos modelos, predice mejor el que la tiene más baja."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una perilla y cinco mañanas (5 min)",
+      "texto": "Caso ficticio. No hace falta escribir ningún programa. En cinco mañanas, después de «hace» vino «frío» 4 veces y «calor» 1. Un programa tiene una perilla con la probabilidad que le da a «frío». Está en 0,50 y cada toque la mueve 0,05, para arriba o para abajo. El programa no calcula la proporción: solo puede medir cuánto se equivoca en esos cinco casos con la perilla en un lugar. ¿Cómo elegirías para qué lado tocarla? ¿Cuándo dejarías de tocarla? ¿En qué número creés que quedaría? Anotá también qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Dos modelos, una fila y una parada (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Una fila tapada y dos pasos (6 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un poco más, un poco menos (10 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se busca en la tabla (8 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cuándo frena (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Frenar no es llegar (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "El programa y el tamaño del paso (12 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Un signo y dos pasos (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cinco movimientos a mano y muchos con un programa (145 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre una fila de «está» (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco ajustes nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El ajuste que defendés (22 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
