@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá lo que completaste sobre las fichas del guardarropa. Escribí el riesgo entero y tus dos versiones equivocadas, y decí qué dato desmiente o le falta a cada una.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Puede pasar que dos personas tengan el mismo número y una se lleve el abrigo de la otra. Le tocaría a quien reciba una ficha repetida. Se revisaron 60 de las 120 fichas y se encontraron dos números repetidos, el 14 y el 37. No sabemos si hay más, porque la otra caja estaba cerrada con llave. Mientras tanto, el viernes se puede usar solo la caja revisada, sin las fichas repetidas, o poner el nombre en cada abrigo». Exagera: «Van a desaparecer abrigos el viernes». Nadie vio que pasara y se puede evitar. Tranquiliza de más: «Son solo dos números; con sacarlos está resuelto». Hay 60 fichas sin revisar.",
+      "explicacion": "No puede faltar que quedan 60 fichas sin revisar. No puede afirmar que ya se perdió un abrigo ni que la otra caja está bien. Si escribiste «hay cuatro repetidos», aclaraste otra cosa: son cuatro fichas con dos números. Un número de la otra caja también podría coincidir con uno de esta, y por eso usar solo la caja revisada cuida más que sacar las repetidas y mezclar las dos."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Una pileta tuvo 1 queja por el ruido en enero y 2 en febrero. En cada mes fueron 300 personas. ¿Qué frase le mandás a quien decide si se cambia la música?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Las quejas por el ruido se duplicaron en un mes»",
+        "«Casi nadie se queja del ruido, así que está bien»",
+        "«2 quejas en febrero y 1 en enero, sobre 300 personas»"
+      ],
+      "correcta": 2,
+      "explicacion": "«Se duplicaron» es cierto, y sin las cantidades suena a un problema que crece rápido. Es una queja más. La segunda se va para el otro lado: que pocas personas se quejen no muestra que a las demás les guste el volumen. La tercera deja ver el tamaño y quien decide saca su conclusión."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En 3 de 20 pruebas hechas de día, el riego automático de un vivero no se cortó a la hora fijada. Hubo que cerrarlo a mano. De noche no queda nadie. ¿Qué frase cuenta el riesgo?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Si se usa de noche, el agua puede quedar abierta: falló 3 de 20 veces»",
+        "«El riego no sirve y cualquier noche va a inundar el vivero entero»",
+        "«Anduvo bien 17 de 20 veces, así que de noche se puede dejar solo»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera dice qué puede pasar, cuándo y en qué se apoya. La segunda da por hecho algo que las pruebas no muestran. La tercera usa un número correcto para tranquilizar: de noche no habría nadie para cerrarlo a mano, y ahí una sola falla pesa más. A la primera todavía le falta decir qué hacer mientras tanto, por ejemplo regar de día."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "5a392885ff69",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Recall what you completed about the cloakroom tokens. Write the whole risk and your two wrong versions, and say which fact contradicts each one or is missing from it.",
+      "respuesta_modelo": "“What can happen is that two people have the same number and one takes the other’s coat. It would happen to whoever gets a repeated token. We checked 60 of the 120 tokens and found two repeated numbers, 14 and 37. We don’t know whether there are more, because the other box was locked. In the meantime, on Friday we can use only the box that was checked, without the repeated tokens, or put the name on each coat.” It exaggerates: “Coats are going to disappear on Friday.” Nobody saw that happen, and it can be avoided. It reassures too much: “It’s only two numbers; taking them out solves it.” There are 60 tokens still to check.",
+      "explicacion": "What can’t be missing is that 60 tokens haven’t been checked. It can’t state that a coat has already been lost or that the other box is fine. If you wrote “there are four repeated ones,” you described something else: they’re four tokens with two numbers. A number from the other box could also match one from this box, which is why using only the checked box is safer than taking out the repeated ones and mixing the two."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A swimming pool had 1 complaint about the noise in January and 2 in February. Each month 300 people went. Which sentence do you send to whoever decides whether to change the music?",
+      "opciones": [
+        "“Complaints about the noise doubled in just one month”",
+        "“Hardly anyone complains about the noise, so it’s fine”",
+        "“2 complaints in February, 1 in January, out of 300 people”"
+      ],
+      "explicacion": "“Doubled” is true, and without the amounts it sounds like a problem that’s growing fast. It’s one more complaint. The second goes the other way: few people complaining doesn’t show that the others like the volume. The third lets you see the size, and whoever decides draws the conclusion."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. In 3 of 20 tests done by day, a plant nursery’s automatic watering didn’t shut off at the set time. It had to be shut off by hand. At night nobody is there. Which sentence tells the risk?",
+      "opciones": [
+        "“If it’s used at night, the water may stay on: it failed 3 of 20 times”",
+        "“The watering is useless and any night now it will flood the whole nursery”",
+        "“It worked 17 of 20 times, so it can be left on its own at night”"
+      ],
+      "explicacion": "The first says what can happen, when and what it rests on. The second takes for granted something the tests don’t show. The third uses a correct number to reassure: at night there would be nobody to shut it off by hand, and there a single failure weighs more. The first still needs to say what to do in the meantime, such as watering by day."
+    }
+  }
+}

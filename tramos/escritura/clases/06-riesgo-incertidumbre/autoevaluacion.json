@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. En mayo se perdieron 4 de 200 entregas. En junio, con más pedidos, 8 de 400. ¿Qué frase le sirve a quien decide si el servicio empeoró?",
+      "tipo": "opcion",
+      "opciones": [
+        "«En junio se perdió el doble de entregas que en mayo»",
+        "«Se perdieron 4 de 200 y después 8 de 400: la misma parte»",
+        "«En junio se hizo el doble de entregas y el servicio mejoró»"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuatro de 200 y ocho de 400 son lo mismo: una de cada 50. «El doble» es cierto y hace pensar que el servicio empeoró. Lo que se duplicó es la cantidad de entregas. La tercera también usa un dato correcto y agrega una mejora que los números no muestran. Al escribir las cantidades, fijate también si cambió sobre cuántos se cuenta."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. La versión técnica dice: «A las 15, en 5 de las 6 salas de la planta baja hacía más de 28 grados. El primer piso no se midió». ¿Qué frase de la versión ejecutiva hay que corregir?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Casi todas las salas de la planta baja pasan los 28 grados a las 15»",
+        "«Cinco salas de la planta baja pasan los 28 grados a las 15»",
+        "«Casi todas las salas del edificio pasan los 28 grados a las 15»"
+      ],
+      "correcta": 2,
+      "explicacion": "«Casi todas» es menos preciso que «5 de 6» y cuenta el mismo hecho, siempre que diga de qué salas habla. La última pasa de la planta baja al edificio, y el primer piso no se midió. La palabra que hay que mirar es «edificio». Es común sospechar de «casi todas», porque suena vago."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una planilla con las notas de 30 estudiantes estuvo dos días abierta para cualquiera que tuviera el enlace. Nadie reclamó. No hay registro de quién la abrió. ¿Qué frase va en la versión ejecutiva?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Nadie de afuera vio las notas: en dos días no hubo reclamos»",
+        "«No sabemos si alguien de afuera las vio: no hay registro»",
+        "«Alguien de afuera vio las notas, aunque nadie reclamó»"
+      ],
+      "correcta": 1,
+      "explicacion": "Que no haya reclamos no muestra que nadie haya mirado: quien las vio pudo no decir nada, y los estudiantes pueden no saber que estuvieron abiertas. La primera convierte ese silencio en una prueba. La tercera hace lo mismo hacia el otro lado y cuenta como ocurrido algo que nadie comprobó. La segunda dice qué no se sabe y por qué."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Ayer mandaste las dos versiones de un hallazgo: a 3 de las 25 mochilas de un club les falta el candado. Hoy volviste a contar y son 6. Quien decide va a comprar los candados esta tarde. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Corrijo la técnica, que es la que lleva el detalle de la cuenta",
+        "Corrijo las dos y mando de nuevo la ejecutiva, sin comentarios",
+        "Corrijo las dos y aviso que el número pasó de 3 a 6"
+      ],
+      "correcta": 2,
+      "explicacion": "Si corregís solo la técnica, las dos versiones se contradicen y se compran tres candados de menos. Si mandás la ejecutiva nueva sin decir nada, quien ya leyó la de ayer puede no notar el cambio. Decir qué número cambió permite corregir la compra a tiempo. No hace falta disculparse en tres renglones: alcanza con el número viejo, el nuevo y por qué."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un informe cuenta que en una sala de lectura se cortó internet en 2 de las 10 tardes que se miraron, unos minutos cada vez. En la sala se leen libros en papel. Un borrador dice: «Hay que cerrar la sala por la tarde hasta nuevo aviso». Escribí qué le pasa a esa medida y qué pondrías en su lugar.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cuesta mucho para lo que muestran los datos: fueron unos minutos en 2 de 10 tardes, y en la sala se lee en papel. Tampoco dice hasta cuándo. Pondría: «La sala sigue abierta. Hasta saber por qué se corta, dejamos un cartel para que quien necesite internet lo sepa antes de sentarse, y anotamos cada corte durante dos semanas».",
+      "explicacion": "Tu medida puede ser otra. No puede faltar algo que se haga ahora, que cueste poco y que tenga un final. Tampoco puede afirmar que los cortes se terminaron. Si escribiste solo «no hacer nada», revisá qué le pasa a quien va a la sala justamente por internet: es poca gente, tal vez, y nadie la contó."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Un edificio va a cambiar la cerradura de la entrada por un lector de tarjetas. Lucio probó el lector:\n\n«Qué se verifica: ¿cuántas de las tarjetas probadas abren la puerta? Material: 30 tarjetas, 24 azules y 6 verdes, probadas el martes 10 de noviembre de 2026. Resultado, en otra hoja: 24 de 30. Abrieron todas las azules y ninguna verde. Qué no demuestra: por qué fallan las verdes. Tampoco qué pasa con las blancas, que no se probaron».\n\nDatos del lugar: entran 210 personas. 120 tienen tarjeta azul, 50 verde y 40 blanca. El lunes 16 a las 7 se saca la cerradura vieja. La puerta también se puede abrir desde adentro. Probar una tarjeta lleva unos segundos. Las tarjetas tienen el logo del edificio. Héctor decide, a más tardar el viernes 13, si el cambio se hace el lunes.\n\nAlguien le escribió: «El lector funciona bien: abre con el 80 % de las tarjetas. Podemos cambiar la cerradura el lunes».\n\nEscribí qué le pasa a ese texto y una versión ejecutiva nueva, de hasta ocho frases, con el riesgo y una medida provisoria.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 80 % es correcto para las 30 tarjetas probadas, y tranquiliza de más: ninguna verde abrió y las blancas no se probaron. Versión nueva: «Héctor, necesito que decidas a más tardar el viernes 13 si el lunes 16 sacamos la cerradura vieja o esperamos. El martes probamos 30 tarjetas: abrieron las 24 azules y ninguna de las 6 verdes. Si las demás verdes fallan igual, el lunes a las 7 pueden quedarse afuera hasta 50 personas. Otras 40 tienen tarjeta blanca y no sabemos qué les va a pasar, porque no probamos ninguna. Tampoco sabemos por qué fallan las verdes. Recomiendo dejar la cerradura vieja hasta que las verdes abran y hayamos probado las blancas. Si preferís hacer el cambio el lunes, haría falta una persona que abra desde adentro. El detalle está en el informe de Lucio».",
+      "explicacion": "No puede faltar que fallaron todas las verdes probadas, que las blancas no se probaron, a cuántas personas puede alcanzar cada cosa y qué se hace mientras tanto. No puede afirmar que 50 personas se van a quedar afuera, que las blancas abren o que fallan, ni que el lector está roto. El 80 % puede quedar si al lado está el color. «El lector no sirve» exagera: con las 24 azules abrió. Hacer el cambio el lunes con una persona en la puerta también se puede defender."
+    }
+  ]
+}

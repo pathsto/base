@@ -1,0 +1,28 @@
+{
+  "original": "5d24149e86d2",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An event needs 30 microphones and there are 35. You tried 20 and all 20 work. Whoever organizes the event will read a single sentence from you. Which one do you send?",
+      "opciones": [
+        "“The microphones work and there are enough for the event”",
+        "“The 20 I tried work; there are 15 still to try”",
+        "“There’s a risk of too few microphones at the event”"
+      ],
+      "explicacion": "With 20 tried you don’t get to 30: what’s still to be tried can change what should be done today. The first sentence reassures too much, because it counts 15 that nobody tried as good. The third is worrying and doesn’t say why or what needs doing. The second gives the result and its limit, and makes the next step clear."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The technical version says: “All four battery-powered speakers sounded fine. The test lasted five minutes.” The executive version says: “All four speakers work.” Tomorrow they’ll be used for three hours straight in a square with no power outlets. Which limit has to be in the executive version too?",
+      "opciones": [
+        "That nobody noted which one was turned on first",
+        "That it isn’t known if the battery lasts three hours",
+        "That it isn’t known who bought the speakers"
+      ],
+      "explicacion": "The sentence in the executive version is true, and it’s enough for someone to count on the speakers for three hours. Nobody tried them for more than five minutes. If the battery lasted half an hour, something else would make sense. The other two gaps also exist, and with any answer the decision is the same. The most common mistake is checking only whether the sentence is true, without looking at what the reader is going to do with it."
+    },
+    "c1-3": {
+      "enunciado": "Remember the case of the bicycles. Without looking, write down one difference between the technical version and the draft that was fine and one that had to be corrected. Explain what sets them apart.",
+      "respuesta_modelo": "It was fine to say “three bicycles” without the codes or how the brake was checked: it’s less detail about the same fact. “The rest are fine” had to be corrected: 18 of the 24 were checked, and nothing was known about the other six. The first one doesn’t change what Delfina would do. With the second, Delfina would lend six unchecked bicycles.",
+      "explicacion": "It doesn’t matter if you didn’t remember the codes. It’s also valid to describe the two limits: not knowing what state the six are in goes in both versions, and not knowing how long the three have been like that can stay in the technical one. What separates them is whether, with another answer, a different decision would make sense."
+    }
+  }
+}

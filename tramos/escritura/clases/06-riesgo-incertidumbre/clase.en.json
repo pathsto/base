@@ -1,0 +1,71 @@
+{
+  "original": "85e6b9d1b223",
+  "titulo": "Risk and uncertainty",
+  "saber_antes": [
+    "From class 3 of this stage: checking that two notes about the same thing don’t contradict each other.",
+    "From class 4: writing a technical report with its material, steps, result and what it doesn’t show.",
+    "From class 5: writing an executive summary with the pending decision, the finding, the impact, the evidence and what’s still unknown.",
+    "From class 12 of Critical thinking: separating what’s confirmed in a conclusion from what’s still open."
+  ],
+  "entender": [
+    "Why a calm sentence can mislead as much as an alarming one.",
+    "What can change between the technical and the executive version, and which limit has to be in both."
+  ],
+  "construir": {
+    "que": "The executive version of a finding, corrected against the technical one, with the risk and what to do in the meantime.",
+    "comprobar": "Read each sentence of the executive version and look in the technical one or in the facts about the place for what supports it. Try two: “it affects everyone” and “there were no consequences.” If nobody measured everyone or looked for consequences, neither can stay."
+  },
+  "objetivos": [
+    "Compare the technical and the executive version of a finding, and tell a detail that can be left out from a contradiction or a missing limit.",
+    "Write a risk with what can happen, to whom, what it rests on and what to do in the meantime.",
+    "Correct sentences that exaggerate and sentences that reassure too much, with the fact that contradicts them or the one they’re missing.",
+    "Show a relative number, such as “double,” with the amounts it comes from."
+  ],
+  "bibliografia": {
+    "riesgo": {
+      "para_que": "Link only. In the practice you read “Messages and Audiences,” updated in 2018. It’s the source of the idea that the facts don’t change from one audience to another, and that you have to say what’s known, what isn’t and what’s being done to find out."
+    },
+    "riesgo-numeros": {
+      "para_que": "Chapter 6 shows why “double” doesn’t say how much it is, and chapter 7 recommends not giving only the relative number."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. At a gym you tried 8 of the 30 lockers. Two opened with the key to another locker. You don’t know whether anyone took advantage of it. Alicia decides whether they keep being used today. Write Alicia up to four sentences. Then mark which one could frighten too much and which one could reassure too much."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "Two versions, the same facts · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "No bigger and no smaller · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "What to do in the meantime · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "One version against the other · 180 min"
+    },
+    "error": {
+      "titulo": "The door that sometimes doesn’t close · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "A risk the size the facts show · 20 min"
+    }
+  }
+}

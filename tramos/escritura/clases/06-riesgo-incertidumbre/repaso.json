@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Una vecina te muestra la primera frase de un resumen: «El informe estudia 80 reclamos por el alumbrado y explica sus motivos». Tiene que decidir qué arreglar primero. ¿Qué le falta a esa frase y qué le preguntarías a quien la escribió?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Dice de qué trata el informe y no qué se encontró. Le preguntaría cuál fue el motivo más frecuente y en cuántos de los 80 reclamos aparece.",
+      "explicacion": "El 80 hace que la frase parezca informativa. Dice cuántos reclamos se miraron, no qué mostraron. Para comprobarlo, preguntate qué arreglaría primero la vecina después de leerla: todavía no puede saberlo. También vale preguntar en qué calles están o cuáles son más urgentes, si pedís un resultado."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un informe termina así: «No es seguro que la obra termine en junio». Quien lo lee tiene que reservar un salón para julio. ¿Qué le agregás a esa duda para que le sirva?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La razón por la que queda abierta. Por ejemplo: «No es seguro que la obra termine en junio, porque todavía no llegaron los caños».",
+      "explicacion": "La frase dice sobre qué es la duda y no por qué existe. Con la razón, quien lee puede preguntar cuándo llegan los caños y decidir si reserva. Es común agregar más cautela, como «quizás» o «tal vez»: eso repite la duda y no la explica."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Este paso está en un informe: «Contá las mesas rotas del salón». Una persona contó 4 y otra, 6. Las dos miraron las mismas mesas el mismo día. Las dos que las separan tienen una pata floja. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Informo que hay entre 4 y 6 mesas rotas",
+        "Aclaro en el paso si una pata floja cuenta",
+        "Me quedo con 6, porque es más prudente"
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos personas vieron lo mismo y leyeron distinto la palabra «rotas». Hasta que el paso no diga qué cuenta, ningún número sirve para comparar. «Entre 4 y 6» convierte una instrucción confusa en un resultado. Elegir el más alto parece cuidadoso y cambia la regla sin avisar."
+    }
+  ]
+}
