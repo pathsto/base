@@ -1,0 +1,90 @@
+{
+  "original": "405d9d6c1e59",
+  "titulo": "Conditions as propositions",
+  "saber_antes": [
+    "From programming class 10, follow a Python program line by line and convert a value that comes in with `int`.",
+    "From programming class 9, say whether a branch is taken when the accumulator is negative, 0 or positive.",
+    "From programming class 6, follow a sheet with “If” and “If not” and point to which lines are carried out."
+  ],
+  "entender": [
+    "How a condition that gives `True` or `False` chooses which lines are carried out and what happens with the exact value at the boundary.",
+    "Why with `if` and `elif` the first condition that holds wins and with two `if`s both are looked at.",
+    "Why negating “a and b” is not negating both parts, and how to check it with the four cases."
+  ],
+  "construir": {
+    "que": "A Python program that receives the wind and whether it is raining, and shows a single notice out of three.",
+    "comprobar": "Run it with 39, 40, 59 and 60 of wind, with no rain: it shows Open, Take care, Take care and Closed. With 39 and rain it has to show Take care; with 60 and rain, Closed. A version that asks about Take care first, without excluding a wind of 60 or more, shows that notice and fails."
+  },
+  "objetivos": [
+    "Predict which branch is carried out in someone else’s program, including the exact value at the boundary.",
+    "Put someone else’s `if` in order and justify which lines can move.",
+    "Tell a chain with `elif` apart from two `if`s in a row and show an input that separates them.",
+    "Negate a compound condition with De Morgan’s laws and check it against a truth table.",
+    "Write a program that decides between three outputs and choose tests for its branches and its boundaries."
+  ],
+  "bibliografia": {
+    "python": {
+      "para_que": "After the final check, read section 4.1. How many `elif` parts can there be? Is the `else` required?"
+    },
+    "python-if": {
+      "para_que": "Read section 8.1, which is very short. Look for the sentence that says what happens with the conditions after the first true one."
+    },
+    "python-expresiones": {
+      "para_que": "Look in section 6.11 for which values count as false and use that to explain `month == 1 or 2`. In 6.17, see which of the three, `or`, `and` or `not`, is grouped first."
+    },
+    "python-tipos": {
+      "para_que": "Look for the `bool` type. How many values does it have?"
+    },
+    "python-tutor": {
+      "para_que": "Run the practice programs step by step, only when you have your predictions written. Look at which branch the red arrow jumps to."
+    },
+    "de-morgan": {
+      "para_que": "In Spanish; the English edition is “De Morgan’s laws”. Read the introduction and recognize the two laws written with “y” (and), “o” (or) and “no” (not)."
+    },
+    "de-morgan-en": {
+      "para_que": "Compare its two rules with the columns of the table in the last reading."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three rules for a grade (5 min)",
+      "texto": "Fictional case. A program gives each grade, from 0 to 10, a word. It has three rules, written in this order. Rule 1: if the grade is 4 or more, it writes “Pass”. Rule 2: if not, and the grade is 9 or more, it writes “Outstanding”. Rule 3: if not, it writes “Retake”. Which word does it write with 9, with 4 and with 3? Would you change anything? Write down which rules you look at for each grade and what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A value, a boundary and two questions (6 min)"
+    },
+    "apertura": {
+      "titulo": "Two ways to hand out counters (5 min)"
+    },
+    "lectura": {
+      "titulo": "One condition, two paths (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The exact value (5 min)"
+    },
+    "lectura-2": {
+      "titulo": "The first one that holds (7 min)"
+    },
+    "chequeo-2": {
+      "titulo": "One chain or two questions (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "Joining conditions and negating them (14 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The opposite, complete (7 min)"
+    },
+    "practica": {
+      "titulo": "From someone else’s condition to yours (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on three decisions (20 min)"
+    },
+    "final": {
+      "titulo": "Four new decisions (25 min)"
+    },
+    "entrega": {
+      "titulo": "The decision you defend (25 min)"
+    }
+  }
+}

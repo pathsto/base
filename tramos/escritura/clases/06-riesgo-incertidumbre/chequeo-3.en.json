@@ -1,0 +1,28 @@
+{
+  "original": "df93a8c99cbd",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the case of the costumes. Write down which sentences exaggerate or reassure too much, with the fact that shows it, and how your version for Ramona turned out.",
+      "respuesta_modelo": "“Almost half the costumes are ruined” exaggerates: it’s 5 of the 12 boxes checked, out of 40, and the clothes are damp. Nobody said they were ruined. “The ones on the shelves are dry” and “Nothing else needs checking” reassure too much: those 28 weren’t opened. New version: “Ramona, I need you to decide by Wednesday the 17th at the latest whether we move all 12 boxes on the floor to the dry room or only the five damp ones. On Monday we found damp clothes in 5 of those 12. Boxes 3 and 8 are used on Saturday, and the clothes take two days to dry: if they aren’t moved in time, they may not be ready. We didn’t open the 28 on the shelves, so we don’t know what state they’re in. One of those, box 25, is also used on Saturday. We don’t know where the water comes from. I recommend moving the 12 today, leaving them there until we know where the water comes from, and opening box 25 today; the room is free until the end of the month.”",
+      "explicacion": "You can also recommend moving only the five or all 40. What can’t be missing is that the 28 on the shelves weren’t opened and that there’s a show on Saturday. It can’t state that the clothes are ruined, that the shelves are dry or that there’s a leak in the roof. “Five of the twelve boxes on the floor have damp clothes” was fine. The color of the boxes doesn’t change anything."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Today you saw that the index of a photo archive has 6 wrong dates in the first 50 records. There are 400. Next week someone decides whether to enter everything again. Nobody is harmed by waiting. An emergency manual recommends publishing what’s confirmed right away. What do you do?",
+      "opciones": [
+        "I report now that the index is wrong, because the manual asks for speed",
+        "I check more records before the decision and say how many I looked at",
+        "I wait until all 400 are checked so as not to say anything incomplete"
+      ],
+      "explicacion": "The manual asks for speed when waiting can cost lives. Here there’s a week, and checking more records improves the decision. The first takes a rule from another situation and also goes from 6 records to the whole index. The third may leave whoever decides with no facts at all if the 400 aren’t done in time. Saying how many you looked at makes it possible to decide with a partial check."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A shop has three scales. Today they were tested with 100-gram, one-kilo and five-kilo weights: two gave the right reading every time and one read too high. The person who repairs them is coming on Thursday. Which interim measure do you write?",
+      "opciones": [
+        "“Use only the two that read correctly until the other is repaired and tested”",
+        "“Use only the two that read correctly; that way the problem is fully solved”",
+        "“Don’t use any of the scales until further notice, to avoid any mistakes”"
+      ],
+      "explicacion": "The first says what to do and until when, and rests on today’s test. The second asks for the same thing and promises too much: the scale still reads wrong and nobody knows why. The last one has no end and leaves the shop unable to weigh, even though two scales read correctly. If none had passed the test, stopping would make sense."
+    }
+  }
+}
