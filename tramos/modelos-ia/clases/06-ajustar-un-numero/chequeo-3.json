@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Con la función `ajustar` de la lectura y una fila de 2 «frío» y 1 «calor», se corre `ajustar(0.9, 0.4, 2, 1)`. La sorpresa promedio es 1,209 en 0,9, 1,000 en 0,5 y 2,265 en 0,1. ¿Qué devuelve?",
+      "tipo": "opcion",
+      "opciones": [
+        "`[0.5, 1]`",
+        "`[0.67, 1]`",
+        "`[0.9, 0]`"
+      ],
+      "correcta": 0,
+      "explicacion": "`[0.5, 1]`. Desde 0,9, el vecino de arriba es 1,3 y no se prueba. El de abajo, 0,5, da menos y p se muda. Desde 0,5, tanto 0,1 como 0,9 dan más, y frena. Elegir `[0.67, 1]` es creer que el programa conoce la proporción contada: solo puede parar en números que prueba. Elegir `[0.9, 0]` es suponer que si un vecino se sale, no se mira el otro."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Alguien copia el programa y escribe `return math.log2(p)`, sin el signo menos. Después corre `ajustar(0.5, 0.1, 2, 1)`, que tendría que dar `[0.7, 2]`. ¿Se detiene con un error? ¿Para qué lado se mueve p y por qué? ¿Qué prueba corta habría descubierto el problema antes de ajustar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No hay error: da `[0.1, 4]`. p va para el lado equivocado, porque sin el signo la sorpresa más grande queda como el número más chico, y el programa busca el más chico. Mostrar `sorpresa(0.5)` lo descubre: da `-1.0` y la tabla dice 1.",
+      "explicacion": "No hay error: da `[0.1, 4]`. p va para el lado equivocado, porque sin el signo la sorpresa más grande queda como el número más chico, y el programa busca el más chico. Mostrar `sorpresa(0.5)` lo descubre: da `-1.0` y la tabla dice 1. En 0,4 el promedio da −1,127, que es menos que el −1,000 de 0,5. El programa hace bien lo que le pidieron, con una medida al revés. Que un ajuste corra y frene no dice que esté bajando lo que querías. Por eso conviene probar primero la medida, con valores que ya conocés."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. En la misma fila, un paso de 0,4 frenó a 0,167 de la proporción contada con 1 movimiento. Uno de 0,01 frenó a 0,003 con 57. Una compañera propone usar siempre 0,01. Otro, siempre 0,4. ¿Qué gana y qué pierde cada uno? Proponé una manera de usar los dos.",
+      "tipo": "abierta",
+      "respuesta_modelo": "0,01 queda a no más de 0,01 del fondo, pero hace muchos movimientos. 0,4 hace pocos y puede frenar lejos. Se puede empezar con 0,4 y, cuando frena, seguir desde ahí con un paso más chico.",
+      "explicacion": "0,01 queda a no más de 0,01 del fondo, pero hace muchos movimientos. 0,4 hace pocos y puede frenar lejos. Se puede empezar con 0,4 y, cuando frena, seguir desde ahí con un paso más chico. El paso grande acerca rápido y el chico afina. En esta fila el ajuste seguiría desde 0,5 en lugar de 0,1. Otra respuesta válida es fijar primero qué distancia alcanza para el uso que se le va a dar, y elegir el paso según eso. El error más probable es decir que el chico es mejor sin nombrar su costo.\n\nFuentes del bloque · El efecto del tamaño del paso adapta [Hyperparameters](https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters), de Google for Developers, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen, casos y cuentas propios."
+    }
+  ]
+}

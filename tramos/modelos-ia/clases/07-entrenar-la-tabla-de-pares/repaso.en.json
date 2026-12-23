@@ -1,0 +1,20 @@
+{
+  "original": "44656fce00c9",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A model is adjusted with nudges: it tries a number a bit higher and a bit lower, measures the average error in each case and keeps whatever lowers it. The error is now 1.20. A bit more gives 1.25 and a bit less gives 1.22. What does it do? Does that mean the number is the best possible one?",
+      "respuesta_modelo": "It leaves the number as it is, because neither try lowers the error. That does not mean it is the best one: there may be a better one closer than the size of the nudge.",
+      "explicacion": "It leaves the number as it is, because neither try lowers the error. That does not mean it is the best one: there may be a better one closer than the size of the nudge. The most likely mistake is choosing 1.22 because it is the lower of the two tries. You also have to compare them with the current value. To find out whether something better is close by, you try a smaller nudge. Today you will do the same with many numbers."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A table stores how many times one word followed another. It is a dictionary with another dictionary inside.\n\n```python\ncounts = {\"good\": {\"day\": 3, \"trip\": 1}}\nprint(counts[\"good\"][\"day\"])\nprint(counts[\"good\"][\"luck\"])\n```\n\nWhat comes out? In what proportion of the times did “day” follow “good”?",
+      "respuesta_modelo": "`3` comes out and then the program stops with `KeyError: 'luck'`. The proportion is 3/4, or 0.75.",
+      "explicacion": "`3` comes out and then the program stops with `KeyError: 'luck'`. The proportion is 3/4, or 0.75. `counts[\"good\"]` is the row for “good”, and the second pair of brackets looks inside that row. The most likely mistake is expecting a 0 on the last line: a key nobody created is not worth 0, it does not exist. For the proportion you divide by the total of the row, 3 + 1."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Someone wants to compare a row before and after changing it.\n\n```python\nrow = {\"sun\": 0, \"sea\": 0}\nbefore = row\nrow[\"sun\"] = 2\nprint(before)\n```\n\nWhat comes out? Is it any good for comparing?",
+      "respuesta_modelo": "`{'sun': 2, 'sea': 0}` comes out. It is no good: `before` and `row` refer to the same dictionary.",
+      "explicacion": "`{'sun': 2, 'sea': 0}` comes out. It is no good: `before` and `row` refer to the same dictionary. The most likely mistake is believing that `before = row` makes a copy. It only gives the same dictionary another name, and the change shows through both. To keep the earlier state you need a new dictionary, with the values copied one by one. In the practice you will change rows of scores, and it helps to know when you are changing the stored one."
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "modelos-ia/08",
+  "titulo": "Memorizar no es aprender",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, recorré una lista con un `for` y llevá una cuenta en un diccionario.",
+    "De la clase 13 de Programación, seguí un programa partido en funciones: qué recibe y qué devuelve cada una.",
+    "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta.",
+    "Lo demás se recuerda acá con ejemplos: probabilidad como cuenta dividida por el total, sorpresa y las piezas de Python del programa."
+  ],
+  "entender": [
+    "Por qué lo que se aparta, el vocabulario y la regla para las palabras nuevas se deciden antes de medir.",
+    "Qué señal muestra que un modelo copia en lugar de predecir, y por qué sumar 1 o juntar muchas palabras en `<desconocido>` puede taparla.",
+    "Por qué fallar en otro tema no alcanza para decir que el modelo memorizó."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que cuenta con una, dos o tres palabras de contexto y mide la sorpresa en lo visto y en lo no visto.",
+    "comprobar": "Probalo con las cuatro notas de la práctica: con extra 0,1 da 1,75 y 2,27 con una palabra, y 2,24 y 2,29 con dos. Cada fila tiene que sumar 1, también la de un contexto nunca visto. Una versión que no agrega el extra al total de la fila da sumas mayores que 1 y falla."
+  },
+  "objetivos": [
+    "Separar un texto en entrenamiento y no visto, y fijar el vocabulario y la regla para las palabras nuevas antes de medir.",
+    "Calcular probabilidades con una cantidad chica sumada a cada cuenta y comprobar que cada fila suma 1.",
+    "Señalar desde qué largo de contexto un modelo mejora solo en lo que ya vio.",
+    "Detectar comparaciones engañosas: distinto vocabulario, muchas desconocidas, notas repetidas o sumar 1.",
+    "Proponer más de una causa cuando un modelo falla con un texto de otro tema y nombrar el dato que la apoya."
+  ],
+  "requiere": [],
+  "minutos": 279,
+  "bibliografia": [
+    {
+      "ref": "google-datos",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la parte sobre problemas de los datos de prueba. ¿Qué hace con los casos repetidos y por qué dice que una prueba se gasta?"
+    },
+    {
+      "ref": "google-sobreajuste",
+      "grupo": "base",
+      "para_que": "En inglés. Mirá la figura con las dos curvas que se separan y buscá el punto que corresponde a tu marca en la plaza."
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. En el capítulo 3, leé las secciones 3.5 y 3.6 hasta «Add-k smoothing»: qué pasa al alargar el contexto y cuánto le saca sumar 1 a lo contado."
+    },
+    {
+      "ref": "quijote",
+      "grupo": "base",
+      "para_que": "El texto de la lectura 3. Si querés, repetí la medida con otros capítulos y anotá cuántas desconocidas hay."
+    },
+    {
+      "ref": "sobreajuste",
+      "grupo": "profundizar",
+      "para_que": "Leé la definición y compará con tu tabla de tres palabras: ¿qué ejemplos recuerda?"
+    },
+    {
+      "ref": "d2l-cambio",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé los ejemplos del comienzo de la sección 3.6. ¿Qué cambió entre los datos con que se armó el modelo y los de después?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cuarenta notas y una por venir (5 min)",
+      "texto": "Caso ficticio. Un club tiene 40 notas cortas del cuaderno de una plaza. Quiere un programa que cuente qué palabra sigue a cuál y prediga la próxima en las notas que vengan. Puede mirar una, dos o tres palabras anteriores. ¿Cómo usarías las 40 notas para saber si sirve con la nota 41? ¿Cuántas palabras mirarías? ¿Qué harías si la nota nueva trae una palabra que no estaba? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una cuenta, una comparación y un reparto (8 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Separar antes de medir (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se decide primero (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Más contexto y una cantidad chica (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Filas que suman 1 (8 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Leer las dos columnas (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué dice cada número (8 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "¿Copia o predice? (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la biblioteca (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro modelos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El contexto que defendés (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

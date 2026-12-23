@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. En un texto de 20 palabras, «té» aparece tres veces: dos veces le sigue «verde» y una vez, «negro». Un programa predice qué sigue mirando solo la última palabra y usando solo ese texto. Le das una frase nueva que termina en «té». ¿Qué número le corresponde a «verde»?",
+      "tipo": "opcion",
+      "opciones": [
+        "1 de 2, porque después de «té» hubo dos palabras distintas",
+        "2 de 3, porque «té» apareció tres veces en ese texto",
+        "2 de 20, porque el texto de ejemplo tiene veinte palabras"
+      ],
+      "correcta": 1,
+      "explicacion": "2 de 3. La pregunta es qué pasó las veces que ya había salido «té», y fueron tres. En dos siguió «verde». «1 de 2» cuenta cuántas opciones hubo y no cuántas veces salió cada una: le daría lo mismo a «negro». «2 de 20» contesta otra pregunta: qué parte de todo el texto es «té» seguido de «verde». Antes de dividir, preguntate de qué grupo estás hablando."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. El texto es «corre rápido corre lejos corre». Escribí la fila de «corre», con sus proporciones, si se agrega `<fin>` y si no se agrega. ¿Qué dato se pierde sin `<fin>`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con `<fin>`: `rápido` 1/3, `lejos` 1/3 y `<fin>` 1/3. Sin `<fin>`: `rápido` 1/2 y `lejos` 1/2. Se pierde que una de las tres veces el texto terminó ahí.",
+      "explicacion": "Con `<fin>`: `rápido` 1/3, `lejos` 1/3 y `<fin>` 1/3. Sin `<fin>`: `rápido` 1/2 y `lejos` 1/2. Se pierde que una de las tres veces el texto terminó ahí. En los dos casos la fila suma 1, así que la suma no avisa que falta algo. El error más probable es dividir por 3 también sin `<fin>`: da 1/3 y 1/3, que suman 2/3. El total es la cantidad de pares que empiezan con «corre», y sin `<fin>` son dos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Alguien completa la fila de `<fin>` con proporción 0 en todas las casillas y dice: «Así la tabla queda entera, y es cierto que después de `<fin>` nunca vino nada». ¿Qué parte es cierta y qué parte no?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Es cierto que las cuentas son 0: ningún par empieza con `<fin>`. No es cierto que las proporciones sean 0. El total es 0 y «0 de 0» no tiene respuesta.",
+      "explicacion": "Es cierto que las cuentas son 0: ningún par empieza con `<fin>`. No es cierto que las proporciones sean 0. El total es 0 y «0 de 0» no tiene respuesta. Una fila de proporciones reparte un total, y esa no tiene ninguno. Si fueran todas 0, la suma daría 0 y no 1. El error más probable es confundir la cuenta con la proporción. En la fila de `hoy`, un 0 dice «hubo cuatro oportunidades y no pasó». En la de `<fin>` no hubo ninguna oportunidad."
+    }
+  ]
+}
