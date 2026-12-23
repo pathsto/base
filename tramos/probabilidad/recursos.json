@@ -100,6 +100,17 @@
       "por_que": "Clase 8. «Punto de corte» muestra cuándo conviene preferir un tipo de error al otro. Ojo: el 80 % que da como bueno no sirve para todo; depende de la tasa base y del costo. No cuenta errores con varios umbrales: esa cuenta es desarrollo propio, a partir de la clase 7. Edición en inglés: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
     },
     {
+      "id": "google-umbral",
+      "titulo": "Umbrales y matriz de confusión",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=es-419",
+      "tipo": "documento",
+      "autor": "Google for Developers",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 8. Un filtro de correo no deseado y un control para mover el umbral y ver cómo cambian los errores. Dice por qué 0,5 no sirve si un error cuesta más que el otro o si un grupo es mucho más grande, pero no hace la cuenta. Avisa solo si el puntaje supera el umbral; la clase avisa también en el empate. Edición en inglés: https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=en"
+    },
+    {
       "id": "irizarry-robustos",
       "titulo": "Introducción a la ciencia de datos, capítulo 11: Resúmenes robustos",
       "url": "https://rafalab.dfci.harvard.edu/dslibro/robust-summaries.html",

@@ -1,5 +1,5 @@
 {
-  "original": "3afd8a61f29f",
+  "original": "727a2f7d9a4f",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -36,6 +36,10 @@
     "sensibilidad": {
       "titulo": "Sensitivity and specificity (Spanish edition)",
       "por_que": "Class 8. The section on the cutoff point shows when one type of error is preferable to the other. Careful: the 80% it calls good does not fit every case; it depends on the base rate and the cost. It does not count errors at several thresholds: that calculation is our own development, based on class 7. The English edition does not say which error to prefer; its “Graphical illustration” shows what is lost and gained when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    "google-umbral": {
+      "titulo": "Thresholds and the confusion matrix (Spanish edition)",
+      "por_que": "Class 8. A spam filter and a control for moving the threshold and seeing how the errors change. It says why 0.5 does not work if one error costs more than the other or if one group is much larger, but it does not do the calculation. It alerts only if the score is above the threshold; the class also alerts on a tie. English edition: https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=en"
     },
     "irizarry-robustos": {
       "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",

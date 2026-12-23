@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Una alarma suena cuando la temperatura es mayor o igual a 50 grados. ¿Cuándo no suena? Escribí la condición y decí qué pasa con 49,5, con 50 y con 50,5.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No suena cuando la temperatura es menor que 50. Con 49,5 no suena. Con 50 y con 50,5 suena.",
+      "explicacion": "Negar «mayor o igual a 50» da «menor que 50». El error más probable es escribir «menor o igual a 50»: así el 50 quedaría en los dos lados, y la alarma sonaría y no sonaría a la vez. El caso justo en el límite va en un solo lado, y hay que decir en cuál."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un detector de humo estuvo encendido 20 noches. Hubo humo en 6. Sonó en 7. En 4 pasaron las dos cosas. ¿En cuántas sonó sin humo, en cuántas hubo humo y no sonó, y en cuántas no pasó nada?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sonó sin humo en 7 − 4 = 3. Hubo humo y no sonó en 6 − 4 = 2. No pasó nada en 20 − 4 − 3 − 2 = 11.",
+      "explicacion": "Las 4 noches son la intersección: están contadas en las 7 y también en las 6. Por eso se restan de cada grupo. Si te dio 20 − 7 − 6 = 7 noches sin nada, restaste esas 4 dos veces. Control: 4 + 3 + 2 + 11 = 20."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En un depósito llegan rotas 5 de cada 100 cajas. Si eso se mantiene, ¿cuántas cajas enteras esperás en un envío de 600?",
+      "tipo": "opcion",
+      "opciones": [
+        "595",
+        "570",
+        "30"
+      ],
+      "correcta": 1,
+      "explicacion": "Si 5 de cada 100 llegan rotas, 95 de cada 100 llegan enteras: 600 × 95 ÷ 100 = 570. Con 595 restaste 5 cajas en total, y no 5 por cada 100. Con 30 contaste las rotas. La cuenta supone que este envío se parece a los anteriores: el número real puede ser un poco distinto."
+    }
+  ]
+}

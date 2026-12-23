@@ -1,0 +1,24 @@
+{
+  "original": "0b36e154cf52",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An alarm goes off when the temperature is greater than or equal to 50 degrees. When doesn't it go off? Write the condition and say what happens at 49.5, at 50 and at 50.5.",
+      "respuesta_modelo": "It doesn't go off when the temperature is less than 50. At 49.5 it doesn't go off. At 50 and at 50.5 it does.",
+      "explicacion": "Negating “greater than or equal to 50” gives “less than 50.” The most likely mistake is to write “less than or equal to 50”: then 50 would be on both sides, and the alarm would go off and not go off at the same time. The case right at the limit goes on one side only, and you have to say which."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A smoke detector was on for 20 nights. There was smoke on 6. It went off on 7. On 4, both things happened. On how many did it go off without smoke, on how many was there smoke and it didn't go off, and on how many did nothing happen?",
+      "respuesta_modelo": "It went off without smoke on 7 − 4 = 3. There was smoke and it didn't go off on 6 − 4 = 2. Nothing happened on 20 − 4 − 3 − 2 = 11.",
+      "explicacion": "The 4 nights are the intersection: they're counted in the 7 and also in the 6. That's why you subtract them from each group. If you got 20 − 7 − 6 = 7 nights with nothing, you subtracted those 4 twice. Check: 4 + 3 + 2 + 11 = 20."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. At a warehouse, 5 out of every 100 boxes arrive broken. If that holds, how many intact boxes do you expect in a shipment of 600?",
+      "opciones": [
+        "595",
+        "570",
+        "30"
+      ],
+      "explicacion": "If 5 out of every 100 arrive broken, 95 out of every 100 arrive intact: 600 × 95 ÷ 100 = 570. With 595 you subtracted 5 boxes in total, not 5 for every 100. With 30 you counted the broken ones. The calculation assumes this shipment is like the previous ones: the actual number may be a little different."
+    }
+  }
+}

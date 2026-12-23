@@ -68,6 +68,7 @@
     {
       "numero": 8,
       "titulo": "Dónde poner el umbral",
+      "carpeta": "08-donde-poner-el-umbral",
       "practica": "Leer «Punto de corte» en «Sensibilidad y especificidad» de Wikipedia. Con 20 mensajes ficticios ya clasificados y un puntaje para cada uno, contar los errores con tres umbrales. Asignar un costo a cada tipo de error, elegir un umbral y mostrar qué costo o qué tasa base cambiaría la elección."
     },
     {

@@ -1,0 +1,51 @@
+{
+  "original": "ccdd0af1b0c6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A program used to alert if the score was greater than or equal to 60. After an update, it alerts if it's greater than 60. The threshold and the cases are the same. What can change?",
+      "opciones": [
+        "Nothing, because the threshold is still 60",
+        "Cases with exactly 60 stop getting an alert",
+        "Cases with exactly 60 start getting an alert"
+      ],
+      "explicacion": "The tied cases go from having an alert to not having one. If one of them had the problem, a false negative appears; if not, a false positive disappears. The most likely mistake is to look only at the number 60. If there's no case with 60, the change doesn't show in that test, but it may show in the next one."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A transport survey looks for made-up answers. A filter was tested with 10 made-up answers and 10 genuine ones. Threshold A: 1 false negative and 4 false positives. Threshold B: 4 false negatives and 1 false positive. A false negative costs 6 minutes and a false positive, 2. In the actual survey, 10 out of every 100 are made up. Which threshold is best in the test and which one in the actual survey?",
+      "respuesta_modelo": "In the test A is best: 1 × 6 + 4 × 2 = 14 against 4 × 6 + 1 × 2 = 26. In the actual survey B is best. Per 100 answers, each made-up one in the test stands for 1 and each genuine one, for 9. A costs 6 + 4 × 9 × 2 = 78 and B, 24 + 9 × 2 = 42.",
+      "explicacion": "In the test half were made up; in reality few are, and false positives weigh nine times more. If you answered A for both, you used the errors in the test as if they were the ones in reality. If you multiplied everything by 9, you also reweighted the made-up ones, which count as 1. The calculation assumes that scores are spread out in the actual survey as in the test."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Out of 1000 purchases at a store, 10 are made with a stolen card. Program X never alerts and gets 990 right. Program Y alerts on 108: it's right on 8 and wrong on 100. It misses 2, so it gets 898 right in total. A stolen-card purchase without an alert costs 200 and a false alert, 1. Looking only at the cost of the errors, which one is better?",
+      "opciones": [
+        "X, because it gets 990 purchases right and Y gets 898",
+        "X, because Y is wrong on 100 of its 108 alerts",
+        "Y, because its errors cost 500 and those of X, 2000"
+      ],
+      "explicacion": "X misses all 10: 10 × 200 = 2000. Y misses 2 and alerts unnecessarily on 100: 400 + 100 = 500. The first option counts right answers without a cost: when something is rare, never alerting is right almost always. The second is true and shows that reviewing the alerts will be tiring, but that work is already in the calculation, at 1 per false alert."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. At a factory, 10 out of every 1000 packages have a bit of metal in them. The detector alerts on 9 of those 10 and also on 99 of the 990 that are fine. Someone says: “Almost all the alerts are false, we have to raise the threshold.” Out of every 100 alerts, how many are true? Is that enough to raise the threshold?",
+      "respuesta_modelo": "There are 9 + 99 = 108 alerts and 9 are true: about 8 out of every 100. It isn't enough. You still have to compare what it costs to open a package that was fine with what it costs to let one with metal out, and to know how many would be missed with the higher threshold.",
+      "explicacion": "The first part is true: almost all the alerts are false, because packages with metal are very few. But it doesn't follow that the threshold is wrong. If opening a package takes a minute and letting one with metal out is serious, it may be worth opening 99 extra ones. If you answered 90 out of every 100, you took the packages with metal that get an alert, which is another question: P(alert | metal), and not P(metal | alert)."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A report says: “We tried every threshold with 20 emails and 62 was the cheapest: 35 minutes. For the next 20 emails, 62 will be the cheapest too.” What's missing?",
+      "opciones": [
+        "Testing 62 on emails that weren't used to choose it",
+        "Doing the calculation again with the same 20 emails",
+        "Trying some thresholds between 62 and 63 as well"
+      ],
+      "explicacion": "62 was chosen because it came out cheap for exactly those 20. With another 20, the scores fall in other places and another threshold may win. Repeating the calculation with the same emails only shows there was no mistake in the adding up. The third option adds nothing: the report says every threshold was already tried."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A workshop uses the threshold that costs the least. Faults become half as frequent. The detector, the costs and the way scores are spread out in each group don't change. What can happen to the best threshold?",
+      "opciones": [
+        "It goes down, because rare faults take more effort to find",
+        "It goes up or stays the same, because false alerts weigh more",
+        "It stays the same, because neither the detector nor the costs changed"
+      ],
+      "explicacion": "With fewer faults there are more cases without a fault for each one with a fault. False positives weigh more in the total and the best threshold goes up, or stays where it was if the change isn't big enough. The third option forgets that the total cost also depends on how many cases there are in each group. The first mixes two things: being rare doesn't make something more expensive. If finding it matters a lot, that goes into the cost of the false negative."
+    }
+  }
+}

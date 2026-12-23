@@ -1,0 +1,128 @@
+{
+  "id": "probabilidad/08",
+  "titulo": "Dónde poner el umbral",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 01 y 04, negar una condición y calcular la intersección y el complemento de dos grupos de casos.",
+    "Calcular cuántos son «4 de cada 100» en una cantidad dada.",
+    "No hace falta saber programar. Tasa base, falso positivo y falso negativo se explican acá."
+  ],
+  "entender": [
+    "Por qué ningún umbral es mejor hasta que se dice cuánto cuesta cada error.",
+    "Por qué el umbral que gana en una prueba puede perder donde la tasa base es otra."
+  ],
+  "construir": {
+    "que": "Una tabla de costos de un filtro con 20 mensajes, con el umbral elegido en la prueba, el elegido para la casilla real y el cambio de costo que mueve la elección.",
+    "comprobar": "En cada umbral, las estafas con aviso más las que se escapan tienen que dar 10. Con umbral 30 tiene que haber 6 falsos positivos y ningún falso negativo. Si te dieron 5 y 1, contaste con «mayor que»: con esta regla, en el empate se avisa."
+  },
+  "objetivos": [
+    "Contar los falsos positivos y los falsos negativos de un umbral, también cuando hay empates.",
+    "Calcular el costo total de varios umbrales y elegir uno, comparándolo con todos los posibles.",
+    "Repesar los casos de una prueba según la tasa base y decir qué supone la cuenta.",
+    "Mostrar qué cambio de costo o de tasa base cambia la elección."
+  ],
+  "requiere": [],
+  "minutos": 246,
+  "bibliografia": [
+    {
+      "ref": "sensibilidad",
+      "grupo": "base",
+      "para_que": "De acá salen las dos situaciones de la práctica. En «Punto de corte», leé cuándo se prefiere un error al otro. No cuenta costos: esa parte es propia de la clase."
+    },
+    {
+      "ref": "google-umbral",
+      "grupo": "profundizar",
+      "para_que": "El mismo problema con un filtro de correo no deseado y un control para mover el umbral. Ojo: ahí se avisa si el puntaje supera el umbral, y dice que en el empate cada programa decide distinto."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El celular de una vecina · 8 min",
+      "texto": "Caso ficticio. El celular de tu vecina le pone a cada mensaje un puntaje de 0 a 100 y muestra «posible estafa» si el puntaje es 50 o más. Esta semana marcó un recordatorio verdadero de un turno médico, con 55, y dejó pasar una estafa, con 45. Tu vecina te pide que le ajustes el número. Sin buscar nada, escribí qué número pondrías, qué arregla ese cambio y qué empeora. Anotá también qué le preguntarías antes de tocarlo. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Dos errores que se cuentan por separado · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Ponerle costo a cada error · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Con tu cuenta en papel · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Los casos que probaste y los que llegan · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Con tu cuenta en papel · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Elegí el umbral de un filtro de mensajes · 120 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la caja · 20 min",
+      "archivo": "error.md",
+      "pista": "Separá lo que cada frase cuenta de lo que concluye. Revisá las dos partes con la tabla.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Un umbral con su costo · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
