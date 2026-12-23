@@ -1,5 +1,5 @@
 {
-  "original": "19efa0c9e744",
+  "original": "c7294e89ff86",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. A shop uses a program that suggests how to finish its messages. It never suggests “Sunday”, which has a score of 0 today. One person says somebody wrote a rule that always takes it to 0. Another says that the program only counts earlier messages and that none of them said “Sunday”. Which test helps tell the two explanations apart?",

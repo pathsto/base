@@ -1,5 +1,5 @@
 ---
-original: 7cbf25f4f163
+original: 0fe5b1d8aa24
 ---
 # The same calculation in a program
 

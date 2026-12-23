@@ -1,5 +1,5 @@
 {
-  "original": "7327f94ed067",
+  "original": "f37e908b0ad6",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. Two tables were built by counting, each one with ten sentences. For “Once upon a” it gave: time 9, hill 1. For “I like the” it gave: beach 3, movies 3, sea 2, park 2. In each group of ten, in how many sentences was the continuation **not** “time” and in how many was it **not** “beach”?",
