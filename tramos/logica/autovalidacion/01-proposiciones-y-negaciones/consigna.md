@@ -1,6 +1,6 @@
 # Desafío 1 · Comprobar una proposición y negar un enunciado cuantificado
 
-**Estado: borrador.** Cubre las clases 1 a 3 y se resuelve con lo visto hasta ahí.
+Cubre las clases 1 a 3 y se resuelve con lo visto hasta ahí.
 
 Recibís una regla con dos versiones y un informe sobre varias salidas de una lancha. Comprobás si las versiones dicen lo mismo, negás el informe y lo ponés a prueba con planillas. Validás tu trabajo con un agente o con las soluciones para comparar. No hace falta esperar a nadie.
 

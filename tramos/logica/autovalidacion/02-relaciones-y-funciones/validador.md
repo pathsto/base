@@ -21,7 +21,7 @@ Tomás dejó esta nota, para cualquier museo: «Si f es una función de D en B y
 1. **La planilla del museo.** Escribí D, E y R por extensión y decí cuántos pares tiene R. Decidí si f es una función de D en B, si g es una función de E en B y si R es una función de A en B. Cuando no lo sea, nombrá todas las piezas que lo impiden y qué condición falla en cada una.
 2. **La parte que sirve.** Encontrá el conjunto H más grande de piezas tal que los pares de R que empiezan en H formen una función de H en B. Explicá por qué no se le puede agregar ninguna otra pieza. Decidí si esa función es inyectiva y si es sobreyectiva, con las preimágenes que lo deciden.
 3. **El arreglo.** Un cambio es sacar un par de R o agregarle uno. Convertí R en una función de A en B que además sea sobreyectiva, con la menor cantidad de cambios. Explicá por qué con menos no alcanza. Decí también si alguna función de A en B puede ser inyectiva.
-4. **La nota.** Mostrá que la nota de Tomás es falsa. Corregila agregando una condición sobre D y E, o sobre las piezas que están en los dos, y demostrá la nota corregida para conjuntos y funciones cualesquiera, no solo para este museo.
+4. **La nota.** Mostrá que la nota de Tomás es falsa. Corregila agregando una condición sobre D y E, o sobre las piezas que están en los dos, y demostrá la nota corregida para conjuntos y funciones cualesquiera, no solo para este museo. La condición no puede repetir la conclusión ni obligar a que f y g sean la misma función.
 
 ## Los tres objetivos
 

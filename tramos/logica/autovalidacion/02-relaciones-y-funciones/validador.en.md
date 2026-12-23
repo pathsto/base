@@ -1,5 +1,5 @@
 ---
-original: bbcea4c0cd22
+original: ec4a8563cfd0
 ---
 
 Act as the **validator** of a logic exercise. I am going to paste my work, and you will tell me, objective by objective, whether it is achieved and which part of my work shows it. Do not give me the solution: if something fails, show me where and give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -25,7 +25,7 @@ Tomás left this note, for any museum: “If f is a function from D to B and g i
 1. **The museum’s list.** Write D, E and R by listing their elements, and say how many pairs R has. Decide whether f is a function from D to B, whether g is a function from E to B and whether R is a function from A to B. When one is not, name all the pieces that prevent it and which condition fails for each.
 2. **The part that works.** Find the largest set H of pieces such that the pairs of R that start in H form a function from H to B. Explain why no other piece can be added to it. Decide whether that function is injective and whether it is surjective, with the preimages that decide it.
 3. **The repair.** One change is taking a pair out of R or adding one to it. Turn R into a function from A to B that is also surjective, with the fewest changes. Explain why fewer are not enough. Say too whether any function from A to B can be injective.
-4. **The note.** Show that Tomás’s note is false. Correct it by adding a condition about D and E, or about the pieces that are in both, and prove the corrected note for any sets and functions, not only for this museum.
+4. **The note.** Show that Tomás’s note is false. Correct it by adding a condition about D and E, or about the pieces that are in both, and prove the corrected note for any sets and functions, not only for this museum. The condition cannot repeat the conclusion or force f and g to be the same function.
 
 ## The three objectives
 

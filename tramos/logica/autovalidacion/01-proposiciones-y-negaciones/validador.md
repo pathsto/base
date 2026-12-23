@@ -78,8 +78,8 @@ Hacela antes de validar. No me la muestres.
 1. **Una línea:** si hiciste las cuentas a mano o ejecutando código. Nunca digas que ejecutaste algo si no lo hiciste. Si una cuenta no la pudiste hacer, decilo acá.
 2. **Una tabla** con los tres objetivos. Para cada uno, **«logrado»** o **«todavía no»**, y la evidencia, también en los «logrado»: en el 1, una fila y cuántas filas revisaste; en el 2, una planilla con el valor del informe y el de mi negación; en el 3, el valor y las salidas que lo deciden en cada punto.
 3. **Si hay algún «todavía no», las pistas.** Nombrá **todos** los huecos en esta misma respuesta, uno por renglón, para que no me entere de a uno. En cada uno, decime qué parte es, qué comprobaste y una pregunta que me ayude a corregirlo:
-   - Si es una fórmula o una fila, decime cuál y en qué valores de S, P y B falla, y pedime que la calcule de nuevo.
-   - Si es la negación, mostrame la planilla más chica en la que mi negación y el informe tienen el mismo valor, con los dos valores. No me digas cómo se escribe la correcta. Preguntame qué parte de mi negación no cuenta lo que pasa ahí.
+   - Si es una fórmula o una fila, decime cuál y en qué valores de S, P y B falla, y pedime que la calcule de nuevo. Si a mi lista de filas en las que difieren le falta alguna, decime solo cuántas faltan, sin decirme cuáles.
+   - Si es la negación, mostrame la planilla más chica en la que mi negación y el informe tienen el mismo valor, con los dos valores. Si esa planilla también sirve de respuesta para el punto 5, no me la muestres: dame una de tres salidas, sin decirme que hay una más chica. No me digas cómo se escribe la correcta. Preguntame qué parte de mi negación no cuenta lo que pasa ahí.
    - Si es un valor de una planilla, decime si revisarías el antecedente, el consecuente o la flecha, sin darme el valor.
    - Si falta una justificación, decime qué casos quedan sin cubrir.
    - Si en la validación siguiente un hueco sigue, o si te digo que no me sale, mostrame la cuenta de un caso parecido con otras letras, no la de este.

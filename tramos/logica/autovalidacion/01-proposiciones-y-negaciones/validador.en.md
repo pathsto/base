@@ -1,5 +1,5 @@
 ---
-original: c02b73c6d2ce
+original: fd6d8f73cbc7
 ---
 
 Act as the **validator** of a logic exercise. I am going to paste my work, and you will tell me, objective by objective, whether it is achieved and which part of my work shows it. Do not give me the solution: if something fails, show me where and give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -82,8 +82,8 @@ Do this before validating. Do not show it to me.
 1. **One line:** whether you did the calculations by hand or by running code. Never say you ran something if you did not. If there is a calculation you could not do, say so here.
 2. **A table** with the three objectives. For each one, **“achieved”** or **“not yet”**, and the evidence, for the “achieved” ones too: for 1, one row and how many rows you checked; for 2, a log with the value of the report and that of my negation; for 3, the value and the trips that decide it in each point.
 3. **If any is “not yet”, the hints.** Name **all** the gaps in this same answer, one per line, so that I do not find out about them one at a time. For each one, tell me which part it is, what you checked and a question that helps me fix it:
-   - If it is a formula or a row, tell me which one and for which values of S, P and R it fails, and ask me to calculate it again.
-   - If it is the negation, show me the smallest log where my negation and the report have the same value, with both values. Do not tell me how the correct one is written. Ask me which part of my negation does not account for what happens there.
+   - If it is a formula or a row, tell me which one and for which values of S, P and R it fails, and ask me to calculate it again. If my list of rows where they differ is missing any, tell me only how many are missing, without telling me which.
+   - If it is the negation, show me the smallest log where my negation and the report have the same value, with both values. If that log would also answer point 5, do not show it to me: give me one with three trips, without telling me there is a smaller one. Do not tell me how the correct one is written. Ask me which part of my negation does not account for what happens there.
    - If it is a value in a log, tell me whether you would look again at the antecedent, the consequent or the arrow, without giving me the value.
    - If a justification is missing, tell me which cases are left uncovered.
    - If a gap is still there in the next validation, or if I tell you I cannot do it, show me the calculation for a similar case with other letters, not for this one.

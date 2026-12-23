@@ -1,10 +1,10 @@
 ---
-original: ebb15ee1604f
+original: e46a9b0a7b48
 ---
 
 # Challenge 1 · Check a proposition and negate a quantified statement
 
-**Status: draft.** It covers classes 1 to 3 and can be solved with what you have seen up to there.
+It covers classes 1 to 3 and can be solved with what you have seen up to there.
 
 You get a rule with two versions and a report about several boat trips. You check whether the versions say the same, you negate the report and you put it to the test with logs. You validate your work with an agent or with the solutions for comparison. You do not have to wait for anyone.
 

@@ -29,15 +29,15 @@
     {
       "id": "d1-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. En una biblioteca, P(x) significa que el libro x está prestado y M(x), que x tiene multa. Hay por lo menos un libro. Se sabe que ∀x P(x) ∨ ∀x M(x) es falsa. ¿Qué se puede asegurar?",
+      "enunciado": "Caso ficticio. En una biblioteca, P(x) significa que el libro x está prestado y M(x), que x tiene multa. Hay por lo menos un libro. Se sabe que ∃x P(x) ∧ ∀x M(x) es falsa. ¿Qué se puede asegurar?",
       "opciones": [
         "Ningún libro está prestado y ninguno tiene multa.",
-        "Hay un libro que no está prestado y tampoco tiene multa.",
-        "Todos los libros están prestados o todos tienen multa.",
-        "Hay un libro sin prestar y hay un libro sin multa, que pueden ser distintos."
+        "Hay un libro prestado que no tiene multa.",
+        "Ningún libro está prestado y, además, hay un libro sin multa.",
+        "Ningún libro está prestado, o hay un libro sin multa, o pasan las dos cosas."
       ],
       "correcta": 3,
-      "explicacion": "**Hay un libro sin prestar y hay uno sin multa.** Una disyunción falla cuando fallan las dos partes, y cada universal falla por su propio testigo: ∃x ¬P(x) ∧ ∃x ¬M(x). **Que ninguno esté prestado ni tenga multa** es más de lo que se sabe. **Que un mismo libro cumpla las dos cosas** no se puede asegurar: con dos libros, uno prestado sin multa y otro con multa sin prestar, la disyunción es falsa y ese libro no existe. **La tercera** es la afirmación que se sabe falsa."
+      "explicacion": "**Falla por lo menos una de las dos partes.** Una conjunción es falsa cuando falla alguna: ∀x ¬P(x) ∨ ∃x ¬M(x). **Que ninguno esté prestado ni tenga multa** es más de lo que se sabe. **Que un libro prestado no tenga multa** no se puede asegurar: si ninguno está prestado, la conjunción ya es falsa y ese libro no existe. **La tercera** pide que fallen las dos partes, y alcanza con una: con un solo libro, prestado y sin multa, la conjunción es falsa y hay un libro prestado."
     }
   ]
 }

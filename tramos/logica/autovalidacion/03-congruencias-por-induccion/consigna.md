@@ -1,6 +1,6 @@
 # Desafío 3 · Justificar una congruencia por inducción
 
-**Estado: borrador.** Cubre las clases 7 a 10 y se resuelve con lo visto hasta ahí.
+Cubre las clases 7 a 10 y se resuelve con lo visto hasta ahí.
 
 Recibís dos congruencias que valen para todo n. Demostrás una por inducción y la otra por inducción fuerte, y revisás qué sostiene cada parte de tu demostración. Validás tu trabajo con un agente o con las soluciones para comparar. No hace falta esperar a nadie.
 
