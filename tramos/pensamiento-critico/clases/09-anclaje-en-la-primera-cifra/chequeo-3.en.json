@@ -1,0 +1,28 @@
+{
+  "original": "59f3106bcc91",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. You have to estimate how many hours it takes to set up an exhibition. A colleague has already done her calculation and offers it to you. There's time. What do you do?",
+      "opciones": [
+        "Ask for her figure and then look for facts that explain it",
+        "Ask for her figure and take something off, so as not to get stuck",
+        "Do your calculation first and then compare the two"
+      ],
+      "explicacion": "If you write yours first, hers can't have pulled it, and you have two calculations to compare. The first option starts from her figure and looks for reasons in its favor. The second also starts from her number: taking something off just because isn't having a fact. Her figure may be better than yours, and that's why it's worth looking at it afterward."
+    },
+    "c3-2": {
+      "enunciado": "Go back to the dinner. Mirta estimated 200 servings because 190 people came last year. 198 tickets were sold and no more are being sold. A colleague suggests 300 so as not to get anchored. How many do you make and what do you answer?",
+      "explicacion": "Exactly 198 also works, or 198 plus a margin, if you say what for: people who have seconds or a pot that burns. The most likely mistake is to move away from the first figure on purpose. That's also letting it decide, just in the other direction. Cover the 200 and look at the tickets.",
+      "respuesta_modelo": "About 200. The 198 tickets give that number even if Mirta hadn't said anything. I'd say that her figure was good, because it came from the previous dinner, and that 300 doesn't come from any fact."
+    },
+    "c3-3": {
+      "enunciado": "Someone tells you: “I already know what anchoring is, so the price they threw at me doesn't influence me.” What do you answer?",
+      "opciones": [
+        "That knowing it can help, and to do a separate calculation anyway",
+        "That they're right, as long as the price seems outrageous to them",
+        "That they shouldn't waste time: whatever they do, the effect appears"
+      ],
+      "explicacion": "In the study with programmers, a workshop shrank the difference between the groups and didn't erase it. The second option trusts that an exaggerated number doesn't pull. In that same study, one group was given 200 lines per hour, a high number, and its answers were much higher than the other's. The third goes too far the other way: the effect doesn't appear in every condition and it can be reduced."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un diario dice que una muestra tuvo 300 visitas, según el museo. La página del museo dice hoy 340. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "El diario copió mal el número, porque la fuente dice 340",
+        "No se sabe si copió mal: falta ver qué decía la página ese día",
+        "El museo agrandó la cifra después de que salió la nota"
+      ],
+      "correcta": 1,
+      "explicacion": "La página pudo decir 300 cuando salió la nota y cambiar después, porque siguió yendo gente o porque la corrigieron. También pudo equivocarse el diario. El error más probable es darle la razón a la página porque es la fuente: es la fuente, pero hoy leés otra versión. La tercera supone una intención que ningún dato muestra."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Informe ficticio de un estacionamiento: «Entraron cerca de 200 autos. Contamos los de una hora y multiplicamos por ocho». Solo leíste el informe. ¿Cómo sabe el número? ¿Qué tendría que pasar para que la cuenta falle?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo estima, y muestra cómo: contó una hora y la extendió a ocho. Falla si esa hora no se parece a las demás, por ejemplo si contaron justo a la salida del trabajo.",
+      "explicacion": "Es una estimación bien contada: podés revisar la cuenta y ver qué supone. Si escribiste «lo contaron», contaron una sola hora. Si escribiste que no sirve, fuiste demasiado lejos. Una cifra con su cuenta al lado se puede corregir; una cifra suelta, no."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «El año pasado la fiesta costó 80.000 pesos, así que este año alcanza con 85.000.» Escribí la premisa que no se dice y un dato que la pondría en duda.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que los precios y la cantidad de gente van a ser casi iguales a los del año pasado. La pondría en duda, por ejemplo, un presupuesto nuevo de la comida o una lista con el doble de invitados.",
+      "explicacion": "El 80.000 es un dato. Lo que no se dice es por qué este año tendría que costar parecido. También vale una premisa más corta, como «los precios subieron muy poco». El error más probable es repetir la conclusión con otras palabras: «que 85.000 alcanza»."
+    }
+  ]
+}

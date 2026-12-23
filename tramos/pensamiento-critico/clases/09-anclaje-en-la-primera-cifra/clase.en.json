@@ -1,0 +1,92 @@
+{
+  "original": "d72dd6f918ca",
+  "titulo": "Anchoring on the first figure",
+  "saber_antes": [
+    "From class 5, noting how a report knows each fact: whether it shows where it comes from, estimates it, states it or doesn't say.",
+    "From class 7, noticing which version of a text you read, because a figure can change later.",
+    "Adding, multiplying and working out an average. You don't need to know statistics."
+  ],
+  "entender": [
+    "When a new figure comes from the facts and when it's the first one with a touch-up.",
+    "What the experiments on anchoring showed, and what gets overstated about them."
+  ],
+  "construir": {
+    "que": "A note about the impact of a real outage, with each figure next to the fact it comes from.",
+    "comprobar": "Cover the first figure and redo the calculation with the fact you noted: it has to give you the same result. Try it with the fictional note, which goes up from 4% to 6% of requests: the report says 50%."
+  },
+  "objetivos": [
+    "Review a first estimate with the facts that arrived later and show where the new figure comes from.",
+    "Tell a sign of anchoring apart from a revision and from a first figure that was good.",
+    "Explain what an anchoring experiment measured and what it doesn't let you say about one person.",
+    "Estimate before seeing someone else's figure and write how far doing so helps."
+  ],
+  "bibliografia": {
+    "anclaje-manual": {
+      "para_que": "In English. In the practice you read as far as “Raising the Anchor and Saying ‘Ahoy.’” A later study repeated its restaurant example and didn't find the effect; the practice reviews it."
+    },
+    "tversky-kahneman": {
+      "para_que": "In English, link only. The wheel in reading 2 is on page 1128. The full article may ask for a subscription."
+    },
+    "muchos-laboratorios": {
+      "para_que": "In English, link only. The replication in 36 groups. Anchoring is one of the thirteen effects they tested."
+    },
+    "anclaje-dado": {
+      "para_que": "In English. The study with the die and the wine. Section 4 compares numbers that look like a clue with numbers known to be random."
+    },
+    "anclaje-incidental": {
+      "para_que": "In English. In the practice you read the abstract: it's the replication of the restaurant."
+    },
+    "consejo-antes": {
+      "para_que": "In English, link only. It compares people who estimated before receiving advice with people who estimated afterward. The article is paid; the abstract is free to read."
+    },
+    "taller-sesgos": {
+      "para_que": "In English, link only. The workshop with programmers in reading 3."
+    },
+    "incidente": {
+      "para_que": "In English, link only. In the practice you read “Introduction” and “Incident timeline and impact.”"
+    },
+    "heuer-hipotesis": {
+      "para_que": "In English, link only. In chapter 12, “Anchoring” tells how an old estimate weighs on whoever has to update it."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A figure said quickly · 8 min",
+      "texto": "Fictional case. One Tuesday, from 9:00 to 11:00, the page for booking courts at a sports center failed. At 9:10 someone wrote: “It'll be 20 lost bookings.” At midday you're given two facts: on a normal day there are 90 bookings between 9:00 and 11:00, and that Tuesday there were 10. You have to put a figure in the report. Without looking anything up, write which figure you'd put and how you worked it out. Below it, note what you did with the “20” and what you doubt. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Where does the new figure come from? · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "What the experiments showed · 10 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "Estimate before you look · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Review a first figure · 130 min"
+    },
+    "error": {
+      "titulo": "The bike failure · 20 min",
+      "pista": "For each figure in the report, cover the first one that was said and see what number you reach with the facts."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "A revised figure · 20 min"
+    }
+  }
+}

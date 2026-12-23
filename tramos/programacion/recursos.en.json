@@ -1,5 +1,5 @@
 {
-  "original": "7e8509cbbaa9",
+  "original": "f1c18bc43a5e",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -179,7 +179,7 @@
     },
     "python-if": {
       "titulo": "The Python Language Reference (3.14) · Compound statements (in Spanish)",
-      "por_que": "Section 8.1 says which branch is carried out and what happens with the conditions that follow. English edition: https://docs.python.org/3.14/reference/compound_stmts.html"
+      "por_que": "Section 8.1 says which branch is carried out and what happens with the conditions that follow. Sections 8.2 and 8.3 say when a loop repeats and when it ends. English edition: https://docs.python.org/3.14/reference/compound_stmts.html"
     },
     "python-expresiones": {
       "titulo": "The Python Language Reference (3.14) · Expressions (in Spanish)",
@@ -188,6 +188,10 @@
     "python-tipos": {
       "titulo": "The Python Standard Library (3.14) · Built-in Types (in Spanish)",
       "por_que": "It describes the `bool` type and its two values. English edition: https://docs.python.org/3.14/library/stdtypes.html"
+    },
+    "python-estructuras": {
+      "titulo": "The Python Tutorial (3.14) · Data Structures (in Spanish)",
+      "por_que": "Section 5.5 shows how a dictionary is created and looked up and what happens with a key that does not exist. English edition: https://docs.python.org/3.14/tutorial/datastructures.html"
     },
     "de-morgan": {
       "titulo": "De Morgan's laws (in Spanish)",

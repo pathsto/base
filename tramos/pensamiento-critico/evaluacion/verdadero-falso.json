@@ -310,7 +310,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Si todas salen de la misma nota, hay una sola fuente repetida. Hay que buscar el origen. Clases 4 y 11."
+      "explicacion": "Si todas salen de la misma nota, hay una sola fuente repetida. Hay que buscar el origen. Clases 4, 11 y 14."
     },
     {
       "id": "vf-evi-07",
@@ -346,7 +346,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "«No consta» no es «no ocurrió». La fuente puede no haberlo registrado. Clases 6 y 14."
+      "explicacion": "«No consta» no es «no ocurrió». La fuente puede no haberlo registrado. Clases 6 y 13."
     },
     {
       "id": "vf-evi-10",
@@ -514,7 +514,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Cuatro partidos son pocos y no sabemos contra quién se jugaron. Se puede predecir con poca confianza, no con seguridad. Clases 12 y 13."
+      "explicacion": "Cuatro partidos son pocos y no sabemos contra quién se jugaron. Se puede predecir con poca confianza, no con seguridad. Clases 3 y 12."
     },
     {
       "id": "vf-dec-04",

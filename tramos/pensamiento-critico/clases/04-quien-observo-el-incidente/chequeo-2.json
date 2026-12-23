@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre el caño. El plomero llegó a las 9, vio una rajadura y escribió que, por la cantidad de agua, el caño «se habrá roto a la madrugada». La directora lo contó en el boletín. ¿Qué observó el plomero, qué dedujo y en qué se apoyó, qué hizo la directora y qué registro buscarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Observó la rajadura y la cantidad de agua a las 9. Dedujo que se rompió a la madrugada, por la cantidad de agua. La directora repitió esa deducción. Buscaría un registro del consumo de agua por hora: mostraría cuándo empezó a subir.",
+      "explicacion": "El error más probable es anotar que el plomero vio romperse el caño, porque es quien más sabe del tema. Saber mucho mejora una deducción y no la convierte en una observación. Fijate también qué se perdió al repetir: el boletín dice «se rompió» y el parte decía «se habrá roto»."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Una página de turismo dice: «La cueva recibe unos 140 visitantes por día». No dice de dónde saca el número ni quién escribe. Pregunta: ¿cuántas personas visitan la cueva por día? ¿Cómo clasificás la página?",
+      "tipo": "opcion",
+      "opciones": [
+        "Primaria: da una cifra concreta y no cita a nadie",
+        "Secundaria: las páginas de turismo repiten a otros",
+        "No alcanza: falta saber quién contó a los visitantes"
+      ],
+      "correcta": 2,
+      "explicacion": "Pudo escribirla la guía que cuenta a la gente en la puerta, o alguien que copió la cifra de un folleto. El texto no permite distinguirlo. La segunda opción puede resultar cierta, pero sale de una idea sobre las páginas de turismo y no de lo que dice esta. No citar a nadie tampoco muestra que lo haya contado: a veces es solo una cita que falta."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Una revista copia entre comillas una frase del comunicado de una empresa de trenes. El comunicado completo está en la página de la empresa. Querés saber qué dijo la empresa. ¿Con cuál respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Con el comunicado: la revista eligió una parte",
+        "Con la revista: las comillas la hacen primaria",
+        "Con cualquiera: una frase entre comillas está completa"
+      ],
+      "correcta": 0,
+      "explicacion": "La empresa habla en el comunicado y la revista repite. El error más probable es pensar que las comillas acercan la revista a la empresa. Aunque estén bien copiadas, no muestran qué decía el resto. Si el comunicado ya no estuviera, la revista podría ser lo más cercano que tenés, y lo anotarías así."
+    }
+  ]
+}

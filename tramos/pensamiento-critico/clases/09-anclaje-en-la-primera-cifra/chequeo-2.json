@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Volvé al frasco de 110 caramelos. Al grupo del 20 le dio una mediana de 45 y al del 200, 120. ¿Por qué se ve un efecto de anclaje entre los grupos? ¿Por qué no lo borra que el segundo grupo haya quedado cerca de 110? ¿Qué no podés decir de Olga, que vio el 20 y contestó 40?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los grupos se armaron por sorteo, vieron números distintos y sus respuestas se corrieron hacia el número que vio cada uno. Que uno haya quedado cerca de la verdad no cambia esa diferencia. De Olga no puedo decir que se haya anclado: no sé qué habría contestado sin el 20.",
+      "explicacion": "El anclaje se ve en la diferencia entre los grupos, no en quién acertó. Un número alto puede acercarte a la respuesta correcta si la gente suele quedarse corta. El error más probable es decir que el segundo grupo no se ancló porque acertó. Con Olga pasa lo mismo al revés: contestó cerca del 20 y eso solo no lo prueba."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Te preguntan si un puente mide más o menos de 900 metros. Contestás que menos y calculás 600. Con eso solo, ¿el 900 te corrió la respuesta?",
+      "tipo": "opcion",
+      "opciones": [
+        "No se sabe: falta saber qué habrías dicho sin ese número",
+        "Sí: un número alto siempre lleva la respuesta hacia arriba",
+        "No: 600 quedó lejos de 900, así que pensaste por tu cuenta"
+      ],
+      "correcta": 0,
+      "explicacion": "Quizá sin el 900 habrías dicho 400, o también 600. Con una sola respuesta no se ve. La tercera tienta, porque la distancia parece una prueba: pero alguien puede quedar lejos del número y aun así más arriba de lo que habría dicho solo. La segunda convierte un resultado de grupos en una regla para cada persona."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "En el estudio del vino, 316 personas formaron un precio al azar con un dado. ¿Qué se puede decir con ese resultado?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que un número al azar no influye en ninguna estimación",
+        "Que ahí no se vio un efecto claro del dado sobre el precio",
+        "Que el experimento de la ruleta de 1974 estaba mal hecho"
+      ],
+      "correcta": 1,
+      "explicacion": "El resultado habla de ese número, esa pregunta y esas personas. La primera lo estira a todas las estimaciones, y la ruleta mostró un efecto con otra pregunta. La tercera tampoco se sigue: un estudio pedía estimar un dato y el otro, un precio propio. El error más probable es quedarse con el último estudio y tirar el anterior."
+    }
+  ]
+}
