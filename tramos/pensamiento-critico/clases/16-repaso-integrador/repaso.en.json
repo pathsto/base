@@ -1,0 +1,28 @@
+{
+  "original": "eec901847977",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. You wrote: “About 200 people signed for the square: there are 200 signatures on the sheets.” Someone objects: “Some people signed more than once.” All you have is the number of signatures. What do you answer?",
+      "opciones": [
+        "“The same person looked after the sheets the whole time”",
+        "“It's 200 signatures. I don't know how many people signed”",
+        "“Then nothing is known about how many signatures there were”"
+      ],
+      "explicacion": "The objection is right about the people, and the 200 signatures are still there. You narrow it to what you can show. The most likely mistake is the first: it may be true, and someone could still have signed twice. The last one gives in too much, because the signatures have been counted."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Claim: “150 people went into the exhibition.” Passage from the box office: “150 advance tickets were sold.” You don't find anything else. What verdict do you put?",
+      "opciones": [
+        "Supported: the two amounts match",
+        "Ruled out: selling isn't the same as going in",
+        "Couldn't be decided: how many went in is missing"
+      ],
+      "explicacion": "The passage counts sales. Some people may not have shown up, or others may have bought at the door. The most likely mistake is the first, because the number is the same. The second uses a true reason to go too far: that they're different things doesn't show that more or fewer than 150 went in."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A storeroom flooded. Someone estimates by eye: “About 15 books got wet.” Then they check 4 of the 10 shelves and count 32 wet books. In the report they put “about 20.” What went wrong and what would you put?",
+      "respuesta_modelo": "The 20 doesn't come from what they counted: there are already 32 on four shelves. It looks like the 15, touched up. I'd put: “At least 32, on 4 of the 10 shelves. If the others are similar, it would be about 80. They still have to be checked.”",
+      "explicacion": "Cover the 15 and look only at the count: nobody would get to 20. The most likely mistake is averaging or staying close to the first figure. If you put just 80, you still have to say that it assumes the other six shelves are the same."
+    }
+  }
+}

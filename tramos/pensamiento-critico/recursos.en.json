@@ -1,5 +1,5 @@
 {
-  "original": "b2e9c0453de0",
+  "original": "06a00e22684a",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -128,6 +128,10 @@
     "postmortem-cultura": {
       "titulo": "Site Reliability Engineering, ch. 15, Postmortem Culture (2017 web version)",
       "por_que": "Read what a postmortem is written for and what gets reviewed before it is considered finished. Link only."
+    },
+    "postmortem-workbook": {
+      "titulo": "The Site Reliability Workbook, ch. 10, Postmortem Culture: Learning from Failure (2018)",
+      "por_que": "In the example of a well-written report, look at how “Root Causes and Trigger” separates a bug that was already there from what set it off. Link only."
     },
     "confirmacion-wikipedia": {
       "titulo": "Confirmation bias (version of December 21, 2026)",

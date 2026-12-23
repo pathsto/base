@@ -1,5 +1,5 @@
 ---
-original: 00b7954d6e33
+original: a04743b306e0
 ---
 # Three cards for your dossier (20 min)
 
@@ -22,7 +22,7 @@ The [stage checklist](https://github.com/pathsto/base/blob/main/tramos/pensamien
 
 - which source would support it, and whether it's primary or secondary for that question;
 - what evidence would rule it out;
-- how much certainty what you have gives. The checklist uses “confirmed,” “probable” or “no data”: choose one and justify it.
+- how much certainty what you have gives. The checklist uses “confirmed,” “probable,” “possible” or “no data”: choose one and justify it.
 
 If a sentence is missing, write it now and note that you added it. This is a rehearsal. To pass, the checklist is ticked with a new case.
 

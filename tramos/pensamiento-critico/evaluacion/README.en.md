@@ -1,5 +1,5 @@
 ---
-original: f7fe718bb2d1
+original: 1b6158fad33b
 ---
 
 # Critical Thinking assessment
@@ -42,6 +42,8 @@ The stage counts as passed for you when all three things are true at the same ti
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
 The threshold of 16 out of 20 is a design decision by Paths To, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
+
+To pass the stage in the path you also need the dossier, reviewed by two peers who have already passed the stage, and the 20-minute oral exam given by another person. This kit does not replace them.
 
 ## The true-or-false exam
 

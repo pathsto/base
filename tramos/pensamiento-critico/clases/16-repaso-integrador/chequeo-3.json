@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá lo que escribiste sobre Bauti y la mesa de ajedrez. El argumento: «Saquemos la mesa los lunes. El lunes pasado la usó una sola persona». Él contesta: «Está mal. Es una falacia, generalizar desde pocos casos». ¿Qué hizo bien, qué le falta y cómo lo dirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Acertó con el problema. Le falta mostrarlo en el caso. «No se sigue. Es un solo lunes, y ese día pudo llover o haber feriado. Contaría cuánta gente la usa durante varios lunes antes de sacarla.»",
+      "explicacion": "El nombre no le dice nada a quien no lo conoce. Un lunes distinto, sí. El error más probable es cambiar una etiqueta por otra y seguir sin mostrar nada. Si dijiste además que nadie explicó a quién molesta la mesa, es una buena pregunta."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. En un ensayo dijiste: «La radio se corta por el enchufe de la cocina. En el del living va a andar bien». La prueban en el living, con el mismo cable, y se corta también. ¿Qué decís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que el problema es el cable, porque es lo que no cambió",
+        "Que la prueba no cuenta, porque se hizo una sola vez",
+        "Que esperabas otra cosa, y ahora mirarías cable y radio"
+      ],
+      "correcta": 2,
+      "explicacion": "Decís que no acertaste y qué cambia: hay menos razones para culpar solo al enchufe de la cocina. El error más probable es la primera: el cable no cambió, y la radio tampoco. La segunda descarta la prueba porque no dio lo que esperabas."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Ensayaste sin otra persona, con reloj, y marcaste cuatro de los cinco criterios de la lista. ¿Qué podés decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que sabés dónde te trabaste, y falta que otra persona te lo tome",
+        "Que ya aprobaste, porque cuatro de cinco es más que la mayoría",
+        "Que no sirvió, porque nadie estuvo ahí para corregirte"
+      ],
+      "correcta": 0,
+      "explicacion": "El ensayo muestra qué dijiste y dónde te trabaste. No muestra cómo respondés cuando alguien te repregunta, ni lo que se te pasó al compararte. El error más probable es la segunda: la lista de esta clase es para compararse, y el oral lo toma otra persona. La última tira un ensayo que sí te mostró algo para mejorar."
+    }
+  ]
+}

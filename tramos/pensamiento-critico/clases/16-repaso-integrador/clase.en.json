@@ -1,0 +1,82 @@
+{
+  "original": "d64b9b790d7c",
+  "titulo": "Integrative review",
+  "saber_antes": [
+    "Separating the conclusion from the premises and looking for a case where the premises are true and the conclusion, false.",
+    "From classes 10 to 14, what each source can show, how much certainty there is and whether the passage is enough for the verdict.",
+    "Your dossier: three cards with their verdict, an answered objection and a finding. If you don't have it, the practice includes a prepared one to close.",
+    "You don't need to be used to technical reports. The practice has the words you need and a summary of the appendix."
+  ],
+  "entender": [
+    "Why taking away what set a failure off can leave it ready for the next time.",
+    "Why the topic of a problem doesn't tell you what's in doubt."
+  ],
+  "construir": {
+    "que": "The dossier of three claims, closed, with its verification report, and a 20-minute oral rehearsed with an argument you hadn't seen.",
+    "comprobar": "With the report alone, without your notes, open each address and find each passage. For the oral, copy the sentence you said next to each criterion. If there's no sentence, that criterion is missing."
+  },
+  "objetivos": [
+    "Tell apart what set a failure off and what made it possible, and say which one a measure acts on.",
+    "Decide what's in doubt in a new problem before solving it.",
+    "Close a dossier of three claims with a report that someone else can repeat.",
+    "Take apart a new argument out loud and without help, predict a result and say what it proves.",
+    "Say what's missing to pass the stage and what a rehearsal doesn't replace."
+  ],
+  "bibliografia": {
+    "postmortem": {
+      "para_que": "In English, link only. In the practice you look for what appendix D puts as the cause and what it puts as the trigger."
+    },
+    "postmortem-workbook": {
+      "para_que": "In English, link only. In its example of a well-written report, look at “Root Causes and Trigger”: the bug that was already there and what set it off."
+    },
+    "incidente": {
+      "para_que": "In English, link only. It's the company's report: two cards in the prepared dossier use it."
+    },
+    "medicion-kentik": {
+      "para_que": "In English, link only. Another company's measurement, for one card in the prepared dossier."
+    },
+    "estado-cloudflare": {
+      "para_que": "In English, link only. The notices the company published during the outage. The solution uses them for the claim that couldn't be decided."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The office kettle · 8 min",
+      "texto": "Fictional case. In an office the power went out just when Nora plugged in the electric kettle. Two heaters and the photocopier were already on, on the same power strip. The manager writes: “It was the kettle. From today, no kettles.” Write what you answer and what you'd look at before deciding. Then note, in your own words, what kind of mistake you think there is, if there is one. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "What set it off and what made it possible · 10 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "What is this problem about? · 10 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Saying it out loud · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Close the dossier and rehearse the oral · 130 min"
+    },
+    "error": {
+      "titulo": "The drive-in's notes · 20 min",
+      "pista": "In each note, ask yourself which fact from the case backs it up. Then, whether that fact would also fit another explanation."
+    },
+    "final": {
+      "titulo": "New cases without help · 35 min"
+    },
+    "entrega": {
+      "titulo": "The closed dossier and the rehearsed oral · 20 min"
+    }
+  }
+}

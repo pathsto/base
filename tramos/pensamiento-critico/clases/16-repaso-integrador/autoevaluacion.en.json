@@ -1,0 +1,83 @@
+{
+  "original": "d9a2e9ac9e2a",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A hostel writes to you: “You can bring your dog, point 4 of the rules says so.” Point 4 says: “Dogs up to 8 kilos are welcome. Larger ones can't stay.” Your dog weighs 20. What do you do with the message?",
+      "opciones": [
+        "You accept it: point 4 exists and talks about welcoming dogs",
+        "You don't accept it: that same point leaves your dog out",
+        "You don't accept it: another source has to confirm it"
+      ],
+      "explicacion": "The citation is true and it's cut short. Read in full, point 4 changes the answer for your case. The most likely mistake is the first: the point existing isn't enough. The third asks for another source when the one that decides is the rules, and you already have them in front of you. If the hostel wants to make an exception, it should put it in writing."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A sign says: “Last Sunday, all the shops on this block were closed.” Irene answers: “Not all: that Sunday I bought bread at the bakery on the block, and I have the receipt.” Leo says: “It's a single case. You're generalizing.” Who's right?",
+      "opciones": [
+        "Irene: one open shop is enough to deny “all”",
+        "Leo: nothing certain can be concluded from a single case",
+        "Leo: the other shops would have to be checked first too"
+      ],
+      "explicacion": "Irene doesn't say how the block was. Irene says that “all” is false, and one open shop is enough for that. The most likely mistake is the second: one case is too little to get to “all,” and it's enough to show that “all” doesn't hold. The third would help to know how many opened, which is another question."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Delia estimates by eye that there are 90 chairs in a hall. Delia writes it in a notebook and tells nobody. A while later, Omar looks at the same hall and estimates 95. Someone who sees both figures says: “Omar got stuck on Delia's number.” What do you answer?",
+      "opciones": [
+        "It's true: 95 is close to 90, so it carries over the first figure",
+        "There's no way to know: first count the chairs and see who was right",
+        "No: Omar didn't know about the 90, so it couldn't move that estimate"
+      ],
+      "explicacion": "For one figure to pull another along, whoever estimates has to have known it. Here both looked at the same hall, and that's enough for the figures to be alike. The most likely mistake is the first: being close doesn't show that one number comes from the other. Counting the chairs would say who was right, and not where the 95 came from."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A photography group buys a camera. Someone writes: “The new camera is worse than the old one: its two photos came out blurry and the old one's four came out sharp.” The new one's two were taken at night and the old one's four, by day. Decide what's in doubt, show why, and say what you'd do before returning it.",
+      "respuesta_modelo": "What's in doubt is the step. The photos can be as they say and the camera not be worse: at night it's easier for a photo to come out blurry. I'd take the same scene, at the same time and with the same support, several times with each one.",
+      "explicacion": "Two things changed at once, the camera and the light. The most likely mistake is saying only “they're few photos.” That's also true, and with a hundred photos at night against a hundred by day the problem would still be there. If your test keeps everything the same except the camera, it works."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A water pump's log says: “May 5, 02:10 UTC, stopped.” A neighbor in a city in UTC−3 says: “We ran out of water on May 4, around eleven at night.” How do they compare?",
+      "opciones": [
+        "They don't match: there's a day's difference between one and the other",
+        "They can't be compared: one is a log and the other, a memory",
+        "They're compatible: 02:10 UTC is 23:10 on the 4th in that city"
+      ],
+      "explicacion": "UTC−3 is three hours less: 02:10 on the 5th becomes 23:10 on the 4th. “Around eleven” fits well. The most likely mistake is the first, from comparing the dates without converting. The second exaggerates a real difference: a memory is less precise, and it can go in the same table. Being compatible doesn't prove that the pump caused the water to run out."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. In an office, Raúl believes that the sales team eats the cookies. Raúl noted five days when sales was in and cookies went missing. What's the best thing to look at now?",
+      "opciones": [
+        "Another five days with sales in, to have more cases",
+        "The days without sales: do cookies still go missing?",
+        "How many cookies went missing on each of those days"
+      ],
+      "explicacion": "If the idea is wrong, it shows on the days when sales isn't in. The most likely mistake is the first: ten days chosen the same way say the same as five. The third adds detail to the same days. Even if nothing goes missing without sales, that wouldn't say who eats them."
+    },
+    "final-7": {
+      "enunciado": "Fictional case. In January, a pond's level dropped 12 centimeters, measured with a fixed ruler. It didn't rain all month. Nobody checked the bottom. An assistant sums up: “The pond has a crack.” What do you put in the report?",
+      "opciones": [
+        "“It dropped 12 cm in January, with no rain. There may be a crack; the bottom has to be checked”",
+        "“There's probably a crack, because the water must have gone out somewhere or other”",
+        "“It may perhaps have dropped some 12 cm. Nothing can be said about the reason for now”"
+      ],
+      "explicacion": "It separates what was measured from what's possible and says what's left to look at. The most likely mistake is the second: water also evaporates, especially with no rain, and nothing supports one explanation over the other. The third puts doubts on the measurement, which is the only firm thing."
+    },
+    "final-8": {
+      "enunciado": "Fictional case. At 18:00 a radio station announces a raffle and the sign-up page goes down. 900 people went in at once. It had been known since last year that the page holds 300. The station found out at 18:05, from a listener's call. About 40 people reported that they couldn't sign up. Someone suggests: “Let's not announce any more raffles.” Separate what set it off, what made it possible, how they found out and who it affected. Then answer the suggestion.",
+      "respuesta_modelo": "What set it off was the announcement, which brought 900 people together. What made it possible is that the page holds 300 and nobody solved it. They found out from a listener, at 18:05. It affected at least the 40 who reported it. No longer announcing takes away this trigger; anything else that brings together more than 300 takes it down all the same. I'd make it hold more, or have people sign up in turns.",
+      "explicacion": "The most likely mistake is putting the announcement as the cause and accepting the suggestion. Another is writing “it affected 40”: those are the ones who reported it, and there may have been more. If you suggested announcing in batches while it gets fixed, that works, if you said that the limit is still there."
+    },
+    "final-9": {
+      "enunciado": "Fictional case. You wrote: “The tower's staircase can take the visit: ten people went up, one at a time, and it didn't move.” Someone objects: “On Saturday thirty are going up together.” What do you reply?",
+      "opciones": [
+        "“Ten different people went up, and it didn't move even once”",
+        "“That's true: then the staircase can't hold thirty people”",
+        "“That's true: I tried one at a time. With thirty, I don't know”"
+      ],
+      "explicacion": "It narrows the sentence to what you tried and keeps the fact. Until more is known, the careful thing is for people to go up one at a time. The most likely mistake is the first: it's true, and it says nothing about thirty people together, which was the objection. The second swaps “I don't know” for “it can't hold them,” and nobody showed that."
+    },
+    "final-10": {
+      "enunciado": "Fictional case. In a reading room they changed the lamp on table A. That week 30 people used it, and table B, with an old lamp, 12. Someone says: “People choose the new lamp.” Table A is next to the window. They're going to swap the lamps for a week. First predict what happens if the lamp matters and what happens if the window matters. Cover what follows and write your prediction. Then read the result: table A, 28; table B, 13. Say what it shows and what it doesn't.",
+      "respuesta_modelo": "If the lamp matters, most people would have to move to table B. If the window matters, A would stay ahead. A stayed ahead, so the new lamp didn't pull people along. It fits the window and doesn't prove it: table A may have another advantage, like a more comfortable chair or less noise.",
+      "explicacion": "The prediction is useful because the two ideas expect different things. The most likely mistake is writing “then it's the window”: the swap separated the lamp from the table, and not the window from everything else the table has. If you said that it's a single week each way, you added another true limit."
+    }
+  }
+}

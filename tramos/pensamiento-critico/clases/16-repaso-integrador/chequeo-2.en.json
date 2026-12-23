@@ -1,0 +1,28 @@
+{
+  "original": "c1a42e93916d",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. You ask an assistant what time a footbridge closes. It answers: “At 22:00, according to the city sign at the entrance.” A friend says: “That's it, it said so without hesitating.” You have to cross today at 21:50. What do you do first?",
+      "opciones": [
+        "Look at the sign: it's the source it names",
+        "Ask it to confirm and to cite the regulation",
+        "Find another assistant and see if they match"
+      ],
+      "explicacion": "What's in doubt is whether the source says that, and the source can be looked at. The most likely mistake is the second: a more confident answer or one with more citations still doesn't show the sign. Two assistants that match may be repeating the same old information."
+    },
+    "c2-2": {
+      "enunciado": "Go back to what you wrote about the bookbinding workshop: “In March, perhaps some 40 books may have been repaired,” with one line per book in the notebook and two people who counted 40. What is in doubt, why isn't it the origin, and how does the sentence end up?",
+      "respuesta_modelo": "What's in doubt is how strong the sentence is. The origin is clear: it's the notebook, and two people counted it separately. It ends up like this: “In March we repaired 40 books, according to the workshop's notebook.”",
+      "explicacion": "“Perhaps,” “some” and “may have” put three doubts where there isn't one that can be named. The most likely mistake is believing that writing with doubts is always more honest. If you added “we don't know whether they were all written down,” that works: that's a specific doubt."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A lifeguard writes down: “16:00, red flag.” The local club reports: “We closed the beach at 16:20.” Someone says: “They contradict each other; one of the two times is wrong.” What do you answer?",
+      "opciones": [
+        "The lifeguard's counts, since they were on the beach",
+        "They may be two events: raising the flag and closing",
+        "You have to average: it was around 16:10"
+      ],
+      "explicacion": "First you have to see whether they're talking about the same thing. The flag may have gone up at 16:00 and the closing come 20 minutes later. The most likely mistake is the first: choosing the closest source seems careful, and it isn't known yet whether there's anything to choose. The average makes up a time nobody wrote down."
+    }
+  }
+}

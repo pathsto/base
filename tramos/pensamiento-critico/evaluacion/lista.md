@@ -48,7 +48,7 @@ Logrado:
 - [ ] Separé en el caso lo que se puede comprobar de lo que es opinión.
 - [ ] Para una afirmación, dije qué fuente la sostendría y si es primaria o secundaria **para esa pregunta**.
 - [ ] Dije qué dato descartaría la afirmación.
-- [ ] Dije cuánta certeza da la evidencia disponible (confirmado, probable o sin datos) y lo justifiqué.
+- [ ] Dije cuánta certeza da la evidencia disponible (por ejemplo, confirmado, probable, posible o sin datos) y lo justifiqué.
 
 Destacado:
 
