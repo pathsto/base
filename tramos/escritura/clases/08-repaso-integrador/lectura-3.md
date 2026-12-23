@@ -41,6 +41,8 @@ Guardá el papel para el chequeo.
 
 Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza a los dos pares que revisan el proyecto ni al oral.** Ellos pueden ver lo que vos ya no ves y preguntarte lo que no esperabas.
 
+Para aprobar el tramo hacen falta los dos desafíos que prevé el plan, el proyecto y el oral. **Hoy no hay ningún desafío publicado, así que el tramo todavía no se puede aprobar completo.** Sí podés avanzar con el proyecto y ensayar el oral.
+
 ## Para llevarte
 
 - El alcance dice a quién llega. El impacto, qué le pasa. Van los dos.

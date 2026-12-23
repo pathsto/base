@@ -1,5 +1,5 @@
 ---
-original: 2484b06eab92
+original: 9b50df745654
 ---
 # Your closed report, and what’s left
 
@@ -32,13 +32,14 @@ It doesn’t have to be published for you to submit this class.
 
 ## Write down what’s still left
 
-This class doesn’t pass the stage for you. Mark what you have and what you don’t:
+This class doesn’t pass the stage for you. It takes the two challenges, the project and the oral. Mark what you have and what you don’t:
 
 - The published project, with its two versions and the verification report: …
 - The review by two peers who have already passed the stage: …
 - The live report and the oral, in front of someone else: …
+- The two challenges in the plan: **none has been published yet.** Leave them as “missing”.
 
-The two challenges are in the plan and aren’t available yet.
+That’s why the stage can’t be passed in full for now, even if you have everything else.
 
 ## Verification report
 

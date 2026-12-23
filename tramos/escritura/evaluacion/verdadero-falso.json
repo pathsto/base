@@ -1,0 +1,604 @@
+{
+  "preguntas": [
+    {
+      "id": "vf-lec-01",
+      "tipo": "opcion",
+      "enunciado": "El manual de una puerta automática dice: «The door stays locked unless the timer is running». Con el *timer* detenido, la puerta queda trabada.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "*Unless* es «a menos que»: la única situación en que no queda trabada es con el *timer* en marcha. Clase 1."
+    },
+    {
+      "id": "vf-lec-02",
+      "tipo": "opcion",
+      "enunciado": "La ayuda de un programa dice: «Files over 20 MB are not attached; a link is sent instead». Quien recibe un archivo de 25 MB se queda sin manera de verlo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda parte de la frase dice qué pasa en ese caso: en lugar del adjunto se manda un enlace. Clase 1."
+    },
+    {
+      "id": "vf-lec-03",
+      "tipo": "opcion",
+      "enunciado": "Un aviso dice: «Some users may see duplicate entries». El resumen «A quienes usan el programa se les duplican las entradas» cuenta lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El aviso habla de algunas personas (*some*) y de algo que puede pasar (*may*). El resumen lo pasa a todas y lo da por ocurrido. Clases 1 y 3."
+    },
+    {
+      "id": "vf-lec-04",
+      "tipo": "opcion",
+      "enunciado": "Unas notas de versión dicen: «The new limit applies to new accounts. Existing accounts keep their old limit». Una cuenta anterior al cambio conserva el límite que tenía.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda frase lo dice de las cuentas que ya existían (*existing*). El límite nuevo es para las que se creen después. Clase 1."
+    },
+    {
+      "id": "vf-lec-05",
+      "tipo": "opcion",
+      "enunciado": "La documentación de un reloj de riego no menciona qué pasa si se corta la luz. En la ficha corresponde anotar: «Un corte de luz no lo afecta».",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El silencio del documento no es una respuesta. Corresponde anotar «no lo dice» y dónde buscaste. Clase 1."
+    },
+    {
+      "id": "vf-lec-06",
+      "tipo": "opcion",
+      "enunciado": "El encabezado de un aviso dice «Impact: high». Una de sus tres entradas dice «Impact: low». Anotar *high* para las tres pierde un dato del aviso.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada entrada tiene su propio nivel. El del encabezado no reemplaza a los de abajo. Clase 1."
+    },
+    {
+      "id": "vf-lec-07",
+      "tipo": "opcion",
+      "enunciado": "La frase «La impresora se detiene cuando el depósito se llena» se puede pasar a «La impresora dejó de andar» sin cambiar el hecho.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Se pierde la condición, el depósito lleno, y algo que ocurre a veces pasa a ser algo ya ocurrido. Clase 3."
+    },
+    {
+      "id": "vf-lec-08",
+      "tipo": "opcion",
+      "enunciado": "Un aviso pide instalar la versión 5.2.1. En la nota para quien la instala, «poné la última versión» quita el dato con el que se comprueba que terminó.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La última versión puede ser otra dentro de un mes. El número permite comparar cada equipo. Clase 3."
+    },
+    {
+      "id": "vf-lec-09",
+      "tipo": "opcion",
+      "enunciado": "Un aviso dice «Fixed in: 3.4» y un teléfono tiene la 3.4 del mismo programa. Según ese aviso, el teléfono ya trae el arreglo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "*Fixed in* nombra la versión que incluye la corrección, no la que tiene la falla. Clase 1."
+    },
+    {
+      "id": "vf-lec-10",
+      "tipo": "opcion",
+      "enunciado": "Un manual dice: «Only administrators can delete a folder». Según esa frase, alguien que no administra puede borrar una carpeta si la creó.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "*Only* deja afuera a quienes no administran, y la frase no pone una excepción para quien creó la carpeta. Clase 1."
+    },
+    {
+      "id": "vf-rep-01",
+      "tipo": "opcion",
+      "enunciado": "Dos personas buscan las facturas sin fecha en la misma carpeta. Cada una encuentra 5, y dos de esas cinco son distintas. El hallazgo quedó reproducido.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Coincide el total y no los elementos. Hay que revisar las que solo aparecen en una de las listas. Clase 2."
+    },
+    {
+      "id": "vf-rep-02",
+      "tipo": "opcion",
+      "enunciado": "Al paso «Contá los días de mucho viento» le falta una regla: con la misma tabla de velocidades, dos personas pueden contar días distintos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Una puede poner el corte en 30 km/h y la otra en 50. Las dos cumplen el paso y llegan a otro número. Clase 2."
+    },
+    {
+      "id": "vf-rep-03",
+      "tipo": "opcion",
+      "enunciado": "Un paso dice «Sumá los kilos de las nueve bolsas». Para que otra persona llegue al mismo total no hace falta aclarar en qué orden.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Una aclaración hace falta cuando dos lecturas dan resultados distintos. Acá el total es el mismo en cualquier orden. Clase 2."
+    },
+    {
+      "id": "vf-rep-04",
+      "tipo": "opcion",
+      "enunciado": "El material es una página web que cambia todos los días. Con anotar su dirección, otra persona puede repetir la cuenta la semana que viene.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La semana que viene la página va a mostrar otra cosa. Hace falta la fecha y una copia de lo que se contó. Clase 2."
+    },
+    {
+      "id": "vf-rep-05",
+      "tipo": "opcion",
+      "enunciado": "Un informe pregunta cuántos recibos no tienen firma. El control «Tienen que quedarte 6 sin firma» le sirve a quien repite la cuenta sin influir en ella.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Ese control es el resultado. Quien lo lee sabe qué número buscar y puede dejar de mirar al llegar a 6. Clase 4."
+    },
+    {
+      "id": "vf-rep-06",
+      "tipo": "opcion",
+      "enunciado": "Un informe pide contar los árboles secos de un plano. El control «Tienen que verse 52 árboles» ayuda a notar si se abrió otro plano.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice cuánto hay que revisar y no cuántos están secos. Sin él, se puede contar sobre el plano equivocado sin notarlo. Clase 4."
+    },
+    {
+      "id": "vf-rep-07",
+      "tipo": "opcion",
+      "enunciado": "El informe es para una vecina que no conoce el programa. Lo prueba quien lo instaló y llega al resultado. Eso muestra que a la vecina le alcanza el texto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien instaló el programa pudo completar de memoria lo que el texto no dice. Falta que lo intente alguien parecido a la vecina. Clase 4."
+    },
+    {
+      "id": "vf-rep-08",
+      "tipo": "opcion",
+      "enunciado": "Dos registros de la misma verificación coinciden en los pasos 1 y 2, y difieren en el 3, el 4 y el 5. Lo primero que hay que revisar es el paso 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Desde el 3 trabajan con datos distintos. El 4 y el 5 pueden dar otra cosa aunque estén bien escritos. Clase 4."
+    },
+    {
+      "id": "vf-rep-09",
+      "tipo": "opcion",
+      "enunciado": "Repetir una cuenta sobre la misma planilla y llegar al mismo número deja sin comprobar que lo anotado en la planilla sea cierto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si alguien anotó mal un dato, las dos cuentas lo arrastran. Se comprobó la cuenta, no la planilla. Clases 2 y 8."
+    },
+    {
+      "id": "vf-rep-10",
+      "tipo": "opcion",
+      "enunciado": "Un repositorio tuvo una lista de teléfonos en su primer commit, y el segundo la borró. Al publicarlo con su historial, los teléfonos quedan afuera.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El primer commit sigue en el historial, con la lista. Borrar un archivo en un commit nuevo no lo saca de los anteriores. Clase 8."
+    },
+    {
+      "id": "vf-res-01",
+      "tipo": "opcion",
+      "enunciado": "La frase «El informe estudia 90 pedidos y describe sus demoras» le cuenta a quien decide qué se encontró.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Anuncia de qué trata el informe. Que tenga un número no alcanza: 90 es cuánto se miró. Clase 5."
+    },
+    {
+      "id": "vf-res-02",
+      "tipo": "opcion",
+      "enunciado": "De 15 carpas, 4 tienen el cierre roto. Para el campamento hacen falta 11. La frase «Alcanzan justo, sin ninguna de repuesto» cuenta un impacto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Une el hallazgo con un dato del lugar: 15 menos 4 son 11, las que hacen falta. Dice qué cambia para el campamento. Clase 5."
+    },
+    {
+      "id": "vf-res-03",
+      "tipo": "opcion",
+      "enunciado": "En un resumen ejecutivo, los pasos para repetir la cuenta van antes que la decisión pendiente, porque la justifican.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien decide no va a repetir la cuenta. Primero va qué tiene que decidir; los pasos quedan en el informe técnico. Clase 5."
+    },
+    {
+      "id": "vf-res-04",
+      "tipo": "opcion",
+      "enunciado": "Hoy se reserva un barco con lugar para 40 y no se sabe si viajan 35 o 45 personas. Esa duda tiene que estar en el resumen para quien lo reserva.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Con 45 personas el barco no alcanza. Es un dato que falta y puede cambiar la decisión. Clase 5."
+    },
+    {
+      "id": "vf-res-05",
+      "tipo": "opcion",
+      "enunciado": "Hay que llevar 300 kilos en un viaje, y la camioneta carga 900 o 950: nadie se acuerda. Esa duda tiene que estar en el resumen para quien la alquila.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 900 o con 950 entran los 300 kilos, y la decisión es la misma. Ese detalle queda en el informe. Clase 5."
+    },
+    {
+      "id": "vf-res-06",
+      "tipo": "opcion",
+      "enunciado": "Un error imprimió con otro color 200 entradas válidas. Otro dejó a 3 personas sin entrada para hoy. Con esos datos, conviene resolver primero el de las 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero llega a muchas personas y no les cambia nada: su entrada sirve. A las 3 les impide entrar hoy. Clase 8."
+    },
+    {
+      "id": "vf-res-07",
+      "tipo": "opcion",
+      "enunciado": "Al resumir agregaste «el proveedor cumple con las fechas». No está en el informe y nadie lo comprobó. Como es razonable, puede quedar en el texto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Quien decide no puede distinguirla de las frases comprobadas. Si no sale del informe, de un dato del lugar ni de tu recomendación, se saca o se comprueba. Clase 5."
+    },
+    {
+      "id": "vf-res-08",
+      "tipo": "opcion",
+      "enunciado": "La nota para quien repara nombra la pieza rota. La de quien decide dice qué salón se cierra y no nombra la pieza. Las dos notas son compatibles.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada una lleva lo que esa persona necesita para hacer su parte. Sería un problema si una negara lo que dice la otra. Clase 3."
+    },
+    {
+      "id": "vf-res-09",
+      "tipo": "opcion",
+      "enunciado": "En un resumen, lo único que se dice de la decisión es «Hay que resolver esto pronto». Faltan las opciones entre las que se elige y el plazo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "«Pronto» no es una fecha y «resolver esto» no dice entre qué se elige. Quien lo lee tiene que preguntar para poder contestar. Clase 5."
+    },
+    {
+      "id": "vf-res-10",
+      "tipo": "opcion",
+      "enunciado": "El alcance de un problema dice qué le pasa a la persona afectada. El impacto dice a cuántas personas les pasa.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Es al revés: el alcance dice a quién llega y en qué condición; el impacto, qué le pasa. Clase 8."
+    },
+    {
+      "id": "vf-rie-01",
+      "tipo": "opcion",
+      "enunciado": "Un servidor pasó de 1 caída a 3 en 900 horas de uso. «Las caídas se triplicaron», sin las cantidades, hace parecer más grande lo que pasó.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La frase es cierta, y quien la lee no sabe que son dos caídas más en 900 horas. Van las dos cantidades y sobre cuánto. Clase 6."
+    },
+    {
+      "id": "vf-rie-02",
+      "tipo": "opcion",
+      "enunciado": "Nadie avisó de un faltante en la caja, y todavía no se contó. «En la caja no falta dinero» dice lo mismo con menos palabras.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Convierte «nadie avisó» en «no falta». Hasta contarla no se sabe. Clase 6."
+    },
+    {
+      "id": "vf-rie-03",
+      "tipo": "opcion",
+      "enunciado": "De 25 chalecos salvavidas de un lago se revisaron 10, y los 10 están sanos. «Los chalecos del lago están sanos» resume lo que se revisó.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Pasa algo bueno de una parte al total. De los otros 15 no se sabe nada. Clase 6."
+    },
+    {
+      "id": "vf-rie-04",
+      "tipo": "opcion",
+      "enunciado": "Una lista de direcciones estuvo dos días a la vista, sin registro de visitas. La frase «No sabemos si alguien la copió» preocupa y es correcta.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Dice lo que se sabe y lo que no. Que preocupe no es un motivo para sacarla: tiene de dónde salir. Clase 6."
+    },
+    {
+      "id": "vf-rie-05",
+      "tipo": "opcion",
+      "enunciado": "Una cafetera no calentó 2 de 30 veces y la arreglan el lunes. «Cerrar el comedor hasta nuevo aviso» cumple lo que se le pide a una medida provisoria.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuesta mucho más de lo que justifica el dato y no dice cuándo termina. Alcanzaría con no usar la cafetera hasta que se arregle y se pruebe. Clase 6."
+    },
+    {
+      "id": "vf-rie-06",
+      "tipo": "opcion",
+      "enunciado": "Un cartel pide cerrar bien una reja que falla. Agregar «con el cartel, la reja ya no es un problema» promete más de lo que se sabe.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El cartel puede bajar el riesgo. No arregla la reja ni asegura que cada persona lo lea. Clase 6."
+    },
+    {
+      "id": "vf-rie-07",
+      "tipo": "opcion",
+      "enunciado": "Nadie contó cada cuánto falla un timbre. Escribir «riesgo: 3 de 5» le da a quien decide una medida de cuánto falla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una opinión con forma de medida. Sin una cuenta, corresponde decir qué se probó y qué falta. Clase 6."
+    },
+    {
+      "id": "vf-rie-08",
+      "tipo": "opcion",
+      "enunciado": "Mandaste un informe con 9 fallas. Al día siguiente ves que son 5: contaste cuatro dos veces. Aunque el número bajó, hay que corregir las dos versiones y avisar.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si se corrige una sola, las versiones se contradicen. Sin el aviso, quien decide sigue usando el 9. Clase 6."
+    },
+    {
+      "id": "vf-rie-09",
+      "tipo": "opcion",
+      "enunciado": "La versión técnica dice que no se probó de noche. La ejecutiva lo omite, y el lugar se va a usar de noche. Como sus frases son ciertas, no tranquiliza de más.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta un límite que puede cambiar la decisión. Un texto con frases ciertas también tranquiliza de más por lo que calla. Clase 6."
+    },
+    {
+      "id": "vf-rie-10",
+      "tipo": "opcion",
+      "enunciado": "De 4.000 cartas, 80 se perdieron. La frase «El 98 % llegó bien», sin nada más, achica el problema aunque la cuenta esté bien.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Quien la lee no se entera de que hay 80 cartas perdidas. Van las dos partes, con sus cantidades. Clase 6."
+    },
+    {
+      "id": "vf-exp-01",
+      "tipo": "opcion",
+      "enunciado": "Dos barras marcan 51 y 54, y el eje empieza en 50. Con los números escritos arriba, el largo de las barras compara bien las dos cantidades.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Una barra mide 1 y la otra 4, así que parece cuatro veces más larga. Los números ayudan y no corrigen el dibujo. Clase 7."
+    },
+    {
+      "id": "vf-exp-02",
+      "tipo": "opcion",
+      "enunciado": "Una línea muestra el precio del pan durante un año, de 1.800 a 2.400 pesos. El eje puede empezar en 1.500 si está anotado y se dice al exponer.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "En una línea se mira cómo cambia el valor, y no el largo. Anotarlo y decirlo evita que la subida parezca mayor. Clase 7."
+    },
+    {
+      "id": "vf-exp-03",
+      "tipo": "opcion",
+      "enunciado": "«El 50 % eligió el taller de la tarde» informa lo mismo si contestaron 4 personas que si contestaron 400.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Son 2 de 4 o 200 de 400. Quien escucha necesita la cantidad para saber cuánto pesa el dato. Clase 7."
+    },
+    {
+      "id": "vf-exp-04",
+      "tipo": "opcion",
+      "enunciado": "Tres líneas de un gráfico se distinguen por el color. Escribir el nombre al lado de cada una permite leerlo también impreso en gris.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Así el dato no depende del color. Le sirve además a quien no distingue algunos colores. Clase 7."
+    },
+    {
+      "id": "vf-exp-05",
+      "tipo": "opcion",
+      "enunciado": "Te preguntan algo que no mediste. «No lo sé; lo mido el jueves y te aviso» es una respuesta completa.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Reconoce el límite y dice cómo y cuándo se va a averiguar. Inventar un número para no quedar mal hace decidir mal. Clase 7."
+    },
+    {
+      "id": "vf-exp-06",
+      "tipo": "opcion",
+      "enunciado": "«Dos barras azules, una más alta que la otra» le da a quien no ve el gráfico lo que necesita para entenderlo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Describe el dibujo y no el dato. Falta qué se compara, cuánto da cada barra y qué hay que notar. Clase 7."
+    },
+    {
+      "id": "vf-exp-07",
+      "tipo": "opcion",
+      "enunciado": "«Con el horario nuevo, algo va a cambiar en las ventas» es una predicción que se puede poner a prueba en el oral.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Casi cualquier resultado la cumple, así que no puede fallar. Haría falta un número y una razón. Clase 8."
+    },
+    {
+      "id": "vf-exp-08",
+      "tipo": "opcion",
+      "enunciado": "En el oral, predecir 8, contar 11 y explicar qué quedó afuera muestra más que predecir 11 y acertar sin dar una razón.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Se mira el razonamiento. Una predicción equivocada y bien explicada lo deja ver; un acierto sin razón, no. Clase 8."
+    },
+    {
+      "id": "vf-exp-09",
+      "tipo": "opcion",
+      "enunciado": "Comparaste dos maneras de enseñar un tema. Una objeción muestra que uno de los grupos ya lo conocía. Como contaste bien, «esta manera enseña más» sigue en pie.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Los números siguen siendo ciertos. Lo que se cae es el paso a la conclusión: la diferencia puede venir de lo que ese grupo ya sabía. Clase 7."
+    },
+    {
+      "id": "vf-exp-10",
+      "tipo": "opcion",
+      "enunciado": "Exponés que 30 de 40 personas prefieren reunirse a la mañana. Alguien dice: «Yo prefiero la tarde». Tu dato respalda lo mismo que antes.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Otras 10 personas tampoco eligieron la mañana, y el dato ya lo contaba. Una preferencia más no lo contradice. Clase 7."
+    }
+  ]
+}

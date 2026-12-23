@@ -29,13 +29,14 @@ No hace falta que esté publicado para entregar esta clase.
 
 ## Anotá lo que todavía falta
 
-Esta clase no aprueba el tramo. Marcá qué tenés y qué no:
+Esta clase no aprueba el tramo. Hacen falta los dos desafíos, el proyecto y el oral. Marcá qué tenés y qué no:
 
 - El proyecto publicado, con sus dos versiones y el informe de verificación: …
 - La revisión de dos pares que ya aprobaron el tramo: …
 - El informe en vivo y el oral, ante otra persona: …
+- Los dos desafíos del plan: **hoy no hay ninguno publicado.** Dejalos como «falta».
 
-Los dos desafíos figuran en el plan y todavía no están disponibles.
+Por eso el tramo todavía no se puede aprobar completo, aunque tengas todo lo demás.
 
 ## Informe de verificación
 

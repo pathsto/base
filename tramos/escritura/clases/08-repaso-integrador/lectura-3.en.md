@@ -1,5 +1,5 @@
 ---
-original: 2eac94b3eab7
+original: 8b55e02f0144
 ---
 # With the evidence in your hands (12 min)
 
@@ -43,6 +43,8 @@ Keep the paper for the check.
 ## What you can rehearse alone and what you can’t
 
 You can do this whole class without anyone else. You’ll find mistakes of your own and you’ll get there with more confidence. **That doesn’t replace the two peers who review the project, or the oral.** They can see what you no longer see and ask you what you didn’t expect.
+
+Passing the stage takes the two challenges in the plan, the project and the oral. **No challenge has been published yet, so for now the stage can’t be passed in full.** You can still move forward with the project and rehearse the oral.
 
 ## Takeaways
 

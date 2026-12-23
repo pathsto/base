@@ -25,6 +25,31 @@
   "horas": 40,
   "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo.",
   "evaluacion_sin_ia": "Redactar en vivo y sin asistencia un informe a partir de la evidencia que se entrega en el momento. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos tramos anteriores.",
+  "evaluacion": {
+    "carpeta": "evaluacion",
+    "examinador": "examinador.md",
+    "casos": {
+      "archivo": "casos.md",
+      "pares": [
+        { "caso": "A", "variante": "A2" },
+        { "caso": "B", "variante": "B2" }
+      ]
+    },
+    "lista": "lista.md",
+    "verdadero_falso": {
+      "archivo": "verdadero-falso.json",
+      "por_criterio": 4,
+      "aprueba": 16,
+      "minimo_por_criterio": 2,
+      "criterios": [
+        { "prefijo": "vf-lec", "nombre": "Leer la fuente con sus condiciones", "clases": [1, 3] },
+        { "prefijo": "vf-rep", "nombre": "Escribir un hallazgo que se pueda reproducir", "clases": [2, 4, 8] },
+        { "prefijo": "vf-res", "nombre": "Resumir para quien decide", "clases": [3, 5, 8] },
+        { "prefijo": "vf-rie", "nombre": "Contar el riesgo sin exagerar ni tranquilizar de más", "clases": [6] },
+        { "prefijo": "vf-exp", "nombre": "Exponer, predecir y comprobar", "clases": [7, 8] }
+      ]
+    }
+  },
   "clases": [
     {
       "numero": 1,
