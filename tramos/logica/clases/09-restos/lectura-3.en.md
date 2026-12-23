@@ -20,7 +20,7 @@ Our own fictional cases.
 
 **Case B.** With 3- and 5-credit tokens, someone wants to prove that any amount n ≥ 8 can be paid. The step adds a 3-credit token. As base cases they checked 8 = 3 + 5 and 10 = 5 + 5. Which amounts are proved? Is any class missing? How do you complete the proof?
 
-On paper, run each case through the checks. Save your answers before the check.
+On paper, run each case through the checks. Save your answers before the quiz.
 
 ## Takeaways
 

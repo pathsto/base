@@ -2,7 +2,7 @@
   "id": "probabilidad/18",
   "titulo": "Repaso integrador",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De las clases 4, 9 y 10, calcular «al menos uno», elegir entre media y mediana y usar el desvío de un conteo.",
     "De las clases 5 a 8, armar la tabla de un aviso y comparar umbrales con el costo de cada error.",

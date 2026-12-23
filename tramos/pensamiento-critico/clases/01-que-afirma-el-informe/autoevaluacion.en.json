@@ -21,7 +21,7 @@
     },
     "final-3": {
       "enunciado": "A fictional report from a veterinary clinic: “On Saturday we treated 26 animals. Unfortunately, the wait was long. We didn't turn any away.” Separate the parts, label each one, and say what you'd look at and what you have if you've only read the report. If a measure is missing, propose one.",
-      "respuesta_modelo": "26 animals: checkable, with Saturday's files; it would be false if there is a different number. “Unfortunately”: judgement. “The wait was long”: it lacks a measure. I propose “the average wait was over 45 minutes,” and I'd look at arrival and treatment times. That measure is mine. They didn't turn any away: checkable, with the arrivals log; it would be false if it shows that one was sent elsewhere. For all of this I only have what the report says.",
+      "respuesta_modelo": "26 animals: checkable, with Saturday's files; it would be false if there is a different number. “Unfortunately”: judgment. “The wait was long”: it lacks a measure. I propose “the average wait was over 45 minutes,” and I'd look at arrival and treatment times. That measure is mine. They didn't turn any away: checkable, with the arrivals log; it would be false if it shows that one was sent elsewhere. For all of this I only have what the report says.",
       "explicacion": "Review three things. Whether you cut the second sentence, because it mixes a regret with a word without a measure. Whether you made clear that the measure is yours. And whether you avoided treating anything as checked: you haven't seen the files. The last sentence is confusing because it says something did not happen, but a single case would show it's false."
     },
     "final-4": {

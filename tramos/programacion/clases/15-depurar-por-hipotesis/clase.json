@@ -2,7 +2,7 @@
   "id": "programacion/15",
   "titulo": "Depurar por hipótesis",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 14 de Programación, escribí lo esperado a partir del pedido y reconocé un caso que muestra que un programa no cumple.",
     "De la clase 13 de Programación, seguí una llamada a una función y decí qué recibe y qué devuelve.",

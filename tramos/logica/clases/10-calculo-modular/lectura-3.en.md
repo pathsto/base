@@ -20,7 +20,7 @@ Our own cases.
 
 **Case B.** A classmate computes 2ⁿ + 1 for n = 1, 3, 5 and 7, gets 3, 9, 33 and 129, and concludes: "2ⁿ + 1 is a multiple of 3 for every odd n." Is what she did enough? Is the claim true? If it is, prove it; if not, give a counterexample. What happens with even n?
 
-On paper, run each case through the checks. Save your answers before the check.
+On paper, run each case through the checks. Save your answers before the quiz.
 
 ## Takeaways
 

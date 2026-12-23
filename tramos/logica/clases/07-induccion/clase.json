@@ -2,7 +2,7 @@
   "id": "logica/07",
   "titulo": "El paso inductivo",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 02, recuperá cómo se demuestra un condicional: se supone el antecedente y se llega al consecuente. Recordá también que un condicional con antecedente falso es verdadero.",
     "De Lógica 03, recuperá qué afirma un «para todo n» y por qué un solo contraejemplo lo refuta y muchos ejemplos no lo demuestran."

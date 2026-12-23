@@ -1,8 +1,8 @@
 {
   "id": "programacion/03",
   "titulo": "Qué datos importan",
-  "version": "1.0.1",
-  "estado": "borrador",
+  "version": "1.0.2",
+  "estado": "publicada",
   "saber_antes": [
     "En la clase 2 de Programación, reconocé cuándo dos secuencias representan el mismo pago y qué dato se descarta (el orden)."
   ],

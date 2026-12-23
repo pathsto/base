@@ -9,7 +9,7 @@ Copy your first answer and the two rules for the strip. Complete: “At first I 
 
 ## Defend your sheets (14 min)
 
-Stage rubric. Mark each point as **checked**, **incomplete** or **contradicted**. Quote the line that lets you decide, and repair an incomplete reason or test a new objection.
+Our own rubric. Mark each point as **checked**, **incomplete** or **contradicted**. Quote the line that lets you decide, and repair an incomplete reason or test a new objection.
 
 - **Start and step forward.** Which part of the staircase report did I uphold and which did I correct? What evidence backs each decision?
 - **Complete list.** What check from the token game backs my list for 30? How is it similar to my check at the post office and how does it change?

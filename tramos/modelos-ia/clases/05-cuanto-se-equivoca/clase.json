@@ -2,7 +2,7 @@
   "id": "modelos-ia/05",
   "titulo": "Medir cuánto se equivoca",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 4 de este tramo, sorteá un token con una fila de proporciones y un número entre 0 y 1.",
     "De Programación, seguí una función con un bucle, una lista y un diccionario, y decí qué devuelve cuando no llega a un `return`.",

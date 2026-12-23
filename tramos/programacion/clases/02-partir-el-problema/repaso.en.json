@@ -1,13 +1,13 @@
 {
-  "original": "e4294e4d94d0",
+  "original": "f1c718810136",
   "preguntas": {
     "repaso-1": {
-      "enunciado": "Fictional case. Kami has 44 one-dollar bills and ten pockets. Is one failed arrangement enough to show that Kami cannot leave a different amount in every pocket? Justify with a bound.",
+      "enunciado": "Fictional case. Kami has 44 one-dollar bills and ten pockets. Is one failed arrangement enough to show that Kami cannot leave a different amount in every pocket? Justify with the smallest total Kami would need.",
       "respuesta_modelo": "No. Even allowing one empty pocket, the minimum is 0 + 1 + … + 9 = 45. There are only 44.",
       "explicacion": "One attempt is not enough. Sorted from smallest to largest, ten different amounts add up to at least 0 + 1 + … + 9 = 45, even allowing an empty pocket. Kami has 44: no arrangement works. In class 4, again tell an example apart from a proof that covers every case.\n\nSource: Manes, [Problem Bank 17](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: bound."
     },
     "repaso-2": {
-      "enunciado": "Fictional case. The positive integers are written in two rows in increasing order, with no gaps within each row. Multiples of 3 go on top and the rest go below. What is to the right of 98 in the bottom row? What does the next integer rule out?",
+      "enunciado": "Fictional case. The positive integers are written in two rows in increasing order, with no gaps within each row. Multiples of 3 go on top and the rest go below. What is to the right of 98 in the bottom row? Why does the integer right after 98 not go there?",
       "respuesta_modelo": "100. 99 is 3 × 33, so it goes on top. 100 is not a multiple of 3 and there is no other integer between 99 and 100.",
       "explicacion": "The neighbor is 100. 99 goes on top because 99 = 3 × 33. 100 goes below and there is no other integer between them. Do not confuse the next number with the next place in the row. In class 3, test what changes when you erase a piece of data from the route.\n\nSource: Manes, [Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: grid in words."
     },

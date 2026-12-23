@@ -2,7 +2,7 @@
   "id": "modelos-ia/10",
   "titulo": "Atención: qué mirar del contexto",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `if` y una lista, y encontrá en qué vuelta cambia cada variable.",
     "Multiplicá, sumá y dividí con decimales y con números negativos, con calculadora.",

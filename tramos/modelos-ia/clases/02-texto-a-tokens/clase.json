@@ -2,7 +2,7 @@
   "id": "modelos-ia/02",
   "titulo": "Del texto a los tokens",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 12 de Programación, contá por categoría con un diccionario y decí qué pasa si la clave no existe.",
     "De la clase 13 de Programación, seguí una llamada a una función que recibe una lista y devuelve otra.",

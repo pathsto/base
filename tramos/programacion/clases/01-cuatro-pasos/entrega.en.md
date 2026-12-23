@@ -7,7 +7,7 @@ original: bb6643f43620
 
 Retrieve your answer to the preliminary question and your distance attempt, including your confidence from 1 to 5. Do not reconstruct missing work or grade that sheet. Compare what you actually wrote with basketball and temperature: what did you keep and what did you change? Do not compare scores: the cases make different demands.
 
-## Review with this stage rubric (14 min)
+## Review with our own rubric (14 min)
 
 Apply the four steps only to A in the first final question (10 min). Mark each step on your sheet: **correct**, **incorrect**, **incomplete** or **not observable**. Underline the evidence or note what is missing. Do not add points.
 

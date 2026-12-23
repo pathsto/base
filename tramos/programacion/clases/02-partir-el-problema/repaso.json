@@ -2,14 +2,14 @@
   "preguntas": [
     {
       "id": "repaso-1",
-      "enunciado": "Caso ficticio. Kami tiene 44 billetes de un dólar y diez bolsillos. ¿Alcanza un reparto fallido para demostrar que no puede dejar cantidades distintas en todos? Justificá con un límite.",
+      "enunciado": "Caso ficticio. Kami tiene 44 billetes de un dólar y diez bolsillos. ¿Alcanza un reparto fallido para demostrar que no puede dejar cantidades distintas en todos? Justificá con el total mínimo que haría falta.",
       "tipo": "abierta",
       "respuesta_modelo": "No. Incluso permitiendo un bolsillo vacío, el mínimo es 0 + 1 + … + 9 = 45. Solo tiene 44.",
       "explicacion": "Un intento no alcanza. Ordenadas de menor a mayor, diez cantidades distintas suman como mínimo 0 + 1 + … + 9 = 45, aun permitiendo un bolsillo vacío. Kami tiene 44: ningún reparto sirve. En la clase 4, volvé a distinguir un ejemplo de una prueba que cubre todos los casos.\n\nFuente: Manes, [Problem Bank 17](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: límite."
     },
     {
       "id": "repaso-2",
-      "enunciado": "Caso ficticio. En dos filas se escriben los enteros positivos en orden creciente, sin huecos dentro de cada fila. Arriba van los múltiplos de 3 y abajo los demás. ¿Qué queda a la derecha de 98 en la fila inferior? ¿Qué descarta el entero siguiente?",
+      "enunciado": "Caso ficticio. En dos filas se escriben los enteros positivos en orden creciente, sin huecos dentro de cada fila. Arriba van los múltiplos de 3 y abajo los demás. ¿Qué queda a la derecha de 98 en la fila inferior? ¿Por qué no va ahí el entero que sigue a 98?",
       "tipo": "abierta",
       "respuesta_modelo": "El 100. El 99 es 3 × 33, así que va arriba. El 100 no es múltiplo de 3 y entre 99 y 100 no hay otro entero.",
       "explicacion": "El vecino es 100. El 99 va arriba porque 99 = 3 × 33. El 100 va abajo y no hay otro entero entre ambos. No confundas el siguiente número con el siguiente lugar de la fila. En la clase 3, probá qué cambia al borrar un dato del recorrido.\n\nFuente: Manes, [Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: grilla verbal."

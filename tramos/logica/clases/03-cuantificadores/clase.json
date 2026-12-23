@@ -1,8 +1,8 @@
 {
   "id": "logica/03",
   "titulo": "Predicados y cuantificadores",
-  "version": "0.1.0",
-  "estado": "borrador",
+  "version": "0.1.1",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 02, recuperá qué fila hace falsa una flecha y cómo se escribe la negación de un condicional.",
     "De Lógica 01, recuperá la diferencia entre «ninguna» y «no ambas» en una tabla de dos entradas."

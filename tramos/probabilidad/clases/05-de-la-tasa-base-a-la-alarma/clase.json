@@ -2,7 +2,7 @@
   "id": "probabilidad/05",
   "titulo": "De la tasa base a la alarma",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo Lógica y matemática discreta: contar una unión, una intersección y un complemento (clase 4), y saber que la recíproca de «si pasa A, pasa B» es otra afirmación (clase 2).",
     "Calcular un porcentaje de una cantidad y pasar de una fracción a un porcentaje. No hace falta saber de probabilidad ni programar."

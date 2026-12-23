@@ -46,14 +46,14 @@
     {
       "id": "final-5",
       "tipo": "opcion",
-      "enunciado": "Es verdadero que, si a ≡ b (mod 10), entonces a ≡ b (mod 5). ¿Qué pasa con su recíproca y con su contrarrecíproca?",
+      "enunciado": "Es verdadero que, si a ≡ b (mod 10), entonces a ≡ b (mod 5). ¿Qué pasa con su recíproca, «si a ≡ b (mod 5), entonces a ≡ b (mod 10)», y con su contrarrecíproca, «si a ≢ b (mod 5), entonces a ≢ b (mod 10)»? El signo ≢ quiere decir que no son congruentes.",
       "opciones": [
         "Las dos son verdaderas: si un condicional es verdadero, su recíproca y su contrarrecíproca también lo son",
         "La recíproca es verdadera y la contrarrecíproca es falsa: como 5 divide a 10, se puede volver de 5 a 10",
         "La recíproca es falsa, con a = 5 y b = 0; la contrarrecíproca es verdadera, porque equivale al original"
       ],
       "correcta": 2,
-      "explicacion": "La recíproca dice: si a ≡ b (mod 5), entonces a ≡ b (mod 10). Con a = 5 y b = 0, 5 − 0 = 5 es múltiplo de 5 y no de 10. La contrarrecíproca dice: si a y b no son congruentes módulo 5, tampoco lo son módulo 10. Es verdadera porque es equivalente al condicional original, como en la clase 02. La primera opción da por hecho que la recíproca hereda la verdad del original. Para refutar la recíproca alcanza un contraejemplo.\n\nCaso propio. La recíproca y la contrarrecíproca están en Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html), *Related Statements*, que solo se enlaza."
+      "explicacion": "La recíproca dice: si a ≡ b (mod 5), entonces a ≡ b (mod 10). Con a = 5 y b = 0, 5 − 0 = 5 es múltiplo de 5 y no de 10. La contrarrecíproca dice: si a y b no son congruentes módulo 5, tampoco lo son módulo 10. Es verdadera porque falla exactamente en los mismos casos que el condicional original: cuando a y b son congruentes módulo 10 y no lo son módulo 5. La primera opción da por hecho que la recíproca hereda la verdad del original. Para refutar la recíproca alcanza un contraejemplo.\n\nCaso propio. La recíproca y la contrarrecíproca están en Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html), *Related Statements*, que solo se enlaza."
     }
   ]
 }

@@ -14,7 +14,7 @@ Imagine this case. P means Jean is in Paris and Q means Jean is in France. We us
 25. If Jean is in Paris, then Jean is in France.
 26. Jean is in France only if Jean is in Paris.
 
-Write each sentence with an arrow. Mark the antecedent and the consequent. Build a table with the four assignments and both rules. Separate what the table allows from what the map in the example allows, where Paris and Lyon are two different cities in France. Try placing Jean in Lyon. Which of the two sentences can you refute that way? Which row would require placing Paris outside France?
+Write each sentence with an arrow. Mark the antecedent and the consequent. Build a table with the four valuations and both rules. Separate what the table allows from what the map in the example allows, where Paris and Lyon are two different cities in France. Try placing Jean in Lyon. Which of the two sentences can you refute that way? Which row would require placing Paris outside France?
 
 Now look up *Conditional* in [Part II, §5.4](https://forallx.openlogicproject.org/html/Ch5.html). Point out the antecedent and the consequent in the discussion of 25. Compare the directions you chose with the ones in the text and explain *only if* in your own words.
 

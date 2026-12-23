@@ -2,7 +2,7 @@
   "id": "probabilidad/04",
   "titulo": "Al menos uno",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 04, contar una unión sin repetir lo que está en los dos conjuntos, y calcular un complemento.",
     "De Lógica 03, negar una frase con «todos» o con «alguno».",

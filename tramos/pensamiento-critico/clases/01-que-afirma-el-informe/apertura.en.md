@@ -16,7 +16,7 @@ That same day, Cloudflare published a report on what had happened. In the practi
 | *resilience* | The ability to keep working when something fails. |
 | UTC | A reference time, the same for the whole world. It's used so that nobody mixes up time zones. ([Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time)) |
 
-A report like this contains times, causes, apologies and judgements, sometimes in the same sentence. The people who wrote it know the subject, and they are also part of the story.
+A report like this contains times, causes, apologies and judgments, sometimes in the same sentence. The people who wrote it know the subject, and they are also part of the story.
 
 Before you go on, write down on paper one thing in the report you'd expect to be able to check and one you wouldn't. Don't open it yet.
 

@@ -2,7 +2,7 @@
   "id": "programacion/13",
   "titulo": "Funciones para descomponer",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 12 de Programación, seguí un `for` con un contador y decí qué pasa cuando dos nombres se refieren a una misma lista.",
     "De la clase 11 de Programación, seguí un `if` con su `else` y probá el valor justo del borde.",

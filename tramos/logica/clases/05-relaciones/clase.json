@@ -2,7 +2,7 @@
   "id": "logica/05",
   "titulo": "Relaciones entre pares",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 04, recuperá cómo se refuta una inclusión con un solo elemento y por qué A ⊆ B no dice nada sobre B ⊆ A.",
     "De Lógica 03, recuperá cómo se niega un universal con flecha y por qué un universal con el antecedente vacío es verdadero."

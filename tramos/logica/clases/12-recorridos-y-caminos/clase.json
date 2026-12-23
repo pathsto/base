@@ -2,7 +2,7 @@
   "id": "logica/12",
   "titulo": "Qué cuenta como camino",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 11, recuperá el grafo del dominio de prueba: los archivos nodos.csv y aristas.csv que guardaste, y la regla de la flecha, «si controlo el origen, consigo el destino».",
     "De Lógica 05, recuperá qué es una relación transitiva: si a se relaciona con b y b con c, entonces a se relaciona con c."

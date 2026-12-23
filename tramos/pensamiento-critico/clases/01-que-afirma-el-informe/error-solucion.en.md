@@ -10,7 +10,7 @@ original: 6d2ddfbf60b5
 ## Why the others are right
 
 - **Note 1** says what to look at and what you'd see if it were false.
-- **Note 2** separates the judgement from the fact without throwing either away.
+- **Note 2** separates the judgment from the fact without throwing either away.
 - **Note 3** finds the word without a measure and proposes one. It doesn't claim the report gave it. It resembles note 4 because both start from an imprecise word, but note 3 doesn't treat anything as proven.
 - **Note 6** is right that knowing a lot about a subject doesn't turn a recommendation into a fact. The manager's opinion may carry more weight than others. You could check, for example, how much each repair cost over the last year.
 - **Note 7** is about the same thing as note 5, what we have today, and doesn't mix it up with the kind of statement. A precise time can also be written down wrong.

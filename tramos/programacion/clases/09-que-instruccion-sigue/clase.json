@@ -2,7 +2,7 @@
   "id": "programacion/09",
   "titulo": "Qué instrucción sigue",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 8 de Programación, seguí un programa de Little Man Computer con una fila por instrucción y compará la tabla con el simulador.",
     "De la clase 7 de Programación, decí qué disminuye en cada vuelta y por qué no puede bajar para siempre.",

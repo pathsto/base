@@ -2,7 +2,7 @@
   "id": "modelos-ia/15",
   "titulo": "Por qué inventa",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `while`, una lista y un diccionario.",
     "Dividí una cuenta por el total de su fila y pasá una fracción a porcentaje.",

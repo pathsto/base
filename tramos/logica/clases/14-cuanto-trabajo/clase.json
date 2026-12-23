@@ -2,7 +2,7 @@
   "id": "logica/14",
   "titulo": "Cuánto trabajo hace la búsqueda",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 13, recuperá la búsqueda en profundidad que marca cada nodo al entrar y no sigue aristas hacia nodos marcados, el grafo invertido y el programa alcanzables.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
     "De Lógica 11, recuperá la lista de adyacencia, la matriz de adyacencia con el origen en la fila y la suma de los grados de salida. De Lógica 07, la suma 1 + 2 + ⋯ + n."

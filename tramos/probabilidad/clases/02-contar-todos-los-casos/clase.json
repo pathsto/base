@@ -2,7 +2,7 @@
   "id": "probabilidad/02",
   "titulo": "Contar todos los casos",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Contar los elementos de una unión sin repetir los que están en los dos conjuntos, y negar una frase con «y», como en el tramo Lógica y matemática discreta.",
     "Pasar una fracción a «tantas de cada 100», por ejemplo 1/4 a 25 de cada 100."

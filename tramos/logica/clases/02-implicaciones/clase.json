@@ -1,8 +1,8 @@
 {
   "id": "logica/02",
   "titulo": "Implicaciones y contraejemplos",
-  "version": "0.1.0",
-  "estado": "borrador",
+  "version": "0.1.1",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 01, recuperá cómo negar una expresión y armar una tabla completa con dos o tres entradas."
   ],

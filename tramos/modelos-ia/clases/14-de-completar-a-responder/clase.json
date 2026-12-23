@@ -2,7 +2,7 @@
   "id": "modelos-ia/14",
   "titulo": "De completar a responder",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `while` y un diccionario, y reconocé cuándo dos nombres se refieren al mismo diccionario.",
     "Dividí una cuenta por el total de su fila y redondeá a tres decimales.",

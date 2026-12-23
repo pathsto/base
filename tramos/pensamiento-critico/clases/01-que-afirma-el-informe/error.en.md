@@ -10,7 +10,7 @@ original: 29ad87533883
 A member analyzed it and wrote seven notes. **Two contain an error.**
 
 1. (a) is checkable. I look at the power log: if it shows the cold room kept running at 2:15, the sentence is false.
-2. (b) splits in two. “Sadly” is a judgement; the 80 kilos can be checked with the weight of what was thrown away.
+2. (b) splits in two. “Sadly” is a judgment; the 80 kilos can be checked with the weight of what was thrown away.
 3. In (c), “late” has no measure. It could be changed to the minutes that passed between the alarm and the message to the manager.
 4. (d) is checkable: you count the answers. If there are 31 out of 40, it's confirmed that the cold room is old.
 5. (e) is an opinion held by whoever wrote the report, because the storeroom has no video cameras and nobody else can confirm it.

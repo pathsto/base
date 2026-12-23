@@ -1,8 +1,8 @@
 {
   "id": "programacion/02",
   "titulo": "Partir el problema",
-  "version": "1.1.1",
-  "estado": "borrador",
+  "version": "1.1.2",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de Programación, recuperá cómo dibujar una rama por resultado y contrastar tu predicción con una prueba en papel."
   ],

@@ -22,7 +22,7 @@
         "It stays true",
         "It no longer has a value"
       ],
-      "explicacion": "With no occupied locker, no arrow is triggered: all four give T and the universal holds. The predicate O became empty, and a universal of the form ∀x (O(x) → …) is vacuously true. Claim 3 stays false, because there’s no occupied locker that could be a witness. A claim with “every” doesn’t guarantee that any case exists.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+      "explicacion": "With no occupied locker, no arrow is triggered: all four give T and the universal holds. The predicate O became empty, and a universal of the form ∀x (O(x) → …) is true without any object having to satisfy anything. Claim 3 stays false, because there’s no occupied locker that could be a witness. A claim with “every” doesn’t guarantee that any case exists.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
     }
   }
 }

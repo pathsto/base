@@ -1,5 +1,5 @@
 ---
-original: d0064540619b
+original: bf310fbf9216
 ---
 # How to review the five sheets
 
@@ -55,7 +55,7 @@ From 45 to 48 both hand over (9, 3) and (2, 6). The only payment for 45 that is 
 | 1 | 6 | 45 |
 | 0 | 7 | 49 |
 
-Each number of 7s from zero to seven forces a single way of completing. The total 45 allows (1, 6), but the envelope that was sent could also have been (8, 3) or (15, 0) if nobody checked the requirement. To certify the shipment I would keep the mark “exactly seven: yes or no,” checked when putting it together. It does not let you recover any other number of pieces.
+The totals go from 21 to 49 in steps of four, so the interval is not filled. Each number of 7s from zero to seven forces a single way of completing. The total 45 allows (1, 6), but the envelope that was sent could also have been (8, 3) or (15, 0) if nobody checked the requirement. To certify the shipment I would keep the mark “exactly seven: yes or no,” checked when putting it together. It does not let you recover any other number of pieces.
 
 Adding a 3 to (1, 6) keeps the original pieces and gives 48, but now there are eight. The table rules out 48 with seven. Swapping the only 3 for a 7 keeps the number of pieces and gives 49. The swap requires a 3 to be left; with (0, 7) I can no longer repeat it.
 

@@ -2,7 +2,7 @@
   "id": "modelos-ia/16",
   "titulo": "Medir un modelo",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí un programa corto con funciones, un `for`, un `while`, una lista de listas y un diccionario.",
     "Calculá un porcentaje a partir de una cuenta y su total.",
