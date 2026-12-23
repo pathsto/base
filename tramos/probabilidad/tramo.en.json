@@ -1,5 +1,5 @@
 {
-  "original": "9a7c8a67c46b",
+  "original": "f31c419b966e",
   "titulo": "Probability and statistics",
   "saber_antes": [
     "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
@@ -90,7 +90,7 @@
     },
     "16": {
       "titulo": "Many comparisons",
-      "practica": "Read “The p value and the base rate fallacy” in Statistics Done Wrong, including multiple comparisons. Predict how many of 20 comparisons between randomly drawn groups, with no real difference, will look like a finding; make them and count. Repeat the batch several times, because in about one out of three none appears. Rewrite a fictional report that mentioned only the most striking comparison."
+      "practica": "Read “The p value and the base rate fallacy” in Statistics Done Wrong, including multiple comparisons. Predict how many of 20 comparisons between randomly drawn groups, with no real difference, will look like a finding; make them and count. Repeat the batch several times: if each comparison has a 5% chance of looking like a finding, in about one out of three batches none appears. Rewrite a fictional report that mentioned only the most striking comparison."
     },
     "17": {
       "titulo": "They move together: does one cause the other?",

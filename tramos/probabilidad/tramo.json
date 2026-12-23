@@ -108,7 +108,7 @@
     {
       "numero": 16,
       "titulo": "Muchas comparaciones",
-      "practica": "Leer el §9.4 del libro de Poldrack o, en inglés, «The p value and the base rate fallacy» de Statistics Done Wrong, incluidas las comparaciones múltiples. Predecir cuántas de 20 comparaciones entre grupos sorteados, sin ninguna diferencia real, van a parecer un hallazgo; hacerlas y contarlas. Repetir la tanda varias veces, porque en cerca de una de cada tres no aparece ninguno. Reescribir un informe ficticio que contó solo la comparación más llamativa."
+      "practica": "Leer el §9.4 del libro de Poldrack o, en inglés, «The p value and the base rate fallacy» de Statistics Done Wrong, incluidas las comparaciones múltiples. Predecir cuántas de 20 comparaciones entre grupos sorteados, sin ninguna diferencia real, van a parecer un hallazgo; hacerlas y contarlas. Repetir la tanda varias veces: si cada comparación tiene un 5 % de parecer un hallazgo, en cerca de una de cada tres tandas no aparece ninguno. Reescribir un informe ficticio que contó solo la comparación más llamativa."
     },
     {
       "numero": 17,
