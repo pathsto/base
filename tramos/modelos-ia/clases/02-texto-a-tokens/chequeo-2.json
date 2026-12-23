@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio.\n\n```python\npartes = [\"b\", \"an\", \"a\"]\nprint(len(partes), partes[1])\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`3 an`",
+        "`3 b`",
+        "`4 an`"
+      ],
+      "correcta": 0,
+      "explicacion": "`3 an`. La lista tiene tres elementos y las posiciones empiezan en 0: `partes[0]` es `b` y `partes[1]`, `an`. Elegir `3 b` es contar las posiciones desde 1. Elegir `4 an` es contar letras: `len` de una lista cuenta elementos, y `an` es uno solo aunque tenga dos letras."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio.\n\n```python\ncuentas = {\"s\": {\"o\": 4, \"a\": 1}, \"o\": {\"l\": 3}}\nfor x in cuentas[\"s\"]:\n    print(x)\nfor actual in cuentas:\n    for siguiente in cuentas[actual]:\n        if cuentas[actual][siguiente] >= 3:\n            print(actual + siguiente)\n```\n\n¿Qué sale, renglón por renglón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen cuatro renglones: `o`, `a`, `so` y `ol`.",
+      "explicacion": "Salen cuatro renglones: `o`, `a`, `so` y `ol`. El primer `for` recorre el diccionario que está en `cuentas[\"s\"]`. Da sus claves, `o` y `a`, y no los números 4 y 1. El error más probable es escribir los valores. Para llegar al 4 hay que pedirlo con las dos claves: `cuentas[\"s\"][\"o\"]`. En la segunda parte, el bucle de adentro recorre las claves de cada `actual`, y el `if` deja pasar las cuentas de 3 o más. `sa` queda afuera porque tiene 1."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Alguien cambia la condición de este programa por `while i < len(partes):`, «para no perder el último».\n\n```python\npartes = [\"s\", \"o\", \"l\"]\ni = 0\nwhile i + 1 < len(partes):\n    print(partes[i], partes[i + 1])\n    i = i + 1\n```\n\n¿Qué sale en el original? ¿Y con el cambio? ¿El original perdía algo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En el original salen `s o` y `o l`. Con el cambio salen esos dos renglones y después el programa se detiene con un `IndexError`. El original no perdía nada: la `l` ya aparece como vecina de la `o`.",
+      "explicacion": "En el original salen `s o` y `o l`. Con el cambio salen esos dos renglones y después el programa se detiene con un `IndexError`. El original no perdía nada: la `l` ya aparece como vecina de la `o`. Con `i` en 2, `partes[2]` es la `l` y `partes[3]` no existe. Con tres pedazos hay dos pares, no tres. Lo que se recorre son pares, y el último pedazo no tiene a nadie a la derecha. El cambio parece prudente porque para recorrer **elementos** sí hace falta llegar hasta el último.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 3.1.3](https://docs.python.org/es/3.14/tutorial/introduction.html#lists), y de [Tipos integrados, `dict`](https://docs.python.org/es/3.14/library/stdtypes.html#mapping-types-dict), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

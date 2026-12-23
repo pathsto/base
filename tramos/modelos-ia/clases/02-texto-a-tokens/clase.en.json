@@ -1,0 +1,88 @@
+{
+  "original": "cf965d239f63",
+  "titulo": "From text to tokens",
+  "saber_antes": [
+    "From programming class 12, count by category with a dictionary and say what happens if the key does not exist.",
+    "From programming class 13, follow a call to a function that receives a list and returns another one.",
+    "From programming class 14, write what is expected before running and choose a test that separates a correct program from a wrong one.",
+    "From logic class 6, say whether a rule gives each input a single output."
+  ],
+  "entender": [
+    "What a token is and how the pieces come from counting which neighbors repeat, without anyone marking syllables or words.",
+    "Why merging pieces never loses the text, and why that is not enough to know whether a tokenizer is right.",
+    "Why a model can get letter counting wrong, and where it comes from that a sentence takes more tokens than its translation."
+  ],
+  "construir": {
+    "que": "A small tokenizer in Python, with no libraries, that learns merges with byte pair encoding, applies them to another text and puts it back together.",
+    "comprobar": "With `error terror horror` and four merges, the program gives the same list you made by hand, and `territorial` is left with 9 tokens. A text with accents, signs and two spaces together comes back the same. A version that moves forward one place instead of two after merging returns extra letters: your test has to catch it."
+  },
+  "objetivos": [
+    "Do the merges of byte pair encoding by hand on a short text, with a rule for ties.",
+    "Complete a program that counts pairs, chooses one and merges it, and check each part separately.",
+    "Explain why gluing the tokens gives back the original text and find a test that catches a fault.",
+    "Predict which tokens a new text is left in, without counting again.",
+    "Compare how many tokens a sentence uses in two languages and attribute the difference to the sample the merges were built from."
+  ],
+  "bibliografia": {
+    "bpe": {
+      "para_que": "Read section 3.2 and figure 1 after doing your merges. Which pair does it not allow to be merged that you could merge in the class, and what does it use to mark the end of each word?"
+    },
+    "slp3": {
+      "para_que": "Read §2.4 up to the start of §2.4.3. Follow the example `set new new renew reset renew` and mark when a piece starts with a space."
+    },
+    "minbpe": {
+      "para_que": "In “quick start”, do by hand the three merges of `aaabdaaabac` with our tie rule. The text tells of a different second merge, `ab`. Why are the final tokens the same?"
+    },
+    "tokens-idiomas": {
+      "para_que": "Read the abstract and the introduction. Write down which consequences they see in one language taking more tokens. The figures are from 2023."
+    },
+    "python-tutorial": {
+      "para_que": "Read 3.1.2 and 3.1.3 for positions and `len`, and 5.5 for dictionaries. What happens if you ask for a position that does not exist?"
+    },
+    "python-dict": {
+      "para_que": "Look for what going through a dictionary visits and in which order."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Two new stamps (6 min)",
+      "texto": "Fictional case. A workshop prints signs with rubber stamps. There is one stamp per letter and one for the space, and each character takes one press. The sign `banana bandana` takes 14 presses. You are allowed to order **two** new stamps. Each one joins two stamps that already exist, and the second one can use the first. Which ones do you order so that the sign takes as few presses as possible? How many are left? Say how you chose them and whether someone else, with your same rule, would reach the same ones. Would they be useful for a sign that says `sábado` (“Saturday” in Spanish)? Write down what would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A key, a return and a tie (7 min)"
+    },
+    "apertura": {
+      "titulo": "A message in numbers (6 min)"
+    },
+    "lectura": {
+      "titulo": "Merging the pair that repeats the most (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What is merged first (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "Counting neighbors in Python (13 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Positions and keys (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "Using the merges on another text (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Texts that were not there (9 min)"
+    },
+    "practica": {
+      "titulo": "A handmade tokenizer (135 min)"
+    },
+    "error": {
+      "titulo": "Notes on a tokenizer (20 min)"
+    },
+    "final": {
+      "titulo": "Five new cases (28 min)"
+    },
+    "entrega": {
+      "titulo": "The tokenizer you defend (25 min)"
+    }
+  }
+}

@@ -56,6 +56,28 @@
       "revisado": null
     },
     {
+      "id": "python-tutorial",
+      "titulo": "El tutorial de Python (3.14)",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 2. Las secciones 3.1.2 y 3.1.3 muestran cómo pedir un elemento por su posición y qué cuenta `len`. La 5.5 presenta los diccionarios. Edición en inglés: https://docs.python.org/3.14/tutorial/",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-dict",
+      "titulo": "Biblioteca estándar de Python (3.14) · Tipos integrados, dict",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/stdtypes.html#mapping-types-dict",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 2. Dice que recorrer un diccionario da sus claves, en el orden en que se agregaron. Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/library/stdtypes.html#mapping-types-dict",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "n-grama",
       "titulo": "N-grama",
       "autor": "Colaboradores de Wikipedia",

@@ -40,7 +40,8 @@
     {
       "numero": 2,
       "titulo": "Del texto a los tokens",
-      "practica": "Partir un texto corto en tokens (los pedazos de texto con los que trabaja un modelo) uniendo a mano, una y otra vez, el par de pedazos vecinos que más se repite. Completar un programa a medio hacer que parte el texto, cuenta los pares y los une. Comprobar que al juntar los tokens vuelve el texto original y comparar cuántos tokens usa la misma frase en dos idiomas."
+      "practica": "Partir un texto corto en tokens (los pedazos de texto con los que trabaja un modelo) uniendo a mano, una y otra vez, el par de pedazos vecinos que más se repite. Completar un programa a medio hacer que parte el texto, cuenta los pares y los une. Comprobar que al juntar los tokens vuelve el texto original y comparar cuántos tokens usa la misma frase en dos idiomas.",
+      "carpeta": "02-texto-a-tokens"
     },
     {
       "numero": 3,

@@ -1,0 +1,156 @@
+{
+  "id": "modelos-ia/02",
+  "titulo": "Del texto a los tokens",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, contá por categoría con un diccionario y decí qué pasa si la clave no existe.",
+    "De la clase 13 de Programación, seguí una llamada a una función que recibe una lista y devuelve otra.",
+    "De la clase 14 de Programación, escribí lo esperado antes de correr y elegí una prueba que separe un programa correcto de uno equivocado.",
+    "De la clase 6 de Lógica, decí si una regla le da a cada entrada una sola salida."
+  ],
+  "entender": [
+    "Qué es un token y cómo salen los pedazos de contar qué vecinos se repiten, sin que nadie marque sílabas ni palabras.",
+    "Por qué unir pedazos nunca pierde el texto, y por qué eso no alcanza para saber si un tokenizer está bien.",
+    "Por qué contar letras puede salirle mal a un modelo, y de dónde sale que una frase ocupe más tokens que su traducción."
+  ],
+  "construir": {
+    "que": "Un tokenizer chico en Python, sin bibliotecas, que aprende uniones con byte pair encoding, las aplica a otro texto y lo vuelve a armar.",
+    "comprobar": "Con `error terror horror` y cuatro uniones, el programa da la misma lista que hiciste a mano, y `territorial` queda en 9 tokens. Un texto con tildes, signos y dos espacios juntos vuelve igual. Una versión que avanza un lugar en vez de dos después de unir devuelve letras de más: tu prueba tiene que descubrirla."
+  },
+  "objetivos": [
+    "Hacer a mano las uniones de byte pair encoding en un texto corto, con una regla para los empates.",
+    "Completar un programa que cuenta pares, elige uno y lo une, y comprobar cada parte por separado.",
+    "Explicar por qué juntar los tokens devuelve el texto original y encontrar una prueba que descubra una falla.",
+    "Predecir en qué tokens queda un texto nuevo, sin volver a contar.",
+    "Comparar cuántos tokens usa una frase en dos idiomas y atribuir la diferencia a la muestra con que se armaron las uniones."
+  ],
+  "requiere": [],
+  "minutos": 283,
+  "bibliografia": [
+    {
+      "ref": "bpe",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la sección 3.2 y la figura 1 después de hacer tus uniones. ¿Qué par no deja unir que en la clase sí se podía, y qué usa para marcar el final de cada palabra?"
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. Leé §2.4 hasta el comienzo de §2.4.3. Seguí el ejemplo `set new new renew reset renew` y marcá en qué momento un pedazo empieza con un espacio."
+    },
+    {
+      "ref": "minbpe",
+      "grupo": "base",
+      "para_que": "En inglés. En «quick start», hacé a mano las tres uniones de `aaabdaaabac` con nuestra regla de empate. El texto cuenta otra segunda unión, `ab`. ¿Por qué los tokens finales son los mismos?"
+    },
+    {
+      "ref": "tokens-idiomas",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el resumen y la introducción. Anotá qué consecuencias le ven a que un idioma ocupe más tokens. Los números son de 2023."
+    },
+    {
+      "ref": "python-tutorial",
+      "grupo": "base",
+      "para_que": "Leé 3.1.2 y 3.1.3 para las posiciones y `len`, y 5.5 para los diccionarios. ¿Qué pasa si pedís una posición que no existe?"
+    },
+    {
+      "ref": "python-dict",
+      "grupo": "profundizar",
+      "para_que": "Buscá qué recorre un diccionario y en qué orden. Parte de la página está en inglés."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Dos sellos nuevos (6 min)",
+      "texto": "Caso ficticio. Un taller imprime carteles con sellos de goma. Hay un sello por letra y uno para el espacio, y cada carácter lleva un apoyo. El cartel `banana bandana` lleva 14 apoyos. Te dejan encargar **dos** sellos nuevos. Cada uno pega dos sellos que ya existen, y el segundo puede usar el primero. ¿Cuáles encargás para que el cartel lleve la menor cantidad de apoyos? ¿Cuántos quedan? Contá cómo los elegiste y si otra persona, con tu misma regla, llegaría a los mismos. ¿Te servirían para un cartel que diga `sábado`? Anotá qué te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una clave, un return y un empate (7 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Un mensaje en números (6 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Unir el par que más se repite (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se une primero (8 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Contar vecinos en Python (13 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Posiciones y claves (8 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Usar las uniones con otro texto (9 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Textos que no estaban (9 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un tokenizer hecho a mano (135 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre un tokenizer (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos nuevos (28 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El tokenizer que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
