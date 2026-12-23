@@ -177,6 +177,17 @@
       "revisado": null
     },
     {
+      "id": "d2l-posicion",
+      "titulo": "Dive into Deep Learning · Positional Information",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_attention/positional-information.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 12. El comienzo de §10.4, en inglés, muestra que la atención sin posición da los mismos vectores aunque cambie el orden de las palabras, y tres maneras de agregar la posición. Usa matrices: alcanza con seguir la idea. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "d2l-capas",
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
       "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",

@@ -1,0 +1,38 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un modelo tiene un solo bloque de atención y no usa posiciones. No sabés qué números tiene. Le das tres textos y mirás las probabilidades de lo que sigue:\n\n- P: `norte sur giro`\n- Q: `sur norte giro`\n- R: `norte giro sur`\n\n¿Qué podés asegurar sin ver las tablas?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que P y Q dan lo mismo",
+        "Que P y R dan lo mismo",
+        "Que los tres dan lo mismo",
+        "Nada, hasta ver las tablas"
+      ],
+      "correcta": 0,
+      "explicacion": "Que P y Q dan lo mismo. El último token es `giro` en los dos, así que la consulta es la misma. Antes están las mismas palabras, con las mismas claves y los mismos valores, y la suma no depende del orden. En R el último es `sur`: hace otra consulta y suma otro vector propio, y puede dar otra cosa. Elegir los tres es creer que sin posición el modelo ve una bolsa de palabras. No es así: sabe cuál es la última. Elegir «nada» es razonable cuando importan los números, pero acá alcanza con la forma de la cuenta."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un modelo con la forma de la clase tiene 500 tokens, 20 lugares, vectores, consultas, claves y valores de 4 números y 10 unidades. ¿Cuántos parámetros tiene? El equipo duplica solo el vocabulario. ¿Cuántos se suman y en qué tablas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tiene 7178: 2000 de vectores, 80 de posiciones, 48 de consulta, clave y valor, 50 de unidades y 5000 de salida. Al duplicar el vocabulario se suman 7000: 2000 en la tabla de vectores y 5000 en la de salida.",
+      "explicacion": "Tiene 7178: 2000 de vectores, 80 de posiciones, 48 de consulta, clave y valor, 50 de unidades y 5000 de salida. Al duplicar el vocabulario se suman 7000: 2000 en la tabla de vectores y 5000 en la de salida. El error más probable es sumar solo los 2000 de la entrada. El vocabulario aparece dos veces: una fila por token para entrar y otra para recibir su puntaje. Las posiciones, la atención y las unidades no dependen de cuántos tokens hay. Decir que se duplica todo, 14 356, queda cerca de 14 178, pero la cuenta es otra."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. El token que se sigue tiene la consulta (1, 2). Hay tres tokens en el texto:\n\n| Token | Clave | Valor |\n| --- | --- | --- |\n| 1 | (1, 1) | (5, 0) |\n| 2 | (2, −1) | (0, 10) |\n| 3 | (0, 0) | (0, 0) |\n\n¿Qué da la atención, antes de sumar el vector propio? Después se prueban dos cambios por separado: en el token 2, el valor pasa a (0, 20); o en el token 2, la clave pasa a (1, 1). ¿Cuál de los dos cambia los pesos? ¿Qué da cada uno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las comparaciones son 3, 0 y 0. Los pesos son 0.8, 0.1 y 0.1, y la atención da (4, 1). Con el valor nuevo los pesos no cambian y da (4, 2). Con la clave nueva sí: son 0.471, 0.471 y 0.059, y da (2.353, 4.706).",
+      "explicacion": "Las comparaciones son 3, 0 y 0. Los pesos son 0.8, 0.1 y 0.1, y la atención da (4, 1). Con el valor nuevo los pesos no cambian y da (4, 2). Con la clave nueva sí: son 0.471, 0.471 y 0.059, y da (2.353, 4.706). La clave decide cuánto pesa un token; el valor, qué aporta con ese peso. Por eso cambiar el valor del token 2 solo mueve su propio aporte. Cambiar su clave les saca peso también a los otros dos, porque los pesos suman 1. El error más probable es recalcular los pesos cuando cambia el valor."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Se entrena un modelo con dos ejemplos. Se prueba mover 0.1 un número de un vector, y se anota la sorpresa de cada uno:\n\n| Cambio | Ejemplo 1 | Ejemplo 2 |\n| --- | --- | --- |\n| ninguno | 0.50 | 1.10 |\n| +0.1 | 0.20 | 1.50 |\n| −0.1 | 0.75 | 0.75 |\n\n¿Con cuál te quedás? Alguien propone, en lugar de eso, subir a mano el peso que la atención le da a la primera palabra y guardarlo. ¿Se puede entrenar así?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con −0.1. Los promedios son 0.80, 0.85 y 0.75, y gana el más bajo. El peso de la atención no se puede guardar: se calcula con cada texto. Para que cambie hay que mover los números de los que sale, como los de los vectores, las posiciones, la consulta o la clave.",
+      "explicacion": "Con −0.1. Los promedios son 0.80, 0.85 y 0.75, y gana el más bajo. El peso de la atención no se puede guardar: se calcula con cada texto. Para que cambie hay que mover los números de los que sale, como los de los vectores, las posiciones, la consulta o la clave. El error más probable en la primera parte es elegir +0.1, porque tiene la sorpresa más baja de la tabla. Mejora mucho un ejemplo y empeora más el otro. Con −0.1 el ejemplo 1 empeora, y aun así el promedio baja. En la segunda parte, el nombre engaña: los pesos de una unidad sí son parámetros, y los de la atención no."
+    }
+  ]
+}

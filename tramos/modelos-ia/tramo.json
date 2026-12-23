@@ -92,7 +92,8 @@
     {
       "numero": 12,
       "titulo": "El modelo completo y sus parámetros",
-      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una consulta (qué busca), una clave (con qué lo comparan) y un valor (qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla."
+      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una consulta (qué busca), una clave (con qué lo comparan) y un valor (qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla.",
+      "carpeta": "12-el-modelo-completo-y-sus-parametros"
     },
     {
       "numero": 13,

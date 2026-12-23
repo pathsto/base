@@ -1,0 +1,30 @@
+{
+  "original": "0b4d15496984",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A model has a single attention block and does not use positions. You do not know what numbers it has. You give it three texts and look at the probabilities of what follows:\n\n- P: `north south turn`\n- Q: `south north turn`\n- R: `north turn south`\n\nWhat can you be sure of without seeing the tables?",
+      "opciones": [
+        "That P and Q give the same",
+        "That P and R give the same",
+        "That all three give the same",
+        "Nothing, until you see the tables"
+      ],
+      "explicacion": "That P and Q give the same. The last token is `turn` in both, so the query is the same. Before it there are the same words, with the same keys and the same values, and the sum does not depend on the order. In R the last one is `south`: it makes another query and adds another vector of its own, and it can give something else. Choosing all three is believing that without position the model sees a bag of words. It does not: it knows which one is last. Choosing “nothing” is reasonable when the numbers matter, but here the form of the calculation is enough."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A model with the shape used in this class has 500 tokens, 20 places, vectors, queries, keys and values of 4 numbers, and 10 units. How many parameters does it have? The team doubles only the vocabulary. How many are added and in which tables?",
+      "respuesta_modelo": "It has 7178: 2000 for vectors, 80 for positions, 48 for query, key and value, 50 for units and 5000 for the output. Doubling the vocabulary adds 7000: 2000 in the table of vectors and 5000 in the output table.",
+      "explicacion": "It has 7178: 2000 for vectors, 80 for positions, 48 for query, key and value, 50 for units and 5000 for the output. Doubling the vocabulary adds 7000: 2000 in the table of vectors and 5000 in the output table. The most likely mistake is adding only the 2000 at the input. The vocabulary appears twice: one row per token to come in and another to get its score. The positions, attention and the units do not depend on how many tokens there are. Saying that everything doubles, 14,356, lands close to 14,178, but the calculation is a different one."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. The token being followed has the query (1, 2). There are three tokens in the text:\n\n| Token | Key | Value |\n| --- | --- | --- |\n| 1 | (1, 1) | (5, 0) |\n| 2 | (2, −1) | (0, 10) |\n| 3 | (0, 0) | (0, 0) |\n\nWhat does attention give, before adding the token's own vector? Then two changes are tried separately: in token 2, the value becomes (0, 20); or in token 2, the key becomes (1, 1). Which of the two changes the weights? What does each one give?",
+      "respuesta_modelo": "The comparisons are 3, 0 and 0. The weights are 0.8, 0.1 and 0.1, and attention gives (4, 1). With the new value the weights do not change and it gives (4, 2). With the new key they do: they are 0.471, 0.471 and 0.059, and it gives (2.353, 4.706).",
+      "explicacion": "The comparisons are 3, 0 and 0. The weights are 0.8, 0.1 and 0.1, and attention gives (4, 1). With the new value the weights do not change and it gives (4, 2). With the new key they do: they are 0.471, 0.471 and 0.059, and it gives (2.353, 4.706). The key decides how much a token weighs; the value, what it contributes with that weight. That is why changing the value of token 2 only moves its own contribution. Changing its key also takes weight away from the other two, because the weights add up to 1. The most likely mistake is recalculating the weights when the value changes."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A model is trained with two examples. Someone tries moving a number in a vector by 0.1 and writes down the surprise of each one:\n\n| Change | Example 1 | Example 2 |\n| --- | --- | --- |\n| none | 0.50 | 1.10 |\n| +0.1 | 0.20 | 1.50 |\n| −0.1 | 0.75 | 0.75 |\n\nWhich one do you keep? Someone proposes, instead of that, raising by hand the weight attention gives to the first word and storing it. Can it be trained that way?",
+      "respuesta_modelo": "With −0.1. The averages are 0.80, 0.85 and 0.75, and the lowest one wins. The attention weight cannot be stored: it is calculated for each text. For it to change you have to move the numbers it comes from, such as those in the vectors, the positions, the query or the key.",
+      "explicacion": "With −0.1. The averages are 0.80, 0.85 and 0.75, and the lowest one wins. The attention weight cannot be stored: it is calculated for each text. For it to change you have to move the numbers it comes from, such as those in the vectors, the positions, the query or the key. The most likely mistake in the first part is choosing +0.1, because it has the lowest surprise in the table. It improves one example a lot and makes the other one worse by more. With −0.1 example 1 gets worse, and even so the average goes down. In the second part, the name is misleading: the weights of a unit are parameters, and those of attention are not."
+    }
+  }
+}

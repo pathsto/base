@@ -1,5 +1,5 @@
 {
-  "original": "f32b1350df03",
+  "original": "a8a66ee04ae8",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -64,6 +64,10 @@
     "d2l-atencion": {
       "titulo": "Dive into Deep Learning · Queries, Keys, and Values",
       "por_que": "For classes 10 and 12. It presents attention as a dictionary lookup that returns a weighted average instead of a single value. The code uses external libraries: you can skip it."
+    },
+    "d2l-posicion": {
+      "titulo": "Dive into Deep Learning · Positional Information",
+      "por_que": "For class 12. The start of §10.4 shows that attention without position gives the same vectors even if the order of the words changes, and three ways to add position. It uses matrices: following the idea is enough. The code uses external libraries: you can skip it."
     },
     "d2l-capas": {
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",

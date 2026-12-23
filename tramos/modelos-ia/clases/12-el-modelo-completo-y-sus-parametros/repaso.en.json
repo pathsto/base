@@ -1,0 +1,20 @@
+{
+  "original": "c61444a846b6",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Three options have the scores 1, 0 and −1. To share 1 among the three, you raise 2 to each score and divide by the sum. What part does each one get? Does anything change if all three scores go up 10 points?",
+      "respuesta_modelo": "The powers are 2, 1 and 0.5, and they add up to 3.5. That gives 0.571, 0.286 and 0.143. If all three go up 10 points, nothing changes.",
+      "explicacion": "The powers are 2, 1 and 0.5, and they add up to 3.5. That gives 0.571, 0.286 and 0.143. If all three go up 10 points, nothing changes. Raising all three equally multiplies each power and also the sum by the same number, and when you divide it goes away. The most likely mistake is treating the −1 as if it gave a negative part: raising 2 to −1 is halving 1. Today this calculation appears twice."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A unit receives two inputs, multiplies them by the weights 2 and −1, adds, and turns on if it goes over the limit 3. Say whether it turns on with (2, 1), with (3, 1) and with (3, 4).",
+      "respuesta_modelo": "With (2, 1) no: 4 − 1 = 3, which does not go over the limit. With (3, 1) yes: 6 − 1 = 5. With (3, 4) no: 6 − 4 = 2.",
+      "explicacion": "With (2, 1) no: 4 − 1 = 3, which does not go over the limit. With (3, 1) yes: 6 − 1 = 5. With (3, 4) no: 6 − 4 = 2. The most likely mistake is turning it on with (2, 1): reaching the limit exactly is not going over it. The other one is adding the inputs without the weights, which with (3, 4) would give 7. A negative weight subtracts, so a larger input can turn the unit off."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. One table has as many rows as columns. Another always has 5 columns and as many rows as there are words. The first goes from 6 to 12 rows and columns, and the second, from 6 to 12 words. By how much is the count of numbers in each one multiplied?",
+      "respuesta_modelo": "The first, by 4: it goes from 36 to 144. The second, by 2: it goes from 30 to 60.",
+      "explicacion": "The first, by 4: it goes from 36 to 144. The second, by 2: it goes from 30 to 60. In the first, both sides double, and in the second, only one. The most likely mistake is saying that both double because “6 becomes 12”. You have to look at how many times that number goes into the multiplication."
+    }
+  }
+}
