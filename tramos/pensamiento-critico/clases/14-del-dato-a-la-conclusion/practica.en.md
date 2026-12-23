@@ -1,5 +1,5 @@
 ---
-original: 066c3815f1fb
+original: 23824c3f56e2
 ---
 # Look for the evidence and write the verdicts (130 min)
 
@@ -31,15 +31,17 @@ For each one, note which verdict you expect and why. Don't change “Would suppo
 
 ## 2. What is the report for your question? (15 min)
 
-Open [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), from the Ohio State library. Read the paragraph that starts with “Primary Sources” and then “The Details Are Tricky.” Answer on paper:
+Open [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), from the Ohio State library. It's the same page as in class 4. Now you're going back to it for something else: knowing what to put on your cards when the record you're looking for can't be seen. If you didn't do class 4, what's indicated here is enough. If you did, start reading after the example of the movie reviews and answer 2 from memory: it's a review.
 
-1. What does it say about eyewitness accounts?
-2. What can be used as a primary source when the data can't be shared? Why?
-3. Apply it. The [Cloudflare report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) was written by the company after the outage. What is it for the question “what did the company say”? And for “what happened that morning”?
+Read the paragraph that starts with “Primary Sources” and then “The Details Are Tricky,” paying attention to what comes after the example of the movie reviews. Answer on paper:
 
-If the page doesn't open, answer 3 with what you read in the class.
+1. What can be used as a primary source when the data can't be shared? Why?
+2. Apply it. The [Cloudflare report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) was written by the company after the outage. Using the definition of a primary source from reading 1, what is it for the question “what did the company say”? And for “what did the company do that morning”?
+3. Choose one of your three cards. Which record would be more direct than the report, and what would it let you see? If you don't find it, what will you put in “Source”?
 
-**To pick up again:** keep the cards, what you expect and the three answers.
+If the page doesn't open, use the [copy from December 16, 2024](https://web.archive.org/web/20241216075847/https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/). If that doesn't open either, skip 1, note it down and answer 2 and 3 with what you read in the class.
+
+**To pick up again:** keep the cards, what you expect and your answers.
 
 ## 3. Look for it (45 min)
 
@@ -72,7 +74,7 @@ This card is done for you. It comes from the one you saw worked out in class 13.
 | Line | Worked card |
 |---|---|
 | Claim | Before the change was applied, two or more engineers reviewed it. |
-| Source | The history of the change request would be the primary one. I didn't find it. The closest thing is the company's report, from June 21, 2022. |
+| Source | The company's report, from June 21, 2022. It's a primary source: the company tells what it did. The history of the change request would be more direct. I didn't find it. |
 | Passage | “peer reviewed by multiple engineers” |
 | Verdict | Couldn't be decided. According to the company, several people reviewed it. |
 | Why | The passage is what the company says. To support it I'd noted the history, with the reviews and their times. |

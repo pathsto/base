@@ -1,5 +1,5 @@
 ---
-original: 9e1eef999557
+original: 17e658cfabff
 ---
 # “Couldn't be decided” is a result too (8 min)
 
@@ -54,4 +54,4 @@ On paper, write for each one the verdict, why and how far it goes. Keep it for t
 - “Couldn't be decided” comes with the reason, who would have the evidence and where you looked.
 - “According to the company” is a result. Don't turn it into a yes or a no.
 
-> **Source:** the idea that, when the data can't be seen, the closest thing to them that can be read takes the place of the primary source is adapted from [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), in *Choosing & Using Sources*, by Teaching & Learning, Ohio State University Libraries (2015), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: the original is about scientific articles; we summarized it, translated it and applied it to company reports. The rest is our own.
+> **Source:** the idea that, when the data can't be seen, you work with the closest thing to them that can be read is adapted from [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), in *Choosing & Using Sources*, by Teaching & Learning, Ohio State University Libraries (2015), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: the original is about scientific articles; we summarized it, translated it and applied it to company reports. The rest is our own.
