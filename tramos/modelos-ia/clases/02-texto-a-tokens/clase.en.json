@@ -5,12 +5,13 @@
     "From programming class 12, count by category with a dictionary and say what happens if the key does not exist.",
     "From programming class 13, follow a call to a function that receives a list and returns another one.",
     "From programming class 14, write what is expected before running and choose a test that separates a correct program from a wrong one.",
-    "From logic class 6, say whether a rule gives each input a single output."
+    "From logic class 6, say whether a rule gives each input a single output.",
+    "From logic class 14, work out how a piece of work grows when the data doubles."
   ],
   "entender": [
     "What a token is and how the pieces come from counting which neighbors repeat, without anyone marking syllables or words.",
     "Why merging pieces never loses the text, and why that is not enough to know whether a tokenizer is right.",
-    "Why a model can get letter counting wrong, and where it comes from that a sentence takes more tokens than its translation."
+    "Why a model can get letter counting wrong, and how the sample the merges were built from can make a sentence take more tokens than its translation."
   ],
   "construir": {
     "que": "A small tokenizer in Python, with no libraries, that learns merges with byte pair encoding, applies them to another text and puts it back together.",
@@ -28,7 +29,7 @@
       "para_que": "Read section 3.2 and figure 1 after doing your merges. Which pair does it not allow to be merged that you could merge in the class, and what does it use to mark the end of each word?"
     },
     "slp3": {
-      "para_que": "Read §2.4 up to the start of §2.4.3. Follow the example `set new new renew reset renew` and mark when a piece starts with a space."
+      "para_que": "Read all of §2.4. Follow the example `set new new renew reset renew` and mark when a piece starts with a space. In §2.4.3, how does it explain that a recipe in Spanish takes more tokens than its translation?"
     },
     "minbpe": {
       "para_que": "In “quick start”, do by hand the three merges of `aaabdaaabac` with our tie rule. The text tells of a different second merge, `ab`. Why are the final tokens the same?"

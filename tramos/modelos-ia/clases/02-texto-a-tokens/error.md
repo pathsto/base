@@ -8,12 +8,12 @@ El cuaderno tiene **cuatro notas equivocadas**.
 - **K.** La segunda unión es `o`+`r`, porque ya tenía 2 en la primera cuenta.
 - **L.** Después de tres uniones, `motor rotor` queda en 5 tokens, y uno de ellos es el espacio.
 - **M.** `moto` no estaba en el texto con que se aprendió, y aun así se puede partir en 2 tokens.
-- **N.** Si se aplican las mismas tres uniones en el orden inverso, `motor` queda igual.
+- **N.** Si se aplican las mismas tres uniones en el orden inverso, `motor` queda en los mismos 2 tokens.
 - **O.** `MOTOR`, todo en mayúsculas, ocupa 5 tokens, aunque `motor` ocupa 2.
 - **P.** Al pegar los tokens de `¡Otro  motor, che!`, que tiene dos espacios juntos, una mayúscula y signos que no estaban en la muestra, vuelve exactamente el mismo texto.
 - **Q.** Si se piden diez uniones en lugar de tres, el programa une hasta que `motor rotor` es un solo token.
 - **R.** En `ooooo`, el par `o`+`o` se cuenta 4 veces, y al unirlo una vez quedan 3 pedazos.
-- **S.** Con uniones de otra muestra, una frase en castellano usó 19 tokens y su traducción, 8. Tienen 20 caracteres cada una, así que el castellano ocupa más.
+- **S.** Con uniones de otra muestra, una frase en castellano usó 19 tokens y su traducción, 8. Tienen 20 caracteres cada una, así que el castellano necesita más tokens que el inglés.
 
 Anotá tu veredicto para cada nota **antes** de hacer las cuentas. Después resolvelas a mano. Si completaste el programa de la práctica, podés usarlo para comprobar. Si no, alcanza con el papel.
 

@@ -7,12 +7,13 @@
     "De la clase 12 de Programación, contá por categoría con un diccionario y decí qué pasa si la clave no existe.",
     "De la clase 13 de Programación, seguí una llamada a una función que recibe una lista y devuelve otra.",
     "De la clase 14 de Programación, escribí lo esperado antes de correr y elegí una prueba que separe un programa correcto de uno equivocado.",
-    "De la clase 6 de Lógica, decí si una regla le da a cada entrada una sola salida."
+    "De la clase 6 de Lógica, decí si una regla le da a cada entrada una sola salida.",
+    "De la clase 14 de Lógica, contá cómo crece un trabajo cuando se duplican los datos."
   ],
   "entender": [
     "Qué es un token y cómo salen los pedazos de contar qué vecinos se repiten, sin que nadie marque sílabas ni palabras.",
     "Por qué unir pedazos nunca pierde el texto, y por qué eso no alcanza para saber si un tokenizer está bien.",
-    "Por qué contar letras puede salirle mal a un modelo, y de dónde sale que una frase ocupe más tokens que su traducción."
+    "Por qué contar letras puede salirle mal a un modelo, y cómo la muestra con que se armaron las uniones puede hacer que una frase ocupe más tokens que su traducción."
   ],
   "construir": {
     "que": "Un tokenizer chico en Python, sin bibliotecas, que aprende uniones con byte pair encoding, las aplica a otro texto y lo vuelve a armar.",
@@ -36,7 +37,7 @@
     {
       "ref": "slp3",
       "grupo": "base",
-      "para_que": "En inglés. Leé §2.4 hasta el comienzo de §2.4.3. Seguí el ejemplo `set new new renew reset renew` y marcá en qué momento un pedazo empieza con un espacio."
+      "para_que": "En inglés. Leé §2.4 entera. Seguí el ejemplo `set new new renew reset renew` y marcá en qué momento un pedazo empieza con un espacio. En §2.4.3, ¿con qué explica que una receta en español ocupe más tokens que su traducción?"
     },
     {
       "ref": "minbpe",
@@ -55,7 +56,7 @@
     },
     {
       "ref": "python-dict",
-      "grupo": "profundizar",
+      "grupo": "base",
       "para_que": "Buscá qué recorre un diccionario y en qué orden. Parte de la página está en inglés."
     }
   ],

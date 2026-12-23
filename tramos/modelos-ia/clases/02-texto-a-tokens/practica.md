@@ -159,7 +159,7 @@ print(unir(["x", "a", "b"], ["a", "b"]), ['x', 'ab'])
    - `"Terror, error..."`
    - `""`, el texto vacío
 3. Escribí por qué tiene que volver **cualquier** texto, no solo esos. Ayudate con esta frase: «al terminar cada vuelta de `unir`, si pego los pedazos de `nuevas` obtengo ____».
-4. Ahora rompelo a propósito: en `unir`, cambiá el hueco 3 por `i + 1`. Predecí cuáles de los cuatro textos dejan de volver y corré. ¿Qué texto **no** servía para encontrar esta falla? ¿Por qué?
+4. Ahora rompelo a propósito: en `unir`, cambiá el hueco 3 por `i + 1`. Predecí cuáles de los cuatro textos dejan de volver y corré. ¿Qué textos **no** servían para encontrar esta falla? ¿Por qué?
 5. Dejá el programa como estaba y repetí las comprobaciones de la parte 2.
 
 **Para retomar:** guardá la tabla de los cuatro textos, con el programa sano y con el roto.
@@ -195,7 +195,7 @@ for frase in frases:
 
 Si tus números no coinciden entre dos corridas, fijate con qué muestra quedó `uniones`. Para revisar que copiaste bien, `len(muestra_es)` tiene que dar 98 y `len(muestra_en)`, 121.
 
-3. Con las uniones de `muestra_es`, tokenizá `"un barco sale temprano"`, que tiene 22 caracteres. Predecí antes. ¿Qué te dice el resultado sobre «las uniones en castellano sirven para el castellano»?
+3. Con las uniones de `muestra_es`, tokenizá `"un barco sale temprano"`, que tiene 22 caracteres. Predecí antes. ¿Qué te dice el resultado sobre «las uniones en castellano sirven para el castellano»? Volvé a tu decisión sobre la receta y el partido: ¿la sostenés?
 4. Aprendé 20 uniones con las dos muestras juntas: `muestra_es + " " + muestra_en`. ¿Las dos frases mejoran tanto como con su propia muestra? ¿Por qué?
 5. Escribí tu conclusión en dos oraciones: qué causó la diferencia entre las dos frases y qué **no** muestran estos números.
 
@@ -216,7 +216,7 @@ def partir_b(texto):
     return partes
 ```
 
-El informe dice: «`te  verde`, con dos espacios, pasa de 9 pedazos a 8. No toqué `unir` ni `juntar`, así que el texto sigue volviendo. Lo comprobé con tres mensajes: `hola, vecina`, `¿hay pan?` y `son 3 cajas`. Los tres volvieron iguales. Queda aprobada para todo lo que nos manden».
+El informe dice: «`té  verde`, con dos espacios, pasa de 9 pedazos a 8. No toqué `unir` ni `juntar`, así que el texto sigue volviendo. Lo comprobé con tres mensajes: `hola, vecina`, `¿hay pan?` y `son 3 cajas`. Los tres volvieron iguales. Queda aprobada para todo lo que nos manden».
 
 Autorizá, rechazá o poné una condición. Entregá lo que firmarías, con tu evidencia y su límite.
 

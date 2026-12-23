@@ -162,7 +162,7 @@ print(merge(["x", "a", "b"], ["a", "b"]), ['x', 'ab'])
    - `"Terror, error..."`
    - `""`, the empty text
 3. Write why **any** text has to come back, not only those. Use this sentence to help you: “at the end of each round of `merge`, if I glue the pieces of `new_pieces` I get ____”.
-4. Now break it on purpose: in `merge`, change gap 3 to `i + 1`. Predict which of the four texts stop coming back and run it. Which text was **no** use for finding this fault? Why?
+4. Now break it on purpose: in `merge`, change gap 3 to `i + 1`. Predict which of the four texts stop coming back and run it. Which texts were **no** use for finding this fault? Why?
 5. Leave the program as it was and repeat the checks of part 2.
 
 **To pick up later:** keep the table of the four texts, with the sound program and with the broken one.
@@ -198,7 +198,7 @@ for phrase in phrases:
 
 If your numbers do not match between two runs, check which sample `merges` came from. To check that you copied correctly, `len(sample_es)` has to give 98 and `len(sample_en)`, 121.
 
-3. With the merges from `sample_es`, tokenize `"un barco sale temprano"` (“a ship leaves early”), which has 22 characters. Predict first. What does the result tell you about “merges in Spanish are good for Spanish”?
+3. With the merges from `sample_es`, tokenize `"un barco sale temprano"` (“a ship leaves early”), which has 22 characters. Predict first. What does the result tell you about “merges in Spanish are good for Spanish”? Go back to your decision about the recipe and the match: do you keep it?
 4. Learn 20 merges from the two samples together: `sample_es + " " + sample_en`. Do both phrases improve as much as with their own sample? Why?
 5. Write your conclusion in two sentences: what caused the difference between the two phrases and what these numbers do **not** show.
 
@@ -219,7 +219,7 @@ def split_b(text):
     return pieces
 ```
 
-The report says: “`te  verde`, with two spaces, goes from 9 pieces to 8. I did not touch `merge` or `glue`, so the text still comes back. I checked it with three messages: `hola, vecina`, `¿hay pan?` and `son 3 cajas`. All three came back the same. It is approved for everything they send us”.
+The report says: “`té  verde`, with two spaces, goes from 9 pieces to 8. I did not touch `merge` or `glue`, so the text still comes back. I checked it with three messages: `hola, vecina`, `¿hay pan?` and `son 3 cajas`. All three came back the same. It is approved for everything they send us”.
 
 The messages are in Spanish: “green tea”, “hello, neighbor”, “is there any bread?” and “that is 3 boxes”.
 

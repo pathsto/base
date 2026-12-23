@@ -13,8 +13,8 @@
     },
     "rep-3": {
       "enunciado": "Fictional case. Two people follow this rule: “Choose the word that repeats the most in the text”. With `sun sea sun` both choose `sun`. With `sea sun sun sea`, one chooses `sun` and the other, `sea`. Was either of them wrong? Is the rule a function? What would you add to it?",
-      "respuesta_modelo": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because one same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first.",
-      "explicacion": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because one same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first. A function gives each input a single output. With `sun sea sun` the problem does not show, because there is no tie. Another rule would also be valid, such as the first in alphabetical order. What is not enough is “choose any of them”: two people could still give different answers. Today you will run into ties all the time."
+      "respuesta_modelo": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because the same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first.",
+      "explicacion": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because the same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first. A function gives each input a single output. With `sun sea sun` the problem does not show, because there is no tie. Another rule would also be valid, such as the first in alphabetical order. What is not enough is “choose any of them”: two people could still give different answers. Today you will run into ties all the time."
     }
   }
 }

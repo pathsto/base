@@ -24,7 +24,7 @@ Son 14 pedazos: `b a n a n a _ b a n d a n a`.
 
 Después de la tercera, ningún par se repite y se termina.
 
-- **En la unión 2 hay empate.** Gana `b`+`an` porque está al comienzo del texto. Sin una regla de empate, dos personas podrían llegar a pedazos distintos, y las dos tendrían razón.
+- **En la unión 2 hay empate.** Gana `b`+`an` porque está al comienzo del texto. Sin una regla de empate, dos personas podrían llegar a pedazos distintos, y las dos tendrían razón. Si ganara `an`+`a`, también quedarían 8 pedazos, pero serían otros.
 - **Las cuentas cambian.** Al principio `n`+`a` tenía 3. Después de la primera unión ya no existe: todas las `n` quedaron adentro de `an`. Por eso hay que volver a contar y no alcanza con la primera lista.
 - **Lo aprendido es la lista de uniones, en orden:** `a`+`n`, `b`+`an`, `an`+`a`.
 

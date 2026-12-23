@@ -109,15 +109,17 @@ Con `muestra_es`, la primera queda `['e', 'l perro', ' ', 'y la ', 'pu', 'er', '
 
 **El barco.** `un barco sale temprano` ocupa 22 tokens, uno por carácter. Está en castellano y las uniones también salieron de un texto en castellano, pero no comparte con él ninguno de los pares unidos. Lo que ahorra es parecerse a la muestra. El idioma ayuda solo en la medida en que trae pares repetidos.
 
+Con la receta y el partido pasa lo mismo: se espera que la receta ocupe menos, porque comparte más pares con la muestra. Es una predicción, no una garantía: si el partido ocupara lo mismo o menos, habría que mirar qué pares comparte.
+
 **Las dos muestras juntas.** Las 20 uniones se reparten entre los dos idiomas, así que cada frase aprovecha menos. Si juntás las muestras al revés, `muestra_en + " " + muestra_es`, dan 16 y 11: cambia el par que aparece primero en cada empate.
 
 **Una conclusión posible.** «Con la misma cantidad de caracteres, cada frase ocupó 8 tokens cuando las uniones venían de su propia muestra y 19 o 20 cuando venían de la otra. Con dos muestras de dos oraciones y dos frases elegidas para parecerse a ellas, esto no dice cuánto ocupa cada idioma en un tokenizer real ni que uno sea más difícil».
 
-No cumple «el castellano ocupa más» ni «el inglés ocupa más»: la tabla tiene una fila que refuta cada una.
+No cumple «el castellano necesita más tokens que el inglés», ni al revés: la tabla tiene una fila que refuta cada una.
 
 ## 5. Un token menos
 
-No firmaría el informe como está. El texto **no** siempre vuelve. `te  verde` entra con 9 caracteres y vuelve `te verde`, con 8. El ejemplo que muestra el ahorro ya es el contraejemplo.
+No firmaría el informe como está. El texto **no** siempre vuelve. `té  verde` entra con 9 caracteres y vuelve `té verde`, con 8. El ejemplo que muestra el ahorro ya es el contraejemplo.
 
 El ahorro no sale de unir mejor. Sale de borrar. El texto se pierde en `partir_b`, antes de que `unir` y `juntar` hagan nada, así que no haberlas tocado no protege. Ninguno de los tres mensajes tiene dos espacios juntos: no pasan por el caso que cambió.
 
@@ -125,7 +127,7 @@ Con programas de Python es peor. `    return 2` vuelve como ` return 2`. Los esp
 
 Se puede firmar cualquiera de estas dos, u otra que diga lo mismo:
 
-- «Rechazada. Con `te  verde` el texto no vuelve, y se prometió que volvía».
+- «Rechazada. Con `té  verde` el texto no vuelve, y se prometió que volvía».
 - «Autorizada solo para mensajes donde el negocio acepte, por escrito, que no se recupera el texto exacto. No para programas».
 
 No cumple autorizarla porque «un espacio no cambia nada»: con los programas, cambia. Tampoco rechazarla porque ahorra poco: esa objeción es válida, pero no encuentra la falla.

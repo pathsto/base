@@ -76,7 +76,7 @@ The inner `for` starts again for each `current`. The sum is 5, the five pairs.
 Copy onto your sheet and complete:
 
 - With `pieces = ["ban", "ana"]`, `len(pieces)` is ____, and not 6, because ____.
-- If the condition were `while i < len(pieces):`, the program would stop with `i` at ____, because ____.
+- With the six letters of `banana`, if the condition were `while i < len(pieces):`, the program would stop with `i` at ____, because ____.
 - With `pieces = ["a"]`, the `while` does ____ rounds and the sum has to be ____.
 - In the table for `banana`, `for x in counts["a"]:` gives `x` the value ____, and not 2, because ____.
 

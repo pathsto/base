@@ -112,15 +112,17 @@ With `sample_es`, the first one becomes `['e', 'l perro', ' ', 'y la ', 'pu', 'e
 
 **The ship.** `un barco sale temprano` takes 22 tokens, one per character. It is in Spanish and the merges also came from a text in Spanish, but it shares none of the merged pairs with it. What saves is looking like the sample. The language helps only to the extent that it brings repeated pairs.
 
+The same goes for the recipe and the match: the recipe is expected to take fewer tokens, because it shares more pairs with the sample. It is a prediction, not a guarantee: if the match took the same or fewer, you would have to look at which pairs it shares.
+
 **The two samples together.** The 20 merges are shared out between the two languages, so each phrase benefits less. If you join the samples the other way round, `sample_en + " " + sample_es`, they give 16 and 11: the pair that appears first in each tie changes.
 
 **One possible conclusion.** “With the same number of characters, each phrase took 8 tokens when the merges came from its own sample and 19 or 20 when they came from the other one. With two samples of two sentences and two phrases chosen to look like them, this does not say how much each language takes in a real tokenizer or that one is harder”.
 
-“Spanish takes more” does not meet the task, and neither does “English takes more”: the table has a row that refutes each one.
+“Spanish needs more tokens than English” does not meet the task, and neither does the reverse: the table has a row that refutes each one.
 
 ## 5. One token fewer
 
-I would not sign the report as it stands. The text does **not** always come back. `te  verde` goes in with 9 characters and comes back as `te verde`, with 8. The example that shows the saving is already the counterexample.
+I would not sign the report as it stands. The text does **not** always come back. `té  verde` goes in with 9 characters and comes back as `té verde`, with 8. The example that shows the saving is already the counterexample.
 
 The saving does not come from merging better. It comes from erasing. The text is lost in `split_b`, before `merge` and `glue` do anything, so not having touched them gives no protection. None of the three messages has two spaces together: they do not go through the case that changed.
 
@@ -128,7 +130,7 @@ With Python programs it is worse. `    return 2` comes back as ` return 2`. The 
 
 Either of these two can be signed, or another that says the same:
 
-- “Rejected. With `te  verde` the text does not come back, and it was promised that it did”.
+- “Rejected. With `té  verde` the text does not come back, and it was promised that it did”.
 - “Authorized only for messages where the business accepts, in writing, that the exact text is not recovered. Not for programs”.
 
 Authorizing it because “a space changes nothing” does not meet the task: with programs, it does. Neither does rejecting it because it saves little: that objection is valid, but it does not find the fault.

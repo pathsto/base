@@ -27,7 +27,7 @@ It has 14 pieces: `b a n a n a _ b a n d a n a`.
 
 After the third one, no pair repeats and it ends.
 
-- **There is a tie in merge 2.** `b`+`an` wins because it is at the start of the text. Without a tie rule, two people could reach different pieces, and both would be right.
+- **There is a tie in merge 2.** `b`+`an` wins because it is at the start of the text. Without a tie rule, two people could reach different pieces, and both would be right. If `an`+`a` won, there would also be 8 pieces, but different ones.
 - **The counts change.** At first `n`+`a` had 3. After the first merge it no longer exists: every `n` ended up inside `an`. That is why you have to count again and the first list is not enough.
 - **What was learned is the list of merges, in order:** `a`+`n`, `b`+`an`, `an`+`a`.
 

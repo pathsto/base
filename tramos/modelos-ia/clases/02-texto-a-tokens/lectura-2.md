@@ -73,7 +73,7 @@ El `for` de adentro empieza de nuevo por cada `actual`. La suma da 5, los cinco 
 Copiá en tu hoja y completá:
 
 - Con `partes = ["ban", "ana"]`, `len(partes)` da ____, y no 6, porque ____.
-- Si la condición fuera `while i < len(partes):`, el programa se detendría con `i` en ____, porque ____.
+- Con las seis letras de `banana`, si la condición fuera `while i < len(partes):`, el programa se detendría con `i` en ____, porque ____.
 - Con `partes = ["a"]`, el `while` da ____ vueltas y la suma tiene que ser ____.
 - En la tabla de `banana`, `for x in cuentas["a"]:` le da a `x` el valor ____, y no 2, porque ____.
 

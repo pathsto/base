@@ -11,12 +11,12 @@ The notebook has **four wrong notes**.
 - **K.** The second merge is `o`+`r`, because it already had 2 in the first count.
 - **L.** After three merges, `motor rotor` is left with 5 tokens, and one of them is the space.
 - **M.** `moto` was not in the text used for learning, and even so it can be split into 2 tokens.
-- **N.** If the same three merges are applied in reverse order, `motor` ends up the same.
+- **N.** If the same three merges are applied in reverse order, `motor` ends up as the same 2 tokens.
 - **O.** `MOTOR`, all in capital letters, takes 5 tokens, although `motor` takes 2.
 - **P.** When you glue the tokens of `¡Otro  motor, che!`, which has two spaces together, a capital letter and signs that were not in the sample, exactly the same text comes back.
 - **Q.** If ten merges are requested instead of three, the program keeps merging until `motor rotor` is a single token.
 - **R.** In `ooooo`, the pair `o`+`o` is counted 4 times, and after merging it once 3 pieces are left.
-- **S.** With merges from another sample, a sentence in Spanish used 19 tokens and its translation, 8. They have 20 characters each, so Spanish takes more.
+- **S.** With merges from another sample, a sentence in Spanish used 19 tokens and its translation, 8. They have 20 characters each, so Spanish needs more tokens than English.
 
 Write your verdict for each note **before** doing the counts. Then work them out by hand. If you completed the practice program, you can use it to check. If not, paper is enough.
 

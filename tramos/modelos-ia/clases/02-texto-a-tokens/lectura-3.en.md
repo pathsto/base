@@ -19,7 +19,7 @@ With `banana bandana` you learned `a`+`n`, `b`+`an` and `an`+`a`. See what happe
 
 That is 4 tokens. The order matters: if `an`+`a` came before `b`+`an`, the result would be `c a b ana`.
 
-Whatever the merges do not know stays separate. `¡Ñu!` is still `¡ Ñ u !`. In our program, a character never seen before is its own token. With the table from the opening, on the other hand, `caos` and `taco` could not be written: the `s` and the `t` were missing.
+Whatever the merges do not know stays separate. `¡Ñu!` is still `¡ Ñ u !`. In our program, a character never seen before is its own token. With the table from the opening, on the other hand, `caos` and `taco` could not be written: the `s` and the `t` were missing. `coco` could, and in only one way: `15 15`.
 
 ## Why the text comes back
 
@@ -29,7 +29,7 @@ That does not say the pieces are *good*. A program that merges nothing also give
 
 ## What the model receives
 
-Each different token has a number in a table. The model gets the list of numbers. The number 412 can be `error`, and nothing in that 412 says there are three `r` letters inside. It is what happened in the opening: the four `c` letters showed up only with the table.
+Each different token has a number in a table. The model gets the list of numbers. The number 412 can be `error`, and nothing in that 412 says there are three `r` letters inside. It is what happened in the opening: the message was `cacao cocoa`, and the four `c` letters showed up only with the table.
 
 That is why a model can get letter counting wrong even if the question looks easy. It can get it right if its examples had data about that word, or if the word reaches it split into letters. Getting it right once does not show that it counted them.
 
@@ -37,7 +37,9 @@ That is why a model can get letter counting wrong even if the question looks eas
 
 A sentence can take more tokens than its translation. One group measured several tokenizers in 2023 and found cases in which the same text took up to 15 times more in one language than in another. It matters: some services charge per token, and the amount of text a model can look at in one go is also measured in tokens.
 
-Where does the difference come from? Merges save where there are pairs that repeated **in the sample**. Before you blame the language, ask which text they were built from.
+Where does the difference come from? Part of it may come from the sample: merges save where there are pairs that repeated **in it**. Another part may come from the text itself: a translation can have more characters, and each character can take more bytes. In that study, counting characters or bytes, with no merges at all, also gave differences of more than 4 times between some languages.
+
+Before you blame the language, compare the lengths and ask which text the merges were built from. In the practice you will use two phrases of the same length, so that only the sample changes.
 
 ## Decide before testing
 
@@ -45,7 +47,7 @@ Fictional case. A tokenizer learned its merges from cooking recipes in Spanish. 
 
 ## To take with you
 
-- A token is a piece that repeated in the sample. It may or may not match a word.
+- A token is a piece of text treated as one unit: a single character, or several that were merged because they repeated in the sample. It may or may not match a word.
 - First the merges are learned. Then they are applied, in order, to any text.
 - Gluing the tokens gives the text back, because merging does not erase or change anything.
 - A number of tokens depends on the text and also on the sample the merges were built from.
