@@ -1,5 +1,5 @@
 {
-  "original": "c617c64bad1d",
+  "original": "27932eb904aa",
   "preguntas": {
     "vf-pre-01": {
       "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
@@ -200,13 +200,13 @@
       "explicacion": "The neighbours of `paints` are `aunt`, on the left, and `the`, on the right. `door` is two places away. Class 9."
     },
     "vf-ctx-03": {
-      "enunciado": "In an attention with powers of 2, the scores of two tokens are −3 and 0. The first one gets a negative weight and subtracts from the result.",
+      "enunciado": "An attention averages two vectors. In the first place, one has 10 and the other, 20. If the result has 11 in that place, both weigh the same.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The powers are 1/8 and 1, and the weights, 1/9 and 8/9. A negative score gives a small weight, but one greater than 0. Class 10."
+      "explicacion": "If they weighed the same, it would give 15. The 11 comes from the weights 0.9 and 0.1: 0.9 × 10 + 0.1 × 20 = 11. Class 10."
     },
     "vf-ctx-04": {
       "enunciado": "The weights an attention uses to split between the tokens of a text are parameters: they are stored when training ends and are used unchanged with any text.",
@@ -353,13 +353,13 @@
       "explicacion": "It proves that the false one wasn't the most likely. It still had some probability, which may have come from a false sentence or from a mix. Classes 4 and 15."
     },
     "vf-cau-10": {
-      "enunciado": "A model replaces every word that isn't in its vocabulary with `<unknown>`. It is suspected of failing with `drill` because of that. If so, putting another word that isn't there either leaves the same probabilities.",
+      "enunciado": "Two causes are proposed for a false answer, and both predict the same result in a test. If that result comes out, neither of them is ruled out.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Both go in as `<unknown>`, so the model receives the same text. If the probabilities change, that cause is ruled out. Classes 8 and 15."
+      "explicacion": "A test sets two causes apart only if each one predicts something different. Here you need to look for another one. Class 15."
     },
     "vf-dec-01": {
       "enunciado": "A model gets 90% of 10 questions on one topic right and 50% of 40 on another. On the 50 together it gets 70% right.",

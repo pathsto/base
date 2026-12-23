@@ -267,14 +267,14 @@
     {
       "id": "vf-ctx-03",
       "tipo": "opcion",
-      "enunciado": "En una atención con potencias de 2, los puntajes de dos tokens son −3 y 0. El primero recibe un peso negativo y resta en el resultado.",
+      "enunciado": "Una atención promedia dos vectores. En el primer lugar, uno tiene 10 y el otro, 20. Si el resultado tiene 11 en ese lugar, los dos pesan lo mismo.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Las potencias son 1/8 y 1, y los pesos, 1/9 y 8/9. Un puntaje negativo da un peso chico, pero mayor que 0. Clase 10."
+      "explicacion": "Si pesaran lo mismo, daría 15. El 11 sale de los pesos 0,9 y 0,1: 0,9 × 10 + 0,1 × 20 = 11. Clase 10."
     },
     {
       "id": "vf-ctx-04",
@@ -471,14 +471,14 @@
     {
       "id": "vf-cau-10",
       "tipo": "opcion",
-      "enunciado": "Un modelo cambia por `<desconocido>` toda palabra que no está en su vocabulario. Se sospecha que falla por eso con `taladro`. Si es así, poner otra palabra que tampoco está deja las mismas probabilidades.",
+      "enunciado": "Se proponen dos causas para una respuesta falsa, y las dos predicen el mismo resultado en una prueba. Si sale ese resultado, ninguna de las dos queda descartada.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Las dos entran como `<desconocido>`, así que el modelo recibe el mismo texto. Si las probabilidades cambian, esa causa queda descartada. Clases 8 y 15."
+      "explicacion": "Una prueba separa dos causas solo si cada una predice algo distinto. Acá hace falta buscar otra. Clase 15."
     },
     {
       "id": "vf-dec-01",
