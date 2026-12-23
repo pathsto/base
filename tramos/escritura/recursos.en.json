@@ -1,5 +1,5 @@
 {
-  "original": "bbc332d1e6c1",
+  "original": "35d9db0478d2",
   "recursos": {
     "escritura": {
       "titulo": "Technical Writing Essentials (2nd edition, 2026)",
@@ -36,6 +36,10 @@
     "riesgo-numeros": {
       "titulo": "Communicating Risks and Benefits: An Evidence-Based User's Guide (2011)",
       "por_que": "In chapter 7, look for “Provide absolute risks, not just relative risks” and notice what changes when you see the amounts. The examples are medical: use them to understand the number, not to decide about a treatment."
+    },
+    "graficos": {
+      "titulo": "Data visualisation: charts (accessed in 2026)",
+      "por_que": "Compare “Do not break the numerical axis on bar charts” with “Breaking the y-axis,” which is about lines, and notice why the rule changes. Its images can’t be reused."
     },
     "audiencia": {
       "titulo": "Technical Writing One (2025 introduction)",

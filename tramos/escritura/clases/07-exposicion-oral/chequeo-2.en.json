@@ -1,0 +1,28 @@
+{
+  "original": "e5570867001f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. You’re about to show two bars: bus A arrived on time 92 out of 100 times and bus B, 96 out of 100. The axis goes from 90 to 100 and each bar has its number on top. What do you do before showing it?",
+      "opciones": [
+        "I leave it like this: the numbers are written and they’re correct",
+        "I draw it again with the axis starting at zero",
+        "I erase the axis, so nobody notices where it starts"
+      ],
+      "explicacion": "Between 90 and 100, B’s bar is three times as tall as A’s: 6 against 2. The real difference is 4 trips in 100. The written numbers are correct, and someone who looks for a few seconds takes away the shape. Erasing the axis leaves the same misleading drawing and hides it too. From zero, the bars come out almost equal. If those 4 trips matter, say so in words."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A line shows the height of a river over six hours: it rises from 3.1 to 4.2 meters, and at 4 meters the neighbors are warned. The axis goes from 3 to 5 and its numbers are in view. What do you do?",
+      "opciones": [
+        "I turn it into bars and keep the axis from 3 to 5",
+        "I take the numbers off the axis, so only the rise shows",
+        "I show it as it is and say that the axis starts at 3"
+      ],
+      "explicacion": "What matters is when the line crosses 4 meters, and that’s visible this way. The numbers are already in view, and saying where the axis starts keeps anyone from thinking that the river multiplied. Turning it into bars without changing the axis brings in the problem with lengths. Without numbers you can’t tell how much it rose or where the warning level is. “Every axis starts at zero” is a rule for bars. With a line it can be done, if the crossing is still visible."
+    },
+    "c2-3": {
+      "enunciado": "Go back to the case of the chargers and the umbrellas. Write your description, what you’d say out loud and why more umbrellas might need to be bought.",
+      "respuesta_modelo": "Description: the chart compares what share of the items lent came back broken in November. Of the chargers, 60%, 3 of 5. Of the umbrellas, 20%, 10 of 50. The axis starts at zero. Out loud: “Each bar is a type of item and the height shows what share came back broken. Look at the amounts: 3 of 5 chargers and 10 of 50 umbrellas. That supports that chargers came back broken more often. It doesn’t show why they break.” To replace what broke, 10 umbrellas and 3 chargers are needed.",
+      "explicacion": "The two numbers answer different questions. The percentage says what comes back broken more often. The amount says how many have to be replaced. With five loans, one more or one fewer changes the 60% a lot, so it’s better not to promise that the same will happen in December. It’s also fine to say that it doesn’t show when they broke. If your description names the colors and not the amounts, the fact is missing."
+    }
+  }
+}

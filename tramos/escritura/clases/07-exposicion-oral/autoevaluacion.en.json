@@ -1,0 +1,51 @@
+{
+  "original": "2b6ce3e53614",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. You’re about to show what share of people came back to two free workshops: to the sewing one, 100% (2 of 2); to the carpentry one, 80% (40 of 50). The person listening wants to know which one to repeat. What do you say when you point at the bars?",
+      "opciones": [
+        "“Everyone came back to sewing: it’s the one that works best”",
+        "“More came back to carpentry: 40 against 2, so it works better”",
+        "“2 of 2 and 40 of 50 came back: two people aren’t enough to compare”"
+      ],
+      "explicacion": "The 100% comes from two people: if one hadn’t come back, it would be 50%. The first sentence is true about “everyone” and hides that it’s two people. The second looks only at the amounts and forgets that in carpentry there were 50 people who could come back. Saying both amounts with their totals makes the problem visible. Whoever decides can repeat carpentry or find out why only two people went to sewing."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. You show that 9 of 60 loans from a seed library came back late. Someone objects: “I always return things on time, so that doesn’t happen.” What do you answer?",
+      "opciones": [
+        "“That may be your case: 51 came back on time. The chart counts the other 9”",
+        "“You’re right, I take back the conclusion: there’s no problem with delays”",
+        "“The chart already shows it clearly: the problem exists and it’s serious”"
+      ],
+      "explicacion": "What the person says may be true and doesn’t clash with the fact: 60 loans have room for their on-time returns and the 9 late ones. So the conclusion doesn’t change. The second takes it back for no reason. Changing it is right when the objection shows that the fact isn’t enough. The third repeats it more loudly and adds “serious,” which nobody measured."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Your chart has eight bars of the same length, one per fire extinguisher. The red ones are expired and the green ones are up to date. One of the people who will be listening can’t tell red from green. What do you change?",
+      "opciones": [
+        "I use a stronger red and a lighter green",
+        "I write “expired” or “up to date” on each bar",
+        "I say at the start that the red ones are expired"
+      ],
+      "explicacion": "With the word written, the fact can be read without looking at the color. Changing the shades may help a little and still depends on telling them apart. Saying what red means doesn’t say which ones are red. Saying out loud which ones are expired, one by one, as well as writing it, would also work. With eight bars of the same length, maybe a list is enough."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. You’re presenting and someone notices that your chart says 14 lost keys and the technical report you handed out says 12. You don’t know which one is wrong. The copies are being ordered this afternoon. What do you do?",
+      "opciones": [
+        "I stay with 14, which is the safer one, and check it another day",
+        "I say it’s a detail, because the conclusion doesn’t change",
+        "I say they don’t match and count again before the order"
+      ],
+      "explicacion": "The versions of a finding can’t contradict each other, and here the number decides how many copies get ordered. Choosing the higher one seems careful and is guessing. Calling it a detail reassures whoever is about to buy with a number that may be wrong. There’s time to count until the afternoon. Then the chart and the report get corrected, and people are told which one was wrong."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A club put a new sign on its door. You present: “On the Saturday before the sign, 60 people came in, and the following Saturday, 90. The sign attracts people. Let’s put another one on the corner.” A neighbor says: “It rained all afternoon on the first Saturday.” You check and it’s true. Write what the objection is aimed at, what you answer, what falls and what still stands. Propose how to find out.",
+      "respuesta_modelo": "It’s aimed at the step from the fact to the conclusion. I answer: “That’s true, and I didn’t take it into account. The difference may be because of the rain, because of the sign or because of both. I take back that the sign attracts people.” What still stands is that 60 and 90 people came in. To find out, I’d count several Saturdays without rain with the sign and several without it, before buying another one.",
+      "explicacion": "The objection changes the conclusion because the two Saturdays differ in something more than the sign. It doesn’t show that the sign is useless: if you wrote that, you went from “it isn’t enough to know” to “it’s false.” Answering that 30 more people is a lot doesn’t count either: nobody questioned the count. You can also propose asking the people who come in how they heard about it. If you answered “I don’t know,” complete it with what you’d measure."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A school compares two ways of collecting used batteries for recycling. In August 2026, the four classes on the ground floor used a box in the classroom and collected 96 batteries. The four classes upstairs used a box at the entrance and collected 32. There are 100 students on each floor. Nobody wrote down how many batteries there were in each home. The students on the ground floor are the youngest. The classroom box costs $900 and the one at the entrance is already there. On Monday, Edelmira decides whether to buy boxes for every classroom.\n\nWrite: the text description of your chart, what you’d say out loud in six to nine sentences, and what you’d answer to “couldn’t it be that the youngest ones get more excited about it?”",
+      "respuesta_modelo": "Description: the chart compares the batteries collected in August. With the box in the classroom, 96 among 100 students. With the box at the entrance, 32 among 100. The bars start at zero. Out loud: “Edelmira, on Monday we have to decide whether to buy boxes for every classroom. Each bar is a place for the box. The height counts August’s batteries. Look at the difference: 96 in the classroom and 32 at the entrance, with 100 students in each group. That supports that more were collected in the classes with the box in the classroom. But they weren’t the same classes: the ones with the classroom box are the youngest. I recommend buying boxes for two of the classrooms upstairs, at 900 pesos each, and counting for a month before buying the rest.” To the objection: “That may be. The two groups differ in age and in where the box is, and with this data I can’t separate them. That’s why I propose trying the box in the older students’ classrooms.”",
+      "explicacion": "What can’t be missing is what each bar counts, 96 and 32 with how many students, that the groups are different ages and a measure. It can’t claim that the classroom box triples what any class collects. If you said “triple,” that’s fine with the amounts next to it. The answer to the objection admits a limit and says how to find out. If your presentation concluded that the classroom box works better, the objection forces you to correct it. You can also recommend buying them all now, because they’re cheap, if you say it hasn’t been shown that they work with the older students."
+    }
+  }
+}

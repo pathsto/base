@@ -1,0 +1,24 @@
+{
+  "original": "6c2a8e36b5dc",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Tomorrow you have to report this sentence at a meeting: “Complaints went up by 50%.” What do you ask the person who wrote it for beforehand, and why?",
+      "respuesta_modelo": "The amounts: how many complaints there were before and how many after, out of how many people or sales, and over what period. From 2 to 3 and from 200 to 300 are the same 50%, and they don’t call for the same thing.",
+      "explicacion": "The percentage is correct and doesn’t say how big the problem is. People often ask only for the current number: without the earlier one you can’t check the 50%. If the number of sales changed too, maybe the same share of people is complaining."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The technical version says: “12 of the 20 windows were checked and 2 have broken glass.” The executive version says: “There are two broken windows.” The glass is being ordered this afternoon. What do you do?",
+      "opciones": [
+        "I add to the executive version that 8 are still unchecked",
+        "I correct the executive version, because it contradicts the technical one",
+        "I leave both as they are, because they say the same"
+      ],
+      "explicacion": "Both versions report the same two panes, so they don’t contradict each other. The executive one is missing a limit that can change the order: if there are more broken ones among the other 8, too little glass gets bought. The most likely mistake is comparing only whether the sentences match and not looking at what the reader is about to do."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a classroom, 4 of the 20 outlets don’t work. Tomorrow there’s a workshop with 18 computers that need to be plugged in for the whole class, one per outlet. The person organizing the workshop asks you: “And what does that change?” Answer in one or two sentences.",
+      "respuesta_modelo": "That leaves 16 outlets for 18 computers: if they aren’t fixed or more outlets aren’t added before tomorrow, two people won’t be able to use theirs.",
+      "explicacion": "“There are four broken outlets” repeats what the person already knows. “The workshop can’t be held” says too much: 16 people can work. The answer comes from joining what you found with a fact about the place, the 18 computers."
+    }
+  }
+}
