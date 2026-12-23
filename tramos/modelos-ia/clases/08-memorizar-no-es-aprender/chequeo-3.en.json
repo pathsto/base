@@ -1,0 +1,24 @@
+{
+  "original": "12e3fc48c578",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to programs R and S. R has 1.2 in training and 4.6 on the unseen text; S has 2.9 and 3.3. Which one would you use with new notes of the same kind? Which one copies more? What changes if the notes are about another topic?",
+      "respuesta_modelo": "I would use S: it has less surprise on the unseen text. R copies more: a distance of 3.4 between the two parts, against 0.4. If the notes are about another topic, this measurement is not enough: you have to measure on notes about that topic and count the unknown words.",
+      "explicacion": "I would use S: it has less surprise on the unseen text. R copies more: a distance of 3.4 between the two parts, against 0.4. If the notes are about another topic, this measurement is not enough: you have to measure on notes about that topic and count the unknown words. Choosing R because of the 1.2 is looking only at what it has already seen. The distance says which one copies more; the choice comes from the unseen column. The two agree here, but not always: a program with 5.0 and 5.0 has no distance and is worse than both. S was chosen for notes like the ones set aside, and that does not carry over to another topic."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case, with invented numbers. Two teams measure on the same unseen text, with 1000 predictions. The North team reports a surprise of 6.1 with 40 unknown ones. The South team reports 3.9 with 520 unknown ones. What can be said?",
+      "opciones": [
+        "South predicts better: it measured on the same text and its surprise is lower",
+        "North predicts better: it knows more words, so it has fewer unknown ones",
+        "It cannot be decided: with different rules, they do not predict the same tokens"
+      ],
+      "explicacion": "It cannot be decided. The text is the same, but South turned more than half of it into a single token, and guessing “an unknown one” is easier than guessing which. That may explain the 3.9 without it predicting better. North does not win by knowing more words either: a long list does not say how well it shares them out. To compare, both have to use the same vocabulary and the same rule, and measure again."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case, with invented numbers. A model trained on recipes measures 3.0 on unseen recipes and 8.5 on weather reports. In the weather text, 300 of the 800 words are unknown. It has 1024 possible tokens, so an even split gives 10. Someone concludes: “It memorized the recipes”. What do you answer? What would you measure?",
+      "respuesta_modelo": "That this number does not prove it. More than a third of the weather words were not in the training text, and the combinations change too. I would measure the unknown ones and the others separately. To see whether it copies, I would compare the surprise on the training recipes with the one on the unseen recipes.",
+      "explicacion": "That this number does not prove it. More than a third of the weather words were not in the training text, and the combinations change too. I would measure the unknown ones and the others separately. To see whether it copies, I would compare the surprise on the training recipes with the one on the unseen recipes. The most common error is to take the whole difference as memorizing. The sign that it copies is in another comparison: the same kind of text, seen against unseen. That figure is missing here. That 8.5 is less than 10 says that some of what was counted is still useful for the weather, not that the model knows about the topic."
+    }
+  }
+}

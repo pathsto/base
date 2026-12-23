@@ -1,0 +1,24 @@
+{
+  "original": "4d47cf15c10b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. With the `adjust` function from the reading and a row of 2 “cold” and 1 “hot”, `adjust(0.9, 0.4, 2, 1)` is run. The average surprise is 1.209 at 0.9, 1.000 at 0.5 and 2.265 at 0.1. What does it return?",
+      "opciones": [
+        "`[0.5, 1]`",
+        "`[0.67, 1]`",
+        "`[0.9, 0]`"
+      ],
+      "explicacion": "`[0.5, 1]`. From 0.9, the neighbor above is 1.3 and it is not tried. The one below, 0.5, gives less and p moves. From 0.5, both 0.1 and 0.9 give more, and it stops. Choosing `[0.67, 1]` is believing that the program knows the counted proportion: it can only stop at numbers it tries. Choosing `[0.9, 0]` is assuming that if one neighbor goes outside, the other is not looked at."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Someone copies the program and writes `return math.log2(p)`, without the minus sign. Then they run `adjust(0.5, 0.1, 2, 1)`, which should give `[0.7, 2]`. Does it stop with an error? Which way does p move and why? Which short test would have found the problem before adjusting?",
+      "respuesta_modelo": "There is no error: it gives `[0.1, 4]`. p goes the wrong way, because without the sign the largest surprise becomes the smallest number, and the program looks for the smallest. Showing `surprise(0.5)` finds it: it gives `-1.0` and the table says 1.",
+      "explicacion": "There is no error: it gives `[0.1, 4]`. p goes the wrong way, because without the sign the largest surprise becomes the smallest number, and the program looks for the smallest. Showing `surprise(0.5)` finds it: it gives `-1.0` and the table says 1. At 0.4 the average gives −1.127, which is less than the −1.000 of 0.5. The program does what it was asked to do well, with a measure that is the wrong way round. That an adjustment runs and stops does not say it is lowering what you wanted. That is why it is worth testing the measure first, with values you already know."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. On the same row, a step of 0.4 stopped 0.167 away from the counted proportion with 1 move. One of 0.01 stopped 0.003 away with 57. One classmate proposes always using 0.01. Another, always 0.4. What does each one gain and lose? Propose a way of using both.",
+      "respuesta_modelo": "0.01 ends up no more than 0.01 away from the bottom, but it makes many moves. 0.4 makes few and may stop far away. You can start with 0.4 and, when it stops, go on from there with a smaller step.",
+      "explicacion": "0.01 ends up no more than 0.01 away from the bottom, but it makes many moves. 0.4 makes few and may stop far away. You can start with 0.4 and, when it stops, go on from there with a smaller step. The large step gets close fast and the small one refines. On this row the adjustment would go on from 0.5 instead of 0.1. Another valid answer is first setting which distance is enough for the use it will have, and choosing the step accordingly. The most likely mistake is saying that the small one is better without naming its cost.\n\nSources for this block · The effect of the size of the step adapts [Hyperparameters](https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters), by Google for Developers, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary, our own cases and calculations."
+    }
+  }
+}

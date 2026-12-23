@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un programa contó qué siguió a `de` en unas notas: `noche` 6 veces, `día` 2. Llega una nota nueva y después de `de` viene `tarde`. ¿Qué probabilidad le daba el programa a cada una de las tres? Si la sorpresa es cuántas veces hay que partir 1 al medio para llegar a esa probabilidad, ¿cuál es la de `día` y qué pasa con la de `tarde`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`noche` 6/8 = 0,75, `día` 2/8 = 0,25 y `tarde` 0. La sorpresa de `día` es 2: de 1 a 1/2 y a 1/4. La de `tarde` no tiene un valor: por más que partas al medio, nunca llegás a 0.",
+      "explicacion": "`noche` 6/8 = 0,75, `día` 2/8 = 0,25 y `tarde` 0. La sorpresa de `día` es 2: de 1 a 1/2 y a 1/4. La de `tarde` no tiene un valor: por más que partas al medio, nunca llegás a 0. Si dividiste por 2, contaste las palabras distintas y no las apariciones: el total de la fila es 8. Ponerle sorpresa 0 a `tarde` es confundir probabilidad 0 con acierto: 0 bits es lo que cuesta algo a lo que se le daba 1. Hoy vas a resolver qué hacer con ese 0."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Dos modelos predicen las mismas dos palabras. A lo que de verdad siguió, el modelo A le daba 1/2 y 1/16. El modelo B, 1/4 y 1/4. ¿Cuál predijo mejor esas dos palabras? Mostrá la cuenta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El B. Las sorpresas de A son 1 y 4, con promedio 2,5. Las de B son 2 y 2, con promedio 2. Menos sorpresa es mejor.",
+      "explicacion": "El B. Las sorpresas de A son 1 y 4, con promedio 2,5. Las de B son 2 y 2, con promedio 2. Menos sorpresa es mejor. Promediar las probabilidades lleva a elegir A: 0,28 contra 0,25. Esa cuenta casi no nota el 1/16, donde A apostó muy poco a lo que pasó. La sorpresa promedio sí lo cobra. Son dos palabras: alcanza para comparar esta medida, no para decir cuál modelo conviene siempre."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un modelo guarda un puntaje por palabra: `sol` 3, `luna` 1 y `nube` 1. Para pasarlos a probabilidades, eleva 2 a cada puntaje y divide por la suma. ¿Qué probabilidad recibe cada una? ¿Cómo comprobás que el reparto está completo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las potencias son 8, 2 y 2, y suman 12. `sol` recibe 8/12, cerca de 0,67, y las otras 2/12 cada una, cerca de 0,17. Se comprueba sumando: 8/12 + 2/12 + 2/12 = 1.",
+      "explicacion": "Las potencias son 8, 2 y 2, y suman 12. `sol` recibe 8/12, cerca de 0,67, y las otras 2/12 cada una, cerca de 0,17. Se comprueba sumando: 8/12 + 2/12 + 2/12 = 1. Dividir los puntajes por 5 da 0,6, 0,2 y 0,2. También suma 1, pero saltea la potencia: no es la regla de este modelo. Que sume 1 es necesario y no alcanza para saber que la cuenta es la correcta. Hoy vas a hacer la misma comprobación con filas que nunca se contaron."
+    }
+  ]
+}

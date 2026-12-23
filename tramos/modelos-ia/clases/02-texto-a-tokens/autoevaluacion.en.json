@@ -1,0 +1,34 @@
+{
+  "original": "cc03629e5c45",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Text: `tic tac tictac`. You start from separate characters and follow the rules of the class, with ties going to the pair that appears first. Which is the **third** merge? The space is written `_`.",
+      "opciones": [
+        "`t`+`a`",
+        "`tic`+`_`",
+        "`a`+`c`"
+      ],
+      "explicacion": "`t`+`a`. The first two are `t`+`i` and `ti`+`c`. That leaves `tic _ t a c _ tic t a c`, and counting again `t`+`a` and `a`+`c` are tied, with 2. The one that appears first wins. Choosing `a`+`c` is resolving the tie the wrong way round. Choosing `tic`+`_` is using the old count: at the start, `c`+`_` had 2, but one of those `c` letters was from `tac`. Now `tic`+`_` appears only once."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A shop tokenizes each message like this: it runs `learn` on the message that arrives, uses those merges to split it and numbers the pieces from 1. It says: “Each message ends up as short as possible, and it always goes back to the text”. The numbers go to a model. What problem does it have, even though the way back works?",
+      "respuesta_modelo": "That the merges and the numbers change with each message. The 1 can be `he` in one and `bread` in another, so the model cannot use what it learned about a number in the messages that follow. The merges have to be learned only once, from a sample, and the same merges and the same table of numbers always used.",
+      "explicacion": "That the merges and the numbers change with each message. The 1 can be `he` in one and `bread` in another, so the model cannot use what it learned about a number in the messages that follow. The merges have to be learned only once, from a sample, and the same merges and the same table of numbers always used. Learning and tokenizing are two different moments. The way back to the text works because merging does not erase anything, and it does not say whether the numbers mean the same from one message to another. The most likely mistake is to look for the fault in the way back, which is the only thing the shop checked. It is not certain either that it ends up as short as possible: choosing the most repeated pair each time does not always give the smallest number of pieces, and a short message has hardly any pairs that repeat."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A tokenizer learned these merges from `error terror horror`, in order: `o`+`r`, `r`+`or`, `e`+`r`, `er`+`ror`. A business turns all its notices into capital letters and says: “They say the same, so they cost the same”. Predict how many tokens `error` and `ERROR` take. What result would make you change your mind? What can you not say about another tokenizer?",
+      "respuesta_modelo": "`error` takes 1 and `ERROR`, 5: no merge has capital letters. I would change my mind if `ERROR` came out with fewer than 5. About another tokenizer I cannot say how much they take: it depends on whether its sample had repeated capital letters or whether it has a rule of its own for them.",
+      "explicacion": "`error` takes 1 and `ERROR`, 5: no merge has capital letters. I would change my mind if `ERROR` came out with fewer than 5. About another tokenizer I cannot say how much they take: it depends on whether its sample had repeated capital letters or whether it has a rule of its own for them. For a person it is the same word. For the program, `E` and `e` are two different characters. The most likely mistake is to reason from the meaning, which the procedure never looks at. Going to the other extreme and saying that capital letters always cost more is not valid either: with a sample full of notices in capital letters it could be the other way round."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Someone hands in this `tokenize` and writes: “I tested it with a hundred texts, with accents and double spaces, and all hundred came back the same. The merges work”.\n\n```python\ndef tokenize(text, merges):\n    pieces = []\n    for letter in text:\n        pieces.append(letter)\n    return pieces\n```\n\nAre the hundred tests true? Are they enough for the last sentence? Write **one** test that separates this program from a correct one, with what is expected.",
+      "respuesta_modelo": "The hundred tests may be true and they are not enough. This program never uses `merges`: it only splits into characters, and gluing them always gives the same text. A test that separates it is `tokenize(\"abab\", [[\"a\", \"b\"]])`. `['ab', 'ab']` is expected and it gives `['a', 'b', 'a', 'b']`.",
+      "explicacion": "The hundred tests may be true and they are not enough. This program never uses `merges`: it only splits into characters, and gluing them always gives the same text. A test that separates it is `tokenize(\"abab\", [[\"a\", \"b\"]])`. `['ab', 'ab']` is expected and it gives `['a', 'b', 'a', 'b']`. Any test in which some merge has to act is valid, with what is expected worked out by hand. Adding more texts to the there-and-back test does not help: the correct program and this one always give the same. To choose a test you have to ask which wrong program would pass the ones already there."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. For each merge, `count_pairs` goes through all the pieces again. A text has 1,000 characters and 10 merges are requested. At most, how many pairs of neighbors does it look at in total? And if the text is twice as long? And if twice as many merges are requested as well? Why “at most”?",
+      "respuesta_modelo": "At most, 999 × 10 = 9,990. With twice the text, 1,999 × 10 = 19,990, almost double. With twice both things, 1,999 × 20 = 39,980, about four times as many. It is “at most” because each merge leaves fewer pieces and because the program may stop earlier.",
+      "explicacion": "At most, 999 × 10 = 9,990. With twice the text, 1,999 × 10 = 19,990, almost double. With twice both things, 1,999 × 20 = 39,980, about four times as many. It is “at most” because each merge leaves fewer pieces and because the program may stop earlier. With 1,000 pieces there are 999 pairs. The work grows as the length of the text multiplied by the number of merges, so doubling just one thing doubles it and doubling both makes it four times as large. The most likely mistake is to add the two increases and say “three times”. With huge texts and tens of thousands of merges, counting everything again each time takes very long, and that is why there are programs that update only the counts that changed."
+    }
+  }
+}
