@@ -29,7 +29,7 @@ No hace falta que esté publicado para entregar esta clase.
 
 ## Anotá lo que todavía falta
 
-Esta clase no aprueba el tramo. Hacen falta el proyecto, el oral y los dos desafíos del plan. Marcá qué tenés y qué no:
+Esta clase no aprueba el tramo. Hacen falta el proyecto, el informe en vivo, el oral y los dos desafíos del plan. Marcá qué tenés y qué no:
 
 - El proyecto publicado, con sus dos versiones y el informe de verificación: …
 - La revisión de dos pares, que tienen que haber aprobado el tramo: …

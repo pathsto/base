@@ -39,9 +39,9 @@ Guardá el papel para el chequeo.
 
 ## Qué se puede ensayar a solas y qué no
 
-Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza la revisión de dos pares ni el oral.** Otra persona puede ver lo que vos ya no ves y preguntarte lo que no esperabas.
+Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza la revisión de dos pares, el informe en vivo ni el oral.** Otra persona puede ver lo que vos ya no ves y preguntarte lo que no esperabas.
 
-Para aprobar el tramo hacen falta el proyecto, el oral y los dos desafíos que prevé el plan. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Como no hay ninguno publicado, **hoy nadie puede aprobar todavía el tramo**. Sí podés avanzar con el proyecto y ensayar el oral.
+Para aprobar el tramo hacen falta el proyecto, el informe en vivo, el oral y los dos desafíos que prevé el plan. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Como no hay ninguno publicado, **hoy nadie puede aprobar todavía el tramo**. Sí podés avanzar con el proyecto y ensayar el informe en vivo y el oral.
 
 ## Para llevarte
 

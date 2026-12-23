@@ -1,5 +1,5 @@
 {
-  "original": "49444acc902f",
+  "original": "057d0a208ccf",
   "preguntas": {
     "vf-lec-01": {
       "enunciado": "The manual for a heater says: “The fan stays off until the water is hot”. While the water is still cold, the fan is off.",
@@ -233,7 +233,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The scope says who it reaches and under what condition. Every machine was checked, and none meets it. Class 8."
+      "explicacion": "The fault needs version 2. Every machine was checked, and none has it. Class 8."
     },
     "vf-res-07": {
       "enunciado": "The report says 8 chairs are missing. The summary adds “The Tuesday group took them”, and nobody looked into it. That sentence tells part of the finding.",
