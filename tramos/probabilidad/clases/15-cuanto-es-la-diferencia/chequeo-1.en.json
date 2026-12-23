@@ -1,0 +1,28 @@
+{
+  "original": "c7a9ca9b9890",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A gym drew lots to give two leaflets to 120 people, 60 and 60. To study the difference, someone puts the 120 answers in a single bag, mixes them and forms two new groups of 60. What do the differences they get show?",
+      "opciones": [
+        "Which differences would come up if both leaflets did the same",
+        "How much the difference there was between the leaflets can move",
+        "The same as with two bags, because they're the same 120 answers"
+      ],
+      "explicacion": "Pooling everything erases which leaflet each person got, and the differences center on 0. It's useful for asking whether it could have been chance. To know how big the difference is you have to leave each group in its own bag: there they center on the one that came up. The answers are the same, but the question is another one."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. With a new poster 28 out of 50 people bought; with the old one, 21 out of 50. In 1,000 resamples of the difference, new minus old, 19 gave −8 points or less and 11 gave −6. At the other end, 15 gave 36 or more and 17 gave 34. Which 95% interval is left and what does its bottom end mean?",
+      "respuesta_modelo": "From −6 to 34 points. The −6 means that the data are also compatible with the new poster achieving 6 fewer purchases out of every 100.",
+      "explicacion": "You have to remove 25 from each end. At the bottom, 19 aren't enough and with the 11 that give −6 you reach 30. At the top, 15 aren't enough and with the 17 that give 34 you reach 32. If you answered “from 6 to 34”, you lost the sign, and with it, the fact that 0 is inside."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a test with lots drawn, 40% of those who studied on their own and 50% of those who studied in pairs finished a course. How do you describe what happened in the test?",
+      "opciones": [
+        "In pairs, 10 more people out of every 100 finished",
+        "In pairs, 10% more people finished than on their own",
+        "Studying in pairs makes 10 more people out of every 100 finish"
+      ],
+      "explicacion": "The difference is 10 points. “10% more people” would mean going from 40 to 44; from 40 to 50 it's 25% more. The third takes the sample's number as if it were everyone's: for that you need the interval."
+    }
+  }
+}

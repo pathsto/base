@@ -117,7 +117,8 @@
     {
       "numero": 15,
       "titulo": "Cuánto es la diferencia",
-      "practica": "Seguir en inglés el §17.2 de Introduction to Modern Statistics y leer «Statistical power» de Statistics Done Wrong o, en español, los §§10.2 y 10.3 del libro de Poldrack. Volver a muestrear cada grupo por separado, armar en la hoja de cálculo el intervalo del 95 % de una diferencia de proporciones y repetirlo con una de promedios. Fijar antes qué diferencia importaría y decidir en dos informes ficticios si faltan datos o si la diferencia es demasiado chica para importar."
+      "carpeta": "15-cuanto-es-la-diferencia",
+      "practica": "Seguir en inglés el §17.2 de Introduction to Modern Statistics y leer «Statistical power» de Statistics Done Wrong o, en español, los §§10.2 y 10.3 del libro de Poldrack. Volver a muestrear cada grupo por separado, armar en la hoja de cálculo el intervalo del 95 % de una diferencia de proporciones y repetirlo con una de promedios. Fijar antes qué diferencia importaría y decidir en tres informes ficticios si faltan datos, si la diferencia es demasiado chica para importar o si hay más de una decisión razonable."
     },
     {
       "numero": 16,

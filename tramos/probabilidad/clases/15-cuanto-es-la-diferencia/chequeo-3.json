@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "abierta",
+      "enunciado": "Volvé al caso del cine. Con el correo nuevo compró el 70 % (de 61 % a 80 %) y con el viejo, el 53 % (de 43 % a 63 %). La diferencia va de 2 a 30 puntos y les importaban 10. Alguien dijo: «Se superponen. No hay diferencia y nos quedamos con el viejo». ¿Qué le contestás y qué harías?",
+      "respuesta_modelo": "Que se superpongan no decide. El intervalo de la diferencia deja afuera el 0: los datos apuntan a que el nuevo logra más. No se sabe si llega a 10, porque hay valores de los dos lados. Usaría el nuevo y seguiría midiendo, porque cambiar un correo es barato.",
+      "explicacion": "También vale mandar los dos a más gente antes de elegir. Quedarse con el viejo se puede defender si el nuevo tiene un costo que el caso no cuenta, pero no con la razón de que «no hay diferencia». Si escribiste que el nuevo logra 10 más, miraste los 17 puntos de la muestra y no el intervalo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Tres fábricas compararon dos proveedores con piezas sorteadas y armaron el intervalo del 95 % de la diferencia por bootstrap. ¿En cuál hay más motivo para desconfiar de que el método acierte cerca de 95 de cada 100 veces?",
+      "opciones": [
+        "Piezas falladas: 20 de 40 y 15 de 40. Intervalo de −8 a 33 puntos",
+        "Piezas falladas: 30 de 60 y 18 de 60. Intervalo de 3 a 35 puntos",
+        "Piezas falladas: 2 de 300 y 0 de 300. Intervalo de 0 a 1,7 puntos"
+      ],
+      "correcta": 2,
+      "explicacion": "Son 600 piezas y el intervalo es angosto, pero hubo solo 2 falladas. La bolsa del segundo proveedor da siempre 0, como si se supiera que no falla nunca. Un intervalo ancho no es señal de que el método ande mal: en la primera y la segunda avisa que hay pocos datos, y hay bastantes piezas falladas y sanas en cada grupo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un gimnasio sorteó 400 personas entre quienes entrenan a la mañana y 400 entre quienes entrenan a la noche, y miró cuántas seguían yendo a los seis meses. El intervalo del 95 % de la diferencia, a favor de la mañana, va de 6 a 18 puntos. Cada persona había elegido su horario, y al gimnasio le importan 5 puntos. ¿Qué se puede afirmar?",
+      "opciones": [
+        "Que entrenar a la mañana logra que al menos 5 más de cada 100 sigan yendo",
+        "Que los dos grupos difieren en 6 puntos o más, sin saber si es por el horario",
+        "Que los grupos no se pueden comparar, porque cada persona eligió su horario"
+      ],
+      "correcta": 1,
+      "explicacion": "Las muestras salieron de un sorteo dentro de cada grupo, así que el intervalo describe bien cuánto difieren los grupos, con un 95 % de confianza. Pero nadie sorteó quién iba a la mañana: quizás eligen ese horario personas con rutinas más estables. Para decir «logra» habría que sortear el horario entre quienes puedan ir en los dos."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "original": "582490ec9e8e",
+  "original": "2d55ca249fef",
   "titulo": "Probability and statistics",
   "saber_antes": [
     "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
@@ -86,7 +86,7 @@
     },
     "15": {
       "titulo": "How big the difference is",
-      "practica": "Follow §17.2 of Introduction to Modern Statistics and read “Statistical power” in Statistics Done Wrong. Resample each group separately, build in the spreadsheet the 95% interval for a difference in proportions and repeat it with a difference in averages. Decide beforehand what difference would matter and judge in two fictional reports whether there are too few data or the difference is too small to matter."
+      "practica": "Follow §17.2 of Introduction to Modern Statistics and read “Statistical power” in Statistics Done Wrong. Resample each group separately, build in the spreadsheet the 95% interval for a difference in proportions and repeat it with a difference in averages. Decide beforehand what difference would matter and decide in three fictional reports whether more data are needed, whether the difference is too small to matter or whether there's more than one reasonable decision."
     },
     "16": {
       "titulo": "Many comparisons",

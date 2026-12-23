@@ -1,0 +1,28 @@
+{
+  "original": "cc8580a3c63e",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A museum drew lots to send two emails to 20,000 people. With the new one, 4 more out of every 100 bought a ticket. The calculations indicate that, across all its contacts, the new one would achieve between 3 and 5 more out of every 100. Switching to the system that sends that email only pays for itself if it achieves at least 10 more. What do you recommend?",
+      "opciones": [
+        "Switch, because the difference doesn't look like a coincidence",
+        "Stay as it is, because the improvement isn't enough to pay for the change",
+        "Test with more people, because not enough is known yet"
+      ],
+      "explicacion": "The difference looks real and it's too small: not even the highest value, 5, comes close to 10. The first option answers whether there's a difference and skips whether it's enough. The third asks for data that wouldn't change the decision, because the interval is already narrow and all of it falls below 10. If the new email could be sent without paying for the system, the answer would be different."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A plant nursery drew lots to pack 60 plants in two ways, 30 and 30. With the new one, 3 more arrived healthy. The 95% interval goes from −17 to 33 points, and beforehand they had written that 10 mattered to them. Which report is correct?",
+      "opciones": [
+        "There's no difference between the two ways, because the interval contains 0",
+        "The new one achieves the 10 points, because 3 out of 30 is 10%",
+        "With these plants we don't know whether there's a difference or whether it reaches 10"
+      ],
+      "explicacion": "The interval contains 0 and 10: more data are needed. The first takes just one of the compatible values and treats it as certain. The second does the calculation right, 3 ÷ 30 = 10%, but it's the difference for these 60 plants. In the meantime, the nursery can use either one as long as it doesn't say it was proven."
+    },
+    "c2-3": {
+      "enunciado": "Go back to the sentence you completed about the buses: they set 8 points before starting and the interval went from −3 to 6. What did you write? After seeing the result, someone says: “Well, 4 points would be enough for us now”. What changes and what do you answer?",
+      "respuesta_modelo": "There's no need to collect more data because the whole interval falls below 8. What we don't know is whether there's any difference, because it contains 0. With 4, the result would become “more data are needed”, because 4 is inside. I'd answer that moving the number after seeing the result adjusts it to fit, and that a reason is needed that doesn't depend on what came out.",
+      "explicacion": "If the reason is good, for example that the cost of the posters had been miscalculated, it can be changed, leaving it in writing that it was changed afterwards. Even so, 4 wouldn't give permission to change the posters: it would take a test with more people."
+    }
+  }
+}

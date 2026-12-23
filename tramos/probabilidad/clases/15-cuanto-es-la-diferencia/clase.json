@@ -1,0 +1,155 @@
+{
+  "id": "probabilidad/15",
+  "titulo": "Cuánto es la diferencia",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «16 de 25» a 64 %, y restar con números negativos.",
+    "Qué quiere decir un intervalo de confianza del 95 %, como en la clase 13. La primera lectura lo recuerda en dos frases.",
+    "Qué es un valor p y qué condición supone, como en la clase 14.",
+    "Seguir pasos en una hoja de cálculo. La de esta clase se arma desde cero y hay una salida en papel."
+  ],
+  "entender": [
+    "Por qué que el 0 quede adentro del intervalo no prueba que dos grupos den lo mismo.",
+    "Por qué una diferencia puede existir y ser demasiado chica para cambiar una decisión."
+  ],
+  "construir": {
+    "que": "Dos intervalos del 95 %, uno para una diferencia de porcentajes y otro para una de promedios, cada uno con la diferencia que importaría escrita antes y una decisión.",
+    "comprobar": "Con 16 de 25 contra 6 de 20, el promedio de las 1000 diferencias tiene que dar cerca de 34, y el intervalo, cerca de 4 a 61 puntos: abajo puede salir de 1 a 10 y arriba, de 57 a 65. Después, en una copia de la hoja, poné 15, 25, 12 y 20 en B1 a B4: los dos grupos quedan en 60 %. La columna B está fija, así que volvé a copiar A5:A1004 y a pegar los números en B5. Ahora D3 tiene que quedar cerca de 0, entre −2 y 2. Si no, alguna columna está mirando la bolsa equivocada."
+  },
+  "objetivos": [
+    "Armar un intervalo del 95 % para la diferencia entre dos porcentajes o dos promedios, volviendo a muestrear cada grupo por separado.",
+    "Fijar qué diferencia importaría antes de mirar los datos y escribir con qué criterio.",
+    "Decidir, según dónde caen el 0 y esa diferencia, si faltan datos, si la diferencia es demasiado chica o si hay más de una decisión razonable.",
+    "Corregir una conclusión que compara a ojo los intervalos de cada grupo.",
+    "Señalar cuándo el intervalo puede fallar más de lo que promete por tener pocos casos."
+  ],
+  "requiere": [],
+  "minutos": 293,
+  "bibliografia": [
+    {
+      "ref": "ims-dos-proporciones",
+      "grupo": "base",
+      "para_que": "En inglés. De §§17.2.2 y 17.2.3 sale el método de las dos bolsas. Su primer ejemplo es del 90 %; mirá qué percentiles usa y cuáles usa la clase."
+    },
+    {
+      "ref": "ims-dos-promedios",
+      "grupo": "base",
+      "para_que": "En inglés. El comienzo de §20.2 aplica el mismo método a dos promedios y dice por qué cinco datos casi nunca alcanzan."
+    },
+    {
+      "ref": "poldrack-efecto",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se leen el comienzo de §10.2 y los tres factores de §10.3."
+    },
+    {
+      "ref": "sdw-potencia",
+      "grupo": "base",
+      "para_que": "En inglés. La moneda trucada y el poder de una prueba. Podés usarlo en la práctica en lugar del anterior. El 20 % de las 10 tiradas usa un límite más flojo que el 5 % que anuncia; con ese 5 %, da cerca de 5 %."
+    },
+    {
+      "ref": "sdw-superposicion",
+      "grupo": "base",
+      "para_que": "En inglés. Dos intervalos que se superponen aunque haya una diferencia, y por qué «uno dio y el otro no» no compara nada."
+    },
+    {
+      "ref": "ayuda-calc-azar",
+      "grupo": "base",
+      "para_que": "La función ALEATORIO.ENTRE, con la que la hoja saca un papelito, y cómo dejar fijos los números. Tiene edición en inglés."
+    },
+    {
+      "ref": "ayuda-calc-percentil",
+      "grupo": "base",
+      "para_que": "La función PERCENTIL, con la que la hoja busca los dos extremos del intervalo. Tiene edición en inglés."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Diez roturas menos · 7 min",
+      "texto": "Caso ficticio. Una tienda que vende vasos por internet sorteó 160 pedidos entre el embalaje de siempre y uno nuevo, 80 y 80. Con el de siempre se rompieron 20; con el nuevo, 12. Son 10 roturas menos de cada 100. El nuevo es más caro y se paga solo si evita al menos 5 roturas de cada 100. Sin buscar nada, escribí entre qué dos números creés que está la diferencia si la tienda usara cada embalaje en miles de pedidos, y qué le recomendarías. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una bolsa para cada grupo · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué diferencia te importaría · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Con tu frase a mano · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Tres atajos que fallan · 11 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 8 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De mil diferencias a una decisión · 160 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de las bicicletas · 18 min",
+      "archivo": "error.md",
+      "pista": "Ubicá cada número en el intervalo de la diferencia. Si una frase cuenta cómo se hizo la cuenta, preguntate alrededor de qué valor tendrían que girar las remuestras.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu diferencia y lo que decidiste · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
