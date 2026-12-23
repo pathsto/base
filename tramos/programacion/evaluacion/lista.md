@@ -62,7 +62,7 @@ Destacado:
 
 Logrado:
 
-- [ ] Escribí la función entera. Tal como la escribí, da lo esperado en todas las pruebas de la tabla del caso, y no encontré, ni encontró quien la revisó, una entrada permitida con la que falle.
+- [ ] Escribí la función entera. Tal como la escribí, da lo esperado en todas las pruebas de la tabla del caso, y no encontré una entrada permitida con la que falle.
 - [ ] La seguí a mano con mi contraejemplo, con las cuentas a la vista, y ahora da lo esperado.
 - [ ] La seguí con otras dos entradas, una de ellas límite, con lo esperado escrito antes, y coincide.
 

@@ -1,5 +1,5 @@
 {
-  "original": "3d4163e22be9",
+  "original": "24c59694ad55",
   "titulo": "One advisory for two audiences",
   "saber_antes": [
     "From class 1 of this stage: locating the product, fixed version and impact in an advisory and copying the condition that limits them.",
@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "Two short notes for each Mozilla advisory: one for whoever administers the devices and another for whoever decides what to do.",
-    "comprobar": "Compare each note with the advisory and the device list: what happens, whom it affects, under what condition and what’s left to do. Then give each note to someone and ask what they’d do. Test it with a device that doesn’t meet the condition: if one note includes it in the problem and the other doesn’t, something needs correcting."
+    "comprobar": "Compare each note with the advisory and the device list: what happens, whom it affects, under what condition and what’s left to do. Then give each note to someone and ask what they’d do, or take a break and answer it yourself using only the note. Test it with a device that doesn’t meet the condition: if one note includes it in the problem and the other doesn’t, something needs correcting."
   },
   "objetivos": [
     "Choose the facts from an advisory according to what each person who will read it has to do.",

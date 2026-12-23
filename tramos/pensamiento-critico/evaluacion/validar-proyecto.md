@@ -10,7 +10,7 @@ Con tu asistente es así:
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
 
-Todavía no probamos este prompt en ningún asistente. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
+Probamos una versión anterior en un solo asistente, con proyectos inventados. Encontró la falla que tenía uno, pero pedía algo que el proyecto no pide, y lo sacamos. Esta versión todavía no la probamos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
 
 ## El prompt
 
@@ -38,15 +38,14 @@ No me exijas nada que no esté acá.
    dónde salió cada una.
 2. **Cada una está contrastada con una fuente primaria:** está el pasaje y dónde encontrarlo.
 3. **Cada veredicto se sigue del pasaje**, sin decir más de lo que muestra.
-4. **Dice qué queda sin saber** y qué evidencia haría falta.
-5. **Cada resultado tiene su evidencia** en el informe de verificación, y la ayuda está contada.
+4. **Cada resultado tiene su evidencia** en el informe de verificación, y la ayuda está contada.
 
 ## Qué te voy a pegar
 
 1. Las tres afirmaciones, como las dijo quien las hizo, y de dónde las saqué.
 2. Por cada una: el pasaje textual de la fuente primaria, de quién es, el enlace y la sección o la
    hora donde está.
-3. Mi veredicto de cada una, con la razón y lo que queda sin saber.
+3. Mi veredicto de cada una, con la razón.
 4. El informe de verificación, con lo de la ayuda.
 
 Si falta una parte, nombrame **todas** las que faltan en un solo mensaje y esperá. Si te digo que no
@@ -71,9 +70,7 @@ decime que los saque también de lo que publiqué y seguí con el resto.
 - **Objetivo 3.** Tapá mi veredicto: leé solo la afirmación y el pasaje, escribí el tuyo y compará.
   Revisá horas, zonas horarias, cantidades y qué mide cada número. «Sin evidencia suficiente»
   también es un veredicto válido, si digo dónde busqué.
-- **Objetivo 4.** Buscá, en cada ficha, algo concreto que la fuente no permite saber. «Falta más
-  información» no alcanza.
-- **Objetivo 5.** Hacé una lista de los resultados y buscá la evidencia de cada uno.
+- **Objetivo 4.** Hacé una lista de los resultados y buscá la evidencia de cada uno.
 - No uses lo que recuerdes del incidente como prueba. Si no coincide con el pasaje, anotalo en «Lo
   que no pude comprobar».
 
@@ -131,7 +128,6 @@ Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una
 - [ ] Cada una tiene el pasaje textual de alguien que observó, midió o registró el hecho, con enlace y sección.
 - [ ] Abrí cada enlace y encontré el pasaje.
 - [ ] Tapé el veredicto, leí solo la afirmación y el pasaje, y llegué a lo mismo.
-- [ ] Cada ficha dice algo concreto que no se sabe y qué evidencia haría falta.
 - [ ] Cada resultado tiene su evidencia, y conté qué ayuda tuve o que no tuve.
 - [ ] No quedaron datos personales, contraseñas ni información confidencial, tampoco en versiones viejas de lo que publiqué.
 

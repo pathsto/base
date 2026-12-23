@@ -1,5 +1,5 @@
 ---
-original: 69ec73994efe
+original: d123dbb7684d
 ---
 
 # Checklist for Problem solving and programming
@@ -66,7 +66,7 @@ Outstanding:
 
 Achieved:
 
-- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and neither I nor whoever checked it found an allowed input for which it fails.
+- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and I didn't find an allowed input for which it fails.
 - [ ] I traced it by hand with my counterexample, with the calculations in view, and now it gives the expected result.
 - [ ] I traced it with two other inputs, one of them a boundary, with the expected result written beforehand, and it matches.
 

@@ -1,5 +1,5 @@
 ---
-original: fea93d894a1e
+original: abd5d35b7c99
 ---
 # One answer for the rehearsal
 
@@ -50,6 +50,6 @@ Copy these numbers onto a sheet today, without reading the results, and solve po
 
 **Results.** 60 true alerts out of 76: 79%. With the sensor, 16 × 30 + 20 × 300 = 6,480 pesos; without the sensor, 24,000. Jammed, 10% against 40%: 30 points. The whole interval is above 10: with 95% confidence, the improvement reaches what mattered. With 4 out of every 100 and 1,000 machines, 30 out of 78: it goes down to 38%.
 
-On another day, change the numbers with a die, without looking at this page, and repeat it. With the list complete, go on to a case from the stage assessment.
+On another day, use a die to change the numbers in points 1, 2 and 4, without looking at this page, and repeat them. With the list complete, go on to a case from the stage assessment.
 
 The case and the calculations are our own. The intervals were calculated by a program with 1,000 resamples, rounded to the whole number.

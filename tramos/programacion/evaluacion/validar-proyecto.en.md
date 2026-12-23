@@ -1,5 +1,5 @@
 ---
-original: d8b951aec587
+original: ccc06c395c18
 ---
 
 # Validate your Problem solving and programming project
@@ -43,7 +43,7 @@ conversation, even if I ask for something else later on.
 - The plan and the manual tests, with predictions written before the code and before any help: a
   typical case, a boundary one and one that tries to break the plan.
 - A look back: what I changed, why and what limits remain.
-- A verification report with the evidence for each result.
+- The evidence for each test.
 - If I got help: what I asked for, what I discarded and why, and how I checked what I accepted. If I
   got none, it's enough to say so.
 

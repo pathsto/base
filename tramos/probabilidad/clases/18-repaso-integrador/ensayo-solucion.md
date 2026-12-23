@@ -47,6 +47,6 @@ Copiá hoy estos números en una hoja, sin leer los resultados, y resolvé los p
 
 **Resultados.** 60 avisos ciertos de 76: 79 %. Con sensor, 16 × 30 + 20 × 300 = 6480 pesos; sin sensor, 24.000. Trabadas, 10 % contra 40 %: 30 puntos. Todo el intervalo queda por encima de 10: con un 95 % de confianza, la mejora llega a lo que importaba. Con 4 de cada 100 y 1000 máquinas, 30 de 78: baja a 38 %.
 
-Otro día, cambiá los números con un dado, sin mirar esta página, y repetilo. Con la lista completa, seguí con un caso de la evaluación del tramo.
+Otro día, cambiá con un dado los números de los puntos 1, 2 y 4, sin mirar esta página, y repetilos. Con la lista completa, seguí con un caso de la evaluación del tramo.
 
 El caso y las cuentas son propios. Los intervalos los calculó un programa con 1000 remuestras, redondeados al entero.

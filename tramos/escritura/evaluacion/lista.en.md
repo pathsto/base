@@ -1,5 +1,5 @@
 ---
-original: bcefb29a33ea
+original: ceed035cad3b
 ---
 
 # Checklist for Writing and technical communication
@@ -101,7 +101,7 @@ One wrong prediction doesn't lower the fifth criterion. What counts is whether t
 
 ## Where it comes from
 
-- The five criteria come from [the stage's program](../tramo.json). The goal asks for findings that another person can reproduce (2) and that whoever decides understands (3). “Understand” and the contents add technical documentation (1) and risk without exaggeration (4). The unassisted assessment asks for a report written live from evidence handed over on the spot (1 to 4) and, in the oral, for explaining a decision, predicting the effect of a change and checking it (5).
+- The five criteria come from [the stage's program](../tramo.json). The goal asks for findings that another person can reproduce (2) and that whoever decides understands (3). “Understand” and the contents add technical documentation (1) and risk without exaggeration (4). The unassisted assessment asks for a report written from evidence you haven't seen (1 to 4) and, afterwards, for explaining a decision, predicting the effect of a change and checking it (5).
 - The three levels and the rule of grading only what was shown are the ones in the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5).
 - Asking for the sentence that proves each box and noting your confidence before comparing responds to a risk: a checklist of your own without evidence can give false confidence. It's the rule of the validation kit in [the same guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 - Analytic, topic-specific rubrics with examples help to grade more consistently, and aren't enough on their own to make the grading valid: Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).

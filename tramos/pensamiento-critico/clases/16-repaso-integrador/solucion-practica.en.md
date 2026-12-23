@@ -1,5 +1,5 @@
 ---
-original: 43d1c11ba4ab
+original: 1f0bb964550b
 ---
 # To review your closing work
 
@@ -64,7 +64,7 @@ Three verdicts that are the same aren't a problem. Neither is it that none could
 5. **Objection.** “Kentik doesn't see the whole internet, so its 52% doesn't show how much it fell in total.” Answer: it's right about the total. The claim already said “according to Kentik's measurement,” and the limit about the networks it observes was added.
 6. **Finding.** “An outside company measured, in the networks it observes, a 52% drop in traffic volume to Cloudflare.” It matters to whoever reviews a provider's outages: they can look for an outside measurement, as well as the provider's report. Limit: “It measures traffic volume, not how many requests or how many people.”
 7. **Help received.** A dictionary, for *drop* and *rollout*. No assistant was used.
-8. **What's missing.** Nobody has reviewed it. It's an example from the class and doesn't count as anyone's project.
+8. **How it was validated.** With the questions in “Review,” card by card. It wasn't possible to check who or what first warned about the outage, or to see the company's logs. It's an example from the class and doesn't count as anyone's project.
 
 If you took out card 2 because of the objection, you gave in too much: the 52% is still what Kentik measured.
 

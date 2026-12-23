@@ -1,5 +1,5 @@
 ---
-original: 45bd3a285a65
+original: 5f7285f3e57a
 ---
 
 # Validate your Probability and statistics project
@@ -14,7 +14,7 @@ With your assistant, it goes like this:
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
 
-We haven't tested this prompt in any assistant yet. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
+We tested it in a single assistant, with two made-up projects: one that met everything and one with a flaw. It decided correctly on both. We haven't tested the Spanish version. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
 
 ## The prompt
 

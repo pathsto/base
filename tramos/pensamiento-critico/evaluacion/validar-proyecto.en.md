@@ -1,5 +1,5 @@
 ---
-original: dfd736e8e698
+original: 12cf1014c2d6
 ---
 
 # Validate your Critical thinking and argumentation project
@@ -14,7 +14,7 @@ With your assistant, it goes like this:
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
 
-We haven't tested this prompt in any assistant yet. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
+We tested an earlier Spanish version in a single assistant, with made-up projects. It found the flaw one of them had, but it asked for something the project doesn't ask for, and we removed it. We haven't tested this version yet, or the English one. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
 
 ## The prompt
 
@@ -43,15 +43,14 @@ Don't demand anything that isn't here.
 2. **Each one is checked against a primary source:** the passage is there, and so is where to find
    it.
 3. **Each verdict follows from the passage**, without saying more than it shows.
-4. **It says what remains unknown** and what evidence would be needed.
-5. **Each result has its evidence** in the verification report, and the help is described.
+4. **Each result has its evidence** in the verification report, and the help is described.
 
 ## What I'll paste
 
 1. The three claims, as whoever made them said them, and where I got them.
 2. For each one: the exact passage from the primary source, whose it is, the link and the section or
    time where it is.
-3. My verdict on each one, with the reason and what remains unknown.
+3. My verdict on each one, with the reason.
 4. The verification report, including the part about help.
 
 If a part is missing, name **all** the missing parts in a single message and wait. If I tell you I
@@ -76,9 +75,7 @@ repeating them, tell me to remove them from what I published too, and carry on w
 - **Objective 3.** Cover my verdict: read only the claim and the passage, write your own and
   compare. Check times, time zones, amounts and what each number measures. “Not enough evidence” is
   a valid verdict too, if I say where I looked.
-- **Objective 4.** In each card, look for something specific that the source doesn't let you know.
-  “More information is needed” isn't enough.
-- **Objective 5.** List the results and look for the evidence of each one.
+- **Objective 4.** List the results and look for the evidence of each one.
 - Don't use what you remember about the incident as evidence. If it doesn't match the passage, note
   it under “What I couldn't check”.
 
@@ -136,7 +133,6 @@ Let a day go by and open your work as if it were someone else's. Tick a box only
 - [ ] Each one has the exact passage from someone who observed, measured or recorded the fact, with a link and section.
 - [ ] I opened each link and found the passage.
 - [ ] I covered the verdict, read only the claim and the passage, and reached the same one.
-- [ ] Each card says something specific that isn't known and what evidence would be needed.
 - [ ] Each result has its evidence, and I said what help I had or that I had none.
 - [ ] No personal data, passwords or confidential information are left, not even in old versions of what I published.
 

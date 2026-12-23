@@ -61,7 +61,7 @@ Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido d
 5. **Objeción.** «Kentik no ve todo internet, así que su 52 % no muestra cuánto cayó en total». Respuesta: tiene razón sobre el total. La afirmación ya decía «según la medición de Kentik», y se agregó el límite de las redes que observa.
 6. **Hallazgo.** «Una empresa de afuera midió, en las redes que observa, una caída del 52 % en el volumen de tráfico hacia Cloudflare». Le importa a quien revisa los cortes de un proveedor: puede buscar una medición externa, además del informe del proveedor. Límite: «Mide volumen de tráfico, no cuántos pedidos ni cuántas personas».
 7. **Ayuda recibida.** Un diccionario de inglés, para *drop* y *rollout*. No se usó un asistente.
-8. **Qué falta.** Nadie lo revisó. Es un ejemplo de la clase y no cuenta como proyecto de nadie.
+8. **Cómo se validó.** Con las preguntas de «Revisar», ficha por ficha. No se pudo comprobar quién o qué avisó primero del corte, ni ver los logs de la empresa. Es un ejemplo de la clase y no cuenta como proyecto de nadie.
 
 Si en la objeción sacaste la ficha 2, cediste de más: el 52 % sigue siendo lo que midió Kentik.
 

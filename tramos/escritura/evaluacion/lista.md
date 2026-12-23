@@ -97,7 +97,7 @@ Predecir una vez mal no baja el quinto criterio. Lo que se mira es si la predicc
 
 ## De dónde sale
 
-- Los cinco criterios salen de [el programa del tramo](../tramo.json). El objetivo pide hallazgos que otra persona pueda reproducir (2) y que quien decide entienda (3). «Entender» y los contenidos suman la documentación en inglés (1) y el riesgo sin exagerar (4). La evaluación sin ayuda pide redactar en vivo un informe con evidencia que se entrega en el momento (1 a 4) y, en el oral, explicar una decisión, predecir el efecto de un cambio y comprobarlo (5).
+- Los cinco criterios salen de [el programa del tramo](../tramo.json). El objetivo pide hallazgos que otra persona pueda reproducir (2) y que quien decide entienda (3). «Entender» y los contenidos suman la documentación en inglés (1) y el riesgo sin exagerar (4). La evaluación sin ayuda pide escribir un informe a partir de evidencia que no viste (1 a 4) y, después, explicar una decisión, predecir el efecto de un cambio y comprobarlo (5).
 - Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([la guía de desafíos de Paths To](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 5).
 - Pedir la frase que prueba cada casilla y anotar la confianza antes de comparar responde a un riesgo: una lista propia sin evidencia puede dar falsa seguridad. Es la regla del kit de validación de [la misma guía](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 - Las rúbricas analíticas, propias del tema y con ejemplos ayudan a corregir de manera más consistente, y no alcanzan solas para que la corrección sea válida: Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).

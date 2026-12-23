@@ -10,7 +10,7 @@ Con tu asistente es así:
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
 
-Todavía no probamos este prompt en ningún asistente. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
+Lo probamos en un solo asistente, con dos proyectos inventados: uno que cumplía todo y otro con una falla. Decidió bien en los dos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
 
 ## El prompt
 

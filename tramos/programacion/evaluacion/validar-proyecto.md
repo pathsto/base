@@ -39,7 +39,7 @@ adelante te pida otra cosa.
 - El plan y las pruebas manuales, con predicciones escritas antes del código y de cualquier ayuda:
   un caso usual, uno límite y uno que intente romper el plan.
 - Una mirada atrás: qué cambié, por qué y qué límites quedan.
-- Un informe de verificación con la evidencia de cada resultado.
+- La evidencia de cada prueba.
 - Si recibí ayuda: qué pedí, qué descarté y por qué, y cómo comprobé lo que acepté. Si no recibí,
   alcanza con que lo diga.
 
