@@ -1,5 +1,5 @@
 ---
-original: 37cb36fe5b67
+original: df96da6695aa
 ---
 # The advisory and your report
 
@@ -117,7 +117,7 @@ The folder you plan to publish has this in it:
 
 If an answer is no, correct that and answer that question again. If the count doesn’t come out the same, find the first step where you went a different way. If nothing turns up, write that down: don’t make up a correction.
 
-The list helps you find what’s missing. **It doesn’t replace the review by two peers.** If you closed it without anyone else, write in the verification report “repeated only by the person who wrote it.”
+The list helps you find what’s missing. **It doesn’t replace the review by two peers and by the person who maintains the path.** If you closed it without anyone else, write in the verification report “repeated only by the person who wrote it.”
 
 **To pick this up again**, keep the folder as it is and what’s left to do.
 

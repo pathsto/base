@@ -1,5 +1,5 @@
 ---
-original: b19727e5b871
+original: 61dbcbcf1211
 ---
 
 # Logic and discrete mathematics assessment
@@ -48,7 +48,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 
 ## What it doesn't cover and what it doesn't replace
 
-- **It does not replace the challenges or the stage project.** The project is an algorithm that finds attack paths in a test graph, with its proof and its report.
+- **It does not replace the challenges or the stage project.** The project is an algorithm that finds attack paths in a test graph, with its proof and its report. It is reviewed by two peers who have already passed the stage and by the person who maintains the path.
 - **It does not replace the written exam or the oral exam without assistance** described in [`tramo.json`](../tramo.json). The cases are preparation for both.
 - **One case and its variant don't ask about every class.** Each question brings two or three together. That is why the true-or-false exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 - **Nobody checks your proof for you.** The checklist helps you find the missing step, but you may accept a line that doesn't follow. If you can, ask someone else who took the stage to read one of your proofs.

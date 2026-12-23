@@ -51,7 +51,7 @@ Cubre lo que podés mostrar por tu cuenta: leer una fuente corta, escribir un in
 Para aprobarlo en el camino hacen falta:
 
 - **Los dos desafíos** que prevé [`tramo.json`](../tramo.json), aprobados.
-- **El proyecto:** el informe de un hallazgo propio en dos versiones, técnica y ejecutiva, publicado con su informe de verificación. Lo tienen que revisar dos pares que hayan aprobado el tramo.
+- **El proyecto:** el informe de un hallazgo propio en dos versiones, técnica y ejecutiva, publicado con su informe de verificación. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino.
 - **El informe en vivo**, sin ayuda, con evidencia que te entregan en el momento.
 - **El oral**, sin ayuda, con preguntas de dos tramos anteriores.
 

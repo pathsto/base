@@ -1,5 +1,5 @@
 ---
-original: 68edbfbec9d1
+original: c18b0fb27c1d
 ---
 
 # Critical Thinking assessment
@@ -43,7 +43,7 @@ There is no average: a criterion at “not yet” is not made up for by another 
 
 The 16 points out of 20 and the minimum of 2 per criterion are design decisions by Paths To, not thresholds set by research. They will be adjusted when there is data from the people who take the stage.
 
-**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and it asks for three other things: the dossier, reviewed by two peers who have already passed the stage; the three challenges planned in [`tramo.json`](../tramo.json), all passed; and the 20-minute oral exam given by another person. This kit does not replace them. Since no challenge has been published yet, nobody can pass the stage in the path for now.
+**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and it asks for three other things: the dossier, reviewed by two peers who have already passed the stage and by the person who maintains the path; the three challenges planned in [`tramo.json`](../tramo.json), all passed; and the 20-minute oral exam given by another person. This kit does not replace them. Since no challenge has been published yet, nobody can pass the stage in the path for now.
 
 ## The true-or-false exam
 

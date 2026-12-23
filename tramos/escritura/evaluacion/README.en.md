@@ -1,5 +1,5 @@
 ---
-original: f68fb34d54fa
+original: f298449051dd
 ---
 
 # Writing and technical communication assessment
@@ -55,7 +55,7 @@ It covers what you can show on your own: reading a short source, writing a repor
 Passing it in the path takes:
 
 - **The two challenges** planned in [`tramo.json`](../tramo.json), passed.
-- **The project:** the report of a finding of your own in two versions, technical and executive, published with its verification report. Two peers have to review it, and they need to have passed the stage first.
+- **The project:** the report of a finding of your own in two versions, technical and executive, published with its verification report. Two peers who have passed the stage and the person who maintains the path have to review it.
 - **The live report**, without help, from evidence handed to you on the spot.
 - **The oral exam**, without help, with questions from two previous stages.
 
