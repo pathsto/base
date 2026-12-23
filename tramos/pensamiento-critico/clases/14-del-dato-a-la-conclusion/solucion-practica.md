@@ -13,15 +13,15 @@ Elegiste tus afirmaciones, así que tus fichas van a ser distintas. Revisalas pr
 | Por qué | Une el pasaje con lo que habías anotado en «La sostendría» o «La descartaría». | Repite el veredicto con otras palabras. |
 | Hasta dónde llega | Dice qué parte quedó sin mostrar. Si no se decidió, dice qué falta, quién lo tendría y dónde buscaste. | Está vacío, o pusiste «no es pública» sin que nadie lo haya dicho. Alcanza con «no la encontré». |
 
-**Un control más.** Si pusiste «se sostiene» y tus únicos pasajes son del informe o de la página de estado, revisalo. Con esos pasajes sabés qué dice la empresa. El veredicto es «no se pudo decidir; según la empresa…», salvo que tu afirmación sea sobre algo que está a la vista en el propio informe, como los renglones del cambio que publica.
+**Un control más.** Si pusiste «se sostiene» y tus únicos pasajes son del informe o de la página de estado, revisalo. Con esos pasajes sabés qué dice la empresa. Que sean de una fuente primaria no lo cambia: «primaria» dice de dónde viene el dato, y no si es cierto. El veredicto es «no se pudo decidir; según la empresa…», salvo que tu afirmación sea sobre algo que está a la vista en el propio informe, como los renglones del cambio que publica.
 
 **Si las tres quedaron sin decidir,** está bien. Pasa seguido con un informe sobre algo que ocurrió puertas adentro. Tu dossier muestra hasta dónde se puede comprobar, y eso es un hallazgo.
 
 ## La lectura de Ohio State
 
-1. Que no son necesariamente exactos: hay que evaluarlos, como a cualquier fuente.
-2. El artículo que cuenta la investigación, porque es lo más cercano a los datos que existe para quien lee.
-3. Para «qué dijo la empresa», el informe es la fuente primaria. Para «qué pasó esa mañana», lo primario serían los registros. El informe es lo más cercano que publicó la empresa, y lo escribió después. Si contestaste que también es primario para lo segundo, porque lo escribe quien estuvo ahí, vale: anotá que es una parte contando lo suyo.
+1. El artículo que cuenta la investigación, porque es lo más cercano a los datos que existe para quien lee.
+2. **Es una fuente primaria para las dos preguntas.** Para «qué dijo la empresa», porque son sus palabras. Para «qué hizo la empresa esa mañana», porque lo cuenta quien lo hizo. Anotá que es una parte contando lo suyo, y que lo escribió después. Los registros de ese momento serían más directos. Si contestaste que para la segunda lo primario son solo los registros, corregí esa parte: que haya algo más directo no vuelve secundario al informe.
+3. Depende de tu ficha. Para «a las 06:32 UTC declararon un incidente interno», sería el registro del incidente: dejaría ver la hora que se guardó al declararlo. Si no lo encontrás, en «Fuente» va el informe, que es una fuente primaria y es lo más cercano que podés leer, y al lado qué registro buscaste. El veredicto dirá «según la empresa».
 
 ## Según lo que elegiste
 
@@ -61,7 +61,7 @@ Si pusiste «se sostiene, con dos minutos de diferencia», vale si antes de busc
 | Renglón | Qué va |
 |---|---|
 | Afirmación | El corte afectó al 50 % de los pedidos que atiende Cloudflare. |
-| Fuente | La cuenta de pedidos sería la primaria. No la encontré. Lo más cercano: el informe de la empresa y la medición de Kentik. |
+| Fuente | El informe de la empresa. Es una fuente primaria: habla de su propio servicio. La cuenta de pedidos sería más directa. No la encontré. Aparte, la medición de Kentik, que es otra empresa. |
 | Pasaje | Informe: «impacted 50% of total requests». Kentik: «52% drop in traffic volume». |
 | Veredicto | No se pudo decidir. Según la empresa, fue el 50 %. |
 | Por qué | Kentik mide volumen de tráfico en las redes que observa. La afirmación habla de pedidos, en todo Cloudflare. Bajar un archivo enorme puede ser un solo pedido y muchísimo tráfico. |
@@ -74,7 +74,7 @@ El 50 y el 52 invitan a escribir «confirmado». Fijate qué cuenta cada uno. Si
 | Renglón | Qué va |
 |---|---|
 | Afirmación | El plan por etapas dejó los *data centers* del diseño nuevo para el último paso. |
-| Fuente | El plan del cambio sería la primaria. No lo encontré. Lo más cercano es el informe de la empresa. |
+| Fuente | El informe de la empresa. Es una fuente primaria: cuenta lo que hizo. El plan del cambio sería más directo. No lo encontré. |
 | Pasaje | «not include an MCP data center until the final step» |
 | Veredicto | No se pudo decidir. Según la empresa, fue así. |
 | Por qué | La cronología del informe cuenta que esos *data centers* fueron los últimos en recibir el cambio. Es de la misma empresa, y muestra el orden que siguió, no el plan escrito. |

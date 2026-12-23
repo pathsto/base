@@ -28,13 +28,15 @@ Para cada una, anotá qué veredicto esperás y por qué. No cambies «La sosten
 
 ## 2. ¿Qué es el informe para tu pregunta? (15 min)
 
-Abrí [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de la biblioteca de Ohio State. Leé el párrafo que empieza con «Primary Sources» y después «The Details Are Tricky». Contestá en papel:
+Abrí [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de la biblioteca de Ohio State. Es la misma página de la clase 4. Ahora volvés a ella para otra cosa: saber qué poner en tus fichas cuando el registro que buscás no se puede ver. Si no hiciste la clase 4, alcanza con lo que se indica acá.
 
-1. ¿Qué dice sobre los testigos (*eyewitness accounts*)?
-2. ¿Qué se puede usar como fuente primaria cuando los datos no se pueden compartir? ¿Por qué?
-3. Aplicalo. El [informe de Cloudflare](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) lo escribió la empresa después del corte. ¿Qué es para la pregunta «qué dijo la empresa»? ¿Y para «qué pasó esa mañana»?
+Leé el párrafo que empieza con «Primary Sources» y después «The Details Are Tricky», con atención a lo que viene después del ejemplo de las reseñas de películas. Contestá en papel:
 
-Si la página no abre, contestá la 3 con lo que leíste en la clase.
+1. ¿Qué se puede usar como fuente primaria cuando los datos no se pueden compartir? ¿Por qué?
+2. Aplicalo. El [informe de Cloudflare](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) lo escribió la empresa después del corte. ¿Qué es para la pregunta «qué dijo la empresa»? ¿Y para «qué hizo la empresa esa mañana»?
+3. Elegí una de tus tres fichas. ¿Qué registro sería más directo que el informe, y qué te dejaría ver? Si no lo encontrás, ¿qué vas a poner en «Fuente»?
+
+Si la página no abre, contestá la 2 y la 3 con lo que leíste en la clase.
 
 **Para retomar:** guardá las fichas, lo que esperás y las tres respuestas.
 
@@ -69,7 +71,7 @@ Esta ficha está resuelta. Sale de la que viste resuelta en la clase 13.
 | Renglón | Ficha resuelta |
 |---|---|
 | Afirmación | Antes de aplicar el cambio, lo revisaron dos o más personas de ingeniería. |
-| Fuente | El historial del pedido de cambio sería la primaria. No lo encontré. Lo más cercano es el informe de la empresa, del 21 de junio de 2022. |
+| Fuente | El informe de la empresa, del 21 de junio de 2022. Es una fuente primaria: la empresa cuenta lo que hizo. El historial del pedido de cambio sería más directo. No lo encontré. |
 | Pasaje | «peer reviewed by multiple engineers» |
 | Veredicto | No se pudo decidir. Según la empresa, lo revisaron varias personas. |
 | Por qué | El pasaje es lo que dice la empresa. Para sostenerla había anotado el historial, con las revisiones y sus horas. |

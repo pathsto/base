@@ -1,5 +1,5 @@
 {
-  "original": "a517f1862e26",
+  "original": "be6a78bea9bd",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A club says: “On Monday, the skating rink was closed to the public all day.” You get the complete entrance record. It says that on that Monday the public came in from 18:00 to 18:20. What happens to the sentence?",
@@ -16,13 +16,13 @@
       "explicacion": "If you put that it's supported, you probably looked at the 63. That's the total, and the sentence is about wheat. Read the whole passage before comparing the number. If you added that whoever wrote the sentence may have counted all the bags, that's fine as an idea: the notebook doesn't show it."
     },
     "c1-3": {
-      "enunciado": "Fictional case. You want to know what a critic thought of a play on opening night. Which is the primary source for that question?",
+      "enunciado": "Fictional case. A grandfather invented a knitting stitch and wrote down how it's done. His granddaughter Elvira knits it another way. On a sheet of paper, she wrote down her steps and told how her grandfather had come up with the stitch, according to what her mother told her. Which is the primary source for finding out how Elvira knits that stitch?",
       "opciones": [
-        "The play's original script, signed by its author",
-        "A book about fifty years of theater criticism",
-        "The review that critic published the next day"
+        "The original instructions, written by the grandfather",
+        "A magazine story that sums up what Elvira wrote down",
+        "The sheet where Elvira wrote down the steps she follows"
       ],
-      "explicacion": "You're asking about the critic's opinion, and in the review the critic gives it directly. The most likely mistake is choosing the script, because it's the most original. It would be the one for finding out what a character said. The book tells the opinion based on the review. That same review would be secondary if you wanted to know how the play ends."
+      "explicacion": "You're asking how Elvira knits, and on the sheet she tells it herself. The most likely mistake is choosing the grandfather's instructions, because they're the original ones. They're the primary source for finding out how he did it. The magazine story takes the steps from the sheet. And that same sheet is second-hand for finding out how the grandfather came up with it: her mother told her that."
     }
   }
 }

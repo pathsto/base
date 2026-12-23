@@ -21,15 +21,15 @@
     },
     {
       "id": "c1-3",
-      "enunciado": "Caso ficticio. Querés saber qué opinó una crítica sobre una obra de teatro la noche del estreno. ¿Cuál es la fuente primaria para esa pregunta?",
+      "enunciado": "Caso ficticio. Un abuelo inventó un punto de tejido y escribió cómo se hace. Su nieta Elvira lo teje de otra manera. En una hoja, ella anotó sus pasos y contó cómo se le había ocurrido el punto al abuelo, según le dijo su mamá. ¿Cuál es la fuente primaria para saber cómo teje Elvira ese punto?",
       "tipo": "opcion",
       "opciones": [
-        "El libreto original de la obra, firmado por su autora",
-        "Un libro sobre cincuenta años de críticas de teatro",
-        "La reseña que esa crítica publicó al día siguiente"
+        "Las instrucciones originales, escritas por el abuelo",
+        "Una nota de revista que resume lo que anotó Elvira",
+        "La hoja donde Elvira anotó los pasos que hace ella"
       ],
       "correcta": 2,
-      "explicacion": "Preguntás por la opinión de la crítica, y en la reseña la da ella misma. El error más probable es elegir el libreto, porque es lo más original. Lo sería para saber qué decía un personaje. El libro cuenta la opinión a partir de la reseña. La misma reseña sería secundaria si quisieras saber cómo termina la obra."
+      "explicacion": "Preguntás cómo teje Elvira, y en la hoja lo cuenta ella misma. El error más probable es elegir las instrucciones del abuelo, porque son las originales. Son la primaria para saber cómo lo hacía él. La nota toma los pasos de la hoja. Y la misma hoja es de segunda mano para saber cómo se le ocurrió al abuelo: eso se lo contó la mamá."
     }
   ]
 }
