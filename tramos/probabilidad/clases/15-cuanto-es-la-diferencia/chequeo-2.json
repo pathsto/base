@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un museo sorteó dos correos entre 20.000 personas. Con el nuevo compraron entrada 4 más de cada 100. Las cuentas indican que, entre todos sus contactos, el nuevo lograría entre 3 y 5 más de cada 100. Pasarse al sistema que manda ese correo solo se paga si logra al menos 10 más. ¿Qué le recomendás?",
+      "opciones": [
+        "Pasarse, porque la diferencia no parece casualidad",
+        "Quedarse como está, porque la mejora no llega a pagar el cambio",
+        "Probar con más gente, porque todavía no se sabe lo suficiente"
+      ],
+      "correcta": 1,
+      "explicacion": "La diferencia parece real y es demasiado chica: ni el valor más alto, 5, se acerca a 10. La primera opción contesta si hay diferencia y se saltea si alcanza. La tercera pide datos que no cambiarían la decisión, porque el intervalo ya es angosto y queda entero por debajo de 10. Si el correo nuevo se pudiera mandar sin pagar el sistema, la respuesta sería otra."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un vivero sorteó dos formas de embalar entre 60 plantas, 30 y 30. Con la nueva llegaron sanas 3 más. El intervalo del 95 % va de −17 a 33 puntos, y antes habían escrito que les importaban 10. ¿Qué informe es correcto?",
+      "opciones": [
+        "No hay diferencia entre las dos formas, porque el intervalo contiene el 0",
+        "La nueva logra los 10 puntos, porque 3 de 30 es el 10 %",
+        "Con estas plantas no se sabe si hay diferencia ni si llega a 10"
+      ],
+      "correcta": 2,
+      "explicacion": "El intervalo contiene el 0 y el 10: faltan datos. La primera toma uno solo de los valores compatibles y lo da por cierto. La segunda hace bien la cuenta, 3 ÷ 30 = 10 %, pero es la diferencia de estas 60 plantas. Mientras tanto, el vivero puede usar cualquiera de las dos si no dice que quedó probado."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la frase que completaste sobre los colectivos: fijaron 8 puntos antes de empezar y el intervalo dio de −3 a 6. ¿Qué escribiste? Después de ver el resultado, alguien dice: «Bueno, con 4 puntos ya nos alcanzaría». ¿Qué cambia y qué le contestás?",
+      "respuesta_modelo": "No hace falta juntar más datos porque todo el intervalo queda por debajo de 8. Lo que no sabemos es si hay alguna diferencia, porque contiene el 0. Con 4, el resultado pasaría a ser «faltan datos», porque 4 está adentro. Le contestaría que mover el número después de ver el resultado lo acomoda, y que hace falta una razón que no dependa de lo que salió.",
+      "explicacion": "Si la razón es buena, por ejemplo que el costo de los carteles estaba mal calculado, se puede cambiar, dejando escrito que se cambió después. Aun así, 4 no daría permiso para cambiar los carteles: haría falta una prueba con más gente."
+    }
+  ]
+}

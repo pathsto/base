@@ -1,5 +1,5 @@
 {
-  "original": "d36ba9e5ee8b",
+  "original": "ff412888bc64",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -139,11 +139,11 @@
     },
     "ayuda-calc-azar": {
       "titulo": "LibreOffice Calc help: mathematical functions, RANDBETWEEN (in Spanish)",
-      "por_que": "Class 13. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included, it always recalculates and it can be fixed with Paste Special. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+      "por_que": "Classes 13 and 15. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included, it always recalculates and it can be fixed with Paste Special. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
     },
     "ayuda-calc-percentil": {
       "titulo": "LibreOffice Calc help: statistical functions, PERCENTILE (in Spanish)",
-      "por_que": "Class 13. Look for PERCENTIL (PERCENTILE): the second argument goes from 0 to 1, so you ask for the 2.5th percentile with 0.025. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
+      "por_que": "Classes 13 and 15. Look for PERCENTIL (PERCENTILE): the second argument goes from 0 to 1, so you ask for the 2.5th percentile with 0.025. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     "regla-del-tres": {
       "titulo": "Rule of three (statistics)",
@@ -161,6 +161,10 @@
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 17: Inference for comparing two proportions",
       "por_que": "Class 15. In §17.2 each group is resampled separately to build the interval for the difference. Its first example is a 90% interval; for a 95% one, leave out 2.5% at each end."
     },
+    "ims-dos-promedios": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 20: Inference for comparing two independent means",
+      "por_que": "Class 15. The start of §20.2 resamples each group separately to compare two means. Look for why five data points are almost never enough."
+    },
     "poldrack-efecto": {
       "titulo": "Statistical Thinking for the 21st Century, chapter 10: Quantifying effects and designing studies (Spanish edition)",
       "por_que": "Classes 13 and 15. §10.1.4 builds an interval by resampling. §10.2 separates a difference being noticeable from it mattering. §10.3 says what determines whether a study finds it. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/ci-effect-size-power.html"
@@ -171,7 +175,11 @@
     },
     "sdw-potencia": {
       "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",
-      "por_que": "Class 15. With the coin tossed 10, 100 and 1,000 times you see why “we found no difference” does not mean “there is none”. Careful: do not copy the 20% for 10 tosses; the exact calculation gives about 5%."
+      "por_que": "Class 15. With the coin tossed 10, 100 and 1,000 times you see why “we found no difference” does not mean “there is none”. The 20% for the 10 tosses uses a looser limit than the 5% it announces; with that 5%, it gives about 5%."
+    },
+    "sdw-superposicion": {
+      "titulo": "Statistics Done Wrong: When differences in significance aren’t significant differences",
+      "por_que": "Class 15. Two intervals overlap and there's still a difference: that's why comparing them by eye isn't enough. At the start, why one group giving a result and another not giving one doesn't compare them either."
     },
     "irizarry-causa": {
       "titulo": "Introducción a la ciencia de datos, chapter 19: Correlation does not imply causation (in Spanish)",

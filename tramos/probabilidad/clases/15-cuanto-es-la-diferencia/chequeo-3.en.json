@@ -1,0 +1,28 @@
+{
+  "original": "9b958312ef71",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the cinema case. With the new email 70% bought (from 61% to 80%) and with the old one, 53% (from 43% to 63%). The difference goes from 2 to 30 points and 10 mattered to them. Someone said: “They overlap. There's no difference and we're keeping the old one”. What do you answer and what would you do?",
+      "respuesta_modelo": "That the overlap doesn't decide. The interval for the difference leaves 0 outside: the data point to the new one achieving more. We don't know whether it reaches 10, because there are values on both sides. I'd use the new one and keep measuring, because changing an email is cheap.",
+      "explicacion": "Sending both to more people before choosing is also valid. Keeping the old one can be defended if the new one has a cost that the case doesn't mention, but not with the reason that “there's no difference”. If you wrote that the new one achieves 10 more, you looked at the sample's 17 points and not at the interval."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Three factories compared two suppliers with parts drawn at random and built the 95% interval for the difference with the bootstrap. In which one is there more reason to doubt that the method gets it right about 95 out of every 100 times?",
+      "opciones": [
+        "Faulty parts: 20 out of 40 and 15 out of 40. Interval from −8 to 33 points",
+        "Faulty parts: 30 out of 60 and 18 out of 60. Interval from 3 to 35 points",
+        "Faulty parts: 2 out of 300 and 0 out of 300. Interval from 0 to 1.7 points"
+      ],
+      "explicacion": "There are 600 parts and the interval is narrow, but only 2 were faulty. The second supplier's bag always gives 0, as if it were known that it never fails. A wide interval isn't a sign that the method is working badly: in the first and the second it warns that there are few data, and there are plenty of faulty and sound parts in each group."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A gym drew 400 people at random from those who train in the morning and 400 from those who train in the evening, and looked at how many were still going after six months. The 95% interval for the difference, in favor of the morning, goes from 6 to 18 points. Each person had chosen their schedule, and 5 points matter to the gym. What can be claimed?",
+      "opciones": [
+        "That training in the morning gets at least 5 more out of every 100 to keep going",
+        "That the two groups differ by 6 points or more, without knowing whether it's because of the schedule",
+        "That the groups can't be compared, because each person chose their schedule"
+      ],
+      "explicacion": "The samples were drawn at random within each group, so the interval gives a good description of how much the groups differ, with 95% confidence. But nobody drew lots to decide who went in the morning: perhaps that schedule is chosen by people with steadier routines. To say “gets”, lots would have to be drawn for the schedule among those who can go at both times."
+    }
+  }
+}

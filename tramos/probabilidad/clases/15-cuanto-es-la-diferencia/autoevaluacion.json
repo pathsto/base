@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un taller de bicicletas sorteó dos formas de cambiar una cubierta y midió los minutos. Restó nueva menos vieja y el intervalo del 95 % dio de −9 a −2. Antes había escrito que le importaba ahorrar al menos 5 minutos. ¿Qué forma tarda menos? ¿Qué se sabe del ahorro?",
+      "respuesta_modelo": "La nueva tarda menos: entre 2 y 9 minutos menos, con un 95 % de confianza. No se sabe si el ahorro llega a 5, porque el intervalo tiene valores de los dos lados.",
+      "explicacion": "El signo depende del orden de la resta. Con tiempos, nueva menos vieja negativo quiere decir que la nueva es más rápida. Ahorrar 5 minutos corresponde a −5, que está entre −9 y −2. Usar la nueva y seguir midiendo es razonable si no cuesta nada; decir que ahorra 5, no."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una cadena probó el mismo cartel, con sorteo, en dos sucursales. En la del norte, la mejora va de 1 a 15 puntos. En la del sur, de −1 a 13. Alguien concluye: «En el norte funciona y en el sur no, así que los clientes del norte son distintos». ¿Qué falla?",
+      "opciones": [
+        "Nada: en el norte el intervalo deja afuera el 0 y en el sur lo contiene",
+        "Que el del sur contiene el 0, así que los carteles tampoco sirven en el norte",
+        "Que no se comparó una sucursal con la otra, y las dos mejoras pueden ser casi iguales"
+      ],
+      "correcta": 2,
+      "explicacion": "Los dos intervalos son casi el mismo y quedaron apenas a cada lado de una frontera. Para decir que las sucursales difieren habría que armar el intervalo de esa diferencia: la mejora del norte menos la del sur. Comparar «acá sí» con «allá no» no lo reemplaza. Y que en el sur falten datos no borra lo que se vio en el norte."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un mensaje recuerda los turnos y hace que venga más gente: entre 2,4 y 4,6 personas más de cada 100, con un 95 % de confianza. Mandarlo cuesta 120 pesos por turno. A una peluquería cada ausencia le cuesta 2000 pesos; a un consultorio, 8000. Suponé que el intervalo vale para los dos. ¿Le conviene a cada uno?",
+      "respuesta_modelo": "A la peluquería no: 120 ÷ 2000 = 6 de cada 100, y todo el intervalo queda por debajo. Al consultorio sí: 120 ÷ 8000 = 1,5 de cada 100, y todo el intervalo queda por encima.",
+      "explicacion": "La mejora es la misma; cambia cuánto vale evitar una ausencia. Por eso «demasiado chica» depende de para quién. La cuenta supone que lo único que importa es la plata y que los turnos de los dos se parecen a los de la prueba, que en la realidad habría que comprobar."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un municipio quiere saber cuánto más se usa la bicicleta en el centro que en las afueras. Publicó una encuesta en su página y contestaron 2500 personas de cada zona. El intervalo del 95 % de la diferencia va de 18 a 24 puntos. ¿Qué le decís?",
+      "opciones": [
+        "Que la diferencia entre las zonas está bien medida, porque el intervalo es angosto",
+        "Que la diferencia es de quienes contestaron, y puede no ser la de las zonas",
+        "Que faltan datos: con más respuestas en la página se sabría la diferencia real"
+      ],
+      "correcta": 1,
+      "explicacion": "Contestó quien quiso, y quienes andan en bicicleta pueden tener más ganas de hacerlo, quizás más en una zona que en la otra. Las remuestras salen de esas mismas respuestas y no lo muestran. El intervalo angosto dice que hay muchas respuestas, no que estén bien elegidas. Juntar más del mismo modo lo angosta sin corregirlo: hay que sortear hogares en cada zona."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un laboratorio escolar probó dos pegamentos con 12 piezas cada uno. Con el primero se despegaron 3; con el segundo, ninguna. El bootstrap da de 0 a 50 puntos. El informe dice: «El segundo pegamento no falla nunca y el intervalo lo confirma». ¿Qué hacen las 1000 remuestras del segundo grupo? ¿Qué le corregís?",
+      "respuesta_modelo": "Dan 0 despegadas todas las veces, porque en esa bolsa no hay ninguna para sacar. El intervalo no confirma que no falle: lo da por hecho. Diría que en 12 piezas no se despegó ninguna, que eso no descarta fallas y que el intervalo puede errar más de lo que promete. Pediría más piezas.",
+      "explicacion": "Si el segundo pegamento fallara en 20 de cada 100 piezas, una muestra de 12 sin ninguna despegada saldría en unas 7 de cada 100 pruebas: 0,8 multiplicado por sí mismo 12 veces. No es imposible. La incertidumbre de ese grupo no entró en el intervalo de la diferencia."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un cine de barrio sorteó dos formas de avisar un cambio de horario entre 600 personas, 300 y 300. Con la nueva se enteraron 255; con la vieja, 234. El valor p es de 3 de cada 100, el intervalo del 95 % de la diferencia va de 1 a 13 puntos y antes habían escrito que les importaban 5. Escribí cuatro o cinco frases para la dueña, que no sabe estadística: qué pasó, qué quiere decir el 3, qué dice el intervalo y qué harías.",
+      "respuesta_modelo": "Con la forma nueva se enteró el 85 % y con la vieja, el 78 %: 7 personas más de cada 100. Si las dos dieran lo mismo, una diferencia así o más grande saldría en unos 3 de cada 100 sorteos. Con los datos que tenemos, la mejora puede ser de 1 a 13 personas de cada 100, con un 95 % de confianza. No sabemos si llega a las 5 que buscabas. Usaría la nueva si cuesta parecido, y seguiría contando.",
+      "explicacion": "Revisá que estén la diferencia, la condición del 3, los dos extremos y el 5. El valor p dice que los datos no encajan bien con «dan lo mismo»; el intervalo dice de cuánto puede ser la mejora. Ninguno decide solo. También vale esperar a tener más datos si la forma nueva es cara. Si escribiste «hay un 97 % de probabilidad de que funcione», diste vuelta la condición."
+    }
+  ]
+}

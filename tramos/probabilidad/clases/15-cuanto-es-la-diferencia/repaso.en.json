@@ -1,0 +1,20 @@
+{
+  "original": "25c0e7de6d15",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Out of 80 deliveries drawn at random, 20 arrived with the box open. The 95% interval goes from 16% to 35%. Someone writes: “There's a 95% probability that the real percentage is between 16% and 35%”. How do you correct it?",
+      "respuesta_modelo": "The real percentage is a fixed number: it's between 16% and 35% or it isn't. The 95% belongs to the method: about 95 out of every 100 intervals built this way, with samples drawn at random, contain the real value.",
+      "explicacion": "What changes from one sample to another is the interval. Writing “with 95% confidence, between 16% and 35% of the deliveries” is also valid, as long as it's stated that the confidence is in the method."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Lots are drawn to show two posters to 24 people. If the posters did the same, a difference like the one that came up, or larger, would appear in 60 out of every 100 draws. Can you write “the posters work equally well”?",
+      "respuesta_modelo": "No. A difference like that is common if they do the same, and it can also be common if one is somewhat better and there are few people.",
+      "explicacion": "The 60 is a p-value and it's calculated by assuming that the posters do the same, so it can't prove it. What can be written is that with 24 people they can't be told apart."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Screen insurance costs 900 pesos. Repairing the screen costs 15,000, and it breaks on 4 out of every 100 phones a year. Looking only at the money, how much do you expect to spend a year without insurance? From what percentage of breakages would it be worth paying for it?",
+      "respuesta_modelo": "0.04 × 15,000 = 600 pesos a year on average, less than the 900. It would be worth it from 6%, because 900 ÷ 15,000 = 0.06.",
+      "explicacion": "Nobody spends 600: you spend 0 or 15,000, and 600 is the average over many phones. At 6% both options cost the same. Someone who can't pay 15,000 all at once may prefer the insurance anyway."
+    }
+  }
+}
