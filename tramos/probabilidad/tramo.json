@@ -89,6 +89,7 @@
     {
       "numero": 12,
       "titulo": "Cuánto cambia una estimación",
+      "carpeta": "12-variacion-entre-muestras",
       "practica": "Comparar las medias de muestras de 5 y de 10 galletas en la lección 17 de Illustrative Mathematics, grado 7, unidad 8. Sacar a mano 10 muestras de 5 papelitos de una bolsa conocida, devolviendo cada papelito antes de sacar el siguiente, y dibujar sus medias. Predecir cuánto se achica la dispersión con cuatro veces más datos y comprobarlo en la hoja de cálculo con 1000 muestras de 5 y 1000 de 20."
     },
     {

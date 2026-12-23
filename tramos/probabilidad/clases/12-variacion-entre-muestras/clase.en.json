@@ -1,0 +1,77 @@
+{
+  "original": "ff74c5dd4152",
+  "titulo": "How much an estimate changes",
+  "saber_antes": [
+    "Calculating an average and using the square root on an ordinary calculator.",
+    "Typing a formula in a spreadsheet and copying it to other cells. If you've never used one, the practice has a paper option."
+  ],
+  "entender": [
+    "Why the means of many samples are less spread out than the data.",
+    "Why it takes four times as much data to shrink that spread to half.",
+    "Why more data from a biased sample give a firmer answer and not a truer one."
+  ],
+  "construir": {
+    "que": "Ten samples of 5 slips of paper drawn by hand, with a drawing of their means, and a spreadsheet with 1,000 samples of 5, of 10 and of 20.",
+    "comprobar": "The standard deviation of the 10 numbers in the bag has to be 4.47, and that of the 20,000 drawn, close to it. With the 1,000 means of 5 it has to be close to 2 and with those of 20, close to 1. If you get close to 4.47 with those of 20, you calculated the standard deviation of the data and not of the means."
+  },
+  "objetivos": [
+    "Tell the spread of the data from the spread of the means.",
+    "Calculate the standard error of a mean and say what the calculation assumes.",
+    "Predict how much the spread of the means shrinks with more data and check it with 1,000 samples.",
+    "Decide when more data improve an estimate and when they repeat the same bias."
+  ],
+  "bibliografia": {
+    "im-muestras": {
+      "para_que": "In Spanish; the English edition is linked in the readings and the practice. The practice compares its two plots: means of samples of 5 cookies and of 10."
+    },
+    "irizarry-variables": {
+      "para_que": "Link only, in Spanish; the English edition is linked in reading 2. In §14.8, look for the sentence that says what the standard error of the average is. The proofs can be skipped."
+    },
+    "im-muestreo": {
+      "para_que": "In Spanish; the English edition is linked in reading 3. The summary shows a way of choosing that leaves out part of the group."
+    },
+    "ims-diseno": {
+      "para_que": "In English. §2.1 shows in what ways a sample can end up shifted, even a large one."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Two means for the same office · 6 min",
+      "texto": "Fictional case. Two people want to know how long the wait is at an office. Each one draws at random 10 people served in the same month and calculates the mean. One gets 14 minutes and the other, 19. Without looking anything up, write: did either of them make a mistake? What would they do so that next time their numbers are more alike? In what case would gathering more data be no use at all? Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "The data on one side, the means on the other · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "How much more data for half the doubt · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Lots of data from the wrong place · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Ten samples by hand, a thousand in the spreadsheet · 120 min"
+    },
+    "error": {
+      "titulo": "The parcel report · 18 min",
+      "pista": "For each number, ask yourself whether it's about one parcel or the mean of many, and redo the calculation."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "How much your number can change · 20 min"
+    }
+  }
+}
