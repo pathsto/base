@@ -2,7 +2,7 @@
 
 Volvé a la red de prueba ficticia del bloque anterior, con E = {web, vpn, wiki, dev} y S = {vpn, wiki, db, backup}. Sumamos una lista más.
 
-- C: los equipos que tienen un backup, es decir, una copia de seguridad. No hablamos del equipo llamado backup, que es uno de los ocho. C = {web, wiki, db, backup, nas}.
+- C: los equipos que tienen un backup, es decir, una copia de seguridad. Acá «un backup» es esa copia, no el equipo llamado backup, que también tiene la suya y por eso está en la lista. C = {web, wiki, db, backup, nas}.
 
 A es **subconjunto** de B (*subset*), y se escribe A ⊆ B, si todo elemento de A es también elemento de B. Es un universal con flecha, como en la clase 03.
 

@@ -21,7 +21,7 @@ En **Qué tengo**, todas las filas llevan «lo dice el informe»: hasta acá sol
 | 7 | En otros lugares, el servicio siguió **normal**. | Comprobable; «normal» pide medida | Los errores en los demás centros, comparados con otro día. | Más errores que de costumbre. |
 | 8 | Piden disculpas. | Otra cosa | — | — |
 | 9 | Fue un error de la propia empresa. | Comprobable quién hizo el cambio; «error» agrega un juicio | Quién hizo el cambio. | Lo hizo alguien de afuera. |
-| 9 | No fue un ataque ni algo malintencionado. | Comprobable | Los logs (registros) de acceso, y quién hizo el cambio y para qué. | El cambio lo hizo un intruso, o alguien que buscaba causar daño. |
+| 9 | No fue un ataque ni algo malintencionado. | Comprobable | Los logs de acceso (los registros de quién entró y cuándo), y quién hizo el cambio y para qué. | El cambio lo hizo un intruso, o alguien que buscaba causar daño. |
 
 **La cuenta.** Hay una valoración clara, en la oración 2. La 8 y la 9 son discutibles, como se explica abajo. Si contaste una, dos o tres, está bien si explicaste por qué. Si habías predicho muchas más, quizá esperabas que una empresa se defendiera con opiniones. Acá casi todo se puede comprobar, y todavía no comprobamos nada: tenemos la palabra de Cloudflare.
 

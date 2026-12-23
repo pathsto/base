@@ -68,7 +68,7 @@ Volvé a la red de prueba ficticia de las lecturas, con sus ocho equipos. Sumamo
 Un compañero preparó estas afirmaciones para la responsable de sistemas.
 
 - (i) «Todos los equipos que responden desde internet figuran en el inventario.»
-- (ii) «En la lista de prioridad, E ∩ S, solo vpn no tiene un backup.»
+- (ii) «En la lista de prioridad, E ∩ S, solo vpn no tiene ningún backup.»
 - (iii) «(E ∪ S) \ M = (E \ M) ∪ (S \ M), y vale para cualquier E, S y M.»
 - (iv) «E \ (S ∩ C) = (E \ S) ∩ (E \ C), y vale para cualquier E, S y C.»
 

@@ -24,7 +24,7 @@ git log -1 --oneline
 git status --short
 ```
 
-Comprobá que el archivo contiene el plan, que el historial muestra una revisión y que el diff (la diferencia entre versiones) agrega una línea que todavía no está en ningún commit (versión registrada). El nombre y correo de práctica solo valen para ese comando. No publiques este ensayo.
+Comprobá que el archivo contiene el plan, que el historial muestra un commit (una versión registrada) y que el diff (lo que cambió entre dos versiones) muestra una línea agregada que todavía no está en ningún commit. El nombre y correo de práctica solo valen para ese comando. No publiques este ensayo.
 
 Para proponer una mejora real, trabajá en una rama propia de una copia del proyecto. Repetí la comprobación de la clase, revisá `git diff` y `git status --short`, seleccioná solo los archivos previstos y revisá `git diff --cached` antes de hacer el commit con tu identidad. Describí cómo reproducir la prueba al abrir la propuesta.
 

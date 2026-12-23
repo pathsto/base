@@ -66,7 +66,7 @@ Con los conjuntos del bloque anterior se ve la 2: A ∩ B = {2, 7} está incluid
 
 (Los otros cuatro equipos no están en E y dan F en todas las columnas de diferencias.)
 
-**Sobre la propuesta.** Sin dev, E = {web, vpn, wiki}, y E ⊆ I y E ⊆ M pasan a ser verdaderas. Pero S ⊆ C sigue siendo falsa por vpn, que no tiene un backup, y sacar dev no toca S ni C. La propuesta arregla las inclusiones de los expuestos achicando E, no agregando inventario ni monitoreo. Para el backup que le falta a vpn, la única salida es sumar vpn a C o sacarlo de S.
+**Sobre la propuesta.** Sin dev, E = {web, vpn, wiki}, y E ⊆ I y E ⊆ M pasan a ser verdaderas. Pero S ⊆ C sigue siendo falsa por vpn, que no tiene ningún backup, y sacar dev no toca S ni C. La propuesta arregla las inclusiones de los expuestos achicando E, no agregando inventario ni monitoreo. Para que se cumpla la política, la única salida es que vpn tenga un backup y pase a C, o que deje de guardar datos sensibles y salga de S.
 
 Para que (i) pase a ser verdadera alcanza con una celda: anotar dev en el inventario. También sirve que dev deje de responder desde internet. En ese caso cambian E ∪ S y (E ∪ S) \ M, que pasan a no tener a dev, y E ⊆ M se vuelve verdadera.
 
