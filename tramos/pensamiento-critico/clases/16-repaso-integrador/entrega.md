@@ -27,11 +27,12 @@ Copiá la tabla y completala. «Todavía no» es una respuesta.
 | Mi dossier es sobre tres afirmaciones que contrasté yo | |
 | Está publicado en un repositorio, con su informe | |
 | Lo revisaron dos pares que ya aprobaron el tramo | |
+| Lo revisó quien mantiene el camino | |
 | Aprobé los tres desafíos del tramo (hoy no hay ninguno publicado) | |
 | Otra persona me tomó el oral con un caso que no había visto | |
 | Resolví en el oral parte de uno de esos desafíos | |
 
-Esta clase no completa los cuatro últimos renglones, aunque la hayas hecho entera. Si ensayaste con otra persona, fue una práctica y no el oral del tramo. Si todavía no tenés con quién, dejalos en «todavía no».
+Esta clase no completa los cinco últimos renglones, aunque la hayas hecho entera. Si ensayaste con otra persona, fue una práctica y no el oral del tramo. Si todavía no tenés con quién, dejalos en «todavía no».
 
 Los dos renglones de los desafíos hoy quedan en «todavía no» para cualquiera. Por eso nadie puede aprobar todavía el tramo, aunque tenga el dossier publicado.
 

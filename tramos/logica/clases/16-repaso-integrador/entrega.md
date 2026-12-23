@@ -11,7 +11,7 @@ Esta entrega cierra la clase, no el tramo. Copiá la tabla y completala. «Todav
 | Qué | Estado |
 |---|---|
 | Los tres desafíos que prevé el plan del tramo | |
-| El proyecto, revisado por dos pares que ya aprobaron el tramo | |
+| El proyecto, revisado por dos pares que ya aprobaron el tramo y por quien mantiene el camino | |
 | El examen escrito de demostraciones, sin asistencia | |
 | El oral sin asistencia, con otra persona | |
 

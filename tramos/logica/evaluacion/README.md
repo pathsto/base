@@ -44,7 +44,7 @@ Los 16 puntos, el mínimo de 2 por criterio, el día de espera y que alcance con
 
 ## Qué no cubre y qué no reemplaza
 
-- **No reemplaza los desafíos ni el proyecto del tramo**. El proyecto es un algoritmo que encuentra caminos de ataque en un grafo de prueba, con su demostración y su informe.
+- **No reemplaza los desafíos ni el proyecto del tramo**. El proyecto es un algoritmo que encuentra caminos de ataque en un grafo de prueba, con su demostración y su informe. Lo revisan dos pares que ya aprobaron el tramo y quien mantiene el camino.
 - **No reemplaza el examen escrito ni el oral sin asistencia** que describe [`tramo.json`](../tramo.json). Los casos son una preparación para los dos.
 - **Un caso y su variante no preguntan por cada clase.** Cada pregunta junta dos o tres. Por eso el examen de verdadero o falso tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
 - **Nadie comprueba tu demostración por vos.** La lista ayuda a encontrar el paso que falta, pero podés dar por bueno un renglón que no se sigue. Si podés, pedile a otra persona que cursó el tramo que lea una de tus demostraciones.
