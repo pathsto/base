@@ -1,5 +1,5 @@
 ---
-original: 08706cbaa41d
+original: dfe8e10d4ee2
 ---
 # How much you know and how you say it
 
@@ -22,7 +22,7 @@ A reason can be wrong too. That is why it is written down, so that another perso
 
 It is without assistance. You explain a plan, trace by hand code you have not seen, write a variant, justify a decision and predict the effect of a change **before** checking it. If you have already passed at least two stages, it adds questions from two of them.
 
-The plan also asks you to solve part of one of the stage’s challenges. None are published today, so that part cannot be rehearsed here.
+The plan also asks you to solve part of one of the stage’s challenges, chosen at random and with a new instance. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so that part cannot be rehearsed here.
 
 Three habits help:
 
@@ -49,13 +49,16 @@ If you already wrote the code and have no earlier predictions, do not make up a 
 
 ## What is missing to pass
 
-With all that ready, three things are missing:
+With all that ready, four things are missing:
 
-- Having **two peers who passed the stage** review the project. You cannot do it on your own.
-- **The oral with another person.** You cannot do that alone either.
-- **The stage’s challenges.** The plan includes four and you have to pass them all. None are published today, so the stage cannot be passed in full yet.
+- Having **two peers and the person who maintains the path** review the project. The peers need to have passed the stage first. You cannot do it on your own.
+- **The assessment without assistance:** explain the plan, trace someone else’s code by hand and write a variant.
+- **The oral with another person.** You cannot do that on your own either.
+- **The stage’s challenges.** The plan includes four and you have to pass them all. None have been published yet.
 
-In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the three.
+That is why nobody can pass the stage yet, even with everything else done.
+
+In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the four.
 
 ## Decide without help
 
@@ -70,4 +73,4 @@ Write on paper what the answer lacks and how you would repeat it with another ch
 - Doing something once per item and starting over with each item grow very differently.
 - Write what you saw, what you conclude and what would make you change your mind. The prediction goes first.
 
-> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.en.json). The tables, the habits and the case are our own.
+> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.en.json) and from [the challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), in Spanish, section 1. The tables, the habits and the case are our own.

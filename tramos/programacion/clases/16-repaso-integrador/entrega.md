@@ -26,12 +26,14 @@ Copiá la tabla y completala con «listo», «falta» o «todavía no». Si no e
 | La evidencia de cada prueba, también de las que fallaron | |
 | La mirada atrás: qué cambié, por qué y qué límites quedan | |
 | Si hubo ayuda: qué pedí, qué descarté y cómo comprobé lo que acepté | |
-| Lo revisaron dos pares que aprobaron el tramo | |
+| Lo revisaron dos pares, que tienen que haber aprobado el tramo | |
+| Lo revisó quien mantiene el camino | |
+| Sin asistencia, expliqué el plan, tracé a mano código ajeno y escribí una variante | |
 | Otra persona me tomó el oral, con un caso que no había visto | |
-| Resolví en el oral parte de un desafío del tramo (hoy no hay ninguno publicado) | |
+| Resolví en el oral parte de un desafío del tramo, al azar y con una instancia nueva (hoy no hay ninguno publicado) | |
 | Aprobé los cuatro desafíos del tramo (hoy no hay ninguno publicado) | |
 
-Esta clase no completa los cuatro últimos renglones, aunque la hayas hecho entera y aunque hayas ensayado con alguien. Si todavía no tenés con quién, dejalos en «todavía no».
+Esta clase no completa los seis últimos renglones, aunque la hayas hecho entera y aunque hayas ensayado con alguien. Si todavía no tenés con quién, dejalos en «todavía no». Los dos de los desafíos hoy quedan así para cualquiera: por eso nadie puede aprobar todavía el tramo.
 
 ## Informe de verificación (5 min)
 

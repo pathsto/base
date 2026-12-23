@@ -1,5 +1,5 @@
 ---
-original: 5e81a583ff95
+original: 07b6056d49ae
 ---
 # Closing the stage
 
@@ -29,12 +29,14 @@ Copy the table and complete it with “ready”, “missing” or “not yet”.
 | The evidence for each test, including the ones that failed | |
 | The look back: what I changed, why and what limits remain | |
 | If there was help: what I asked for, what I rejected and how I checked what I accepted | |
-| Two peers who passed the stage reviewed it | |
+| Two peers, who need to have passed the stage first, reviewed it | |
+| The person who maintains the path reviewed it | |
+| Without assistance, I explained the plan, traced someone else’s code by hand and wrote a variant | |
 | Another person gave me the oral, with a case I had not seen | |
-| In the oral I solved part of one of the stage’s challenges (none are published today) | |
-| I passed the stage’s four challenges (none are published today) | |
+| In the oral I solved part of one of the stage’s challenges, chosen at random and with a new instance (none have been published yet) | |
+| I passed the stage’s four challenges (none have been published yet) | |
 
-This class does not complete the last four lines, even if you did all of it and even if you rehearsed with someone. If you do not have anyone yet, leave them as “not yet”.
+This class does not complete the last six lines, even if you did all of it and even if you rehearsed with someone. If you do not have anyone yet, leave them as “not yet”. The two about the challenges stay that way for everyone today: that is why nobody can pass the stage yet.
 
 ## Verification report (5 min)
 

@@ -1,0 +1,604 @@
+{
+  "preguntas": [
+    {
+      "id": "vf-pla-01",
+      "tipo": "opcion",
+      "enunciado": "En una carrera, Uma llegó antes que Leo, y Pía llegó después que Leo. Esos dos datos alcanzan para saber quién llegó antes, Uma o Pía.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El dibujo es Uma, Leo, Pía. Leo une los dos datos: Uma llegó antes. Clase 1."
+    },
+    {
+      "id": "vf-pla-02",
+      "tipo": "opcion",
+      "enunciado": "Dos trenes salen a la misma hora de la misma estación y mantienen su velocidad. Con esas dos velocidades alcanza para saber a qué distancia están uno del otro una hora después.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta el sentido de cada uno. Si uno va a 60 km/h y el otro a 80, pueden quedar a 20 km o a 140 km. Clase 3."
+    },
+    {
+      "id": "vf-pla-03",
+      "tipo": "opcion",
+      "enunciado": "Se reparten 17 caramelos en bolsas de 5. La respuesta «3 bolsas llenas y sobran 2» se puede comprobar yendo para atrás: 3 × 5 + 2.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Da 17, el dato del comienzo, y los 2 que sobran no llenan otra bolsa. Clase 1."
+    },
+    {
+      "id": "vf-pla-04",
+      "tipo": "opcion",
+      "enunciado": "Para contar los números del 10 al 99 que tienen algún 7, alguien suma los que terminan en 7 y los que empiezan con 7. Ese plan cuenta cada número una sola vez.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El 77 está en los dos grupos y se cuenta dos veces: son 9 + 10 − 1 = 18. Clase 3."
+    },
+    {
+      "id": "vf-pla-05",
+      "tipo": "opcion",
+      "enunciado": "Un candado lleva una letra, A, B o C, y después un 1 o un 2. Un dibujo con tres ramas, una por letra, y dos ramas al final de cada una llega a todas las claves.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada clave tiene una sola letra y un solo número: hay un camino para cada una, 6 en total. Clase 2."
+    },
+    {
+      "id": "vf-pla-06",
+      "tipo": "opcion",
+      "enunciado": "Varias personas reciben una hoja rectangular igual. La orden «Doblala una vez por la mitad» deja el doblez en el mismo lugar en todas las hojas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La orden admite dos dobleces: a lo largo y a lo ancho. Las dos cumplen la orden y dejan marcas distintas. Clase 5."
+    },
+    {
+      "id": "vf-pla-07",
+      "tipo": "opcion",
+      "enunciado": "Una jarra ya está llena. Con «Mientras no esté llena, echá un vaso» no se echa ninguno. Con «Echá un vaso y repetí hasta que esté llena» se echa uno.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera pregunta antes y no echa nada. La segunda echa un vaso y recién después pregunta. Clase 6."
+    },
+    {
+      "id": "vf-pla-08",
+      "tipo": "opcion",
+      "enunciado": "Se empieza con 5. «Multiplicá por 2 y después sumá 3» y «Sumá 3 y después multiplicá por 2» terminan en el mismo número.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera da 13 y la segunda, 16. Son las mismas órdenes y el orden cambia el resultado. Clase 5."
+    },
+    {
+      "id": "vf-pla-09",
+      "tipo": "opcion",
+      "enunciado": "En un teatro están reservadas las filas 7 a 18, con las dos incluidas. Probar antes con las filas 7 a 9 ayuda a ver que a la resta hay que sumarle 1.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "De la 7 a la 9 hay 3 filas y 9 − 7 da 2. Con 18 − 7 + 1 son 12. Clase 1."
+    },
+    {
+      "id": "vf-pla-10",
+      "tipo": "opcion",
+      "enunciado": "Un tren sale vacío. Una planilla dice cuántas personas subieron en cada estación, y no tiene más datos. Con ella se sabe cuántas viajan al salir de la tercera.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta cuántas bajaron. Si subieron 10, 5 y 5, pueden viajar 20 o menos. Clase 3."
+    },
+    {
+      "id": "vf-tra-01",
+      "tipo": "opcion",
+      "enunciado": "En Little Man Computer, el casillero 15 guarda 4. Se cumplen `LDA 15`, `ADD 15` y `STA 15`, en ese orden. El casillero 15 termina con un 8.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El acumulador pasa a 4 y después a 8, y `STA` lo escribe en el casillero. Clase 8."
+    },
+    {
+      "id": "vf-tra-02",
+      "tipo": "opcion",
+      "enunciado": "En Little Man Computer, el acumulador tiene 9 y se cumplen `STA 30` y `OUT`. Lo que sale es 0: el 9 pasó al casillero 30.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Sale 9. `STA` copia: el número queda en el casillero y también en el acumulador. Clase 8."
+    },
+    {
+      "id": "vf-tra-03",
+      "tipo": "opcion",
+      "enunciado": "En Little Man Computer, el acumulador tiene 4 y el casillero 30 guarda 1. Siguen `SUB 30`, `BRZ 15` y `BRP 20`. Después, la próxima instrucción se lee del casillero 20.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La resta da 3. `BRZ` salta solo con 0, así que se sigue de largo. `BRP` salta con 0 y con los positivos. Clase 9."
+    },
+    {
+      "id": "vf-tra-04",
+      "tipo": "opcion",
+      "enunciado": "Un programa cumple `a = 3`, `b = a + 1` y `a = 10`, en ese orden. Al final, `b` vale 11.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Vale 4. Esa cuenta se hizo cuando `a` valía 3, y no se rehace. Clase 10."
+    },
+    {
+      "id": "vf-tra-05",
+      "tipo": "opcion",
+      "enunciado": "Un programa cumple `x = 2`, `y = 9`, `x = y` y `y = x`, en ese orden. Al final, `x` vale 9 y `y` también.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La tercera línea deja a `x` en 9 y el 2 ya no está en ningún lado. La cuarta vuelve a dar 9. Clase 10."
+    },
+    {
+      "id": "vf-tra-06",
+      "tipo": "opcion",
+      "enunciado": "`n` empieza en 1. Un bucle recorre la lista `[2, 3]` con el nombre `k` y en cada vuelta cumple `n = n * k + 1`. Al terminar, `n` vale 10.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "En la primera vuelta, 1 × 2 + 1 = 3. En la segunda, 3 × 3 + 1 = 10. Clase 12."
+    },
+    {
+      "id": "vf-tra-07",
+      "tipo": "opcion",
+      "enunciado": "`cuenta` empieza en 0. Un bucle recorre `[8, 3, 8, 5]` y suma 1 a `cuenta` cuando el número es menor que 8. Al terminar, `cuenta` vale 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Vale 2. Suman solo el 3 y el 5. Clase 12."
+    },
+    {
+      "id": "vf-tra-08",
+      "tipo": "opcion",
+      "enunciado": "La función `f(a, b)` tiene una sola línea adentro: `return a - b`. Un programa cumple `a = 2`, `b = 9` y `print(f(b, a))`. Sale −7.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Sale 7. El primer argumento es 9 y el segundo, 2: adentro, `a` vale 9 y `b` vale 2. Clase 13."
+    },
+    {
+      "id": "vf-tra-09",
+      "tipo": "opcion",
+      "enunciado": "Un programa cumple `d = {\"sur\": 1}`, `d[\"sur\"] = 5` y `d[\"este\"] = 5`, en ese orden. Al final, `d` tiene tres claves.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Tiene dos, `\"sur\"` y `\"este\"`. La segunda línea cambia el valor de una clave que ya estaba. Clase 12."
+    },
+    {
+      "id": "vf-tra-10",
+      "tipo": "opcion",
+      "enunciado": "`a` empieza en `[]`. Un bucle recorre `[3, 5, 8]` con el nombre `k` y cumple `a.append(k)` cuando `k` es mayor que 4. Al terminar, `a` es `[5, 8]`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Con el 3 la condición es falsa y no se agrega. El 5 y el 8 entran en ese orden. Clase 12."
+    },
+    {
+      "id": "vf-con-01",
+      "tipo": "opcion",
+      "enunciado": "Alguien mira el 3, el 23 y el 43 y afirma: «Todo número que termina en 3 es primo». El 13, que quedó afuera de esa prueba, es un contraejemplo de esa frase.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El 13 termina en 3 y es primo: cumple. Un contraejemplo es 33, que es 3 × 11. Clase 14."
+    },
+    {
+      "id": "vf-con-02",
+      "tipo": "opcion",
+      "enunciado": "Alguien afirma: «Todo número mayor que 10 tiene dos cifras», y da veinte ejemplos correctos. El 100 alcanza para rechazar la frase.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Es mayor que 10 y tiene tres cifras. La frase habla de todos, así que uno solo la hace falsa. Clase 14."
+    },
+    {
+      "id": "vf-con-03",
+      "tipo": "opcion",
+      "enunciado": "Una función tiene que devolver el menor de dos números y devuelve el primero de los dos, sin compararlos. La entrada 2, 7 alcanza para mostrar el error.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 2, 7 devuelve 2, que es lo pedido. El error se ve si el menor va segundo, como en 7, 2. Clase 14."
+    },
+    {
+      "id": "vf-con-04",
+      "tipo": "opcion",
+      "enunciado": "Un juego da otra tirada con menos de 3 puntos y con más de 20. El programa la da si `p < 3 or p > 17`. Los únicos puntajes enteros en que se contradicen son 18, 19 y 20.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Con esos tres el programa da la tirada y el juego no. Con 17 no la da ninguno, y con 21 la dan los dos. Clase 11."
+    },
+    {
+      "id": "vf-con-05",
+      "tipo": "opcion",
+      "enunciado": "Una función dice que un número entero es par si termina en 2, 4, 6 u 8, y que los demás son impares. El menor número mayor que 0 con el que falla es el 20.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Ya falla con el 10: termina en 0 y es par. Del 1 al 9 acierta. Clase 14."
+    },
+    {
+      "id": "vf-con-06",
+      "tipo": "opcion",
+      "enunciado": "Una función solo puede recibir `\"s\"` o `\"n\"`, y con cada una devuelve lo pedido. Con esas dos pruebas queda comprobada para todas sus entradas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las entradas permitidas son dos y se probaron las dos. No queda ninguna afuera. Clase 14."
+    },
+    {
+      "id": "vf-con-07",
+      "tipo": "opcion",
+      "enunciado": "Una función recibe una lista con al menos un número y tiene que decir si hay dos iguales. Solo compara el primero con cada uno de los demás. La lista más corta con la que falla tiene 3 números.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Con 1 no compara nada y acierta. Con 2 hace la única comparación posible. Con 5, 8, 8 dice que no hay iguales. Clase 14."
+    },
+    {
+      "id": "vf-con-08",
+      "tipo": "opcion",
+      "enunciado": "Una función recibe una lista con al menos un número y tiene que devolver el más grande. Devuelve el último. La lista más corta con la que falla tiene 3 números.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Ya falla con 2: con `[8, 5]` devuelve 5. Con uno solo acierta. Clase 14."
+    },
+    {
+      "id": "vf-con-09",
+      "tipo": "opcion",
+      "enunciado": "`a` es `True` y `b` es `False`. Con esos valores, `not (a and b)` y `not a and not b` dan lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera da `True` y la segunda, `False`. Esos valores muestran que no son equivalentes. Clase 11."
+    },
+    {
+      "id": "vf-con-10",
+      "tipo": "opcion",
+      "enunciado": "Hay monedas de 2 y de 5, todas las que hagan falta, y no hay vuelto. El 3 demuestra que es falsa la frase «Se puede pagar cualquier importe entero desde 2».",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Con una de 2 falta 1, y la de 5 se pasa. El 3 está entre los importes prometidos y no se puede pagar. Clase 4."
+    },
+    {
+      "id": "vf-fun-01",
+      "tipo": "opcion",
+      "enunciado": "Una función multiplica todos los números de una lista y guarda la cuenta en `r`. Si `r` empieza en 0, devuelve 0 con cualquier lista.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada vuelta multiplica por 0 lo que había. Para multiplicar, `r` tiene que empezar en 1. Clase 12."
+    },
+    {
+      "id": "vf-fun-02",
+      "tipo": "opcion",
+      "enunciado": "Se pide contar los números mayores que 5 de una lista de enteros, y la función pregunta `if n >= 5`. Cambiar esa condición por `n > 6` la corrige para cualquier lista.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con `[6]` se espera 1 y ahora da 0. El arreglo dejó de contar el 5 y también el 6. Va `n > 5`. Clase 15."
+    },
+    {
+      "id": "vf-fun-03",
+      "tipo": "opcion",
+      "enunciado": "Se pide el doble de la suma de `a` y `b`, y la función devuelve `a + b * 2`. Cambiarla por `(a + b) * 2` corrige el resultado con 1 y 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera multiplica solo a `b` y da 7. La segunda da 8, que es el doble de 4. Clase 15."
+    },
+    {
+      "id": "vf-fun-04",
+      "tipo": "opcion",
+      "enunciado": "Para contar palabras, un bucle cumple `if p in c: c[p] = c[p] + 1`, sin `else`, y `c` empieza vacío. Con la lista `[\"eco\", \"eco\"]`, `c` queda en `{\"eco\": 1}`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Queda vacío. La primera vez `\"eco\"` no está, nada la agrega, y la segunda tampoco está. Clase 12."
+    },
+    {
+      "id": "vf-fun-05",
+      "tipo": "opcion",
+      "enunciado": "Dos funciones se diferencian en esto: una pregunta `if q > 5` y la otra, `if q <= 5`, y tienen los dos `return` cambiados de lugar. Devuelven lo mismo con cualquier entero.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Una condición es la negación de la otra. Con las ramas también cambiadas, cada número recibe la misma respuesta. Clase 11."
+    },
+    {
+      "id": "vf-fun-06",
+      "tipo": "opcion",
+      "enunciado": "Se pide decir si `n` está entre 10 y 20, con los dos incluidos. La línea `return n >= 10 or n <= 20` hace lo pedido con cualquier número.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 50 da `True`, porque alcanza con que se cumpla una de las dos. Va `and`. Clase 11."
+    },
+    {
+      "id": "vf-fun-07",
+      "tipo": "opcion",
+      "enunciado": "Una función busca si hay algún 0 en una lista. `hay` empieza en `False` y pasa a `True` al encontrar uno. Agregar un `else` que la ponga en `False` hace que falle con `[0, 5]`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "En la segunda vuelta, el 5 borra lo que había encontrado la primera, y queda `False`. Clase 12."
+    },
+    {
+      "id": "vf-fun-08",
+      "tipo": "opcion",
+      "enunciado": "En la función `def g(n)`, la única línea de adentro es `return n * 3`. Si se cambia solo la primera línea por `def g(numero)`, `g(2)` sigue dando 6. No hay otra variable `n`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Se detiene con un `NameError`: adentro se usa `n`, que ya no existe. Hay que cambiar el nombre en las dos líneas. Clase 13."
+    },
+    {
+      "id": "vf-fun-09",
+      "tipo": "opcion",
+      "enunciado": "La función `cabe(alto, tope)` tiene una sola línea adentro: `return alto <= 200`. Con esa línea, `cabe(210, 230)` devuelve `True`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Devuelve `False`. Recibe el 230 en `tope`, pero la línea compara con 200. Para usarlo hay que escribir `alto <= tope`. Clase 13."
+    },
+    {
+      "id": "vf-fun-10",
+      "tipo": "opcion",
+      "enunciado": "Se pide una función que devuelva `True` si `n` es mayor que 10 y `False` si no lo es. La línea `return n > 10`, sin ningún `if`, hace lo pedido.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La comparación ya vale `True` o `False`, y eso es lo que se devuelve. Clase 11."
+    },
+    {
+      "id": "vf-def-01",
+      "tipo": "opcion",
+      "enunciado": "Alguien lee un libro de a una página por vuelta. La frase «Las páginas leídas más las que faltan suman lo mismo que al principio» vale después de cada vuelta.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada vuelta suma una a las leídas y resta una a las que faltan. El total no cambia: es un invariante. Clase 7."
+    },
+    {
+      "id": "vf-def-02",
+      "tipo": "opcion",
+      "enunciado": "Un bucle sigue mientras haya más de una ficha, y en cada vuelta alguien saca una o dos, como quiera. Con 12 fichas puede dar vueltas sin fin.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "En cada vuelta queda por lo menos una menos. Con 12 fichas hay, como mucho, 11 vueltas. Clase 7."
+    },
+    {
+      "id": "vf-def-03",
+      "tipo": "opcion",
+      "enunciado": "En un papel hay un 100. Mientras no sea 0, en cada vuelta se lo cambia por su mitad, redondeada para abajo. Esa repetición termina.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Pasa por 50, 25, 12, 6, 3, 1 y 0. Cada vuelta deja un entero más chico, que no baja de 0. Clase 7."
+    },
+    {
+      "id": "vf-def-04",
+      "tipo": "opcion",
+      "enunciado": "Un patio cuadrado se cubre con baldosas iguales, también cuadradas. Uno con 8 baldosas por lado lleva el doble que uno con 4 por lado.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Lleva el cuádruple: 64 contra 16. Se duplican las filas y también lo que entra en cada una. Clase 16."
+    },
+    {
+      "id": "vf-def-05",
+      "tipo": "opcion",
+      "enunciado": "Una función devuelve cuántos números de una lista son mayores que 10. Si antes se duplica cada número de la lista, el resultado queda igual o sube.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Un número mayor que 10 sigue siéndolo al duplicarse, así que ninguno deja de contar. Alguno, como el 6, puede sumarse. Clase 16."
+    },
+    {
+      "id": "vf-def-06",
+      "tipo": "opcion",
+      "enunciado": "Un bucle recorre una lista y guarda en `u` cada número mayor que 10, en lugar del que había. Con cualquier lista, si se la da vuelta, `u` termina igual.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con `[12, 20]` termina en 20, y con `[20, 12]`, en 12. Queda el último que pasa, y eso depende del orden. Clase 16."
+    },
+    {
+      "id": "vf-def-07",
+      "tipo": "opcion",
+      "enunciado": "Una función suma los números de una lista de enteros, de a uno. Si se da vuelta la lista, devuelve lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Suma los mismos números en otro orden, y el total no depende del orden. Clase 16."
+    },
+    {
+      "id": "vf-def-08",
+      "tipo": "opcion",
+      "enunciado": "Una función suma los números de una lista en `total`, que empieza en 0. Si empezara en 5, el resultado con cualquier lista sería cinco veces mayor.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Sería 5 más, no cinco veces más. Con `[1, 2]` pasa de 3 a 8. Clase 16."
+    },
+    {
+      "id": "vf-def-09",
+      "tipo": "opcion",
+      "enunciado": "Un bucle recorre una lista entera y suma cada número en `total`. La frase «`total` es la suma de los ya recorridos» vale al empezar y cada vuelta la conserva. Con eso alcanza para demostrar que al final `total` es la suma de la lista.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Al terminar, los ya recorridos son todos, y la frase habla de la lista entera. Clase 7."
+    },
+    {
+      "id": "vf-def-10",
+      "tipo": "opcion",
+      "enunciado": "Una fila de sillas crece de a dos por vez. Con ese dato queda demostrado que la cantidad de sillas es par.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta el comienzo. Si había 1, siguen 3, 5 y 7. El paso conserva la paridad que ya había. Clase 4."
+    }
+  ]
+}

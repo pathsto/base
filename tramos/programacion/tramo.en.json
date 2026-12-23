@@ -1,5 +1,5 @@
 {
-  "original": "8f2a9c1b7db4",
+  "original": "b4060e6f1459",
   "titulo": "Problem solving and programming",
   "saber_antes": [
     "Add, subtract and compare integers on paper."
@@ -22,8 +22,19 @@
     "PRIMM: predict, run, investigate, modify and make. Read and reorder existing code before writing. Python limited to variables, if, loops, functions, lists and dictionaries.",
     "Spaced reviews of Logic and Critical thinking do not require you to have completed those stages."
   ],
-  "proyecto": "Without help, choose a problem from the shared list in pathsto/base (comun/problemas.en.md): find the neighbors of a base-four number, compare individual shares including ties or erase digits without reordering to get the greatest value. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. Two peers who passed the stage review it. To contribute outside class: optional local shell and Git rehearsal in comun/contribuir.en.md (create a file, record a version and review the diff).",
+  "proyecto": "Without help, choose a problem from the shared list in pathsto/base (comun/problemas.en.md): find the neighbors of a base-four number, compare individual shares including ties or erase digits without reordering to get the greatest value. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. Two peers who passed the stage and the person who maintains the path review it. To contribute outside class: optional local shell and Git rehearsal in comun/contribuir.en.md (create a file, record a version and review the diff).",
   "evaluacion_sin_ia": "Without assistance, explain the plan, trace someone else’s code line by line by hand and write a variant. In the unassisted oral exam, solve part of a randomly chosen challenge with a new instance, justify a decision and predict the effect of a change before checking it. If you have passed at least two stages, the oral exam includes questions from two of them.",
+  "evaluacion": {
+    "verdadero_falso": {
+      "criterios": {
+        "vf-pla": { "nombre": "Understand the problem and plan" },
+        "vf-tra": { "nombre": "Trace someone else's code and predict the output" },
+        "vf-con": { "nombre": "Find the shortest counterexample" },
+        "vf-fun": { "nombre": "Write or fix a short function" },
+        "vf-def": { "nombre": "Defend why it works and predict a change" }
+      }
+    }
+  },
   "clases": {
     "1": {
       "titulo": "Four steps for an unfamiliar problem",

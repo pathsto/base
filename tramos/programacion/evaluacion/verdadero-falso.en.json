@@ -1,0 +1,455 @@
+{
+  "original": "53fa5da57425",
+  "preguntas": {
+    "vf-pla-01": {
+      "enunciado": "In a race, Uma finished before Leo, and Pía finished after Leo. Those two facts are enough to know who finished first, Uma or Pía.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The drawing is Uma, Leo, Pía. Leo links the two facts: Uma finished first. Class 1."
+    },
+    "vf-pla-02": {
+      "enunciado": "Two trains leave the same station at the same time and keep their speed. Those two speeds are enough to know how far apart they are one hour later.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The direction of each one is missing. If one goes at 60 km/h and the other at 80, they can end up 20 km or 140 km apart. Class 3."
+    },
+    "vf-pla-03": {
+      "enunciado": "17 sweets are shared out in bags of 5. The answer “3 full bags and 2 left over” can be checked by working backwards: 3 × 5 + 2.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It gives 17, the starting number, and the 2 left over do not fill another bag. Class 1."
+    },
+    "vf-pla-04": {
+      "enunciado": "To count the numbers from 10 to 99 that contain a 7, someone adds the ones ending in 7 and the ones starting with 7. That plan counts each number only once.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "77 is in both groups and is counted twice: there are 9 + 10 − 1 = 18. Class 3."
+    },
+    "vf-pla-05": {
+      "enunciado": "A padlock takes a letter, A, B or C, and then a 1 or a 2. A drawing with three branches, one per letter, and two branches at the end of each one reaches every code.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each code has a single letter and a single number: there is one path for each, 6 in total. Class 2."
+    },
+    "vf-pla-06": {
+      "enunciado": "Several people get identical rectangular sheets. The instruction “Fold it once in half” leaves the crease in the same place on every sheet.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The instruction allows two folds: lengthwise and widthwise. Both follow the instruction and leave different creases. Class 5."
+    },
+    "vf-pla-07": {
+      "enunciado": "A jug is already full. With “While it is not full, pour in a glass”, none is poured. With “Pour in a glass and repeat until it is full”, one is.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first one asks before and pours nothing. The second one pours a glass and only then asks. Class 6."
+    },
+    "vf-pla-08": {
+      "enunciado": "You start with 5. “Multiply by 2 and then add 3” and “Add 3 and then multiply by 2” end at the same number.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first gives 13 and the second, 16. The instructions are the same and the order changes the result. Class 5."
+    },
+    "vf-pla-09": {
+      "enunciado": "In a theatre, rows 7 to 18 are reserved, both included. Trying first with rows 7 to 9 helps to see that 1 has to be added to the subtraction.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "From 7 to 9 there are 3 rows and 9 − 7 gives 2. With 18 − 7 + 1 there are 12. Class 1."
+    },
+    "vf-pla-10": {
+      "enunciado": "A train starts empty. A sheet says how many people got on at each station, and has no other data. It tells you how many are on board when it leaves the third one.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "How many got off is missing. If 10, 5 and 5 got on, there may be 20 on board or fewer. Class 3."
+    },
+    "vf-tra-01": {
+      "enunciado": "In Little Man Computer, mailbox 15 holds 4. `LDA 15`, `ADD 15` and `STA 15` are carried out, in that order. Mailbox 15 ends up holding an 8.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The accumulator becomes 4 and then 8, and `STA` writes it in the mailbox. Class 8."
+    },
+    "vf-tra-02": {
+      "enunciado": "In Little Man Computer, the accumulator holds 9 and `STA 30` and `OUT` are carried out. What comes out is 0: the 9 went to mailbox 30.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "9 comes out. `STA` copies: the number stays in the mailbox and in the accumulator too. Class 8."
+    },
+    "vf-tra-03": {
+      "enunciado": "In Little Man Computer, the accumulator holds 4 and mailbox 30 holds 1. `SUB 30`, `BRZ 15` and `BRP 20` follow. After that, the next instruction is read from mailbox 20.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The subtraction gives 3. `BRZ` branches only on 0, so the machine carries on. `BRP` branches on 0 and on positive numbers. Class 9."
+    },
+    "vf-tra-04": {
+      "enunciado": "A program carries out `a = 3`, `b = a + 1` and `a = 10`, in that order. At the end, `b` is 11.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is 4. That calculation was done when `a` was 3, and it is not done again. Class 10."
+    },
+    "vf-tra-05": {
+      "enunciado": "A program carries out `x = 2`, `y = 9`, `x = y` and `y = x`, in that order. At the end, `x` is 9 and so is `y`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The third line leaves `x` at 9 and the 2 is no longer anywhere. The fourth gives 9 again. Class 10."
+    },
+    "vf-tra-06": {
+      "enunciado": "`n` starts at 1. A loop goes through the list `[2, 3]` with the name `k` and in each round carries out `n = n * k + 1`. When it ends, `n` is 10.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "In the first round, 1 × 2 + 1 = 3. In the second, 3 × 3 + 1 = 10. Class 12."
+    },
+    "vf-tra-07": {
+      "enunciado": "`count` starts at 0. A loop goes through `[8, 3, 8, 5]` and adds 1 to `count` when the number is less than 8. When it ends, `count` is 3.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is 2. Only the 3 and the 5 add. Class 12."
+    },
+    "vf-tra-08": {
+      "enunciado": "The function `f(a, b)` has a single line inside: `return a - b`. A program carries out `a = 2`, `b = 9` and `print(f(b, a))`. The output is −7.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The output is 7. The first argument is 9 and the second, 2: inside, `a` is 9 and `b` is 2. Class 13."
+    },
+    "vf-tra-09": {
+      "enunciado": "A program carries out `d = {\"south\": 1}`, `d[\"south\"] = 5` and `d[\"east\"] = 5`, in that order. At the end, `d` has three keys.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It has two, `\"south\"` and `\"east\"`. The second line changes the value of a key that was already there. Class 12."
+    },
+    "vf-tra-10": {
+      "enunciado": "`a` starts as `[]`. A loop goes through `[3, 5, 8]` with the name `k` and carries out `a.append(k)` when `k` is greater than 4. When it ends, `a` is `[5, 8]`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 3 the condition is false and it is not added. 5 and 8 go in, in that order. Class 12."
+    },
+    "vf-con-01": {
+      "enunciado": "Someone looks at 3, 23 and 43 and claims: “Every number that ends in 3 is prime”. 13, which was left out of that check, is a counterexample to that sentence.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "13 ends in 3 and is prime: it fits. A counterexample is 33, which is 3 × 11. Class 14."
+    },
+    "vf-con-02": {
+      "enunciado": "Someone claims: “Every number greater than 10 has two digits”, and gives twenty correct examples. 100 is enough to reject the sentence.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is greater than 10 and has three digits. The sentence is about all of them, so a single one makes it false. Class 14."
+    },
+    "vf-con-03": {
+      "enunciado": "A function has to return the smaller of two numbers and it returns the first one, without comparing them. The input 2, 7 is enough to show the error.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 2, 7 it returns 2, which is what was asked for. The error shows when the smaller one goes second, as in 7, 2. Class 14."
+    },
+    "vf-con-04": {
+      "enunciado": "A game gives another turn with fewer than 3 points and with more than 20. The program gives it if `p < 3 or p > 17`. The only whole scores where they contradict each other are 18, 19 and 20.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With those three the program gives the turn and the game does not. With 17 neither gives it, and with 21 both do. Class 11."
+    },
+    "vf-con-05": {
+      "enunciado": "A function says that a whole number is even if it ends in 2, 4, 6 or 8, and that the others are odd. The smallest number greater than 0 it fails on is 20.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It already fails on 10: it ends in 0 and is even. From 1 to 9 it is right. Class 14."
+    },
+    "vf-con-06": {
+      "enunciado": "A function can only receive `\"y\"` or `\"n\"`, and with each one it returns what was asked for. Those two tests check it for all of its inputs.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "There are two allowed inputs and both were tested. None is left out. Class 14."
+    },
+    "vf-con-07": {
+      "enunciado": "A function receives a list with at least one number and has to say whether two are equal. It only compares the first one with each of the others. The shortest list it fails on has 3 numbers.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 1 it compares nothing and is right. With 2 it makes the only possible comparison. With 5, 8, 8 it says there are no equal ones. Class 14."
+    },
+    "vf-con-08": {
+      "enunciado": "A function receives a list with at least one number and has to return the largest. It returns the last one. The shortest list it fails on has 3 numbers.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It already fails with 2: with `[8, 5]` it returns 5. With only one it is right. Class 14."
+    },
+    "vf-con-09": {
+      "enunciado": "`a` is `True` and `b` is `False`. With those values, `not (a and b)` and `not a and not b` give the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first gives `True` and the second, `False`. Those values show that they are not equivalent. Class 11."
+    },
+    "vf-con-10": {
+      "enunciado": "There are 2 and 5 coins, as many as needed, and no change is given. 3 proves that the sentence “Any whole amount from 2 up can be paid” is false.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With one 2 coin, 1 is missing, and the 5 coin is too much. 3 is among the promised amounts and cannot be paid. Class 4."
+    },
+    "vf-fun-01": {
+      "enunciado": "A function multiplies all the numbers in a list and keeps the result in `r`. If `r` starts at 0, it returns 0 for any list.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each round multiplies what was there, which is 0. To multiply, `r` has to start at 1. Class 12."
+    },
+    "vf-fun-02": {
+      "enunciado": "The request is to count the numbers greater than 5 in a list of whole numbers, and the function asks `if n >= 5`. Changing that condition to `n > 6` fixes it for any list.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With `[6]` the expected result is 1 and now it gives 0. The fix stopped counting 5 and also 6. It should be `n > 5`. Class 15."
+    },
+    "vf-fun-03": {
+      "enunciado": "The request is twice the sum of `a` and `b`, and the function returns `a + b * 2`. Changing it to `(a + b) * 2` fixes the result for 1 and 3.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first one multiplies only `b` and gives 7. The second gives 8, which is twice 4. Class 15."
+    },
+    "vf-fun-04": {
+      "enunciado": "To count words, a loop carries out `if p in c: c[p] = c[p] + 1`, with no `else`, and `c` starts empty. With the list `[\"echo\", \"echo\"]`, `c` ends up as `{\"echo\": 1}`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It stays empty. The first time `\"echo\"` is not there, nothing adds it, and the second time it is not there either. Class 12."
+    },
+    "vf-fun-05": {
+      "enunciado": "Two functions differ in this: one asks `if q > 5` and the other, `if q <= 5`, and their two `return` lines are swapped. They return the same for any whole number.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each condition is the negation of the other. With the branches swapped too, every number gets the same answer. Class 11."
+    },
+    "vf-fun-06": {
+      "enunciado": "The request is to say whether `n` is between 10 and 20, both included. The line `return n >= 10 or n <= 20` does what was asked for with any number.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 50 it gives `True`, because it is enough for one of the two to hold. It should be `and`. Class 11."
+    },
+    "vf-fun-07": {
+      "enunciado": "A function checks whether there is any 0 in a list. `found` starts as `False` and becomes `True` on finding one. Adding an `else` that sets it to `False` makes it fail with `[0, 5]`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "In the second round, 5 erases what the first one had found, and it ends up as `False`. Class 12."
+    },
+    "vf-fun-08": {
+      "enunciado": "In the function `def g(n)`, the only line inside is `return n * 3`. If only the first line is changed to `def g(number)`, `g(2)` still gives 6. There is no other variable `n`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It stops with a `NameError`: `n` is used inside, and it no longer exists. The name has to change in both lines. Class 13."
+    },
+    "vf-fun-09": {
+      "enunciado": "The function `fits(height, limit)` has a single line inside: `return height <= 200`. With that line, `fits(210, 230)` returns `True`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It returns `False`. It receives 230 in `limit`, but the line compares with 200. To use it, the line has to say `height <= limit`. Class 13."
+    },
+    "vf-fun-10": {
+      "enunciado": "The request is a function that returns `True` if `n` is greater than 10 and `False` if it is not. The line `return n > 10`, with no `if`, does what was asked for.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The comparison is already `True` or `False`, and that is what is returned. Class 11."
+    },
+    "vf-def-01": {
+      "enunciado": "Someone reads a book one page per round. The sentence “The pages read plus the pages left add up to the same as at the start” holds after each round.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each round adds one to the pages read and takes one from the pages left. The total does not change: it is an invariant. Class 7."
+    },
+    "vf-def-02": {
+      "enunciado": "A loop goes on while there is more than one token, and in each round someone takes one or two, as they like. With 12 tokens it can go round without end.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "After each round there is at least one fewer. With 12 tokens there are at most 11 rounds. Class 7."
+    },
+    "vf-def-03": {
+      "enunciado": "There is a 100 on a sheet of paper. While it is not 0, in each round it is replaced by half of it, rounded down. That repetition ends.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It goes through 50, 25, 12, 6, 3, 1 and 0. Each round leaves a smaller whole number, which does not go below 0. Class 7."
+    },
+    "vf-def-04": {
+      "enunciado": "A square patio is covered with identical square tiles. One with 8 tiles per side takes twice as many as one with 4 per side.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It takes four times as many: 64 against 16. The rows double, and so does what fits in each one. Class 16."
+    },
+    "vf-def-05": {
+      "enunciado": "A function returns how many numbers in a list are greater than 10. If each number in the list is doubled first, the result stays the same or goes up.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A number greater than 10 is still greater after doubling, so none stops counting. Some, such as 6, may join in. Class 16."
+    },
+    "vf-def-06": {
+      "enunciado": "A loop goes through a list and keeps in `u` each number greater than 10, replacing the one before. For any list, if it is reversed, `u` ends up the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With `[12, 20]` it ends at 20, and with `[20, 12]`, at 12. The last one to pass is kept, and that depends on the order. Class 16."
+    },
+    "vf-def-07": {
+      "enunciado": "A function adds up the numbers in a list of whole numbers, one at a time. If the list is reversed, it returns the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It adds the same numbers in another order, and the total does not depend on the order. Class 16."
+    },
+    "vf-def-08": {
+      "enunciado": "A function adds up the numbers in a list in `total`, which starts at 0. If it started at 5, the result for any list would be five times as large.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It would be 5 more, not five times as much. With `[1, 2]` it goes from 3 to 8. Class 16."
+    },
+    "vf-def-09": {
+      "enunciado": "A loop goes through a whole list and adds each number to `total`. The sentence “`total` is the sum of the ones already visited” holds at the start and each round preserves it. That is enough to prove that at the end `total` is the sum of the list.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "At the end, the ones already visited are all of them, so the sentence is about the whole list. Class 7."
+    },
+    "vf-def-10": {
+      "enunciado": "A row of chairs grows two at a time. That fact proves that the number of chairs is even.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The start is missing. If there was 1, then 3, 5 and 7 follow. The step preserves whatever parity there was. Class 4."
+    }
+  }
+}
