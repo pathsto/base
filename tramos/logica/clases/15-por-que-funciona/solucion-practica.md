@@ -6,7 +6,7 @@ Compará con lo que escribiste. Si una demostración tuya dice lo mismo con otra
 
 1. El lema junta dos afirmaciones: que se marca todo alcanzable y que se marca solo lo alcanzable, que en la clase sale de los padres. Además dice que las aristas de los padres forman un árbol. La terminación no está en el lema. Erickson la trata antes y después: justo después del algoritmo genérico dice que marca cada vértice a lo sumo una vez, y en «Analysis» cuenta cuántas veces se ejecuta cada línea.
 2. La inducción de Erickson es sobre la distancia: supone la afirmación para los vértices a distancia menor y la prueba para v. Necesita el camino más corto para que el anterior a v, u, esté a distancia menor que v y la hipótesis se le aplique. En la demostración del tercer bloque, ese papel lo cumple el principio del buen orden: no hace falta que el anterior esté más cerca del origen, sino que esté en una posición anterior del recorrido, y por ser w el primero sin marcar, el anterior está marcado. Por eso sirve cualquier recorrido.
-3. «Must later take (u, v) out of the bag» usa la terminación: si el lazo no terminara, el par podría quedarse en la bolsa para siempre. Es el mismo uso que el paso 4 del tercer bloque, donde la llamada de v tiene que haber recorrido su lista entera.
+3. «Must later take (u, v) out of the bag» usa la terminación: si el bucle no terminara, el par podría quedarse en la bolsa para siempre. Es el mismo uso que el paso 4 del tercer bloque, donde la llamada de v tiene que haber recorrido su lista entera.
 4. «The parent of v must be marked before v is marked» es el paso (ii) del segundo bloque. Erickson prueba que la subida llega a s y después cuenta: hay un vértice marcado más que aristas de padres, y un grafo conexo con esa cuenta es un árbol. La clase lo hace en el paso (iv): las posiciones de marcado bajan en cada paso de la subida, así que v no puede estar en el camino de su padre.
 5. La tabla desde ana, con la pila escrita de abajo hacia arriba:
 
@@ -52,7 +52,7 @@ Compará con lo que escribiste. Si una demostración tuya dice lo mismo con otra
 
 Un dictamen de referencia:
 
-- (i) **Conclusión verdadera, razón insuficiente.** Los caminos de los padres de la búsqueda nueva son válidos, pero no porque pasaron 13 corridas: la demostración del segundo bloque sigue valiendo tal cual, porque los padres se anotan igual, dentro del lazo y antes de marcar. El corte puede dejar menos marcados.
+- (i) **Conclusión verdadera, razón insuficiente.** Los caminos de los padres de la búsqueda nueva son válidos, pero no porque pasaron 13 corridas: la demostración del segundo bloque sigue valiendo tal cual, porque los padres se anotan igual, dentro del bucle y antes de marcar. El corte puede dejar menos marcados.
 - (ii) **Verdadera.** Hasta el corte se ejecuta un prefijo de la búsqueda original finita. Si no se llega a dc-01, se ejecuta entera. En ambos casos hay a lo sumo n llamadas y cada una examina a lo sumo una lista finita. Contar marcas por sí solo no acota ese trabajo local. Se ahorran pasos si quedan aristas por examinar al cortar.
 
    | Origen | Sin corte (llamadas, aristas) | Con corte (llamadas, aristas) |

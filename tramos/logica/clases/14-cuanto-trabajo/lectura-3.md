@@ -1,6 +1,6 @@
 # Desde un origen o el grafo entero
 
-Hasta acá cada búsqueda empezó en un origen y miró solo lo que se alcanza desde ahí. A veces hace falta recorrer **el grafo entero**. En el video, el profesor lo hace con un lazo sobre todos los nodos y se pregunta si el costo se multiplica. Este bloque da los criterios; los casos del final los decidís sin ayuda.
+Hasta acá cada búsqueda empezó en un origen y miró solo lo que se alcanza desde ahí. A veces hace falta recorrer **el grafo entero**. En el video, el profesor lo hace con un bucle sobre todos los nodos y se pregunta si el costo se multiplica. Este bloque da los criterios; los casos del final los decidís sin ayuda.
 
 ## El barrido total
 
@@ -13,11 +13,11 @@ barrer():
             buscar(v)
 ```
 
-En el dominio, la primera búsqueda empieza en ana y marca 12 nodos. El lazo pasa por los demás, ya marcados, y en pc-viejo empieza la segunda, que marca solo a pc-viejo.
+En el dominio, la primera búsqueda empieza en ana y marca 12 nodos. El bucle pasa por los demás, ya marcados, y en pc-viejo empieza la segunda, que marca solo a pc-viejo.
 
-¿Cuánto cuesta? El lazo de afuera revisa los 13 nodos. Adentro, cada nodo se marca una sola vez en todo el barrido, porque las marcas se conservan: son **13 llamadas** en total, no 13 por búsqueda. Y la lista de cada nodo se recorre una vez, en su única llamada: son **14 aristas miradas**, la suma de todos los grados de salida. Con la matriz, cada nodo lee su fila una vez: 13 · 13 = **169 casillas**, la matriz entera.
+¿Cuánto cuesta? El bucle de afuera revisa los 13 nodos. Adentro, cada nodo se marca una sola vez en todo el barrido, porque las marcas se conservan: son **13 llamadas** en total, no 13 por búsqueda. Y la lista de cada nodo se recorre una vez, en su única llamada: son **14 aristas miradas**, la suma de todos los grados de salida. Con la matriz, cada nodo lee su fila una vez: 13 · 13 = **169 casillas**, la matriz entera.
 
-Tienta pensar «un lazo de 13 vueltas con una búsqueda adentro cuesta 13 búsquedas». Falla porque las búsquedas de adentro no empiezan de cero: se detienen en lo que las anteriores ya marcaron.
+Tienta pensar «un bucle de 13 vueltas con una búsqueda adentro cuesta 13 búsquedas». Falla porque las búsquedas de adentro no empiezan de cero: se detienen en lo que las anteriores ya marcaron.
 
 ## Barrido total no es buscar desde cada nodo
 
@@ -42,7 +42,7 @@ Casos propios y ficticios.
 
 **Caso A.** En el grafo todos con todos con n = 100, ¿cuántas aristas mira la búsqueda con listas desde el nodo 1? ¿Cuántas casillas, con matriz? ¿Cuál conviene, y por qué la respuesta no es la misma que en la cadena?
 
-**Caso B.** Un compañero dice: «En la cadena de n nodos, el barrido total hace un lazo de n vueltas y cada búsqueda puede hacer hasta n llamadas, así que hace n · n llamadas». ¿Cuántas llamadas hace el barrido? ¿Y cuántas suman las n búsquedas separadas, una desde cada nodo?
+**Caso B.** Un compañero dice: «En la cadena de n nodos, el barrido total hace un bucle de n vueltas y cada búsqueda puede hacer hasta n llamadas, así que hace n · n llamadas». ¿Cuántas llamadas hace el barrido? ¿Y cuántas suman las n búsquedas separadas, una desde cada nodo?
 
 En papel, decidí cada caso. Guardá tus respuestas antes del chequeo.
 

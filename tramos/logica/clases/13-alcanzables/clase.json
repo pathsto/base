@@ -1,7 +1,7 @@
 {
   "id": "logica/13",
   "titulo": "Alcanzabilidad y ciclos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De Lógica 12, recuperá qué es un recorrido y qué es un camino, por qué el recorrido más corto entre dos nodos distintos es un camino y el programa camino.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
@@ -55,7 +55,7 @@
     {
       "ref": "busqueda-profundidad",
       "grupo": "base",
-      "para_que": "En castellano; en inglés está como «Depth-first search». En «Ejemplo», qué pasa si la búsqueda no recuerda los nodos ya visitados; en «Pseudocódigo», el arreglo de padres."
+      "para_que": "En castellano; en inglés está como «Depth-first search». En «Ejemplo», qué pasa si la búsqueda no recuerda los nodos ya visitados; en «Pseudocódigo», el array de padres."
     },
     {
       "ref": "aritmetica-modular",

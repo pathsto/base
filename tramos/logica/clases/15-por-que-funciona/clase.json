@@ -1,7 +1,7 @@
 {
   "id": "logica/15",
   "titulo": "Por qué funciona la búsqueda",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "estado": "borrador",
   "saber_antes": [
     "De Lógica 13, recuperá la búsqueda en profundidad que marca cada nodo al entrar, no sigue aristas hacia nodos marcados y anota padres, el conjunto sin salida y el grafo invertido. De Lógica 14, la cuenta de llamadas y aristas miradas. De Lógica 11 y Lógica 12, los archivos nodos.csv y aristas.csv y el programa camino.py.",

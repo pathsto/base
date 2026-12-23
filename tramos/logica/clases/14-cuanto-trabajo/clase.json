@@ -1,7 +1,7 @@
 {
   "id": "logica/14",
   "titulo": "Cuánto trabajo hace la búsqueda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "De Lógica 13, recuperá la búsqueda en profundidad que marca cada nodo al entrar y no sigue aristas hacia nodos marcados, el grafo invertido y el programa alcanzables.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
@@ -40,7 +40,7 @@
     {
       "ref": "dfs-mit",
       "grupo": "base",
-      "para_que": "En inglés, con subtítulos en inglés. Entre 26:54 y 29:58, cómo se pasa de una búsqueda desde un origen a un lazo sobre todos los vértices, y la pregunta de si eso multiplica el costo."
+      "para_que": "En inglés, con subtítulos en inglés. Entre 26:54 y 29:58, cómo se pasa de una búsqueda desde un origen a un bucle sobre todos los vértices, y la pregunta de si eso multiplica el costo."
     },
     {
       "ref": "matematica",
@@ -94,7 +94,7 @@
       "ref": "dfs-mit",
       "desde": "26:54",
       "hasta": "29:58",
-      "para_que": "En inglés, con subtítulos en inglés (⚙). El profesor trabaja con un grafo no dirigido y busca sus «componentes» (*connected components*), los grupos de vértices que se alcanzan entre sí; no hace falta saber más para seguirlo. Anotá qué agrega a la búsqueda para no quedarse en lo que alcanza un solo vértice, y qué cuenta propone para el costo cuando ve un lazo sobre todos los vértices con una búsqueda adentro. El tramo termina antes de la respuesta: escribí si esa cuenta te convence."
+      "para_que": "En inglés, con subtítulos en inglés (⚙). El profesor trabaja con un grafo no dirigido y busca sus «componentes» (*connected components*), los grupos de vértices que se alcanzan entre sí; no hace falta saber más para seguirlo. Anotá qué agrega a la búsqueda para no quedarse en lo que alcanza un solo vértice, y qué cuenta propone para el costo cuando ve un bucle sobre todos los vértices con una búsqueda adentro. El tramo termina antes de la respuesta: escribí si esa cuenta te convence."
     },
     {
       "id": "lectura",
