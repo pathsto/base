@@ -1,0 +1,24 @@
+{
+  "original": "bbb382ccf2e4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Back to the game: the points of each round are added up and, if 0 comes up, what was collected so far is lost and play goes on.\n\n```python\ndef score(rounds):\n    total = 0\n    for points in rounds:\n        if points == 0:\n            return 0\n        total = total + points\n    return total\n```\n\nWhich of these lists is a counterexample?",
+      "opciones": [
+        "`[5, 0, 4]`",
+        "`[0, 5, 0]`",
+        "`[6, 2, 1]`"
+      ],
+      "explicacion": "`[5, 0, 4]`. The request says that play goes on after the 0: 4 is expected, and the function returns 0 because `return` ends the call. In `[0, 5, 0]` it also stops too early, but the last round is 0 and the expected result is 0: the path is wrong and the result matches. In `[6, 2, 1]` there is no 0 and both sums give 9. The assistant’s three tests were true. They lacked one with points after a 0."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Two reports, both with all their tests right.\n\n- **Report 1.** `can_enter(member, paid)` receives two inputs that can only be `True` or `False`. The four combinations were tested.\n- **Report 2.** `price(people)` receives a number of people. 5, 19, 20, 21 and 30 were tested.\n\nWhich one can say “it meets the request with any input the request allows”? Write the ending of the other one.",
+      "respuesta_modelo": "The first. With two inputs that can only be `True` or `False` there are four possible entries and all four were tested. The second can say: “With 5, 19, 20, 21 and 30 people it returns what was asked. Other numbers were not tested”.",
+      "explicacion": "The first. With two inputs that can only be `True` or `False` there are four possible entries and all four were tested. The second can say: “With 5, 19, 20, 21 and 30 people it returns what was asked. Other numbers were not tested”. The second has more tests and can claim less, because there are many more numbers of people. Saying that neither can claim it is taking a good idea too far: that passing is not enough **when there are inputs left untested**. To say something more, the second lacks a reason that comes from reading the program. The first depends on the expected results of its four rows having come from the request."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. The request says: “Discount for groups of between 5 and 10 people”. A test expects a discount with 10. The function does not give it. Ana wants to correct the function. Bruno wants to correct the test. Who do you agree with and what would you do?",
+      "respuesta_modelo": "Neither, yet. “Between 5 and 10” does not make clear whether 5 and 10 are included. You have to ask whoever made the request, write down the answer and only then correct whatever does not match.",
+      "explicacion": "Neither, yet. “Between 5 and 10” does not make clear whether 5 and 10 are included. You have to ask whoever made the request, write down the answer and only then correct whatever does not match. Many people read that both ends are in, and it may be so. But it is an assumption, and if you write it as the expected result you cover up a real doubt. With “from 5 to 10, both included” Ana would be right. With “more than 5 and fewer than 10”, Bruno. Meanwhile, the tests with 4, 7 and 11 can be written anyway, because there the request is clear.\n\nSources for this block · That tests are also checked against the specification adapts [Reading 3: Testing](https://web.mit.edu/6.031/www/sp22/classes/03-testing/), from MIT course 6.031, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and program."
+    }
+  }
+}

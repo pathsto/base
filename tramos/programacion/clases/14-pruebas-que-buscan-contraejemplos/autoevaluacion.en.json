@@ -1,0 +1,29 @@
+{
+  "original": "4b61a2fa25ab",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Two functions try to meet the same request. The same four tests are run, with the expected results already checked against the request. `f` passes all four. `g` passes three and fails one. What can be claimed?",
+      "opciones": [
+        "`f` meets the request with any input and `g` does not meet it",
+        "`g` fails with one in every four inputs and `f` fails with none",
+        "`g` does not meet the request and for `f` other inputs are still unknown"
+      ],
+      "explicacion": "`g` does not meet it, and for `f` there is more to find out. For `g` one counterexample is enough. For `f` four correct results are not. The first option is right about `g` and gives `f` something nobody tested. The second turns four tests chosen by hand into a proportion: `g` could fail with a single input among thousands, or with almost all of them. The test that fails does not say how many more there are."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. The request says: “Return how many times a word appears in the list”. Someone suggests:\n\n```python\ndef times(items, wanted):\n    count = {}\n    for word in items:\n        if word in count:\n            count[word] = count[word] + 1\n        else:\n            count[word] = 1\n    return count[wanted]\n```\n\nAnd adds: “I tested it with words that appear once, twice and five times”. Look for a counterexample. Write the input, the expected result and what happens.",
+      "respuesta_modelo": "`times([\"sun\"], \"sea\")`: 0 is expected, because “sea” does not appear at all, and the program stops with `KeyError: 'sea'`.",
+      "explicacion": "`times([\"sun\"], \"sea\")`: 0 is expected, because “sea” does not appear at all, and the program stops with `KeyError: 'sea'`. The empty list with any word also works. A key that is not there is not worth 0, so `count[wanted]` finds nothing. Stopping with an error is also not meeting the request: a number was expected. Once, twice and five times seem to cover a lot, but all three say “the word is there”. Zero was missing. If you answered with a list of repeats apart, run the count: the dictionary adds them up correctly."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. The request says: “Each box costs 200. If the floor is 3 or higher, 1000 is added”.\n\n```python\ndef for_boxes(boxes):\n    return boxes * 200\ndef for_floor(floor):\n    if floor >= 3:\n        return 1000\n    return 0\ndef freight(boxes, floor):\n    return for_boxes(floor) + for_floor(boxes)\n```\n\nThe report tested `for_boxes(0)` and `for_boxes(5)`, then `for_floor(2)`, `for_floor(3)` and `for_floor(4)`, and at the end `freight(4, 4)` and `freight(1, 1)`. Everything gave the expected result. Would you approve it? Choose one more test, write the expected result before following the code and say what it shows.",
+      "respuesta_modelo": "No. For example, `freight(5, 1)`: 5 × 200 = 1000 is expected, with no surcharge for the floor. It returns 1 × 200 + 1000 = 1200. It is a counterexample of the join: `freight` passes the floor where the boxes go and the boxes where the floor goes.",
+      "explicacion": "No. For example, `freight(5, 1)`: 5 × 200 = 1000 is expected, with no surcharge for the floor. It returns 1 × 200 + 1000 = 1200. It is a counterexample of the join: `freight` passes the floor where the boxes go and the boxes where the floor goes. The two parts are well tested, with their boundary and each side. The tests of the join had both numbers equal, and that way the swap cannot be seen. The wrong program you have to imagine here is not a `>` for a `>=`: it is one input in the place of another. An input with two different numbers separates it. Not just any will do: with 6 boxes and floor 1 both sums give 1200 and the fault hides again. That is why the expected result is worked out first. It is corrected with `for_boxes(boxes) + for_floor(floor)` and all the tests are run again."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. There is no program yet. The request says: “The oven shows `\"cold\"` up to 100 degrees, `\"ready\"` from 101 to 180 and `\"hot\"` from 181 up. The temperature arrives in whole degrees, from 0 to 300”. You can run **four** tests. Write which ones, the expected results and why. Then describe a wrong program that passes all four and say what you would sign if they all match.",
+      "respuesta_modelo": "100 → `\"cold\"`, 101 → `\"ready\"`, 180 → `\"ready\"` and 181 → `\"hot\"`. They are the two changes of rule, with the value on each side. A program that returns `None` with 250 or more, for example, passes all four and is wrong. I would sign: “With 100, 101, 180 and 181 degrees it shows what was asked. The other values were not tested”.",
+      "explicacion": "100 → `\"cold\"`, 101 → `\"ready\"`, 180 → `\"ready\"` and 181 → `\"hot\"`. They are the two changes of rule, with the value on each side. A program that returns `None` with 250 or more, for example, passes all four and is wrong. I would sign: “With 100, 101, 180 and 181 degrees it shows what was asked. The other values were not tested”. Choosing 50, 150, 250 and 0 shows that the three texts appear, but says nothing about the place where they change. A program with `<= 110` would pass it. Another choice is valid if you explain which mistake each case looks for and what you leave out. The wrong program can also be another one: check that with your four inputs it returns the expected results and that it fails with some other. There is one for any choice of four, because 297 temperatures are left untested. It does not have to be likely. It serves so that you do not sign more than you should."
+    }
+  }
+}

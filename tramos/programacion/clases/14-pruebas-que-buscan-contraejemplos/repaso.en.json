@@ -1,0 +1,20 @@
+{
+  "original": "3a5c3228cf79",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. `days_left` has to say how many days are left to reach 30. If it has already been reached, 0.\n\n```python\ndef days_left(days):\n    if days < 30:\n        return 30 - days\nprint(days_left(28))\nprint(days_left(30))\n```\n\nWhat comes out? What would you add?",
+      "respuesta_modelo": "`2` and `None` come out. With 30 the condition gives `False`, the function reaches the end without a `return` and returns `None`. `return 0` is missing as the last line of the body, with four spaces.",
+      "explicacion": "`2` and `None` come out. With 30 the condition gives `False`, the function reaches the end without a `return` and returns `None`. `return 0` is missing as the last line of the body, with four spaces. Answering that nothing comes out with 30 is forgetting that `print` always shows something. Answering `0` is reading what the statement asks for instead of what the code does. Today you are going to write those two things in separate columns."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This program has to add up a list.\n\n```python\ntotal = 0\nfor n in [2, 0, 5]:\n    total = 0\n    total = total + n\nprint(total)\n```\n\nWhat comes out and what should come out? Write a list of three numbers, not all equal to 0, with which this fault does not show.",
+      "respuesta_modelo": "`5` comes out and it should be `7`. The first line of the body erases the sum in each round and only the last number is left. It does not show if the first two add up to 0, for example `[0, 0, 5]`.",
+      "explicacion": "`5` comes out and it should be `7`. The first line of the body erases the sum in each round and only the last number is left. It does not show if the first two add up to 0, for example `[0, 0, 5]`. `[3, -3, 5]` also works. With those lists the wrong program and the correct one give the same, so running them warns you of nothing. A result being correct once does not say that the program is."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An elevator does **not** start if there are more than 6 people or if the door is open. `is_open` is `True` or `False`. For it to start, someone wrote `people < 6 and not is_open`. Is it the correct condition? If not, show a case that proves it and write the one you would sign.",
+      "respuesta_modelo": "No. With 6 people and the door closed it has to start, because 6 is not more than 6, and that condition gives `False`. The correct one is `people <= 6 and not is_open`.",
+      "explicacion": "No. With 6 people and the door closed it has to start, because 6 is not more than 6, and that condition gives `False`. The correct one is `people <= 6 and not is_open`. When you negate “more than 6” you get “6 or fewer”, and the “or” becomes `and`. The second part is right. With 5 and with 7 people the two conditions give the same. The only value that tells them apart is 6, with the door closed: with the door open, both give `False`."
+    }
+  }
+}

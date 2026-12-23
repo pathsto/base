@@ -1,0 +1,90 @@
+{
+  "original": "5be9a27f93ab",
+  "titulo": "Tests that seek counterexamples",
+  "saber_antes": [
+    "From programming class 13, follow a call to a function and say what it returns, also when it returns `None`.",
+    "From programming class 12, follow a loop over a list, also an empty one, and a counter in a dictionary.",
+    "From programming class 11, tell `>` apart from `>=` with the exact value at the boundary."
+  ],
+  "entender": [
+    "Why one counterexample is enough to say that a program does not meet the request and why many tests that pass do not prove that it always does.",
+    "Where the expected result comes from and what to do when it does not match what the program returns.",
+    "How to choose a few cases that uncover different mistakes and how to say what was left untested."
+  ],
+  "construir": {
+    "que": "A set of tests written before the program, for the fines of a library, and the two Python functions that pass it.",
+    "comprobar": "With 3, 4, 10, 11 and 12 days late, 0, 50, 350, 400 and 400 are expected. The empty list gives 0 and the list with 20 and 20 gives 800. A program that applies the cap to the sum returns 400 with that last list: if none of your tests uncovers it, a case is missing."
+  },
+  "objetivos": [
+    "Write the expected result from the request, before running, and keep it apart from the prediction that comes from the code.",
+    "Find a counterexample in someone else’s or suggested code and report it so that another person can repeat it.",
+    "Choose a typical case, the boundary and each side, the empty one, repeats and one that separates the correct program from the likely wrong one.",
+    "Decide, when something does not match, whether the program fails, the test fails or the request does not make it clear.",
+    "Write what the tests checked and what was left untested."
+  ],
+  "bibliografia": {
+    "mit-testing": {
+      "para_que": "With examples in another language, TypeScript. Read “Why software testing is hard” and “Include boundaries in the partition”. What reasons does it give for bugs appearing at boundaries?"
+    },
+    "contraejemplo": {
+      "para_que": "In Spanish; the card links the English edition. It is half a page. Look at the example of prime numbers: how many counterexamples does it take for the sentence to be false?"
+    },
+    "valores-limite": {
+      "para_que": "Read the introduction and the example of the months. Mark which values surround each change and compare with your mail table."
+    },
+    "programador-humilde": {
+      "para_que": "Look for “presence of bugs” on the page. What does Dijkstra propose instead of testing more?"
+    },
+    "sesgo-confirmacion": {
+      "para_que": "In Spanish; the card links the English edition. Read the first paragraph. Which tests in this class were chosen hoping that the program would work?"
+    },
+    "python-tutor": {
+      "para_que": "Run the practice tests only when you have written the expected results and your prediction."
+    },
+    "pruebas-software": {
+      "para_que": "In Spanish. Read “Principios de las pruebas”. Look for which of the seven says the same as Dijkstra’s sentence."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "“I tested it and it works” (5 min)",
+      "texto": "Fictional case. A water park asks for this: “Entry costs 1000. Children under 12 pay 500. From 12 to 64 years people pay the full price. From 65 up it is free”. Someone made a program and writes to you: “I tested it with 8, 30 and 70 years and it was right all three times. Shall we use it tomorrow?”. You have not seen the program yet. You can ask for up to four more ages. Write which ones, what has to come out for each and why you chose them. What result would make you say that it is wrong? Is there any result from those four that would make you say that it is right for all ages?"
+    },
+    "repaso": {
+      "titulo": "A path, a sum and a negation (6 min)"
+    },
+    "apertura": {
+      "titulo": "Three cards and only one good one (5 min)"
+    },
+    "lectura": {
+      "titulo": "What a test says and what it does not (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "One against forty (5 min)"
+    },
+    "lectura-2": {
+      "titulo": "Choosing the cases (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "The case that separates (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "When it does not match and when everything matches (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "How far the report goes (7 min)"
+    },
+    "practica": {
+      "titulo": "From suspicion to report (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on three functions (20 min)"
+    },
+    "final": {
+      "titulo": "Four new requests (25 min)"
+    },
+    "entrega": {
+      "titulo": "The report you sign (25 min)"
+    }
+  }
+}

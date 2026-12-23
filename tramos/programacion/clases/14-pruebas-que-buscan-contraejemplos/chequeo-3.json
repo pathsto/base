@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Vuelve el juego: se suman los puntos de cada ronda y, si sale 0, se pierde lo juntado hasta ahí y se sigue.\n\n```python\ndef puntaje(rondas):\n    total = 0\n    for puntos in rondas:\n        if puntos == 0:\n            return 0\n        total = total + puntos\n    return total\n```\n\n¿Cuál de estas listas es un contraejemplo?",
+      "tipo": "opcion",
+      "opciones": [
+        "`[5, 0, 4]`",
+        "`[0, 5, 0]`",
+        "`[6, 2, 1]`"
+      ],
+      "correcta": 0,
+      "explicacion": "`[5, 0, 4]`. El pedido dice que después del 0 se sigue: se espera 4, y la función devuelve 0 porque `return` termina la llamada. En `[0, 5, 0]` también se corta antes de tiempo, pero la última ronda es 0 y lo esperado es 0: el camino está mal y el resultado coincide. En `[6, 2, 1]` no hay ningún 0 y las dos cuentas dan 9. Las tres pruebas del asistente eran ciertas. Les faltaba una con puntos después de un 0."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Dos informes, los dos con todas las pruebas bien.\n\n- **Informe 1.** `puede_entrar(socio, cuota)` recibe dos datos que solo pueden ser `True` o `False`. Se probaron las cuatro combinaciones.\n- **Informe 2.** `precio(personas)` recibe una cantidad de personas. Se probaron 5, 19, 20, 21 y 30.\n\n¿Cuál puede decir «cumple con cualquier entrada que admite el pedido»? Escribí el final del otro.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El primero. Con dos datos que solo pueden ser `True` o `False` hay cuatro entradas y se probaron las cuatro. El segundo puede decir: «Con 5, 19, 20, 21 y 30 personas devuelve lo pedido. No se probaron otras cantidades».",
+      "explicacion": "El primero. Con dos datos que solo pueden ser `True` o `False` hay cuatro entradas y se probaron las cuatro. El segundo puede decir: «Con 5, 19, 20, 21 y 30 personas devuelve lo pedido. No se probaron otras cantidades». El segundo tiene más pruebas y puede afirmar menos, porque las cantidades de personas son muchas más. Decir que ninguno puede afirmarlo es llevar demasiado lejos una idea buena: que pasen no alcanza **cuando quedan entradas sin probar**. Para decir algo más, al segundo le falta una razón que salga de leer el programa. El primero depende de que lo esperado de sus cuatro filas haya salido del pedido."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. El pedido dice: «Descuento para grupos de entre 5 y 10 personas». Una prueba espera descuento con 10. La función no lo hace. Ana quiere corregir la función. Bruno quiere corregir la prueba. ¿A quién le das la razón y qué harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A ninguno todavía. «Entre 5 y 10» no aclara si el 5 y el 10 están incluidos. Hay que preguntarle a quien hizo el pedido, anotar la respuesta y recién entonces corregir lo que no coincida.",
+      "explicacion": "A ninguno todavía. «Entre 5 y 10» no aclara si el 5 y el 10 están incluidos. Hay que preguntarle a quien hizo el pedido, anotar la respuesta y recién entonces corregir lo que no coincida. Mucha gente lee que los dos extremos entran, y puede que sea así. Pero es una suposición, y si la escribís como esperado tapás una duda real. Con «de 5 a 10, los dos incluidos» tendría razón Ana. Con «más de 5 y menos de 10», Bruno. Mientras tanto, las pruebas con 4, 7 y 11 se pueden escribir igual, porque ahí el pedido es claro.\n\nFuentes del bloque · Que las pruebas también se comprueban contra la especificación adapta [Reading 3: Testing](https://web.mit.edu/6.031/www/sp22/classes/03-testing/), del curso 6.031 del MIT, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programa propios."
+    }
+  ]
+}

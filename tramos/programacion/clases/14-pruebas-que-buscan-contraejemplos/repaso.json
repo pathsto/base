@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. `faltan` tiene que decir cuántos días faltan para llegar a 30. Si ya se llegó, 0.\n\n```python\ndef faltan(dias):\n    if dias < 30:\n        return 30 - dias\nprint(faltan(28))\nprint(faltan(30))\n```\n\n¿Qué sale? ¿Qué agregarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `2` y `None`. Con 30 la condición da `False`, la función llega al final sin un `return` y devuelve `None`. Falta `return 0` como última línea del cuerpo, con cuatro espacios.",
+      "explicacion": "Salen `2` y `None`. Con 30 la condición da `False`, la función llega al final sin un `return` y devuelve `None`. Falta `return 0` como última línea del cuerpo, con cuatro espacios. Contestar que con 30 no sale nada es olvidar que `print` siempre muestra algo. Contestar `0` es leer lo que pide el enunciado en lugar de lo que hace el código. Hoy vas a escribir esas dos cosas en columnas separadas."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Este programa tiene que sumar una lista.\n\n```python\ntotal = 0\nfor n in [2, 0, 5]:\n    total = 0\n    total = total + n\nprint(total)\n```\n\n¿Qué sale y qué tendría que salir? Escribí una lista de tres números, no todos iguales a 0, con la que esta falla no se note.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `5` y tendría que salir `7`. La primera línea del cuerpo borra la suma en cada vuelta y queda solo el último número. No se nota si los dos primeros suman 0, por ejemplo `[0, 0, 5]`.",
+      "explicacion": "Sale `5` y tendría que salir `7`. La primera línea del cuerpo borra la suma en cada vuelta y queda solo el último número. No se nota si los dos primeros suman 0, por ejemplo `[0, 0, 5]`. También sirve `[3, -3, 5]`. Con esas listas el programa equivocado y el correcto dan lo mismo, así que correrlas no te avisa nada. Que el resultado sea correcto una vez no dice que el programa lo sea."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un ascensor **no** arranca si hay más de 6 personas o si la puerta está abierta. `abierta` es `True` o `False`. Para que arranque, alguien escribió `personas < 6 and not abierta`. ¿Es la condición correcta? Si no, mostrá un caso que lo pruebe y escribí la que firmarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con 6 personas y la puerta cerrada tiene que arrancar, porque 6 no es más de 6, y esa condición da `False`. La correcta es `personas <= 6 and not abierta`.",
+      "explicacion": "No. Con 6 personas y la puerta cerrada tiene que arrancar, porque 6 no es más de 6, y esa condición da `False`. La correcta es `personas <= 6 and not abierta`. Al negar «más de 6» queda «6 o menos», y el «o» pasa a `and`. La segunda parte está bien. Con 5 y con 7 personas las dos condiciones dan lo mismo. El único valor que las distingue es 6, con la puerta cerrada: con la puerta abierta, las dos dan `False`."
+    }
+  ]
+}

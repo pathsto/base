@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un estacionamiento es gratis hasta 30 minutos, con el 30 incluido. Después cuesta 500. Se cobra por minutos enteros. Leo sospecha que en el programa escribieron `minutos <= 31` en lugar de `minutos <= 30`. ¿Con qué tiempo lo averigua?",
+      "tipo": "opcion",
+      "opciones": [
+        "Con 30 minutos",
+        "Con 29 minutos",
+        "Con 31 minutos"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 31. Según el pedido se pagan 500, y con `minutos <= 31` saldría gratis. Con 29 y con 30 las dos condiciones dan gratis, así que no lo distinguen. Elegir 30 es lo más común: es el límite, y si la sospecha fuera `minutos < 30` sería la prueba justa. Por eso se prueban el límite y los dos lados. Cada uno descubre un error distinto."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve la escuela que pregunta si **todas** las notas son 6 o más.\n\n```python\ndef todas_bien(notas):\n    for nota in notas:\n        if nota >= 6:\n            return True\n    return False\n```\n\nEscribí un contraejemplo. ¿Por qué `[8, 7]` y `[3, 4]` no lo eran? ¿Qué harías con la lista vacía?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`[8, 3]`: se espera `False` y devuelve `True`. La función contesta con la primera nota de 6 o más y no mira el resto, o sea que dice si **alguna** llega a 6. En `[8, 7]` llegan todas y en `[3, 4]` ninguna, y ahí «todas» y «alguna» dan la misma respuesta. Con `[]` devuelve `False`, pero el pedido no dice qué corresponde: hay que preguntarlo.",
+      "explicacion": "`[8, 3]`: se espera `False` y devuelve `True`. La función contesta con la primera nota de 6 o más y no mira el resto, o sea que dice si **alguna** llega a 6. En `[8, 7]` llegan todas y en `[3, 4]` ninguna, y ahí «todas» y «alguna» dan la misma respuesta. Con `[]` devuelve `False`, pero el pedido no dice qué corresponde: hay que preguntarlo. Sirve cualquier lista que mezcle notas de los dos lados, en cualquier orden. `[3, 8]` también devuelve `True`. Con la vacía es tentador inventar lo esperado. En lógica se suele decir que «todas» es verdadero si no hay ninguna, y a una escuela quizá no le sirva. Si nadie lo decidió, no es un contraejemplo: es una pregunta pendiente."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un museo cobra 50 por persona, y 40 por persona desde 20. Marta probó 10 grupos, de 1 a 10 personas. Iván probó tres: 19, 20 y 21. A los dos les dio todo bien. ¿Quién tiene una razón mejor para confiar en la condición del descuento? Escribí un programa equivocado, en palabras, que pase las pruebas de Marta y no las de Iván, y otro que pase las dos.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Iván. Sus tres casos están donde el pedido cambia de regla. Un programa que nunca descuenta pasa las diez pruebas de Marta y falla con 20 y con 21. Un programa que cobra bien hasta 100 personas y mal desde 101 pasa las de los dos.",
+      "explicacion": "Iván. Sus tres casos están donde el pedido cambia de regla. Un programa que nunca descuenta pasa las diez pruebas de Marta y falla con 20 y con 21. Un programa que cobra bien hasta 100 personas y mal desde 101 pasa las de los dos. Marta tiene más pruebas, pero las diez preguntan lo mismo: qué pasa lejos del descuento. Hay muchas respuestas posibles para los dos programas. Para comprobar la tuya, calculá qué devolvería con los casos de cada uno. El segundo programa muestra el límite de Iván: eligió mejor y tampoco probó todos los grupos.\n\nFuentes del bloque · La elección de casos adapta [Reading 3: Testing](https://web.mit.edu/6.031/www/sp22/classes/03-testing/), del curso 6.031 del MIT, y [Boundary-value analysis](https://en.wikipedia.org/w/index.php?title=Boundary-value_analysis&oldid=1359209013), de colaboradores de Wikipedia, en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programas propios."
+    }
+  ]
+}

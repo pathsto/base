@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Dos funciones intentan cumplir el mismo pedido. Se corren las mismas cuatro pruebas, con lo esperado ya revisado contra el pedido. `f` pasa las cuatro. `g` pasa tres y falla una. ¿Qué se puede afirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "`f` cumple el pedido con cualquier entrada y `g` no lo cumple",
+        "`g` falla con una de cada cuatro entradas y `f` no falla con ninguna",
+        "`g` no cumple el pedido y de `f` falta saber qué pasa con otras entradas"
+      ],
+      "correcta": 2,
+      "explicacion": "`g` no cumple, y de `f` falta saber. A `g` le alcanza un contraejemplo. A `f` no le alcanzan cuatro aciertos. La primera opción acierta con `g` y le regala a `f` algo que nadie probó. La segunda convierte cuatro pruebas elegidas a mano en una proporción: `g` podría fallar con una sola entrada entre miles, o con casi todas. La prueba que falla no dice cuántas más hay."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. El pedido dice: «Devolvé cuántas veces aparece una palabra en la lista». Alguien sugiere:\n\n```python\ndef veces(lista, buscada):\n    cuenta = {}\n    for palabra in lista:\n        if palabra in cuenta:\n            cuenta[palabra] = cuenta[palabra] + 1\n        else:\n            cuenta[palabra] = 1\n    return cuenta[buscada]\n```\n\nY agrega: «La probé con palabras que aparecen una, dos y cinco veces». Buscá un contraejemplo. Escribí la entrada, lo esperado y qué pasa.",
+      "tipo": "abierta",
+      "respuesta_modelo": "`veces([\"sol\"], \"mar\")`: se espera 0, porque «mar» no aparece ninguna vez, y el programa se detiene con `KeyError: 'mar'`.",
+      "explicacion": "`veces([\"sol\"], \"mar\")`: se espera 0, porque «mar» no aparece ninguna vez, y el programa se detiene con `KeyError: 'mar'`. También sirve la lista vacía con cualquier palabra. Una clave que no está no vale 0, así que `cuenta[buscada]` no encuentra nada. Detenerse con un error también es no cumplir: el pedido esperaba un número. Una, dos y cinco parecen cubrir mucho, pero las tres dicen «la palabra está». Faltaba el cero. Si contestaste con una lista de repetidos separados, corré la cuenta: el diccionario los suma bien."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. El pedido dice: «Cada caja cuesta 200. Si el piso es 3 o más alto, se suman 1000».\n\n```python\ndef por_cajas(cajas):\n    return cajas * 200\ndef por_piso(piso):\n    if piso >= 3:\n        return 1000\n    return 0\ndef flete(cajas, piso):\n    return por_cajas(piso) + por_piso(cajas)\n```\n\nEl informe probó `por_cajas(0)` y `por_cajas(5)`, después `por_piso(2)`, `por_piso(3)` y `por_piso(4)`, y al final `flete(4, 4)` y `flete(1, 1)`. Todo dio lo esperado. ¿Lo aprobarías? Elegí una prueba más, escribí lo esperado antes de seguir el código y decí qué muestra.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Por ejemplo, `flete(5, 1)`: se esperan 5 × 200 = 1000, sin recargo por piso. Devuelve 1 × 200 + 1000 = 1200. Es un contraejemplo de la unión: `flete` pasa el piso donde van las cajas y las cajas donde va el piso.",
+      "explicacion": "No. Por ejemplo, `flete(5, 1)`: se esperan 5 × 200 = 1000, sin recargo por piso. Devuelve 1 × 200 + 1000 = 1200. Es un contraejemplo de la unión: `flete` pasa el piso donde van las cajas y las cajas donde va el piso. Las dos partes están bien probadas, con su límite y cada lado. Las pruebas de la unión tenían los dos números iguales, y así el cambio de lugar no se ve. El programa equivocado que hay que imaginar acá no es un `>` por un `>=`: es un dato en el lugar de otro. Lo separa una entrada con dos números distintos. No sirve cualquiera: con 6 cajas y piso 1 las dos cuentas dan 1200 y la falla se esconde otra vez. Por eso lo esperado se calcula antes. Se corrige con `por_cajas(cajas) + por_piso(piso)` y se corren otra vez todas las pruebas."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Todavía no hay programa. El pedido dice: «El horno muestra `\"frío\"` hasta 100 grados, `\"listo\"` de 101 a 180 y `\"caliente\"` desde 181. La temperatura llega en grados enteros, de 0 a 300». Podés correr **cuatro** pruebas. Escribí cuáles, lo esperado y por qué. Después describí un programa equivocado que pase las cuatro y decí qué firmarías si todas coinciden.",
+      "tipo": "abierta",
+      "respuesta_modelo": "100 → `\"frío\"`, 101 → `\"listo\"`, 180 → `\"listo\"` y 181 → `\"caliente\"`. Son los dos cambios de regla, con el valor de cada lado. Pasa las cuatro y está mal, por ejemplo, un programa que con 250 o más devuelve `None`. Firmaría: «Con 100, 101, 180 y 181 grados muestra lo pedido. No se probaron los demás valores».",
+      "explicacion": "100 → `\"frío\"`, 101 → `\"listo\"`, 180 → `\"listo\"` y 181 → `\"caliente\"`. Son los dos cambios de regla, con el valor de cada lado. Pasa las cuatro y está mal, por ejemplo, un programa que con 250 o más devuelve `None`. Firmaría: «Con 100, 101, 180 y 181 grados muestra lo pedido. No se probaron los demás valores». Elegir 50, 150, 250 y 0 muestra que los tres textos aparecen, pero no dice nada del lugar donde cambian. Un programa con `<= 110` lo pasaría. Otra elección vale si explicás qué error busca cada caso y qué dejás afuera. El programa equivocado también puede ser otro: comprobá que con tus cuatro entradas devuelva lo esperado y que falle con alguna otra. Existe uno para cualquier elección de cuatro, porque quedan 297 temperaturas sin probar. No hace falta que sea probable. Sirve para no firmar de más."
+    }
+  ]
+}

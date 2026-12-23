@@ -1,0 +1,162 @@
+{
+  "id": "programacion/14",
+  "titulo": "Pruebas que buscan contraejemplos",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 13 de Programación, seguí una llamada a una función y decí qué devuelve, también cuando devuelve `None`.",
+    "De la clase 12 de Programación, seguí un bucle sobre una lista, también vacía, y un contador en un diccionario.",
+    "De la clase 11 de Programación, distinguí `>` de `>=` con el valor justo del borde."
+  ],
+  "entender": [
+    "Por qué un contraejemplo alcanza para decir que un programa no cumple y por qué muchas pruebas que pasan no demuestran que cumpla siempre.",
+    "De dónde sale el resultado esperado y qué hacer cuando no coincide con lo que devuelve el programa.",
+    "Cómo elegir pocos casos que descubran errores distintos y cómo decir qué quedó sin probar."
+  ],
+  "construir": {
+    "que": "Un juego de pruebas escrito antes que el programa, para las multas de una biblioteca, y las dos funciones de Python que lo pasan.",
+    "comprobar": "Con 3, 4, 10, 11 y 12 días de atraso se espera 0, 50, 350, 400 y 400. La lista vacía da 0 y la lista con 20 y 20 da 800. Un programa que aplica el tope a la suma devuelve 400 con esa última lista: si ninguna de tus pruebas lo descubre, falta un caso."
+  },
+  "objetivos": [
+    "Escribir el resultado esperado a partir del pedido, antes de correr, y separarlo de la predicción que sale del código.",
+    "Encontrar un contraejemplo en código ajeno o sugerido e informarlo de modo que otra persona lo repita.",
+    "Elegir un caso típico, el límite y cada lado, el vacío, los repetidos y uno que separe el programa correcto del equivocado probable.",
+    "Decidir, cuando algo no coincide, si falla el programa, si falla la prueba o si el pedido no lo aclara.",
+    "Redactar qué comprobaron las pruebas y qué quedó sin probar."
+  ],
+  "requiere": [
+    "programacion/12"
+  ],
+  "minutos": 281,
+  "bibliografia": [
+    {
+      "ref": "mit-testing",
+      "grupo": "base",
+      "para_que": "En inglés, con ejemplos en otro lenguaje, TypeScript. Leé «Why software testing is hard» y «Include boundaries in the partition». ¿Qué razones da para que los errores aparezcan en los límites?"
+    },
+    {
+      "ref": "contraejemplo",
+      "grupo": "base",
+      "para_que": "Es media página. Mirá el ejemplo de los números primos: ¿cuántos contraejemplos hacen falta para que la frase sea falsa?"
+    },
+    {
+      "ref": "valores-limite",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la introducción y el ejemplo de los meses. Marcá qué valores rodean cada cambio y compará con tu tabla del correo."
+    },
+    {
+      "ref": "programador-humilde",
+      "grupo": "base",
+      "para_que": "En inglés. Buscá «presence of bugs» en la página. ¿Qué propone Dijkstra en lugar de probar más?"
+    },
+    {
+      "ref": "sesgo-confirmacion",
+      "grupo": "base",
+      "para_que": "Leé el primer párrafo. ¿Qué pruebas de esta clase se eligieron buscando que el programa anduviera?"
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré las pruebas de la práctica recién cuando tengas escrito lo esperado y tu predicción."
+    },
+    {
+      "ref": "pruebas-software",
+      "grupo": "profundizar",
+      "para_que": "Leé «Principios de las pruebas». Buscá cuál de los siete dice lo mismo que la frase de Dijkstra."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "«La probé y anda» (5 min)",
+      "texto": "Caso ficticio. Un parque de agua pide: «La entrada cuesta 1000. Los menores de 12 pagan 500. De 12 a 64 años pagan entera. Desde los 65 es gratis». Alguien hizo un programa y te escribe: «Lo probé con 8, 30 y 70 años y las tres veces dio bien. ¿Lo usamos mañana?». Todavía no viste el programa. Podés pedir hasta cuatro edades más. Escribí cuáles, qué tiene que salir en cada una y por qué las elegiste. ¿Qué resultado te haría decir que está mal? ¿Hay algún resultado de esas cuatro que te haría decir que está bien para todas las edades?",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un camino, una suma y una negación (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Tres tarjetas y una sola buena (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué dice una prueba y qué no (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Uno contra cuarenta (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Elegir los casos (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "El caso que separa (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando no coincide y cuando coincide todo (9 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Hasta dónde llega el informe (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la sospecha al informe (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres funciones (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro pedidos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El informe que firmás (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

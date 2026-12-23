@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un programa tiene que contestar si una palabra está en una lista. Lo probaron buscando «sol» en «sol, mar, río» y «luna» en «luna, pan, té». Contestó «sí» las dos veces, como correspondía. Ana sospecha que contesta «sí» sin mirar la lista. ¿Qué prueba sirve para averiguarlo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Buscar «té» en una lista más larga: «té, pan, sal, uva, miel»",
+        "Buscar «pan» en una lista donde no está: «luna, sol, mar»",
+        "Buscar otra vez «sol» en «sol, mar, río», para confirmar"
+      ],
+      "correcta": 1,
+      "explicacion": "Buscar «pan» donde no está. Es la única en la que el programa correcto y el que sospecha Ana contestan distinto. Si dice «no», Ana estaba equivocada. Si dice «sí», es un contraejemplo: el programa no cumple. En las otras dos se espera «sí», y un programa que siempre dice «sí» también las pasa. Una lista más larga parece una prueba más exigente, y lo sería si la sospecha fuera otra. Antes de elegir un caso, preguntate qué saldría si el programa estuviera mal."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un pedido dice: «Desde los 65 años el boleto es gratis. El resto paga 300».\n\n```python\ndef boleto(edad):\n    if edad > 65:\n        return 0\n    return 300\n```\n\nAlguien corre `boleto(65)`, ve `300` y anota en su tabla: «65 años, esperado 300, devuelve 300, coincide». ¿Qué está mal en esa prueba? Escribila bien y decí qué muestra.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo esperado salió del programa y no del pedido. «Desde los 65» incluye el 65, así que se espera 0. Devuelve 300: es un contraejemplo, y alcanza para decir que la función no cumple.",
+      "explicacion": "Lo esperado salió del programa y no del pedido. «Desde los 65» incluye el 65, así que se espera 0. Devuelve 300: es un contraejemplo, y alcanza para decir que la función no cumple. Una prueba escrita así no puede fallar nunca, porque copia lo que el programa hace. El orden ayuda: primero el pedido, después la cuenta en papel y recién entonces la ejecución. Con 64 y con 66 la función devuelve lo pedido."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Un informe dice: «La función devuelve el precio de una entrada según la edad. Probé 40 edades distintas y las 40 dieron bien. Es correcta para cualquier edad». Un compañero encuentra una edad en la que da mal. El autor contesta: «Son 40 contra 1. En general anda». ¿Quién tiene razón sobre la frase «es correcta para cualquier edad»? ¿Qué frase puede sostener el autor con sus 40 pruebas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El compañero. La frase habla de cualquier edad, y un solo caso la hace falsa. No se decide por mayoría. El autor puede sostener que con esas 40 edades devolvió lo pedido.",
+      "explicacion": "El compañero. La frase habla de cualquier edad, y un solo caso la hace falsa. No se decide por mayoría. El autor puede sostener que con esas 40 edades devolvió lo pedido. Las 40 pruebas no pierden valor: siguen siendo ciertas para esas edades. Lo que no soportan es el salto a todas. También es cierto que quizá la función ande con casi todas las edades, pero eso es otra frase y no es lo que decía el informe. Si alguna vez se probaran todas las edades que el pedido acepta, ahí sí alcanzaría con las pruebas.\n\nFuentes del bloque · Las definiciones adaptan [Contraejemplo](https://es.wikipedia.org/w/index.php?title=Contraejemplo&oldid=142996638), de colaboradores de Wikipedia, y [Reading 3: Testing](https://web.mit.edu/6.031/www/sp22/classes/03-testing/), del curso 6.031 del MIT, en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programa propios."
+    }
+  ]
+}
