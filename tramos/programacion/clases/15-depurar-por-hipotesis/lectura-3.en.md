@@ -1,30 +1,30 @@
 ---
-original: 5eeeefdaa47c
+original: b1a65e927fe7
 ---
 # Correcting and checking that you broke nothing else
 
-Fictional case. A rehearsal room charges by whole hours, from 1 up: **“The first 3 hours cost 500 in total. Each hour after that adds 100. No more than 900 is ever charged”**.
+Fictional case. A laundry charges by whole kilos, from 1 up: **“The first 3 kilos cost 500 in total. Each kilo after that adds 100. No more than 900 is ever charged”**.
 
 ```python
-def rehearsal(hours):
-    extra = hours - 3
+def wash(kilos):
+    extra = kilos - 3
     amount = 500 + extra * 100
     if amount > 900:
         return 900
     return amount
 ```
 
-There are five tests: 1, 3, 4, 7 and 8 hours. The first one fails. 500 is expected and it returns 300. A look after line 2 shows `extra -2`. With one hour there are no extra hours: 0 was expected. The failure starts there.
+There are five tests: 1, 3, 4, 7 and 8 kilos. The first one fails. 500 is expected and it returns 300. A look after line 2 shows `extra -2`. With one kilo there are no extra kilos: 0 was expected. The failure starts there.
 
 ## Three corrections that fix the test
 
 - **Ana** changes line 6 to `return amount + 200`.
-- **Bruno** adds `if hours == 1:` with `return 500` at the beginning.
+- **Bruno** adds `if kilos == 1:` with `return 500` at the beginning.
 - **Carla** adds, after line 2, `if extra < 0:` with `extra = 0`.
 
 In bold, what is not right:
 
-| Hours | Expected | Ana | Bruno | Carla |
+| Kilos | Expected | Ana | Bruno | Carla |
 | --- | --- | --- | --- | --- |
 | 1 | 500 | 500 | 500 | 500 |
 | 3 | 500 | **700** | 500 | 500 |
@@ -35,9 +35,9 @@ In bold, what is not right:
 
 **Ana fixed the symptom.** She touched the place where the failure shows, with the number that case was missing. You notice it when you **repeat all the tests**, including the ones that already passed.
 
-**Bruno fixed one case.** It passes all five tests. The sixth comes from the hypothesis: if the problem is that `extra` goes below 0, it must also fail with 2 hours. A good explanation announces other cases. Test them.
+**Bruno fixed one case.** It passes all five tests. The sixth comes from the hypothesis: if the problem is that `extra` goes below 0, it must also fail with 2 kilos. A good explanation announces other cases. Test them.
 
-**Carla corrected the cause.** It is not the only way. Adding `if hours <= 3:` with `return 500` at the beginning works just as well with any number of hours. Two different corrections can both be right. The question is not whether it looks like yours. It is whether the reason holds for any input the request allows.
+**Carla corrected the cause.** It is not the only way. Adding `if kilos <= 3:` with `return 500` at the beginning works just as well with any number of kilos. Two different corrections can both be right. The question is not whether it looks like yours. It is whether the reason holds for any input the request allows.
 
 ## One thing at a time
 

@@ -43,13 +43,13 @@ def cobro(pesos):
     return kilos(van) * 10
 ```
 
-- **J.** En las canoas, un `print` entre las líneas 2 y 3 muestra `1000` cuando se corre `canoas(2, 3)`. Con ese caso, queda descartado que la falla nazca en la línea 2.
+- **J.** En las canoas, un `print` entre las líneas 3 y 4 muestra `1300` cuando se corre `canoas(2, 3)`, lo que corresponde en ese punto. La falla nace en la línea 4.
 - **K.** En las canoas, si se agrega `- 300` al final de la línea 4, `canoas(2, 3)` da 1600. El bug queda corregido.
 - **L.** En las canoas, una persona corrige la línea 4 con `return monto + 300`. Otra deja ahí `return monto` y escribe `monto = 300 + horas * 500` en la línea 2. Las dos correcciones cumplen el pedido.
 - **M.** En los pasos, la lista `[300]` alcanza para ver la falla: se espera 0 y devuelve 1.
 - **N.** En los pasos, con `[300, 200, 400]`, al terminar la vuelta 2 se ve `veces` en 1 y se esperaba 0. La falla nace en la vuelta 2.
 - **O.** En los pasos, con `[0, 500]` el programa devuelve 1, que es lo esperado. Por eso, esa lista sola no sirve para encontrar el bug.
-- **P.** En el reparto, `kilos([20, 5])` devuelve 25. Con esa lista la función hace lo que tiene que hacer, así que conviene mirar qué lista recibe cuando la llama `cobro`.
+- **P.** En el reparto, si la línea 4 dice `if peso != 30:`, `cobro([20, 5, 30])` da 250. Aun así, el programa no cumple el pedido.
 - **Q.** En el reparto, con `[20, 5, 30]`, antes de la línea 11 se ve `total` en 5 y se esperaba 25. La falla nace en `kilos`.
 - **R.** En el reparto, `cobro([10, 5, 30])` da 150, lo esperado. Eso descarta que la falla nazca en `aceptados`.
 

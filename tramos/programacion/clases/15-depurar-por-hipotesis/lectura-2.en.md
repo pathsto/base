@@ -1,5 +1,5 @@
 ---
-original: 78569dcefb8e
+original: 3fa6dcbc6754
 ---
 # Splitting what is left in two
 
@@ -52,7 +52,9 @@ The half is taken from **what is left**, not from the whole program. That is why
 
 Searching by halves assumes that up to one point everything was right and that from there on everything is wrong. Like the water in the pipe. That is not always so.
 
-**Two mistakes.** If step 7 also subtracted 60, the same three looks would lead to step 5. Once it is corrected, 2980 would come out and not 3100. Halves find one mistake, not all of them. You correct that one and start again.
+**Two mistakes.** The same happened in the pipe. With the filter in stretch 3, tap 4 ran clean and you reached stretch 6. Stretch 2 was still making the water dirty. A filter after stretch 8 makes the outlet clean and leaves both stretches just as dirty.
+
+It happens in the program too. If step 7 also subtracted 60, the same three looks would lead to step 5. Once it is corrected, 2980 would come out and not 3100. Halves find one mistake, not all of them. You correct that one and start again.
 
 **A case that hides it.** With `outing(1)` step 5 gives the same right or wrong, because 50 for one person is 50. It matches at every point and the mistake is still there.
 

@@ -1,5 +1,5 @@
 ---
-original: bd54549a9384
+original: deac13fc9ffb
 ---
 # From the wrong result to the line
 
@@ -59,7 +59,7 @@ The second test gives `850 650`. There are three hypotheses:
 1. Move them to the log. For each one, write what value you would see after line 14 and which one rules it out. If any of them needs another point, say which.
 2. Choose **a single** `print` that lets you decide between the three. Between which lines does it go? Add it, run the test that fails and complete the log.
 3. On which line does the failure show and on which one does it start?
-4. Before correcting, use your explanation to announce another list that must also fail. Check it.
+4. Before correcting, use your explanation to announce another list that must also fail. Choose prices that add up to 200 or more, so that the payment does not go below 0. Check it.
 5. Someone suggests changing line 15 to `if how_many >= 2:`. What happens with the two tests?
 6. Correct it, repeat all the tests, take out the `print` and run once more.
 
@@ -67,14 +67,16 @@ The second test gives `850 650`. There are three hypotheses:
 
 ## 2. Splitting a long calculation (35 min)
 
-A catering house asks for this: **“The dish for each adult costs 300 and the one for each child, 200. Drinks cost 50 per adult and 30 per child. Tableware costs 20 per person, whatever their age. With 30 people or more, 1000 is taken off”**.
+A catering house asks for this: **“The dish for each adult costs 300 and the one for each child, 200. Jugs cost 50 per adult and juices, 30 per child. Tableware costs 20 per person, whatever their age. With 30 people or more, 1000 is taken off”**.
 
 ```python
 def party(adults, children):
     dishes = adults * 300
     kids_menus = children * 200
     food = dishes + kids_menus
-    drinks = adults * 50 + adults * 30
+    jugs = adults * 50
+    juices = adults * 30
+    drinks = jugs + juices
     subtotal = food + drinks
     people = adults + children
     tableware = people * 20
@@ -88,7 +90,7 @@ print(party(20, 10), 8900)
 
 `6200 6200` and `9200 8900` come out. You may already see the mistake. Do the search all the same: what you are practicing is how to find it when you do not see it.
 
-1. For `party(20, 10)`, work out from the request what is expected in `food`, `drinks`, `subtotal`, `tableware` and `total`, the last one before and after the discount.
+1. For `party(20, 10)`, work out from the request what is expected in `food`, `jugs`, `juices`, `drinks`, `subtotal`, `tableware` and `total`, the last one before and after the discount.
 2. A look shows **a single** value. Choose the first one so that it rules out as much as possible, whatever it says. Write the hypothesis it puts to the test.
 3. Look, write down what is left and choose the next one. Go on until you reach a line.
 4. After your first look, what did you know about `tableware`? Had you ruled it out?
@@ -127,7 +129,7 @@ print(match([4, -5]), 0)
 | … | | | |
 | 8 | 2 | ____ | ____ |
 
-2. Choose a pass to look at first and write what you rule out in each case. Then add a `print` as the last line of the loop body, with eight spaces, and run only the test with the long list. It shows all eight passes at once: cover the output with a sheet and uncover only the pass you chose. Go on until you find the first one that does not match.
+2. Choose a pass to look at first and write what you rule out in each case. Then add a `print` as the last line of the loop body, with eight spaces, and run only the test with the long list. It shows all eight passes at once, and with eight you could simply read them all. Cover the output with a sheet to practice what you would do with eight thousand: uncover only the pass you chose, write down what it rules out and choose the next one, until you are left with one. If covering the screen is awkward, work out with a pencil what the program gives on the pass you chose, before looking at the output. At the end look at everything, complete “You see” and check whether it was the first one that does not match.
 3. Which line is wrong on that pass? Correct **only that** and repeat all three tests.
 4. Iván had looked only at pass 6 of the original program. He saw `6`, expected 6 and wrote: “From 1 to 6 there are no mistakes. The failure starts in 7 or in 8”. Which part is true and which is not?
 5. One test still fails. Write a new hypothesis, with its value, and repeat the search. Why did the long list not show this second bug in its result?
@@ -180,27 +182,23 @@ The third one gives `900 850`. This time the search is yours. Hand in:
 
 ## 5. A report to sign (20 min)
 
-A sensor sends temperatures in whole degrees. The request says: **“Return the difference between the highest and the lowest. There is at least one temperature”**.
+A bakery asks for this: **“Each croissant costs 100. Out of every 5 croissants, one is free: with 5 you pay for 4 and with 10 you pay for 8. You receive how many a person takes, 1 or more. Return how much they pay”**.
 
 ```python
-def highest(degrees):
-    high = 0
-    for d in degrees:
-        if d > high:
-            high = d
-    return high
-def lowest(degrees):
-    low = 50
-    for d in degrees:
-        if d < low:
-            low = d
-    return low
-def difference(degrees):
-    return highest(degrees) - lowest(degrees)
-print(difference([-5, -2]), 3)
+def free_ones(croissants):
+    free = 0
+    if croissants >= 5:
+        free = 1
+    return free
+def price(paid):
+    return paid * 100
+def bill(croissants):
+    free = free_ones(croissants)
+    return price(croissants - free)
+print(bill(10), 800)
 ```
 
-The report says: “`difference([-5, -2])` gave 5 and 3 was expected. Hypothesis 1: `lowest` is wrong with that list. Seeing −5 ruled it out, and I saw −5. Hypothesis 2: `highest` is wrong with that list. Seeing −2 ruled it out, and I saw 0. The failure starts on line 2: `high` starts at 0 and no temperature below zero goes over it. Correction, a single line: `high = -50`. I took out the `print` lines and repeated the tests. `[-5, -2]` gives 3, `[4, 9]` gives 5, `[7]` gives 0 and `[-10, 10]` gives 20. All four match. It is now corrected for any list”.
+The report says: “`bill(10)` gave 900 and 800 was expected. Hypothesis 1: `price` is wrong with 9. Seeing 900 ruled it out, and I saw 900. Hypothesis 2: `free_ones` is wrong with 10. Seeing 2 ruled it out, and I saw 1. The failure starts in `free_ones`: with 10 croissants it counts only one. Correction: after line 4 I added `if croissants >= 10:` with `free = 2`. I took out the `print` lines and repeated the tests. 4 gives 400, 5 gives 400, 9 gives 800, 10 gives 800 and 14 gives 1200. All five match. It is now corrected for any number”.
 
 Authorize it, reject it or set a condition. Hand in what you would sign, with your evidence and its limit.
 

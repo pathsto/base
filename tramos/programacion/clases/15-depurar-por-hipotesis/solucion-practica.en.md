@@ -1,5 +1,5 @@
 ---
-original: ad5bc2447793
+original: f257604be9f6
 ---
 # What each look ruled out
 
@@ -43,7 +43,9 @@ It does not prove: what to do with a free book, with price 0. The request does n
 | Value, with 20 and 10 | Expected | You see |
 | --- | --- | --- |
 | `food` | 6000 + 2000 = 8000 | 8000 |
-| `drinks` | 1000 + 300 = 1300 | **1600** |
+| `jugs` | 1000 | 1000 |
+| `juices` | 300 | **600** |
+| `drinks` | 1300 | **1600** |
 | `subtotal` | 9300 | **9600** |
 | `tableware` | 600 | 600 |
 | `total`, before the discount | 9900 | **10200** |
@@ -53,19 +55,20 @@ It does not prove: what to do with a free book, with price 0. The request does n
 
 | Look | Hypothesis | Ruled out by | You saw | What is left |
 | --- | --- | --- | --- | --- |
-| `subtotal` | it starts on lines 2 to 6 | 9300 | 9600 | lines 2 to 6 |
-| `food` | it starts on lines 2 to 4 | 8000 | 8000 | lines 5 and 6 |
-| `drinks` | it starts on line 5 | 1300 | 1600 | line 5 |
+| `subtotal` | it starts on lines 2 to 8 | 9300 | 9600 | lines 2 to 8 |
+| `food` | it starts on lines 2 to 4 | 8000 | 8000 | lines 5 to 8 |
+| `drinks` | it starts on lines 5 to 7 | 1300 | 1600 | lines 5 to 7 |
+| `juices` | it starts on line 6 | 300 | 600 | line 6 |
 
-`subtotal` is a good first look because it gathers half of the calculation. Starting with `drinks` is also valid if you read the code and suspected it. Being right first time depends on the suspicion. If you do not have one, splitting makes sure that each look rules out a good part.
+`subtotal` is a good first look because it gathers half of the calculation. Starting with `juices` is also valid if you read the code and suspected that line. Being right first time depends on the suspicion. If you do not have one, splitting makes sure that each look rules out a good part.
 
 **About `tableware`.** After seeing `subtotal` wrong, you knew nothing about it. `subtotal` does not use it. It was not ruled out: there was certainly a mistake before, and there could be another one after. It is only checked when you correct and the final result matches, or if you look at it.
 
-**With 10 and 10** line 5 uses `adults` where `children` should go, and both are worth the same. The mistake changes no value.
+**With 10 and 10** line 6 uses `adults` where `children` should go, and both are worth the same. The mistake changes no value.
 
 **`return total - 300`** gives 8900 with 20 and 10. With 10 and 10 it gives 5900, and 6200 is expected. The difference of 300 came from charging 30 for ten people too many. With another group, the difference is another one.
 
-**The correction** is `drinks = adults * 50 + children * 30`. For `party(5, 8)`, 1500 + 1600 + 250 + 240 + 260 = 3850 is expected. The uncorrected program returned 3760: with more children than adults, it charged too little. The three tests give 6200, 8900 and 3850.
+**The correction** is `juices = children * 30`. For `party(5, 8)`, 1500 + 1600 + 250 + 240 + 260 = 3850 is expected. The uncorrected program returned 3760: with more children than adults, it charged too little. The three tests give 6200, 8900 and 3850.
 
 It does not prove: what happens with groups with no adults, which the request does not mention.
 
@@ -83,6 +86,8 @@ It does not prove: what happens with groups with no adults, which the request do
 | 8 | 2 | 28 | **18** | 28 |
 
 **By halves:** on pass 4, 32 is expected and you see 22, so there is a mistake on 4 or before. On 2 it matches. On 3, 28 is expected and you see 18. On that pass `points` is 10 and line 6 asks `10 > 10`. The request says “10 or more”: it should be `points >= 10`. `points > 9` works too, because they are whole numbers. The tests give 24, 28 and **−1**.
+
+If you started with pass 6, it matches and you reach pass 7. Line 6 is also the one that fails there, but the first difference was on pass 3. That is what happened to Iván.
 
 **Iván.** It is true that the difference you see at the end starts after pass 6, and his path leads to pass 7, where the same line fails. It is not true that there are no mistakes from 1 to 6: 3 was already wrong. On 5 both calculations went below 0, and 6 started from 0 in both. One value that matches does not approve all the earlier passes.
 
@@ -112,7 +117,7 @@ With `[1, 2, 3, 4, 1]`, 200 × 4 + 50 = 850 is expected. It does not reach 1000,
 
 A good first look is `total` in `till`, between lines 17 and 18. It separates what is collected from what is donated.
 
-**It shows** in `donate`, which takes off 100 when nothing should be donated. It does its calculation properly: it received 1000. **It starts** on line 8. `seen = []` is inside the loop, so on every pass the list is empty again and no wristband appears as already seen.
+**It shows** on line 18: `till` returns 900. It is also right to say that it shows in `donate`, which takes off 100 when nothing should be donated. Both do their part properly: `donate` received 1000. **It starts** on line 8. `seen = []` is inside the loop, so on every pass the list is empty again and no wristband appears as already seen.
 
 **Another list that failed:** any with a repeated wristband. With `[7, 7]`, 250 is expected and it returned 400.
 
@@ -140,34 +145,31 @@ A good first look is `total` in `till`, between lines 17 and 18. It separates wh
 
 ## 5. A report to sign
 
-I would not sign “corrected for any list”. With `[-60, -55]`, 5 is expected and the corrected program returns −50 − (−60) = 10.
+I would not sign “corrected for any number”. With 15 croissants, 3 are free: 1200 is expected and the corrected program returns 1300.
 
-**What the report did well.** Each hypothesis says what value rules it out. It found the place: `high` starts with a number that is not in the list. It changed a single thing, took out the `print` lines and repeated the tests. Its four results are true.
+**What the report did well.** Each hypothesis says what value rules it out. It found the function where the failure starts. It took out the `print` lines and repeated the tests. Its five results are true.
 
-**What does not hold.** The correction changes one made-up number for another. The cause is still there: it fails with any list in which all the temperatures are below −50. The repeated tests could not show it, because none of them goes that low. It did not look for the same cause on another line either. `lowest` starts at 50: with `[60, 70]`, 10 is expected and it returns 20.
+**What does not hold.** It added the case of 10 by hand. The request speaks of **every** 5, and from 15 on a free one is missing again. No test went beyond 14, so they could not show it. Its explanation, “it counts only one”, announced the next case: it had to be tested.
 
 You can sign either of these two, or another that says the same:
 
-- “Rejected. With `[-60, -55]` it returns 10 and the request expects 5”.
-- “Authorized only if every list has at least one temperature of −50 or more and at least one of 50 or less. The request does not guarantee it: we have to ask”.
+- “Rejected. With 15 it returns 1300 and the request expects 1200”.
+- “Authorized only from 1 to 14 croissants. The request does not set that maximum: we have to ask”.
 
-In reading 3, starting at 10 was right because the request said that the points went from 0 to 10. Here the request sets no limits.
-
-**A correction that does not depend on a chosen number:**
+**A correction that holds for any number:**
 
 ```python
-def highest(degrees):
-    high = None
-    for d in degrees:
-        if high == None:
-            high = d
-        if d > high:
-            high = d
-    return high
+def free_ones(croissants):
+    free = 0
+    left = croissants
+    while left >= 5:
+        free = free + 1
+        left = left - 5
+    return free
 ```
 
-On the first pass, `high` becomes the first temperature. From then on it is always one from the list. `lowest` is corrected in the same way, with `<`.
+Each pass sets 5 croissants aside and counts one free. `left` goes down by 5, so the loop ends.
 
-It does not prove: that the sensor measures properly.
+It does not prove: that the bakery has no other limit the request leaves out.
 
 The programs, logs, reports and rulings are our own.

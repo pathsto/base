@@ -40,7 +40,9 @@ No demuestra: qué hacer con un libro regalado, de precio 0. El pedido no lo adm
 | Valor, con 20 y 10 | Esperado | Se ve |
 | --- | --- | --- |
 | `comida` | 6000 + 2000 = 8000 | 8000 |
-| `bebida` | 1000 + 300 = 1300 | **1600** |
+| `jarras` | 1000 | 1000 |
+| `jugos` | 300 | **600** |
+| `bebida` | 1300 | **1600** |
 | `subtotal` | 9300 | **9600** |
 | `vajilla` | 600 | 600 |
 | `total`, antes del descuento | 9900 | **10200** |
@@ -50,19 +52,20 @@ No demuestra: qué hacer con un libro regalado, de precio 0. El pedido no lo adm
 
 | Mirada | Hipótesis | La descarta | Se vio | Qué queda |
 | --- | --- | --- | --- | --- |
-| `subtotal` | nace en las líneas 2 a 6 | 9300 | 9600 | líneas 2 a 6 |
-| `comida` | nace en las líneas 2 a 4 | 8000 | 8000 | líneas 5 y 6 |
-| `bebida` | nace en la línea 5 | 1300 | 1600 | línea 5 |
+| `subtotal` | nace en las líneas 2 a 8 | 9300 | 9600 | líneas 2 a 8 |
+| `comida` | nace en las líneas 2 a 4 | 8000 | 8000 | líneas 5 a 8 |
+| `bebida` | nace en las líneas 5 a 7 | 1300 | 1600 | líneas 5 a 7 |
+| `jugos` | nace en la línea 6 | 300 | 600 | línea 6 |
 
-`subtotal` es una buena primera mirada porque junta la mitad de la cuenta. Empezar por `bebida` también es válido si leíste el código y sospechás de ella. Acertar en la primera depende de la sospecha. Si no la tenés, partir asegura que cada mirada descarta bastante.
+`subtotal` es una buena primera mirada porque junta la mitad de la cuenta. Empezar por `jugos` también es válido si leíste el código y sospechás de esa línea. Acertar en la primera depende de la sospecha. Si no la tenés, partir asegura que cada mirada descarta bastante.
 
 **Sobre `vajilla`.** Después de ver mal `subtotal`, no sabías nada de ella. `subtotal` no la usa. No estaba descartada: había un error seguro antes, y podía haber otro después. Recién se comprueba cuando corregís y el resultado final coincide, o si la mirás.
 
-**Con 10 y 10** la línea 5 usa `adultos` donde va `chicos`, y los dos valen lo mismo. El error no cambia ningún valor.
+**Con 10 y 10** la línea 6 usa `adultos` donde va `chicos`, y los dos valen lo mismo. El error no cambia ningún valor.
 
 **`return total - 300`** da 8900 con 20 y 10. Con 10 y 10 da 5900, y se espera 6200. Los 300 de diferencia salían de cobrar 30 por diez personas de más. Con otro grupo, la diferencia es otra.
 
-**La corrección** es `bebida = adultos * 50 + chicos * 30`. Para `fiesta(5, 8)` se espera 1500 + 1600 + 250 + 240 + 260 = 3850. El programa sin corregir devolvía 3760: con más chicos que adultos, cobraba de menos. Las tres pruebas dan 6200, 8900 y 3850.
+**La corrección** es `jugos = chicos * 30`. Para `fiesta(5, 8)` se espera 1500 + 1600 + 250 + 240 + 260 = 3850. El programa sin corregir devolvía 3760: con más chicos que adultos, cobraba de menos. Las tres pruebas dan 6200, 8900 y 3850.
 
 No demuestra: qué pasa con grupos sin personas adultas, que el pedido no menciona.
 
@@ -80,6 +83,8 @@ No demuestra: qué pasa con grupos sin personas adultas, que el pedido no mencio
 | 8 | 2 | 28 | **18** | 28 |
 
 **Por mitades:** en la vuelta 4 se espera 32 y se ve 22, así que hay un error en la 4 o antes. En la 2 coincide. En la 3 se espera 28 y se ve 18. En esa vuelta `puntos` es 10 y la línea 6 pregunta `10 > 10`. El pedido dice «10 o más»: va `puntos >= 10`. También sirve `puntos > 9`, porque son enteros. Las pruebas dan 24, 28 y **−1**.
+
+Si empezaste por la vuelta 6, coincide y llegás a la 7. También es la línea 6 la que falla ahí, pero la primera diferencia estaba en la 3. Es lo que le pasó a Iván.
 
 **Iván.** Es cierto que la diferencia que se ve al final nace después de la vuelta 6, y su camino lleva a la vuelta 7, donde falla la misma línea. No es cierto que de la 1 a la 6 no haya errores: la 3 ya venía mal. En la 5 las dos cuentas quedaron por debajo de 0, y la 6 arrancó de 0 en ambas. Que un valor coincida no aprueba todas las vueltas anteriores.
 
@@ -109,7 +114,7 @@ Con `[1, 2, 3, 4, 1]` se espera 200 × 4 + 50 = 850. No llega a 1000, así que n
 
 Una buena primera mirada es `total` en `caja`, entre las líneas 17 y 18. Separa lo que junta de lo que dona.
 
-**Se ve** en `donar`, que descuenta 100 cuando no había que donar. Hace bien su cuenta: recibió 1000. **Nace** en la línea 8. `vistas = []` está adentro del bucle, así que en cada vuelta la lista vuelve a estar vacía y ninguna pulsera figura como ya vista.
+**Se ve** en la línea 18: `caja` devuelve 900. También vale decir que se ve en `donar`, que descuenta 100 cuando no había que donar. Las dos hacen bien lo suyo: `donar` recibió 1000. **Nace** en la línea 8. `vistas = []` está adentro del bucle, así que en cada vuelta la lista vuelve a estar vacía y ninguna pulsera figura como ya vista.
 
 **Otra lista que fallaba:** cualquiera con una pulsera repetida. Con `[7, 7]` se espera 250 y devolvía 400.
 
@@ -137,34 +142,31 @@ Una buena primera mirada es `total` en `caja`, entre las líneas 17 y 18. Separa
 
 ## 5. Un informe para firmar
 
-No firmaría «corregida para cualquier lista». Con `[-60, -55]` se espera 5 y el programa corregido devuelve −50 − (−60) = 10.
+No firmaría «corregida para cualquier cantidad». Con 15 medialunas hay 3 gratis: se espera 1200 y el programa corregido devuelve 1300.
 
-**Lo que el informe hizo bien.** Cada hipótesis dice qué valor la descarta. Encontró el lugar: `alta` empieza con un número que no está en la lista. Cambió una sola cosa, sacó los `print` y repitió las pruebas. Sus cuatro resultados son ciertos.
+**Lo que el informe hizo bien.** Cada hipótesis dice qué valor la descarta. Encontró la función donde nace la falla. Sacó los `print` y repitió las pruebas. Sus cinco resultados son ciertos.
 
-**Lo que no se sostiene.** La corrección cambia un número inventado por otro. La causa sigue ahí: falla con cualquier lista en la que todas las temperaturas estén por debajo de −50. Las pruebas repetidas no lo podían mostrar, porque ninguna llega tan abajo. Tampoco buscó la misma causa en otra línea. `mas_baja` empieza en 50: con `[60, 70]` se espera 10 y devuelve 20.
+**Lo que no se sostiene.** Agregó el caso de 10 a mano. El pedido habla de **cada** 5, y desde 15 vuelve a faltar una gratis. Ninguna prueba pasó de 14, así que no lo podían mostrar. Su explicación, «cuenta una sola», anunciaba el caso siguiente: había que probarlo.
 
 Se puede firmar cualquiera de estas dos, u otra que diga lo mismo:
 
-- «Rechazada. Con `[-60, -55]` devuelve 10 y el pedido espera 5».
-- «Autorizada solo si en cada lista hay al menos una temperatura de −50 o más y al menos una de 50 o menos. El pedido no lo asegura: hay que preguntarlo».
+- «Rechazada. Con 15 devuelve 1300 y el pedido espera 1200».
+- «Autorizada solo de 1 a 14 medialunas. El pedido no pone ese máximo: hay que preguntarlo».
 
-En la lectura 3, empezar en 10 estaba bien porque el pedido decía que los puntos iban de 0 a 10. Acá el pedido no pone límites.
-
-**Una corrección que no depende de un número elegido:**
+**Una corrección que vale para cualquier cantidad:**
 
 ```python
-def mas_alta(grados):
-    alta = None
-    for g in grados:
-        if alta == None:
-            alta = g
-        if g > alta:
-            alta = g
-    return alta
+def gratis(medialunas):
+    libres = 0
+    quedan = medialunas
+    while quedan >= 5:
+        libres = libres + 1
+        quedan = quedan - 5
+    return libres
 ```
 
-En la primera vuelta, `alta` pasa a ser la primera temperatura. Desde ahí siempre es una de la lista. `mas_baja` se corrige igual, con `<`.
+Cada vuelta aparta 5 medialunas y cuenta una gratis. `quedan` baja de a 5, así que el bucle termina.
 
-No demuestra: que el sensor mida bien.
+No demuestra: que la panadería no tenga otro límite que el pedido no dice.
 
 Los programas, registros, informes y dictámenes son propios.

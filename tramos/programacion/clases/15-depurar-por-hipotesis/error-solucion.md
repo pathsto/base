@@ -10,7 +10,7 @@ Casos ficticios. Corregiría **K, N, Q y R**.
 | `canoas(2, 3)` | 1600 | 1900 | 1600 |
 | `canoas(4, 1)` | 2400 | 3300 | 3000 |
 
-**J es correcta.** 2 × 500 = 1000 es lo que corresponde en ese punto. Lo que falla en este caso nace después.
+**J es correcta.** 2 × 500 + 3 × 100 = 1300. La línea 4 recibe bien `monto` y `horas`, y devuelve 1900.
 
 **K es falsa.** Arregla `canoas(2, 3)`, rompe `canoas(1, 0)`, que andaba, y no arregla `canoas(4, 1)`. Compensa el síntoma de un caso. Firmaría: «Con `- 300`, `canoas(2, 3)` da 1600, pero `canoas(1, 0)` da 500 y se espera 800. El bug es que la línea 4 cobra el seguro por hora».
 
@@ -42,7 +42,7 @@ Restar 1 al final tampoco corrige: `[300, 200, 400]` daría 1, pero `[]` daría 
 | `cobro([20, 5, 30])` | 250 | 50 |
 | `cobro([10, 5, 30])` | 150 | 150 |
 
-**P es correcta.** `kilos` sola da bien con la lista que tendría que recibir. Falta ver cuál recibe.
+**P es correcta.** Con `[25]` se espera 0 y da 250. Deja afuera un solo peso, el de ese caso.
 
 **Q es falsa.** El 5 se ve en `kilos`, pero nació antes: `aceptados` le pasó `[5]` y la suma de esa lista es 5. Firmaría: «`total` está en 5 porque `kilos` recibe `[5]` en lugar de `[20, 5]`. La falla nace en la línea 4».
 

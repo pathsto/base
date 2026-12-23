@@ -56,7 +56,7 @@ La segunda prueba sale `850 650`. Hay tres hipótesis:
 1. Pasalas al registro. Para cada una, escribí qué valor se vería después de la línea 14 y cuál la descarta. Si para alguna hace falta otro punto, decí cuál.
 2. Elegí **un solo** `print` que te permita decidir entre las tres. ¿Entre qué líneas va? Agregalo, corré la prueba que falla y completá el registro.
 3. ¿En qué línea se ve la falla y en cuál nace?
-4. Antes de corregir, usá tu explicación para anunciar otra lista que también tenga que fallar. Comprobalo.
+4. Antes de corregir, usá tu explicación para anunciar otra lista que también tenga que fallar. Elegí precios que sumen 200 o más, así el pago no queda por debajo de 0. Comprobalo.
 5. Alguien propone cambiar la línea 15 por `if cuantos >= 2:`. ¿Qué pasa con las dos pruebas?
 6. Corregí, repetí todas las pruebas, sacá el `print` y corré una vez más.
 
@@ -64,14 +64,16 @@ La segunda prueba sale `850 650`. Hay tres hipótesis:
 
 ## 2. Partir una cuenta larga (35 min)
 
-Una casa de comidas pide: **«El plato de cada persona adulta cuesta 300 y el de cada chico, 200. La bebida cuesta 50 por persona adulta y 30 por chico. La vajilla cuesta 20 por persona, sin importar la edad. Con 30 personas o más se descuentan 1000»**.
+Una casa de comidas pide: **«El plato de cada persona adulta cuesta 300 y el de cada chico, 200. Las jarras cuestan 50 por persona adulta y los jugos, 30 por chico. La vajilla cuesta 20 por persona, sin importar la edad. Con 30 personas o más se descuentan 1000»**.
 
 ```python
 def fiesta(adultos, chicos):
     platos = adultos * 300
     menus = chicos * 200
     comida = platos + menus
-    bebida = adultos * 50 + adultos * 30
+    jarras = adultos * 50
+    jugos = adultos * 30
+    bebida = jarras + jugos
     subtotal = comida + bebida
     personas = adultos + chicos
     vajilla = personas * 20
@@ -85,7 +87,7 @@ print(fiesta(20, 10), 8900)
 
 Salen `6200 6200` y `9200 8900`. Quizá ya veas el error. Hacé igual el recorrido: lo que se practica es cómo encontrarlo cuando no se ve.
 
-1. Para `fiesta(20, 10)`, calculá desde el pedido lo esperado en `comida`, `bebida`, `subtotal`, `vajilla` y `total`, este último antes y después del descuento.
+1. Para `fiesta(20, 10)`, calculá desde el pedido lo esperado en `comida`, `jarras`, `jugos`, `bebida`, `subtotal`, `vajilla` y `total`, este último antes y después del descuento.
 2. Una mirada muestra **un solo** valor. Elegí la primera para que descarte lo más posible, diga lo que diga. Escribí la hipótesis que pone a prueba.
 3. Mirá, anotá qué queda y elegí la siguiente. Seguí hasta llegar a una línea.
 4. Después de tu primera mirada, ¿qué sabías de `vajilla`? ¿La habías descartado?
@@ -124,7 +126,7 @@ Salen `24 24`, `18 28` y `-1 0`. Hay dos pruebas que fallan. Una falla por vez: 
 | … | | | |
 | 8 | 2 | ____ | ____ |
 
-2. Elegí una vuelta para mirar primero y escribí qué descartás en cada caso. Después agregá un `print` como última línea del cuerpo del bucle, con ocho espacios, y corré solo la prueba de la lista larga. Muestra las ocho vueltas de una vez: tapá la salida con una hoja y destapá solo la vuelta que elegiste. Seguí hasta encontrar la primera que no coincide.
+2. Elegí una vuelta para mirar primero y escribí qué descartás en cada caso. Después agregá un `print` como última línea del cuerpo del bucle, con ocho espacios, y corré solo la prueba de la lista larga. Muestra las ocho vueltas de una vez, y con ocho alcanzaría con leerlas todas. Tapá la salida con una hoja para practicar qué harías con ocho mil: destapá solo la vuelta que elegiste, anotá qué descarta y elegí la siguiente, hasta quedarte con una. Si en la pantalla es incómodo taparla, calculá con lápiz qué da el programa en la vuelta elegida, antes de mirar la salida. Al final mirá todo, completá «Se ve» y comprobá si era la primera que no coincide.
 3. ¿Qué línea da mal en esa vuelta? Corregí **solo eso** y repetí las tres pruebas.
 4. Iván había mirado solamente la vuelta 6 del programa original. Vio `6`, esperaba 6 y anotó: «De la 1 a la 6 no hay errores. La falla nace en la 7 o en la 8». ¿Qué parte es cierta y cuál no?
 5. Queda una prueba que falla. Escribí una hipótesis nueva, con su valor, y repetí el recorrido. ¿Por qué la lista larga no mostraba este segundo bug en su resultado?
@@ -177,27 +179,23 @@ La tercera sale `900 850`. Esta vez el recorrido es tuyo. Entregá:
 
 ## 5. Un informe para firmar (20 min)
 
-Un sensor manda temperaturas en grados enteros. El pedido dice: **«Devolvé la diferencia entre la más alta y la más baja. Hay al menos una temperatura»**.
+Una panadería pide: **«Cada medialuna cuesta 100. De cada 5 medialunas, una es gratis: con 5 se pagan 4 y con 10 se pagan 8. Recibís cuántas lleva una persona, 1 o más. Devolvé cuánto paga»**.
 
 ```python
-def mas_alta(grados):
-    alta = 0
-    for g in grados:
-        if g > alta:
-            alta = g
-    return alta
-def mas_baja(grados):
-    baja = 50
-    for g in grados:
-        if g < baja:
-            baja = g
-    return baja
-def diferencia(grados):
-    return mas_alta(grados) - mas_baja(grados)
-print(diferencia([-5, -2]), 3)
+def gratis(medialunas):
+    libres = 0
+    if medialunas >= 5:
+        libres = 1
+    return libres
+def precio(pagas):
+    return pagas * 100
+def cuenta(medialunas):
+    libres = gratis(medialunas)
+    return precio(medialunas - libres)
+print(cuenta(10), 800)
 ```
 
-El informe dice: «`diferencia([-5, -2])` daba 5 y se esperaba 3. Hipótesis 1: `mas_baja` da mal con esa lista. La descartaba ver −5, y vi −5. Hipótesis 2: `mas_alta` da mal con esa lista. La descartaba ver −2, y vi 0. La falla nace en la línea 2: `alta` empieza en 0 y ninguna temperatura bajo cero lo supera. Corrección, una sola línea: `alta = -50`. Saqué los `print` y repetí las pruebas. `[-5, -2]` da 3, `[4, 9]` da 5, `[7]` da 0 y `[-10, 10]` da 20. Las cuatro coinciden. Queda corregida para cualquier lista».
+El informe dice: «`cuenta(10)` daba 900 y se esperaba 800. Hipótesis 1: `precio` da mal con 9. La descartaba ver 900, y vi 900. Hipótesis 2: `gratis` da mal con 10. La descartaba ver 2, y vi 1. La falla nace en `gratis`: con 10 medialunas cuenta una sola. Corrección: después de la línea 4 agregué `if medialunas >= 10:` con `libres = 2`. Saqué los `print` y repetí las pruebas. Con 4 da 400, con 5 da 400, con 9 da 800, con 10 da 800 y con 14 da 1200. Las cinco coinciden. Queda corregida para cualquier cantidad».
 
 Autorizá, rechazá o poné una condición. Entregá lo que firmarías, con tu evidencia y su límite.
 

@@ -1,27 +1,27 @@
 # Corregir y comprobar que no rompiste otra cosa
 
-Caso ficticio. Una sala de ensayo cobra por horas enteras, de 1 en adelante: **«Las primeras 3 horas cuestan 500 en total. Cada hora siguiente suma 100. Nunca se cobra más de 900»**.
+Caso ficticio. Una lavandería cobra por kilos enteros, de 1 en adelante: **«Los primeros 3 kilos cuestan 500 en total. Cada kilo siguiente suma 100. Nunca se cobra más de 900»**.
 
 ```python
-def ensayo(horas):
-    extra = horas - 3
+def lavar(kilos):
+    extra = kilos - 3
     monto = 500 + extra * 100
     if monto > 900:
         return 900
     return monto
 ```
 
-Hay cinco pruebas: 1, 3, 4, 7 y 8 horas. Falla la primera. Se espera 500 y devuelve 300. Una mirada después de la línea 2 muestra `extra -2`. Con una hora no hay horas extra: se esperaba 0. La falla nace ahí.
+Hay cinco pruebas: 1, 3, 4, 7 y 8 kilos. Falla la primera. Se espera 500 y devuelve 300. Una mirada después de la línea 2 muestra `extra -2`. Con un kilo no hay kilos extra: se esperaba 0. La falla nace ahí.
 
 ## Tres correcciones que arreglan la prueba
 
 - **Ana** cambia la línea 6 por `return monto + 200`.
-- **Bruno** agrega al principio `if horas == 1:` con `return 500`.
+- **Bruno** agrega al principio `if kilos == 1:` con `return 500`.
 - **Carla** agrega, después de la línea 2, `if extra < 0:` con `extra = 0`.
 
 En negrita, lo que no corresponde:
 
-| Horas | Esperado | Ana | Bruno | Carla |
+| Kilos | Esperado | Ana | Bruno | Carla |
 | --- | --- | --- | --- | --- |
 | 1 | 500 | 500 | 500 | 500 |
 | 3 | 500 | **700** | 500 | 500 |
@@ -32,9 +32,9 @@ En negrita, lo que no corresponde:
 
 **Ana arregló el síntoma.** Tocó el lugar donde se ve la falla, con el número que le faltaba a ese caso. Se nota al **repetir todas las pruebas**, también las que ya pasaban.
 
-**Bruno arregló un caso.** Pasa las cinco pruebas. La sexta sale de la hipótesis: si el problema es que `extra` queda por debajo de 0, con 2 horas también tiene que fallar. Una buena explicación anuncia otros casos. Probalos.
+**Bruno arregló un caso.** Pasa las cinco pruebas. La sexta sale de la hipótesis: si el problema es que `extra` queda por debajo de 0, con 2 kilos también tiene que fallar. Una buena explicación anuncia otros casos. Probalos.
 
-**Carla corrigió la causa.** No es la única manera. Agregar al principio `if horas <= 3:` con `return 500` cumple igual con cualquier cantidad de horas. Dos correcciones distintas pueden estar bien. La pregunta no es si se parece a la tuya. Es si la razón vale para cualquier entrada que admite el pedido.
+**Carla corrigió la causa.** No es la única manera. Agregar al principio `if kilos <= 3:` con `return 500` cumple igual con cualquier cantidad de kilos. Dos correcciones distintas pueden estar bien. La pregunta no es si se parece a la tuya. Es si la razón vale para cualquier entrada que admite el pedido.
 
 ## Una sola cosa por vez
 

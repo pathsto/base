@@ -1,5 +1,5 @@
 ---
-original: c36c46bd69bb
+original: ac152263c35f
 ---
 # Debugging notebook
 
@@ -46,13 +46,13 @@ def charge(weights):
     return kilos(going) * 10
 ```
 
-- **J.** In the canoes, a `print` between lines 2 and 3 shows `1000` when `canoes(2, 3)` is run. With that case, it is ruled out that the failure starts on line 2.
+- **J.** In the canoes, a `print` between lines 3 and 4 shows `1300` when `canoes(2, 3)` is run, which is right at that point. The failure starts on line 4.
 - **K.** In the canoes, if `- 300` is added at the end of line 4, `canoes(2, 3)` gives 1600. The bug is corrected.
 - **L.** In the canoes, one person corrects line 4 with `return amount + 300`. Another leaves `return amount` there and writes `amount = 300 + hours * 500` on line 2. Both corrections meet the request.
 - **M.** In the steps, the list `[300]` is enough to see the failure: 0 is expected and it returns 1.
 - **N.** In the steps, with `[300, 200, 400]`, at the end of pass 2 you see `times` at 1 and 0 was expected. The failure starts on pass 2.
 - **O.** In the steps, with `[0, 500]` the program returns 1, which is what is expected. So that list alone is no use for finding the bug.
-- **P.** In the delivery, `kilos([20, 5])` returns 25. With that list the function does what it has to do, so it is worth looking at which list it receives when `charge` calls it.
+- **P.** In the delivery, if line 4 says `if weight != 30:`, `charge([20, 5, 30])` gives 250. Even so, the program does not meet the request.
 - **Q.** In the delivery, with `[20, 5, 30]`, before line 11 you see `total` at 5 and 25 was expected. The failure starts in `kilos`.
 - **R.** In the delivery, `charge([10, 5, 30])` gives 150, as expected. That rules out that the failure starts in `accepted`.
 

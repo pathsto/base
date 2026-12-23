@@ -1,5 +1,5 @@
 ---
-original: 844848029248
+original: 438ee93ac0f3
 ---
 # What each value says
 
@@ -13,7 +13,7 @@ Fictional cases. I would correct **K, N, Q and R**.
 | `canoes(2, 3)` | 1600 | 1900 | 1600 |
 | `canoes(4, 1)` | 2400 | 3300 | 3000 |
 
-**J is correct.** 2 × 500 = 1000 is the right value at that point. What fails in this case starts later.
+**J is correct.** 2 × 500 + 3 × 100 = 1300. Line 4 receives the right `amount` and `hours`, and returns 1900.
 
 **K is false.** It fixes `canoes(2, 3)`, breaks `canoes(1, 0)`, which worked, and does not fix `canoes(4, 1)`. It makes up for the symptom of one case. I would sign: “With `- 300`, `canoes(2, 3)` gives 1600, but `canoes(1, 0)` gives 500 and 800 is expected. The bug is that line 4 charges the insurance per hour”.
 
@@ -45,7 +45,7 @@ Subtracting 1 at the end does not correct it either: `[300, 200, 400]` would giv
 | `charge([20, 5, 30])` | 250 | 50 |
 | `charge([10, 5, 30])` | 150 | 150 |
 
-**P is correct.** `kilos` alone is right with the list it should receive. What is missing is seeing which one it receives.
+**P is correct.** With `[25]`, 0 is expected and it gives 250. It leaves out a single weight, the one in that case.
 
 **Q is false.** The 5 shows in `kilos`, but it started earlier: `accepted` passed it `[5]` and the sum of that list is 5. I would sign: “`total` is at 5 because `kilos` receives `[5]` instead of `[20, 5]`. The failure starts on line 4”.
 

@@ -49,7 +49,9 @@ La mitad se toma de **lo que falta**, no del programa entero. Por eso la segunda
 
 La búsqueda por mitades supone que hasta un punto todo venía bien y que desde ahí todo viene mal. Como el agua del caño. No siempre se cumple.
 
-**Dos errores.** Si además el paso 7 restara 60, las mismas tres miradas llevarían al paso 5. Al corregirlo saldría 2980 y no 3100. Las mitades encuentran un error, no todos. Se corrige ese y se empieza de nuevo.
+**Dos errores.** En el caño pasaba lo mismo. Con el filtro en el tramo 3, la canilla 4 salía limpia y llegabas al tramo 6. El 2 seguía ensuciando. Un filtro después del 8 deja limpia la salida y los dos tramos igual de sucios.
+
+En el programa también. Si además el paso 7 restara 60, las mismas tres miradas llevarían al paso 5. Al corregirlo saldría 2980 y no 3100. Las mitades encuentran un error, no todos. Se corrige ese y se empieza de nuevo.
 
 **Un caso que lo esconde.** Con `salida(1)` el paso 5 da lo mismo bien o mal, porque 50 por una persona es 50. Coincide en todos los puntos y el error sigue ahí.
 
