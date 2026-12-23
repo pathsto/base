@@ -39,23 +39,23 @@
     {
       "id": "final-4",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. En una carrera se sortean 100 corredores. Su tiempo medio es de 52 minutos y el desvío estándar, de 8. Alguien escribe: «El error estándar es 0,8. O sea que casi todos los corredores tardaron entre 50,4 y 53,6 minutos». ¿Qué parte está bien, qué parte está mal y qué dato lo muestra?",
-      "respuesta_modelo": "El error estándar está bien: 8 ÷ √100 = 0,8. Está mal aplicarlo a los corredores. Sus tiempos tienen un desvío de 8 minutos, así que muchos tardaron menos de 50,4 o más de 53,6.",
-      "explicacion": "La frase calcula bien y después le pone a los corredores la dispersión de la media. Con un desvío de 8, un tiempo de 44 o de 60 es común. Entre 50,4 y 53,6 hay dos errores estándar para cada lado: es un rango razonable para pensar en la **media** de todos los que corrieron, no en cada corredor."
+      "enunciado": "Caso ficticio. En una carrera se sortean 100 corredores. Su tiempo medio es de 52 minutos y el desvío estándar, de 8. De los 100, 30 tardaron más de 56. Alguien escribe: «El error estándar es 0,8. O sea que casi todos los corredores tardaron entre 50,4 y 53,6 minutos». ¿Qué parte está bien, qué parte está mal y qué dato lo muestra?",
+      "respuesta_modelo": "El error estándar está bien: 8 ÷ √100 = 0,8. Está mal aplicarlo a los corredores: ese número habla de la media. Los tiempos tienen un desvío de 8, y 30 de los 100 tardaron más de 56, así que no pueden estar casi todos entre 50,4 y 53,6.",
+      "explicacion": "La frase calcula bien y después le pone a los corredores la dispersión de la media. Lo que suele alejarse un corredor de la media es 8 minutos, no 0,8, y los 30 que pasaron los 56 lo confirman. Entre 50,4 y 53,6 hay dos errores estándar para cada lado: es un rango razonable para pensar en la **media** de todos los que corrieron, no en cada corredor."
     },
     {
       "id": "final-5",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Una empresa alquila impresoras. En un año fallan 2 de cada 100, y cada arreglo le cuesta 600 pesos. El gasto por impresora tiene un desvío estándar de 84 pesos. Calculá el gasto esperado por impresora y el error estándar del gasto medio con 100 impresoras y con 400. Después decí qué cambia si las 400 traen la misma pieza fallada.",
-      "respuesta_modelo": "Gasto esperado: 0,02 × 600 = 12 pesos. Error estándar: 84 ÷ 10 = 8,4 con 100 y 84 ÷ 20 = 4,2 con 400. Con la misma pieza fallada las fallas no son independientes, la división por la raíz no vale y el gasto medio puede quedar mucho más lejos de 12.",
-      "explicacion": "El valor esperado no depende de cuántas impresoras haya. Lo que cambia es qué tan cerca puede quedar el promedio de un año. Eso vale mientras una falla no diga nada de las otras. Si comparten la pieza pueden romperse muchas juntas: 400 impresoras dejan de protegerte como 400 casos separados y el 4,2 da una tranquilidad falsa."
+      "enunciado": "Caso ficticio. Una empresa alquila impresoras. En un año fallan 2 de cada 100, y cada arreglo le cuesta 600 pesos. El gasto por impresora tiene un desvío estándar de 84 pesos. Calculá el gasto esperado por impresora y el error estándar del gasto medio con 100 impresoras y con 400. Después decí qué cambia si las 400 llevan una pieza del mismo lote y nadie sabe si ese lote salió bueno o malo.",
+      "respuesta_modelo": "Gasto esperado: 0,02 × 600 = 12 pesos. Error estándar: 84 ÷ 10 = 8,4 con 100 y 84 ÷ 20 = 4,2 con 400. Con la pieza del mismo lote las fallas no son independientes: si el lote salió malo, fallan muchas juntas. La división por la raíz no vale y el gasto medio puede quedar mucho más lejos de 12. También es correcto decir que, si el lote es malo, el 2 de cada 100 ya no sirve y hay que calcular otro gasto esperado.",
+      "explicacion": "El valor esperado no depende de cuántas impresoras haya. Lo que cambia es qué tan cerca puede quedar el promedio de un año. Eso vale mientras una falla no diga nada de las otras. Si comparten un lote malo pueden romperse muchas juntas: 400 impresoras dejan de protegerte como 400 casos separados y el 4,2 da una tranquilidad falsa."
     },
     {
       "id": "final-6",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Una fábrica dice en la caja que sus velas duran **en promedio** 40 horas o más. Sortea 36: duran 47 de media, con un desvío estándar de 9. Alguien propone probar 108 velas más. ¿Hace falta para decidir si se deja esa frase? ¿Y si la caja dijera «cada vela dura 40 horas o más»? Justificá con números.",
-      "respuesta_modelo": "Para el promedio no hace falta: el error estándar es 9 ÷ 6 = 1,5 y la media está 7 horas arriba de 40, más de cuatro veces esa distancia. Para «cada vela» la frase no se sostiene: con un desvío de 9, 40 está a menos de un desvío de la media, así que es de esperar que varias duren menos. Probar más velas no lo arregla.",
-      "explicacion": "Más datos sirven si pueden cambiar la decisión. Con 144 velas el error estándar bajaría a 0,75, y el promedio ya está muy lejos de 40. La segunda frase habla de cada vela, y ahí el número que manda es el desvío de 9. Achicar el error estándar no cambia cuánto dura una vela suelta. Si dudaste de cómo se sortearon las 36, es una buena pregunta: todo esto supone que fue al azar."
+      "enunciado": "Caso ficticio. Una fábrica dice en la caja que sus velas duran **en promedio** 40 horas o más. Sortea 36: duran 47 de media, con un desvío estándar de 9, y 8 de las 36 duraron menos de 40. Alguien propone probar 108 velas más. ¿Hace falta para decidir si se deja esa frase? ¿Y si la caja dijera «cada vela dura 40 horas o más»? Justificá con números.",
+      "respuesta_modelo": "Para el promedio no hace falta: el error estándar es 9 ÷ 6 = 1,5 y la media está 7 horas arriba de 40, más de cuatro veces esa distancia. «Cada vela» ya es falsa: 8 de las 36 duraron menos de 40, y con una alcanzaba. Probar más velas no cambia eso.",
+      "explicacion": "Más datos sirven si pueden cambiar la decisión. Con 144 velas el error estándar bajaría a 0,75, y el promedio ya está muy lejos de 40. La segunda frase habla de cada vela. Ahí no sirven la media ni el error estándar: hay que mirar las velas una por una. El desvío de 9 avisa que no duran todas lo mismo, pero solo no prueba que alguna dure menos de 40. Si dudaste de cómo se sortearon las 36, es una buena pregunta: la cuenta del promedio supone que fue al azar."
     }
   ]
 }

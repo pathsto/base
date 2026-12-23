@@ -3,7 +3,7 @@
 ## Antes y después
 
 - Recuperá lo que escribiste sobre las dos personas que midieron la espera en la misma oficina, con medias de 14 y 19 minutos.
-- Suponé que las esperas en esa oficina tienen un desvío estándar de 9 minutos. Calculá el error estándar de una muestra de 10 personas y usalo para decir si una diferencia de 5 minutos entre las dos medias te sorprende.
+- Suponé que las esperas en esa oficina tienen un desvío estándar de 9 minutos. Calculá el error estándar de una muestra de 10 personas y usalo para decir si una diferencia de 5 minutos entre las dos medias te sorprende. Acordate de que las dos pueden alejarse de la media real, una para arriba y la otra para abajo.
 - Elegí **una decisión o una razón que cambies ahora**. Escribí: antes puse… Ahora pongo… El número que me hizo cambiarla fue…
 - Si no cambiás ninguna, contá qué otra respuesta descartaste y con qué cuenta.
 

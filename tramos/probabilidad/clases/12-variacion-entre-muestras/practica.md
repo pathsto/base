@@ -82,7 +82,7 @@ Las fórmulas están escritas para LibreOffice Calc en español, con punto y com
 | `DESVEST.P` | `STDEV.P` |
 | `CONTAR.SI.CONJUNTO` | `COUNTIFS` |
 
-Si aparece un error de nombre con `ÍNDICE`, escribilo sin acento.
+Si aparece un error de nombre con `ÍNDICE`, escribilo sin acento. Si pasa con `DESVEST.P` en una hoja vieja, probá `DESVESTP` (`STDEVP` en inglés).
 
 **Cuánto tarda.** Calculá unos 20 minutos para armarla. Cuánto demora la computadora depende del equipo. Fijar el sorteo antes de calcular las medias evita que los 20.000 números se vuelvan a sortear con cada celda que escribís. Si la hoja se traba, usá 200 filas: hasta la 201 en lugar de la 1001. Los desvíos van a salir parecidos, con un poco más de variación.
 
@@ -103,7 +103,7 @@ Un programa hizo lo mismo que la hoja y esta es la primera tanda que salió. Cad
 | 14 a menos de 16 | 121 | 83 | 27 |
 | 16 o más | 32 | 5 | 0 |
 
-Sumá las dos filas del medio en cada columna y compará con lo que anotaste. Después dibujá las columnas de 5 y de 20, con un cuadradito por cada 50 medias. En la resolución están los tres desvíos de esta tanda, para poner en la tabla.
+Sumá las dos filas del medio en cada columna y compará con lo que anotaste. Las medias que dan justo 14 están en la fila siguiente, así que la suma queda apenas por debajo de lo que contaría la hoja. Después dibujá las columnas de 5 y de 20, con un cuadradito por cada 50 medias. En la resolución están los tres desvíos de esta tanda, para poner en la tabla.
 
 **Para retomar:** guardá la tabla de predicciones y resultados.
 

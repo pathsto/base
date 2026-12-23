@@ -5,7 +5,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Una biblioteca quiere saber cuántos libros por mes lee la gente del barrio. Un martes a la tarde le pregunta a cada persona que está en la sala. ¿A quién deja afuera y hacia dónde puede correr eso el resultado?",
       "respuesta_modelo": "Deja afuera a quienes no van a la biblioteca, y también a quienes a esa hora trabajan o estudian. Lo más probable es que el resultado dé más libros que los que lee el barrio.",
-      "explicacion": "Quien está en la sala ya fue a buscar libros, así que no se parece a todo el barrio. La pregunta que ordena esto es: ¿quién no tuvo ninguna posibilidad de que le preguntaran, y en qué se diferencia? Contestar «son pocas personas» señala otro problema: aunque la sala estuviera llena, seguiría faltando el resto del barrio."
+      "explicacion": "Quien está en la sala ya va a la biblioteca, así que es probable que no se parezca a todo el barrio. La pregunta que ordena esto es: ¿quién no tuvo ninguna posibilidad de que le preguntaran, y en qué se diferencia? Contestar «son pocas personas» señala otro problema: aunque la sala estuviera llena, seguiría faltando el resto del barrio."
     },
     {
       "id": "rep-2",

@@ -1,12 +1,12 @@
 ---
-original: de18606aa1c7
+original: 99b811134aff
 ---
 # How much your number can change (20 min)
 
 ## Before and after
 
 - Go back to what you wrote about the two people who measured the wait at the same office, with means of 14 and 19 minutes.
-- Suppose the waits at that office have a standard deviation of 9 minutes. Calculate the standard error of a sample of 10 people and use it to say whether a difference of 5 minutes between the two means surprises you.
+- Suppose the waits at that office have a standard deviation of 9 minutes. Calculate the standard error of a sample of 10 people and use it to say whether a difference of 5 minutes between the two means surprises you. Remember that both can be away from the real mean, one above and the other below.
 - Choose **one decision or one reason you'd change now**. Write: before I put… Now I put… The number that made me change it was…
 - If you don't change any, say which other answer you ruled out and with which calculation.
 

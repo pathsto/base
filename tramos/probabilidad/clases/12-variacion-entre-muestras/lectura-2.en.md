@@ -1,5 +1,5 @@
 ---
-original: 8a3c5473d20a
+original: 00d3aa168d9f
 ---
 # How much more data for half the doubt (9 min)
 
@@ -27,7 +27,9 @@ Each row has four times as many cars as the one before and half the standard err
 
 The standard error is a **typical** distance, not a ceiling. With 16 cars, it's common for the mean to be 10 seconds or less from the real one, and there's nothing strange about it being 15 away. In the practice you'll count how many means land close by.
 
-It doesn't say anything about a single car either. With 64 cars, the mean varies by about 5 seconds from one sample to another, but the cars still have a standard deviation of 40.
+It doesn't say anything about a single car either. With 64 cars, the mean tends to be about 5 seconds from the real one, but the cars still have a standard deviation of 40.
+
+And it isn't the distance between two samples. Each mean strays from the real one on its own, so the typical difference between two means is somewhat larger.
 
 ## What the calculation assumes
 

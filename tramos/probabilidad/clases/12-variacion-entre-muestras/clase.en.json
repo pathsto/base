@@ -1,5 +1,5 @@
 {
-  "original": "ff74c5dd4152",
+  "original": "138d6e115af9",
   "titulo": "How much an estimate changes",
   "saber_antes": [
     "Calculating an average and using the square root on an ordinary calculator.",
@@ -31,7 +31,7 @@
       "para_que": "In Spanish; the English edition is linked in reading 3. The summary shows a way of choosing that leaves out part of the group."
     },
     "ims-diseno": {
-      "para_que": "In English. §2.1 shows in what ways a sample can end up shifted, even a large one."
+      "para_que": "In English. §2.1 shows in what ways a sample can end up shifted, even when it was drawn at random and many didn't answer."
     }
   },
   "pasos": {

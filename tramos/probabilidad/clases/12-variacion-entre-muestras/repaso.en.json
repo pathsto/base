@@ -1,10 +1,10 @@
 {
-  "original": "7e465e6d0077",
+  "original": "16855d9da1e6",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A library wants to know how many books a month people in the neighbourhood read. One Tuesday afternoon it asks every person in the reading room. Who does it leave out, and which way may that shift the result?",
       "respuesta_modelo": "It leaves out those who don't go to the library, and also those who work or study at that time. The most likely outcome is that the result gives more books than the neighbourhood reads.",
-      "explicacion": "People in the reading room already went looking for books, so they aren't like the whole neighbourhood. The question that sorts this out is: who had no chance at all of being asked, and how are they different? Answering “it's too few people” points to a different problem: even if the room were full, the rest of the neighbourhood would still be missing."
+      "explicacion": "People in the reading room already go to the library, so they probably aren't like the whole neighbourhood. The question that sorts this out is: who had no chance at all of being asked, and how are they different? Answering “it's too few people” points to a different problem: even if the room were full, the rest of the neighbourhood would still be missing."
     },
     "rep-2": {
       "enunciado": "Fictional case. Two bus routes, three trips each. The first took 29, 30 and 31 minutes. The second, 15, 30 and 45. Calculate the two means. With which of the two is it riskier to promise “I'll be there in 30 minutes”? Which fact shows it?",

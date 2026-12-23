@@ -1,5 +1,5 @@
 ---
-original: 4a80e04dbf68
+original: ffb4c30da32f
 ---
 # To compare your samples
 
@@ -83,7 +83,7 @@ Today the standard error is close to 15 ÷ √100 = **1.5 minutes**. Half is 0.7
 
 B and D leave the same 400 records. Only in D are they 400 different deliveries chosen at random.
 
-**With 1,200 pesos, D can't be paid for.** C can be defended: it lowers the standard error to 1.06, and you have to say that it doesn't meet the request. Staying with the 100 can also be defended, if 1.5 is enough for whatever has to be decided. Using A “because there are 2,000” can't: it swaps a number that varies for one that may be shifted without anyone noticing.
+**With 1,200 pesos, D can't be paid for.** C can be defended: it lowers the standard error to 1.06, and you have to say that it doesn't meet the request. Staying with the 100 can also be defended, if 1.5 is enough for whatever has to be decided. You can also propose raising the missing 1,800 and doing D. Adding A to C fits the 1,200 exactly, but mixing those answers with the randomly drawn ones brings in A's problem: if it's done, they're kept separate. Using A “because there are 2,000” can't: it swaps a number that varies for one that may be shifted without anyone noticing.
 
 The calculation uses the sample's 15 as if it were the standard deviation of the 20,000 deliveries. With 100 pieces of data it's an approximation, so the 0.75 is approximate too. And if all 400 came from the same week, they would no longer represent the year.
 

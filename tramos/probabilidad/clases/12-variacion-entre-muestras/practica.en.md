@@ -1,5 +1,5 @@
 ---
-original: 4111e4e015d2
+original: f079a8750370
 ---
 # Ten samples by hand, a thousand in the spreadsheet (120 min)
 
@@ -85,7 +85,7 @@ The formulas are written for LibreOffice Calc in English, with a semicolon betwe
 | `DESVEST.P` | `STDEV.P` |
 | `CONTAR.SI.CONJUNTO` | `COUNTIFS` |
 
-If you use the program in Spanish and a name error appears with `ÍNDICE`, type it without the accent.
+If you use the program in Spanish and a name error appears with `ÍNDICE`, type it without the accent. If it happens with `STDEV.P` in an old spreadsheet, try `STDEVP` (`DESVESTP` in Spanish).
 
 **How long it takes.** Allow about 20 minutes to build it. How long the computer takes depends on the machine. Freezing the draw before calculating the means keeps the 20,000 numbers from being drawn again with every cell you type. If the spreadsheet gets stuck, use 200 rows: down to 201 instead of 1001. The standard deviations will come out similar, with a bit more variation.
 
@@ -106,7 +106,7 @@ A program did the same as the spreadsheet and this is the first batch that came 
 | 14 to less than 16 | 121 | 83 | 27 |
 | 16 or more | 32 | 5 | 0 |
 
-Add up the two middle rows in each column and compare with what you wrote down. Then draw the columns for 5 and 20, with one small square for every 50 means. The solution has this batch's three standard deviations, to put in the table.
+Add up the two middle rows in each column and compare with what you wrote down. Means of exactly 14 are in the next row, so the sum is slightly below what the spreadsheet would count. Then draw the columns for 5 and 20, with one small square for every 50 means. The solution has this batch's three standard deviations, to put in the table.
 
 **To pick up again:** keep the table of predictions and results.
 

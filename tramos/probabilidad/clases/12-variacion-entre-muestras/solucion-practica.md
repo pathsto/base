@@ -80,7 +80,7 @@ Hoy el error estándar es de cerca de 15 ÷ √100 = **1,5 minutos**. La mitad e
 
 B y D dejan las mismas 400 anotaciones. Solo en D son 400 entregas distintas elegidas al azar.
 
-**Con 1.200 pesos, la D no se puede pagar.** La C se defiende: baja el error estándar a 1,06, y hay que decir que no cumple con el pedido. Quedarse con las 100 también se defiende, si 1,5 alcanza para lo que haya que decidir. Usar la A «porque son 2.000» no: cambia un número que varía por uno que puede estar corrido sin que nadie lo note.
+**Con 1.200 pesos, la D no se puede pagar.** La C se defiende: baja el error estándar a 1,06, y hay que decir que no cumple con el pedido. Quedarse con las 100 también se defiende, si 1,5 alcanza para lo que haya que decidir. También se puede proponer juntar los 1.800 que faltan y hacer la D. Sumar la A a la C entra justo en los 1.200, pero mezclar esas respuestas con las sorteadas trae el problema de la A: si se hace, van aparte. Usar la A «porque son 2.000» no: cambia un número que varía por uno que puede estar corrido sin que nadie lo note.
 
 La cuenta usa el 15 de la muestra como si fuera el desvío de las 20.000 entregas. Con 100 datos es una aproximación, así que el 0,75 también es aproximado. Y si las 400 salieran todas de la misma semana, ya no representarían el año.
 

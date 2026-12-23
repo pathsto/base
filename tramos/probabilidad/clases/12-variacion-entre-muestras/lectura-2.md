@@ -24,7 +24,9 @@ Cada fila tiene cuatro veces más autos que la anterior y la mitad de error est�
 
 El error estándar es una distancia **típica**, no un tope. Con 16 autos, es común que la media quede a 10 segundos o menos de la real, y no tiene nada de raro que quede a 15. En la práctica vas a contar cuántas medias caen cerca.
 
-Tampoco dice nada sobre un auto suelto. Con 64 autos, la media varía unos 5 segundos de una muestra a otra, pero los autos siguen teniendo un desvío de 40.
+Tampoco dice nada sobre un auto suelto. Con 64 autos, la media suele quedar a unos 5 segundos de la real, pero los autos siguen teniendo un desvío de 40.
+
+Y no es la distancia entre dos muestras. Cada media se aleja de la real por su lado, así que entre dos medias la diferencia típica es algo mayor.
 
 ## Qué supone la cuenta
 

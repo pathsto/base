@@ -1,5 +1,5 @@
 ---
-original: a1c0a666c5b2
+original: bde48b3f8a7c
 ---
 # The data on one side, the means on the other (9 min)
 
@@ -48,7 +48,7 @@ The three slips are still 4, 10 and 16. A bigger sample doesn't make the waits m
 |---|---|---|
 | The data | 4, 10 and 16 minutes | How long can **one** bus take? |
 | One sample | 4 and 16 | What did I get this time? |
-| The means of many samples | from 4 to 16, nearly all close to 10 | How much can **my estimate** change if I repeat it? |
+| The means of many samples | from 4 to 16; 7 of the 9, 3 minutes or less from 10 | How much can **my estimate** change if I repeat it? |
 
 Someone at the stop needs the first row. Someone estimating the mean wait, who wants to know how much to trust their number, needs the third.
 

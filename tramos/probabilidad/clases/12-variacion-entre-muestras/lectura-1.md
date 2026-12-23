@@ -45,7 +45,7 @@ Los tres papelitos siguen siendo 4, 10 y 16. Una muestra más grande no hace que
 |---|---|---|
 | Los datos | 4, 10 y 16 minutos | ¿Cuánto puede tardar **un** colectivo? |
 | Una muestra | 4 y 16 | ¿Qué me tocó esta vez? |
-| Las medias de muchas muestras | de 4 a 16, casi todas cerca de 10 | ¿Cuánto puede cambiar **mi estimación** si repito? |
+| Las medias de muchas muestras | de 4 a 16; 7 de las 9, a 3 minutos o menos de 10 | ¿Cuánto puede cambiar **mi estimación** si repito? |
 
 Quien está en la parada necesita la primera fila. Quien estima la espera media y quiere saber cuánto confiar en su número necesita la tercera.
 

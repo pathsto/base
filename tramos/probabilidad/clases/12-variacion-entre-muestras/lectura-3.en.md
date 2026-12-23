@@ -1,5 +1,5 @@
 ---
-original: 2558025391c9
+original: b804d06dd9c2
 ---
 # Lots of data from the wrong place (8 min)
 
@@ -19,7 +19,7 @@ To see what happens, a program drew 1,000 samples of each type, in two sizes, an
 | App, 25 deliveries | 25 | 2.0 | 0 out of 1,000 |
 | App, 400 deliveries | 25 | 0.5 | 0 out of 1,000 |
 
-The means and the standard errors are rounded.
+The means and the standard errors are rounded. The counts are from this run: in another they change a little, and 1,000 out of 1,000 doesn't mean that landing further away is impossible.
 
 Look at the last row. The app's means with 400 deliveries are **the ones that change least** in the whole table, and all of them are far from 34. With more answers from the app, the number becomes firmer around 25. The app is missing a whole group, and repeating the same survey doesn't bring it in.
 
@@ -29,7 +29,7 @@ The standard error measures one thing only: how much the mean changes through th
 
 When a sample leaves out a group that differs from the rest and that always shifts the result to the same side, it's said to have a **bias**. More data drawn in the same way shrink the variation and leave the bias as it was.
 
-## A hundred records can be fewer than a hundred pieces of data
+## Two hundred records can be fewer than two hundred pieces of data
 
 There's another way to overcount. A school wants to know how long its students take to arrive and asks 10 of them, for 20 days in a row. It has 200 records. But someone who lives far away takes a long time every day: that person's 20 trips are similar to each other. For knowing about **the whole school**, the sample is closer to 10 pieces of data than to 200.
 

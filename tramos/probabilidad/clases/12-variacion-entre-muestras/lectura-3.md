@@ -16,7 +16,7 @@ Para ver qué pasa, un programa sacó 1.000 muestras de cada tipo, con dos tama�
 | App, 25 envíos | 25 | 2,0 | 0 de 1.000 |
 | App, 400 envíos | 25 | 0,5 | 0 de 1.000 |
 
-Las medias y los errores estándar están redondeados.
+Las medias y los errores estándar están redondeados. Los conteos son de esta corrida: en otra cambian un poco, y un 1.000 de 1.000 no quiere decir que sea imposible quedar más lejos.
 
 Mirá la última fila. Las medias de la app con 400 envíos son **las que menos cambian** de toda la tabla, y todas están lejos de 34. Con más respuestas de la app, el número se vuelve más firme alrededor de 25. A la app le falta un grupo entero, y repetir la misma encuesta no lo trae.
 
@@ -26,7 +26,7 @@ El error estándar mide una sola cosa: cuánto cambia la media por la suerte del
 
 Cuando una muestra deja afuera a un grupo distinto del resto y eso corre el resultado siempre para el mismo lado, se dice que tiene un **sesgo** (*bias*). Más datos sacados de la misma manera achican la variación y dejan el sesgo como estaba.
 
-## Cien anotaciones pueden ser menos de cien datos
+## Doscientas anotaciones pueden ser menos de doscientos datos
 
 Hay otra forma de contar de más. Una escuela quiere saber cuánto tardan en llegar sus estudiantes y le pregunta a 10, durante 20 días seguidos. Tiene 200 anotaciones. Pero quien vive lejos tarda mucho todos los días: los 20 viajes de esa persona se parecen entre sí. Para conocer a **toda la escuela**, la muestra se acerca más a 10 datos que a 200.
 
