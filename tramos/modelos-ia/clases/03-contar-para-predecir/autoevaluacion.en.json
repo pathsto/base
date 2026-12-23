@@ -1,0 +1,29 @@
+{
+  "original": "7f6c98420063",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. In the models used today, a token can be a part of a word. A text was split like this: `[\"cat\", \"s\", \"dog\", \"s\", \"cup\", \"s\", \"<end>\"]`. Write the row for `s` with its counts and its proportions. Someone adds up the three rounded proportions, gets 0.99 and says that a pair was lost. Are they right? Do you have to change the program from the class to count these tokens?",
+      "respuesta_modelo": "The row for `s` is `dog` 1, `cup` 1 and `<end>` 1: 1/3 each, about 0.33. No pair was lost: 1/3 + 1/3 + 1/3 = 1, and the 0.99 comes from adding numbers that are already rounded. The program that counts does not change, because it receives a list of tokens and it does not matter to it whether they are whole words.",
+      "explicacion": "The row for `s` is `dog` 1, `cup` 1 and `<end>` 1: 1/3 each, about 0.33. No pair was lost: 1/3 + 1/3 + 1/3 = 1, and the 0.99 comes from adding numbers that are already rounded. The program that counts does not change, because it receives a list of tokens and it does not matter to it whether they are whole words. What changes is how the text is split before counting: `split` does not separate “cats” in two. To know whether a pair is missing, count: there are 7 tokens and 6 pairs. The most likely mistake is to look for the fault in the counting when it was the rounding that created it."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A file has two messages that have nothing to do with each other, one per line: `fresh bread` and `soup ready`. The program from the class reads the whole file and adds a single `<end>`. What proportion does it give to `soup` after `bread`? What would you say to someone who concludes “soup always comes after bread”? What would you change?",
+      "respuesta_modelo": "It gives 1, for 1 count out of 1. That pair is not in any message: it appeared because `split` cuts at a line break just as at a space, and the two lines were stuck together. I would count each message separately, with its own `<end>`, and add everything up in the same table. Then `bread` is followed by `<end>`.",
+      "explicacion": "It gives 1, for 1 count out of 1. That pair is not in any message: it appeared because `split` cuts at a line break just as at a space, and the two lines were stuck together. I would count each message separately, with its own `<end>`, and add everything up in the same table. Then `bread` is followed by `<end>`. The row for `bread` adds up to 1 and the division is right, so no check of the sum shows it. Besides, even if the pair were real, a single time does not let you say “always”. The most likely mistake is to add an `<end>` between the messages and count everything in one go: it fixes `bread`, but it creates the pair `<end>` → `soup`, which is not in any message either."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In a table made with a long text, `rain` follows `fine` with proportion 1, for 1 count out of 1. And `morning` follows `good` with proportion 0.9, for 90 out of 100. What can you say about those two numbers?",
+      "opciones": [
+        "The 1 describes a single appearance; the 0.9 rests on a hundred",
+        "The 1 ensures the pair in another text; the 0.9 leaves a doubt",
+        "The 0.9 is wrong, because a row with counts adds up to 1"
+      ],
+      "explicacion": "The 1 describes a single appearance. Both numbers are calculated correctly, but the first would have been different if “fine” had come out once more with another word after it. The proportion hides how many times you looked, so it is a good idea to show the total too. No proportion ensures what another text will say. And the 0.9 is one part of its row: the other 10 counts for `good` complete the 1."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A text of 5000 words has 1000 distinct tokens, counting `<end>`. How many cells does a table drawn with one row and one column per token have? How many distinct pairs can the dictionary from the class store, at most? Another text has twice as many words and twice as many distinct tokens: how does each number grow?",
+      "respuesta_modelo": "The table has 1000 × 1000 = 1,000,000 cells. The dictionary stores at most 5000 distinct pairs, one per word. With twice as much, the table goes to 4,000,000 and the maximum of the dictionary, to 10,000: one is multiplied by 4 and the other by 2.",
+      "explicacion": "The table has 1000 × 1000 = 1,000,000 cells. The dictionary stores at most 5000 distinct pairs, one per word. With twice as much, the table goes to 4,000,000 and the maximum of the dictionary, to 10,000: one is multiplied by 4 and the other by 2. There is one pair for each word, because each one has a single token after it, and if any is repeated there are fewer distinct ones. It is the same difference as between the matrix and the adjacency lists of a graph. It also says something about the model: at least 995,000 cells stay at 0. Most of the possible pairs do not appear in the text. The most likely mistake is to double the cells: the rows double and so do the columns."
+    }
+  }
+}

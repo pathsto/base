@@ -45,7 +45,8 @@
     {
       "numero": 3,
       "titulo": "Contar para predecir",
-      "practica": "Contar en un texto chico qué token sigue a cada uno y pasar las cuentas a proporciones. Hacer la tabla a mano con doce palabras y después con un programa corto, para el que se aprende a leer un texto desde un archivo, a dividir y a guardar una fila por token. Marcar el final del texto con un token propio y comprobar que cada fila con al menos una cuenta suma 1."
+      "practica": "Contar en un texto chico qué token sigue a cada uno y pasar las cuentas a proporciones. Hacer la tabla a mano con doce palabras y después con un programa corto, para el que se aprende a leer un texto desde un archivo, a dividir y a guardar una fila por token. Marcar el final del texto con un token propio y comprobar que cada fila con al menos una cuenta suma 1.",
+      "carpeta": "03-contar-para-predecir"
     },
     {
       "numero": 4,

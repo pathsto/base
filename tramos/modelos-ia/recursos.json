@@ -67,6 +67,28 @@
       "revisado": null
     },
     {
+      "id": "python-archivos",
+      "titulo": "El tutorial de Python (3.14) · Leyendo y escribiendo archivos",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 7.2 explica cómo abrir y leer un archivo de texto y por qué conviene indicar `encoding=\"utf-8\"`. Edición en inglés: https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-decimales",
+      "titulo": "El tutorial de Python (3.14) · Aritmética de punto flotante",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/floatingpoint.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. El capítulo 15 muestra por qué una suma de decimales puede no dar el resultado justo y cómo comparar valores cercanos. Edición en inglés: https://docs.python.org/3.14/tutorial/floatingpoint.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python-random",
       "titulo": "random: números pseudoaleatorios en Python",
       "autor": "Python Software Foundation",

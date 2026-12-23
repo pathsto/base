@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. `nota.txt` dice `Pan, queso y pan.` y el programa hace esto:\n\n```python\nwith open(\"nota.txt\", encoding=\"utf-8\") as archivo:\n    tokens = archivo.read().split()\ntokens.append(\"<fin>\")\n```\n\n¿Cuántos tokens hay en la lista y cuántas veces está exactamente `pan`?",
+      "tipo": "opcion",
+      "opciones": [
+        "5 tokens, y `pan` no está ninguna vez",
+        "5 tokens, y `pan` está dos veces",
+        "7 tokens, y `pan` está una vez"
+      ],
+      "correcta": 0,
+      "explicacion": "Son `Pan,`, `queso`, `y`, `pan.` y `<fin>`: cinco tokens, y ninguno es exactamente `pan`. `split` corta en los espacios y deja pegados la coma, el punto y la mayúscula. Elegir dos veces es leer como lee una persona. Elegir siete es suponer que los signos se separan solos: entonces quedarían `Pan`, `,`, `queso`, `y`, `pan`, `.` y `<fin>`. Eso habría que programarlo."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Una compañera borra `encoding=\"utf-8\"`, corre el programa en su computadora y salen los mismos tokens. Escribe: «No hacía falta». ¿Qué mostró su prueba y qué no? ¿Qué harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Mostró que en su computadora, con ese archivo, sale lo mismo. No mostró qué pasa en otra, porque sin `encoding` la regla depende de la computadora. Dejaría `encoding=\"utf-8\"`.",
+      "explicacion": "Mostró que en su computadora, con ese archivo, sale lo mismo. No mostró qué pasa en otra, porque sin `encoding` la regla depende de la computadora. Dejaría `encoding=\"utf-8\"`. También puede pasar que el archivo no tenga tildes ni eñes: esas son las letras que suelen cambiar, y sin ellas la diferencia no se ve. El error más probable es tomar «no dio error» como prueba de que se leyó bien. Un archivo leído con otra regla puede dar tokens raros sin ningún aviso."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un archivo tiene tres renglones con cuatro palabras cada uno, separadas por dos espacios. Lo leés con `read` y `split`, y agregás `<fin>` una sola vez. ¿Cuántos elementos tiene la lista? ¿Qué token viene justo después de la última palabra del primer renglón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tiene 13 elementos: 12 palabras y `<fin>`. Después de la última palabra del primer renglón viene la primera del segundo, y ese par se cuenta como cualquier otro.",
+      "explicacion": "Tiene 13 elementos: 12 palabras y `<fin>`. Después de la última palabra del primer renglón viene la primera del segundo, y ese par se cuenta como cualquier otro. Para `split`, dos espacios seguidos o un salto de línea son un solo corte. El error más probable es esperar un `<fin>` por renglón: hay uno solo, porque el programa trata todo el archivo como un único texto. Si los renglones fueran textos separados, ese par sería un problema."
+    }
+  ]
+}

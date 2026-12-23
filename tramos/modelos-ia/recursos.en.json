@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "a45a60f2d0f7",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -24,6 +24,14 @@
     "n-grama": {
       "titulo": "N-gram (in Spanish)",
       "por_que": "For class 3. The article is in Spanish. It reviews what a pair of consecutive items is and how it is used to predict the next one. In English, use §3.1 of Speech and Language Processing."
+    },
+    "python-archivos": {
+      "titulo": "The Python Tutorial (3.14) · Reading and Writing Files",
+      "por_que": "For class 3. Section 7.2 explains how to open and read a text file and why it is a good idea to state `encoding=\"utf-8\"`. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+    },
+    "python-decimales": {
+      "titulo": "The Python Tutorial (3.14) · Floating-Point Arithmetic",
+      "por_que": "For class 3. Chapter 15 shows why a sum of decimals may not give the exact result and how to compare values that are close. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/floatingpoint.html"
     },
     "python-random": {
       "titulo": "random: pseudo-random numbers in Python",

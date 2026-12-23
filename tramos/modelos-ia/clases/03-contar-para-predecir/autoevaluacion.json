@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. En los modelos que se usan hoy, un token puede ser una parte de palabra. Un texto quedó partido así: `[\"flor\", \"es\", \"pan\", \"es\", \"sol\", \"es\", \"<fin>\"]`. Escribí la fila de `es` con sus cuentas y sus proporciones. Alguien suma las tres proporciones redondeadas, le da 0,99 y dice que se perdió un par. ¿Tiene razón? ¿Hay que cambiar el programa de la clase para contar estos tokens?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La fila de `es` es `pan` 1, `sol` 1 y `<fin>` 1: 1/3 cada una, cerca de 0,33. No se perdió ningún par: 1/3 + 1/3 + 1/3 = 1, y el 0,99 sale de sumar números ya redondeados. El programa que cuenta no cambia, porque recibe una lista de tokens y no le importa si son palabras enteras.",
+      "explicacion": "La fila de `es` es `pan` 1, `sol` 1 y `<fin>` 1: 1/3 cada una, cerca de 0,33. No se perdió ningún par: 1/3 + 1/3 + 1/3 = 1, y el 0,99 sale de sumar números ya redondeados. El programa que cuenta no cambia, porque recibe una lista de tokens y no le importa si son palabras enteras. Lo que cambia es cómo se parte el texto antes de contar: `split` no separa «flores» en dos. Para saber si falta un par, contá: son 7 tokens y 6 pares. El error más probable es buscar la falla en el conteo cuando el que la creó fue el redondeo."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un archivo tiene dos mensajes que no tienen relación, uno por renglón: `pan fresco` y `sopa lista`. El programa de la clase lee todo el archivo y agrega un solo `<fin>`. ¿Qué proporción le da a `sopa` después de `fresco`? ¿Qué le dirías a alguien que concluye «después de fresco siempre viene sopa»? ¿Qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le da 1, por 1 cuenta de 1. Ese par no está en ningún mensaje: apareció porque `split` corta igual en un salto de línea que en un espacio, y los dos renglones quedaron pegados. Contaría cada mensaje por separado, con su propio `<fin>`, y sumaría todo en la misma tabla. Entonces `fresco` va seguido de `<fin>`.",
+      "explicacion": "Le da 1, por 1 cuenta de 1. Ese par no está en ningún mensaje: apareció porque `split` corta igual en un salto de línea que en un espacio, y los dos renglones quedaron pegados. Contaría cada mensaje por separado, con su propio `<fin>`, y sumaría todo en la misma tabla. Entonces `fresco` va seguido de `<fin>`. La fila de `fresco` suma 1 y la división está bien, así que ningún control de la suma lo muestra. Además, aunque el par fuera real, una sola vez no permite decir «siempre». El error más probable es agregar un `<fin>` entre los mensajes y contar todo de corrido: arregla `fresco`, pero crea el par `<fin>` → `sopa`, que tampoco está en ningún mensaje."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En una tabla hecha con un texto largo, `lluvia` sigue a `fina` con proporción 1, por 1 cuenta de 1. Y `día` sigue a `buen` con proporción 0,9, por 90 de 100. ¿Qué podés decir de esos dos números?",
+      "tipo": "opcion",
+      "opciones": [
+        "El 1 describe una sola aparición; el 0,9 se apoya en cien",
+        "El 1 asegura el par en otro texto; el 0,9 deja una duda",
+        "El 0,9 está mal, porque una fila con cuentas suma 1"
+      ],
+      "correcta": 0,
+      "explicacion": "El 1 describe una sola aparición. Los dos números están bien calculados, pero el primero habría sido otro si «fina» hubiera salido una vez más con otra palabra detrás. La proporción esconde cuántas veces se miró, así que conviene mostrar también el total. Ninguna proporción asegura qué va a decir otro texto. Y el 0,9 es una parte de su fila: las otras 10 cuentas de `buen` completan el 1."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un texto de 5000 palabras tiene 1000 tokens distintos, contando `<fin>`. ¿Cuántas casillas tiene una tabla dibujada con una fila y una columna por token? ¿Cuántos pares distintos puede guardar, como mucho, el diccionario de la clase? Otro texto tiene el doble de palabras y el doble de tokens distintos: ¿cómo crece cada número?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La tabla tiene 1000 × 1000 = 1.000.000 de casillas. El diccionario guarda como mucho 5000 pares distintos, uno por palabra. Con el doble, la tabla pasa a 4.000.000 y el máximo del diccionario, a 10.000: una se multiplica por 4 y el otro por 2.",
+      "explicacion": "La tabla tiene 1000 × 1000 = 1.000.000 de casillas. El diccionario guarda como mucho 5000 pares distintos, uno por palabra. Con el doble, la tabla pasa a 4.000.000 y el máximo del diccionario, a 10.000: una se multiplica por 4 y el otro por 2. Hay un par por cada palabra, porque cada una tiene un solo token detrás, y si alguno se repite los distintos son menos. Es la misma diferencia que entre la matriz y las listas de adyacencia de un grafo. También dice algo del modelo: por lo menos 995.000 casillas quedan en 0. La mayoría de los pares posibles no aparece en el texto. El error más probable es duplicar las casillas: se duplican las filas y también las columnas."
+    }
+  ]
+}

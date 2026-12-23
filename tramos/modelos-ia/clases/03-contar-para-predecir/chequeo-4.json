@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c4-1",
+      "enunciado": "Caso ficticio. Una fila tiene 6 cuentas, contadas dos veces a mano. El programa muestra que sus proporciones suman `0.9999999999999999` y que `suma == 1` es `False`. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Busco la cuenta que falta, porque una fila completa suma 1",
+        "Redondeo cada proporción a dos decimales antes de sumarlas",
+        "Comparo la suma con 1 usando una tolerancia muy chica"
+      ],
+      "correcta": 2,
+      "explicacion": "Comparo con una tolerancia. Si faltara una de las 6 cuentas, la suma se alejaría de 1 en un sexto, cerca de 0,17. Acá se aleja en la decimosexta cifra: eso es lo que pierde la computadora al guardar cada división. Redondear antes agranda la diferencia: seis veces 0,17 da 1,02. Buscar una cuenta perdida es razonable cuando la diferencia es del tamaño de una cuenta."
+    },
+    {
+      "id": "c4-2",
+      "enunciado": "Caso ficticio.\n\n```python\ncuentas = {\"té\": {\"verde\": 3, \"negro\": 1}, \"verde\": {\"<fin>\": 3}, \"negro\": {\"té\": 1}, \"<fin>\": {}}\n\ndef proporcion(actual, siguiente):\n    fila = cuentas[actual]\n    total = 0\n    for token in fila:\n        total = total + fila[token]\n    if siguiente in fila:\n        return fila[siguiente] / total\n    return 0 / total\n```\n\n¿Qué pasa con `proporcion(\"té\", \"<fin>\")`, con `proporcion(\"<fin>\", \"té\")` y con `proporcion(\"mate\", \"té\")`? ¿Qué dice cada resultado sobre el texto?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La primera devuelve `0.0`: «té» tuvo 4 continuaciones y ninguna fue `<fin>`. La segunda se detiene con `ZeroDivisionError`: no hubo nada después de `<fin>`. La tercera se detiene con `KeyError: 'mate'`: «mate» no está en el texto.",
+      "explicacion": "La primera devuelve `0.0`: «té» tuvo 4 continuaciones y ninguna fue `<fin>`. La segunda se detiene con `ZeroDivisionError`: no hubo nada después de `<fin>`. La tercera se detiene con `KeyError: 'mate'`: «mate» no está en el texto. Las tres parecen decir «no apareció», y solo la primera tiene una proporción. El error más probable es esperar 0 en las tres. El `KeyError` sale en la primera línea de la función, antes de llegar a dividir."
+    },
+    {
+      "id": "c4-3",
+      "enunciado": "Caso ficticio. Para que el control no moleste, alguien usa una tolerancia de 0,1: acepta cualquier suma entre 0,9 y 1,1. Por un error, el programa pierde una de las 20 cuentas de una fila, pero sigue dividiendo por 20. ¿Lo descubre el control? ¿Y con la tolerancia de una millonésima?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 0,1 no: la suma es 19/20 = 0,95 y la acepta. Con una millonésima sí, porque 0,95 queda muy lejos de 1.",
+      "explicacion": "Con 0,1 no: la suma es 19/20 = 0,95 y la acepta. Con una millonésima sí, porque 0,95 queda muy lejos de 1. La tolerancia tiene que ser más grande que el error de redondeo y más chica que el error que querés descubrir. En una fila de 20, perder una cuenta mueve la suma en 1/20 = 0,05. El error más probable es creer que una tolerancia más amplia es más segura: solo deja pasar más cosas."
+    }
+  ]
+}
