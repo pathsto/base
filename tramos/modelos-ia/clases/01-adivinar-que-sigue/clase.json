@@ -1,0 +1,131 @@
+{
+  "id": "modelos-ia/01",
+  "titulo": "Adivinar qué sigue",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase del tramo. De Programación, seguí a mano una función de Python que recorre una lista y cuenta cuántas veces aparece un valor.",
+    "De Programación, buscá en un diccionario el número que le corresponde a una palabra.",
+    "De Lógica, decidí si una tabla es una función: a cada entrada le toca un solo valor."
+  ],
+  "entender": [
+    "Por qué un modelo de lenguaje no da una palabra sino un puntaje para cada continuación posible.",
+    "Cómo cambia esa tabla cuando muchas continuaciones son razonables y cuando casi no hay duda.",
+    "De dónde puede venir cada número: de una regla que escribió una persona o de una cuenta sobre ejemplos."
+  ],
+  "construir": {
+    "que": "Una tabla de puntajes para completar una frase, hecha a mano y con un programa corto, que separa qué parte de cada número es regla y qué parte sale de ejemplos.",
+    "comprobar": "Compará las siete filas del programa con las tuyas. Después agregá un ejemplo de una opción: la parte de los ejemplos sube 1 y la de la regla queda igual. Probá también con el sábado como hoy: el domingo tiene que dar 0. Una versión que aplica las reglas en el otro orden da 2."
+  },
+  "objetivos": [
+    "Registrar sin ayuda qué continuaciones esperás en un texto tapado y en qué lugar estaba la que siguió.",
+    "Armar una tabla con un puntaje para cada continuación y decir si muestra mucha duda o casi ninguna.",
+    "Separar en un puntaje la parte que escribió una persona y la que sale de contar ejemplos.",
+    "Diseñar una prueba que distinga una regla de una cuenta sobre ejemplos y predecir su resultado."
+  ],
+  "requiere": [],
+  "minutos": 256,
+  "bibliografia": [
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. Del capítulo 1, leé el comienzo de la sección 1.1, hasta la figura 1.2, y la sección 1.2.2, sobre el juego de Shannon. Compará su juego con el tuyo: ¿qué se adivina en cada uno y cuándo te dicen la respuesta?"
+    },
+    {
+      "ref": "google-lenguaje",
+      "grupo": "base",
+      "para_que": "En inglés. Leé solo «What is a language model?». Mirá la tabla de la lluvia en el techo: ¿se parece más a la de la heladera o a la del final de cuento?"
+    }
+  ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres palabras en la pantalla (5 min)",
+      "texto": "Caso ficticio. Vera escribe en el celular «Abrí la heladera y saqué» y el teclado le propone tres palabras, en este orden: «la», «una» y «el». Escribí dos maneras distintas en las que alguien pudo haber armado un programa que haga eso. ¿Qué probarías, sin ver el programa, para saber cuál de las dos es? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una cuenta y dos tablas (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Dos frases sin terminar (6 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un número para cada continuación (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Leer la tabla (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "De dónde sale el número (9 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Regla o ejemplos (7 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "La misma cuenta en un programa (9 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se mueve y qué queda fijo (8 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la página tapada a la tabla (125 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre un teclado (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos nuevos (27 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu tabla y su prueba (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Dos tablas se armaron contando, cada una con diez frases. Para «Había una» dio: vez 9, casa 1. Para «Me gusta el» dio: mate 3, cine 3, mar 2, fútbol 2. En cada grupo de diez, ¿en cuántas frases la continuación **no** fue «vez» y en cuántas **no** fue «mate»?",
+      "tipo": "opcion",
+      "opciones": [
+        "1 y 7",
+        "9 y 3",
+        "1 y 3"
+      ],
+      "correcta": 0,
+      "explicacion": "1 y 7. De diez frases, 9 siguieron con «vez», así que en 1 siguió otra cosa. Con «mate» siguieron 3 y en 7 siguió otra. Contestar 9 y 3 es contar las veces que sí. Contestar 1 y 3 es restar en la primera tabla y olvidarse en la segunda. «Mate» está primera, y aun así en la mayoría de esas frases siguió otra palabra. Estar primera no quiere decir seguir casi siempre."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un programa completa «El museo abre a las ___». Te dicen que solo cuenta ejemplos, un punto por cada uno, y que sugiere la opción con más puntaje. Tiene 20 ejemplos y sugiere «diez». Le agregan 30 que dicen «nueve», vuelve a armar la tabla y sigue sugiriendo «diez». ¿Le creés? Hacé la cuenta, nombrá dos explicaciones posibles y decí qué mirarías para distinguirlas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No le creo. «Diez» puede tener 20 puntos como mucho y «nueve» tiene al menos 30. Si solo contara los 50, sugeriría «nueve». Puede haber una regla que sube «diez» o baja «nueve», o puede ser que no haya leído los ejemplos nuevos. Miraría el puntaje de «nueve» y de «diez», y agregaría ejemplos de una tercera opción: si tampoco se mueve, no los está leyendo.",
+      "explicacion": "No le creo. «Diez» puede tener 20 puntos como mucho y «nueve» tiene al menos 30. Si solo contara los 50, sugeriría «nueve». Puede haber una regla que sube «diez» o baja «nueve», o puede ser que no haya leído los ejemplos nuevos. Miraría el puntaje de «nueve» y de «diez», y agregaría ejemplos de una tercera opción: si tampoco se mueve, no los está leyendo. Si esa sí se mueve, gana fuerza la explicación de la regla. Lo que vimos descarta «solo cuenta estos 50 ejemplos». No demuestra que haya una regla: para afirmarlo falta la segunda prueba. Decir directamente «hay una regla» es el salto más común."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una biblioteca completa «Busco un libro de ___» con una cuenta sobre 40 pedidos: un punto por pedido y ninguna regla más. Da: cocina 14, viajes 9, poesía 0. ¿Cuál de estas cosas la fijó directamente una persona?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que «cocina» quede por encima de «viajes»",
+        "Que un pedido viejo valga lo mismo que uno nuevo",
+        "Que «poesía» tenga 0, sin ningún pedido a favor"
+      ],
+      "correcta": 1,
+      "explicacion": "Que un pedido viejo valga lo mismo que uno nuevo. Lo decidió quien eligió la cuenta: podría haberle dado más puntos a los recientes. Que «cocina» supere a «viajes» y que «poesía» tenga 0 son resultados: con otros pedidos cambiarían sin tocar el programa. Aunque no haya ninguna regla sobre un tema en particular, la manera de contar también es una decisión."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un restaurante completa «De postre quiero ___». Hay una regla: lo que está agotado vale 0.\n\n```python\ndef puntaje(ejemplos, agotado, opcion):\n    total = 0\n    if opcion == agotado:\n        total = 0\n    for e in ejemplos:\n        if e == opcion:\n            total = total + 1\n    return total\nprint(puntaje([\"flan\", \"helado\", \"flan\"], \"flan\", \"flan\"))\n```\n\nEl flan está agotado. ¿Qué tendría que salir y qué sale? ¿Por qué? Corregilo y decí con qué llamada comprobarías que no rompiste la cuenta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tendría que salir 0 y sale `2`. La regla pone `total` en 0 cuando ya valía 0, y después el bucle cuenta los dos «flan». Hay que mover el `if`, con su línea, después del bucle y antes del `return`. Con «flan» agotado, `puntaje([\"flan\", \"helado\", \"flan\"], \"flan\", \"helado\")` tiene que seguir dando 1.",
+      "explicacion": "Tendría que salir 0 y sale `2`. La regla pone `total` en 0 cuando ya valía 0, y después el bucle cuenta los dos «flan». Hay que mover el `if`, con su línea, después del bucle y antes del `return`. Con «flan» agotado, `puntaje([\"flan\", \"helado\", \"flan\"], \"flan\", \"helado\")` tiene que seguir dando 1. También sirve cambiar la línea 4 por `return 0`: la llamada termina ahí y no llega a contar. La regla estaba escrita, pero no tenía efecto. Por eso no alcanza con ver que el `if` está: hay que probar una opción que esté agotada **y** tenga ejemplos. Con una agotada y sin ejemplos daría 0 igual y la falla no se vería."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Usá las mismas cinco opciones, cine, banco, dentista, médico y club, para dos contextos: «Voy al ___» y «Me duele una muela. Voy al ___». Poneles puntajes de 0 a 10 y contá qué cambió en la forma de la tabla. ¿De dónde salen tus números? ¿Qué harías para que salgan de ejemplos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Voy al»: cine 6, banco 5, médico 5, club 5, dentista 4. Con la muela: dentista 10, médico 4, banco 1, cine 0, club 0. Antes estaban todas cerca y ahora una queda arriba. Los números los escribí yo, a ojo. Para que salgan de ejemplos juntaría frases reales que empiecen así y contaría cuántas siguen con cada opción, por separado para cada contexto.",
+      "explicacion": "Un ejemplo posible. «Voy al»: cine 6, banco 5, médico 5, club 5, dentista 4. Con la muela: dentista 10, médico 4, banco 1, cine 0, club 0. Antes estaban todas cerca y ahora una queda arriba. Los números los escribí yo, a ojo. Para que salgan de ejemplos juntaría frases reales que empiecen así y contaría cuántas siguen con cada opción, por separado para cada contexto. Tus números pueden ser otros. Revisá tres cosas: que con la muela la duda baje, que «dentista» suba y que hayas dicho que son números escritos por vos. Si juntás los ejemplos de los dos contextos en una sola cuenta, se pierde justo lo que agrega la muela."
+    }
+  ]
+}

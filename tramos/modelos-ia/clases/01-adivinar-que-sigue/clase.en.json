@@ -1,0 +1,50 @@
+{
+  "original": "b5f3649dfc96",
+  "titulo": "Guessing what comes next",
+  "saber_antes": [
+    "This is the first class of the stage. From Programming, follow by hand a Python function that goes through a list and counts how many times a value appears.",
+    "From Programming, look up in a dictionary the number that corresponds to a word.",
+    "From Logic, decide whether a table is a function: each input gets only one value."
+  ],
+  "entender": [
+    "Why a language model does not give one word but a score for each possible continuation.",
+    "How that table changes when many continuations are reasonable and when there is almost no doubt.",
+    "Where each number can come from: a rule that a person wrote or a calculation over examples."
+  ],
+  "construir": {
+    "que": "A table of scores for completing a sentence, made by hand and with a short program, that separates which part of each number is a rule and which part comes from examples.",
+    "comprobar": "Compare the program’s seven rows with yours. Then add an example of one option: the examples part goes up by 1 and the rule part stays the same. Also try it with Saturday as today: Sunday has to give 0. A version that applies the rules in the other order gives 2."
+  },
+  "objetivos": [
+    "Record without help which continuations you expect in a covered text and in which place the one that followed was.",
+    "Build a table with a score for each continuation and say whether it shows a lot of doubt or almost none.",
+    "Separate in a score the part that a person wrote and the part that comes from counting examples.",
+    "Design a test that tells a rule apart from a calculation over examples and predict its result."
+  ],
+  "bibliografia": {
+    "slp3": {
+      "para_que": "From chapter 1, read the beginning of section 1.1, up to figure 1.2, and section 1.2.2, on the Shannon game. Compare that game with yours: what is guessed in each one and when are you told the answer?"
+    },
+    "google-lenguaje": {
+      "para_que": "Read only “What is a language model?”. Look at the table for the rain on the roof: is it more like the fridge one or the one for the end of the tale?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three words on the screen (5 min)",
+      "texto": "Fictional case. Vera types on a phone “I opened the fridge and took out” and the keyboard proposes three words, in this order: “the”, “a” and “some”. Write two different ways in which someone could have built a program that does that. What would you test, without seeing the program, to find out which of the two it is? Write down what result would make you change your mind."
+    },
+    "repaso": { "titulo": "One count and two tables (6 min)" },
+    "apertura": { "titulo": "Two unfinished sentences (6 min)" },
+    "lectura": { "titulo": "A number for each continuation (8 min)" },
+    "chequeo-1": { "titulo": "Reading the table (6 min)" },
+    "lectura-2": { "titulo": "Where the number comes from (9 min)" },
+    "chequeo-2": { "titulo": "Rule or examples (7 min)" },
+    "lectura-3": { "titulo": "The same calculation in a program (9 min)" },
+    "chequeo-3": { "titulo": "What moves and what stays fixed (8 min)" },
+    "practica": { "titulo": "From the covered page to the table (125 min)" },
+    "error": { "titulo": "Notes on a keyboard (20 min)" },
+    "final": { "titulo": "Five new cases (27 min)" },
+    "entrega": { "titulo": "Your table and its test (20 min)" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "1fbc2b12e2fa",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A keyboard gives a score to each word that could follow “See you on”: Monday 5, Saturday 5, Tuesday 4, Thursday 1. The person types “Tuesday”. What does that case show about the table?",
+      "opciones": [
+        "That the table is wrong, because “Tuesday” was not the first one",
+        "That one of the expected ones followed: “Tuesday” was close to the first ones",
+        "That the table is no use, because a tie at the top does not let you decide anything"
+      ],
+      "explicacion": "One of the expected ones followed: “Tuesday” had 4, one point away from the first ones. Saying the table is wrong is treating it as if it had given a single word. One single case with a high-scoring word does not contradict it. The tie is not a flaw either: it says that “Monday” and “Saturday” are expected equally, and that “Thursday” is expected less."
+    },
+    "c1-2": {
+      "enunciado": "Without looking at the reading. For “Good ___” and for “Yesterday I bought ___”, build a table of four continuations with scores from 0 to 10. Which one has less doubt? Point out in the numbers how you can tell.",
+      "respuesta_modelo": "“Good”: morning 9, night 9, idea 2, the 0. “Yesterday I bought”: a 6, some 6, bread 4, the 4. There is less doubt in “Good”: two are very high and the rest are far behind. In “Yesterday I bought” all four are close.",
+      "explicacion": "One possible example: for “Good”, morning 9, night 9, idea 2, the 0; for “Yesterday I bought”, a 6, some 6, bread 4, the 4. There is less doubt in “Good”, because few are left at the top and the rest are far away. Your numbers may be different. What has to match is the reason: you can tell from the distances between the rows, not from the first number being high. A table with 9, 9, 9 and 9 has high numbers and a lot of doubt."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a table for “The capital of my country is”, the first continuation has 9 and the others, 1 or less. Someone concludes: “Then that city is the capital”. What do you answer?",
+      "respuesta_modelo": "The 9 says that this continuation is expected much more than the others after that text. It does not say it is true. To find out you have to look at a source about capitals, not at the table.",
+      "explicacion": "The 9 says that this continuation is expected much more than the others after that text. It does not say it is true: to find out you have to look at a source about capitals. What is expected and what is true often coincide, and that is why it is easy to confuse them. The table compares continuations with each other. Nobody compared it with a map."
+    }
+  }
+}

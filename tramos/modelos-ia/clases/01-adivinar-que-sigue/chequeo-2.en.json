@@ -1,0 +1,28 @@
+{
+  "original": "19efa0c9e744",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A shop uses a program that suggests how to finish its messages. It never suggests “Sunday”. One person says somebody banned it. Another says that the program counts earlier messages and that none of them said “Sunday”. Which test helps tell the two explanations apart?",
+      "opciones": [
+        "Looking at what score “Sunday” has today and seeing if it is a 0",
+        "Asking it for suggestions many more times, without changing anything",
+        "Adding messages that say “Sunday” and having it count again"
+      ],
+      "explicacion": "Adding messages that say “Sunday” and having it count again. If it only counts, the score goes up. If somebody banned it, it stays at 0. The other two tests give the same result under both explanations: today the score is 0 either way, and asking it for more suggestions with the same messages does not change the count. A test is useful when each explanation predicts a different result. If it stays at 0, before blaming the rule check that it has read the new messages."
+    },
+    "c2-2": {
+      "enunciado": "Go back to the “We close at ___” signs. Where does the 0 for “ten” come from, and where does the one for “eleven”? What score does each one have if I add one sign for “ten” and one for “eleven”?",
+      "respuesta_modelo": "The 0 for “ten” comes from the examples: no sign said it. The one for “eleven” comes from the rule, because one sign did say it. With the two new signs, “ten” becomes 1. “Eleven” becomes 2 in the examples column and its score stays at 0, because the rule takes it to 0 whatever examples it has.",
+      "explicacion": "The 0 for “ten” comes from the examples: no sign said it. The one for “eleven” comes from the rule, because one sign did say it. With the two new signs, “ten” becomes 1. “Eleven” becomes 2 in the examples column and its score stays at 0, because the rule takes it to 0 whatever examples it has. If you took the two zeros as the same, you looked only at the last column. The same number can have two histories."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Ivo read a hundred messages and then put down, by feel, “thanks: 8”. Sol counted in those same hundred how many ended with “thanks” and put down 41. A hundred different messages arrive. Which number can be worked out again with the same calculation?",
+      "opciones": [
+        "Only Sol’s, because Sol said what was counted and how",
+        "Both, because Ivo and Sol read the same hundred",
+        "Neither, because a person wrote both of them"
+      ],
+      "explicacion": "Only Sol’s: Sol counted messages that end with “thanks”, and anyone can repeat it with the new ones. Ivo relied on what they read, but there is no calculation to repeat. For this class, that 8 counts as a number written by a person. The fact that Sol wrote it down by hand changes nothing: what matters is where the number comes from, not who holds the pencil."
+    }
+  }
+}
