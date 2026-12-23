@@ -1,5 +1,5 @@
 {
-  "original": "bf6eaa75433f",
+  "original": "5d79d02c7bc4",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -386,7 +386,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Four matches are few and we do not know who the opponents were. You can predict with low confidence, not with certainty. Classes 12 and 13."
+      "explicacion": "Four matches are few and we do not know who the opponents were. You can predict with low confidence, not with certainty. Classes 3 and 12."
     },
     "vf-dec-04": {
       "enunciado": "When a condition in the case changes, a good prediction states the expected result and the data it rests on.",
@@ -395,7 +395,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "That way it can be checked afterwards to see which part of the reasoning failed or held. Class 13."
+      "explicacion": "That way it can be checked afterwards to see which part of the reasoning failed or held. Class 12."
     },
     "vf-dec-05": {
       "enunciado": "If a prediction comes true, the explanation behind it is proven.",
