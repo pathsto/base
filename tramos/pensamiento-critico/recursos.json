@@ -7,7 +7,7 @@
       "url": "https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection",
       "licencia": "CC-BY-NC-SA-4.0",
       "idioma": "en",
-      "por_que": "Compará los sesgos de confirmación y anclaje en §2.2. Usá §5.5 para detectar falacias en un argumento sobre la causa del incidente.",
+      "por_que": "Compará los sesgos de confirmación y anclaje en §2.2.",
       "tipo": "documento",
       "revisado": null
     },
@@ -51,8 +51,30 @@
       "url": "https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Usá §1.3 para encontrar premisas que el texto no dice y para distinguir un argumento de una explicación. En §1.5, seguí con flechas qué sostiene a qué.",
+      "por_que": "Usá §1.3 para encontrar premisas que el texto no dice y para distinguir un argumento de una explicación. En §1.5, seguí con flechas qué sostiene a qué. En el capítulo 2, buscá las falacias que nombra la clase 3.",
       "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "causa-unica",
+      "titulo": "Fallacy of the single cause",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fallacy_of_the_single_cause",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé la definición. Es un artículo corto, puede cambiar y tiene partes sin fuente citada.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "falacias-sep",
+      "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
+      "autor": "Hans Hansen",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Recorré en la sección 1 las falacias más citadas y fijate en cuáles se discute si de verdad lo son. Solo enlace.",
+      "tipo": "articulo",
       "revisado": null
     },
     {
@@ -78,13 +100,57 @@
       "revisado": null
     },
     {
+      "id": "fuentes-osu",
+      "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, versión 4.0)",
+      "autor": "Teaching & Learning, Ohio State University Libraries",
+      "url": "https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé «The Details Are Tricky»: por qué una fuente es primaria según la pregunta, por qué puede equivocarse y qué usar cuando los datos no se pueden ver.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "fuentes-wikipedia",
+      "titulo": "Wikipedia:No original research (versión del 14 de diciembre de 2026)",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "En «Primary, secondary and tertiary sources», compará otra manera de definirlas. Son reglas para quienes escriben en Wikipedia.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "noticia-infosecurity",
+      "titulo": "Cloudflare Outage Knocks Hundreds of Websites Offline (21 de junio de 2022)",
+      "autor": "Alessandro Mascellino, Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/news/cloudflare-outage-offline-websites/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé una noticia corta del mismo día y separá lo que toma de la empresa de lo que afirma sin decir cómo lo supo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "bgp-rfc",
+      "titulo": "A Border Gateway Protocol 4 (BGP-4) (RFC 4271, 2006)",
+      "autor": "Yakov Rekhter, Tony Li y Susan Hares (eds.), IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá el resumen para ver cómo se presenta el documento que especifica BGP. El resto es muy técnico.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "incidente",
       "titulo": "Cloudflare outage on June 21, 2022 (informe original)",
       "autor": "Tom Strickx y Jeremy Hartman, Cloudflare",
       "url": "https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Leé el informe técnico como fuente primaria. En «Incident timeline and impact», buscá la hora y el alcance que respaldan cada afirmación.",
+      "por_que": "Leé el informe técnico: es la fuente primaria para saber qué dice la empresa que hizo. En «Incident timeline and impact», buscá la hora y el alcance que respaldan cada afirmación.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -229,6 +295,83 @@
       "idioma": "en",
       "por_que": "Leé para qué se escribe un postmortem y qué se revisa antes de darlo por terminado. Solo enlace.",
       "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-manual",
+      "titulo": "Cognitive Psychology, 9.3, Anchoring",
+      "autor": "Mehgan Andrade y Neil Walker, College of the Canyons; edición de LibreTexts",
+      "url": "https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09%3A_Decision_Making/9.03%3A_Anchoring",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé los ejemplos de anclaje y separá los que piden comparar con una cifra de los que solo la dejan a la vista.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "tversky-kahneman",
+      "titulo": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+      "autor": "Amos Tversky y Daniel Kahneman",
+      "url": "https://doi.org/10.1126/science.185.4157.1124",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En «Adjustment and Anchoring», mirá qué le preguntaban a cada grupo en la prueba de la ruleta y qué midieron. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "muchos-laboratorios",
+      "titulo": "Investigating variation in replicability: A “Many Labs” replication project (2014)",
+      "autor": "Richard A. Klein y otros",
+      "url": "https://eprints.lse.ac.uk/65158/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá en cuántas de las 36 muestras se repitió el anclaje y con qué preguntas. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-dado",
+      "titulo": "On the effect of anchoring on valuations when the anchor is transparently uninformative (2020)",
+      "autor": "Konstantinos Ioannidis, Theo Offerman y Randolph Sloof",
+      "url": "https://doi.org/10.1007/s40881-020-00094-1",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé qué pasó cuando cada persona sabía que el número salía de un dado, y en qué se distinguen los estudios que sí encontraron un efecto.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-incidental",
+      "titulo": "Do Incidental Environmental Anchors Bias Consumers' Price Estimations? (Collabra: Psychology, 2020)",
+      "autor": "David R. Shanks, Pietro Barbieri-Hermitte y Miguel A. Vadillo",
+      "url": "https://doi.org/10.1525/collabra.310",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé el resumen: compara un número que solo está a la vista con uno que la persona tiene que tomar en cuenta.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "consejo-antes",
+      "titulo": "Pushing away from representative advice: Advice taking, anchoring, and adjustment (2015)",
+      "autor": "Christina A. Rader, Jack B. Soll y Richard P. Larrick",
+      "url": "https://ideas.repec.org/a/eee/jobhdp/v130y2015icp26-43.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé en el resumen qué cambia si una persona estima antes o después de recibir un consejo. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "taller-sesgos",
+      "titulo": "An Experimental Evaluation of a De-biasing Intervention for Professional Software Developers (2018)",
+      "autor": "Martin Shepperd, Carolyn Mair y Magne Jørgensen",
+      "url": "https://arxiv.org/abs/1804.03919",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá cuánto achicó el efecto un taller sobre sesgos y qué quedó sin cambiar. Solo enlace.",
+      "tipo": "articulo",
       "revisado": null
     },
     {

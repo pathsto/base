@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio.\n\n```python\npuntos = [4, 9, 6]\nsuma = 0\nfor punto in puntos:\n    suma = suma + punto\n    print(suma)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`19`",
+        "`4`, `13` y `19`, uno por renglón",
+        "`4`, `9` y `6`, uno por renglón"
+      ],
+      "correcta": 1,
+      "explicacion": "`4`, `13` y `19`. El `print` tiene cuatro espacios, así que es parte del cuerpo y se cumple en cada vuelta. Muestra cómo va la suma en ese momento. Elegir `19` es leer el `print` como si estuviera al margen. Elegir `4`, `9` y `6` es confundir la suma con el elemento de la vuelta: eso saldría con `print(punto)`. Antes de predecir, mirá dónde empieza cada línea."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Este programa tendría que contar cuántos números son 10 o más.\n\n```python\nnumeros = [20, 30, 5]\ncuenta = 0\nfor numero in numeros:\n    cuenta = 0\n    if numero >= 10:\n        cuenta = cuenta + 1\nprint(cuenta)\n```\n\n¿Qué sale? ¿Y con `[5, 20, 30]`? ¿Qué línea sobra y qué muestra el programa en realidad?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con la lista original sale `0`. Con `[5, 20, 30]` sale `1`. Sobra la línea 4. El programa muestra si el último número es 10 o más: 1 si lo es y 0 si no.",
+      "explicacion": "Con la lista original sale `0`. Con `[5, 20, 30]` sale `1`. Sobra la línea 4. El programa muestra si el último número es 10 o más: 1 si lo es y 0 si no. Lo correcto son 2 en los dos casos. Que el resultado cambie al reordenar la lista es una señal: una cantidad no depende del orden. El error más probable es quedarse tranquilo porque la línea 2 ya pone el contador en 0 afuera. Está bien puesta, pero la línea 4 la deshace en cada vuelta. Python no avisa nada."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. El pedido es mostrar una sola vez cuántas respuestas fueron «sí».\n\n```python\nrespuestas = [\"no\", \"sí\", \"no\"]\ncuenta = 0\nfor respuesta in respuestas:\n    if respuesta == \"sí\":\n        cuenta = cuenta + 1\n        print(\"Fueron\", cuenta)\n```\n\n¿Qué sale con esta lista? Escribí otra lista con la que no se cumpla el pedido y decí cómo lo arreglarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Fueron 1`, que es lo pedido. Con `[\"sí\", \"sí\"]` salen dos renglones, y con `[\"no\"]` no sale ninguno. Se arregla llevando el `print` al margen.",
+      "explicacion": "Sale `Fueron 1`, que es lo pedido. Con `[\"sí\", \"sí\"]` salen dos renglones, y con `[\"no\"]` no sale ninguno. Se arregla llevando el `print` al margen. Con ocho espacios, el `print` depende del `if`: se cumple una vez por cada «sí». Con la lista del enunciado hay uno solo, y por eso parece correcto. No alcanza con quitarle cuatro espacios: quedaría en el cuerpo del `for` y saldría una vez por vuelta. Al margen se cumple una vez, también cuando no hubo ningún «sí», y ahí muestra `Fueron 0`.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.2](https://docs.python.org/es/3.14/tutorial/controlflow.html#for-statements), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

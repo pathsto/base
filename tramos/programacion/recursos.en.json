@@ -1,5 +1,5 @@
 {
-  "original": "1c983fe0c16a",
+  "original": "29e44685acbf",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -119,7 +119,7 @@
     },
     "python-return": {
       "titulo": "The Python Language Reference (3.14) · Simple statements (in Spanish)",
-      "por_que": "“La sentencia return” says what a call returns and when it returns `None`. English edition: https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement"
+      "por_que": "Section 7.6, “La declaración return”, says what a call returns and when it returns `None`. English edition: https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement"
     },
     "subrutina": {
       "titulo": "Subroutine (in Spanish)",
@@ -127,7 +127,7 @@
     },
     "grafo-dependencias": {
       "titulo": "Dependency graph",
-      "por_que": "It shows with a calculator which sums go first and why there can be more than one order."
+      "por_que": "It shows with a calculator which calculations go first and why there can be more than one order."
     },
     "funcion-en": {
       "titulo": "Function (computer programming)",
@@ -199,7 +199,7 @@
     },
     "python-if": {
       "titulo": "The Python Language Reference (3.14) · Compound statements (in Spanish)",
-      "por_que": "Section 8.1 says which branch is carried out and what happens with the conditions that follow. English edition: https://docs.python.org/3.14/reference/compound_stmts.html"
+      "por_que": "Section 8.1 says which branch is carried out and what happens with the conditions that follow. Sections 8.2 and 8.3 say when a loop repeats and when it ends. English edition: https://docs.python.org/3.14/reference/compound_stmts.html"
     },
     "python-expresiones": {
       "titulo": "The Python Language Reference (3.14) · Expressions (in Spanish)",
@@ -208,6 +208,10 @@
     "python-tipos": {
       "titulo": "The Python Standard Library (3.14) · Built-in Types (in Spanish)",
       "por_que": "It describes the `bool` type and its two values. English edition: https://docs.python.org/3.14/library/stdtypes.html"
+    },
+    "python-estructuras": {
+      "titulo": "The Python Tutorial (3.14) · Data Structures (in Spanish)",
+      "por_que": "Section 5.5 shows how a dictionary is created and looked up and what happens with a key that does not exist. English edition: https://docs.python.org/3.14/tutorial/datastructures.html"
     },
     "de-morgan": {
       "titulo": "De Morgan's laws (in Spanish)",

@@ -1,0 +1,24 @@
+{
+  "original": "68ca498e7dbb",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case.\n\n```python\nshopping = [\"bread\"]\nitems = shopping\nitems.append(\"milk\")\nprint(shopping)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`['bread', 'milk']`",
+        "`['bread']`",
+        "`['milk']`"
+      ],
+      "explicacion": "`['bread', 'milk']`. Line 2 makes both names refer to the same list. `append` changes it on the inside, and the change is seen through either of them. Choosing `['bread']` is imagining that `items` is a box with its own copy. Choosing `['milk']` is reading `append` as an assignment that replaces what was there. With numbers this did not happen: `+` makes another number and leaves the original as it was."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case.\n\n```python\nfruits = [\"pear\", \"grape\", \"pear\"]\ncount = {}\nfor fruit in fruits:\n    count[fruit] = count[fruit] + 1\nprint(count)\n```\n\nIn which round does it stop and with which error? Someone proposes changing line 2 to `count = {\"pear\": 0}`. Is that enough? Write a correction that works with any fruit.",
+      "respuesta_modelo": "It stops in the first round with `KeyError: 'pear'`. The proposal is not enough: it reaches the second round and stops with `KeyError: 'grape'`. What works is asking `if fruit in count:`, adding 1 if it is there, and with `else:` assigning `count[fruit] = 1`.",
+      "explicacion": "It stops in the first round with `KeyError: 'pear'`. The proposal is not enough: it reaches the second round and stops with `KeyError: 'grape'`. What works is asking `if fruit in count:`, adding 1 if it is there, and with `else:` assigning `count[fruit] = 1`. Python works out the right side first. To do that it looks for the value of a key that nobody created. The message says which one. The proposal fixes the key named in the error and leaves the others the same. Always writing `count[fruit] = 1`, without the `if`, does not work either: the error disappears, but the pear stays at 1."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. In the vote from the reading only “yes”, “no” and “blank” are valid.\n\n```python\nvotes = [\"yes\", \"no\", \"yes\"]\ncount = {\"yes\": 0, \"no\": 0, \"blank\": 0}\nfor vote in votes:\n    count[vote] = count[vote] + 1\nprint(count)\n```\n\nWhat comes out? And if the list also had a `\"spoiled\"`? What differences would there be if the dictionary started empty and the program asked whether the key is there?",
+      "respuesta_modelo": "`{'yes': 2, 'no': 1, 'blank': 0}` comes out. With `\"spoiled\"`, the program stops with `KeyError: 'spoiled'` and does not show the result. Starting empty, “blank” would not appear, and `\"spoiled\"` would be counted as one more category.",
+      "explicacion": "`{'yes': 2, 'no': 1, 'blank': 0}` comes out. With `\"spoiled\"`, the program stops with `KeyError: 'spoiled'` and does not show the result. Starting empty, “blank” would not appear, and `\"spoiled\"` would be counted as one more category. Neither of the two is always better. If the categories are fixed, starting with all of them at 0 shows the ones that did not appear, and an unexpected vote is noticed right away. If they are not known beforehand, the keys have to be created as they appear. The risk there is that a typing mistake, such as `\"yess\"`, stays as another category without anyone being warned. What is not valid is assuming that a missing key is read as 0.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, sections 3.1.3](https://docs.python.org/3.14/tutorial/introduction.html#lists) and [5.5](https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

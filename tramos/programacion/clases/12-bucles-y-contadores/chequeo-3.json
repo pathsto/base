@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio.\n\n```python\ncompras = [\"pan\"]\nlista = compras\nlista.append(\"leche\")\nprint(compras)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`['pan', 'leche']`",
+        "`['pan']`",
+        "`['leche']`"
+      ],
+      "correcta": 0,
+      "explicacion": "`['pan', 'leche']`. La línea 2 hace que los dos nombres se refieran a la misma lista. `append` la cambia por dentro, y el cambio se ve por cualquiera de los dos. Elegir `['pan']` es imaginar que `lista` es una caja con su propia copia. Elegir `['leche']` es leer `append` como una asignación que reemplaza lo que había. Con números esto no pasaba: `+` hace otro número y deja el original como estaba."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio.\n\n```python\nfrutas = [\"pera\", \"uva\", \"pera\"]\ncuenta = {}\nfor fruta in frutas:\n    cuenta[fruta] = cuenta[fruta] + 1\nprint(cuenta)\n```\n\n¿En qué vuelta se detiene y con qué error? Alguien propone cambiar la línea 2 por `cuenta = {\"pera\": 0}`. ¿Alcanza? Escribí una corrección que sirva con cualquier fruta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se detiene en la primera vuelta con `KeyError: 'pera'`. La propuesta no alcanza: llega a la segunda vuelta y se detiene con `KeyError: 'uva'`. Sirve preguntar `if fruta in cuenta:`, sumar 1 si está, y con `else:` asignar `cuenta[fruta] = 1`.",
+      "explicacion": "Se detiene en la primera vuelta con `KeyError: 'pera'`. La propuesta no alcanza: llega a la segunda vuelta y se detiene con `KeyError: 'uva'`. Sirve preguntar `if fruta in cuenta:`, sumar 1 si está, y con `else:` asignar `cuenta[fruta] = 1`. Python calcula primero la derecha. Para eso busca el valor de una clave que nadie creó. El mensaje dice cuál es. La propuesta arregla la clave que se nombró en el error y deja las demás igual. Poner siempre `cuenta[fruta] = 1`, sin el `if`, tampoco sirve: el error desaparece, pero la pera queda en 1."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. En la votación de la lectura solo valen «sí», «no» y «blanco».\n\n```python\nvotos = [\"sí\", \"no\", \"sí\"]\ncuenta = {\"sí\": 0, \"no\": 0, \"blanco\": 0}\nfor voto in votos:\n    cuenta[voto] = cuenta[voto] + 1\nprint(cuenta)\n```\n\n¿Qué sale? ¿Y si la lista tuviera además un `\"nulo\"`? ¿Qué diferencias habría si el diccionario empezara vacío y se preguntara si la clave está?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `{'sí': 2, 'no': 1, 'blanco': 0}`. Con `\"nulo\"`, el programa se detiene con `KeyError: 'nulo'` y no muestra el resultado. Empezando vacío, «blanco» no aparecería, y `\"nulo\"` se contaría como una categoría más.",
+      "explicacion": "Sale `{'sí': 2, 'no': 1, 'blanco': 0}`. Con `\"nulo\"`, el programa se detiene con `KeyError: 'nulo'` y no muestra el resultado. Empezando vacío, «blanco» no aparecería, y `\"nulo\"` se contaría como una categoría más. Ninguna de las dos es mejor siempre. Si las categorías son fijas, empezar con todas en 0 muestra las que no aparecieron, y un voto inesperado se nota enseguida. Si no se conocen de antemano, hay que crear las claves a medida que aparecen. El riesgo ahí es que un error de tipeo, como `\"sii\"`, quede como otra categoría sin que nadie avise. Lo que no vale es suponer que una clave que falta se lee como 0.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, secciones 3.1.3](https://docs.python.org/es/3.14/tutorial/introduction.html#lists) y [5.5](https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

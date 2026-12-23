@@ -1,0 +1,28 @@
+{
+  "original": "b55da86c7a48",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the jar with 110 candies. The group with the 20 had a median of 45 and the one with the 200, 120. Why is an anchoring effect seen between the groups? Why isn't it erased by the second group landing close to 110? What can't you say about Olga, who saw the 20 and answered 40?",
+      "explicacion": "Anchoring is seen in the difference between the groups, not in who was right. A high number can bring you closer to the correct answer if people tend to fall short. The most likely mistake is saying the second group didn't get anchored because it was right. With Olga it's the same the other way around: she answered close to the 20 and that alone doesn't prove it.",
+      "respuesta_modelo": "The groups were drawn by lot, saw different numbers, and their answers shifted toward the number each one saw. One of them landing close to the truth doesn't change that difference. About Olga I can't say that she got anchored: I don't know what she would have answered without the 20."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You're asked whether a bridge is longer or shorter than 900 meters. You answer shorter and estimate 600. With that alone, did the 900 shift your answer?",
+      "opciones": [
+        "It's not known: what you'd have said without that number is missing",
+        "Yes: a high number always pulls the answer upward",
+        "No: 600 is far from 900, so you thought for yourself"
+      ],
+      "explicacion": "Maybe without the 900 you'd have said 400, or 600 as well. It can't be seen from a single answer. The third one is tempting, because the distance looks like proof: but someone can end up far from the number and still higher than they would have said on their own. The second turns a result about groups into a rule for each person."
+    },
+    "c2-3": {
+      "enunciado": "In the wine study, 316 people made a random price with a die. What can be said from that result?",
+      "opciones": [
+        "That a random number doesn't influence any estimate",
+        "That no clear effect of the die on the price was seen there",
+        "That the 1974 wheel experiment was done badly"
+      ],
+      "explicacion": "The result speaks about that number, that question and those people. The first one stretches it to every estimate, and the wheel showed an effect with another question. The third doesn't follow either: one study asked for an estimate of a fact and the other for a price of one's own. The most likely mistake is to keep the latest study and throw out the earlier one."
+    }
+  }
+}

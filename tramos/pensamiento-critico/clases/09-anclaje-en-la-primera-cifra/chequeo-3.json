@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Tenés que calcular cuántas horas lleva armar una muestra. Una compañera ya hizo su cuenta y te la ofrece. Hay tiempo. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pedirle la cifra y después buscar datos que la expliquen",
+        "Pedirle la cifra y restarle algo, para no quedar pegado",
+        "Hacer primero tu cuenta y después comparar las dos"
+      ],
+      "correcta": 2,
+      "explicacion": "Si escribís la tuya antes, la de ella no la pudo arrastrar, y tenés dos cuentas para comparar. La primera empieza por su cifra y busca razones a su favor. La segunda también parte de su número: restar porque sí no es tener un dato. La cifra de ella puede ser mejor que la tuya, y por eso conviene mirarla después."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Volvé a la cena. Mirta calculó 200 porciones porque el año pasado fueron 190 personas. Se vendieron 198 entradas y no se venden más. Un compañero propone 300 para no quedar anclados. ¿Cuántas hacés y qué le contestás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Unas 200. Las 198 entradas dan ese número aunque Mirta no hubiera dicho nada. Le diría que la cifra de ella era buena, porque salía de la cena anterior, y que 300 no sale de ningún dato.",
+      "explicacion": "También valen 198 justas, o 198 más un margen, si decís para qué: gente que repite o una olla que se quema. El error más probable es alejarse de la primera cifra a propósito. Eso también es dejar que ella decida, solo que para el otro lado. Tapá el 200 y mirá las entradas."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Alguien te dice: «Ya sé qué es el anclaje, así que el precio que me tiraron no me influye». ¿Qué le contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que saberlo puede ayudar, y que igual haga su cuenta aparte",
+        "Que tiene razón, siempre que el precio le parezca un disparate",
+        "Que no pierda tiempo: haga lo que haga, el efecto aparece"
+      ],
+      "correcta": 0,
+      "explicacion": "En el estudio con programadores, un taller achicó la diferencia entre los grupos y no la borró. La segunda confía en que lo exagerado no arrastra. En ese mismo estudio, a un grupo le nombraron 200 renglones por hora, un número alto, y sus respuestas fueron mucho mayores que las del otro. La tercera se va para el otro lado: el efecto no aparece en todas las condiciones y se puede achicar."
+    }
+  ]
+}

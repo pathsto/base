@@ -1,0 +1,28 @@
+{
+  "original": "52b45a84cb99",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about the pipe. The plumber arrived at 9, saw a crack and wrote that, from the amount of water, the pipe “must have broken in the early hours.” The principal told it in the newsletter. What did the plumber observe, what did he deduce and what did he rely on, what did the principal do, and which record would you look for?",
+      "respuesta_modelo": "He observed the crack and the amount of water at 9. He deduced that it broke in the early hours, from the amount of water. The principal repeated that deduction. I'd look for a record of water use by the hour: it would show when it started to go up.",
+      "explicacion": "The most likely mistake is to write that the plumber saw the pipe break, because he's the one who knows most about it. Knowing a lot improves a deduction and doesn't turn it into an observation. Notice too what was lost in the repeating: the newsletter says “broke” and the work report said “must have broken.”"
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A tourism page says: “The cave gets about 140 visitors a day.” It doesn't say where the number comes from or who's writing. Question: how many people visit the cave each day? How do you classify the page?",
+      "opciones": [
+        "Primary: it gives a specific figure and quotes nobody",
+        "Secondary: tourism pages repeat what others say",
+        "Not enough to tell: who counted the visitors is missing"
+      ],
+      "explicacion": "It could have been written by the guide who counts people at the entrance, or by someone who copied the figure from a leaflet. The text doesn't let you tell them apart. The second option may turn out to be true, but it comes from an idea about tourism pages and not from what this one says. Quoting nobody doesn't show that they counted either: sometimes it's just a missing citation."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A magazine copies, in quotation marks, a sentence from a train company's statement. The full statement is on the company's website. You want to know what the company said. Which one do you answer with?",
+      "opciones": [
+        "The statement: the magazine chose one part",
+        "The magazine: quotation marks make it primary",
+        "Either one: a sentence in quotation marks is complete"
+      ],
+      "explicacion": "The company speaks in the statement and the magazine repeats. The most likely mistake is to think the quotation marks bring the magazine closer to the company. Even if they're copied correctly, they don't show what the rest said. If the statement were no longer there, the magazine might be the closest thing you have, and you'd note it that way."
+    }
+  }
+}

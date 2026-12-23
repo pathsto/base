@@ -1,0 +1,163 @@
+{
+  "id": "programacion/12",
+  "titulo": "Bucles y contadores",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 11 de Programación, decí qué rama de un `if` con `else` se cumple, también con el valor justo del borde.",
+    "De la clase 10 de Programación, distinguí un string de un número y decí a qué objeto se refiere cada nombre.",
+    "De la clase 9 de Programación, seguí una repetición de Little Man Computer y decí con qué entradas se detiene.",
+    "De la clase 7 de Programación, defendé un invariante en tres pasos y señalá qué cantidad disminuye en cada vuelta."
+  ],
+  "entender": [
+    "Qué líneas se repiten en un bucle, cuáles se cumplen una sola vez y por qué el contador empieza en 0 antes del bucle.",
+    "Qué frase sigue siendo cierta en cada vuelta y por qué un `for` sobre una lista que no cambia termina solo.",
+    "Cómo contar por categoría con un diccionario y qué pasa cuando dos nombres se refieren a un mismo objeto que cambia por dentro."
+  ],
+  "construir": {
+    "que": "Un programa de Python que cuenta prendas por talle, muestra también los talles con 0 y junta en un solo número las de otros talles.",
+    "comprobar": "Correlo con M, S, XL, M, S, M: muestra 2 de S, 3 de M, 0 de L y 1 en otras. Con la lista vacía, todo en 0. Con L, XS, XL, L: 2 de L y 2 en otras. Una versión que empieza con el diccionario vacío y crea cada clave falla: no muestra la L y agrega XL como una categoría más."
+  },
+  "objetivos": [
+    "Predecir la traza de un bucle ajeno de Python con una fila por vuelta, también con la lista vacía.",
+    "Defender un contador con su invariante y explicar qué hace que el bucle termine.",
+    "Ordenar las líneas de un conteo y contar cuántos órdenes cumplen.",
+    "Modificar un conteo para que use un diccionario y evitar el `KeyError` de una clave que todavía no existe.",
+    "Distinguir una línea que cambia una lista o un diccionario por dentro de una que mueve un nombre."
+  ],
+  "requiere": [
+    "programacion/11"
+  ],
+  "minutos": 285,
+  "bibliografia": [
+    {
+      "ref": "python",
+      "grupo": "base",
+      "para_que": "Después de la final, leé la sección 4.2 y «Listas», en la 3.1.3. Buscá qué dice sobre modificar una colección mientras se la recorre y qué pasa cuando asignás una lista a otra variable."
+    },
+    {
+      "ref": "python-estructuras",
+      "grupo": "base",
+      "para_que": "Leé la sección 5.5. ¿Qué pasa al pedir una clave que no existe? La página muestra también otra manera de evitar el error, que acá no usamos."
+    },
+    {
+      "ref": "python-if",
+      "grupo": "base",
+      "para_que": "Leé las secciones 8.2 y 8.3. ¿Cuántas veces se calcula la lista de un `for`? En la edición en español, parte de la 8.3 está en inglés."
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré los programas de la práctica paso a paso, recién cuando tengas la tabla escrita. Mirá cómo la flecha roja vuelve a la línea del `for`."
+    },
+    {
+      "ref": "invariante-bucle",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la introducción y buscá en qué momentos tiene que valer la frase. Comparalo con los tres pasos de la segunda lectura."
+    },
+    {
+      "ref": "variante-bucle",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el primer párrafo y relacionalo con lo que queda por recorrer en una lista."
+    },
+    {
+      "ref": "primm",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé el resumen y reconocé en las partes de la práctica los cinco momentos que nombra: predecir, correr, investigar, modificar y crear."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Contar las cartas rojas (5 min)",
+      "texto": "Caso ficticio. No hace falta escribir ningún programa. Una pila tiene cinco cartas, en este orden: roja, negra, roja, roja, negra. Alguien quiere saber cuántas son rojas y sigue esta hoja al pie de la letra. «Por cada carta de la pila: poné el contador en 0; si la carta es roja, sumale 1 al contador. Cuando no queden cartas, decí el contador». ¿Qué número dice al final? ¿Y si la última carta fuera roja? ¿Y si la pila estuviera vacía? Anotá cómo queda el contador después de cada carta, qué le cambiarías a la hoja y qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una cadena, cuatro cartas y una parada (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Una pila, una sola pasada (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una vuelta por elemento (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se repite (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Por qué termina y por qué le creés (9 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo que ya miraste (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Un contador por categoría (14 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Claves y nombres (8 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Del conteo ajeno al tuyo (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres bucles (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro conteos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El conteo que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

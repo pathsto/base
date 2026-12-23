@@ -1,0 +1,56 @@
+{
+  "original": "4797d062f88a",
+  "titulo": "A conclusion that does not follow",
+  "saber_antes": [
+    "From class 2, separating premises from the conclusion and finding what an argument takes for granted.",
+    "From class 1, telling what can be checked from an opinion."
+  ],
+  "entender": [
+    "Why true reasons may not be enough for their conclusion, and why that doesn't make the conclusion false.",
+    "What a good argument that looks like a fallacy has that the fallacy lacks."
+  ],
+  "construir": {
+    "que": "A review of five explanations of a real outage and of a new case, with the evidence each one is missing.",
+    "comprobar": "For each one that doesn't hold up, write a case in which the reasons are true and the conclusion is false, or the option missing from the list. Try it on the milonga case: a review that only looks at the form rejects the first conclusion, which is well supported."
+  },
+  "objetivos": [
+    "Decide whether an argument holds up by looking for a possible case that breaks it or an option missing from its list.",
+    "State what evidence is missing for the argument to hold up, or how far it can go with what there is.",
+    "Recognize three fallacies that are common when explaining a failure: after this, therefore because of this; false dilemma; and single cause.",
+    "Tell a weak argument from a good one that has the same form."
+  ],
+  "bibliografia": {
+    "metodos-logica": {
+      "para_que": "In English. “After this, therefore because of this” comes from §2.3 and the false dilemma from §2.4. §2.2 and §2.3 have three other fallacies the class names. The practice says which paragraphs to read."
+    },
+    "causa-unica": {
+      "para_que": "In English. The definition of the fallacy of the single cause comes from here."
+    },
+    "incidente": {
+      "para_que": "In English, link only. It's the real report used in the practice. That's where you look for the evidence the explanations are missing."
+    },
+    "falacias-sep": {
+      "para_que": "In English, link only. Section 1 goes through the most cited fallacies and shows that the people who study them don't always agree on how to define them. Section 2.1 names “affirming the consequent.”"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The cracked pieces · 8 min",
+      "texto": "A fictional case. A pottery workshop writes: “On Monday we started using the new clay. On Wednesday, four pieces came out of the kiln cracked. The new clay is bad.” The first two facts are true. Without looking anything up, answer: Do you accept the conclusion? What else could have happened? What would you look at to decide? Save your answer: you'll review it at the end."
+    },
+    "repaso": { "titulo": "Warming up · 6 min" },
+    "lectura": { "titulo": "True reasons that aren't enough · 8 min" },
+    "chequeo-1": { "titulo": "Find the case that breaks it · 6 min" },
+    "lectura-2": { "titulo": "What was left off the list · 9 min" },
+    "chequeo-2": { "titulo": "Is the list complete? · 6 min" },
+    "lectura-3": { "titulo": "When it is enough · 9 min" },
+    "chequeo-3": { "titulo": "Same form, different answer · 7 min" },
+    "practica": { "titulo": "Five explanations of a real outage · 130 min" },
+    "error": {
+      "titulo": "The snack bar freezer · 20 min",
+      "pista": "For each note, ask what would happen if it were true. Is there still a possible case in which it fails?"
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "A conclusion you corrected · 25 min" }
+  }
+}

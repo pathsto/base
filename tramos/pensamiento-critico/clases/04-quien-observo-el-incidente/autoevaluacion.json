@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Encontrás un manual de cocina para familias, impreso en 1950. ¿Para cuál de estas preguntas es fuente primaria?",
+      "tipo": "opcion",
+      "opciones": [
+        "Qué platos recomendaba ese manual",
+        "Qué cenaba la mayoría de las familias en 1950",
+        "Cómo se cocinaba en las casas en 1850"
+      ],
+      "correcta": 0,
+      "explicacion": "Las recomendaciones están en el manual: son lo que estudiás. La segunda tienta porque el año coincide. Pero recomendar un plato no muestra que la gente lo cocinara. Para eso buscarías cartas, listas de compras o encuestas de la época. De 1850, el manual solo podría contar lo que tomó de otros."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Acta ficticia de un árbitro: «En el minuto 30 expulsé al número 4. El número 7 me dijo que se había lastimado en el vestuario, antes de entrar». Pregunta: ¿dónde se lastimó el número 7? ¿Qué es el acta?",
+      "tipo": "opcion",
+      "opciones": [
+        "Primaria: el árbitro estuvo en todo el partido",
+        "Secundaria: el árbitro repite lo que le dijeron",
+        "No alcanza: el acta no dice de dónde sale el dato"
+      ],
+      "correcta": 1,
+      "explicacion": "El árbitro vio la expulsión y no vio la lesión. Sobre el vestuario repite al jugador, y lo aclara. El error más probable es ponerle una sola etiqueta al acta entera. «No alcanza» no va, porque sí sabemos quién lo contó. Falta saber si es cierto, y esa es otra pregunta."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una empresa de ómnibus publica: «El 96 % de nuestros viajes llegó en hora, según el GPS de cada coche». Una asociación de pasajeros pide esos mismos datos y publica: «La empresa cuenta como “en hora” los viajes con hasta 20 minutos de atraso. Con un límite de 5 minutos, son el 61 %». Pregunta: ¿qué parte de los viajes llegó en hora? Clasificá los dos textos, decí qué aporta cada uno y qué dato pedirías que no dependa de la empresa.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La empresa es primaria: midió con sus coches. La asociación es secundaria: analiza datos que tomó de la empresa. La empresa aporta la medición; la asociación muestra qué llama «en hora» y hace la cuenta con otro límite. Las dos cifras pueden ser ciertas, porque usan límites distintos. Pediría horas de llegada anotadas por otras personas en algunas paradas.",
+      "explicacion": "El error más probable es quedarse con el 96 % porque viene de la fuente primaria, o con el 61 % porque la empresa tiene un interés. Mirá cómo llegó cada una. También es fácil pensar que son dos mediciones: hay una sola, la del GPS. Si un GPS falla, fallan las dos cifras. Si pusiste a la asociación como primaria para su propia cuenta, vale si aclaraste que los datos son de la empresa."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Te llega un video sin autor ni fecha, con este texto: «Así está hoy el puente viejo». Se ve un puente cubierto de agua. Pregunta: ¿cómo está hoy el puente? ¿Qué anotás sobre el video?",
+      "tipo": "opcion",
+      "opciones": [
+        "Primaria: una cámara registró el puente cubierto",
+        "Secundaria: el video llegó reenviado por otras personas",
+        "No alcanza: falta saber quién lo filmó y qué día"
+      ],
+      "correcta": 2,
+      "explicacion": "Una cámara registró algo, y no sabemos si fue hoy ni si es ese puente. Puede ser de otra crecida. La primera opción es la que más tienta, porque parece que lo vieras vos. Con el autor y la fecha podría ser primario. Que te lo hayan reenviado no cambia lo que filmó la cámara, así que tampoco lo hace secundario."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Comentario ficticio: «Ese libro sobre la inundación lo escribió alguien que no estuvo. Por lo tanto, no sirve para saber qué pasó». Escribí la premisa y la conclusión, y la premisa no dicha. Después contá un caso en que la premisa no dicha sea falsa.",
+      "tipo": "abierta",
+      "respuesta_modelo": "P1. El libro lo escribió alguien que no estuvo. P2 [no dicha]. Quien no estuvo no puede escribir algo que sirva para saber qué pasó. C. El libro no sirve para saber qué pasó. Caso: la autora comparó treinta testimonios con los registros de altura del río y corrigió horas que varias personas recordaban mal.",
+      "explicacion": "P1 muestra que el libro es secundario para esa pregunta, y nada más. Tu caso tiene que dejar P1 en pie: si contestaste «quizá sí estuvo», cambiaste la premisa dicha. Tampoco demuestra que el libro sea bueno. Muestra que hay que mirar cómo trabajó."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Comunicado ficticio firmado por el gerente de un hotel: «Nuestra respuesta al apagón fue excelente». ¿Para cuál de estas preguntas es fuente primaria?",
+      "tipo": "opcion",
+      "opciones": [
+        "¿Cuántos minutos tardó el hotel en responder?",
+        "¿Cómo calificó el gerente la respuesta del hotel?",
+        "¿Cómo calificaron los huéspedes esa respuesta?"
+      ],
+      "correcta": 1,
+      "explicacion": "«Excelente» es una valoración, y el comunicado muestra que el gerente la hizo. No da minutos, así que no responde la primera. La tercera la contestan los huéspedes. El error más probable es pensar que un texto con una opinión no sirve como fuente. Sirve para saber qué opinó quien lo firma."
+    }
+  ]
+}
