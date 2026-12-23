@@ -1,5 +1,5 @@
 ---
-original: bfd4f04429af
+original: 3e802ad009b2
 ---
 # An answered objection and a chosen finding (20 min)
 
@@ -23,6 +23,8 @@ The [stage checklist](https://github.com/pathsto/base/blob/main/tramos/pensamien
 - a decision you made in the bike lane case, with the fact that justifies it;
 - what you expected to find before opening the report;
 - whether it matched, and what explains the difference or the match.
+
+Here you predicted what you would find. The checklist also asks you to predict what happens when a condition in the case changes: you didn't practice that in this class.
 
 If a sentence is missing, write it now and note that you added it. This is a rehearsal. To pass, the checklist is ticked with a new case.
 

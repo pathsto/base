@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda para ubicar, contestar y elegir.** Para entender el inglés podés usar la tabla de abajo, un diccionario o un traductor. No hace falta otra persona ni un asistente.
 
-**Dónde cortar:** si venís de leer los tres bloques, este es un buen momento para dejar y seguir otro día. Adentro de la práctica, el mejor corte es al final de la parte 2.
+**Dónde cortar:** si venís de leer los tres bloques, este es un buen momento para dejar y seguir otro día. Adentro de la práctica, el mejor corte es al final de la parte 2. Si necesitás otro descanso, cortá al terminar la práctica, antes del error plantado.
 
 Vas a contestar objeciones con la cronología del informe [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Si la página no abre o cambió, usá la [copia del 22 de junio de 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Si tampoco abre, usá el resumen del final y anotá que no viste la página.
 
@@ -39,7 +39,7 @@ Alguien las leyó y objetó, una por ficha. Es un personaje **ficticio**:
 Hacé esto con cada una, **15 minutos por ficha** como mucho:
 
 1. Escribí la objeción en su versión más fuerte. Si ya lo está, copiala.
-2. Anotá a qué apunta: la premisa, la prueba o el paso. Decí qué se cae si tiene razón.
+2. Escribí cuál es el dato de la ficha. Anotá a qué apunta la objeción: la premisa, la prueba o el paso. Decí qué se cae si tiene razón.
 3. **Antes de abrir el informe**, anotá qué esperás encontrar y qué vas a terminar haciendo: mostrar un dato, acotar o reconocer.
 4. Buscá en «Incident timeline and impact». Mirá también las líneas de antes y de después de la hora que nombra la ficha. Si no alcanza, leé los dos primeros párrafos de «Introduction».
 5. Copiá la hora y el pasaje que usás, en diez palabras o menos.
@@ -50,7 +50,7 @@ Compará con lo que esperabas. Si no coincide, no quiere decir que hayas pensado
 
 **Para retomar:** guardá las tres respuestas y lo que esperabas.
 
-## 2. Una objeción a tu ficha (35 min)
+## 2. Una objeción a tu ficha (40 min)
 
 Tomá tus tres fichas de la clase 14. Si no las tenés, usá estas, que están completas:
 
@@ -61,7 +61,7 @@ Tomá tus tres fichas de la clase 14. Si no las tenés, usá estas, que están c
 | Pasaje | «Beginning at 6:29 UTC» | «impacted 50% of total requests» | «Work begins to revert»; «last of the reverts has been completed» |
 | Veredicto | Se sostiene, con dos minutos de diferencia. | No se pudo decidir. Según la empresa, fue el 50 %. | Se sostiene. |
 | Por qué | Ubica el comienzo dos minutos después que el informe, y lo midió por su lado. | El número lo da la empresa. No encontré la cuenta. | De 06:58 a 07:42 hay 44 minutos. |
-| Hasta dónde llega | No muestra cada *data center*. | No dice si es el peor momento o un promedio. | Las horas son de la empresa y no traen segundos. |
+| Hasta dónde llega | El minuto exacto lo da solo la empresa. No muestra cada *data center*. | No dice si es el peor momento o un promedio. | Las horas son de la empresa y no traen segundos. |
 
 1. Elegí la ficha que más te gustaría contar. Escribí su premisa, su prueba y su paso, un renglón para cada uno.
 2. Escribí tres objeciones, una para cada lugar. Estas preguntas ayudan:
@@ -69,8 +69,8 @@ Tomá tus tres fichas de la clase 14. Si no las tenés, usá estas, que están c
 | Lugar | Preguntas para objetarte |
 |---|---|
 | La premisa | ¿Alguna otra línea da otra hora o cuenta otra cosa? |
-| La prueba | ¿Quién lo dice? ¿Qué midió? ¿Está hablando de lo mismo que mi frase? |
-| El paso | Si el dato es cierto, ¿qué otra cosa podría haber pasado? ¿Dije más de lo que muestra? |
+| La prueba | ¿Quién lo dice? ¿Qué midió? ¿Cómo lo supo? |
+| El paso | Si el dato es cierto, ¿qué otra cosa podría haber pasado? ¿Habla de lo mismo que mi frase? ¿Dije más de lo que muestra? |
 
 3. Quedate con la que haría caer más cosas si fuera cierta. Contestala con los siete pasos de la parte 1.
 4. Para las otras dos fichas, escribí en un renglón la objeción más fuerte que se te ocurra y qué harías: mostrar, acotar, reconocer o seguir buscando.
@@ -101,7 +101,7 @@ Llegaron tres mensajes:
 
 Contestá los tres mensajes. Después elegí un hallazgo para llevarle al municipio y escribí su límite.
 
-## 4. Elegir tu hallazgo (20 min)
+## 4. Elegir tu hallazgo (15 min)
 
 Volvé a tu dossier. Podés elegir entre tus tres fichas, como quedaron después de las objeciones. Si usaste las preparadas, elegí entre las A, B y C.
 
@@ -119,9 +119,9 @@ No hay un único hallazgo correcto. Guardalo con su fuente, el pasaje, la objeci
 
 En el sitio, pegá las respuestas de la parte 1, tu objeción con su respuesta, el caso de la ciclovía y tu hallazgo. Antes de abrir la resolución, anotá de qué respuesta estás menos seguro o segura y por qué. Después compará.
 
-## Si la página no abre
+## Si una página no abre
 
-Resumen de la introducción y la cronología, con palabras nuestras. Las horas son UTC.
+Resumen de la introducción y la cronología del informe, con palabras nuestras. Las horas son UTC.
 
 | Hora | Qué cuenta el informe |
 |---|---|
@@ -135,5 +135,7 @@ Resumen de la introducción y la cronología, con palabras nuestras. Las horas s
 | 08:00 | Cierran el incidente. |
 
 La introducción agrega que a las 06:58 volvió el primer *data center*, que a las 07:42 ya funcionaban todos y que en otros lugares Cloudflare siguió andando con normalidad.
+
+**Kentik** ([copia](https://web.archive.org/web/20230131112123/https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/)) cuenta un corte parcial desde las 06:29, de unos 30 minutos. El volumen de tráfico hacia Cloudflare cayó un 52 % y empezó a volver a las 07:01. Cita un aviso de la página de estado de Cloudflare sobre ese incidente.
 
 > **Fuente:** el [informe](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) es de Tom Strickx y Jeremy Hartman, Cloudflare; la [medición](https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/), de Doug Madory, Kentik. Ninguno tiene licencia abierta: se enlazan, se citan frases breves y se cuentan con palabras propias. Las fichas, las objeciones, el caso de la ciclovía y las consignas son propios. Ni la empresa ni Kentik recibieron estas objeciones.

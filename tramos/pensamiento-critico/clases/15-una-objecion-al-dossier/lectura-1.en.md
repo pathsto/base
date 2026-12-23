@@ -1,5 +1,5 @@
 ---
-original: 1930a9d9fda4
+original: f600ca5e0b8c
 ---
 # What is the objection aimed at? (9 min)
 
@@ -34,7 +34,7 @@ Three objections come in:
 | “Was the phone set to the right time?” | The evidence | The fact may be true. The photos aren't enough to know. |
 | “That's two days. It may have been slower on Friday and less slow on Saturday.” | The step | It accepts both facts. It says the conclusion doesn't come out of them. |
 
-To place it, ask this question: **if the person objecting is right, what falls?**
+To place it, first write down which fact you start from. Then ask: **if the person objecting is right, what falls?**
 
 - The fact falls: it's aimed at the premise.
 - The fact is left without being shown: it's aimed at the evidence.

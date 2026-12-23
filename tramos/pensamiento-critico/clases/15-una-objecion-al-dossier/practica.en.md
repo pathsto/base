@@ -1,11 +1,11 @@
 ---
-original: 42787e5574f8
+original: 61b894d6a8a0
 ---
 # Answer an objection and choose your finding (130 min)
 
 **Allowed help: none for placing, answering and choosing.** To understand the report you can use the table below, a dictionary or a translator. You don't need another person or an assistant.
 
-**Where to stop:** if you've just read the three blocks, this is a good moment to leave it and go on another day. Within the practice, the best place to stop is at the end of part 2.
+**Where to stop:** if you've just read the three blocks, this is a good moment to leave it and go on another day. Within the practice, the best place to stop is at the end of part 2. If you need another break, stop when you finish the practice, before the planted error.
 
 You're going to answer objections with the timeline in the report [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). If the page doesn't open or has changed, use the [copy from June 22, 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). If that doesn't open either, use the summary at the end and note that you didn't see the page.
 
@@ -42,7 +42,7 @@ Someone read them and objected, once per card. This is a **fictional** character
 Do this with each one, **15 minutes per card** at most:
 
 1. Write the objection in its strongest version. If it already is, copy it.
-2. Note what it's aimed at: the premise, the evidence or the step. Say what falls if it's right.
+2. Write down what the card's fact is. Note what the objection is aimed at: the premise, the evidence or the step. Say what falls if it's right.
 3. **Before opening the report**, note what you expect to find and what you'll end up doing: showing a fact, narrowing or acknowledging.
 4. Look in “Incident timeline and impact.” Look also at the lines before and after the time the card names. If that isn't enough, read the first two paragraphs of “Introduction.”
 5. Copy the time and the passage you use, in ten words or fewer.
@@ -53,7 +53,7 @@ Compare with what you expected. If it doesn't match, that doesn't mean you reaso
 
 **To pick up again:** keep the three answers and what you expected.
 
-## 2. An objection to your card (35 min)
+## 2. An objection to your card (40 min)
 
 Take your three cards from class 14. If you don't have them, use these, which are complete:
 
@@ -64,7 +64,7 @@ Take your three cards from class 14. If you don't have them, use these, which ar
 | Passage | “Beginning at 6:29 UTC” | “impacted 50% of total requests” | “Work begins to revert”; “last of the reverts has been completed” |
 | Verdict | Supported, with a two-minute difference. | Couldn't be decided. According to the company, it was 50%. | Supported. |
 | Why | It puts the start two minutes later than the report, and measured it separately. | The number comes from the company. I didn't find the count. | From 06:58 to 07:42 there are 44 minutes. |
-| How far it goes | It doesn't show each data center. | It doesn't say whether it's the worst moment or an average. | The times are the company's and have no seconds. |
+| How far it goes | Only the company gives the exact minute. It doesn't show each data center. | It doesn't say whether it's the worst moment or an average. | The times are the company's and have no seconds. |
 
 1. Choose the card you'd most like to tell. Write its premise, its evidence and its step, one line for each.
 2. Write three objections, one for each place. These questions help:
@@ -72,8 +72,8 @@ Take your three cards from class 14. If you don't have them, use these, which ar
 | Place | Questions for objecting to yourself |
 |---|---|
 | The premise | Does any other line give another time or tell something else? |
-| The evidence | Who says it? What did they measure? Is it about the same thing as my sentence? |
-| The step | If the fact is true, what else could have happened? Did I say more than it shows? |
+| The evidence | Who says it? What did they measure? How did they know? |
+| The step | If the fact is true, what else could have happened? Is it about the same thing as my sentence? Did I say more than it shows? |
 
 3. Keep the one that would bring more things down if it were true. Answer it with the seven steps from part 1.
 4. For the other two cards, write in one line the strongest objection you can think of and what you'd do: show, narrow, acknowledge or keep looking.
@@ -104,7 +104,7 @@ Three messages came in:
 
 Answer the three messages. Then choose a finding to take to the city and write its limit.
 
-## 4. Choose your finding (20 min)
+## 4. Choose your finding (15 min)
 
 Go back to your dossier. You can choose among your three cards, as they ended up after the objections. If you used the prepared ones, choose among A, B and C.
 
@@ -122,9 +122,9 @@ There isn't a single correct finding. Keep it with its source, the passage, the 
 
 On the site, paste the answers from part 1, your objection with its answer, the bike lane case and your finding. Before opening the solution, note which answer you're least sure of and why. Then compare.
 
-## If the page doesn't open
+## If a page doesn't open
 
-A summary of the introduction and the timeline, in our own words. The times are UTC.
+A summary of the report's introduction and timeline, in our own words. The times are UTC.
 
 | Time | What the report tells |
 |---|---|
@@ -138,5 +138,7 @@ A summary of the introduction and the timeline, in our own words. The times are 
 | 08:00 | They close the incident. |
 
 The introduction adds that at 06:58 the first data center came back, that at 07:42 all of them were already working and that in other places Cloudflare went on running normally.
+
+**Kentik** ([copy](https://web.archive.org/web/20230131112123/https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/)) tells of a partial outage from 06:29, lasting about 30 minutes. The volume of traffic to Cloudflare dropped by 52% and began to return at 07:01. It quotes a notice from Cloudflare's status page about that incident.
 
 > **Source:** the [report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) is by Tom Strickx and Jeremy Hartman, Cloudflare; the [measurement](https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/), by Doug Madory, Kentik. Neither has an open license: they're linked, short phrases are quoted and they're told in our own words. The cards, the objections, the bike lane case and the instructions are our own. Neither the company nor Kentik received these objections.

@@ -31,7 +31,7 @@ Llegan tres objeciones:
 | «¿El teléfono estaba en hora?» | La prueba | El dato puede ser cierto. Las fotos no alcanzan para saberlo. |
 | «Son dos días. Pudo atrasar más el viernes y menos el sábado.» | El paso | Acepta los dos datos. Dice que la conclusión no sale de ahí. |
 
-Para ubicarla, hacé esta pregunta: **si quien objeta tiene razón, ¿qué se cae?**
+Para ubicarla, escribí primero cuál es el dato del que partís. Después preguntá: **si quien objeta tiene razón, ¿qué se cae?**
 
 - Se cae el dato: apunta a la premisa.
 - El dato queda sin mostrar: apunta a la prueba.

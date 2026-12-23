@@ -21,6 +21,8 @@ La [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamient
 - lo que esperabas encontrar antes de abrir el informe;
 - si coincidió, y qué explica la diferencia o la coincidencia.
 
+Acá predijiste qué ibas a encontrar. La lista pide también predecir qué pasa cuando cambia una condición del caso: eso no lo practicaste en esta clase.
+
 Si te falta una frase, escribila ahora y anotá que la agregaste. Esto es un ensayo. Para aprobar, la lista se marca con un caso nuevo.
 
 ## Informe de verificación
