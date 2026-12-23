@@ -1,0 +1,24 @@
+{
+  "original": "23d2ece9bfb2",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case.\n\n```python\npoints = [4, 9, 6]\ntotal = 0\nfor point in points:\n    total = total + point\n    print(total)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`19`",
+        "`4`, `13` and `19`, one per line",
+        "`4`, `9` and `6`, one per line"
+      ],
+      "explicacion": "`4`, `13` and `19`. The `print` has four spaces, so it is part of the body and is carried out in every round. It shows how the sum is going at that moment. Choosing `19` is reading the `print` as if it were at the margin. Choosing `4`, `9` and `6` is confusing the sum with the element of the round: that would come out with `print(point)`. Before predicting, look at where each line begins."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. This program should count how many numbers are 10 or more.\n\n```python\nnumbers = [20, 30, 5]\ncount = 0\nfor number in numbers:\n    count = 0\n    if number >= 10:\n        count = count + 1\nprint(count)\n```\n\nWhat comes out? And with `[5, 20, 30]`? Which line should not be there and what does the program really show?",
+      "respuesta_modelo": "With the original list `0` comes out. With `[5, 20, 30]`, `1` comes out. Line 4 should not be there. The program shows whether the last number is 10 or more: 1 if it is and 0 if not.",
+      "explicacion": "With the original list `0` comes out. With `[5, 20, 30]`, `1` comes out. Line 4 should not be there. The program shows whether the last number is 10 or more: 1 if it is and 0 if not. The right answer is 2 in both cases. That the result changes when the list is reordered is a sign: a quantity does not depend on the order. The most likely mistake is feeling safe because line 2 already sets the counter to 0 outside. It is in the right place, but line 4 undoes it in every round. Python gives no warning."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. The request is to show just once how many answers were “yes”.\n\n```python\nanswers = [\"no\", \"yes\", \"no\"]\ncount = 0\nfor answer in answers:\n    if answer == \"yes\":\n        count = count + 1\n        print(\"There were\", count)\n```\n\nWhat comes out with this list? Write another list with which the request is not met and say how you would fix it.",
+      "respuesta_modelo": "`There were 1` comes out, which is what was asked for. With `[\"yes\", \"yes\"]` two lines come out, and with `[\"no\"]` none does. It is fixed by taking the `print` to the margin.",
+      "explicacion": "`There were 1` comes out, which is what was asked for. With `[\"yes\", \"yes\"]` two lines come out, and with `[\"no\"]` none does. It is fixed by taking the `print` to the margin. With eight spaces, the `print` depends on the `if`: it is carried out once for each “yes”. With the list in the question there is only one, and that is why it looks right. Removing four spaces is not enough: it would be in the body of the `for` and would come out once per round. At the margin it is carried out once, also when there was no “yes”, and then it shows `There were 0`.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.2](https://docs.python.org/3.14/tutorial/controlflow.html#for-statements), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

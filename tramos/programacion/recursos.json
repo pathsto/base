@@ -491,7 +491,7 @@
       "url": "https://docs.python.org/es/3.14/reference/compound_stmts.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "La sección 8.1 dice qué rama se cumple y qué pasa con las condiciones que siguen. Edición en inglés: https://docs.python.org/3.14/reference/compound_stmts.html",
+      "por_que": "La sección 8.1 dice qué rama se cumple y qué pasa con las condiciones que siguen. Las secciones 8.2 y 8.3 dicen cuándo se repite y cuándo termina un bucle. Edición en inglés: https://docs.python.org/3.14/reference/compound_stmts.html",
       "tipo": "documento",
       "revisado": null
     },
@@ -514,6 +514,17 @@
       "licencia": "PSF-2.0",
       "idioma": "es",
       "por_que": "Describe el tipo `bool` y sus dos valores. Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/library/stdtypes.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-estructuras",
+      "titulo": "El tutorial de Python (3.14) · Estructuras de datos",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/datastructures.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "La sección 5.5 muestra cómo se crea y se consulta un diccionario y qué pasa con una clave que no existe. Edición en inglés: https://docs.python.org/3.14/tutorial/datastructures.html",
       "tipo": "documento",
       "revisado": null
     },
