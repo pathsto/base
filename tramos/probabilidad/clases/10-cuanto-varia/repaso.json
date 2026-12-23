@@ -3,9 +3,9 @@
     {
       "id": "rep-1",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. En una biblioteca, de cada 20 préstamos, 12 vuelven en 1 semana, 6 en 2 semanas y 2 en 6 semanas. ¿Cuánto tarda en volver un libro, en promedio?",
-      "respuesta_modelo": "1,8 semanas: (12 × 1 + 6 × 2 + 2 × 6) ÷ 20 = 36 ÷ 20.",
-      "explicacion": "Cada resultado pesa según cuántas veces pasa. Si promediás 1, 2 y 6 te da 3, porque tratás a los dos libros que tardan seis semanas como si fueran tantos como los que tardan una. Fijate que ningún libro tarda 1,8 semanas."
+      "enunciado": "Caso ficticio. Cinco esperas, en minutos: 4, 30, 5, 6 y 5. ¿Cuánto dan el promedio y la mediana? ¿Cuál usarías para contar cómo es una espera común?",
+      "respuesta_modelo": "El promedio es 10 y la mediana, 5. Para una espera común, la mediana: cuatro de las cinco duraron 6 minutos o menos.",
+      "explicacion": "La mediana es el valor que queda en el medio al ordenar los datos: 4, 5, 5, 6, 30. El 30 sube el promedio y casi no mueve la mediana. Si contestaste 10, fijate que ninguna espera estuvo cerca de ese número. Para calcular el tiempo total sí sirve el promedio."
     },
     {
       "id": "rep-2",

@@ -1,5 +1,5 @@
 ---
-original: 40db5362e6e3
+original: b03c75146034
 ---
 # Four calls, two hundred times (145 min)
 
@@ -53,7 +53,9 @@ Choose a route: A uses the spreadsheet and B, paper. Both end at “Compare”.
 
 The formulas use the function names in English, with a **decimal point** and a **semicolon** between the values of a function. If your program uses a decimal comma, write `0,6`. If it doesn't accept the semicolon, try a comma. In LibreOffice this is chosen in the Calc options, under Formula, Separators. If your program is in another language and reports a name error, look up the function's name in that language.
 
-**Building one set.** Open an empty sheet.
+If you already built the spreadsheet from class 9, open a new tab in that file. If not, start with an empty file: the steps are the same.
+
+**Building one set.**
 
 1. In `A1` write `Probability` and in `B1`, `0.6`.
 2. In row 3, from `A3` to `E3`, write the headings: `Call 1`, `Call 2`, `Call 3`, `Call 4` and `Answered`.

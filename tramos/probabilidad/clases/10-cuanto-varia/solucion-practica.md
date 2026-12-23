@@ -50,7 +50,7 @@ Una frase posible: «En promedio atienden 2,4 de cada cuatro llamadas, y una tan
 | 3 | 69,1 | 6,7 | 56 y 82 |
 | 4 | 25,9 | 4,7 | 17 y 36 |
 
-Cada rango mira una sola fila. Como la tabla tiene cinco, es común que alguna se salga: en unas 19 de cada 100 hojas, alguna fila se aparta más de dos desvíos. Más de tres, en cerca de 2 de cada 100.
+Cada rango mira una sola fila. Como la tabla tiene cinco, es común que alguna se salga: en unas 19 de cada 100 hojas, alguna fila se aparta más de dos desvíos. Más de tres, en cerca de 1 de cada 100. Si te quedó una entre dos y tres, anotala: no hace falta rehacer nada.
 
 En unas 95 de cada 100 hojas, el promedio de las 200 tandas queda entre 2,27 y 2,53. En otras tantas, el desvío queda entre 0,89 y 1,06. Un poco afuera también puede pasar.
 
@@ -84,7 +84,7 @@ El promedio es 2,35 y el desvío, 0,93. La fila que más se apartó es la de 0, 
 
 La cuenta espera menos de una mesa vacía en 100, 0,16, con un desvío del conteo de 0,4. Hubo 16. No es azar razonable. También se ve en el desvío por mesa: la cuenta da 0,8 personas y el registro, **1,5**. El cuadrado promedio del registro es (16 × 10,24 + 2 × 4,84 + 3 × 1,44 + 4 × 0,04 + 75 × 0,64) ÷ 100 = 2,26.
 
-**Qué falla.** Lo más probable es que la gente de una mesa venga junta o falte junta: si se suspende el cumpleaños, no viene nadie. Eso rompe la independencia. También puede ser que no todas las mesas tengan la misma probabilidad, por ejemplo si las reservas de último momento fallan más. Con esta tabla no se puede saber cuál es, o si son las dos.
+**Qué falla.** Una explicación razonable es que la gente de una mesa venga junta o falte junta: si se suspende el cumpleaños, no viene nadie. Eso rompería la independencia. También puede ser que no todas las mesas tengan la misma probabilidad, por ejemplo si las reservas de último momento fallan más. Con esta tabla no se puede saber cuál es, o si son las dos.
 
 **Recomendación posible:** tener lista de espera, porque 16 de cada 100 mesas reservadas quedaron vacías, y usar ese registro en vez de la cuenta con 0,8. Si el sábado hay 20 mesas reservadas, se esperan unas 3 vacías, con más o menos según el día. Eso supone que el sábado se parece a las 100 anteriores.
 

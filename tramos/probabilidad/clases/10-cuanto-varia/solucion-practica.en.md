@@ -1,5 +1,5 @@
 ---
-original: a44a1d0a86b3
+original: 51c52315b16a
 ---
 # To compare your calculations
 
@@ -53,7 +53,7 @@ One possible sentence: “On average 2.4 out of every four calls are answered, a
 | 3 | 69.1 | 6.7 | 56 and 82 |
 | 4 | 25.9 | 4.7 | 17 and 36 |
 
-Each range looks at a single row. Since the table has five, it's common for one to fall outside: in about 19 out of every 100 sheets, some row is more than two standard deviations away. More than three, in about 2 out of every 100.
+Each range looks at a single row. Since the table has five, it's common for one to fall outside: in about 19 out of every 100 sheets, some row is more than two standard deviations away. More than three, in about 1 out of every 100. If one of yours is between two and three, note it: there's no need to redo anything.
 
 In about 95 out of every 100 sheets, the average of the 200 sets is between 2.27 and 2.53. In as many, the standard deviation is between 0.89 and 1.06. A little outside can happen too.
 
@@ -87,7 +87,7 @@ The average is 2.35 and the standard deviation, 0.93. The row furthest off is th
 
 The calculation expects less than one empty table in 100, 0.16, with a standard deviation of the count of 0.4. There were 16. Chance isn't a reasonable explanation. It also shows in the standard deviation per table: the calculation gives 0.8 people and the record, **1.5**. The average square in the record is (16 × 10.24 + 2 × 4.84 + 3 × 1.44 + 4 × 0.04 + 75 × 0.64) ÷ 100 = 2.26.
 
-**What fails.** Most likely the people at a table come together or stay away together: if the birthday is called off, nobody comes. That breaks independence. It may also be that not all tables have the same probability, for example if last-minute bookings fail more often. With this table you can't know which it is, or whether it's both.
+**What fails.** One reasonable explanation is that the people at a table come together or stay away together: if the birthday is called off, nobody comes. That would break independence. It may also be that not all tables have the same probability, for example if last-minute bookings fail more often. With this table you can't know which it is, or whether it's both.
 
 **A possible recommendation:** have a waiting list, because 16 out of every 100 booked tables stayed empty, and use that record instead of the calculation with 0.8. If there are 20 tables booked on Saturday, about 3 empty ones are expected, more or fewer depending on the day. That assumes Saturday resembles the previous 100 tables.
 

@@ -23,7 +23,7 @@
     "Calcular un desvío estándar paso a paso y explicarlo con la unidad de los datos.",
     "Repetir un experimento 200 veces y decidir si la diferencia con lo calculado es común o pide revisar."
   ],
-  "minutos": 277,
+  "minutos": 278,
   "bibliografia": [
     {
       "ref": "grinstead-snell",
@@ -99,7 +99,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Doscientas tandas no calcan la cuenta · 10 min",
+      "titulo": "Doscientas tandas no calcan la cuenta · 11 min",
       "archivo": "lectura-3.md"
     },
     {

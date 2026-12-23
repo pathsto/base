@@ -50,7 +50,9 @@ Elegí una vía: la A usa la hoja de cálculo y la B, papel. Las dos terminan en
 
 Las fórmulas están con los nombres en español y, al lado, en inglés. Llevan **coma decimal** y **punto y coma** entre los datos de una función. Si tu programa usa punto decimal, escribí `0.6`. Si no acepta el punto y coma, probá con coma. En LibreOffice se elige en las opciones de Calc, en Fórmula, Separadores. Si marca un error de nombre, probá con el nombre en inglés.
 
-**Armar una tanda.** Abrí una hoja vacía.
+Si ya armaste la hoja de la clase 9, abrí una pestaña nueva en ese archivo. Si no, empezá con un archivo vacío: los pasos son los mismos.
+
+**Armar una tanda.**
 
 1. En `A1` escribí `Probabilidad` y en `B1`, `0,6`.
 2. En la fila 3, de `A3` a `E3`, escribí los títulos: `Llamada 1`, `Llamada 2`, `Llamada 3`, `Llamada 4` y `Atendidas`.
@@ -71,10 +73,10 @@ Las fórmulas están con los nombres en español y, al lado, en inglés. Llevan 
 
 6. Poné `1` en `B1`: toda la columna E tiene que dar 4. Poné `0`: toda tiene que dar 0. Volvé a poner `0,6`: tienen que aparecer distintos números entre 0 y 4. Si solo aparecen 0 y 4, las cuatro columnas usan el mismo número al azar: revisá que la fórmula del punto 3 esté en las cuatro.
 
-**Fijar una tanda.** Los números cambian cada vez que escribís algo. Para compararlos hay que dejarlos quietos.
+**Fijar las 200 tandas.** Los números cambian cada vez que escribís algo. Para compararlos hay que dejarlos quietos.
 
 7. En `G3` escribí `Fijadas`. Copiá `E4:E203`, parate en `G4` y elegí Editar ▸ Pegado especial ▸ Pegado especial. Desmarcá «Pegar todo» y «Fórmulas», dejá marcado «Números» y aceptá. En otra hoja de cálculo, buscá la opción de pegar solo los valores.
-8. Parate en `G4`: arriba tiene que verse un número, no una fórmula. La columna E ya cambió y es normal. G guarda la tanda que copiaste, y es la que vale.
+8. Parate en `G4`: arriba tiene que verse un número, no una fórmula. La columna E ya cambió y es normal. G guarda las 200 tandas que copiaste, y son las que valen.
 
 **Contar.**
 
