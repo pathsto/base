@@ -1,0 +1,71 @@
+{
+  "original": "436074e6e880",
+  "titulo": "Where to set the threshold",
+  "saber_antes": [
+    "From Logic 01 and 04, negating a condition and working out the intersection and the complement of two groups of cases.",
+    "Working out how many “4 out of every 100” is for a given quantity.",
+    "You don't need to know how to program. Base rate, false positive and false negative are explained here."
+  ],
+  "entender": [
+    "Why no threshold is better until you say how much each error costs.",
+    "Why the threshold that wins in a test can lose where the base rate is different."
+  ],
+  "construir": {
+    "que": "A cost table for a filter with 20 messages, with the threshold chosen in the test, the one chosen for the actual inbox and the cost change that moves the choice.",
+    "comprobar": "At each threshold, the scams with an alert plus the ones that get missed have to add up to 10. With threshold 30 there have to be 6 false positives and no false negatives. If you got 5 and 1, you counted with “greater than”: with this rule, a tie means an alert."
+  },
+  "objetivos": [
+    "Count the false positives and the false negatives of a threshold, including when there are ties.",
+    "Work out the total cost of several thresholds and choose one, comparing it with all the possible ones.",
+    "Reweight the cases in a test according to the base rate and say what the calculation assumes.",
+    "Show which change in a cost or in the base rate changes the choice."
+  ],
+  "bibliografia": {
+    "sensibilidad": {
+      "para_que": "The two situations in the practice come from the Spanish edition, which says when one error is preferred to the other. It doesn't count costs: that part is our own. The practice opens the English edition, which shows what changes when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    "google-umbral": {
+      "para_que": "The same problem with a spam filter and a control for moving the threshold. Careful: there, it alerts if the score is above the threshold, and it says that on a tie each program decides differently."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A neighbor's phone · 8 min",
+      "texto": "Fictional case. Your neighbor's phone gives each message a score from 0 to 100 and shows “possible scam” if the score is 50 or more. This week it flagged a genuine reminder for a medical appointment, with 55, and let a scam through, with 45. Your neighbor asks you to adjust the number. Without looking anything up, write which number you'd set, what that change fixes and what it makes worse. Also write down what you'd ask them before touching it. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Two errors, counted separately · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Putting a cost on each error · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "With your calculation on paper · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "The cases you tested and the ones that arrive · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "With your calculation on paper · 6 min"
+    },
+    "practica": {
+      "titulo": "Choose the threshold for a message filter · 130 min"
+    },
+    "error": {
+      "titulo": "The checkout report · 20 min",
+      "pista": "Redo each number with the table and the costs. Then see whether the sentence says something that number doesn't support."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "A threshold and its cost · 20 min"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Club ficticio. 50 personas van a natación, 40 usan lentes y 10 hacen las dos cosas. Entre quienes usan lentes, ¿qué parte va a natación?",
+      "opciones": [
+        "El 20 %",
+        "El 25 %",
+        "El 11 %"
+      ],
+      "correcta": 1,
+      "explicacion": "Se pregunta entre quienes usan lentes, así que el grupo es de 40 personas: 10 de 40 es el 25 %. El 20 % sale de 10 de 50 y contesta otra pregunta: entre quienes van a natación, qué parte usa lentes. El 11 % sale de dividir por 90, que suma los dos grupos y cuenta dos veces a las 10 personas que están en ambos. Antes de dividir, buscá en la pregunta entre quiénes se cuenta."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "El mismo club ficticio tiene 200 personas. 50 van a natación, 40 usan lentes y 10 hacen las dos cosas. ¿Cuántas van a natación sin usar lentes? ¿Cuántas no hacen ninguna de las dos cosas?",
+      "respuesta_modelo": "40 van a natación sin usar lentes. 120 no hacen ninguna de las dos cosas.",
+      "explicacion": "Natación sin lentes es una diferencia: 50 − 10 = 40. Para «ninguna de las dos», primero contá la unión: 50 + 40 − 10 = 80. El resto es el complemento: 200 − 80 = 120. Si te dio 110, sumaste 50 + 40 y contaste dos veces a las 10 personas que hacen ambas cosas."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Regla ficticia de una oficina: «Si a la impresora le falta papel, se enciende la luz roja». La luz roja está encendida. ¿Qué podés concluir, solo con la regla?",
+      "opciones": [
+        "Que le falta papel",
+        "Que no le falta papel",
+        "Que puede faltarle papel o no"
+      ],
+      "correcta": 2,
+      "explicacion": "La regla dice qué pasa cuando falta papel. No dice que esa sea la única razón para que se encienda la luz: también podría encenderse porque se trabó una hoja. Ir de «luz roja» a «falta papel» es usar la recíproca, que es otra afirmación. Si la luz estuviera apagada, sí podrías concluir que hay papel."
+    }
+  ]
+}

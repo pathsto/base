@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "En las primeras 10 tiradas de una moneda pareja salieron 2 caras. Vas a tirarla 10 veces más. ¿Cuántas caras prevés en esas 10?",
+      "tipo": "opcion",
+      "opciones": [
+        "Unas 8, para llegar a la mitad",
+        "Unas 5, como en cualquier tanda",
+        "Unas 2, porque viene saliendo poco"
+      ],
+      "correcta": 1,
+      "explicacion": "La moneda no lleva la cuenta: en 10 tiradas nuevas se prevén unas 5. Quien pone 8 espera que se compense lo que faltó. Quien pone 2 cree que la racha sigue. Con unas 5 más, el total queda cerca de 7 en 20: 35 %, más cerca de la mitad que el 20 % inicial y sin ninguna compensación.\n\nAdaptación de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se reformuló la idea con un caso propio."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Recuperá lo que escribiste sobre quien sacó 1 o 2 en 10 de 20 tiradas y dice que su dado está cargado. ¿Qué le contestarías y qué le pedirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que 10 de 20 entra en lo que da un dado parejo: más de 90 de cada 100 tandas dan entre 3 y 10, y los dos extremos cuentan. No prueba que esté cargado, ni que sea parejo. Le pediría otra tanda más larga, con la cantidad de tiradas decidida antes de empezar.",
+      "explicacion": "10 es más que los 6 o 7 previstos, pero no es raro. Tampoco le digas «tu dado está bien»: un dado apenas cargado también puede dar 10. Fijar antes cuántas tiradas va a hacer evita parar justo cuando el resultado le da la razón. Si pusiste otra manera de juntar más tiradas, también sirve."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Dos personas tiran el mismo dado parejo. Una hace 20 tiradas y la otra 200. ¿Cuál es más probable que termine con una frecuencia de 1 o 2 mayor que 50 %?",
+      "tipo": "opcion",
+      "opciones": [
+        "La que hizo 20 tiradas",
+        "La que hizo 200 tiradas",
+        "Las dos por igual"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo previsto es 33 % para las dos, pero con 20 tiradas la frecuencia se aparta mucho más. Pasar de 50 % es sacar 11 o más en 20, que ocurre en unas 4 de cada 100 tandas. En 200 habría que sacar más de 100, y casi nunca pasa. Que el dado sea el mismo no hace iguales las dos tandas."
+    }
+  ]
+}

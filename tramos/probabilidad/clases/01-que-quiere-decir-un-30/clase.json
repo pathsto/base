@@ -1,0 +1,135 @@
+{
+  "id": "probabilidad/01",
+  "titulo": "Qué quiere decir un 30 %",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de una fracción a un porcentaje: 60 de 200 es 30 %.",
+    "Negar una condición, como en el tramo Lógica y matemática discreta: lo contrario de «más de 10» es «10 o menos».",
+    "No hace falta saber probabilidad ni programar."
+  ],
+  "entender": [
+    "Por qué un 30 % que no ocurre no fue un error, y qué habría que juntar para juzgar a quien lo anunció.",
+    "Por qué en 20 tiradas la frecuencia se puede apartar bastante de lo previsto sin que el dado esté cargado."
+  ],
+  "construir": {
+    "que": "Cuatro fichas que dicen de dónde sale una probabilidad, qué se repite y qué supone, y un registro de dos tandas de 20 tiradas comparado con lo previsto.",
+    "comprobar": "Tapá el porcentaje de cada ficha y leé el resto: tenés que poder completar «de cada 100 qué». Probá con la del club que dice «50 %, porque se gana o no se gana»: si te quedó un número con apoyo, revisá de dónde lo sacaste."
+  },
+  "objetivos": [
+    "Decir si una probabilidad sale de una simetría, de un registro o de un pronóstico, y qué supone.",
+    "Escribir una probabilidad como «tantas de cada 100» y nombrar qué se repite.",
+    "Juzgar un pronóstico juntando los casos anunciados con el mismo porcentaje.",
+    "Comparar la frecuencia de 20 repeticiones con lo previsto, sin esperar que lo que faltó se compense."
+  ],
+  "requiere": [],
+  "minutos": 210,
+  "bibliografia": [
+    {
+      "ref": "irizarry-probabilidad",
+      "grupo": "base",
+      "para_que": "Solo enlace. En la práctica se lee el §13.1.1, tres párrafos con las dos maneras de definir una probabilidad. Tiene edición en inglés."
+    },
+    {
+      "ref": "im-repetir",
+      "grupo": "base",
+      "para_que": "De acá salen el juego de sacar 1 o 2 y la frecuencia anotada después de cada tirada. El resumen explica por qué una racha no cambia la tirada siguiente."
+    },
+    {
+      "ref": "nws-lluvia",
+      "grupo": "base",
+      "para_que": "En inglés, una página. Dice qué cuenta como lluvia y qué no quiere decir un 40 %."
+    },
+    {
+      "ref": "aemet-lluvia",
+      "grupo": "base",
+      "para_que": "En español, solo enlace. Buscá «Probabilidad de precipitación» y compará con lo que cuenta el servicio de Estados Unidos."
+    },
+    {
+      "ref": "puntuacion-brier",
+      "grupo": "profundizar",
+      "para_que": "Es más avanzado que la clase. En «Descomposición de Murphy», leé los dos párrafos que explican la fiabilidad y la resolución; las fórmulas se pueden saltear."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La lluvia que no fue · 8 min",
+      "texto": "Caso ficticio. El lunes, una app anunció 30 % de probabilidad de lluvia en tu barrio, de 12 a 18. No llovió. Tu vecina dice: «Se equivocaron». Sin buscar nada, escribí qué le contestarías, qué quiere decir para vos ese 30 % y qué tendrías que mirar para saber si la app pronostica bien. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Treinta de cada cien, ¿de qué? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cómo se juzga un pronóstico · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Veinte tiradas no son cien · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De dónde sale y qué se repite · 110 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la cooperativa · 15 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 20 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu 30 %, antes y después · 15 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

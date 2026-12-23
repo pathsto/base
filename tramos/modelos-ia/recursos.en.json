@@ -1,9 +1,9 @@
 {
-  "original": "e310fcf196a1",
+  "original": "34fb1ab065c6",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
-      "por_que": "For classes 1 to 5 and 9 to 14. The chapters are free to download as PDF. Read only the section each class asks for: §1.2.2 (guessing what comes next), §2.4 (tokens), §§3.1–3.6 (counting pairs and measuring), the start of §3.7 (measuring in bits), §§5.2–5.4 (count vectors), §§6.1–6.2 (units and layers), §7.1 (attention, with query, key and value), §7.4 (vector and position), §7.6 (choosing the next token), §7.8 (table of sizes and parameter totals) and §§8.1–8.3 (from completing to answering). It is a draft: section numbers may change."
+      "por_que": "For classes 1 to 5 and 8 to 14. The chapters are free to download as PDF. Read only the section each class asks for: §1.2.2 (guessing what comes next), §2.4 (tokens), §§3.1–3.6 (counting pairs and measuring), the start of §3.7 (measuring in bits), §§5.2–5.4 (count vectors), §§6.1–6.2 (units and layers), §7.1 (attention, with query, key and value), §7.4 (vector and position), §7.6 (choosing the next token), §7.8 (table of sizes and parameter totals) and §§8.1–8.3 (from completing to answering). It is a draft: section numbers may change."
     },
     "google-lenguaje": {
       "titulo": "Machine Learning Crash Course · Introduction to Large Language Models",
@@ -21,17 +21,53 @@
       "titulo": "Language Model Tokenizers Introduce Unfairness Between Languages (NeurIPS 2023)",
       "por_que": "For classes 2 and 13. The introduction shows that the same text can take up many more tokens in one language than in another. The figures are for the models measured in 2023."
     },
+    "python-tutorial": {
+      "titulo": "The Python Tutorial (3.14)",
+      "por_que": "For class 2. Sections 3.1.2 and 3.1.3 show how to ask for an element by its position and what `len` counts. Section 5.5 introduces dictionaries. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/"
+    },
+    "python-dict": {
+      "titulo": "The Python Standard Library (3.14) · Built-in Types, dict",
+      "por_que": "For class 2. It says that going through a dictionary gives its keys, in the order in which they were added. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/stdtypes.html#mapping-types-dict"
+    },
     "n-grama": {
       "titulo": "N-gram (in Spanish)",
       "por_que": "For class 3. The article is in Spanish. It reviews what a pair of consecutive items is and how it is used to predict the next one. In English, use §3.1 of Speech and Language Processing."
     },
+    "python-archivos": {
+      "titulo": "The Python Tutorial (3.14) · Reading and Writing Files",
+      "por_que": "For class 3. Section 7.2 explains how to open and read a text file and why it is a good idea to state `encoding=\"utf-8\"`. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files"
+    },
+    "python-decimales": {
+      "titulo": "The Python Tutorial (3.14) · Floating-Point Arithmetic",
+      "por_que": "For class 3. Chapter 15 shows why a sum of decimals may not give the exact result and how to compare values that are close. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/floatingpoint.html"
+    },
+    "python-diccionarios": {
+      "titulo": "The Python Tutorial (3.14) · Dictionaries",
+      "por_que": "For class 3. Section 5.5 shows how a value is stored and looked up by its key. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries"
+    },
+    "python-numeros": {
+      "titulo": "The Python Tutorial (3.14) · Numbers",
+      "por_que": "For class 3. Section 3.1.1 shows the basic calculations and what division returns. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+    },
+    "python-tipos": {
+      "titulo": "The Python Standard Library (3.14) · Built-in Types",
+      "por_que": "For class 3. It describes `str.split` and dictionaries (`dict`). The link opens the Spanish edition. English edition: https://docs.python.org/3.14/builtins/stdtypes.html"
+    },
     "python-random": {
       "titulo": "random: pseudo-random numbers in Python",
-      "por_que": "For classes 4 and 16. Look up `random.choices`, which draws with weights, and `random.seed`, which lets you repeat the same draw. In class 16, `random.choices` is used to draw the cases again. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/random.html"
+      "por_que": "For class 4, look at `random()`, `Random` and the notes on reproducibility. For class 16, `random.choices`, which is used to draw the cases again. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/random.html"
     },
     "softmax": {
       "titulo": "Softmax function (in Spanish)",
       "por_que": "For classes 4 and 7. The article is in Spanish. Look at the example with numbers and the part on temperature. It uses powers of another number (e, about 2.718) instead of 2; the procedure is the same. In English, use §3.1 of Dive into Deep Learning."
+    },
+    "d2l-sorpresa": {
+      "titulo": "Dive into Deep Learning · Information Theory",
+      "por_que": "For class 5. §25.1.1.1 has surprise with an example of cards; §25.1.2.1, what happens when a model declares impossible something that happens; §25.1.2.3, the average under the name cross-entropy. It uses formulas and code with external libraries: you can skip them."
+    },
+    "perplejidad": {
+      "titulo": "Perplexity (in Spanish)",
+      "por_que": "For class 5. The article is in Spanish. It shows another way of writing average surprise, used to compare language models. It has formulas: the introduction and “Perplejidad por palabra” are enough. In English, use §3.3 of Speech and Language Processing."
     },
     "google-descenso": {
       "titulo": "Machine Learning Crash Course · Gradient descent",
@@ -41,9 +77,17 @@
       "titulo": "Machine Learning Crash Course · Hyperparameters",
       "por_que": "For class 6. The part on the learning rate uses curves to show what happens with a step that is too small or too large. There the step depends on the slope and can bounce; in the class version it stops."
     },
+    "python-math": {
+      "titulo": "math: mathematical functions in Python",
+      "por_que": "For class 6. Look up `math.log2`, the base-2 logarithm used to calculate the surprise. The link opens the Spanish edition; English edition: https://docs.python.org/3.14/library/math.html"
+    },
     "d2l-softmax": {
       "titulo": "Dive into Deep Learning · Softmax Regression",
       "por_que": "For class 7. Section 3.1 explains how to turn scores into probabilities and how to measure the error. It uses matrices and derivatives; following the idea is enough. The code uses external libraries: you can skip it."
+    },
+    "python-potencia": {
+      "titulo": "The Python Language Reference · The power operator",
+      "por_que": "For class 7. Section 6.5 defines `**` and shows what happens with a negative exponent. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/reference/expressions.html#the-power-operator"
     },
     "google-sobreajuste": {
       "titulo": "Machine Learning Crash Course · Overfitting",
@@ -56,6 +100,10 @@
     "d2l-cambio": {
       "titulo": "Dive into Deep Learning · Environment and Distribution Shift",
       "por_que": "For classes 8 and 16. The examples at the start of section 3.6 show models that measured well and failed when the data changed. The code uses external libraries: you can skip it."
+    },
+    "quijote": {
+      "titulo": "Don Quixote (in Spanish)",
+      "por_que": "For class 8. It is the text used to measure a model that counts words: ten chapters for training and two it does not see. The link opens the Spanish edition. English edition, translated by John Ormsby: https://www.gutenberg.org/ebooks/996"
     },
     "coseno": {
       "titulo": "Cosine similarity (in Spanish)",

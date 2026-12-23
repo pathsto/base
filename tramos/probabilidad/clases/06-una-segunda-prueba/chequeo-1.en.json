@@ -1,0 +1,28 @@
+{
+  "original": "4c995e65c39b",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional warehouse. Out of 2,000 boxes, 100 have something broken inside. A scanner flags 90 of the broken ones and 190 of the sound ones. A flagged box comes out. What is the posterior probability that it has something broken?",
+      "opciones": [
+        "90 out of 100, or 90%",
+        "90 out of 280, or 32.1%",
+        "100 out of 2,000, or 5%"
+      ],
+      "explicacion": "Posterior means after the data. The data is that it was flagged, so you look at the 90 + 190 = 280 flagged boxes. The 5% is the prior probability, what you knew before. The 90% is the most likely mistake: it says how many broken boxes the scanner flags, not how many flagged boxes are broken."
+    },
+    "c1-2": {
+      "enunciado": "With the same boxes, A is “has something broken” and B is “was flagged.” In P(A | B) = P(B | A) × P(A) ÷ P(B), how much is each part on the right, and what does P(B) count?",
+      "respuesta_modelo": "P(B | A) = 90%, P(A) = 5% and P(B) = 14%. P(B) counts all the flagged boxes, broken and sound: 280 out of 2,000.",
+      "explicacion": "0.90 × 0.05 ÷ 0.14 = 0.321, the same 32.1% as in the table. What people forget most is that P(B) brings together the true alerts and the false ones. If you put 4.5%, you counted only the 90 broken boxes that were flagged.\n\nDefinition of the formula adapted from [Bayes’ theorem](https://en.wikipedia.org/w/index.php?title=Bayes%27_theorem&oldid=1381079899), by Wikipedia contributors, version of October 19, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Applied to a fictional case of our own."
+    },
+    "c1-3": {
+      "enunciado": "With the same boxes, the scanner doesn’t flag one. What happens to the probability that it has something broken?",
+      "opciones": [
+        "It drops to 0.6%, because there are 10 broken ones among the 1,720 not flagged",
+        "It drops to 0%, because the scanner checked it and found nothing",
+        "It stays at 5%, because the scanner didn’t give any alert"
+      ],
+      "explicacion": "Not giving an alert is data too. 10 broken and 1,710 sound boxes weren’t flagged: 10 ÷ 1,720 = 0.6%. Only a box that nobody scanned stays at 5%. And it doesn’t reach 0%, because the scanner misses 10 out of every 100 broken ones."
+    }
+  }
+}

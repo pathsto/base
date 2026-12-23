@@ -1,0 +1,28 @@
+{
+  "original": "b9553709b5c7",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional club. Out of 100 members, 20 swim and 30 run. There are 10 who do both. P(runs | swims) is read “probability of running given swimming”: among those who swim, how many run. How much is it?",
+      "opciones": [
+        "10 out of 30",
+        "10 out of 100",
+        "10 out of 20"
+      ],
+      "explicacion": "What comes after the bar tells you who you’re looking at: the 20 who swim. Of those, 10 run, so it’s 50%. The most likely mistake is 10 out of 30, which is P(swims | runs), the question the other way around. And 10 out of 100 is P(swims and runs), over the whole club."
+    },
+    "rep-2": {
+      "enunciado": "A fictional case. A ticket reader flags every fake ticket and also 1 out of every 10 good ones. 1,000 tickets come in and 10 are fake. One gets flagged: how many out of every 100 flagged are fake? What if 100 out of the 1,000 were fake?",
+      "respuesta_modelo": "With 10 fakes: it flags 10 fakes and 99 good ones, 10 ÷ 109 = 9.2%. With 100 fakes: it flags 100 fakes and 90 good ones, 100 ÷ 190 = 52.6%.",
+      "explicacion": "The reader is the same in both cases. What changes is how many fake tickets there were to begin with. When there are few, 10% of the good ones outweighs all the fakes put together. If you answered 100% or 90%, you looked at how often the reader is right and not at how many flagged tickets are fake."
+    },
+    "rep-3": {
+      "enunciado": "A fictional case. Over 50 nights, the gate alarm went off on 12 and the garage alarm on 9. On 5 nights both went off. On how many nights did neither go off?",
+      "opciones": [
+        "34",
+        "29",
+        "45"
+      ],
+      "explicacion": "At least one went off on 12 + 9 − 5 = 16 nights, because the 5 on which both went off are in both counts. That leaves 50 − 16 = 34. If you got 29, you counted those 5 nights twice. The 45 are the nights on which the two didn’t go off together, which include the nights when only one went off."
+    }
+  }
+}

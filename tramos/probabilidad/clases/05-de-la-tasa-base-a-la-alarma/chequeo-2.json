@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "En la terminal C, la tasa base era de 10 de cada 100 y el lector, el de siempre. En tu tabla de 1.000 personas, ¿qué parte de los avisos es cierta?",
+      "opciones": [
+        "90 de 135, el 67 %",
+        "90 de 100, el 90 %",
+        "135 de 1.000, el 14 %"
+      ],
+      "correcta": 0,
+      "explicacion": "De las 900 personas con el pase al día, la luz se enciende por error con 5 de cada 100: 45. La fila de avisos suma 90 + 45 = 135, y son ciertos 90: el 67 %. Queda más cerca del 82 % de la terminal B que del 27 % de la A. 90 de 100 cuenta entre los pases vencidos. 135 de 1.000 es la parte de la gente que recibe un aviso, cierto o falso."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Una biblioteca ficticia muda su detector de libros sin registrar a otra sede, donde esos casos son mucho más raros. El detector reconoce y se equivoca en la misma proporción que antes. ¿Qué porcentaje baja?",
+      "opciones": [
+        "El de libros sin registrar que reciben un aviso",
+        "El de libros registrados que reciben un aviso por error",
+        "El de avisos que son por un libro sin registrar"
+      ],
+      "correcta": 2,
+      "explicacion": "Los dos primeros porcentajes son los del detector, y el enunciado dice que no cambian. El tercero mezcla los avisos de los dos grupos. Si pasa la misma cantidad de libros, con menos libros sin registrar hay menos avisos ciertos y casi los mismos falsos, así que baja la parte de avisos ciertos. Si elegiste el primero, pensaste en la cantidad de avisos ciertos. Esa cantidad baja, pero el porcentaje entre los libros sin registrar queda igual."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Un detector ficticio reconoce 80 de cada 100 casos y se equivoca con 5 de cada 100 personas que no lo tienen. La tasa base es de 3 de cada 1.000. ¿Qué pasa en la casilla de avisos ciertos si usás 1.000 personas? Elegí un total que dé números enteros en las dos casillas de avisos y calculalas.",
+      "respuesta_modelo": "Con 1.000 personas quedan 2,4 avisos ciertos. Con 100.000 hay 300 casos: 240 avisos ciertos y, de las otras 99.700 personas, 4.985 falsos.",
+      "explicacion": "Con 10.000 personas todavía queda un decimal: 24 ciertos y 498,5 falsos. Por eso hay que revisar las dos casillas y no solo la primera. 20.000 también sirve: 48 ciertos y 997 falsos. Con cualquiera de esos totales es cierto cerca del 5 % de los avisos. Si redondeaste 2,4 a 2, el porcentaje cambia: conviene agrandar el total y no redondear personas."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "388c0c9bb4fa",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A refrigerator sensor alerts if the temperature is greater than or equal to the threshold, which is 8 degrees. It reads exactly 8. Someone checks the refrigerator and it works fine. What was that result?",
+      "opciones": [
+        "A false positive",
+        "A false negative",
+        "A correct result without an alert"
+      ],
+      "explicacion": "With 8 and threshold 8 there's a tie, and the rule says to alert. There was an alert and there was no problem: a false positive. If you chose the third option, you used the rule “greater than,” which doesn't alert on a tie. A false negative would be the opposite: a refrigerator with a problem and no alert."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Six washing machines with a wear score have already been inspected. With a fault: 4, 7 and 9. Without a fault: 2, 5 and 7. There's an alert if the score is greater than or equal to 7. How many false positives and how many false negatives are there?",
+      "respuesta_modelo": "One false positive, the machine without a fault that scored 7. One false negative, the machine with a fault that scored 4.",
+      "explicacion": "It alerts for the two that scored 7 and for the 9. Of those three, one had no fault. Without an alert are 2, 4 and 5, and the 4 had a fault. If you got 0 false positives and 2 false negatives, you left out the ties. Check: 3 have a fault, two with an alert and one without."
+    },
+    "c1-3": {
+      "enunciado": "With the same cases and the same rule, the threshold is raised. What can happen to the errors?",
+      "opciones": [
+        "Both go down, because the rule is stricter",
+        "False positives go up and false negatives go down",
+        "False positives go down and false negatives go up"
+      ],
+      "explicacion": "With a higher threshold there are alerts for fewer cases, so there are fewer unnecessary alerts and more problems get missed. Everything may also stay the same, if there was no score in between. The first option is the most tempting: “stricter” sounds like “better.” But it's strict about alerting, not about finding."
+    }
+  }
+}
