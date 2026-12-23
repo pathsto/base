@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un club hay 50 personas. 20 nadan, 15 reman y 8 hacen las dos cosas. ¿Cuántas no hacen ninguna?",
+      "opciones": [
+        "15",
+        "23",
+        "7"
+      ],
+      "correcta": 1,
+      "explicacion": "Quienes nadan o reman son 20 + 15 − 8 = 27: hay que restar 8 porque quienes hacen las dos cosas están en las dos listas. Fuera de esa unión quedan 50 − 27 = 23. Si te dio 15, sumaste 20 + 15 sin restar. Si te dio 7, contaste a quienes reman y no nadan. Probá dibujar los dos círculos y poner primero el 8 en el medio. En esta clase esas mismas zonas van a ser las celdas de una tabla."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Regla ficticia de una biblioteca, que siempre se cumple: «Si alguien trabaja acá, tiene carnet». Lucía tiene carnet. ¿Qué se sigue?",
+      "opciones": [
+        "Que Lucía trabaja en la biblioteca",
+        "Que Lucía no trabaja en la biblioteca",
+        "Ni que trabaja ahí ni que no trabaja"
+      ],
+      "correcta": 2,
+      "explicacion": "La regla va de trabajar a tener carnet. Leerla al revés es usar la recíproca, que es otra afirmación: también puede tener carnet mucha gente que solo pide libros. Tampoco se sigue que no trabaje, porque quienes trabajan lo tienen. El error más común es la primera opción. En esta clase vas a ver la misma confusión con porcentajes."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un cartel dice: «30 % de descuento… en 1 de cada 5 productos». La tienda tiene 400 productos. ¿Cuántos tienen descuento? ¿De qué total sale tu cuenta?",
+      "respuesta_modelo": "80 productos. Es 1/5 de 400, es decir, el 20 %. El total son los productos de la tienda.",
+      "explicacion": "El 30 % habla del precio: su total es lo que cuesta cada producto. La cantidad de productos sale del «1 de cada 5», y su total son los 400. Si respondiste 120, aplicaste el 30 % a los productos. Dos porcentajes en la misma frase pueden tener totales distintos, y antes de usar uno conviene escribir de qué es."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "2a308ec65a92",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A club's door reads membership cards and can be adjusted. It was tested with 100 members and 100 outsiders. Setting A: it turns away 3 members and lets in 9 outsiders. Setting B: it turns away 8 members and lets in 1 outsider. Which one is better?",
+      "opciones": [
+        "B, because it makes 9 errors in total and A makes 12",
+        "These facts aren't enough: how much each error costs is missing",
+        "A, because the club exists for its members and it bothers fewer"
+      ],
+      "explicacion": "Each setting wins on one error and loses on the other. Choosing B because it adds up to fewer errors assumes that turning away a member costs the same as letting in an outsider, and nobody said so. Choosing A assumes that turning away a member is quite a bit worse. That may be true, but it's a cost you added yourself. You also need to know how many outsiders try to get in for each member."
+    },
+    "c2-2": {
+      "enunciado": "The bikes from the reading, with 1 hour for each error of either type. Threshold 4: 3 false positives and no false negatives. Threshold 6: 1 and 1. Threshold 9: none and 3. What cost did you get for each one and which do you choose? Why did the choice change?",
+      "respuesta_modelo": "3, 2 and 3 hours. Threshold 6 is best. Before, a false negative cost 3 hours and it was worth avoiding all of them with 4. Now it costs 1, and it's no longer worth sending three extra bikes to the workshop to avoid one.",
+      "explicacion": "The error table is the same: the only thing that changed is a cost. Threshold 6 also wins among all ten thresholds. If you got 4 for threshold 6, you used the previous cost."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. With one threshold there are 4 false positives and 2 false negatives. With another there are 6 false positives and 2 false negatives. You don't know the costs, but no error is free. What can you decide?",
+      "opciones": [
+        "Discard the second one",
+        "Nothing, until you have the costs",
+        "Discard the first one"
+      ],
+      "explicacion": "The second one has the same false negatives and more false positives: it costs more with any costs. You don't need to know how much for that. If you chose “nothing,” you took a good rule too far: costs are needed when each threshold wins on one error and loses on the other."
+    }
+  }
+}

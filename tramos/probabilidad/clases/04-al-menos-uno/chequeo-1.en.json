@@ -1,0 +1,28 @@
+{
+  "original": "ef3a02a8166c",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional survey of 200 people: 90 have a bicycle, 70 have a car and 30 have both. What percentage has at least one?",
+      "opciones": [
+        "80%",
+        "50%",
+        "65%"
+      ],
+      "explicacion": "90 + 70 − 30 = 130, and 130 out of 200 is 65%. The 80% comes from adding without subtracting: it counts the 30 people with a bicycle and a car twice. The 50% is 60 who only have a bicycle and 40 who only have a car: it's “exactly one,” and it leaves out the 30 who have both."
+    },
+    "c1-2": {
+      "enunciado": "Three fictional deliveries go out every morning. Each one fails on 100 out of every 1,000 mornings, and knowing what happened with one or two of them doesn't change the probability of the rest. On how many of 1,000 mornings do you expect at least one to fail?",
+      "opciones": [
+        "Fewer than 300, because on some mornings two or more fail",
+        "Exactly 300, because it's 100 mornings for each delivery",
+        "More than 300, because there are three chances for something to fail"
+      ],
+      "explicacion": "Fewer than 300. When you add 100 + 100 + 100, a morning with two failures goes in twice and one with three, three times. And there have to be overlaps: out of the 100 mornings when the first one fails, the second one also fails on about 10, because its probability doesn't change. The exact calculation gives 271, and the next reading shows how to get there. 300 would be correct if two failures could never fall on the same morning. It can't be more than 300: even if they never coincide, there are 300 failures to spread out."
+    },
+    "c1-3": {
+      "enunciado": "A fictional team played 50 matches: it won 28 and drew 12. You pick a match at random. What's the probability that it won or drew? What do you subtract?",
+      "respuesta_modelo": "(28 + 12) ÷ 50 = 40 ÷ 50 = 80%. I don't subtract anything, because no match is won and drawn at once.",
+      "explicacion": "Subtracting makes sense only if there are cases on both lists. The same match can't be won and drawn, so that region is zero and adding is enough. The rule is the same: 28 + 12 − 0. If you subtracted something, ask yourself which match you'd be counting twice."
+    }
+  }
+}

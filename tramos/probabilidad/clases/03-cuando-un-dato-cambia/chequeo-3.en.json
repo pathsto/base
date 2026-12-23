@@ -1,0 +1,29 @@
+{
+  "original": "901affbf7ddd",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The reading’s fictional museum: there was a purchase in 45 of 150 visits, in 15 of the 50 school visits and in 30 of the 60 with an audio guide. With which of the two facts can you multiply the separate probabilities directly?",
+      "opciones": [
+        "With neither of them",
+        "With “used the audio guide”",
+        "With “school group”",
+        "With both of them"
+      ],
+      "explicacion": "Overall, 30% bought something (45/150). So did the school groups: 15/50 = 30%. The fact changes nothing, so 50/150 × 45/150 = 0.10, which is exactly 15 of 150. With the audio guide, 50% bought (30/60). There the direct calculation would give 0.40 × 0.30 = 0.12, about 18 visits, and there were 30. To decide, you don’t compare 15 with 30: you compare each conditional with the overall 30%."
+    },
+    "c3-2": {
+      "enunciado": "In a fictional raffle with 100 numbers, from 00 to 99, those ending in 0 win a plant and those ending in 5 win a book. No number wins both. You pick a number at random. Are “won a plant” and “won a book” independent?",
+      "opciones": [
+        "Yes, because no number is in both groups",
+        "No, because if it won a plant it surely didn’t win a book",
+        "Yes, because both prizes have the same probability"
+      ],
+      "explicacion": "Without knowing anything, 1 in 10 numbers wins a book. If you know it won the plant, that probability drops to zero. The fact changes the answer, so they aren’t independent. The first option confuses “they have nothing in common” with “they don’t affect each other”: when two things never happen together, knowing that one happened assures you that the other didn’t. Two probabilities being equal doesn’t say whether one changes the other either."
+    },
+    "c3-3": {
+      "enunciado": "In the reading’s trial, which two things were missing to be able to multiply 1/4 (mustache) by 1/10 (beard)? Which piece of data would allow the calculation even if they weren’t independent?",
+      "respuesta_modelo": "Nobody showed where 1/4 and 1/10 came from, and nobody showed that they were independent. Without independence, you’d need the conditional: what share of men with a beard have a mustache, to compute P(beard) × P(mustache | beard).",
+      "explicacion": "They’re two separate flaws. Even if the numbers had come from a good record, the direct calculation would still assume that the beard changes nothing. And even if the traits were independent, multiplying unsupported numbers gives an unsupported result. The other conditional works too, with the mustache as the given fact: P(mustache) × P(beard | mustache)."
+    }
+  }
+}

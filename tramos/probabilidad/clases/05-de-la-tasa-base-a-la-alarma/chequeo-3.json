@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En la encuesta en línea de la lectura, ¿qué parte de las respuestas marcadas es de gente que no leyó?",
+      "opciones": [
+        "80 de 100, el 80 %",
+        "80 de 2.000, el 4 %",
+        "80 de 270, el 30 %"
+      ],
+      "correcta": 2,
+      "explicacion": "De 2.000 personas, 100 no leyeron y el filtro marca a 80. De las 1.900 que leyeron, marca por error a 190. Las marcadas son 270, y 80 de 270 es el 30 %. 80 de 100 es lo que el filtro reconoce entre quienes no leyeron. 80 de 2.000 divide por todas las respuestas, también por las que no tienen marca."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "En esa misma encuesta, alguien borra todas las respuestas marcadas. ¿Qué pasa?",
+      "opciones": [
+        "Se van 190 de gente que leyó y quedan 20 de gente que no leyó",
+        "Se van 270 de gente que no leyó y no queda ninguna",
+        "Se van 80 de gente que no leyó y no se pierde ninguna otra"
+      ],
+      "correcta": 0,
+      "explicacion": "Se borran los 80 aciertos y también los 190 falsos positivos. Quedan 1.730 respuestas, y 20 de ellas son falsos negativos: gente que no leyó y no recibió marca. La segunda opción trata cada marca como si fuera cierta. La tercera se olvida de los falsos positivos."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Alguien concluye: «De cada 100 marcas, 70 están equivocadas. El filtro no sirve». ¿Qué parte se apoya en la tabla y qué falta para llegar a esa conclusión?",
+      "respuesta_modelo": "Se apoya en la tabla que 190 de 270 marcas, cerca del 70 %, son falsas. Para decir que no sirve falta saber cuánto cuesta cada error y qué se hace con una marca: releer esas 270 respuestas no cuesta lo mismo que borrarlas.",
+      "explicacion": "El filtro separa algo: sin mirar la marca, no leyeron 5 de cada 100 personas; entre las marcadas, unas 30 de cada 100. Si las marcas sirven para elegir qué releer, 270 es mucho menos que 2.000. Si se usan para borrar, se pierden 190 respuestas buenas. El error más probable es pasar de «la mayoría es falsa» a «no sirve» sin decir para qué se usa. Afirmar que sí sirve, sin conocer esos costos, tiene el mismo problema."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "original": "dd60b00baed7",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional data. A player scored 24 of the 30 penalties she took this season. Tomorrow she takes one. Which reading of the 80% holds up?",
+      "explicacion": "The number comes from a record: 24 out of 30 is 80 out of 100, and it assumes that the next penalties are like the recorded ones (opponents, pressure, fitness). The first option turns a prediction into a promise: in 10 penalties she may score 6 or 10. The second expects things to even out.",
+      "opciones": [
+        "She will score 8 of her next 10 penalties",
+        "If she has scored 8 in a row, she is due a miss",
+        "Out of 100 penalties like it, expect about 80 goals"
+      ]
+    },
+    "final-2": {
+      "enunciado": "A thumbtack tossed in the air lands point up or on its side. Someone tossed it 100 times and it landed on its side 62 times (fictional data). For the next toss of that same thumbtack, which number has the best support for “on its side”?",
+      "explicacion": "The two positions aren't symmetrical, so there is no reason to split them half and half. The record gives 62 out of 100, if it is tossed the same way, and it is an estimate: another 100 tosses would give a similar number, not an identical one. The 38% is the frequency of “point up”; using it here means expecting things to even out.",
+      "opciones": [
+        "50%, because it can land in two ways",
+        "62%, because the record shows that",
+        "38%, because it has had many already"
+      ]
+    },
+    "final-3": {
+      "enunciado": "Fictional data. For each sale, a shop writes down the probability that it will be returned. Of 20 sales at “10%,” 2 were returned. Of 20 at “40%,” 15 were returned. Which claim holds up?",
+      "explicacion": "Compare each group with its own number. 2 out of 20 is 10 out of 100, the same as announced. 15 out of 20 is 75 out of 100, very far from 40. The other two options count hits and misses sale by sale, and that isn't how you judge a percentage: a 10% already allows for some returns. With 20 sales it's worth recording more, but the difference is large.",
+      "opciones": [
+        "The “40%” figures were far below what happened",
+        "The “10%” figures failed on the two returned sales",
+        "The “40%” figures were right on the 15 returned sales"
+      ]
+    },
+    "final-4": {
+      "enunciado": "In 12 rolls of a die, the 4 never came up. One person says: “It's due now.” Another says: “That die is loaded.” Answer both.",
+      "explicacion": "Both ask too much of 12 rolls. With a fair die, about 11 out of 100 batches of 12 have no 4 at all: not the most common result, but it happens. You didn't need to work out that number; it is enough to say that 12 is few and that what was missing isn't made up. Claiming that the die is fair doesn't work either: we don't know that.\n\nAdapted from [Grade 7, Unit 8, Lesson 4](https://im.kendallhunt.com/MS/students/2/8/4/index.html), by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The idea was reworked with our own case.",
+      "respuesta_modelo": "To the first: the die keeps no score. If it is fair, on the next roll the 4 is still 1 out of 6, about 17 out of 100. To the second: in 12 rolls you predict about 2 fours, and getting none can happen with a fair die. It would take more rolls."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Yesterday an app announced a 90% chance of rain in your neighborhood and not a drop fell. A neighbor uninstalls it: “It's useless.” What do you answer, and what would you ask for to judge it?",
+      "explicacion": "It is the same criterion as with the 30%, although here the result is more surprising. Surprise is a reason to look at the other days, not proof. You can't claim that the app is any good either: if it rained 60 times out of 100 on the “90%” days, the neighbor would be right, for a different reason.",
+      "respuesta_modelo": "A 90% announces that on about 10 out of 100 days like that one it won't rain, and yesterday may have been one of them. One day isn't enough. I would ask for all the days when that app announced 90% for the neighborhood and on how many it rained, using what the app counts as rain."
+    },
+    "final-6": {
+      "enunciado": "In a fictional record, 30 out of 100 trains arrive more than 10 minutes late. What can you say about the other 70?",
+      "explicacion": "Negating “more than 10 minutes late” gives “10 minutes late or less.” That includes the ones that were on time, the ones that were early and the ones that took 4 or 10 minutes longer. The record doesn't say how many there are of each. This is negation from the Logic stage: the opposite of “more than” isn't “none.”",
+      "opciones": [
+        "That they arrived exactly on time",
+        "That they weren't over 10 minutes late",
+        "That they arrived ahead of time"
+      ]
+    }
+  }
+}

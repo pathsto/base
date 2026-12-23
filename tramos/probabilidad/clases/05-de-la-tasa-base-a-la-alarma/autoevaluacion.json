@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Una empresa ficticia de micros prueba un sensor que avisa cuando quien maneja tiene sueño. Reconoce 80 de cada 100 viajes con sueño y avisa por error en 5 de cada 100 viajes sin sueño. Hay sueño en 4 de cada 100 viajes. En 1.000 viajes, ¿qué parte de los viajes con aviso es con sueño?",
+      "opciones": [
+        "32 de 40",
+        "32 de 80",
+        "80 de 1.000"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay 40 viajes con sueño y el sensor avisa en 32. De los 960 sin sueño, avisa por error en 48. Son 32 + 48 = 80 viajes con aviso, y 32 son ciertos: el 40 %. 32 de 40 es lo que el sensor reconoce, contado entre los viajes con sueño. 80 de 1.000 dice en qué parte de los viajes suena. Que 48 avisos sean falsos no dice si conviene usarlo: falta comparar lo que cuesta una parada de más con lo que cuesta un viaje con sueño sin aviso."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Un aparato ficticio busca pérdidas de agua en casas. Avisa en 95 de cada 100 casas con pérdida y en 5 de cada 100 sin pérdida. Querés saber qué parte de sus avisos es cierta en tu ciudad. ¿Cuál de estos datos, solo, te alcanza para completar la cuenta?",
+      "opciones": [
+        "Cuántas casas se revisaron en la ciudad",
+        "Cuántos avisos dio el aparato en la ciudad",
+        "Qué parte de las casas revisadas tiene una pérdida"
+      ],
+      "correcta": 2,
+      "explicacion": "Falta la tasa base. Con ella podés elegir un total cualquiera, armar la tabla y calcular el porcentaje. La cantidad de casas revisadas no dice cuántas tienen pérdida. La cantidad de avisos tampoco alcanza sola: 100 avisos entre 200 casas y 100 avisos entre 2.000 cuentan historias distintas."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Otro aparato ficticio se rompió y nunca avisa. Lo probaron en 1.000 casas, 10 con pérdida de agua. El folleto dice: «Acertó en el 99 % de las casas». ¿Qué decís del folleto?",
+      "opciones": [
+        "El 99 % está bien calculado, y no encontró ninguna de las 10 pérdidas",
+        "El 99 % está mal calculado, porque un aparato roto no puede acertar",
+        "El 99 % está bien calculado, y por eso va a encontrar casi todas las pérdidas"
+      ],
+      "correcta": 0,
+      "explicacion": "Al no avisar nunca, acierta con las 990 casas sin pérdida: 990 de 1.000 es el 99 %. Las 10 con pérdida son falsos negativos. Cuando lo que se busca es raro, el porcentaje de aciertos en total puede ser altísimo aunque el aparato no encuentre nada. Hay que mirar las casillas por separado: acá, reconoce 0 de 10."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Un sitio ficticio que vende entradas usa un filtro para detectar cuentas automáticas. Reconoce 70 de cada 100 y se equivoca con 5 de cada 100 cuentas de personas. En un día común, 1 de cada 100 cuentas es automática; el día de un estreno, 10 de cada 100. Predecí qué día conviene creerle más a un aviso. Después calculalo con 2.000 cuentas por día. ¿Qué dato mostraría que tu cuenta del estreno está mal?",
+      "respuesta_modelo": "El día del estreno. Día común: 14 avisos ciertos y 99 falsos, 14 de 113, el 12 %. Estreno: 140 ciertos y 90 falsos, 140 de 230, el 61 %. La cuenta estaría mal si, al revisar cuentas a mano ese día, el filtro reconociera mucho menos de 70 de cada 100, se equivocara mucho más o la tasa base fuera otra.",
+      "explicacion": "El filtro es el mismo. En el estreno hay diez veces más cuentas automáticas y casi las mismas personas, así que suben los avisos ciertos y los falsos apenas bajan. Si predijiste que daba igual, miraste solo el filtro. La cuenta supone que reconoce lo mismo los dos días. Puede no ser así, por ejemplo si ese día aparecen cuentas automáticas de otro tipo, y se comprueba revisando una parte de las cuentas a mano. Alcanza con que tu respuesta nombre un dato de esos. También vale un resultado: que los avisos de ese día queden muy lejos de 230 cada 2.000 cuentas, o que al revisarlos sean ciertos muchos menos o muchos más de 61 de cada 100. Una diferencia chica puede ser azar."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Un detector ficticio de billetes falsos avisa siempre que un billete es falso: no se le escapa ninguno. Con billetes buenos, a veces avisa por error. Pasás un billete y no avisa. ¿Qué podés concluir?",
+      "opciones": [
+        "Que es bueno",
+        "Que es probable que sea bueno, pero puede ser un falso negativo",
+        "Nada, porque no se conoce la tasa base"
+      ],
+      "correcta": 0,
+      "explicacion": "Si el billete fuera falso, el detector habría avisado. No avisó, así que es bueno. Eso vale con cualquier tasa base, porque la casilla de los falsos negativos está en cero. La segunda opción sería la correcta si al detector se le escapara alguno. Lo que no podrías concluir es lo contrario: si avisa, el billete puede ser falso o ser un falso positivo, y ahí sí hace falta la tasa base. Todo se apoya en que de verdad no se le escape ninguno, como dice el enunciado."
+    }
+  ]
+}

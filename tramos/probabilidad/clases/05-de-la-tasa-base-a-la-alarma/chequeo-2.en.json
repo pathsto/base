@@ -1,0 +1,28 @@
+{
+  "original": "c4e05f9824f5",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "At terminal C, the base rate was 10 out of every 100 and the reader was the usual one. In your table for 1,000 people, what part of the alerts are true?",
+      "opciones": [
+        "90 out of 135, 67%",
+        "90 out of 100, 90%",
+        "135 out of 1,000, 14%"
+      ],
+      "explicacion": "Of the 900 people with a valid pass, the light goes on by mistake for 5 out of every 100: 45. The alerts row adds up to 90 + 45 = 135, and 90 are true: 67%. That’s closer to terminal B’s 82% than to A’s 27%. 90 out of 100 counts within the expired passes. 135 out of 1,000 is the part of all the people who get an alert, true or false."
+    },
+    "c2-2": {
+      "enunciado": "A fictional library moves its detector of books that weren’t checked out to another branch, where those cases are much rarer. The detector catches and makes mistakes in the same proportion as before. Which percentage goes down?",
+      "opciones": [
+        "The percentage of books not checked out that get an alert",
+        "The percentage of checked-out books that get an alert by mistake",
+        "The percentage of alerts that are for a book not checked out"
+      ],
+      "explicacion": "The first two percentages are the detector’s own, and the question says they don’t change. The third mixes alerts from both groups. If the same number of books go through, fewer books not checked out means fewer true alerts and almost the same number of false ones, so the part of true alerts goes down. If you chose the first, you were thinking of the number of true alerts. That number goes down, but the percentage within the books not checked out stays the same."
+    },
+    "c2-3": {
+      "enunciado": "A fictional detector catches 80 out of every 100 cases and makes a mistake with 5 out of every 100 people who don’t have it. The base rate is 3 out of every 1,000. What happens in the true alerts box if you use 1,000 people? Choose a total that gives whole numbers in both alert boxes and work them out.",
+      "respuesta_modelo": "With 1,000 people there are 2.4 true alerts. With 100,000 there are 300 cases: 240 true alerts and, out of the other 99,700 people, 4,985 false ones.",
+      "explicacion": "With 10,000 people there’s still a decimal: 24 true and 498.5 false. That’s why you have to check both boxes and not just the first. 20,000 works too: 48 true and 997 false. With any of those totals, about 5% of the alerts are true. If you rounded 2.4 to 2, the percentage changes: it’s better to make the total bigger than to round people."
+    }
+  }
+}

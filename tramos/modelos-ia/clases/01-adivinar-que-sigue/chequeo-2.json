@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un negocio usa un programa que sugiere cómo terminar sus mensajes. Nunca sugiere «domingo», que hoy tiene puntaje 0. Una persona dice que alguien escribió una regla que lo lleva siempre a 0. Otra dice que el programa solo cuenta mensajes anteriores y que ninguno decía «domingo». ¿Qué prueba ayuda a distinguir las dos explicaciones?",
+      "tipo": "opcion",
+      "opciones": [
+        "Volver a mirar el puntaje de «domingo» y confirmar que es 0",
+        "Pedirle sugerencias muchas veces más, sin cambiarle nada",
+        "Agregarle mensajes que digan «domingo» y que vuelva a contar"
+      ],
+      "correcta": 2,
+      "explicacion": "Agregarle mensajes que digan «domingo» y que vuelva a contar. Si solo cuenta, el puntaje sube. Si hay una regla que lo lleva a 0, sigue en 0. Las otras dos pruebas dan lo mismo con las dos explicaciones: hoy el puntaje es 0 en los dos casos, y pedirle más sugerencias con los mismos mensajes no cambia la cuenta. Una prueba sirve cuando cada explicación predice un resultado distinto. Si sigue en 0, antes de culpar a la regla comprobá que haya leído los mensajes nuevos."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Volvé a los carteles de «Cerramos a las ___». ¿De dónde viene el 0 de «diez» y de dónde el de «once»? ¿Qué puntaje tiene cada uno si agrego un cartel de «diez» y uno de «once»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 0 de «diez» viene de los ejemplos: ningún cartel lo decía. El de «once» viene de la regla, porque un cartel sí lo decía. Con los dos carteles nuevos, «diez» pasa a 1. «Once» pasa a 2 en la columna de los ejemplos y su puntaje queda en 0, porque la regla lo lleva a 0 tenga los ejemplos que tenga.",
+      "explicacion": "El 0 de «diez» viene de los ejemplos: ningún cartel lo decía. El de «once» viene de la regla, porque un cartel sí lo decía. Con los dos carteles nuevos, «diez» pasa a 1. «Once» pasa a 2 en la columna de los ejemplos y su puntaje queda en 0, porque la regla lo lleva a 0 tenga los ejemplos que tenga. Si tomaste los dos ceros como iguales, miraste solo la última columna. El mismo número puede tener dos historias."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Ivo leyó cien mensajes y después puso, a ojo, «gracias: 8». Sol contó en esos mismos cien cuántos terminaban con «gracias» y puso 41. Llegan cien mensajes distintos. ¿Qué número se puede rehacer con la misma cuenta?",
+      "tipo": "opcion",
+      "opciones": [
+        "Solo el de Sol, porque dijo qué contó y cómo",
+        "Los dos, porque Ivo y Sol leyeron los mismos cien",
+        "Ninguno, porque a los dos los escribió una persona"
+      ],
+      "correcta": 0,
+      "explicacion": "Solo el de Sol: contó mensajes que terminan con «gracias», y cualquiera puede repetirlo con los nuevos. Ivo se basó en lo que leyó, pero no hay una cuenta para repetir. Para esta clase, su 8 cuenta como decidido por una persona. Que Sol lo haya anotado a mano no cambia nada: importa de dónde sale el número, no quién sostiene el lápiz."
+    }
+  ]
+}
