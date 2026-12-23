@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un manual dice: «`OUT`: the book left the shelf, to be lent or to be repaired». Tu informe pregunta cuántos libros se prestaron y pide contar las filas con `OUT`. Dos personas siguen los pasos por separado y llegan al mismo resultado que vos: 14, con los mismos libros. ¿Qué muestra esa coincidencia?",
+      "opciones": [
+        "Que se prestaron 14 libros: tres personas llegaron a lo mismo.",
+        "Que los pasos se entienden. La regla puede seguir contando algo que no se preguntó.",
+        "Que el manual está mal, porque usa una sola palabra para dos cosas.",
+        "Nada: hace falta que lo repita alguien que conozca la biblioteca."
+      ],
+      "correcta": 1,
+      "explicacion": "**Los pasos se entienden**: tres personas hicieron lo mismo con el mismo material. La regla no responde la pregunta, porque `OUT` también incluye los libros que salieron a reparar. **Que se prestaron 14** no sale de ahí: las tres cuentas arrastran el mismo problema. **El manual** no está mal: avisa las dos cosas, y la regla lo pasó por alto. **«Nada»** tampoco: la coincidencia sirve para saber que el texto alcanza. Para revisar la regla se vuelve a la fuente."
+    },
+    {
+      "id": "d1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Le pegás a un asistente tu informe entero, con el resultado al final: 6 de 25. Contesta: «Seguí tus pasos y me dio 6 de 25. Son claros». ¿Qué hacés para saber si los pasos alcanzan?",
+      "opciones": [
+        "Le creo: llegó al mismo número siguiendo los pasos.",
+        "Le pregunto si está seguro de que los siguió.",
+        "Empiezo un chat nuevo, le doy los pasos y el material sin el resultado, y le pido qué le quedó en cada paso.",
+        "Le pido que me diga qué le mejoraría al texto."
+      ],
+      "correcta": 2,
+      "explicacion": "**Sacar el resultado y pedir el recorrido** permite que falle: si un paso no alcanza, va a dar otro número o se va a trabar en un lugar que podés ver. **Creerle** no sirve, porque ya tenía el 6 de 25 a la vista y pudo repetirlo sin contar. **Preguntarle si está seguro** da otra afirmación, no una prueba. **Pedirle mejoras** trae consejos de redacción. No dice si los pasos llevan al resultado."
+    },
+    {
+      "id": "d1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un informe cuenta las encomiendas que nadie retiró. El último paso dice: «Contá las filas 4, 9 y 11, que son las que no se retiraron». Cualquiera que lo siga llega a 3. ¿Qué problema tiene?",
+      "opciones": [
+        "Ninguno: todas las personas llegan a lo mismo.",
+        "Le falta un control que diga cuántas tienen que quedar.",
+        "Le falta decir en qué orden se miran las filas.",
+        "Da el resultado y no la regla: nadie puede comprobar por qué son esas filas."
+      ],
+      "correcta": 3,
+      "explicacion": "**Da el resultado en lugar de la regla.** Si la fila 7 tampoco se retiró, quien sigue el paso no se entera. Con «contá las filas que tienen vacía la columna Retiro», puede encontrar un error y también usar los pasos con otra planilla. **Que todas lleguen a lo mismo** no alcanza: repiten el número que les dieron. **Un control con la cantidad final** adelanta el resultado todavía más. **El orden** no cambia cuántas hay."
+    }
+  ]
+}
