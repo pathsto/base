@@ -23,8 +23,8 @@
       "id": "final-3",
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Una revista pone en tapa a la goleadora de cada mes. De 12 goleadoras, 10 hicieron menos goles el mes siguiente. Las jugadoras dicen que la tapa trae mala suerte. Explicá el dato sin la tapa y decí qué esperarías encontrar en el mes anterior al de la tapa.",
-      "respuesta_modelo": "Fue goleadora en su mejor mes, que junta lo que sabe con algo de suerte. Lo común es que el mes siguiente haga menos goles, con tapa o sin tapa. En el mes anterior también esperaría menos goles que en el de la tapa, y la tapa todavía no existía.",
-      "explicacion": "Es regresión a la media, y funciona mirando para adelante y para atrás, porque el mes se eligió por ser extremo. Ese es el dato que la distingue de una causa: la tapa no pudo bajar los goles del mes anterior. No prueba que la tapa no moleste nada. Para eso habría que comparar goleadoras con tapa y sin tapa, elegidas por sorteo."
+      "respuesta_modelo": "Se la eligió por un mes muy alto, que junta lo que sabe con algo de suerte. Lo común es que el mes siguiente haga menos goles, con tapa o sin tapa. En el mes anterior también esperaría menos goles que en el de la tapa, y la tapa todavía no existía.",
+      "explicacion": "Es regresión a la media, y funciona mirando para adelante y para atrás, porque el mes se eligió por ser extremo. Si el mes anterior también fue más bajo, la tapa no hace falta para explicar una diferencia así: todavía no existía. Pero eso no descarta que además moleste. Para saberlo habría que sortear, entre goleadoras, quiénes van en la tapa, y comparar el mes siguiente."
     },
     {
       "id": "final-4",

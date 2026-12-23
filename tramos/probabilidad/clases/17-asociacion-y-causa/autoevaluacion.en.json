@@ -17,8 +17,8 @@
     },
     "final-3": {
       "enunciado": "Fictional case. A magazine puts each month's top scorer on its cover. Out of 12 top scorers, 10 scored fewer goals the following month. The players say that the cover brings bad luck. Explain the fact without the cover and say what you'd expect to find in the month before the one on the cover.",
-      "respuesta_modelo": "She was the top scorer in her best month, which combines her skill with some luck. What usually happens is that she scores fewer goals the following month, with or without a cover. In the previous month I'd also expect fewer goals than in the cover month, and the cover didn't exist yet.",
-      "explicacion": "It's regression to the mean, and it works looking forward and backward, because the month was chosen for being extreme. That's the fact that tells it apart from a cause: the cover can't have lowered the goals of the previous month. It doesn't prove that the cover has no effect at all. For that, you'd have to compare top scorers with and without a cover, chosen by a draw."
+      "respuesta_modelo": "She was chosen for a very high month, which combines her skill with some luck. What usually happens is that she scores fewer goals the following month, with or without a cover. In the previous month I'd also expect fewer goals than in the cover month, and the cover didn't exist yet.",
+      "explicacion": "It's regression to the mean, and it works looking forward and backward, because the month was chosen for being extreme. If the previous month was lower too, the cover isn't needed to explain a difference like that: it didn't exist yet. But that doesn't rule out that it also does harm. To find out, you'd have to draw lots among top scorers to decide who goes on the cover, and compare the following month."
     },
     "final-4": {
       "enunciado": "Fictional case. A newspaper runs the headline: “People who set three alarms are late more often than those who set one: extra alarms do harm”. What explanation do you propose? Which fact would make you doubt it? Which random draw would test it?",

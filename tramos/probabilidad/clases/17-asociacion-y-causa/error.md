@@ -21,7 +21,7 @@ Con eso, una persona escribió un informe de nueve frases. **Dos tienen un error
 
 1. En el total, Sur entregó en plazo el 73,6 % de sus arreglos y Norte, el 62 %.
 2. En cada tipo de arreglo, el porcentaje de Norte es más alto que el de Sur.
-3. Tiene sentido separar por tipo de arreglo, porque la rotura es anterior a la elección del taller y puede influir en el plazo.
+3. Tiene sentido separar por tipo de arreglo, porque la rotura es anterior a la elección del taller y puede influir tanto en esa elección como en el plazo.
 4. Con mitad pantallas y mitad placas, y si cada taller mantuviera sus porcentajes, Norte llegaría a 72,5 % y Sur, a 61 %.
 5. Lo que queda de diferencia no se debe a la antigüedad de los teléfonos, porque ya se comparó pantalla con pantalla y placa con placa.
 6. Parte de la baja de 24 a 17 minutos podría haber ocurrido sin las pantallas que llaman por número.

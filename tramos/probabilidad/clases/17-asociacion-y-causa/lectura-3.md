@@ -45,7 +45,7 @@ Caso **ficticio**. Un municipio pone reductores de velocidad en las 15 calles co
 ## Para llevarte
 
 - Si cada lado recibió distinta proporción de casos difíciles, el total puede contradecir a los grupos. Compará con la misma mezcla.
-- Conviene separar por algo que ya estaba y pudo influir en las dos cosas. Si vino después y lo movió lo que comparás, separar por eso engaña.
+- Conviene separar por algo que ya estaba, importa para el resultado y pudo quedar repartido distinto en cada lado. Si vino después y lo movió lo que comparás, separar por eso engaña.
 - Quienes se eligen por un resultado extremo suelen acercarse al promedio, si hubo algo de suerte. Comparalos con otros igual de extremos.
 - Un sorteo corta la causa invertida y reparte lo que ya estaba. No borra el azar, no retiene a quienes abandonan ni dice a quién representan los datos.
 

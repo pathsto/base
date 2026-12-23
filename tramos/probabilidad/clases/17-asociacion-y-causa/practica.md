@@ -1,6 +1,6 @@
-# Cuatro explicaciones para un mismo dato (155 min)
+# ¿Qué más podría explicarlo? (165 min)
 
-**Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora. Para manejar la hoja de cálculo podés consultar su ayuda. Todos los casos son **ficticios**, salvo los de los textos de la parte 2. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora. Para manejar la hoja de cálculo podés consultar su ayuda. Todos los casos son **ficticios**, salvo los de los textos de la parte 2. Podés cortar entre una parte y otra. Buenos lugares: antes de la parte 1, después de la 3 y después de la 7.
 
 **Qué necesitás:** papel, un dado y, para la parte 4, una hoja de cálculo gratuita, como LibreOffice Calc. No hace falta haber usado una. Si no tenés dado o computadora, en cada parte hay una salida.
 
@@ -25,11 +25,9 @@ Una empresa de mensajería anotó cuántos paquetes llegaron a horario. El depó
 ## 2. Dos textos (20 min)
 
 1. Abrí [«Paradoja de Simpson»](https://es.wikipedia.org/wiki/Paradoja_de_Simpson), en Wikipedia, y buscá «Tratamiento de cálculos del riñón». Dividí vos los seis pares de números y comprobá los porcentajes.
-2. Abrí el [capítulo 19 de Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/la-correlaci%C3%B3n-no-implica-causalidad.html), de Irizarry. Leé el §19.3 hasta donde empiezan las fórmulas y el §19.4 hasta antes del §19.4.1.
+2. Abrí el [capítulo 19 de Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/la-correlaci%C3%B3n-no-implica-causalidad.html), de Irizarry. Leé el §19.3 hasta donde empiezan las fórmulas y el comienzo del §19.4, hasta que presenta su primer ejemplo.
 
 Contestá: en el ejemplo de la tutoría, ¿cuál es la causa y cuál el efecto? ¿Qué tiene que cumplir Z para ser un factor de confusión? En la mensajería, ¿qué serían X, Y y Z?
-
-Si querés seguir, el §19.4.1 trae otra tabla que cambia al separarla. Ahí hay una errata: donde dice que la concentración B es mucho más difícil «que la B», la difícil es la E.
 
 Si una página no abre, usá la tabla de la primera lectura y pasá a la parte 3.
 
@@ -68,7 +66,7 @@ Los 6 con más llamados son 1, 7, 8, 10, 16 y 18. Los 6 con menos son 3, 6, 9, 1
 
 **Para retomar:** guardá la tabla completa.
 
-## 4. Doscientos ascensores en la hoja (25 min)
+## 4. Doscientos ascensores en la hoja (35 min)
 
 Ahora hay dos edificios de 200 ascensores. En el **parejo**, los llamados son dos dados nuevos cada mes. En el **desparejo**, cada ascensor tiene un dado que queda fijo, porque algunos son peores de verdad, y otro nuevo cada mes.
 
@@ -85,7 +83,9 @@ Ahora hay dos edificios de 200 ascensores. En el **parejo**, los llamados son do
 
 El signo `$` hace que B6 y C6 miren siempre la columna A.
 
-3. Seleccioná `A6:E6` y copiá. En el **cuadro de nombre**, a la izquierda de la barra donde se escriben las fórmulas, poné `A6:E205` y apretá Intro. Pegá.
+Controlá la fila 6 antes de copiarla. A6 tiene que dar un entero de 1 a 6; B6 y C6, entre 1 y 6 más que A6; D6 y E6, entre 2 y 12. Si algo no cierra, corregilo ahora.
+
+3. Seleccioná `A6:E6` y copiá. En el **cuadro de nombre**, a la izquierda de la barra donde se escriben las fórmulas, poné `A6:E205` y apretá Intro. Pegá. Si la hoja avisa que ahí ya hay datos, aceptá reemplazarlos.
 4. Arriba, escribí las cuentas de los ascensores que tuvieron **10 llamados o más** en el mes 1:
 
 | Celda | En español | Con los nombres en inglés | Qué hace |
@@ -99,7 +99,7 @@ En D1, D2 y D3 poné lo mismo para el edificio parejo: cambiá B por D y C por E
 5. Antes de mirar B3 y D3, anotá en cuál de los dos edificios esperás que bajen más.
 6. Apretá F9 cinco veces y anotá cada vez B3 y D3. Si F9 no hace nada, escribí cualquier cosa en una celda vacía.
 
-**Control.** B2 y D2 tienen que quedar entre 10 y 12, porque solo cuentan ascensores con 10, 11 o 12.
+**Control.** B1 y D1 suelen quedar entre 23 y 44. Si dan 0 o 1, las fórmulas no se pegaron en las 200 filas: repetí el paso 3. B2 y D2 tienen que quedar entre 10 y 12, porque solo cuentan ascensores con 10, 11 o 12.
 
 **Dejalos fijos.** Los números cambian cada vez que tocás la hoja. Seleccioná `A6:E205`, copiá y, sin mover la selección, andá a **Editar ▸ Pegado especial ▸ Pegado especial**. Desmarcá «Pegar todo» y «Fórmulas», dejá marcado «Números» y aceptá. En otras hojas suele llamarse «pegar solo valores».
 
@@ -118,7 +118,7 @@ En D1, D2 y D3 poné lo mismo para el edificio parejo: cambiá B por D y C por E
 
 Contestá: ¿en cuál bajan más y por qué? Si un edificio real se porta como el desparejo, ¿sirve de algo saber cuáles fueron los peores del mes 1?
 
-**Para retomar:** guardá los seis números y tus respuestas.
+**Para retomar:** guardá los seis números de B1 a B3 y de D1 a D3, tus cinco pares de F9 y tus respuestas. Si usaste las tandas del programa, guardá la primera como los seis números y las otras cinco como los pares.
 
 ## 5. Tres titulares (30 min)
 

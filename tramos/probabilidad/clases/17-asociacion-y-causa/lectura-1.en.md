@@ -9,7 +9,9 @@ In 1986, a comparison of treatments for removing kidney stones was published. He
 |---|---|---|
 | It went well | 273 out of 350: **78%** | 289 out of 350: **83%** |
 
-B looks better. Now the same 700 cases, split by the size of the stone:
+“It went well” means that three months later there were no stones left.
+
+B looks better. Now the same 700 cases, split by size. “Small” means under 2 cm. Under “large”, the study put together stones of 2 cm or more and cases with several stones.
 
 | | A | B |
 |---|---|---|
@@ -27,7 +29,7 @@ With small stones, A does better. With large ones, too. And in the total, B wins
 
 **Last, put the two things together.** A's 78% is made up mostly of large cases. B's 83%, mostly of small ones. When we compare the totals, we compare treatments and difficulty at the same time.
 
-The size was already there before the operation, it had to do with which treatment each person received and also with how it went for them. Something like that is called a **confounder**. When the order seen within each group reverses once they're put together, people speak of **Simpson's paradox**.
+The size was already there before the operation, it matters for the result, and it ended up spread differently across the two treatments. That may have happened because the choice depended on size, or because different cases arrived in each period: the table doesn't say. Something like that, which comes before and is linked to both the treatment and the result, is called a **confounder**. When the order seen within each group reverses once they're put together, people speak of **Simpson's paradox**.
 
 ## Comparing with the same mix
 
@@ -49,4 +51,4 @@ Splitting by size fixes **one** problem, not all of them.
 
 So, what did we learn? That 83 against 78 isn't enough to say that B is better. It hasn't been proven that A is, either.
 
-> **Source:** the table is adapted from [“Simpson's paradox”](https://en.wikipedia.org/w/index.php?title=Simpson%27s_paradox&oldid=1376978176), by Wikipedia contributors, version of September 27, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: our own explanation and the calculation with the same mix. The years and the lack of a random draw are in [“Confounding and Simpson's paradox”](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/), by Steven Julious and Mark Mullee (1994), with no open license: link only. The data come from the study by [Charig and colleagues (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/). The random deals were counted by our own program.
+> **Source:** the table is adapted from [“Simpson's paradox”](https://en.wikipedia.org/w/index.php?title=Simpson%27s_paradox&oldid=1376978176), by Wikipedia contributors, version of September 27, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: our own explanation and the calculation with the same mix. The years and the lack of a random draw are in [“Confounding and Simpson's paradox”](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/), by Steven Julious and Mark Mullee (1994), with no open license: link only. The data, the years and the definition of each group come from the study by [Charig and colleagues (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/), also link only. The random deals were counted by our own program.

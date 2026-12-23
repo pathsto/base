@@ -23,10 +23,9 @@ Otra vez se da vuelta: B gana en las dos filas y A gana en el total. Pero acá h
 
 Confirmar pasó **después** de recibir el mensaje, y el mensaje influyó en eso. Con el botón confirmaron 800; sin él, 400.
 
-- En A confirmó también gente con dudas, que llega un poco menos. Eso baja el porcentaje de la primera fila.
-- En A quedaron sin confirmar solo las personas más difíciles de traer. Eso baja la segunda.
+Una explicación posible: en A confirmó también gente con dudas, que llega un poco menos, y eso baja la primera fila. Y sin confirmar quedaron las personas más difíciles de traer, y eso baja la segunda. La tabla no lo prueba, pero alcanza con que pueda pasar para no confiar en las filas.
 
-Las filas ya no comparan personas parecidas. «Confirmó con un toque» y «confirmó aunque tenía que llamar» son grupos distintos. En cambio, los 1000 de cada columna salieron de un sorteo.
+Las filas pueden no comparar personas parecidas: «confirmó con un toque» no es lo mismo que «confirmó aunque tenía que llamar». En cambio, los 1000 de cada columna salieron de un sorteo.
 
 ## La pregunta que decide
 
@@ -35,13 +34,22 @@ Las dos tablas tienen la misma forma. Lo que cambia no está en los números, es
 | | Cálculos de riñón | Peluquería |
 |---|---|---|
 | ¿Cuándo aparece el tercer dato? | Antes de operar | Después del mensaje |
-| ¿En qué influye? | En qué tratamiento se usó y en el resultado | En el resultado |
+| ¿En qué influye? | En el resultado; además, estaba repartido distinto entre los tratamientos | En el resultado |
 | ¿Qué influye en él? | El tratamiento, no | El mensaje, sí |
 | Para saber qué funciona mejor | Conviene separar | Se mira el total |
 
-Dibujalo con flechas antes de calcular: tamaño → tratamiento y tamaño → resultado; mensaje → confirmación → venir.
+Dibujá las flechas antes de calcular. El signo de pregunta marca lo que la tabla no dice.
 
-Que algo venga antes no alcanza para que convenga separar. También tiene que poder influir en las dos cosas. Eso no lo dice la tabla: hay que saber cómo se hicieron las cosas.
+```
+Riñón       tamaño ─────→ resultado
+            tamaño ─ ? ─→ tratamiento
+            (el tamaño está antes)
+
+Peluquería  mensaje ──→ confirmación ──→ venir
+            (la confirmación está en el medio)
+```
+
+Que algo venga antes no alcanza para que convenga separar. También tiene que importar para el resultado y poder estar repartido distinto en cada lado, porque influyó en la elección o por otro motivo anterior. Eso no lo dice la tabla: hay que saber cómo se hicieron las cosas.
 
 ## Cuando la flecha va al revés
 

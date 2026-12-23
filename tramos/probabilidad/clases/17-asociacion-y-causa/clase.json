@@ -23,7 +23,7 @@
     "Proponer un sorteo que distinga dos explicaciones y decir qué no arregla."
   ],
   "requiere": [],
-  "minutos": 288,
+  "minutos": 298,
   "bibliografia": [
     {
       "ref": "simpson",
@@ -33,7 +33,12 @@
     {
       "ref": "julious-simpson",
       "grupo": "base",
-      "para_que": "En inglés, una página. Cuenta de qué años es cada tratamiento y por qué hace falta un sorteo. Buscá el 83 % que no coincide con su división."
+      "para_que": "En inglés, dos páginas escaneadas. Cuenta de qué años es cada tratamiento y por qué hace falta un sorteo. Buscá el 83 % que no coincide con su división."
+    },
+    {
+      "ref": "charig-calculos",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El estudio original: la tabla II trae los resultados por tamaño y la introducción, los años de cada tratamiento."
     },
     {
       "ref": "irizarry-causa",
@@ -112,7 +117,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Cuatro explicaciones para un mismo dato · 155 min",
+      "titulo": "¿Qué más podría explicarlo? · 165 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

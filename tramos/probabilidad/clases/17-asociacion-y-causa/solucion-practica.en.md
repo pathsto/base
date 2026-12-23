@@ -27,10 +27,10 @@ The calculation assumes that each one would keep its percentage for each distanc
 
 ## 2. The two texts
 
-81/87 = 93.1%; 234/270 = 86.7%; 192/263 = 73.0%; 55/80 = 68.75%; 273/350 = 78%; 289/350 = 82.6%. They match the rounded table. The 1994 article that spread the example prints 83% next to 234/270: the division gives 87%. It's worth redoing the calculations even when the source is good.
+81/87 = 93.1%; 234/270 = 86.7%; 192/263 = 73.0%; 55/80 = 68.75%; 273/350 = 78%; 289/350 = 82.6%. They match the rounded table. A 1994 article that uses the example prints 83% next to 234/270. The division gives 87%, and the original 1986 table also says 87. It's worth redoing the calculations even when the source is good.
 
 - **Tutoring.** Students who do badly on tests are given tutoring. The low score is the cause; receiving tutoring, the effect.
-- **The confounder.** Z has to cause changes in X **and** in Y.
+- **The confounder.** Z has to cause changes in X **and** in Y. The first reading uses a broader version: it's enough for Z to come before, matter for the result and be spread differently, even if nobody knows why.
 - **The courier.** X is how the package travels; Y, whether it arrives on time; Z, the distance.
 
 ## 3. The elevators
@@ -114,4 +114,4 @@ The total is a good comparison because the boxes were assigned by a draw. What's
 
 **Compare it with part 1.** Both tables flip when you split them. In the courier case, the distance was there before; here, the dent came afterwards.
 
-> **Source:** the kidney stone data come from [“Simpson's paradox”](https://en.wikipedia.org/w/index.php?title=Simpson%27s_paradox&oldid=1376978176), by Wikipedia contributors, version of September 27, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tutoring and the definition of Z, told in our own words, come from [§§19.3 and 19.4 of Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html), by Rafael A. Irizarry, CC BY-NC-SA 4.0. The printed 83% is in [Julious and Mullee (1994)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/). These two, link only. The other calculations and batches come from our own programs.
+> **Source:** the kidney stone data come from [“Simpson's paradox”](https://en.wikipedia.org/w/index.php?title=Simpson%27s_paradox&oldid=1376978176), by Wikipedia contributors, version of September 27, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tutoring and the definition of Z, told in our own words, come from [§§19.3 and 19.4 of Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html), by Rafael A. Irizarry, CC BY-NC-SA 4.0. The printed 83% is in [Julious and Mullee (1994)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/) and the 87, in [Charig and colleagues (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/). These three, link only. The other calculations and batches come from our own programs.

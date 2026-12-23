@@ -1,9 +1,9 @@
 ---
 original: 914520916802
 ---
-# Four explanations for the same fact (155 min)
+# What else could explain it? (165 min)
 
-**Help allowed: no help to calculate, decide and write.** You can use a calculator. To handle the spreadsheet you can consult its help. All the cases are **fictional**, except the ones in the texts in part 2. You can take a break between parts.
+**Help allowed: no help to calculate, decide and write.** You can use a calculator. To handle the spreadsheet you can consult its help. All the cases are **fictional**, except the ones in the texts in part 2. You can take a break between parts. Good places: before part 1, after part 3 and after part 7.
 
 **What you need:** paper, a die and, for part 4, a free spreadsheet program such as LibreOffice Calc. You don't need to have used one before. If you don't have a die or a computer, each part has an alternative.
 
@@ -28,11 +28,9 @@ A courier company noted how many packages arrived on time. The warehouse decides
 ## 2. Two texts (20 min)
 
 1. Open [“Simpson's paradox”](https://en.wikipedia.org/wiki/Simpson%27s_paradox) on Wikipedia and look for “Kidney stone treatment”. Divide the six pairs of numbers yourself and check the percentages.
-2. Open [chapter 19 of Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html), by Irizarry. Read §19.3 up to where the formulas begin and §19.4 up to just before §19.4.1.
+2. Open [chapter 19 of Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html), by Irizarry. Read §19.3 up to where the formulas begin and the beginning of §19.4, up to where it introduces its first example.
 
 Answer: in the tutoring example, which is the cause and which is the effect? What does Z have to do to be a confounder? In the courier case, what would X, Y and Z be?
-
-If you want to go on, §19.4.1 has another table that changes when it's split. The Spanish edition has a misprint there: it says that major B is much harder “than B”, and the hard one is E. The English edition has it right.
 
 If a page doesn't open, use the table in the first reading and move on to part 3.
 
@@ -71,7 +69,7 @@ The 6 with the most calls are 1, 7, 8, 10, 16 and 18. The 6 with the fewest are 
 
 **To pick up later:** keep the completed table.
 
-## 4. Two hundred elevators in the spreadsheet (25 min)
+## 4. Two hundred elevators in the spreadsheet (35 min)
 
 Now there are two buildings with 200 elevators each. In the **even** one, the calls are two new dice each month. In the **uneven** one, each elevator has one die that stays fixed, because some really are worse, and another rolled again each month.
 
@@ -88,7 +86,9 @@ Now there are two buildings with 200 elevators each. In the **even** one, the ca
 
 The `$` sign makes B6 and C6 always look at column A.
 
-3. Select `A6:E6` and copy. In the **Name Box**, to the left of the bar where formulas are written, type `A6:E205` and press Enter. Paste.
+Check row 6 before copying it. A6 has to be a whole number from 1 to 6; B6 and C6, between 1 and 6 more than A6; D6 and E6, between 2 and 12. If something doesn't add up, fix it now.
+
+3. Select `A6:E6` and copy. In the **Name Box**, to the left of the bar where formulas are written, type `A6:E205` and press Enter. Paste. If the spreadsheet warns you that there's already data there, accept replacing it.
 4. At the top, write the calculations for the elevators that had **10 calls or more** in month 1:
 
 | Cell | In Spanish | With the English names | What it does |
@@ -102,7 +102,7 @@ In D1, D2 and D3 put the same for the even building: change B to D and C to E.
 5. Before looking at B3 and D3, note in which of the two buildings you expect them to go down more.
 6. Press F9 five times and note B3 and D3 each time. If F9 does nothing, type anything in an empty cell.
 
-**Check.** B2 and D2 have to be between 10 and 12, because they only count elevators with 10, 11 or 12.
+**Check.** B1 and D1 are usually between 23 and 44. If they come out as 0 or 1, the formulas weren't pasted into all 200 rows: repeat step 3. B2 and D2 have to be between 10 and 12, because they only count elevators with 10, 11 or 12.
 
 **Fix them in place.** The numbers change every time you touch the spreadsheet. Select `A6:E205`, copy and, without moving the selection, go to **Edit ▸ Paste Special ▸ Paste Special**. Unmark “Paste All” and “Formulas”, leave “Numbers” marked and accept. In other spreadsheets it's usually called “paste values only”.
 
@@ -121,7 +121,7 @@ In D1, D2 and D3 put the same for the even building: change B to D and C to E.
 
 Answer: in which one do they go down more, and why? If a real building behaves like the uneven one, is it any use knowing which were the worst in month 1?
 
-**To pick up later:** keep the six numbers and your answers.
+**To pick up later:** keep the six numbers in B1 to B3 and D1 to D3, your five F9 pairs and your answers. If you used the program's batches, keep the first one as the six numbers and the other five as the pairs.
 
 ## 5. Three headlines (30 min)
 

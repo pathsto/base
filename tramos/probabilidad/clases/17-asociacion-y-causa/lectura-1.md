@@ -6,7 +6,9 @@ En 1986 se publicó una comparación de tratamientos para sacar cálculos de ri�
 |---|---|---|
 | Salió bien | 273 de 350: **78 %** | 289 de 350: **83 %** |
 
-Parece mejor B. Ahora los mismos 700 casos, separados por el tamaño del cálculo:
+«Salió bien» quiere decir que a los tres meses no quedaban cálculos.
+
+Parece mejor B. Ahora los mismos 700 casos, separados por tamaño. «Chicos» son los de menos de 2 cm. En «grandes», el estudio juntó los de 2 cm o más y los casos con varios cálculos.
 
 | | A | B |
 |---|---|---|
@@ -24,7 +26,7 @@ Con los chicos le va mejor a A. Con los grandes, también. Y en el total gana B.
 
 **Por último, juntá las dos cosas.** El 78 % de A está hecho sobre todo con casos grandes. El 83 % de B, sobre todo con casos chicos. Al comparar los totales, comparamos tratamientos y dificultades a la vez.
 
-El tamaño ya estaba antes de operar, tuvo que ver con qué tratamiento recibió cada persona y también con cómo le fue. Algo así se llama **factor de confusión** (*confounder*). Cuando el orden que se ve en cada grupo se invierte al juntarlos, se habla de **paradoja de Simpson** (*Simpson's paradox*).
+El tamaño ya estaba antes de operar, importa para el resultado y quedó repartido de otra forma en cada tratamiento. Eso pudo pasar porque se eligió según el tamaño, o porque en cada época llegaban casos distintos: la tabla no lo dice. Algo así, anterior y ligado tanto al tratamiento como al resultado, se llama **factor de confusión** (*confounder*). Cuando el orden que se ve en cada grupo se invierte al juntarlos, se habla de **paradoja de Simpson** (*Simpson's paradox*).
 
 ## Comparar con la misma mezcla
 
@@ -46,4 +48,4 @@ Separar por tamaño corrige **un** problema, no todos.
 
 Entonces, ¿qué aprendimos? Que el 83 contra 78 no alcanza para decir que B es mejor. Tampoco quedó probado que A lo sea.
 
-> **Fuente:** la tabla está adaptada de [«Paradoja de Simpson»](https://es.wikipedia.org/w/index.php?title=Paradoja_de_Simpson&oldid=171113062), de colaboradores de Wikipedia, versión del 22 de diciembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: explicación propia y cuenta con la misma mezcla. Los años y la falta de sorteo están en [«Confounding and Simpson's paradox»](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/), de Steven Julious y Mark Mullee (1994), en inglés, sin licencia abierta: solo enlace. Los datos son del estudio de [Charig y colegas (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/). Los repartos al azar los contó un programa propio.
+> **Fuente:** la tabla está adaptada de [«Paradoja de Simpson»](https://es.wikipedia.org/w/index.php?title=Paradoja_de_Simpson&oldid=171113062), de colaboradores de Wikipedia, versión del 22 de diciembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: explicación propia y cuenta con la misma mezcla. Los años y la falta de sorteo están en [«Confounding and Simpson's paradox»](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/), de Steven Julious y Mark Mullee (1994), en inglés, sin licencia abierta: solo enlace. Los datos, los años y la definición de cada grupo son del estudio de [Charig y colegas (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/), en inglés, también solo enlace. Los repartos al azar los contó un programa propio.

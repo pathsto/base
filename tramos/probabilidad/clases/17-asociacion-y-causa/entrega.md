@@ -2,7 +2,7 @@
 
 ## Antes y después
 
-- Recuperá lo que escribiste sobre los molinetes. Un programa simuló 200 molinetes con un cartel que no hace nada. Cuando todos eran iguales, con 6 trabas por mes en promedio, de los 10 peores bajaron entre 8 y 10 en 95 de cada 100 simulaciones. Cuando la mitad se trababa tres veces más que la otra, bajaron entre 7 y 10. Compará eso con el número que anotaste y con los 8 del caso.
+- Recuperá lo que escribiste sobre los molinetes. Un programa simuló 200 molinetes con un cartel que no hace nada. Cuando todos eran iguales, con 6 trabas por mes en promedio, de los 10 peores bajaron entre 8 y 10 en más de 99 de cada 100 simulaciones. Cuando la mitad se trababa tres veces más que la otra, bajaron entre 7 y 10 en más de 99 de cada 100. Compará eso con el número que anotaste y con los 8 del caso.
 - Escribí si tu primera decisión decía de más, decía de menos o se sostiene. Los 8 de 10 tampoco prueban que el cartel no sirva.
 - Elegí **una decisión o una frase que cambies ahora**. Escribí: antes puse… Ahora pongo… Lo que me hizo cambiarla fue…
 - Si no cambiás ninguna, contá qué otra respuesta descartaste y con qué dato.

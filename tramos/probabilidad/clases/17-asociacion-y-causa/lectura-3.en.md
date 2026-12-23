@@ -48,7 +48,7 @@ And there are things that can't or shouldn't be decided by a draw, such as expos
 ## To take with you
 
 - If each side received a different share of hard cases, the total can contradict the groups. Compare with the same mix.
-- It's best to split by something that was already there and could influence both things. If it came afterwards and was moved by what you're comparing, splitting by it misleads.
+- It's best to split by something that was already there, matters for the result and may have ended up spread differently on each side. If it came afterwards and was moved by what you're comparing, splitting by it misleads.
 - Those chosen for an extreme result usually move closer to the average, if there was some luck. Compare them with others who are just as extreme.
 - A random draw cuts reverse causation and spreads what was already there. It doesn't erase chance, it doesn't keep people from dropping out and it doesn't say who the data represent.
 

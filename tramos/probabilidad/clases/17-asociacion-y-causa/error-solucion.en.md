@@ -5,7 +5,7 @@ original: b368e28b101c
 
 **Sentence 5 asks the table for something it doesn't have.** Splitting by type of repair takes the type of repair out of the way, and nothing else. There isn't a single piece of data in the table about the age of the phones. Since each person chose the shop, one of them may have received more old phones, within “circuit boards” too. Correction: “The difference that remains isn't due to the type of repair. It could be due to the shop, to the age of the phones or to something else that wasn't noted”.
 
-**Sentence 7 invents a cause for something that was expected.** Those 8 counters were chosen for having had the **shortest** waits in May. Part of that 5 may have been a good month, and what usually happens is that the next one moves closer to the average. The fact that shows it is the other end: the 8 with the longest waits also moved toward 14, and the average of the 48 stayed the same. Correction: “At the 8 counters with the shortest waits, it went up from 5 to 9. That's expected of a group chosen for its best month, and it isn't enough to say that service got worse”.
+**Sentence 7 invents a cause for something that was expected.** Those 8 counters were chosen for having had the **shortest** waits in May. Part of that 5 may have been a good month, and what usually happens is that the next one moves closer to the average. The fact that shows it is the other end: the 8 with the longest waits also moved toward 14, and the average of the 48 stayed the same. Correction: “At the 8 counters with the shortest waits, it went up from 5 to 9. That's expected of a group chosen for having had a very good month, and it isn't enough to say that service got worse”.
 
 ## Why the others are right
 

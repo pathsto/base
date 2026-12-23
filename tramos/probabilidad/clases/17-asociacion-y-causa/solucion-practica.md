@@ -24,10 +24,10 @@ La cuenta supone que cada una mantendría su porcentaje en cada distancia, aunqu
 
 ## 2. Los dos textos
 
-81/87 = 93,1 %; 234/270 = 86,7 %; 192/263 = 73,0 %; 55/80 = 68,75 %; 273/350 = 78 %; 289/350 = 82,6 %. Coinciden con la tabla redondeada. El artículo de 1994 que difundió el ejemplo imprime 83 % al lado de 234/270: la división da 87 %. Conviene rehacer las cuentas también cuando la fuente es buena.
+81/87 = 93,1 %; 234/270 = 86,7 %; 192/263 = 73,0 %; 55/80 = 68,75 %; 273/350 = 78 %; 289/350 = 82,6 %. Coinciden con la tabla redondeada. Un artículo de 1994 que usa el ejemplo imprime 83 % al lado de 234/270. La división da 87 %, y la tabla original de 1986 también dice 87. Conviene rehacer las cuentas también cuando la fuente es buena.
 
 - **La tutoría.** A quienes les va mal en las pruebas les dan tutoría. La nota baja es la causa; recibir tutoría, el efecto.
-- **El factor de confusión.** Z tiene que provocar cambios en X **y** en Y.
+- **El factor de confusión.** Z tiene que provocar cambios en X **y** en Y. La primera lectura usa una versión más amplia: alcanza con que Z venga antes, importe para el resultado y esté repartido distinto, aunque no se sepa por qué.
 - **La mensajería.** X es en qué viaja el paquete; Y, si llega a horario; Z, la distancia.
 
 ## 3. Los ascensores
@@ -111,4 +111,4 @@ El total compara bien porque las cajas se sortearon. Falta saber cuánto cuesta 
 
 **Compará con la parte 1.** Las dos tablas se dan vuelta al separar. En la mensajería, la distancia estaba antes; acá, la abolladura vino después.
 
-> **Fuente:** los datos de los cálculos de riñón salen de [«Paradoja de Simpson»](https://es.wikipedia.org/w/index.php?title=Paradoja_de_Simpson&oldid=171113062), de colaboradores de Wikipedia, versión del 22 de diciembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La tutoría y la definición de Z, contadas con palabras propias, de los [§§19.3 y 19.4 de Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/la-correlaci%C3%B3n-no-implica-causalidad.html), de Rafael A. Irizarry, CC BY-NC-SA 4.0. El 83 % impreso está en [Julious y Mullee (1994)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/). Estos dos, solo enlace. Las demás cuentas y tandas salen de programas propios.
+> **Fuente:** los datos de los cálculos de riñón salen de [«Paradoja de Simpson»](https://es.wikipedia.org/w/index.php?title=Paradoja_de_Simpson&oldid=171113062), de colaboradores de Wikipedia, versión del 22 de diciembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). La tutoría y la definición de Z, contadas con palabras propias, de los [§§19.3 y 19.4 de Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/la-correlaci%C3%B3n-no-implica-causalidad.html), de Rafael A. Irizarry, CC BY-NC-SA 4.0. El 83 % impreso está en [Julious y Mullee (1994)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2541623/) y el 87, en [Charig y colegas (1986)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/). Estos tres, solo enlace. Las demás cuentas y tandas salen de programas propios.

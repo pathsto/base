@@ -24,7 +24,7 @@ With that, someone wrote a report of nine sentences. **Two have an error.**
 
 1. In the total, South delivered 73.6% of its repairs on time and North, 62%.
 2. In each type of repair, North's percentage is higher than South's.
-3. It makes sense to split by type of repair, because the damage comes before the choice of shop and can influence the time it takes.
+3. It makes sense to split by type of repair, because the damage comes before the choice of shop and can influence both that choice and the time it takes.
 4. With half screens and half circuit boards, and if each shop kept its percentages, North would reach 72.5% and South, 61%.
 5. The difference that remains isn't due to the age of the phones, because screens were already compared with screens and circuit boards with circuit boards.
 6. Part of the drop from 24 to 17 minutes could have happened without the displays that call people by number.

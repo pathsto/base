@@ -6,10 +6,10 @@
       "enunciado": "Caso ficticio. Una máquina muy precisa mide el largo de 100 tablas que no cambian. Se apartan las 10 más cortas y se las vuelve a medir al día siguiente con la misma máquina. ¿Qué se espera?",
       "opciones": [
         "Que den más largas que el primer día, más cerca del promedio de las 100",
-        "Que den casi lo mismo que el primer día",
-        "Que den más cortas que el primer día, porque son las peores"
+        "Que den más cortas que el primer día, porque son las peores",
+        "Que den casi lo mismo que el primer día"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "La regresión a la media necesita que en el primer resultado haya algo de suerte. Acá la medición casi no tiene: las tablas salieron cortas porque son cortas. Si midieras a ojo, sí esperarías que las 10 más cortas dieran un poco más largas la segunda vez. Elegir extremos no alcanza para que se acerquen al promedio."
     },
     {

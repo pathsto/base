@@ -5,8 +5,8 @@
       "enunciado": "Fictional case. A very precise machine measures the length of 100 boards that don't change. The 10 shortest are set aside and measured again the next day with the same machine. What do we expect?",
       "opciones": [
         "That they come out longer than on the first day, closer to the average of the 100",
-        "That they come out almost the same as on the first day",
-        "That they come out shorter than on the first day, because they're the worst"
+        "That they come out shorter than on the first day, because they're the worst",
+        "That they come out almost the same as on the first day"
       ],
       "explicacion": "Regression to the mean needs some luck in the first result. Here the measurement has almost none: the boards came out short because they are short. If you measured by eye, you would expect the 10 shortest to come out a little longer the second time. Choosing extremes isn't enough for them to move closer to the average."
     },

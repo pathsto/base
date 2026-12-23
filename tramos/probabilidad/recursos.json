@@ -504,7 +504,18 @@
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clase 17. Una página de 1994 que explica el ejemplo de los cálculos de riñón: de qué años es cada tratamiento y por qué hace falta un sorteo. Ojo: imprime 83 % al lado de 234/270, que da 87 %. Solo enlace."
+      "por_que": "Clase 17. Dos páginas escaneadas de 1994 que explican el ejemplo de los cálculos de riñón: de qué años es cada tratamiento y por qué hace falta un sorteo. Ojo: el texto imprime 83 % al lado de 234/270, que da 87 %. Solo enlace."
+    },
+    {
+      "id": "charig-calculos",
+      "titulo": "Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1339981/",
+      "tipo": "documento",
+      "autor": "C. R. Charig, D. R. Webb, S. R. Payne y J. E. Wickham",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 17. El estudio de 1986 del que salen los números de los cálculos de riñón, en páginas escaneadas. La tabla II trae los resultados por tamaño. Sirve para leer la tabla, no para elegir un tratamiento. Solo enlace."
     },
     {
       "id": "regresion-media",

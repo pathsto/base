@@ -26,10 +26,9 @@ It flips again: B wins in both rows and A wins in the total. But here the one to
 
 Confirming happened **after** receiving the message, and the message influenced it. With the button, 800 confirmed; without it, 400.
 
-- With A, people with doubts confirmed too, and they show up a little less. That lowers the percentage in the first row.
-- With A, only the people who are hardest to bring in were left unconfirmed. That lowers the second one.
+One possible explanation: with A, people with doubts confirmed too, and they show up a little less, which lowers the first row. And the ones left unconfirmed were the hardest to bring in, which lowers the second. The table doesn't prove it, but the fact that it can happen is enough not to trust the rows.
 
-The rows no longer compare similar people. “Confirmed with one tap” and “confirmed even though they had to call” are different groups. The 1,000 in each column, on the other hand, came from a random draw.
+The rows may not compare similar people: “confirmed with one tap” isn't the same as “confirmed even though they had to call”. The 1,000 in each column, on the other hand, came from a random draw.
 
 ## The question that decides
 
@@ -38,13 +37,22 @@ The two tables have the same shape. What changes isn't in the numbers, it's in t
 | | Kidney stones | Hair salon |
 |---|---|---|
 | When does the third fact appear? | Before the operation | After the message |
-| What does it influence? | Which treatment was used and the result | The result |
+| What does it influence? | The result; it was also spread differently between the treatments | The result |
 | What influences it? | Not the treatment | The message does |
 | To know what works better | It's best to split | Look at the total |
 
-Draw it with arrows before calculating: size → treatment and size → result; message → confirmation → showing up.
+Draw the arrows before calculating. The question mark shows what the table doesn't say.
 
-Coming first isn't enough to make splitting a good idea. It also has to be able to influence both things. The table doesn't tell you that: you have to know how things were done.
+```
+Kidney      size ─────→ result
+            size ─ ? ─→ treatment
+            (size comes before)
+
+Hair salon  message ──→ confirmation ──→ showing up
+            (confirmation is in the middle)
+```
+
+Coming first isn't enough to make splitting a good idea. It also has to matter for the result and be something that can be spread differently on each side, because it influenced the choice or for some other earlier reason. The table doesn't tell you that: you have to know how things were done.
 
 ## When the arrow points the other way
 
