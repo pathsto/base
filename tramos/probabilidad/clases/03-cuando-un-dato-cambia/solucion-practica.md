@@ -37,13 +37,13 @@ Si te dio 8 en total y 4 con lluvia, contaste «más de 3» y dejaste afuera los
 | P(B dado A) | 6/15 | 40 % | De los 15 días con 3 o más ausencias, llovió en 6. |
 | P(A y B) | 6/40 | 15 % | De los 40 días, en 6 pasaron las dos cosas. |
 
-**Por qué difieren.** Los 6 días son los mismos. P(A | B) divide por los 10 días de lluvia, y P(B | A), por los 15 días con muchas ausencias. Hubo menos días de lluvia (10) que días con 3 o más ausencias (15), así que dividir por la lluvia da un número más grande.
+**Por qué difieren.** Los 6 días son los mismos. P(A | B) divide por los 10 días de lluvia, y P(B | A), por los 15 días con 3 o más ausencias. Hubo menos días de lluvia (10) que días con 3 o más ausencias (15), así que dividir por la lluvia da un número más grande.
 
 **Los dos caminos.** 10/40 × 6/10 = 0,25 × 0,60 = 0,15. 15/40 × 6/15 = 0,375 × 0,40 = 0,15. Los dos llegan a 6 de 40.
 
 **La cuenta directa.** 0,375 × 0,25 = 0,09375, que son 3,75 días de 40. Hay 6. Falló la independencia: P(A) es 37,5 % y con lluvia sube a 60 %.
 
-**La apuesta.** No. De los 15 días con 3 o más ausencias, llovió en 6 y estuvo seco en 9. Los días de lluvia tuvieron muchas ausencias más seguido, pero hubo el triple de días secos.
+**La apuesta.** No. De los 15 días con 3 o más ausencias, llovió en 6 y estuvo seco en 9. En los días de lluvia fue más frecuente que faltaran 3 o más, pero hubo el triple de días secos.
 
 La tabla describe esos 40 días. No dice por qué faltó la gente, y con tan pocos días de lluvia no conviene prometer un 60 % para el año que viene.
 

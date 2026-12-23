@@ -1,5 +1,5 @@
 ---
-original: e335d10d856a
+original: 414aad1f57bf
 ---
 # Compare with your first attempt
 
@@ -40,13 +40,13 @@ If you got 8 in total and 4 with rain, you counted "more than 3" and left out th
 | P(B given A) | 6/15 | 40% | Of the 15 days with 3 or more absences, it rained on 6. |
 | P(A and B) | 6/40 | 15% | Of the 40 days, both things happened on 6. |
 
-**Why they differ.** The 6 days are the same. P(A | B) divides by the 10 rainy days, and P(B | A) by the 15 days with many absences. There were fewer rainy days (10) than days with 3 or more absences (15), so dividing by the rain gives a larger number.
+**Why they differ.** The 6 days are the same. P(A | B) divides by the 10 rainy days, and P(B | A) by the 15 days with 3 or more absences. There were fewer rainy days (10) than days with 3 or more absences (15), so dividing by the rain gives a larger number.
 
 **The two routes.** 10/40 × 6/10 = 0.25 × 0.60 = 0.15. 15/40 × 6/15 = 0.375 × 0.40 = 0.15. Both reach 6 out of 40.
 
 **The direct calculation.** 0.375 × 0.25 = 0.09375, which is 3.75 days out of 40. There are 6. Independence failed: P(A) is 37.5% and with rain it goes up to 60%.
 
-**The bet.** No. Of the 15 days with 3 or more absences, it rained on 6 and was dry on 9. Rainy days had many absences more often, but there were three times as many dry days.
+**The bet.** No. Of the 15 days with 3 or more absences, it rained on 6 and was dry on 9. On rainy days it was more common for 3 or more to be absent, but there were three times as many dry days.
 
 The table describes those 40 days. It doesn't say why people were absent, and with so few rainy days it isn't wise to promise 60% for next year.
 
