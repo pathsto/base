@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. «Esta hora la anotó una persona que estuvo ahí. Por lo tanto, la hora está bien.» ¿Qué premisa usa ese argumento sin decirla?",
+      "tipo": "opcion",
+      "opciones": [
+        "Quien está en un lugar anota bien las horas",
+        "Quien no está en un lugar anota mal las horas",
+        "Una persona que estuvo ahí anotó esta hora"
+      ],
+      "correcta": 0,
+      "explicacion": "Sin esa premisa, haber estado ahí no lleva a que la hora esté bien. Dicha en voz alta, se ve que puede fallar: alguien puede mirar un reloj atrasado. La segunda habla de quienes no estuvieron, y el argumento no los necesita. La tercera ya está dicha en la primera oración."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un diario escribe: «“La plaza nueva es fea”, dijo una vecina». ¿Qué se puede comprobar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que la plaza es fea, con fotos de la obra",
+        "Nada, porque la frase es una opinión",
+        "Que la vecina lo dijo, con la grabación"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay dos cosas en la frase. Si la plaza es fea depende de quien la mira, y las fotos no lo resuelven. Que la vecina haya dicho eso pasó o no pasó, y una grabación lo muestra. El error más probable es descartar todo al ver una opinión."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «No hace falta llamar a la electricista. La luz volvió sola y el medidor marca normal.» Escribí las premisas, la conclusión y una premisa no dicha. Imaginá un caso en que la no dicha sea falsa.",
+      "tipo": "abierta",
+      "respuesta_modelo": "P1. La luz volvió sola. P2. El medidor marca normal. P3 [no dicha]. Si la luz volvió y el medidor marca normal, no queda nada para revisar. C. No hace falta llamar a la electricista. Caso: un cable flojo que hace contacto por ratos.",
+      "explicacion": "La conclusión está primera. En el caso del cable, P1 y P2 siguen siendo ciertas y la conclusión se queda sin apoyo. El error más probable es discutir si la luz volvió, que nadie pone en duda."
+    }
+  ]
+}

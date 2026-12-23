@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un periodista no vio un choque. Escribe una nota con lo que le contó un testigo. ¿Para cuál de estas preguntas es esa nota la fuente más directa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Cómo fue el choque en la esquina",
+        "Qué publicó el diario sobre el choque",
+        "Qué vio el testigo desde la vereda"
+      ],
+      "correcta": 1,
+      "explicacion": "Para saber qué publicó el diario, la nota es justo lo que hay que mirar. Para saber cómo fue el choque, el testigo está más cerca, porque lo vio. La tercera es la que más tienta, porque la nota habla del testigo. Pero lo que él vio lo cuenta mejor él mismo: el periodista eligió qué partes poner."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un termómetro en el patio de una escuela guarda la temperatura de cada hora. La radio dice: «Anoche hubo 2 grados, según el termómetro de la escuela». Pregunta: ¿qué temperatura hubo anoche en ese patio? ¿Cómo clasificás el registro del termómetro y la radio?",
+      "tipo": "opcion",
+      "opciones": [
+        "El registro es primario; la radio, secundaria",
+        "Los dos son primarios, porque dan el mismo número",
+        "La radio es primaria; el registro, solo un dato"
+      ],
+      "correcta": 0,
+      "explicacion": "El termómetro midió y la radio repitió. El error más probable es mirar si los números coinciden. Que coincidan muestra que la radio copió bien, no que haya medido. Un registro también es una fuente, aunque no tenga autor ni oraciones."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Escribí de memoria qué hace quien observa, quien cuenta y quien repite. Después pensá en una reseña de una película. Escribí una pregunta para la que esa reseña sea fuente primaria.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Observa quien estuvo, lo hizo o lo midió. Cuenta quien pone en palabras lo que observó. Repite quien toma de otro lo que no observó. Pregunta: ¿qué opinó de la película quien escribió la reseña?",
+      "explicacion": "También sirve «¿cómo hablaban las reseñas de ese año?». Revisá tu pregunta: la reseña tiene que ser lo que estudiás, o contar algo que observó quien la escribió. «¿Cómo termina la película?» lleva a la película misma; la reseña lo cuenta de segunda mano."
+    }
+  ]
+}

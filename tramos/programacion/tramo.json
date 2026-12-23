@@ -96,7 +96,8 @@
     {
       "numero": 12,
       "titulo": "Bucles y contadores",
-      "practica": "Seguir un conteo ajeno en una lista, reordenar sus líneas y modificarlo para contar por categoría con un diccionario. Recuperar el invariante y la terminación de las cartas."
+      "practica": "Seguir un conteo ajeno en una lista, reordenar sus líneas y modificarlo para contar por categoría con un diccionario. Recuperar el invariante y la terminación de las cartas.",
+      "carpeta": "12-bucles-y-contadores"
     },
     {
       "numero": 13,

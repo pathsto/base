@@ -1,5 +1,5 @@
 {
-  "original": "c238e48ba84f",
+  "original": "410db7bf9489",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -41,9 +41,21 @@
       "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, version 4.0)",
       "por_que": "Read «The Details Are Tricky»: why a source is primary depending on the question, why it can be mistaken and what to use when the data can't be seen."
     },
+    "fuentes-wikipedia": {
+      "titulo": "Wikipedia:No original research (version of December 14, 2026)",
+      "por_que": "In “Primary, secondary and tertiary sources,” compare another way of defining them. These are rules for people who write on Wikipedia."
+    },
+    "noticia-infosecurity": {
+      "titulo": "Cloudflare Outage Knocks Hundreds of Websites Offline (June 21, 2022)",
+      "por_que": "Read a short news story from the same day and separate what it takes from the company from what it states without saying how it knew."
+    },
+    "bgp-rfc": {
+      "titulo": "A Border Gateway Protocol 4 (BGP-4) (RFC 4271, 2006)",
+      "por_que": "Look at the abstract to see how the document that specifies BGP introduces itself. The rest is very technical."
+    },
     "incidente": {
       "titulo": "Cloudflare outage on June 21, 2022 (original report)",
-      "por_que": "Read the technical report as a primary source. In «Incident timeline and impact», look for the time and the scope that support each claim."
+      "por_que": "Read the technical report: it's the primary source for what the company says it did. In «Incident timeline and impact», look for the time and the scope that support each claim."
     },
     "estado-cloudflare": {
       "titulo": "Cloudflare Service Issues, June 21, 2022 (notices during the outage)",
@@ -104,6 +116,34 @@
     "postmortem-cultura": {
       "titulo": "Site Reliability Engineering, ch. 15, Postmortem Culture (2017 web version)",
       "por_que": "Read what a postmortem is written for and what gets reviewed before it is considered finished. Link only."
+    },
+    "anclaje-manual": {
+      "titulo": "Cognitive Psychology, 9.3, Anchoring",
+      "por_que": "Read the anchoring examples and separate those that ask for a comparison with a figure from those that only leave it in view."
+    },
+    "tversky-kahneman": {
+      "titulo": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+      "por_que": "In «Adjustment and Anchoring», look at what each group was asked in the wheel test and what was measured. Link only."
+    },
+    "muchos-laboratorios": {
+      "titulo": "Investigating variation in replicability: A “Many Labs” replication project (2014)",
+      "por_que": "See in how many of the 36 samples anchoring was repeated and with which questions. Link only."
+    },
+    "anclaje-dado": {
+      "titulo": "On the effect of anchoring on valuations when the anchor is transparently uninformative (2020)",
+      "por_que": "Read what happened when each person knew the number came from a die, and what sets apart the studies that did find an effect."
+    },
+    "anclaje-incidental": {
+      "titulo": "Do Incidental Environmental Anchors Bias Consumers' Price Estimations? (Collabra: Psychology, 2020)",
+      "por_que": "Read the abstract: it compares a number that's only in view with one the person has to take into account."
+    },
+    "consejo-antes": {
+      "titulo": "Pushing away from representative advice: Advice taking, anchoring, and adjustment (2015)",
+      "por_que": "Read in the abstract what changes if a person estimates before or after receiving advice. Link only."
+    },
+    "taller-sesgos": {
+      "titulo": "An Experimental Evaluation of a De-biasing Intervention for Professional Software Developers (2018)",
+      "por_que": "See how much a workshop on biases shrank the effect and what stayed the same. Link only."
     },
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",
