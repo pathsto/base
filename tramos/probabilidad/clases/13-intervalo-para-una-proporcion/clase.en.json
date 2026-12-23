@@ -1,5 +1,5 @@
 {
-  "original": "57eb85fe3000",
+  "original": "eda13e8201e6",
   "titulo": "An interval for a proportion",
   "saber_antes": [
     "Turning “9 out of 50” into 0.18 and 18%, and multiplying a number by itself several times with an ordinary calculator.",
@@ -38,7 +38,10 @@
       "para_que": "In English. The introduction has the rule, from how many tests it's a good approximation and two examples."
     },
     "ayuda-calc-azar": {
-      "para_que": "The RANDBETWEEN function in the practice's spreadsheet. The link is to the Spanish edition; the English one, linked in the practice, also explains how to fix the numbers."
+      "para_que": "The RANDBETWEEN function in the practice's spreadsheet and how to fix the numbers. The link is to the Spanish edition; the English one is linked in the practice."
+    },
+    "ayuda-calc-percentil": {
+      "para_que": "The PERCENTILE function, which the spreadsheet uses to find the two ends of the interval. The link is to the Spanish edition; the English one is linked in the practice."
     },
     "poldrack-efecto": {
       "para_que": "Link only, in Spanish, with an English edition. In §10.1.4, the same method builds an interval for an average instead of a percentage."

@@ -1,9 +1,9 @@
 ---
-original: 81ff1789f343
+original: a1fb6719f274
 ---
 # Resampling your own data (10 min)
 
-**Fictional** case. An online shop delivered thousands of orders last month. To find out how many arrived late, it drew 50 at random and asked about each one. 9 had arrived late: **18%**.
+**Fictional** case. An online shop delivered thousands of orders last month. To find out how many arrived late, it drew 50 at random and asked about each one. 9 had arrived late: **18%**. That share of the total, 9 out of 50, is called a **proportion**.
 
 The 18% belongs to those 50 orders. The shop cares about the percentage of **all** the month's orders, and it doesn't know that one. If it had drawn another 50, it might have found 6 or 12. It needs an idea of how much the number can move.
 

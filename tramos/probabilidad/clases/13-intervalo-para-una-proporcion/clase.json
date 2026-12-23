@@ -54,7 +54,12 @@
     {
       "ref": "ayuda-calc-azar",
       "grupo": "base",
-      "para_que": "La función ALEATORIO.ENTRE de la hoja de la práctica. Tiene edición en inglés, que además explica cómo dejar fijos los números."
+      "para_que": "La función ALEATORIO.ENTRE de la hoja de la práctica y cómo dejar fijos los números. Tiene edición en inglés."
+    },
+    {
+      "ref": "ayuda-calc-percentil",
+      "grupo": "base",
+      "para_que": "La función PERCENTIL, con la que la hoja busca los dos extremos del intervalo. Tiene edición en inglés."
     },
     {
       "ref": "poldrack-efecto",

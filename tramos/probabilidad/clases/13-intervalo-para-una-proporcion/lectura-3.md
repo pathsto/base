@@ -45,6 +45,6 @@ El club quiere escribir en el cartel de entrada: «Probamos 60 lámparas y ningu
 
 - El bootstrap vuelve a muestrear tus datos, devolviendo cada uno, para estimar cuánto puede moverse un porcentaje. No agrega datos ni corrige una muestra mal elegida.
 - El 95 % describe al método: con una muestra sorteada y suficientes casos de cada tipo, el intervalo contiene el valor real en cerca de 95 de cada 100 muestras. No es la probabilidad de que el valor esté en el tuyo.
-- Con 0 casos, el bootstrap da siempre 0. Con más de 30 pruebas independientes, usá la regla del tres: el tope es cerca de 3 ÷ *n*.
+- Con 0 casos, el bootstrap da siempre 0. Con más de 30 pruebas independientes, sorteadas entre todo aquello de lo que querés hablar, usá la regla del tres: el tope es cerca de 3 ÷ *n*.
 
 > **Fuente:** la regla del tres, lo que supone y desde qué *n* es buena están adaptados de [Rule of three (statistics)](https://en.wikipedia.org/w/index.php?title=Rule_of_three_(statistics)&oldid=1322415534), de colaboradores de Wikipedia, en inglés, versión del 16 de noviembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen y aplicación a un caso propio. La tabla es propia, con *n* = 60 y redondeada.

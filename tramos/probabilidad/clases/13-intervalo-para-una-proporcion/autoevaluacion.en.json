@@ -1,5 +1,5 @@
 {
-  "original": "4d181c544d0a",
+  "original": "a6d1a97cb277",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. In 2024, a toy hospital checked all its repairs and 25% broke again. In 2025 it changed the glue, drew 400 repairs at random and 72 broke again: 18%, with a 95% interval of 14% to 22%. Which conclusion holds up?",
@@ -32,7 +32,7 @@
     "final-5": {
       "enunciado": "Fictional case. A shop starts renting out tents. In the first 100 rentals none was ruined. Replacing one costs 200 pesos and it expects 1,000 rentals next year. Is it enough to set aside 0 pesos? Which amount would you put if you want to be cautious, and what does it assume?",
       "respuesta_modelo": "It isn't enough. The upper limit is 3 ÷ 100 = 3%: up to about 30 tents out of 1,000, which is 6,000 pesos. It assumes independent rentals that resemble the first 100.",
-      "explicacion": "If 3% were ruined, the expected cost would be 0.03 × 200 = 6 pesos per rental, 6,000 in 1,000. It isn't what will be spent: it's the average cost with the highest percentage the data leave standing, and a given year may bring a few more. If the first 100 rentals were all in summer, winter may be different, and the calculation doesn't see it."
+      "explicacion": "If 3% were ruined, the expected cost would be 0.03 × 200 = 6 pesos per rental, 6,000 in 1,000. It isn't what will be spent: it's the average cost with the highest percentage the data leave standing, and a given year may bring a few more. If the first 100 rentals were all in summer, winter may be different, and the calculation doesn't see it. That's why setting aside somewhat more than 6,000 is also valid, if you say it's a margin and not the result of the calculation."
     },
     "final-6": {
       "enunciado": "Fictional case. For five years, a factory draws parts at random every month and publishes a 95% interval for that month's percentage of faulty parts. That's 60 intervals, made with large samples and no calculation errors. What do you expect?",

@@ -6,14 +6,14 @@
 
 **Qué necesitás:** papel, tijera, una bolsa y una hoja de cálculo. Usamos LibreOffice Calc, que es gratuita. Si no podés usar ninguna, la parte 2 tiene una salida en papel.
 
-## 1. Cuatro remuestras a mano (30 min)
+## 1. Remuestras a mano (30 min)
 
 Leé el segundo párrafo de la §8.5.1 de [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-spanish-site/resampling-and-simulation.html), de Poldrack. Anotá qué supone el método sobre la muestra. Si la página no abre, usá «Qué supone», de la primera lectura.
 
 1. Numerá 40 papelitos del 1 al 40, uno por viaje. Los viajes 1 a 12 son los que llegaron tarde.
 2. **Antes de sacar**, anotá entre qué cantidades creés que van a caer tus conteos.
 3. Sacá un papelito, anotá el número, **devolvelo** y mezclá. Hacelo 40 veces. Eso es una remuestra. Contá cuántos números van del 1 al 12.
-4. Repetí hasta tener cuatro remuestras. Si se te hace largo, hacé dos y completá con las dos primeras de abajo.
+4. Hacé otra remuestra, así tenés dos. Completá cuatro conteos con las dos primeras de abajo. Si querés, hacé vos las cuatro.
 5. En una de tus remuestras, buscá un número repetido y uno que no salió. ¿Qué pasaría con el conteo si no devolvieras los papelitos?
 
 No descartes una remuestra porque te parezca rara. Si no podés sortear, usá estas cuatro, sorteadas por un programa:
@@ -44,7 +44,7 @@ Escribimos las fórmulas con punto y coma entre los datos y coma decimal. Según
 | D5 | `=SI(ALEATORIO.ENTRE(1;$B$2)<=$B$1;1;0)` | `=IF(RANDBETWEEN(1;$B$2)<=$B$1;1;0)` |
 | A5 | `=SUMA(D5:AQ5)` | `=SUM(D5:AQ5)` |
 
-La fórmula de D5 saca un papelito: elige un entero del 1 al 40 y escribe 1 si es 12 o menos, o 0 si no. Los signos `$` hacen que siempre mire B1 y B2 cuando la copies.
+La fórmula de D5 saca un papelito de tu bolsa: elige un entero del 1 al 40, que son tus 40 viajes, y escribe 1 si es 12 o menos, o sea, si ese viaje llegó tarde. Si no, escribe 0. Cada celda elige otra vez entre los 40, y eso equivale a devolver el papelito. Los signos `$` hacen que siempre mire B1 y B2 cuando la copies.
 
 1. Copiá D5. En el **cuadro de nombre**, a la izquierda de la barra de fórmulas, escribí `D5:AQ1004`, apretá Enter y pegá. Quedan 40 columnas por 1000 filas: cada fila es una remuestra.
 2. Copiá A5 y pegala en `A5:A1004`. La columna A tiene los 1000 conteos.
@@ -61,7 +61,9 @@ La fórmula de D5 saca un papelito: elige un entero del 1 al 40 y escribe 1 si e
 6. D3 sirve de control: tiene que dar cerca de 12. Si no, revisá B1, B2 y que las sumas lleguen hasta AQ.
 7. Si D1 o D2 dan un número con decimales, redondealo al entero más cercano. Dividí los dos por 40: ese es tu intervalo del 95 %.
 
-**Si algo falla.** Si la hoja no reconoce una función, probá con el nombre de la otra columna. Si marca error en la fórmula, cambiá los separadores. En Excel en español los nombres son los mismos, y para dejar fijos los conteos se usa Pegado especial ▸ Valores.
+Esta hoja sirve para muestras de 40. Con otra cantidad, además de B2, cambiá cuántas columnas suma y copia: tiene que haber una por dato.
+
+**Si algo falla.** Si la hoja no reconoce una función, probá con el nombre de la otra columna. Si marca error en la fórmula, cambiá los separadores. Si al pegar avisa que ahí ya hay datos, aceptá: en esta parte no se pierde nada que necesites. En Excel en español los nombres son los mismos, y para dejar fijos los conteos se usa Pegado especial ▸ Valores.
 
 **Sin hoja de cálculo.** Usá estos 1000 conteos, que hizo un programa. Sacá los 25 más bajos y los 25 más altos, como en la primera lectura:
 
@@ -86,7 +88,7 @@ La fórmula de D5 saca un papelito: elige un entero del 1 al 40 y escribe 1 si e
 La misma ciudad tiene miles de lectoras de tarjeta. Alguien sorteó 40 y probó cada una una vez. **No falló ninguna.**
 
 1. **Antes de tocar la hoja**, anotá qué intervalo va a dar el bootstrap.
-2. Cambiá B1 por 0 y mirá la columna A, que se recalcula. No mires la B, que quedó fija. Sin hoja, imaginá la bolsa de papelitos.
+2. Cambiá B1 por 0 y mirá la columna A, que se recalcula. No mires la B, que quedó fija. Sin hoja, imaginá la bolsa de papelitos. Si algún conteo no da 0, revisá que la fórmula de D5 diga `$B$1` y volvé a copiarla en todo el rango.
 3. Explicá por qué pasa eso, mirando la fórmula o la bolsa.
 4. Una persona escribe: «El intervalo va del 0 % al 0 %, así que no falla ninguna lectora de la ciudad». Suponé que falla el 2 %. ¿En cuántas de cada 100 muestras de 40 no se vería ninguna falla? En la calculadora, multiplicá 0,98 por sí mismo 40 veces.
 5. Aplicá la regla del tres. Después comprobala: si fallara justo ese porcentaje, ¿en cuántas de cada 100 muestras no se vería ninguna falla?
@@ -102,8 +104,10 @@ Cada informe quiere hablar de todo lo que nombra. Para cada uno, escribí qué i
 - **B. Una fábrica de calefactores.** Hizo 500 y tomó uno. Lo encendió 90 veces en una tarde y arrancó siempre. El informe dice: «Falla como mucho un 3,3 % de los calefactores».
 - **C. Un depósito de frascos.** Sorteó 50 cajas entre miles, y una tenía un frasco roto. El bootstrap da de 0 % a 6 %. El informe dice: «Con un 95 % de confianza, entre el 0 % y el 6 % de las cajas tiene algo roto».
 
+**Para retomar:** guardá lo que decidiste en cada informe y por qué.
+
 ## 6. Contrastar (10 min)
 
 En el sitio, pegá los cuatro conteos de la parte 1, tu intervalo, las dos oraciones corregidas, la conclusión sobre las lectoras y lo que decidiste en los tres informes. Antes de abrir la resolución, marcá el informe del que estás menos seguro o segura y escribí por qué. Después compará.
 
-> **Fuente:** las funciones y el pegado de números fijos se revisaron en la [ayuda de LibreOffice](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html). Los colectivos, las lectoras, los tres informes y sus números son propios.
+> **Fuente:** el sorteo, la suma y el pegado de números fijos se revisaron en la ayuda de LibreOffice, en [funciones matemáticas](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html), y PERCENTIL, en [funciones estadísticas](https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html). Los colectivos, las lectoras, los tres informes y sus números son propios.

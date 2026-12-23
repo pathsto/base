@@ -2,7 +2,7 @@
 
 ## Antes y después
 
-- Recuperá lo que escribiste sobre los termos. Armá ahora el intervalo de los 6 que perdían en 40: en tu hoja, poné 6 en B1, copiá otra vez los números de la columna A en la B y mirá los percentiles. Tiene que quedar cerca de 5 % a 28 %. Si no usás la hoja, tomá esos dos números.
+- Recuperá lo que escribiste sobre los termos. Armá ahora el intervalo de los 6 que perdían en 40: anotá antes el intervalo de los viajes, porque los conteos de B se reemplazan. En tu hoja, poné 6 en B1, copiá otra vez los números de la columna A en la B y mirá los percentiles. Tiene que quedar cerca de 5 % a 28 %. Si no usás la hoja, tomá esos dos números.
 - Para el caso en que no perdía ninguno, usá la regla del tres.
 - Compará los dos resultados con los límites que habías puesto. ¿Eran más angostos o más anchos?
 - Elegí **una decisión o una razón que cambies ahora**. Escribí: antes puse… Ahora pongo… El número que me hizo cambiarla fue…

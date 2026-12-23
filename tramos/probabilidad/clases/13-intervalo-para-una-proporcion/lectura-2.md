@@ -19,7 +19,7 @@ Un programa inventó una ciudad con miles de hogares **ficticios** donde el 24 %
 | 9 | 30 % | 18 % a 44 % | sí |
 | 10 | 30 % | 16 % a 42 % | sí |
 
-El 24 % está quieto. **Lo que cambia de una muestra a otra es el intervalo.** En 1000 muestras, 944 intervalos contuvieron el 24 %. El 95 % habla de eso: de cada cuántas muestras el método acierta.
+El 24 % está quieto. **Lo que cambia de una muestra a otra es el intervalo.** En 10.000 muestras, 9557 intervalos contuvieron el 24 %. El 95 % habla de eso: de cada cuántas muestras el método acierta.
 
 Quien sacó la muestra 2 hizo todo bien y su intervalo no contiene el valor. En la vida real tendría un solo renglón de la tabla, sin la última columna.
 
@@ -42,7 +42,9 @@ El método acierta cerca de 95 de cada 100 veces si se cumplen dos cosas.
 
 **La muestra salió por sorteo de aquello sobre lo que querés hablar.** Si solo contesta quien está enojado, el intervalo queda centrado en el lugar equivocado. Con más respuestas del mismo tipo se angosta, pero no se corrige.
 
-**Hay suficientes casos de los dos tipos.** El programa repitió la prueba en otra ciudad ficticia, donde solo el 2 % tiene bicicleta. Con muestras de 50, acertó en 614 de 1000. Cuando en la muestra hay apenas uno o dos casos, conviene avisar que el intervalo puede fallar más de lo que promete. Cuando no hay ninguno, hace falta otra cuenta, que es el tema de la próxima lectura.
+**Hay suficientes casos de los dos tipos.** El programa repitió la prueba en otra ciudad ficticia, donde solo el 7 % tiene bicicleta. Con muestras de 50, acertó en 8704 de 10.000. De las 1296 que fallaron, 930 tenían un solo hogar con bicicleta: su intervalo terminaba en 6 % y no llegaba al 7 %. Otras 267 no tenían ninguno, y su intervalo iba de 0 % a 0 %.
+
+Por eso, cuando en la muestra hay apenas uno o dos casos, conviene avisar que el intervalo puede fallar más de lo que promete. Cuando no hay ninguno, hace falta otra cuenta, que es el tema de la próxima lectura.
 
 ## Te toca completar
 

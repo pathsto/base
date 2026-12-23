@@ -1,5 +1,5 @@
 ---
-original: b420f70cabe6
+original: 8ab7fdfe94b9
 ---
 # What the 95% claims (9 min)
 
@@ -22,7 +22,7 @@ A program invented a **fictional** city with thousands of households where 24% h
 | 9 | 30% | 18% to 44% | yes |
 | 10 | 30% | 16% to 42% | yes |
 
-The 24% stays put. **What changes from one sample to another is the interval.** Out of 1,000 samples, 944 intervals contained the 24%. That's what the 95% is about: in how many samples out of a hundred the method gets it right.
+The 24% stays put. **What changes from one sample to another is the interval.** Out of 10,000 samples, 9,557 intervals contained the 24%. That's what the 95% is about: in how many samples out of a hundred the method gets it right.
 
 Whoever drew sample 2 did everything right, and their interval doesn't contain the value. In real life they would have a single row of the table, without the last column.
 
@@ -45,7 +45,9 @@ The method gets it right about 95 out of every 100 times if two things hold.
 
 **The sample was drawn at random from what you want to talk about.** If only angry people answer, the interval is centered in the wrong place. With more answers of the same kind it gets narrower, but it doesn't get corrected.
 
-**There are enough cases of both kinds.** The program repeated the test in another fictional city, where only 2% have a bicycle. With samples of 50, it got it right in 614 out of 1,000. When the sample has just one or two cases, it's worth warning that the interval may fail more often than it promises. When there are none, you need a different calculation, which is the topic of the next reading.
+**There are enough cases of both kinds.** The program repeated the test in another fictional city, where only 7% have a bicycle. With samples of 50, it got it right in 8,704 out of 10,000. Of the 1,296 that failed, 930 had a single household with a bicycle: their interval ended at 6% and didn't reach 7%. Another 267 had none, and their interval went from 0% to 0%.
+
+That's why, when the sample has just one or two cases, it's worth warning that the interval may fail more often than it promises. When there are none, you need a different calculation, which is the topic of the next reading.
 
 ## Your turn to complete
 

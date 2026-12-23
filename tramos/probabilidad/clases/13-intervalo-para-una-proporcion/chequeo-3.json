@@ -29,7 +29,7 @@
       "id": "c3-3",
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Una app hizo 75 pagos de prueba independientes y no falló ninguno. Alguien informa: «El bootstrap da de 0 % a 0 %». ¿Por qué da eso y qué pondrías en su lugar?",
-      "respuesta_modelo": "Da eso porque entre los 75 datos no hay ninguna falla para volver a sacar. Pondría: con un 95 % de confianza, falla como mucho cerca del 4 % de los pagos.",
+      "respuesta_modelo": "Da eso porque entre los 75 datos no hay ninguna falla para volver a sacar. Pondría: con un 95 % de confianza, falla como mucho cerca del 4 % de los pagos como los de prueba.",
       "explicacion": "3 ÷ 75 = 0,04. El 0 a 0 no es un resultado muy preciso: es el método sin nada que mostrar. Y el 4 % es un tope. Escribir «falla el 4 %» sería otro error, porque el valor real puede ser mucho más chico, incluso 0. También supone que los pagos de verdad se parecen a los de prueba."
     }
   ]

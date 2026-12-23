@@ -1,11 +1,11 @@
 ---
-original: fa8cab5e374e
+original: 619851429b2f
 ---
 # Your interval and what it says (20 min)
 
 ## Before and after
 
-- Go back to what you wrote about the thermos flasks. Now build the interval for the 6 that leaked out of 40: in your sheet, put 6 in B1, copy the numbers from column A into B again and look at the percentiles. It has to be close to 5% to 28%. If you don't use the sheet, take those two numbers.
+- Go back to what you wrote about the thermos flasks. Now build the interval for the 6 that leaked out of 40: first note the interval for the trips, because the counts in B are replaced. In your sheet, put 6 in B1, copy the numbers from column A into B again and look at the percentiles. It has to be close to 5% to 28%. If you don't use the sheet, take those two numbers.
 - For the case where none leaked, use the rule of three.
 - Compare both results with the limits you had set. Were yours narrower or wider?
 - Choose **one decision or one reason you'd change now**. Write: before, I put… Now I put… The number that made me change it was…

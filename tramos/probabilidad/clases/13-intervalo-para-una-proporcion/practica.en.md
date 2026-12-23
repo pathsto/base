@@ -1,5 +1,5 @@
 ---
-original: b280beee1366
+original: 2018cd0cb683
 ---
 # Twelve out of forty, and zero out of forty (155 min)
 
@@ -9,14 +9,14 @@ original: b280beee1366
 
 **What you need:** paper, scissors, a bag and a spreadsheet. We use LibreOffice Calc, which is free. If you can't use one, part 2 has a way out on paper.
 
-## 1. Four resamples by hand (30 min)
+## 1. Resamples by hand (30 min)
 
 Read the second paragraph of §8.5.1 of [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html), by Poldrack. Note what the method assumes about the sample. If the page doesn't open, use “What it assumes”, from the first reading.
 
 1. Number 40 slips of paper from 1 to 40, one per trip. Trips 1 to 12 are the ones that arrived late.
 2. **Before drawing**, note between which numbers you think your counts will fall.
 3. Draw a slip, note the number, **put it back** and mix. Do it 40 times. That's one resample. Count how many numbers go from 1 to 12.
-4. Repeat until you have four resamples. If it gets long, do two and complete them with the first two below.
+4. Make another resample, so you have two. Complete four counts with the first two below. If you like, do all four yourself.
 5. In one of your resamples, look for a repeated number and one that didn't come up. What would happen to the count if you didn't put the slips back?
 
 Don't throw away a resample because it looks odd. If you can't draw, use these four, drawn by a program:
@@ -47,7 +47,7 @@ We write the formulas with commas between the arguments and a decimal point. Dep
 | D5 | `=IF(RANDBETWEEN(1,$B$2)<=$B$1,1,0)` |
 | A5 | `=SUM(D5:AQ5)` |
 
-The formula in D5 draws a slip: it picks a whole number from 1 to 40 and writes 1 if it's 12 or less, or 0 if it isn't. The `$` signs make it always look at B1 and B2 when you copy it.
+The formula in D5 draws a slip from your bag: it picks a whole number from 1 to 40, which are your 40 trips, and writes 1 if it's 12 or less, that is, if that trip arrived late. Otherwise it writes 0. Each cell picks again from all 40, and that's the same as putting the slip back. The `$` signs make it always look at B1 and B2 when you copy it.
 
 1. Copy D5. In the **Name Box**, to the left of the formula bar, type `D5:AQ1004`, press Enter and paste. You get 40 columns by 1,000 rows: each row is a resample.
 2. Copy A5 and paste it into `A5:A1004`. Column A has the 1,000 counts.
@@ -64,7 +64,9 @@ The formula in D5 draws a slip: it picks a whole number from 1 to 40 and writes 
 6. D3 is a control: it has to be close to 12. If it isn't, check B1, B2 and that the sums reach AQ.
 7. If D1 or D2 give a number with decimals, round it to the nearest whole number. Divide both by 40: that's your 95% interval.
 
-**If something fails.** If the sheet doesn't recognize a function, your program may use names in another language: look for the function in its help. If it marks an error in the formula, change the separators. In Excel the names are the same, and to fix the counts you use Paste Special ▸ Values.
+This sheet works for samples of 40. With another size, besides B2, change how many columns it adds up and copies: there has to be one per data point.
+
+**If something fails.** If the sheet doesn't recognize a function, your program may use names in another language: look for the function in its help. If it marks an error in the formula, change the separators. If it warns you when pasting that there's already data there, accept: nothing you need is lost in this part. In Excel the names are the same, and to fix the counts you use Paste Special ▸ Values.
 
 **Without a spreadsheet.** Use these 1,000 counts, made by a program. Remove the lowest 25 and the highest 25, as in the first reading:
 
@@ -89,7 +91,7 @@ The formula in D5 draws a slip: it picks a whole number from 1 to 40 and writes 
 The same city has thousands of card readers. Someone drew 40 at random and tested each one once. **None failed.**
 
 1. **Before touching the sheet**, note which interval the bootstrap will give.
-2. Change B1 to 0 and look at column A, which recalculates. Don't look at B, which is fixed. Without a sheet, imagine the bag of slips.
+2. Change B1 to 0 and look at column A, which recalculates. Don't look at B, which is fixed. Without a sheet, imagine the bag of slips. If any count isn't 0, check that the formula in D5 says `$B$1` and copy it again over the whole range.
 3. Explain why that happens, looking at the formula or the bag.
 4. Someone writes: “The interval goes from 0% to 0%, so no reader in the city fails”. Suppose 2% fail. In how many out of every 100 samples of 40 would you see no failures? On the calculator, multiply 0.98 by itself 40 times.
 5. Apply the rule of three. Then check it: if exactly that percentage failed, in how many out of every 100 samples would you see no failures?
@@ -105,8 +107,10 @@ Each report wants to talk about everything it names. For each one, write which i
 - **B. A heater factory.** It made 500 and took one. It switched it on 90 times in one afternoon and it always started. The report says: “At most 3.3% of the heaters fail”.
 - **C. A warehouse of jars.** It drew 50 boxes at random out of thousands, and one had a broken jar. The bootstrap gives 0% to 6%. The report says: “With 95% confidence, between 0% and 6% of the boxes have something broken”.
 
+**To pick up later:** keep what you decided on each report and why.
+
 ## 6. Compare (10 min)
 
 On the site, paste the four counts from part 1, your interval, the two corrected sentences, the conclusion about the readers and what you decided on the three reports. Before opening the solution, mark the report you're least sure about and write why. Then compare.
 
-> **Source:** the functions and pasting fixed numbers were checked in the [LibreOffice help](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html). The buses, the readers, the three reports and their numbers are our own.
+> **Source:** the random draw, the sum and pasting fixed numbers were checked in the LibreOffice help, under [mathematical functions](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html), and PERCENTILE under [statistical functions](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html). The buses, the readers, the three reports and their numbers are our own.

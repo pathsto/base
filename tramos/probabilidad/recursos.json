@@ -328,7 +328,18 @@
       "licencia": "MPL-2.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 13. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos. La edición en inglés dice además que se recalcula siempre y cómo dejar fijos los números con Pegado especial: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+      "por_que": "Clase 13. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos, se recalcula siempre y se puede dejar fijo con Pegado especial. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    {
+      "id": "ayuda-calc-percentil",
+      "titulo": "Ayuda de LibreOffice Calc: funciones estadísticas, PERCENTIL",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html",
+      "tipo": "documento",
+      "autor": "The Document Foundation",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. Buscá PERCENTIL: el segundo dato va de 0 a 1, así que el percentil 2,5 se pide con 0,025. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     {
       "id": "regla-del-tres",

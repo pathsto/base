@@ -1,5 +1,5 @@
 {
-  "original": "df90c96d35b9",
+  "original": "e59f082547e9",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. A company has thousands of fire extinguishers. It drew 50 at random, tested them and they all worked. What can be said about the rest?",
@@ -22,7 +22,7 @@
     },
     "c3-3": {
       "enunciado": "Fictional case. An app made 75 independent test payments and none failed. Someone reports: “The bootstrap gives 0% to 0%”. Why does it give that and what would you put instead?",
-      "respuesta_modelo": "It gives that because there's no failure among the 75 data points to draw again. I'd put: with 95% confidence, at most about 4% of payments fail.",
+      "respuesta_modelo": "It gives that because there's no failure among the 75 data points to draw again. I'd put: with 95% confidence, at most about 4% of payments like the test ones fail.",
       "explicacion": "3 ÷ 75 = 0.04. The 0 to 0 isn't a very precise result: it's the method with nothing to show. And the 4% is an upper limit. Writing “4% fail” would be another mistake, because the real value may be much smaller, even 0. It also assumes that real payments resemble the test ones."
     }
   }

@@ -1,5 +1,5 @@
 {
-  "original": "ceedda7f0e8d",
+  "original": "8877e067a8eb",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -119,7 +119,11 @@
     },
     "ayuda-calc-azar": {
       "titulo": "LibreOffice Calc help: mathematical functions, RANDBETWEEN (in Spanish)",
-      "por_que": "Class 13. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included. The English edition also says that it always recalculates and how to fix the numbers with Paste Special: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+      "por_que": "Class 13. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included, it always recalculates and it can be fixed with Paste Special. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    "ayuda-calc-percentil": {
+      "titulo": "LibreOffice Calc help: statistical functions, PERCENTILE (in Spanish)",
+      "por_que": "Class 13. Look for PERCENTIL (PERCENTILE): the second argument goes from 0 to 1, so you ask for the 2.5th percentile with 0.025. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     "regla-del-tres": {
       "titulo": "Rule of three (statistics)",

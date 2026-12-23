@@ -1,6 +1,6 @@
 # Volver a muestrear tus propios datos (10 min)
 
-Caso **ficticio**. Una tienda en línea entregó miles de pedidos el mes pasado. Para saber cuántos llegaron tarde, sorteó 50 y preguntó por cada uno. Habían llegado tarde 9: el **18 %**.
+Caso **ficticio**. Una tienda en línea entregó miles de pedidos el mes pasado. Para saber cuántos llegaron tarde, sorteó 50 y preguntó por cada uno. Habían llegado tarde 9: el **18 %**. Esa parte del total, 9 de 50, se llama **proporción** (*proportion*).
 
 El 18 % es de esos 50 pedidos. A la tienda le interesa el porcentaje de **todos** los pedidos del mes, y ese no lo conoce. Si hubiera sorteado otros 50, podría haber encontrado 6 o 12. Necesita una idea de cuánto puede moverse el número.
 

@@ -1,5 +1,5 @@
 ---
-original: 4306092c6be9
+original: 21c579afedcc
 ---
 # When none of them failed (9 min)
 
@@ -48,6 +48,6 @@ The club wants to write on the sign at the entrance: “We tested 60 lamps and n
 
 - The bootstrap resamples your data, putting each one back, to estimate how much a percentage can move. It doesn't add data or correct a badly chosen sample.
 - The 95% describes the method: with a randomly drawn sample and enough cases of each kind, the interval contains the real value in about 95 out of every 100 samples. It isn't the probability that the value is in yours.
-- With 0 cases, the bootstrap always gives 0. With more than 30 independent tests, use the rule of three: the upper limit is about 3 ÷ *n*.
+- With 0 cases, the bootstrap always gives 0. With more than 30 independent tests, drawn at random from everything you want to talk about, use the rule of three: the upper limit is about 3 ÷ *n*.
 
 > **Source:** the rule of three, what it assumes and from which *n* it's good are adapted from [Rule of three (statistics)](https://en.wikipedia.org/w/index.php?title=Rule_of_three_(statistics)&oldid=1322415534), by Wikipedia contributors, version of November 16, 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary and application to our own case. The table is our own, with *n* = 60 and rounded.

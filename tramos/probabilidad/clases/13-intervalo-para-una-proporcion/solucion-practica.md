@@ -1,6 +1,6 @@
 # Para comparar tus intervalos
 
-## 1. Cuatro remuestras a mano
+## 1. Remuestras a mano
 
 El método supone que la muestra se parece a todos los viajes del mes. Es más arriesgado cuando la muestra es chica.
 
@@ -48,7 +48,7 @@ El 7,5 % es un tope. «Falla el 7,5 %» no se sigue de estos datos.
 
 **B. No pondría ese intervalo.** La cuenta 3 ÷ 90 está bien hecha, pero las 90 pruebas son del mismo calefactor. Hablan de cómo arranca ese, no de los otros 499. Pediría encender una vez cada uno de muchos calefactores sorteados. Si querés hablar solo de ese aparato, 3,3 % puede servir si un arranque no cambia el siguiente, y en una sola tarde eso es dudoso.
 
-**C. El intervalo se puede poner, con un aviso.** Las cajas salieron por sorteo y no hay cero casos, así que la regla del tres no va. Pero hay una sola caja con algo roto, y con tan pocos casos el método puede acertar bastante menos de 95 de cada 100 veces. También vale no publicarlo y sortear más cajas. Pediría eso: más cajas.
+**C. Valen dos respuestas: ponerlo con un aviso o no publicarlo todavía.** Las cajas salieron por sorteo y no hay cero casos, así que la regla del tres no va. Pero hay una sola caja con algo roto, y con tan pocos casos el método puede acertar bastante menos de 95 de cada 100 veces. Los dos extremos lo muestran. Abajo, 0 % no puede ser, porque ya apareció una. Arriba, 6 % no es un tope firme: si tuviera algo roto el 8 % de las cajas, en unas 8 de cada 100 muestras de 50 aparecería una o ninguna. En los dos casos pediría lo mismo: sortear más cajas. Publicarlo sin aviso no alcanza.
 
 **No puede faltar:** en A, quién contestó; en B, que se probó un solo calefactor; en C, que hay un solo caso. Si elegiste el informe A como el más firme porque tiene más datos, es el error que buscaba esta parte.
 

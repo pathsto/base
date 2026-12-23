@@ -1,9 +1,9 @@
 ---
-original: 16aaceb83911
+original: 22c4f33fb0eb
 ---
 # To compare your intervals
 
-## 1. Four resamples by hand
+## 1. Resamples by hand
 
 The method assumes that the sample resembles all the month's trips. It's riskier when the sample is small.
 
@@ -51,7 +51,7 @@ The 7.5% is an upper limit. “7.5% fail” doesn't follow from these data.
 
 **B. I wouldn't give that interval.** The calculation 3 ÷ 90 is done correctly, but the 90 tests are of the same heater. They're about how that one starts, not the other 499. I'd ask for many heaters drawn at random to be switched on once each. If you only want to talk about that heater, 3.3% may do if one start doesn't change the next, and in a single afternoon that's doubtful.
 
-**C. The interval can be given, with a warning.** The boxes were drawn at random and there aren't zero cases, so the rule of three doesn't apply. But there's only one box with something broken, and with so few cases the method may get it right considerably less than 95 out of every 100 times. Not publishing it and drawing more boxes is also valid. That's what I'd ask for: more boxes.
+**C. Two answers are valid: give it with a warning or don't publish it yet.** The boxes were drawn at random and there aren't zero cases, so the rule of three doesn't apply. But there's only one box with something broken, and with so few cases the method may get it right considerably less than 95 out of every 100 times. Both ends show it. At the bottom, 0% can't be right, because one has already turned up. At the top, 6% isn't a firm limit: if 8% of the boxes had something broken, about 8 out of every 100 samples of 50 would show one or none. Either way I'd ask for the same thing: draw more boxes. Publishing it without a warning isn't enough.
 
 **It can't be missing:** in A, who answered; in B, that only one heater was tested; in C, that there's only one case. If you chose report A as the strongest because it has more data, that's the mistake this part was looking for.
 

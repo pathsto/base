@@ -43,7 +43,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Un local empieza a alquilar carpas. En los primeros 100 alquileres no se arruinó ninguna. Reponer una cuesta 200 pesos y espera 1000 alquileres el año que viene. ¿Alcanza con apartar 0 pesos? ¿Qué monto pondrías si querés ser prudente, y qué supone?",
       "respuesta_modelo": "No alcanza. El tope es 3 ÷ 100 = 3 %: hasta unas 30 carpas de 1000, que son 6000 pesos. Supone alquileres independientes y parecidos a los 100 primeros.",
-      "explicacion": "Si se arruinara el 3 %, el gasto esperado sería 0,03 × 200 = 6 pesos por alquiler, 6000 en 1000. No es lo que se va a gastar: es el gasto promedio con el porcentaje más alto que los datos dejan en pie, y un año puede traer algunas más. Si los 100 primeros alquileres fueron todos en verano, en invierno puede cambiar, y la cuenta no lo ve."
+      "explicacion": "Si se arruinara el 3 %, el gasto esperado sería 0,03 × 200 = 6 pesos por alquiler, 6000 en 1000. No es lo que se va a gastar: es el gasto promedio con el porcentaje más alto que los datos dejan en pie, y un año puede traer algunas más. Si los 100 primeros alquileres fueron todos en verano, en invierno puede cambiar, y la cuenta no lo ve. Por eso también vale apartar algo más que 6000, si decís que es un margen y no el resultado de la cuenta."
     },
     {
       "id": "final-6",
