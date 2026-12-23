@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un modelo de termotanque pierde agua en 2 de cada 100 casos y arreglarlo cuesta 500 pesos: 10 de gasto esperado. Una persona revisa 50 instalados y encuentra 3 con pérdidas, un gasto promedio de 30. ¿Qué concluís?",
+      "opciones": [
+        "Que con 50 casos puede pasar: hay que juntar más antes de cambiar el 2 de cada 100",
+        "Que el 2 de cada 100 está mal: el promedio dio el triple",
+        "Que contó mal: con 50 casos el promedio tiene que dar cerca de 10"
+      ],
+      "correcta": 0,
+      "explicacion": "Con 2 de cada 100, en unas 8 de cada 100 tandas de 50 aparecen tres casos o más. Es poco frecuente, pero no alcanza para dar por falso el 2. Tampoco lo confirma: si al sumar más casos el promedio sigue cerca de 30, ahí sí hay motivo para revisarlo."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un juego de feria sin plata se suman puntos. Con la regla A se ganan 9 u 11 puntos, mitad y mitad. Con la regla B se ganan 1.000 puntos en 1 de cada 100 jugadas y 0 en las demás. Las dos tienen un valor esperado de 10. Después de 20 jugadas, ¿con cuál es más probable que el promedio esté cerca de 10?",
+      "opciones": [
+        "Con ninguna en especial: tienen el mismo valor esperado",
+        "Con la B, porque un acierto aporta muchos puntos",
+        "Con la A, porque ningún resultado se aleja mucho de 10"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la A, el promedio queda siempre entre 9 y 11. Con la B, lo más probable es que en 20 jugadas no salga ningún acierto y el promedio dé 0; con uno solo ya salta a 50. El valor esperado dice hacia dónde va el promedio, no cuántas repeticiones hacen falta para verlo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un comercio dice: «Vendimos 40 calefones y no volvió ninguno, así que la garantía no nos va a costar nada». La fábrica informa que falla 1 de cada 50. ¿Qué le contestás?",
+      "respuesta_modelo": "Que con 40 ventas se espera menos de una falla, 0,8, así que no ver ninguna es compatible con 1 de cada 50. El gasto esperado por calefón no es cero: es 0,02 por lo que cueste el arreglo.",
+      "explicacion": "Sin ninguna falla en 40, cada calefón anduvo bien con probabilidad 0,98. Multiplicado por sí mismo 40 veces da cerca de 0,45: pasa en unas 45 de cada 100 tandas, si las fallas son independientes. Que todavía no haya pasado algo poco común no lo vuelve imposible."
+    }
+  ]
+}

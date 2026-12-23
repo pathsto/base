@@ -63,6 +63,7 @@
     {
       "numero": 7,
       "titulo": "Cuánto se espera ganar o perder",
+      "carpeta": "07-valor-esperado",
       "practica": "Leer el juego del dado en Introduction to Probability, de Grinstead y Snell, en inglés, §6.1. Calcular el valor esperado de una garantía extendida ficticia y simular 30 compras con dados o papelitos. Comparar el promedio con la peor pérdida y decir a quién le sirve cada dato."
     },
     {
