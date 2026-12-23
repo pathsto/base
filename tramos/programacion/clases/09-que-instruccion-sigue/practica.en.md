@@ -1,5 +1,5 @@
 ---
-original: 18bfaab322f1
+original: 2cdbaa792cd2
 ---
 # Two paths per program
 
@@ -7,7 +7,7 @@ original: 18bfaab322f1
 
 **Before pressing *Next***, write the complete table: PC, instruction, accumulator, memory that changes and what comes in or goes out. Next to each branch write “taken” or “not taken”. On the first row also write the output you expect and what would make you change your mind.
 
-**When comparing**, look at the PC and the accumulator after each *Next*. The PC in the simulator has to match the one on your **next** row. Stop at the first difference, write what you had understood and do not erase your prediction. Then correct the table from there and start again with *Assemble*.
+**When comparing**, look at the PC and the accumulator after each *Next*. The PC in the simulator has to match the one on your **next** row. The `HLT` row has no next row: the comparison ends there. Stop at the first difference, write what you had understood and do not erase your prediction. Then correct the table from there and start again with *Assemble*.
 
 Open the page again before each program. To test another input with the same one, *Assemble* is enough; *Output* keeps the old outputs. Do not change the programs: the job is to predict them and explain them. If one does not load, check that *Label* is empty and that each `DAT` is on its row. Close each section with something your tests do not show.
 
@@ -118,7 +118,7 @@ A till adds up the day’s sales. Whoever is serving writes each sale and at the
 
 ## 4. Which one stops? (35 min)
 
-The request: an integer from 0 to 999 comes in, it is shown, 2 is subtracted from it and it goes on being shown while it is 0 or more. After that, the program stops. There are three sheets, all with `DAT 2` in mailbox 10.
+The request: an integer from 0 to 999 comes in, it is shown, 7 is subtracted from it and it goes on being shown while it is 0 or more. After that, the program stops. There are three sheets, all with `DAT 7` in mailbox 10.
 
 | Line | Sheet 1 | Sheet 2 | Sheet 3 |
 | --- | --- | --- | --- |
@@ -130,9 +130,9 @@ The request: an integer from 0 to 999 comes in, it is shown, 2 is subtracted fro
 | 05 | `HLT` | | `HLT` |
 
 - For each sheet write what opens the way out, what gets closer to it in each round and whether it can be skipped over.
-- Predict how each one ends with 6, with 5 and with 0: **it does the job**, **it ends without doing the job** or **it never stops**.
+- Predict how each one ends with 14, with 10 and with 0: **it does the job**, **it ends without doing the job** or **it never stops**.
 - Check in the simulator with *Next*. Before starting a trip that you think never stops, write which row will be enough as proof. Stop pressing there.
-- For each “it never stops”, say whether a situation repeats or the way out was left behind. Show the rows or the reason.
+- For each “it never stops”, say whether a situation repeats or the way out cannot be reached. Show the rows or the reason.
 - Someone tested the three sheets only with 0. What would they have signed? Say for which inputs you would sign each sheet.
 
 **To pick up again:** leave the chart of the nine endings with its evidence.

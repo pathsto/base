@@ -36,7 +36,7 @@
       "para_que": "In Spanish; the English edition is “Branch (computer science)”. After the final check, look for the names of the two kinds of branch and classify the three from the class."
     },
     "contador-programa": {
-      "para_que": "In Spanish; the English edition is “Program counter”. After the class, read the last sentence of the first paragraph. Which other instructions, besides branches, change the counter?"
+      "para_que": "In Spanish: after the class, read the last sentence of the first paragraph. In the English edition, “Program counter”, read the paragraph that starts “By default, a processor fetches”. Which other instructions, besides branches, change the counter?"
     }
   },
   "pasos": {

@@ -4,7 +4,7 @@
 
 **Antes de apretar *Next*** escribí la tabla completa: PC, instrucción, acumulador, memoria que cambia y lo que entra o sale. Al lado de cada salto poné «salta» o «no salta». En la primera fila anotá también la salida que esperás y qué te haría cambiar de idea.
 
-**Al comparar**, mirá el PC y el acumulador después de cada *Next*. El PC del simulador tiene que coincidir con el de tu **próxima** fila. Pará en la primera diferencia, escribí qué habías entendido y no borres tu predicción. Después corregí la tabla desde ahí y volvé a empezar con *Assemble*.
+**Al comparar**, mirá el PC y el acumulador después de cada *Next*. El PC del simulador tiene que coincidir con el de tu **próxima** fila. La fila de `HLT` no tiene próxima: ahí termina la comparación. Pará en la primera diferencia, escribí qué habías entendido y no borres tu predicción. Después corregí la tabla desde ahí y volvé a empezar con *Assemble*.
 
 Abrí de nuevo la página antes de cada programa. Para probar otra entrada con el mismo, alcanza con *Assemble*; en *Output* siguen las salidas viejas. No cambies los programas: el trabajo es predecirlos y explicarlos. Si uno no carga, revisá que *Label* esté vacío y que cada `DAT` esté en su fila. Cerrá cada parte con algo que tus pruebas no demuestran.
 
@@ -115,7 +115,7 @@ Una caja suma las ventas del día. Quien atiende escribe cada venta y al final e
 
 ## 4. ¿Cuál para? (35 min)
 
-El pedido: entra un número entero de 0 a 999, se muestra, se le resta 2 y se sigue mostrando mientras sea 0 o más. Después, el programa para. Hay tres hojas, todas con `DAT 2` en el casillero 10.
+El pedido: entra un número entero de 0 a 999, se muestra, se le resta 7 y se sigue mostrando mientras sea 0 o más. Después, el programa para. Hay tres hojas, todas con `DAT 7` en el casillero 10.
 
 | Línea | Hoja 1 | Hoja 2 | Hoja 3 |
 | --- | --- | --- | --- |
@@ -127,9 +127,9 @@ El pedido: entra un número entero de 0 a 999, se muestra, se le resta 2 y se si
 | 05 | `HLT` | | `HLT` |
 
 - Para cada hoja escribí qué abre la salida, qué acerca a ella en cada vuelta y si se la puede pasar de largo.
-- Predecí cómo termina cada una con 6, con 5 y con 0: **cumple**, **termina sin cumplir** o **no para**.
+- Predecí cómo termina cada una con 14, con 10 y con 0: **cumple**, **termina sin cumplir** o **no para**.
 - Comprobá en el simulador con *Next*. Antes de empezar un viaje que creas que no para, escribí qué fila te va a alcanzar como prueba. Ahí dejá de apretar.
-- Para cada «no para», decí si se repite una situación o si la salida quedó afuera. Mostrá las filas o la razón.
+- Para cada «no para», decí si se repite una situación o si la salida es inalcanzable. Mostrá las filas o la razón.
 - Alguien probó las tres hojas solo con 0. ¿Qué habría firmado? Decí para qué entradas firmarías cada hoja.
 
 **Para retomar:** dejá el cuadro de los nueve finales con su evidencia.

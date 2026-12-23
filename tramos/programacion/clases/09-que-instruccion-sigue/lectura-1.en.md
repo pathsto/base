@@ -1,5 +1,5 @@
 ---
-original: 6e417a7b1c38
+original: 5c40b9bf76c0
 ---
 # A branch changes the PC
 
@@ -15,7 +15,7 @@ Until now the program counter (PC) moved forward one at a time. The machine read
 | `BRZ 06` | Puts 06 in the PC if the accumulator is 0. If not, it does nothing |
 | `BRP 06` | Puts 06 in the PC if the accumulator is 0 or positive. If not, it does nothing |
 
-The names come from *branch always*, *branch if zero* and *branch if positive*. `BRA` is an **unconditional** branch. The other two are **conditional**: sometimes they are taken and sometimes they are not.
+The names come from *branch always*, *branch if zero* and *branch if positive*. `BRA` is an **unconditional** branch. The other two are **conditional**: sometimes they are taken and sometimes they are not. When a branch is not taken, the program goes on with the line below (*falling through*).
 
 A branch does not change the accumulator or the mailboxes. It only decides which line is read next. The number that goes with it is an address, just as in `LDA 06`, but it is not used to bring a piece of data: it says where to go on reading.
 
@@ -64,6 +64,6 @@ Line 04 is needed. Without that branch, with 30 the machine would also carry out
 
 ## In the simulator
 
-After carrying out line 02, the PC shows 03 with input 30 and 05 with input 70. The simulator always shows the address it is about to read. Compare that number with the PC on your next row.
+After carrying out line 02, the PC shows 03 with input 30 and 05 with input 70. Until it stops, the simulator shows the address it is about to read. Compare that number with the PC on your next row. After `HLT` it shows 08, but it no longer reads it.
 
 The machine and its instructions are adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The names conditional and unconditional branch are adapted from [Salto (informática)](https://es.wikipedia.org/w/index.php?title=Salto_(inform%C3%A1tica)&oldid=117920562), by Wikipedia contributors, in Spanish, with the same license. Changes: translation, summary, our own program, tables and example.

@@ -39,7 +39,7 @@ Con 12 y 35:
 
 **La frase corregida:** «`SUB 20` resta los dos números y `BRP 08` mira solo el resultado, que está en el acumulador». El salto no lee ningún casillero de datos.
 
-No demuestra: dos o tres pares no cubren todos. Lo que los cubre es la razón: si el segundo es mayor o igual, la resta da 0 o más y se carga el segundo; si no, se carga el primero.
+Las pruebas no demuestran que valga para todos los pares: dos o tres no los cubren. Lo que los cubre es la razón: si el segundo es mayor o igual, la resta da 0 o más y se carga el segundo; si no, se carga el primero.
 
 ## 2. Tres hojas para un boleto
 
@@ -102,34 +102,34 @@ No demuestra: que el total sea correcto con ventas que sumen más de 999. Este s
 
 | Hoja | Qué abre la salida | Qué acerca | ¿Se la puede pasar de largo? |
 | --- | --- | --- | --- |
-| 1 | un 0 exacto | baja de a 2 | sí, con un impar |
-| 2 | cualquier negativo | baja de a 2 | no |
+| 1 | un 0 exacto | baja de a 7 | sí, si la entrada no es múltiplo de 7 |
+| 2 | cualquier negativo | baja de a 7 | no |
 | 3 | un 0 exacto | nada: la resta no se cumple nunca | ni siquiera se acerca |
 
 | Entra | Hoja 1 | Hoja 2 | Hoja 3 |
 | --- | --- | --- | --- |
-| 6 | cumple: 6, 4, 2, 0 | cumple: 6, 4, 2, 0 | no para: 6, 6, 6… |
-| 5 | no para: 5, 3, 1, −1, −3… | cumple: 5, 3, 1 | no para: 5, 5, 5… |
+| 14 | cumple: 14, 7, 0 | cumple: 14, 7, 0 | no para: 14, 14, 14… |
+| 10 | no para: 10, 3, −4, −11… | cumple: 10, 3 | no para: 10, 10, 10… |
 | 0 | cumple: 0 | cumple: 0 | cumple: 0 |
 
-**Hoja 1 con 5:** la salida quedó afuera. No se repite ninguna situación, porque cada número es nuevo. La razón: un impar menos 2 sigue siendo impar, así que nunca vale 0. La primera fila que la condena es la que muestra −1: el pedido decía mostrar solo números de 0 o más. Que no para lo asegura la razón, no esa fila.
+**Hoja 1 con 10:** la salida es inalcanzable. No se repite ninguna situación, porque cada número es nuevo. La razón: 10 no es múltiplo de 7, y restar 7 no cambia eso. Como 0 sí es múltiplo de 7, el número nunca vale 0. La primera fila que la condena es la que muestra −4: el pedido decía mostrar solo números de 0 o más. Que no para lo asegura la razón, no esa fila.
 
-**Hoja 3 con 6:** se repite la situación. Estas dos filas alcanzan:
+**Hoja 3 con 14:** se repite la situación. Alcanza con comparar la primera y la última de estas filas:
 
 | PC | Instrucción | Acumulador | Memoria que cambia | Entra o sale |
 | --- | --- | --- | --- | --- |
-| 01 | `OUT` | 6 | | sale 6 |
-| 02 | `BRZ 05`, no salta | 6 | | |
-| 03 | `BRA 01`, salta | 6 | | |
-| 01 | `OUT` | 6 | | sale 6 |
+| 01 | `OUT` | 14 | | sale 14 |
+| 02 | `BRZ 05`, no salta | 14 | | |
+| 03 | `BRA 01`, salta | 14 | | |
+| 01 | `OUT` | 14 | | sale 14 |
 
 El PC y el acumulador son los mismos, ningún casillero cambió y el programa no espera más entradas. La línea 04 está escrita, pero ningún camino llega a ella.
 
 **Con 0 solo**, las tres hojas muestran 0 y paran. Quien probó así habría firmado las tres.
 
-**Mis firmas:** la hoja 2, para cualquier entero de 0 a 999: baja de a 2, así que en algún momento es negativo, y el primer negativo abre la salida. La hoja 1, solo para los pares. La hoja 3, solo para el 0.
+**Mis firmas:** la hoja 2, para cualquier entero de 0 a 999: baja de a 7, así que en algún momento es negativo, y el primer negativo abre la salida. La hoja 1, solo para los múltiplos de 7, incluido el 0. La hoja 3, solo para el 0.
 
-No demuestra: qué haría la hoja 1 con un impar en otra versión de LMC, donde el resultado de una resta negativa puede no estar definido. La hoja 3 no depende de eso, porque nunca resta.
+No demuestra: qué haría la hoja 1 con un número que no es múltiplo de 7 en otra versión de LMC, donde el resultado de una resta negativa puede no estar definido. La hoja 3 no depende de eso, porque nunca resta.
 
 ## 5. El puntaje
 
@@ -161,10 +161,11 @@ Salen dos números, 0 y 1, y el pedido era uno solo. Haber mostrado el resultado
 
 **Qué tenían en común:** en las tres pruebas el salto se tomó. El 60 es un buen límite, pero está del mismo lado que 80 y 95. Faltaba el 59.
 
-Se puede firmar cualquiera de estas dos:
+Se puede firmar cualquiera de estas tres, u otra que diga lo mismo:
 
 - «Rechazado. Con 40 salen 0 y 1».
 - «Autorizado solo para puntajes de 60 a 100. Con menos de 60 salen dos números». Lo sostiene la razón: con 60 o más la resta da 0 o más y el salto siempre se toma.
+- «Autorizado cuando la línea 04 diga `BRA 06` y se vuelva a probar con 59 y con 60». Con ese salto, el 0 llega a `OUT` por la 06 y no se lee la 05: sale un solo número. El programa entregado sigue sin autorización.
 
 No se sostiene autorizarlo para todos porque «el primer número que sale es correcto»: el pedido decía uno solo. Tampoco rechazarlo diciendo que falla en el límite: con 60 anda bien.
 

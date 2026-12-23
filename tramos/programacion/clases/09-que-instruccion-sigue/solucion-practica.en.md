@@ -1,5 +1,5 @@
 ---
-original: c9e2c67c8fb0
+original: cf8875d2e42b
 ---
 # Which path each one took
 
@@ -42,7 +42,7 @@ With 12 and 35:
 
 **The corrected sentence:** “`SUB 20` subtracts the two numbers and `BRP 08` looks only at the result, which is in the accumulator.” The branch does not read any data mailbox.
 
-It does not show: two or three pairs do not cover all of them. What covers them is the reason: if the second one is greater or equal, the subtraction gives 0 or more and the second one is loaded; if not, the first one is loaded.
+The tests do not show that it works for every pair: two or three do not cover them all. What covers them is the reason: if the second one is greater or equal, the subtraction gives 0 or more and the second one is loaded; if not, the first one is loaded.
 
 ## 2. Three sheets for a ticket
 
@@ -105,34 +105,34 @@ It does not show: that the total is correct with sales that add up to more than 
 
 | Sheet | What opens the way out | What gets closer | Can it be skipped over? |
 | --- | --- | --- | --- |
-| 1 | an exact 0 | it goes down by 2 | yes, with an odd number |
-| 2 | any negative number | it goes down by 2 | no |
+| 1 | an exact 0 | it goes down by 7 | yes, if the input is not a multiple of 7 |
+| 2 | any negative number | it goes down by 7 | no |
 | 3 | an exact 0 | nothing: the subtraction is never carried out | it does not even get closer |
 
 | Comes in | Sheet 1 | Sheet 2 | Sheet 3 |
 | --- | --- | --- | --- |
-| 6 | does the job: 6, 4, 2, 0 | does the job: 6, 4, 2, 0 | never stops: 6, 6, 6… |
-| 5 | never stops: 5, 3, 1, −1, −3… | does the job: 5, 3, 1 | never stops: 5, 5, 5… |
+| 14 | does the job: 14, 7, 0 | does the job: 14, 7, 0 | never stops: 14, 14, 14… |
+| 10 | never stops: 10, 3, −4, −11… | does the job: 10, 3 | never stops: 10, 10, 10… |
 | 0 | does the job: 0 | does the job: 0 | does the job: 0 |
 
-**Sheet 1 with 5:** the way out was left behind. No situation repeats, because each number is new. The reason: an odd number minus 2 is still odd, so it is never 0. The first row that condemns it is the one that shows −1: the request said to show only numbers that are 0 or more. What makes sure that it never stops is the reason, not that row.
+**Sheet 1 with 10:** the way out cannot be reached. No situation repeats, because each number is new. The reason: 10 is not a multiple of 7, and subtracting 7 does not change that. As 0 is a multiple of 7, the number is never 0. The first row that condemns it is the one that shows −4: the request said to show only numbers that are 0 or more. What makes sure that it never stops is the reason, not that row.
 
-**Sheet 3 with 6:** the situation repeats. These rows are enough:
+**Sheet 3 with 14:** the situation repeats. Comparing the first and the last of these rows is enough:
 
 | PC | Instruction | Accumulator | Memory that changes | In or out |
 | --- | --- | --- | --- | --- |
-| 01 | `OUT` | 6 | | 6 goes out |
-| 02 | `BRZ 05`, not taken | 6 | | |
-| 03 | `BRA 01`, taken | 6 | | |
-| 01 | `OUT` | 6 | | 6 goes out |
+| 01 | `OUT` | 14 | | 14 goes out |
+| 02 | `BRZ 05`, not taken | 14 | | |
+| 03 | `BRA 01`, taken | 14 | | |
+| 01 | `OUT` | 14 | | 14 goes out |
 
 The PC and the accumulator are the same, no mailbox changed and the program does not expect any more inputs. Line 04 is written, but no path reaches it.
 
 **With 0 alone**, the three sheets show 0 and stop. Whoever tested that way would have signed all three.
 
-**My signatures:** sheet 2, for any integer from 0 to 999: it goes down by 2, so at some point it is negative, and the first negative number opens the way out. Sheet 1, only for even numbers. Sheet 3, only for 0.
+**My signatures:** sheet 2, for any integer from 0 to 999: it goes down by 7, so at some point it is negative, and the first negative number opens the way out. Sheet 1, only for multiples of 7, including 0. Sheet 3, only for 0.
 
-It does not show: what sheet 1 would do with an odd number in another version of LMC, where the result of a negative subtraction may not be defined. Sheet 3 does not depend on that, because it never subtracts.
+It does not show: what sheet 1 would do with a number that is not a multiple of 7 in another version of LMC, where the result of a negative subtraction may not be defined. Sheet 3 does not depend on that, because it never subtracts.
 
 ## 5. The score
 
@@ -164,10 +164,11 @@ Two numbers go out, 0 and 1, and the request was a single one. Having shown the 
 
 **What they had in common:** in the three tests the branch was taken. 60 is a good limit, but it is on the same side as 80 and 95. 59 was missing.
 
-Either of these two can be signed:
+Any of these three can be signed, or another that says the same:
 
 - “Rejected. With 40, 0 and 1 go out.”
 - “Authorized only for scores from 60 to 100. With less than 60 two numbers go out.” The reason supports it: with 60 or more the subtraction gives 0 or more and the branch is always taken.
+- “Authorized once line 04 says `BRA 06` and it is tested again with 59 and with 60.” With that branch, the 0 reaches `OUT` on 06 and 05 is not read: a single number goes out. The program as delivered is still not authorized.
 
 Authorizing it for all of them because “the first number that goes out is correct” does not hold up: the request said a single one. Neither does rejecting it by saying that it fails at the limit: with 60 it works.
 

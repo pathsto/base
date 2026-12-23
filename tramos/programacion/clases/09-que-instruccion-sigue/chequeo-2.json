@@ -5,11 +5,11 @@
       "enunciado": "Caso ficticio.\n\n```\n00  LDA 20\n01  SUB 21\n02  BRP 05\n03  OUT\n04  HLT\n05  LDA 22\n06  OUT\n07  HLT\n20  DAT 12\n21  DAT 12\n22  DAT 300\n```\n\n¿Qué sale?",
       "tipo": "opcion",
       "opciones": [
-        "0",
         "300",
+        "0",
         "0 y después 300"
       ],
-      "correcta": 1,
+      "correcta": 0,
       "explicacion": "300. La resta da 0 y `BRP` salta con 0, así que se lee la 05, que carga 300. Elegir 0 supone que `BRP` pide un número mayor que 0. Elegir los dos cumple la 03 y también la 05, pero en un viaje se toma un solo camino: además, la 04 habría parado antes. Cuando una resta puede dar 0, decidí primero qué hace el salto con ese caso."
     },
     {

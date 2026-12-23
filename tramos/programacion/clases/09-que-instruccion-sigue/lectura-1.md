@@ -12,7 +12,7 @@ Hasta ahora el program counter (PC) avanzaba de a uno. La máquina lee la instru
 | `BRZ 06` | Pone 06 en el PC si el acumulador es 0. Si no, no hace nada |
 | `BRP 06` | Pone 06 en el PC si el acumulador es 0 o positivo. Si no, no hace nada |
 
-Los nombres vienen de *branch always*, *branch if zero* y *branch if positive*. `BRA` es un salto **incondicional**. Los otros dos son **condicionales**: a veces se toman y a veces no.
+Los nombres vienen de *branch always*, *branch if zero* y *branch if positive*. `BRA` es un salto **incondicional**. Los otros dos son **condicionales**: a veces se toman y a veces no. Cuando un salto no se toma, se sigue con la línea de abajo.
 
 Un salto no cambia el acumulador ni los casilleros. Solo decide qué línea se lee después. El número que lo acompaña es una dirección, igual que en `LDA 06`, pero no se usa para traer un dato: dice dónde seguir leyendo.
 
@@ -61,6 +61,6 @@ La línea 04 hace falta. Sin ese salto, con 30 la máquina cumpliría también l
 
 ## En el simulador
 
-Después de cumplir la línea 02, el PC muestra 03 con la entrada 30 y 05 con la entrada 70. El simulador siempre muestra la dirección que va a leer. Compará ese número con el PC de tu próxima fila.
+Después de cumplir la línea 02, el PC muestra 03 con la entrada 30 y 05 con la entrada 70. Mientras no para, el simulador muestra la dirección que va a leer. Compará ese número con el PC de tu próxima fila. Después de `HLT` muestra 08, pero ya no la lee.
 
 La máquina y sus instrucciones son una adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Los nombres salto condicional e incondicional son una adaptación de [Salto (informática)](https://es.wikipedia.org/w/index.php?title=Salto_(inform%C3%A1tica)&oldid=117920562), de colaboradores de Wikipedia, con la misma licencia. Cambios: traducción, resumen, programa, tablas y ejemplo propios.

@@ -1,5 +1,5 @@
 ---
-original: dad40e8f4944
+original: adea1caf143f
 ---
 # A coin on the sheet
 
@@ -14,7 +14,7 @@ Copy this sheet onto paper. Find a coin and draw a board next to it, which holds
 05  Stop
 ```
 
-The coin marks the line it touches. It starts on 00. You always play the same way, in this order:
+The coin marks the line that is up next. It starts on 00. You always play the same way, in this order:
 
 1. Read the line the coin marks.
 2. Move the coin **one line down**.

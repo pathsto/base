@@ -1,5 +1,5 @@
 ---
-original: e4ae26f614ee
+original: 32a5b5e76c2a
 ---
 # What makes it stop
 
@@ -42,7 +42,7 @@ To find out whether a program stops, ask:
 Watching many rounds is not enough: the next one could be the last. There are two ways.
 
 - **The situation repeats.** In the machine, the situation is the PC, the accumulator, the mailboxes the program uses and the inputs still to come. If all of that matches, so does what follows. Repeating only the accumulator is not enough.
-- **The way out was left behind.** The numbers are always new, but a reason shows that none of them will open it.
+- **The way out cannot be reached.** The numbers are always new, but a reason shows that none of them will open it.
 
 In the simulator, use *Next* and not *Run*. When you have your proof, stop pressing and open the page again. If the machine is on `INP`, it has not stopped: it is waiting for an input.
 

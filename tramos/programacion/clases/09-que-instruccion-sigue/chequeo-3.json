@@ -14,10 +14,10 @@
     },
     {
       "id": "c3-2",
-      "enunciado": "Caso ficticio. Vuelve el cartel que baja de a 3 y sale con `BRZ`. ¿Qué pasa con 12? ¿Y con 7? ¿Para qué entradas enteras de 0 a 999 firmarías que para?",
+      "enunciado": "Caso ficticio. Vuelve el cartel que baja de a 3 y sale con `BRZ`. ¿Qué pasa con 12? ¿Y con 8? ¿Para qué entradas enteras de 0 a 999 firmarías que para?",
       "tipo": "abierta",
-      "respuesta_modelo": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 7 salen 7, 4, 1, −2, −5… y no para: pasa de 1 a −2 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0.",
-      "explicacion": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 7 salen 7, 4, 1, −2, −5… y no para: pasa de 1 a −2 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0. Abre la salida un acumulador en 0 exacto. En cada vuelta baja 3, así que se acerca, pero puede pasarla de largo. La prueba con 6 no mostraba el problema porque 6 es múltiplo de 3. Acá no se repite ninguna situación: cada número es nuevo. La razón es que, restando 3, solo los múltiplos de 3 caen en 0. Vale para este simulador, que acepta negativos y no salta con ellos en `BRZ`; en otro LMC, lo que pasa después de una resta negativa puede ser distinto."
+      "respuesta_modelo": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 8 salen 8, 5, 2, −1, −4… y no para: pasa de 2 a −1 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0.",
+      "explicacion": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 8 salen 8, 5, 2, −1, −4… y no para: pasa de 2 a −1 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0. Abre la salida un acumulador en 0 exacto. En cada vuelta baja 3, así que se acerca, pero puede pasarla de largo. La prueba con 6 no mostraba el problema porque 6 es múltiplo de 3. Acá no se repite ninguna situación: cada número es nuevo. La razón es que, restando 3, solo los múltiplos de 3 caen en 0. Vale para este simulador, que acepta negativos y no salta con ellos en `BRZ`; en otro LMC, lo que pasa después de una resta negativa puede ser distinto."
     },
     {
       "id": "c3-3",

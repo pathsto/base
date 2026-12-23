@@ -39,7 +39,7 @@ Para saber si un programa para, preguntá:
 Mirar muchas vueltas no alcanza: la próxima podría ser la última. Hay dos maneras.
 
 - **Se repite la situación.** En la máquina, la situación es el PC, el acumulador, los casilleros que el programa usa y las entradas que faltan. Si todo eso coincide, lo que sigue también. Que se repita solo el acumulador no alcanza.
-- **La salida quedó afuera.** Los números son siempre nuevos, pero una razón muestra que ninguno va a abrirla.
+- **La salida es inalcanzable.** Los números son siempre nuevos, pero una razón muestra que ninguno va a abrirla.
 
 En el simulador, usá *Next* y no *Run*. Cuando tengas la prueba, dejá de apretar y abrí la página de nuevo. Si la máquina está en `INP`, no paró: espera una entrada.
 

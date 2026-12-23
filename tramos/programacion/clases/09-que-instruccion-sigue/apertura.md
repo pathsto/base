@@ -11,7 +11,7 @@ Copiá esta hoja en papel. Buscá una moneda y dibujá al lado una pizarra, dond
 05  Pará
 ```
 
-La moneda marca la línea que toca. Empieza en la 00. Siempre se juega igual, en este orden:
+La moneda marca la línea que hay que leer. Empieza en la 00. Siempre se juega igual, en este orden:
 
 1. Leé la línea que marca la moneda.
 2. Corré la moneda **una línea hacia abajo**.

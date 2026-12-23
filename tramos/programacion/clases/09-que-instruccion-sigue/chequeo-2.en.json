@@ -1,11 +1,11 @@
 {
-  "original": "6a49c63a1dbb",
+  "original": "5c651d040d65",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case.\n\n```\n00  LDA 20\n01  SUB 21\n02  BRP 05\n03  OUT\n04  HLT\n05  LDA 22\n06  OUT\n07  HLT\n20  DAT 12\n21  DAT 12\n22  DAT 300\n```\n\nWhat goes out?",
       "opciones": [
-        "0",
         "300",
+        "0",
         "0 and then 300"
       ],
       "explicacion": "300. The subtraction gives 0 and `BRP` is taken with 0, so 05 is read, which loads 300. Choosing 0 assumes that `BRP` asks for a number greater than 0. Choosing both carries out 03 and 05 as well, but a trip takes only one path: besides, 04 would have stopped it earlier. When a subtraction can give 0, first decide what the branch does with that case."
