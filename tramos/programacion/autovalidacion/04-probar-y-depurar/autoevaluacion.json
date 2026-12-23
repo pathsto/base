@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d4-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un local pide: «Cada foto cuesta 10. Los encargos de 5 fotos o más pagan 4 menos». La función empieza con `monto = n * 10 - 4`, sigue con `if n > 5:` y, adentro, `monto = monto - 4`. Al final devuelve `monto`. Con 5 fotos se espera 46 y da 46. Con 3 se espera 30 y da 26. Cambiás la primera línea por `monto = n * 10`. Ahora con 3 da 30, y con 5 da 50. ¿Qué hacés?",
+      "opciones": [
+        "Deshago el cambio, porque rompió una prueba que pasaba.",
+        "Dejo el cambio y busco otra falla, que la primera tapaba.",
+        "Corrijo la prueba: con 5 fotos se esperan 50.",
+        "Dejo el cambio y al final pongo `return monto - 4`, así con 5 vuelve a dar 46."
+      ],
+      "correcta": 1,
+      "explicacion": "**Dejar el cambio y buscar otra falla** es lo que corresponde. El pedido confirma los 46, y la primera línea ahora cumple. Con 5 fotos había dos fallas que se compensaban: se restaban 4 a todos y `n > 5` dejaba afuera al 5. La segunda se arregla con `n >= 5`. **Deshacer** vuelve a cobrar de menos a quien lleva 3: la prueba pasaba por casualidad. **Corregir la prueba** no vale, porque 5 × 10 − 4 = 46 sale del pedido. **Restar 4 al final** arregla la prueba del 5 y rompe otras: con 3 vuelve a dar 26."
+    },
+    {
+      "id": "d4-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. `con_envio(precios)` tiene que devolver la suma de los precios más 5 de envío. Alguien crea `lista = [10, 20]` y corre dos veces la misma prueba, `print(con_envio(lista), 35)`. La primera vez sale `35 35`. La segunda, `40 35`. Adentro, la función hace `precios.append(5)`, después suma todo con un bucle y devuelve el total. ¿Qué pasó?",
+      "opciones": [
+        "La segunda prueba está mal: ahora se espera 40.",
+        "El total de la primera llamada quedó guardado y la segunda siguió desde ahí.",
+        "La función agrega un 5 a la lista que recibe, y la segunda llamada recibe la lista ya cambiada.",
+        "La función está bien. Una misma prueba no se puede correr dos veces."
+      ],
+      "correcta": 2,
+      "explicacion": "**La función cambia la lista que recibe.** `precios` y `lista` se refieren a la misma lista, así que el `append` se ve desde afuera. En la segunda llamada ya es `[10, 20, 5]`, se agrega otro 5 y la suma da 40. Con sumar el 5 al total alcanza. **Que ahora se espere 40** no sale del pedido: los precios son los mismos, 10 y 20. **Que el total haya quedado guardado** no puede ser: se crea en cada llamada. Si siguiera desde 35, daría más de 60. **Que no se pueda repetir una prueba** es falso. Repetirla con la misma lista fue lo que mostró la falla: una sola llamada no alcanzaba."
+    },
+    {
+      "id": "d4-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. El pedido dice: «Devolvé cuántos números de la lista son mayores que 10». Un agente contesta: «Todavía no. Ejecuté `mayores([10, 11, 12])`: se espera 3 y tu programa devuelve 2». ¿Qué hacés primero?",
+      "opciones": [
+        "Corrijo el programa para que devuelva 3, porque el agente lo ejecutó.",
+        "Le contesto que se equivoca y le pido que ponga «logrado».",
+        "Le pido que lo ejecute otra vez y me quedo con lo que diga.",
+        "Calculo lo esperado con el pedido y corro esa llamada en Python Tutor."
+      ],
+      "correcta": 3,
+      "explicacion": "**Calcular lo esperado y correr la llamada** separa las dos cosas que afirma el agente. Mayores que 10 son 11 y 12, así que se espera 2: el 10 no cuenta. Si en Python Tutor también sale 2, tu programa cumple con esa lista y el error fue del agente. **Corregir para que dé 3** rompería un programa que cumplía. Que diga que lo ejecutó no prueba lo esperado, que sale del pedido. **Pedirle que ponga «logrado»** tampoco sirve: no muestra ninguna cuenta, y puede cambiar de respuesta solo porque insististe. **Pedirle que repita** deja la decisión en el mismo lugar: puede equivocarse dos veces igual."
+    }
+  ]
+}

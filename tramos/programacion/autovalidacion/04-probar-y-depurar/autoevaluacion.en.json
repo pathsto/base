@@ -1,0 +1,35 @@
+{
+  "original": "b9aa75b9c54d",
+  "preguntas": {
+    "d4-1": {
+      "enunciado": "Fictional case. A shop asks for this: “Each photo costs 10. Orders of 5 photos or more pay 4 less”. The function starts with `amount = n * 10 - 4`, goes on with `if n > 5:` and, inside it, `amount = amount - 4`. At the end it returns `amount`. With 5 photos the expected result is 46 and it gives 46. With 3 the expected result is 30 and it gives 26. You change the first line to `amount = n * 10`. Now with 3 it gives 30, and with 5 it gives 50. What do you do?",
+      "opciones": [
+        "I undo the change, because it broke a test that passed.",
+        "I keep the change and look for another fault, which the first one was hiding.",
+        "I correct the test: with 5 photos the expected result is 50.",
+        "I keep the change and end with `return amount - 4`, so that 5 gives 46 again."
+      ],
+      "explicacion": "**Keeping the change and looking for another fault** is the right thing to do. The request confirms the 46, and the first line is now correct. With 5 photos there were two faults that cancelled out: 4 was taken off for everyone, and `n > 5` left 5 out. The second one is fixed with `n >= 5`. **Undoing it** goes back to charging too little for 3 photos: the test passed by chance. **Correcting the test** is not valid, because 5 × 10 − 4 = 46 comes from the request. **Taking off 4 at the end** fixes the test with 5 and breaks others: with 3 it gives 26 again."
+    },
+    "d4-2": {
+      "enunciado": "Fictional case. `with_delivery(prices)` has to return the sum of the prices plus 5 for delivery. Someone creates `items = [10, 20]` and runs the same test twice, `print(with_delivery(items), 35)`. The first time it shows `35 35`. The second time, `40 35`. Inside, the function does `prices.append(5)`, then adds everything up with a loop and returns the total. What happened?",
+      "opciones": [
+        "The second test is wrong: now the expected result is 40.",
+        "The total of the first call was kept and the second one went on from there.",
+        "The function adds a 5 to the list it receives, and the second call receives the list already changed.",
+        "The function is fine. The same test cannot be run twice."
+      ],
+      "explicacion": "**The function changes the list it receives.** `prices` and `items` refer to the same list, so the `append` can be seen from outside. In the second call it is already `[10, 20, 5]`, another 5 is added and the sum is 40. Adding the 5 to the total is enough. **That the expected result is now 40** does not come from the request: the prices are the same, 10 and 20. **That the total was kept** is not possible: it is created in each call. If it went on from 35, it would give more than 60. **That a test cannot be repeated** is false. Repeating it with the same list was what showed the fault: a single call was not enough."
+    },
+    "d4-3": {
+      "enunciado": "Fictional case. The request says: “Return how many numbers in the list are greater than 10”. An agent answers: “Not yet. I ran `greater([10, 11, 12])`: the expected result is 3 and your program returns 2”. What do you do first?",
+      "opciones": [
+        "I change the program so that it returns 3, because the agent ran it.",
+        "I tell it that it is wrong and ask it to write “achieved”.",
+        "I ask it to run it again and go with whatever it says.",
+        "I work out the expected result from the request and run that call on Python Tutor."
+      ],
+      "explicacion": "**Working out the expected result and running the call** separates the two things the agent claims. The numbers greater than 10 are 11 and 12, so the expected result is 2: the 10 does not count. If Python Tutor also shows 2, your program is right for that list and the mistake was the agent’s. **Changing it so that it gives 3** would break a program that was right. Saying it ran the call does not prove the expected result, which comes from the request. **Asking it to write “achieved”** does not help either: it shows no calculation, and the agent may change its answer just because you insisted. **Asking it to repeat** leaves the decision in the same place: it can be wrong twice in the same way."
+    }
+  }
+}
