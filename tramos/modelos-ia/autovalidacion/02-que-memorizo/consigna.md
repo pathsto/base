@@ -1,6 +1,6 @@
 # Desafío 2 · Entrenar un modelo y detectar qué memorizó
 
-**Estado: borrador.** Cubre las clases 5 a 8 y se resuelve con lo visto hasta la 8.
+Cubre las clases 5 a 8 y se resuelve con lo visto hasta la 8.
 
 Vas a entrenar un número con empujoncitos, medir dos modelos en pedidos que no vieron y escribir un pedido trampa: uno que delate al que memorizó. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 

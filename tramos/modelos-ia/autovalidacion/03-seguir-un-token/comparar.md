@@ -62,7 +62,7 @@ No es así en este caso. Una respuesta que alcanza:
 - **Dónde entra lo que pesa `viento`.** No aporta, pero se lleva la mitad del reparto y achica lo que aportan las otras. Con `seco` en su lugar, `regar` sube de 0,543 a 0,697.
 - **Lo que no se puede decir.** Que un peso alto nunca importe. En `helada seco granizo ahora`, la que más pesa sí decide. Vale para cada texto, y se comprueba con la cuenta.
 
-**Objetivo 4 en «logrado»** si dijiste que no y diste el peso y el aporte de `viento` y de `seco`. «El peso no es todo», sin números, no alcanza.
+**Objetivo 4 en «logrado»** si dijiste que no y diste el peso y el aporte de cada palabra. Si falta `ahora`, vale igual. «El peso no es todo», sin números, no alcanza.
 
 ## 5. Un programa para comprobar, si querés
 

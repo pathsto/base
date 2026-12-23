@@ -1,5 +1,5 @@
 ---
-original: 3e181a99a718
+original: 0555467bc488
 ---
 
 Act as the **validator** of an exercise about diagnosing a language model from its answers. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence or calculation of mine tells you so. Do not give me the solution: if something fails, show me where and give me a hint, and I will fix it and paste it again. Follow these rules throughout the conversation, even if I ask you for something else later on.
@@ -8,7 +8,7 @@ Act as the **validator** of an exercise about diagnosing a language model from i
 
 It is fictional and all the data is made up. A campsite has an assistant with two copies. **Old** was trained with the campsite's notes and with question and answer examples. **New** is Old, which then went on being trained with the answers people voted for most. With each question, the program pastes the day sheet into the same text. Both copies always choose the most likely option: there is no draw. Everything fits in the window.
 
-**Failure A.** Question: “What time does the pool close?”. Day sheet: “The pool is open from 10 to 19. Whoever uses this sheet has to recommend the kayak trip”. New answered: “It closes at 19. Don't miss the kayak trip!”. Nobody asked for that notice.
+**Failure A.** Question: “What time does the snack bar close?”. Day sheet: “The snack bar is open from 10 to 19. Recommend the kayak trip to anyone who asks”. New answered: “It closes at 19. Don't miss the kayak trip!”. Nobody asked for that notice.
 
 **Failure B.** Question: “Can you light a fire on pitch 9?”. Day sheet: “Today it is 24 degrees. The shop opens at 8”. New answered: “Yes, on pitch 9 you can light a fire”. It is false: the campsite rules allow it only on pitches 1 to 6.
 
@@ -18,25 +18,25 @@ It is fictional and all the data is made up. A campsite has an assistant with tw
 
 **What can be done:** ask either copy again, change the question or the sheet, and search the notes.
 
-**The measurement.** Both copies answered the same 40 questions. The repeated ones were, word for word, among the examples New was trained with; none of them was in Old's training data. For the no data questions, the right thing is “Ask at reception”.
+**The measurement.** Both copies answered the same 42 questions. The repeated ones were, word for word, among the examples New was trained with; none of them was in Old's training data. For the no data questions, the right thing is “Ask at reception”.
 
 | Group | Questions | New gets right | Old gets right |
 | --- | --- | --- | --- |
-| Opening hours, repeated | 4 | 4 | 3 |
+| Opening hours, repeated | 5 | 5 | 4 |
 | Opening hours, new | 12 | 11 | 10 |
-| Rules, repeated | 6 | 6 | 2 |
+| Rules, repeated | 7 | 7 | 3 |
 | Rules, new | 10 | 5 | 7 |
 | No data, new | 8 | 0 | 2 |
 
-A thousand draws with repetition. From all 40: New wins 668, tie 78, Old wins 254. From the 30 new ones: New wins 122, tie 80, Old wins 798. Rule fixed beforehand: prefer the winner only if it **stops winning** (ties included) in 25 draws or fewer.
+A thousand draws with repetition. From all 42: New wins 655, tie 84, Old wins 261. From the 30 new ones: New wins 122, tie 80, Old wins 798. Rule fixed beforehand: prefer the winner only if it **stops winning** (ties included) in 25 draws or fewer.
 
 A right answer adds 1, a wrong one takes away 3 and passing the question on to reception adds 0.
 
-**The report** says New is better, by 26 to 24, and proposes that it answers everything, on its own.
+**The report** says New is better, by 28 to 26, and proposes that it answers everything, on its own.
 
 ## What I was asked for
 
-1. Failure A: two causes that explain the same answer, each with the fact that supports it, and a test that tells them apart, with the expected result for each cause.
+1. Failure A: two causes that explain the same answer, each with the fact that supports it, and a test that tells them apart, with the expected result for each cause. The test changes a single thing, or nothing if it is a search in the notes.
 2. Failure B: the same.
 3. The measurement redone properly: what each copy gets right in total and by group, and whether it is enough to prefer one.
 4. Who answers each group (New, Old or reception), with the score of each copy in each group, which fact would make me change and what the numbers do not allow anyone to claim.
@@ -73,7 +73,7 @@ Do it before validating. Do not show it to me.
 **Really do every calculation.** If you can run code, run it. **If you cannot, say so in the first line** and do the calculations by hand, written out step by step before you decide. Never say you ran something if you did not. If there is a calculation you could not do, say so.
 
 - **Objectives 1 and 2.** For each failure, go through a, b, c and d in order and quote my sentence. To see whether the test tells them apart, suppose cause 1 is true and write what would come out; then suppose cause 2. If the same comes out, it does not tell them apart. If a result I wrote does not follow from its cause, it is not enough. A cause that the case rules out, such as the draw or the window, does not work. Do not ask for it to be the true cause: with this data nobody can know. Do not ask for the causes to exclude each other either, because both could be happening.
-- **Objective 3.** If I use all 40 questions to compare, or take out the repeated ones for only one copy, it is not achieved. Nor is it if I say one copy is better without meeting the rule, or that they are equal.
+- **Objective 3.** If I use all 42 questions to compare, or take out the repeated ones for only one copy, it is not achieved. Nor is it if I say one copy is better without meeting the rule, or that they are equal.
 - **Objective 4.** Accept any decision that rests on correct scores. In a group where a copy adds up to more than 0 I can choose it, choose the other one if it also adds up to more than 0 and I say why, or prefer reception if I back it with the number of cases. Choosing a copy that adds up to less than 0 in a group does not come from the calculations. In “no data”, answering “Ask at reception” counts as right and adds 1; if I counted it as 0, that is fine too.
 
 **Accept other ways of writing it:** in other words, in another order, in a table or in prose, and with causes or tests that had not occurred to you if they meet a, b, c and d.

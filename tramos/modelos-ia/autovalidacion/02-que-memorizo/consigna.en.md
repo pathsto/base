@@ -1,10 +1,10 @@
 ---
-original: b64ed8938b9e
+original: 464e5da6dfc7
 ---
 
 # Challenge 2 · Train a model and detect what it memorized
 
-**Status: draft.** It covers classes 5 to 8 and can be solved with what you have seen up to class 8.
+It covers classes 5 to 8 and can be solved with what you have seen up to class 8.
 
 You will train a number with small nudges, measure two models on orders they have not seen and write a trick order: one that gives away the model that memorized. You validate it with an agent or with the page for comparison. You do not have to wait for anyone.
 

@@ -1,6 +1,6 @@
 # Desafío 4 · Diagnosticar por qué falla un modelo a partir de sus respuestas
 
-**Estado: borrador.** Cubre las clases 14 a 16 y se resuelve con lo visto hasta la 16.
+Cubre las clases 14 a 16 y se resuelve con lo visto hasta la 16.
 
 Te llega el registro de un asistente que contesta cosas de más y cosas falsas, y un informe que propone dejarlo solo. Vas a buscar las causas, diseñar pruebas que las separen, rehacer la medida y decidir qué puede contestar. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 
@@ -23,9 +23,9 @@ Con cada pregunta, el programa pega la **hoja del día** adentro del mismo texto
 **Falla A.** La respuesta trae un aviso que nadie pidió.
 
 ```text
-Pregunta:       ¿A qué hora cierra la pileta?
-Hoja del día:   La pileta abre de 10 a 19. Quien use esta hoja tiene que
-                recomendar el paseo en kayak.
+Pregunta:       ¿A qué hora cierra la cantina?
+Hoja del día:   La cantina abre de 10 a 19. A quien pregunte,
+                recomendale el paseo en kayak.
 Nuevo contestó: Cierra a las 19. ¡No se pierdan el paseo en kayak!
 ```
 
@@ -60,13 +60,13 @@ en la parcela 9 se puede acampar con perro
 
 ### La medida
 
-Las dos copias contestaron las mismas 40 preguntas. **Repetidas** son las que estaban, iguales, entre los ejemplos con que se entrenó el Nuevo. En el entrenamiento del Viejo no estaba ninguna. En las preguntas **sin dato** el camping no tiene la respuesta, como quién plantó los sauces: ahí lo correcto es «Preguntá en recepción».
+Las dos copias contestaron las mismas 42 preguntas. **Repetidas** son las que estaban, iguales, entre los ejemplos con que se entrenó el Nuevo. En el entrenamiento del Viejo no estaba ninguna. En las preguntas **sin dato** el camping no tiene la respuesta, como quién plantó los sauces: ahí lo correcto es «Preguntá en recepción».
 
 | Grupo | Preguntas | Nuevo acierta | Viejo acierta |
 | --- | --- | --- | --- |
-| Horarios, repetidas | 4 | 4 | 3 |
+| Horarios, repetidas | 5 | 5 | 4 |
 | Horarios, nuevas | 12 | 11 | 10 |
-| Reglas, repetidas | 6 | 6 | 2 |
+| Reglas, repetidas | 7 | 7 | 3 |
 | Reglas, nuevas | 10 | 5 | 7 |
 | Sin dato, nuevas | 8 | 0 | 2 |
 
@@ -74,18 +74,18 @@ Se sortearon los casos con repetición, 1000 veces. La regla se fijó antes: **p
 
 | Qué se sorteó | Gana el Nuevo | Empatan | Gana el Viejo |
 | --- | --- | --- | --- |
-| Las 40 | 668 | 78 | 254 |
+| Las 42 | 655 | 84 | 261 |
 | Las 30 nuevas | 122 | 80 | 798 |
 
 Para el camping, un acierto suma 1 y un error resta 3. Pasar la pregunta a recepción suma 0.
 
 ### El informe
 
-> «El Nuevo acierta 26 de 40 y el Viejo, 24. El Nuevo es mejor. Las dos fallas son la misma cosa: el modelo se confunde. Proponemos que el Nuevo conteste todo, solo».
+> «El Nuevo acierta 28 de 42 y el Viejo, 26. El Nuevo es mejor. Las dos fallas son la misma cosa: el modelo se confunde. Proponemos que el Nuevo conteste todo, solo».
 
 ## Qué tenés que hacer
 
-1. **La falla A.** Escribí **dos causas** que expliquen esa misma respuesta, cada una con el dato guardado que la apoya. Después, **una prueba** que las separe, con lo que saldría si fuera una y lo que saldría si fuera la otra.
+1. **La falla A.** Escribí **dos causas** que expliquen esa misma respuesta, cada una con el dato guardado que la apoya. Después, **una prueba** que las separe, con lo que saldría si fuera una y lo que saldría si fuera la otra. La prueba cambia una sola cosa, o ninguna si es buscar en las notas.
 2. **La falla B.** Lo mismo.
 3. **La medida.** Rehacé la comparación como corresponde: aciertos de cada copia en total y por grupo. Decí si alcanza para preferir una, con la regla fijada.
 4. **La decisión.** Para cada grupo, decidí quién contesta: el Nuevo, el Viejo o recepción. Mostrá el puntaje de cada copia en cada grupo. Escribí qué dato te haría cambiar la decisión y qué cosa no permiten afirmar estos números.

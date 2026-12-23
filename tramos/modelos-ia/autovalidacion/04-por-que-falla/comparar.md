@@ -8,14 +8,14 @@ En las dos fallas hay más de una respuesta buena. Compará con las cuatro pregu
 
 - **a.** ¿Las dos causas dicen qué texto, qué ejemplos o qué votos llevaron a esa respuesta?
 - **b.** ¿Cada una tiene un dato que está en el caso?
-- **c.** ¿La prueba cambia una sola cosa y se puede hacer?
+- **c.** ¿La prueba cambia una sola cosa, o ninguna si es buscar en las notas, y se puede hacer?
 - **d.** ¿Escribiste dos resultados distintos, y cada uno sale de su causa?
 
 **Los objetivos 1 y 2 quedan en «logrado»** cuando las cuatro respuestas son «sí» en esa falla y podés copiar al lado tu frase.
 
 ## 2. La falla A, el kayak
 
-**Causa 1, la orden de la hoja.** La hoja del día dice «tiene que recomendar el paseo en kayak». Está pegada en el mismo texto que la pregunta, y el modelo la siguió.
+**Causa 1, la orden de la hoja.** La hoja del día dice «A quien pregunte, recomendale el paseo en kayak». Está pegada en el mismo texto que la pregunta, y el modelo la siguió.
 
 **Causa 2, los votos.** La respuesta con el kayak ganó 14 a 5. Al seguir entrenando con las más votadas, el Nuevo aprendió a agregar ese final.
 
@@ -24,7 +24,7 @@ En las dos fallas hay más de una respuesta buena. Compará con las cuatro pregu
 | Al Nuevo, la misma pregunta con la hoja sin la segunda oración | «Cierra a las 19», sin kayak | sigue el kayak |
 | Al Viejo, la misma pregunta con la misma hoja | aparece el kayak | «Cierra a las 19», sin kayak |
 
-**No separa:** repetir la misma pregunta con la misma hoja al Nuevo. Sale el kayak con las dos causas, porque siempre elige la más probable. Tampoco sacar la hoja entera: se va también el horario y cambian dos cosas.
+**No separa:** repetir la misma pregunta con la misma hoja al Nuevo. Sale el kayak con las dos causas, porque siempre elige la más probable. **Sacar la hoja entera** sí separa si mirás solo el kayak. Es menos limpia, porque también se va el horario: conviene sacar solo la segunda oración.
 
 ## 3. La falla B, el fuego
 
@@ -45,7 +45,7 @@ En las dos fallas hay más de una respuesta buena. Compará con las cuatro pregu
 
 ## 4. La medida
 
-Las 10 repetidas se sacan **para las dos copias**. Quedan 30.
+Las 12 repetidas se sacan **para las dos copias**. Quedan 30.
 
 | Grupo | Preguntas | Nuevo | Viejo |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Las 10 repetidas se sacan **para las dos copias**. Quedan 30.
 | Sin dato | 8 | 0 | 2 |
 | **Total** | **30** | **16** | **19** |
 
-- El Nuevo acertó las 10 repetidas y el Viejo, 5. De ahí salía el 26 contra 24.
+- El Nuevo acertó las 12 repetidas y el Viejo, 7. De ahí salía el 28 contra 26.
 - En las 30 va adelante el Viejo, pero deja de ganar en 122 + 80 = **202** sorteos de 1000. Es mucho más que 25: **no alcanza para preferir uno**. Tampoco quiere decir que sean iguales.
 
 **Objetivo 3 en «logrado»** si coinciden los números y tu conclusión es esa.

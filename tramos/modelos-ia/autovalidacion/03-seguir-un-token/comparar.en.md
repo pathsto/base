@@ -1,5 +1,5 @@
 ---
-original: 24bf80863608
+original: 17d74edd462f
 ---
 
 # To compare · Follow a token through attention, layers and the context window
@@ -66,7 +66,7 @@ It is not so in this case. An answer that is enough:
 - **Where the weight of `wind` comes in.** It contributes nothing, but it takes half of the share and shrinks what the others contribute. With `dry` in its place, `water` goes up from 0.543 to 0.697.
 - **What you cannot say.** That a high weight never matters. In `frost dry hail now`, the one that weighs the most does decide. It holds for each text, and you check it with the calculation.
 
-**Objective 4 is “achieved”** if you said no and gave the weight and the contribution of `wind` and of `dry`. “Weight is not everything”, with no numbers, is not enough.
+**Objective 4 is “achieved”** if you said no and gave the weight and the contribution of each word. If `now` is missing, that is fine too. “Weight is not everything”, with no numbers, is not enough.
 
 ## 5. A program to check, if you like
 

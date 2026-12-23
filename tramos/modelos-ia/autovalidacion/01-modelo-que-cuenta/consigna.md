@@ -1,6 +1,6 @@
 # Desafío 1 · Armar un modelo que cuenta y predecir qué va a escribir
 
-**Estado: borrador.** Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
+Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
 Vas a armar a mano un modelo que inventa nombres de robots: partís siete nombres en tokens, contás los pares y predecís qué nombres escribe. Después agregás un solo nombre para que cambie lo que escribe. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 

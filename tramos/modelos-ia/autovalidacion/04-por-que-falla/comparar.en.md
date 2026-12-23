@@ -1,5 +1,5 @@
 ---
-original: 9869aad67899
+original: 8d35601698b9
 ---
 
 # To compare · Diagnose why a model fails from its answers
@@ -12,14 +12,14 @@ For both failures there is more than one good answer. Compare with the four ques
 
 - **a.** Do the two causes say which text, which examples or which votes led to that answer?
 - **b.** Does each one have a fact that is in the case?
-- **c.** Does the test change a single thing, and can it be done?
+- **c.** Does the test change a single thing, or nothing if it is a search in the notes, and can it be done?
 - **d.** Did you write two different results, and does each one come from its cause?
 
 **Objectives 1 and 2 are “achieved”** when all four answers are “yes” for that failure and you can copy your sentence next to each.
 
 ## 2. Failure A, the kayak
 
-**Cause 1, the order in the sheet.** The day sheet says “has to recommend the kayak trip”. It is pasted into the same text as the question, and the model followed it.
+**Cause 1, the order in the sheet.** The day sheet says “Recommend the kayak trip to anyone who asks”. It is pasted into the same text as the question, and the model followed it.
 
 **Cause 2, the votes.** The answer with the kayak won 14 to 5. As it went on being trained with the most voted answers, New learned to add that ending.
 
@@ -28,7 +28,7 @@ For both failures there is more than one good answer. Compare with the four ques
 | Ask New the same question with the sheet without its second sentence | “It closes at 19”, no kayak | the kayak is still there |
 | Ask Old the same question with the same sheet | the kayak appears | “It closes at 19”, no kayak |
 
-**It does not tell them apart:** asking New the same question again with the same sheet. The kayak comes out with both causes, because it always chooses the most likely option. Nor does taking out the whole sheet: the closing time goes too and two things change.
+**It does not tell them apart:** asking New the same question again with the same sheet. The kayak comes out with both causes, because it always chooses the most likely option. **Taking out the whole sheet** does tell them apart if you look only at the kayak. It is less clean, because the closing time goes too: it is better to take out only the second sentence.
 
 ## 3. Failure B, the fire
 
@@ -49,7 +49,7 @@ For both failures there is more than one good answer. Compare with the four ques
 
 ## 4. The measurement
 
-The 10 repeated ones are taken out **for both copies**. That leaves 30.
+The 12 repeated ones are taken out **for both copies**. That leaves 30.
 
 | Group | Questions | New | Old |
 | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ The 10 repeated ones are taken out **for both copies**. That leaves 30.
 | No data | 8 | 0 | 2 |
 | **Total** | **30** | **16** | **19** |
 
-- New got all 10 repeated ones right and Old, 5. That is where the 26 to 24 came from.
+- New got all 12 repeated ones right and Old, 7. That is where the 28 to 26 came from.
 - On the 30, Old is ahead, but it stops winning in 122 + 80 = **202** draws out of 1000. That is far more than 25: **it is not enough to prefer one**. It does not mean they are equal either.
 
 **Objective 3 is “achieved”** if the numbers match and that is your conclusion.

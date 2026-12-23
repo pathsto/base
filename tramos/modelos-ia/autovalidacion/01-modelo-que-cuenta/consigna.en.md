@@ -1,10 +1,10 @@
 ---
-original: 09b0f7f7941b
+original: e77bf61d88e7
 ---
 
 # Challenge 1 · Build a model that counts and predict what it will write
 
-**Status: draft.** It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
 
 You will build by hand a model that makes up robot names: you split seven names into tokens, count the pairs and predict which names it writes. Then you add a single name to change what it writes. You validate it with an agent or with the page for comparison. You do not have to wait for anyone.
 
