@@ -1,0 +1,604 @@
+{
+  "preguntas": [
+    {
+      "id": "vf-reg-01",
+      "tipo": "opcion",
+      "enunciado": "La negación de P → Q tiene la misma tabla que P → ¬Q.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Si P es F, las dos implicaciones son V por antecedente falso, así que ¬(P → Q) es F y P → ¬Q es V. La negación de P → Q es P ∧ ¬Q. Clase 2."
+    },
+    {
+      "id": "vf-reg-02",
+      "tipo": "opcion",
+      "enunciado": "La regla es «el ascensor arranca solo si la puerta está cerrada». Un ascensor quieto con la puerta cerrada cumple la regla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "«Arranca solo si está cerrada» es arranca → cerrada. Con el ascensor quieto, el antecedente es falso y la regla se cumple. La rompería arrancar con la puerta abierta. Clase 2."
+    },
+    {
+      "id": "vf-reg-03",
+      "tipo": "opcion",
+      "enunciado": "En una carpeta sin recibos, «todos los recibos de la carpeta están vencidos» es verdadera.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Para que sea falsa tiene que haber un recibo sin vencer, y no hay ninguno. Un universal sobre un conjunto vacío es verdadero. Clase 3."
+    },
+    {
+      "id": "vf-reg-04",
+      "tipo": "opcion",
+      "enunciado": "En un club de tres socios son verdaderas «hay un socio que nada» y «hay un socio que corre». Entonces hay un socio que nada y corre.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Pueden ser dos personas distintas: Ana solo nada, Beto solo corre y Caro no hace ninguna de las dos cosas. Cada «hay» puede tener su propio testigo. Clase 3."
+    },
+    {
+      "id": "vf-reg-05",
+      "tipo": "opcion",
+      "enunciado": "La fórmula (P → Q) ∨ (Q → P) da V en las cuatro filas de su tabla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "P → Q falla solo con P = V y Q = F. En esa fila, Q → P tiene el antecedente falso y es V. Las dos no fallan nunca en la misma fila. Clase 2."
+    },
+    {
+      "id": "vf-reg-06",
+      "tipo": "opcion",
+      "enunciado": "Vale «si el horno está apagado, la luz está apagada», y el horno está encendido. Entonces la luz está encendida.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla solo habla de lo que pasa con el horno apagado. Con el horno encendido y la luz quemada, la regla se cumple y la luz está apagada. Clase 2."
+    },
+    {
+      "id": "vf-reg-07",
+      "tipo": "opcion",
+      "enunciado": "La negación de «hay una llave que abre las dos puertas» es «hay una llave que no abre ninguna de las dos».",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La negación dice que ninguna llave abre las dos: a cada llave le falla al menos una puerta. Con una sola llave que abre solo la primera puerta, la original es F y la propuesta también. Clase 3."
+    },
+    {
+      "id": "vf-reg-08",
+      "tipo": "opcion",
+      "enunciado": "P ∧ (Q ∨ R) y (P ∧ Q) ∨ (P ∧ R) dan el mismo valor en las ocho filas de la tabla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si P es F, las dos son F. Si P es V, las dos valen lo mismo que Q ∨ R. Con eso quedan cubiertas las ocho filas. Clase 1."
+    },
+    {
+      "id": "vf-reg-09",
+      "tipo": "opcion",
+      "enunciado": "Una caja sin sellar y sin remito sirve para refutar «toda caja sellada tiene remito».",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El contraejemplo tiene que cumplir el antecedente y fallar el consecuente: una caja sellada y sin remito. Una caja sin sellar cumple la regla por antecedente falso. Clase 3."
+    },
+    {
+      "id": "vf-reg-10",
+      "tipo": "opcion",
+      "enunciado": "«Todos llevan casco y guantes» y «todos llevan casco y todos llevan guantes» tienen el mismo valor en cualquier grupo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las dos fallan justo cuando hay alguien sin casco o sin guantes. Con ∀ y ∧ se puede repartir; con ∀ y ∨, no. Clase 3."
+    },
+    {
+      "id": "vf-rel-01",
+      "tipo": "opcion",
+      "enunciado": "Si A \\ B = ∅, entonces A ⊆ B.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "A \\ B tiene los elementos de A que no están en B. Si no hay ninguno, todo elemento de A está en B, que es lo que pide A ⊆ B. Clase 4."
+    },
+    {
+      "id": "vf-rel-02",
+      "tipo": "opcion",
+      "enunciado": "La relación {(a, b), (a, c)} no es transitiva, porque le falta un par entre b y c.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La transitividad pide un par solo cuando hay dos flechas seguidas, y acá ninguna sale de b ni de c. No hay nada que falte: es transitiva. Clase 5."
+    },
+    {
+      "id": "vf-rel-03",
+      "tipo": "opcion",
+      "enunciado": "En {1, 2, 3}, la relación {(1, 1), (2, 2), (3, 3)} es simétrica y transitiva.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Invertir un par (x, x) da el mismo par. Dos pares seguidos son (x, x) y (x, x), y piden (x, x), que está. Clase 5."
+    },
+    {
+      "id": "vf-rel-04",
+      "tipo": "opcion",
+      "enunciado": "Si A ∩ B = A ∩ C, entonces B = C.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con A = {1}, B = {1, 2} y C = {1, 3}, las dos intersecciones son {1} y B ≠ C. Fuera de A, B y C pueden diferir. Clase 4."
+    },
+    {
+      "id": "vf-rel-05",
+      "tipo": "opcion",
+      "enunciado": "En el conjunto {1, 2, 3, 4}, «x es el doble de y» es una función de ese conjunto en sí mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "A 1 y a 3 no les toca ningún y: no son el doble de un elemento del conjunto. Una función pide exactamente una imagen para cada x. Clase 6."
+    },
+    {
+      "id": "vf-rel-06",
+      "tipo": "opcion",
+      "enunciado": "Una función inyectiva de un conjunto de 3 elementos en otro de 3 elementos también es sobreyectiva.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las tres imágenes son distintas y el codominio tiene solo tres elementos, así que las imágenes lo ocupan entero. Clase 6."
+    },
+    {
+      "id": "vf-rel-07",
+      "tipo": "opcion",
+      "enunciado": "{3} ∈ {1, 2, 3} y {3} ⊆ {1, 2, 3} son verdaderas las dos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda es verdadera, porque 3 está en el conjunto. La primera no: los elementos son 1, 2 y 3, y ninguno es el conjunto {3}. Clase 4."
+    },
+    {
+      "id": "vf-rel-08",
+      "tipo": "opcion",
+      "enunciado": "A tiene 7 elementos, B tiene 4 y A \\ B tiene 5. Entonces A ∪ B tiene 9.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay 7 − 5 = 2 elementos en común. La unión tiene los 5 que están solo en A y los 4 de B: 9. Clase 4."
+    },
+    {
+      "id": "vf-rel-09",
+      "tipo": "opcion",
+      "enunciado": "Sea f una función y sean y, z dos elementos distintos del codominio. Las preimágenes f⁻¹(y) y f⁻¹(z) no comparten elementos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si x estuviera en las dos, f(x) sería y y también z. Una función le da a x una sola imagen. Clase 6."
+    },
+    {
+      "id": "vf-rel-10",
+      "tipo": "opcion",
+      "enunciado": "En un grupo en el que cada persona habla al menos un idioma, «x e y tienen un idioma en común» es de equivalencia.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Es reflexiva y simétrica, pero puede no ser transitiva: Ana habla español; Beto, español e inglés; Caro, inglés. Ana y Caro no tienen un idioma en común. Clase 5."
+    },
+    {
+      "id": "vf-ind-01",
+      "tipo": "opcion",
+      "enunciado": "Se demostró P(1) y también que P(k) → P(k + 1) para todo k ≥ 5. Con eso queda demostrada P(n) para todo n ≥ 5.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta P(5). El paso arranca recién en 5, y P(1) no llega hasta ahí, porque nadie demostró P(1) → P(2). Clase 7."
+    },
+    {
+      "id": "vf-ind-02",
+      "tipo": "opcion",
+      "enunciado": "Se demostró P(0) y también que P(k) → P(k + 3) para todo k ≥ 0. Con eso queda demostrada P(12).",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "De P(0) salen P(3), P(6), P(9) y P(12), con cuatro pasos. No dice nada de P(1) ni de P(2), pero acá no hacen falta. Clase 8."
+    },
+    {
+      "id": "vf-ind-03",
+      "tipo": "opcion",
+      "enunciado": "El paso para P(k + 1) usa P(k) y P(k − 1), y se quiere P(n) para todo n ≥ 4. Hace falta comprobar aparte P(4) y P(5).",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El primer valor que el paso puede demostrar es 6, que usa P(5) y P(4). Para 5 usaría P(3), que no se afirma. Clase 8."
+    },
+    {
+      "id": "vf-ind-04",
+      "tipo": "opcion",
+      "enunciado": "Para 2 + 4 + ⋯ + 2n = n² + n + 1, suponer la igualdad para k permite llegar a la de k + 1. Con eso queda demostrada para todo n ≥ 1.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El paso sale bien, pero falta el caso base, y falla: con n = 1, 2 no es 3. La fórmula que vale es n² + n. Clase 7."
+    },
+    {
+      "id": "vf-ind-05",
+      "tipo": "opcion",
+      "enunciado": "Si a · b ≡ 0 (mod 12), entonces a ≡ 0 (mod 12) o b ≡ 0 (mod 12).",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "3 · 4 = 12 ≡ 0 (mod 12), y ni 3 ni 4 son múltiplos de 12. Clase 10."
+    },
+    {
+      "id": "vf-ind-06",
+      "tipo": "opcion",
+      "enunciado": "El resto de dividir −17 por 5 es 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "−17 = 5 · (−4) + 3, y 3 está entre 0 y 4. El resto no puede ser −2. Clase 9."
+    },
+    {
+      "id": "vf-ind-07",
+      "tipo": "opcion",
+      "enunciado": "Si a ≡ 3 (mod 4) y b ≡ 2 (mod 4), entonces a · b ≡ 1 (mod 4).",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Se pueden multiplicar los restos: 3 · 2 = 6 ≡ 2 (mod 4). El 1 sale de sumarlos: 3 + 2 = 5 ≡ 1. Clase 10."
+    },
+    {
+      "id": "vf-ind-08",
+      "tipo": "opcion",
+      "enunciado": "Todo entero que deja resto 5 al dividirlo por 8 deja resto 1 al dividirlo por 4.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Es 8q + 5 = 4(2q + 1) + 1. Clase 9."
+    },
+    {
+      "id": "vf-ind-09",
+      "tipo": "opcion",
+      "enunciado": "Para refutar «P(n) vale para todo n ≥ 1» hace falta mostrar que el paso P(k) → P(k + 1) falla para algún k.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Alcanza con un n ≥ 1 para el que P(n) sea falsa. Incluso puede pasar que el paso valga para todo k: si P(n) es falsa para todo n, el antecedente es falso siempre. Clase 7."
+    },
+    {
+      "id": "vf-ind-10",
+      "tipo": "opcion",
+      "enunciado": "La suma de cuatro enteros consecutivos deja resto 2 al dividirla por 4.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "n + (n + 1) + (n + 2) + (n + 3) = 4n + 6 = 4(n + 1) + 2. Clase 9."
+    },
+    {
+      "id": "vf-gra-01",
+      "tipo": "opcion",
+      "enunciado": "Un grafo tiene las aristas a → b, b → c y c → b. La secuencia a, b, c, b es un recorrido de largo 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada paso es una arista en su sentido y hay tres pasos. Repite b, así que no es un camino, pero sí un recorrido. Clase 12."
+    },
+    {
+      "id": "vf-gra-02",
+      "tipo": "opcion",
+      "enunciado": "Un grafo dirigido con 4 nodos y 4 aristas distintas tiene un ciclo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede no tenerlo: con a → b, a → c, a → d y b → c, todas las aristas van hacia adelante en el orden a, b, c, d y ninguna vuelve. Clase 12."
+    },
+    {
+      "id": "vf-gra-03",
+      "tipo": "opcion",
+      "enunciado": "Si a y b están en un conjunto del que no sale ninguna arista, entonces desde a se llega a b.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Que no salga ninguna arista asegura que desde a no se llega afuera. Adentro puede no haber nada: con {a, b} y ninguna arista entre ellos, desde a no se llega a b. Clase 13."
+    },
+    {
+      "id": "vf-gra-04",
+      "tipo": "opcion",
+      "enunciado": "A un nodo no le llega ninguna arista. Entonces el único nodo desde el que se lo alcanza es él mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Un recorrido de largo 1 o más termina con una arista que llega al nodo, y no hay. Queda el recorrido de largo 0. Clase 13."
+    },
+    {
+      "id": "vf-gra-05",
+      "tipo": "opcion",
+      "enunciado": "Un grafo dirigido tiene un nodo aislado. Los grados de salida pueden sumar 9 y los de entrada, 8.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada arista suma 1 a los grados de salida y 1 a los de entrada, así que las dos sumas dan la cantidad de aristas. Un nodo aislado suma 0 en las dos. Clase 11."
+    },
+    {
+      "id": "vf-gra-06",
+      "tipo": "opcion",
+      "enunciado": "En un grafo de 8 nodos, ningún camino tiene más de 7 aristas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Un camino no repite nodos, así que pasa a lo sumo por 8, y entre 8 nodos seguidos hay 7 aristas. Un recorrido sí puede ser más largo. Clase 12."
+    },
+    {
+      "id": "vf-gra-07",
+      "tipo": "opcion",
+      "enunciado": "Un grafo tiene las aristas a → b, b → c, c → a y c → d. La distancia de a a d es 4.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El recorrido a, b, c, d tiene largo 3 y no hay uno más corto, porque a d solo se entra desde c. La distancia es 3: contar los nodos da 4. Clase 12."
+    },
+    {
+      "id": "vf-gra-08",
+      "tipo": "opcion",
+      "enunciado": "Hay un recorrido de u a v de largo 4 y otro de v a w de largo 3. Entonces hay uno de u a w de largo 7.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero termina en v y el segundo empieza en v, así que se siguen uno después del otro. Puede repetir nodos: por eso es un recorrido y quizá no un camino. Clase 12."
+    },
+    {
+      "id": "vf-gra-09",
+      "tipo": "opcion",
+      "enunciado": "Si se invierten todas las aristas de un grafo, cada nodo alcanza a los mismos nodos que antes.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con una sola arista, a → b, desde a se alcanza b. Invertida, desde a ya no se alcanza b. Clase 13."
+    },
+    {
+      "id": "vf-gra-10",
+      "tipo": "opcion",
+      "enunciado": "Si cada arista u → z se lee «quien controla u consigue el control de z», «la cuenta sol administra pc-9» es la arista sol → pc-9.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Quien controla la cuenta sol puede entrar a pc-9, así que se avanza de sol a pc-9. Tener pc-9 no da por sí solo la cuenta sol. Clase 11."
+    },
+    {
+      "id": "vf-bus-01",
+      "tipo": "opcion",
+      "enunciado": "Una búsqueda con marcas alcanza 6 nodos, y de ellos salen 9 aristas en total. La búsqueda hace 6 llamadas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada nodo alcanzado recibe una sola llamada. Las 9 aristas se miran, pero las que llegan a un nodo marcado no hacen otra llamada. Clase 14."
+    },
+    {
+      "id": "vf-bus-02",
+      "tipo": "opcion",
+      "enunciado": "La búsqueda desde u terminó sin marcar z. Entonces la búsqueda desde z tampoco va a marcar u.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la única arista z → u, desde u no se llega a z y desde z sí se llega a u. Los sentidos importan. Clase 13."
+    },
+    {
+      "id": "vf-bus-03",
+      "tipo": "opcion",
+      "enunciado": "Cambiar el orden de los renglones puede cambiar los padres que anota la búsqueda, pero no los nodos que marca.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Los marcados son los alcanzables, que no dependen del orden. El padre de un nodo es desde dónde se lo vio primero, y eso sí puede cambiar. Clase 13."
+    },
+    {
+      "id": "vf-bus-04",
+      "tipo": "opcion",
+      "enunciado": "Un grafo de 20 nodos está en una matriz y la búsqueda alcanza 4. Para encontrar las aristas mira 16 casillas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Por cada nodo alcanzado hay que mirar su fila entera, que tiene 20 casillas: 4 · 20 = 80. Clase 14."
+    },
+    {
+      "id": "vf-bus-05",
+      "tipo": "opcion",
+      "enunciado": "3n + 50 no es O(n), porque con n = 1 da 53, que es más que 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La definición deja elegir la constante y desde qué n se compara. Con c = 4 y n₀ = 50, 3n + 50 ≤ 4n para todo n ≥ 50. Clase 14."
+    },
+    {
+      "id": "vf-bus-06",
+      "tipo": "opcion",
+      "enunciado": "La búsqueda desde un nodo sin aristas de salida termina después de una sola llamada, aunque el resto del grafo tenga ciclos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Marca el nodo, no encuentra aristas para mirar y termina. Los ciclos que no se alcanzan no intervienen. Clase 15."
+    },
+    {
+      "id": "vf-bus-07",
+      "tipo": "opcion",
+      "enunciado": "Para demostrar que la búsqueda con marcas termina hace falta que el grafo no tenga ciclos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La demostración usa que hay finitos nodos, que ninguna marca se borra y que cada nodo recibe a lo sumo una llamada. Vale también con ciclos. Clase 15."
+    },
+    {
+      "id": "vf-bus-08",
+      "tipo": "opcion",
+      "enunciado": "Al terminar la búsqueda con marcas, z está marcado y el grafo tiene la arista z → t. Entonces t está marcado.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La llamada de z miró todas sus aristas. Al mirar z → t, t ya estaba marcado o se marcó en ese momento, y las marcas no se borran. Clase 15."
+    },
+    {
+      "id": "vf-bus-09",
+      "tipo": "opcion",
+      "enunciado": "Se agrega una arista entre dos nodos que la búsqueda ya marcaba. La búsqueda hace una llamada más que antes.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Los nodos alcanzables son los mismos, y las llamadas son una por nodo alcanzable. Lo que aumenta en 1 es la cantidad de aristas miradas. Clase 14."
+    },
+    {
+      "id": "vf-bus-10",
+      "tipo": "opcion",
+      "enunciado": "n² + 5n es O(n²): con c = 6 y n₀ = 1 se cumple la definición.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si n ≥ 1, entonces 5n ≤ 5n², así que n² + 5n ≤ 6n². Clase 14."
+    }
+  ]
+}
