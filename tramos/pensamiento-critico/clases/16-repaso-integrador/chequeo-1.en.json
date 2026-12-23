@@ -1,0 +1,28 @@
+{
+  "original": "ab5dd416fc3e",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A club's computer has been warning for months that the disk is almost full. On Monday Tadeo uploads a photo, the disk fills up and the member list doesn't get saved. The club decides: “Nobody uploads photos anymore.” What do you tell them?",
+      "opciones": [
+        "It's fine: without that photo, the list would have been saved",
+        "It's not enough: the disk is still almost full, and another file fills it",
+        "It's no use: the photo had nothing to do with what happened"
+      ],
+      "explicacion": "The photo explains why it was Monday. The almost full disk explains why it could happen, and it's still there. The most likely mistake is the first: it's true that without the photo the list would have been saved that Monday, and any other file does the same tomorrow. The last one takes out of the explanation something that was needed."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. On Sunday the awning at a street fair collapsed. One of its poles had been cracked for a month. Minutes earlier, at the other end of the square, a band had started playing. What do you put as the trigger?",
+      "opciones": [
+        "The band: it was the last thing to change before the collapse",
+        "The cracked pole: without that crack it wouldn't have collapsed",
+        "Nothing yet: what happened at that moment is still missing"
+      ],
+      "explicacion": "That the band started before doesn't show that it moved the awning. Facts about that moment are missing: wind, a knock, someone leaning on it. The most likely mistake is the first, for being close in time. The second names a possible cause, and doesn't answer why it was that Sunday, if the crack was already a month old."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A school's van didn't start on the first very cold day. The battery was seven years old, and the garage had warned twice that it barely held a charge. The principal writes: “It was the cold.” Separate what set it off and what made it possible, and suggest what to do.",
+      "respuesta_modelo": "What set the failure off, according to these facts, is probably the cold: that day was the first one. What made it possible is the worn-out battery, not replaced despite the warnings. I'd replace the battery and see who deals with the garage's warnings.",
+      "explicacion": "The cold can't be avoided, and the battery can be replaced. The most likely mistake is writing “it wasn't the cold, it was the battery”: both are needed to tell what happened. If you put “the warnings nobody dealt with” as another cause, that works too."
+    }
+  }
+}

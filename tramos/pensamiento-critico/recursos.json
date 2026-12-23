@@ -320,6 +320,17 @@
       "revisado": null
     },
     {
+      "id": "postmortem-workbook",
+      "titulo": "The Site Reliability Workbook, cap. 10, Postmortem Culture: Learning from Failure (2018)",
+      "autor": "Daniel Rogers, Murali Suriar, Sue Lueder, Pranjal Deo y Divya Sudhakar, con Gary O'Connor y Dave Rensin",
+      "url": "https://sre.google/workbook/postmortem-culture/",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "por_que": "En el ejemplo de informe bien escrito, mirá cómo «Root Causes and Trigger» separa un error que ya estaba de lo que lo activó. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "anclaje-manual",
       "titulo": "Cognitive Psychology, 9.3, Anchoring",
       "autor": "Mehgan Andrade y Neil Walker, College of the Canyons; edición de LibreTexts",

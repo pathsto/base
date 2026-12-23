@@ -1,0 +1,147 @@
+{
+  "id": "pensamiento-critico/16",
+  "titulo": "Repaso integrador",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Separar la conclusión de las premisas y buscar un caso en que las premisas sean ciertas y la conclusión, falsa.",
+    "De las clases 10 a 14, qué puede mostrar cada fuente, cuánta certeza hay y si el pasaje alcanza para el veredicto.",
+    "Tu dossier: tres fichas con su veredicto, una objeción contestada y un hallazgo. Si no lo tenés, la práctica trae uno preparado para cerrar.",
+    "No hace falta leer inglés con soltura. La práctica trae las palabras que necesitás y un resumen del apéndice."
+  ],
+  "entender": [
+    "Por qué sacar lo que puso en marcha una falla puede dejarla lista para la próxima vez.",
+    "Por qué el tema de un problema no te dice qué está en duda."
+  ],
+  "construir": {
+    "que": "El dossier de tres afirmaciones cerrado, con su informe de verificación, y un oral de 20 minutos ensayado con un argumento que no habías visto.",
+    "comprobar": "Con el informe solo, sin tus notas, abrí cada dirección y encontrá cada pasaje. Para el oral, copiá al lado de cada criterio la frase que dijiste. Si no hay frase, ese criterio falta."
+  },
+  "objetivos": [
+    "Distinguir qué puso en marcha una falla y qué la hacía posible, y decir sobre cuál actúa una medida.",
+    "Decidir qué está en duda en un problema nuevo antes de resolverlo.",
+    "Cerrar un dossier de tres afirmaciones con un informe que otra persona pueda repetir.",
+    "Desarmar en voz alta y sin ayuda un argumento nuevo, predecir un resultado y decir qué demuestra.",
+    "Decir qué falta para aprobar el tramo y qué no reemplaza un ensayo."
+  ],
+  "requiere": [
+    "pensamiento-critico/14"
+  ],
+  "minutos": 270,
+  "bibliografia": [
+    {
+      "ref": "postmortem",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En la práctica buscás qué pone el apéndice D como causa y qué pone como desencadenante."
+    },
+    {
+      "ref": "postmortem-workbook",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En su ejemplo de informe bien escrito, mirá «Root Causes and Trigger»: el error que ya estaba y lo que lo activó."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es el informe de la empresa: lo usan dos fichas del dossier preparado."
+    },
+    {
+      "ref": "medicion-kentik",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La medición de otra empresa, para una ficha del dossier preparado."
+    },
+    {
+      "ref": "estado-cloudflare",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Los avisos que la empresa publicó durante el corte. La solución los usa para la afirmación que no se pudo decidir."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La pava de la oficina · 8 min",
+      "texto": "Caso ficticio. En una oficina se cortó la luz justo cuando Nora enchufó la pava eléctrica. En el mismo enchufe múltiple ya estaban prendidas dos estufas y la fotocopiadora. El encargado anota: «Fue la pava. Desde hoy no se usan pavas». Escribí qué le contestás y qué mirarías antes de decidir. Después anotá, con tus palabras, qué clase de error te parece que hay, si hay alguno. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué la puso en marcha y qué la hizo posible · 10 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "¿De qué se trata este problema? · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decirlo en voz alta · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cerrá el dossier y ensayá el oral · 130 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las notas del autocine · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota, preguntate qué dato del caso la sostiene. Después, si ese dato también encajaría con otra explicación.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 35 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El dossier cerrado y el oral ensayado · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

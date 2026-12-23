@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Le preguntás a un asistente a qué hora cierra una pasarela. Contesta: «A las 22, según el cartel municipal de la entrada». Un amigo dice: «Listo, lo dijo sin dudar». Tenés que cruzar hoy a las 21:50. ¿Qué hacés primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Mirar el cartel: es la fuente que nombra",
+        "Pedirle que lo confirme y que cite la norma",
+        "Buscar otro asistente y ver si coinciden"
+      ],
+      "correcta": 0,
+      "explicacion": "Está en duda si la fuente dice eso, y la fuente se puede mirar. El error más probable es la segunda: una respuesta más segura o con más citas sigue sin mostrar el cartel. Dos asistentes que coinciden pueden repetir el mismo dato viejo."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Recuperá lo que escribiste sobre el taller de encuadernación: «En marzo se habrían arreglado, quizás, unos 40 libros», con un renglón por libro en el cuaderno y dos personas que contaron 40. ¿Qué está en duda, por qué no es el origen, y cómo queda la frase?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Está en duda cuánta fuerza tiene la frase. El origen está claro: es el cuaderno, y lo contaron dos personas por separado. Queda así: «En marzo arreglamos 40 libros, según el cuaderno del taller».",
+      "explicacion": "«Se habrían», «quizás» y «unos» ponen tres dudas donde no hay ninguna que se pueda nombrar. El error más probable es creer que escribir con dudas siempre es más honesto. Si agregaste «falta saber si se anotaron todos», vale: esa es una duda concreta."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Una guardavidas anota: «16:00, bandera roja». El club del lugar informa: «Cerramos la playa a las 16:20». Alguien dice: «Se contradicen; una de las dos horas está mal». ¿Qué le contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Vale la de la guardavidas, que estaba en la playa",
+        "Pueden ser dos hechos: izar la bandera y cerrar",
+        "Hay que promediar: fue cerca de las 16:10"
+      ],
+      "correcta": 1,
+      "explicacion": "Primero hay que ver si hablan de lo mismo. La bandera pudo subir a las 16:00 y el cierre llegar 20 minutos después. El error más probable es la primera: elegir la fuente más cercana parece prudente, y todavía no se sabe si hay algo que elegir. El promedio inventa una hora que nadie anotó."
+    }
+  ]
+}

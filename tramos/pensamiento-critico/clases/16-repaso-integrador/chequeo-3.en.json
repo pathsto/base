@@ -1,0 +1,28 @@
+{
+  "original": "3b06a20e9009",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to what you wrote about Bauti and the chess table. The argument: “Let's take away the table on Mondays. Last Monday only one person used it.” Bauti answers: “It's wrong. It's a fallacy, generalizing from few cases.” What went well, what's missing and how would you say it?",
+      "respuesta_modelo": "Bauti got the problem right. What's missing is showing it in the case. “It doesn't follow. It's a single Monday, and that day it may have rained or been a holiday. I'd count how many people use it over several Mondays before taking it away.”",
+      "explicacion": "The name says nothing to someone who doesn't know it. A different Monday does. The most likely mistake is swapping one label for another and still not showing anything. If you also said that nobody explained who the table bothers, it's a good question."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. In a rehearsal you said: “If the bread comes out raw because of the new oven, in the old oven it will come out fine.” They try it with the same dough and it comes out raw too. What do you say?",
+      "opciones": [
+        "That the new oven has been ruled out as a problem",
+        "That the test doesn't count, because it's only once",
+        "That you expected something else, and you'd now look at the dough"
+      ],
+      "explicacion": "You say you didn't get it right and what changes: there's less reason to blame only the new oven, and the same dough was used both times. The most likely mistake is the first: both ovens may be running cool. The second throws out the test because it didn't give what you expected."
+    },
+    "c3-3": {
+      "enunciado": "You rehearsed without anyone else, with a clock, and checked four of the five criteria on the list. What can you say?",
+      "opciones": [
+        "That you know where you got stuck, and someone else still has to examine you",
+        "That you've already passed, because four out of five is more than most",
+        "That it was no use, because nobody was there to correct you"
+      ],
+      "explicacion": "The rehearsal shows what you said and where you got stuck. It doesn't show how you answer when someone asks you a follow-up, or what you missed when comparing. The most likely mistake is the second: this class's list is for comparing yourself, and the oral is given by someone else. The last one throws away a rehearsal that did show you something to improve."
+    }
+  }
+}

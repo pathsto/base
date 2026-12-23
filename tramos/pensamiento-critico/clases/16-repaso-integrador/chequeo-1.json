@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. La computadora de un club avisa hace meses que el disco está casi lleno. El lunes Tadeo sube una foto, el disco se llena y la lista de socios no se guarda. El club decide: «Que nadie más suba fotos». ¿Qué le decís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Está bien: sin esa foto, la lista se habría guardado",
+        "No alcanza: el disco sigue casi lleno, y otro archivo lo llena",
+        "No sirve: la foto no tuvo nada que ver con lo que pasó"
+      ],
+      "correcta": 1,
+      "explicacion": "La foto explica por qué fue el lunes. El disco casi lleno explica por qué podía pasar, y sigue ahí. El error más probable es la primera: es cierto que sin la foto ese lunes se guardaba, y cualquier otro archivo hace lo mismo mañana. La última saca de la explicación algo que sí hizo falta."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. El domingo se cayó el toldo de una feria. Uno de sus caños estaba rajado hacía un mes. Minutos antes, en la otra punta de la plaza, había empezado a tocar una banda. ¿Qué ponés como desencadenante?",
+      "tipo": "opcion",
+      "opciones": [
+        "La banda: fue lo último que cambió antes de la caída",
+        "El caño rajado: sin esa rajadura no se habría caído",
+        "Todavía nada: falta saber qué pasó en ese momento"
+      ],
+      "correcta": 2,
+      "explicacion": "Que la banda empezara antes no muestra que haya movido el toldo. Faltan datos de ese momento: viento, un golpe, alguien que se apoyó. El error más probable es la primera, por estar cerca en el tiempo. La segunda nombra una posible causa, y no contesta por qué fue ese domingo, si la rajadura ya tenía un mes."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. La combi de una escuela no arrancó el primer día de mucho frío. La batería tenía siete años, y el taller había avisado dos veces que casi no guardaba carga. La directora escribe: «Fue el frío». Separá qué la puso en marcha y qué la hizo posible, y proponé qué hacer.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo que puso en marcha la falla, según estos datos, es probablemente el frío: ese día fue el primero. Lo que la hizo posible es la batería gastada, sin cambiar a pesar de los avisos. Cambiaría la batería y vería quién se ocupa de los avisos del taller.",
+      "explicacion": "El frío no se puede evitar, y la batería sí se puede cambiar. El error más probable es escribir «no fue el frío, fue la batería»: hacen falta los dos para contar lo que pasó. Si pusiste «los avisos que nadie atendió» como otra causa, también vale."
+    }
+  ]
+}

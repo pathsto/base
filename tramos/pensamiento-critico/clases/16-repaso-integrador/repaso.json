@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Escribiste: «Unas 200 personas firmaron por la plaza: en las planillas hay 200 firmas». Te objetan: «Hay gente que firmó más de una vez». Tenés solo la cantidad de firmas. ¿Qué contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Las planillas las cuidó siempre la misma persona»",
+        "«Son 200 firmas. No sé cuántas personas firmaron»",
+        "«Entonces no se sabe nada de cuántas firmas hubo»"
+      ],
+      "correcta": 1,
+      "explicacion": "La objeción tiene razón sobre las personas, y las 200 firmas siguen ahí. Acotás a lo que podés mostrar. El error más probable es la primera: puede ser cierta, y alguien igual pudo firmar dos veces. La última cede de más, porque las firmas sí están contadas."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Afirmación: «A la muestra entraron 150 personas». Pasaje de la boletería: «Se vendieron 150 entradas anticipadas». No encontrás nada más. ¿Qué veredicto ponés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Se sostiene: las dos cantidades coinciden",
+        "Se descarta: vender no es lo mismo que entrar",
+        "No se pudo decidir: falta saber cuántas entraron"
+      ],
+      "correcta": 2,
+      "explicacion": "El pasaje cuenta ventas. Pudo faltar gente, o pudo entrar otra que compró en la puerta. El error más probable es la primera, porque el número es el mismo. La segunda usa una razón cierta para llegar demasiado lejos: que sean cosas distintas no muestra que hayan entrado más o menos de 150."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Se inundó un depósito. Alguien calcula a ojo: «Se mojaron unos 15 libros». Después revisan 4 de los 10 estantes y cuentan 32 libros mojados. En el informe ponen «unos 20». ¿Qué falló y qué pondrías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 20 no sale de lo que contaron: ya hay 32 en cuatro estantes. Parece un retoque del 15. Pondría: «Al menos 32, en 4 de los 10 estantes. Si los otros están parecidos, serían unos 80. Falta revisarlos».",
+      "explicacion": "Tapá el 15 y mirá solo el conteo: nadie llegaría a 20. El error más probable es promediar o quedarse cerca de la primera cifra. Si pusiste nada más que 80, te falta avisar que supone que los otros seis estantes están igual."
+    }
+  ]
+}

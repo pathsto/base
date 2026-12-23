@@ -1,0 +1,109 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un salón de fiestas te escribe: «Podés cancelar gratis, lo dice la cláusula 7». La cláusula dice: «La cancelación no tiene costo hasta diez días antes. Después se pierde la seña». Tu fiesta es en 6 días. ¿Qué hacés con el mensaje?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo aceptás: la cláusula 7 existe y habla de cancelar gratis",
+        "No lo aceptás: la misma cláusula dice que perdés la seña",
+        "No lo aceptás: hace falta que lo confirme otra fuente"
+      ],
+      "correcta": 1,
+      "explicacion": "La cita es verdadera y está cortada. La oración siguiente cambia la respuesta para tu caso. El error más probable es la primera: que la cláusula exista no alcanza. La tercera pide otra fuente cuando la que decide es el contrato, y ya lo tenés adelante."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Antes de una caminata, Irene prende una por una las 12 linternas del grupo. Todas encienden. Dice: «Las 12 linternas del grupo encienden ahora». Leo contesta: «Estás generalizando». ¿Quién tiene razón?",
+      "tipo": "opcion",
+      "opciones": [
+        "Irene: probó todas y no dijo nada más que eso",
+        "Leo: 12 casos son pocos para llegar a una regla",
+        "Leo: pueden quedarse sin pila durante la caminata"
+      ],
+      "correcta": 0,
+      "explicacion": "No hay salto: habla de esas 12, en ese momento, y las probó todas. El error más probable es la tercera. Es un buen aviso para la caminata y contesta algo que Irene no dijo. Buscar fallas donde no las hay también es equivocarse."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Delia calcula a ojo que en un salón hay 90 sillas. Después cuenta 12 filas de 8, todas completas, y escribe 96. Le dicen: «Te quedaste pegada a tu primer número». ¿Qué contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Es cierto: 96 está cerca de 90, así que arrastra la primera cifra",
+        "No se puede saber: habría que volver a contar sin haber calculado",
+        "No: el 96 sale de las filas, y daría igual con otra cifra primero"
+      ],
+      "correcta": 2,
+      "explicacion": "Tapá el 90: doce filas de ocho siguen dando 96. El error más probable es la primera. Que dos números estén cerca no muestra que uno salga del otro; a veces el cálculo a ojo era bueno. La segunda pide repetir algo que se puede revisar con la cuenta a la vista."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un grupo de fotografía compra una cámara. Alguien escribe: «La cámara nueva es peor que la vieja: sus dos fotos salieron movidas y las cuatro de la vieja, nítidas». Las dos de la nueva se sacaron de noche y las cuatro de la vieja, de día. Decidí qué está en duda, mostrá por qué y decí qué harías antes de devolverla.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Está en duda el paso. Las fotos pueden ser como dicen y la cámara, no ser peor: de noche es más fácil que una foto salga movida. Sacaría la misma escena, a la misma hora y con el mismo apoyo, varias veces con cada una.",
+      "explicacion": "Cambiaron dos cosas a la vez, la cámara y la luz. El error más probable es decir solo «son pocas fotos». También es cierto, y con cien fotos de noche contra cien de día el problema seguiría. Si tu prueba mantiene igual todo menos la cámara, sirve."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. El registro de una bomba de agua dice: «5 de mayo, 02:10 UTC, detenida». Una vecina de una ciudad en UTC−3 cuenta: «Nos quedamos sin agua el 4 de mayo, a eso de las once de la noche». ¿Cómo se comparan?",
+      "tipo": "opcion",
+      "opciones": [
+        "No coinciden: hay un día de diferencia entre uno y otro",
+        "No se pueden comparar: una es un registro y la otra, un recuerdo",
+        "Son compatibles: 02:10 UTC son las 23:10 del día 4 en esa ciudad"
+      ],
+      "correcta": 2,
+      "explicacion": "UTC−3 es tres horas menos: 02:10 del 5 pasa a 23:10 del 4. «A eso de las once» entra bien. El error más probable es la primera, por comparar las fechas sin convertir. La segunda exagera una diferencia real: un recuerdo es menos preciso, y se puede poner en la misma tabla. Que sean compatibles no prueba que la bomba haya causado la falta de agua."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. En una oficina, Raúl cree que las galletitas las come el equipo de ventas. Anotó cinco días en que ventas estuvo y faltaron galletitas. ¿Qué le conviene mirar ahora?",
+      "tipo": "opcion",
+      "opciones": [
+        "Otros cinco días con ventas, para tener más casos",
+        "Los días sin ventas: si faltan igual, algo no cierra",
+        "Cuántas galletitas faltaron cada uno de esos días"
+      ],
+      "correcta": 1,
+      "explicacion": "Si está equivocado, se nota en los días en que ventas no está. El error más probable es la primera: diez días elegidos igual dicen lo mismo que cinco. La tercera agrega detalle a los mismos días. Aunque sin ventas no falte nada, eso no diría quién las come."
+    },
+    {
+      "id": "final-7",
+      "enunciado": "Caso ficticio. En enero, el nivel de un estanque bajó 30 centímetros, medidos con una regla fija. No llovió en todo el mes. Nadie revisó el fondo. Un asistente resume: «El estanque tiene una fisura». ¿Qué ponés en el informe?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Bajó 30 cm en enero, sin lluvias. Puede haber una fisura; falta revisar el fondo»",
+        "«Es probable que haya una fisura, porque el agua tiene que haber salido por algún lado»",
+        "«Habría bajado, quizás, unos 30 cm. No se puede decir nada del motivo por ahora»"
+      ],
+      "correcta": 0,
+      "explicacion": "Separa lo medido de lo posible y dice qué falta mirar. El error más probable es la segunda: el agua también se evapora, sobre todo sin lluvia, y nada apoya una explicación más que la otra. La tercera le pone dudas a la medición, que es lo único firme."
+    },
+    {
+      "id": "final-8",
+      "enunciado": "Caso ficticio. A las 18:00 una radio anuncia un sorteo y la página para anotarse se cae. Entraron 900 personas a la vez. Desde el año pasado se sabía que la página aguanta 300. La radio se enteró a las 18:05, por el llamado de un oyente. Unas 40 personas avisaron que no pudieron anotarse. Proponen: «No anunciemos más sorteos». Separá qué la puso en marcha, qué la hizo posible, cómo se enteraron y a quién afectó. Después contestá la propuesta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La puso en marcha el anuncio, que llevó 900 personas juntas. La hizo posible que la página aguante 300 y que nadie lo resolviera. Se enteraron por un oyente, a las 18:05. Afectó al menos a las 40 que avisaron. Dejar de anunciar saca este desencadenante; cualquier otra cosa que junte más de 300 la tira igual. Haría que aguante más, o que la gente se anote por turnos.",
+      "explicacion": "El error más probable es poner el anuncio como causa y aceptar la propuesta. Otro es escribir «afectó a 40»: son las que avisaron, y pudo haber más. Si propusiste anunciar en tandas mientras se arregla, vale, si dijiste que el límite sigue ahí."
+    },
+    {
+      "id": "final-9",
+      "enunciado": "Caso ficticio. Un coro tiene 200 socios. Contestaron una encuesta 60, y 45 prefieren ensayar los sábados. Escribiste: «La mayoría de los socios prefiere el sábado». Te objetan: «140 no contestaron». ¿Qué respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "«De los que contestaron, tres de cada cuatro es una mayoría muy clara»",
+        "«Es cierto: con tan pocas respuestas, la encuesta no nos sirve de nada»",
+        "«Es cierto: lo prefieren 45 de los 60 que contestaron. Del resto no sé»"
+      ],
+      "correcta": 2,
+      "explicacion": "Acota a quienes contestaron y conserva el dato. El error más probable es la primera: es cierta, y sigue sin decir nada de los otros 140, que era la objeción. Con 45 de 200 la mayoría de los socios no está mostrada. La segunda tira un dato que sí sirve."
+    },
+    {
+      "id": "final-10",
+      "enunciado": "Caso ficticio. En una sala de lectura cambiaron la lámpara de la mesa A. Esa semana la usaron 30 personas, y la mesa B, con lámpara vieja, 12. Alguien dice: «La gente elige la lámpara nueva». La mesa A está al lado de la ventana. Van a cambiar las lámparas de lugar una semana. Primero predecí qué pasa si importa la lámpara y qué pasa si importa la ventana. Después leé el resultado: mesa A, 28; mesa B, 13. Decí qué muestra y qué no.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Si importa la lámpara, la mayoría tendría que pasarse a la mesa B. Si importa la ventana, la A seguiría adelante. La A siguió adelante, así que la lámpara nueva no arrastró a la gente. Encaja con la ventana y no la prueba: la mesa A puede tener otra ventaja, como una silla más cómoda o más silencio.",
+      "explicacion": "La predicción sirve porque las dos ideas esperan cosas distintas. El error más probable es escribir «entonces es la ventana»: el cambio separó la lámpara de la mesa, y no la ventana de lo demás que tiene la mesa. Si dijiste que es una sola semana por lado, sumaste otro límite cierto."
+    }
+  ]
+}
