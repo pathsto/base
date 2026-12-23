@@ -1,0 +1,28 @@
+{
+  "original": "18c75a409b9e",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. “On Thursday no package arrived at the front desk.” In the package notebook, which gets written in when someone remembers, there's nothing for Thursday. What does that show about the sentence? Write a result that would rule it out.",
+      "respuesta_modelo": "It doesn't decide. The notebook could be just as empty if a package had arrived and nobody wrote it down. A postal receipt for a delivery at that front desk, that Thursday, would rule it out.",
+      "explicacion": "The most likely mistake is reading the empty line as a zero. It would carry weight if every package were always written down. Your result can be another one: a photo, a message from whoever received it. It has to be from that Thursday and that front desk."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. “Our fertilizer makes any plant grow, unless the soil isn't ready to receive it.” What do you do with that sentence if you want to put it to the test?",
+      "opciones": [
+        "I use it as it is: the first plant that doesn't grow rules it out",
+        "I rewrite it with a group of plants, a measure and a time limit",
+        "I set it aside as false, because it comes with an excuse built in"
+      ],
+      "explicacion": "For example: “Of 20 plants with fertilizer, 15 grew more than 5 centimeters in a month” (my measure). The most likely mistake is the first one. For the plant that doesn't grow, they'll answer that the soil wasn't ready. Having an excuse doesn't make it false either: as it stands, there's no way to know."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A newspaper says the parade ended at 18:00. The traffic report says the streets were reopened at 18:00. Both clocks are right. What can you say about the end of the parade?",
+      "opciones": [
+        "The report doesn't show it: reopening the streets is another event",
+        "The report confirms it: both sources give exactly 18:00",
+        "The newspaper is wrong: streets are reopened much later"
+      ],
+      "explicacion": "The time is the same and there are two events. The parade may have ended at 17:30 and the streets may have been reopened at 18:00. The most likely mistake is seeing two equal numbers and taking the fact as confirmed. The third swaps what the report says for what usually happens."
+    }
+  }
+}

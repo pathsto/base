@@ -1,5 +1,5 @@
 {
-  "original": "8cf2e1fa48e8",
+  "original": "410db7bf9489",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -92,6 +92,14 @@
     "medicion-kentik": {
       "titulo": "Cloudflare suffers 30 minute outage (2022)",
       "por_que": "Read how long the outage lasted according to a company that measured traffic from outside, and compare what it takes as the start and the end."
+    },
+    "noticia-computerweekly": {
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (June 21, 2022)",
+      "por_que": "Look at where it gets the starting time from and what's missing to compare it with the report's."
+    },
+    "noticia-itnews": {
+      "titulo": "Cloudflare black-holed its own traffic for an hour (June 22, 2022)",
+      "por_que": "Look for any fact in it that doesn't come from the company's report."
     },
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",

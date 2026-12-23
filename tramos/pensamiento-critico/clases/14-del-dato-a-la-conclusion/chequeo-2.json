@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre el acuario: «El martes nos visitaron más de 800 personas». ¿Por qué no suma la radio? ¿Por qué no deciden los 610 pasajeros del colectivo? ¿Qué veredicto da el molinete, con 874, y qué anotás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La radio repite lo que contó el acuario: es la misma fuente. Los 610 bajaron en la parada; no sabemos cuántos entraron, y otras personas pudieron llegar de otra manera. Con el molinete se sostiene, porque 874 es más de 800. Anoto que el molinete es del acuario.",
+      "explicacion": "El error más probable es usar los 610 para descartar la frase, porque es un número de afuera y es menor. Cuenta a quienes bajaron de un colectivo. Alguien pudo ir en auto o a pie. Si dudaste del molinete porque es del acuario, está bien anotarlo. Es un registro hecho en el momento, y nada de lo que tenés lo contradice."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un sitio dice que en una esquina hay 78 decibeles de ruido, y enlaza una nota. La nota dice que lo midió la universidad, y enlaza el informe. ¿Qué ponés en la ficha?",
+      "tipo": "opcion",
+      "opciones": [
+        "El informe, después de buscar ahí los 78 y cómo los midieron",
+        "Los tres textos, porque tres apoyos pesan más que uno solo",
+        "La nota, porque explica el dato mejor que un informe técnico"
+      ],
+      "correcta": 0,
+      "explicacion": "El informe es de quien midió. Puede decir 78 a las seis de la tarde, o en otra esquina, y eso se pierde al copiarlo. El error más probable es sumar los tres: salen de una sola medición. La nota sirvió para llegar, y no hace falta ponerla como prueba."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un pueblo publica: «El martes cayeron 30 centímetros de nieve en la plaza». Una esquiadora publicó su propia medición de ese martes: 30 centímetros en la cumbre del cerro. ¿Qué hacés con ese dato?",
+      "tipo": "opcion",
+      "opciones": [
+        "Se sostiene: dos mediciones aparte dan el mismo número",
+        "Se descarta: en la plaza siempre cae menos que en la cumbre",
+        "No decide: la cumbre y la plaza son dos lugares distintos"
+      ],
+      "correcta": 2,
+      "explicacion": "La medición es independiente y del mismo día. Le falta ser del mismo lugar: en la plaza pudieron caer 10, 30 o 40. El error más probable es quedarse con que los números coinciden. La segunda usa algo que suele pasar en vez de un dato de ese martes. Haría falta alguien que haya medido en la plaza."
+    }
+  ]
+}

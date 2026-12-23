@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Vas a mostrar qué parte de las personas volvió a dos talleres gratuitos: al de costura, el 100 % (2 de 2); al de carpintería, el 80 % (40 de 50). Quien escucha quiere saber cuál repetir. ¿Qué decís al señalar las barras?",
+      "tipo": "opcion",
+      "opciones": [
+        "«A costura volvieron todas las personas: es el que mejor funciona»",
+        "«Volvieron más a carpintería: 40 contra 2, así que funciona mejor»",
+        "«Volvieron 2 de 2 y 40 de 50: con dos personas no alcanza para comparar»"
+      ],
+      "correcta": 2,
+      "explicacion": "El 100 % sale de dos personas: si una no hubiera vuelto, sería 50 %. La primera frase es cierta en «todas» y esconde que son dos. La segunda mira solo las cantidades y olvida que en carpintería había 50 personas que podían volver. Decir las dos cantidades con sus totales deja ver el problema. Quien decide puede repetir carpintería o averiguar por qué fueron solo dos a costura."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Mostrás que 9 de 60 préstamos de una biblioteca de semillas volvieron tarde. Alguien objeta: «Yo siempre devuelvo a tiempo, así que eso no pasa». ¿Qué contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Puede ser tu caso: 51 volvieron a tiempo. El gráfico cuenta los otros 9»",
+        "«Tenés razón, retiro la conclusión: no hay un problema con las demoras»",
+        "«El gráfico ya lo muestra con claridad: el problema existe y es grave»"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que dice puede ser cierto y no choca con el dato: en 60 préstamos caben sus devoluciones a tiempo y las 9 demoras. Entonces la conclusión no cambia. La segunda la retira sin motivo. Cambiarla corresponde cuando la objeción muestra que el dato no alcanza. La tercera repite más fuerte y agrega «grave», que nadie midió."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En tu gráfico hay ocho barras del mismo largo, una por extintor. Las rojas son los vencidos y las verdes, los que están al día. Una de las personas que va a escuchar no distingue el rojo del verde. ¿Qué cambiás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Uso un rojo más fuerte y un verde más claro",
+        "Escribo «vencido» o «al día» en cada barra",
+        "Aviso al empezar que las rojas son las vencidas"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la palabra escrita, el dato se lee sin mirar el color. Cambiar los tonos puede ayudar un poco y sigue dependiendo de distinguirlos. Avisar qué significa el rojo no dice cuáles son las rojas. También serviría decir en voz alta cuáles están vencidos, uno por uno, además de escribirlo. Con ocho barras del mismo largo, quizás alcance con una lista."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Estás exponiendo y alguien nota que tu gráfico dice 14 llaves perdidas y el informe técnico que repartiste dice 12. No sabés cuál está mal. Hoy a la tarde se encargan las copias. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sigo con 14, que es el más prudente, y lo reviso otro día",
+        "Digo que es un detalle, porque la conclusión no cambia",
+        "Digo que no coinciden y cuento de nuevo antes del pedido"
+      ],
+      "correcta": 2,
+      "explicacion": "Las versiones de un hallazgo no pueden contradecirse, y acá el número decide cuántas copias se encargan. Elegir el más alto parece cuidadoso y es adivinar. Llamarlo detalle tranquiliza a quien va a comprar con un dato que quizás está mal. Hay tiempo de contar hasta la tarde. Después se corrigen el gráfico y el informe, y se avisa cuál estaba mal."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un club puso un cartel nuevo en la puerta. Exponés: «El sábado antes del cartel entraron 60 personas y el sábado siguiente, 90. El cartel atrae gente. Pongamos otro en la esquina». Una vecina dice: «El primer sábado llovió toda la tarde». Lo comprobás y es cierto. Escribí a qué apunta la objeción, qué contestás, qué se cae y qué queda en pie. Proponé cómo averiguarlo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Apunta al paso del dato a la conclusión. Contesto: «Es cierto, y no lo tuve en cuenta. La diferencia puede ser por la lluvia, por el cartel o por las dos cosas. Retiro que el cartel atrae gente». Queda en pie que entraron 60 y 90 personas. Para averiguarlo, contaría varios sábados sin lluvia con el cartel y varios sin él, antes de comprar otro.",
+      "explicacion": "La objeción cambia la conclusión porque los dos sábados se diferencian en algo más que el cartel. No demuestra que el cartel no sirva: si escribiste eso, pasaste de «no alcanza para saberlo» a «es falso». Tampoco vale contestar que 30 personas más son muchas: nadie discutió la cuenta. También se puede proponer preguntarles a quienes entran cómo se enteraron. Si contestaste «no lo sé», completalo con qué medirías."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Una escuela compara dos maneras de juntar pilas usadas para reciclar. En agosto de 2026, los cuatro cursos de la planta baja usaron una caja en el aula y juntaron 96 pilas. Los cuatro cursos del primer piso usaron una caja en la entrada y juntaron 32. En cada piso hay 100 estudiantes. Nadie anotó cuántas pilas había en cada casa. Los estudiantes de la planta baja son los más chicos. La caja del aula cuesta $900 y la de la entrada ya está. Edelmira decide el lunes si compra cajas para todas las aulas.\n\nEscribí: la descripción en texto de tu gráfico, lo que dirías en voz alta en seis a nueve frases, y qué contestarías a «¿no será que los más chicos se entusiasman más?».",
+      "tipo": "abierta",
+      "respuesta_modelo": "Descripción: el gráfico compara las pilas que se juntaron en agosto. Con la caja en el aula, 96 entre 100 estudiantes. Con la caja en la entrada, 32 entre 100. Las barras empiezan en cero. En voz alta: «Edelmira, el lunes hay que decidir si compramos cajas para todas las aulas. Cada barra es un lugar para la caja. La altura cuenta las pilas de agosto. Miren la diferencia: 96 en el aula y 32 en la entrada, con 100 estudiantes en cada grupo. Eso respalda que en los cursos con la caja en el aula se juntaron más. Pero no eran los mismos cursos: los del aula son los más chicos. Recomiendo comprar cajas para dos aulas del primer piso, a 900 pesos cada una, y contar durante un mes antes de comprar el resto». A la objeción: «Puede ser. Los dos grupos se diferencian en la edad y en el lugar de la caja, y con estos datos no los puedo separar. Por eso propongo probar la caja en las aulas de los más grandes».",
+      "explicacion": "No puede faltar qué cuenta cada barra, 96 y 32 con cuántos estudiantes, que los grupos tienen distinta edad y una medida. No puede afirmar que la caja del aula triplica lo que se junta en cualquier curso. Si dijiste «el triple», está bien con las cantidades al lado. La respuesta a la objeción reconoce un límite y dice cómo averiguarlo. Si tu exposición concluía que la caja del aula funciona mejor, la objeción te obliga a corregirla. También se puede recomendar comprar todas ahora, porque cuestan poco, si decís que no está comprobado que sirvan con los más grandes."
+    }
+  ]
+}

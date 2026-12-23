@@ -1,0 +1,91 @@
+{
+  "original": "c403da156a06",
+  "titulo": "From the data to the conclusion",
+  "saber_antes": [
+    "From class 13, your three claims, with what would support and what would rule out each one. If you didn't keep them, the practice gives you three to start with.",
+    "From class 11, copying the passage that corresponds to a sentence.",
+    "From class 7, converting two times to the same time zone before comparing them.",
+    "You don't need to be used to technical reports. The practice has the words you need and a summary of each page."
+  ],
+  "entender": [
+    "Why the verdict has to come from the passage and not from the impression the source leaves you with.",
+    "Why “couldn't be decided” and “according to the company” are complete results."
+  ],
+  "construir": {
+    "que": "Three cards for your dossier, one per claim, with the source closest to the event, the passage, the verdict and how far it goes.",
+    "comprobar": "Cover the verdict and give someone else the claim and the passage: they have to be able to get to the same one. Try it with the report's 50% and Kentik's 52%: if you put “supported,” check what each one counts."
+  },
+  "objetivos": [
+    "Decide whether a claim is supported, ruled out or couldn't be decided, based on a passage.",
+    "Identify the source closest to the event for the question being asked.",
+    "Follow a fact to its origin and count texts that repeat the same statement as a single source.",
+    "Distinguish a source that shows the same event from one that measures something else.",
+    "Write why it couldn't be decided, who claims it and who would have the evidence."
+  ],
+  "bibliografia": {
+    "fuentes-osu": {
+      "para_que": "In English. The difference between primary and secondary sources comes from here. What you'll use most is in “The Details Are Tricky.”"
+    },
+    "incidente": {
+      "para_que": "In English, link only. Your three claims come from here. It shows what the company says."
+    },
+    "estado-cloudflare": {
+      "para_que": "In English, link only. Notices from the same company, written while it was happening."
+    },
+    "medicion-kentik": {
+      "para_que": "In English, link only. Another company's measurement: when the traffic to Cloudflare fell and by how much."
+    },
+    "noticia-corte": {
+      "para_que": "In English, link only. To see where a news story gets the time of the user reports from."
+    },
+    "noticia-computerweekly": {
+      "para_que": "In English, link only. It gives another starting time and doesn't say the time zone. Useful for practicing what to do with a fact that goes against the claim."
+    },
+    "noticia-itnews": {
+      "para_que": "In English, link only. An example of a news story that tells the report and doesn't add another source."
+    },
+    "fever": {
+      "para_que": "In English. Section 3.2 tells how a group of people gave similar verdicts to thousands of claims."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Sunday's 500 ice creams · 8 min",
+      "texto": "Fictional case. An ice cream shop put up a sign: “On Sunday we sold 500 ice creams.” You're shown three things: a story in the neighborhood newspaper that says “500 ice creams, according to the shop”; the photo of a very long line, taken that Sunday; and the cash register, which saves every sale and recorded 430 that day. What do you say about the sign? Write what you rely on, what you do with each of the three things and what else you'd ask for. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "The verdict comes from the passage · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Follow the fact to its origin · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "“Couldn't be decided” is a result too · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "Look for the evidence and write the verdicts · 130 min"
+    },
+    "error": {
+      "titulo": "The verdicts of the reading marathon · 20 min",
+      "pista": "In each note that gives a verdict, ask yourself what exactly the source it uses records."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Three cards for your dossier · 20 min"
+    }
+  }
+}
