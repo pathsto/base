@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "En un club ficticio, 40 personas nadan y 36 de ellas alquilan un casillero. En total, 120 personas del club alquilan un casillero. Elegís al azar a alguien que alquila uno. ¿Qué tan probable es que nade?",
+      "opciones": [
+        "30 %",
+        "90 %",
+        "33 %"
+      ],
+      "correcta": 0,
+      "explicacion": "Sabés que alquila un casillero, así que el total son esas 120 personas. De ellas nadan 36: 36/120 = 30 %. El 90 % sale de 36/40 y contesta la pregunta dada vuelta: de quienes nadan, cuántas alquilan. Es el error más común, porque los dos porcentajes usan las mismas 36 personas. El 33 % sale de 40/120 y cuenta como inquilinas a 4 personas que nadan y no alquilan."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Torneo ficticio: el 30 % de los partidos se jugó con lluvia y, de esos partidos, el 40 % terminó empatado. ¿Qué parte de todos los partidos se jugó con lluvia y terminó empatada?",
+      "opciones": [
+        "40 %",
+        "70 %",
+        "12 %",
+        "Falta saber si lluvia y empate son independientes"
+      ],
+      "correcta": 2,
+      "explicacion": "De cada 100 partidos, 30 fueron con lluvia, y el 40 % de esos 30 son 12. Es P(lluvia) × P(empate | lluvia) = 0,30 × 0,40 = 0,12. No hace falta saber si son independientes, porque el 40 % ya es la condicional: lo contaron entre los partidos con lluvia. El 40 % solo olvida que su total son 30 partidos y no 100. Sumar para llegar a 70 % mezcla dos totales."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "En el club de fútbol de la lectura, completá el segundo camino hacia P(G y L) y decí qué pregunta contesta la condicional que usaste. El equipo ganó 30 de 120 partidos y 24 de esos 30 fueron de local.",
+      "respuesta_modelo": "P(G) × P(L | G) = 30/120 × 24/30 = 0,25 × 0,80 = 0,20, que son 24 de 120. La condicional contesta: de los partidos ganados, ¿qué parte fue de local?",
+      "explicacion": "Los dos caminos llegan a la misma celda porque el total intermedio se cancela: antes el 60, ahora el 30. Las condicionales, en cambio, son distintas: de local ganó el 40 % y, de los ganados, el 80 % fue de local. Si multiplicaste 0,25 × 0,40, juntaste P(G) con P(G | L), que tiene otro dato. La condicional tiene que partir de lo que ya usaste."
+    }
+  ]
+}

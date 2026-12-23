@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Una app anuncia la lluvia en porcentajes. ¿Qué cuenta sirve para saber si sus «30 %» están bien puestos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sumar una falla por cada día con 30 % en que llovió",
+        "Sumar una falla por cada día con 30 % en que no llovió",
+        "Contar en cuántos de todos los días con 30 % llovió"
+      ],
+      "correcta": 2,
+      "explicacion": "Un 30 % anuncia unos 30 días con lluvia y unos 70 sin lluvia de cada 100. Los dos resultados están previstos, así que ninguno es una falla por sí solo. Lo que se compara es la proporción: si en muchos días llovió cerca de 30 de cada 100 veces, los datos apoyan esos «30 %». Con pocos días, apenas son compatibles. El error más común es leer el 30 % como «no va a llover» y contar fallas."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Volvé a la frase que completaste sobre el servicio que anunció 80 % en 50 días, con lluvia en 41. ¿Qué números pusiste y qué concluís?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Llovió en 82 de cada 100. Se parece a lo anunciado, porque está cerca de 80. Hubo 9 días sin lluvia, y no son fallas: un 80 % ya anuncia unos 20 de cada 100 sin lluvia.",
+      "explicacion": "41 de 50 es 82 de cada 100. Los 9 días secos son 18 de cada 100, cerca de los 20 que un 80 % deja previstos. Si los contaste como fallas, le pediste al 80 % que se comportara como un 100 %. Con 50 días se puede decir «se parece», no «quedó demostrado»."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Dos servicios anunciaron 40 % de lluvia para la misma tarde. Cayeron unas gotas y uno dice que llovió y el otro que no. ¿Qué mirás primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Qué cantidad cuenta cada uno",
+        "Cuál acertó más la semana pasada",
+        "Cuánto tiempo duraron las gotas"
+      ],
+      "correcta": 0,
+      "explicacion": "Antes de juzgar hay que saber qué anunció cada uno. El NWS cuenta desde unos 0,25 mm y AEMET, en su predicción por municipios, cualquier cantidad: las mismas gotas pueden ser lluvia para una sola de las dos. La duración no entra en ninguna de esas dos definiciones, y lo que pasó la semana pasada no aclara qué cuentan."
+    }
+  ]
+}

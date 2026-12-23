@@ -1,0 +1,139 @@
+{
+  "id": "probabilidad/03",
+  "titulo": "Cuando un dato cambia la probabilidad",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 04, reconocer qué casos están en dos grupos a la vez y contar una sola vez a los que se repiten.",
+    "De Lógica 02, saber que una regla y su recíproca no dicen lo mismo.",
+    "Pasar de una fracción a un porcentaje. La primera lectura recuerda cómo se cuenta una probabilidad."
+  ],
+  "entender": [
+    "Por qué enterarte de algo cambia el total por el que dividís, y a veces también la probabilidad.",
+    "Por qué «el 90 % de quienes van en bici vive cerca» no dice cuántos de los que viven cerca van en bici.",
+    "Cuándo se pueden multiplicar dos probabilidades sueltas y qué se está suponiendo."
+  ],
+  "construir": {
+    "que": "Una tabla de dos entradas armada a mano con un registro de 40 días, sus dos condicionales y cuatro respuestas para una tienda, cada una con su total y lo que supone.",
+    "comprobar": "Llegá a la probabilidad de las dos cosas por los dos caminos: los dos tienen que dar la celda de la tabla. Después multiplicá las probabilidades sueltas: si te da lo mismo con la lluvia y las ausencias, revisá la cuenta, porque ahí tiene que dar 3,75 días y no 6."
+  },
+  "objetivos": [
+    "Calcular una probabilidad condicional desde una tabla de dos entradas y decir de qué total sale.",
+    "Distinguir P(A | B) de P(B | A) con los mismos datos y explicar por qué difieren.",
+    "Obtener la probabilidad de que pasen dos cosas multiplicando, y comprobarla en la tabla.",
+    "Decidir si dos cosas son independientes en una tabla y señalar una cuenta que lo supone sin mostrarlo."
+  ],
+  "requiere": [],
+  "minutos": 295,
+  "bibliografia": [
+    {
+      "ref": "irizarry-probabilidad",
+      "grupo": "base",
+      "para_que": "En castellano y en inglés, solo enlace. Lo leés en la práctica: §§13.3 a 13.5.2, con el ejemplo del juicio que supone independencia."
+    },
+    {
+      "ref": "probabilidad-condicional",
+      "grupo": "base",
+      "para_que": "De acá salen la definición de probabilidad condicional y la regla de la multiplicación de las lecturas 1 y 2. Tiene edición en inglés."
+    },
+    {
+      "ref": "independencia-probabilidad",
+      "grupo": "base",
+      "para_que": "De acá sale la definición de independencia de la lectura 3. Tiene edición en inglés."
+    },
+    {
+      "ref": "sentencia-1968",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es la fuente del juicio real de la lectura 3. Lo que se cuenta está en la parte sobre la prueba matemática y en las notas 14 y 15; 1/4 y 1/10 están en la 15."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La campera y el casco · 8 min",
+      "texto": "Caso ficticio. Alguien rompió una vidriera y se fue. Una testigo dice que llevaba campera roja y casco de bici. Un vecino hace esta cuenta: «En el barrio, 1 de cada 10 personas usa campera roja y 1 de cada 10 lleva casco. Entonces solo 1 de cada 100 lleva las dos cosas». ¿Le creés? Imaginá a 1000 personas del barrio y escribí cuántas te parece que llevarían las dos cosas, de qué depende y qué averiguarías antes de aceptar el «1 de cada 100». Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 7 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "El total cambia · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Dar vuelta la pregunta · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando el dato no cambia nada · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "¿Cuál es el total? · 160 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de las reservas · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada cuenta, preguntate qué se da por sabido y cuántas reservas cumplen eso.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El dato y su total · 25 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

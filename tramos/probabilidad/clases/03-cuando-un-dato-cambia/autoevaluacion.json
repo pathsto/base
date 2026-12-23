@@ -1,0 +1,67 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Encuesta ficticia a 300 personas: 200 tienen menos de 40 años y 50 usan una app de recetas. De esas 50, 40 tienen menos de 40. Un titular dice: «8 de cada 10 menores de 40 usan la app». ¿Qué parte de los menores de 40 la usa?",
+      "opciones": [
+        "80 %, como dice el titular",
+        "20 %, porque son 40 de 200",
+        "13,3 %, porque son 40 de 300"
+      ],
+      "correcta": 1,
+      "explicacion": "El titular dio vuelta la frase. Lo que muestran los datos es que 8 de cada 10 **usuarios de la app** tienen menos de 40 (40/50). De los menores de 40, que son 200, la usan 40: 20 %. El 13,3 % es la probabilidad de las dos cosas a la vez, con toda la encuesta como total. Para no caer, buscá de quiénes habla la frase y usá ese grupo abajo."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Control ficticio de cajas: el 10 % tiene la etiqueta torcida y el 20 % tiene la cinta floja. De las que tienen la etiqueta torcida, el 60 % tiene también la cinta floja. ¿Qué parte de todas las cajas tiene las dos fallas?",
+      "opciones": [
+        "6 %",
+        "2 %",
+        "12 %",
+        "30 %"
+      ],
+      "correcta": 0,
+      "explicacion": "El 60 % se contó entre las cajas con etiqueta torcida, así que va con el 10 %: 0,10 × 0,60 = 0,06. De cada 1000 cajas, 100 tienen la etiqueta torcida y 60 de esas tienen la cinta floja. El 2 % multiplica 0,10 × 0,20 y supone independencia, que acá no hay: la cinta floja pasa de 20 % a 60 %. El 12 % junta el 60 % con el 20 %, que no es su dato. El 30 % suma en lugar de buscar las cajas que cumplen las dos."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Una empresa ficticia tiene 40 vehículos: 25 eléctricos y 10 furgones. **Todos** los furgones son eléctricos. Elegís un vehículo al azar. ¿Cuánto dan P(eléctrico | furgón) y P(furgón | eléctrico), en ese orden?",
+      "opciones": [
+        "100 % y 100 %",
+        "62,5 % y 25 %",
+        "100 % y 40 %"
+      ],
+      "correcta": 2,
+      "explicacion": "«Todos los furgones son eléctricos» es una inclusión: cada furgón está en el grupo de los eléctricos. Entre los 10 furgones, los 10 son eléctricos: 100 %. Al revés, entre los 25 eléctricos hay 10 furgones: 40 %. Marcar 100 % en las dos es leer la recíproca, «todos los eléctricos son furgones», que nadie dijo. 62,5 % (25/40) y 25 % (10/40) son las probabilidades sin ningún dato."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Un cine ficticio anotó sus funciones: el 35 % agotó entradas, y también el 35 % de las funciones subtituladas. El 20 % de las funciones es subtitulada. ¿Qué parte de todas las funciones es subtitulada y agotó entradas? ¿Podrías multiplicar 20 % por 35 % aunque te hubieran dado solo el 35 % general? Justificá.",
+      "respuesta_modelo": "El 7 %: 0,20 × 0,35. La cuenta se puede hacer porque sé que entre las subtituladas también agotó el 35 %. Con solo el 35 % general, tendría que suponer que ser subtitulada no cambia nada, y no tendría con qué mostrarlo.",
+      "explicacion": "Acá las dos multiplicaciones dan el mismo número, y lo que importa es qué permite hacer cada una. Con la condicional, el resultado sale de los datos. Con el 35 % general, saldría de un supuesto que podía ser falso. Como el 35 % es igual con el dato y sin él, en este registro las dos cosas son independientes. Si contestaste «7 %» sin decir cuál de los dos 35 % usaste, te falta esa parte."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "En un barrio ficticio, 50 de cada 100 personas tienen perro y 50 de cada 100 tienen patio. Alguien concluye: «25 de cada 100 tienen las dos cosas». Armá dos tablas de 100 personas con esos mismos totales: una donde sea cierto y otra donde no. ¿Qué le preguntarías al barrio para decidir?",
+      "respuesta_modelo": "Cierta: 25 con las dos cosas, 25 solo perro, 25 solo patio, 25 ninguna. Falsa: 40 con las dos, 10 solo perro, 10 solo patio, 40 ninguna. Preguntaría cuántas de las personas con patio tienen perro.",
+      "explicacion": "Los totales de afuera no alcanzan para llenar las celdas de adentro. En la segunda tabla, cualquier número entre 0 y 50 distinto de 25 sirve, siempre que las filas y las columnas sumen 50. La cuenta 50 % × 50 % elige una sola de todas esas tablas, la de la independencia. También sirve preguntar cuántas personas con perro tienen patio, o cuántas tienen las dos cosas. Preguntar de nuevo cuántas tienen perro no ayuda: eso ya lo sabés."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "En una escuela ficticia, 36 de las 60 personas que viven cerca van caminando. En total, camina el 20 % de la escuela. Otra escuela, en otra ciudad, quiere saber cuántas de sus 90 personas que viven cerca van caminando. ¿Qué le decís?",
+      "opciones": [
+        "Que lo cuente: esos números describen a otra gente y otra ciudad",
+        "Que son 54, porque el 60 % se mantiene aunque cambie el total",
+        "Que son 18, porque el 20 % general es más seguro que el 60 %"
+      ],
+      "correcta": 0,
+      "explicacion": "El 60 % salió de contar a 60 personas de un lugar. Para usarlo en otro hace falta una razón para creer que se parecen, y acá no hay ninguna: pueden cambiar las distancias, las calles o el clima. 54 es la cuenta bien hecha (0,60 × 90) sobre un supuesto que nadie mostró; se puede decir «si fuera igual que allá, serían 54», con el «si» adelante. 18 suma otro problema: usa el porcentaje de toda la escuela para un grupo que vive cerca."
+    }
+  ]
+}

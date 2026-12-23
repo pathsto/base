@@ -1,0 +1,130 @@
+{
+  "id": "probabilidad/04",
+  "titulo": "Al menos uno",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 04, contar una unión sin repetir lo que está en los dos conjuntos, y calcular un complemento.",
+    "De Lógica 03, negar una frase con «todos» o con «alguno».",
+    "Pasar una cantidad a porcentaje y calcular un porcentaje de una cantidad.",
+    "La regla para multiplicar probabilidades se recuerda en la lectura 2, con un ejemplo contado."
+  ],
+  "entender": [
+    "Por qué sumar probabilidades cuenta dos veces los casos en que pasan las dos cosas.",
+    "Por qué «al menos una» se calcula rápido restando «ninguna», y por qué incluye que fallen dos o tres.",
+    "Qué parte de la cuenta deja de valer cuando las entregas comparten camión, y qué parte sigue valiendo."
+  ],
+  "construir": {
+    "que": "Un cálculo de la probabilidad de que falle al menos una de tres entregas ficticias, hecho por dos caminos, y un dictamen sobre un caso donde los hechos no son independientes.",
+    "comprobar": "Sumá las ocho ramas de tu árbol: tienen que dar 1000 mañanas. Sumá las siete ramas con alguna falla y compará con 1000 menos la rama sin fallas: tiene que dar lo mismo. Si te da 398, contaste solo las mañanas con exactamente una falla."
+  },
+  "objetivos": [
+    "Calcular la probabilidad de que pase A o B, restando lo que se contó dos veces.",
+    "Calcular la probabilidad de «al menos uno» con el complemento y comprobarla con un árbol.",
+    "Distinguir «al menos uno» de «exactamente uno» y de «ninguno» en un enunciado.",
+    "Decir qué supone la cuenta y entre qué valores puede quedar el resultado si los hechos no son independientes."
+  ],
+  "requiere": [],
+  "minutos": 285,
+  "bibliografia": [
+    {
+      "ref": "irizarry-probabilidad",
+      "grupo": "base",
+      "para_que": "En español, solo enlace. En la práctica se lee §13.5.3, la regla de la adición. Escribe Pr donde la clase escribe P. El código en R se puede saltear."
+    },
+    {
+      "ref": "cumpleanos",
+      "grupo": "base",
+      "para_que": "En español. En la práctica se lee «Estimación de la probabilidad»: calcula primero que nadie coincida y después resta de uno."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres ramos el sábado · 8 min",
+      "texto": "Caso ficticio. Una florería manda tres ramos cada sábado a la mañana, a tres direcciones. Según su registro, cada entrega falla en 20 de cada 100 mañanas. La dueña dice: «Son tres entregas, así que en 60 de cada 100 mañanas falla al menos una». ¿Aceptarías su cuenta? Sin buscar nada, escribí tu número, o entre qué valores creés que está, y cómo llegaste. Debajo, anotá qué diste por cierto sobre las entregas. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 7 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Lo que se contó dos veces · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Contar primero que no pase nunca · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Si las tres van en el mismo camión · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Dos caminos para la misma cuenta · 160 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de los fletes · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada frase, escribí qué días o qué viajes cuenta. Después fijate cuáles deja afuera.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu cuenta y lo que supone · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

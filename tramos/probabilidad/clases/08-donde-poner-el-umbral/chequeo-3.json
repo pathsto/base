@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Un sistema se probó con mitad de casos con falla y mitad sin falla. En la calle tienen falla 4 de cada 100. Al repesar, ¿qué se supone que queda igual?",
+      "tipo": "opcion",
+      "opciones": [
+        "De cada 100 avisos, cuántos son ciertos",
+        "De cada 100 casos, cuántos avisos falsos hay",
+        "De cada 100 casos con falla, cuántos tienen aviso"
+      ],
+      "correcta": 2,
+      "explicacion": "Repesar cambia cuántos casos hay en cada grupo. Lo que se deja quieto es lo que pasa dentro de cada grupo: P(aviso | con falla) y P(aviso | sin falla). Las otras dos mezclan los dos grupos, así que cambian con la tasa base. Con más casos sin falla hay más avisos falsos cada 100 casos, y una parte menor de los avisos es cierta."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Se probó un aviso con 5 envíos demorados y 10 en hora. Hubo 1 falso negativo y 3 falsos positivos. En la realidad se demoran 10 de cada 100 envíos. ¿Cuántos falsos negativos y cuántos falsos positivos esperás cada 100 envíos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "2 falsos negativos y 27 falsos positivos. Cada demorado de la prueba representa a 10 ÷ 5 = 2, y cada envío en hora, a 90 ÷ 10 = 9.",
+      "explicacion": "Los falsos negativos son envíos demorados, así que valen 2 cada uno: 1 × 2 = 2. Los falsos positivos son envíos en hora: 3 × 9 = 27. El error más probable es cruzarlos, porque «falso positivo» suena a que el caso tenía el problema. Supone que los puntajes se reparten en la realidad como en la prueba."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Las bicicletas de la lectura, con 4 fallas de cada 100, 1 hora por falso positivo y 20 horas por falso negativo. Cada 100 bicicletas, el umbral 4 da 48 falsos positivos y ningún falso negativo; el 6, 16 y 1; el 9, ninguno y 3. ¿Qué umbral elegiste y con qué costos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 6. El 4 cuesta 48 horas, el 6 cuesta 16 + 20 = 36 y el 9 cuesta 3 × 20 = 60.",
+      "explicacion": "Con 3 horas por falla convenía el 9. Con 20, dejar pasar tres fallas sale demasiado caro. Si elegiste el 4 porque la falla se volvió muy cara, la dirección es correcta, pero faltó la cuenta: 48 viajes de más al taller pesan más que una falla en la calle. El 6 también gana entre los diez umbrales."
+    }
+  ]
+}

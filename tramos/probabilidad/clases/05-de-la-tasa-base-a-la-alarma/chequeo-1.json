@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En un recital ficticio, un lector revisa las entradas. Avisa con 80 de cada 100 entradas repetidas y, por error, con 10 de cada 100 entradas buenas. De cada 1.000 personas, 20 traen una entrada repetida. El lector avisa con Ema, que pasó como cualquiera. ¿Qué es más probable?",
+      "opciones": [
+        "Que su entrada esté repetida",
+        "Que su entrada sea buena",
+        "Las dos cosas son igual de probables"
+      ],
+      "correcta": 1,
+      "explicacion": "Contá 1.000 personas. De las 20 con entrada repetida, el lector avisa con 16. De las 980 con entrada buena, avisa por error con 98. Son 114 avisos y solo 16 son ciertos: el 14 %. Si elegiste que está repetida, usaste el 80 de cada 100, que se cuenta entre las entradas repetidas y no entre los avisos."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En el mismo recital ficticio, Leo trae una entrada repetida, el lector no avisa y Leo entra. ¿En qué casilla va?",
+      "opciones": [
+        "Verdadero negativo",
+        "Falso positivo",
+        "Falso negativo"
+      ],
+      "correcta": 2,
+      "explicacion": "Primero mirá si hubo aviso: no hubo, así que es negativo. Después, si el lector acertó: no, porque la entrada estaba repetida, así que es falso. Un verdadero negativo sería una entrada buena sin aviso. Un falso positivo sería una entrada buena con aviso."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "En una prueba ficticia con 500 personas, un detector dio 40 avisos. 30 fueron ciertos. En total, 50 personas tenían lo que se buscaba. Escribí qué cuentan 30 / 40 y 30 / 50, y cuál de los dos le interesa a quien acaba de recibir un aviso.",
+      "respuesta_modelo": "30 / 40 = 75 %: de las personas con aviso, cuántas lo tienen, P(lo tiene | aviso). 30 / 50 = 60 %: de las personas que lo tienen, con cuántas avisa, P(aviso | lo tiene). A quien recibió un aviso le interesa el primero.",
+      "explicacion": "El 30 es el mismo: personas que lo tienen y recibieron aviso. Lo que cambia es el grupo. Quien recibió un aviso está entre las 40. Las otras 20 personas que lo tienen, 50 − 30, son falsos negativos. Si diste vuelta las dos fracciones, fijate en la palabra que sigue a «de las personas»: nombra el grupo por el que se divide."
+    }
+  ]
+}
