@@ -17,8 +17,8 @@ La tabla está bien. El informe que la acompaña tiene ocho frases y **dos está
 3. Los falsos positivos fueron 285, el 10 % de los avisos.
 4. Los 60 pedidos tardíos sin aviso son el 40 % de los que llegaron tarde.
 5. Esos mismos 60 son el 2,3 % de los pedidos sin aviso.
-6. De los 375 avisos, 90 fueron ciertos: el 24 %.
-7. En diciembre, si llegan tarde 10 de cada 100 pedidos, serán ciertos 24 de cada 100 avisos.
+6. El sistema avisó en 375 pedidos: el 12,5 % del total.
+7. En diciembre, si llegan tarde 10 de cada 100 pedidos, serán ciertos 24 de cada 100 avisos, igual que en noviembre.
 8. En una sucursal donde llega tarde 1 de cada 100 pedidos, habría más avisos falsos que ciertos.
 
 Para cada frase, escribí si la firmarías y entre qué grupo cuenta. En las dos equivocadas, mostrá **qué número de la tabla o qué cuenta la refuta** y corregila. Antes de abrir la solución, anotá cuál te hizo dudar más.

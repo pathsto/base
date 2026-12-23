@@ -12,7 +12,7 @@ Para saber cuánto creerle a un aviso, seguí estos pasos.
 
 Cuando lo que se busca es raro, es común que la mayoría de los avisos sean falsos, aun con un detector que se equivoca poco. Eso no alcanza para decir que el detector no sirve.
 
-Pensá en dos avisos que son ciertos 10 de cada 100 veces. Uno te hace volver a pasar la tarjeta por un lector. El otro para un tren lleno. El porcentaje es el mismo y la molestia de un aviso falso, no. Tampoco pesa igual lo que se pierde cuando el detector se calla. Para decidir qué hacer con un aviso hace falta ese otro dato: cuánto cuesta cada error.
+Pensá en dos avisos que son ciertos 10 de cada 100 veces. Uno te hace volver a pasar la tarjeta por un lector. El otro para un tren lleno. El porcentaje es el mismo y la molestia de un aviso falso, no. Tampoco pesa igual lo que se pierde cuando el detector se calla. Para decidir qué hacer con un aviso, además del porcentaje hace falta otro dato: cuánto cuesta cada error.
 
 ## Probalo sin modelo
 
@@ -29,9 +29,9 @@ Guardá tus respuestas para el chequeo.
 
 ## Para llevarte
 
-- Cuánto acierta un detector y cuánto creerle a su aviso son dos preguntas distintas: se dividen por grupos distintos.
-- Sin la tasa base no se puede saber qué parte de los avisos es cierta.
+- Cuánto reconoce un detector, en cuánto acierta en total y cuántos de sus avisos son ciertos son tres preguntas distintas: se dividen por grupos distintos.
+- Con los dos porcentajes del detector no alcanza para calcular qué parte de los avisos es cierta: falta la tasa base.
 - Si lo que se busca es raro, unos pocos errores sobre mucha gente pueden sumar más que todos los aciertos.
-- Que muchos avisos sean falsos no dice qué hacer con ellos. Eso depende de cuánto cuesta cada error.
+- Que muchos avisos sean falsos no alcanza para decidir qué hacer con ellos. También hace falta saber cuánto cuesta cada error.
 
 > **Fuente.** Procedimiento y casos propios, ficticios, a partir de la cuenta con personas de [Falacia de la frecuencia base](https://es.wikipedia.org/w/index.php?title=Falacia_de_la_frecuencia_base&oldid=170569549), de los colaboradores de Wikipedia, versión del 19 de noviembre de 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).

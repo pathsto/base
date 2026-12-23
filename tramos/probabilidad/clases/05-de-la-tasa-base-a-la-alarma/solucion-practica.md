@@ -86,7 +86,7 @@ Una nota posible:
 
 > En el equipo de competición, 86 de cada 100 personas con aviso tenían una lesión. Ese dato es correcto y vale para ese equipo, donde 40 de cada 100 estaban lesionadas. En los grupos recreativos la lesión es mucho más rara: 1 de cada 100. Si el cuestionario se comporta igual, esperamos unos 540 avisos, y unos 45 de esas personas tendrán una lesión: 8 de cada 100. Suponemos que reconoce y se equivoca en la misma proporción que en competición, y eso no se probó. Que baje de 86 a 8 no quiere decir que el cuestionario haya empeorado ni que no sirva. Para decidir falta saber cuánto cuesta revisar a 540 personas y qué pasa con las 5 lesionadas que no reciben aviso.
 
-Tu nota puede usar otras palabras. No pueden faltar cuatro cosas: el 86 vale solo para el primer grupo, cambia la tasa base, esperás cerca de 8 de cada 100 y suponés que los dos porcentajes se mantienen.
+Tu nota puede usar otras palabras. No pueden faltar cinco cosas: el 86 vale solo para el primer grupo, cambia la tasa base, esperás cerca de 8 de cada 100, suponés que los dos porcentajes se mantienen y con eso no se puede concluir si conviene usar el cuestionario.
 
 Si buscaste una falla en el cuestionario, es comprensible: el borrador lleva a mirar el instrumento. Lo que cambió es el grupo.
 

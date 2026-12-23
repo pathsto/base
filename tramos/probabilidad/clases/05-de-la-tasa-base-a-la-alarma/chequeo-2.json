@@ -15,14 +15,14 @@
     {
       "id": "c2-2",
       "tipo": "opcion",
-      "enunciado": "Una biblioteca ficticia muda su detector de libros sin registrar a otra sede, donde esos casos son mucho más raros. El detector reconoce y se equivoca en la misma proporción que antes. ¿Qué número cambia seguro?",
+      "enunciado": "Una biblioteca ficticia muda su detector de libros sin registrar a otra sede, donde esos casos son mucho más raros. El detector reconoce y se equivoca en la misma proporción que antes. ¿Qué porcentaje baja?",
       "opciones": [
-        "De los libros sin registrar, con cuántos avisa",
-        "De los libros registrados, con cuántos avisa por error",
-        "De los avisos, cuántos son por un libro sin registrar"
+        "El de libros sin registrar que reciben un aviso",
+        "El de libros registrados que reciben un aviso por error",
+        "El de avisos que son por un libro sin registrar"
       ],
       "correcta": 2,
-      "explicacion": "Las dos primeras son las proporciones del detector, y el enunciado dice que no cambian. La tercera mezcla los avisos de los dos grupos. Con menos libros sin registrar hay menos avisos ciertos y casi los mismos falsos, así que baja la parte de avisos ciertos. Si elegiste la primera, pensaste en la cantidad de avisos ciertos. Esa cantidad baja, pero la proporción entre los libros sin registrar queda igual."
+      "explicacion": "Los dos primeros porcentajes son los del detector, y el enunciado dice que no cambian. El tercero mezcla los avisos de los dos grupos. Si pasa la misma cantidad de libros, con menos libros sin registrar hay menos avisos ciertos y casi los mismos falsos, así que baja la parte de avisos ciertos. Si elegiste el primero, pensaste en la cantidad de avisos ciertos. Esa cantidad baja, pero el porcentaje entre los libros sin registrar queda igual."
     },
     {
       "id": "c2-3",

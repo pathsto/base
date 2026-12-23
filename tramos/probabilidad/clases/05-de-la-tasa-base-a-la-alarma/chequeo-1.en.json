@@ -1,14 +1,14 @@
 {
-  "original": "e492814193b5",
+  "original": "14b7d2591987",
   "preguntas": {
     "c1-1": {
-      "enunciado": "At a fictional concert, a reader checks the tickets. It flags 90 out of every 100 duplicate tickets and, by mistake, 10 out of every 100 good ones. Out of every 1,000 people, 10 bring a duplicate ticket. The reader flags Ema, who went through like anyone else. Which is more likely?",
+      "enunciado": "At a fictional concert, a reader checks the tickets. It flags 80 out of every 100 duplicate tickets and, by mistake, 10 out of every 100 good ones. Out of every 1,000 people, 20 bring a duplicate ticket. The reader flags Ema, who went through like anyone else. Which is more likely?",
       "opciones": [
         "That Ema’s ticket is a duplicate",
         "That Ema’s ticket is good",
         "Both are equally likely"
       ],
-      "explicacion": "Count 1,000 people. Of the 10 with a duplicate ticket, the reader flags 9. Of the 990 with a good ticket, it flags 99 by mistake. That’s 108 alerts and only 9 are true: 8%. If you chose the duplicate, you used the 90 out of every 100, which is counted within the duplicate tickets and not within the alerts."
+      "explicacion": "Count 1,000 people. Of the 20 with a duplicate ticket, the reader flags 16. Of the 980 with a good ticket, it flags 98 by mistake. That’s 114 alerts and only 16 are true: 14%. If you chose the duplicate, you used the 80 out of every 100, which is counted within the duplicate tickets and not within the alerts."
     },
     "c1-2": {
       "enunciado": "At the same fictional concert, Leo brings a duplicate ticket, the reader doesn’t flag it and Leo gets in. Which box does this go in?",

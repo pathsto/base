@@ -1,5 +1,5 @@
 {
-  "original": "75e23fb4e87d",
+  "original": "7639f08b3a30",
   "titulo": "From the base rate to the alarm",
   "objetivos": [
     "Build a detector’s four-box table by counting people, from the base rate and its two percentages.",
@@ -24,7 +24,7 @@
       "para_que": "The breathalyzer example in the practice and the idea of counting people come from here. “Example 2: Drunk drivers” is enough in the English edition; in the Spanish one it’s Example 1."
     },
     "sensibilidad": {
-      "para_que": "The technical names for two percentages in this class: sensitivity is how much the detector catches, and specificity, how many of those who don’t have it get no alert. The definitions are enough. In Spanish, with an English edition."
+      "para_que": "The technical names, for later. Sensitivity is how much the detector catches. Specificity is how many of those who don’t have it get no alert: if it makes a mistake with 5 out of every 100, it’s 95%. The definitions are enough. In Spanish, with an English edition."
     }
   },
   "pasos": {

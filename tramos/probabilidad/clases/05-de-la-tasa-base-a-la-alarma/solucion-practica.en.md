@@ -1,5 +1,5 @@
 ---
-original: 7b6f21fa09b4
+original: c4da2cbb1cc7
 ---
 # Compare your tables
 
@@ -89,7 +89,7 @@ One possible note:
 
 > In the competition team, 86 out of every 100 people flagged had an injury. That figure is correct and holds for that team, where 40 out of every 100 were injured. In the recreational groups injuries are much rarer: 1 out of every 100. If the questionnaire behaves the same way, we expect about 540 alerts, and about 45 of those people will have an injury: 8 out of every 100. We’re assuming it catches and makes mistakes in the same proportion as in competition, and that hasn’t been tested. Going from 86 down to 8 doesn’t mean the questionnaire has got worse or that it’s useless. To decide, we still need to know how much it costs to examine 540 people and what happens to the 5 injured people who get no alert.
 
-Your note can use other words. Four things can’t be missing: the 86 holds only for the first group, the base rate changes, you expect about 8 out of every 100, and you’re assuming both percentages stay the same.
+Your note can use other words. Five things can’t be missing: the 86 holds only for the first group, the base rate changes, you expect about 8 out of every 100, you’re assuming both percentages stay the same, and this isn’t enough to conclude whether the questionnaire is worth using.
 
 If you looked for a flaw in the questionnaire, that’s understandable: the draft draws attention to the tool. What changed is the group.
 

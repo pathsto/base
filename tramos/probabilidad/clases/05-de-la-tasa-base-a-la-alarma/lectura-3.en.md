@@ -1,5 +1,5 @@
 ---
-original: f78818a7515a
+original: 18d1b29665e9
 ---
 # Decide with a survey
 
@@ -15,7 +15,7 @@ To know how much to believe an alert, follow these steps.
 
 When what you’re looking for is rare, it’s common for most alerts to be false, even with a detector that rarely makes mistakes. That isn’t enough to say the detector is useless.
 
-Think of two alerts that are true 10 out of every 100 times. One makes you run your card through a reader again. The other stops a full train. The percentage is the same, and the trouble a false alert causes isn’t. What you lose when the detector stays silent doesn’t weigh the same either. To decide what to do with an alert you need that other piece of information: how much each mistake costs.
+Think of two alerts that are true 10 out of every 100 times. One makes you run your card through a reader again. The other stops a full train. The percentage is the same, and the trouble a false alert causes isn’t. What you lose when the detector stays silent doesn’t weigh the same either. To decide what to do with an alert, besides the percentage you need another piece of information: how much each mistake costs.
 
 ## Try it without a model
 
@@ -32,9 +32,9 @@ Keep your answers for the check.
 
 ## Takeaways
 
-- How often a detector is right and how much to believe its alert are two different questions: you divide by different groups.
-- Without the base rate you can’t know what part of the alerts are true.
+- How much a detector catches, how often it’s right overall and how many of its alerts are true are three different questions: you divide by different groups.
+- The detector’s two percentages aren’t enough to work out what part of the alerts are true: you also need the base rate.
 - If what you’re looking for is rare, a few mistakes over many people can add up to more than all the correct alerts.
-- The fact that many alerts are false doesn’t tell you what to do with them. That depends on how much each mistake costs.
+- The fact that many alerts are false isn’t enough to decide what to do with them. You also need to know how much each mistake costs.
 
 > **Source.** Original procedure and fictional cases, based on the calculation with people in [Falacia de la frecuencia base](https://es.wikipedia.org/w/index.php?title=Falacia_de_la_frecuencia_base&oldid=170569549), by Wikipedia contributors, version of November 19, 2025, in Spanish, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The [English edition](https://en.wikipedia.org/w/index.php?title=Base_rate_fallacy&oldid=1392870499) has the same calculation.

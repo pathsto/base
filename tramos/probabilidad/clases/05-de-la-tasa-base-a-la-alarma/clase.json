@@ -32,7 +32,7 @@
     {
       "ref": "sensibilidad",
       "grupo": "profundizar",
-      "para_que": "Los nombres técnicos de dos porcentajes de la clase: la sensibilidad es cuánto reconoce el detector, y la especificidad, con cuántos de los que no lo tienen se queda callado. Alcanza con «Definición». Tiene edición en inglés."
+      "para_que": "Los nombres técnicos, para más adelante. La sensibilidad es cuánto reconoce el detector. La especificidad es con cuántos de los que no lo tienen se queda callado: si se equivoca con 5 de cada 100, es del 95 %. Alcanza con «Definición». Tiene edición en inglés."
     }
   ],
   "decision": {

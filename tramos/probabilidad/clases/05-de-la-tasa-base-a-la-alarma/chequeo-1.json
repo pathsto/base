@@ -3,14 +3,14 @@
     {
       "id": "c1-1",
       "tipo": "opcion",
-      "enunciado": "En un recital ficticio, un lector revisa las entradas. Avisa con 90 de cada 100 entradas repetidas y, por error, con 10 de cada 100 entradas buenas. De cada 1.000 personas, 10 traen una entrada repetida. El lector avisa con Ema, que pasó como cualquiera. ¿Qué es más probable?",
+      "enunciado": "En un recital ficticio, un lector revisa las entradas. Avisa con 80 de cada 100 entradas repetidas y, por error, con 10 de cada 100 entradas buenas. De cada 1.000 personas, 20 traen una entrada repetida. El lector avisa con Ema, que pasó como cualquiera. ¿Qué es más probable?",
       "opciones": [
         "Que su entrada esté repetida",
         "Que su entrada sea buena",
         "Las dos cosas son igual de probables"
       ],
       "correcta": 1,
-      "explicacion": "Contá 1.000 personas. De las 10 con entrada repetida, el lector avisa con 9. De las 990 con entrada buena, avisa por error con 99. Son 108 avisos y solo 9 son ciertos: el 8 %. Si elegiste que está repetida, usaste el 90 de cada 100, que se cuenta entre las entradas repetidas y no entre los avisos."
+      "explicacion": "Contá 1.000 personas. De las 20 con entrada repetida, el lector avisa con 16. De las 980 con entrada buena, avisa por error con 98. Son 114 avisos y solo 16 son ciertos: el 14 %. Si elegiste que está repetida, usaste el 80 de cada 100, que se cuenta entre las entradas repetidas y no entre los avisos."
     },
     {
       "id": "c1-2",
