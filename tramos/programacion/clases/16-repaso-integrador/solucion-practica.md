@@ -68,13 +68,13 @@ Con `[-3, 2, -4, 5, -2]` se espera 5 y devuelve 11: `sumados` pasa por 3, 4, 9, 
 
 | Propuesta | `[-1, -1]` | `[-2, 1]` | `[-3, 2, -4, 5, -2]` | Qué pasa |
 | --- | --- | --- | --- | --- |
-| A | 2 | 2 | 5 | Corrige. Después de sumar los que faltan, el armario queda en 0 |
-| B | 2 | 1 | 2 | No corrige. Se queda con la última deuda, no con la más grande |
+| A | 2 | 1 | 2 | No corrige. Se queda con la última deuda, no con la más grande |
+| B | 2 | 2 | 5 | Corrige. Después de sumar los que faltan, el armario queda en 0 |
 | C | 2 | 2 | 5 | Corrige. Se queda con la deuda más grande |
 
-B arregla `[-1, -1]`, donde la última deuda es también la más grande. Quien prueba solo su contraejemplo la acepta. Por eso se vuelven a hacer todas las pruebas.
+A arregla `[-1, -1]`, donde la última deuda es también la más grande. Quien prueba solo su contraejemplo la acepta. Por eso se vuelven a hacer todas las pruebas.
 
-A y C valen las dos. A hace lo que contaba el autor. Esta es A:
+B y C valen las dos. B hace lo que contaba el autor. Esta es B:
 
 ```python
 def abrir(movimientos):
@@ -100,7 +100,7 @@ print(abrir([6, -2, -5, 4, -3]), 1)
 
 Salen `2 2`, `2 2`, `5 5`, `2 2`, `0 0`, `1 1`, `2 2`, `2 2`, `0 0` y `1 1`.
 
-**La defensa de A.** La frase es: «Para los movimientos ya recorridos, `sumados` es el mínimo con el que hay que abrir, y `hay` es lo que quedaría en el armario abriendo con esa cantidad».
+**La defensa de B.** La frase es: «Para los movimientos ya recorridos, `sumados` es el mínimo con el que hay que abrir, y `hay` es lo que quedaría en el armario abriendo con esa cantidad».
 
 - **Empieza.** Sin movimientos, el mínimo es 0 y quedan 0.
 - **Sigue, si el retiro nuevo alcanza o es una devolución.** Lo que servía sigue sirviendo, y con menos ya se quedaba corto un retiro anterior. `hay` queda al día.

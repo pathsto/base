@@ -64,8 +64,8 @@ En la línea 7, `hay` es negativo, así que restarlo suma: si `sumados` es 0 y `
 2. **Informar (3 min).** Entrada, lo esperado con la frase del pedido y lo que devuelve.
 3. **Ubicar (6 min).** Hacé la tabla de tu contraejemplo. ¿En qué vuelta la función deja de hacer lo que cuenta su autor? Escribí en una oración **con qué listas falla**, no solo con cuál.
 4. **Tres propuestas (8 min).** Antes de comprobar, predecí para cada una qué devuelve con tu contraejemplo y con `[-3, 2, -4, 5, -2]`. Volvé a la función original entre una y otra.
-   - Propuesta A: agregar `hay = 0` después de la línea 7, adentro del `if`.
-   - Propuesta B: que la línea 7 diga `sumados = -hay`.
+   - Propuesta A: que la línea 7 diga `sumados = -hay`.
+   - Propuesta B: agregar `hay = 0` después de la línea 7, adentro del `if`.
    - Propuesta C: que la línea 6 diga `if -hay > sumados:` y la 7, `sumados = -hay`.
 5. **Defender (10 min).** Elegí una que corrija la función, escribila entera y volvé a hacer **todas** las pruebas. Después defendela para cualquier lista: qué frase vale al terminar cada vuelta, por qué empieza, por qué sigue y por qué termina. Cerrá con las dos mitades: por qué con lo que devuelve alcanza y por qué con uno menos no.
 

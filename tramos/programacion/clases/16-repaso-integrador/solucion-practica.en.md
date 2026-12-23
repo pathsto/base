@@ -1,5 +1,5 @@
 ---
-original: 75330cfeff0c
+original: 9c372c8e8ca0
 ---
 # One way to solve the helmets
 
@@ -71,13 +71,13 @@ With `[-3, 2, -4, 5, -2]` the expected result is 5 and it returns 11: `added` go
 
 | Proposal | `[-1, -1]` | `[-2, 1]` | `[-3, 2, -4, 5, -2]` | What happens |
 | --- | --- | --- | --- | --- |
-| A | 2 | 2 | 5 | It corrects it. After adding the missing ones, the cupboard is at 0 |
-| B | 2 | 1 | 2 | It does not correct it. It keeps the last debt, not the largest |
+| A | 2 | 1 | 2 | It does not correct it. It keeps the last debt, not the largest |
+| B | 2 | 2 | 5 | It corrects it. After adding the missing ones, the cupboard is at 0 |
 | C | 2 | 2 | 5 | It corrects it. It keeps the largest debt |
 
-B fixes `[-1, -1]`, where the last debt is also the largest. Someone who tests only their counterexample accepts it. That is why all the tests are done again.
+A fixes `[-1, -1]`, where the last debt is also the largest. Someone who tests only their counterexample accepts it. That is why all the tests are done again.
 
-A and C are both valid. A does what the author said. This is A:
+B and C are both valid. B does what the author said. This is B:
 
 ```python
 def opening(moves):
@@ -103,7 +103,7 @@ print(opening([6, -2, -5, 4, -3]), 1)
 
 `2 2`, `2 2`, `5 5`, `2 2`, `0 0`, `1 1`, `2 2`, `2 2`, `0 0` and `1 1` come out.
 
-**The defense of A.** The sentence is: “For the moves already covered, `added` is the minimum you have to open with, and `stock` is what would be left in the cupboard if you opened with that number”.
+**The defense of B.** The sentence is: “For the moves already covered, `added` is the minimum you have to open with, and `stock` is what would be left in the cupboard if you opened with that number”.
 
 - **It starts.** With no moves, the minimum is 0 and 0 are left.
 - **It goes on, if there is enough for the new withdrawal or it is a return.** What worked still works, and with less an earlier withdrawal already fell short. `stock` is up to date.

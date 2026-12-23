@@ -1,5 +1,5 @@
 ---
-original: 934d0acc2852
+original: 3db619acdf86
 ---
 # The club’s helmets
 
@@ -67,8 +67,8 @@ On line 7, `stock` is negative, so subtracting it adds: if `added` is 0 and `sto
 2. **Report (3 min).** Input, expected result with the sentence from the request, and what it returns.
 3. **Locate (6 min).** Make the table for your counterexample. In which round does the function stop doing what its author says? Write in one sentence **which lists it fails with**, not just which one.
 4. **Three proposals (8 min).** Before checking, predict for each one what it returns with your counterexample and with `[-3, 2, -4, 5, -2]`. Go back to the original function between one and the next.
-   - Proposal A: add `stock = 0` after line 7, inside the `if`.
-   - Proposal B: line 7 says `added = -stock`.
+   - Proposal A: line 7 says `added = -stock`.
+   - Proposal B: add `stock = 0` after line 7, inside the `if`.
    - Proposal C: line 6 says `if -stock > added:` and line 7, `added = -stock`.
 5. **Defend (10 min).** Choose one that corrects the function, write it out in full and do **all** the tests again. Then defend it for any list: which sentence holds at the end of each round, why it starts, why it goes on and why it ends. Close with both halves: why what it returns is enough and why one less is not.
 

@@ -33,10 +33,10 @@
     },
     {
       "id": "final-4",
-      "enunciado": "Caso ficticio. Un torneo pide: **«Recibís los puntajes. Son por lo menos dos, todos distintos y mayores que 0. Devolvé el segundo más alto»**.\n\n```python\ndef segundo(puntajes):\n    primero = 0\n    segundo = 0\n    for p in puntajes:\n        if p > primero:\n            segundo = primero\n            primero = p\n    return segundo\n```\n\nCon `[3, 7]` y con `[2, 5, 8]` da bien. Decí con qué listas falla, mostrá una de dos puntajes y corregila. Antes de comprobar, predecí qué va a devolver la función corregida con `[4, 9, 6]`.",
+      "enunciado": "Caso ficticio. Un torneo pide: **«Recibís los puntajes. Son por lo menos dos, todos distintos y mayores que 0. Devolvé el segundo más alto»**.\n\n```python\ndef segundo(puntajes):\n    primero = 0\n    segundo = 0\n    for p in puntajes:\n        if p > primero:\n            segundo = primero\n            primero = p\n    return segundo\n```\n\nCon `[3, 7]` y con `[2, 5, 8]` da bien. Decí con qué listas falla, mostrá una de dos puntajes y corregila. Antes de comprobar, predecí qué va a devolver la función corregida con `[5, 9, 7]`.",
       "tipo": "abierta",
-      "respuesta_modelo": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[4, 9, 6]` predigo 6: el 9 deja `segundo` en 4 y el 6 lo reemplaza.",
-      "explicacion": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[4, 9, 6]` predigo 6: el 9 deja `segundo` en 4 y el 6 lo reemplaza. La función original devuelve 4 con esa lista. Las dos pruebas que pasaban iban de menor a mayor, y así cada puntaje entra en el `if`. Escribir `if p > segundo:` en lugar de `elif` rompe lo que andaba: con `[3, 7]`, el 7 pasa a ser `primero` y también `segundo`. La frase que defiende la corrección es: al terminar cada vuelta, `primero` y `segundo` son los dos más altos de lo recorrido, con 0 donde todavía falta alguno."
+      "respuesta_modelo": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[5, 9, 7]` predigo 7: el 9 deja `segundo` en 5 y el 7 lo reemplaza.",
+      "explicacion": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[5, 9, 7]` predigo 7: el 9 deja `segundo` en 5 y el 7 lo reemplaza. La función original devuelve 5 con esa lista. Las dos pruebas que pasaban iban de menor a mayor, y así cada puntaje entra en el `if`. Escribir `if p > segundo:` en lugar de `elif` rompe lo que andaba: con `[3, 7]`, el 7 pasa a ser `primero` y también `segundo`. La frase que defiende la corrección es: al terminar cada vuelta, `primero` y `segundo` son los dos más altos de lo recorrido, con 0 donde todavía falta alguno."
     },
     {
       "id": "final-5",
@@ -47,15 +47,15 @@
     },
     {
       "id": "final-6",
-      "enunciado": "Caso ficticio. La luz de un patio se prende solamente cuando esta condición da `True`:\n\n```python\noscuro and (movimiento or timbre)\n```\n\nLa luz funciona bien. Alguien se mueve en el patio y no se prende. ¿Qué se puede asegurar?",
+      "enunciado": "Caso ficticio. El ventilador de un aula se enciende solamente cuando esta condición da `True`:\n\n```python\ncalor and (gente or pedido)\n```\n\nEl ventilador funciona bien. Hay gente en el aula y está apagado. ¿Qué se puede asegurar?",
       "tipo": "opcion",
       "opciones": [
-        "Que no está oscuro",
-        "Que nadie tocó el timbre",
-        "Nada, ni de la oscuridad ni del timbre"
+        "Que no hace calor",
+        "Que nadie lo pidió",
+        "Nada, ni del calor ni del pedido"
       ],
       "correcta": 0,
-      "explicacion": "No está oscuro. Con alguien moviéndose, `movimiento or timbre` da `True`, hayan tocado el timbre o no. Si estuviera oscuro, el `and` también daría `True` y la luz se prendería. Del timbre no se sabe nada: el paréntesis ya daba `True` sin él. Los paréntesis se resuelven primero."
+      "explicacion": "No hace calor. Con gente en el aula, `gente or pedido` da `True`, lo hayan pedido o no. Si hiciera calor, el `and` también daría `True` y el ventilador estaría encendido. Del pedido no se sabe nada: el paréntesis ya daba `True` sin él. Los paréntesis se resuelven primero."
     },
     {
       "id": "final-7",
