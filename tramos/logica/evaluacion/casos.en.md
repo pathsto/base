@@ -1,5 +1,5 @@
 ---
-original: b7737b264ab7
+original: e7ded0c0e3ca
 ---
 
 # Cases to check yourself in Logic and discrete mathematics
@@ -222,13 +222,13 @@ A group is testing a board game and its app. The person who wrote the app defend
 - **The cards.** (i) holds and (ii) doesn't.
   - (i) Suppose Q is transitive, x beats y on the rebound and y beats z on the rebound. There are cards u and v with x Q u, u Q y, y Q v and v Q z. Since Q is transitive, x Q y and y Q z. So x beats z on the rebound, with y in the middle. Another way: Q being transitive is Q ∘ Q ⊆ Q, and then (Q ∘ Q) ∘ (Q ∘ Q) ⊆ Q ∘ Q.
   - (ii) With three cards, Q = {(a, b), (b, c)}. The only rebound pair is (a, c). That relation is transitive, because it has no two pairs in a row. Q isn't: it has (a, b) and (b, c), and it is missing (a, c).
-  - **Must be there:** in (i), the cards in the middle of each rebound, the use of Q being transitive to get x Q y and y Q z, and that y is in the middle between x and z (x Q z alone is not enough), or the complete calculation with sets; in (ii), the pairs in Q, the rebound pairs and the missing pair.
+  - **Must be there:** in (i), the cards in the middle of each rebound and the use of Q being transitive to show that one same card is in the middle between x and z: x beats that card and that card beats z. Card y works, and so do u and v. x Q z alone is not enough. The complete calculation with sets also counts; in (ii), the pairs in Q, the rebound pairs and the missing pair.
   - **For outstanding:** in (i) the hypothesis can't be dropped. With Q = {(a, b), (b, c), (c, d), (d, e)}, the rebound pairs are (a, c), (b, d) and (c, e), and (a, e) is missing.
 - **The round board.** It holds, but the 20 turns alone don't prove it. After turn n, the piece is on the remainder of 1 + 2 + ⋯ + n divided by 7.
   - The next seven turns add up to (n + 1) + (n + 2) + ⋯ + (n + 7) = 7n + 28 = 7(n + 4), a multiple of 7. So the position after turn n + 7 is the same as after turn n.
   - The positions after turns 1 to 7 are 1, 3, 6, 3, 1, 0 and 0. None is 2, 4 or 5. By strong induction with those seven base cases, no position is.
   - Another way: go through the seven classes of n modulo 7. Modulo 7, 4 · 2 ≡ 1, so the position is ≡ 4 · n(n + 1). For n ≡ 0, 1, 2, 3, 4, 5 and 6 it gives 0, 1, 3, 6, 3, 1 and 0.
-  - **Must be there:** a reason why the positions repeat, the seven classes or another argument that covers every n, in addition to the calculations. “You can see that it repeats” over 20 turns is not enough.
+  - **Must be there:** why the positions repeat every seven turns, with the first seven worked out; or the seven classes of n modulo 7, with their calculations and why they are enough; or another argument that covers every n. “You can see that it repeats” over 20 turns is not enough.
   - **For outstanding:** it depends on the 7. On a board with 8 squares, the positions after turns 0 to 7 are 0, 1, 3, 6, 2, 7, 5 and 4: all of them appear.
 - **The map.** One path is muelle → bosque → faro → cueva → mina, of length 4. The claim holds.
   - From each place you can reach faro: muelle → bosque → faro and cueva → mina → puente → faro go through all the others. And from faro you can reach each one: faro → muelle → bosque and faro → cueva → mina → puente. To go from a place x to another y, you go from x to faro and from faro to y.

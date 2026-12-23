@@ -1,7 +1,7 @@
 {
-  "original": "b8827c3f3d8b",
+  "original": "9ca3d3b6e428",
   "titulo": "Shared Paths To stages",
-  "descripcion": "Five stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
+  "descripcion": "Six stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
   "tramos": {
     "pensamiento-critico": {
       "titulo": "Critical thinking and argumentation"
@@ -17,6 +17,9 @@
     },
     "probabilidad": {
       "titulo": "Probability and statistics"
+    },
+    "modelos-ia": {
+      "titulo": "How AI models work"
     }
   }
 }

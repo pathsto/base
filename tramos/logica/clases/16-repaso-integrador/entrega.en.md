@@ -1,5 +1,5 @@
 ---
-original: c842c0f61e4d
+original: 388b9e7fcfa1
 ---
 # My signature
 
@@ -14,7 +14,7 @@ This submission closes the class, not the stage. Copy the table and fill it in. 
 | What | Status |
 |---|---|
 | The three challenges in the stage plan | |
-| The project, reviewed by two peers who have already passed the stage | |
+| The project, reviewed by two peers who have already passed the stage and by the person who maintains the path | |
 | The written exam of proofs, without assistance | |
 | The oral exam without assistance, with another person | |
 

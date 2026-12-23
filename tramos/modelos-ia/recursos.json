@@ -1,0 +1,323 @@
+{
+  "recursos": [
+    {
+      "id": "slp3",
+      "titulo": "Speech and Language Processing (3.ª edición, borrador del 19 de agosto de 2026)",
+      "autor": "Dan Jurafsky y James H. Martin",
+      "url": "https://web.stanford.edu/~jurafsky/slp3/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para las clases 1 a 5 y 9 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "google-lenguaje",
+      "titulo": "Machine Learning Crash Course · Introduction to Large Language Models",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para las clases 1 y 3. Muestra qué es un modelo de lenguaje, una tabla de probabilidades para completar una frase y por qué un contexto más largo se queda sin ejemplos. Está en inglés; la versión en español del sitio es una traducción automática.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "bpe",
+      "titulo": "Neural Machine Translation of Rare Words with Subword Units (ACL 2016)",
+      "autor": "Rico Sennrich, Barry Haddow y Alexandra Birch",
+      "url": "https://aclanthology.org/P16-1162/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 2. La sección 3.2, en inglés, explica cómo unir el par más frecuente y trae un programa corto. Hacé primero las uniones a mano y después compará.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "minbpe",
+      "titulo": "minbpe",
+      "autor": "Andrej Karpathy",
+      "url": "https://github.com/karpathy/minbpe",
+      "licencia": "MIT",
+      "idioma": "en",
+      "por_que": "Para la clase 2. El README, en inglés, muestra un ejemplo mínimo que entrena, convierte un texto en tokens y lo vuelve a armar. Usalo para contrastar tu programa; no hace falta instalarlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "tokens-idiomas",
+      "titulo": "Language Model Tokenizers Introduce Unfairness Between Languages (NeurIPS 2023)",
+      "autor": "Aleksandar Petrov, Emanuele La Malfa, Philip H. S. Torr y Adel Bibi",
+      "url": "https://arxiv.org/abs/2305.15425",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para las clases 2 y 13. La introducción, en inglés, muestra que el mismo texto puede ocupar muchos más tokens en un idioma que en otro. Los números son de los modelos que midieron en 2023.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "n-grama",
+      "titulo": "N-grama",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/N-grama",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. Repasá en español qué es un par de elementos seguidos y cómo se usa para predecir el siguiente.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "python-random",
+      "titulo": "random: números pseudoaleatorios en Python",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/random.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para las clases 4 y 16. Consultá `random.choices`, que sortea con pesos, y `random.seed`, que permite repetir el mismo sorteo. En la 16, `random.choices` sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "softmax",
+      "titulo": "Función SoftMax",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Funci%C3%B3n_SoftMax",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para las clases 4 y 7. Mirá el ejemplo con números y la parte de temperatura. El artículo usa potencias de otro número (e, cerca de 2,718) en lugar de 2; el procedimiento es el mismo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "google-descenso",
+      "titulo": "Machine Learning Crash Course · Gradient descent",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 6. Leé la lista de pasos y las curvas de error, en inglés. Podés saltear la parte desplegable con derivadas: en la clase se prueba a cada lado en vez de derivar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "google-paso",
+      "titulo": "Machine Learning Crash Course · Hyperparameters",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 6. La parte sobre la tasa de aprendizaje, en inglés, muestra con curvas qué pasa con un paso muy chico o muy grande. Ahí el paso depende de la pendiente y puede rebotar; en la versión de la clase se frena.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-softmax",
+      "titulo": "Dive into Deep Learning · Softmax Regression",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 7. La sección 3.1, en inglés, explica cómo pasar puntajes a probabilidades y cómo medir el error. Usa matrices y derivadas; alcanza con seguir la idea. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "google-sobreajuste",
+      "titulo": "Machine Learning Crash Course · Overfitting",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting/overfitting",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 8. Compará las dos curvas de error, en inglés: la de lo que el modelo vio y la de lo que no vio.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "sobreajuste",
+      "titulo": "Sobreajuste",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Sobreajuste",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 8. Repasá en español qué cambia entre ajustar los ejemplos y servir para casos nuevos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "d2l-cambio",
+      "titulo": "Dive into Deep Learning · Environment and Distribution Shift",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para las clases 8 y 16. Los ejemplos del comienzo de la sección 3.6, en inglés, muestran modelos que medían bien y fallaron cuando cambiaron los datos. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "coseno",
+      "titulo": "Similitud coseno",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Similitud_coseno",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 9. Consultá la fórmula y qué significa que el resultado esté cerca de 1 o de 0.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "d2l-atencion",
+      "titulo": "Dive into Deep Learning · Queries, Keys, and Values",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_attention/queries-keys-values.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para las clases 10 y 12. Presenta la atención, en inglés, como una búsqueda en un diccionario que devuelve un promedio con pesos en lugar de un solo valor. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-capas",
+      "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 11. En §4.1, en inglés, mirá por qué una sola unidad no resuelve «una o la otra, pero no las dos» (ahí se llama XOR) y cómo se resuelve con dos. Sus unidades dejan pasar el número cuando es positivo, en lugar de encenderse o no. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-parametros",
+      "titulo": "Dive into Deep Learning · Model Construction",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_builders-guide/model-construction.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 12. Leé solo el comienzo de §5.1.5.2, en inglés: cuenta los parámetros de una red chica, capa por capa. Esa red no tiene atención. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-memoria",
+      "titulo": "Dive into Deep Learning · Parameters, State, and Memory",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_builders-guide/parameters-state-memory.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 13. Leé el comienzo de §5.2, en inglés: muestra cuánta memoria ocupan los parámetros de un modelo de 8 mil millones con 4 bytes por número. Entrenarlo pide más. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contexto-largo",
+      "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",
+      "autor": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni y Percy Liang",
+      "url": "https://aclanthology.org/2024.tacl-1.9/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 13. Leé el resumen y la introducción, en inglés: en los modelos que probaron, importaba en qué lugar del texto estaba el dato. Es un resultado de 2024 y puede cambiar.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "google-ajuste",
+      "titulo": "Machine Learning Crash Course · Fine-tuning, distillation, and prompt engineering",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/tuning",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 14. La parte sobre fine-tuning (seguir entrenando un modelo con ejemplos de una tarea), en inglés, distingue cambiar los parámetros de cambiar el texto que recibe.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "instrucciones",
+      "titulo": "Training language models to follow instructions with human feedback (2022)",
+      "autor": "Long Ouyang y otros",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 14. Leé el resumen y la introducción, en inglés: qué mejoró al entrenar con preferencias de personas y qué errores siguieron.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "por-que-inventan",
+      "titulo": "Why Language Models Hallucinate (2025)",
+      "autor": "Adam Tauman Kalai, Ofir Nachum, Santosh S. Vempala y Edwin Zhang",
+      "url": "https://arxiv.org/abs/2509.04664",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Leé la introducción, en inglés: por qué un modelo falla con datos que vio una sola vez y por qué un examen que no descuenta errores premia adivinar. Las demostraciones son optativas.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "calibracion",
+      "titulo": "On Calibration of Modern Neural Networks (ICML 2017)",
+      "autor": "Chuan Guo, Geoff Pleiss, Yu Sun y Kilian Q. Weinberger",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 15. La introducción, en inglés, compara la probabilidad que un clasificador le da a su respuesta con las veces que acierta. Mide modelos que clasifican imágenes y documentos: no es lo mismo que la seguridad que un modelo de lenguaje escribe en su respuesta.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "seguridad-declarada",
+      "titulo": "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs (ICLR 2024)",
+      "autor": "Miao Xiong y otros",
+      "url": "https://arxiv.org/abs/2306.13063",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Leé el resumen, en inglés: en los modelos que probaron, la seguridad que declaraban con palabras tendía a ser mayor que sus aciertos. Es un resultado de 2024 y puede cambiar.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "google-datos",
+      "titulo": "Machine Learning Crash Course · Dividing the original dataset",
+      "autor": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para las clases 8 y 16. Muestra, en inglés, cómo los casos repetidos entre entrenamiento y prueba inflan un resultado y por qué una prueba se gasta si se la usa muchas veces.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ims-sorteos",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 12: Confidence intervals with bootstrapping",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "url": "https://openintro-ims.netlify.app/foundations-bootstrapping",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "por_que": "Para la clase 16. En §12.1, en inglés, seguí cómo se vuelven a sortear los propios datos, con repetición, para ver cuánto cambia un resultado. Alcanza con la idea: el intervalo que calcula después no se usa acá.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contaminacion",
+      "titulo": "NLP Evaluation in trouble (Findings of EMNLP 2023)",
+      "autor": "Oscar Sainz y otros",
+      "url": "https://aclanthology.org/2023.findings-emnlp.722/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 16. Las secciones 1 a 4, en inglés, distinguen formas en que un modelo pudo haber visto la prueba antes de rendirla y cómo detectarlo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "fichas",
+      "titulo": "Model Cards for Model Reporting (2019)",
+      "autor": "Margaret Mitchell y otros",
+      "url": "https://arxiv.org/abs/1810.03993",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 16 y para el proyecto. La introducción, en inglés, propone acompañar cada modelo con una ficha que diga para qué sirve y cómo se midió en distintos grupos.",
+      "tipo": "articulo",
+      "revisado": null
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-original: da5eb009b047
+original: fba24af826ec
 ---
 # The closed dossier and the rehearsed oral (20 min)
 
@@ -30,11 +30,12 @@ Copy the table and complete it. “Not yet” is an answer.
 | My dossier is about three claims I checked myself | |
 | It's published in a repository, with its report | |
 | Two peers who have already passed the stage reviewed it | |
+| The person who maintains the path reviewed it | |
 | I passed the stage's three challenges (none have been published yet) | |
 | Another person gave me the oral with a case I hadn't seen | |
 | In the oral I solved part of one of those challenges | |
 
-This class doesn't complete the last four lines, even if you did all of it. If you rehearsed with another person, it was practice and not the stage's oral. If you don't have anyone yet, leave them as “not yet.”
+This class doesn't complete the last five lines, even if you did all of it. If you rehearsed with another person, it was practice and not the stage's oral. If you don't have anyone yet, leave them as “not yet.”
 
 The two lines about the challenges are “not yet” for everyone today. That's why nobody can pass the stage yet, even with the dossier published.
 

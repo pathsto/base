@@ -39,7 +39,7 @@ No se promedia: un criterio en «todavía no» no se compensa con otro en «dest
 
 Los 16 puntos de 20 y el mínimo de 2 por criterio son decisiones de diseño de Paths To, no umbrales que la investigación haya fijado. Se van a ajustar cuando haya datos de quienes cursen.
 
-**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y pide otras tres cosas: el dossier, revisado por dos pares que ya aprobaron el tramo; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, nadie puede aprobar todavía el tramo en el camino.
+**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y pide otras tres cosas: el dossier, revisado por dos pares que ya aprobaron el tramo y por quien mantiene el camino; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, nadie puede aprobar todavía el tramo en el camino.
 
 ## El examen de verdadero o falso
 
