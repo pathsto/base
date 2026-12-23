@@ -3,14 +3,14 @@
     {
       "id": "vf-cal-01",
       "tipo": "opcion",
-      "enunciado": "Se tiran dos dados parejos. Que la suma dé 7 es tan probable como que dé 4 o 10.",
+      "enunciado": "Una ruleta tiene tres colores que ocupan lo mismo, y se gira dos veces. Que salgan dos colores distintos es el doble de probable que ver dos veces el mismo.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "De las 36 casillas, 6 suman 7. Suman 4 tres casillas y suman 10 otras tres: también 6. Clase 2."
+      "explicacion": "Hay 3 × 3 = 9 casos igual de probables. En 3 se repite el color y en los otros 6, no. Clase 2."
     },
     {
       "id": "vf-cal-02",
@@ -75,14 +75,14 @@
     {
       "id": "vf-cal-07",
       "tipo": "opcion",
-      "enunciado": "Una app anunció «70 % de lluvia» para 40 días distintos, y llovió en 28. Los 12 días secos alcanzan para decir que esos 70 % estaban mal puestos.",
+      "enunciado": "Un taller les dijo a 40 clientes: «Hay un 90 % de probabilidad de que esté listo el martes». Estuvieron listos 36. Los 4 atrasos alcanzan para decir que ese 90 % estaba mal puesto.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Un 70 % anuncia que de cada 100 días así, unos 70 tienen lluvia. 28 de 40 es justo el 70 %: los 12 días secos eran parte del anuncio. Clase 1."
+      "explicacion": "Un 90 % anuncia que de cada 100 arreglos así, unos 10 se atrasan. 36 de 40 es justo el 90 %: los 4 atrasos eran parte del anuncio. Clase 1."
     },
     {
       "id": "vf-cal-08",
@@ -99,14 +99,14 @@
     {
       "id": "vf-cal-09",
       "tipo": "opcion",
-      "enunciado": "En un club hay 30 personas zurdas, y 6 de ellas hacen esgrima. En total hacen esgrima 24. Entonces es zurda 1 de cada 5 personas que hacen esgrima.",
+      "enunciado": "En un conservatorio hay 30 personas zurdas, y 6 de ellas tocan el chelo. En total tocan el chelo 24. Entonces es zurda 1 de cada 5 personas que tocan el chelo.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Entre quienes hacen esgrima, 6 de 24 son personas zurdas: 1 de cada 4. El 1 de cada 5 es al revés: cuántas de las zurdas hacen esgrima, 6 de 30. Clase 3."
+      "explicacion": "Entre quienes tocan el chelo, 6 de 24 son personas zurdas: 1 de cada 4. El 1 de cada 5 es al revés: cuántas de las zurdas tocan el chelo, 6 de 30. Clase 3."
     },
     {
       "id": "vf-cal-10",
@@ -147,14 +147,14 @@
     {
       "id": "vf-umb-03",
       "tipo": "opcion",
-      "enunciado": "Un seguro cuesta 50 pesos por año y paga entero un arreglo de 900, que hace falta en 4 de cada 100 casos. En promedio, comprarlo sale más barato que pagar los arreglos.",
+      "enunciado": "Un pasaje con cambio de fecha incluido cuesta 50 pesos más. Sin eso, cambiar la fecha cuesta 300, y hace falta en 1 de cada 10 viajes. En promedio, sale más barato comprar siempre el que lo incluye.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Sin seguro se gastan en promedio 0,04 × 900 = 36 pesos por año, menos que 50. Puede servirle igual a quien no pueda pagar 900 de golpe. Clase 7."
+      "explicacion": "Sin el cambio incluido se gastan en promedio 0,10 × 300 = 30 pesos por viaje, menos que 50. Puede servirle igual a quien no pueda pagar 300 de golpe. Clase 7."
     },
     {
       "id": "vf-umb-04",
@@ -183,14 +183,14 @@
     {
       "id": "vf-umb-06",
       "tipo": "opcion",
-      "enunciado": "Un puesto gana 90 pesos en 6 de cada 10 ferias y pierde 60 en las otras 4. En promedio gana 30 pesos por feria, aunque en ninguna gane justo 30.",
+      "enunciado": "Un puesto gana 100 pesos en 6 de cada 10 ferias y pierde 50 en las otras 4. En promedio gana 40 pesos por feria, y en ninguna gana justo 40.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "En 10 ferias: 6 × 90 − 4 × 60 = 300, o sea, 30 por feria. Es un promedio y no tiene que coincidir con lo que deja una feria. Clase 7."
+      "explicacion": "En 10 ferias: 6 × 100 − 4 × 50 = 400, o sea, 40 por feria. Es un promedio y no tiene que coincidir con lo que deja una feria. Clase 7."
     },
     {
       "id": "vf-umb-07",
@@ -207,14 +207,14 @@
     {
       "id": "vf-umb-08",
       "tipo": "opcion",
-      "enunciado": "Un taller usa el umbral que menos cuesta. Las fallas pasan a ser la mitad de frecuentes, y nada más cambia. El umbral que ahora conviene es más bajo que el de antes.",
+      "enunciado": "Una lavandería usa el umbral que menos cuesta. Cada aviso falso pasa a costar el triple, y nada más cambia. El umbral que ahora conviene es más bajo que el de antes.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Con menos fallas, los falsos positivos pesan más que antes. Eso empuja el umbral hacia arriba o lo deja donde está. Clase 8."
+      "explicacion": "Si un aviso falso cuesta más, conviene dar menos. Eso empuja el umbral hacia arriba o lo deja donde está. Clase 8."
     },
     {
       "id": "vf-umb-09",
@@ -255,14 +255,14 @@
     {
       "id": "vf-int-02",
       "tipo": "opcion",
-      "enunciado": "En un pueblo se sortearon 200 familias. Con un 95 % de confianza, tiene huerta entre el 41 % y el 55 %. Con eso no se puede asegurar que sea más de la mitad.",
+      "enunciado": "En un pueblo se sortearon 200 familias. Con un 95 % de confianza, tiene huerta entre el 52 % y el 66 %. Con eso no se puede afirmar, con esa confianza, que sea más de la mitad.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
-      "correcta": 0,
-      "explicacion": "Adentro del intervalo hay valores de menos de 50 %, como 43 %. La muestra es compatible con más de la mitad y con menos. Clase 13."
+      "correcta": 1,
+      "explicacion": "El intervalo entero queda por encima del 50 %. Con esa confianza, sí se puede decir que es más de la mitad. Clase 13."
     },
     {
       "id": "vf-int-03",
@@ -291,14 +291,14 @@
     {
       "id": "vf-int-05",
       "tipo": "opcion",
-      "enunciado": "De miles de sobres se sortearon 300 y ninguno estaba abierto. Con un 95 % de confianza, están abiertos como mucho cerca de 1 de cada 100.",
+      "enunciado": "De miles de sobres se sortearon 600 y ninguno estaba abierto. Con un 95 % de confianza, están abiertos como mucho cerca de 1 de cada 200.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Con cero casos sirve la regla del tres: 3 ÷ 300 = 0,01. Es un tope, no una estimación. Clase 13."
+      "explicacion": "Con cero casos sirve la regla del tres: 3 ÷ 600 = 0,005. Es un tope, no una estimación. Clase 13."
     },
     {
       "id": "vf-int-06",
@@ -315,43 +315,43 @@
     {
       "id": "vf-int-07",
       "tipo": "opcion",
-      "enunciado": "Un laboratorio publica 200 intervalos del 95 %, bien hechos y de sorteos distintos. Es de esperar que cerca de 10 no contengan el valor que buscaban.",
+      "enunciado": "Dos equipos sortean, cada uno por su lado, 300 árboles del mismo bosque. El intervalo del 95 % de los que tienen hongos va de 22 % a 32 % para uno y de 26 % a 37 % para el otro. Los dos pueden haber hecho bien la cuenta.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El método acierta en cerca de 95 de cada 100 sorteos. En 200, falla en unos 10, y nadie sabe en cuáles. Clase 13."
+      "explicacion": "Cada sorteo trae otros árboles, y el intervalo cambia con ellos. Que los dos no coincidan es lo común y no señala un error. Clase 13."
     },
     {
       "id": "vf-int-08",
       "tipo": "opcion",
-      "enunciado": "En la página de un diario contestan 9000 personas y el intervalo mide 2 puntos. En un sorteo de toda la ciudad contestan las 100 elegidas y mide 19. Para hablar de la ciudad conviene el primero.",
+      "enunciado": "Un hotel sorteó a 150 de sus huéspedes de enero, y contestaron todos. El intervalo del 95 % de los que volverían va de 69 % a 83 %. Con esa confianza, volvería entre el 69 % y el 83 % de los huéspedes del año.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "El primero es angosto y habla de quienes entran a esa página y quieren contestar. Tener más respuestas no corrige a quién se dejó afuera. Clase 13."
+      "explicacion": "El sorteo fue solo entre los huéspedes de enero, y de ellos habla el intervalo. Quienes van en otros meses pueden opinar distinto. Clase 13."
     },
     {
       "id": "vf-int-09",
       "tipo": "opcion",
-      "enunciado": "El intervalo del 95 % de un grupo va de 50 % a 60 % y el de otro, de 59 % a 69 %. Como se superponen, el de la diferencia tiene que contener el 0.",
+      "enunciado": "En dos sorteos separados, el intervalo del 95 % de un grupo va de 50 % a 60 % y el del otro, de 59 % a 69 %. Se superponen, y el de la diferencia deja afuera el 0.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
-      "correcta": 1,
-      "explicacion": "Que se superpongan no decide. Si cada grupo se sorteó por separado, la diferencia es de 9 puntos y su intervalo, de unos 2 a 16: el 0 queda afuera. Clase 15."
+      "correcta": 0,
+      "explicacion": "La diferencia es de 9 puntos y su intervalo va de unos 2 a 16. Que se superpongan no decide: hay que mirar el de la diferencia. Clase 15."
     },
     {
       "id": "vf-int-10",
       "tipo": "opcion",
-      "enunciado": "Un negocio hace la misma pregunta a 50 clientes sorteados y después, aparte, a otros 200. Es de esperar que el segundo intervalo mida cerca de la mitad que el primero.",
+      "enunciado": "Un negocio hace la misma pregunta a 90 clientes sorteados y después, aparte, a otros 360. Es de esperar que el segundo intervalo mida cerca de la mitad que el primero.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -363,14 +363,14 @@
     {
       "id": "vf-inf-01",
       "tipo": "opcion",
-      "enunciado": "El valor p de una prueba con sorteo es de 2 de cada 100. Entonces la probabilidad de que el cambio no sirva es de 2 de cada 100.",
+      "enunciado": "Se sortearon dos abonos entre 80 rosales, y el valor p dio 4 de cada 100. Eso quiere decir que, si la prueba se repite 100 veces, el abono que ganó vuelve a ganar en 96.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "El valor p parte de suponer que el cambio no hace nada y dice cada cuánto saldría una diferencia así o más grande. No dice qué tan probable es ese supuesto. Clase 14."
+      "explicacion": "El valor p parte de suponer que los dos abonos dan lo mismo y dice cada cuánto saldría una diferencia así o más grande. No dice qué va a pasar al repetir la prueba. Clase 14."
     },
     {
       "id": "vf-inf-02",
@@ -399,14 +399,14 @@
     {
       "id": "vf-inf-04",
       "tipo": "opcion",
-      "enunciado": "Se prueban 60 envases contra el de siempre, cada uno con su sorteo y una regla que deja pasar 5 de cada 100 envases inútiles. Si ninguno cambia nada, se esperan unos 3 hallazgos.",
+      "enunciado": "Una fábrica probó 80 aromas de jabón, cada uno con su sorteo, y llamó hallazgo a todo valor p de 5 de cada 100 o menos. Encontró 4. Si ningún aroma cambia nada, en promedio se esperan justo esos.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "60 × 0,05 = 3, en promedio. Encontrar tres no sería raro aunque ningún envase sirva. Clase 16."
+      "explicacion": "80 × 0,05 = 4, en promedio. Con tantas pruebas, algunos hallazgos aparecen solo por el sorteo. Clase 16."
     },
     {
       "id": "vf-inf-05",
@@ -459,7 +459,7 @@
     {
       "id": "vf-inf-09",
       "tipo": "opcion",
-      "enunciado": "Se probaron 10 cambios y, con la corrección de Bonferroni, ninguno quedó como hallazgo. Con eso queda mostrado que los 10 dan lo mismo que no cambiar nada.",
+      "enunciado": "Se probaron 12 cambios y, con la corrección de Bonferroni, ninguno quedó como hallazgo. Con eso queda mostrado que los 12 dan lo mismo que no cambiar nada.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -543,14 +543,14 @@
     {
       "id": "vf-cam-06",
       "tipo": "opcion",
-      "enunciado": "Con 100 personas sorteadas, el error estándar de una media es de 4 minutos. Para que baje a 2 alcanza con sortear 200.",
+      "enunciado": "Con 225 personas sorteadas, el error estándar de una media es de 2 minutos. Con solo 25 personas de la misma lista, sería de cerca de 18.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "El error estándar se divide por la raíz de cuántas veces más datos hay. Para dividirlo por 2 hacen falta cuatro veces más: 400 personas. Clase 12."
+      "explicacion": "Hay nueve veces menos datos, y el error estándar se multiplica por la raíz de 9, que es 3: sería de unos 6 minutos. Clase 12."
     },
     {
       "id": "vf-cam-07",
@@ -591,14 +591,14 @@
     {
       "id": "vf-cam-10",
       "tipo": "opcion",
-      "enunciado": "Una hoja promedia 10 gastos, todos mayores que cero, y una celda vacía que no cuenta. Si en esa celda se escribe un 0, el promedio no cambia.",
+      "enunciado": "Una hoja promedia la lluvia de 8 días y da 15 milímetros. Si se vacía la celda de un día que tenía 36, el promedio pasa a 10,5, porque la suma se sigue dividiendo por 8.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "La suma es la misma y ahora se divide por 11 en lugar de 10: el promedio baja. Clase 9."
+      "explicacion": "La celda vacía no se cuenta: la hoja divide 120 − 36 = 84 por 7 y da 12. Daría 10,5 si en esa celda hubiera un 0. Clase 9."
     }
   ]
 }

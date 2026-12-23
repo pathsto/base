@@ -1,5 +1,5 @@
 ---
-original: 07f6cfe93b03
+original: 758ac87d6000
 ---
 
 # Checklist for Probability and statistics
@@ -30,7 +30,7 @@ Achieved:
 
 - [ ] I built the alert table with its four cells, starting from how many cases there are, and each row and each column adds up to its total.
 - [ ] I computed the percentage the question asks for by dividing by the right group, and said which group that is.
-- [ ] I replied to the sentence in the case with that number and said which part is wrong.
+- [ ] I replied to the sentence in the case with that number and said which part holds and which part is wrong, if any.
 - [ ] I wrote down something the calculation assumes about the place or the time where it will be used.
 
 Outstanding:
@@ -99,7 +99,17 @@ A wrong prediction does not lower the criterion if your explanation finds what y
 | 4. What a report supports | 11 · Who the sample represents; 14 · Could it have been chance?; 16 · Many comparisons; 17 · They move together: does one cause the other? |
 | 5. Predict a change | 5 · From the base rate to the alarm; 9 · Look at the data before summarizing; 10 · How much a repeated result varies; 12 · How much an estimate changes |
 
-If the table in a case went wrong, start with class 5. Class 18 · Integrative review mixes all five criteria: use it to practice again before another case.
+**To start with what was missing:**
+
+- The table: class 5.
+- Which group to divide by, in the report too: class 3.
+- What the calculation assumes: classes 1 and 4.
+- Carrying the errors from the test over to the place of use: class 8.
+- The interval for one group: class 13. For a difference: class 15.
+- Two groups that were already different, or someone picked for being the best: class 17. The best out of many: class 16.
+- Predicting with another base rate: class 5. With another sample: class 12.
+
+Class 18 · Integrative review mixes all five criteria: use it to practice again before another case.
 
 ## Where it comes from
 

@@ -7,7 +7,7 @@ Cuatro piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pág
 | [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada uno trae un aviso, un sorteo y un informe, con cinco preguntas, una por criterio. Al final hay un dato para comprobar tu predicción. | Vos, con la lista |
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase o la cuenta tuya que la muestra. | Vos u otra persona |
-| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Le pide que te tome un oral con casos nuevos, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
+| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Todavía no lo probamos en ningún asistente: puede saltear una regla o equivocarse en una cuenta. Le pide que te tome un oral con casos nuevos, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
 
 Todas usan los mismos cinco criterios. Salen de los objetivos y de la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
 
@@ -25,7 +25,7 @@ La clase 18 repasa los cinco.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes, con papel y calculadora, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo y escribí si encaja con tu predicción. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con tu frase o tu cuenta copiada al lado. Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso que te escriba otra persona.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso que te escriba otra persona. Para la regla de abajo hacen falta un caso y su variante, los dos con los cinco criterios: si uno falló, resolvé el otro par. Repetir un caso que ya comparaste sirve para practicar, pero no cuenta. Si ya usaste los cuatro, hace falta que otra persona te escriba un caso y una variante.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 
@@ -40,7 +40,7 @@ No se promedia: un criterio en «todavía no» no se compensa con otro en «dest
 
 Los 16 puntos, el mínimo de 2 por criterio, el día de espera y que alcance con un caso y su variante son decisiones de diseño de Paths To, no resultados de una investigación. Se van a revisar cuando haya datos de quienes cursen.
 
-**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: dice si estás listo o lista para seguir, y hoy se puede cumplir. La segunda pide también los desafíos, el proyecto y el oral, y hoy no se puede cumplir: hoy nadie puede aprobar todavía el tramo.
+**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: dice si estás listo o lista para seguir, y hoy se puede cumplir. La segunda pide también los desafíos, el proyecto y el oral. Como no hay desafíos publicados, nadie puede aprobar todavía el tramo.
 
 ## Qué cubre y qué no reemplaza
 
@@ -49,11 +49,11 @@ Cubre lo que podés mostrar por tu cuenta con papel y calculadora: armar la tabl
 No reemplaza nada de lo que hace falta para aprobar el tramo en el camino, según [`tramo.json`](../tramo.json) y la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1:
 
 - **Los cuatro desafíos** que prevé el plan. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Todavía no hay ninguno publicado. Cuando los haya, sus pruebas automáticas también van a contar para «aprobado para vos».
-- **El proyecto:** un informe de hasta dos páginas que responde una pregunta con datos públicos. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino.
+- **El proyecto:** un informe de hasta dos páginas que responde una pregunta con datos públicos. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino. Todavía no hay pares que lo hayan aprobado, y falta decidir quién revisa los primeros proyectos.
 - **El examen escrito sin asistencia.** Los casos piden lo mismo y sirven para prepararlo, pero acá te corregís vos.
 - **El oral sin asistencia**, con otra persona: resolver parte de un desafío al azar, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Suma preguntas de otros tramos o de otras unidades de este.
 
-Los casos tampoco tocan todas las clases. Contar casos, «al menos uno», la segunda prueba, la mediana y la hoja de cálculo aparecen sobre todo en el examen o no aparecen. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
+Los casos tampoco tocan todas las clases. Contar casos, «al menos uno», la segunda prueba, la mediana y el valor p aparecen sobre todo en el examen. Armar un intervalo y usar la hoja de cálculo casi no se comprueban acá: los muestra el proyecto, que pide la diferencia con su intervalo y la hoja o el programa. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
 
 ## El examen de verdadero o falso
 
@@ -89,7 +89,7 @@ El número más bajo vale cuando las que no sabés se juntan en la menor cantida
 
 **Cómo está escrito el banco.**
 
-- 25 afirmaciones verdaderas y 25 falsas, 5 y 5 en cada criterio, de largo parecido.
+- 25 afirmaciones verdaderas y 25 falsas, 5 y 5 en cada criterio. En promedio, unas y otras tienen un largo parecido.
 - Cada una trae los datos que hacen falta para decidirla y tiene una sola respuesta defendible. Podés usar papel y calculadora.
 - Las explicaciones dicen por qué, con la cuenta o la razón, y qué clase repasar.
 

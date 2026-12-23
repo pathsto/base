@@ -1,5 +1,5 @@
 ---
-original: 214741112006
+original: c8f2cf4dc121
 ---
 
 # Cases to check yourself in Probability and statistics
@@ -14,7 +14,7 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 4. **Compare and tick.** Read the rest and tick the [checklist](lista.en.md) with your sentence or your calculation next to each box.
 5. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 to 4. It measures the same things in a different situation: don't expect the same answer.
 
-Allow about an hour and a quarter to answer and another half hour to compare and tick. That is an estimate: we haven't measured it with students yet. If it takes you longer, finish anyway, because time isn't assessed.
+Allow about an hour and a quarter to answer and another half hour to compare and tick. You can take a break between the two. If you need to stop earlier, do it after question 2 or question 4, without looking at “To compare”. That is an estimate: we haven't measured it with students yet. If it takes you longer, finish anyway, because time isn't assessed.
 
 **The alert rule.** In all four cases there is an alert if the score is **greater than or equal to the threshold**. The cost of an error is how much more it costs than getting it right. “The best choice” means the one that costs least among the options given.
 
@@ -67,6 +67,7 @@ On an ordinary day, 5 out of every 100 eggs are cracked. Checking a sound egg by
   - Of the 1,160 set aside, 400 are cracked: **34%**. The 80% is counted among the cracked eggs, 400 out of 500.
   - It assumes that the 5 out of every 100 holds for that day and that the machine is right and wrong as often as in the test. Either one is enough.
   - **Must be there:** the four cells, 400 divided by 1,160 and one assumption.
+  - **For outstanding:** of the 8,840 it doesn't set aside, 100 are cracked: 1.1%. That answers another question: how far to trust an egg that got through.
 - **The threshold.** The best choice is **5**. In the test half of the eggs were cracked; on an ordinary day, 5 out of every 100. The errors have to be carried over to that day.
 
   | Threshold | Sound eggs set aside | Cracked eggs not set aside | Cost |
@@ -78,16 +79,19 @@ On an ordinary day, 5 out of every 100 eggs are cracked. Checking a sound egg by
   - The manager's calculation is right: in the test, 3 costs 60 + 100 = 160 and 5 costs 16 + 400 = 416. But on the farm there are many more sound eggs to set aside by mistake.
   - I would switch to 3 if a cracked egg not set aside cost more than about 28 pesos, and to 8 if it cost less than about 4.40. You can also say that if cracks are much more common, it pays to lower the threshold, and if they are much rarer, to raise it.
   - **Must be there:** the two errors of each threshold on an ordinary day, the three costs and one change with its direction.
+  - **For outstanding:** not using the machine costs 500 × 10 = 5,000, and checking everything by hand, 9,500 × 1 = 9,500. Threshold 5 costs less than either.
 - **The interval.** With 95% confidence, between 2.7% and 10% of **all** the May boxes arrived with a broken egg.
   - The shop isn't right: the 6% is about those 150 boxes. 4 is inside the interval, so these data don't show that the promise was broken, nor that it was kept. To find out, more boxes have to be drawn.
   - You can claim that it was no more than 12 out of every 100: the whole interval is below that.
   - **Must be there:** that it's about all the boxes that month, where 4 falls and where 12 falls.
+  - **For outstanding:** the interval is about May. It says nothing about another month, with another route or hotter weather.
 - **The report.**
   - **Supported:** the 2 and the 7 out of every 100, because 6 out of 300 and 35 out of 500 are what was counted; and the 5 out of every 100 overall, because 41 out of 800 is 5.1%.
   - **Not supported:** “padded cardboard prevents 5 breakages” and “2 out of every 100 in the city too”. The padded boxes went to those who asked for them, almost always ten minutes away. The ordinary ones traveled for three hours. The trip explains the difference just as well as the cardboard. The last claim also takes a number that came from the village and applies it to the city.
   - **A form you could sign:** “In March, the padded boxes arrived with a broken egg less often than the ordinary ones, and almost all of them made a shorter trip. We don't know how much of that is due to the cardboard.”
   - **To find out:** choose at random which boxes are padded among those going to the city, and count the ones with a broken egg in each group.
   - **Must be there:** that the groups were already different before the cardboard, with the fact about the trip or about who asked for them.
+  - **For outstanding:** I would accept that the cardboard works if, with the city boxes assigned at random, the interval for the difference left 0 out in favor of the padded ones.
 - **Predict a change.** It drops a lot: there are five times fewer cracked eggs to find and almost the same number of sound ones to set aside by mistake. Out of 10,000, 100 are cracked. The machine sets aside 80 of those 100 and 792 of the 9,900 sound ones. Of 872 set aside, 80 are truly cracked: **9%**.
   - The data fit: 872 set aside were expected and there were 851; 80 cracked were expected and there were 77. Differences like these are common from one day to the next.
   - **Must be there:** that it drops, a size (from a third to about a tenth; “to less than half” also works) and the reason, written before the calculation.
@@ -137,6 +141,7 @@ Lighting the heaters on a night without frost costs 100 pesos. A frost with no a
   - 30 out of 66 alerts are true: **45%**. The “one out of every two” is fine. “Adds nothing” isn't: before the alert, there is frost on 10 out of every 100 nights; with an alert, on 45, and with no alert, on 3 (10 out of 334). A coin would give 10 out of every 100 in both cases.
   - It assumes that next spring there will be frost as often as in the record, or that the program will be right and wrong as often. One is enough.
   - **Must be there:** the four cells, 30 divided by 66, the comparison with the 10 out of every 100 (or with the nights with no alert) and one assumption.
+  - **For outstanding:** of the 360 nights without frost, 36 had an alert: 10%. That answers another question: how often someone stays when there is no need.
 - **The threshold.** The best choice is **3**. The false alerts come from subtracting the frosts with an alert: with 3, 182 − 38 = 144.
 
   | Threshold | False alerts | Frosts with no alert | Cost over the 400 nights |
@@ -148,17 +153,21 @@ Lighting the heaters on a night without frost costs 100 pesos. A frost with no a
   - It's true that 144 out of 182 alerts are false: 79%. But each one costs 100 pesos and each frost with no alert, 2,000. Threshold 3 gives 108 more false alerts than 6, which is 10,800 pesos, and avoids 8 frosts with no alert, which is 16,000.
   - I would switch to 6 if a frost with no alert cost less than 1,350 pesos, or if lighting the heaters cost more than about 148. You can also say that if there were frost much less often, it would pay to raise the threshold.
   - **Must be there:** the two errors of each threshold, with the false alerts separated from the total alerts, the three costs and one change with its direction.
+  - **For outstanding:** not using the program and never lighting the heaters costs 40 × 2,000 = 80,000, and lighting them every night, 360 × 100 = 36,000. Threshold 3 costs less than either.
 - **The interval.** With 95% confidence, the fabric prevents damage to between 9 and 31 out of every 100 rows, in rows like those and with a frost like that one.
   - The accountant is right that another draw would give another number. The interval already takes that variation into account, and all of it is above 8, the number written down beforehand. By that criterion, it's enough to buy the fabric.
+  - 0 is outside too, below the interval: the data point to the fabric doing something.
   - You can't be sure of 20: that's what this trial gave, and it could be 10 or 30.
-  - **Must be there:** between which values it lies, that 8 is below the whole interval and that 20 isn't certain.
+  - **Must be there:** between which values it lies, that 0 and 8 are both below the whole interval and that 20 isn't certain.
   - Someone who prefers to test it in another frost before spending can also defend that, if they say that the interval is already above 8 points and which doubt remains, such as a harder frost.
+  - **For outstanding:** the 95% describes the method: if the draw were repeated many times, about 95 out of every 100 intervals would contain the real improvement. For this one alone, there is no knowing whether it is one of those.
 - **The report.**
   - **Supported:** that there was frost less often on the hillside, because 6 out of 200 nights is 3% and 40 out of 400, 10%; the 2 and the 10 frosts with no alert, which are what was counted; and that the difference can be attributed to the fabric, because a random draw decided which rows had it and 0 is outside the interval.
   - **Not supported:** “theirs is better at catching frosts” and “we should switch”. It compares 2 with 10 without looking at how many frosts each one had. The neighbor's program missed 2 out of 6, a third, and the vineyard's, 10 out of 40, a quarter. With 6 frosts you can't say that theirs is worse either.
   - **A form you could sign:** “The neighbor's program missed 2 out of 6 frosts and ours, 10 out of 40. With so few frosts on the hillside we don't know which one is better at catching them.”
   - **To find out:** run both programs in the same vineyard and on the same nights, and count how many frosts each one catches and how many false alerts it gives.
   - **Must be there:** that you have to divide by the frosts in each place.
+  - **For outstanding:** I would accept that the neighbor's is better at catching them if, on the same nights and with many more frosts, it missed a smaller share and the interval for the difference left 0 out.
 - **Predict a change.** The width drops to about half, because with four times as many rows the variation is divided by the square root of 4, which is 2. The center may move a little either way, and there's no telling which. The interval was 22 points wide and would now be about 11: if the difference were 20 again, it would go from 14 or 15 to 25 or 26.
   - The data fit: it goes from 13 to 24, it's 11 wide, and the center moved from 20 to 18.
   - **Must be there:** that it narrows to about half, with the reason, written before seeing the data. An expected interval with another center is valid if it's about 11 points wide.
@@ -207,6 +216,7 @@ Sending the tuner to a home where the piano is in tune costs 40 pesos. A piano t
   - 240 out of 310 alerts are true: **77%**. It's true that most of the pianos are in tune, 700 out of 1,000. But the app gives a wrong alert for few of them, 70, and finds 240 of the others. Whether most of the alerts are false depends on two things: how many cases there are and how often it's wrong.
   - It assumes that next month 30 out of every 100 will be out of tune, or that the app is right and wrong as often as in April. One is enough.
   - **Must be there:** the four cells, 240 divided by 310 and one assumption.
+  - **For outstanding:** of the 690 pianos with no alert, 60 are out of tune: 8.7%. That answers another question: how far to trust the app's silence.
 - **The threshold.** The best choice is **9**.
 
   | Threshold | Unneeded visits | Out of tune with no alert | Cost |
@@ -218,17 +228,19 @@ Sending the tuner to a home where the piano is in tune costs 40 pesos. A piano t
   - The director is right that 9 misses half: 150 out of 300. But each one costs 10 pesos and each unneeded visit, 40. Going from 6 to 9 leaves 90 more with no alert, which is 900 pesos, and avoids 56 visits, which is 2,240.
   - I would switch to 6 if a piano that is out of tune with no alert cost more than about 25 pesos, or if an unneeded visit cost less than about 16. You can also say that if many more pianos went out of tune, it would pay to lower the threshold.
   - **Must be there:** the two errors of each threshold, the three costs and one change with its direction.
-  - **For outstanding:** not using the app, and sending nobody, costs 300 × 10 = 3,000. With today's threshold, 6, the app costs more than not using it.
+  - **For outstanding:** not using the app, and sending nobody, costs 300 × 10 = 3,000. With today's threshold, 6, the app costs more than not using it. Sending the tuner to every home costs 700 × 40 = 28,000.
 - **The interval.** With 95% confidence, the effect of the humidifier goes from staying in tune 4 days less to staying in tune 22 days more, on average.
   - They aren't right. 0 is inside, and so is 14, the number written down beforehand. It may do nothing or it may do enough: these data aren't enough to know. More pianos have to be drawn before buying one for every piano or ruling it out.
   - You can claim that it falls short of 30 more days: the interval ends at 22.
   - **Must be there:** that it's about a difference between averages, that 0 and 14 are inside, and that 30 is outside.
+  - **For outstanding:** the interval is about the months of the trial. At another time of year, with different humidity, the device could help more or less.
 - **The report.**
   - **Supported:** the 5 out of every 100, because 50 out of 1,000 is 5%; and the 6 out of every 10, because it's 30 out of 50.
   - **Not supported:** “the heat from the stove breaks the strings” and “a string will break in fewer than 5 out of every 100”. There is a stove in 600 of the 1,000 homes, also 6 out of every 10. With a stove, a string broke in 30 out of 600 pianos and without one, in 20 out of 400: 5% in both groups.
   - **A form you could sign:** “A string broke in 5% of the pianos, with a stove and without one. These data don't point to the stove.”
   - **To find out:** compare homes that are alike in everything else, with a stove and without one. Better still, choose at random, among the homes with a stove, which ones move the piano away from it, and count the broken strings in each group.
   - **Must be there:** the 30 out of 600 against the 20 out of 400, or that homes with a stove are 6 out of every 10 overall.
+  - **For outstanding:** I would accept that the stove breaks strings if, in that draw, fewer broke in the homes that moved the piano away and the interval for the difference left 0 out.
 - **Predict a change.** It goes up, and it can't go up much, because it was already at 77 and the ceiling is 100. There are twice as many pianos out of tune to find and fewer in tune to get wrong. Out of 1,000, 600 are out of tune. The app gives an alert for 480 of those 600 and for 40 of the 400 in tune. Of 520 alerts, 480 are true: **92%**.
   - The data fit: 520 alerts were expected and there were 512; 480 true ones were expected and there were 470.
   - **Must be there:** that it goes up, a size (something between 80 and 100) and the reason, written before the calculation.
@@ -258,7 +270,7 @@ Rereading a page that was fine takes 5 minutes. A misread page with no alert end
 > “That week, each person left an error in 1 out of every 10 pages, on average. Sol left the fewest pages with errors. Sol makes five times fewer mistakes than the average. If we give Sol 500 pages next month, about 10 will be left with errors.”
 
 1. **The alert table.** Build the table for one month with threshold 7. An archivist says: “The program misses 40 out of every 100 misread pages. In other words, out of every 100 pages with no alert, 40 are wrong.” Reply with a calculation and write down what using it next month assumes.
-2. **The threshold.** Which of the three is the best choice? The archivist says: “Until we know how long a complaint takes, we can't choose.” Show the costs, reply and say which figure would have to change, and in which direction, for you to choose another.
+2. **The threshold.** Which of the three is the best choice? The archivist says: “Nobody has measured how long a complaint takes, but we can choose anyway.” Is the archivist right? Show the costs and say which figure would have to change, and in which direction, for you to choose another.
 3. **The interval.** Write down what is known about the lamp. Someone says: “0 is outside, so the lamp works. Let's buy it for every desk.” Which part is right and which isn't?
 4. **The report.** Copy one conclusion the data support and one they don't, each with the figure that shows it. Rewrite the second in a form you could sign, and say what would have to be done to find out whether it's true.
 5. **Predict a change.** Another archive, with similar newspapers, tests the same lamp with four times fewer pages: 500 with the new one and 500 with the usual one. **Before calculating**, write what will happen to the width of the interval: which way it moves, roughly how much and why. Then write between which values you expect it to be if the difference is about 3 points again, and which of the two things you knew about the lamp would be lost. “To compare” has the one that came out.
@@ -278,6 +290,7 @@ Rereading a page that was fine takes 5 minutes. A misread page with no alert end
   - Of the 8,400 pages with no alert, 800 are wrong: **9.5%**, about 10 out of every 100. The 40 out of every 100 is counted among the misread pages, 800 out of 2,000.
   - It assumes that next month 20 out of every 100 will be misread, or that the program's doubts work as they did in the check. One is enough.
   - **Must be there:** the four cells, 800 divided by 8,400 and one assumption.
+  - **For outstanding:** of the 1,600 alerts, 1,200 are true: 75%. That answers another question: how many of the pages that get reread were wrong.
 - **The threshold.** The best choice is **7**, with any value between 5 and 10 minutes.
 
   | Threshold | Unneeded rereads | Misread with no alert | At 5 minutes | At 10 minutes |
@@ -286,12 +299,14 @@ Rereading a page that was fine takes 5 minutes. A misread page with no alert end
   | 7 | 400 | 800 | 2,000 + 4,000 = **6,000** | 2,000 + 8,000 = **10,000** |
   | 9 | 80 | 1,400 | 400 + 7,000 = **7,400** | 400 + 14,000 = **14,400** |
 
-  - To the archivist: the exact number isn't needed. 7 costs less at both ends, and in between too, because each cost rises steadily with the minutes.
+  - The archivist is right: the exact number isn't needed. 7 costs less at both ends, and in between too, because each cost rises steadily with the minutes.
   - I would switch to 4 if a complaint took more than about 13 minutes, and to 9 if it took less than about 3. You can also say that if there were many more misread pages, it would pay to lower the threshold.
   - **Must be there:** the two errors of each threshold, the costs at 5 and at 10, and one change with its direction.
+  - **For outstanding:** not using the program and rereading nothing costs 2,000 complaints: 10,000 minutes if they take 5 and 20,000 if they take 10. Rereading everything costs 8,000 × 5 = 40,000. At both ends, 7 costs less.
 - **The interval.** With 95% confidence, the new lamp prevents between 0.7 and 5.4 misread pages out of every 100.
   - It's right that the lamp improves the reading: 0 is outside, and since there was a random draw it can be attributed to the lamp. It isn't right about buying it: the interval ends at 5.4 and the number written down was 10. The improvement is too small for what it costs.
   - **Must be there:** between which values it lies, that 0 is outside and that 10 is too, above it.
+  - **For outstanding:** the interval is about this archive's pages. With more worn newspapers or another typeface, the lamp may do better or worse.
 - **The report.**
   - **Supported:** the 1 out of every 10, because 5 out of 50 is 10%; and that Sol left the fewest, because that's what was counted.
   - **Not supported:** “makes five times fewer mistakes” and “about 10 will be left with errors”. Sol was picked for being the best of 16 in a single week. Even if all 16 people were equally likely to make mistakes, in 1 out of every 10 pages, someone would have 1 or fewer in about 42 out of every 100 weeks. The usual thing is for the following week to be closer to the average.
@@ -299,6 +314,7 @@ Rereading a page that was fine takes 5 minutes. A misread page with no alert end
   - **To find out:** give Sol new pages, chosen at random, and count Sol's errors along with those of other people in the same weeks.
   - **Must be there:** that it's a single week, or few pages, and that Sol was picked for coming first out of 16. One of the two reasons, explained, is enough.
   - Sol may really be better. The data don't rule it out: what they don't support is the size.
+  - **For outstanding:** I would accept the “five times fewer” if, over many new pages, Sol left errors in about 2 out of every 100 and the rest, in about 10.
 - **Predict a change.** The width goes up to about double, because with four times fewer pages the variation is multiplied by the square root of 4, which is 2. It was 4.7 points wide and would now be about 9 or 10: with a difference of 3, it would go from about −2 to about 8. With 0 inside, you can no longer say that it improves the reading. You could still say that it falls short of 10.
   - The data fit: it goes from −1.8 to 7.8 and is 9.6 wide. The difference came out almost the same, 3 points. It could have been quite different.
   - **Must be there:** that it widens to about double, with the reason, and that 0 ends up inside, written before seeing the data.

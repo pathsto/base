@@ -10,7 +10,7 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 4. **Compará y marcá.** Leé lo demás y marcá la [lista](lista.md) con tu frase o tu cuenta al lado de cada casilla.
 5. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 a 4. Mide lo mismo con otra situación: no esperes la misma respuesta.
 
-Calculá alrededor de una hora y cuarto para responder y media hora más para comparar y marcar. Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual, porque el tiempo no se evalúa.
+Calculá alrededor de una hora y cuarto para responder y media hora más para comparar y marcar. Podés cortar entre las dos cosas. Si necesitás cortar antes, hacelo después de la pregunta 2 o de la 4, sin mirar «Para comparar». Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual, porque el tiempo no se evalúa.
 
 **La regla del aviso.** En los cuatro casos se avisa si el puntaje es **mayor o igual al umbral**. El costo de un error es lo que cuesta de más que haber acertado. «Conviene» quiere decir que cuesta menos entre las opciones dadas.
 
@@ -63,6 +63,7 @@ En un día común tienen una fisura 5 de cada 100 huevos. Revisar a mano un huev
   - De los 1160 apartados, 400 tienen una fisura: el **34 %**. El 80 % se cuenta entre los que tienen una fisura, 400 de 500.
   - Supone que el 5 de cada 100 vale para ese día y que la máquina acierta y se equivoca igual que en la prueba. Alcanza con uno de los dos.
   - **No puede faltar:** las cuatro casillas, el 400 dividido por 1160 y un supuesto.
+  - **Para destacado:** de los 8840 que no aparta, 100 tienen una fisura: el 1,1 %. Contesta otra pregunta: cuánto confiar en un huevo que pasó.
 - **El umbral.** Conviene el **5**. En la prueba la mitad de los huevos tenía una fisura; en un día común, 5 de cada 100. Hay que pasar los errores a ese día.
 
   | Umbral | Sanos apartados | Con fisura sin apartar | Costo |
@@ -74,16 +75,19 @@ En un día común tienen una fisura 5 de cada 100 huevos. Revisar a mano un huev
   - El encargado hizo bien su cuenta: en la prueba, el 3 cuesta 60 + 100 = 160 y el 5, 16 + 400 = 416. Pero en la granja hay muchos más huevos sanos para apartar de más.
   - Me haría cambiar al 3 que un huevo con fisura sin apartar costara más de unos 28 pesos, y al 8, que costara menos de unos 4,40. También sirve decir que, si las fisuras son mucho más comunes, conviene bajar, y si son mucho más raras, subir.
   - **No puede faltar:** los dos errores de cada umbral en un día común, los tres costos y un cambio con su dirección.
+  - **Para destacado:** no usar la máquina cuesta 500 × 10 = 5000, y revisar todo a mano, 9500 × 1 = 9500. El 5 cuesta menos que las dos cosas.
 - **El intervalo.** Con un 95 % de confianza, entre el 2,7 % y el 10 % de **todas** las cajas de mayo llegó con un huevo roto.
   - El negocio no tiene razón: el 6 % es de esas 150 cajas. El 4 está adentro del intervalo, así que estos datos no muestran que la promesa se haya roto, y tampoco que se haya cumplido. Para saberlo hay que sortear más cajas.
   - Sí se puede afirmar que no pasaron de 12 de cada 100: el intervalo entero queda por debajo.
   - **No puede faltar:** que habla de todas las cajas del mes, dónde cae el 4 y dónde cae el 12.
+  - **Para destacado:** el intervalo habla de mayo. No dice nada de otro mes, con otra ruta u otro calor.
 - **El informe.**
   - **Se sostienen:** el 2 y el 7 de cada 100, porque 6 de 300 y 35 de 500 son lo que se contó; y el 5 de cada 100 del total, porque 41 de 800 es 5,1 %.
   - **No se sostienen:** «el acolchado evita 5 roturas» y «a la ciudad también van a llegar 2 de cada 100». Las acolchadas las recibió quien las pidió, casi siempre a diez minutos. Las comunes viajaron tres horas. El viaje explica la diferencia tan bien como el cartón. La última, además, lleva a la ciudad un número que salió del pueblo.
   - **Una forma de firmarla:** «En marzo, las cajas acolchadas llegaron rotas menos veces que las comunes, y casi todas hicieron un viaje más corto. No sabemos cuánto de eso se debe al cartón».
   - **Para saberlo:** sortear qué cajas van acolchadas entre las que viajan a la ciudad y contar las rotas de cada grupo.
   - **No puede faltar:** que los grupos ya eran distintos antes del cartón, con el dato del viaje o el de quién las pidió.
+  - **Para destacado:** aceptaría que el cartón sirve si, con las cajas de la ciudad sorteadas, el intervalo de la diferencia dejara afuera el 0 a favor de las acolchadas.
 - **Predecir un cambio.** Baja mucho: hay cinco veces menos huevos con fisura para encontrar y casi los mismos sanos para apartar por error. De 10.000, tienen una fisura 100. La máquina aparta 80 de esos 100 y 792 de los 9900 sanos. De 872 apartados, son ciertos 80: el **9 %**.
   - El dato encaja: se esperaban 872 apartados y hubo 851; se esperaban 80 con fisura y hubo 77. Son diferencias comunes de un día a otro.
   - **No puede faltar:** que baja, un tamaño (de un tercio a cerca de un décimo; «a menos de la mitad» también sirve) y el motivo, escritos antes de la cuenta.
@@ -133,6 +137,7 @@ Prender los calefactores una noche sin helada cuesta 100 pesos. Una helada sin a
   - Son ciertos 30 de 66 avisos: el **45 %**. Eso de «uno de cada dos» está bien. «No agrega nada», no: antes del aviso, hiela en 10 de cada 100 noches; con aviso, en 45, y sin aviso, en 3 (10 de 334). Una moneda daría 10 de cada 100 en los dos casos.
   - Supone que la primavera que viene va a helar tan seguido como en el registro, o que el programa va a acertar y equivocarse igual. Alcanza con uno.
   - **No puede faltar:** las cuatro casillas, 30 dividido por 66, la comparación con el 10 de cada 100 (o con las noches sin aviso) y un supuesto.
+  - **Para destacado:** de las 360 noches sin helada, hubo aviso en 36: el 10 %. Contesta otra pregunta: cada cuánto alguien se queda sin que haga falta.
 - **El umbral.** Conviene el **3**. Los avisos falsos salen de restar las heladas con aviso: con el 3, 182 − 38 = 144.
 
   | Umbral | Avisos falsos | Heladas sin aviso | Costo en las 400 noches |
@@ -144,17 +149,21 @@ Prender los calefactores una noche sin helada cuesta 100 pesos. Una helada sin a
   - Es cierto que 144 de 182 avisos son falsos: el 79 %. Pero cada uno cuesta 100 pesos y cada helada sin aviso, 2000. El 3 da 108 avisos falsos más que el 6, que son 10.800 pesos, y evita 8 heladas sin aviso, que son 16.000.
   - Me haría cambiar al 6 que una helada sin aviso costara menos de 1350 pesos, o que prender los calefactores costara más de unos 148. También sirve decir que, si helara mucho menos seguido, convendría subir.
   - **No puede faltar:** los dos errores de cada umbral, con los avisos falsos separados de los avisos en total, los tres costos y un cambio con su dirección.
+  - **Para destacado:** no usar el programa ni prender nunca los calefactores cuesta 40 × 2000 = 80.000, y prenderlos todas las noches, 360 × 100 = 36.000. El 3 cuesta menos que las dos cosas.
 - **El intervalo.** Con un 95 % de confianza, la tela evita que se dañen entre 9 y 31 hileras de cada 100, en hileras como esas y con una helada como esa.
   - El contador tiene razón en que otro sorteo daría otro número. El intervalo ya cuenta esa variación, y queda entero por encima de 8, lo que se había anotado. Alcanza para comprar la tela con ese criterio.
+  - También el 0 queda afuera, por debajo: los datos señalan que la tela sirve de algo.
   - No se puede asegurar 20: es lo que dio esta prueba, y podría ser 10 o 30.
-  - **No puede faltar:** entre qué valores está, que el 8 quedó por debajo de todo el intervalo y que el 20 no es seguro.
+  - **No puede faltar:** entre qué valores está, que el 0 y el 8 quedaron por debajo de todo el intervalo y que el 20 no es seguro.
   - Quien prefiera probar en otra helada antes de gastar también puede defenderlo, si dice que el intervalo ya supera los 8 puntos y qué duda le queda, como una helada más fuerte.
+  - **Para destacado:** el 95 % describe al método: si se repitiera el sorteo muchas veces, cerca de 95 de cada 100 intervalos contendrían la mejora real. De este solo no se sabe si es uno de esos.
 - **El informe.**
   - **Se sostienen:** que en la ladera heló menos seguido, porque 6 de 200 noches es el 3 % y 40 de 400, el 10 %; las 2 y las 10 heladas sin aviso, que son lo que se contó; y que la diferencia se le puede atribuir a la tela, porque un sorteo decidió qué hileras la llevaban y el 0 quedó afuera del intervalo.
   - **No se sostienen:** «el suyo reconoce mejor» y «conviene cambiar». Compara 2 con 10 sin mirar cuántas heladas tuvo cada uno. Al vecino se le escaparon 2 de 6, un tercio, y al viñedo, 10 de 40, un cuarto. Con 6 heladas tampoco se puede decir que el suyo sea peor.
   - **Una forma de firmarla:** «Al programa del vecino se le escaparon 2 de 6 heladas y al nuestro, 10 de 40. Con tan pocas heladas en la ladera no sabemos cuál reconoce mejor».
   - **Para saberlo:** hacer funcionar los dos programas en el mismo viñedo y en las mismas noches, y contar cuántas heladas reconoce cada uno y cuántos avisos falsos da.
   - **No puede faltar:** que hay que dividir por las heladas de cada lugar.
+  - **Para destacado:** aceptaría que el del vecino reconoce mejor si, en las mismas noches y con muchas más heladas, se le escapara una parte menor y el intervalo de la diferencia dejara afuera el 0.
 - **Predecir un cambio.** El ancho baja a cerca de la mitad, porque con cuatro veces más hileras la variación se divide por la raíz de 4, que es 2. El centro puede moverse un poco hacia cualquier lado, y no se sabe hacia cuál. El intervalo medía 22 puntos y ahora mediría unos 11: si la diferencia volviera a ser 20, iría de 14 o 15 a 25 o 26.
   - El dato encaja: va de 13 a 24, mide 11, y el centro pasó de 20 a 18.
   - **No puede faltar:** que se angosta a cerca de la mitad, con el motivo, escrito antes de ver el dato. Un intervalo esperado de otro centro vale si mide unos 11 puntos.
@@ -203,6 +212,7 @@ Mandar a la afinadora a una casa donde el piano está afinado cuesta 40 pesos. U
   - Son ciertos 240 de 310 avisos: el **77 %**. Es verdad que la mayoría de los pianos está afinada, 700 de 1000. Pero la aplicación avisa por error en pocos de ellos, 70, y encuentra 240 de los otros. Que la mayoría de los avisos sea falsa depende de las dos cosas: cuántos casos hay y cuánto se equivoca.
   - Supone que el mes que viene habrá 30 desafinados de cada 100, o que la aplicación acierta y se equivoca igual que en abril. Alcanza con uno.
   - **No puede faltar:** las cuatro casillas, 240 dividido por 310 y un supuesto.
+  - **Para destacado:** de los 690 pianos sin aviso, 60 están desafinados: el 8,7 %. Contesta otra pregunta: cuánto confiar en el silencio de la aplicación.
 - **El umbral.** Conviene el **9**.
 
   | Umbral | Viajes de más | Desafinados sin aviso | Costo |
@@ -214,17 +224,19 @@ Mandar a la afinadora a una casa donde el piano está afinado cuesta 40 pesos. U
   - La directora tiene razón en que el 9 deja pasar la mitad: 150 de 300. Pero cada uno cuesta 10 pesos y cada viaje de más, 40. Pasar del 6 al 9 deja sin aviso 90 más, que son 900 pesos, y evita 56 viajes, que son 2240.
   - Me haría cambiar al 6 que un piano desafinado sin aviso costara más de unos 25 pesos, o que un viaje de más costara menos de unos 16. También sirve decir que, si se desafinaran muchos más pianos, convendría bajar.
   - **No puede faltar:** los dos errores de cada umbral, los tres costos y un cambio con su dirección.
-  - **Para destacado:** no usar la aplicación, sin mandar a nadie, cuesta 300 × 10 = 3000. Con el umbral de hoy, 6, sale más cara que no usarla.
+  - **Para destacado:** no usar la aplicación, sin mandar a nadie, cuesta 300 × 10 = 3000. Con el umbral de hoy, 6, sale más cara que no usarla. Mandar a la afinadora a todas las casas cuesta 700 × 40 = 28.000.
 - **El intervalo.** Con un 95 % de confianza, el efecto del humidificador va de aguantar 4 días menos a aguantar 22 más, en promedio.
   - No tiene razón. El 0 está adentro, y también está el 14, lo que se había anotado. Puede no servir o servir lo suficiente: estos datos no alcanzan para saberlo. Hay que sortear más pianos antes de comprar para todos o de descartarlo.
   - Sí se puede afirmar que no llega a 30 días más: el intervalo termina en 22.
   - **No puede faltar:** que habla de una diferencia entre promedios, que adentro están el 0 y el 14, y que el 30 quedó afuera.
+  - **Para destacado:** el intervalo habla de los meses de la prueba. En otra época, con otra humedad, el aparato podría ayudar más o menos.
 - **El informe.**
   - **Se sostienen:** los 5 de cada 100, porque 50 de 1000 es 5 %; y los 6 de cada 10, porque son 30 de 50.
   - **No se sostienen:** «el calor de la estufa corta las cuerdas» y «se va a cortar una cuerda en menos de 5 de cada 100». Hay estufa en 600 de las 1000 casas, también 6 de cada 10. Con estufa se cortó una cuerda en 30 de 600 pianos y sin estufa, en 20 de 400: el 5 % en los dos grupos.
   - **Una forma de firmarla:** «Se cortó una cuerda en el 5 % de los pianos, con estufa y sin ella. Estos datos no señalan a la estufa».
   - **Para saberlo:** comparar casas parecidas en lo demás, con estufa y sin ella. Mejor todavía, sortear entre las casas con estufa cuáles alejan el piano y contar las cuerdas cortadas de cada grupo.
   - **No puede faltar:** el 30 de 600 contra el 20 de 400, o que las casas con estufa son 6 de cada 10 en el total.
+  - **Para destacado:** aceptaría que la estufa corta cuerdas si, en ese sorteo, se cortaran menos en las casas que alejaron el piano y el intervalo de la diferencia dejara afuera el 0.
 - **Predecir un cambio.** Sube, y no puede subir mucho, porque ya estaba en 77 y el tope es 100. Hay el doble de pianos desafinados para encontrar y menos afinados para avisar por error. De 1000, están desafinados 600. La aplicación avisa en 480 de esos 600 y en 40 de los 400 afinados. De 520 avisos, son ciertos 480: el **92 %**.
   - El dato encaja: se esperaban 520 avisos y hubo 512; se esperaban 480 ciertos y hubo 470.
   - **No puede faltar:** que sube, un tamaño (algo entre 80 y 100) y el motivo, escritos antes de la cuenta.
@@ -254,7 +266,7 @@ Releer una página que estaba bien lleva 5 minutos. Una página mal leída sin a
 > «Esa semana, a cada persona le quedó un error en 1 de cada 10 páginas, en promedio. Sol fue quien menos páginas con errores dejó. Sol se equivoca cinco veces menos que el promedio. Si el mes que viene le damos 500 páginas, va a dejar errores en unas 10.»
 
 1. **La tabla del aviso.** Armá la tabla de un mes con el umbral 7. Un archivista dice: «Al programa se le escapan 40 de cada 100 páginas mal leídas. O sea que, de cada 100 páginas sin aviso, 40 están mal». Contestale con una cuenta y escribí qué supone usarla el mes que viene.
-2. **El umbral.** ¿Cuál de los tres conviene? El archivista dice: «Mientras no se sepa cuánto lleva un reclamo, no se puede elegir». Mostrá los costos, contestale y decí qué dato tendría que cambiar, y hacia dónde, para que eligieras otro.
+2. **El umbral.** ¿Cuál de los tres conviene? El archivista dice: «Nadie midió cuánto lleva un reclamo, pero igual se puede elegir». ¿Tiene razón? Mostrá los costos y decí qué dato tendría que cambiar, y hacia dónde, para que eligieras otro.
 3. **El intervalo.** Escribí qué se sabe de la lámpara. Alguien dice: «El 0 quedó afuera, así que la lámpara sirve. Comprémosla para todas las mesas». ¿Qué parte tiene razón y qué parte no?
 4. **El informe.** Copiá una conclusión que los datos sostienen y una que no, cada una con el dato que lo muestra. A la segunda, escribila de una forma que puedas firmar y decí qué habría que hacer para saber si es cierta.
 5. **Predecir un cambio.** Otro archivo, con diarios parecidos, prueba la misma lámpara con cuatro veces menos páginas: 500 con la nueva y 500 con la de siempre. **Antes de calcular**, escribí qué va a pasar con el ancho del intervalo: para qué lado se mueve, más o menos cuánto y por qué. Después escribí entre qué valores esperás que quede si la diferencia vuelve a ser de unos 3 puntos, y cuál de las dos cosas que sabías de la lámpara se perdería. «Para comparar» trae el que dio.
@@ -274,6 +286,7 @@ Releer una página que estaba bien lleva 5 minutos. Una página mal leída sin a
   - De las 8400 páginas sin aviso, están mal 800: el **9,5 %**, cerca de 10 de cada 100. El 40 de cada 100 se cuenta entre las mal leídas, 800 de 2000.
   - Supone que el mes que viene habrá 20 mal leídas de cada 100, o que el programa duda igual que en el control. Alcanza con uno.
   - **No puede faltar:** las cuatro casillas, 800 dividido por 8400 y un supuesto.
+  - **Para destacado:** de los 1600 avisos, 1200 son ciertos: el 75 %. Contesta otra pregunta: cuántas de las páginas que se releen estaban mal.
 - **El umbral.** Conviene el **7**, con cualquier valor entre 5 y 10 minutos.
 
   | Umbral | Releídas de más | Mal leídas sin aviso | Con 5 minutos | Con 10 minutos |
@@ -282,12 +295,14 @@ Releer una página que estaba bien lleva 5 minutos. Una página mal leída sin a
   | 7 | 400 | 800 | 2000 + 4000 = **6000** | 2000 + 8000 = **10.000** |
   | 9 | 80 | 1400 | 400 + 7000 = **7400** | 400 + 14.000 = **14.400** |
 
-  - Al archivista: no hace falta el número exacto. El 7 cuesta menos en las dos puntas, y también en el medio, porque cada costo sube parejo con los minutos.
+  - El archivista tiene razón: no hace falta el número exacto. El 7 cuesta menos en las dos puntas, y también en el medio, porque cada costo sube parejo con los minutos.
   - Me haría cambiar al 4 que un reclamo llevara más de unos 13 minutos, y al 9, que llevara menos de unos 3. También sirve decir que, si hubiera muchas más páginas mal leídas, convendría bajar.
   - **No puede faltar:** los dos errores de cada umbral, los costos con 5 y con 10, y un cambio con su dirección.
+  - **Para destacado:** no usar el programa y no releer nada cuesta 2000 reclamos: 10.000 minutos si llevan 5 y 20.000 si llevan 10. Releer todo cuesta 8000 × 5 = 40.000. En las dos puntas, el 7 cuesta menos.
 - **El intervalo.** Con un 95 % de confianza, la lámpara nueva evita entre 0,7 y 5,4 páginas mal leídas de cada 100.
   - Tiene razón en que mejora: el 0 quedó afuera, y como hubo sorteo se le puede atribuir a la lámpara. No tiene razón en comprarla: el intervalo termina en 5,4 y se había anotado 10. La mejora es demasiado chica para lo que cuesta.
   - **No puede faltar:** entre qué valores está, que el 0 quedó afuera y que el 10 también, por arriba.
+  - **Para destacado:** el intervalo habla de las páginas de este archivo. Con diarios más gastados o de otra letra, la lámpara puede rendir distinto.
 - **El informe.**
   - **Se sostienen:** el 1 de cada 10, porque 5 de 50 es 10 %; y que Sol fue quien menos dejó, porque es lo que se contó.
   - **No se sostienen:** «se equivoca cinco veces menos» y «va a dejar errores en unas 10». A Sol se la eligió por ser la mejor de 16 en una sola semana. Aunque las 16 personas se equivocaran igual, en 1 de cada 10 páginas, alguna tendría 1 o menos en cerca de 42 de cada 100 semanas. Lo común es que la semana siguiente quede más cerca del promedio.
@@ -295,6 +310,7 @@ Releer una página que estaba bien lleva 5 minutos. Una página mal leída sin a
   - **Para saberlo:** darle a Sol páginas nuevas, elegidas por sorteo, y contar sus errores junto con los de otras personas en las mismas semanas.
   - **No puede faltar:** que es una sola semana, o pocas páginas, y que se la eligió por haber salido primera entre 16. Con uno de los dos motivos, explicado, alcanza.
   - Puede que Sol sea de verdad mejor. Los datos no lo descartan: lo que no sostienen es el tamaño.
+  - **Para destacado:** aceptaría el «cinco veces menos» si, con muchas páginas nuevas, a Sol le quedaran errores en cerca de 2 de cada 100 y al resto, en cerca de 10.
 - **Predecir un cambio.** El ancho sube a cerca del doble, porque con cuatro veces menos páginas la variación se multiplica por la raíz de 4, que es 2. Medía 4,7 puntos y ahora mediría unos 9 o 10: con una diferencia de 3, iría de cerca de −2 a cerca de 8. Con el 0 adentro ya no se puede decir que mejora. Que no llega a 10 se podría seguir diciendo.
   - El dato encaja: va de −1,8 a 7,8 y mide 9,6. La diferencia salió casi igual, 3 puntos. Podría haber dado bastante distinta.
   - **No puede faltar:** que se ensancha a cerca del doble, con el motivo, y que el 0 queda adentro, escrito antes de ver el dato.

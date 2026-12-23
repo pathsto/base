@@ -1,5 +1,5 @@
 ---
-original: a2a742d41904
+original: b6428c4500f4
 ---
 
 # Probability and statistics assessment
@@ -11,7 +11,7 @@ Four pieces to check what you learned in the stage, without a teacher, plus this
 | [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognize an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each one brings an alert, a random draw and a report, with five questions, one per criterion. At the end there is new data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You or someone else |
-| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get a calculation wrong. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
 
 All of them use the same five criteria. They come from the objectives and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
 
@@ -29,7 +29,7 @@ Class 18 reviews all five.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper and a calculator, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** First look only at the new data and write down whether it fits your prediction. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. At the end, compare what you ticked with the confidence you had written down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case you already compared is good practice but doesn't count. If you've used all four, you need someone else to write a case and a variant for you.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
@@ -44,7 +44,7 @@ There is no average: a criterion at “not yet” is not made up for by another 
 
 The 16 points, the minimum of 2 per criterion, the one-day wait and one case plus its variant being enough are design decisions by Paths To, not research results. They will be reviewed when there is data from the people who take the stage.
 
-**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it says whether you are ready to move on, and you can meet it today. The second also requires the challenges, the project and the oral exam, and it can't be met today: nobody can pass the stage yet.
+**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it says whether you are ready to move on, and you can meet it today. The second also requires the challenges, the project and the oral exam. Since no challenges have been published, nobody can pass the stage yet.
 
 ## What it covers and what it doesn't replace
 
@@ -53,11 +53,11 @@ It covers what you can show on your own with paper and a calculator: build an al
 It doesn't replace anything you need to pass the stage in the path, according to [`tramo.json`](../tramo.json) and the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 1:
 
 - **The four challenges** in the plan. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet. When there are some, their automated tests will count towards “passed for you” too.
-- **The project:** a report of up to two pages that answers a question with public data. It has to be reviewed by two peers who have passed the stage and by the person who maintains the path.
+- **The project:** a report of up to two pages that answers a question with public data. It has to be reviewed by two peers who have passed the stage and by the person who maintains the path. There are no peers who have passed it yet, and who reviews the first projects is still to be decided.
 - **The written exam without assistance.** The cases ask for the same things and help you prepare for it, but here you grade yourself.
 - **The oral exam without assistance**, with another person: solve part of a challenge chosen at random, explain a decision, predict the effect of a change and check it. It adds questions from other stages or from other units of this one.
 
-The cases don't touch every class either. Counting cases, “at least one”, the second test, the median and the spreadsheet appear mostly in the exam or don't appear at all. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+The cases don't touch every class either. Counting cases, “at least one”, the second test, the median and the p-value appear mostly in the exam. Building an interval and using the spreadsheet are hardly checked here: the project shows them, since it asks for the difference with its interval and for the spreadsheet or program. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 
 ## The true-or-false exam
 
@@ -93,7 +93,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 25 true and 25 false statements, 5 and 5 per criterion, of similar length.
+- 25 true and 25 false statements, 5 and 5 per criterion. On average, both kinds are of similar length.
 - Each one gives the data needed to decide it and has a single defensible answer. You may use paper and a calculator.
 - The explanations say why, with the calculation or the reason, and which class to review.
 
