@@ -23,7 +23,7 @@
     "Exposición oral"
   ],
   "horas": 40,
-  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo validás vos: en pathsto/base, tramos/escritura/evaluacion/validar-proyecto.md trae un prompt para tu asistente y una lista corta para hacerlo sin asistente. Vos decidís si está.",
+  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo validás vos: abajo tenés una lista corta para hacerlo sin asistente y un prompt para pegarle al tuyo. Vos decidís si está.",
   "evaluacion_sin_ia": "Sin asistencia, escribir un informe a partir de evidencia que no viste. Después, en voz alta o por escrito, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Usá un caso de evaluacion/casos.md y, otro día, su variante, y corregite con evaluacion/lista.md. El oral de práctica con tu asistente (evaluacion/examinador.md) y los desafíos son optativos y no frenan lo que sigue.",
   "evaluacion": {
     "carpeta": "evaluacion",

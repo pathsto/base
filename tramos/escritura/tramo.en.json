@@ -1,5 +1,5 @@
 {
-  "original": "a6e25323ed28",
+  "original": "cca2d56b5fc6",
   "titulo": "Writing and technical communication",
   "saber_antes": [
     "In Critical thinking and argumentation, identify the source behind a finding in your dossier and what it leaves unresolved."
@@ -21,7 +21,7 @@
     "Communicating risk without alarming",
     "Oral presentation"
   ],
-  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: in pathsto/base, tramos/escritura/evaluacion/validar-proyecto.en.md has a prompt for your assistant and a short checklist to do it without one. You decide whether it is done.",
+  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "Without assistance, write a report from evidence you have not seen. Then, out loud or in writing, explain a decision, predict the effect of a change and check it. Use a case from evaluacion/casos.en.md and, on another day, its variant, and grade yourself with evaluacion/lista.en.md. The practice oral with your assistant (evaluacion/examinador.en.md) and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {
