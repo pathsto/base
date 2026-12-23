@@ -1,5 +1,5 @@
 ---
-original: 08706cbaa41d
+original: e8f04a24e5a7
 ---
 # How much you know and how you say it
 
@@ -22,7 +22,7 @@ A reason can be wrong too. That is why it is written down, so that another perso
 
 It is without assistance. You explain a plan, trace by hand code you have not seen, write a variant, justify a decision and predict the effect of a change **before** checking it. If you have already passed at least two stages, it adds questions from two of them.
 
-The plan also asks you to solve part of one of the stage’s challenges. None are published today, so that part cannot be rehearsed here.
+The plan also asks you to solve part of one of the stage’s challenges: a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so that part cannot be rehearsed here.
 
 Three habits help:
 
@@ -49,13 +49,16 @@ If you already wrote the code and have no earlier predictions, do not make up a 
 
 ## What is missing to pass
 
-With all that ready, three things are missing:
+With all that ready, four things are missing:
 
-- Having **two peers who passed the stage** review the project. You cannot do it on your own.
-- **The oral with another person.** You cannot do that alone either.
-- **The stage’s challenges.** The plan includes four and you have to pass them all. None are published today, so the stage cannot be passed in full yet.
+- Having **two peers** review the project. They need to have passed the stage first. You cannot do it on your own.
+- **The assessment without assistance:** explain the plan, trace someone else’s code by hand and write a variant.
+- **The oral with another person.** You cannot do that on your own either.
+- **The stage’s challenges.** The plan includes four and you have to pass them all. None have been published yet.
 
-In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the three.
+That is why nobody can pass the stage yet, even with everything else done.
+
+In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the four.
 
 ## Decide without help
 

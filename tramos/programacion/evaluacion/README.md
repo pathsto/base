@@ -1,0 +1,104 @@
+# Evaluación de Resolución de problemas y programación
+
+Cuatro piezas para comprobar lo aprendido en el tramo, sin profesor, y esta página, que dice cómo se usan juntas. Se pueden hacer en papel, sin instalar nada y sin pagar. Una vez que tenés las páginas, los casos y la lista no necesitan internet. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
+
+| Pieza | Qué es | Quién corrige |
+|---|---|---|
+| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
+| [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada uno trae un pedido, una función que no lo cumple y cinco preguntas, una por criterio. Al final hay un dato para comprobar tu predicción y una tabla para probar tu función. | Vos, con la lista |
+| [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase, la fila o la cuenta tuya que la muestra, y está bien. | Vos u otra persona |
+| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance uno gratuito). Le pide que te tome un oral con un problema nuevo, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
+
+Todas usan los mismos cinco criterios. Salen de los objetivos y de la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
+
+1. Entender el problema y planear (clases 1, 2, 3, 5 y 6).
+2. Seguir código ajeno y predecir la salida (clases 8, 9, 10, 12 y 13).
+3. Encontrar el contraejemplo más corto (clases 4, 11 y 14).
+4. Escribir o corregir una función corta (clases 11, 12, 13 y 15).
+5. Defender por qué cumple y predecir un cambio (clases 4, 7 y 16).
+
+## En qué orden
+
+1. **Recuperar.** Hacé el examen de verdadero o falso hasta aprobarlo. Si un criterio sale marcado para repasar, ese intento no aprueba: repasá esas clases y hacé otro.
+2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
+3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo y escribí si acertaste. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
+4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un problema que te escriba otra persona.
+
+El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
+
+## Cuándo el tramo cuenta como aprobado para vos
+
+El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez:
+
+- **Los cinco criterios en «logrado» o «destacado»**, con evidencia copiada en la lista, **en un caso nuevo y en su variante**, resueltos en días distintos.
+- **El examen de verdadero o falso aprobado**, por separado: 16 puntos o más de 20 y al menos 2 puntos en cada criterio.
+- **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. El plan de este tramo prevé cuatro y hoy no hay ninguno publicado, así que por ahora esta condición no te pide nada.
+
+No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
+
+Los 16 puntos de 20, el mínimo de 2 por criterio, el día de espera y que alcance con un caso y su variante son decisiones de diseño de Paths To, no resultados de una investigación. Se van a ajustar cuando haya datos de quienes cursen.
+
+## Qué cubre y qué no reemplaza
+
+Cubre lo que podés mostrar por tu cuenta con un problema chico: entenderlo, planear, seguir una función ajena, encontrar dónde falla, escribir una que cumpla y defenderla.
+
+**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo o lista para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y esa hoy no se puede cumplir. Todavía no hay ningún desafío publicado, así que hoy nadie puede aprobar todavía el tramo en el camino. Este kit no la reemplaza.
+
+Para aprobarlo en el camino hacen falta, según [`tramo.json`](../tramo.json):
+
+- **Los cuatro desafíos** que prevé el plan, aprobados.
+- **El proyecto:** un problema de la [lista común](../../../comun/problemas.md), con su plan, sus predicciones, su programa y su evidencia. Lo tienen que revisar dos pares que hayan aprobado el tramo.
+- **La evaluación sin asistencia:** explicar el plan, trazar a mano código ajeno línea por línea y escribir una variante.
+- **El oral sin asistencia**, con otra persona: resolver parte de un desafío al azar, justificar una decisión y predecir el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
+
+Los casos se parecen a esas dos últimas partes y sirven para prepararlas. No las reemplazan: acá te corregís vos, y nadie te repregunta. Tampoco tocan todas las clases. Little Man Computer, por ejemplo, aparece solo en el examen.
+
+## El examen de verdadero o falso
+
+**Qué mide.** Si reconocés qué dato falta, qué valor queda en una variable, qué entrada muestra un error o qué frase defiende un bucle cuando los ves en un caso corto. No mide si sabés escribir una función ni defenderla: para eso están los casos y la lista. Por eso no alcanza solo para aprobar.
+
+**Cómo es un intento.**
+
+- Se sortean 20 afirmaciones del banco: 4 de cada criterio, en orden mezclado. El criterio sale del id (`vf-pla-…`, `vf-tra-…`, `vf-con-…`, `vf-fun-…`, `vf-def-…`).
+- Cada afirmación tiene tres respuestas: **Verdadero**, **Falso** y **No sé**.
+- Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
+- Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
+- Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
+- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo, mejor otro día. El banco tiene 10 afirmaciones por criterio: en un intento seguido se repiten varias y el resultado dice menos.
+
+**¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
+
+- **Si sabés 16 o más y al menos 2 de cada criterio, te conviene decir «No sé» en el resto:** aprobás seguro. Adivinar puede hacerte perder: con 18, si las 2 que faltan son del mismo criterio y errás las dos, sumás 16 pero ese criterio queda en 0.
+- **Si te falta alguna de las dos cosas, con «No sé» no aprobás.** Adivinando podés aprobar por suerte, como mucho la mitad de las veces. Ese resultado no dice que sepas el tema. «No sé» te muestra qué repasar antes de otro intento.
+
+Esta es la probabilidad de aprobar si adivinás todas las que no sabés:
+
+| Sabés | Probabilidad de aprobar adivinando el resto |
+|---|---|
+| 0 | 2 en 10.000 |
+| 10 | entre 4 % y 5 % |
+| 12 | entre 10 % y 13 % |
+| 14 | entre 23 % y 33 % |
+| 16 | entre 31 % y 69 % |
+| 17 | entre 50 % y 88 % |
+| 18 | entre 75 % y 100 % |
+
+El número más bajo vale cuando las que no sabés se juntan en la menor cantidad posible de criterios. El más alto, cuando están repartidas lo más parejo posible entre los cinco. Las cuentas suponen que cada afirmación adivinada sale bien la mitad de las veces y que no errás ninguna de las que sabés. Los valores están redondeados.
+
+**Cómo está escrito el banco.**
+
+- 25 afirmaciones verdaderas y 25 falsas, 5 y 5 en cada criterio, de largo parecido.
+- Cada una trae los datos que hacen falta para decidirla. Hay verdaderas y falsas que dicen «alcanza» o «demuestra», para que no se respondan por la forma.
+- Las explicaciones dicen por qué, con la cuenta o el valor, y qué clase repasar.
+
+## Fuentes
+
+- Puntaje con descuento por error en exámenes de verdadero o falso: Burton (2004), [Multiple choice and true/false tests: reliability measures and some implications of negative marking](https://doi.org/10.1080/02602930410001689153); Burton (2005), [Multiple-choice and true/false tests: myths and misapprehensions](https://doi.org/10.1080/0260293042003243904). No hay acuerdo sobre usarlo: el resumen de Frary (1988), [Formula Scoring of Multiple-Choice Tests (Correction for Guessing)](https://doi.org/10.1111/j.1745-3992.1988.tb00434.x), dice que se lo considera poco adecuado para la mayoría de las pruebas de aula, y que quien sabe algo y no contesta suele sacar menos. Acá se usa para que «No sé» sea una respuesta honesta en una prueba que se puede repetir, y es una decisión propia.
+- Recuperar de memoria y espaciar los intentos (por eso la variante va otro día): Carpenter, Pan y Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1). Es base para practicar así, no una prueba de que un día sea la espera justa.
+- Cotejar con otra persona: Double, McGrane y Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), encontraron un efecto positivo en promedio frente a no evaluar, y no una diferencia significativa frente a la autoevaluación.
+- Avanzar por dominio y reintentar: Kulik, Kulik y Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). Encontraron efectos positivos en los exámenes, y también que los programas a ritmo propio suelen bajar la cantidad de personas que terminan los cursos universitarios. No prueba este umbral ni el estudio en soledad.
+- Un asistente general puede mejorar la práctica y empeorar lo que se hace después sin ayuda; uno con límites lo atenuó en ese estudio, con estudiantes de matemática de secundaria: Bastani y colegas (2025), [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). Por eso el examinador es opcional y no decide.
+- De dónde salen los criterios, los niveles y la forma de la devolución: ver «De dónde sale» en la [lista](lista.md).
+
+Los casos, las funciones y las afirmaciones son propios.

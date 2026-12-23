@@ -19,7 +19,7 @@ Una razón también puede estar equivocada. Por eso va escrita, para que otra pe
 
 Es sin asistencia. Explicás un plan, trazás a mano código que no viste, escribís una variante, justificás una decisión y predecís el efecto de un cambio **antes** de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
 
-El plan pide además resolver parte de un desafío del tramo. Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá.
+El plan pide además resolver parte de un desafío del tramo: un problema sin pasos ni pistas, que muestra si dominás una unidad. Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá.
 
 Tres costumbres ayudan:
 
@@ -46,13 +46,16 @@ Si ya escribiste el código y no tenés predicciones anteriores, no les inventes
 
 ## Lo que falta para aprobar
 
-Con todo eso listo faltan tres cosas:
+Con todo eso listo faltan cuatro cosas:
 
-- Que **dos pares que aprobaron el tramo** revisen el proyecto. No lo podés hacer por tu cuenta.
-- **El oral con otra persona.** Tampoco.
-- **Los desafíos del tramo.** El plan prevé cuatro y hay que aprobarlos todos. Hoy no hay ninguno publicado, así que el tramo todavía no se puede aprobar completo.
+- Que **dos pares** revisen el proyecto. Tienen que haber aprobado el tramo. No lo podés hacer por tu cuenta.
+- **La evaluación sin asistencia:** explicar el plan, trazar a mano código ajeno y escribir una variante.
+- **El oral con otra persona.** Tampoco lo podés hacer por tu cuenta.
+- **Los desafíos del tramo.** El plan prevé cuatro y hay que aprobarlos todos. Hoy no hay ninguno publicado.
 
-En esta clase vas a ensayar el oral. Sirve para encontrar dónde te trabás. No reemplaza ninguna de las tres.
+Por eso hoy nadie puede aprobar todavía el tramo, aunque tenga todo lo demás.
+
+En esta clase vas a ensayar el oral. Sirve para encontrar dónde te trabás. No reemplaza ninguna de las cuatro.
 
 ## Decidí sin ayuda
 
