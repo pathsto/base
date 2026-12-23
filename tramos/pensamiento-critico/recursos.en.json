@@ -1,5 +1,5 @@
 {
-  "original": "6580ac0250bd",
+  "original": "af09378d6623",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -120,6 +120,34 @@
     "postmortem-cultura": {
       "titulo": "Site Reliability Engineering, ch. 15, Postmortem Culture (2017 web version)",
       "por_que": "Read what a postmortem is written for and what gets reviewed before it is considered finished. Link only."
+    },
+    "anclaje-manual": {
+      "titulo": "Cognitive Psychology, 9.3, Anchoring",
+      "por_que": "Read the anchoring examples and separate those that ask for a comparison with a figure from those that only leave it in view."
+    },
+    "tversky-kahneman": {
+      "titulo": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+      "por_que": "In «Adjustment and Anchoring», look at what each group was asked in the wheel test and what was measured. Link only."
+    },
+    "muchos-laboratorios": {
+      "titulo": "Investigating variation in replicability: A “Many Labs” replication project (2014)",
+      "por_que": "See in how many of the 36 samples anchoring was repeated and with which questions. Link only."
+    },
+    "anclaje-dado": {
+      "titulo": "On the effect of anchoring on valuations when the anchor is transparently uninformative (2020)",
+      "por_que": "Read what happened when each person knew the number came from a die, and what sets apart the studies that did find an effect."
+    },
+    "anclaje-incidental": {
+      "titulo": "Do Incidental Environmental Anchors Bias Consumers' Price Estimations? (Collabra: Psychology, 2020)",
+      "por_que": "Read the abstract: it compares a number that's only in view with one the person has to take into account."
+    },
+    "consejo-antes": {
+      "titulo": "Pushing away from representative advice: Advice taking, anchoring, and adjustment (2015)",
+      "por_que": "Read in the abstract what changes if a person estimates before or after receiving advice. Link only."
+    },
+    "taller-sesgos": {
+      "titulo": "An Experimental Evaluation of a De-biasing Intervention for Professional Software Developers (2018)",
+      "por_que": "See how much a workshop on biases shrank the effect and what stayed the same. Link only."
     },
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",

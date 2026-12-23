@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio.\n\n```python\nnorte = [1, 2]\nsur = norte\nsur = [1, 2]\nsur.append(3)\nprint(norte, sur)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`[1, 2] [1, 2]`",
+        "`[1, 2, 3] [1, 2, 3]`",
+        "`[1, 2] [1, 2, 3]`"
+      ],
+      "correcta": 2,
+      "explicacion": "`[1, 2] [1, 2, 3]`. Después de la línea 2 hay una sola lista con dos nombres. La línea 3 crea otra, con los mismos números, y mueve `sur` hacia ella. Desde ahí, lo que se haga por `sur` no toca la de `norte`. Elegir `[1, 2, 3] [1, 2, 3]` es recordar que los nombres compartían la lista y pasar por alto la línea 3. Elegir `[1, 2] [1, 2]` es suponer que `append` no cambia nada."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Este programa busca la temperatura más alta de una semana.\n\n```python\ntemperaturas = [3, 8, 5]\nmayor = 0\nfor grados in temperaturas:\n    if grados > mayor:\n        mayor = grados\nprint(\"Mayor:\", mayor)\n```\n\nAlguien lo probó con `[3, 8, 5]`, con `[7]` y con `[2, 2]`, y dio bien las tres veces. Escribe: «Sirve para cualquier lista con al menos una temperatura». ¿Lo firmarías? Si no, mostrá una lista que lo contradiga y decí para cuáles sí.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con `[-5, -2]` sale `Mayor: 0`, y ninguna fue de 0 grados. Sirve para las listas que tienen al menos una temperatura de 0 o más.",
+      "explicacion": "No. Con `[-5, -2]` sale `Mayor: 0`, y ninguna fue de 0 grados. Sirve para las listas que tienen al menos una temperatura de 0 o más. La frase que haría falta es «`mayor` es la temperatura más alta de las ya recorridas». Después de la primera vuelta ya falla: se recorrió −5 y `mayor` vale 0. Un contador empieza en 0 porque entre ninguna hay 0. El mayor de ninguna no es 0, así que acá ese comienzo es un número inventado. Las tres pruebas tenían solo positivos, y un positivo siempre le gana al 0. Una sola lista alcanza para rechazar la frase. Para decir en cuáles sirve hace falta la razón."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio.\n\n```python\ntiradas = [1, 2, 1]\ncuenta = {}\nfor tirada in tiradas:\n    if tirada in cuenta:\n        cuenta[tirada] = cuenta[tirada] + 1\n    else:\n        cuenta[tirada] = 1\nprint(cuenta)\nnumero = input(\"¿Qué número querés ver? \")\nprint(cuenta[numero])\n```\n\nAlguien escribe 1. Sale `{1: 2, 2: 1}` y después `KeyError: '1'`. Un compañero dice: «El 1 no se contó, falla el bucle». ¿Tiene razón? ¿Qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. El bucle contó bien: la clave 1 está y vale 2. `input` devolvió el string `\"1\"`, y esa clave no existe. La línea 9 tiene que ser `numero = int(input(\"¿Qué número querés ver? \"))`. Entonces sale `2`.",
+      "explicacion": "No. El bucle contó bien: la clave 1 está y vale 2. `input` devolvió el string `\"1\"`, y esa clave no existe. La línea 9 tiene que ser `numero = int(input(\"¿Qué número querés ver? \"))`. Entonces sale `2`. Las comillas del mensaje son la pista: `'1'` es un string, y en el diccionario el 1 se ve sin comillas. Un número y un string nunca son la misma clave. El compañero miró la línea donde se detuvo y buscó la causa en el bucle, pero el diccionario ya se había mostrado completo. Agregar un `if numero in cuenta:` evita el error y sigue sin encontrar el 1. Si alguien escribe 5, aun con `int`, hay otro `KeyError`, y ese sí es de una clave que falta."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un kiosco cuenta los días sin ventas de dos semanas, por separado.\n\n```python\nprimera = [5, 0, 3, 0]\nsegunda = [0, 2, 4, 1]\nceros = 0\nfor ventas in primera:\n    if ventas == 0:\n        ceros = ceros + 1\nprint(\"Primera:\", ceros)\nfor ventas in segunda:\n    if ventas == 0:\n        ceros = ceros + 1\nprint(\"Segunda:\", ceros)\n```\n\n¿Qué sale y qué debería salir? Alguien propone agregar `ceros = 0` como primera línea del cuerpo del segundo bucle. ¿Lo aceptarías? Decí dónde la pondrías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `Primera: 2` y `Segunda: 3`, y la segunda tendría que ser 1. La propuesta no sirve: con esa lista sale `Segunda: 0`. La línea va al margen, después del primer `print` y antes del segundo `for`.",
+      "explicacion": "Salen `Primera: 2` y `Segunda: 3`, y la segunda tendría que ser 1. La propuesta no sirve: con esa lista sale `Segunda: 0`. La línea va al margen, después del primer `print` y antes del segundo `for`. El contador empezó en 0 antes del primer bucle, pero el segundo arranca con el 2 que quedó. Al empezar, la frase «`ceros` es la cantidad de días sin ventas entre los ya recorridos de la segunda semana» es falsa: no se recorrió ninguno y vale 2. La propuesta pone el 0 en cada vuelta y muestra solo cómo fue el último día. Cada conteo necesita su comienzo una sola vez, antes de **su** bucle. Si pusieras la línea antes del primer `print`, se perdería el 2 de la primera semana. También sirve usar otra variable para la segunda. Si la primera semana no tuviera ningún día en 0, la falla no se notaría."
+    }
+  ]
+}
