@@ -141,7 +141,7 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 5. El ejemplo de los alcoholímetros llega al resultado contando conductores y después con la fórmula. Edición en inglés: https://en.wikipedia.org/wiki/Base_rate_fallacy"
+      "por_que": "Clases 5 y 18. El ejemplo de los alcoholímetros llega al resultado contando conductores y después con la fórmula. Edición en inglés: https://en.wikipedia.org/wiki/Base_rate_fallacy"
     },
     {
       "id": "bayes",
@@ -295,7 +295,7 @@
       "licencia": "CC-BY-SA-3.0",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clases 11, 12 y 17. En §2.1, buscá cómo se cuela un sesgo aunque nadie lo busque. En §§2.2 y 2.3, compará qué permite concluir un experimento y qué un estudio observacional."
+      "por_que": "Clases 11, 12, 17 y 18. En §2.1, buscá cómo se cuela un sesgo aunque nadie lo busque. En §§2.2 y 2.3, compará qué permite concluir un experimento y qué un estudio observacional."
     },
     {
       "id": "im-muestreo",
@@ -438,7 +438,7 @@
       "licencia": "CC-BY-SA-3.0",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clase 15. En §17.2 se vuelve a muestrear cada grupo por separado para armar el intervalo de la diferencia. Su primer ejemplo es del 90 %; para uno del 95 %, dejá afuera el 2,5 % de cada punta."
+      "por_que": "Clases 15 y 18. En §17.2 se vuelve a muestrear cada grupo por separado para armar el intervalo de la diferencia. Su primer ejemplo es del 90 %; para uno del 95 %, dejá afuera el 2,5 % de cada punta."
     },
     {
       "id": "ims-dos-promedios",
@@ -471,7 +471,7 @@
       "licencia": "CC-BY-4.0",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clases 14 y 16. El ejemplo de los cien remedios une la tasa base con el valor p: contá cuántos de los hallazgos son falsos."
+      "por_que": "Clases 14, 16 y 18. El ejemplo de los cien remedios une la tasa base con el valor p: contá cuántos de los hallazgos son falsos."
     },
     {
       "id": "sdw-potencia",

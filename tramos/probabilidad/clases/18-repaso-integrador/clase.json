@@ -1,0 +1,150 @@
+{
+  "id": "probabilidad/18",
+  "titulo": "Repaso integrador",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De las clases 4, 9 y 10, calcular «al menos uno», elegir entre media y mediana y usar el desvío de un conteo.",
+    "De las clases 5 a 8, armar la tabla de un aviso y comparar umbrales con el costo de cada error.",
+    "De las clases 11 a 13, decir a quién deja afuera una muestra y leer un intervalo.",
+    "De las clases 14 a 17, leer un valor p, una diferencia con su intervalo y buscar otra explicación.",
+    "Si alguna no te sale, hacé la clase igual: al final te dice a cuál volver. No hace falta la hoja de cálculo."
+  ],
+  "entender": [
+    "Por qué una cuenta bien hecha puede contestar otra pregunta, y en qué orden conviene mirar un informe.",
+    "Qué se mueve y qué queda quieto cuando cambia la tasa base, la muestra o un costo.",
+    "Qué falta para aprobar el tramo después de esta clase."
+  ],
+  "construir": {
+    "que": "Un dictamen de nueve conclusiones de un informe ficticio, con la cuenta y la frase que firmarías en cada una, una nota para quien decide y un ensayo del oral.",
+    "comprobar": "Con el umbral de 50 gramos, los avisos ciertos y las incompletas sin aviso tienen que sumar 60, y todas las cajas, 600. Si te dio que el 75 % de los avisos es cierto, dividiste por las incompletas y no por los avisos. Si no firmaste ninguna de las nueve, revisá: algunas se sostienen."
+  },
+  "objetivos": [
+    "Elegir, sin que nadie lo diga, qué cuenta contesta cada conclusión de un informe nuevo.",
+    "Separar la parte de una conclusión que los datos sostienen de la que no, y escribir la frase que sí se puede firmar.",
+    "Predecir el efecto de otra tasa base y de otra muestra, y comprobarlo.",
+    "Defender una decisión en voz alta, con su supuesto y ante un cambio.",
+    "Señalar a qué clases volver según lo que falló."
+  ],
+  "requiere": [],
+  "minutos": 322,
+  "bibliografia": [
+    {
+      "ref": "ims-diseno",
+      "grupo": "base",
+      "para_que": "En inglés. En el resumen, §2.4.1, un cuadro cruza cómo se eligieron los casos con cómo se armaron los grupos. Ubicá ahí la encuesta y el sorteo de las cajas."
+    },
+    {
+      "ref": "frecuencia-base",
+      "grupo": "base",
+      "para_que": "Con edición en inglés. Si te fallaron los avisos, rehacé el ejemplo de los alcoholímetros contando conductores, sin mirar la cuenta."
+    },
+    {
+      "ref": "ims-dos-proporciones",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En §17.2, seguí cómo se arma el intervalo de una diferencia. Su primer ejemplo es del 90 %."
+    },
+    {
+      "ref": "sdw-valor-p",
+      "grupo": "profundizar",
+      "para_que": "En inglés. El ejemplo de los cien remedios junta la tasa base con el valor p, dos temas que acá aparecen separados."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Dos frases de un folleto · 6 min",
+      "texto": "Caso ficticio. Un folleto vende una lámpara de escritorio: «9 de cada 10 personas que nos escribieron la recomiendan. Quienes la usan leen 40 minutos más por día que el resto». Sin cuentas ni búsquedas, escribí qué preguntarías primero sobre cada frase y qué respuesta te haría desconfiar. Después anotá qué parte de cada una firmarías, si alguna. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cuatro preguntas, en orden · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 8 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Decilo antes de calcular · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 8 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "El oral, el proyecto y lo que falta · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Las cajas de herramientas · 163 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de los disfraces · 18 min",
+      "archivo": "error.md",
+      "pista": "Para cada porcentaje, escribí primero entre quiénes se cuenta. Para cada intervalo, marcá todos los números del caso que caen adentro.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "ensayo",
+      "tipo": "practica",
+      "titulo": "El ensayo del oral · 35 min",
+      "archivo": "ensayo.md",
+      "entrega": true,
+      "solucion": "ensayo-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 22 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El cierre del tramo · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

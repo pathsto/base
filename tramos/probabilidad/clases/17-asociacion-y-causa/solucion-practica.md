@@ -70,7 +70,7 @@ Bajan más en el **parejo**. Allí lo extremo fue pura suerte y lo que se espera
 | B3: desparejo, mes 2 | 8,8 | de 8,2 a 9,5 |
 | D3: parejo, mes 2 | 7,0 | de 6,2 a 7,9 |
 
-**Si B3 te dio cerca de 7**, revisá que B6 y C6 usen los dos la columna A. **Si B2 y B3 te dieron iguales**, promediaste dos veces la columna B.
+**Si B3 te dio cerca de 7**, revisá que B6 y C6 usen los dos la columna A. Si te dio más de 12, C6 no está mirando la columna A: revisá el signo `$`. **Si B2 y B3 te dieron iguales**, promediaste dos veces la columna B.
 
 **¿Sirve saber cuáles fueron los peores?** En el desparejo, sí: esos ascensores siguen por encima de 7, así que tienen más llamados de verdad. Pero no hay que esperar que sigan en 10,7. En el parejo no sirve: el mes 1 no dice nada del mes 2.
 

@@ -135,6 +135,7 @@
     {
       "numero": 18,
       "titulo": "Repaso integrador",
+      "carpeta": "18-repaso-integrador",
       "practica": "Sin ayuda, resolver un informe nuevo que mezcla un aviso, una encuesta y una comparación, sin que diga qué método usar. Rehacer una cuenta con otra tasa base y otra con otra muestra, y predecir el resultado antes de calcularlo. Intercalar preguntas de todas las unidades y ensayar el oral con otra instancia."
     }
   ],

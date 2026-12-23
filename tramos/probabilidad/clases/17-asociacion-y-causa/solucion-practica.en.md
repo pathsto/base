@@ -1,5 +1,5 @@
 ---
-original: c036708f2c03
+original: a86e89c1211d
 ---
 # To compare your calculations
 
@@ -73,7 +73,7 @@ They go down more in the **even** one. There, the extreme results were pure luck
 | B3: uneven, month 2 | 8.8 | from 8.2 to 9.5 |
 | D3: even, month 2 | 7.0 | from 6.2 to 7.9 |
 
-**If your B3 came out close to 7**, check that B6 and C6 both use column A. **If your B2 and B3 came out the same**, you averaged column B twice.
+**If your B3 came out close to 7**, check that B6 and C6 both use column A. If it came out above 12, C6 isn't looking at column A: check the `$` sign. **If your B2 and B3 came out the same**, you averaged column B twice.
 
 **Is it any use knowing which were the worst?** In the uneven one, yes: those elevators stay above 7, so they really do get more calls. But you shouldn't expect them to stay at 10.7. In the even one it's no use: month 1 says nothing about month 2.
 

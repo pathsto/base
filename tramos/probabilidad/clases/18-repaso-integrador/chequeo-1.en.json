@@ -1,0 +1,28 @@
+{
+  "original": "57df44bba6a1",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A café is changing its cups little by little. This month 6 of the new ones and 15 of the old ones broke. Which fact do you need first to know whether there's any difference to explain?",
+      "opciones": [
+        "How much it costs to replace one cup of each kind",
+        "How many cups of each kind were in use",
+        "Who was washing the cups when they broke"
+      ],
+      "explicacion": "Without the total there's nothing to compare. If there were 20 new ones and 100 old ones, 30% of the new ones and 15% of the old ones broke: the opposite of what it looks like. The cost is useful for deciding and who was washing, for looking for a cause. Both are good questions, and they come after knowing whether there's a difference."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A pizzeria tests two ovens. In oven A, 4 out of 50 pizzas burned; in B, 14 out of 50. The large pizzas only fit in B. Someone calculates a p-value of 2 out of every 100 and writes: “B burns more pizzas”. Go through the questions in order. Which one do you stop at, and which sentence would you sign?",
+      "respuesta_modelo": "At the second: how each pizza got to its oven. The large ones always go to B, so the groups were different before baking. I'd sign: “In B, 28% burned and in A, 8%. We don't know whether it's because of the oven or the size”.",
+      "explicacion": "The p-value is well calculated and answers whether a difference like this would be rare in a random split. Here there was no split. The most likely mistake is to go straight to that calculation because the number is there. It would help to bake small pizzas, assigned by a random draw, in both."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A club drew lots to assign two watering times to 600 plant pots. The 95% interval for the difference goes from 12 to 27 pots in flower out of every 100, in favor of early watering. Beforehand they had noted that 10 mattered to them. Which sentence do the data support?",
+      "opciones": [
+        "Early watering works, and we don't know if it reaches the 10 that mattered",
+        "Early watering seems to work, and to say so the draw has to be repeated",
+        "Early watering works, and the improvement reaches the 10 that mattered"
+      ],
+      "explicacion": "There was a random draw and the whole interval is above 10, so the 0 is left out too. With 95% confidence, it helps and it reaches what mattered. The first sentence would be the right one if the 10 were inside, as happened with the laces. The second asks for more data for something these already answer: throwing away a conclusion that holds up is an error too."
+    }
+  }
+}

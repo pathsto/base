@@ -1,5 +1,5 @@
 {
-  "original": "ff412888bc64",
+  "original": "ecb8daa79361",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -51,7 +51,7 @@
     },
     "frecuencia-base": {
       "titulo": "Base rate fallacy (Spanish edition)",
-      "por_que": "Class 5. The breathalyzer example reaches the result by counting drivers and then with the formula. English edition: https://en.wikipedia.org/wiki/Base_rate_fallacy"
+      "por_que": "Classes 5 and 18. The breathalyzer example reaches the result by counting drivers and then with the formula. English edition: https://en.wikipedia.org/wiki/Base_rate_fallacy"
     },
     "bayes": {
       "titulo": "Bayes' theorem (Spanish edition)",
@@ -107,7 +107,7 @@
     },
     "ims-diseno": {
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 2: Study design",
-      "por_que": "Classes 11, 12 and 17. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
+      "por_que": "Classes 11, 12, 17 and 18. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
     },
     "im-muestreo": {
       "titulo": "Grade 7, unit 8, lesson 14: sampling fairly (in Spanish)",
@@ -159,7 +159,7 @@
     },
     "ims-dos-proporciones": {
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 17: Inference for comparing two proportions",
-      "por_que": "Class 15. In §17.2 each group is resampled separately to build the interval for the difference. Its first example is a 90% interval; for a 95% one, leave out 2.5% at each end."
+      "por_que": "Classes 15 and 18. In §17.2 each group is resampled separately to build the interval for the difference. Its first example is a 90% interval; for a 95% one, leave out 2.5% at each end."
     },
     "ims-dos-promedios": {
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 20: Inference for comparing two independent means",
@@ -171,7 +171,7 @@
     },
     "sdw-valor-p": {
       "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
-      "por_que": "Classes 14 and 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
+      "por_que": "Classes 14, 16 and 18. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
     },
     "sdw-potencia": {
       "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",

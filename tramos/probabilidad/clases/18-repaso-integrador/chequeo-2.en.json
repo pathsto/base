@@ -1,0 +1,24 @@
+{
+  "original": "5dca081bd50c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A check flags badly sealed packages. It's taken from one warehouse where 5 out of every 100 are badly sealed to another where it's 25 out of every 100. The packages are similar. What changes?",
+      "opciones": [
+        "The part of the flags that is true goes up",
+        "The part of the badly sealed ones that the check flags goes up",
+        "Both go down, because there are more packages to check"
+      ],
+      "explicacion": "The check recognizes the same as before: out of every 100 badly sealed ones, it flags as many as always. What changes is what it searches among. There are more badly sealed ones to find and fewer well sealed ones to flag by mistake, so each flag is more believable. The second option confuses the two questions: one counts among the badly sealed ones and the other, among the flags."
+    },
+    "c2-2": {
+      "enunciado": "Go back to what you completed about the rink. With 100 people drawn at random, the interval went from 37% to 58%. What did you expect with 400, if it comes to 48% again? And if the 400 were people who were already at the rink one night?",
+      "respuesta_modelo": "With 400 drawn at random, roughly from 43% to 53%: there are four times as many cases and the width ends up at about half. With 400 who were already there at night, the width would be similar and I wouldn't use it to talk about everyone: those people already like going at night.",
+      "explicacion": "A program made 1,000 resamples and got from 43% to 53%. If you put a quarter of the width, you divided by 4 and not by the square root of 4. In the second part, the most common mistake is to widen the interval to “cover” the problem. The width measures the luck of the draw; it doesn't know who was left out."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A parking sensor has two thresholds. With the low one there are 40 false positives and 2 false negatives a week; with the high one, 10 and 8. Each false positive costs 1 minute and each false negative, 4. Predict which one is best and then calculate. What happens if a false negative goes up to 10?",
+      "respuesta_modelo": "With 1 and 4: the low one costs 40 + 8 = 48 minutes and the high one, 10 + 32 = 42. The high one is best. With 10, the low one costs 40 + 20 = 60 and the high one, 10 + 80 = 90. The low one is best.",
+      "explicacion": "If letting a case through gets more expensive, it's best to alert more often, that is, to lower the threshold. The errors are the same in both calculations: only the price changed. If you chose the high one because it adds up to 18 errors against 42, you assumed that both cost the same."
+    }
+  }
+}

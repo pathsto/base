@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un bar está cambiando sus tazas de a poco. Este mes se rompieron 6 de las nuevas y 15 de las viejas. ¿Qué dato hace falta primero para saber si hay alguna diferencia que explicar?",
+      "opciones": [
+        "Cuánto cuesta reponer una taza de cada clase",
+        "Cuántas tazas de cada clase estuvieron en uso",
+        "Quién lavaba las tazas cuando se rompieron"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin el total no hay nada para comparar. Si había 20 nuevas y 100 viejas, se rompió el 30 % de las nuevas y el 15 % de las viejas: al revés de lo que parece. El costo sirve para decidir y quién lavaba, para buscar una causa. Las dos preguntas valen, y vienen después de saber si hay una diferencia."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una pizzería prueba dos hornos. En el horno A se quemaron 4 de 50 pizzas; en el B, 14 de 50. Las pizzas grandes solo entran en el B. Alguien calcula un valor p de 2 de cada 100 y escribe: «El B quema más pizzas». Recorré las preguntas en orden. ¿En cuál te detenés y qué frase firmarías?",
+      "respuesta_modelo": "En la segunda: cómo llegó cada pizza a su horno. Las grandes van siempre al B, así que los grupos eran distintos antes de hornear. Firmaría: «En el B se quemó el 28 % y en el A, el 8 %. No se sabe si es por el horno o por el tamaño».",
+      "explicacion": "El valor p está bien calculado y contesta si una diferencia así sería rara en un reparto al azar. Acá no hubo reparto. El error más probable es pasar directo a esa cuenta porque el dato está. Ayudaría hornear pizzas chicas, sorteadas, en los dos."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un club sorteó dos horarios de riego entre 600 macetas. El intervalo del 95 % de la diferencia va de 12 a 27 macetas florecidas de cada 100, a favor del riego temprano. Antes habían anotado que les importaban 10. ¿Qué frase aguantan los datos?",
+      "opciones": [
+        "El riego temprano sirve, y no se sabe si llega a las 10 que importaban",
+        "El riego temprano parece servir, y para decirlo hay que repetir el sorteo",
+        "El riego temprano sirve, y la mejora llega a las 10 que importaban"
+      ],
+      "correcta": 2,
+      "explicacion": "Hubo sorteo y todo el intervalo queda por encima de 10, así que también queda afuera el 0. Con un 95 % de confianza, ayuda y llega a lo que importaba. La primera frase sería la correcta si el 10 estuviera adentro, como pasó con los cordones. La segunda pide más datos para algo que estos ya contestan: tirar una conclusión que se sostiene también es un error."
+    }
+  ]
+}

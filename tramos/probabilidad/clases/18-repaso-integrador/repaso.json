@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una app sortea dos avisos entre 2000 personas, 1000 y 1000. Con el primero compraron 120; con el segundo, 90. Alguien propone comparar solo a quienes **abrieron** el aviso. ¿Conviene, si se quiere saber qué aviso vende más?",
+      "respuesta_modelo": "No. Abrirlo pasó después de recibirlo y depende del aviso: uno puede tener un título que se abre más. Se comparan los totales del sorteo, 12 % contra 9 %.",
+      "explicacion": "El sorteo hizo comparables a las 1000 personas de cada lado. Entre las que abrieron ya no hay ninguna garantía: un aviso pudo atraer también a curiosas que no compran. Conviene separar por algo que ya estaba antes, como si la persona era clienta. Si la pregunta fuera qué hacen quienes abren, esa otra cuenta serviría para describirlo."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una persona mira las ventas de diez días, ve que un jueves se destaca y calcula un solo valor p, para ese día: 4 de cada 100. Escribe: «Hice una sola comparación». ¿Es así? ¿Qué haría falta para tratarla como una sola?",
+      "respuesta_modelo": "No. Eligió ese día después de mirar los diez, así que tenía diez para elegir. Para tratarla como una sola hacen falta ventas nuevas, de otros jueves, con la pregunta escrita antes.",
+      "explicacion": "Cuenta entre cuántas se podía elegir, no cuántas cuentas se hicieron. El día que más se destaca suele ser también el que daría el valor p más chico. Los datos vistos sirven para elegir la pregunta y los nuevos, para contestarla."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una estación de servicio sorteó en qué días poner las golosinas al lado de la caja. Con ese cambio suma entre 1 y 3 ventas de cada 100 personas que entran, con un 95 % de confianza. El cambio se paga si suma 5. ¿Conviene? ¿Hacen falta más datos?",
+      "respuesta_modelo": "No conviene por esa razón, y no hacen falta más datos para decidirlo: todo el intervalo queda por debajo de 5.",
+      "explicacion": "Que el 0 haya quedado afuera dice que hay una mejora. No dice que alcance. Si contestaste que faltan datos, compará con un intervalo de −4 a 18: ese sí contiene el 0 y también el 5, y deja las dos cosas sin resolver."
+    }
+  ]
+}
