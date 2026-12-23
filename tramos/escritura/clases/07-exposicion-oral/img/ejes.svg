@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 310" width="620" height="310" font-family="sans-serif" font-size="15">
+  <rect x="1" y="1" width="618" height="308" rx="6" fill="#ffffff" stroke="#444444" stroke-width="2"/>
+  <text x="16" y="28" fill="#222222" text-anchor="start" font-weight="bold">Gráfico A</text>
+  <line x1="50" y1="250" x2="295" y2="250" stroke="#222222" stroke-width="2"/>
+  <text x="42" y="255" fill="#222222" text-anchor="end">44</text>
+  <line x1="50" y1="186.667" x2="295" y2="186.667" stroke="#cccccc" stroke-width="1"/>
+  <text x="42" y="191.667" fill="#222222" text-anchor="end">46</text>
+  <line x1="50" y1="123.333" x2="295" y2="123.333" stroke="#cccccc" stroke-width="1"/>
+  <text x="42" y="128.333" fill="#222222" text-anchor="end">48</text>
+  <line x1="50" y1="60" x2="295" y2="60" stroke="#cccccc" stroke-width="1"/>
+  <text x="42" y="65" fill="#222222" text-anchor="end">50</text>
+  <rect x="83" y="186.667" width="64" height="63.3333" fill="#1f5f8f"/>
+  <text x="115" y="179.667" fill="#222222" text-anchor="middle" font-weight="bold">46</text>
+  <text x="115" y="270" fill="#222222" text-anchor="middle">Mañana</text>
+  <rect x="198" y="123.333" width="64" height="126.667" fill="#1f5f8f"/>
+  <text x="230" y="116.333" fill="#222222" text-anchor="middle" font-weight="bold">48</text>
+  <text x="230" y="270" fill="#222222" text-anchor="middle">Tarde</text>
+  <text x="326" y="28" fill="#222222" text-anchor="start" font-weight="bold">Gráfico B</text>
+  <line x1="360" y1="250" x2="605" y2="250" stroke="#222222" stroke-width="2"/>
+  <text x="352" y="255" fill="#222222" text-anchor="end">0</text>
+  <line x1="360" y1="212" x2="605" y2="212" stroke="#cccccc" stroke-width="1"/>
+  <text x="352" y="217" fill="#222222" text-anchor="end">10</text>
+  <line x1="360" y1="174" x2="605" y2="174" stroke="#cccccc" stroke-width="1"/>
+  <text x="352" y="179" fill="#222222" text-anchor="end">20</text>
+  <line x1="360" y1="136" x2="605" y2="136" stroke="#cccccc" stroke-width="1"/>
+  <text x="352" y="141" fill="#222222" text-anchor="end">30</text>
+  <line x1="360" y1="98" x2="605" y2="98" stroke="#cccccc" stroke-width="1"/>
+  <text x="352" y="103" fill="#222222" text-anchor="end">40</text>
+  <line x1="360" y1="60" x2="605" y2="60" stroke="#cccccc" stroke-width="1"/>
+  <text x="352" y="65" fill="#222222" text-anchor="end">50</text>
+  <rect x="393" y="75.2" width="64" height="174.8" fill="#1f5f8f"/>
+  <text x="425" y="68.2" fill="#222222" text-anchor="middle" font-weight="bold">46</text>
+  <text x="425" y="270" fill="#222222" text-anchor="middle">Mañana</text>
+  <rect x="508" y="67.6" width="64" height="182.4" fill="#1f5f8f"/>
+  <text x="540" y="60.6" fill="#222222" text-anchor="middle" font-weight="bold">48</text>
+  <text x="540" y="270" fill="#222222" text-anchor="middle">Tarde</text>
+</svg>

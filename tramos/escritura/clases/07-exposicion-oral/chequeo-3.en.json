@@ -1,0 +1,28 @@
+{
+  "original": "e481364853e8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the case of the chairs. Write what you answered to each objection, which one changes the conclusion and what you recommend to Ciro.",
+      "respuesta_modelo": "1, aimed at the fact: “They were 48 chairs of the same model.” 2, at the step to the conclusion: “You’re right: the ones with A had more time and a different place to dry. I can’t say that A glues better. What we saw is that more of the ones glued with A and dried indoors for two days held.” 3: “I don’t know: we tested them for one hour. To find out, we leave some in use and check them every month.” Number 2 changes the conclusion. To Ciro: before Friday, glue some more chairs with each glue, dry them the same way and test them with the same bag. If there isn’t time, buy only enough for a first batch and not for all 200.",
+      "explicacion": "Number 2 is the one that decides: the two groups differ in the glue, the time and the place, and the chart can’t separate them. The 18 and the 9 are still true. You can also recommend buying A and drying it indoors for two days, as in the test, if you say you don’t know how much is due to the glue. Answering “A won by double” doesn’t count: it repeats the fact the objection already accepted. Neither does switching to B: nothing shows that it’s better."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. You report that ten thermos flasks kept water hot for four hours. Someone asks whether they last eight, which is how long their shift is. You didn’t measure it. What do you answer?",
+      "opciones": [
+        "“What we measured is that all ten passed the test”",
+        "“I don’t know. Tomorrow I’ll time them for eight hours and tell you”",
+        "“They should: after four hours it was still nice and hot”"
+      ],
+      "explicacion": "The honest answer says what’s missing and how to find out. The first is true and answers another question: the person leaves without knowing that nobody measured eight hours. The third goes from four to eight hours without any fact. It sounds reasonable, and that’s why it’s the most tempting."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You present that more people miss a course in the afternoon: 12 absences against 6 in the morning, on the same day. Someone says: “There are 40 people enrolled in the afternoon and 20 in the morning.” You check the list and it’s true. What do you answer?",
+      "opciones": [
+        "“It’s the same share. I take back that people miss the afternoon more often”",
+        "“That may be, but twelve is still double six”",
+        "“Good point. Then it’s the morning that people miss more”"
+      ],
+      "explicacion": "Twelve of 40 and six of 20 are the same: three out of ten. The objection is true and the fact no longer supports the conclusion. The second repeats a correct number that isn’t enough anymore. The third accepts the objection and goes to the other extreme: one conclusion falling doesn’t prove the opposite. The 12 absences still matter for another question, such as how many handouts to save."
+    }
+  }
+}

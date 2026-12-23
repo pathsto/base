@@ -1,0 +1,28 @@
+{
+  "original": "345aa21b99c1",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. The barrier at a parking lot got stuck 14 times in October. Ernestina has to decide on which shift to put someone to lift it by hand. You have two minutes to explain it and a single chart. Which one do you show?",
+      "opciones": [
+        "A sign with the sentence “We need someone in the morning”",
+        "A list of the 14 times it got stuck, with date, time and duration",
+        "One bar per shift: morning 11, afternoon 2 and night 1"
+      ],
+      "explicacion": "Ernestina is choosing a shift, and the bars show on which one it got stuck most. The sign carries your conclusion and no fact to check it with. The list has all the evidence, but in two minutes it makes Ernestina count while listening to you: bring it in case she asks how long each one lasted. The bars count the times it got stuck. To say that the barrier fails more often in the morning, you’d need to know how many times it was used on each shift."
+    },
+    "c1-2": {
+      "enunciado": "Still with the barrier. You’ve already presented the decision and you show the three bars. What do you say first about the chart?",
+      "opciones": [
+        "“Each bar is a shift. The height counts the times it got stuck in October”",
+        "“Eleven, two and one. That gives us all fourteen for October”",
+        "“It speaks for itself: we need someone in the morning”"
+      ],
+      "explicacion": "First, what each bar is and what its height counts. Then, where to look. The second option reads numbers without saying what they are. The third jumps to the conclusion and leaves each person to guess the rest. It’s easy to skip this sentence, because it seems obvious to whoever made the chart."
+    },
+    "c1-3": {
+      "enunciado": "Recall the case of the T-shirts. Without looking, write which fact supported the conclusion, why the two groups could be compared and which limit was said out loud.",
+      "respuesta_modelo": "12 of 40 got stained on the table and 3 of 40 on the clothesline. They could be compared because they were identical T-shirts, the same number in each group, and they were split at random. The limit: white T-shirts were tried and the order was for black ones.",
+      "explicacion": "If you recalled “many more on the table” without the numbers, you kept the conclusion and lost the fact. The words don’t have to match. There have to be two amounts, out of how many, and something that wasn’t tried."
+    }
+  }
+}

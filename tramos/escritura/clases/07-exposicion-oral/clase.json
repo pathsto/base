@@ -1,0 +1,134 @@
+{
+  "id": "escritura/07",
+  "titulo": "La exposición oral",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 4 de este tramo: escribir un informe técnico con su material, sus pasos, su resultado y lo que no demuestra.",
+    "De la clase 5: elegir el dato que puede cambiar una decisión y comprobar de dónde sale cada frase.",
+    "De la clase 6: contar un límite sin exagerar ni tranquilizar de más, y proponer una medida que diga hasta cuándo."
+  ],
+  "entender": [
+    "Por qué un gráfico correcto puede llevar a una conclusión equivocada.",
+    "Por qué reconocer un límite, decir «no lo sé» o cambiar la conclusión también son buenas respuestas."
+  ],
+  "construir": {
+    "que": "Una exposición de hasta tres minutos sobre un hallazgo, con un solo gráfico o diagrama y la respuesta a una objeción.",
+    "comprobar": "Tapá el título del gráfico y fijate si todavía se ve el dato que sostiene la conclusión. Después buscá esa conclusión en lo que dijiste y nombrá el dato que la respalda. Probá con una objeción que sí la cambiaría, como «los dos grupos no se midieron igual»: si contestás lo mismo que a cualquier otra, todavía no la escuchaste."
+  },
+  "objetivos": [
+    "Preparar un gráfico o diagrama que muestre la evidencia de un hallazgo, con cantidades, un eje que no engañe y una descripción en texto.",
+    "Explicar en voz alta qué muestra el gráfico, dónde mirar y qué dato respalda la conclusión.",
+    "Responder una objeción con un dato, con un límite o diciendo qué no se sabe y cómo se averigua.",
+    "Reconocer una objeción que cambia la conclusión y corregir lo que se afirmó."
+  ],
+  "requiere": [
+    "escritura/06"
+  ],
+  "minutos": 299,
+  "bibliografia": [
+    {
+      "ref": "escritura",
+      "grupo": "base",
+      "para_que": "En inglés. En la práctica se lee §8.3, «Using Visual Aids»: de ahí sale que todo gráfico se explica en voz alta. De §8.2, «Developing Presentation Skills», salen practicar con reloj y poder decir que no se sabe."
+    },
+    {
+      "ref": "graficos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen cuándo tiene que empezar en cero un eje, por qué no alcanza con el color y cómo describir un gráfico en texto."
+    },
+    {
+      "ref": "riesgo-numeros",
+      "grupo": "profundizar",
+      "para_que": "En inglés. El capítulo 7 muestra con ejemplos médicos por qué conviene dar las cantidades y no solo un número relativo. Leelo para entender el número, no para decidir sobre un tratamiento."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. En un comedor pesaste la comida que se tiró: 20 kilos en una semana con platos grandes y 14 en la siguiente, con platos chicos. Olga decide si quedan los chicos y te da dos minutos para contárselo. Describí o dibujá en papel el gráfico que le mostrarías y escribí la primera frase que dirías. Después anotá una objeción que te podrían hacer y qué contestarías.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un gráfico y lo que decís sobre él · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Que el dibujo no diga otra cosa · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando alguien no está de acuerdo · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un hallazgo en voz alta · 175 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La cuenta de luz del club · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Un gráfico, una exposición y una objeción · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

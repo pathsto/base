@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso de las sillas. Escribí qué contestaste a cada objeción, cuál cambia la conclusión y qué le recomendás a Ciro.",
+      "tipo": "abierta",
+      "respuesta_modelo": "1, al dato: «Eran 48 sillas del mismo modelo». 2, al paso a la conclusión: «Tenés razón: las del A tuvieron más tiempo y otro lugar para secarse. No puedo decir que el A pega mejor. Lo que vimos es que aguantaron más las pegadas con el A y secadas dos días adentro». 3: «No lo sé: las probamos una hora. Para averiguarlo, dejamos algunas en uso y las revisamos cada mes». La 2 cambia la conclusión. A Ciro: antes del viernes, pegar otras sillas con cada pegamento, secarlas igual y probarlas con la misma bolsa. Si no llega, comprar solo para una primera tanda y no las 200.",
+      "explicacion": "La 2 es la que manda: los dos grupos se diferencian en el pegamento, en el tiempo y en el lugar, y el gráfico no puede separarlos. Los 18 y los 9 siguen siendo ciertos. También se puede recomendar comprar el A y secarlo dos días adentro, igual que en la prueba, si decís que no sabés cuánto se debe al pegamento. No vale contestar «el A ganó por el doble»: repite el dato que la objeción ya aceptó. Tampoco pasarse al B: nada muestra que sea mejor."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Contás que diez termos mantuvieron el agua caliente durante cuatro horas. Una persona pregunta si aguantan ocho, que es lo que dura su turno. No lo mediste. ¿Qué contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Lo que medimos es que los diez pasaron la prueba»",
+        "«No lo sé. Mañana los mido ocho horas y te aviso»",
+        "«Deberían: a las cuatro horas seguía bien caliente»"
+      ],
+      "correcta": 1,
+      "explicacion": "La respuesta honesta dice qué falta y cómo se averigua. La primera es cierta y contesta otra pregunta: la persona se va sin saber que nadie midió ocho horas. La tercera pasa de cuatro a ocho horas sin ningún dato. Suena razonable, y por eso es la más tentadora."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Exponés que a la tarde se falta más a un curso: 12 ausencias contra 6 de la mañana, el mismo día. Alguien dice: «A la tarde hay 40 inscriptos y a la mañana, 20». Lo comprobás en la lista y es así. ¿Qué contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Es la misma parte. Retiro que a la tarde se falta más seguido»",
+        "«Puede ser, pero doce sigue siendo el doble que seis»",
+        "«Buen dato. Entonces es a la mañana cuando se falta más»"
+      ],
+      "correcta": 0,
+      "explicacion": "Doce de 40 y seis de 20 son lo mismo: tres de cada diez. La objeción es cierta y el dato deja de respaldar la conclusión. La segunda repite un número correcto que ya no alcanza. La tercera acepta la objeción y se va al otro extremo: que una conclusión caiga no prueba la contraria. Las 12 ausencias siguen importando para otra pregunta, como cuántos apuntes guardar."
+    }
+  ]
+}
