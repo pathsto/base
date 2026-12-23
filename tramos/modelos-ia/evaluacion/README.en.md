@@ -1,5 +1,5 @@
 ---
-original: ea70e6b595f4
+original: e1156755e670
 ---
 
 # How AI models work assessment
@@ -29,7 +29,7 @@ Class 17 reviews all five.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** First read only the new data, and write whether you were right and why. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case you already compared is good practice but doesn't count. If you've used all four, you need someone else to write a case and a variant for you.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything. **We have not tested it in any assistant yet.** It may skip a rule, give you a hint or get a calculation wrong: if something doesn't add up, redo the calculation and go by the checklist.
 

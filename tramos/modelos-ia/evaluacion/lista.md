@@ -46,7 +46,7 @@ Destacado:
 
 Logrado:
 
-- [ ] Dije qué partes del texto entran en la cuenta del modelo y cuáles no.
+- [ ] Dije qué partes del texto entran en la cuenta del modelo y cuáles no, si alguna queda afuera.
 - [ ] Hice la cuenta del caso (tokens, filas, pesos o unidades) paso por paso.
 - [ ] Decidí si la afirmación se sostiene o no, con un número mío o con la regla del modelo que lo muestra.
 

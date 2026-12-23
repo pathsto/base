@@ -3,7 +3,7 @@
     {
       "id": "vf-pre-01",
       "tipo": "opcion",
-      "enunciado": "Una fila tiene `flauta` 0,3, `tambor` 0,6 y `arpa` 0,1, en ese orden. Si en el sorteo toca 0,25, sale `tambor`, porque es la opción con más probabilidad.",
+      "enunciado": "Una fila tiene `flauta` 0,3, `tambor` 0,6 y `arpa` 0,1, en ese orden. Si en el sorteo toca 0,25, sale `tambor`, la opción con más probabilidad.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -51,26 +51,26 @@
     {
       "id": "vf-pre-05",
       "tipo": "opcion",
-      "enunciado": "Un tokenizer aplica la unión de `s` y `a` a la palabra `salsa`, que está partida en letras. La palabra pasa de 5 pedazos a 3.",
+      "enunciado": "Un tokenizer aplica la unión de `s` y `a` a la palabra `salsa`, que está partida en letras. La palabra pasa de 5 pedazos a 3, porque el par aparece dos veces.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Queda `sa`, `l`, `sa`. El par aparece dos veces y cada unión saca un pedazo. Clase 2."
+      "explicacion": "Queda `sa`, `l`, `sa`. Cada vez que se une el par hay un pedazo menos. Clase 2."
     },
     {
       "id": "vf-pre-06",
       "tipo": "opcion",
-      "enunciado": "Un programa solo cuenta con qué palabra terminan unos mensajes. `tren` tiene 4 puntos y `micro`, 3. Si llega otro que termina en `micro`, `tren` baja a 3.",
+      "enunciado": "Un programa solo cuenta los boletos vendidos por destino. `playa` tiene 4 puntos y `sierra`, 3. Si se vende otro a `sierra`, `playa` baja a 3.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "`micro` sube a 4 y `tren` se queda en 4. Contar un ejemplo suma en una opción y no les saca nada a las demás. Clase 1."
+      "explicacion": "`sierra` sube a 4 y `playa` se queda en 4. Contar un ejemplo suma en una opción y no les saca nada a las demás. Clase 1."
     },
     {
       "id": "vf-pre-07",
@@ -111,14 +111,14 @@
     {
       "id": "vf-pre-10",
       "tipo": "opcion",
-      "enunciado": "Un programa cuenta ejemplos y después aplica una regla escrita a mano: ninguna opción pasa de 10 puntos. Si `mate` ya tiene 10, más ejemplos con `mate` no cambian su puntaje.",
+      "enunciado": "Un programa solo cuenta ejemplos, un punto por cada uno, sin ninguna regla más. Si recibe los mismos ejemplos en otro orden, los puntajes quedan iguales.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "La cuenta sigue creciendo, pero la regla la frena en 10. Ese límite lo eligió una persona y no sale de los ejemplos. Clase 1."
+      "explicacion": "Cada ejemplo suma un punto a su opción, llegue antes o después. La cuenta final es la misma. Clase 1."
     },
     {
       "id": "vf-med-01",
@@ -183,7 +183,7 @@
     {
       "id": "vf-med-06",
       "tipo": "opcion",
-      "enunciado": "Las sorpresas de 8 tokens suman 24 bits, y una es de 10. Si alguien la saltea, el promedio baja de 3 a 2 sin que el modelo prediga mejor.",
+      "enunciado": "Las sorpresas de 8 tokens suman 24 bits, y una es de 10. Si alguien la saltea, el promedio baja de 3 a 2, así que un promedio más bajo puede no mostrar una mejora.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -195,26 +195,26 @@
     {
       "id": "vf-med-07",
       "tipo": "opcion",
-      "enunciado": "Una fila tiene los puntajes 2, 2 y 3. Si el tercero sube a 4 y los otros dos no cambian, la probabilidad de esos dos baja.",
+      "enunciado": "Una fila tiene los puntajes 2, 2 y 3, y el token que siguió fue el primero. Si el tercero sube a 4 y los otros dos no cambian, la sorpresa de ese token sube.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Las potencias pasan de 4, 4 y 8 a 4, 4 y 16. Cada uno de los dos primeros baja de 1/4 a 1/6, porque creció el total. Clase 7."
+      "explicacion": "Las potencias pasan de 4, 4 y 8 a 4, 4 y 16. El primero baja de 1/4 a 1/6, porque creció el total, y su sorpresa pasa de 2 bits a más de 2. Clases 5 y 7."
     },
     {
       "id": "vf-med-08",
       "tipo": "opcion",
-      "enunciado": "Una opción tiene 3 puntos más que otra en la misma fila. Con potencias de 2 y temperatura 1, es tres veces más probable.",
+      "enunciado": "Una fila tiene dos opciones, con puntajes 3 y 0, y se usan potencias de 2 con temperatura 1. La sorpresa de la segunda es el triple que la de la primera.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Cada punto duplica: 2 × 2 × 2 = 8 veces. Clase 7."
+      "explicacion": "Las probabilidades son 8/9 y 1/9. La primera tiene menos de 1 bit y la segunda, más de 3: 0,17 contra 3,17. Clases 5 y 7."
     },
     {
       "id": "vf-med-09",
@@ -267,7 +267,7 @@
     {
       "id": "vf-ctx-03",
       "tipo": "opcion",
-      "enunciado": "En una atención con potencias de 2, los puntajes de dos tokens son −3 y 0. El primero recibe un peso negativo, así que resta en el resultado.",
+      "enunciado": "En una atención con potencias de 2, los puntajes de dos tokens son −3 y 0. El primero recibe un peso negativo y resta en el resultado.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -315,19 +315,19 @@
     {
       "id": "vf-ctx-07",
       "tipo": "opcion",
-      "enunciado": "Una unidad recibe A con peso 4 y B con peso 2, y se enciende si la suma es mayor que 3. Solo se enciende cuando están las dos.",
+      "enunciado": "Una unidad recibe A y B, las dos con peso 5, y se enciende si la suma es mayor que 4. Si los dos pesos y ese 4 se duplican, deja de encenderse con una sola.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Con A sola suma 4, que ya es mayor que 3. Con B sola suma 2 y no llega. Prende con A, esté B o no. Clase 11."
+      "explicacion": "Con una sola, la suma pasa de 5 a 10 y el umbral, de 4 a 8: 10 es mayor que 8. Si todo se duplica, se enciende en los mismos casos. Clase 11."
     },
     {
       "id": "vf-ctx-08",
       "tipo": "opcion",
-      "enunciado": "En una atención con potencias de 2, los puntajes de tres tokens son 4, 1 y 1. El primero recibe un peso de 0,8.",
+      "enunciado": "En una atención con potencias de 2, los puntajes de tres tokens son 4, 1 y 1. Como sus potencias suman 20, el primero recibe un peso de 0,8.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -375,7 +375,7 @@
     {
       "id": "vf-cau-02",
       "tipo": "opcion",
-      "enunciado": "Con la más probable, un modelo da la misma respuesta falsa con la ventana actual y con otra donde entra la charla entera. El recorte no alcanza para explicarla.",
+      "enunciado": "Con la más probable, un modelo da la misma respuesta falsa con la ventana actual y con otra donde entra la charla entera. Entonces, el recorte no alcanza para explicarla.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -447,14 +447,14 @@
     {
       "id": "vf-cau-08",
       "tipo": "opcion",
-      "enunciado": "El entrenamiento traía que un local abre a las 9. Le pegan una hoja que dice a las 8 y le preguntan el horario. Como la hoja entró entera, tiene que contestar a las 8.",
+      "enunciado": "Un asistente dio un precio falso, y ese precio estaba en su entrenamiento. Puede que en el pedido le haya llegado otro dato, pero mirarlo no aportaría nada.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "La hoja puede hacer más probable el 8, pero no obliga: que un dato entre no asegura que la respuesta lo use. Clases 13 y 14."
+      "explicacion": "Que el precio esté en el entrenamiento apoya una causa y no descarta las otras. El pedido pudo traer el precio falso, o no traer el correcto. Clases 13 y 15."
     },
     {
       "id": "vf-cau-09",
@@ -471,7 +471,7 @@
     {
       "id": "vf-cau-10",
       "tipo": "opcion",
-      "enunciado": "Se sospecha que un modelo falla porque `taladro` no está en su vocabulario. Si es así, cambiarla por otra palabra que tampoco está deja las mismas probabilidades.",
+      "enunciado": "Un modelo cambia por `<desconocido>` toda palabra que no está en su vocabulario. Se sospecha que falla por eso con `taladro`. Si es así, poner otra palabra que tampoco está deja las mismas probabilidades.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -502,7 +502,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Al azar se acierta 1 de cada 4, unas 15 de 60. Sin una referencia, 17 no dice si el modelo aporta algo. Clase 16."
+      "explicacion": "Al azar se acierta 1 de cada 4, unas 15 de 60. Sin una referencia, 17 no dice si el modelo aporta algo. Clases 15 y 16."
     },
     {
       "id": "vf-dec-03",
@@ -555,7 +555,7 @@
     {
       "id": "vf-dec-07",
       "tipo": "opcion",
-      "enunciado": "Un acierto suma 1, un error resta 6 y «no sé» suma 0. Si alguien acierta la mitad de lo que contesta, cuanto más contesta, menos puntos junta, en promedio.",
+      "enunciado": "Un acierto suma 1, un error resta 6 y «no sé» suma 0. Si alguien acierta la mitad de lo que contesta, contestar más le baja el puntaje, en promedio, porque un error resta más de lo que suma un acierto.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -579,14 +579,14 @@
     {
       "id": "vf-dec-09",
       "tipo": "opcion",
-      "enunciado": "En 50 respuestas, un asistente declaró siempre 60 % de confianza y acertó 45. Como acertó más de lo que dijo, en esas respuestas está calibrado.",
+      "enunciado": "Un asistente declaró 95 % de confianza en 20 respuestas y 55 % en otras 20. Acertó 15 en cada grupo. Declaró 75 % en promedio y acertó el 75 %: está calibrado.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "45 de 50 es 90 %. Estar calibrado es que lo declarado coincida con lo acertado; acá declaró de menos. Clase 15."
+      "explicacion": "En cada grupo acertó 15 de 20, el 75 %: declaró de más en uno y de menos en el otro. Lo declarado y lo acertado se comparan grupo por grupo. Clase 15."
     },
     {
       "id": "vf-dec-10",

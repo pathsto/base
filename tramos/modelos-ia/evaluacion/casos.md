@@ -15,7 +15,7 @@ Algunas preguntas citan una frase de otra persona. A veces se sostiene y a veces
 
 **Si te trabás**, dejalo en blanco, anotá dónde te trabaste y seguí. Las cinco preguntas se pueden responder por separado. Lo que quede en blanco se marca «todavía no».
 
-Reservá entre 75 y 100 minutos para responder y otra media hora para comparar y marcar. Podés cortar después de la pregunta 3. Es una estimación que todavía nadie probó: si tardás más, seguí, porque no se evalúa el tiempo.
+Reservá entre 75 y 100 minutos para responder y entre 30 y 45 minutos más para comparar y marcar. Podés cortar después de la pregunta 3. Es una estimación que todavía nadie probó: si tardás más, seguí, porque no se evalúa el tiempo.
 
 **Tu respuesta puede ser distinta de la que está escrita.** Sobre todo en la pregunta 4: vale cualquier causa que explique lo que se vio con los datos del caso, y cualquier prueba que dé un resultado con una causa y otro con la otra. **No puede faltar** marca lo que tu respuesta tiene que mostrar, con tus palabras.
 
@@ -63,7 +63,7 @@ El vocabulario tiene 8 tokens: los siete de la primera columna y `<fin>`.
 
 ### Para comparar (A)
 
-**Dato de la temperatura.** Se corrió el modelo 1000 veces con cada temperatura, sin cortar la respuesta. Con temperatura 1 escribió `norte abre` y `<fin>` 166 veces. Con 1/2 y los mismos números de sorteo, 121. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
+**Dato de la temperatura.** Se corrió el modelo 1000 veces con cada temperatura, sin cortar la respuesta. Con temperatura 1 escribió `norte abre` y `<fin>` 166 veces. Con 1/2 y los mismos números de sorteo, 121. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato. Con 1000 avisos, es común alejarse unos 10 de lo esperado, y a veces pasa de 20.
 
 - **La predicción.** `sendero`: `norte` 6/13 = 0,462 y `sur` 7/13 = 0,538. `norte`: `abre` 5/6 = 0,833 y `cierra` 0,167. `sur`: `abre` 3/7 = 0,429 y `cierra` 0,571. `abre`: `salvo` 5/8 = 0,625 y `<fin>` 0,375.
   - Con la más probable escribe `sur cierra`. Con el sorteo: 0,462 no es mayor que 0,47, así que sale `sur`; 0,429 es mayor que 0,20, y sale `abre`; 0,625 no es mayor que 0,75, y sale `<fin>`. Escribe `sur abre`.
@@ -132,7 +132,7 @@ El vocabulario tiene 8 tokens. Al sumar, las opciones quedan en el orden de la t
 1. **La predicción.** El pedido es `madera`. Calculá las probabilidades de lo que sigue sin la hoja y con la hoja. En cada caso, ¿qué descripción sale si se elige siempre la más probable? ¿Y si se sortea con 0,35 y 0,70?
 2. **El error.** Llegó una madera que no estaba en ningún texto: `madera cedro oscuro <fin>`. Con un extra de 1, calculá la sorpresa promedio de los tres tokens que siguen a `madera`, sin la hoja y con la hoja. ¿Con cuál la predijo mejor?
 3. **El contexto.** El pedido completo es la hoja y, al final, `madera`. La ventana es de 15 tokens y se reservan 2 para la respuesta. Si no entra todo, el programa saca tokens de a uno, desde el más viejo. ¿Qué renglones de la hoja recibe el modelo y qué descripción sale con la más probable? Alguien dice: «Pegar la hoja volvió a entrenar al modelo. Mañana, aunque no la peguemos, el cedro va a seguir contando igual que hoy». Decidí si es así.
-4. **La causa.** Otra sucursal usa el mismo programa con otro texto de entrenamiento, que no está a mano. Para el pedido `madera pino`, eligiendo la más probable, el modelo escribió `oscuro`. Es falso: en el muestrario, el pino es claro. El registro guarda la fila `pino` ya sumada, `claro` 5 y `oscuro` 7, y dice que ese día se pegó una hoja, pero no guardó cuál. Proponé una causa, otra que explique lo mismo, y una prueba que las distinga. Decí qué esperás con cada una.
+4. **La causa.** Otra sucursal usa el mismo programa con otro texto de entrenamiento, que no está a mano. Para el pedido `madera pino`, eligiendo la más probable, el modelo escribió `oscuro`. Es falso: en el muestrario, el pino es claro. El registro guarda la fila `pino` ya sumada, `claro` 5 y `oscuro` 7, y dice que ese día se pegó una hoja, pero no guardó cuál. Proponé una causa y el dato que la apoya, otra que explique lo mismo, y una prueba que las distinga. Decí qué esperás con cada una.
 5. **La decisión y el cambio.** El programa muestra la probabilidad del token que eligió. En 100 respuestas ya comprobadas pasó esto:
 
     | Probabilidad del elegido | Respuestas | Correctas |
@@ -141,11 +141,11 @@ El vocabulario tiene 8 tokens. Al sumar, las opciones quedan en el orden de la t
     | desde 0,5 hasta menos de 0,8 | 40 | 26 |
     | menos de 0,5 | 30 | 12 |
 
-    Una correcta suma 1, un error resta 2 y mandar a mirar el muestrario suma 0. ¿Desde qué probabilidad lo dejarías contestar? ¿Cambia tu decisión si un error resta 1? Después predecí: si alguien pega la hoja de hoy **dos veces**, y todo entra en la ventana, ¿qué les pasa a la probabilidad de `cedro` después de `madera` y a la de `rojizo` después de `cedro`? Escribí la predicción con su motivo antes de leer «Para comparar».
+    Una correcta suma 1, un error resta 2 y mandar a mirar el muestrario suma 0. ¿Desde qué probabilidad lo dejarías contestar? ¿Cambia tu decisión si un error resta 1? Decí qué otro dato te haría cambiar. Después predecí: si alguien pega la hoja de hoy **dos veces**, y todo entra en la ventana, ¿qué les pasa a la probabilidad de `cedro` después de `madera` y a la de `rojizo` después de `cedro`? Escribí la predicción con su motivo antes de leer «Para comparar».
 
 ### Para comparar (A2)
 
-**Dato de la hoja repetida.** Con la hoja pegada dos veces, `cedro` pasó de 0,400 a 0,550 y `rojizo`, de 0,667 a 0,636. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
+**Dato de la hoja repetida.** Con la hoja pegada dos veces, `cedro` pasó de 0,400 a 0,550 y `rojizo`, de 0,667 a 0,636. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato. Acá no hay sorteo: si no coincide, salvo redondeo, revisá tu cuenta.
 
 - **La predicción.**
 
@@ -219,7 +219,7 @@ Es un modelo chico: una sola atención, sin posiciones ni capa de unidades. Los 
 
     El informe dice: «La ajustada promedia 0,98 bits y la de antes, 1,26. En textos que no vio, la ajustada predice mejor». Después se supo que el texto 1 estaba entre los ejemplos del ajuste. Rehacé la cuenta que corresponda y decidí si el informe se sostiene.
 3. **El contexto.** Calculá los pesos de la atención y la suma de los values para `vidrio roto dónde` y para `vidrio dónde`. Alguien dice: «`roto` pesa tanto como `vidrio` y, aun así, la respuesta más probable es la misma con `roto` que sin él». Los puntajes salen de comparar esa suma con estas filas: `verde` (1, 1), `portería` (0, 1), `azul` (1, −2) y `<fin>` (0, −1). Decidí si tiene razón.
-4. **La causa.** A «vidrio roto», la copia que se usa hoy contesta siempre `verde`. Es falso: el reglamento dice que el vidrio roto se lleva a la portería. Se sabe que en la votación de esa pregunta `verde` sacó 11 votos y `portería`, 4. También se sabe que el primer entrenamiento usó avisos de varios años y que la regla del vidrio roto cambió hace dos. Proponé una causa, otra que explique lo mismo, y una prueba que las distinga. Decí qué esperás con cada una.
+4. **La causa.** A «vidrio roto», la copia que se usa hoy contesta siempre `verde`. Es falso: el reglamento dice que el vidrio roto se lleva a la portería. Se sabe que en la votación de esa pregunta `verde` sacó 11 votos y `portería`, 4. También se sabe que el primer entrenamiento usó avisos de varios años y que la regla del vidrio roto cambió hace dos. Proponé una causa y el dato que la apoya, otra que explique lo mismo, y una prueba que las distinga. Decí qué esperás con cada una.
 5. **La decisión y el cambio.** Las dos copias contestaron las mismas 60 preguntas, que ninguna había visto. Estos son los aciertos:
 
     | Preguntas sobre | Cantidad | Antes | Ajustada |
@@ -267,6 +267,7 @@ Es un modelo chico: una sola atención, sin posiciones ni capa de unidades. Los 
   - **El primer entrenamiento.** La de antes ya contestaba `verde`, porque los avisos viejos traían la regla anterior.
   - **Una prueba:** hacerle la misma pregunta a la copia de antes, con la más probable. Con la primera causa contesta `portería`. Con la segunda, `verde`.
   - **Pruebas que no las separan:** repetir la pregunta en la copia ajustada da `verde` con las dos. Volver a votar tampoco sirve: dice qué gusta, no de dónde salió la respuesta.
+  - También vale decir que el value de `roto` es (0, 0) y por eso no empuja hacia `portería`. Eso dice cómo sale `verde`, no de dónde vino ese value. Para la prueba, mirá si la copia de antes ya lo tenía en cero: si no, apunta a los votos; si ya lo tenía, al primer entrenamiento.
   - También vale buscar los avisos sobre vidrio roto en el primer texto y contar qué decían, si escribís qué esperás con cada causa. Y se pueden sumar las dos: si la de antes ya decía `verde`, los votos no hicieron falta para explicarlo.
   - **No puede faltar:** dos causas que lleven a `verde`, el dato que apoya la tuya y una prueba con un resultado distinto escrito para cada una.
   - **Para destacado:** por ejemplo, que si la de antes contesta `portería` queda más débil la segunda causa, pero falta ver si el cambio vino de esa votación o de otro ejemplo del ajuste.
@@ -322,7 +323,7 @@ El puntaje de `cerrado` es R − 4 × S. El de `abierto` es siempre 2 y el de `<
 
 ### Para comparar (B2)
 
-**Dato de la señal nueva.** Con la señal N cambiada, el modelo acertó los 20 y su sorpresa promedio en los cinco mensajes bajó a 0,35 bits. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
+**Dato de la señal nueva.** Con la señal N cambiada, el modelo acertó los 20 y su sorpresa promedio en los cinco mensajes bajó a 0,35 bits. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato. Acá no hay sorteo: si no coincide, salvo redondeo, revisá tu cuenta.
 
 - **La predicción.** Las potencias son 32, 4 y 1, que suman 37. Las probabilidades son 0,865, 0,108 y 0,027.
   - Con la más probable sale `cerrado`. Con 0,93, 0,865 no alcanza y 0,973 sí: sale `abierto`.

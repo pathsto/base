@@ -25,7 +25,7 @@ La clase 17 repasa los cinco.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes, con papel, calculadora y la [tabla de sorpresas](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Leé primero solo el dato nuevo, y escribí si acertaste y por qué. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con tu frase o tu cuenta copiada al lado. Después compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso que te escriba otra persona.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso que te escriba otra persona. Para la regla de abajo hacen falta un caso y su variante, los dos con los cinco criterios: si uno falló, resolvé el otro par. Repetir un caso que ya comparaste sirve para practicar, pero no cuenta. Si ya usaste los cuatro, hace falta que otra persona te escriba un caso y una variante.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada. **Todavía no lo probamos en ningún asistente.** Puede saltearse una regla, darte una pista o equivocarse en una cuenta: si algo no te cierra, rehacé la cuenta y quedate con la lista.
 
@@ -44,7 +44,7 @@ Los 16 puntos, el mínimo de 2 por criterio, el día de espera y que alcance con
 
 Para aprobar el tramo en el camino hacen falta:
 
-- **Los cuatro desafíos** del plan, aprobados. Un desafío es un problema sin pasos ni pistas que muestra si dominás una unidad. Todavía no hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo. Cuando haya desafíos, sus pruebas automáticas también van a contar para «aprobado para vos».
+- **Los cuatro desafíos** del plan, aprobados. Un desafío es un problema sin pasos ni pistas que muestra si dominás una unidad. Todavía no hay ninguno publicado, así que hoy nadie puede aprobar el tramo. Cuando haya desafíos, sus pruebas automáticas también van a contar para «aprobado para vos».
 - **El proyecto:** un modelo de lenguaje muy chico, entrenado en tu máquina, con su ficha y su informe. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino. Como todavía nadie aprobó el tramo, no hay pares que puedan revisar los primeros proyectos. Eso está sin resolver.
 - **El oral sin asistencia**, con otra persona: resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión del proyecto, predecir el efecto de un cambio y comprobarlo. Incluye preguntas de dos tramos ya cursados.
 

@@ -1,5 +1,5 @@
 ---
-original: 885c4beeef94
+original: 605dc9fcee37
 ---
 
 # Cases to check yourself in How AI models work
@@ -19,7 +19,7 @@ Some questions quote something another person says. Sometimes it holds and somet
 
 **If you get stuck**, leave it blank, note where you got stuck and move on. The five questions can be answered separately. Whatever is left blank is marked “not yet”.
 
-Set aside between 75 and 100 minutes to answer and another half hour to compare and tick. You can take a break after question 3. That is an estimate nobody has tested yet: if it takes you longer, keep going, because time isn't assessed.
+Set aside between 75 and 100 minutes to answer and another 30 to 45 minutes to compare and tick. You can take a break after question 3. That is an estimate nobody has tested yet: if it takes you longer, keep going, because time isn't assessed.
 
 **Your answer can be different from the one written here.** Above all in question 4: any cause that explains what was seen with the data in the case is valid, and so is any test that gives one result with one cause and another with the other. **Must be there** marks what your answer has to show, in your own words.
 
@@ -67,7 +67,7 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
 
 ### To compare (A)
 
-**Data on the temperature.** The model was run 1000 times with each temperature, without cutting the answer. With temperature 1 it wrote `north opens` and `<end>` 166 times. With 1/2 and the same draw numbers, 121. Were you right? Explain the difference or the match, and what this data does not show.
+**Data on the temperature.** The model was run 1000 times with each temperature, without cutting the answer. With temperature 1 it wrote `north opens` and `<end>` 166 times. With 1/2 and the same draw numbers, 121. Were you right? Explain the difference or the match, and what this data does not show. With 1000 notices, being about 10 away from what you expect is common, and sometimes it is more than 20.
 
 - **The prediction.** `trail`: `north` 6/13 = 0.462 and `south` 7/13 = 0.538. `north`: `opens` 5/6 = 0.833 and `closes` 0.167. `south`: `opens` 3/7 = 0.429 and `closes` 0.571. `opens`: `except` 5/8 = 0.625 and `<end>` 0.375.
   - With the most likely one it writes `south closes`. With the draw: 0.462 is not greater than 0.47, so `south` comes out; 0.429 is greater than 0.20, and `opens` comes out; 0.625 is not greater than 0.75, and `<end>` comes out. It writes `south opens`.
@@ -136,7 +136,7 @@ The vocabulary has 8 tokens. When adding, the options stay in the order of the t
 1. **The prediction.** The request is `wood`. Calculate the probabilities of what follows without the sheet and with the sheet. In each case, which description comes out if the most likely one is always chosen? And if it draws with 0.35 and 0.70?
 2. **The error.** A wood arrived that wasn't in any text: `wood cedar dark <end>`. With an extra of 1, calculate the average surprise of the three tokens that follow `wood`, without the sheet and with the sheet. Which one predicted it better?
 3. **The context.** The full request is the sheet and, at the end, `wood`. The window is 15 tokens and 2 are reserved for the answer. If not everything fits, the program removes tokens one at a time, starting with the oldest. Which lines of the sheet does the model receive, and which description comes out with the most likely one? Someone says: “Pasting the sheet trained the model again. Tomorrow, even if we don't paste it, cedar will still count the same as today”. Decide whether that is so.
-4. **The cause.** Another branch uses the same program with a different training text, which isn't at hand. For the request `wood pine`, choosing the most likely one, the model wrote `dark`. That is false: on the sample board, pine is light. The log keeps the row `pine` already added up, `light` 5 and `dark` 7, and says that a sheet was pasted that day, but it didn't keep which one. Propose a cause, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
+4. **The cause.** Another branch uses the same program with a different training text, which isn't at hand. For the request `wood pine`, choosing the most likely one, the model wrote `dark`. That is false: on the sample board, pine is light. The log keeps the row `pine` already added up, `light` 5 and `dark` 7, and says that a sheet was pasted that day, but it didn't keep which one. Propose a cause and the data that supports it, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
 5. **The decision and the change.** The program shows the probability of the token it chose. In 100 answers already checked, this happened:
 
     | Probability of the chosen one | Answers | Correct |
@@ -145,11 +145,11 @@ The vocabulary has 8 tokens. When adding, the options stay in the order of the t
     | from 0.5 to less than 0.8 | 40 | 26 |
     | less than 0.5 | 30 | 12 |
 
-    A correct answer adds 1, an error takes away 2 and sending the person to look at the sample board adds 0. From what probability would you let it answer? Does your decision change if an error takes away 1? Then predict: if someone pastes today's sheet **twice**, and everything fits in the window, what happens to the probability of `cedar` after `wood` and to that of `reddish` after `cedar`? Write the prediction with your reason before reading “To compare”.
+    A correct answer adds 1, an error takes away 2 and sending the person to look at the sample board adds 0. From what probability would you let it answer? Does your decision change if an error takes away 1? Say what other data would make you change your mind. Then predict: if someone pastes today's sheet **twice**, and everything fits in the window, what happens to the probability of `cedar` after `wood` and to that of `reddish` after `cedar`? Write the prediction with your reason before reading “To compare”.
 
 ### To compare (A2)
 
-**Data on the repeated sheet.** With the sheet pasted twice, `cedar` went from 0.400 to 0.550 and `reddish`, from 0.667 to 0.636. Were you right? Explain the difference or the match, and what this data does not show.
+**Data on the repeated sheet.** With the sheet pasted twice, `cedar` went from 0.400 to 0.550 and `reddish`, from 0.667 to 0.636. Were you right? Explain the difference or the match, and what this data does not show. There is no draw here: if it doesn't match, except for rounding, check your calculation.
 
 - **The prediction.**
 
@@ -223,7 +223,7 @@ It is a small model: a single attention, with no positions and no layer of units
 
     The report says: “The adjusted one averages 0.98 bits and the one from before, 1.26. On texts it didn't see, the adjusted one predicts better”. Later it turned out that text 1 was among the examples used for the adjustment. Redo whatever calculation is needed and decide whether the report holds.
 3. **The context.** Calculate the attention weights and the sum of the values for `glass broken where` and for `glass where`. Someone says: “`broken` weighs as much as `glass` and, even so, the most likely answer is the same with `broken` as without it”. The scores come from comparing that sum with these rows: `green` (1, 1), `caretaker` (0, 1), `blue` (1, −2) and `<end>` (0, −1). Decide whether they are right.
-4. **The cause.** To “broken glass”, the copy used today always answers `green`. That is false: the rules of the building say broken glass is taken to the caretaker. It is known that in the vote on that question `green` got 11 votes and `caretaker`, 4. It is also known that the first training used notices from several years, and that the rule for broken glass changed two years ago. Propose a cause, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
+4. **The cause.** To “broken glass”, the copy used today always answers `green`. That is false: the rules of the building say broken glass is taken to the caretaker. It is known that in the vote on that question `green` got 11 votes and `caretaker`, 4. It is also known that the first training used notices from several years, and that the rule for broken glass changed two years ago. Propose a cause and the data that supports it, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
 5. **The decision and the change.** Both copies answered the same 60 questions, which neither had seen. These are the right answers:
 
     | Questions about | Number | Before | Adjusted |
@@ -271,6 +271,7 @@ It is a small model: a single attention, with no positions and no layer of units
   - **The first training.** The one from before already answered `green`, because the old notices had the earlier rule.
   - **A test:** ask the copy from before the same question, with the most likely one. With the first cause it answers `caretaker`. With the second, `green`.
   - **Tests that don't separate them:** repeating the question on the adjusted copy gives `green` with both. Voting again is no use either: it says what people like, not where the answer came from.
+  - Saying that the value of `broken` is (0, 0), so it doesn't push towards `caretaker`, is valid too. That says how `green` comes out, not where that value came from. For the test, look at whether the copy from before already had it at zero: if not, it points to the votes; if it did, to the first training.
   - Looking for the notices about broken glass in the first text and counting what they said is valid too, if you write what you expect with each cause. And the two can add up: if the one from before already said `green`, the votes weren't needed to explain it.
   - **Must be there:** two causes that lead to `green`, the data that supports yours and a test with a different result written down for each one.
   - **For outstanding:** for example, if the one from before answers `caretaker`, the second cause gets weaker, but it remains to be seen whether the change came from that vote or from another example in the adjustment.
@@ -326,7 +327,7 @@ The score of `closed` is R − 4 × S. The score of `open` is always 2 and that 
 
 ### To compare (B2)
 
-**Data on the new signal.** With signal N changed, the model got all 20 right and its average surprise on the five messages went down to 0.35 bits. Were you right? Explain the difference or the match, and what this data does not show.
+**Data on the new signal.** With signal N changed, the model got all 20 right and its average surprise on the five messages went down to 0.35 bits. Were you right? Explain the difference or the match, and what this data does not show. There is no draw here: if it doesn't match, except for rounding, check your calculation.
 
 - **The prediction.** The powers are 32, 4 and 1, which add up to 37. The probabilities are 0.865, 0.108 and 0.027.
   - With the most likely one `closed` comes out. With 0.93, 0.865 isn't enough and 0.973 is: `open` comes out.

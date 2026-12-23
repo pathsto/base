@@ -1,5 +1,5 @@
 ---
-original: 0e952f24573e
+original: a21da2cc3ed3
 ---
 
 # Checklist for How AI models work
@@ -50,7 +50,7 @@ Outstanding:
 
 Achieved:
 
-- [ ] I said which parts of the text get into the model's calculation and which don't.
+- [ ] I said which parts of the text get into the model's calculation and which don't, if any are left out.
 - [ ] I did the calculation in the case (tokens, rows, weights or units) step by step.
 - [ ] I decided whether the claim holds or not, with a number of mine or with the rule of the model that shows it.
 
