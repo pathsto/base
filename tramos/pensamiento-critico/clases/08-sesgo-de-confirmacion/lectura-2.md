@@ -20,14 +20,14 @@ La objeción al dato (b) es razonable: una planilla puede tener huecos. El probl
 | | (a) El primo | (b) La planilla |
 |---|---|---|
 | De dónde sale | Lo contó una clienta. | Se anota cada pedido al recibirlo. |
-| Cuántos casos | Uno. | Todos los viernes de mayo, salvo que falten. |
+| Cuántos casos | Uno. | Todos los viernes desde abril, salvo que falten. |
 | ¿Habla de la baja de los viernes? | No dice qué día compra. | Sí. |
 
 **2. Dar vuelta el dato.** Imaginá que la misma planilla mostrara lo contrario: pedidos normales en mayo y una caída justo desde el 1 de junio. ¿Tomás diría que no sirve porque quizá se olvidaron de anotar? Si a esa la aceptaba sin preguntar, la objeción no salió de la planilla. Salió de lo que él quería encontrar.
 
 Dar vuelta el dato no muestra que la objeción sea falsa. Te avisa que hay que **revisarla en vez de usarla para dejar el dato afuera**. Tomás puede comparar la planilla con lo que cobró esos viernes.
 
-Supongamos que lo hizo y que coinciden. Los pedidos bajaron en mayo y la competencia abrió en junio. **Esa baja no empezó por ella.** Quizá después le sacó más clientes. Eso es otra pregunta y pide su propio dato.
+Supongamos que lo hizo y que coinciden. Los pedidos bajaron en mayo y la competencia abrió en junio. **La apertura no inició esa baja.** Quizá después le sacó clientes. Eso es otra pregunta y pide su propio dato.
 
 ## El parche
 

@@ -1,5 +1,5 @@
 ---
-original: ade0ce024a48
+original: 8dcd69afecaf
 ---
 # Two notes to correct
 
@@ -12,10 +12,10 @@ The two errors go in opposite directions. In note 3, Renata protects her idea. I
 ## Why the others are right
 
 - **Note 1** accepts a fact in favor and says how much it's worth: it would look the same with another explanation.
-- **Note 2** acknowledges the fact against and doesn't conclude too much. It's the same fact as in note 7, used as far as it goes.
+- **Note 2** acknowledges the fact against and doesn't conclude too much: the idea is weakened, not ruled out. It's the same fact as in note 7, used as far as it goes.
 - **Note 4** asks where the supplier's statement comes from. The message goes against Renata's idea, and that isn't where the objection comes from: the fact is missing.
 - **Note 5** does the same with a fact **in favor** of her idea. Notes 4 and 5 together show a single yardstick.
-- **Note 6** is a search that can go against her, and it says which result would weaken the idea. “Loses strength” is well measured: it would be a single firing.
+- **Note 6** is a search that can go against her, and it says which result would weaken the idea. “Loses strength” is well measured: it would be a single firing, and the new clay could still fail with the fast cooling.
 - **Note 8** proposes another explanation without taking it as proven.
 
 If you only found note 3, go back to note 7 and ask which firing would show that the new clay works well.

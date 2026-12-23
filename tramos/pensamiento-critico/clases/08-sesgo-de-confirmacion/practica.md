@@ -1,6 +1,6 @@
 # Buscá en contra de la primera explicación (125 min)
 
-**Ayuda permitida: sin ayuda para buscar y decidir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Trabajá en papel o en un archivo tuyo. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para buscar y decidir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Trabajá en papel o en un archivo tuyo. Podés cortar entre una parte y otra. Si hacés la clase en dos sesiones, cortá al terminar la parte 2.
 
 ## 1. Dos párrafos sobre cómo buscamos (25 min)
 
@@ -36,7 +36,7 @@ Un grupo que administra una red charla sobre el corte de Cloudflare del 21 de ju
 
 Hacé de cuenta que las tres te convencen. La fuente es el informe [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Si la página no abre, o si cambió y no encontrás algo, usá la [copia del 22 de junio de 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Si tampoco abre, hacé la parte 4 y volvé cuando puedas.
 
-**Antes de abrirlo,** escribí para cada frase: «Si está equivocada, el informe diría que ______». Si te acordás de algo de las clases 5 y 6, anotalo igual: después lo comprobás.
+**Antes de abrirlo,** escribí para cada frase: «Si está equivocada, el informe diría que ______». Si te acordás de algo de las clases anteriores, anotalo igual: después lo comprobás.
 
 | En el informe | Qué quiere decir |
 |---|---|

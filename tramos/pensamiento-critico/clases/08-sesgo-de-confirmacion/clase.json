@@ -48,7 +48,7 @@
     {
       "ref": "mendel-busqueda",
       "grupo": "base",
-      "para_que": "En inglés, solo enlace. El resumen es gratis y trae las cifras de la tercera lectura."
+      "para_que": "En inglés, solo enlace. El resumen es gratis y trae los porcentajes principales. Otros datos de la lectura, como el 97 % y los 12 informes, están en el artículo completo, que puede pedir pago y no hace falta para la clase."
     }
   ],
   "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },

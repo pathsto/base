@@ -1,5 +1,5 @@
 {
-  "original": "edd9844bd4cb",
+  "original": "9d24dc9f8ee7",
   "preguntas": {
     "c1-1": {
       "enunciado": "A game. Someone has thought of a rule about how three numbers relate to one another, no matter whether they're large or small. They tell you 2, 4, 6 follows it. You think the rule is “they go up by two.” You tried 8, 10, 12 and 20, 22, 24, and both times they said yes. You have one test left before answering. Which one do you do?",
@@ -17,7 +17,7 @@
         "Ask in the building whether anyone saw people in the courtyard at night",
         "Pump it up, keep it in her home one night and check it in the morning"
       ],
-      "explicacion": "Inside her home nobody touches it. If it's flat in the morning, that night it happened without anyone doing it, and she'd have to look for a puncture. Counting mornings measures how many times it happened, and not why. Asking about people in the courtyard is the most tempting: it's likely that someone saw someone, and that fits her idea even if the tire is punctured. If it's still full in the morning at home, Sofía's idea gains support and isn't proven: another night may be different."
+      "explicacion": "Inside her home nobody touches it. If it's flat in the morning, that night it lost air without anyone touching it, and she'd have to look for a puncture. That doesn't rule out that someone let the air out on another night: it shows that it can happen without anyone. Counting mornings measures how many times it happened, and not why. Asking about people in the courtyard is the most tempting: it's likely that someone saw someone, and that fits her idea even if the tire is punctured. If it's still full in the morning at home, Sofía's idea gains support and isn't proven: another night may be different."
     },
     "c1-3": {
       "enunciado": "Fictional case. A café owner thinks people like the new coffee. The owner asked 12 everyday customers: “Isn't it better?” All 12 said yes. Why could that search hardly go against the idea? Suggest another one that could.",

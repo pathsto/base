@@ -1,5 +1,5 @@
 ---
-original: 8aaa01a305ec
+original: d1625b0e8f99
 ---
 # What do you go looking for? (9 min)
 
@@ -7,17 +7,17 @@ Something happens and right away you think you know why. That first explanation 
 
 ## A worked case
 
-A **fictional** case. The hallway light in a building is on every morning. Rita thinks the neighbor in number 3 leaves it that way. She did three things:
+A **fictional** case. The hallway light in a building is on every morning. The caretaker turns it off each morning, and the next day it's on again. Rita thinks the neighbor in number 3 leaves it that way. She did three things:
 
 | What she did | What she found | Could it go against her idea? |
 |---|---|---|
 | Checked the light on three mornings when she'd run into the neighbor. | It was on all three times. | No. It's on every morning: three other mornings would have looked the same. |
 | Asked whether the neighbor comes home late. | Yes, almost always. | A little. A “no, never” would have weakened it. The “yes” carries little weight, because three other people come home late too. |
-| Looked for days when the neighbor was away. | From the 5th to the 9th he was traveling and his home was empty. The light was on all five mornings. | Yes, and it did. |
+| Looked for days when the neighbor was away. | He left early on the 4th, before the caretaker turned the light off, and came back at noon on the 9th. His home was empty. From the 5th to the 9th, the light was on again every morning. | Yes, and it did. |
 
 After the first two, Rita was surer and knew almost the same as at the start. The third one changed the question. Instead of “where do I see that it was him?” she asked: **“If I'm wrong, where would it show?”**
 
-The trip shows that on those five nights the light stayed on without him. It doesn't say who turns it on, or that he never left it on at other times. It's enough for Rita not to ring his doorbell and to look at other things, such as the light switch.
+The trip shows that on those five nights the light came on without him. It doesn't say who turns it on, or that he never left it on at other times. It's enough for Rita not to ring his doorbell and to look at other things, such as the light switch.
 
 ## What it's called
 

@@ -26,21 +26,21 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Un vecino dice: «Las demoras del tren son por la obra de la estación». La semana pasada la obra estuvo parada y hubo las mismas demoras. ¿Qué frase dice solo lo que muestra ese dato?",
+      "enunciado": "Caso ficticio. Un vecino dice: «Las demoras del tren son por la obra de la estación». La semana pasada la obra estuvo parada, con todas las vías libres, y hubo las mismas demoras. ¿Qué frase dice solo lo que muestra ese dato?",
       "tipo": "opcion",
       "opciones": [
         "La obra no tiene nada que ver con las demoras que hubo en el tren",
-        "La semana pasada hubo demoras sin obra; de las otras semanas no se sabe",
+        "La semana pasada hubo demoras con la obra parada; de las otras no se sabe",
         "La semana pasada no cuenta, porque justo la obra estaba parada"
       ],
       "correcta": 1,
-      "explicacion": "La semana sin obra es justo el lugar donde se notaría un error, así que es la que más cuenta. Muestra que puede haber demoras sin ella. No muestra que la obra nunca haya demorado un tren. El error más probable es la primera: pasar de «no explica esto» a «no explica nada». La tercera deja afuera el dato por ser el que molesta."
+      "explicacion": "La semana con la obra parada y las vías libres es justo el lugar donde se notaría un error, así que es la que más cuenta. Muestra que puede haber demoras por otra cosa. No muestra que la obra nunca haya demorado un tren. El error más probable es la primera: pasar de «no explica esto» a «no explica nada». La tercera deja afuera el dato por ser el que molesta."
     },
     {
       "id": "final-4",
       "enunciado": "Caso ficticio. Sos parte de una biblioteca y querés que abra los domingos. Pusiste una hoja en la entrada. Hay 9 mensajes a favor y 9 en contra. En tu informe escribiste: «La gente pide abrir los domingos (9 mensajes). Hubo también algunas quejas, de los de siempre». ¿Qué trato distinto les diste? Reescribilo y decí qué buscarías para saber si te equivocás.",
       "tipo": "abierta",
-      "respuesta_modelo": "A los mensajes a favor los conté y los llamé «la gente». A los otros no les puse número y los descalifiqué por quiénes son. Versión: «En la hoja hubo 9 mensajes a favor y 9 en contra. La completó quien quiso, así que no sabemos qué piensa el resto». Para saber si me equivoco, abriría dos domingos de prueba y contaría cuántas personas vienen.",
+      "respuesta_modelo": "A los mensajes a favor los conté y los llamé «la gente». A los otros no les puse número y los descalifiqué por quiénes son. Versión: «En la hoja hubo 9 mensajes a favor y 9 en contra. La completó quien quiso, así que no sabemos qué piensa el resto». Para saber si me equivoco, abriría dos domingos de prueba y contaría cuántas personas vienen. Antes anotaría cuántas serían tan pocas como para hacerme cambiar de idea.",
       "explicacion": "Los números de tu informe no eran falsos: el sesgo estaba en cómo contaste cada lado. Si dejaste «la gente» para los dos, falta el límite: nadie sabe cuántas personas vieron la hoja y no escribieron. Seguís pudiendo querer que abra. Lo que cambia es qué decís que muestran los mensajes. La búsqueda puede ser otra, si tiene un resultado que te haría cambiar."
     },
     {
@@ -48,7 +48,7 @@
       "enunciado": "Caso ficticio. Pablo cree que el agua entra al lavadero por la rejilla de la terraza, que estaba tapada. Pensó que, si se equivocaba, iba a entrar agua también con la rejilla limpia. La limpió: llovió tres veces y no entró nada. La tapó a propósito, tiró un balde y entró agua. En las tres lluvias, la ventana del lavadero estuvo cerrada. Una amiga le dice: «Esa era tu idea desde el principio, así que no podés confiar en ella». Escribí qué anota Pablo y qué le contesta.",
       "tipo": "abierta",
       "respuesta_modelo": "Anota: «Mantengo que el agua entra por la rejilla cuando está tapada. Busqué en contra en tres lluvias con la rejilla limpia y no entró. Con la rejilla tapada y un balde, entró. No probé qué pasa si llueve con la ventana abierta». Le contesta: «Que fuera mi idea es una razón para revisarla, y la revisé donde podía fallar. Si conocés otro lugar donde se notaría, lo miro».",
-      "explicacion": "La primera explicación puede ser la correcta. Acá pasó tres lluvias que podía perder. No puede faltar el límite de la ventana: el agua también podría entrar por ahí otras veces. Si le diste la razón a la amiga, buscá qué dato del caso va en contra de la rejilla. No hay ninguno. Si escribiste que quedó demostrado que el agua entra solo por la rejilla, el «solo» dice de más."
+      "explicacion": "La primera explicación puede ser la correcta. Acá pasó tres lluvias que podía perder. Tiene que haber un límite. El de la ventana es el que da el caso: el agua también podría entrar por ahí otras veces. También vale anotar que no se sabe si las tres lluvias fueron fuertes. Si le diste la razón a la amiga, buscá qué dato del caso va en contra de la rejilla. No hay ninguno. Si escribiste que quedó demostrado que el agua entra solo por la rejilla, el «solo» dice de más."
     },
     {
       "id": "final-6",

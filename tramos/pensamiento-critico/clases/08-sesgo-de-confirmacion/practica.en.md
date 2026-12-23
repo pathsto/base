@@ -1,9 +1,9 @@
 ---
-original: e84143aaf063
+original: ba9c2e11d9df
 ---
 # Look for facts against the first explanation (125 min)
 
-**Allowed help: none for looking and deciding.** To understand the English you can use the word tables, a dictionary or a translator. Work on paper or in a file of your own. You can take a break between one part and the next.
+**Allowed help: none for looking and deciding.** To understand the English you can use the word tables, a dictionary or a translator. Work on paper or in a file of your own. You can take a break between one part and the next. If you do the class in two sessions, stop after part 2.
 
 ## 1. Two paragraphs on how we look for things (25 min)
 
@@ -39,7 +39,7 @@ A group that runs a network is chatting about the Cloudflare outage of June 21, 
 
 Pretend all three convince you. The source is the report [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). If the page doesn't open, or if it has changed and you can't find something, use the [copy from June 22, 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). If that doesn't open either, do part 4 and come back when you can.
 
-**Before opening it,** write for each sentence: “If it's wrong, the report would say that ______.” If you remember something from classes 5 and 6, write it down anyway: you'll check it later.
+**Before opening it,** write for each sentence: “If it's wrong, the report would say that ______.” If you remember something from earlier classes, write it down anyway: you'll check it later.
 
 | In the report | What it means |
 |---|---|

@@ -28,6 +28,8 @@ Después de buscar, elegí una y escribí por qué:
 - **La corrijo.** Una parte cayó y otra sigue. Escribo la versión nueva.
 - **La dejo.** El dato en contra choca con lo principal.
 
+Si todavía no pudiste mirar donde se notaría, escribí «todavía no sé» y qué falta mirar.
+
 Decidí **antes** dónde vas a buscar y cuánto. Así no parás en el primer dato que te gusta ni seguís para siempre.
 
 ## ¿Alcanza con saber que existe?
@@ -37,9 +39,11 @@ En un experimento publicado en 2011, 75 psiquiatras y 75 estudiantes de medicina
 - El 13 % de los psiquiatras y el 25 % de los estudiantes pidieron **más informes a favor** de su primera idea que en contra. Los demás pidieron la misma cantidad de cada lado, o más en contra.
 - Entre los psiquiatras que pidieron más a favor, el 70 % terminó con la respuesta equivocada. Entre los que pidieron igual de los dos lados, el 47 %. Entre los que pidieron más en contra, el 27 %.
 
-Fijate en dos cosas. La mayoría **no** buscó solo a favor: el sesgo no les pasa a todas las personas todas las veces. Y buscar en contra no salvó a todos.
+Fijate en dos cosas. La mayoría **no** pidió más a favor que en contra: el sesgo no les pasa a todas las personas todas las veces. Y buscar en contra no salvó a todos.
 
-**Sus límites.** Era un caso en papel, con dos respuestas posibles y la primera impresión equivocada a propósito. Cada persona eligió cómo buscar, así que quienes buscaron de un modo u otro podían ser distintos también en otras cosas. Los autores avisan que, si tu primera idea es correcta, mirar solo lo que va en contra podría hacerte abandonarla. Por eso recomiendan pedir información **de los dos lados**.
+**Sus límites.** Era un caso en papel, con dos respuestas posibles y la primera impresión equivocada a propósito. Cada persona eligió cómo buscar, así que quienes buscaron de un modo u otro podían ser distintos también en otras cosas. Los informes en contra de la primera impresión traían, a propósito, pruebas más fuertes que los otros, y por eso pedirlos ayudaba a acertar. Además, el 13 % de los psiquiatras son unas 10 personas: el 70 % sale de un grupo chico.
+
+Los autores avisan que, si tu primera idea es correcta, mirar solo lo que va en contra podría hacerte abandonarla. Por eso recomiendan pedir información **de los dos lados**.
 
 También cuentan que los estudios sobre técnicas para evitar el sesgo, como avisarle a la gente que existe, dan resultados contradictorios. Haber leído esta clase no te asegura nada. Lo que podés hacer es dejar por escrito dónde buscaste, para que vos u otra persona vean qué faltó mirar.
 

@@ -9,10 +9,10 @@ Los dos errores van en direcciones opuestas. En la 3, Renata protege su idea. En
 ## Por qué las otras están bien
 
 - **La 1** acepta un dato a favor y dice cuánto vale: se vería igual con otra explicación.
-- **La 2** reconoce el dato en contra y no concluye de más. Es el mismo dato de la 7, usado hasta donde llega.
+- **La 2** reconoce el dato en contra y no concluye de más: la idea se debilita y no queda descartada. Es el mismo dato de la 7, usado hasta donde llega.
 - **La 4** le pide al proveedor de dónde sale lo que dice. Su mensaje va en contra de la idea de Renata, y la objeción no sale de ahí: le falta el dato.
 - **La 5** hace lo mismo con un dato **a favor** de su idea. La 4 y la 5 juntas muestran una sola vara.
-- **La 6** es una búsqueda que puede salir en contra, y dice qué resultado la debilitaría. «Pierde fuerza» está bien medido: sería una sola horneada.
+- **La 6** es una búsqueda que puede salir en contra, y dice qué resultado la debilitaría. «Pierde fuerza» está bien medido: sería una sola horneada, y la arcilla nueva todavía podría fallar con el enfriado rápido.
 - **La 8** propone otra explicación sin darla por probada.
 
 Si encontraste solo la 3, volvé a la 7 y preguntá qué horneada mostraría que la arcilla nueva anda bien.

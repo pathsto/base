@@ -10,14 +10,14 @@
         "Aceptar la tabla sin revisarla, justamente porque va en contra de lo que cree"
       ],
       "correcta": 0,
-      "explicacion": "Las mismas preguntas para los dos datos. Lo de la tía es cierto y cuenta un viaje. La tabla puede contar miles, y también puede estar mal hecha: se averigua. El error más probable es la segunda, porque suena prudente: le pide pruebas solo a la tabla. La tercera se pasa para el otro lado. Que un dato te contradiga no lo hace confiable."
+      "explicacion": "Las mismas preguntas para los dos datos. Lo de la tía, aunque sea cierto, cuenta un viaje. La tabla puede contar miles, y también puede estar mal hecha: se averigua. El error más probable es la segunda, porque suena prudente: le pide pruebas solo a la tabla. La tercera se pasa para el otro lado. Que un dato te contradiga no lo hace confiable."
     },
     {
       "id": "c2-2",
       "enunciado": "Recuperá lo que escribiste sobre Vera. Cree que la presión baja a las 21 porque el vecino de arriba riega. (a) El martes bajó y vio luz en la terraza: «Estaba regando». (b) El jueves bajó y a esa hora el vecino mandó una foto desde un recital: «Una foto se puede mandar más tarde». ¿Qué trato distinto les dio? ¿Cómo revisaría su objeción?",
       "tipo": "abierta",
       "respuesta_modelo": "A la foto le buscó una falla. A la luz no le preguntó nada: una luz prendida no muestra que alguien riegue. Si la foto mostrara al vecino regando, quizá no habría dudado de la hora. Para revisar la objeción, puede preguntarle al vecino a qué hora la sacó o a qué hora fue el recital.",
-      "explicacion": "La objeción de Vera es posible y se puede averiguar. Si escribiste que es ridícula, la descartaste sin mirar. Si resulta que el vecino estaba en el recital a las 21, esa noche la presión bajó sin que él regara. Todavía podría haber regado otra persona de su casa: es otra idea y también se puede preguntar. El martes sigue abierto."
+      "explicacion": "La objeción de Vera es posible y se puede averiguar. Si escribiste que es ridícula, la descartaste sin mirar. Si resulta que el vecino estaba en el recital a las 21, esa noche la presión bajó sin que él estuviera ahí para regar. Todavía podría haber regado otra persona de su casa o un riego automático: son otras ideas y también se pueden preguntar. El martes sigue abierto."
     },
     {
       "id": "c2-3",
@@ -29,7 +29,7 @@
         "La rechazo: es una excusa para no cambiar de idea"
       ],
       "correcta": 1,
-      "explicacion": "Puede que solo la lluvia fuerte espante clientes. Es otra explicación, más estrecha que la primera, y nadie miró todavía si esos seis días llovió poco y los otros cuatro, mucho. El error más probable es aceptarla porque hace encajar todo: la armó para eso. Rechazarla por el momento en que apareció tampoco sirve, porque una idea que llega tarde puede ser cierta. La primera, tal como estaba dicha, ya no se sostiene con estos diez días."
+      "explicacion": "Puede que solo la lluvia fuerte espante clientes. Es otra explicación, más estrecha que la primera, y nadie miró todavía si esos seis días llovió poco y los otros cuatro, mucho. El error más probable es aceptarla porque hace encajar todo: la armó para eso. Rechazarla por el momento en que apareció tampoco sirve, porque una idea que llega tarde puede ser cierta. Los diez días muestran que no vende menos cada vez que llueve. Para saber si en promedio vende menos, hay que comparar cuánto vendió esos días y los días secos."
     }
   ]
 }

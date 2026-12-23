@@ -1,5 +1,5 @@
 ---
-original: 19c4e6a3958d
+original: c41d939572d9
 ---
 # To compare your searches
 
@@ -18,15 +18,15 @@ If you predicted it would say it's always a mistake, the sentence in point 3 con
 
 | Sentence | In favor | Against | Decision |
 |---|---|---|---|
-| A. The whole network at once | “swiftly took these 19 locations offline.” Also, “the steps weren't small enough.” | 03:56, a first location. 06:17, the busiest ones, without the MCPs. 06:27, the MCPs. The plan was in stages (“stepped rollout”). | I correct it |
+| A. The whole network at once | “swiftly took these 19 locations offline.” Also, “it hit all of our spines.” | 03:56, a first location. 06:17, the busiest ones, without the MCPs. 06:27, the MCPs. The plan was in stages (“stepped rollout”). | I correct it |
 | B. Finding the cause took longer than undoing | At 06:51 they were still verifying the cause. | From 06:27 to 06:58, 31 minutes. From 06:58 to 07:42, 44 minutes. | I correct it or drop it |
 | C. The change caused it | It started when the change reached the MCPs. Once it was undone, they came back. When the fixes were overwritten, the problem reappeared at times. The report shows how the new order of the rules left those data centers disconnected. | I looked in the timeline and in the technical part. At 03:56 the change reached one location and didn't affect any. The report explains it: they used the earlier design there. | I keep it |
 
 **A, corrected:** “They applied the change in stages. The new data centers were all left for the last step, and that's why they didn't see the error earlier.” “Process” puts it this way: “not include an MCP data center until the final step.”
 
-Look at your two numbers. After five minutes of looking in favor, A already had two sentences from the report. Both are real and they fit. That's why they convince. The timeline is a few lines above and is enough to correct it. Notice too that one part survives: in those 19 data centers, the change did go in during a single step.
+Look at your two numbers. After five minutes of looking in favor, A already had two sentences from the report. Both are real and they fit. That's why they convince. The second technical paragraph also names the stages (“steps,” “stepped rollout”). If you saw that while looking in favor, you already had a fact against it. The timeline is a few lines above and is enough to correct it. Notice too that one part survives: in those 19 data centers, the change did go in during a single step.
 
-**B, corrected:** “Undoing the change took longer than finding the cause, and it was delayed because some engineers overwrote others' fixes.” If you counted from 06:32, when they declared the incident, finding the cause took 26 minutes and the result is the same. Dropping it is also valid, if you said the comparison was the sentence's main point. One confusing fact is that the engineers had trouble reaching the affected data centers. It sounds like it's in favor. The report presents it as a difficulty in **undoing** the change.
+**B, corrected:** “Undoing the change took longer than finding the cause, and it was delayed because some engineers overwrote others' fixes.” If you counted from 06:32, when they declared the incident, finding the cause took 26 minutes and the result is the same. Those minutes made the outage longer too: what falls is the comparison. Dropping it is also valid, if you said the comparison was the sentence's main point. One confusing fact is that the engineers had trouble reaching the affected data centers. It sounds like it's in favor. The report presents it as a difficulty in **undoing** the change.
 
 **C stays.** It was the first explanation and it held up. The 03:56 entry looks like a blow against it: the change arrived and nothing happened. When you read the whole sentence, the fact is about another design, and the technical part explains what the change did in the new data centers. That isn't a patch made up to save it: it's in the report, with the lines of the change. About 06:17, the report doesn't say whether there was any effect, and it puts the start at 06:27. If you noted that as a gap, that's fine.
 
@@ -45,7 +45,7 @@ There's no single answer. Review it with this table:
 | What you decided comes from what you found. | You decided before looking. |
 | “I don't know yet” comes with what's left to check. | “I don't know yet” stands alone. |
 
-**With the wifi (fictional case).** My explanation: the microwave. Another: more people connect in the afternoon. If it isn't the microwave, the wifi would also be slow on an afternoon with the microwave unplugged, or at a time in the afternoon when nobody is using it. By contrast, asking whether anyone lost the connection while heating food easily finds cases in favor: it's slow all afternoon, whoever is eating.
+**With the wifi (fictional case).** My explanation: the microwave. Another: more people connect in the afternoon. If it isn't the microwave, the wifi would also be slow on an afternoon with the microwave unplugged and in another room. Unplugging it without moving it isn't enough: it could be blocking the signal. By contrast, asking whether anyone lost the connection while heating food easily finds cases in favor: it's slow all afternoon, whoever is eating.
 
 ## 4. The club's scoreboard (fictional case)
 
@@ -54,10 +54,10 @@ There's no single answer. Review it with this table:
 - **What the seller says carries little weight too**, even though it goes against your idea. There's no number, and it suits the seller to say so. If you accepted it because it agrees with the readings, notice that you asked more of the member.
 - **The minutes bring another explanation.** The freezers started on March 5 and the rise is in March. It fits. It still has to be measured: one thing coming after another isn't enough.
 
-**Decision:** I drop the explanation of the rise. I don't know how much the scoreboard uses. The 10 kWh don't say, because other things may have changed from one month to the next.
+**Decision:** I drop the explanation of the rise. I don't know how much the scoreboard uses. The 10 kWh don't say, because other things may have changed from one month to the next. “I correct it” is also valid, if your new version says March's rise wasn't because of the scoreboard.
 
 > The bill went up in March and the scoreboard arrived in April, so it didn't cause that rise. In March the two freezers started running. It may be because of that, and we haven't measured it yet. Before selling anything, I suggest reading the meter over a few hours with the freezers plugged in and everything else off. Then, the same number of hours with the freezers and the scoreboard. The difference gives us an idea of how much the scoreboard uses.
 
-If you ended up at “the scoreboard uses nothing,” you went further than the facts. If you suggested unplugging the freezers to measure, check first what happens to the food.
+If you ended up at “the scoreboard uses nothing,” you went further than the facts. If you suggested unplugging the freezers to measure, check first what happens to the food. Measuring another way is valid too, for example with a plug-in meter, if it tells you how much the scoreboard uses on its own.
 
 > **Source:** the brief quotations and the times are from [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/), by Tom Strickx and Jeremy Hartman, without an open license. The quotation in point 1 is from [Confirmation bias](https://en.wikipedia.org/w/index.php?title=Confirmation_bias&oldid=1392627802), by the Wikipedia community, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The tables, the decisions and the cases belong to this class.

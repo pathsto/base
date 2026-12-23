@@ -1,5 +1,5 @@
 ---
-original: 20aa64af1941
+original: feedf7ddf527
 ---
 # The same yardstick (8 min)
 
@@ -23,14 +23,14 @@ The objection to fact (b) is reasonable: a sheet can have gaps. The problem is t
 | | (a) The cousin | (b) The order sheet |
 |---|---|---|
 | Where it comes from | A customer said it. | Each order is written down as it comes in. |
-| How many cases | One. | Every Friday in May, unless some are missing. |
+| How many cases | One. | Every Friday since April, unless some are missing. |
 | Is it about the drop on Fridays? | It doesn't say which day the cousin buys. | Yes. |
 
 **2. Turn the fact around.** Imagine the same sheet showed the opposite: normal orders in May and a fall starting right on June 1. Would Tomás say it's no good because they may have forgotten to write some down? If he'd accept that one without asking, the objection didn't come from the sheet. It came from what he wanted to find.
 
 Turning the fact around doesn't show that the objection is false. It warns you that you have to **check it instead of using it to leave the fact out**. Tomás can compare the sheet with what he took in on those Fridays.
 
-Suppose he did, and they match. Orders dropped in May and the competitor opened in June. **That drop didn't start because of it.** Maybe it took more customers from him later. That's another question and needs its own fact.
+Suppose he did, and they match. Orders dropped in May and the competitor opened in June. **The opening didn't start that drop.** Maybe it took customers from him later. That's another question and needs its own fact.
 
 ## The patch
 

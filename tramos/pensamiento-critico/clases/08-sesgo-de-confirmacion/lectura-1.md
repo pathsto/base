@@ -4,17 +4,17 @@ Pasa algo y enseguida se te ocurre por qué. Esa primera explicación sirve para
 
 ## Un caso resuelto
 
-Caso **ficticio**. La luz del pasillo de un edificio amanece prendida todos los días. Rita cree que la deja así el vecino del 3. Hizo tres cosas:
+Caso **ficticio**. La luz del pasillo de un edificio amanece prendida todos los días. La encargada la apaga cada mañana, y al día siguiente está prendida otra vez. Rita cree que la deja así el vecino del 3. Hizo tres cosas:
 
 | Qué hizo | Qué encontró | ¿Podía salir en contra de su idea? |
 |---|---|---|
 | Miró la luz tres mañanas en que se había cruzado con el vecino. | Estaba prendida las tres. | No. Amanece prendida todos los días: con otras tres mañanas veía lo mismo. |
 | Preguntó si el vecino vuelve tarde. | Sí, casi siempre. | Un poco. Un «no, nunca» la habría debilitado. El «sí» pesa poco, porque otras tres personas también vuelven tarde. |
-| Buscó días en que el vecino no estuviera. | Del 5 al 9 viajó y su casa quedó vacía. La luz amaneció prendida los cinco días. | Sí, y salió en contra. |
+| Buscó días en que el vecino no estuviera. | Se fue el 4 temprano, antes de que la encargada apagara la luz, y volvió el 9 al mediodía. Su casa quedó vacía. Del 5 al 9, la luz volvió a amanecer prendida todos los días. | Sí, y salió en contra. |
 
 Después de las dos primeras, Rita estaba más segura y sabía casi lo mismo que al principio. La tercera cambió la pregunta. En vez de «¿dónde veo que fue él?», se preguntó: **«Si estoy equivocada, ¿dónde se notaría?»**.
 
-El viaje muestra que esas cinco noches la luz quedó prendida sin él. No dice quién la prende, ni que él no la haya dejado prendida otras veces. Le alcanza a Rita para no tocarle el timbre y mirar otras cosas, como la llave de luz.
+El viaje muestra que esas cinco noches la luz se prendió sin él. No dice quién la prende, ni que él no la haya dejado prendida otras veces. Le alcanza a Rita para no tocarle el timbre y mirar otras cosas, como la llave de luz.
 
 ## Cómo se llama
 

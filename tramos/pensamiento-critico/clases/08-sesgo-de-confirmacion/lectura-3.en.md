@@ -1,5 +1,5 @@
 ---
-original: 8f69f0c91c24
+original: e5b0784cc6fb
 ---
 # You looked against it and nothing turned up (9 min)
 
@@ -31,6 +31,8 @@ After looking, choose one and write why:
 - **I correct it.** One part fell and another still holds. I write the new version.
 - **I drop it.** The fact against it clashes with its main point.
 
+If you haven't been able to look where it would show, write “I don't know yet” and what's left to check.
+
 Decide **beforehand** where you'll look and how much. That way you don't stop at the first fact you like or go on forever.
 
 ## Is it enough to know it exists?
@@ -40,9 +42,11 @@ In an experiment published in 2011, 75 psychiatrists and 75 medical students rea
 - 13% of the psychiatrists and 25% of the students asked for **more reports in favor** of their first idea than against it. The rest asked for the same number from each side, or for more against it.
 - Among the psychiatrists who asked for more in favor, 70% ended with the wrong answer. Among those who asked for the same number from both sides, 47%. Among those who asked for more against, 27%.
 
-Notice two things. Most of them did **not** look only in favor: the bias doesn't happen to everyone every time. And looking for facts against didn't save everyone.
+Notice two things. Most of them did **not** ask for more in favor than against: the bias doesn't happen to everyone every time. And looking for facts against didn't save everyone.
 
-**Its limits.** It was a case on paper, with two possible answers and a first impression that was wrong on purpose. Each person chose how to look, so those who looked one way or another may also have differed in other things. The authors warn that, if your first idea is correct, looking only at what goes against it could make you abandon it. That's why they recommend getting information **from both sides**.
+**Its limits.** It was a case on paper, with two possible answers and a first impression that was wrong on purpose. Each person chose how to look, so those who looked one way or another may also have differed in other things. The reports against the first impression carried, on purpose, stronger evidence than the others, and that's why asking for them helped. Also, 13% of the psychiatrists is about 10 people: the 70% comes from a small group.
+
+The authors warn that, if your first idea is correct, looking only at what goes against it could make you abandon it. That's why they recommend getting information **from both sides**.
 
 They also say that studies on techniques to avoid the bias, such as warning people that it exists, give contradictory results. Having read this class guarantees you nothing. What you can do is leave in writing where you looked, so that you or someone else can see what was left to check.
 
