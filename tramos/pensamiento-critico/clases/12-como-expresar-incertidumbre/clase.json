@@ -1,0 +1,150 @@
+{
+  "id": "pensamiento-critico/12",
+  "titulo": "Cómo expresar incertidumbre",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 5, anotar cómo sabe un informe cada dato: si muestra de dónde sale, lo estima, lo afirma o no lo dice.",
+    "De la clase 10, marcar por separado qué datos tienen apoyo y a cuáles les falta prueba.",
+    "No hace falta saber de informática ni haber escrito informes."
+  ],
+  "entender": [
+    "Por qué una conclusión puede fallar por decir de más y también por decir de menos.",
+    "Qué tiene que contestar una duda para que le sirva a quien la lee."
+  ],
+  "construir": {
+    "que": "Un párrafo sobre un corte real y un mensaje sobre un caso nuevo, con lo confirmado separado de lo que sigue abierto.",
+    "comprobar": "Tapá los datos y leé solo tu párrafo: tenés que poder decir qué está confirmado, sobre qué hay dudas y por qué. Probá con el borrador del corte: dice «al parecer» sobre algo que tiene hora y alcance, y da por segura una alarma que el informe no menciona."
+  },
+  "objetivos": [
+    "Escribir una conclusión que afirme sin rodeos lo que muestran los datos y separe lo que sigue abierto.",
+    "Escribir cada duda con su tema y con la razón por la que queda abierta.",
+    "Elegir entre «según», «es probable», «es posible» y «no consta» según la prueba que hay.",
+    "Corregir una conclusión que dice de más, que dice de menos o que avisa sin decir nada."
+  ],
+  "requiere": [
+    "pensamiento-critico/10"
+  ],
+  "minutos": 217,
+  "bibliografia": [
+    {
+      "ref": "cautela",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En la práctica se usa la lista «Being cautious when explaining results». Son moldes para trabajos académicos en inglés: no hace falta traducirlos."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. De acá salen los datos del corte. La práctica los trae resumidos; abrilo si querés ver el original."
+    },
+    {
+      "ref": "phia-probabilidad",
+      "grupo": "base",
+      "para_que": "En inglés. Una de las dos escalas de la lectura 2. Explica por qué usan palabras en vez de números exactos."
+    },
+    {
+      "ref": "ipcc-incertidumbre",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La otra escala está en la tabla 1. Los rangos valen para los informes del IPCC."
+    },
+    {
+      "ref": "condicional-rumor",
+      "grupo": "base",
+      "para_que": "En español. Muestra tres ejemplos de prensa con el condicional de rumor y cómo reescribirlos."
+    },
+    {
+      "ref": "investigacion",
+      "grupo": "profundizar",
+      "para_que": "En inglés, de pago y optativo. El §6.3 trata cómo acotar lo que afirmás. En la página de la editorial se ve el índice."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un mensaje para el edificio · 8 min",
+      "texto": "Caso ficticio. Ayer no anduvo el portero eléctrico de tu edificio, de 15 a 18. A las 18 el encargado encontró un cable suelto, lo conectó y volvió a andar. El día anterior habían pintado la entrada. Nadie vio cómo se soltó el cable. En el grupo preguntan qué pasó. Sin buscar nada, escribí el mensaje que mandarías, en tres o cuatro frases. Debajo, anotá de qué estás seguro o segura y de qué no. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una conclusión con dos partes · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La palabra que le toca a cada prueba · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cautela que no dice nada · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Escribí hasta dónde llega la prueba · 95 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la feria · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada frase, buscá el dato en el que se apoya y compará cuál de los dos es más fuerte: el dato o la frase.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una duda bien escrita · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

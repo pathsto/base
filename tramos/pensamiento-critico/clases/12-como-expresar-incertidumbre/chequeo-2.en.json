@@ -1,0 +1,28 @@
+{
+  "original": "13713237b595",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about the bus that arrived 40 minutes late. What did you put as confirmed, which word did you choose for the closure of the avenue and why does it stay open?",
+      "respuesta_modelo": "It's confirmed that it arrived 40 minutes late. It's likely that it was delayed by the closure of the avenue, because the driver says so and works had been announced for that day. It stays open because nobody looked at the route the bus recorded.",
+      "explicacion": "Two things point the same way: the driver and the announcement. That's why “it's likely” has support. If you chose “it's possible,” that holds too if you explained what's holding you back: the announcement says there would be works, not that the bus went that way. What doesn't work is “it was delayed by the closure” and nothing more, or “perhaps it arrived late.”"
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You searched all of a club's minutes for a vote on the shirt color. It isn't there. What do you write?",
+      "opciones": [
+        "The shirt color was never put to a vote",
+        "The color was voted on at a meeting and they forgot to write it down",
+        "There's no record in the minutes of a vote on the color"
+      ],
+      "explicacion": "The third tells what you did and where you looked. The first is the most likely mistake: it turns “I didn't find it” into “it didn't happen.” A vote may have gone unrecorded. The second fills the gap with a story for which there isn't any fact either."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An astronomy club's report says: “It's probable that Saturday will be cloudy.” It doesn't explain what it means by “probable.” A friend wants to sum it up like this: “There's a 70% chance of clouds.” What do you tell her?",
+      "opciones": [
+        "To leave “probable”: the report gave no number",
+        "To put “from 66% to 100%”: it's the IPCC's range",
+        "To put “it will be cloudy”: it's easier to understand"
+      ],
+      "explicacion": "She added the 70. The most tempting mistake is the second, because that range exists. But it holds in the IPCC's reports, and the club didn't say it uses that convention. The third erases the doubt. If the number is needed, you ask the club where it got the forecast."
+    }
+  }
+}

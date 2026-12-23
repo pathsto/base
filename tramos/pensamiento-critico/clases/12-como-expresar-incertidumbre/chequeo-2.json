@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre el micro que llegó 40 minutos tarde. ¿Qué pusiste como confirmado, qué palabra elegiste para el corte de la avenida y por qué queda abierto?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Está confirmado que llegó 40 minutos tarde. Es probable que se haya demorado por el corte de la avenida, porque lo cuenta el chofer y había obras anunciadas para ese día. Queda abierto porque nadie miró el recorrido que guardó el micro.",
+      "explicacion": "Hay dos cosas que apuntan a lo mismo: el chofer y el anuncio. Por eso «es probable» tiene apoyo. Si elegiste «es posible», también se sostiene si explicaste qué te frena: el anuncio dice que habría obras, no que el micro haya pasado por ahí. Lo que no va es «se demoró por el corte» sin más, ni un «quizás llegó tarde»."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Buscaste en todas las actas de un club si se votó el color de la camiseta. No aparece. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "El color de la camiseta nunca se votó",
+        "El color se votó en una reunión y se olvidaron de anotarlo",
+        "En las actas no consta que se haya votado el color"
+      ],
+      "correcta": 2,
+      "explicacion": "La tercera cuenta lo que hiciste y dónde buscaste. La primera es el error más probable: convierte «no lo encontré» en «no pasó». Un voto pudo quedar sin anotar. La segunda completa el hueco con una historia para la que tampoco hay ningún dato."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un informe del club de astronomía dice: «Es probable que el sábado esté nublado». No explica qué entiende por «probable». Una amiga quiere resumirlo así: «Hay un 70 % de probabilidad de nubes». ¿Qué le decís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que deje «probable»: el informe no dio ningún número",
+        "Que ponga «de 66 % a 100 %»: es el rango del IPCC",
+        "Que ponga «va a estar nublado»: se entiende mejor"
+      ],
+      "correcta": 0,
+      "explicacion": "El 70 lo agregó ella. El error más tentador es el segundo, porque ese rango existe. Pero vale en los informes del IPCC, y el club no dijo que use esa convención. La tercera borra la duda. Si el número hace falta, se le pregunta al club de dónde sacó el pronóstico."
+    }
+  ]
+}

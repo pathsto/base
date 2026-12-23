@@ -254,6 +254,39 @@
       "revisado": null
     },
     {
+      "id": "phia-probabilidad",
+      "titulo": "Explaining Uncertainty in UK Intelligence Assessment (2025)",
+      "autor": "Professional Head of Intelligence Assessment, Gobierno del Reino Unido",
+      "url": "https://www.gov.uk/government/publications/explaining-uncertainty-in-uk-intelligence-assessment/explaining-uncertainty-in-uk-intelligence-assessment",
+      "licencia": "OGL-3.0",
+      "idioma": "en",
+      "por_que": "Mirá el «Probability Yardstick»: qué rango le dan a cada palabra y por qué no escriben un número exacto. Vale para sus propios informes.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ipcc-incertidumbre",
+      "titulo": "Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties (2010)",
+      "autor": "Michael D. Mastrandrea y otros, IPCC",
+      "url": "https://www.ipcc.ch/site/assets/uploads/2017/08/AR5_Uncertainty_Guidance_Note.pdf",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Compará la tabla 1 con otra escala: la misma palabra, likely, tiene otro rango. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "condicional-rumor",
+      "titulo": "Condicional de rumor",
+      "autor": "FundéuRAE",
+      "url": "https://www.fundeu.es/recomendacion/condicional-de-rumor-179/",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "es",
+      "por_que": "Leé por qué «habría ocurrido» puede presentar un rumor como noticia y con qué formas se reemplaza.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "hecho-opinion",
       "titulo": "Fact-opinion differentiation (2024)",
       "autor": "Matthew Mettler y Jeffery J. Mondak, HKS Misinformation Review",

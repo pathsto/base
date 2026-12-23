@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tu corrección sobre el taller de cocina: 30 inscriptos, 12 contestaron la encuesta y 9 de ellos prefieren la noche. ¿Cómo quedaron las dos frases?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Contestaron la encuesta 12 de los 30 inscriptos, y 9 de esos 12 prefieren la noche. No sabemos qué prefieren los otros 18, porque no contestaron.",
+      "explicacion": "La primera frase original decía de menos: las respuestas están contadas y no hace falta «al parecer». La segunda decía de más: hablaba por todo el taller con la opinión de 9. Si escribiste «la mayoría prefiere la noche», aclará de quiénes: es la mayoría de los que contestaron. Nueve de 30 no llega a la mitad."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Contaste la caja de una rifa, pero falta entregar un talonario. ¿Cuál de estas aclaraciones le sirve más a quien va a usar el número?",
+      "tipo": "opcion",
+      "opciones": [
+        "Este total fue calculado con mucho cuidado, aunque puede tener algún error",
+        "El total es de 5 talonarios; falta sumar el sexto, que no entregaron",
+        "El total sería más o menos el que figura, salvo algún imprevisto"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda dice qué está contado, qué falta y por qué. Con eso, quien lee sabe que el número puede subir. La primera suena honesta, pero vale para cualquier cuenta y esconde que sabés exactamente qué falta. La tercera pone la duda sobre lo que sí contaste."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Una vecina te cuenta que el correo del barrio se muda. No viste ningún aviso. Tenés que escribirlo en el grupo. ¿Cuál elegís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Según se comenta, el correo del barrio se mudaría a otro local",
+        "El correo del barrio se muda a otro local",
+        "Una vecina cuenta que se muda el correo; no vi ningún aviso"
+      ],
+      "correcta": 2,
+      "explicacion": "La tercera dice de dónde salió y qué no viste. La primera parece cuidadosa, y es el error más probable: «según se comenta» y «mudaría» avisan que hay una duda, pero no dicen quién lo sostiene ni por qué dudás. La segunda pasa a hecho lo que te contaron."
+    }
+  ]
+}

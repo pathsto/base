@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un coro tenía 80 integrantes y ahora tiene 64, según sus listas. Subió la cuota y también cambió el horario. ¿Qué frase escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Quizás el coro bajó de 80 a 64 integrantes por la suba de la cuota",
+        "El coro bajó de 80 a 64 integrantes, quizás por la suba de la cuota",
+        "El coro bajó de 80 a 64 integrantes por la suba de la cuota"
+      ],
+      "correcta": 1,
+      "explicacion": "Las listas muestran la baja, así que va sin duda. La causa queda abierta, porque también cambió el horario. En la primera, el «quizás» está al principio y alcanza también a la baja. Es el error más fácil de pasar por alto, porque las palabras son casi las mismas. La tercera elige una causa sin decir por qué descartó la otra."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Le preguntás a un asistente de IA a qué hora cierra una farmacia. Contesta: «Probablemente a las 22». No tenés otro dato. ¿Qué te dice ese «probablemente»?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que hay buen apoyo para las 22, aunque no sea total",
+        "Nada sobre la prueba: no dice en qué se apoya",
+        "Que las 22 es un dato falso y por eso lo suaviza"
+      ],
+      "correcta": 1,
+      "explicacion": "«Probable» sirve cuando quien escribe tiene datos a favor y los muestra. Acá solo está la palabra, y suena cuidadosa. El error más probable es tomarla como una medida de cuánto respaldo hay. La tercera va demasiado lejos para el otro lado: una respuesta con dudas puede ser correcta. Para saberlo, llamás a la farmacia."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Tenés que corregir esta conclusión: «Al parecer, habría habido demoras en la entrega de viandas. Se debieron a que la cocina nueva es más lenta». Los datos: el jueves, 14 de las 60 viandas salieron después de las 13, según la planilla de entrega. Ese día se estrenó la cocina y faltó una de las tres personas que cocinan. Reescribila en dos o tres frases y explicá qué cambiaste.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«El jueves, 14 de las 60 viandas salieron después de las 13, según la planilla. Pudo influir la cocina nueva, que se estrenó ese día, pero también faltó una de las tres personas que cocinan. Con los datos de un solo día no sabemos cuál de las dos cosas pesó.» Cambié «al parecer, habría habido» por el número, y convertí la causa en una duda con su razón.",
+      "explicacion": "Tu versión puede ser distinta. No puede faltar: 14 de 60, sin «al parecer»; que la causa está abierta; y por qué, que es que ese día cambiaron dos cosas. No puede afirmar que la cocina sea más lenta ni que haya sido por la ausencia. Si solo agregaste «quizás» a la segunda frase, falta la razón. Si borraste la causa y dejaste lo confirmado, la conclusión es correcta y más corta, pero quien lee no se entera de que hay algo por averiguar."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Informe ficticio: «Leímos un libro en voz alta en una clase de 20 chicos. 14 lo terminaron después en su casa. Es posible que haya ayudado la lectura en voz alta, pero no comparamos con otra clase». ¿Qué título dice solo lo que el informe sostiene?",
+      "tipo": "opcion",
+      "opciones": [
+        "14 de 20 chicos terminaron en su casa un libro leído en clase",
+        "Leer en voz alta logró que 14 de 20 chicos terminaran un libro",
+        "Leer en voz alta podría hacer que los chicos lean más"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera da lo que se contó y no explica por qué pasó. La segunda convierte la posible ayuda en causa. La tercera conserva un «podría», y por eso tienta. Pero habla de «los chicos» en general y de leer más, y el informe solo tiene un libro y una clase. Una palabra prudente no arregla una frase que habla de algo que no se midió."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una cámara saca una foto cada media hora. La de las 3:00 muestra un portón cerrado y la de las 3:30, abierto. El sereno dice que lo abrió el viento, pero no lo vio. Escribí una conclusión de dos o tres frases para el dueño: qué está confirmado, qué no, y por qué.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«A las 3:00 el portón estaba cerrado y a las 3:30 estaba abierto, según las fotos. No sabemos a qué hora se abrió, porque no hay fotos entre esas dos. Tampoco sabemos por qué: el sereno cree que fue el viento, pero no lo vio.»",
+      "explicacion": "No puede faltar el margen entre las dos fotos ni que lo del viento es una idea del sereno. No puede afirmar que se abrió a las 3:30: esa es la hora de la foto que ya lo muestra abierto. Tampoco que fue el viento, ni que no lo fue. Si escribiste «es posible que haya sido el viento, aunque nadie lo vio», está bien. Con «es probable» faltaría un dato, por ejemplo cuánto viento hubo."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. «El ascensor se trabó tres veces en mayo, según el libro de quejas. Fue por el calor. Hay que cambiar el motor.» Nadie revisó el ascensor. ¿Qué cambio mejora más la conclusión?",
+      "tipo": "opcion",
+      "opciones": [
+        "Aclarar al final que el texto podría contener algún error",
+        "Escribir que se habría trabado unas tres veces en mayo",
+        "Escribir que no se sabe la causa, porque nadie lo revisó"
+      ],
+      "correcta": 2,
+      "explicacion": "El pedido de cambiar el motor se apoya en la causa, y la causa no tiene respaldo: ahí tiene que estar la duda, con su razón. La segunda debilita justo lo que está anotado en el libro. La primera deja todo igual y reparte la duda por todo el texto. Con la causa abierta, también el pedido del motor queda sin apoyo: primero habría que revisar el ascensor."
+    }
+  ]
+}

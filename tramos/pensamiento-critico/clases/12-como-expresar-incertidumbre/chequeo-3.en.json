@@ -1,0 +1,28 @@
+{
+  "original": "7d4e238eac9d",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your correction about the cooking workshop: 30 enrolled, 12 answered the survey and 9 of them prefer the evening. How did the two sentences turn out?",
+      "respuesta_modelo": "Of the 30 people enrolled, 12 answered the survey, and 9 of those 12 prefer the evening. We don't know what the other 18 prefer, because they didn't answer.",
+      "explicacion": "The first original sentence said too little: the answers are counted and there's no need for “apparently.” The second said too much: it spoke for the whole workshop with the opinion of 9. If you wrote “most prefer the evening,” make clear most of whom: it's most of those who answered. Nine out of 30 isn't even half."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. You counted the money from a raffle, but one ticket book still hasn't been handed in. Which of these notes is most useful to whoever is going to use the number?",
+      "opciones": [
+        "This total was worked out with great care, although it may contain some error",
+        "The total is for 5 ticket books; the sixth, not handed in, is still to be added",
+        "The total would be more or less the one shown, barring something unforeseen"
+      ],
+      "explicacion": "The second says what's counted, what's missing and why. With that, the reader knows the number may go up. The first sounds honest, but it holds for any count and hides that you know exactly what's missing. The third puts the doubt on what you did count."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A neighbor tells you the local post office is moving. You haven't seen any notice. You have to write it in the group. Which do you choose?",
+      "opciones": [
+        "People are saying the local post office is reportedly moving elsewhere",
+        "The local post office is moving to other premises",
+        "A neighbor says the post office is moving; I haven't seen any notice"
+      ],
+      "explicacion": "The third says where it came from and what you haven't seen. The first seems careful, and it's the most likely mistake: “people are saying” and “reportedly” signal that there's a doubt, but don't say who claims it or why you doubt it. The second turns what you were told into a fact."
+    }
+  }
+}

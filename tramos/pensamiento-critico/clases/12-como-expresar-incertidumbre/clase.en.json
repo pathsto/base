@@ -1,0 +1,83 @@
+{
+  "original": "2079466b17cf",
+  "titulo": "How to express uncertainty",
+  "saber_antes": [
+    "From class 5, noting how a report knows each fact: whether it shows where it comes from, estimates it, states it or doesn't say.",
+    "From class 10, marking separately which facts have support and which need proof.",
+    "You don't need to know about computing or to have written reports."
+  ],
+  "entender": [
+    "Why a conclusion can fail by saying too much and also by saying too little.",
+    "What a doubt has to answer to be useful to whoever reads it."
+  ],
+  "construir": {
+    "que": "A paragraph about a real outage and a message about a new case, with what's confirmed kept apart from what's still open.",
+    "comprobar": "Cover the facts and read only your paragraph: you have to be able to say what's confirmed, what the doubts are about and why. Try it with the draft about the outage: it says “apparently” about something with a time and a scope, and takes for certain an alarm the report doesn't mention."
+  },
+  "objetivos": [
+    "Write a conclusion that states plainly what the facts show and sets apart what's still open.",
+    "Write each doubt with its subject and the reason it stays open.",
+    "Choose between “according to,” “it's likely,” “it's possible” and “there's no record” depending on the evidence there is.",
+    "Correct a conclusion that says too much, that says too little or that warns without saying anything."
+  ],
+  "bibliografia": {
+    "cautela": {
+      "para_que": "In English, link only. The practice uses the list “Being cautious when explaining results.” They're templates for academic work in English: there's no need to translate them."
+    },
+    "incidente": {
+      "para_que": "In English, link only. The facts about the outage come from here. The practice gives them summarized; open it if you want to see the original."
+    },
+    "phia-probabilidad": {
+      "para_que": "In English. One of the two scales in reading 2. It explains why they use words instead of exact numbers."
+    },
+    "ipcc-incertidumbre": {
+      "para_que": "In English, link only. The other scale is in table 1. The ranges hold for the IPCC's reports."
+    },
+    "condicional-rumor": {
+      "para_que": "In Spanish. It shows three press examples with the rumor conditional and how to rewrite them."
+    },
+    "investigacion": {
+      "para_que": "In English, paid and optional. §6.3 is about how to qualify what you claim. The table of contents is on the publisher's page."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A message for the building · 8 min",
+      "texto": "Fictional case. Yesterday your building's intercom didn't work, from 15:00 to 18:00. At 18:00 the caretaker found a loose cable, connected it and it worked again. The day before, the entrance had been painted. Nobody saw how the cable came loose. In the group they're asking what happened. Without looking anything up, write the message you'd send, in three or four sentences. Below it, note what you're sure of and what you aren't. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "A conclusion with two parts · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "The word each piece of evidence calls for · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "Caution that says nothing · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Write as far as the evidence goes · 95 min"
+    },
+    "error": {
+      "titulo": "The fair's report · 20 min",
+      "pista": "For each sentence, look for the fact it relies on and compare which of the two is stronger: the fact or the sentence."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "A well-written doubt · 20 min"
+    }
+  }
+}
