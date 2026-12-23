@@ -1,0 +1,24 @@
+{
+  "original": "eb50addfb100",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 10\n01  BRA 03\n02  ADD 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 6\n```\n\nWhat number goes out?",
+      "opciones": [
+        "18",
+        "12",
+        "6"
+      ],
+      "explicacion": "12. `BRA 03` puts 03 in the PC, so after 01 comes 03. The accumulator goes from 6 to 12 and 12 goes out. Choosing 18 also adds on 02, as if the machine read every line or went back for the one it skipped. It does not go back: after 03 comes 04. Choosing 6 assumes that the branch passes over both additions, but the target line is carried out too. Follow the PC with your finger and write down each stop."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. In the shipping program 30 comes in. A person carries out `BRP 05` in the simulator and sees 03 in the PC and −20 in the accumulator. They say: “The branch failed, it should show 05.” What would you answer?",
+      "respuesta_modelo": "That it did not fail. The accumulator is −20 and `BRP` is taken only with 0 or with a positive number. As it was not taken, the PC kept 03, the address it already had since line 02 was read.",
+      "explicacion": "That it did not fail. The accumulator is −20 and `BRP` is taken only with 0 or with a positive number. As it was not taken, the PC kept 03, the address it already had since line 02 was read. The most likely mistake is reading `BRP 05` as “go to 05” and forgetting the condition. Before looking at the PC, look at the accumulator and decide whether the branch is taken. With 70, the same program should indeed show 05."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. The bookshop announces: “From 50 on, shipping is free.” In the shipping program, what goes out if 50 comes in? And if 49 comes in? Say what is in the accumulator on reaching line 02 in each case.",
+      "respuesta_modelo": "With 50, 0 goes out: the accumulator arrives at 0 and `BRP` is taken. With 49, 8 goes out: it arrives at −1 and the branch is not taken. The program does what was announced.",
+      "explicacion": "With 50, 0 goes out: the accumulator arrives at 0 and `BRP` is taken. With 49, 8 goes out: it arrives at −1 and the branch is not taken. The program does what was announced. The doubt is about 50. If you answered 8, you read `BRP` as “only if it is positive”, which is what its name suggests. The table of instructions says “0 or positive”. To test a branch, it is a good idea to choose the number where the answer changes and the one right next to it.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

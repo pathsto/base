@@ -1,0 +1,84 @@
+{
+  "original": "71c4d21aba74",
+  "titulo": "Which instruction comes next",
+  "saber_antes": [
+    "From programming class 8, follow a Little Man Computer program with one row per instruction and compare the table with the simulator.",
+    "From programming class 7, say what gets smaller in each round and why it cannot go down forever.",
+    "From programming class 6, follow a sheet that asks and repeats, and recognize a situation that already happened.",
+    "From programming class 5, carry out a strip instruction by instruction until it runs out."
+  ],
+  "entender": [
+    "How a branch changes the program counter and what it leaves the same.",
+    "What BRZ and BRP do with a positive number, with zero and with a negative one.",
+    "Why a test that stopped does not guarantee that the program stops with every input."
+  ],
+  "construir": {
+    "que": "A verdict on a program with branches, with one table where the branch is taken and another where it is not, and the reason why it stops or never stops.",
+    "comprobar": "Compare the PC with the simulator after each branch. In the shipping program, with 70 it goes from line 02 to 05 and with 30, to 03. A table that puts 03 in both cases fails, even if the accumulator matches on that row."
+  },
+  "objetivos": [
+    "Predict by hand one trace where the branch is taken and another where it is not.",
+    "Decide what BRA, BRZ and BRP do according to the accumulator, also with zero and with a negative number.",
+    "Point to the first difference between a table and the simulator when it is in the PC.",
+    "Explain what makes a program stop and with which inputs it never stops."
+  ],
+  "bibliografia": {
+    "lmc": {
+      "para_que": "The class simulator. Open it only when you have the row written on paper and look at the PC after each branch."
+    },
+    "little-man": {
+      "para_que": "In Spanish; the English edition is “Little Man Computer”. After the final check, read the rows for BRA, BRZ and BRP in “Instructions”. What does each one say about zero?"
+    },
+    "little-man-en": {
+      "para_que": "After the final check, look in the row for BRZ for what is left undefined when a subtraction gives a negative number."
+    },
+    "salto": {
+      "para_que": "In Spanish; the English edition is “Branch (computer science)”. After the final check, look for the names of the two kinds of branch and classify the three from the class."
+    },
+    "contador-programa": {
+      "para_que": "In Spanish: after the class, read the last sentence of the first paragraph. In the English edition, “Program counter”, read the paragraph that starts “By default, a processor fetches”. Which other instructions, besides branches, change the counter?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Five orders and a loop (5 min)",
+      "texto": "Fictional case. In an office, someone obeys this sheet to the letter, with a calculator that also shows negative numbers. Order 1: write 4 on the calculator. Order 2: subtract 1. Order 3: if it shows 0 or more, continue at order 2. Order 4: read out loud what it shows. Order 5: stop. Unless it says otherwise, after each order comes the one below. The request is that they say “zero”. Which number do they say? How many times do they carry out order 2? Write down the numbers the calculator shows, whether you would hand over the sheet and what test would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Three endings to review (5 min)"
+    },
+    "apertura": {
+      "titulo": "A coin on the sheet (5 min)"
+    },
+    "lectura": {
+      "titulo": "A branch changes the PC (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Which line is read next (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "Zero and negative numbers (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Who asks first (4 min)"
+    },
+    "lectura-3": {
+      "titulo": "What makes it stop (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Does it stop or go on? (5 min)"
+    },
+    "practica": {
+      "titulo": "Two paths per program (155 min)"
+    },
+    "error": {
+      "titulo": "Notes on three branches (20 min)"
+    },
+    "final": {
+      "titulo": "Four new trips (25 min)"
+    },
+    "entrega": {
+      "titulo": "The path you defend (25 min)"
+    }
+  }
+}

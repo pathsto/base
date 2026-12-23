@@ -133,6 +133,17 @@
       "revisado": null
     },
     {
+      "id": "salto",
+      "titulo": "Salto (informática)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Salto_(inform%C3%A1tica)",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "En un párrafo distingue el salto condicional del incondicional y dice qué instrucción sigue en cada caso. Edición en inglés: https://en.wikipedia.org/wiki/Branch_(computer_science)",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "von-neumann",
       "titulo": "Arquitectura de Von Neumann",
       "autor": "Colaboradores de Wikipedia",

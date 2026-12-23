@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Un contador de pared marca 5 y puede subir sin límite. Cada vez que alguien aprieta el botón, suma 3. Una nota dice: «Apretá hasta que marque exactamente 12». Quien la lee obedece al pie de la letra. ¿Qué pasa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Para cuando marca 11, que es lo más cerca que llega",
+        "No para nunca",
+        "Para cuando marca 14, porque ya pasó el 12"
+      ],
+      "correcta": 1,
+      "explicacion": "No para nunca. El contador marca 5, 8, 11, 14, 17… Pasa de 11 a 14 y nunca marca 12. Después solo sube, así que tampoco vuelve. Elegir 11 o 14 le agrega a la nota algo que no dice: «cerca de 12» o «12 o más». Si la salida depende de un número exacto, hay que comprobar que se llegue a ese número y no solo que uno se acerque."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Vuelve el cartel que baja de a 3 y sale con `BRZ`. ¿Qué pasa con 12? ¿Y con 8? ¿Para qué entradas enteras de 0 a 999 firmarías que para?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 8 salen 8, 5, 2, −1, −4… y no para: pasa de 2 a −1 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0.",
+      "explicacion": "Con 12 salen 12, 9, 6, 3 y 0, y para. Con 8 salen 8, 5, 2, −1, −4… y no para: pasa de 2 a −1 sin valer 0 y después solo baja. Firmaría para los múltiplos de 3, incluido el 0. Abre la salida un acumulador en 0 exacto. En cada vuelta baja 3, así que se acerca, pero puede pasarla de largo. La prueba con 6 no mostraba el problema porque 6 es múltiplo de 3. Acá no se repite ninguna situación: cada número es nuevo. La razón es que, restando 3, solo los múltiplos de 3 caen en 0. Vale para este simulador, que acepta negativos y no salta con ellos en `BRZ`; en otro LMC, lo que pasa después de una resta negativa puede ser distinto."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 22\n01  OUT\n02  LDA 20\n03  SUB 21\n04  STA 20\n05  BRP 00\n06  HLT\n20  DAT 2\n21  DAT 1\n22  DAT 5\n```\n\nUna tabla muestra tres veces la línea 00, y las tres deja 5 en el acumulador. Alguien anota: «Situación repetida: no para». ¿Qué responderías? ¿Qué sale en total?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que para. La situación no se repite, porque el casillero 20 cambia: guarda 2, después 1 y después 0. En la tercera vuelta queda en −1, `BRP` no salta y se lee `HLT`. Sale 5 tres veces.",
+      "explicacion": "Que para. La situación no se repite, porque el casillero 20 cambia: guarda 2, después 1 y después 0. En la tercera vuelta queda en −1, `BRP` no salta y se lee `HLT`. Sale 5 tres veces. El error más probable es mirar solo el PC y el acumulador. En la máquina, la situación incluye los casilleros que el programa usa, y acá el que cuenta las vueltas es el 20. En la línea 05, el acumulador vale 1, 0 y −1: con 0 todavía salta. Por eso son tres salidas y no dos.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

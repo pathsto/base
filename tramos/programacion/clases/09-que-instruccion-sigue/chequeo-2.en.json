@@ -1,0 +1,24 @@
+{
+  "original": "5c651d040d65",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 20\n01  SUB 21\n02  BRP 05\n03  OUT\n04  HLT\n05  LDA 22\n06  OUT\n07  HLT\n20  DAT 12\n21  DAT 12\n22  DAT 300\n```\n\nWhat goes out?",
+      "opciones": [
+        "300",
+        "0",
+        "0 and then 300"
+      ],
+      "explicacion": "300. The subtraction gives 0 and `BRP` is taken with 0, so 05 is read, which loads 300. Choosing 0 assumes that `BRP` asks for a number greater than 0. Choosing both carries out 03 and 05 as well, but a trip takes only one path: besides, 04 would have stopped it earlier. When a subtraction can give 0, first decide what the branch does with that case."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The program for the bus with 40 seats comes back, in the version that has `02 BRP 06` and `03 BRZ 05`. What goes out with 40? The request was to show 500. Is there any input with which the branch on line 03 is taken?",
+      "respuesta_modelo": "0 goes out. The accumulator reaches 02 at 0 and `BRP` goes to 06. There is none: 03 is reached only with a negative number, and `BRZ` is not taken with a negative number.",
+      "explicacion": "0 goes out. The accumulator reaches 02 at 0 and `BRP` goes to 06. There is none: 03 is reached only with a negative number, and `BRZ` is not taken with a negative number. In the version from the reading, 500 goes out with 40, because `BRZ` asks first. With 25 the two versions behave the same: the subtraction gives −15, no branch is taken and it stops on 04 without showing anything. The fact that the program has a line for zero does not mean that zero reaches it. To find out, ask with which numbers that line can be reached. This answer holds for the class simulator, where `BRZ` is not taken with negative numbers."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. You do not have the complete program and you do not know what came in. Only this piece of a table is left, without the accumulator:\n\n| PC | Instruction |\n| --- | --- |\n| 04 | `BRP 08` |\n| 08 | `BRZ 11` |\n| 09 | `OUT` |\n\nWhat can you claim about the number that goes out? Which row rules out each possibility?",
+      "respuesta_modelo": "That it is positive. After 04 comes 08, so `BRP` was taken: it was not negative. After 08 comes 09, so `BRZ` was not taken: it was not 0. No branch changes the accumulator, and that same number is the one that goes out.",
+      "explicacion": "That it is positive. After 04 comes 08, so `BRP` was taken: it was not negative. After 08 comes 09, so `BRZ` was not taken: it was not 0. No branch changes the accumulator, and that same number is the one that goes out. The first row alone is not enough: it could still be 0. The two branches together leave a single possibility. You cannot know which number it is. The PC on the next row is the evidence for each decision, even if the accumulator is missing.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

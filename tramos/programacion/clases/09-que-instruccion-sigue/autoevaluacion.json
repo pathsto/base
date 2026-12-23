@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un club reparte entradas de a 4. Entra la cantidad de entradas.\n\n```\n00  INP\n01  SUB 20\n02  BRZ 05\n03  BRP 01\n04  HLT\n05  OUT\n06  HLT\n20  DAT 4\n```\n\nEntra 10. ¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "0",
+        "−2",
+        "No sale nada"
+      ],
+      "correcta": 2,
+      "explicacion": "No sale nada. El acumulador pasa por 6 y 2, y las dos veces vuelve a la 01. Después queda en −2: `BRZ` no salta, `BRP` tampoco, y se lee el `HLT` de la 04. Elegir 0 supone que toda resta repetida llega a 0; pasaría con 8. Elegir −2 mira el último acumulador, pero `OUT` está en la 05 y a esa línea solo se llega con `BRZ`. Este programa tiene dos finales: preguntá siempre en cuál `HLT` terminó."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 20\n01  SUB 21\n02  BRZ 05\n03  OUT\n04  HLT\n05  LDA 22\n06  OUT\n07  HLT\n20  DAT 7\n21  DAT 9\n22  DAT 100\n```\n\nLucía predijo esta tabla y el simulador mostró esto después de cada *Next*:\n\n| Fila de Lucía | Acumulador de Lucía | PC del simulador | ACC del simulador |\n| --- | --- | --- | --- |\n| 00 `LDA 20` | 7 | 01 | 7 |\n| 01 `SUB 21` | −2 | 02 | −2 |\n| 02 `BRZ 05` | −2 | 03 | −2 |\n| 05 `LDA 22` | 100 | 04 | −2 |\n\nElla dice: «Las tres primeras filas coinciden. El error está en `LDA 22`». ¿Dónde está la primera diferencia y qué entendió mal?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En la decisión de la fila 02. Su fila siguiente es la 05, pero después de cumplir la 02 el simulador muestra 03. Lucía creyó que `BRZ` salta con −2. Salta solo con 0, así que se lee `OUT` y sale −2.",
+      "explicacion": "En la decisión de la fila 02. Su fila siguiente es la 05, pero después de cumplir la 02 el simulador muestra 03. Lucía creyó que `BRZ` salta con −2. Salta solo con 0, así que se lee `OUT` y sale −2. La línea `LDA 22` está bien cumplida: el problema es haber llegado ahí. En la fila de un salto el acumulador nunca delata el error, porque no cambia. Hay que comparar el PC del simulador con el PC de la fila que sigue en el papel. Si Lucía corrigiera solo la última fila, volvería a equivocarse en el próximo `BRZ`. Esto es lo que hace este simulador; la descripción de LMC no define `BRZ` después de una resta negativa."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un taller suma un recargo fijo de 600 a cada trabajo. En esta máquina, 600 es el número de `BRA 00` y 000 es el de `HLT`.\n\n```\n00  INP\n01  ADD 03\n02  OUT\n03  DAT 600\n```\n\nEntra 50, sale 650 y la máquina pide otro número, aunque nadie escribió un salto. Cuando el recargo era 0, con 50 salía 50 y paraba. Explicá los dos finales. ¿Qué le falta al programa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Después de `OUT`, el PC llega a la 03 y lee el recargo como instrucción. 600 es `BRA 00`: vuelve al principio y pide otra entrada. Con recargo 0 lee 000, que es `HLT`, y para por casualidad. Falta un `HLT` después de `OUT`, con el recargo en un casillero al que el PC no llegue.",
+      "explicacion": "Después de `OUT`, el PC llega a la 03 y lee el recargo como instrucción. 600 es `BRA 00`: vuelve al principio y pide otra entrada. Con recargo 0 lee 000, que es `HLT`, y para por casualidad. Falta un `HLT` después de `OUT`, con el recargo en un casillero al que el PC no llegue. La cuenta está bien en los dos casos. Lo que falta es la parada: el papel se termina en la 02, pero la máquina no lo sabe y lee lo que sigue. Haber parado con recargo 0 no probaba que el programa tuviera su final. Un número no trae una etiqueta que diga si es un dato: si el PC llega, se lee como instrucción. Poné `HLT` en la 03 y el recargo, por ejemplo, en la 10, con `ADD 10`."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. El acumulador puede crecer sin tope en este simulador.\n\n```\n00  INP\n01  ADD 20\n02  BRZ 04\n03  BRA 01\n04  OUT\n05  HLT\n20  DAT 1\n```\n\nEl informe dice: «Lo probé con −3, −10 y −1, y paró. Además, en cada vuelta el acumulador es un número nuevo. Como ninguna situación se repite, para con cualquier entero». ¿Qué parte firmarías? Decí con qué entradas para y por qué.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría las tres pruebas y que el acumulador es siempre nuevo. No la conclusión: que nada se repita no obliga a parar. Con 3 pasa por 4, 5, 6… y nunca vale 0. Para con cualquier negativo, porque sube de a 1 y no puede saltearse el 0. Con 0 no para: antes de preguntar ya le sumó 1.",
+      "explicacion": "Firmaría las tres pruebas y que el acumulador es siempre nuevo. No la conclusión: que nada se repita no obliga a parar. Con 3 pasa por 4, 5, 6… y nunca vale 0. Para con cualquier negativo, porque sube de a 1 y no puede saltearse el 0. Con 0 no para: antes de preguntar ya le sumó 1. Una situación repetida prueba que no para. Lo contrario no vale: también se puede seguir para siempre sin repetir nada. Para asegurar que para hace falta algo que se acerque a la salida y no la pase de largo. Con un negativo, la distancia al 0 baja de a 1 en cada vuelta. Con 0 y con los positivos, esa distancia crece. Las tres pruebas eran de la misma clase, por eso coincidían. El caso que más enseña es el 0, justo en el límite.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

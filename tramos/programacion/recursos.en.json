@@ -1,5 +1,5 @@
 {
-  "original": "f9aad4cbdafb",
+  "original": "73a74a85b1e2",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -48,6 +48,10 @@
     "contador-programa": {
       "titulo": "Program counter (in Spanish)",
       "por_que": "In one paragraph it tells the address being executed apart from the next one. English edition: https://en.wikipedia.org/wiki/Program_counter"
+    },
+    "salto": {
+      "titulo": "Branch (in Spanish)",
+      "por_que": "In one paragraph it tells the conditional branch apart from the unconditional one and says which instruction follows in each case. English edition: https://en.wikipedia.org/wiki/Branch_(computer_science)"
     },
     "von-neumann": {
       "titulo": "Von Neumann architecture (in Spanish)",

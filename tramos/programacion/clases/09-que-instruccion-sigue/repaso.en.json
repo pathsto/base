@@ -1,0 +1,24 @@
+{
+  "original": "99e5f8f9a8be",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A Little Man Computer simulator carries out the instruction in mailbox 04, which is an addition. Afterwards it shows 05 in the PC. Someone writes: “05 has already been carried out.” Would you sign it?",
+      "respuesta_modelo": "No. The machine adds 1 to the PC when it reads, so 05 is the next address it is going to read. 05 has not been carried out yet.",
+      "explicacion": "No. The machine adds 1 to the PC when it reads, so 05 is the next address it is going to read. 05 has not been carried out yet. The most likely mistake is taking the PC as a record of what already happened. In the paper table you write where you read the instruction from; in the simulator you see where the next one will be read from. In this class that number will stop always moving forward one at a time."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. The five-by-five track is clear. A cart starts on E5 facing left and has to end on C5. Its strip says: “Forward. Forward. Forward. Turn right.” Someone reports: “It stopped on C5, which was the goal.” Where does the cart stop and what makes it stop?",
+      "respuesta_modelo": "It stops on B5. It passes through C5 after the second instruction, but it goes on: it moves forward once more and turns. What makes it stop is that the strip runs out, not having reached the goal.",
+      "explicacion": "It stops on B5. It passes through C5 after the second instruction, but it goes on: it moves forward once more and turns. What makes it stop is that the strip runs out, not having reached the goal. Whoever obeys to the letter does not know what the goal was. To review an ending you have to ask what stops it and only then compare with the request. Passing through the right place is not enough."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A token is on 10 on a line that goes on below 0. The sheet says: “While the token is on a number greater than 0: move back 4 places. End.” Which number does it end on?",
+      "opciones": [
+        "2",
+        "0",
+        "−2"
+      ],
+      "explicacion": "On −2. It goes through 10, 6 and 2. On 2 the answer is still yes, so it moves back once more and only on −2 does it answer no. Choosing 2 assumes that the sheet avoids going too far. Choosing 0 mistakes the number in the question for a stop: from 10, by fours, it never lands on 0. The question looks at where the token is now, not at where it is going to land."
+    }
+  }
+}

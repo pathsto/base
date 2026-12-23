@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 20\n01  SUB 21\n02  BRP 05\n03  OUT\n04  HLT\n05  LDA 22\n06  OUT\n07  HLT\n20  DAT 12\n21  DAT 12\n22  DAT 300\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "300",
+        "0",
+        "0 y después 300"
+      ],
+      "correcta": 0,
+      "explicacion": "300. La resta da 0 y `BRP` salta con 0, así que se lee la 05, que carga 300. Elegir 0 supone que `BRP` pide un número mayor que 0. Elegir los dos cumple la 03 y también la 05, pero en un viaje se toma un solo camino: además, la 04 habría parado antes. Cuando una resta puede dar 0, decidí primero qué hace el salto con ese caso."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve el programa del micro de 40 asientos, en la versión que tiene `02 BRP 06` y `03 BRZ 05`. ¿Qué sale con 40? El pedido era mostrar 500. ¿Hay alguna entrada con la que el salto de la línea 03 se tome?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale 0. El acumulador llega a la 02 en 0 y `BRP` salta a la 06. No hay ninguna: a la 03 solo se llega con un negativo, y `BRZ` no salta con un negativo.",
+      "explicacion": "Sale 0. El acumulador llega a la 02 en 0 y `BRP` salta a la 06. No hay ninguna: a la 03 solo se llega con un negativo, y `BRZ` no salta con un negativo. En la versión de la lectura, con 40 sale 500, porque `BRZ` pregunta primero. Con 25 las dos versiones se portan igual: la resta da −15, no salta nadie y se para en la 04 sin mostrar nada. Que el programa tenga una línea para el cero no quiere decir que el cero llegue a ella. Para saberlo, preguntá con qué números se puede llegar a esa línea. Esta respuesta vale para el simulador de la clase, donde `BRZ` no salta con negativos."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. No tenés el programa completo ni sabés qué entró. Solo quedó este pedazo de una tabla, sin el acumulador:\n\n| PC | Instrucción |\n| --- | --- |\n| 04 | `BRP 08` |\n| 08 | `BRZ 11` |\n| 09 | `OUT` |\n\n¿Qué podés asegurar sobre el número que sale? ¿Qué fila descarta cada posibilidad?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que es positivo. Después de la 04 viene la 08, así que `BRP` saltó: no era negativo. Después de la 08 viene la 09, así que `BRZ` no saltó: no era 0. Ningún salto cambia el acumulador, y ese mismo número es el que sale.",
+      "explicacion": "Que es positivo. Después de la 04 viene la 08, así que `BRP` saltó: no era negativo. Después de la 08 viene la 09, así que `BRZ` no saltó: no era 0. Ningún salto cambia el acumulador, y ese mismo número es el que sale. Con la primera fila sola no alcanza: todavía podía ser 0. Los dos saltos juntos dejan una sola posibilidad. No se puede saber cuál es el número. El PC de la fila siguiente es la evidencia de cada decisión, aunque falte el acumulador.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 10\n01  BRA 03\n02  ADD 10\n03  ADD 10\n04  OUT\n05  HLT\n10  DAT 6\n```\n\n¿Qué número sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "18",
+        "12",
+        "6"
+      ],
+      "correcta": 1,
+      "explicacion": "12. `BRA 03` pone 03 en el PC, así que después de la 01 se lee la 03. El acumulador pasa de 6 a 12 y sale. Elegir 18 suma también en la 02, como si la máquina leyera todas las líneas o volviera a buscar la que salteó. No vuelve: después de la 03 sigue la 04. Elegir 6 supone que el salto pasa por encima de las dos sumas, pero la línea de destino también se cumple. Seguí el PC con el dedo y anotá cada parada."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. En el programa del envío entra 30. Una persona cumple `BRP 05` en el simulador y ve 03 en el PC y −20 en el acumulador. Dice: «El salto falló, tendría que mostrar 05». ¿Qué le responderías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que no falló. El acumulador es −20 y `BRP` salta solo con 0 o con un positivo. Como no saltó, el PC se quedó con 03, la dirección que ya tenía desde que se leyó la línea 02.",
+      "explicacion": "Que no falló. El acumulador es −20 y `BRP` salta solo con 0 o con un positivo. Como no saltó, el PC se quedó con 03, la dirección que ya tenía desde que se leyó la línea 02. El error más probable es leer `BRP 05` como «andá a la 05» y olvidar la condición. Antes de mirar el PC, mirá el acumulador y decidí si el salto se toma. Con 70, el mismo programa sí tendría que mostrar 05."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. La librería avisa: «Desde 50, el envío es gratis». En el programa del envío, ¿qué sale si entra 50? ¿Y si entra 49? Decí qué hay en el acumulador al llegar a la línea 02 en cada caso.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 50 sale 0: el acumulador llega en 0 y `BRP` salta. Con 49 sale 8: llega en −1 y no salta. El programa cumple con el aviso.",
+      "explicacion": "Con 50 sale 0: el acumulador llega en 0 y `BRP` salta. Con 49 sale 8: llega en −1 y no salta. El programa cumple con el aviso. La duda está en el 50. Si contestaste 8, leíste `BRP` como «solo si es positivo», que es lo que sugiere su nombre. En la tabla de instrucciones dice «0 o positivo». Para probar un salto conviene elegir el número donde cambia la respuesta y el que está justo al lado.\n\nFuentes del bloque · Adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704) y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen, programas y casos propios."
+    }
+  ]
+}
