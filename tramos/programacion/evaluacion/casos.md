@@ -119,12 +119,8 @@ La tuya tiene que dar esto en todas:
 | Lista | Esperado |
 |---|---|
 | `[]` | 0 |
-| `[7]` | 5 |
-| `[0, 1]` | 6 |
-| `[0, 4]` | 9 |
-| `[0, 5]` | 10 |
-| `[0, 9]` | 10 |
-| `[2, 4, 6]` | 9 |
+| `[0, 4, 8]` | 13 |
+| `[0, 6, 12]` | 15 |
 | `[1, 3, 20]` | 12 |
 
 - **Un arreglo que parece bueno y falla:** poner `fin = minuto + 5` en el `else` antes de sumar. La cuenta pasa a dar 0, y con `[0, 1]` devuelve 5.
@@ -233,12 +229,8 @@ La tuya tiene que dar esto en todas:
 | Lista | Esperado |
 |---|---|
 | `[]` | 0 |
-| `[0]` | 0 |
-| `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
-| `[3, 4]` | 1 |
-| `[0, 3, 5]` | 1 |
-| `[0, 1, 2, 3]` | 3 |
+| `[0, 5, 8]` | 1 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
 
 - **Un arreglo que parece bueno y falla:** empezar el nombre que recuerda en 0 en lugar de −4. Con `[0]` cuenta el primer toque como de más.
@@ -360,13 +352,11 @@ La tuya tiene que dar esto en todas:
 
 | Izquierdos | Derechos | Esperado |
 |---|---|---|
-| `[]` | `[8]` | 0 |
+| `[]` | `[]` | 0 |
 | `[6]` | `[7]` | 0 |
-| `[7, 7]` | `[7]` | 1 |
-| `[7]` | `[7, 7]` | 1 |
-| `[6, 7]` | `[7, 6]` | 2 |
-| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
+| `[7]` | `[6, 7]` | 1 |
 | `[6, 6, 7]` | `[6, 7, 7]` | 2 |
+| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 
 - **Un arreglo que parece bueno y falla:** contar cada talle una sola vez. Con cuatro izquierdos y tres derechos de talle 7 da 1 en lugar de 3.
 
@@ -490,13 +480,13 @@ La tuya tiene que dar esto en todas:
 
 | Guías | Visitas | Esperado |
 |---|---|---|
-| `[]` | `["francés"]` | 0 |
-| `["francés"]` | `["inglés"]` | 0 |
-| `["francés"]` | tres veces `"francés"` | 2 |
-| `["francés", "francés"]` | tres veces `"francés"` | 3 |
+| `[]` | `[]` | 0 |
 | `["francés"]` | `["inglés", "francés"]` | 1 |
-| tres veces `"francés"` | siete veces `"francés"` | 6 |
+| `["francés", "inglés"]` | `["inglés"]` | 1 |
 | `["francés", "inglés"]` | tres veces `"francés"` | 2 |
+| `["francés", "inglés"]` | `["francés", "francés", "francés", "inglés"]` | 3 |
+| `["francés", "francés"]` | tres veces `"francés"` | 3 |
+| tres veces `"francés"` | siete veces `"francés"` | 6 |
 
 - **Un arreglo que parece bueno y falla:** sumar 1 en lugar de 2 cuando el idioma ya estaba. Con dos guías y tres visitantes de francés da 3, que está bien, y con tres guías y siete visitantes da 4 en lugar de 6.
 

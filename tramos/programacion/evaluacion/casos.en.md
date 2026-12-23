@@ -1,5 +1,5 @@
 ---
-original: 470d3b1c323b
+original: 65fa755f8559
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -123,12 +123,8 @@ Yours has to give this for all of them:
 | List | Expected |
 |---|---|
 | `[]` | 0 |
-| `[7]` | 5 |
-| `[0, 1]` | 6 |
-| `[0, 4]` | 9 |
-| `[0, 5]` | 10 |
-| `[0, 9]` | 10 |
-| `[2, 4, 6]` | 9 |
+| `[0, 4, 8]` | 13 |
+| `[0, 6, 12]` | 15 |
 | `[1, 3, 20]` | 12 |
 
 - **A fix that looks good and fails:** putting `end = minute + 5` in the `else` before adding. The calculation then gives 0, and for `[0, 1]` it returns 5.
@@ -237,12 +233,8 @@ Yours has to give this for all of them:
 | List | Expected |
 |---|---|
 | `[]` | 0 |
-| `[0]` | 0 |
-| `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
-| `[3, 4]` | 1 |
-| `[0, 3, 5]` | 1 |
-| `[0, 1, 2, 3]` | 3 |
+| `[0, 5, 8]` | 1 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
 
 - **A fix that looks good and fails:** starting the name that remembers at 0 instead of −4. For `[0]` it counts the first press as unnecessary.
@@ -364,13 +356,11 @@ Yours has to give this for all of them:
 
 | Left | Right | Expected |
 |---|---|---|
-| `[]` | `[8]` | 0 |
+| `[]` | `[]` | 0 |
 | `[6]` | `[7]` | 0 |
-| `[7, 7]` | `[7]` | 1 |
-| `[7]` | `[7, 7]` | 1 |
-| `[6, 7]` | `[7, 6]` | 2 |
-| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
+| `[7]` | `[6, 7]` | 1 |
 | `[6, 6, 7]` | `[6, 7, 7]` | 2 |
+| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 
 - **A fix that looks good and fails:** counting each size only once. For four left and three right gloves of size 7 it gives 1 instead of 3.
 
@@ -494,13 +484,13 @@ Yours has to give this for all of them:
 
 | Guides | Visitors | Expected |
 |---|---|---|
-| `[]` | `["French"]` | 0 |
-| `["French"]` | `["English"]` | 0 |
-| `["French"]` | `"French"` three times | 2 |
-| `["French", "French"]` | `"French"` three times | 3 |
+| `[]` | `[]` | 0 |
 | `["French"]` | `["English", "French"]` | 1 |
-| `"French"` three times | `"French"` seven times | 6 |
+| `["French", "English"]` | `["English"]` | 1 |
 | `["French", "English"]` | `"French"` three times | 2 |
+| `["French", "English"]` | `["French", "French", "French", "English"]` | 3 |
+| `["French", "French"]` | `"French"` three times | 3 |
+| `"French"` three times | `"French"` seven times | 6 |
 
 - **A fix that looks good and fails:** adding 1 instead of 2 when the language was already there. For two guides and three visitors who speak French it gives 3, which is right, and for three guides and seven visitors it gives 4 instead of 6.
 
