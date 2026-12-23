@@ -1,0 +1,78 @@
+{
+  "original": "52d2149d0e83",
+  "titulo": "When a fact changes the probability",
+  "saber_antes": [
+    "From Logic 04, recognize which cases are in two groups at once and count the repeated ones only once.",
+    "From Logic 02, know that a rule and its converse don’t say the same thing.",
+    "Turn a fraction into a percentage. The first reading recalls how to count a probability."
+  ],
+  "entender": [
+    "Why learning something changes the total you divide by, and sometimes the probability too.",
+    "Why “90% of those who bike to work live nearby” doesn’t say how many of those who live nearby bike to work.",
+    "When you can multiply two separate probabilities and what that assumes."
+  ],
+  "construir": {
+    "que": "A two-way table built by hand from a 40-day record, its two conditionals and four answers for a store, each with its total and what it assumes.",
+    "comprobar": "Reach the probability of both things by the two routes: both must give the cell in the table. Then multiply the separate probabilities: if you get the same with rain and absences, review the calculation, because there it must give 3.75 days and not 6."
+  },
+  "objetivos": [
+    "Compute a conditional probability from a two-way table and say which total it comes from.",
+    "Tell P(A | B) from P(B | A) with the same data and explain why they differ.",
+    "Get the probability that two things happen by multiplying, and check it in the table.",
+    "Decide whether two things are independent in a table and point out a calculation that assumes it without showing it."
+  ],
+  "bibliografia": {
+    "irizarry-probabilidad": {
+      "para_que": "In Spanish and in English, link only. You read it in the practice: §§13.3 to 13.5.2, with the courtroom example that assumes independence."
+    },
+    "probabilidad-condicional": {
+      "para_que": "The definition of conditional probability and the multiplication rule in readings 1 and 2 come from here. The link opens the Spanish edition; the readings cite the English one."
+    },
+    "independencia-probabilidad": {
+      "para_que": "The definition of independence in reading 3 comes from here. The link opens the Spanish edition; the reading cites the English one."
+    },
+    "sentencia-1968": {
+      "para_que": "In English, link only. It’s the source for the real trial in reading 3. What we tell is in the part about the mathematical evidence and in notes 10, 14 and 15."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The jacket and the helmet · 8 min",
+      "texto": "Fictional case. Someone broke a shop window and left. A witness says they were wearing a red jacket and a bike helmet. A neighbor does this calculation: “In this neighborhood, 1 in 10 people wears a red jacket and 1 in 10 wears a helmet. So only 1 in 100 wears both.” Do you believe it? Imagine 1,000 people from the neighborhood and write down how many you think would be wearing both, what it depends on and what you’d find out before accepting the “1 in 100.” Save it: you’ll review it at the end."
+    },
+    "repaso": {
+      "titulo": "To get started · 7 min"
+    },
+    "lectura": {
+      "titulo": "The total changes · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Turning the question around · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "When the fact changes nothing · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "What’s the total? · 160 min"
+    },
+    "error": {
+      "titulo": "The bookings report · 20 min",
+      "pista": "For each calculation, ask yourself what is taken as known and how many bookings meet it."
+    },
+    "final": {
+      "titulo": "New cases without help · 28 min"
+    },
+    "entrega": {
+      "titulo": "The fact and its total · 25 min"
+    }
+  }
+}

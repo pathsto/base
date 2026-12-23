@@ -1,9 +1,21 @@
 {
-  "original": "3afd8a61f29f",
+  "original": "4a6a044440b4",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
       "por_que": "Classes 1, 3 and 4. In Spanish. Read relative frequency in §13.1.1, independence and conditional probabilities in §§13.3 to 13.5.2 and the addition rule in §13.5.3. The code is in R and can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
+    },
+    "probabilidad-condicional": {
+      "titulo": "Conditional probability (Spanish edition)",
+      "por_que": "Class 3. In the example with two dice, follow how the total drops from 36 cases to 10 once the sum is known. The formal definitions can be skipped. English edition: https://en.wikipedia.org/wiki/Conditional_probability"
+    },
+    "independencia-probabilidad": {
+      "titulo": "Independence, in probability (Spanish edition)",
+      "por_que": "Class 3. In the section on the reason for the definition, see why a fact that doesn't change the probability lets you multiply directly. The properties can be skipped. English edition: https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+    },
+    "sentencia-1968": {
+      "titulo": "Opinion of the California Supreme Court, March 11, 1968 (68 Cal.2d 319)",
+      "por_que": "Class 3. A real trial where probabilities were multiplied without data and without showing independence. Look for “product rule” and notes 10, 14 and 15. It names the people in the case and describes their appearance in the language of the time. Link only."
     },
     "im-casos": {
       "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",

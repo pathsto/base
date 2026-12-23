@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Museo ficticio de la lectura: compraron en 45 de 150 visitas, en 15 de las 50 escolares y en 30 de las 60 con audioguía. ¿Con cuál de los dos datos podés multiplicar directamente las probabilidades sueltas?",
+      "opciones": [
+        "Con ninguno de los dos",
+        "Con «usó la audioguía»",
+        "Con «grupo escolar»",
+        "Con los dos"
+      ],
+      "correcta": 2,
+      "explicacion": "En general compró el 30 % (45/150). En los grupos escolares también: 15/50 = 30 %. El dato no cambia nada, así que 50/150 × 45/150 = 0,10, y son justo 15 de 150. Con audioguía compró el 50 % (30/60). Ahí la cuenta directa daría 0,40 × 0,30 = 0,12, unas 18 visitas, y hubo 30. Para decidir no se compara 15 con 30: se compara cada condicional con el 30 % general."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "En una rifa ficticia, los números terminados en 0 ganan una planta y los terminados en 5, un libro. Ningún número gana las dos cosas. Elegís un número al azar. ¿«Ganó planta» y «ganó libro» son independientes?",
+      "opciones": [
+        "Sí, porque ningún número está en los dos grupos",
+        "No, porque si ganó planta seguro que no ganó libro",
+        "Sí, porque los dos premios tienen la misma probabilidad"
+      ],
+      "correcta": 1,
+      "explicacion": "Sin saber nada, 1 de cada 10 números gana un libro. Si sabés que ganó la planta, esa probabilidad baja a cero. El dato cambia la respuesta, así que no son independientes. La primera opción confunde «no tienen nada en común» con «no se afectan»: cuando dos cosas nunca pasan juntas, saber de una dice todo sobre la otra. Que dos probabilidades sean iguales tampoco dice nada sobre si una cambia a la otra."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "En el juicio de la lectura, ¿qué dos cosas faltaron para poder multiplicar 1/4 (bigote) por 1/10 (barba)? ¿Qué dato permitiría hacer la cuenta aunque no fueran independientes?",
+      "respuesta_modelo": "Faltó mostrar de dónde salían 1/4 y 1/10, y mostrar que eran independientes. Sin independencia, haría falta la condicional: qué parte de los hombres con barba tiene bigote, para hacer P(barba) × P(bigote | barba).",
+      "explicacion": "Son dos fallas separadas. Aunque los números hubieran salido de un buen registro, la cuenta directa seguiría suponiendo que la barba no cambia nada. Y aunque los rasgos fueran independientes, multiplicar números sin respaldo da un resultado sin respaldo. También sirve la otra condicional, con el bigote como dato: P(bigote) × P(barba | bigote)."
+    }
+  ]
+}

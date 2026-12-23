@@ -1,0 +1,28 @@
+{
+  "original": "8f2a39b2c51f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional workshop has 80 bikes. 20 are cargo bikes. 16 have disc brakes, and 5 of those 16 are cargo bikes. You pick a bike at random and you’re told it’s a cargo bike. How likely is it to have disc brakes?",
+      "opciones": [
+        "5/80",
+        "5/20",
+        "5/16"
+      ],
+      "explicacion": "The fact is “it’s a cargo bike,” so the total is the 20 cargo bikes. Of those, 5 have disc brakes: 5/20 = 25%. With 5/80 you computed the probability of both things without knowing anything. With 5/16 you used the bikes with disc brakes as the total, which is what you’re being asked and not what you were told."
+    },
+    "c1-2": {
+      "enunciado": "In the same workshop, which sentence matches P(A and B), with A “has disc brakes” and B “is a cargo bike”?",
+      "opciones": [
+        "Of the 80 bikes, 5 are cargo bikes and have disc brakes",
+        "Of the 20 cargo bikes, 5 have disc brakes",
+        "Of the 16 with disc brakes, 5 are cargo bikes"
+      ],
+      "explicacion": "P(A and B) takes nothing as known: the total is the 80 bikes, which gives 5/80 ≈ 6.3%. The other two sentences are conditional, because they’ve already picked a group. The second is P(A | B) and the third is P(B | A). All three have the same 5: what sets them apart is how many bikes each sentence is about."
+    },
+    "c1-3": {
+      "enunciado": "In the reading’s office, P(bikes to work) is 20% and P(bikes to work | lives nearby) is 60%. Someone says one of the two must be wrong, because it’s the same office. What do you answer?",
+      "respuesta_modelo": "Both are right. The first looks at all 200 people: 40 bike to work. The second looks only at the 60 who live nearby: 36 bike to work. The group changed, not the office.",
+      "explicacion": "The answer is complete if it names both totals. Saying “because now we know more” is on the right track, but it doesn’t yet show what that fact does: it rules out the 140 people who live far away. A probability is always relative to a group, so there can be more than one for the same person, depending on what is known."
+    }
+  }
+}

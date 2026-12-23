@@ -43,6 +43,7 @@
     {
       "numero": 3,
       "titulo": "Cuando un dato cambia la probabilidad",
+      "carpeta": "03-cuando-un-dato-cambia",
       "practica": "Leer los §§13.3 a 13.5.2 de Ciencia de datos, de Irizarry, y ubicar dónde el ejemplo del juicio supone independencia. Armar una tabla de dos entradas con datos ficticios de lluvia y ausencias. Calcular las dos condicionales, la de A dado B y la de B dado A, y explicar por qué difieren. Multiplicar para obtener la probabilidad de que pasen las dos cosas y comprobarla en la tabla."
     },
     {

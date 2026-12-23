@@ -12,6 +12,39 @@
       "por_que": "Clases 1, 3 y 4. Leé la frecuencia relativa en §13.1.1, la independencia y las condicionales en §§13.3 a 13.5.2 y la regla de la adición en §13.5.3. El código está en R y se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
     },
     {
+      "id": "probabilidad-condicional",
+      "titulo": "Probabilidad condicionada",
+      "url": "https://es.wikipedia.org/wiki/Probabilidad_condicionada",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 3. En «Ejemplo», con dos dados, seguí cómo el total baja de 36 casos a 10 cuando se conoce la suma. Las definiciones formales se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Conditional_probability"
+    },
+    {
+      "id": "independencia-probabilidad",
+      "titulo": "Independencia (probabilidad)",
+      "url": "https://es.wikipedia.org/wiki/Independencia_(probabilidad)",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 3. En «Motivación de la definición», mirá por qué un dato que no cambia la probabilidad permite multiplicar directamente. Las propiedades se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+    },
+    {
+      "id": "sentencia-1968",
+      "titulo": "Sentencia de la Corte Suprema de California, 11 de marzo de 1968 (68 Cal.2d 319)",
+      "url": "https://scocal.stanford.edu/opinion/people-v-collins-22583",
+      "tipo": "documento",
+      "autor": "Corte Suprema de California",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 3. Un juicio real donde se multiplicaron probabilidades sin datos y sin mostrar independencia. Buscá «product rule» y las notas 10, 14 y 15. Nombra a las personas del caso y describe su aspecto con el lenguaje de la época. Solo enlace."
+    },
+    {
       "id": "im-casos",
       "titulo": "Grado 7, unidad 8, lección 8: ¿Cómo podemos llevar un registro de todos los resultados posibles?",
       "url": "https://im.kendallhunt.com/MS_ES/students/2/8/8/index.html",
