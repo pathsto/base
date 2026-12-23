@@ -1,5 +1,5 @@
 ---
-original: 1a63766adfef
+original: 1d1849b31ca0
 ---
 # The club’s electricity (20 min)
 
@@ -17,6 +17,7 @@ Facts about the place:
 - That same day, the course that used the hall two nights a week ended.
 - The club opened 26 days in April and 26 in May.
 - There’s a single meter for the whole club. Nobody measured how much the gym uses.
+- A member lends a portable meter, which measures only the lamps connected to it.
 - The gym gets daylight until the afternoon. The hall doesn’t.
 - Nobody has found out yet how long the new lamps last.
 
@@ -25,11 +26,11 @@ This is what Tadeo said. Sentences 6 to 8 answer objections. **Two have an error
 1. “Each point is a month and the height counts the kWh the whole club used. Careful: the axis starts at 340.”
 2. “Look at the step between April and May: from 400 we went down to 352, 12% less.”
 3. “In June the line almost touches the floor of the chart: there’s very little electricity left to save.”
-4. “The drop started when we changed the hall’s lamps. That day the evening course ended too.”
+4. “The step shows up in May, the first month with the new lamps in the hall. The day we changed them, the evening course ended too.”
 5. “That’s why I can’t say how much of the drop is due to the lamps and how much to the course.”
 6. To “couldn’t it be that we opened fewer days in May?”: “No. We opened 26 days in April and 26 in May.”
 7. To “and in the gym?”: “They’re the same lamps, so there we’ll go down by 12% too.”
-8. To “how long do they last?”: “I don’t know. Tomorrow I’ll call the store and tell you before Friday.”
-9. “I recommend changing part of the gym first and writing down what it uses before and after, instead of buying them all.”
+8. To “how long do they last?”: “I don’t know. Tomorrow I’ll call the store, and before Friday I’ll tell you what they said.”
+9. “I recommend changing part of the gym first and, with the borrowed meter, measuring separately what the old lamps use and what the new ones use, instead of buying them all.”
 
 First mark the two sentences you’d check first and why. Then find where each one comes from. For each error, copy **the fact that refutes it or the one that’s missing to support it** and write what Tadeo should have said. For the others, write down what supports them.

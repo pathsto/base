@@ -25,7 +25,7 @@
   "requiere": [
     "escritura/06"
   ],
-  "minutos": 299,
+  "minutos": 304,
   "bibliografia": [
     {
       "ref": "escritura",
@@ -78,7 +78,7 @@
     {
       "id": "lectura-2",
       "tipo": "lectura",
-      "titulo": "Que el dibujo no diga otra cosa · 10 min",
+      "titulo": "Que el dibujo no diga otra cosa · 12 min",
       "archivo": "lectura-2.md"
     },
     {
@@ -91,7 +91,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Cuando alguien no está de acuerdo · 9 min",
+      "titulo": "Cuando alguien no está de acuerdo · 12 min",
       "archivo": "lectura-3.md"
     },
     {

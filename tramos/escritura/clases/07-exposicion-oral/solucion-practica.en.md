@@ -1,5 +1,5 @@
 ---
-original: 9a4c5a90ae8f
+original: 3f07c5c96028
 ---
 # Compare what each fact supports
 
@@ -38,7 +38,7 @@ A chart with the length of the dropouts doesn’t work: “between 5 and 40 seco
 
 A possible version:
 
-> “Zulma, tomorrow we have to decide whether to put a cable in studio 2 for Saturday’s final. This chart counts October’s streams that had a dropout. One bar is wifi and the other, cable. Each one is out of 20. Look at the difference: 9 over wifi and 2 over cable. They were alternated, so they were used on the same days and at the same times. That supports that in studio 1 the cable worked better. There’s a limit: we’ve never streamed from studio 2. I recommend putting the cable in on Thursday, which costs 18,000 pesos, and doing a test on Friday that lasts as long as the final. If it drops, we have Friday to try wifi as well and choose.”
+> “Zulma, tomorrow we have to decide whether to put a cable in studio 2 for Saturday’s final. This chart counts October’s streams that had a dropout. One bar is wifi and the other, cable. Each one is out of 20. Look at the difference: 9 over wifi and 2 over cable. Each day we used both and kept switching the order, so the same days and the same times are being compared. That supports that in studio 1 the cable worked better. There’s a limit: we’ve never streamed from studio 2. I recommend putting the cable in on Thursday, which costs 18,000 pesos, and doing a test on Friday that lasts as long as the final. If it drops, I’ll tell you that same Friday and we’ll try wifi as well. One test of each doesn’t guarantee how the final will go, but it shows us whether something fails in that studio.”
 
 **What can’t be missing:** the decision and its deadline, what each bar counts, 9 of 20 and 2 of 20, that studio 2 wasn’t tested, and a measure.
 
@@ -78,7 +78,7 @@ A chart with two bars works too: with the part, 36 of 40; without the part, 1 of
 
 **An answer to Genaro**
 
-> “You’re right. With the part, the same share is repaired with and without an appointment. I take back that the appointment makes the difference. What still stands is that with an appointment we get the part more often.”
+> “You’re right. With the part, the same share is repaired with and without an appointment. I take back that the appointment, on its own, makes the difference. What still stands is that with an appointment we get the part more often.”
 
 **What changed and with which fact.** The conclusion, because of the second table. The chart: the axis started at 30% and there were no amounts. Correcting only the axis leaves an honest chart of 80% and 36%, and the conclusion is still wrong. The most visible problem wasn’t the most important one.
 
@@ -86,7 +86,7 @@ A chart with two bars works too: with the part, 36 of 40; without the part, 1 of
 
 **What no version can claim:** that the appointment is useless, because it helps to have the part; that asking for the model by phone will give 90%; or that it’s proven that the part is the only cause. An appliance whose part can’t be found may also be harder to repair.
 
-You can still recommend taking only people with an appointment, if the reason is getting the model and you say what happens with the 11 people who don’t know how to use the form. You can’t defend it with “the appointment gets more things repaired” without mentioning the part.
+**What is taken back is the explanation, not every recommendation.** “More gets repaired because there’s an appointment” falls: with the part, the same share is repaired. You can still recommend taking only people with an appointment, if the reason is knowing the model in order to get the part and you say what happens with the 11 people who don’t know how to use the form. Asking for the model by phone aims at the same thing without leaving them out, and takes a few minutes per call.
 
 The green counter changes nothing.
 

@@ -1,7 +1,7 @@
 ---
-original: 45cde43eb237
+original: 0d5db8a5a4de
 ---
-# When someone disagrees (9 min)
+# When someone disagrees (12 min)
 
 An **objection** is a reason to doubt what you said. It isn’t an attack, or proof that you presented badly. Many times it points to something you didn’t look at.
 
@@ -19,7 +19,7 @@ Back to the T-shirt workshop. On the table, 12 of 40 got stained, and on the clo
 
 | Objection | Answer | What it does |
 |---|---|---|
-| “Maybe the ones on the table were a different fabric” | “They were 80 identical T-shirts, from the same box, split at random” | **Gives a fact** you already had |
+| “Maybe the ones on the table were a different fabric” | “They were 80 identical T-shirts, split at random” | **Gives a fact** you already had |
 | “Friday’s are black” | “That’s true. We only tried white ones. That’s why I’m asking to see how the first ten dry” | **Admits a limit** and says what to do about it |
 | “And why do they get stained on the table?” | “I don’t know. To find out, we can dry some T-shirts on the table after cleaning it and others on the table as it is, and count” | **Says it isn’t known** and how to find out |
 
@@ -74,7 +74,7 @@ Don’t look further down until you finish. Then go to the check.
 ## Takeaways
 
 - The chart shows the evidence. You say what it is, where to look and what it supports.
-- In bars, the axis starts at zero. In a line it can start at another number, if you say so.
+- In bars, the axis starts at zero. In a line it can start at another number, if you write it down and say so.
 - A percentage goes with its amount, and no fact depends on color alone.
 - An objection is answered with a fact, with a limit or with “I don’t know, and this is how to find out.”
 - If an objection shows that the fact isn’t enough, you change the conclusion.

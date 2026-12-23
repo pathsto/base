@@ -1,7 +1,7 @@
 ---
-original: 179ce62c1781
+original: 02b5f5d8a337
 ---
-# Keep the drawing from saying something else (10 min)
+# Keep the drawing from saying something else (12 min)
 
 A chart can have every number right and still make people think something else. In a presentation it’s worse, because it’s looked at for a few seconds and the shape is what stays. Before you show one, check the axis, the percentages and the color, and describe it in text.
 
@@ -25,9 +25,9 @@ Fictional case. In a fish tank, the water shouldn’t go above 26 degrees Celsiu
 
 ![Line chart with an axis from 23 to 28 degrees. The temperature rises from 24.0 at 9:00 to 25.1 at 12:00, 26.4 at 15:00 and 26.8 at 18:00. A dashed line marks the limit of 26.](img/pecera-en.svg)
 
-**Description:** the water goes from 24.0 degrees at 9:00 to 26.8 at 18:00. At 12:00 it was below the limit of 26, and by 15:00 it had already passed it. The axis starts at 23.
+**Description:** the water goes from 24.0 degrees at 9:00 to 26.8 at 18:00. At 12:00 it was below the limit of 26, and by 15:00 it had already passed it. The axis starts at 23, and that’s written on the chart.
 
-With the axis from zero, the line would come out almost flat and it would be hard to see when it crosses the limit. But this axis magnifies too: the rise takes up more than half the height, and it’s 2.8 degrees. So if it doesn’t start at zero, **say it out loud**: “Careful, the axis starts at 23.”
+With the axis from zero, the line would come out almost flat and it would be hard to see when it crosses the limit. But this axis magnifies too: the rise takes up more than half the height, and it’s 2.8 degrees. So if it doesn’t start at zero, **write it on the chart and say it out loud**: “Careful, the axis starts at 23.”
 
 ## A percentage with its amount
 
@@ -55,4 +55,4 @@ On paper, draw a bar chart with both percentages and their amounts. Then copy an
 
 One reason is missing, and you supply it: if the umbrella bar is the shorter one, **why might more umbrellas than chargers need to be bought?** Keep everything for the check.
 
-> **Source:** when the axis has to start at zero, not depending on color alone and what to say in the description are adapted from [“Data visualisation: charts”](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), from the UK Government Analysis Function, accessed on December 22, 2026. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summary and application to an oral presentation. None of its images were used. The charts and the cases are our own.
+> **Source:** when the axis has to start at zero, not depending on color alone and what to say in the description are adapted from [“Data visualisation: charts”](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), from the UK Government Analysis Function, accessed on December 22, 2026. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Changes: summary and application to an oral presentation. Saying in the description how much each thing comes to is our own choice, because these charts have few data points: the guidance asks for the message and, if the data is needed, a table. None of its images were used. The charts and the cases are our own.

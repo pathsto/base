@@ -1,5 +1,5 @@
 {
-  "original": "32c2dfc8d8aa",
+  "original": "e5570867001f",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. You’re about to show two bars: bus A arrived on time 92 out of 100 times and bus B, 96 out of 100. The axis goes from 90 to 100 and each bar has its number on top. What do you do before showing it?",
@@ -17,7 +17,7 @@
         "I take the numbers off the axis, so only the rise shows",
         "I show it as it is and say that the axis starts at 3"
       ],
-      "explicacion": "What matters is when the line crosses 4 meters, and that’s visible this way. Saying where the axis starts keeps anyone from thinking that the river multiplied. Turning it into bars without changing the axis brings in the problem with lengths. Without numbers you can’t tell how much it rose or where the warning level is. “Every axis starts at zero” is a rule for bars. With a line it can be done, if the crossing is still visible."
+      "explicacion": "What matters is when the line crosses 4 meters, and that’s visible this way. The numbers are already in view, and saying where the axis starts keeps anyone from thinking that the river multiplied. Turning it into bars without changing the axis brings in the problem with lengths. Without numbers you can’t tell how much it rose or where the warning level is. “Every axis starts at zero” is a rule for bars. With a line it can be done, if the crossing is still visible."
     },
     "c2-3": {
       "enunciado": "Go back to the case of the chargers and the umbrellas. Write your description, what you’d say out loud and why more umbrellas might need to be bought.",

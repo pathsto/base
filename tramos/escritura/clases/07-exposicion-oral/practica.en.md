@@ -1,11 +1,17 @@
 ---
-original: 99858028f68b
+original: f25eabd5f3ef
 ---
 # A finding out loud
 
 **Help allowed: no help** for choosing the fact, drawing, presenting and answering. **Documentation** for the English: you can use a dictionary. Don’t use page translators or assistants. Paper, a pencil and a clock are enough. You don’t need to create accounts, install anything or pay.
 
-Keep the first version of everything. If you’re doing it in two sessions, stop after “Say it out loud.”
+Keep the first version of everything.
+
+The whole class takes about five hours. You can split it into three sessions:
+
+- **The first, 64 minutes,** ends before you start this practice.
+- **The second, 95,** ends after “Say it out loud.”
+- **The third, 145,** starts at “Answer an objection” and goes through to the submission. If that’s a lot, stop before the planted error: that leaves 80 and 65 minutes.
 
 **If you don’t want to present in front of someone else**, the whole practice can be done without an audience: you read out loud with a clock beside you, or you record yourself. The recording is for you: it isn’t submitted or published, and you can delete it when you finish. **If you don’t speak or can’t do it out loud right now**, present the way you always communicate: in sign language, with a text reader or by going through written cards, pointing at the chart in the same order.
 
@@ -34,7 +40,7 @@ Fictional case. A chess club streams games over the internet from studio 1. You 
 
 > **What is being verified.** In how many streams was there at least one dropout, over wifi and over cable?
 >
-> **Material.** `cortes.log`, the log of the streaming program: a file where it writes down the time of each dropout. It covers the 40 streams from Monday, October 5 to Friday, October 30, 2026, two a day, at 15:00 and at 20:00. Wifi and cable were alternated.
+> **Material.** `cortes.log`, the log of the streaming program: a file where it writes down the time of each dropout. It covers the 40 streams from Monday, October 5 to Friday, October 30, 2026, two a day, at 15:00 and at 20:00. Each day, one was over wifi and the other over cable, and the next day the order was switched.
 >
 > **Result** (on another sheet)**.** Over wifi, 9 of 20. Over cable, 2 of 20.
 >
@@ -79,6 +85,7 @@ With a finding of your own, do the same five points. If it has no amounts, draw 
    - **With someone else.** Show the chart when you get to that part. At the end, ask what has to be decided, which fact supports it and what isn’t known.
    - **Recording yourself,** with whatever you already have. Listen once and answer those three questions yourself, using only what can be heard.
    - **Reading out loud,** with the clock and the chart in front of you, pointing at each part when you name it. Then close your notes and answer the three questions from memory.
+   - **Without speaking.** Present in sign language, with a text reader or by going through written cards, with the clock and pointing at each part of the chart in the same order. Then ask someone else to answer the three questions, or close your notes and answer them yourself.
 4. Write down the time and one single thing to change. Correct it and present again.
 
 What to do with what you find:
@@ -95,7 +102,7 @@ What to do with what you find:
 
 **With someone else.** Ask for a single objection, the one that makes them doubt the most. Answer on the spot and write down the question and your answer.
 
-**Without anyone else.** Write three objections to your presentation: one aimed at the fact, another at the step from the fact to the conclusion and another at what you recommend. Answer the hardest one out loud.
+**Without anyone else.** Write three objections to your presentation: one aimed at the fact, another at the step from the fact to the conclusion and another at what you recommend. Answer the hardest one, out loud or the way you presented. If you’re using the chess case, writing just one is enough.
 
 **If you used the chess case,** answer these three as well:
 

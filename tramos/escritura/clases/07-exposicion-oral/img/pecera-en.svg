@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" width="560" height="310" font-family="sans-serif" font-size="15">
   <rect x="1" y="1" width="558" height="308" rx="6" fill="#ffffff" stroke="#444444" stroke-width="2"/>
-  <text x="16" y="28" fill="#222222" text-anchor="start" font-size="14">Water temperature (°C)</text>
+  <text x="16" y="28" fill="#222222" text-anchor="start" font-size="14">Water temperature (°C). The axis starts at 23</text>
   <line x1="60" y1="250" x2="540" y2="250" stroke="#222222" stroke-width="2"/>
   <text x="52" y="255" fill="#222222" text-anchor="end">23</text>
   <line x1="60" y1="212" x2="540" y2="212" stroke="#cccccc" stroke-width="1"/>

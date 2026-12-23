@@ -2,7 +2,13 @@
 
 **Ayuda permitida: sin ayuda** para elegir el dato, dibujar, exponer y contestar. **Documentación** para el inglés: podés usar un diccionario. No uses traductores de páginas ni asistentes. Alcanza con papel, lápiz y un reloj. No hace falta crear cuentas, instalar nada ni pagar.
 
-Conservá la primera versión de todo. Si la vas a hacer en dos sesiones, cortá después de «Decirlo en voz alta».
+Conservá la primera versión de todo.
+
+La clase entera lleva unas cinco horas. Podés repartirla en tres sesiones:
+
+- **La primera, de 64 minutos,** termina antes de empezar esta práctica.
+- **La segunda, de 95,** termina después de «Decirlo en voz alta».
+- **La tercera, de 145,** empieza en «Contestar una objeción» y llega hasta la entrega. Si es mucho, cortá antes del error plantado: quedan 80 y 65 minutos.
 
 **Si no querés exponer delante de otra persona**, toda la práctica se puede hacer sin público: leés en voz alta con un reloj al lado o te grabás. La grabación es para vos: no se entrega ni se publica, y la podés borrar al terminar. **Si no hablás o ahora no podés hacerlo en voz alta**, exponé como te comunicás siempre: con señas, con un lector de texto o pasando tarjetas escritas, señalando el gráfico en el mismo orden.
 
@@ -31,7 +37,7 @@ Caso ficticio. Un club de ajedrez transmite partidas por internet desde el estud
 
 > **Qué se verifica.** ¿En cuántas transmisiones hubo al menos un corte, con wifi y con cable?
 >
-> **Material.** `cortes.log`, el log del programa que transmite: un archivo donde anota la hora de cada corte. Son las 40 transmisiones del lunes 5 al viernes 30 de octubre de 2026, dos por día, a las 15 y a las 20. Se alternó wifi y cable.
+> **Material.** `cortes.log`, el log del programa que transmite: un archivo donde anota la hora de cada corte. Son las 40 transmisiones del lunes 5 al viernes 30 de octubre de 2026, dos por día, a las 15 y a las 20. Cada día, una fue con wifi y la otra con cable, y al día siguiente se cambió el orden.
 >
 > **Resultado** (en otra hoja)**.** Con wifi, 9 de 20. Con cable, 2 de 20.
 >
@@ -76,6 +82,7 @@ Con un hallazgo propio, hacé los mismos cinco puntos. Si no tiene cantidades, d
    - **Con otra persona.** Mostrale el gráfico cuando llegues a esa parte. Al final preguntale qué hay que decidir, qué dato lo respalda y qué no se sabe.
    - **Grabándote,** con lo que ya tengas. Escuchá una vez y contestá vos esas tres preguntas solo con lo que se oye.
    - **Leyendo en voz alta,** con el reloj y el gráfico delante, señalando cada parte cuando la nombrás. Después cerrá las notas y contestá las tres preguntas de memoria.
+   - **Sin voz.** Exponé con señas, con un lector de texto o pasando tarjetas escritas, con el reloj y señalando cada parte del gráfico en el mismo orden. Después pedile a otra persona que conteste las tres preguntas, o cerrá las notas y contestalas vos.
 4. Anotá el tiempo y una sola cosa para cambiar. Corregila y exponé otra vez.
 
 Qué hacer con lo que encuentres:
@@ -92,7 +99,7 @@ Qué hacer con lo que encuentres:
 
 **Con otra persona.** Pedile una sola objeción, la que más le haga dudar. Contestá en el momento y anotá la pregunta y tu respuesta.
 
-**Sin otra persona.** Escribí tres objeciones a tu exposición: una al dato, otra al paso del dato a la conclusión y otra a lo que recomendás. Contestá en voz alta la más difícil.
+**Sin otra persona.** Escribí tres objeciones a tu exposición: una al dato, otra al paso del dato a la conclusión y otra a lo que recomendás. Contestá la más difícil, en voz alta o como hayas expuesto. Si usás el caso del ajedrez, alcanza con escribir una sola.
 
 **Si usaste el caso del ajedrez,** contestá además estas tres:
 

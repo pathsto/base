@@ -35,7 +35,7 @@ No sirve un gráfico con la duración de los cortes: «entre 5 y 40 segundos» n
 
 Una versión posible:
 
-> «Zulma, mañana hay que decidir si ponemos cable en el estudio 2 para la final del sábado. Este gráfico cuenta las transmisiones de octubre en las que hubo algún corte. Una barra es wifi y la otra, cable. Cada una se cuenta sobre 20. Miren la diferencia: 9 con wifi y 2 con cable. Se alternaron, así que se usaron en los mismos días y a las mismas horas. Eso respalda que en el estudio 1 el cable funcionó mejor. Hay un límite: en el estudio 2 no transmitimos nunca. Recomiendo poner el cable el jueves, que cuesta 18.000 pesos, y hacer el viernes una prueba de la misma duración que la final. Si se corta, queda el viernes para probar también con wifi y elegir.»
+> «Zulma, mañana hay que decidir si ponemos cable en el estudio 2 para la final del sábado. Este gráfico cuenta las transmisiones de octubre en las que hubo algún corte. Una barra es wifi y la otra, cable. Cada una se cuenta sobre 20. Miren la diferencia: 9 con wifi y 2 con cable. Cada día usamos los dos y fuimos cambiando el orden, así que se comparan los mismos días y las mismas horas. Eso respalda que en el estudio 1 el cable funcionó mejor. Hay un límite: en el estudio 2 no transmitimos nunca. Recomiendo poner el cable el jueves, que cuesta 18.000 pesos, y hacer el viernes una prueba de la misma duración que la final. Si se corta, te aviso el mismo viernes y probamos también con wifi. Una prueba de cada una no asegura cómo va a salir la final, pero nos muestra si algo falla en ese estudio.»
 
 **No puede faltar:** la decisión y para cuándo, qué cuenta cada barra, 9 de 20 y 2 de 20, que el estudio 2 no se probó, y una medida.
 
@@ -75,7 +75,7 @@ También sirve un gráfico con dos barras: con el repuesto, 36 de 40; sin el rep
 
 **Una respuesta a Genaro**
 
-> «Tenés razón. Con el repuesto, se arregla la misma parte con turno y sin turno. Retiro que el turno haga la diferencia. Lo que sigue en pie es que con turno conseguimos el repuesto más seguido.»
+> «Tenés razón. Con el repuesto, se arregla la misma parte con turno y sin turno. Retiro que el turno, por sí solo, haga la diferencia. Lo que sigue en pie es que con turno conseguimos el repuesto más seguido.»
 
 **Qué cambió y con qué dato.** La conclusión, por la segunda tabla. El gráfico: el eje empezaba en 30 % y no había cantidades. Corregir solo el eje deja un gráfico honesto de 80 % y 36 %, y la conclusión sigue mal. El problema más visible no era el más importante.
 
@@ -83,7 +83,7 @@ También sirve un gráfico con dos barras: con el repuesto, 36 de 40; sin el rep
 
 **No puede afirmar ninguna versión:** que el turno no sirve para nada, porque ayuda a tener el repuesto; que pedir el modelo por teléfono va a dar 90 %; ni que está probado que el repuesto es la única causa. Un aparato cuyo repuesto no se consigue también puede ser más difícil de arreglar.
 
-Se puede recomendar igual atender solo con turno, si la razón es conseguir el modelo y se dice qué pasa con las 11 personas que no saben usar el formulario. No se puede defender con «el turno hace que se arregle más» sin nombrar el repuesto.
+**Se retira la explicación, no toda recomendación.** Cae «se arregla más por tener turno»: con el repuesto se arregla la misma parte. Atender solo con turno todavía se puede recomendar, si la razón es conocer el modelo para conseguir el repuesto y se dice qué pasa con las 11 personas que no saben usar el formulario. Pedir el modelo por teléfono busca lo mismo sin dejarlas afuera, y lleva unos minutos por llamada.
 
 El mostrador verde no cambia nada.
 

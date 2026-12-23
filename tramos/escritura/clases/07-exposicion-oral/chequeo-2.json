@@ -22,7 +22,7 @@
         "Lo muestro así y digo que el eje empieza en 3"
       ],
       "correcta": 2,
-      "explicacion": "Lo que importa es cuándo la línea cruza los 4 metros, y así se ve. Decir dónde empieza el eje evita que alguien crea que el río se multiplicó. Pasarlo a barras sin cambiar el eje trae el problema de los largos. Sin números no se sabe cuánto subió ni dónde está el aviso. «Todo eje empieza en cero» es una regla para las barras. En una línea puede hacerse, si el cruce se sigue viendo."
+      "explicacion": "Lo que importa es cuándo la línea cruza los 4 metros, y así se ve. Los números ya están a la vista, y decir dónde empieza el eje evita que alguien crea que el río se multiplicó. Pasarlo a barras sin cambiar el eje trae el problema de los largos. Sin números no se sabe cuánto subió ni dónde está el aviso. «Todo eje empieza en cero» es una regla para las barras. En una línea puede hacerse, si el cruce se sigue viendo."
     },
     {
       "id": "c2-3",

@@ -1,4 +1,4 @@
-# Cuando alguien no está de acuerdo (9 min)
+# Cuando alguien no está de acuerdo (12 min)
 
 Una **objeción** es una razón para dudar de lo que dijiste. No es un ataque ni una prueba de que expusiste mal. Muchas veces señala algo que no miraste.
 
@@ -16,7 +16,7 @@ Volvemos al taller de remeras. En la mesa se mancharon 12 de 40 y en la soga, 3 
 
 | Objeción | Respuesta | Qué hace |
 |---|---|---|
-| «A lo mejor las de la mesa eran de otra tela» | «Eran 80 remeras iguales, de la misma caja, repartidas al azar» | **Da un dato** que ya tenías |
+| «A lo mejor las de la mesa eran de otra tela» | «Eran 80 remeras iguales, repartidas al azar» | **Da un dato** que ya tenías |
 | «Las del viernes son negras» | «Es cierto. Probamos solo blancas. Por eso pido mirar cómo se secan las diez primeras» | **Reconoce un límite** y dice qué se hace con él |
 | «¿Y por qué se manchan en la mesa?» | «No lo sé. Para averiguarlo, podemos secar unas remeras sobre la mesa limpia y otras sobre la mesa como está, y contar» | **Dice que no se sabe** y cómo se averigua |
 
@@ -71,7 +71,7 @@ No mires más abajo hasta terminar. Después pasá al chequeo.
 ## Para llevarte
 
 - El gráfico muestra la evidencia. Vos decís qué es, dónde mirar y qué respalda.
-- En las barras, el eje empieza en cero. En una línea puede empezar en otro número, si lo decís.
+- En las barras, el eje empieza en cero. En una línea puede empezar en otro número, si lo anotás y lo decís.
 - Un porcentaje va con su cantidad, y ningún dato depende solo del color.
 - Una objeción se contesta con un dato, con un límite o con «no lo sé, y se averigua así».
 - Si una objeción muestra que el dato no alcanza, cambiás la conclusión.

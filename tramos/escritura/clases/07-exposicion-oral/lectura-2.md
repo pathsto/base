@@ -1,4 +1,4 @@
-# Que el dibujo no diga otra cosa (10 min)
+# Que el dibujo no diga otra cosa (12 min)
 
 Un gráfico puede tener todos los números bien y hacer pensar otra cosa. En una exposición es peor, porque se mira unos segundos y queda la forma. Antes de mostrar uno, revisá el eje, los porcentajes y el color, y describilo en texto.
 
@@ -22,9 +22,9 @@ Caso ficticio. En una pecera, el agua no tiene que pasar los 26 grados.
 
 ![Gráfico de línea con el eje de 23 a 28 grados. La temperatura sube de 24,0 a las 9 a 25,1 a las 12, 26,4 a las 15 y 26,8 a las 18. Una línea cortada marca el límite de 26.](img/pecera.svg)
 
-**Descripción:** el agua sube de 24,0 grados a las 9 a 26,8 a las 18. A las 12 estaba por debajo del límite de 26 y a las 15 ya lo había pasado. El eje empieza en 23.
+**Descripción:** el agua sube de 24,0 grados a las 9 a 26,8 a las 18. A las 12 estaba por debajo del límite de 26 y a las 15 ya lo había pasado. El eje empieza en 23, y está anotado en el gráfico.
 
-Con el eje desde cero, la línea saldría casi plana y costaría ver cuándo cruza el límite. Pero este eje también agranda: la subida ocupa más de la mitad del alto y son 2,8 grados. Por eso, si no empieza en cero, **decilo en voz alta**: «Atención, el eje arranca en 23».
+Con el eje desde cero, la línea saldría casi plana y costaría ver cuándo cruza el límite. Pero este eje también agranda: la subida ocupa más de la mitad del alto y son 2,8 grados. Por eso, si no empieza en cero, **anotalo en el gráfico y decilo en voz alta**: «Atención, el eje arranca en 23».
 
 ## Un porcentaje con su cantidad
 
@@ -52,4 +52,4 @@ En papel, dibujá un gráfico de barras con los dos porcentajes y sus cantidades
 
 Falta una razón, y la ponés vos: si la barra de los paraguas es la más baja, **¿por qué puede hacer falta comprar más paraguas que cargadores?** Guardá todo para el chequeo.
 
-> **Fuente:** cuándo el eje tiene que empezar en cero, no depender solo del color y qué contar en la descripción está adaptado de [«Data visualisation: charts»](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), del Government Analysis Function del Reino Unido, consultado el 22 de diciembre de 2026. Contiene información del sector público con licencia [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Cambios: traducción, resumen y aplicación a una exposición oral. No se usó ninguna de sus imágenes. Los gráficos y los casos son propios.
+> **Fuente:** cuándo el eje tiene que empezar en cero, no depender solo del color y qué contar en la descripción está adaptado de [«Data visualisation: charts»](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/), del Government Analysis Function del Reino Unido, consultado el 22 de diciembre de 2026. Contiene información del sector público con licencia [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Cambios: traducción, resumen y aplicación a una exposición oral. Decir en la descripción cuánto da cada cosa es una decisión propia, porque estos gráficos tienen pocos datos: la guía pide contar el mensaje y, si hacen falta los datos, dar una tabla. No se usó ninguna de sus imágenes. Los gráficos y los casos son propios.
