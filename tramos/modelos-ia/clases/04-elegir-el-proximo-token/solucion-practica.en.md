@@ -1,5 +1,5 @@
 ---
-original: 17b161bbddb5
+original: f829b437e474
 ---
 # Sentences, rows and a report that repeats itself
 
@@ -122,7 +122,7 @@ The list of numbers is the same. With temperature 1, 0.623 falls in `window`; wi
 | 2 | 1 | 397 | 320 | 283 |
 | 2 | 2 | 400 | 343 | 257 |
 
-**Neither seed is better.** Seed 2 came closer to 500 with temperature 1. That describes these 1000 numbers. The table is the same, and the seed does not know which row is going to be drawn from.
+**Neither seed is better.** Seed 2 came closer to what was expected at all three temperatures. Those are not three tests: each seed uses the same 1000 numbers all three times. The result describes those numbers. The table is the same, and the seed does not know which row is going to be drawn from.
 
 It does not show: that another seed will not give a result further away.
 
@@ -149,7 +149,9 @@ print(right)
 
 **What would help:** taking out the expired notices and counting again. The problem is in the data, not in the draw.
 
-What I would sign: “Rejected. With temperature 1/2 it says *fifteen* about 1 in every 5 times. Repeating seed 8 adds no evidence. It will be evaluated again with a table made only from current notices and with different seeds”. A condition is also valid, if it demands both things before the program is used. Approving it with another temperature is not valid: none of the three puts `fifteen` above `seven`.
+What I would sign: “Rejected. With temperature 1/2 it says *fifteen* about 1 in every 5 times. Repeating seed 8 adds no evidence. It will be evaluated again with a table made only from current notices”.
+
+A condition is also valid: use it only once the expired notices are taken out and the counts are redone. If the expired ones are those that say “seven”, `lasts` is left with a single option, `fifteen`, and it always comes out, with any seed and any temperature. Trying different seeds is needed if some row in the new table still has several options. A condition that only asks for another seed or another temperature is not valid: none of the three temperatures puts `fifteen` above `seven`.
 
 Limit: this holds for this table. It does not say what happens with other questions at the desk.
 

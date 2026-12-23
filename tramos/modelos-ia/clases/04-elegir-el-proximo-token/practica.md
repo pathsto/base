@@ -116,10 +116,12 @@ print(generar(cuentas, "la", lista_a, 1))
 print(generar(cuentas, "la", lista_b, 1))
 ```
 
-El último `return token` de `sortear` está por el redondeo: si las proporciones suman apenas menos de 1 y el número queda justo arriba, devuelve la última opción. El límite de 8 palabras es la primera más los 7 números de la lista.
+El último `return token` de `sortear` está por el redondeo: si las proporciones suman apenas menos de 1 y el número queda justo arriba, devuelve la última opción. Por lo mismo, si probás otra tabla y el número cae justo en un borde, el programa puede dar la opción de al lado: para Python, `0.1 + 0.2` queda apenas arriba de 0.3. Con las listas de esta práctica no pasa.
+
+El límite de 8 palabras es la primera más los 7 números de la lista.
 
 1. **Contra tus cuentas.** Corré las listas A y B con temperaturas 1, 0.5 y 2. Tienen que dar tus seis frases. Si una no coincide, mirá el primer token distinto y rehacé esa fila a mano.
-2. **Con semilla.** Agregá esto. Los números de la semilla 5, redondeados, son 0,623 · 0,742 · 0,795 · 0,942 · 0,740 · 0,922 · 0,029. Predecí la frase con temperatura 1 y con 0.5 antes de correrlo. Corrélo dos veces.
+2. **Con semilla.** Agregá esto. Los números de la semilla 5, redondeados, son 0,623 · 0,742 · 0,795 · 0,942 · 0,740 · 0,922 · 0,029. Predecí la frase con temperatura 1 y con 0.5 antes de correrlo. Correlo dos veces.
 
    ```python
    print(generar(cuentas, "la", lista_al_azar(5, 7), 1))

@@ -6,15 +6,15 @@ Corregiría **J, L, O y R**. Todas las cuentas se rehicieron con el programa de 
 | --- | --- | --- | --- |
 | `un`: barco, tren, bote | 0,105 · 0,658 · 0,237 | 0,2 · 0,5 · 0,3 | 0,263 · 0,415 · 0,322 |
 | `tren`: espera, `<fin>` | 0,9 · 0,1 | 0,75 · 0,25 | 0,634 · 0,366 |
-| `espera`: un, `<fin>` | 0,941 · 0,059 | 0,8 · 0,2 | 0,667 · 0,333 |
+| `espera`: un, `<fin>` | 0,845 · 0,155 | 0,7 · 0,3 | 0,604 · 0,396 |
 
 **J es falsa.** La segunda vez que se llega a `un`, la más probable sigue siendo `tren`, con 0,5. La frase da vueltas y la corta el límite. Firmaría: «Sale *un tren espera un tren espera un tren* y no llega a `<fin>`».
 
 **K es correcta.** La suma de `barco` es 0,2, que no es mayor que 0,2. La de `tren` es 0,7 y sí lo es.
 
-**L es falsa.** Esas son las raíces de 0,8 y 0,2, y suman 1,341. Falta volver a dividir. Firmaría: «Queda en 0,667 y 0,333».
+**L es falsa.** Esas son las raíces de 0,7 y 0,3, y suman 1,385. Falta volver a dividir. Firmaría: «Queda en 0,604 y 0,396».
 
-**M es correcta.** 0,64 y 0,04 suman 0,68. 0,64 / 0,68 es 0,941 y 0,04 / 0,68 es 0,059.
+**M es correcta.** Los cuadrados son 0,49 y 0,09, y suman 0,58. 0,49 / 0,58 es 0,845 y 0,09 / 0,58 es 0,155.
 
 **N es correcta.** `barco` sube de 0,2 a 0,263, pero `bote` queda en 0,322 y `tren`, en 0,415. La raíz acerca los números sin cambiar su orden.
 

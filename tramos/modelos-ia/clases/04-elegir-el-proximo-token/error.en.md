@@ -1,5 +1,5 @@
 ---
-original: 7a3174d256dd
+original: b4e91d32ecce
 ---
 # Notes on a harbor table
 
@@ -9,7 +9,7 @@ Fictional case. The notebook has **four wrong notes**. This is the table:
 | --- | --- |
 | `a` | `ship` 2, `train` 5, `boat` 3 |
 | `train` | `awaits` 3, `<end>` 1 |
-| `awaits` | `a` 4, `<end>` 1 |
+| `awaits` | `a` 7, `<end>` 3 |
 | `ship` | `<end>` 1, `awaits` 1 |
 | `boat` | `<end>` 3 |
 
@@ -17,8 +17,8 @@ The class rules apply: a limit of 8 words, counting the first one; in a tie the 
 
 - **J.** With the most-likely rule, “a train awaits a ship” comes out from `a` and it ends.
 - **K.** With the number 0.2 and temperature 1, `train` comes out in the `a` row.
-- **L.** With temperature 2, the `awaits` row ends up at 0.894 and 0.447.
-- **M.** With temperature 1/2, the `awaits` row ends up at 0.941 and 0.059.
+- **L.** With temperature 2, the `awaits` row ends up at 0.837 and 0.548.
+- **M.** With temperature 1/2, the `awaits` row ends up at 0.845 and 0.155.
 - **N.** With temperature 2, `ship` is still the least likely in its row.
 - **O.** With the number 0.7 and temperature 1, `train` comes out in the `a` row.
 - **P.** With temperature 2, `<end>` still cannot come out right after `a`.

@@ -32,7 +32,7 @@
       "para_que": "Read “Notes on Reproducibility”. Look for the two things Python promises will not change between versions. The class uses `random()` and not `choices` because of that promise. English edition: https://docs.python.org/3.14/library/random.html"
     },
     "softmax": {
-      "para_que": "In Spanish. In “Aprendizaje por refuerzo”, read the paragraph about temperature. There, actions are chosen instead of tokens. Compare what it says about a very high and a very low temperature with your rows."
+      "para_que": "The link opens the Spanish article. In English, read the section “Reinforcement learning” in https://en.wikipedia.org/wiki/Softmax_function. There, actions are chosen instead of tokens. Compare what it says about a very high and a very low temperature with your rows."
     }
   },
   "pasos": {

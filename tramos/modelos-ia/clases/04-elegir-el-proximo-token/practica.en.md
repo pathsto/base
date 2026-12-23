@@ -1,5 +1,5 @@
 ---
-original: 47af1f8485c5
+original: 1e6653050c17
 ---
 # From the table to the sentence
 
@@ -119,7 +119,9 @@ print(generate(counts, "the", list_a, 1))
 print(generate(counts, "the", list_b, 1))
 ```
 
-The last `return token` in `draw` is there because of rounding: if the proportions add up to barely less than 1 and the number falls just above, it returns the last option. The limit of 8 words is the first one plus the 7 numbers in the list.
+The last `return token` in `draw` is there because of rounding: if the proportions add up to barely less than 1 and the number falls just above, it returns the last option. For the same reason, if you try another table and the number falls exactly on a boundary, the program may give the neighboring option: for Python, `0.1 + 0.2` ends up just above 0.3. It does not happen with the lists in this practice.
+
+The limit of 8 words is the first one plus the 7 numbers in the list.
 
 1. **Against your calculations.** Run lists A and B with temperatures 1, 0.5 and 2. They have to give your six sentences. If one does not match, look at the first token that differs and redo that row by hand.
 2. **With a seed.** Add this. The numbers for seed 5, rounded, are 0.623 · 0.742 · 0.795 · 0.942 · 0.740 · 0.922 · 0.029. Predict the sentence with temperature 1 and with 0.5 before running it. Run it twice.

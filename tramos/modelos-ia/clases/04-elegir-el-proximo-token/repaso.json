@@ -9,7 +9,7 @@
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. Una guardia se reparte los 60 minutos de una hora, del 0 al 59.\n\n```python\ndef turno(minuto):\n    if minuto < 20:\n        return \"Ana\"\n    if minuto < 50:\n        return \"Beto\"\n    return \"Cora\"\nprint(turno(20), turno(50))\n```\n\n¿Qué sale? ¿Cuántos minutos le tocan a cada persona?",
+      "enunciado": "Caso ficticio. Tres personas de guardia se reparten los 60 minutos de una hora, del 0 al 59.\n\n```python\ndef turno(minuto):\n    if minuto < 20:\n        return \"Ana\"\n    if minuto < 50:\n        return \"Beto\"\n    return \"Cora\"\nprint(turno(20), turno(50))\n```\n\n¿Qué sale? ¿Cuántos minutos le tocan a cada persona?",
       "tipo": "abierta",
       "respuesta_modelo": "Sale `Beto Cora`. A Ana le tocan 20 minutos, del 0 al 19; a Beto, 30, del 20 al 49; a Cora, 10, del 50 al 59.",
       "explicacion": "Sale `Beto Cora`. A Ana le tocan 20 minutos, del 0 al 19; a Beto, 30, del 20 al 49; a Cora, 10, del 50 al 59. El error más probable es `Ana Beto`, que leería los `<` como `<=`. El número del borde es de quien sigue. Para saber cuánto le toca a Beto hay que restar los bordes, 50 menos 20; el 50 solo no lo dice. Hoy vas a repartir números de la misma manera."

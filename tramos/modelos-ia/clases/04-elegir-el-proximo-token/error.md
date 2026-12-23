@@ -6,7 +6,7 @@ Caso ficticio. El cuaderno tiene **cuatro notas equivocadas**. La tabla es esta:
 | --- | --- |
 | `un` | `barco` 2, `tren` 5, `bote` 3 |
 | `tren` | `espera` 3, `<fin>` 1 |
-| `espera` | `un` 4, `<fin>` 1 |
+| `espera` | `un` 7, `<fin>` 3 |
 | `barco` | `<fin>` 1, `espera` 1 |
 | `bote` | `<fin>` 3 |
 
@@ -14,8 +14,8 @@ Valen las reglas de la clase: límite de 8 palabras, contando la primera; en un 
 
 - **J.** Con la regla de la más probable, desde `un` sale «un tren espera un barco» y termina.
 - **K.** Con el número 0,2 y temperatura 1, en la fila `un` sale `tren`.
-- **L.** Con temperatura 2, la fila `espera` queda en 0,894 y 0,447.
-- **M.** Con temperatura 1/2, la fila `espera` queda en 0,941 y 0,059.
+- **L.** Con temperatura 2, la fila `espera` queda en 0,837 y 0,548.
+- **M.** Con temperatura 1/2, la fila `espera` queda en 0,845 y 0,155.
 - **N.** Con temperatura 2, `barco` sigue siendo la menos probable de su fila.
 - **O.** Con el número 0,7 y temperatura 1, en la fila `un` sale `tren`.
 - **P.** Con temperatura 2 sigue sin poder salir `<fin>` justo después de `un`.

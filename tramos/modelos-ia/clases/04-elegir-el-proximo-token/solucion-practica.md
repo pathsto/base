@@ -119,7 +119,7 @@ La lista de números es la misma. Con temperatura 1, 0,623 cae en `ventana`; con
 | 2 | 1 | 397 | 320 | 283 |
 | 2 | 2 | 400 | 343 | 257 |
 
-**Ninguna semilla es mejor.** La 2 quedó más cerca de 500 con temperatura 1. Eso describe estos 1000 números. La tabla es la misma, y la semilla no sabe qué fila se va a sortear.
+**Ninguna semilla es mejor.** La 2 quedó más cerca de lo esperado con las tres temperaturas. No son tres pruebas: cada semilla usa los mismos 1000 números las tres veces. El resultado describe esos números. La tabla es la misma, y la semilla no sabe qué fila se va a sortear.
 
 No demuestra: que con otra semilla no salga un resultado más alejado.
 
@@ -146,7 +146,9 @@ print(aciertos)
 
 **Qué sí ayudaría:** sacar los avisos vencidos y volver a contar. El problema está en los datos, no en el sorteo.
 
-Lo que firmaría: «Rechazado. Con temperatura 1/2 dice *quince* cerca de 1 de cada 5 veces. Repetir la semilla 8 no agrega evidencia. Se vuelve a evaluar con una tabla hecha solo con avisos vigentes y con semillas distintas». También vale una condición, si exige las dos cosas antes de usarlo. No vale aprobarlo con otra temperatura: ninguna de las tres pone a `quince` por encima de `siete`.
+Lo que firmaría: «Rechazado. Con temperatura 1/2 dice *quince* cerca de 1 de cada 5 veces. Repetir la semilla 8 no agrega evidencia. Se vuelve a evaluar con una tabla hecha solo con avisos vigentes».
+
+También vale una condición: usarlo recién cuando se saquen los avisos vencidos y se vuelva a contar. Si los vencidos son los que dicen «siete», en `dura` queda una sola opción, `quince`, y sale siempre, con cualquier semilla y cualquier temperatura. Probar con semillas distintas hace falta si en la tabla nueva queda alguna fila con varias opciones. No vale una condición que solo pida otra semilla u otra temperatura: ninguna de las tres temperaturas pone a `quince` por encima de `siete`.
 
 Límite: esto vale para esta tabla. No dice qué pasa con otras preguntas del mostrador.
 

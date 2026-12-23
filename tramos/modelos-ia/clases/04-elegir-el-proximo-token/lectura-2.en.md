@@ -1,5 +1,5 @@
 ---
-original: a75c179680db
+original: 95a571cbf7ef
 ---
 # Drawing according to the proportions
 

@@ -34,7 +34,7 @@ Copiá las tres últimas filas y completalas. Buscá después si la frase que sa
 
 ## De dónde salen los números
 
-La **biblioteca estándar** es lo que ya viene con Python. Una de sus partes se llama `random`, y hay que pedirla con `import`:
+La **biblioteca estándar** (*standard library*) es lo que ya viene con Python. Una de sus partes se llama `random`, y hay que pedirla con `import`:
 
 ```python
 import random
@@ -53,7 +53,7 @@ Sale esto:
 0.623
 ```
 
-- `random.Random(5)` arma un **generador**. El 5 es la **semilla** (*seed*): el número que fija desde dónde empieza.
+- `random.Random(5)` arma un **generador** (*generator*). El 5 es la **semilla** (*seed*): el número que fija desde dónde empieza.
 - Cada `azar.random()` da el número siguiente, desde 0 y siempre menor que 1.
 - `round(x, 3)` redondea a 3 decimales, solo para mostrarlo.
 - `otro` se armó con la misma semilla, así que empieza otra vez por el mismo número.

@@ -1,5 +1,5 @@
 ---
-original: a12a543ee47b
+original: 5324f160fe85
 ---
 # Which calculation refutes each note
 
@@ -9,15 +9,15 @@ I would correct **J, L, O and R**. All the calculations were redone with the pro
 | --- | --- | --- | --- |
 | `a`: ship, train, boat | 0.105 · 0.658 · 0.237 | 0.2 · 0.5 · 0.3 | 0.263 · 0.415 · 0.322 |
 | `train`: awaits, `<end>` | 0.9 · 0.1 | 0.75 · 0.25 | 0.634 · 0.366 |
-| `awaits`: a, `<end>` | 0.941 · 0.059 | 0.8 · 0.2 | 0.667 · 0.333 |
+| `awaits`: a, `<end>` | 0.845 · 0.155 | 0.7 · 0.3 | 0.604 · 0.396 |
 
 **J is false.** The second time you reach `a`, the most likely one is still `train`, with 0.5. The sentence goes round in circles and the limit cuts it. I would sign: “*a train awaits a train awaits a train* comes out and it does not reach `<end>`”.
 
 **K is correct.** The sum for `ship` is 0.2, which is not greater than 0.2. The one for `train` is 0.7, and it is.
 
-**L is false.** Those are the roots of 0.8 and 0.2, and they add up to 1.341. Dividing again is missing. I would sign: “It ends up at 0.667 and 0.333”.
+**L is false.** Those are the roots of 0.7 and 0.3, and they add up to 1.385. Dividing again is missing. I would sign: “It ends up at 0.604 and 0.396”.
 
-**M is correct.** 0.64 and 0.04 add up to 0.68. 0.64 / 0.68 is 0.941 and 0.04 / 0.68 is 0.059.
+**M is correct.** The squares are 0.49 and 0.09, and they add up to 0.58. 0.49 / 0.58 is 0.845 and 0.09 / 0.58 is 0.155.
 
 **N is correct.** `ship` goes up from 0.2 to 0.263, but `boat` ends up at 0.322 and `train` at 0.415. The root brings the numbers closer without changing their order.
 

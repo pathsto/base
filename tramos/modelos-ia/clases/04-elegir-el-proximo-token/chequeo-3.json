@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c3-1",
-      "enunciado": "Caso ficticio. Un programa completa «el taller abre el…» sorteando según lo que leyó: 6 avisos viejos decían lunes y 3 nuevos dicen martes. Hoy el taller abre los martes. Lo ajustan para que varíe menos y prefiera todavía más lo que ya prefería. ¿Qué pasa con las respuestas falsas?",
+      "enunciado": "Caso ficticio. Un programa completa «el taller abre el…» sorteando según lo que leyó: 5 avisos viejos decían lunes y 2 nuevos dicen martes. Hoy el taller abre los martes. Lo ajustan para que varíe menos y prefiera todavía más lo que ya prefería. ¿Qué pasa con las respuestas falsas?",
       "tipo": "opcion",
       "opciones": [
         "Salen menos seguido, porque el programa arriesga menos",
@@ -10,7 +10,7 @@
         "Salen igual de seguido, porque leyó los mismos avisos"
       ],
       "correcta": 1,
-      "explicacion": "Salen más seguido. `lunes` tiene 6/9, cerca de 0,667. Con temperatura 1/2 los cuadrados quedan en proporción 36 a 9, y `lunes` sube a 0,8. El programa varía menos y se equivoca más. La primera opción confunde variar poco con acertar: solo coinciden si lo más repetido es cierto. La tercera acierta en que los avisos no cambiaron, pero la temperatura cambia las proporciones después de leerlos."
+      "explicacion": "Salen más seguido. `lunes` tiene 5/7, cerca de 0,714. Con temperatura 1/2 los cuadrados quedan en proporción 25 a 4, y `lunes` sube a 0,862. El programa varía menos y se equivoca más. La primera opción confunde variar poco con acertar: solo coinciden si lo más repetido es cierto. La tercera acierta en que los avisos no cambiaron, pero la temperatura cambia las proporciones después de leerlos."
     },
     {
       "id": "c3-2",
@@ -21,10 +21,10 @@
     },
     {
       "id": "c3-3",
-      "enunciado": "Caso ficticio. Un modelo de pares aprendió de un texto donde después de `sopa` vienen `caliente` 3 veces y `fría` 1. Alguien quiere que a veces escriba `sopa espesa` y sube la temperatura a 2. ¿Lo logra? ¿Qué cambia en la fila?",
+      "enunciado": "Caso ficticio. Un modelo de pares aprendió de un texto donde después de `sopa` vienen `caliente` 9 veces y `fría` 1. Alguien quiere que a veces escriba `sopa espesa` y sube la temperatura a 2. ¿Lo logra? ¿Qué cambia en la fila?",
       "tipo": "abierta",
-      "respuesta_modelo": "No. `espesa` no está en la fila: vale 0, y la raíz de 0 es 0. Lo que cambia es que `caliente` baja de 0,75 a 0,634 y `fría` sube de 0,25 a 0,366.",
-      "explicacion": "No. `espesa` no está en la fila: vale 0, y la raíz de 0 es 0. Lo que cambia es que `caliente` baja de 0,75 a 0,634 y `fría` sube de 0,25 a 0,366. La temperatura reparte de nuevo entre las opciones que ya tienen algo. No agrega ninguna. Para que aparezca `espesa` hace falta un texto donde esté después de `sopa`, u otra forma de armar la tabla. En esta clase, lo nunca visto vale 0."
+      "respuesta_modelo": "No. `espesa` no está en la fila: vale 0, y la raíz de 0 es 0. Lo que cambia es que `caliente` baja de 0,9 a 0,75 y `fría` sube de 0,1 a 0,25.",
+      "explicacion": "No. `espesa` no está en la fila: vale 0, y la raíz de 0 es 0. Lo que cambia es que `caliente` baja de 0,9 a 0,75 y `fría` sube de 0,1 a 0,25. La temperatura reparte de nuevo entre las opciones que ya tienen algo. No agrega ninguna. Para que aparezca `espesa` hace falta un texto donde esté después de `sopa`, u otra forma de armar la tabla. En esta clase, lo nunca visto vale 0."
     }
   ]
 }

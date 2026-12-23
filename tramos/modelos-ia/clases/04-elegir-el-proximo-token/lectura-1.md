@@ -1,6 +1,6 @@
 # Siempre la más probable
 
-Un modelo de lenguaje no entrega una palabra. Entrega una **proporción** para cada continuación posible: qué parte del total le toca a cada una. También se la llama **probabilidad**. Elegir cuál se escribe es otro paso, con una regla aparte. Cambiar la regla no cambia lo que el modelo aprendió.
+Un modelo de lenguaje no entrega una palabra. Entrega una **proporción** para cada continuación posible: qué parte del total le toca a cada una. También se la llama **probabilidad** (*probability*). Elegir cuál se escribe es otro paso, con una regla aparte. Cambiar la regla no cambia lo que el modelo aprendió.
 
 En esta clase cada palabra es un **token**, el pedazo de texto con el que trabaja el modelo. Es una simplificación: los modelos grandes suelen usar pedazos más chicos.
 

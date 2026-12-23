@@ -1,6 +1,6 @@
 # Temperatura: más parejo o más concentrado
 
-La **temperatura** es un número que cambia las proporciones **antes** de sortear. Con una temperatura baja, el sorteo se concentra en lo que ya era más probable. Con una alta, se empareja. Con temperatura 1 queda todo igual.
+La **temperatura** (*temperature*) es un número que cambia las proporciones **antes** de sortear. Con una temperatura baja, el sorteo se concentra en lo que ya era más probable. Con una alta, se empareja. Con temperatura 1 queda todo igual.
 
 Hoy usamos dos, porque se hacen con una calculadora común:
 
@@ -48,7 +48,7 @@ Jurafsky y Martin cuentan que las personas suelen juzgar más acertados, y tambi
 
 `**` eleva a una potencia. `9 ** 2` da `81` y `9 ** 0.5` da `3.0`: elevar a 0.5 es sacar la raíz cuadrada. En la práctica vas a ver `parte ** (1 / temperatura)`. Con temperatura 0.5, `1 / 0.5` es 2 y sale el cuadrado. Con temperatura 2, `1 / 2` es 0.5 y sale la raíz.
 
-La clase 7 retoma la temperatura con **puntajes**, los números que un modelo tiene antes de llegar a las proporciones.
+La clase 7 retoma la temperatura con **puntajes** (*scores*), los números que un modelo tiene antes de llegar a las proporciones.
 
 ## Para llevarte
 
