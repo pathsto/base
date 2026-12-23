@@ -1,0 +1,25 @@
+{
+  "original": "78256cd4612f",
+  "preguntas": {
+    "d3-1": {
+      "enunciado": "In the challenge model, the vectors of `frost`, (2, 0), and `hail`, (1, 0), have cosine 1. They go in place 1 of `frost dry hail now` and of `hail dry hail now`. Do they weigh the same there?",
+      "opciones": [
+        "Yes: with cosine 1, they are the same token to attention.",
+        "No: `frost` weighs more. It points the same way, but it is longer, and the comparison in attention does not divide by the length.",
+        "No: `hail` weighs more, because it appears twice in that text and the two weights come together in place 1.",
+        "There is no way to know: cosine 1 says they are alike, and for the weight you still need the values."
+      ],
+      "explicacion": "**`frost` weighs more.** In place 1 its comparison gives 4 and its weight is 0.8. The one for `hail` gives 3 and its weight is 0.667. Cosine divides by the lengths and only looks at the direction; query times key does not divide, so length counts. **Cosine 1** does not mean they are the same vector. **Appearing twice** does not bring weights together: each place has its own, and the `hail` in place 3 weighs 0.083. **The values** do not go into the weight: they decide what each token contributes afterwards."
+    },
+    "d3-2": {
+      "enunciado": "Somebody changes a single parameter of the challenge model: the first weight of unit A goes from 1 to 1.5. With `wind dry hail now`, the probabilities come out identical and they say: “That parameter does nothing”. Which of these texts shows that this is not true?",
+      "opciones": [
+        "`dry dry hail now`",
+        "`wind dry frost now`",
+        "`wind frost hail now`",
+        "None: if the probabilities do not change with one text, they do not change with others."
+      ],
+      "explicacion": "**With `wind frost hail now`.** The first number of the sum is 2.870, unit A gets past its threshold and what it gives goes up from 1.870 to 3.304: the probabilities change. **With `dry dry hail now`** the sum is −1.2 and A stays at 0, even with the other weight. **With `wind dry frost now`** there is a `frost`, but in place 3 it weighs little: the sum is 0.444, and 1.5 × 0.444 + 1 − 2 is still negative. **A single text is not enough** to say that a parameter does nothing: it may have been hidden by the threshold."
+    }
+  }
+}
