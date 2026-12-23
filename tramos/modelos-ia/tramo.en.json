@@ -1,11 +1,11 @@
 {
-  "original": "13111a045b69",
+  "original": "cb3f39d1d769",
   "titulo": "How AI models work",
   "saber_antes": [
     "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
     "Read a truth table, say whether a rule is a function and compare how the work grows when the data doubles.",
     "You do not need to know probability, logarithms, derivatives or matrices: whatever is used gets built here, starting from counting and dividing.",
-    "You do not need to know other parts of Python: dividing, reading a file, splitting a text, going through a dictionary and drawing at random are introduced in the class that uses them, with a worked example."
+    "You do not need to know other parts of Python: dividing, reading a file, splitting a text, going through a dictionary, drawing at random and calculating powers, roots and logarithms are introduced in the class that uses them, with a worked example."
   ],
   "entender": [
     "What a language model does with a text: it splits it into tokens (pieces of text) and gives each possible continuation a probability. Then a separate rule picks one.",
@@ -52,11 +52,11 @@
     },
     "6": {
       "titulo": "Adjusting a number using the error",
-      "practica": "Adjust a single probability with small nudges: try a bit more and a bit less, and keep whatever lowers the average surprise. Do five steps by hand, continue with a program and compare a large step, which stops far away, with a small one, which takes longer. Check the end result against the counted proportion."
+      "practica": "Adjust a single probability with small nudges: try a bit more and a bit less, and keep whatever lowers the average surprise. Do five steps by hand with the surprise table from class 5, continue with a program, for which you learn to calculate the surprise with the base-2 logarithm that comes with Python, and compare a large step, which stops far away, with a small one, which takes longer. Check the end result against the counted proportion."
     },
     "7": {
       "titulo": "Training the table of pairs",
-      "practica": "Turn any scores into probabilities with powers of 2 (scores 0, 1 and 2 give 1, 2 and 4, which are divided by 7). Go back to the temperature from class 4 and check that it is the same as dividing the scores. Use a program to train every score in the table of pairs, without counting, and check that it gets close to the counted table from class 3."
+      "practica": "Turn any scores into probabilities with powers of 2 (scores 0, 1 and 2 give 1, 2 and 4, which are divided by 7). Go back to the temperature from class 4 and check that it is the same as dividing the scores. Use a program to train every score in the table of pairs, without counting, for which you learn to raise 2 to a number with decimals, and check that it gets close to the counted table from class 3."
     },
     "8": {
       "titulo": "Memorizing is not learning",
@@ -64,7 +64,7 @@
     },
     "9": {
       "titulo": "Words as vectors",
-      "practica": "Represent each word with a vector (a list of numbers) that counts which words appear nearby. Work out by hand how alike three pairs are, check it with a program and find two words that are close but mean the opposite."
+      "practica": "Represent each word with a vector (a list of numbers) that counts which words appear nearby. Work out by hand how alike three pairs are, check it with a program, for which you learn to calculate a square root, and find two words that are close but mean the opposite."
     },
     "10": {
       "titulo": "Attention: what to look at in the context",
@@ -76,7 +76,7 @@
     },
     "12": {
       "titulo": "The whole model and its parameters",
-      "practica": "Follow a token through a toy model that is already built: its vector, which is now also adjusted during training, its position, attention, the layer of units and the probabilities. Use three small tables that give each token a query (what it looks for), a key (what it is compared with) and a value (what it contributes). Swap two words with and without position and compare. Count the parameters (the numbers adjusted during training) table by table."
+      "practica": "Follow a token through a toy model that is already built: its vector, which is now also adjusted during training, its position, attention, the layer of units and the probabilities. Use three small tables that give each token a query (what it looks for), a key (what it is compared with) and a value (what it contributes). Swap two words that come before the one being followed, with and without position, and compare. Count the parameters (the numbers adjusted during training) table by table."
     },
     "13": {
       "titulo": "The context window and its cost",
@@ -88,7 +88,7 @@
     },
     "15": {
       "titulo": "Why it makes things up",
-      "practica": "Train the pair model only on true sentences, list every sentence it can generate with up to eight words and mark the false ones. Work out by hand when guessing pays off in an exam that takes no points off for errors. Compare, in saved answers with model and date, how confident a model says it is with how often it is right."
+      "practica": "Train the pair model only on true sentences, list every sentence it can generate with up to eight words and mark the false ones. Work out by hand when guessing pays off in an exam that takes no points off for errors and in one that does. Compare, in saved answers with model and date, how confident a model says it is with how often it is right."
     },
     "16": {
       "titulo": "Measuring a model",

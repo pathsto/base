@@ -6,7 +6,7 @@
     "Escribir y probar un programa corto en Python con funciones, listas y diccionarios, por ejemplo uno que cuente cuántas veces aparece cada palabra.",
     "Leer una tabla de verdad, decir si una regla es una función y comparar cómo crece el trabajo al duplicar los datos.",
     "No hace falta saber probabilidad, logaritmos, derivadas ni matrices: lo que se usa se construye acá, desde contar y dividir.",
-    "No hace falta conocer otras partes de Python: dividir, leer un archivo, partir un texto, recorrer un diccionario y sortear se presentan en la clase que los usa, con un ejemplo resuelto."
+    "No hace falta conocer otras partes de Python: dividir, leer un archivo, partir un texto, recorrer un diccionario, sortear y calcular potencias, raíces y logaritmos se presentan en la clase que los usa, con un ejemplo resuelto."
   ],
   "entender": [
     "Qué hace un modelo de lenguaje con un texto: lo parte en tokens (pedazos de texto) y le da una probabilidad a cada continuación posible. Después, una regla aparte elige una.",
@@ -60,12 +60,12 @@
     {
       "numero": 6,
       "titulo": "Ajustar un número con el error",
-      "practica": "Ajustar una sola probabilidad a fuerza de empujoncitos: probar un poco más y un poco menos, y quedarse con lo que baja la sorpresa promedio. Hacer cinco pasos a mano, seguir con un programa y comparar un paso grande, que frena lejos, con uno chico, que tarda más. Contrastar el final con la proporción contada."
+      "practica": "Ajustar una sola probabilidad a fuerza de empujoncitos: probar un poco más y un poco menos, y quedarse con lo que baja la sorpresa promedio. Hacer cinco pasos a mano con la tabla de sorpresas de la clase 5, seguir con un programa, para el que se aprende a calcular la sorpresa con el logaritmo en base 2 que trae Python, y comparar un paso grande, que frena lejos, con uno chico, que tarda más. Contrastar el final con la proporción contada."
     },
     {
       "numero": 7,
       "titulo": "Entrenar la tabla de pares",
-      "practica": "Pasar puntajes cualesquiera a probabilidades con potencias de 2 (los puntajes 0, 1 y 2 dan 1, 2 y 4, que se dividen por 7). Volver a la temperatura de la clase 4 y comprobar que equivale a dividir los puntajes. Entrenar con un programa todos los puntajes de la tabla de pares, sin contar, y comprobar que se acerca a la tabla contada de la clase 3."
+      "practica": "Pasar puntajes cualesquiera a probabilidades con potencias de 2 (los puntajes 0, 1 y 2 dan 1, 2 y 4, que se dividen por 7). Volver a la temperatura de la clase 4 y comprobar que equivale a dividir los puntajes. Entrenar con un programa todos los puntajes de la tabla de pares, sin contar, para lo que se aprende a elevar 2 a un número con decimales, y comprobar que se acerca a la tabla contada de la clase 3."
     },
     {
       "numero": 8,
@@ -75,7 +75,7 @@
     {
       "numero": 9,
       "titulo": "Palabras como vectores",
-      "practica": "Representar cada palabra con un vector (una lista de números) que cuenta qué palabras aparecen cerca. Calcular a mano el parecido entre tres pares, comprobarlo con un programa y encontrar dos palabras cercanas que significan lo contrario."
+      "practica": "Representar cada palabra con un vector (una lista de números) que cuenta qué palabras aparecen cerca. Calcular a mano el parecido entre tres pares, comprobarlo con un programa, para el que se aprende a calcular una raíz cuadrada, y encontrar dos palabras cercanas que significan lo contrario."
     },
     {
       "numero": 10,
@@ -90,7 +90,7 @@
     {
       "numero": 12,
       "titulo": "El modelo completo y sus parámetros",
-      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una consulta (qué busca), una clave (con qué lo comparan) y un valor (qué aporta). Intercambiar dos palabras con y sin posición y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla."
+      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una consulta (qué busca), una clave (con qué lo comparan) y un valor (qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla."
     },
     {
       "numero": 13,
@@ -105,7 +105,7 @@
     {
       "numero": 15,
       "titulo": "Por qué inventa",
-      "practica": "Entrenar el modelo de pares solo con frases ciertas, listar todas las que puede generar con hasta ocho palabras y marcar las falsas. Calcular a mano cuándo conviene adivinar en un examen que no descuenta errores. Comparar, en respuestas guardadas con modelo y fecha, la seguridad que declara un modelo con las veces que acierta."
+      "practica": "Entrenar el modelo de pares solo con frases ciertas, listar todas las que puede generar con hasta ocho palabras y marcar las falsas. Calcular a mano cuándo conviene adivinar en un examen que no descuenta errores y en uno que sí. Comparar, en respuestas guardadas con modelo y fecha, la seguridad que declara un modelo con las veces que acierta."
     },
     {
       "numero": 16,
