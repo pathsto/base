@@ -1,0 +1,29 @@
+{
+  "original": "7dd72a7f824f",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Two fictional deliveries share a truck. One fails on 40% of the mornings and the other, on 25%. You don't know how many times they fail together. What can you say about “at least one fails”?",
+      "opciones": [
+        "That it's 55%",
+        "That it's between 40% and 55%",
+        "That it's between 40% and 65%",
+        "That it's between 55% and 65%"
+      ],
+      "explicacion": "If every morning the second one fails the first one fails too, it's 40%. If they never coincide, it's 40 + 25 = 65%. Without knowing how often they coincide, that range is all you can give. The 55% comes from 1 − 0.6 × 0.75 and is correct **if** they're independent, but nobody said so and they share a truck. Between 40% and 55% takes for granted that sharing a truck always makes the failures coincide. Between 55% and 65% takes the opposite for granted. The data say neither. This is also the answer to “Decide without help.”"
+    },
+    "c3-2": {
+      "enunciado": "Three fictional deliveries share a truck. The record of 400 mornings says that on 300 none failed. On what percentage of those mornings did at least one fail?",
+      "opciones": [
+        "There's no way to know, because they aren't independent",
+        "25%, because the rest of the mornings had some failure",
+        "57.8%, because you have to multiply for the three deliveries"
+      ],
+      "explicacion": "400 − 300 = 100 mornings with at least one failure, 25%. Subtracting from the total doesn't need independence: each morning had some failure or had none. Sharing a truck prevents you from **multiplying** to find out how many mornings go without failures, and here that number is already counted. The 57.8% comes from 1 − 0.75 × 0.75 × 0.75, which takes the 75% as if it were for each delivery and not for all three together."
+    },
+    "c3-3": {
+      "enunciado": "Someone says: “The three deliveries go in different trucks, so I can multiply.” What are they taking for granted? Name something that could make them fail together anyway and what data you'd ask for.",
+      "respuesta_modelo": "They take for granted that they're independent. A storm, or a delay at the warehouse, can hold up all three. I'd ask for a record that says, for each morning, which ones failed.",
+      "explicacion": "Different trucks remove one common cause and may leave others: the weather, the warehouse, a road closure, a mistake in the list of addresses. Multiplying may be a reasonable approximation, but you have to say it's an assumption. One total per delivery isn't enough to review it, because it doesn't show how many times they coincided."
+    }
+  }
+}

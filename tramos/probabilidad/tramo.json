@@ -48,6 +48,7 @@
     {
       "numero": 4,
       "titulo": "Al menos uno",
+      "carpeta": "04-al-menos-uno",
       "practica": "Seguir la regla de la adición en Ciencia de datos, de Irizarry, §13.5.3, y el complemento en «Paradoja del cumpleaños» de Wikipedia. Con la multiplicación de la clase 3, calcular la probabilidad de que falle al menos una de tres entregas independientes y comprobarla con un árbol que tenga la probabilidad de cada rama. Marcar en un diagrama de conjuntos qué se contó dos veces y decir qué cambia si las entregas comparten camión."
     },
     {

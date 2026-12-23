@@ -1,0 +1,73 @@
+{
+  "original": "1910de0f0d2c",
+  "titulo": "At least one",
+  "objetivos": [
+    "Compute the probability that A or B happens, subtracting what was counted twice.",
+    "Compute the probability of “at least one” with the complement and check it with a tree.",
+    "Tell “at least one” apart from “exactly one” and from “none” in a statement.",
+    "Say what the calculation assumes and between which values the result can be if the events aren't independent."
+  ],
+  "saber_antes": [
+    "From Logic 04, count a union without repeating what's in both sets, and compute a complement.",
+    "From Logic 03, negate a sentence with “all” or with “some.”",
+    "Turn an amount into a percentage and compute a percentage of an amount.",
+    "The rule for multiplying probabilities is recalled in reading 2, with a counted example."
+  ],
+  "entender": [
+    "Why adding probabilities counts twice the cases in which both things happen.",
+    "Why “at least one” is quick to compute by subtracting “none,” and why it includes two or three failing.",
+    "Which part of the calculation no longer holds when the deliveries share a truck, and which part still does."
+  ],
+  "construir": {
+    "que": "A calculation of the probability that at least one of three fictional deliveries fails, done in two ways, and an assessment of a case where the events aren't independent.",
+    "comprobar": "Add the eight branches of your tree: they have to give 1,000 mornings. Add the seven branches with some failure and compare with 1,000 minus the branch without failures: it has to be the same. If you get 398, you counted only the mornings with exactly one failure."
+  },
+  "bibliografia": {
+    "irizarry-probabilidad": {
+      "para_que": "The file links to the Spanish edition; the practice links to the English one. Link only. In the practice you read §13.5.3, the addition rule. It writes Pr where the class writes P. You can skip the R code."
+    },
+    "cumpleanos": {
+      "para_que": "The file links to the Spanish edition; the practice links to the English one, “Birthday problem,” where you read “Calculating the probability”: it first computes that nobody matches and then subtracts from one."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three bouquets on Saturday · 8 min",
+      "texto": "Fictional case. A flower shop sends three bouquets every Saturday morning, to three addresses. According to its record, each delivery fails on 20 out of every 100 mornings. The owner says: “It's three deliveries, so on 60 out of every 100 mornings at least one fails.” Would you accept that calculation? Without looking anything up, write your number, or between which values you think it is, and how you got there. Below it, write down what you took for granted about the deliveries. Save it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Warming up · 7 min"
+    },
+    "lectura": {
+      "titulo": "What got counted twice · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "First count that it never happens · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "If all three go in the same truck · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "Two ways to the same result · 160 min"
+    },
+    "error": {
+      "titulo": "The van report · 20 min",
+      "pista": "For each sentence, write which days or which trips it counts. Then look at which ones it leaves out."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your calculation and what it assumes · 20 min"
+    }
+  }
+}
