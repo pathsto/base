@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Un texto de 30 tokens da 465 pares en una atención en la que cada token mira a los anteriores y a sí mismo. ¿Cuántos pares da uno de 60?",
+      "tipo": "opcion",
+      "opciones": [
+        "930",
+        "1830",
+        "1860"
+      ],
+      "correcta": 1,
+      "explicacion": "1830: 60 × 61 / 2. También sale por partes: 465 de cada mitad y 30 × 30 = 900 que cruzan. 930 es duplicar los pares junto con los tokens. 1860 es multiplicar justo por cuatro: la cuenta queda siempre un poco por debajo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Alguien dice que un texto de 6 tokens da 36 pares, porque son 6 por 6. La atención es la de la lectura, con máscara. ¿Cuántos pares contó de más, y cuáles son?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Son 6 × 7 / 2 = 21 pares, así que contó 15 de más: los de cada token con los que vienen después.",
+      "explicacion": "Son 6 × 7 / 2 = 21 pares, así que contó 15 de más: los de cada token con los que vienen después. El primero tiene 5 que vienen después, el segundo 4, y así: 5 + 4 + 3 + 2 + 1 = 15. La máscara los tapa. Si te dio 18, partiste 36 al medio: así cada token se queda con la mitad de la comparación consigo mismo."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un equipo cambia su modelo por otro igual en todo, salvo que la ventana es el doble de grande. Sigue mandando el mismo pedido de 300 tokens. ¿Qué pasa con los pares que compara cada atención en ese pedido?",
+      "tipo": "opcion",
+      "opciones": [
+        "Quedan igual: el pedido tiene los mismos tokens",
+        "Pasan a casi cuatro veces: se duplicó la ventana",
+        "Pasan al doble: hay el doble de lugar para mirar"
+      ],
+      "correcta": 0,
+      "explicacion": "Quedan igual. Los pares salen de los tokens que se mandan, y siguen siendo 300. La ventana es un máximo: agrandarla permite mandar más, no obliga. El salto a casi cuatro veces aparece si el equipo aprovecha el lugar y manda 600."
+    }
+  ]
+}
