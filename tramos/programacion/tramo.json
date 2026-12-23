@@ -101,7 +101,8 @@
     {
       "numero": 13,
       "titulo": "Funciones para descomponer",
-      "practica": "Reconstruir una función ajena antes de dividir el plan propio. Probar cada parte a mano y luego juntas. Repasar grafos de dependencias y costo de recorrer una lista dos veces (Lógica)."
+      "practica": "Reconstruir una función ajena antes de dividir el plan propio. Probar cada parte a mano y luego juntas. Repasar grafos de dependencias y costo de recorrer una lista dos veces (Lógica).",
+      "carpeta": "13-funciones-para-descomponer"
     },
     {
       "numero": 14,

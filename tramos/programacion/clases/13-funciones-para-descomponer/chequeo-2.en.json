@@ -1,0 +1,24 @@
+{
+  "original": "9b1e83456516",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case.\n\n```python\ndef triple(n):\n    print(n * 3)\nr = triple(2)\nprint(r)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`6` and then `None`",
+        "`6` and then `6`",
+        "Only `6`"
+      ],
+      "explicacion": "`6` and then `None`. The `6` comes out on line 3, while the call is being carried out. The function ends without `return`, so it returns `None`, and that is what line 4 shows. Choosing `6` twice is believing that `r` receives what was seen on the screen. Choosing it only once is forgetting that line 4 also shows something. For `r` to refer to the 6, line 2 has to say `return n * 3`."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The club that groups by age is back.\n\n```python\ndef group(age):\n    if age < 12:\n        return \"child\"\n    if age < 18:\n        return \"junior\"\nprint(group(10))\nprint(group(18))\n```\n\nWhat comes out? Why does 10 not give `junior` as well? What would you add so that 18 gives `adult`?",
+      "respuesta_modelo": "`child` and `None` come out. With 10, line 3 ends the call and line 4 is not looked at. With 18 no condition holds and the function reaches the end without `return`. What is missing is `return \"adult\"` as the last line of the body, outside the `if`s.",
+      "explicacion": "`child` and `None` come out. With 10, line 3 ends the call and line 4 is not looked at. With 18 no condition holds and the function reaches the end without `return`. What is missing is `return \"adult\"` as the last line of the body, outside the `if`s. With two `if`s and no `return`, a 10 would go through both branches. Not here: `return` cuts the path short. With 18 it is easy to expect nothing to come out. `None` comes out, because the call always comes back with something and `print` shows it. An `else` on the second `if` also works."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Each piece of fruit costs 100 and from 10 pieces up 200 is taken off.\n\n```python\ndef price(quantity):\n    total = quantity * 100\n    return total\n    if quantity >= 10:\n        total = total - 200\n```\n\nSomeone tested it with 3 and with 5 and it came out right. What does it return with 10? What would you move, and with how many spaces?",
+      "respuesta_modelo": "It returns 1000 and it should be 800. Line 3 ends the call before the discount. `return total` has to go at the end, with four spaces.",
+      "explicacion": "It returns 1000 and it should be 800. Line 3 ends the call before the discount. `return total` has to go at the end, with four spaces. With 3 and with 5 there is no discount, so those tests could not show the fault. The spaces matter. With eight, `return total` ends up inside the `if`: with 10 it returns 800, but with 3 the function reaches the end and returns `None`. When you move a `return`, follow every path.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.8](https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions) and [Simple statements, the return statement](https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

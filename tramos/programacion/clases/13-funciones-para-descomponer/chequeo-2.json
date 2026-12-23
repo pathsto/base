@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio.\n\n```python\ndef triple(n):\n    print(n * 3)\nr = triple(2)\nprint(r)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`6` y después `None`",
+        "`6` y después `6`",
+        "Solo `6`"
+      ],
+      "correcta": 0,
+      "explicacion": "`6` y después `None`. El `6` sale en la línea 3, mientras se cumple la llamada. La función termina sin `return`, así que devuelve `None`, y eso es lo que muestra la línea 4. Elegir dos veces `6` es creer que `r` recibe lo que se vio en la pantalla. Elegir uno solo es olvidar que la línea 4 también muestra algo. Para que `r` se refiera al 6, la línea 2 tiene que decir `return n * 3`."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve el club que separa por edad.\n\n```python\ndef grupo(edad):\n    if edad < 12:\n        return \"infantil\"\n    if edad < 18:\n        return \"juvenil\"\nprint(grupo(10))\nprint(grupo(18))\n```\n\n¿Qué sale? ¿Por qué 10 no da también `juvenil`? ¿Qué agregarías para que 18 dé `mayor`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `infantil` y `None`. Con 10, la línea 3 termina la llamada y la 4 no se mira. Con 18 ninguna condición se cumple y la función llega al final sin `return`. Falta `return \"mayor\"` como última línea del cuerpo, fuera de los `if`.",
+      "explicacion": "Salen `infantil` y `None`. Con 10, la línea 3 termina la llamada y la 4 no se mira. Con 18 ninguna condición se cumple y la función llega al final sin `return`. Falta `return \"mayor\"` como última línea del cuerpo, fuera de los `if`. Con dos `if` y ningún `return`, un 10 pasaría por las dos ramas. Acá no: `return` corta el camino. Con 18 es fácil esperar que no salga nada. Sale `None`, porque la llamada siempre vuelve con algo y `print` lo muestra. También sirve un `else` en el segundo `if`."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Cada fruta cuesta 100 y desde 10 frutas se descuentan 200.\n\n```python\ndef precio(cantidad):\n    total = cantidad * 100\n    return total\n    if cantidad >= 10:\n        total = total - 200\n```\n\nAlguien la probó con 3 y con 5 y dio bien. ¿Qué devuelve con 10? ¿Qué moverías, y con cuántos espacios?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Devuelve 1000 y corresponde 800. La línea 3 termina la llamada antes del descuento. `return total` tiene que ir al final, con cuatro espacios.",
+      "explicacion": "Devuelve 1000 y corresponde 800. La línea 3 termina la llamada antes del descuento. `return total` tiene que ir al final, con cuatro espacios. Con 3 y con 5 no hay descuento, así que esas pruebas no podían mostrar la falla. Los espacios importan. Con ocho, `return total` queda adentro del `if`: con 10 devuelve 800, pero con 3 la función llega al final y devuelve `None`. Cuando muevas un `return`, seguí todos los caminos.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.8](https://docs.python.org/es/3.14/tutorial/controlflow.html#defining-functions) y [Sentencias simples, la sentencia return](https://docs.python.org/es/3.14/reference/simple_stmts.html#the-return-statement), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

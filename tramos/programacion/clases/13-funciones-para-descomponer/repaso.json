@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un juego da una medalla según los puntos.\n\n```python\npuntos = 90\nif puntos >= 50:\n    medalla = \"bronce\"\nelif puntos >= 80:\n    medalla = \"oro\"\nelse:\n    medalla = \"ninguna\"\nprint(medalla)\n```\n\n¿Qué sale? ¿Qué cambiarías para que 90 dé `oro` y 60 siga dando `bronce`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `bronce`. `90 >= 50` da `True`, se cumple esa rama y la otra condición no se mira. Hay que preguntar primero por 80 y después por 50.",
+      "explicacion": "Sale `bronce`. `90 >= 50` da `True`, se cumple esa rama y la otra condición no se mira. Hay que preguntar primero por 80 y después por 50. Contestar `oro` es elegir la condición que mejor describe el 90. Python se queda con la primera que se cumple. También sirve que la primera condición diga `puntos >= 50 and puntos < 80`. En esta clase vas a ver otra manera de cortar un camino antes de llegar a las líneas de abajo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio.\n\n```python\nbase = 20\ncopia = base\ncopia = copia + 1\nprint(base, copia)\n```\n\n¿Qué sale? ¿Cuántos nombres se refieren al 20 después de la línea 2 y cuántos después de la 3?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `20 21`. Después de la línea 2, dos: `base` y `copia` se refieren al mismo 20. Después de la 3, uno: `copia` pasó a un 21 y `base` quedó donde estaba.",
+      "explicacion": "Sale `20 21`. Después de la línea 2, dos: `base` y `copia` se refieren al mismo 20. Después de la 3, uno: `copia` pasó a un 21 y `base` quedó donde estaba. Contestar `21 21` supone que los dos nombres quedaron atados. Asignar mueve un solo nombre, el de la izquierda. Cuando una función recibe un valor pasa algo parecido, y ahí vas a volver a dibujar estas flechas."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Hay que decir de cuántas maneras se pagan 13 centavos con sellos de 3 y de 7, sin importar el orden. Alguien parte el problema en dos: las maneras que usan algún 3 y las que usan algún 7. Encuentra una en cada parte, suma y contesta 2. ¿Está bien? Si no, ¿cómo partirías vos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Hay una sola manera, 3 + 3 + 7, y está en las dos partes, así que se contó dos veces. Una partición que sirve: las que no usan ningún 7 y las que usan al menos uno. La primera no tiene ninguna, porque 13 no se arma con treses. La segunda tiene una.",
+      "explicacion": "No. Hay una sola manera, 3 + 3 + 7, y está en las dos partes, así que se contó dos veces. Una partición que sirve: las que no usan ningún 7 y las que usan al menos uno. La primera no tiene ninguna, porque 13 no se arma con treses. La segunda tiene una. Cada parte estaba bien contada. Lo que falló fue la división: las partes se superponen. También sirve separar por si se usa o no un 3, o por la cantidad de sietes. Al partir un problema hay que mirar las partes y también cómo se juntan. Hoy vas a hacer lo mismo con un programa."
+    }
+  ]
+}

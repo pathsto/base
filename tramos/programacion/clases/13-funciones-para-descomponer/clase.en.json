@@ -1,0 +1,93 @@
+{
+  "original": "0d34d5d27432",
+  "titulo": "Breaking problems into functions",
+  "saber_antes": [
+    "From programming class 11, follow an `if` with its `else` and test the exact value at the boundary.",
+    "From programming class 10, draw which object each name refers to after an assignment.",
+    "From programming class 2, break a problem into parts that do not overlap and put them back together."
+  ],
+  "entender": [
+    "What happens when a function is defined and what happens when it is called, and which names exist inside and outside.",
+    "Why showing a result is not returning it and what is left undone after `return`.",
+    "How to decide what to separate into functions, which part depends on which and why each one is tested on its own before joining them."
+  ],
+  "construir": {
+    "que": "A Python program split into functions that receives the sales of a raffle and shows how much was collected, how many sales were big and the prize.",
+    "comprobar": "Test each function on its own and then the program. With 1000, 2500 and 1500 it shows 5000, 3 and 1500; with 1000, 2500 and 1499, 4999, 3 and 0; with no sales, 0, 0 and 0. A version that does not count the sale of exactly 1000 shows 2 in the first two and fails."
+  },
+  "objetivos": [
+    "Predict in what order the lines of someone else’s program with functions are carried out and what each name is worth inside and outside.",
+    "Tell a function that returns apart from one that shows and correct the one that does not return what another part needs.",
+    "Rebuild someone else’s function from its mixed lines and justify which orders work.",
+    "Split your own plan into functions, draw which part depends on which and test each one before joining them.",
+    "Justify when one function too many complicates things and count how many times a list is gone through."
+  ],
+  "bibliografia": {
+    "python": {
+      "para_que": "After the final check, read the beginning of section 4.8. Look for what it says about a function that has no `return` and where the names created inside are kept."
+    },
+    "python-preguntas": {
+      "para_que": "Read the answers about arguments and parameters, and about the list `y` that also changes the `x`. Compare the second one with your drawings from part 2 of the practice."
+    },
+    "python-return": {
+      "para_que": "Read the first paragraphs of “The return statement”. What is returned when there is nothing written to the right?"
+    },
+    "python-objetos": {
+      "para_que": "Look in section 3.1 for the difference between an object that can change and one that cannot. Use it to explain part 2 of the practice."
+    },
+    "python-tutor": {
+      "para_que": "Run the practice programs step by step, only when you have your predictions written. Look at when the box for each call appears and when it disappears."
+    },
+    "subrutina": {
+      "para_que": "In Spanish. Read “Concepto de subrutina”. Look for what the main program does while the subroutine works."
+    },
+    "grafo-dependencias": {
+      "para_que": "Read the definition and the calculator example. What order of sums does it allow and why can there be more than one?"
+    },
+    "funcion-en": {
+      "para_que": "Read “Advantages” and “Disadvantages”. Mark which of those reasons hold in your raffle program."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "One sum among several people (5 min)",
+      "texto": "Fictional case. A shop sells T-shirts at 3000 each. From 10 T-shirts up it takes 5000 off the total. Then it adds 2000 for delivery, but delivery is free if the total already discounted reaches 30000. You are going to share the sum out among people who cannot see each other: each one receives a slip with data, does their part and hands over another slip. How many people would you use? What does each one receive and hand over? How would you check the work of just one, without waiting for the others? Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A medal, two names and a split (6 min)"
+    },
+    "apertura": {
+      "titulo": "A card that works for you (5 min)"
+    },
+    "lectura": {
+      "titulo": "Defining is not calling (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Inside and outside (5 min)"
+    },
+    "lectura-2": {
+      "titulo": "Returning is not showing (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What comes back (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "Splitting into functions (14 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Who needs whom (8 min)"
+    },
+    "practica": {
+      "titulo": "From someone else’s function to your plan (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on three programs (20 min)"
+    },
+    "final": {
+      "titulo": "Four new programs (25 min)"
+    },
+    "entrega": {
+      "titulo": "The split you defend (25 min)"
+    }
+  }
+}
