@@ -1,5 +1,5 @@
 ---
-original: d52d897ad0a0
+original: 31a9c75c49a7
 ---
 # From the board to the cause
 
@@ -197,12 +197,12 @@ for numbers in [no_place, reversed_places]:
 
 We do not say which tool goes with each one. Before calculating, write down what you want to know and which class the calculation is from. Hand in each answer with the number or the reason that backs it.
 
-**A.** Two models gave these probabilities to the token that really came next, in four places of a text they did not see. Which one is less wrong on average? Which place decides it?
+**A.** Two models gave these probabilities to the token that really came next, in four places of a text they did not see. Which one is less wrong on average? Is it enough to look at the worst place?
 
 | | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
-| Pencil | 1/8 | 1/4 | 1/2 | 1/4 |
-| Ink | 1/2 | 1/2 | 1/32 | 1/4 |
+| Pencil | 1/8 | 1/4 | 1/8 | 1/8 |
+| Ink | 1/4 | 1/2 | 1/32 | 1/4 |
 
 **B.** A model has 800 tokens, vectors of 5 numbers and room for 12 tokens. It stores one vector per place. Someone doubles only the places, to 24. What happens to the numbers in the table of places, to those in the table of vectors and to the comparisons for a text that fills the window? Each token is compared with the earlier ones and with itself.
 

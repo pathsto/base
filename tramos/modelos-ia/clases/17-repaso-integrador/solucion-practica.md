@@ -146,7 +146,7 @@ Un sorteo desafortunado no explica este error, porque se eligió la más probabl
 
 ## 4. Cinco casos sueltos
 
-**A. Lápiz.** Quiero saber cuánto se equivoca: sorpresa promedio. Lápiz: (3 + 2 + 1 + 2) / 4 = 2. Tinta: (1 + 1 + 5 + 2) / 4 = 2.25. Decide el lugar 3: sin él, Tinta va adelante, 1.333 contra 2.333. Promediar las probabilidades lleva a elegir mal: da 0.281 para Lápiz y 0.320 para Tinta. Son solo cuatro lugares, así que no alcanza para preferir uno en general.
+**A. Tinta.** Quiero saber cuánto se equivoca: sorpresa promedio. Lápiz: (3 + 2 + 3 + 3) / 4 = 2.75. Tinta: (2 + 1 + 5 + 2) / 4 = 2.5. No alcanza con el peor lugar: en el 3, Tinta pierde 2 bits, pero en los otros tres gana 1 en cada uno. El error más probable es descartar a Tinta por ese 1/32. Son solo cuatro lugares, así que no alcanza para preferir uno en general.
 
 **B.** La tabla de lugares pasa de 12 × 5 = 60 a 120 números: el doble. La de vectores sigue en 800 × 5 = 4000. Las comparaciones pasan de 12 × 13 / 2 = 78 a 24 × 25 / 2 = 300, casi cuatro veces. El error más común es duplicar todo.
 

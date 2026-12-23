@@ -1,5 +1,5 @@
 ---
-original: 4b9fa21fd46b
+original: 5f9a8d029381
 ---
 # The calculation, the causes and the cases
 
@@ -149,7 +149,7 @@ An unlucky draw does not explain this error, because the most likely one was cho
 
 ## 4. Five loose cases
 
-**A. Pencil.** I want to know how wrong it is: average surprise. Pencil: (3 + 2 + 1 + 2) / 4 = 2. Ink: (1 + 1 + 5 + 2) / 4 = 2.25. Place 3 decides it: without it, Ink is ahead, 1.333 against 2.333. Averaging the probabilities leads to the wrong choice: it gives 0.281 for Pencil and 0.320 for Ink. They are only four places, so it is not enough to prefer one in general.
+**A. Ink.** I want to know how wrong it is: average surprise. Pencil: (3 + 2 + 3 + 3) / 4 = 2.75. Ink: (2 + 1 + 5 + 2) / 4 = 2.5. The worst place is not enough: in place 3 Ink loses 2 bits, but in the other three it gains 1 in each. The most likely mistake is to rule out Ink because of that 1/32. They are only four places, so it is not enough to prefer one in general.
 
 **B.** The table of places goes from 12 × 5 = 60 to 120 numbers: double. The table of vectors stays at 800 × 5 = 4000. The comparisons go from 12 × 13 / 2 = 78 to 24 × 25 / 2 = 300, almost four times. The most common mistake is doubling everything.
 

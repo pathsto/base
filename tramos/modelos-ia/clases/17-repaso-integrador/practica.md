@@ -194,12 +194,12 @@ for lista in [sin_lugar, al_reves]:
 
 No decimos qué herramienta va en cada uno. Antes de calcular, anotá qué querés saber y de qué clase es la cuenta. Entregá cada respuesta con el número o la razón que la sostiene.
 
-**A.** Dos modelos le dieron estas probabilidades al token que de verdad seguía, en cuatro lugares de un texto que no vieron. ¿Cuál se equivoca menos en promedio? ¿Qué lugar decide?
+**A.** Dos modelos le dieron estas probabilidades al token que de verdad seguía, en cuatro lugares de un texto que no vieron. ¿Cuál se equivoca menos en promedio? ¿Alcanza con mirar el peor lugar?
 
 | | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
-| Lápiz | 1/8 | 1/4 | 1/2 | 1/4 |
-| Tinta | 1/2 | 1/2 | 1/32 | 1/4 |
+| Lápiz | 1/8 | 1/4 | 1/8 | 1/8 |
+| Tinta | 1/4 | 1/2 | 1/32 | 1/4 |
 
 **B.** Un modelo tiene 800 tokens, vectores de 5 números y lugar para 12 tokens. Guarda un vector por lugar. Alguien duplica solo los lugares, a 24. ¿Qué pasa con los números de la tabla de lugares, con los de la tabla de vectores y con las comparaciones de un texto que llena la ventana? Cada token se compara con los anteriores y consigo mismo.
 

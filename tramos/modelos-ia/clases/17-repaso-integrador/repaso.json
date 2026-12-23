@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Caso ficticio. Después de `barrilete`, una tabla da `sube` 0.35, `baja` 0.4 y `<fin>` 0.25, en ese orden. ¿Qué sale si se elige siempre la más probable? ¿Y si se sortea y toca 0.75?",
+      "enunciado": "Caso ficticio. Después de `barrilete`, una tabla da `sube` 0.4, `baja` 0.35 y `<fin>` 0.25, en ese orden. ¿Qué sale si se elige siempre la más probable? ¿Y si se sortea y toca 0.40?",
       "tipo": "abierta",
-      "respuesta_modelo": "La más probable es `baja`. Con 0.75 sale `<fin>`: las sumas acumuladas son 0.35, 0.75 y 1, y gana la primera que sea mayor que el número.",
-      "explicacion": "La más probable es `baja`. Con 0.75 sale `<fin>`: las sumas acumuladas son 0.35, 0.75 y 1, y gana la primera que sea mayor que el número. El error más probable es contestar `baja` en las dos, porque 0.75 está justo en su borde. El borde es de la opción siguiente."
+      "respuesta_modelo": "La más probable es `sube`. Con 0.40 sale `baja`: las sumas acumuladas son 0.4, 0.75 y 1, y gana la primera que sea mayor que el número.",
+      "explicacion": "La más probable es `sube`. Con 0.40 sale `baja`: las sumas acumuladas son 0.4, 0.75 y 1, y gana la primera que sea mayor que el número. El error más probable es contestar `sube` en las dos, porque 0.40 está justo en su borde. El borde es de la opción siguiente."
     },
     {
       "id": "rep-2",

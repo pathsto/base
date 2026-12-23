@@ -1,10 +1,10 @@
 {
-  "original": "c1888fe81168",
+  "original": "3d13e0181c47",
   "preguntas": {
     "rep-1": {
-      "enunciado": "Fictional case. After `kite`, a table gives `rises` 0.35, `falls` 0.4 and `<end>` 0.25, in that order. What comes out if the most likely one is always chosen? And if you draw and get 0.75?",
-      "respuesta_modelo": "The most likely one is `falls`. With 0.75, `<end>` comes out: the running totals are 0.35, 0.75 and 1, and the first one greater than the number wins.",
-      "explicacion": "The most likely one is `falls`. With 0.75, `<end>` comes out: the running totals are 0.35, 0.75 and 1, and the first one greater than the number wins. The most likely mistake is to answer `falls` for both, because 0.75 is right on its border. The border belongs to the next option."
+      "enunciado": "Fictional case. After `kite`, a table gives `rises` 0.4, `falls` 0.35 and `<end>` 0.25, in that order. What comes out if the most likely one is always chosen? And if you draw and get 0.40?",
+      "respuesta_modelo": "The most likely one is `rises`. With 0.40, `falls` comes out: the running totals are 0.4, 0.75 and 1, and the first one greater than the number wins.",
+      "explicacion": "The most likely one is `rises`. With 0.40, `falls` comes out: the running totals are 0.4, 0.75 and 1, and the first one greater than the number wins. The most likely mistake is to answer `rises` for both, because 0.40 is right on its border. The border belongs to the next option."
     },
     "rep-2": {
       "enunciado": "An attention model finishes answering. Of these numbers, which ones are stored for the next text and which are calculated again: the table of keys, the attention weights, the thresholds of the units, the output probabilities?",
