@@ -26,7 +26,7 @@
     "Dictaminar sobre un informe que compara dos pasos y decir qué prueba falta."
   ],
   "requiere": [],
-  "minutos": 282,
+  "minutos": 285,
   "bibliografia": [
     {
       "ref": "google-descenso",
@@ -103,7 +103,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "El programa y el tamaño del paso (12 min)",
+      "titulo": "El programa y el tamaño del paso (10 min)",
       "archivo": "lectura-3.md"
     },
     {
@@ -116,7 +116,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Cinco movimientos a mano y muchos con un programa (145 min)",
+      "titulo": "Cinco movimientos a mano y muchos con un programa (150 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

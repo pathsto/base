@@ -77,13 +77,13 @@ El paso de 0,4 fue rápido y frenó lejos: desde 0,5, tanto 0,1 como 0,9 dan má
 
 ## En un modelo grande
 
-Un modelo grande ajusta muchísimos números a la vez, y probar los dos lados de cada uno costaría demasiado. En lugar de probar, **calcula para qué lado conviene mover cada número**, los mueve un poco, vuelve a medir y repite. El método más conocido se llama *gradient descent*. Ahí, además, cuánto se mueve depende de cuánto cambia el error en ese lugar, y un paso demasiado grande puede rebotar de un lado al otro. Acá frena, porque solo se aceptan mejoras.
+Un modelo grande ajusta muchísimos números, y probar los dos lados de cada uno costaría demasiado. Por eso **calcula para qué lado conviene mover cada número**, los mueve un poco y repite: el método más conocido se llama *gradient descent*. Ahí un paso demasiado grande puede rebotar; acá frena, porque solo se aceptan mejoras.
 
 ## Para llevarte
 
 - Un ajuste mide el error, prueba un empujoncito y se queda con lo que lo baja.
 - Cada caso se mide con la probabilidad que tenía lo que siguió: p o 1 − p.
 - Frenar quiere decir «con este paso no mejora». Acá, además, la proporción está a no más de un paso.
-- Un paso grande hace menos movimientos y puede frenar lejos. Uno chico queda más cerca y tarda más.
+- Un paso grande suele hacer menos movimientos y puede frenar lejos. Uno chico asegura una distancia máxima menor, aunque no siempre queda más cerca, y suele tardar más.
 
 `math.log2` se explica con palabras propias a partir de la [documentación de Python](https://docs.python.org/es/3.14/library/math.html#math.log2), de la Python Software Foundation, solo enlace. El tamaño del paso adapta [Hyperparameters](https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters), parte *Learning rate*, y el ajuste, [Gradient descent](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent), de Google for Developers, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen, programa, tabla y ejemplo propios.

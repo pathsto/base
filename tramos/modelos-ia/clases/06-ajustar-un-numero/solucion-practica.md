@@ -51,6 +51,8 @@ A mano daba 0,910, 0,835 y 0,719, y el programa muestra 0,911, 0,834 y 0,718. No
 
 Si predijiste 0,80, tu cuenta era razonable: 0,655 y 0,652 están muy cerca, y había que medir uno más.
 
+**Desde 0,95** da `[0.85, 2]`. Un programa que solo prueba hacia arriba se queda en 0,95, y desde 0,50 no se nota.
+
 ## 3. Cuatro pasos distintos
 
 | Paso | Frena en | Movimientos | Distancia a 0,833 |
@@ -126,15 +128,15 @@ print(ajustar_por_mitades(0.2, 0.4, fila["frío"], fila["calor"]))
 [0.8313, 6, 13]
 ```
 
-Los tres primeros lugares distintos de p son 0,2, 0,6 y 0,8. El `print` del final de cada vuelta es optativo y muestra el recorrido.
+Los dos primeros lugares a los que se muda son 0,6 y 0,8. El `print` del final de cada vuelta es optativo y muestra el recorrido.
 
 **La comparación.** El original con paso 0,01 hace 63 movimientos y 64 vueltas, porque la última comprueba que hay que frenar. El nuevo hace 13 vueltas. Quedó en 0,8313, a 0,002 de la proporción, y el original en 0,83, a 0,003. Acá gana en las dos cosas.
 
-Si tu programa se quedó con un paso final distinto, por ejemplo porque escribiste `paso >= 0.01`, los números pueden cambiar un poco. Vale si tu salida coincide con la regla que escribiste.
+Si tu programa frena apenas el paso baja a 0,01 o menos, sin medir los vecinos con ese último paso, da `[0.8375, 5, 11]`: menos vueltas y un poco más lejos que el original. No es la regla de la consigna, pero vale si dijiste cuál usaste y lo comparaste así.
 
 **Por qué termina.** Con cada paso, los movimientos se acaban, como en el original. Y el paso se parte pocas veces: de 0,4 llega a menos de 0,01 en seis mitades.
 
-No demuestra: que partir el paso gane siempre. Se probó una sola fila, desde un solo lugar.
+No demuestra: que partir el paso gane siempre. Con una fila de 1 y 1, desde 0,5 y con el mismo paso inicial de 0,4, pierde: hace 7 vueltas y el original con paso 0,01, una sola. Ya estaba en el fondo.
 
 ## 5. El informe de los dos pasos
 

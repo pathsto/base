@@ -14,7 +14,7 @@ La regla es la misma siempre. Destapás el lugar donde estás y los que quedan a
 Contestá en papel:
 
 - ¿En qué lugar frenaste cada vez y cuántas veces te moviste?
-- La segunda vez, ¿qué lugar quedó sin mirar? ¿Tenías forma de saber que era mejor, sin cambiar el paso?
+- La segunda vez, ¿qué lugar más bajo que el tuyo quedó sin mirar? ¿Tenías forma de saberlo sin cambiar el paso?
 - ¿Qué hiciste cuando un lado se salía de la fila?
 
 Guardá la hoja. En esta clase, el lugar va a ser una probabilidad y la altura, el error.

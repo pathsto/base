@@ -16,7 +16,7 @@ Copy your first answer before touching it. It was a row of 4 “cold” and 1 �
 Choose a row you make up, with two possible words and between 4 and 10 cases. Do not use one from the class.
 
 - Write the row as a dictionary of dictionaries, where p starts and with which step.
-- Make the first two moves by hand, with the surprise the program calculates rounded to three decimals. Then run the whole adjustment.
+- Make the first two moves by hand, with the surprise the program calculates rounded to three decimals. If it stops sooner, choose another start or a smaller step. Then run the whole adjustment.
 - Say where it stopped, how much its two neighbors give or which one was left out, and how far it is from the counted proportion.
 - Change the step, predict what will happen and run it again.
 

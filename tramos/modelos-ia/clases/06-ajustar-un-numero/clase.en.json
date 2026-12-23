@@ -9,7 +9,7 @@
   ],
   "entender": [
     "How a program can get close to a proportion without calculating it, just by measuring whether a slightly larger or slightly smaller number is less wrong.",
-    "What it guarantees that an adjustment has stopped and what it does not: with that step it does not improve, but there may be a better number between the ones it tried.",
+    "What you can be sure of when an adjustment stops, and what you cannot: with that step it does not improve, but there may be a better number between the ones it tried.",
     "What you gain and lose with a large step and with a small one."
   ],
   "construir": {
@@ -61,13 +61,13 @@
       "titulo": "Stopping is not getting there (6 min)"
     },
     "lectura-3": {
-      "titulo": "The program and the size of the step (12 min)"
+      "titulo": "The program and the size of the step (10 min)"
     },
     "chequeo-3": {
       "titulo": "A sign and two steps (7 min)"
     },
     "practica": {
-      "titulo": "Five moves by hand and many with a program (145 min)"
+      "titulo": "Five moves by hand and many with a program (150 min)"
     },
     "error": {
       "titulo": "Notes on a row for “is” (20 min)"

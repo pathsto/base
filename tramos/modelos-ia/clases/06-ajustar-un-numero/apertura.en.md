@@ -17,7 +17,7 @@ The rule is always the same. You uncover the place where you are and the ones th
 Answer on paper:
 
 - In which place did you stop each time, and how many times did you move?
-- The second time, which place was left without looking? Could you have known it was better without changing the step?
+- The second time, which place lower than yours was never looked at? Could you have known without changing the step?
 - What did you do when one side went off the row?
 
 Keep the sheet. In this class, the place will be a probability and the height, the error.

@@ -8,7 +8,7 @@ Caso ficticio. Corregiría **B, D y E**.
 
 **C es correcta.** 0,979 y 0,978 son mayores que 0,971. Como hay un solo valle, el fondo está entre 0,35 y 0,45. C no dice que esté justo en 0,4: eso se sabe por la cuenta de 2 de 5.
 
-**D es falsa.** 0,971 es el fondo del valle para esta fila. Hay casos de los dos tipos, y ningún p les da poca sorpresa a los dos a la vez: lo que baja uno, sube el otro. La prueba más corta es medir los vecinos de 0,4 con un paso más chico. Con 0,01, el 0,39 y el 0,41 también dan más que 0,4. Firmaría: «0,971 es lo mínimo que puede dar un solo número con estos cinco casos. Se acercaría a 0 solo si siguiera siempre lo mismo».
+**D es falsa.** 0,971 es el fondo del valle para esta fila. Hay casos de los dos tipos, y ningún p les da poca sorpresa a los dos a la vez: lo que baja uno, sube el otro. La prueba más corta es correr `ajustar(0.4, 0.01, 2, 3)`: da `[0.4, 0]`. Con un paso más chico tampoco se mueve, y como hay un solo valle, no hay otro lugar más bajo lejos de ahí. (Redondeados a tres decimales, 0,39, 0,40 y 0,41 dan 0,971: la diferencia aparece en el cuarto). Firmaría: «0,971 es lo mínimo que puede dar un solo número con estos cinco casos. Se acercaría a 0 solo si siguiera siempre lo mismo».
 
 **E es falsa.** `sigue` empieza en `True`, así que el cuerpo se cumple una vez. En esa vuelta se miden 0,6 y 0,2, ninguno mejora, `mejor` queda igual a p y `sigue` pasa a `False`. La prueba más corta es poner un `print("vuelta")` como primera línea del cuerpo: sale una vez. Firmaría: «Hubo una vuelta y ningún movimiento». Contar movimientos no es contar vueltas: siempre hay una más, la que comprueba que hay que frenar.
 

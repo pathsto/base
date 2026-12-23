@@ -18,13 +18,13 @@
 
 Después de «hace» vinieron, en orden: frío, frío, calor, frío, frío, frío. p es la probabilidad de «frío».
 
-| Probabilidad | 0,15 | 0,20 | 0,25 | 0,30 | 0,35 | 0,40 | 0,45 | 0,50 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sorpresa | 2,737 | 2,322 | 2,000 | 1,737 | 1,515 | 1,322 | 1,152 | 1,000 |
+| Probabilidad | 0,10 | 0,15 | 0,20 | 0,25 | 0,30 | 0,35 | 0,40 | 0,45 | 0,50 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sorpresa | 3,322 | 2,737 | 2,322 | 2,000 | 1,737 | 1,515 | 1,322 | 1,152 | 1,000 |
 
-| Probabilidad | 0,55 | 0,60 | 0,65 | 0,70 | 0,75 | 0,80 | 0,85 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Sorpresa | 0,862 | 0,737 | 0,621 | 0,515 | 0,415 | 0,322 | 0,234 |
+| Probabilidad | 0,55 | 0,60 | 0,65 | 0,70 | 0,75 | 0,80 | 0,85 | 0,90 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Sorpresa | 0,862 | 0,737 | 0,621 | 0,515 | 0,415 | 0,322 | 0,234 | 0,152 |
 
 - Escribí la fila de `cuentas["hace"]` y guardá la proporción contada en un papel doblado. No la uses hasta la última pregunta.
 - Predecí para qué lado va a ir p desde 0,50 y por qué.
@@ -40,7 +40,7 @@ Después de «hace» vinieron, en orden: frío, frío, calor, frío, frío, frí
 
 **Para retomar:** guardá la tabla. Es la referencia para tu programa.
 
-## 2. Del papel al programa (35 min)
+## 2. Del papel al programa (40 min)
 
 Completá los cuatro huecos sin volver a la lectura. Después compará.
 
@@ -79,6 +79,7 @@ fila = cuentas["hace"]
 - Predecí en qué número va a frenar desde 0,50 con paso 0,05 y con cuántos movimientos. Apoyate en tu tabla.
 - Agregá al final `print(ajustar(0.5, 0.05, fila["frío"], fila["calor"]))` y corré. Compará los cinco primeros renglones con tu tabla. Pará en la primera diferencia y buscá la causa.
 - ¿Por qué frena ahí y no en la proporción contada? Usá la sorpresa promedio de los dos vecinos.
+- Predecí y corré también desde 0,95, con el mismo paso. ¿Qué falla descubre esta salida que la de 0,50 no?
 
 **Para retomar:** guardá el programa y su salida. Si cortás acá, seguí otro día con la parte 3.
 
@@ -106,7 +107,7 @@ Cambiá el programa: cuando ningún vecino mejora, en lugar de frenar, que **par
 
 - Escribí primero el cambio en palabras. ¿Qué parte de `ajustar` se toca?
 - Agregá un contador de **vueltas** del `while`, y que la función devuelva también ese número. Una vuelta que no mueve a p también cuesta: hay que medir los vecinos.
-- Predecí los tres primeros lugares de p saliendo de 0,20 con paso 0,4. Corré y compará.
+- Predecí los dos primeros lugares a los que se muda p saliendo de 0,20 con paso 0,4. Corré y compará.
 - Medí las vueltas del programa original con paso 0,01, desde 0,20. ¿Cuál de los dos dio menos vueltas? ¿Cuál quedó más cerca?
 - Explicá por qué tu versión también termina.
 

@@ -21,7 +21,7 @@ The three outputs and the table are right. Of the eight notes below, **three are
 - **B.** 0.3 and 0.5 are at the same distance from 0.4, so they give the same average surprise.
 - **C.** With step 0.05, when it stopped at 0.4, the two neighbors measured were 0.35 and 0.45, and both give more.
 - **D.** The average surprise ended at 0.971 and not at 0. With a smaller step and more moves it would get close to 0.
-- **E.** In the third run there were 0 moves, so the body of the `while` was not carried out even once.
+- **E.** In the third run there were 0 moves, so the body of the `while` did not run even once.
 - **F.** If “far” had come all 5 times, with step 0.05 p would stop at 0.95 and not at 1, because 1 is not tried.
 - **G.** If the condition `neighbor > 0 and neighbor < 1` is deleted, the first run stops with a `ValueError`, because it tries 1.1 and “near” would get a negative number.
 - **H.** In the first run, if the list of neighbors is written the other way round, first the one below and then the one above, the result is the same.

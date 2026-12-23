@@ -54,6 +54,8 @@ By hand it gave 0.910, 0.835 and 0.719, and the program shows 0.911, 0.834 and 0
 
 If you predicted 0.80, your reasoning was sensible: 0.655 and 0.652 are very close, and one more had to be measured.
 
+**From 0.95** it gives `[0.85, 2]`. A program that only tries upwards stays at 0.95, and from 0.50 you would not notice.
+
 ## 3. Four different steps
 
 | Step | Stops at | Moves | Distance to 0.833 |
@@ -129,15 +131,15 @@ print(adjust_by_halves(0.2, 0.4, row["cold"], row["hot"]))
 [0.8313, 6, 13]
 ```
 
-The first three different places of p are 0.2, 0.6 and 0.8. The `print` at the end of each round is optional and shows the route.
+The first two places it moves to are 0.6 and 0.8. The `print` at the end of each round is optional and shows the route.
 
 **The comparison.** The original with step 0.01 makes 63 moves and 64 rounds, because the last one checks that it has to stop. The new one takes 13 rounds. It ended up at 0.8313, 0.002 away from the proportion, and the original at 0.83, 0.003 away. Here it wins on both counts.
 
-If your program ended with a different step, for example because you wrote `step >= 0.01`, the numbers may change a little. It is fine if your output matches the rule you wrote.
+If your program stops as soon as the step drops to 0.01 or less, without measuring the neighbors with that last step, it gives `[0.8375, 5, 11]`: fewer rounds and slightly further away than the original. It is not the rule in the instructions, but it is fine if you said which one you used and compared it that way.
 
 **Why it ends.** With each step, the moves run out, as in the original. And the step is halved only a few times: from 0.4 it gets below 0.01 in six halvings.
 
-It does not show: that halving the step always wins. Only one row was tried, from a single place.
+It does not show: that halving the step always wins. With a row of 1 and 1, from 0.5 and with the same starting step of 0.4, it loses: it takes 7 rounds and the original with step 0.01 takes just one. It was already at the bottom.
 
 ## 5. The report on the two steps
 

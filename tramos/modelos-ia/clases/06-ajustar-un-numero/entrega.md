@@ -13,7 +13,7 @@ Copiá tu respuesta previa antes de tocarla. Era una fila de 4 «frío» y 1 «c
 Elegí una fila inventada por vos, con dos palabras posibles y entre 4 y 10 casos. No uses una de la clase.
 
 - Escribí la fila como diccionario de diccionarios, desde dónde empieza p y con qué paso.
-- Hacé los dos primeros movimientos a mano, con la sorpresa que calcula el programa redondeada a tres decimales. Después corré el ajuste entero.
+- Hacé los dos primeros movimientos a mano, con la sorpresa que calcula el programa redondeada a tres decimales. Si frena antes, elegí otra salida o un paso más chico. Después corré el ajuste entero.
 - Decí dónde frenó, cuánto dan sus dos vecinos o cuál quedó afuera, y a qué distancia está de la proporción contada.
 - Cambiá el paso, predecí qué va a pasar y corré de nuevo.
 

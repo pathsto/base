@@ -5,10 +5,10 @@
       "enunciado": "Fictional case. A program looks for the number between 0 and 1 that gives the least error. It starts at any one, tries 0.1 more and 0.1 less, moves if either gives less error and repeats. It stopped at 0.7 because neither 0.6 nor 0.8 gives less. What can you say?",
       "opciones": [
         "0.7 is the number with the least error between 0 and 1",
-        "With steps of 0.2 it will find another with less error",
+        "0.6 may give less error than 0.7, but the program did not see it",
         "Between 0.6 and 0.8 there may be another with less error"
       ],
-      "explicacion": "Between 0.6 and 0.8 there may be another with less error. From 0.7 only those two were measured, and neither improves. Nothing is known about 0.67 or 0.74, because they were not tried. Choosing that 0.7 is the one with the least error is taking “it stopped” for “it got there”. Choosing steps of 0.2 is assuming that jumping further helps, and nothing guarantees it. It is what happens in the covered row from the opening: with step 2 you stop at place 4, and 5, which is lower, is left without looking."
+      "explicacion": "Between 0.6 and 0.8 there may be another with less error. From 0.7 only those two were measured, and neither improves. Nothing is known about 0.67 or 0.74, because they were not tried. Choosing that 0.7 is the one with the least error is taking “it stopped” for “it got there”. Choosing 0.6 is forgetting that this place was measured, and it did not give less. The same thing happened in the covered row from the opening: with step 2 you stopped at place 4, and 5, which is lower, was never looked at."
     },
     "c2-2": {
       "enunciado": "Fictional case. Go back to the case you completed: after “rains”, “hard” came 1 time and “lightly” 2 times, p is the probability of “hard”, it starts at 0.50 and the step is 0.15. Where does it stop and how much do its two neighbors give? Between which numbers is the bottom of the valley?",

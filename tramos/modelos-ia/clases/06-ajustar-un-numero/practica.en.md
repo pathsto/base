@@ -21,13 +21,13 @@ original: a912ddd97256
 
 After “feels” came, in this order: cold, cold, hot, cold, cold, cold. p is the probability of “cold”.
 
-| Probability | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 | 0.45 | 0.50 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Surprise | 2.737 | 2.322 | 2.000 | 1.737 | 1.515 | 1.322 | 1.152 | 1.000 |
+| Probability | 0.10 | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 | 0.45 | 0.50 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Surprise | 3.322 | 2.737 | 2.322 | 2.000 | 1.737 | 1.515 | 1.322 | 1.152 | 1.000 |
 
-| Probability | 0.55 | 0.60 | 0.65 | 0.70 | 0.75 | 0.80 | 0.85 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Surprise | 0.862 | 0.737 | 0.621 | 0.515 | 0.415 | 0.322 | 0.234 |
+| Probability | 0.55 | 0.60 | 0.65 | 0.70 | 0.75 | 0.80 | 0.85 | 0.90 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Surprise | 0.862 | 0.737 | 0.621 | 0.515 | 0.415 | 0.322 | 0.234 | 0.152 |
 
 - Write the row of `counts["feels"]` and keep the counted proportion on a folded piece of paper. Do not use it until the last question.
 - Predict which way p will go from 0.50 and why.
@@ -43,7 +43,7 @@ After “feels” came, in this order: cold, cold, hot, cold, cold, cold. p is t
 
 **To pick up later:** keep the table. It is the reference for your program.
 
-## 2. From paper to the program (35 min)
+## 2. From paper to the program (40 min)
 
 Complete the four blanks without going back to the reading. Then compare.
 
@@ -82,6 +82,7 @@ row = counts["feels"]
 - Predict at which number it will stop from 0.50 with step 0.05 and in how many moves. Use your table.
 - Add at the end `print(adjust(0.5, 0.05, row["cold"], row["hot"]))` and run it. Compare the first five lines with your table. Stop at the first difference and look for the cause.
 - Why does it stop there and not at the counted proportion? Use the average surprise of the two neighbors.
+- Predict and run it from 0.95 too, with the same step. Which fault does this start find that the one from 0.50 does not?
 
 **To pick up later:** keep the program and its output. If you stop here, go on another day with part 3.
 
@@ -109,7 +110,7 @@ Change the program: when no neighbor improves, instead of stopping, make it **ha
 
 - First write the change in words. Which part of `adjust` do you touch?
 - Add a counter of **rounds** of the `while`, and make the function return that number too. A round that does not move p also costs: the neighbors have to be measured.
-- Predict the first three places of p starting from 0.20 with step 0.4. Run it and compare.
+- Predict the first two places p moves to, starting from 0.20 with step 0.4. Run it and compare.
 - Measure the rounds of the original program with step 0.01, from 0.20. Which of the two took fewer rounds? Which one ended up closer?
 - Explain why your version also ends.
 

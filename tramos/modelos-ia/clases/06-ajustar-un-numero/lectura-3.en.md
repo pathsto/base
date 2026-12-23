@@ -80,13 +80,13 @@ The step of 0.4 was fast and stopped far away: from 0.5, both 0.1 and 0.9 give m
 
 ## In a large model
 
-A large model adjusts a huge number of numbers at once, and trying both sides of each one would cost too much. Instead of trying, it **calculates which way each number should move**, moves them a little, measures again and repeats. The best-known method is called *gradient descent*. There, how much it moves also depends on how much the error changes at that place, and a step that is too large can bounce from one side to the other. Here it stops, because only improvements are accepted.
+A large model adjusts a huge number of numbers, and trying both sides of each one would cost too much. So it **calculates which way each number should move**, moves them a little and repeats: the best-known method is called *gradient descent*. There, a step that is too large can bounce; here it stops, because only improvements are accepted.
 
 ## To take away
 
 - An adjustment measures the error, tries a nudge and keeps whatever lowers it.
 - Each case is measured with the probability that what came next had: p or 1 − p.
 - Stopping means “with this step it does not improve”. Here, in addition, the proportion is no more than one step away.
-- A large step makes fewer moves and may stop far away. A small one ends up closer and takes longer.
+- A large step usually makes fewer moves and may stop far away. A small one guarantees a smaller maximum distance, although it does not always end up closer, and it usually takes longer.
 
 `math.log2` is explained in our own words from the [Python documentation](https://docs.python.org/3.14/library/math.html#math.log2), by the Python Software Foundation, link only. The size of the step adapts [Hyperparameters](https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters), section *Learning rate*, and the adjustment, [Gradient descent](https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent), by Google for Developers, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary, our own program, table and example.

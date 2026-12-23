@@ -6,11 +6,11 @@
       "tipo": "opcion",
       "opciones": [
         "0,7 es el número con menos error entre 0 y 1",
-        "Con pasos de 0,2 va a encontrar otro con menos error",
+        "Puede que 0,6 dé menos error que 0,7, pero el programa no lo vio",
         "Entre 0,6 y 0,8 puede haber otro con menos error"
       ],
       "correcta": 2,
-      "explicacion": "Entre 0,6 y 0,8 puede haber otro con menos error. Desde 0,7 se midieron solo esos dos, y ninguno mejora. De 0,67 o de 0,74 no se sabe nada, porque no se probaron. Elegir que 0,7 es el de menos error es tomar «frenó» por «llegó». Elegir pasos de 0,2 es suponer que saltar más lejos ayuda, y nada lo asegura. Es lo que pasa en la fila tapada de la apertura: con paso 2 frenás en el lugar 4, y el 5, que es más bajo, queda sin mirar."
+      "explicacion": "Entre 0,6 y 0,8 puede haber otro con menos error. Desde 0,7 se midieron solo esos dos, y ninguno mejora. De 0,67 o de 0,74 no se sabe nada, porque no se probaron. Elegir que 0,7 es el de menos error es tomar «frenó» por «llegó». Elegir 0,6 es olvidar que ese lugar sí se midió, y no daba menos. En la fila tapada de la apertura pasó lo mismo que acá: con paso 2 frenaste en el lugar 4, y el 5, que es más bajo, quedó sin mirar."
     },
     {
       "id": "c2-2",

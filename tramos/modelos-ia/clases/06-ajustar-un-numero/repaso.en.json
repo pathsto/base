@@ -12,9 +12,9 @@
       "explicacion": "`5` comes out and then the program stops with `KeyError: 'day'`. The proportion is 3 out of 5, that is, 0.6. The outer dictionary has a single key, `\"good\"`. `\"day\"` is a key of the inner one, so you have to go through the row first: `counts[\"good\"][\"day\"]`. The most likely mistake in the proportion is dividing 3 by 2, the other times, instead of by the total of the row."
     },
     "rep-3": {
-      "enunciado": "Fictional case.\n\n```python\nheight = 5\ngoing = True\nwhile going:\n    if height > 2:\n        height = height - 2\n    else:\n        going = False\nprint(height)\n```\n\nWhat comes out and how many times is the body of the `while` carried out?",
-      "respuesta_modelo": "`1` comes out. The body is carried out 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`.",
-      "explicacion": "`1` comes out. The body is carried out 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`. The most likely mistake is answering 2, because `height` changed twice. The third round does not change it, but it is the one that finds out that it has to stop. Today’s program uses the same shape."
+      "enunciado": "Fictional case.\n\n```python\nheight = 5\ngoing = True\nwhile going:\n    if height > 2:\n        height = height - 2\n    else:\n        going = False\nprint(height)\n```\n\nWhat comes out and how many times does the body of the `while` run?",
+      "respuesta_modelo": "`1` comes out. The body runs 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`.",
+      "explicacion": "`1` comes out. The body runs 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`. The most likely mistake is answering 2, because `height` changed twice. The third round does not change it, but it is the one that finds out that it has to stop. Today’s program uses the same shape."
     }
   }
 }
