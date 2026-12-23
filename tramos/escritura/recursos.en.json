@@ -1,5 +1,5 @@
 {
-  "original": "fab2b5c0f3be",
+  "original": "bbc332d1e6c1",
   "recursos": {
     "escritura": {
       "titulo": "Technical Writing Essentials (2nd edition, 2026)",
@@ -32,6 +32,10 @@
     "riesgo": {
       "titulo": "Crisis & Emergency Risk Communication Manual (2024 table of contents)",
       "por_que": "Read «Messages and Audiences» to communicate risk without alarming. Check whether each version of the advisory makes clear whom it affects and what to do. Link only, because of the third-party exceptions."
+    },
+    "riesgo-numeros": {
+      "titulo": "Communicating Risks and Benefits: An Evidence-Based User's Guide (2011)",
+      "por_que": "In chapter 7, look for “Provide absolute risks, not just relative risks” and notice what changes when you see the amounts. The examples are medical: use them to understand the number, not to decide about a treatment."
     },
     "audiencia": {
       "titulo": "Technical Writing One (2025 introduction)",
