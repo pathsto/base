@@ -1,0 +1,47 @@
+{
+  "original": "a6d1a97cb277",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. In 2024, a toy hospital checked all its repairs and 25% broke again. In 2025 it changed the glue, drew 400 repairs at random and 72 broke again: 18%, with a 95% interval of 14% to 22%. Which conclusion holds up?",
+      "opciones": [
+        "The new glue reduced the breakages",
+        "The data point to a drop, without saying why",
+        "A sample can't be compared with a whole year"
+      ],
+      "explicacion": "The 25% is outside the interval, so it's hard to maintain that 2025 stayed the same, although about 5 out of every 100 intervals don't contain the real value. The interval doesn't say the cause: simpler toys may also have come in, or someone else may be doing the repairs. The comparison is valid because the 400 were drawn at random and the interval already takes into account that they're a sample."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A supplier promises that fewer than 1 out of every 100 batteries fail. You buy thousands, draw 150 at random, test them and none fails. Does that show the promise is true? How many would you have to test, with no failures, for the upper limit to go down to 1 out of every 100?",
+      "respuesta_modelo": "No: with 150 and no failures, the upper limit is 3 ÷ 150 = 2%. You'd need 300, because 3 ÷ 300 = 1%.",
+      "explicacion": "The result is compatible with the promise and also with, for example, 1.5% failing. It doesn't disprove it. For the second part you turn the rule around: 3 divided by which number gives 0.01. If one failure appears in those 300, the rule of three can no longer be used."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Two surveys ask whether people in a city want more bike lanes. The first drew 90 people at random and all of them answered: 21% to 40%. The second was posted by a group of cyclists on their page and 2,000 people answered: 68% to 72%. Both are 95% bootstrap intervals. Which would you use to talk about the city?",
+      "opciones": [
+        "The first, even though its interval is wide",
+        "The second, because it has far more data",
+        "The average of the two, to balance them out"
+      ],
+      "explicacion": "The second talks very precisely about those who visited that page and wanted to answer. Its narrow interval doesn't warn you that the rest of the city is missing. The first says less, but it's about what is being asked. Averaging mixes an answer about the city with one about cyclists, and the result is about nobody."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Out of 60 appointments drawn at random at a hairdresser's, 15 were canceled. Someone made only 200 resamples and sorted them. The lowest gave 6, 7, 8, 8, 8, 8, 9 and 9 canceled. The highest, from largest to smallest, 26, 25, 23, 23, 22, 22, 22, 22 and 21. How many do you remove from each end and what is the 95% interval?",
+      "respuesta_modelo": "5 from each end. It goes from 8 to 22 canceled out of 60: from 13% to 37%.",
+      "explicacion": "2.5% of 200 is 5, not 25. At the bottom you remove 6, 7, 8, 8 and 8, and the first one left gives 8. At the top you remove 26, 25, 23, 23 and 22, and the last one left gives 22. 8 ÷ 60 = 13.3% and 22 ÷ 60 = 36.7%. If you answered “from 8 to 22%”, you forgot to divide by the 60 appointments."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A shop starts renting out tents. In the first 100 rentals none was ruined. Replacing one costs 200 pesos and it expects 1,000 rentals next year. Is it enough to set aside 0 pesos? Which amount would you put if you want to be cautious, and what does it assume?",
+      "respuesta_modelo": "It isn't enough. The upper limit is 3 ÷ 100 = 3%: up to about 30 tents out of 1,000, which is 6,000 pesos. It assumes independent rentals that resemble the first 100.",
+      "explicacion": "If 3% were ruined, the expected cost would be 0.03 × 200 = 6 pesos per rental, 6,000 in 1,000. It isn't what will be spent: it's the average cost with the highest percentage the data leave standing, and a given year may bring a few more. If the first 100 rentals were all in summer, winter may be different, and the calculation doesn't see it. That's why setting aside somewhat more than 6,000 is also valid, if you say it's a margin and not the result of the calculation."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. For five years, a factory draws parts at random every month and publishes a 95% interval for that month's percentage of faulty parts. That's 60 intervals, made with large samples and no calculation errors. What do you expect?",
+      "opciones": [
+        "That all 60 contain their month's value, because they're well made",
+        "That about 3 don't contain it, and that they're the widest ones",
+        "That about 3 don't contain it, with no way to say which"
+      ],
+      "explicacion": "5% of 60 is 3. There may be a few more or a few fewer. They fail because the draw brought a sample that didn't resemble the month much, not because of a mistake, and you can't tell by looking at the interval. Being wide doesn't give it away either. To know which ones failed you'd have to check every part from each month."
+    }
+  }
+}

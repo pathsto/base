@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En una columna hay cinco celdas: 6, 4, una vacía, 10 y 0. ¿Qué da la función `PROMEDIO` aplicada a ese rango?",
+      "opciones": [
+        "4",
+        "5",
+        "6,67"
+      ],
+      "correcta": 1,
+      "explicacion": "Los números suman 20 y son cuatro: 6, 4, 10 y 0. Entonces, 20 ÷ 4 = 5. Da 4 si contás la vacía como un cero, y 6,67 si dejás afuera también el cero. El cero es un dato y la celda vacía no."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. El contador de la biblioteca se quedó sin batería el jueves y guardó un 0, pero la biblioteca abrió como siempre. ¿Qué dejás en la celda y qué aclarás al lado de la media?",
+      "respuesta_modelo": "La dejo vacía, porque ese 0 no es una medición. Aclaro que la media sale de los días en que el contador funcionó, cuántos fueron y que falta el jueves.",
+      "explicacion": "Entró gente y nadie la contó. Con el 0, la media bajaría por una falla del aparato y no porque haya ido menos gente. Si la biblioteca hubiera estado cerrada y querés la media por día de la semana, ahí el 0 sería correcto. No alcanza con mirar la celda: hay que saber qué pasó."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Cargaste 30 temperaturas y la función que cuenta números dice 28. La media parece razonable. ¿Qué hacés primero?",
+      "opciones": [
+        "Buscar dos celdas vacías o con texto en el rango",
+        "Usar la mediana, que cambia menos si faltan datos",
+        "Seguir, porque la media se calcula igual con 28"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay dos datos que no entraron: puede haber celdas vacías, un «21 °C» escrito como texto o un rango que termina antes. Que la media parezca razonable no lo descarta. La mediana saltea las mismas celdas. Después de encontrarlos, podés decidir si los corregís o si seguís con 28 y lo aclarás."
+    }
+  ]
+}

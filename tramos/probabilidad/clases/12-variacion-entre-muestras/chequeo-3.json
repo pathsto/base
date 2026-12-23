@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una radio pide a sus oyentes que llamen y digan cuántas horas de radio escuchan por día. Llaman 5.000 y la media da 3,2. Otra encuesta sortea 150 personas de toda la ciudad, contestan todas y la media da 1,4. ¿Con cuál estimarías lo que escucha la ciudad?",
+      "opciones": [
+        "Con 3,2, porque sale de muchas más personas",
+        "Con 1,4, aunque la muestra sea más chica",
+        "Con el promedio de las dos, que usa todos los datos"
+      ],
+      "correcta": 1,
+      "explicacion": "A la radio la llaman quienes ya la escuchan, y más quienes la escuchan mucho. Otras 5.000 llamadas volverían a dar cerca de 3,2: el número es firme y contesta otra pregunta. El promedio de las dos mezcla una estimación de la ciudad con una de los oyentes. Con 150 personas sorteadas la media puede variar, pero alrededor del valor de la ciudad."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Para saber cuánto saltan las jugadoras de una liga, se miden 20 saltos de cada una de 5 jugadoras. Alguien calcula el error estándar dividiendo por √100. ¿Qué problema tiene?",
+      "respuesta_modelo": "Los 100 saltos no son independientes: vienen de 5 jugadoras. Para la liga, la muestra se acerca más a 5 datos que a 100, así que la cuenta da un error estándar demasiado chico.",
+      "explicacion": "Dos saltos de la misma jugadora se parecen más que dos saltos de jugadoras distintas. Si por azar entraron cinco muy altas, los 100 saltos van a ser altos. Para la liga importa cuántas jugadoras se sortearon. Los 20 saltos sirven para conocer mejor a cada una."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Leés: «Consultamos a 8.000 personas. Tardan en promedio 41 minutos en ir al trabajo, con un error estándar de 0,3». ¿Qué te dice el 0,3 y qué le preguntarías a quien lo publicó?",
+      "respuesta_modelo": "Dice que, si se repitiera de la misma manera, la media cambiaría muy poco. No dice si esas personas representan al resto. Preguntaría cómo las eligieron, a quiénes no pudieron llegar y cuántas no contestaron.",
+      "explicacion": "El 0,3 hace que el 41 parezca seguro, y solo habla de la suerte del sorteo, si lo hubo. Pedir «más personas» no resuelve la duda: con 8.000 la variación ya es chica. Lo que falta saber es de dónde salieron."
+    }
+  ]
+}

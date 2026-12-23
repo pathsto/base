@@ -81,31 +81,37 @@
     {
       "numero": 9,
       "titulo": "Mirar los datos antes de resumirlos",
+      "carpeta": "09-mediana-y-cuartiles",
       "practica": "Leer los §§11.1 a 11.4 de Ciencia de datos, de Irizarry. Dibujar a mano 15 tiempos de espera ficticios, calcular media, mediana y rango intercuartil y cambiar un solo valor por uno enorme. Elegir qué resumen usar para prometer un horario y cuál para calcular el gasto total. Armar paso a paso la primera hoja de cálculo con esos datos: repetir las cuentas, hacer un gráfico y ver qué cambia con una celda vacía y con un cero."
     },
     {
       "numero": 10,
       "titulo": "Cuánto varía lo que se repite",
+      "carpeta": "10-cuanto-varia",
       "practica": "Mirar la distribución binomial en Introduction to Probability, de Grinstead y Snell, en inglés, §3.2. Calcular a mano las probabilidades de 0 a 4 aciertos en 4 intentos, con su media y su desvío estándar. En la hoja de la clase 9, sumar una columna de números al azar, repetir el experimento 200 veces y comparar con lo calculado."
     },
     {
       "numero": 11,
       "titulo": "A quién representa la muestra",
+      "carpeta": "11-a-quien-representa-la-muestra",
       "practica": "Leer el resumen de la lección 14 de Illustrative Mathematics, grado 7, unidad 8, y, para profundizar en inglés, los §§2.1.1 a 2.1.4 de Introduction to Modern Statistics. En tres encuestas ficticias (un club, una app y un barrio), señalar quién no pudo contestar y hacia dónde empuja eso el resultado. Sortear 10 nombres de una lista y compararlos con los 10 primeros."
     },
     {
       "numero": 12,
       "titulo": "Cuánto cambia una estimación",
+      "carpeta": "12-variacion-entre-muestras",
       "practica": "Comparar las medias de muestras de 5 y de 10 galletas en la lección 17 de Illustrative Mathematics, grado 7, unidad 8. Sacar a mano 10 muestras de 5 papelitos de una bolsa conocida, devolviendo cada papelito antes de sacar el siguiente, y dibujar sus medias. Predecir cuánto se achica la dispersión con cuatro veces más datos y comprobarlo en la hoja de cálculo con 1000 muestras de 5 y 1000 de 20."
     },
     {
       "numero": 13,
       "titulo": "Un intervalo para una proporción",
+      "carpeta": "13-intervalo-para-una-proporcion",
       "practica": "Leer cómo se vuelve a muestrear en el §8.5 del libro de Poldrack y cómo se dice un intervalo en el §15.6.2 de Ciencia de datos, de Irizarry. El §12.3 de Introduction to Modern Statistics, en inglés, trae el método paso a paso. Armar un intervalo del 95 % volviendo a muestrear los propios datos y escribir qué afirma y qué no. Probar el mismo método con 0 fallas en 40 pruebas, ver por qué ahí no sirve y usar la regla del tres de Wikipedia, en inglés."
     },
     {
       "numero": 14,
       "titulo": "¿Pudo ser azar?",
+      "carpeta": "14-pudo-ser-azar",
       "practica": "Leer el §9.3.5.4 del libro de Poldrack, que revuelve las etiquetas de dos grupos, o el §11.2 de Introduction to Modern Statistics, en inglés, que mezcla tarjetas. Comparar dos carteles ficticios con 24 tarjetas: mezclar los grupos 20 veces a mano y 1000 en la hoja de cálculo, y contar cuántas veces sale una diferencia igual o más grande, a favor de cualquiera de los dos carteles. Escribir qué significa esa proporción, el valor p, y qué no."
     },
     {

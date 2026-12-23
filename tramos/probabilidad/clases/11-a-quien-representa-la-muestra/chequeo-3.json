@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un diario pregunta en su página si hay que cerrar el centro a los autos. Contestan 500 personas y el 70 % dice que no. Se quiere saber qué piensa toda la ciudad. ¿Qué ayuda más?",
+      "opciones": [
+        "Dejar abierta la pregunta en la página hasta juntar 50.000 respuestas",
+        "Sortear 500 personas entre todas las de la ciudad e insistir para que contesten",
+        "Repetir la pregunta en la página el mes que viene y ver si da parecido"
+      ],
+      "correcta": 1,
+      "explicacion": "En la página contesta quien lee ese diario y tiene ganas de opinar. Con 50.000 respuestas o con otra vuelta sigue contestando ese grupo: el número puede ser más estable sin acercarse a la ciudad. El sorteo cambia quién tiene ocasión de contestar. Insistir importa, porque quienes no contestan también faltan. Con los hogares que separan la basura pasa lo mismo: conviene el sorteo con visitas, y queda la duda de quienes no abran ninguna de las tres veces."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un club de 200 socios, 120 juegan al fútbol. Para una encuesta sobre las canchas se sortean 20 nombres con papelitos bien mezclados y salen 8 que juegan al fútbol. ¿Qué conviene hacer?",
+      "opciones": [
+        "Seguir con esos 20 e informar cuántos juegan al fútbol",
+        "Sortear otra vez hasta que salgan cerca de 12",
+        "Cambiar a 4 de los sorteados por futbolistas conocidos"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que más se espera es 12, y 8 o menos sale en unas 5 de cada 100 veces: es poco común y puede pasar con un sorteo bien hecho. Repetir hasta que guste, o cambiar personas a mano, vuelve a poner a alguien a elegir. Si importa tener un número fijo de futbolistas, se decide antes y se sortea dentro de cada grupo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una empresa pide voluntarios para probar una silla. Se anotan 40 personas y una moneda decide quién usa la silla nueva y quién la de siempre. ¿Qué se sorteó? ¿Los resultados representan a todo el personal?",
+      "respuesta_modelo": "Se sorteó qué silla usa cada persona. No se sorteó a quiénes incluir: se anotaron solas. Sirve para comparar las dos sillas entre esas 40, y no asegura que representen a todo el personal.",
+      "explicacion": "Hay dos sorteos posibles y cada uno sirve para algo distinto. El que elige a quién preguntar ayuda a hablar de la población. El que reparte a las personas en grupos ayuda a compararlos. Quizás se anotó sobre todo gente con dolor de espalda, y la moneda no cambia eso."
+    }
+  ]
+}

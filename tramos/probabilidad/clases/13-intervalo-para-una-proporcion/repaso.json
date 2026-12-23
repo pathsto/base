@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un local recibe tres entregas por día, de tres empresas distintas. Cada una llega bien 95 de cada 100 veces, y que falle una no cambia lo que pasa con las otras. ¿En cuántos de cada 100 días llegan bien las tres?",
+      "respuesta_modelo": "En unos 86 de cada 100: 0,95 × 0,95 × 0,95 = 0,857.",
+      "explicacion": "Para que pasen las tres cosas, se multiplican las probabilidades, y eso vale porque las entregas son independientes. Contestar 95 mira una sola entrega. Contestar 85 resta 5 tres veces: queda cerca, pero cuenta de más los días en que fallan dos. Con 25 entregas, esa resta daría menos que 0."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un cine sorteó 40 funciones del año y 14 empezaron tarde. ¿Cuántas de cada 100 son? ¿De qué funciones habla ese número: de las 40 o de todas las del año?",
+      "respuesta_modelo": "35 de cada 100. Es un dato de las 40. Para todas las del año es una estimación, que puede no coincidir.",
+      "explicacion": "14 ÷ 40 = 0,35. Como las 40 salieron por sorteo, el número sirve para estimar el del año, pero otras 40 funciones podían dar algo distinto. Escribir «el 35 % de las funciones del año empezó tarde» pasa por alto ese salto."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos alarmas de un galpón usan la misma batería. Cada una suena cuando debe 9 de cada 10 veces. Alguien calcula que las dos suenan 81 de cada 100 veces. ¿Aceptás la cuenta?",
+      "respuesta_modelo": "No con estos datos. 0,9 × 0,9 supone que son independientes, y si se agota la batería fallan las dos juntas.",
+      "explicacion": "La multiplicación está bien hecha, pero no corresponde. Si la única causa de falla fuera la batería, sonarían las dos 90 de cada 100 veces, no 81. Antes de multiplicar, buscá algo que las dos compartan."
+    }
+  ]
+}

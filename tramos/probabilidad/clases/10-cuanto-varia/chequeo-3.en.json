@@ -1,0 +1,28 @@
+{
+  "original": "41fc248a3e95",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A spreadsheet draws 200 orders, and each has a 1 in 5 probability of a delay. 40 delays are expected, with a standard deviation of the count of 5.7. There were 47. What do you do?",
+      "opciones": [
+        "I correct the formula: it should have given 40",
+        "I draw again until it's close to 40",
+        "I accept it: 7 too many is just over one standard deviation"
+      ],
+      "explicacion": "7 ÷ 5.7 gives 1.2 standard deviations. Being 7 or more away, up or down, happens in about 25 out of every 100 sheets that are done properly. Drawing again until you like the result hides exactly what you wanted to see: how much it varies."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. In a tournament, 6 out of every 10 serves go in. With independence, both serves of a pair would go in for 36 out of every 100 pairs. In 5,000 pairs, 1,800 are expected, with a standard deviation of the count of 34. Both went in for 2,000. What do you conclude?",
+      "opciones": [
+        "That it's chance: 200 pairs in 5,000 are only 4 out of every 100",
+        "That some assumption or figure doesn't hold, without knowing yet which one",
+        "That getting the first serve in helps to get the second one in"
+      ],
+      "explicacion": "200 ÷ 34 gives almost 6 standard deviations: chance alone doesn't reasonably explain it. But there are several possible causes. If some players serve much better than others, there are more pairs with two hits even if one serve doesn't help the other. The 6 in 10 may also be wrong. To choose a cause you need to look player by player."
+    },
+    "c3-3": {
+      "enunciado": "Go back to the 200 sets Vera took on the court: 15.1 were expected with a single hit and there were 10. What do you answer the coach? Does your calculation prove that her shot didn't change?",
+      "respuesta_modelo": "That there's a difference of 5.1 and the standard deviation of the count is 3.7: that's 1.4 standard deviations, something common. It doesn't prove that nothing changed: only that these data aren't enough to see it.",
+      "explicacion": "“A third fewer” sounds impressive because the number is small. With 15 expected, 10 or fewer comes out in about 10 out of every 100 sheets of 200 sets without anything changing. The other four rows are also less than two standard deviations away. If you answered “everything is the same”, you went further than the data: a small change wouldn't show."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una biblioteca quiere saber cuántos libros por mes lee la gente del barrio. Un martes a la tarde le pregunta a cada persona que está en la sala. ¿A quién deja afuera y hacia dónde puede correr eso el resultado?",
+      "respuesta_modelo": "Deja afuera a quienes no van a la biblioteca, y también a quienes a esa hora trabajan o estudian. Lo más probable es que el resultado dé más libros que los que lee el barrio.",
+      "explicacion": "Quien está en la sala ya va a la biblioteca, así que es probable que no se parezca a todo el barrio. La pregunta que ordena esto es: ¿quién no tuvo ninguna posibilidad de que le preguntaran, y en qué se diferencia? Contestar «son pocas personas» señala otro problema: aunque la sala estuviera llena, seguiría faltando el resto del barrio."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos líneas de colectivo, tres viajes cada una. La primera tardó 29, 30 y 31 minutos. La segunda, 15, 30 y 45. Calculá las dos medias. ¿Con cuál de las dos es más arriesgado prometer «llego en 30 minutos»? ¿Qué dato lo muestra?",
+      "respuesta_modelo": "Las dos medias son 30. Es más arriesgado con la segunda, porque sus viajes se alejan hasta 15 minutos de la media y los de la primera, 1.",
+      "explicacion": "La media resume dónde está el centro y no dice qué tan lejos caen los viajes. En la primera línea, los otros dos están a 1 minuto de la media; en la segunda, a 15. Si contestaste «es igual, porque la media es la misma», te faltó mirar la dispersión."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. 20 de cada 100 días hay demoras en una autopista. Dos micros salen juntos y van por ahí. Alguien calcula la probabilidad de que los dos se demoren así: 0,20 × 0,20 = 0,04. ¿Qué está suponiendo y qué opinás de la cuenta?",
+      "respuesta_modelo": "Supone que las dos demoras son independientes. No lo son, porque los dos micros van por la misma autopista a la misma hora. La cuenta da un número demasiado bajo.",
+      "explicacion": "Multiplicar así vale si saber que un micro se demoró no cambia la probabilidad del otro. Acá comparten la autopista: si hay un choque, se demoran los dos. La probabilidad de que se demoren ambos está más cerca de 0,20 que de 0,04."
+    }
+  ]
+}

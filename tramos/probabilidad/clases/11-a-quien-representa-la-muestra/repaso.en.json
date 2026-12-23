@@ -1,0 +1,20 @@
+{
+  "original": "21eac64793fd",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A survey reaches those who are on the club's list **and** have a phone number on file. Of 100 members, 80 are on the list, 70 have a phone number on file and 60 meet both conditions. When does it not reach someone? How many does it not reach?",
+      "respuesta_modelo": "It doesn't reach those who aren't on the list **or** have no phone number on file. That's 100 − 60 = 40.",
+      "explicacion": "Negating an “and” leaves an “or”: it's enough for one of the two conditions to fail. They're the ones outside the intersection. If you add the 20 not on the list and the 30 without a phone number you get 50, because you count twice the 10 who have neither."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. In a workshop, 300 people come in the morning and 100 in the afternoon. 80% of the morning group and 40% of the afternoon group are happy with it. What percentage of the whole workshop is happy with it?",
+      "respuesta_modelo": "70%: 240 from the morning and 40 from the afternoon make 280 out of 400.",
+      "explicacion": "Averaging 80 and 40 gives 60, but it treats both groups as if they had the same number of people. You have to count people and divide by the total."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. 1 out of every 20 radios of a certain model fails. Someone buys 10 and none fails. They say: “The 1 out of every 20 is wrong.” What do you answer?",
+      "respuesta_modelo": "That with 10 radios it's common to see no failure even if the 1 out of every 20 is correct. A few cases aren't enough to rule it out, and they don't confirm it either.",
+      "explicacion": "If the failures are independent, each radio works with probability 0.95. Multiplied by itself 10 times that gives about 0.60: it happens in about 60 out of every 100 purchases of 10. A small group can differ from the whole just by chance."
+    }
+  }
+}

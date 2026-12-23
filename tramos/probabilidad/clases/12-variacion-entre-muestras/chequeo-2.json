@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una tienda sortea 30 compras y calcula el gasto medio. Si repitiera el sorteo muchas veces, las medias quedarían a unos 8 pesos de la media de todas las compras. ¿A cuánto quedarían, más o menos, con 120 compras sorteadas?",
+      "opciones": [
+        "A unos 2 pesos",
+        "A unos 8 pesos",
+        "A unos 4 pesos"
+      ],
+      "correcta": 2,
+      "explicacion": "Son cuatro veces más compras, y la raíz de cuatro es dos: 8 ÷ 2 = 4. Dar 2 es el error más común: supone que con cuatro veces más datos la distancia baja a la cuarta parte. Que quede en 8 sería cierto para las compras sueltas, que no se juntan por sortear más."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. El tiempo que tarda una cajera por cliente tiene un desvío estándar de 24 segundos. Calculá el error estándar de la media con 9 clientes al azar y con 36. ¿Cuántos harían falta para que sea de 2 segundos?",
+      "respuesta_modelo": "Con 9: 24 ÷ 3 = 8 segundos. Con 36: 24 ÷ 6 = 4 segundos. Para 2 hacen falta 144 clientes.",
+      "explicacion": "Para el último paso se puede ir por la cuenta (24 ÷ 2 = 12, y 12 × 12 = 144) o por el atajo: de 4 a 2 es la mitad, así que hacen falta cuatro veces más que 36. Lo mismo pasaba con el peaje de la lectura: de 5 a 2,5 segundos, 64 × 4 = 256 autos. Si contestaste 72, duplicaste los clientes."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Con 50 viviendas sorteadas, el consumo medio de agua se estima con un error estándar de 30 litros. Pagando el doble se sortean 100. ¿Qué se compra con esa plata?",
+      "opciones": [
+        "Un error estándar de unos 21 litros",
+        "Un error estándar de unos 15 litros",
+        "Un error estándar de unos 30 litros"
+      ],
+      "correcta": 0,
+      "explicacion": "El doble de datos divide por √2, que es cerca de 1,41: 30 ÷ 1,41 ≈ 21. Para llegar a 15 harían falta 200 viviendas. Mejora, y si vale lo que cuesta depende de para qué se use el número."
+    }
+  ]
+}
