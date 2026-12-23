@@ -23,7 +23,7 @@
     "Mostrar qué cambio de costo o de tasa base cambia la elección."
   ],
   "requiere": [],
-  "minutos": 246,
+  "minutos": 256,
   "bibliografia": [
     {
       "ref": "sensibilidad",
@@ -97,7 +97,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Elegí el umbral de un filtro de mensajes · 120 min",
+      "titulo": "Elegí el umbral de un filtro de mensajes · 130 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

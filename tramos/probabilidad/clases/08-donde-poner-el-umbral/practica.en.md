@@ -1,7 +1,7 @@
 ---
-original: af6993db5b4f
+original: 140676a3c094
 ---
-# Choose the threshold for a message filter (120 min)
+# Choose the threshold for a message filter (130 min)
 
 **Allowed help: none, with paper and an ordinary calculator.** In part 1 you open an article, after writing down your answer. You can take a break between one part and the next.
 
@@ -71,7 +71,7 @@ To test it, they gathered 10 scams and 10 legitimate messages. Two people read e
 
 **To pick up later:** keep the calculations.
 
-## 4. Changing the base rate (35 min)
+## 4. Changing the base rate (45 min)
 
 In the test, half were scams. The inbox gets **10 scams out of every 100 messages**. Go back to the costs of 5 and 40 minutes.
 

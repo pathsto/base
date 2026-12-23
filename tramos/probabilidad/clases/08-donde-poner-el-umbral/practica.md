@@ -1,4 +1,4 @@
-# Elegí el umbral de un filtro de mensajes (120 min)
+# Elegí el umbral de un filtro de mensajes (130 min)
 
 **Ayuda permitida: sin ayuda, con papel y calculadora común.** En la parte 1 se abre un artículo, después de anotar tu respuesta. Podés cortar entre una parte y otra.
 
@@ -68,7 +68,7 @@ Para probarlo, juntaron 10 estafas y 10 mensajes legítimos. Dos personas leyero
 
 **Para retomar:** guardá las cuentas.
 
-## 4. Cambiar la tasa base (35 min)
+## 4. Cambiar la tasa base (45 min)
 
 En la prueba, la mitad eran estafas. En la casilla llegan **10 estafas de cada 100 mensajes**. Volvé a los costos de 5 y 40 minutos.
 

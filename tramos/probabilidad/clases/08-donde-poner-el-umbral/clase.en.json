@@ -1,5 +1,5 @@
 {
-  "original": "8cdcac63814b",
+  "original": "436074e6e880",
   "titulo": "Where to set the threshold",
   "saber_antes": [
     "From Logic 01 and 04, negating a condition and working out the intersection and the complement of two groups of cases.",
@@ -55,7 +55,7 @@
       "titulo": "With your calculation on paper · 6 min"
     },
     "practica": {
-      "titulo": "Choose the threshold for a message filter · 120 min"
+      "titulo": "Choose the threshold for a message filter · 130 min"
     },
     "error": {
       "titulo": "The checkout report · 20 min",
