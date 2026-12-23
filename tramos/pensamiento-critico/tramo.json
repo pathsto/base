@@ -34,6 +34,7 @@
       "archivo": "verdadero-falso.json",
       "por_criterio": 4,
       "aprueba": 16,
+      "minimo_por_criterio": 2,
       "criterios": [
         { "prefijo": "vf-rec", "nombre": "Reconstruir un argumento", "clases": [2] },
         { "prefijo": "vf-jus", "nombre": "Evaluar si las premisas justifican la conclusión", "clases": [3] },

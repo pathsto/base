@@ -1,5 +1,5 @@
 ---
-original: 1b6158fad33b
+original: 68edbfbec9d1
 ---
 
 # Critical Thinking assessment
@@ -23,7 +23,7 @@ All of them use the same five criteria. Criteria 1, 2 and 5 come from the final 
 
 ## In what order
 
-1. **Recall.** Take the true-or-false exam until you pass it. If a criterion is flagged for review, review those classes before going on.
+1. **Recall.** Take the true-or-false exam until you pass it. If a criterion is flagged for review, that attempt does not pass: review those classes and take another one.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** Read “To compare” and tick the [checklist](lista.en.md). A box counts only with the sentence of yours copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
@@ -36,14 +36,14 @@ The examiner is useful for more practice and for having someone ask you follow-u
 The stage counts as passed for you when all three things are true at the same time:
 
 - **All five criteria at “achieved” or “outstanding”**, with evidence copied into the checklist, **in a new case and in its variant**, solved on different days.
-- **The true-or-false exam passed** (16 points or more out of 20), separately.
-- **The challenge tests**, if the stage has challenges with automated tests. This stage has none.
+- **The true-or-false exam passed**, separately: 16 points or more out of 20 and at least 2 points in each criterion.
+- **The challenge tests**, if the stage has challenges with automated tests. The plan for this stage has three challenges and none have been published yet, so for now this condition asks nothing of you.
 
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
-The threshold of 16 out of 20 is a design decision by Paths To, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
+The 16 points out of 20 and the minimum of 2 per criterion are design decisions by Paths To, not thresholds set by research. They will be adjusted when there is data from the people who take the stage.
 
-To pass the stage in the path you also need the dossier, reviewed by two peers who have already passed the stage, and the 20-minute oral exam given by another person. This kit does not replace them.
+**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and it asks for three other things: the dossier, reviewed by two peers who have already passed the stage; the three challenges planned in [`tramo.json`](../tramo.json), all passed; and the 20-minute oral exam given by another person. This kit does not replace them. Since no challenge has been published yet, nobody can pass the stage in the path for now.
 
 ## The true-or-false exam
 
@@ -54,22 +54,28 @@ To pass the stage in the path you also need the dossier, reviewed by two peers w
 - 20 statements are drawn from the bank: 4 per criterion, in shuffled order. The criterion comes from the id (`vf-rec-…`, `vf-jus-…`, `vf-evi-…`, `vf-ses-…`, `vf-dec-…`).
 - Each statement has three answers: **True**, **False** and **I don't know**.
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
-- You pass with **16 points or more out of 20**.
-- When the attempt is closed, the site shows the score per criterion and every statement with its answer and explanation. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, even if the total passes.
+- You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
+- When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
 - If you do not pass, review and try again with a new draw.
 
-**Why you cannot pass by guessing.** With +1 and −1, guessing on a true-or-false statement adds 0 on average, and “I don't know” always adds 0. Answering at random does not help, and saying “I don't know” is not punished. Probability of passing on the total score (16 or more), depending on how many of the 20 statements you really know, if you guess the rest or say “I don't know”:
+**Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
-| You know | Guessing the rest | “I don't know” for the rest |
-|---|---|---|
-| 0 | 2 in 10,000 | 0 |
-| 10 | 5.5% | 0 |
-| 12 | 14.5% | 0 |
-| 14 | 34.4% | 0 |
-| 16 | 68.8% | 100% |
-| 18 | 100% | 100% |
+- **If you know 16 or more and at least 2 in each criterion, it pays to say “I don't know” for the rest:** you are sure to pass. Guessing can make you fail: with 18, if the 2 you are missing belong to the same criterion and you get both wrong, you score 16 but that criterion is left at 0.
+- **If you are short of either of the two, you do not pass with “I don't know”.** By guessing you can pass by luck, at most half of the time. That result does not say you know the topic. “I don't know” shows you what to review before another attempt.
 
-The figures come from the binomial distribution with probability 1/2 per guessed statement. If you know 16 or more, it pays to say “I don't know” for what you do not know; if you know fewer, guessing is almost never enough.
+This is the probability of passing if you guess every statement you do not know:
+
+| You know | Probability of passing by guessing the rest |
+|---|---|
+| 0 | 2 in 10,000 |
+| 10 | between 4% and 5% |
+| 12 | between 10% and 13% |
+| 14 | between 23% and 33% |
+| 16 | between 31% and 69% |
+| 17 | between 50% and 88% |
+| 18 | between 75% and 100% |
+
+The lower number applies when the statements you do not know fall in as few criteria as possible. The higher one, when they are spread as evenly as possible across the five. The figures assume that each guess is right half of the time and that you make no mistakes in the ones you know. Values are rounded.
 
 **How the bank is written.**
 

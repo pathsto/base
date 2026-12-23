@@ -1,0 +1,455 @@
+{
+  "original": "18dcc056ba33",
+  "preguntas": {
+    "vf-reg-01": {
+      "enunciado": "The negation of P → Q has the same truth table as P → ¬Q.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If P is F, both implications are T because the antecedent is false, so ¬(P → Q) is F and P → ¬Q is T. The negation of P → Q is P ∧ ¬Q. Class 2."
+    },
+    "vf-reg-02": {
+      "enunciado": "The rule is “the lift starts only if the door is closed”. A lift that stays still with its door closed meets the rule.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "“Starts only if closed” is starts → closed. With the lift still, the antecedent is false and the rule is met. Starting with the door open would break it. Class 2."
+    },
+    "vf-reg-03": {
+      "enunciado": "In a folder with no receipts, “all the receipts in the folder are overdue” is true.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "For it to be false there has to be a receipt that isn't overdue, and there is none. A universal over an empty set is true. Class 3."
+    },
+    "vf-reg-04": {
+      "enunciado": "In a club with three members, “some member swims” and “some member runs” are both true. Therefore some member both swims and runs.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "They can be two different people: Ana only swims, Beto only runs and Caro does neither. Each “some” can have its own witness. Class 3."
+    },
+    "vf-reg-05": {
+      "enunciado": "The formula (P → Q) ∨ (Q → P) is T in all four rows of its table.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "P → Q fails only with P = T and Q = F. In that row, Q → P has a false antecedent and is T. The two never fail in the same row. Class 2."
+    },
+    "vf-reg-06": {
+      "enunciado": "“If the oven is off, the light is off” holds, and the oven is on. Therefore the light is on.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The rule only speaks about what happens when the oven is off. With the oven on and a burnt-out bulb, the rule is met and the light is off. Class 2."
+    },
+    "vf-reg-07": {
+      "enunciado": "The negation of “there is a key that opens both doors” is “there is a key that opens neither of them”.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The negation says that no key opens both: each key fails on at least one door. With a single key that opens only the first door, the original is F and the proposed one is F too. Class 3."
+    },
+    "vf-reg-08": {
+      "enunciado": "P ∧ (Q ∨ R) and (P ∧ Q) ∨ (P ∧ R) have the same value in all eight rows of the table.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If P is F, both are F. If P is T, both have the same value as Q ∨ R. That covers the eight rows. Class 1."
+    },
+    "vf-reg-09": {
+      "enunciado": "A box that isn't sealed and has no delivery note can be used to disprove “every sealed box has a delivery note”.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The counterexample has to meet the antecedent and fail the consequent: a sealed box with no delivery note. An unsealed box meets the rule because the antecedent is false. Class 3."
+    },
+    "vf-reg-10": {
+      "enunciado": "“Everyone wears a helmet and gloves” and “everyone wears a helmet and everyone wears gloves” have the same value in any group.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Both fail exactly when someone has no helmet or no gloves. If nobody is in that situation, both are true. Class 3."
+    },
+    "vf-rel-01": {
+      "enunciado": "If A \\ B = ∅, then A ⊆ B.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A \\ B has the elements of A that aren't in B. If there are none, every element of A is in B, which is what A ⊆ B asks for. Class 4."
+    },
+    "vf-rel-02": {
+      "enunciado": "The relation {(a, b), (a, c)} isn't transitive, because it is missing a pair between b and c.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Transitivity asks for a pair only when there are two arrows in a row, and here none leaves b or c. Nothing is missing: it is transitive. Class 5."
+    },
+    "vf-rel-03": {
+      "enunciado": "On {1, 2, 3}, the relation {(1, 1), (2, 2), (3, 3)} is symmetric and transitive.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Reversing a pair (x, x) gives the same pair. Two pairs in a row are (x, x) and (x, x), and they ask for (x, x), which is there. Class 5."
+    },
+    "vf-rel-04": {
+      "enunciado": "If A ∩ B = A ∩ C, then B = C.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With A = {1}, B = {1, 2} and C = {1, 3}, both intersections are {1} and B ≠ C. Outside A, B and C can differ. Class 4."
+    },
+    "vf-rel-05": {
+      "enunciado": "On the set {1, 2, 3, 4}, “x is twice y” is a function from that set to itself.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "1 and 3 get no y: they aren't twice any element of the set. A function requires exactly one image for each x. Class 6."
+    },
+    "vf-rel-06": {
+      "enunciado": "An injective function from a set with 3 elements to another set with 3 elements is also surjective.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The three images are different and the codomain has only three elements, so the images fill it completely. Class 6."
+    },
+    "vf-rel-07": {
+      "enunciado": "{3} ∈ {1, 2, 3} and {3} ⊆ {1, 2, 3} are both true.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The second is true, because 3 is in the set. The first isn't: the elements are 1, 2 and 3, and none of them is the set {3}. Class 4."
+    },
+    "vf-rel-08": {
+      "enunciado": "A has 7 elements, B has 4 and A \\ B has 5. Therefore A ∪ B has 9.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "There are 7 − 5 = 2 elements in common. The union has the 5 that are only in A and the 4 in B: 9. Class 4."
+    },
+    "vf-rel-09": {
+      "enunciado": "Let f be a function and let y, z be two different elements of the codomain. The preimages f⁻¹(y) and f⁻¹(z) share no elements.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If x were in both, f(x) would be y and also z. A function gives x a single image. Class 6."
+    },
+    "vf-rel-10": {
+      "enunciado": "On a set with 3 elements, every equivalence relation has either 3 pairs or 9.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It can also have 5: on {1, 2, 3}, the three loops, (1, 2) and (2, 1). Class 5."
+    },
+    "vf-ind-01": {
+      "enunciado": "P(1) was proved, and also that P(k) → P(k + 1) for every k ≥ 5. That proves P(n) for every n ≥ 5.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "P(5) is missing. The step only starts at 5, and P(1) doesn't get that far, because nobody proved P(1) → P(2). Class 7."
+    },
+    "vf-ind-02": {
+      "enunciado": "P(0) was proved, and also that P(k) → P(k + 3) for every k ≥ 0. That proves P(12).",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "P(0) gives P(3), P(6), P(9) and P(12), in four steps. It says nothing about P(1) or P(2), but they aren't needed here. Class 8."
+    },
+    "vf-ind-03": {
+      "enunciado": "The step proves P(k + 1) from P(k) and P(k − 1) for every k ≥ 5, and P(n) is wanted for every n ≥ 4. P(4) and P(5) have to be checked separately.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first value the step gives is 6, with k = 5, and it uses P(5) and P(4). The step reaches neither of those two. Class 8."
+    },
+    "vf-ind-04": {
+      "enunciado": "For 2 + 4 + ⋯ + 2n = n² + n + 1, assuming the equality for k lets you reach the one for k + 1. That proves it for every n ≥ 1.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The step works, but the base case is missing, and it fails: with n = 1, 2 isn't 3. The formula that holds is n² + n. Class 7."
+    },
+    "vf-ind-05": {
+      "enunciado": "If a · b ≡ 0 (mod 12), then a ≡ 0 (mod 12) or b ≡ 0 (mod 12).",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "3 · 4 = 12 ≡ 0 (mod 12), and neither 3 nor 4 is a multiple of 12. Class 10."
+    },
+    "vf-ind-06": {
+      "enunciado": "If n leaves remainder 4 when divided by 6, then −n leaves remainder 2.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If n = 6q + 4, then −n = −6q − 4 = 6(−q − 1) + 2, and 2 is between 0 and 5. Class 9."
+    },
+    "vf-ind-07": {
+      "enunciado": "If a ≡ 3 (mod 4) and b ≡ 2 (mod 4), then a · b ≡ 1 (mod 4).",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "You can multiply the remainders: 3 · 2 = 6 ≡ 2 (mod 4). The 1 comes from adding them: 3 + 2 = 5 ≡ 1. Class 10."
+    },
+    "vf-ind-08": {
+      "enunciado": "Every integer that leaves remainder 5 when divided by 8 leaves remainder 1 when divided by 4.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is 8q + 5 = 4(2q + 1) + 1. Class 9."
+    },
+    "vf-ind-09": {
+      "enunciado": "To disprove “P(n) holds for every n ≥ 1” you have to show that the step P(k) → P(k + 1) fails for some k.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "One n ≥ 1 for which P(n) is false is enough. The step may even hold for every k: if P(n) is false for every n, the antecedent is always false. Class 7."
+    },
+    "vf-ind-10": {
+      "enunciado": "The sum of four consecutive integers leaves remainder 2 when divided by 4.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "n + (n + 1) + (n + 2) + (n + 3) = 4n + 6 = 4(n + 1) + 2. Class 9."
+    },
+    "vf-gra-01": {
+      "enunciado": "A graph has the edges a → b, b → c and c → b. The sequence a, b, c, b is a walk of length 3.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each step is an edge in its direction and there are three steps. It repeats b, so it isn't a path, but it is a walk. Class 12."
+    },
+    "vf-gra-02": {
+      "enunciado": "A directed graph with 4 nodes and 4 different edges has a cycle.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It may not have one: with a → b, a → c, a → d and b → c, all the edges go forward in the order a, b, c, d and none goes back. Class 12."
+    },
+    "vf-gra-03": {
+      "enunciado": "If a and b are in a set that no edge leaves, then b can be reached from a.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That no edge leaves guarantees that nothing outside can be reached from a. Inside there may be nothing: with {a, b} and no edges between them, b can't be reached from a. Class 13."
+    },
+    "vf-gra-04": {
+      "enunciado": "No edge goes into a node. Then the only node it can be reached from is itself.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A walk of length 1 or more ends with an edge that goes into the node, and there is none. That leaves the walk of length 0. Class 13."
+    },
+    "vf-gra-05": {
+      "enunciado": "A directed graph has an isolated node. The out-degrees can add up to 9 and the in-degrees to 8.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each edge adds 1 to the out-degrees and 1 to the in-degrees, so both sums give the number of edges. An isolated node adds 0 to both. Class 11."
+    },
+    "vf-gra-06": {
+      "enunciado": "The distance from u to w is 5 and there is an edge u → v. Then no walk from v to w has length 3.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If there were one, the edge u → v followed by that walk would go from u to w with length 4, less than the distance. Class 12."
+    },
+    "vf-gra-07": {
+      "enunciado": "A graph has the edges a → b, b → c, c → a and c → d. The distance from a to d is 4.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The walk a, b, c, d has length 3 and there is no shorter one, because d can only be entered from c. The distance is 3: counting the nodes gives 4. Class 12."
+    },
+    "vf-gra-08": {
+      "enunciado": "There is a walk from u to v of length 4 and another from v to w of length 3. Then there is one from u to w of length 7.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first ends at v and the second starts at v, so one follows the other. It may repeat nodes: that's why it is a walk and perhaps not a path. Class 12."
+    },
+    "vf-gra-09": {
+      "enunciado": "If all the edges of a graph are reversed, each node reaches the same nodes as before.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With a single edge, a → b, b can be reached from a. Once reversed, b can no longer be reached from a. Class 13."
+    },
+    "vf-gra-10": {
+      "enunciado": "If each edge u → z is read as “whoever controls u gets control of z”, “the account sol administers pc-9” is the edge sol → pc-9.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Whoever controls the account sol can get into pc-9, so you move from sol to pc-9. Having pc-9 doesn't by itself give you the account sol. Class 11."
+    },
+    "vf-bus-01": {
+      "enunciado": "A program takes O(n) steps. Running it n times in a row with the same input takes O(n²) steps in total.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "From some n₀ on, each run takes at most c · n steps. The n runs take at most n · c · n = c · n². Class 14."
+    },
+    "vf-bus-02": {
+      "enunciado": "The search from u and the search from z mark the same nodes. Then there is an edge u → z.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With u → a, a → z and z → u, both mark all three nodes and there is no edge u → z. Class 13."
+    },
+    "vf-bus-03": {
+      "enunciado": "Changing the order of the rows can change the parents the search records, but not the nodes it marks.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The marked nodes are the reachable ones, which don't depend on the order. A node's parent is where it was seen from first, and that can change. Class 13."
+    },
+    "vf-bus-04": {
+      "enunciado": "One search reads the edges from a matrix and another reads them from lists. From the same node, the one with the matrix makes more calls.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It looks at whole rows to find the edges, but it finds the same ones. It marks the same nodes, with the same calls. Class 14."
+    },
+    "vf-bus-05": {
+      "enunciado": "If a number of steps is O(n²), then it isn't O(n).",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "3n is both: 3n ≤ 3n and 3n ≤ 3n² for every n ≥ 1. O(n²) gives an upper bound; it doesn't say that the bound is reached. Class 14."
+    },
+    "vf-bus-06": {
+      "enunciado": "The search from a node with no outgoing edges finishes after a single call, because it has no edge to look at, even if the rest of the graph has cycles.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It marks the node, goes through an empty list and finishes. The cycles that aren't reached play no part. Class 15."
+    },
+    "vf-bus-07": {
+      "enunciado": "To prove that the search with marks terminates, the graph must have no cycles.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The proof uses that there are finitely many nodes, that no mark is erased and that each node gets at most one call. It holds with cycles too. Class 15."
+    },
+    "vf-bus-08": {
+      "enunciado": "When the search with marks finishes, z is marked and the graph has the edge z → t. Then t is marked.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The call for z looked at all its edges. When it looked at z → t, t was already marked or got marked at that moment, and marks aren't erased. Class 15."
+    },
+    "vf-bus-09": {
+      "enunciado": "An edge is added between two nodes the search already marked. The search makes one more call than before.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The reachable nodes are the same, and there is one call per reachable node. What goes up by 1 is the number of edges looked at. Class 14."
+    },
+    "vf-bus-10": {
+      "enunciado": "n² + 5n is O(n²): with c = 6 and n₀ = 1 the definition is met.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If n ≥ 1, then 5n ≤ 5n², so n² + 5n ≤ 6n². Class 14."
+    }
+  }
+}

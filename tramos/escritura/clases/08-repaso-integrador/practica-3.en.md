@@ -1,11 +1,11 @@
 ---
-original: a7816e69c804
+original: 97090498d88b
 ---
 # Oral rehearsal
 
 **Help allowed: no help.** Paper, a clock and a die. If you don’t have a die, use six numbered slips of paper.
 
-In the stage’s oral you solve part of a randomly chosen challenge, with new data. The Writing challenges are in the plan and **aren’t available yet**. That’s why here you rehearse the same moves with a prepared case.
+In the stage’s oral you solve part of a randomly chosen challenge, with new data. The two Writing challenges are in the plan and **none have been published yet**. That’s why here you rehearse the same moves with a prepared case.
 
 **This rehearsal doesn’t replace the oral.** It shows you what you find hard before you take it.
 
@@ -13,7 +13,7 @@ In the stage’s oral you solve part of a randomly chosen challenge, with new da
 
 - **With someone else.** They roll the die, read the cards and keep time. They don’t need to know the topic: afterward you compare together with the worked solution.
 - **Alone, out loud.** Cover the cards and uncover one at a time. If you want, record yourself so you can listen. The recording is for you: it isn’t submitted or published, and you can delete it.
-- **If you don’t speak, or can’t do it out loud right now.** Answer in writing, in sign language or with a text-to-speech reader, with the same clock and without going back to correct.
+- **If you don’t speak, or can’t do it out loud right now.** Answer in writing or in sign language, with the same clock and without going back to correct.
 
 All three paths do the same thing and are worth the same as a rehearsal. The oral can also be taken in writing, live, or in another equivalent, supervised form, if you need it. Say beforehand which one.
 

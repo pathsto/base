@@ -1,0 +1,455 @@
+{
+  "original": "057d0a208ccf",
+  "preguntas": {
+    "vf-lec-01": {
+      "enunciado": "The manual for a heater says: “The fan stays off until the water is hot”. While the water is still cold, the fan is off.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "*Until* marks the moment things change: the fan waits for the water to heat up. Class 1."
+    },
+    "vf-lec-02": {
+      "enunciado": "A program's help page says: “Files over 20 MB are not attached; a link is sent instead”. Someone who is sent a 25 MB file has no way to see it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The second half of the sentence says what happens then: a link is sent instead of the attachment. Class 1."
+    },
+    "vf-lec-03": {
+      "enunciado": "A notice says: “Some users may see duplicate entries”. The summary “People who use the program get duplicate entries” says the same thing.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The notice speaks of *some* people and of something that *may* happen. The summary extends it to everyone and treats it as a fact. Classes 1 and 3."
+    },
+    "vf-lec-04": {
+      "enunciado": "Some release notes say: “The new limit applies to new accounts. Existing accounts keep their old limit”. An account from before the change keeps the limit it had.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The second sentence says so about *existing* accounts. The new limit is for the ones created afterwards. Class 1."
+    },
+    "vf-lec-05": {
+      "enunciado": "The documentation for a watering timer doesn't mention what happens in a power cut. The right thing to note down is: “A power cut doesn't affect it”.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A document's silence isn't an answer. The right note is “it doesn't say”, and where you looked. Class 1."
+    },
+    "vf-lec-06": {
+      "enunciado": "A manual says: “The alarm sounds only if both doors are open”. With just one door open, it's normal for the alarm not to sound.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "*Only if* and *both* ask for the two doors at once. One isn't enough, and the silence isn't a fault. Class 1."
+    },
+    "vf-lec-07": {
+      "enunciado": "A printer's help page says: “Empty the tray to resume printing”. The note “If you want it to go on printing, clear the tray” loses a fact from that sentence.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It says what to do and what for, just like the original. Putting a sentence in other words doesn't take facts away. Class 3."
+    },
+    "vf-lec-08": {
+      "enunciado": "A notice says: “Restart the device after installing the update”. The note “Install the update” leaves out a step from the notice.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Restarting is missing. When you shorten a note, keep everything that has to be done. Class 3."
+    },
+    "vf-lec-09": {
+      "enunciado": "A notice says “Fixed in: 3.4” and a phone has version 3.4 of the same program. According to that notice, the phone already has the fix.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "*Fixed in* names the version that includes the correction, not the one with the flaw. Class 1."
+    },
+    "vf-lec-10": {
+      "enunciado": "A manual says: “Only administrators can delete a folder”. According to that sentence, someone who isn't an administrator can delete a folder they created.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "*Only* leaves out everyone who isn't an administrator, and the sentence makes no exception for whoever created the folder. Class 1."
+    },
+    "vf-rep-01": {
+      "enunciado": "Two people measure the length of the same room. One writes down 3 meters and the other, 300 centimeters. The measurement hasn't been reproduced.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's the same length in two units. Before saying that two results differ, put them in the same one. Class 2."
+    },
+    "vf-rep-02": {
+      "enunciado": "The step “Count the very windy days” is missing a rule: with the same table of wind speeds, two people can count different days.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "One may set the cutoff at 30 km/h and the other at 50. Both follow the step and get a different number. Class 2."
+    },
+    "vf-rep-03": {
+      "enunciado": "A step says “Measure the yard with the tape or by counting paces”. For someone else to get the same number, only one way should be left.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Both follow the step and give different numbers. Class 2."
+    },
+    "vf-rep-04": {
+      "enunciado": "A report counts what a web page said and comes with a saved copy, with its date. Since the page has changed, someone else can't repeat the count.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The count is repeated on the copy, which is the report's material. The date says which day the result is about. Class 2."
+    },
+    "vf-rep-05": {
+      "enunciado": "A report asks how many receipts have no signature. The check “You should be left with 6 unsigned” helps whoever repeats the count without influencing it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That check is the result. Whoever reads it knows which number to look for and may stop at 6. Class 4."
+    },
+    "vf-rep-06": {
+      "enunciado": "A report asks you to count the dead trees on a plan. The check “You should see 52 trees” helps you notice if you opened a different plan.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It says how much there is to go through and not how many are dead. Without it, you could count on the wrong plan and not notice. Class 4."
+    },
+    "vf-rep-07": {
+      "enunciado": "The report is for a neighbor who doesn't know the program. The person who installed it tries it and gets the result. That shows the text is enough for the neighbor.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Whoever installed the program may have filled in from memory what the text leaves out. Someone more like the neighbor still has to try it. Class 4."
+    },
+    "vf-rep-08": {
+      "enunciado": "Someone else repeats your count in a different spreadsheet program, with the same rule and the same file. They get the same codes. They have reproduced the finding.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The material, the rule and the items match. The program isn't part of the result, unless it changes it. Class 2."
+    },
+    "vf-rep-09": {
+      "enunciado": "Repeating a count on the same spreadsheet and getting the same number leaves unchecked whether what the spreadsheet says is true.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If someone wrote down a wrong value, both counts carry it along. The count was checked, not the spreadsheet. Classes 2 and 8."
+    },
+    "vf-rep-10": {
+      "enunciado": "A report to be published comes with a spreadsheet that has a column of names. You hid it, and it's still in the file. It can now be published.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Anyone who downloads the file can show the column again. Take it out or replace the names with codes. Class 8."
+    },
+    "vf-res-01": {
+      "enunciado": "The sentence “The prices at three paint stores were compared using the same method” tells whoever is buying what was found.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It says what was done. The price at each one is missing. Class 5."
+    },
+    "vf-res-02": {
+      "enunciado": "A school's elevator is out of order, and there's no ramp. The sentence “Anyone who uses a wheelchair can't get to the classroom on the third floor” describes an impact.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It says what changes and for whom. “The elevator is out of order” on its own gives the finding. Class 5."
+    },
+    "vf-res-03": {
+      "enunciado": "An executive summary says that the steps of the count are in the technical report and doesn't copy them. It's missing a part.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Whoever decides isn't going to repeat the count. Telling them where the steps are is enough. Class 5."
+    },
+    "vf-res-04": {
+      "enunciado": "Today someone is booking a boat with room for 40, and it isn't known whether 35 or 45 people are going. That doubt has to be in the summary for whoever books it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 45 people the boat isn't big enough. It's a missing fact that could change the decision. Class 5."
+    },
+    "vf-res-05": {
+      "enunciado": "There are 300 kilos to move in one trip, and the van carries 900 or 950: nobody remembers. That doubt has to be in the summary for whoever rents it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 900 or with 950, the 300 kilos fit, and the decision is the same. That detail stays in the report. Class 5."
+    },
+    "vf-res-06": {
+      "enunciado": "A fault only reaches version 2 of a program. A club checked all its machines: they have version 3. The summary can say that today it doesn't reach them.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The fault needs version 2. Every machine was checked, and none has it. Class 8."
+    },
+    "vf-res-07": {
+      "enunciado": "The report says 8 chairs are missing. The summary adds “The Tuesday group took them”, and nobody looked into it. That sentence tells part of the finding.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's an assumption. The finding is that 8 are missing. Check it or take it out. Class 5."
+    },
+    "vf-res-08": {
+      "enunciado": "A summary doesn't say which program was used for the count. Any other gives the same result, and the decision doesn't change. That can stay out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The summary has the facts that can change the decision. The program is noted in the technical report. Class 5."
+    },
+    "vf-res-09": {
+      "enunciado": "A summary asks someone to choose between two halls and ends with “Let me know when you can”. Both holds expire on Monday. A fact needed to decide in time is missing.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The deadline is missing. “When you can” suggests that Tuesday would do too. Class 5."
+    },
+    "vf-res-10": {
+      "enunciado": "The scope of a problem says what happens to the person affected. The impact says how many people it happens to.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's the other way around: the scope says who it reaches and under what condition; the impact, what happens to them. Class 8."
+    },
+    "vf-rie-01": {
+      "enunciado": "On one staircase there were 2 falls in a year, out of about 90,000 climbs. “Dangerous staircase: people have fallen” doesn't tell how often it happens.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Both numbers are missing. With them, readers can judge the size; “dangerous” decides it for them. Class 6."
+    },
+    "vf-rie-02": {
+      "enunciado": "A boiler was checked yesterday and had no faults. The sentence “The boiler won't fail this week” tells what the check showed.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The check is about yesterday. What happens during the week isn't known. Class 6."
+    },
+    "vf-rie-03": {
+      "enunciado": "A report says: “10 of the 25 life jackets were checked and are in good shape. We don't know about the other 15”. The last sentence alarms for no reason and is better taken out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's a limitation: it says how far the check went. Without it, people may think all 25 are in good shape. Class 6."
+    },
+    "vf-rie-04": {
+      "enunciado": "An alarm clock went off late in 3 of 12 tests. The sentence “It went off late in 3 of 12 tests” makes the problem look bigger, because it doesn't say that 9 were on time.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It gives the number and the total: the 9 can be worked out. Being worrying doesn't make it exaggerated. Class 6."
+    },
+    "vf-rie-05": {
+      "enunciado": "A wooden bridge has a loose board. “Use the other bridge until this board is replaced and tested” meets what is asked of a provisional measure.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It protects whoever crosses, costs little and says when it ends. Class 6."
+    },
+    "vf-rie-06": {
+      "enunciado": "A sign asks people to close a faulty gate properly. Adding “with the sign up, the gate is no longer a problem” promises more than is known.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The sign may lower the risk. It doesn't fix the gate or guarantee that each person reads it. Class 6."
+    },
+    "vf-rie-07": {
+      "enunciado": "Nobody has counted how often a doorbell fails. Writing “risk: 3 out of 5” gives whoever decides a measure of how often it fails.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's an opinion dressed up as a measurement. Without a count, say what was tested and what's missing. Class 6."
+    },
+    "vf-rie-08": {
+      "enunciado": "You sent a report with 9 faults. The next day you see there are 5: you counted four of them twice. Even though the number went down, both versions have to be corrected, and people told.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If only one is corrected, the versions contradict each other. Without the notice, whoever decides keeps using the 9. Class 6."
+    },
+    "vf-rie-09": {
+      "enunciado": "The technical version says nothing was tested at night. The executive one leaves that out, and the place will be used at night. Its sentences are true, and that's enough for it not to falsely reassure.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It's missing a limitation that could change the decision. A text made of true sentences can also falsely reassure by what it leaves out. Class 6."
+    },
+    "vf-rie-10": {
+      "enunciado": "Today all 40 seats in a movie theater were checked, and all 40 are firm. The sentence “Today the 40 seats are firm” reassures and stays within what is known.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Every seat was checked, and the sentence is about today. Good news can be told in full too. Class 6."
+    },
+    "vf-exp-01": {
+      "enunciado": "Two bars show 96 and 98, with the axis starting at 0, and they look almost the same. The chart is misleading: to show it properly, the axis should start at 95.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "They look almost the same because they are. Starting at 95, one bar would be three times as long as the other. Class 7."
+    },
+    "vf-exp-02": {
+      "enunciado": "A chart puts together one kiosk's sales per day and another's per week. To compare the two bars, first they have to be put in the same period.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A week adds up seven days: the longer bar may belong to the one that sells less. Class 7."
+    },
+    "vf-exp-03": {
+      "enunciado": "At a fair, stall A sold 90% of what it brought and stall B, 60%. Those two facts show that A sold more things.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It depends on how much each one brought: 9 of 10 is fewer than 60 of 100. Class 7."
+    },
+    "vf-exp-04": {
+      "enunciado": "Three lines on a chart are told apart by color. Writing the name next to each one lets people read it printed in gray too.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That way the fact doesn't depend on color. It also helps people who can't tell some colors apart. Class 7."
+    },
+    "vf-exp-05": {
+      "enunciado": "Someone asks whether your count includes the holidays. Saying “Yes, they're rows 12 and 13” answers without presenting everything again.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It points to the fact that answers, and whoever asked can look at it. Class 7."
+    },
+    "vf-exp-06": {
+      "enunciado": "A chart shows the books lent each month. The description “Twelve bars with their title and months” tells someone who can't see it what to notice.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It says how it's made. How many were lent and in which months it changed is missing. Class 7."
+    },
+    "vf-exp-07": {
+      "enunciado": "“With the new hours, something will change in sales” is a prediction that can be put to the test in the oral.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Almost any result fits it, so it can't fail. It would need a number and a reason. Class 8."
+    },
+    "vf-exp-08": {
+      "enunciado": "In the oral, predicting 8, counting 11 and explaining what was left out shows more than predicting 11 and being right without giving a reason.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "What counts is the reasoning. A wrong prediction that's well explained lets people see it; a right one with no reason doesn't. Class 8."
+    },
+    "vf-exp-09": {
+      "enunciado": "You counted correctly: 18 of 30 seeds sprouted. Someone shows that one tray got no water. Your 18 becomes false and has to come out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "18 sprouted, and that's still true. What changes is the conclusion: some may not have sprouted for lack of water. Class 7."
+    },
+    "vf-exp-10": {
+      "enunciado": "Someone objects that your chart has no date, and they're right. Saying it on the spot and adding it later answers the objection, and your count doesn't change.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The objection is about a fact that wasn't written down, not about the count or the conclusion. Class 7."
+    }
+  }
+}
