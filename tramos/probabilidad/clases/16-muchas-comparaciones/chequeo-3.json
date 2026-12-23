@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una empresa de encomiendas probó 10 cambios en sus etiquetas para que se pierdan menos paquetes. Decidió antes usar la corrección de Bonferroni con un 5 % en total. El cambio más llamativo dio un valor p de 1 de cada 100. ¿Qué informa?",
+      "opciones": [
+        "Que cumple la regla, porque 1 de cada 100 es menos que 5",
+        "Que no cumple la regla, y que por lo tanto el cambio no sirve",
+        "Que no cumple la regla, y que se puede volver a probar solo"
+      ],
+      "correcta": 2,
+      "explicacion": "El umbral es 5 ÷ 10 = 0,5 de cada 100, y 1 no llega. Con la otra cuenta, 1 × 10 = 10, que pasa de 5. No cumplir la regla no muestra que el cambio no sirva: con el umbral más bajo se escapan más cambios que sí funcionan. Queda como pista, y una prueba nueva con ese solo cambio puede usar el 5."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos equipos analizan los mismos datos de 20 comparaciones. Uno usa el umbral de 5 % en cada una y el otro, 0,25 %. En realidad, tres de los cambios sirven. ¿Qué cabe esperar del segundo equipo?",
+      "opciones": [
+        "Menos hallazgos falsos y más chances de perderse alguno de los tres",
+        "Menos hallazgos falsos y las mismas chances de encontrar los tres",
+        "Los mismos hallazgos falsos y más chances de encontrar los tres"
+      ],
+      "correcta": 0,
+      "explicacion": "El umbral no sabe cuáles sirven. Pasan menos cambios inútiles y también menos de los que funcionan. Es el mismo intercambio que al subir la exigencia de una alarma. Para mejorar en los dos lados hay que juntar más datos."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la app ficticia de colectivos: 30 textos probados y el mejor con un valor p de 1 de cada 100. ¿Qué hacés con la app y qué hacés con las 4000 paradas? Da los números que usás.",
+      "respuesta_modelo": "Con 30 comparaciones se esperan hasta 1,5 hallazgos falsos, y el umbral corregido es 5 ÷ 30 = 0,17 de cada 100: el 1 no llega. En la app lo cambiaría, porque es gratis y se deshace, y diría que es una pista. Antes de imprimirlo en 4000 paradas, probaría de nuevo ese texto solo, con otras personas.",
+      "explicacion": "El dato es el mismo en las dos propuestas. Lo que cambia es lo que cuesta equivocarse. También vale no tocar la app hasta repetir la prueba, si decís por qué. Lo que no se sostiene es imprimir porque «1 es menos que 5», ni descartar el texto porque «no pasó»."
+    }
+  ]
+}

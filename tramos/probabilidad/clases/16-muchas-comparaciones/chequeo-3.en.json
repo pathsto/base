@@ -1,0 +1,28 @@
+{
+  "original": "a48e862bbb3a",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A parcel company tested 10 changes to its labels so that fewer parcels get lost. It decided beforehand to use the Bonferroni correction with 5% in total. The most striking change gave a p-value of 1 out of every 100. What does it report?",
+      "opciones": [
+        "That it meets the rule, because 1 out of every 100 is less than 5",
+        "That it doesn't meet the rule, and that the change is therefore no use",
+        "That it doesn't meet the rule, but can be tested again on its own"
+      ],
+      "explicacion": "The cutoff is 5 ÷ 10 = 0.5 out of every 100, and 1 doesn't reach it. With the other calculation, 1 × 10 = 10, which is over 5. Not meeting the rule doesn't show that the change is no use: with the lower cutoff, more changes that do work slip through. It stays as a lead, and a new test with that change alone can use the 5."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Two teams analyze the same data from 20 comparisons. One uses the 5% cutoff for each and the other, 0.25%. In reality, three of the changes work. What can be expected of the second team?",
+      "opciones": [
+        "Fewer false findings and a greater chance of missing one of the three",
+        "Fewer false findings and the same chance of finding all three",
+        "The same false findings and a greater chance of finding all three"
+      ],
+      "explicacion": "The cutoff doesn't know which ones work. Fewer useless changes pass, and fewer of the ones that work do too. It's the same trade-off as when you make an alarm more demanding. To improve on both sides you have to collect more data."
+    },
+    "c3-3": {
+      "enunciado": "Go back to the fictional bus app: 30 texts tested and the best one with a p-value of 1 out of every 100. What do you do with the app and what do you do with the 4,000 stops? Give the numbers you use.",
+      "respuesta_modelo": "With 30 comparisons up to 1.5 false findings are expected, and the corrected cutoff is 5 ÷ 30 = 0.17 out of every 100: the 1 doesn't reach it. In the app I'd change it, because it's free and can be undone, and I'd say it's a lead. Before printing it at 4,000 stops, I'd test that text again on its own, with other people.",
+      "explicacion": "The fact is the same in both proposals. What changes is the cost of being wrong. It's also valid not to touch the app until the test is repeated, if you say why. What doesn't hold up is printing because “1 is less than 5”, or ruling out the text because “it didn't pass”."
+    }
+  }
+}
