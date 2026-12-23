@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Tres pasajeros suben a una combi con tres asientos libres y cada uno ocupa uno. Importa quién se sienta en cada lugar. ¿De cuántas maneras se pueden sentar?",
+      "opciones": [
+        "9",
+        "6",
+        "3"
+      ],
+      "correcta": 1,
+      "explicacion": "El primer asiento tiene 3 opciones; el segundo, 2, y el último, 1: 3 × 2 × 1 = 6. Con P, Q y R: PQR, PRQ, QPR, QRP, RPQ y RQP. Si contestaste 9, hiciste 3 × 3, que cuenta otra cosa: elegir un pasajero y un asiento. Si contestaste 3, miraste solo quién va en el primer asiento y no lo que cambia después."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Una encuesta ficticia tiene tres preguntas de sí o no, y hay que contestar las tres. Alguien las contesta tirando una moneda pareja para cada una. ¿Cuál es la probabilidad de que queden exactamente dos «sí»?",
+      "opciones": [
+        "3/8",
+        "1/4",
+        "2/3"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay 2 × 2 × 2 = 8 maneras de contestar, igual de probables porque la moneda es pareja y una tirada no influye en otra. Con exactamente dos «sí» hay tres: SSN, SNS y NSS. Si elegiste 1/4, contaste los totales posibles (0, 1, 2 o 3 «sí») como si pesaran igual: ninguno y tres salen de un caso cada uno; uno y dos, de tres. 2/3 es la parte de las preguntas que quedó en «sí», no una probabilidad."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Otro juego de feria, ficticio: se tiran dos dados parejos, uno no influye en el otro, y se resta el menor del mayor. Si son iguales, da 0. El dueño dice: «Hay seis resultados, de 0 a 5, así que cada uno sale 1 de cada 6 veces». ¿Es verdad para el 0? ¿Y para los demás? ¿A qué número le apostarías?",
+      "respuesta_modelo": "Para el 0 es verdad: sale de 6 casillas de 36. Para el 3 también, con otras 6. Para los otros no: el 1 sale de 10, el 2 de 8, el 4 de 4 y el 5 de 2. Conviene apostar al 1, con 10/36, unas 28 de cada 100.",
+      "explicacion": "Hay que volver a los 36 pares y contar. El dueño acierta con el 0 y con el 3, pero de casualidad: su razón no sirve, porque los seis resultados no pesan igual. Comprobá el total: 6 + 10 + 8 + 6 + 4 + 2 = 36. Si elegiste el 0 porque «los dobles son seis», no contaste que el 1 aparece a los dos lados de la diagonal, 5 y 5. Si dijiste que el 3 no coincide, revisá sus casillas: 1-4, 2-5, 3-6 y las tres al revés."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Un menú ficticio tiene tres entradas (sopa, empanada, ensalada) y cuatro principales (pescado, pollo, pastas, tortilla). ¿Cuántos menús de una entrada y un principal llevan sopa, pescado o las dos cosas?",
+      "opciones": [
+        "7",
+        "6",
+        "12"
+      ],
+      "correcta": 1,
+      "explicacion": "Con sopa hay 4 menús y con pescado hay 3. El de sopa y pescado está en los dos grupos: 4 + 3 − 1 = 6. Si contestaste 7, lo contaste dos veces. En una tabla de 3 por 4 se ve: son la fila de la sopa y la columna del pescado, que comparten una casilla. 12 es el total de menús."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Se tiran dos dados. Alguien dice «los dos muestran un número par». ¿En cuántas de las 36 casillas esa frase es falsa?",
+      "opciones": [
+        "En 9",
+        "En 18",
+        "En 27"
+      ],
+      "correcta": 2,
+      "explicacion": "La frase es falsa cuando al menos un dado muestra impar. Los dos pares son 3 × 3 = 9 casillas, así que quedan 36 − 9 = 27. Si contestaste 9, contaste «los dos impares», que es una parte de la negación. Si contestaste 18, contaste «uno par y el otro impar», que es la otra parte: 9 + 18 = 27."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Una rifa ficticia tiene cinco números y Nora compró el 1 y el 2. Se sacan dos papelitos al azar, y el primero no vuelve a la bolsa. ¿Cuál es la probabilidad de que salga al menos un número de Nora? Después predecí si sube o baja cuando el primer papelito vuelve a la bolsa, y contalo.",
+      "respuesta_modelo": "Sin devolver hay 10 parejas y solo 3 no tienen números de Nora: 3-4, 3-5 y 4-5. Son 7 de 10, 70 de cada 100. Con orden da 14 de 20, lo mismo. Si el papelito vuelve, hay 5 × 5 = 25 casos y 9 no tienen números de Nora: 16 de 25, 64 de cada 100. Baja.",
+      "explicacion": "Primero, ¿se repite? En el sorteo original, no. ¿Importa el orden? No para Nora, y las 10 parejas pesan igual, así que podés usar 10 o 20 mientras cuentes igual arriba y abajo. Al devolver el papelito, un número de otra persona puede salir dos veces, y Nora pierde más seguido. En ese caso no uses las 15 parejas sin orden: 3-3 sale de un caso y 3-4 de dos. Si te dio 8 de 10, sumaste 4 parejas con el 1 y 4 con el 2, y contaste dos veces la 1-2. Todo esto supone papelitos iguales y mezclados."
+    }
+  ]
+}

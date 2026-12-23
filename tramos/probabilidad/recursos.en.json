@@ -1,5 +1,5 @@
 {
-  "original": "3afd8a61f29f",
+  "original": "c1dbbb24897a",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -8,6 +8,14 @@
     "im-casos": {
       "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",
       "por_que": "Class 2. In activity 8.2, compare the list, the table and the tree: all three must give the same cases. In 8.3, count the pairs of vegetables: lettuce and tomato is the same pair as tomato and lettuce. English edition: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
+    },
+    "espacio-muestral": {
+      "titulo": "Sample space (Spanish edition)",
+      "por_que": "Class 2. The example with two coins shows that heads then tails and tails then heads are two cases. The English edition adds two dice with 36 equally likely pairs: https://en.wikipedia.org/wiki/Sample_space"
+    },
+    "im-varios-pasos": {
+      "titulo": "Grade 7, unit 8, lesson 9: multi-step experiments (in Spanish)",
+      "por_que": "Class 2. In 9.4, two cards are drawn without putting the first one back. The summary says when dividing favorable cases by total cases is valid. English edition: https://im.kendallhunt.com/MS/students/2/8/9/index.html"
     },
     "cumpleanos": {
       "titulo": "Birthday problem (Spanish edition)",

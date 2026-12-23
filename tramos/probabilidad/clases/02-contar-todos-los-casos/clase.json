@@ -1,0 +1,131 @@
+{
+  "id": "probabilidad/02",
+  "titulo": "Contar todos los casos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Contar los elementos de una unión sin repetir los que están en los dos conjuntos, y negar una frase con «y», como en el tramo Lógica y matemática discreta.",
+    "Pasar una fracción a «tantas de cada 100», por ejemplo 1/4 a 25 de cada 100."
+  ],
+  "entender": [
+    "Por qué un conteo necesita dos datos, si se puede repetir y si importa el orden, y por qué sin ellos la consigna tiene más de una respuesta.",
+    "Por qué dividir casos favorables por casos totales da mal cuando los casos no son igual de probables, como las sumas de dos dados."
+  ],
+  "construir": {
+    "que": "Una planilla de conteos hechos a mano, con los casos escritos, y una nota corta que corrige un cálculo de probabilidad ajeno y dice qué supone.",
+    "comprobar": "Contá cada caso con dos métodos, por ejemplo lista y tabla: tienen que dar los mismos casos, no solo el mismo total. Probá con las sumas de dos dados: las casillas de las 11 sumas tienen que dar 36. Si a cada suma le das 1 de 11, estás tratando como iguales casos que no lo son."
+  },
+  "objetivos": [
+    "Escribir todos los casos de una situación con una lista ordenada, una tabla o un árbol, sin omitir ni repetir ninguno.",
+    "Decidir, antes de contar, si se puede repetir y si importa el orden, y contar según esa decisión.",
+    "Encontrar en un conteo el caso que se contó dos veces y corregir el total.",
+    "Decidir si los casos son igual de probables antes de dividir favorables por totales, y escribir qué se supone."
+  ],
+  "requiere": [],
+  "minutos": 278,
+  "bibliografia": [
+    {
+      "ref": "im-casos",
+      "grupo": "base",
+      "para_que": "En castellano; tiene edición en inglés. La comparación de la lista, la tabla y el árbol de la lectura 1 sale de la actividad 8.2, y la primera parte de la práctica usa las actividades 8.2 y 8.3."
+    },
+    {
+      "ref": "espacio-muestral",
+      "grupo": "base",
+      "para_que": "En castellano; la edición en inglés, «Sample space», trae además los 36 pares de dos dados y sus sumas, de donde sale la lectura 3. En la castellana, mirá el ejemplo de las dos monedas y «Espacio probabilístico discreto equiprobable»."
+    },
+    {
+      "ref": "im-varios-pasos",
+      "grupo": "profundizar",
+      "para_que": "En castellano; tiene edición en inglés. Después de la clase, resolvé la 9.4: sacar dos tarjetas de cinco sin devolver la primera. La página no trae las respuestas: comprobá tu lista con una tabla de 5 por 5 sin la diagonal."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El cartel de la feria · 10 min",
+      "texto": "Caso ficticio. En una feria, un juego consiste en tirar dos dados y sumarlos. El cartel dice: «Ganás con 2, 3, 4, 10, 11 o 12. Son 6 de las 11 sumas posibles: ¡más de la mitad!». ¿Le creés? Sin tirar ningún dado, escribí cómo harías para saber cada cuánto se gana y qué número te parece. Anotá también qué parte de tu respuesta no podés justificar todavía. Guardá lo que escribiste.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Contar, negar y pasar a porcentaje · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Lista, tabla y árbol · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "¿Se repite? ¿Importa el orden? · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuándo se puede dividir · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Contar a mano y comprobar · 145 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá la planilla del club · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 30 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y el caso que la cambió · 25 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

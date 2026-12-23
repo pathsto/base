@@ -38,6 +38,7 @@
     {
       "numero": 2,
       "titulo": "Contar todos los casos",
+      "carpeta": "02-contar-todos-los-casos",
       "practica": "Comparar la lista, la tabla y el árbol de la lección 8 de Illustrative Mathematics, grado 7, unidad 8. Contar a mano turnos y menús, primero cuando importa el orden y después cuando no. Buscar un caso contado dos veces y otro donde los resultados no son igual de probables."
     },
     {

@@ -23,6 +23,28 @@
       "por_que": "Clase 2. En la actividad 8.2, compará la lista, la tabla y el árbol: los tres tienen que dar los mismos casos. En la 8.3, contá los pares de vegetales: lechuga y tomate es el mismo par que tomate y lechuga. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
     },
     {
+      "id": "espacio-muestral",
+      "titulo": "Espacio muestral",
+      "url": "https://es.wikipedia.org/wiki/Espacio_muestral",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 2. El ejemplo de las dos monedas muestra que cara y cruz, y cruz y cara, son dos casos. La edición en inglés suma dos dados con 36 pares igual de probables: https://en.wikipedia.org/wiki/Sample_space"
+    },
+    {
+      "id": "im-varios-pasos",
+      "titulo": "Grado 7, unidad 8, lección 9: Experimentos de varios pasos",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/9/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 2. En la 9.4 se sacan dos tarjetas sin devolver la primera. El resumen dice cuándo vale dividir casos favorables por totales. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/9/index.html"
+    },
+    {
       "id": "cumpleanos",
       "titulo": "Paradoja del cumpleaños",
       "url": "https://es.wikipedia.org/wiki/Paradoja_del_cumplea%C3%B1os",
