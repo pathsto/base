@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «La maqueta de cartón pesaba 3 kilos el lunes y 4 el martes. Así que alguien le agregó una pieza.» ¿Qué situación muestra que la conclusión no se sigue?",
+      "opciones": [
+        "El lunes nadie la pesó: los 3 kilos son un cálculo a ojo.",
+        "Una gotera la mojó durante la noche y el cartón absorbió un kilo de agua.",
+        "La balanza del martes marca un kilo de más: la maqueta pesaba 3.",
+        "Alguien le agregó una torre de un kilo el martes a la mañana."
+      ],
+      "correcta": 1,
+      "explicacion": "**La gotera** deja las dos razones en pie: pesaba 3 y después 4. La conclusión es falsa, porque nadie agregó una pieza. **Que nadie la pesara** y **que la balanza ande mal** cambian una razón. Son buenas dudas, pero contestan otra pregunta: si las razones son ciertas. **La torre** hace cierta la conclusión, así que no rompe nada."
+    },
+    {
+      "id": "d1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Reconstruiste este argumento: «Hay que cambiar la cerradura. Se traba todos los días, y una cerradura que se traba termina rompiéndose». Pusiste como conclusión «conviene cambiar la cerradura». Un agente contesta: «Todavía no. La conclusión es “termina rompiéndose”, porque está al final». ¿Qué hacés primero?",
+      "opciones": [
+        "Cambio la ficha, porque el agente explicó su razón.",
+        "Le contesto que la ficha está bien y le pido que ponga «logrado».",
+        "Le pego la ficha a otro agente y me quedo con lo que digan dos de tres.",
+        "Leo los renglones con «por lo tanto» en un sentido y en el otro, y veo cuál apoya a cuál."
+      ],
+      "correcta": 3,
+      "explicacion": "**Leer con «por lo tanto»** comprueba lo que dijo el agente con el texto. «Se traba y va a romperse; por lo tanto, conviene cambiarla» tiene sentido. Al revés no: que convenga cambiarla no es una razón para que se rompa. Tu ficha estaba bien, y el lugar en el texto no decide. **Cambiar la ficha** acepta una regla falsa porque vino con una explicación. **Pedir que ponga «logrado»** no muestra nada. **Votar entre agentes** cuenta opiniones: dos pueden repetir el mismo error."
+    },
+    {
+      "id": "d1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un manojo hay 8 llaves. «Probé tres y ninguna abre el candado. Ninguna de las ocho lo abre.» ¿Cuál corrección llega justo hasta donde llegan las razones?",
+      "opciones": [
+        "«Ninguna de las tres que probé lo abre. Faltan probar cinco.»",
+        "«Todavía no se sabe nada de las llaves.»",
+        "«La que lo abre está entre las cinco que faltan.»",
+        "«Casi seguro ninguna de las ocho lo abre.»"
+      ],
+      "correcta": 0,
+      "explicacion": "**La primera** dice todo lo que se probó y marca qué falta. **«No se sabe nada»** se queda corta: de tres llaves ya se sabe. **«Está entre las cinco»** da por hecho que alguna abre, y nadie lo mostró: el manojo puede ser de otro candado. **«Casi seguro»** suaviza la conclusión, pero sigue hablando de cinco llaves que nadie probó."
+    }
+  ]
+}

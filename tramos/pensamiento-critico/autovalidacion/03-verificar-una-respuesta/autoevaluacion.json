@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un hostel tiene 12 opiniones publicadas: 3 hablan bien y 9 se quejan del ruido. Un asistente te resume: «Hay opiniones que elogian la limpieza [opinión 2], el desayuno [opinión 5] y la ubicación [opinión 11]». Cotejaste las tres citas y las tres lo dicen. ¿Qué hacés con el resumen?",
+      "opciones": [
+        "Lo uso como está: las tres citas sostienen su frase.",
+        "Lo descarto: si no contó las quejas, las tres citas también deben de ser falsas.",
+        "Me quedo con las tres frases y agrego lo que falta: 9 de las 12 se quejan del ruido.",
+        "Le pregunto al asistente si el hostel es bueno y uso lo que conteste."
+      ],
+      "correcta": 2,
+      "explicacion": "**Agregar lo que falta** es lo que corrige el resumen. Cada frase es cierta y el conjunto engaña, porque dejó afuera lo que dice la mayoría. **Usarlo como está** confunde dos preguntas: si cada cita es buena y si alcanzan para decidir. **Descartar las citas** tampoco: las leíste y dicen eso. **Preguntarle al asistente** vuelve a la misma fuente, cuando ya tenés las 12 opiniones para leer."
+    },
+    {
+      "id": "d3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Le pegás tu nota a un agente para que la valide. Contesta: «¡Excelente trabajo! Los cuatro objetivos están logrados. Tu nota es clara y equilibrada». No agrega nada más. ¿Qué sabés?",
+      "opciones": [
+        "Que la nota está bien, porque un agente no tiene motivos para elogiar de más.",
+        "Que la nota está mal, porque los elogios suelen tapar un problema.",
+        "Que la nota está bien escrita, aunque falte revisar los datos.",
+        "Nada que puedas comprobar todavía: falta qué frase tuya cumple cada objetivo y con qué dato la comparó."
+      ],
+      "correcta": 3,
+      "explicacion": "**Todavía nada comprobable.** El elogio serviría para cualquier nota. Pedile, por cada objetivo, tu frase exacta y el dato, y buscalos vos. **Que no tenga motivos** no alcanza: puede aprobar de más sin querer engañarte. **Que esté mal** tampoco se sigue: una respuesta sin apoyo no prueba lo contrario. **Que esté bien escrita** también lo dice sin mostrar nada."
+    },
+    {
+      "id": "d3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Querés saber cuántas sillas entran en un salón. Ya calculaste 60 con las medidas, y querés usar un asistente para detectar un error tuyo. ¿Qué le escribís?",
+      "opciones": [
+        "Le paso las medidas, le pido su cuenta paso a paso y después la comparo con la mía.",
+        "«Calculé 60. ¿Está bien?»",
+        "«Calculé 60, pero seguro que entran más. ¿Cuántas ponés vos?»",
+        "«¿Cuántas sillas entran, más o menos, en un salón común?»"
+      ],
+      "correcta": 0,
+      "explicacion": "**Pedirle la cuenta sin darle tu cifra** hace que su número salga de las medidas. Si no coinciden, las dos cuentas a la vista muestran dónde se separan. **«¿Está bien?»** le da el 60 antes de empezar, y un «sí» no muestra ninguna cuenta. **Decirle que seguro entran más** empuja la respuesta para un lado. **El salón común** no es el tuyo: sin las medidas, la cifra no se puede comparar con nada."
+    }
+  ]
+}

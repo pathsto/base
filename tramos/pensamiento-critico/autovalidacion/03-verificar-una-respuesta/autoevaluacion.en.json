@@ -1,0 +1,35 @@
+{
+  "original": "e26bf1adcb9e",
+  "preguntas": {
+    "d3-1": {
+      "enunciado": "Fictional case. A hostel has 12 published reviews: 3 are positive and 9 complain about the noise. An assistant gives you this summary: “There are reviews that praise the cleanliness [review 2], the breakfast [review 5] and the location [review 11]”. You checked the three citations and all three say it. What do you do with the summary?",
+      "opciones": [
+        "I use it as it is: the three citations support their sentence.",
+        "I discard it: if it did not mention the complaints, the three citations must be false too.",
+        "I keep the three sentences and add what is missing: 9 of the 12 complain about the noise.",
+        "I ask the assistant whether the hostel is good and use what it answers."
+      ],
+      "explicacion": "**Adding what is missing** is what corrects the summary. Each sentence is true and the whole is misleading, because it left out what most of them say. **Using it as it is** confuses two questions: whether each citation is good and whether they are enough to decide. **Discarding the citations** does not work either: you read them and they say that. **Asking the assistant** goes back to the same source, when you already have the 12 reviews to read."
+    },
+    "d3-2": {
+      "enunciado": "Fictional case. You paste your note into an agent so that it validates it. It answers: “Excellent work! All four objectives are achieved. Your note is clear and balanced”. It adds nothing else. What do you know?",
+      "opciones": [
+        "That the note is fine, because an agent has no reason to praise too much.",
+        "That the note is wrong, because praise usually covers up a problem.",
+        "That the note is well written, although the facts still have to be checked.",
+        "Nothing you can check yet: it is missing which sentence of yours meets each objective and which fact it was compared with."
+      ],
+      "explicacion": "**Nothing you can check yet.** The praise would fit any note. Ask it, for each objective, for your exact sentence and the fact, and look for them yourself. **That it has no reason to** is not enough: it can approve too much without meaning to mislead you. **That the note is wrong** does not follow either: an answer without support does not prove the opposite. **That it is well written** is also something it says without showing anything."
+    },
+    "d3-3": {
+      "enunciado": "Fictional case. You want to know how many chairs fit in a room. You have already worked out 60 from the measurements, and you want to use an assistant to catch a mistake of yours. What do you write?",
+      "opciones": [
+        "I give it the measurements, ask for its calculation step by step and then compare it with mine.",
+        "“I worked out 60. Is that right?”",
+        "“I worked out 60, but surely more will fit. How many would you put?”",
+        "“How many chairs fit, more or less, in an ordinary room?”"
+      ],
+      "explicacion": "**Asking for the calculation without giving your figure** makes its number come from the measurements. If they do not match, the two calculations side by side show where they part. **“Is that right?”** gives it the 60 before it starts, and a “yes” shows no calculation. **Telling it that surely more will fit** pushes the answer one way. **The ordinary room** is not yours: without the measurements, there is nothing to compare the figure with."
+    }
+  }
+}
