@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En `cuentas` están los pares de un texto sobre el clima, guardados como en la clase. ¿Qué expresión dice cuántas veces vino «frío» justo después de «hace»?",
+      "tipo": "opcion",
+      "opciones": [
+        "`cuentas[\"frío\"][\"hace\"]`",
+        "`cuentas[\"hace\"][\"frío\"]`",
+        "`cuentas[\"hace frío\"]`"
+      ],
+      "correcta": 1,
+      "explicacion": "`cuentas[\"hace\"][\"frío\"]`. La primera clave elige la fila del token que ya salió. La segunda busca, en esa fila, el que vino detrás. Al revés, la expresión pregunta cuántas veces vino «hace» después de «frío», que es otro par. Con `\"hace frío\"` se busca un solo token con un espacio adentro, y `split` no devuelve ninguno así."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "En la tercera lectura, la lista era `[\"hoy\", \"llueve\", \"y\", \"hoy\", \"sopla\", \"<fin>\"]`. Escribí de memoria los tres renglones que faltaban, después del de `llueve`, y decí por qué el último es distinto.",
+      "tipo": "abierta",
+      "respuesta_modelo": "`y {'hoy': 1}`, `sopla {'<fin>': 1}` y `<fin> {}`. El último está vacío porque ningún par empieza con `<fin>`.",
+      "explicacion": "`y {'hoy': 1}`, `sopla {'<fin>': 1}` y `<fin> {}`. El último está vacío porque ningún par empieza con `<fin>`. La fila de `<fin>` existe porque el primer bucle la crea para todos los tokens. El segundo bucle no le suma nada: `actual` llega a valer `<fin>` recién al final de la última vuelta, y ya no hay otra. El error más probable es escribir `{'<fin>': 1}` en su propia fila: ese 1 está en la fila de `sopla`."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Alguien quiere ahorrarse un bucle y crea la fila en el momento:\n\n```python\ntokens = [\"no\", \"y\", \"no\", \"y\", \"sí\", \"<fin>\"]\ncuentas = {}\nactual = \"\"\nfor siguiente in tokens:\n    cuentas[siguiente] = {}\n    if actual != \"\":\n        fila = cuentas[actual]\n        if siguiente in fila:\n            fila[siguiente] = fila[siguiente] + 1\n        else:\n            fila[siguiente] = 1\n    actual = siguiente\nprint(cuentas[\"no\"], cuentas[\"y\"])\n```\n\n¿Qué sale? ¿Qué debería salir? ¿Lo descubrirías mirando si cada fila suma 1?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `{'y': 1} {'sí': 1}` y debería salir `{'y': 2} {'no': 1, 'sí': 1}`. No se descubre con la suma: las dos filas equivocadas también suman 1.",
+      "explicacion": "Sale `{'y': 1} {'sí': 1}` y debería salir `{'y': 2} {'no': 1, 'sí': 1}`. No se descubre con la suma: las dos filas equivocadas también suman 1. Cada vez que un token reaparece, la línea 5 cambia su fila por una vacía y borra lo contado. Por eso queda solo lo último que vino después de cada uno. Se descubre contando a mano la fila de un token repetido, o sumando todas las cuentas: hay 6 tokens, tiene que haber 5 pares, y quedan 3. El error más probable es pensar que asignar `{}` a una clave que ya existe no hace nada."
+    }
+  ]
+}

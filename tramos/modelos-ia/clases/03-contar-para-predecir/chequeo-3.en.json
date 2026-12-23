@@ -1,0 +1,24 @@
+{
+  "original": "08df1ac33339",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. `counts` holds the pairs of a text about the weather, stored as in the class. Which expression says how many times “cold” came right after “very”?",
+      "opciones": [
+        "`counts[\"cold\"][\"very\"]`",
+        "`counts[\"very\"][\"cold\"]`",
+        "`counts[\"very cold\"]`"
+      ],
+      "explicacion": "`counts[\"very\"][\"cold\"]`. The first key chooses the row of the token that already came out. The second one looks, in that row, for the one that came after it. The other way round, the expression asks how many times “very” came after “cold”, which is another pair. With `\"very cold\"` you look for a single token with a space inside, and `split` never returns one like that."
+    },
+    "c3-2": {
+      "enunciado": "In the third reading, the list was `[\"it\", \"rains\", \"and\", \"it\", \"blows\", \"<end>\"]`. Write from memory the three lines that were missing, after the one for `rains`, and say why the last one is different.",
+      "respuesta_modelo": "`and {'it': 1}`, `blows {'<end>': 1}` and `<end> {}`. The last one is empty because no pair starts with `<end>`.",
+      "explicacion": "`and {'it': 1}`, `blows {'<end>': 1}` and `<end> {}`. The last one is empty because no pair starts with `<end>`. The row for `<end>` exists because the first loop creates it for every token. The second loop adds nothing to it: `current` only becomes `<end>` at the end of the last round, and there is no other one. The most likely mistake is to write `{'<end>': 1}` in its own row: that 1 is in the row for `blows`."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Someone wants to save a loop and creates the row on the spot:\n\n```python\ntokens = [\"no\", \"and\", \"no\", \"and\", \"yes\", \"<end>\"]\ncounts = {}\ncurrent = \"\"\nfor following in tokens:\n    counts[following] = {}\n    if current != \"\":\n        row = counts[current]\n        if following in row:\n            row[following] = row[following] + 1\n        else:\n            row[following] = 1\n    current = following\nprint(counts[\"no\"], counts[\"and\"])\n```\n\nWhat comes out? What should come out? Would you find out by checking whether each row adds up to 1?",
+      "respuesta_modelo": "`{'and': 1} {'yes': 1}` comes out and `{'and': 2} {'no': 1, 'yes': 1}` should come out. You do not find out with the sum: the two wrong rows also add up to 1.",
+      "explicacion": "`{'and': 1} {'yes': 1}` comes out and `{'and': 2} {'no': 1, 'yes': 1}` should come out. You do not find out with the sum: the two wrong rows also add up to 1. Each time a token appears again, line 5 replaces its row with an empty one and erases what was counted. That is why only the last thing that came after each one is left. You find out by counting by hand the row of a repeated token, or by adding up all the counts: there are 6 tokens, there have to be 5 pairs, and 3 are left. The most likely mistake is to think that assigning `{}` to a key that already exists does nothing."
+    }
+  }
+}

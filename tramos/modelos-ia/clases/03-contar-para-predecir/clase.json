@@ -1,0 +1,173 @@
+{
+  "id": "modelos-ia/03",
+  "titulo": "Contar para predecir",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, contá con un diccionario cuántas veces aparece cada palabra y decí qué pasa con una clave que no está.",
+    "De la clase 12 de Programación, decí cuándo dos nombres se refieren a un mismo diccionario.",
+    "De la clase 13 de Programación, seguí una llamada a una función y decí qué devuelve.",
+    "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta. Si no podés usar Python, la práctica también se hace en papel."
+  ],
+  "entender": [
+    "Cómo un conteo de pares se convierte en un número para cada continuación posible, y por qué se divide por el total de la fila y no por el del texto.",
+    "Por qué el final del texto lleva un token propio y por qué su fila, sin cuentas, no puede sumar 1.",
+    "Qué diferencia hay entre «0 de 3», «0 de 0» y una palabra que no está, y por qué que las filas sumen 1 no prueba que la tabla esté bien."
+  ],
+  "construir": {
+    "que": "Un programa corto de Python que lee un texto desde un archivo, cuenta qué token sigue a cada uno, pasa las cuentas a proporciones y controla cada fila.",
+    "comprobar": "Con «el gato come y el gato duerme y el perro come solo» tiene que dar la misma tabla que hiciste a mano: después de «el», 0,67 para «gato» y 0,33 para «perro», 12 cuentas en total y la fila de `<fin>` vacía. Una versión que reparte en partes iguales entre las continuaciones distintas también da filas que suman 1 y 12 cuentas: se descubre porque después de «el» da 0,5 y 0,5."
+  },
+  "objetivos": [
+    "Construir a mano la tabla de pares de un texto de doce palabras y pasar cada fila a proporciones.",
+    "Leer un texto desde un archivo con `encoding=\"utf-8\"` y decir qué tokens salen antes de correr el programa.",
+    "Completar un programa que guarda una fila de cuentas por token y comparar su salida con la tabla hecha a mano.",
+    "Comprobar que cada fila con cuentas suma 1, con una tolerancia, y explicar por qué una fila sin cuentas no puede sumarlo.",
+    "Decidir si una tabla sirve para predecir qué sigue, con una prueba que vaya más allá de que las filas sumen 1."
+  ],
+  "requiere": [],
+  "minutos": 267,
+  "bibliografia": [
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. En §3.1.2 están la cuenta de esta clase y la nota sobre el símbolo de final. Compará el ejemplo de las tres frases con tu tabla: ahí también hay un símbolo de comienzo. Podés saltear las fórmulas de antes."
+    },
+    {
+      "ref": "n-grama",
+      "grupo": "base",
+      "para_que": "Leé la introducción y «Modelo de n-grama». ¿Qué nombre recibe un par de palabras seguidas? El artículo está en español."
+    },
+    {
+      "ref": "python-archivos",
+      "grupo": "base",
+      "para_que": "Leé el comienzo de la sección 7.2. ¿Qué codificación usa `open` si no se la indicás? ¿Qué hace `with` al terminar?"
+    },
+    {
+      "ref": "python-decimales",
+      "grupo": "base",
+      "para_que": "Leé hasta el ejemplo que usa `round` antes de sumar tres veces 0.1. ¿Por qué no arregla la comparación?"
+    },
+    {
+      "ref": "python-diccionarios",
+      "grupo": "base",
+      "para_que": "Leé el comienzo de la sección 5.5. ¿Qué pasa al pedir una clave que no está?"
+    },
+    {
+      "ref": "python-numeros",
+      "grupo": "base",
+      "para_que": "Buscá qué devuelve siempre `/`."
+    },
+    {
+      "ref": "python-tipos",
+      "grupo": "base",
+      "para_que": "Buscá `str.split`. ¿Qué cambia cuando no se le indica un separador?"
+    },
+    {
+      "ref": "google-lenguaje",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé desde «N-gram language models» hasta el final de «Context». ¿Qué se gana y qué se pierde al mirar más de una palabra hacia atrás?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un número para cada continuación (5 min)",
+      "texto": "Caso ficticio. No hace falta escribir ningún programa. Un cuaderno dice solo esto: «más lluvia y más sol y más lluvia». Querés predecir qué palabra sigue en otro texto parecido, con dos condiciones: solo podés usar lo que dice el cuaderno y solo podés mirar la última palabra escrita. ¿Qué número le pondrías a cada palabra que puede venir después de «más»? ¿Y después de «lluvia», que una vez tiene otra palabra detrás y otra vez es el final? ¿Y después de «viento», que no está en el cuaderno? Anotá los números, cómo llegaste a ellos y qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un diccionario, una función y una tabla (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "De contar a proporciones (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Por cuánto se divide (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Leer el texto desde un archivo (6 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué tokens recibe el programa (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Una fila por token (7 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Quién va primero (6 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-4",
+      "tipo": "lectura",
+      "titulo": "Dividir y controlar la suma (9 min)",
+      "archivo": "lectura-4.md"
+    },
+    {
+      "id": "chequeo-4",
+      "tipo": "autoevaluacion",
+      "titulo": "Un cero y dos errores (7 min)",
+      "archivo": "chequeo-4.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De tu tabla a tu programa (140 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre una tabla de sopa y pan (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro tablas nuevas (22 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La fila que defendés (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

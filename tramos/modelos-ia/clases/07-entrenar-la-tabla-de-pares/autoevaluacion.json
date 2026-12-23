@@ -1,0 +1,38 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Tres modelos guardan los puntajes de una misma fila para `rojo`, `azul` y `verde`.\n\n| Modelo | rojo | azul | verde |\n| --- | --- | --- | --- |\n| M | 5 | 4 | 2 |\n| N | 1 | 0 | −2 |\n| O | 10 | 8 | 4 |\n\nCon temperatura 1, ¿cuáles dan las mismas probabilidades?",
+      "tipo": "opcion",
+      "opciones": [
+        "M y N",
+        "M y O",
+        "N y O",
+        "Los tres"
+      ],
+      "correcta": 0,
+      "explicacion": "M y N: los dos dan 0.615, 0.308 y 0.077. N es M con 4 puntos menos en cada lugar, y las diferencias no cambian. O tiene el doble de los puntajes de M, así que sus diferencias también son el doble: da 0.790, 0.198 y 0.012, lo mismo que M con temperatura 1/2. Elegir M y O es pensar que multiplicar o dividir toda la fila no cambia nada. Eso vale para las proporciones, donde se divide por el total, pero no para los puntajes."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Otro programa calcula las probabilidades con potencias de 4 en lugar de 2. Recibe tus puntajes, 1, 1 y 0, sin cambiarlos. ¿Qué probabilidades da? ¿A qué temperatura de tu modelo equivale? ¿Qué puntajes habría que pasarle para que dé las mismas probabilidades que el tuyo con temperatura 1?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Da 4/9, 4/9 y 1/9, o sea 0.444, 0.444 y 0.111. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0.5, 0.5 y 0.",
+      "explicacion": "Da 4/9, 4/9 y 1/9, o sea 0.444, 0.444 y 0.111. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0.5, 0.5 y 0. 4 es `2 ** 2`, así que elevar 4 a un puntaje es elevar 2 al doble de ese puntaje. Duplicar los puntajes es dividirlos por 1/2. Con 0.5, 0.5 y 0, las potencias de 4 son 2, 2 y 1, y salen 2/5, 2/5 y 1/5, como en tu modelo. También vale cualquier fila con esas mismas diferencias, como 1.5, 1.5 y 1. Cambiar la base cambia la escala de los puntajes, no lo que el modelo puede representar."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En un texto, a `llueve` le siguió `mucho` 5 veces y `poco` 2. La fila tiene solo esas dos opciones, y los puntajes empiezan en 0. Dos personas anotan la probabilidad de `mucho`:\n\n| Corrida | Paso | 20 pasadas | 40 pasadas |\n| --- | --- | --- | --- |\n| Ana | 0.5 | 0.739 | 0.739 |\n| Luz | 0.01 | 0.569 | 0.635 |\n\nContando da 0.714. Las dos piensan correr más pasadas. ¿A quién le sirve? ¿Qué le dirías a la otra?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A Luz: entre 20 y 40 pasadas su número todavía se mueve hacia 0.714. A Ana no: ya frenó. Le conviene un paso más chico.",
+      "explicacion": "A Luz: entre 20 y 40 pasadas su número todavía se mueve hacia 0.714. A Ana no: ya frenó. Le conviene un paso más chico. Con empujones de 0.5, la diferencia entre los puntajes de Ana quedó en 1.5, y las vecinas, 1 y 2, dan más sorpresa. Para 5 a 2 haría falta una diferencia de cerca de 1.32. Con paso 0.1 puede llegar a 1.3, que da 0.711. El error más probable es darles el mismo consejo a las dos porque ninguna llegó a 0.714. Lo que las distingue es si el número sigue cambiando. También vale que Ana siga desde donde quedó, con un paso más chico."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Tu programa guarda una tabla con una fila y una columna por palabra distinta. En cada pasada prueba todos los puntajes, y para cada prueba recorre todos los pares del texto y, en cada par, toda una fila. Pasás a un texto con el doble de palabras distintas y el doble de pares. ¿Por cuánto se multiplica el trabajo de una pasada? Alguien dice: «por 4, porque se duplican dos cosas».",
+      "tipo": "abierta",
+      "respuesta_modelo": "Por 16. Hay 4 veces más puntajes para probar, 2 veces más pares en cada prueba y filas 2 veces más largas: 4 × 2 × 2.",
+      "explicacion": "Por 16. Hay 4 veces más puntajes para probar, 2 veces más pares en cada prueba y filas 2 veces más largas: 4 × 2 × 2. La cantidad de palabras entra tres veces: en las filas, en las columnas y en el largo de la fila que se recorre en cada par. Por eso duplicarla multiplica por 8, y los pares agregan otro 2. El 4 cuenta cada cosa una sola vez. Es la razón por la que esta práctica usa un texto tan corto. Los segundos pueden no dar justo 16 veces más, porque la máquina hace también otras cosas."
+    }
+  ]
+}

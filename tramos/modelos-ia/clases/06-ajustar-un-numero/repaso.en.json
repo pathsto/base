@@ -1,0 +1,20 @@
+{
+  "original": "25cf2be21a67",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Surprise counts how many times 1 has to be halved to reach a probability. At two places in a text, model A gave 1/2 and 1/8 to the word that actually came next. Model B gave 1/4 and 1/2. Which one predicted those two places better? Show the calculation.",
+      "respuesta_modelo": "B. A’s surprises are 1 and 3, average 2. B’s are 2 and 1, average 1.5. Less average surprise is better.",
+      "explicacion": "B. A’s surprises are 1 and 3, average 2. B’s are 2 and 1, average 1.5. Less average surprise is better. The most likely mistake is reading surprise the wrong way round and choosing the larger number. A high surprise means that the model gave little probability to what happened. Today you will move a probability to lower that average."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case.\n\n```python\ncounts = {\"good\": {\"day\": 3, \"trip\": 2}}\nrow = counts[\"good\"]\nprint(row[\"day\"] + row[\"trip\"])\nprint(counts[\"day\"])\n```\n\nWhat comes out in each `print`? What proportion of the times did “day” follow “good”?",
+      "respuesta_modelo": "`5` comes out and then the program stops with `KeyError: 'day'`. The proportion is 3 out of 5, that is, 0.6.",
+      "explicacion": "`5` comes out and then the program stops with `KeyError: 'day'`. The proportion is 3 out of 5, that is, 0.6. The outer dictionary has a single key, `\"good\"`. `\"day\"` is a key of the inner one, so you have to go through the row first: `counts[\"good\"][\"day\"]`. The most likely mistake in the proportion is dividing 3 by 2, the other times, instead of by the total of the row."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case.\n\n```python\nheight = 5\ngoing = True\nwhile going:\n    if height > 2:\n        height = height - 2\n    else:\n        going = False\nprint(height)\n```\n\nWhat comes out and how many times does the body of the `while` run?",
+      "respuesta_modelo": "`1` comes out. The body runs 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`.",
+      "explicacion": "`1` comes out. The body runs 3 times: in the first `height` becomes 3, in the second 1 and in the third `going` becomes `False`. The most likely mistake is answering 2, because `height` changed twice. The third round does not change it, but it is the one that finds out that it has to stop. Today’s program uses the same shape."
+    }
+  }
+}

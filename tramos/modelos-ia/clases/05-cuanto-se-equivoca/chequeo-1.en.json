@@ -1,0 +1,28 @@
+{
+  "original": "f27f250f63df",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A model gave 0.2 to the token that followed. Without a table, where does the surprise fall?",
+      "opciones": [
+        "Between 1 and 2 bits",
+        "Between 2 and 3 bits",
+        "Between 4 and 5 bits"
+      ],
+      "explicacion": "Between 2 and 3 bits. 0.2 is 1/5, and it is between 1/4 and 1/8: with two halvings you are at 0.25, still above, and with the third you go past it. The table gives 2.32. Whoever answers between 4 and 5 is usually thinking of the 5 in 1/5, but surprise counts halvings and not how many parts it is divided into. Whoever answers between 1 and 2 stopped one halving too soon."
+    },
+    "c1-2": {
+      "enunciado": "One token had 6 bits of surprise and another, 4. How many times more probability did the model give to the second one? What probability did it give to each?",
+      "respuesta_modelo": "Four times more. To the first, 1/64; to the second, 1/16.",
+      "explicacion": "Four times more. To the first, 1/64; to the second, 1/16. The difference is 2 bits, that is, two halvings: 1/16 → 1/32 → 1/64. One and a half times more, which comes from dividing 6 by 4, is the most likely mistake. Bits are subtracted and probabilities are divided."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Two models read “I opened the” and the text went on with “door”. Model P gave 1/4 to “door” and 3/4 to “window”. Model Q gave 1/4 to “door” and shared the rest among thirty words. Which one had more surprise on this token?",
+      "opciones": [
+        "P, because it was almost certain of another word",
+        "Q, because it hesitated among many words",
+        "The two of them had the same surprise"
+      ],
+      "explicacion": "The two of them, 2 bits. The calculation uses only the probability of what followed, and it was 1/4 in both. It is true that P leaned more towards another word and that Q had more options open, but none of that enters the surprise of this token. It will show on others: if in another text “window” follows, P will have much less surprise than Q."
+    }
+  }
+}

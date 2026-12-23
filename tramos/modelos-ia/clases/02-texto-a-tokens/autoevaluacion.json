@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Texto: `tic tac tictac`. Empezás por caracteres sueltos y seguís las reglas de la clase, con el empate a favor del par que aparece primero. ¿Cuál es la **tercera** unión? El espacio se escribe `_`.",
+      "tipo": "opcion",
+      "opciones": [
+        "`t`+`a`",
+        "`tic`+`_`",
+        "`a`+`c`"
+      ],
+      "correcta": 0,
+      "explicacion": "`t`+`a`. Las dos primeras son `t`+`i` y `ti`+`c`. Queda `tic _ t a c _ tic t a c`, y al contar de nuevo empatan `t`+`a` y `a`+`c`, con 2. Gana la que aparece primero. Elegir `a`+`c` es resolver el empate al revés. Elegir `tic`+`_` es usar la cuenta vieja: al empezar, `c`+`_` tenía 2, pero una de esas `c` era de `tac`. Ahora `tic`+`_` aparece una sola vez."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un comercio tokeniza cada mensaje así: corre `aprender` sobre el mensaje que llega, usa esas uniones para partirlo y numera los pedazos desde 1. Dice: «Cada mensaje queda lo más corto posible, y siempre vuelve al texto». Los números van a un modelo. ¿Qué problema tiene, aunque la vuelta funcione?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que las uniones y los números cambian con cada mensaje. El 1 puede ser `ho` en uno y `pan` en otro, así que el modelo no puede usar lo que aprendió sobre un número en los mensajes siguientes. Hay que aprender las uniones una sola vez, con una muestra, y usar siempre las mismas uniones y la misma tabla de números.",
+      "explicacion": "Que las uniones y los números cambian con cada mensaje. El 1 puede ser `ho` en uno y `pan` en otro, así que el modelo no puede usar lo que aprendió sobre un número en los mensajes siguientes. Hay que aprender las uniones una sola vez, con una muestra, y usar siempre las mismas uniones y la misma tabla de números. Aprender y tokenizar son dos momentos distintos. La vuelta al texto funciona porque unir no borra nada, y no dice si los números significan lo mismo de un mensaje a otro. El error más probable es buscar la falla en la vuelta, que es lo único que el comercio comprobó. Tampoco es seguro que quede lo más corto posible: elegir cada vez el par más repetido no siempre da la menor cantidad de pedazos, y un mensaje corto casi no tiene pares que se repitan."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un tokenizer aprendió con `error terror horror` estas uniones, en orden: `o`+`r`, `r`+`or`, `e`+`r`, `er`+`ror`. Un negocio pasa todos sus avisos a mayúsculas y dice: «Dicen lo mismo, así que cuestan lo mismo». Predecí cuántos tokens ocupan `error` y `ERROR`. ¿Qué resultado te haría cambiar de idea? ¿Qué no podés decir de otro tokenizer?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`error` ocupa 1 y `ERROR`, 5: ninguna unión tiene letras mayúsculas. Cambiaría de idea si `ERROR` saliera con menos de 5. De otro tokenizer no puedo decir cuánto ocupan: depende de si en su muestra había mayúsculas repetidas o de si tiene una regla propia para ellas.",
+      "explicacion": "`error` ocupa 1 y `ERROR`, 5: ninguna unión tiene letras mayúsculas. Cambiaría de idea si `ERROR` saliera con menos de 5. De otro tokenizer no puedo decir cuánto ocupan: depende de si en su muestra había mayúsculas repetidas o de si tiene una regla propia para ellas. Para una persona es la misma palabra. Para el programa, `E` y `e` son dos caracteres distintos. El error más probable es razonar por el significado, que el procedimiento nunca mira. Tampoco vale pasar al otro extremo y decir que las mayúsculas siempre cuestan más: con una muestra llena de avisos en mayúsculas podría ser al revés."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Alguien entrega este `tokenizar` y escribe: «Lo probé con cien textos, con tildes y espacios dobles, y los cien volvieron iguales. Las uniones funcionan».\n\n```python\ndef tokenizar(texto, uniones):\n    partes = []\n    for letra in texto:\n        partes.append(letra)\n    return partes\n```\n\n¿Son ciertas las cien pruebas? ¿Alcanzan para la última frase? Escribí **una** prueba que separe este programa de uno correcto, con lo esperado.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las cien pruebas pueden ser ciertas y no alcanzan. Este programa nunca usa `uniones`: solo parte en caracteres, y pegarlos siempre da el mismo texto. Una prueba que lo separa es `tokenizar(\"abab\", [[\"a\", \"b\"]])`. Se espera `['ab', 'ab']` y da `['a', 'b', 'a', 'b']`.",
+      "explicacion": "Las cien pruebas pueden ser ciertas y no alcanzan. Este programa nunca usa `uniones`: solo parte en caracteres, y pegarlos siempre da el mismo texto. Una prueba que lo separa es `tokenizar(\"abab\", [[\"a\", \"b\"]])`. Se espera `['ab', 'ab']` y da `['a', 'b', 'a', 'b']`. Sirve cualquier prueba en la que alguna unión tenga que actuar, con lo esperado calculado a mano. Sumar más textos a la prueba de ida y vuelta no ayuda: el programa correcto y este dan siempre lo mismo. Para elegir una prueba hay que preguntarse qué programa equivocado pasaría las que ya hay."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Para cada unión, `contar_pares` vuelve a recorrer todos los pedazos. Un texto tiene 1.000 caracteres y se piden 10 uniones. Como mucho, ¿cuántos pares de vecinos mira en total? ¿Y si el texto tiene el doble? ¿Y si además se pide el doble de uniones? ¿Por qué «como mucho»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Como mucho, 999 × 10 = 9.990. Con el doble de texto, 1.999 × 10 = 19.990, casi el doble. Con el doble de las dos cosas, 1.999 × 20 = 39.980, unas cuatro veces más. Es «como mucho» porque cada unión deja menos pedazos y porque el programa puede parar antes.",
+      "explicacion": "Como mucho, 999 × 10 = 9.990. Con el doble de texto, 1.999 × 10 = 19.990, casi el doble. Con el doble de las dos cosas, 1.999 × 20 = 39.980, unas cuatro veces más. Es «como mucho» porque cada unión deja menos pedazos y porque el programa puede parar antes. Con 1.000 pedazos hay 999 pares. El trabajo crece como el largo del texto multiplicado por la cantidad de uniones, así que duplicar una sola cosa lo duplica y duplicar las dos lo cuadruplica. El error más probable es sumar los dos crecimientos y decir «el triple». Con textos enormes y decenas de miles de uniones, volver a contar todo cada vez se hace muy largo, y por eso hay programas que actualizan solo las cuentas que cambiaron."
+    }
+  ]
+}
