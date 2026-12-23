@@ -12,7 +12,7 @@ Tus palabras van a ser otras. En el apéndice D y en el museo, compará el dato 
 
 **El informe no las separa como la clase.** El aumento de búsquedas y el defecto aparecen en los dos renglones. La nota al pie ayuda a entenderlo: «Root Causes» cuenta las circunstancias del incidente, y ahí entra la combinación completa. «Trigger» no tiene nota, así que el apéndice no dice qué entiende por esa palabra. Ninguno está mal. Son dos maneras de ordenar los mismos hechos.
 
-Si en la (c) pusiste «causa», vale si escribiste por qué: que el soneto faltara en los textos también hacía posible la falla.
+Si en la (c) pusiste «causa» o «las dos», vale si escribiste por qué: la palabra apareció ese día, y que faltara en los textos también hacía posible la falla.
 
 **Las tres acciones.**
 
@@ -22,7 +22,7 @@ Si en la (c) pusiste «causa», vale si escribiste por qué: que el soneto falta
 
 Ninguna acción intenta que la gente busque menos. El trigger estaba fuera de su control, y el próximo puede ser otro. Lo que sí podían cambiar era el defecto y cuánta carga aguanta el servicio.
 
-**Con el defecto arreglado.** «Root Causes» habla de una combinación y aclara que, en un día normal, el defecto solo no se nota. No dice qué habría hecho la carga sola, y «Trigger» tampoco. Si escribiste «no habría pasado nada», dijiste más que esos renglones.
+**Con el defecto arreglado.** «Root Causes» habla de una combinación y aclara que, en un día normal, el defecto solo no se nota. No dice qué habría hecho la carga sola, y «Trigger» tampoco. Si escribiste que la carga sola no habría alcanzado, lo sacaste de «combinación», como en la clase 2. Vale si aclaraste que el informe lo da por supuesto y no lo muestra. «No habría pasado nada», sin esa aclaración, dice más que esos renglones.
 
 ## 2. Criterios para cualquier dossier
 
@@ -45,16 +45,16 @@ Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido d
 **Qué había que arreglar.**
 
 - **Ficha 2.** El veredicto está bien y la razón está mal. El 50 % del informe cuenta pedidos; el 52 % de Kentik, volumen de tráfico. Un solo pedido puede mover muchísimos datos. No son dos mediciones de lo mismo. La afirmación se sostiene por el pasaje de Kentik, sin sumar el otro. Faltaba también el límite.
-- **Ficha 3.** «No está» no dice dónde se buscó ni quién lo sabría.
+- **Ficha 3.** «No está» no dice dónde se buscó ni quién lo sabría. «Hasta dónde llega» quedó vacío, y ese es el lugar para contarlo.
 - **La objeción** estaba sin contestar, y el **hallazgo**, sin destinatario ni límite.
-- **La ficha 1** ya estaba bien.
+- **A las tres** les faltaba el día de lectura. En lo demás, la **ficha 1** ya estaba bien.
 
 **Informe de verificación**
 
 1. **Qué se contrastó.** El corte de Cloudflare del 21 de junio de 2022. Las tres afirmaciones las escribió la clase a partir del informe de la empresa y de la medición de Kentik.
 2. **Cada resultado.** Todo leído el 22 de diciembre de 2026.
    - *Según la empresa, el cambio llegó a todos sus* data centers *a la misma hora.* **Se descarta.** Informe, cronología: 03:56, «We deploy the change to our first location»; 06:27, «The rollout reached the MCP-enabled locations». Si a un lugar llegó a las 03:56 y a otros a las 06:27, no fue a la misma hora. Límite: son horas que da la empresa; no vimos los logs.
-   - *Según la medición de Kentik, el volumen de tráfico hacia Cloudflare cayó cerca de la mitad.* **Se sostiene.** Kentik, primer párrafo: «52% drop in traffic volume to Cloudflare». 52 % es cerca de la mitad. Límite: son las redes que Kentik observa, y mide volumen, no pedidos.
+   - *Según la medición de Kentik, el volumen de tráfico hacia Cloudflare cayó cerca de la mitad.* **Se sostiene.** Kentik, párrafo debajo del gráfico: «52% drop in traffic volume to Cloudflare». 52 % es cerca de la mitad. Límite: son las redes que Kentik observa, y mide volumen, no pedidos.
    - *Una alarma avisó del corte antes que ninguna persona.* **No se pudo decidir.** El informe cuenta que a las 06:32 declararon un incidente interno. No dice quién o qué lo notó. La [página de estado](https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj) tampoco. Lo sabría Cloudflare.
 3. **Cuántas fuentes distintas hay.** Dos: Cloudflare, que escribió el informe y la página de estado, y Kentik.
 4. **En contra.** Nada contradice la segunda. Para la tercera se leyeron enteros el informe y los avisos de la página de estado, y no apareció nada.
@@ -72,11 +72,11 @@ Si en la objeción sacaste la ficha 2, cediste de más: el 52 % sigue siendo lo 
 Marcá un renglón solo si podés copiar al lado la frase que dijiste.
 
 - [ ] **Reconstruí.** Dije la conclusión final, las premisas y algo que se da por supuesto.
-- [ ] **Evalué el paso.** Dije si se sigue y lo mostré con números del caso.
-- [ ] **Pesé la evidencia.** Dije qué fuente sirve, qué no puede decir, qué descartaría la afirmación y cuánta certeza hay.
+- [ ] **Evalué el paso.** Dije si se sigue, nombré la falla o expliqué por qué no hay, y lo mostré con números del caso.
+- [ ] **Pesé la evidencia.** Separé lo comprobable de la opinión. Dije qué fuente sirve, si es primaria para esa pregunta, qué no puede decir, qué descartaría la afirmación y cuánta certeza hay.
 - [ ] **Vi qué se aceptó sin revisar.** Señalé dónde aparece el sesgo y cómo comprobar la respuesta del asistente.
-- [ ] **Decidí, predije y comprobé.** Di números antes de mirar, y dije qué no demuestra el dato.
-- [ ] **Hablé 20 minutos o menos,** y sé dónde me trabé.
+- [ ] **Decidí, predije y comprobé.** Justifiqué la decisión con datos del caso. Di números antes de mirar. Después dije si acerté, por qué, y qué no demuestra el dato.
+- [ ] **Terminé en 20 minutos o menos,** y sé dónde me trabé.
 
 Los cinco primeros siguen los criterios de la [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.md), más cortos. Comparada con la grabación o con lo que anotaste, muestra lo que dijiste. No muestra qué contestarías si alguien te repregunta algo que no esperabas.
 
@@ -84,7 +84,7 @@ Los cinco primeros siguen los criterios de la [lista del tramo](https://github.c
 
 **Reconstruir.** «Me quiere convencer de comprar las 40 azules. Sus razones: volvieron 20 rotas y 15 eran grises. De ahí saca que las grises salen malas, que es una conclusión intermedia, y de esa, la compra. Da por supuesto que se prestan tantas grises como azules.»
 
-**El paso.** «No se sigue. Se prestaron 900 grises y 300 azules: el triple. Es lo que esperaría si los dos modelos se rompieran igual. 15 de 900 es una cada 60 préstamos, y 5 de 300 también.»
+**El paso.** «No se sigue: compara cantidades de rotas sin mirar cuántas se prestaron. Se prestaron 900 grises y 300 azules: el triple. Es lo que esperaría si los dos modelos se rompieran igual. 15 de 900 es una cada 60 préstamos, y 5 de 300 también.»
 
 **La evidencia.** «Que se rompan más se puede comprobar. Que ‘salgan malas’ es una opinión hasta que alguien diga qué mide. Sirve el cuaderno. Es primario para saber cuántas se prestaron y cómo volvieron. No dice cómo ni cuándo se rompieron. Que las grises se rompan más por préstamo lo descartaría que la cuenta dé igual en los dos modelos, y en octubre da igual. Está confirmado que 15 de las 20 rotas eran grises. Que el modelo sea peor no tiene apoyo en estos datos. Es un solo mes, con pocas roturas.»
 

@@ -1,5 +1,5 @@
 ---
-original: 25cd229e549b
+original: 7b895ed9210b
 ---
 # Close the dossier and rehearse the oral (130 min)
 
@@ -7,7 +7,7 @@ original: 25cd229e549b
 
 **Where to stop:** at the end of part 2. Don't read part 3 until you have the clock ready: it has the new argument.
 
-## 1. Cause and trigger in appendix D (25 min)
+## 1. Cause and trigger in appendix D (20 min)
 
 Go back to [appendix D of *Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/). It's a **fictional** report the book includes as an example. A search engine for words in Shakespeare's works stops working the day an unknown sonnet turns up.
 
@@ -84,6 +84,10 @@ It's a draft we made for the class, about the Cloudflare outage of June 21, 2022
 | Why | There are two and a half hours between the first place and those with the new design, which they call *MCP*. | Cloudflare's report says the outage affected 50% of requests. Two sources give almost the same number. | It isn't there. |
 | How far it goes | The times are the company's. We didn't see the logs. | | |
 
+For card 3, look for it yourself, ten minutes at most: in the report's timeline and in the [status page notices](https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj). Note only the places you looked at. If a page doesn't open, note that.
+
+These two things are missing as well:
+
 - **Objection, unanswered:** “Kentik doesn't see the whole internet. How do you know it fell by half?”
 - **Finding:** “The outage could be seen from outside the company.” Who it matters to and its limit are missing.
 
@@ -97,6 +101,7 @@ You need a clock, a sheet of paper and a place where you can talk. If you like, 
 
 - **With another person:** give them this part and the fact at the end of the page. They read the case, watch the clock and ask you two of the follow-up questions. They don't need to know the stage. They don't tell you whether it's right until the end.
 - **Without another person:** talk out loud all the same, as if you were explaining it to someone. Don't write it beforehand. When you finish, answer one follow-up question out loud.
+- **If you don't speak or can't do it out loud right now:** do it the way you always communicate: in sign language, with a text reader or writing straight through. Use the same 20-minute clock and don't go back to correct. Where it says “out loud,” go on your own way.
 
 ### The argument (20 min)
 
@@ -120,8 +125,8 @@ The notebook records each loan and the state of the device when it comes back. I
 Out loud, following the division of the minutes:
 
 1. Take apart the argument of the person in charge of lending.
-2. Say whether the reasons justify the conclusion.
-3. For “the gray ones break more than the blue ones,” say whether it can be checked or it's an opinion, which source is useful, what it can and can't say, what would rule it out and how much certainty there is.
+2. Say whether the reasons justify the conclusion and, if they don't, what the flaw is.
+3. For “the gray ones break more than the blue ones,” say whether it can be checked or it's an opinion, which source is useful, whether it's primary for that question, what it can and can't say, what would rule it out and how much certainty there is.
 4. Say what the tour guide did with Saturday's fact and what you do with the assistant's answer.
 5. Decide what you recommend to the management. Then predict: in November the split changes, with **300 loans of gray ones and 900 of blue ones**. How many broken ones of each model do you expect? What would the person in charge expect if they were right?
 6. At minute 17, read “November's fact,” at the end of the page. Say whether you got it right and what it doesn't prove.
@@ -136,7 +141,7 @@ Without correcting it, write in one line what you said on each point and where y
 
 **To pick up again:** keep those lines.
 
-## 4. Compare (15 min)
+## 4. Compare (20 min)
 
 On the site, paste your division for appendix D, your verification report and the lines from the oral. Before opening the solution, note which of the three parts seems weakest to you. Then compare. If something in the dossier doesn't meet the criteria, correct it today.
 

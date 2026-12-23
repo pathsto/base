@@ -4,7 +4,7 @@
 
 **Dónde cortar:** al final de la parte 2. No leas la parte 3 hasta tener el reloj listo: trae el argumento nuevo.
 
-## 1. Causa y trigger en el apéndice D (25 min)
+## 1. Causa y trigger en el apéndice D (20 min)
 
 Volvé al [apéndice D de *Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), en inglés. Es un informe **ficticio** que el libro trae como ejemplo. Un buscador de palabras en las obras de Shakespeare deja de funcionar el día en que aparece un soneto desconocido.
 
@@ -81,6 +81,10 @@ Es un borrador que hicimos para la clase, sobre el corte de Cloudflare del 21 de
 | Por qué | Hay dos horas y media entre el primer lugar y los del diseño nuevo, que llaman *MCP*. | El informe de Cloudflare dice que el corte afectó al 50 % de los pedidos. Dos fuentes dan casi el mismo número. | No está. |
 | Hasta dónde llega | Las horas son de la empresa. No vimos los logs. | | |
 
+Para la ficha 3, buscá vos, diez minutos como mucho: en la cronología del informe y en los [avisos de la página de estado](https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj). Anotá solo los lugares que miraste. Si una página no abre, anotá eso.
+
+Faltan además estas dos cosas:
+
 - **Objeción, sin contestar:** «Kentik no ve todo internet. ¿Cómo sabés que cayó a la mitad?».
 - **Hallazgo:** «El corte se vio desde afuera de la empresa». Falta a quién le importa y su límite.
 
@@ -94,6 +98,7 @@ Necesitás un reloj, una hoja y un lugar donde puedas hablar. Si querés, grabat
 
 - **Con otra persona:** dale esta parte y el dato del final de la página. Ella lee el caso, mira el reloj y te hace dos de las repreguntas. No hace falta que conozca el tramo. No te dice si está bien hasta el final.
 - **Sin otra persona:** hablá igual en voz alta, como si le explicaras a alguien. No lo escribas antes. Al terminar, contestá en voz alta una repregunta.
+- **Si no hablás o ahora no podés hacerlo en voz alta:** hacelo como te comunicás siempre: con señas, con un lector de texto o escribiendo de corrido. Usá el mismo reloj de 20 minutos y no vuelvas atrás a corregir. Donde dice «en voz alta», seguí por tu vía.
 
 ### El argumento (20 min)
 
@@ -117,8 +122,8 @@ El cuaderno anota cada préstamo y el estado del aparato al volver. En octubre:
 En voz alta, siguiendo el reparto:
 
 1. Desarmá el argumento de la encargada.
-2. Decí si sus razones justifican la conclusión.
-3. Para «las grises se rompen más que las azules», decí si se puede comprobar o es una opinión, qué fuente sirve, qué puede decir y qué no, qué la descartaría y cuánta certeza hay.
+2. Decí si sus razones justifican la conclusión y, si no, cuál es la falla.
+3. Para «las grises se rompen más que las azules», decí si se puede comprobar o es una opinión, qué fuente sirve, si es primaria para esa pregunta, qué puede decir y qué no, qué la descartaría y cuánta certeza hay.
 4. Decí qué hizo el guía con el dato del sábado y qué hacés con la respuesta del asistente.
 5. Decidí qué le recomendás a la dirección. Después predecí: en noviembre cambia el reparto, con **300 préstamos de grises y 900 de azules**. ¿Cuántas rotas de cada modelo esperás? ¿Qué esperaría la encargada si tuviera razón?
 6. En el minuto 17, leé «El dato de noviembre», al final de la página. Decí si acertaste y qué no demuestra.
@@ -133,7 +138,7 @@ Sin corregirlo, escribí en una línea lo que dijiste en cada punto y dónde te 
 
 **Para retomar:** guardá esas líneas.
 
-## 4. Contrastar (15 min)
+## 4. Contrastar (20 min)
 
 En el sitio, pegá tu reparto del apéndice D, tu informe de verificación y las líneas del oral. Antes de abrir la resolución, anotá cuál de las tres partes te parece más floja. Después compará. Si algo del dossier no pasa los criterios, corregilo hoy.
 

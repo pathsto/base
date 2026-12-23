@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tu elección sobre el parque: (A) «3 de los 8 bancos tienen una tabla rota», revisados todos el 10 de enero; (B) «El banco del lago es el más lindo»; (C) «La gente viene menos por los bancos rotos», según un vecino; (D) «Las tablas de los 8 bancos miden lo mismo: 180 por 10 centímetros», todas medidas. ¿Cuál elegiste, a quién le importa y cuál es su límite?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La A, para quien decide qué arreglar primero. Límite: «Los revisamos una sola vez, el 10 de enero». También vale la D, para quien compra tablas de repuesto. Límite: «Medimos el largo y el ancho, no el grosor». La B es un gusto y la C no está sostenida.",
+      "explicacion": "A y D cumplen los tres criterios, y cambia a quién le sirven. El error más probable es la C, que parece la más importante. La dijo una sola persona, y no hay ninguna cuenta de cuánta gente venía antes. Si tu límite sirve para cualquier trabajo, como «puede haber errores», cambialo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Se va a decidir si se vuelve a alquilar una carpa. ¿Qué hallazgo le sirve más a quien decide?",
+      "tipo": "opcion",
+      "opciones": [
+        "«La carpa va a romperse en la próxima lluvia fuerte.» Lo cree quien la armó",
+        "«Entró agua en 4 de las 9 noches que la usamos.» Está anotado cada día",
+        "«La carpa tiene doce estacas de hierro.» Las contaron dos personas"
+      ],
+      "correcta": 1,
+      "explicacion": "Está anotado, cambia la decisión y su límite es fácil de decir: no se sabe por qué entró. El error más probable es la primera. Sería muy útil si alguien pudiera mostrarla, y por ahora es una creencia. Las estacas están bien contadas, y con doce o con diez la decisión sería la misma."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Hallazgo: «6 de las 20 lámparas del pasillo no encienden. Las probé todas el martes». ¿Cuál es el mejor límite en una frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Puede haber otros problemas que todavía no se conocen»",
+        "«Una revisión hecha por una sola persona puede fallar»",
+        "«Muestra cómo estaban el martes, y no por qué fallan»"
+      ],
+      "correcta": 2,
+      "explicacion": "Dice hasta dónde llega este hallazgo: un día, y sin la causa. Quien lo lee sabe qué preguntar antes de comprar lámparas. El error más probable es la segunda, que es cierta y vale para casi cualquier revisión. La primera avisa que falta algo y no dice qué."
+    }
+  ]
+}

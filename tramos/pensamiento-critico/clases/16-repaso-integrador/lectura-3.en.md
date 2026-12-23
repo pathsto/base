@@ -1,5 +1,5 @@
 ---
-original: 2ac8fcaebc7c
+original: dabff0523937
 ---
 # Saying it out loud (9 min)
 
@@ -9,7 +9,7 @@ Writing lets you erase. In an oral you think in front of someone, with the clock
 
 It lasts 20 minutes and it's without assistance. You're given an argument you haven't seen. You have to take it apart, find its premises and explain whether they justify the conclusion. You also have to explain a decision, predict what happens if something changes, and check it.
 
-It also asks you to solve part of one of the stage's challenges. There are none published today, so that part can't be rehearsed here.
+It also asks you to solve part of one of the stage's challenges. There are none published today, so that part can't be rehearsed here. If you've already passed at least two stages, the oral adds questions from two of them.
 
 ## A way to divide the 20 minutes
 
@@ -17,7 +17,7 @@ It also asks you to solve part of one of the stage's challenges. There are none 
 |---|---|
 | 0 to 2 | You read. You note single words, not sentences. |
 | 2 to 6 | You say the conclusion, the premises and what's taken for granted. |
-| 6 to 9 | You say whether it follows. You show a specific case. |
+| 6 to 9 | You say whether it follows and what the flaw is, if there is one. You show it with a specific case. |
 | 9 to 12 | You say which source is useful, for which question, what would rule the claim out and how much certainty there is. |
 | 12 to 14 | You point out what was accepted without checking, or what was looked for on one side only. |
 | 14 to 17 | You decide and predict. |
@@ -47,7 +47,7 @@ Getting it right doesn't prove your explanation, because another one can predict
 | The dossier | You close it, with its verification report | Publishing it in a repository, and having it reviewed by **two peers who have already passed the stage** |
 | The oral | You rehearse it with a new argument | Having **another person** give it to you, with a case you haven't seen |
 
-If you don't have peers or anyone to give you the oral, you can do the whole class: you talk out loud, with a clock, and compare yourself with a list. It's useful for finding where you get stuck. **It doesn't replace the two peers or the oral.** When you compare yourself alone, you don't see what you don't know to look for, and nobody asks you follow-up questions.
+If you don't have peers or anyone to give you the oral, you can do the whole class: you talk out loud, with a clock, and compare yourself with a list. If you don't speak or can't right now, the practice has other ways. It's useful for finding where you get stuck. **It doesn't replace the two peers or the oral.** When you compare yourself alone, you don't see what you don't know to look for, and nobody asks you follow-up questions.
 
 ## Decide without help
 

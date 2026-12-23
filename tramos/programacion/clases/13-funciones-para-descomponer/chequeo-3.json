@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Para cobrar una compra hay que sumar los productos y, si la suma llega a 10000, descontar 1000. Dos personas van a hacer una parte cada una. ¿En qué reparto cada parte recibe todo lo que necesita?",
+      "tipo": "opcion",
+      "opciones": [
+        "La primera suma los productos y mira la suma en su pantalla, sin entregarla. La segunda descuenta 1000 si corresponde",
+        "La primera recibe los productos y entrega la suma. La segunda recibe una suma cualquiera y entrega lo que hay que cobrar",
+        "La primera suma, descuenta si corresponde y entrega el resultado. La segunda recibe ese número y decide si falta descontar"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda opción. Cada parte tiene una entrada y una entrega, y la que descuenta se puede probar con 9999 y con 10000 sin ningún producto. En la primera, la segunda persona no recibe la suma. En la tercera recibe un número que no alcanza para decidir: 9500 puede ser una compra de 9500 o una de 10500 ya descontada. Si antes de leer elegiste la tercera, quizá pensaste que un control más ayuda. Una parte solo puede controlar con lo que recibe."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un cine abre otra sala si las entradas vendidas en el día llegan a 200. `sumar(ventas)` recibe la lista y devuelve el total. Hay dos versiones de la decisión:\n\n```python\ndef conviene_a(ventas):\n    return sumar(ventas) >= 200\ndef conviene_b(total):\n    return total >= 200\n```\n\n¿Qué flechas tiene cada una? Si `sumar` todavía no está escrita, ¿cuál podés probar y con qué valores?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`conviene_a` tiene una flecha a `sumar`. `conviene_b` no tiene ninguna. Sin `sumar` se puede probar `conviene_b`: con 199 devuelve `False` y con 200, `True`.",
+      "explicacion": "`conviene_a` tiene una flecha a `sumar`. `conviene_b` no tiene ninguna. Sin `sumar` se puede probar `conviene_b`: con 199 devuelve `False` y con 200, `True`. La versión A se puede definir, pero al llamarla se detiene con un `NameError`. Las dos versiones sirven cuando `sumar` ya existe. Con la A, quien la usa pasa la lista y no se ocupa de sumar. Con la B, el borde se prueba con un número y la suma se puede reutilizar. El error más probable es decir que B está incompleta porque no suma. Su trabajo es decidir; sumar es de otra función."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un programa llama a `sumar(ventas)` y después a `contar(ventas)`. Cada una recorre la lista una vez. La lista tiene 300 ventas. Alguien dice: «Son 90000 visitas, porque es 300 por 300. Hay que juntarlas en una sola función». ¿Cuántas visitas son? ¿Lo harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Son 600: 300 en la primera y 300 en la segunda. Una recorrida viene después de la otra, así que se suman. Juntarlas bajaría a 300. No es obligatorio: a cambio, cada función dejaría de probarse sola.",
+      "explicacion": "Son 600: 300 en la primera y 300 en la segunda. Una recorrida viene después de la otra, así que se suman. Juntarlas bajaría a 300. No es obligatorio: a cambio, cada función dejaría de probarse sola. Multiplicar valdría si la lista se recorriera entera **por cada** venta. Acá se recorre dos veces en total. Decidir juntarlas es válido si das una razón, por ejemplo una lista tan larga que la diferencia se note al medirla. La cuenta de visitas dice que es la mitad, no si importa. El dato de 90000 no sirve como razón.\n\nFuentes del bloque · El grafo de dependencias y las razones para partir son una adaptación de colaboradores de Wikipedia, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) y [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: resumen, programas y casos propios."
+    }
+  ]
+}

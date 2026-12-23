@@ -1,5 +1,5 @@
 ---
-original: ce83e71b566e
+original: d2f23690121e
 ---
 # To review your closing work
 
@@ -15,7 +15,7 @@ Your words are going to be different. For appendix D and the museum, compare the
 
 **The report doesn't separate them the way the class does.** The increase in searches and the defect appear on both lines. The footnote helps to understand it: “Root Causes” tells the circumstances of the incident, and the whole combination fits there. “Trigger” has no note, so the appendix doesn't say what it means by that word. Neither is wrong. They're two ways of arranging the same facts.
 
-If you put “cause” for (c), that works if you wrote why: the sonnet being missing from the texts also made the failure possible.
+If you put “cause” or “both” for (c), that works if you wrote why: the word turned up that day, and its being missing from the texts also made the failure possible.
 
 **The three actions.**
 
@@ -25,7 +25,7 @@ If you put “cause” for (c), that works if you wrote why: the sonnet being mi
 
 No action tries to get people to search less. The trigger was out of their control, and the next one can be different. What they could change was the defect and how much load the service can take.
 
-**With the defect fixed.** “Root Causes” talks about a combination and makes clear that, on a normal day, the defect alone goes unnoticed. It doesn't say what the load alone would have done, and neither does “Trigger.” If you wrote “nothing would have happened,” you said more than those lines do.
+**With the defect fixed.** “Root Causes” talks about a combination and makes clear that, on a normal day, the defect alone goes unnoticed. It doesn't say what the load alone would have done, and neither does “Trigger.” If you wrote that the load alone wouldn't have been enough, you got it from “combination,” as in class 2. That works if you made clear that the report takes it for granted and doesn't show it. “Nothing would have happened,” without that, says more than those lines do.
 
 ## 2. Criteria for any dossier
 
@@ -48,16 +48,16 @@ Three verdicts that are the same aren't a problem. Neither is it that none could
 **What had to be fixed.**
 
 - **Card 2.** The verdict is right and the reason is wrong. The report's 50% counts requests; Kentik's 52%, traffic volume. A single request can move a huge amount of data. They aren't two measurements of the same thing. The claim is supported by Kentik's passage, without adding the other one. Its limit was missing too.
-- **Card 3.** “It isn't there” doesn't say where it was looked for or who would know.
+- **Card 3.** “It isn't there” doesn't say where it was looked for or who would know. “How far it goes” was left empty, and that's the place to tell it.
 - **The objection** was unanswered, and the **finding** had nobody it mattered to and no limit.
-- **Card 1** was already fine.
+- **All three** were missing the day they were read. Otherwise, **card 1** was already fine.
 
 **Verification report**
 
 1. **What was checked.** The Cloudflare outage of June 21, 2022. The class wrote the three claims from the company's report and Kentik's measurement.
 2. **Each result.** All read on December 22, 2026.
    - *According to the company, the change reached all its data centers at the same time.* **Ruled out.** Report, timeline: 03:56, “We deploy the change to our first location”; 06:27, “The rollout reached the MCP-enabled locations.” If it reached one place at 03:56 and others at 06:27, it wasn't at the same time. Limit: they're times given by the company; we didn't see the logs.
-   - *According to Kentik's measurement, traffic volume to Cloudflare fell by about half.* **Supported.** Kentik, first paragraph: “52% drop in traffic volume to Cloudflare.” 52% is about half. Limit: it's the networks Kentik observes, and it measures volume, not requests.
+   - *According to Kentik's measurement, traffic volume to Cloudflare fell by about half.* **Supported.** Kentik, paragraph below the chart: “52% drop in traffic volume to Cloudflare.” 52% is about half. Limit: it's the networks Kentik observes, and it measures volume, not requests.
    - *An alarm warned about the outage before any person did.* **Couldn't be decided.** The report says that at 06:32 they declared an internal incident. It doesn't say who or what noticed it. Neither does the [status page](https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj). Cloudflare would know.
 3. **How many separate sources there are.** Two: Cloudflare, which wrote the report and the status page, and Kentik.
 4. **Against it.** Nothing contradicts the second. For the third, the whole report and the notices on the status page were read, and nothing turned up.
@@ -75,11 +75,11 @@ If you took out card 2 because of the objection, you gave in too much: the 52% i
 Check a line only if you can copy next to it the sentence you said.
 
 - [ ] **I rebuilt it.** I said the final conclusion, the premises and something taken for granted.
-- [ ] **I assessed the step.** I said whether it follows and showed it with numbers from the case.
-- [ ] **I weighed the evidence.** I said which source is useful, what it can't say, what would rule the claim out and how much certainty there is.
+- [ ] **I assessed the step.** I said whether it follows, named the flaw or explained why there isn't one, and showed it with numbers from the case.
+- [ ] **I weighed the evidence.** I separated what can be checked from opinion. I said which source is useful, whether it's primary for that question, what it can't say, what would rule the claim out and how much certainty there is.
 - [ ] **I saw what was accepted without checking.** I pointed out where the bias shows up and how to check the assistant's answer.
-- [ ] **I decided, predicted and checked.** I gave numbers before looking, and said what the fact doesn't prove.
-- [ ] **I talked for 20 minutes or less,** and I know where I got stuck.
+- [ ] **I decided, predicted and checked.** I justified the decision with facts from the case. I gave numbers before looking. Then I said whether I got it right, why, and what the fact doesn't prove.
+- [ ] **I finished in 20 minutes or less,** and I know where I got stuck.
 
 The first five follow the criteria in the [stage checklist](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.en.md), in a shorter form. Compared with the recording or with what you noted, it shows what you said. It doesn't show what you'd answer if someone asked you something you didn't expect.
 
@@ -87,7 +87,7 @@ The first five follow the criteria in the [stage checklist](https://github.com/p
 
 **Rebuilding.** “They want to convince me to buy the 40 blue ones. The reasons: 20 came back broken and 15 were gray. From there they get that the gray ones are badly made, which is an intermediate conclusion, and from that one, the purchase. It takes for granted that as many gray ones are lent as blue ones.”
 
-**The step.** “It doesn't follow. 900 gray ones and 300 blue ones were lent: three times as many. It's what I'd expect if the two models broke equally. 15 out of 900 is one in every 60 loans, and so is 5 out of 300.”
+**The step.** “It doesn't follow: it compares how many broke without looking at how many were lent. 900 gray ones and 300 blue ones were lent: three times as many. It's what I'd expect if the two models broke equally. 15 out of 900 is one in every 60 loans, and so is 5 out of 300.”
 
 **The evidence.** “Whether they break more can be checked. That they're ‘badly made’ is an opinion until someone says what it measures. The notebook is useful. It's primary for knowing how many were lent and how they came back. It doesn't say how or when they broke. That the gray ones break more per loan would be ruled out by the calculation giving the same for both models, and in October it does. It's confirmed that 15 of the 20 broken ones were gray. That the model is worse has no support in these facts. It's a single month, with few breakages.”
 

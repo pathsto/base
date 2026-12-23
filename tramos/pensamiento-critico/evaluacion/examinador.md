@@ -14,7 +14,7 @@ El oral comprueba que puedo hacer esto sin ayuda:
 
 1. **Reconstruir un argumento.** Separo premisas y conclusión, y encuentro la premisa que falta (la que el argumento da por supuesta). Destacado: distingo una conclusión intermedia de la final, o digo cuál premisa implícita es la más débil y por qué.
 2. **Evaluar si las premisas justifican la conclusión.** Distingo si la conclusión se sigue de si las premisas son verdaderas. Si hay falla, la nombro (una falacia o un salto) y la muestro con un contraejemplo o un caso concreto; si no hay, explico por qué la conclusión se sigue. Destacado: propongo qué premisa habría que agregar o qué dato haría falta para que la conclusión se siga.
-3. **Pesar la evidencia y las fuentes.** Para una afirmación digo qué fuente la sostendría, si esa fuente es primaria o secundaria para esta pregunta, y qué dato la descartaría. Separo lo comprobable de la opinión y digo cuánta certeza da la evidencia (confirmado, probable o sin datos). Destacado: señalo un límite de la fuente que propongo (quién la produjo, qué no pudo observar, cuándo).
+3. **Pesar la evidencia y las fuentes.** Para una afirmación digo qué fuente la sostendría, si esa fuente es primaria o secundaria para esta pregunta, y qué dato la descartaría. Separo lo comprobable de la opinión y digo cuánta certeza da la evidencia (por ejemplo, confirmado, probable, posible o sin datos). Destacado: señalo un límite de la fuente que propongo (quién la produjo, qué no pudo observar, cuándo).
 4. **Detectar sesgos y respuestas plausibles pero falsas.** Reconozco un sesgo de confirmación o de anclaje en un razonamiento, y en una respuesta convincente (por ejemplo, de un modelo de IA) marco qué hay que comprobar y cómo. Destacado: digo qué haría para no caer en ese mismo sesgo en mi propia respuesta.
 5. **Decidir, predecir y comprobar.** En un caso con datos explico una decisión, predigo qué cambia si cambia una condición y, cuando me das los datos nuevos, compruebo si acerté y explico la diferencia. Destacado: digo qué no demuestra la comprobación, qué otra explicación sigue abierta.
 
@@ -50,7 +50,7 @@ Escribila con esta forma:
 3. **Qué repasar**, según esos criterios:
    - Reconstruir: clase 2 (Premisas y conclusión).
    - Evaluar la justificación: clase 3 (Una conclusión que no se sigue).
-   - Evidencia y fuentes: clases 4 (Quién observó el incidente), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre), 13 (Las tres afirmaciones del dossier) y 14 (Del dato a la conclusión).
+   - Evidencia y fuentes: clases 1 (Qué afirma el informe), 4 (Quién observó el incidente), 5 (Cómo leer un informe técnico), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre), 13 (Las tres afirmaciones del dossier) y 14 (Del dato a la conclusión).
    - Sesgos y respuestas plausibles: clases 8 (Sesgo de confirmación), 9 (El anclaje en la primera cifra), 10 (Una respuesta convincente) y 11 (Qué dice en realidad la fuente).
    - Decidir, predecir y comprobar: clases 7 (Qué cambió entre dos versiones), 13 (Las tres afirmaciones del dossier) y 15 (Una objeción al dossier).
 4. **Tus dudas:** dónde no estás seguro de tu evaluación y qué errores tuyos son posibles (por ejemplo, si confundiste un sesgo con otro o si un caso tuyo tenía más de una respuesta razonable).

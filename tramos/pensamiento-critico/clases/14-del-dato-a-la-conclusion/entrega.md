@@ -19,7 +19,7 @@ La [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamient
 
 - qué fuente la sostendría, y si es primaria o secundaria para esa pregunta;
 - qué dato la descartaría;
-- cuánta certeza da lo que hay. La lista usa «confirmado», «probable» o «sin datos»: elegí uno y justificalo.
+- cuánta certeza da lo que hay. La lista usa «confirmado», «probable», «posible» o «sin datos»: elegí uno y justificalo.
 
 Si te falta una frase, escribila ahora y anotá que la agregaste. Esto es un ensayo. Para aprobar, la lista se marca con un caso nuevo.
 

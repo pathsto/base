@@ -2,39 +2,39 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Caso ficticio. Un salón de fiestas te escribe: «Podés cancelar gratis, lo dice la cláusula 7». La cláusula dice: «La cancelación no tiene costo hasta diez días antes. Después se pierde la seña». Tu fiesta es en 6 días. ¿Qué hacés con el mensaje?",
+      "enunciado": "Caso ficticio. Un hostel te escribe: «Podés venir con tu perra, lo dice el punto 4 del reglamento». El punto 4 dice: «Se aceptan perros de hasta 8 kilos. Los más grandes no pueden alojarse». Tu perra pesa 20. ¿Qué hacés con el mensaje?",
       "tipo": "opcion",
       "opciones": [
-        "Lo aceptás: la cláusula 7 existe y habla de cancelar gratis",
-        "No lo aceptás: la misma cláusula dice que perdés la seña",
+        "Lo aceptás: el punto 4 existe y habla de aceptar perros",
+        "No lo aceptás: ese mismo punto deja afuera a tu perra",
         "No lo aceptás: hace falta que lo confirme otra fuente"
       ],
       "correcta": 1,
-      "explicacion": "La cita es verdadera y está cortada. La oración siguiente cambia la respuesta para tu caso. El error más probable es la primera: que la cláusula exista no alcanza. La tercera pide otra fuente cuando la que decide es el contrato, y ya lo tenés adelante."
+      "explicacion": "La cita es verdadera y está cortada. Leído entero, el punto 4 cambia la respuesta para tu caso. El error más probable es la primera: que el punto exista no alcanza. La tercera pide otra fuente cuando la que decide es el reglamento, y ya lo tenés adelante. Si el hostel quiere hacer una excepción, que lo escriba así."
     },
     {
       "id": "final-2",
-      "enunciado": "Caso ficticio. Antes de un torneo, Irene prueba una por una las 12 llaves de los armarios de un vestuario, cada una en su armario. Todas abren. Dice: «Las 12 llaves abren hoy». Leo contesta: «Estás generalizando». ¿Quién tiene razón?",
+      "enunciado": "Caso ficticio. Un cartel dice: «El domingo pasado, todos los locales de esta cuadra estuvieron cerrados». Irene contesta: «No todos: ese domingo compré pan en la panadería de la cuadra, y tengo el ticket». Leo le dice: «Es un solo caso. Estás generalizando». ¿Quién tiene razón?",
       "tipo": "opcion",
       "opciones": [
-        "Irene: probó todas y no dijo nada más que eso",
-        "Leo: 12 casos son pocos para llegar a una regla",
-        "Leo: alguna cerradura se puede trabar en el torneo"
+        "Irene: un solo local abierto alcanza para negar «todos»",
+        "Leo: con un solo caso no se puede concluir nada seguro",
+        "Leo: habría que revisar antes los otros locales también"
       ],
       "correcta": 0,
-      "explicacion": "No hay salto: habla de esas 12 llaves, ese día, y las probó todas. El error más probable es la tercera. Es un buen aviso para el torneo y contesta algo que Irene no dijo. Buscar fallas donde no las hay también es equivocarse."
+      "explicacion": "Irene no dice cómo estuvo la cuadra. Dice que «todos» es falso, y para eso alcanza un local abierto. El error más probable es la segunda: un caso es poco para llegar a «todos», y es suficiente para mostrar que «todos» no se cumple. La tercera serviría para saber cuántos abrieron, que es otra pregunta."
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Delia calcula a ojo que en un salón hay 90 sillas. Después cuenta 12 filas de 8, todas completas, y escribe 96. Le dicen: «Te quedaste pegada a tu primer número». ¿Qué contestás?",
+      "enunciado": "Caso ficticio. Delia calcula a ojo que en un salón hay 90 sillas. Lo anota en su libreta y no se lo dice a nadie. Al rato, Omar mira el mismo salón y calcula 95. Alguien que ve las dos cifras dice: «Omar se quedó pegado al número de Delia». ¿Qué contestás?",
       "tipo": "opcion",
       "opciones": [
-        "Es cierto: 96 está cerca de 90, así que arrastra la primera cifra",
-        "No se puede saber: habría que volver a contar sin haber calculado",
-        "No: el 96 sale de las filas, y daría igual con otra cifra primero"
+        "Es cierto: 95 está cerca de 90, así que arrastra la primera cifra",
+        "No se sabe: antes hay que contar las sillas y ver quién acertó",
+        "No: Omar no conocía el 90, así que esa cifra no pudo moverlo"
       ],
       "correcta": 2,
-      "explicacion": "Tapá el 90: doce filas de ocho siguen dando 96. El error más probable es la primera. Que dos números estén cerca no muestra que uno salga del otro; a veces el cálculo a ojo era bueno. La segunda pide repetir algo que se puede revisar con la cuenta a la vista."
+      "explicacion": "Para que una cifra arrastre a otra, quien calcula tiene que haberla conocido. Acá los dos miraron el mismo salón, y eso alcanza para que se parezcan. El error más probable es la primera: estar cerca no muestra que un número salga del otro. Contar las sillas diría quién acertó, y no de dónde salió el 95."
     },
     {
       "id": "final-4",
@@ -69,12 +69,12 @@
     },
     {
       "id": "final-7",
-      "enunciado": "Caso ficticio. En enero, el nivel de un estanque bajó 30 centímetros, medidos con una regla fija. No llovió en todo el mes. Nadie revisó el fondo. Un asistente resume: «El estanque tiene una fisura». ¿Qué ponés en el informe?",
+      "enunciado": "Caso ficticio. En enero, el nivel de un estanque bajó 12 centímetros, medidos con una regla fija. No llovió en todo el mes. Nadie revisó el fondo. Un asistente resume: «El estanque tiene una fisura». ¿Qué ponés en el informe?",
       "tipo": "opcion",
       "opciones": [
-        "«Bajó 30 cm en enero, sin lluvias. Puede haber una fisura; falta revisar el fondo»",
+        "«Bajó 12 cm en enero, sin lluvias. Puede haber una fisura; falta revisar el fondo»",
         "«Es probable que haya una fisura, porque el agua tiene que haber salido por algún lado»",
-        "«Habría bajado, quizás, unos 30 cm. No se puede decir nada del motivo por ahora»"
+        "«Habría bajado, quizás, unos 12 cm. No se puede decir nada del motivo por ahora»"
       ],
       "correcta": 0,
       "explicacion": "Separa lo medido de lo posible y dice qué falta mirar. El error más probable es la segunda: el agua también se evapora, sobre todo sin lluvia, y nada apoya una explicación más que la otra. La tercera le pone dudas a la medición, que es lo único firme."
@@ -88,19 +88,19 @@
     },
     {
       "id": "final-9",
-      "enunciado": "Caso ficticio. Un club de natación tiene 200 socios. Contestaron una encuesta 60, y 45 prefieren entrenar los sábados. Escribiste: «La mayoría de los socios prefiere el sábado». Te objetan: «140 no contestaron». ¿Qué respondés?",
+      "enunciado": "Caso ficticio. Escribiste: «La escalera de la torre aguanta la visita: subieron diez personas, de a una, y no se movió». Te objetan: «El sábado van a subir treinta juntas». ¿Qué respondés?",
       "tipo": "opcion",
       "opciones": [
-        "«De los que contestaron, tres de cada cuatro es una mayoría muy clara»",
-        "«Es cierto: con tan pocas respuestas, la encuesta no nos sirve de nada»",
-        "«Es cierto: lo prefieren 45 de los 60 que contestaron. Del resto no sé»"
+        "«Subieron diez personas distintas, y no se movió ni una sola vez»",
+        "«Es cierto: entonces la escalera no aguanta a treinta personas»",
+        "«Es cierto: la probé de a una persona. Con treinta, no lo sé»"
       ],
       "correcta": 2,
-      "explicacion": "Acota a quienes contestaron y conserva el dato. El error más probable es la primera: es cierta, y sigue sin decir nada de los otros 140, que era la objeción. Con 45 de 200 la mayoría de los socios no está mostrada. La segunda tira un dato que sí sirve."
+      "explicacion": "Acota a lo que probaste y conserva el dato. Hasta saber más, lo prudente es que suban de a una. El error más probable es la primera: es cierta, y no dice nada de treinta personas juntas, que era la objeción. La segunda cambia «no lo sé» por «no aguanta», y nadie mostró eso."
     },
     {
       "id": "final-10",
-      "enunciado": "Caso ficticio. En una sala de lectura cambiaron la lámpara de la mesa A. Esa semana la usaron 30 personas, y la mesa B, con lámpara vieja, 12. Alguien dice: «La gente elige la lámpara nueva». La mesa A está al lado de la ventana. Van a cambiar las lámparas de lugar una semana. Primero predecí qué pasa si importa la lámpara y qué pasa si importa la ventana. Después leé el resultado: mesa A, 28; mesa B, 13. Decí qué muestra y qué no.",
+      "enunciado": "Caso ficticio. En una sala de lectura cambiaron la lámpara de la mesa A. Esa semana la usaron 30 personas, y la mesa B, con lámpara vieja, 12. Alguien dice: «La gente elige la lámpara nueva». La mesa A está al lado de la ventana. Van a cambiar las lámparas de lugar una semana. Primero predecí qué pasa si importa la lámpara y qué pasa si importa la ventana. Tapá lo que sigue y escribí tu predicción. Después leé el resultado: mesa A, 28; mesa B, 13. Decí qué muestra y qué no.",
       "tipo": "abierta",
       "respuesta_modelo": "Si importa la lámpara, la mayoría tendría que pasarse a la mesa B. Si importa la ventana, la A seguiría adelante. La A siguió adelante, así que la lámpara nueva no arrastró a la gente. Encaja con la ventana y no la prueba: la mesa A puede tener otra ventaja, como una silla más cómoda o más silencio.",
       "explicacion": "La predicción sirve porque las dos ideas esperan cosas distintas. El error más probable es escribir «entonces es la ventana»: el cambio separó la lámpara de la mesa, y no la ventana de lo demás que tiene la mesa. Si dijiste que es una sola semana por lado, sumaste otro límite cierto."

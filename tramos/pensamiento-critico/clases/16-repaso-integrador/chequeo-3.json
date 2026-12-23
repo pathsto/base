@@ -9,15 +9,15 @@
     },
     {
       "id": "c3-2",
-      "enunciado": "Caso ficticio. En un ensayo dijiste: «Si el pan sale crudo por el horno nuevo, en el horno viejo va a salir bien». Lo prueban con la misma masa y sale crudo también. ¿Qué decís?",
+      "enunciado": "Caso ficticio. En un ensayo dijiste: «La radio se corta por el enchufe de la cocina. En el del living va a andar bien». La prueban en el living, con el mismo cable, y se corta también. ¿Qué decís?",
       "tipo": "opcion",
       "opciones": [
-        "Que el horno nuevo quedó descartado como problema",
-        "Que la prueba no cuenta, porque es una sola vez",
-        "Que esperabas otra cosa, y ahora miraría la masa"
+        "Que el problema es el cable, porque es lo que no cambió",
+        "Que la prueba no cuenta, porque se hizo una sola vez",
+        "Que esperabas otra cosa, y ahora mirarías cable y radio"
       ],
       "correcta": 2,
-      "explicacion": "Decís que no acertaste y qué cambia: hay menos razones para culpar solo al horno nuevo, y las dos veces se usó la misma masa. El error más probable es la primera: los dos hornos pueden calentar poco. La segunda descarta la prueba porque no dio lo que esperabas."
+      "explicacion": "Decís que no acertaste y qué cambia: hay menos razones para culpar solo al enchufe de la cocina. El error más probable es la primera: el cable no cambió, y la radio tampoco. La segunda descarta la prueba porque no dio lo que esperabas."
     },
     {
       "id": "c3-3",

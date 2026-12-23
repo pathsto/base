@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Una academia de baile dice: «Con el piso nuevo hay menos caídas: 9 en marzo, con el viejo, y 2 en abril». Alguien objeta: «En abril hubo la mitad de las clases». ¿Qué respuesta contesta eso?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Las anotó la misma profesora los dos meses, con el mismo criterio»",
+        "«El piso se colocó como indica el fabricante y lo revisaron después»",
+        "«Por clase también bajaron: 9 en 30 clases y después 2 en 15»"
+      ],
+      "correcta": 2,
+      "explicacion": "Con la mitad de las clases y las mismas caídas por clase, en abril se esperarían 4 o 5. Hubo 2. El error más probable es la primera: responde a quien dude de las anotaciones, y nadie dudó. La tercera contesta esta objeción y no todas. Que haya sido por el piso todavía se puede discutir."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Una sala de espera anuncia: «Pusimos una pecera y la gente se queja menos por la demora: 9 quejas en mayo y 4 en junio». Alguien contesta: «Qué pavada la pecera. En junio también empezaron a dar turnos con hora». Escribí la versión más fuerte, a qué apunta, y tu respuesta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Versión fuerte: «En junio cambiaron dos cosas, así que no se sabe si las quejas bajaron por la pecera o por los turnos con hora». Apunta al paso. Respuesta: «Tenés razón. Saco que es por la pecera. En junio hubo 4 quejas y en mayo 9, y no sabemos por qué».",
+      "explicacion": "Los números quedan y la causa se va. El error más probable es contestar que la pecera le gusta a la gente. Puede ser cierto, y los turnos siguen siendo otra explicación. Si pusiste que apunta a la premisa, fijate que nadie discute las 9 ni las 4."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Escribiste: «Nadie usa la mesa de ping-pong del club. Pasé tres noches y estaba vacía». Te dicen: «A la tarde la usan los más chicos». Vos nunca fuiste a la tarde. ¿Qué respondés?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Estaba vacía las tres noches que pasé. De la tarde no sé»",
+        "«Fui tres noches distintas, y ninguna vez vi a alguien ahí»",
+        "«Entonces la mesa se usa mucho, y lo que vi no servía»"
+      ],
+      "correcta": 0,
+      "explicacion": "Queda lo que viste, con su momento. El error más probable es la segunda: es cierta y repite la prueba. La objeción habla de otra hora del día. La tercera acepta más de lo que te dijeron, porque «mucho» no lo dijo nadie, y tira tres noches que siguen siendo un dato."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. «El afilador pasó por la cuadra el martes a las 10.» Una vecina objeta: «Yo estaba en casa y no lo escuché». No hay nada más. ¿Qué hace esa objeción con la frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "La descarta: si hubiera pasado, desde la casa se habría oído",
+        "No la decide: pudo pasar y que la vecina no lo haya oído",
+        "La sostiene: nadie trajo una prueba de que no haya pasado"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que contó la vecina puede ser cierto en los dos casos. Descartaría la frase algo que tuviera que verse sí o sí, como una cámara que grabó toda la cuadra a esa hora. El error más probable es la primera, que da por hecho que siempre se oye. La tercera olvida que la frase tampoco trajo una prueba."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una sala de ensayo decide el viernes si compra otra batería. Hay tres hallazgos: (A) «La semana pasada, la batería estuvo ocupada 45 de las 50 horas que abrimos», según la planilla de turnos, que se firma al entrar y al salir. (B) «Las bandas tocan mejor cuando no comparten batería», según un profesor. (C) «La batería tiene cinco cuerpos», contados. Elegí uno, decí a quién le importa, escribí su límite en una frase y contestá esta objeción: «Una semana no dice nada».",
+      "tipo": "abierta",
+      "respuesta_modelo": "La A. Le importa a quien decide la compra el viernes. Límite: «Es una sola semana». Respuesta: «Es cierto que no muestra cómo son las demás. Dejo la frase como está, porque habla solo de la semana pasada, y no digo que siempre esté llena. Antes del viernes se pueden mirar las planillas anteriores».",
+      "explicacion": "La objeción tiene razón sobre las otras semanas, y la frase no las nombraba. El error más probable es sacar la A, o defenderla diciendo que 45 horas es mucho. La B le importaría a la misma persona, y es la opinión de alguien. La C es cierta y no cambia la compra."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Escribiste: «En el placard hay 12 disfraces. Los conté hoy». Te dicen: «A dos les faltan botones». Los mirás y es cierto. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejo los 12 y anoto al lado que a dos les faltan botones",
+        "Corrijo la frase: en el placard hay 10 disfraces, no 12",
+        "Saco la frase hasta terminar de revisar los demás"
+      ],
+      "correcta": 0,
+      "explicacion": "El dato es cierto y la cuenta no cambia: sin botones siguen siendo disfraces. El error más probable es la segunda, que cede porque la otra persona tiene razón en algo. Antes de corregir, preguntá qué parte de tu frase se cae. Si hubieras escrito «12 listos para usar», ahí sí habría que cambiarla."
+    }
+  ]
+}

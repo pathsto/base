@@ -39,6 +39,8 @@ No se promedia: un criterio en «todavía no» no se compensa con otro en «dest
 
 El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
 
+Para aprobar el tramo en el camino faltan además el dossier, revisado por dos pares que ya lo aprobaron, y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza.
+
 ## El examen de verdadero o falso
 
 **Qué mide.** Si reconocés una conclusión intermedia, una falla, una fuente primaria o un sesgo cuando lo ves en un caso corto. No mide si sabés producir un argumento o defender una decisión: para eso están los casos y la lista. Por eso no alcanza solo para aprobar.

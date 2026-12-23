@@ -1,0 +1,28 @@
+{
+  "original": "8329210d0590",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A newspaper wrote that an exhibition had 300 visits, “according to the museum.” Today the museum's page says 340. What do you note?",
+      "opciones": [
+        "The newspaper copied wrong, because the museum is the one counting visits",
+        "Where the difference comes from isn't known: that day's version is missing",
+        "The museum inflated the figure after the story came out"
+      ],
+      "explicacion": "Today's page doesn't show what it said when the story came out. Nor is it known up to which day each figure counts: 40 more people may have come in. The most likely mistake is to side with the museum because it's the source. “Inflated” also adds an intention nobody has shown."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. At 9:00 a sign asking for silence was put up in a study room. At 9:30 there was less noise. What does the order of those two events show?",
+      "opciones": [
+        "That the sign brought the noise down",
+        "That the sign had nothing to do with it",
+        "That the sign may have helped, and it still has to be shown"
+      ],
+      "explicacion": "If the sign was the cause, it had to come first, and it did. That makes it possible. A noisy group may also have left at 9:15. The most likely mistake is to go from “after” to “because of.” Denying it altogether doesn't come from the two times either."
+    },
+    "rep-3": {
+      "enunciado": "A fictional report, complete, from a park: “The drinking fountain leaked from Monday because a seal wore out. On Wednesday at 10 we replaced it.” What does it say about who noticed it and when? How far can you get?",
+      "respuesta_modelo": "It doesn't say. At the latest they knew on Wednesday at 10, because by then they were already fixing it. I'd ask who reported it and when.",
+      "explicacion": "The most likely mistake is to put Monday: that's the day the leak started, and they may have taken a while to see it. The worn seal is the cause. If you filled the gap with “the park keeper,” notice that nobody said so."
+    }
+  }
+}

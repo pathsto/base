@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio.\n\n```python\ndef sube(n):\n    return n + 1\ndef dobla(n):\n    return n * 2\nprint(sube(dobla(3)), dobla(sube(3)))\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`8 7`",
+        "`7 8`",
+        "`7 7`"
+      ],
+      "correcta": 1,
+      "explicacion": "`7 8`. Python calcula primero lo que está entre los paréntesis de adentro. En la primera, `dobla(3)` devuelve 6 y `sube(6)`, 7. En la segunda, `sube(3)` devuelve 4 y `dobla(4)`, 8. Elegir `8 7` es cumplirlas en el orden en que se leen, de izquierda a derecha. Elegir `7 7` supone que unir las mismas partes da siempre lo mismo. El orden en que se juntan también se prueba."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un club cobra 800 por clase y descuenta 500 desde 4 clases.\n\n```python\ndef cuota():\n    clases = int(input(\"Clases: \"))\n    if clases >= 4:\n        print(clases * 800 - 500)\n    else:\n        print(clases * 800)\n```\n\nLa función muestra bien cada cuota. Ahora el club quiere mostrar **la suma** de dos hermanos, uno con 3 clases y otro con 4. Alguien escribe `print(cuota() + cuota())`. ¿Qué pasa? Reescribí la función y la última línea.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Pide los dos datos, muestra 2400 y 2700 y se detiene con un `TypeError`: cada llamada devolvió `None` y no se pueden sumar. La función tiene que recibir `clases` como parámetro, sin `input`, y cambiar cada `print` por `return`. La última línea queda `print(cuota(3) + cuota(4))` y sale `5100`.",
+      "explicacion": "Pide los dos datos, muestra 2400 y 2700 y se detiene con un `TypeError`: cada llamada devolvió `None` y no se pueden sumar. La función tiene que recibir `clases` como parámetro, sin `input`, y cambiar cada `print` por `return`. La última línea queda `print(cuota(3) + cuota(4))` y sale `5100`. La cuenta estaba bien. Lo que faltaba era que el resultado volviera al programa. Cambiar solo los `print` por `return` y dejar el `input` también da 5100 si alguien escribe 3 y 4. Cumple el pedido, pero para probar el borde hay que escribir en el teclado cada vez. Con un parámetro, `cuota(3)` y `cuota(4)` se prueban solas. Convertir `None` en un número no sirve: el 2400 ya se perdió."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. `es_finde` tiene que decir si un día, de 1 a 7, es 6 o 7.\n\n```python\ndef es_finde(dia):\n    return dia == 6 or 7\ndef tarifa(dia):\n    if es_finde(dia):\n        return 900\n    return 600\nprint(tarifa(6), tarifa(7))\n```\n\nSalen `900 900`. Alguien escribe: «Probé la unión con los dos días del fin de semana. Las dos funciones están bien». ¿Lo firmarías? Decí qué prueba falta, en qué función está la falla y qué corregirías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Falta un día que no sea 6 ni 7: `tarifa(3)` devuelve 900 y corresponde 600. La falla está en `es_finde`. A la derecha del `or` hay un 7 solo, que cuenta como verdadero. La línea 2 tiene que decir `return dia == 6 or dia == 7`.",
+      "explicacion": "No. Falta un día que no sea 6 ni 7: `tarifa(3)` devuelve 900 y corresponde 600. La falla está en `es_finde`. A la derecha del `or` hay un 7 solo, que cuenta como verdadero. La línea 2 tiene que decir `return dia == 6 or dia == 7`. `tarifa` está bien: hace lo que le indica `es_finde`. Eso se ve probando `es_finde(3)` sola. Tendría que devolver `False` y devuelve 7. Con 7 también devuelve 7, y no `True`; solo con 6 da `True`. Corregir `tarifa` escondería la falla en otro lado: cualquier otra función que use `es_finde` seguiría mal. Las dos pruebas del informe eran días que tenían que dar 900. Ninguna podía mostrar que da 900 siempre."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un programa dice si un disco entra en 45 minutos.\n\n```python\ndef sumar(temas):\n    total = 0\n    for t in temas:\n        total = total + t\n    return total\ndef tope():\n    return 45\ndef entra(total):\n    return total <= tope()\ndef disco(temas):\n    return entra(sumar(temas))\nprint(disco([20, 15, 10]))\n```\n\nDibujá las flechas y decí qué sale. ¿Qué funciones podés probar si `sumar` todavía no está escrita? Si tuvieras que sacar una función, ¿cuál sería y qué se pierde?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `True`: la suma es 45 y el tope está incluido. Las flechas van de `disco` a `sumar`, de `disco` a `entra` y de `entra` a `tope`. Sin `sumar` se pueden probar `tope` y `entra`. Sacaría `tope`: no recibe nada y devuelve siempre 45. Se pierde el nombre, y se recupera con una variable `tope = 45` adentro de `entra`.",
+      "explicacion": "Sale `True`: la suma es 45 y el tope está incluido. Las flechas van de `disco` a `sumar`, de `disco` a `entra` y de `entra` a `tope`. Sin `sumar` se pueden probar `tope` y `entra`. Sacaría `tope`: no recibe nada y devuelve siempre 45. Se pierde el nombre, y se recupera con una variable `tope = 45` adentro de `entra`. También se puede defender sacar `disco` y escribir `entra(sumar([20, 15, 10]))` en la última línea. Es una sola unión y se usa una vez. Se pierde poder pedir la respuesta con la lista y nada más. Lo que no conviene sacar es `sumar` o `entra`: cada una tiene un trabajo distinto y pruebas propias. Para `entra`, el borde es 45 contra 46. Si contestaste que `entra` no se puede probar sin `sumar`, mirá la flecha: recibe un número, no la lista. La cantidad de funciones no decide. Decide qué permite hacer cada una."
+    }
+  ]
+}

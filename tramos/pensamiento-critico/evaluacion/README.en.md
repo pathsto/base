@@ -43,6 +43,8 @@ There is no average: a criterion at “not yet” is not made up for by another 
 
 The threshold of 16 out of 20 is a design decision by Paths To, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
 
+To pass the stage in the path you also need the dossier, reviewed by two peers who have already passed the stage, and the 20-minute oral exam given by another person. This kit does not replace them.
+
 ## The true-or-false exam
 
 **What it measures.** Whether you recognise an intermediate conclusion, a flaw, a primary source or a bias when you see it in a short case. It does not measure whether you can build an argument or defend a decision: that is what the cases and the checklist are for. So it is not enough on its own to pass.

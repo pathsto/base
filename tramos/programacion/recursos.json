@@ -309,6 +309,61 @@
       "revisado": null
     },
     {
+      "id": "python-preguntas",
+      "titulo": "Preguntas frecuentes de Python (3.14) · Programación",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/faq/programming.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Separa parámetro de argumento y explica por qué un cambio en una lista se ve desde otro nombre. Edición en inglés: https://docs.python.org/3.14/faq/programming.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-return",
+      "titulo": "Referencia del lenguaje Python (3.14) · Declaraciones simples",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/simple_stmts.html#the-return-statement",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "La sección 7.6, «La declaración return», dice qué devuelve una llamada y cuándo devuelve `None`. Edición en inglés: https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "subrutina",
+      "titulo": "Subrutina",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Subrutina",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Cuenta cómo el programa principal se detiene, la subrutina trabaja y el programa retoma donde estaba.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "grafo-dependencias",
+      "titulo": "Dependency graph",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dependency_graph",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Muestra con una calculadora qué cuentas van antes y por qué puede haber más de un orden.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "funcion-en",
+      "titulo": "Function (computer programming)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Function_(computer_programming)",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Enumera razones para partir un programa en funciones y lo que cuesta cada llamada.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python-tutor",
       "titulo": "Python Tutor",
       "autor": "Philip Guo",

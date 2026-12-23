@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un diario escribió que una muestra tuvo 300 visitas, «según el museo». Hoy la página del museo dice 340. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "El diario copió mal, porque el museo es quien cuenta las visitas",
+        "No se sabe de dónde sale la diferencia: falta la versión de ese día",
+        "El museo agrandó la cifra después de que saliera la nota"
+      ],
+      "correcta": 1,
+      "explicacion": "La página de hoy no muestra qué decía cuando salió la nota. Tampoco se sabe hasta qué día cuenta cada cifra: pudieron entrar 40 personas más. El error más probable es darle la razón al museo porque es la fuente. «Agrandó» agrega, además, una intención que nadie mostró."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. A las 9:00 pusieron un cartel que pide silencio en una sala de estudio. A las 9:30 había menos ruido. ¿Qué muestra el orden de esos dos hechos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que el cartel hizo bajar el ruido",
+        "Que el cartel no tuvo nada que ver",
+        "Que el cartel pudo influir, y falta mostrarlo"
+      ],
+      "correcta": 2,
+      "explicacion": "Si el cartel fue la causa, tenía que estar antes, y estaba. Eso la hace posible. También pudo irse un grupo ruidoso a las 9:15. El error más probable es pasar de «después de» a «por». Negarlo del todo tampoco sale de las dos horas."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Informe ficticio, completo, de una plaza: «El bebedero perdió agua desde el lunes porque se gastó una junta. El miércoles a las 10 la cambiamos». ¿Qué dice sobre quién lo notó y cuándo? ¿Hasta dónde podés llegar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No lo dice. Como muy tarde lo sabían el miércoles a las 10, porque a esa hora ya lo arreglaban. Preguntaría quién avisó y cuándo.",
+      "explicacion": "El error más probable es poner el lunes: ese día empezó la pérdida, y pudieron tardar en verla. La junta gastada es la causa. Si completaste el hueco con «el placero», fijate que nadie lo dijo."
+    }
+  ]
+}

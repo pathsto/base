@@ -1,5 +1,5 @@
 ---
-original: 3e83203d58b1
+original: ba686ae2d58c
 ---
 
 # Checklist for Critical Thinking
@@ -52,7 +52,7 @@ Achieved:
 - [ ] In the case, I separated what can be checked from what is opinion.
 - [ ] For one claim, I said which source would support it and whether it is primary or secondary **for that question**.
 - [ ] I said what evidence would rule the claim out.
-- [ ] I said how much certainty the available evidence gives (confirmed, probable or no data) and justified it.
+- [ ] I said how much certainty the available evidence gives (for example, confirmed, probable, possible or no data) and justified it.
 
 Outstanding:
 

@@ -5,7 +5,7 @@
       "enunciado": "Fictional case. A club's computer has been warning for months that the disk is almost full. On Monday Tadeo uploads a photo, the disk fills up and the member list doesn't get saved. The club decides: “Nobody uploads photos anymore.” What do you tell them?",
       "opciones": [
         "It's fine: without that photo, the list would have been saved",
-        "It's not enough: the disk is still almost full, and another file fills it",
+        "Not enough: the disk is still almost full for the next file",
         "It's no use: the photo had nothing to do with what happened"
       ],
       "explicacion": "The photo explains why it was Monday. The almost full disk explains why it could happen, and it's still there. The most likely mistake is the first: it's true that without the photo the list would have been saved that Monday, and any other file does the same tomorrow. The last one takes out of the explanation something that was needed."
