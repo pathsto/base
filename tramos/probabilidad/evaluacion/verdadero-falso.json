@@ -399,7 +399,7 @@
     {
       "id": "vf-inf-04",
       "tipo": "opcion",
-      "enunciado": "Una fábrica probó 80 aromas de jabón, cada uno con su sorteo, y llamó hallazgo a todo valor p de 5 de cada 100 o menos. Encontró 4. Si ningún aroma cambia nada, en promedio se esperan justo esos.",
+      "enunciado": "Una fábrica probó 80 aromas de jabón, cada uno con su sorteo y una regla que deja pasar 5 de cada 100 aromas que no cambian nada. Encontró 4. Si ningún aroma cambia nada, en promedio se esperan justo esos.",
       "opciones": [
         "Verdadero",
         "Falso",

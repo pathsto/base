@@ -1,5 +1,5 @@
 {
-  "original": "e01434876c18",
+  "original": "52ef1558f4d6",
   "preguntas": {
     "vf-cal-01": {
       "enunciado": "A spinner has three colors that take up the same space, and it is spun twice. Getting two different colors is twice as likely as seeing the same one twice.",
@@ -299,7 +299,7 @@
       "explicacion": "Large squares may have more fountains and more pigeons too. To know what a fountain does, you'd have to choose at random which squares get one. Class 17."
     },
     "vf-inf-04": {
-      "enunciado": "A factory tested 80 soap scents, each with its own random draw, and called any p-value of 5 out of 100 or less a finding. It found 4. If no scent changes anything, that is exactly how many are expected on average.",
+      "enunciado": "A factory tested 80 soap scents, each with its own random draw and a rule that lets through 5 out of every 100 scents that change nothing. It found 4. If no scent changes anything, that is exactly how many are expected on average.",
       "opciones": [
         "True",
         "False",
