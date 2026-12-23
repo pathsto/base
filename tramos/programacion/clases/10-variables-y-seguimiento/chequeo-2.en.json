@@ -1,0 +1,24 @@
+{
+  "original": "9efb11a5650c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case.\n\n```python\nbase = 10\ndouble = base * 2\nbase = 7\ndouble = double + base\nprint(double)\n```\n\nWhat comes out?",
+      "opciones": [
+        "30",
+        "21",
+        "27"
+      ],
+      "explicacion": "27. `double` refers to 20 since line 2. Line 3 changes only `base`. Line 4 adds 20 + 7. Choosing 21 assumes that `double` is worked out again and becomes 14 when `base` changes. Choosing 30 uses the 10, which `base` no longer has. In each calculation, look for what each name refers to at that moment, neither before nor after."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The program from the reading comes back.\n\n```python\nshift = \"morning\"\nnotice = shift\nshift = \"night\"\nprint(notice)\nshift = 3\nprint(shift)\n```\n\nWhat comes out? And if you cross out line 1, which line stops the program and what gets to come out?",
+      "respuesta_modelo": "`morning` and `3` come out. Without line 1, the program stops on `notice = shift` with a `NameError`, because `shift` does not exist yet. Nothing gets to come out.",
+      "explicacion": "`morning` and `3` come out. Without line 1, the program stops on `notice = shift` with a `NameError`, because `shift` does not exist yet. Nothing gets to come out. After line 2, both names refer to the same string, `\"morning\"`. Line 3 makes `shift` refer to another one and leaves `notice` where it was. Line 5 gives no error because a name can refer first to a string and later to a number. Without line 1, the most likely mistake is thinking that `notice` is left empty or at 0. A mailbox is always there; a name with nothing assigned is not. It does not help that further down it says `shift = \"night\"`: that line was not carried out."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case.\n\n```python\nrow = 12\nother = row\nrow = row + 1\nprint(other)\n```\n\nSomeone says: “After line 2 both names refer to the same object. So when `row` becomes 13, `other` does too.” Which part is true and what comes out?",
+      "respuesta_modelo": "The first sentence is true. The second is not: line 3 works out a 13 and makes `row` refer to it. `other` stays on the 12. `12` comes out.",
+      "explicacion": "The first sentence is true. The second is not: line 3 works out a 13 and makes `row` refer to it. `other` stays on the 12. `12` comes out. It is the mistake of someone who learned that there is a single object and goes one step too far. The 12 did not turn into 13: they are two objects. What moved is an arrow, the one of the name on the left. The fact that two names refer to the same thing does not tie them together.\n\nSources for this block · The Python rules are explained in our own words from [Data model, section 3.1](https://docs.python.org/3.14/reference/datamodel.html), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

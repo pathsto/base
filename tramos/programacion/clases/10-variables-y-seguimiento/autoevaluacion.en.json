@@ -1,0 +1,29 @@
+{
+  "original": "c20feeb098a9",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case.\n\n```python\nfirst = 5\nsecond = first + 1\nfirst = second * 2\nsecond = first\nprint(first, second)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`12 6`",
+        "`12 12`",
+        "`6 6`"
+      ],
+      "explicacion": "`12 12`. Row by row: `first` 5; `second` 6; `first` 12; `second` 12. Choosing `12 6` leaves out line 4 or assumes that it changes nothing. Choosing `6 6` reads it backwards, as if it gave `first` what `second` has. At the end, both names refer to the same 12."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A hall has 12 fixed chairs and has to show how many there are in total. Someone types 3.\n\n```python\nfixed = 12\nextra = input(\"Extra chairs: \")\nprint(\"Ready\")\ntotal = fixed + extra\nprint(\"Total:\", total)\n```\n\nPython shows `Ready` and stops on line 4: `TypeError: unsupported operand type(s) for +: 'int' and 'str'`. A colleague suggests writing `fixed = \"12\"` and says: “I tested it and the error disappeared.” Would you accept it? Where is the cause?",
+      "respuesta_modelo": "No. With two strings, `+` joins them and `Total: 123` comes out. The cause is on line 2: `input` returned the string `\"3\"`. The correction is `extra = int(input(\"Extra chairs: \"))`, and `Total: 15` comes out.",
+      "explicacion": "No. With two strings, `+` joins them and `Total: 123` comes out. The cause is on line 2: `input` returned the string `\"3\"`. The correction is `extra = int(input(\"Extra chairs: \"))`, and `Total: 15` comes out. The message says that `+` received a number (`int`) and a string (`str`). Line 4 is where it showed up. To find the cause you have to go up to the line that created each value. The suggestion makes both of them the same type, but the one that is no good for counting. Converting on line 4, with `fixed + int(extra)`, also does the job. The missing test is comparing the output with the 15 chairs you expected, not with the absence of an error."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. This Little Man Computer program moves numbers between mailboxes:\n\n```\n00  LDA 20\n01  STA 21\n02  LDA 22\n03  STA 20\n04  HLT\n20  DAT 6\n21  DAT 1\n22  DAT 9\n```\n\nThis one does something similar in Python:\n\n```python\na = 6\nb = 1\nc = 9\nb = a\na = c\nprint(a, b, c)\n```\n\nWhat does each one finish with? Say which number is lost and one difference between the two endings that the output does not show.",
+      "respuesta_modelo": "Mailboxes 20, 21 and 22 finish with 9, 6 and 9. Python shows `9 6 9`. In both the 1 is lost. The difference: in the machine the 9 is written twice, in 20 and in 22. In Python, `a` and `c` refer to the same 9.",
+      "explicacion": "Mailboxes 20, 21 and 22 finish with 9, 6 and 9. Python shows `9 6 9`. In both the 1 is lost. The difference: in the machine the 9 is written twice, in 20 and in 22. In Python, `a` and `c` refer to the same 9. The numbers match, and that is why the comparison with mailboxes is good enough to predict this output. What changes is the drawing. `STA 20` writes another 9. `a = c` does not make another one: it moves the arrow of `a`. The 1 is lost because the line `b = a` leaves `b` on the 6 and no other name referred to the 1. Another difference you can show is also valid: for example, that the three mailboxes exist before starting and the three names do not."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A post office works out the cost of a parcel.\n\n```python\nkilos = int(input(\"Kilos: \"))\nshipping = kilos * 100\nkilos = kilos + 1\nbox = kilos * 50\nprint(shipping + box)\n```\n\nSomeone changes line 3 to `kilos = kilos * 2`. They test both programs with 1, see the same output and write: “They are equivalent.” Would you sign it? Say which values change and with which inputs they match.",
+      "respuesta_modelo": "No. With 1, 200 comes out in both, because 1 + 1 and 1 × 2 give 2. With 2 the original gives 350 and the other, 400. With letters, the original gives 150*k* + 50 and the other, 200*k*. They match only if *k* is 1.",
+      "explicacion": "No. With 1, 200 comes out in both, because 1 + 1 and 1 × 2 give 2. With 2 the original gives 350 and the other, 400. With letters, the original gives 150*k* + 50 and the other, 200*k*. They match only if *k* is 1. Line 2 already worked out `shipping` with the kilos that came in, so the change does not touch it. It affects `kilos` and `box`. It is easy to believe that it also changes `shipping`, because it was worked out with `kilos`. The test with 1 is exactly the one that does not tell adding 1 from doubling. A single different input is enough to reject “they are equivalent”; to know when they match you need the calculation with letters."
+    }
+  }
+}

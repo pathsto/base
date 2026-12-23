@@ -1,0 +1,20 @@
+{
+  "original": "83b33d301ed0",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In Little Man Computer, `BRP 09` branches to line 09 if the accumulator is 0 or positive. In a table, after row 05 `BRP 09` comes row 06. What can you claim about the accumulator on row 05?",
+      "respuesta_modelo": "That it was negative. With 0 or with a positive number, the next row would be 09.",
+      "explicacion": "That it was negative. With 0 or with a positive number, the next row would be 09. The most likely mistake is answering “0 or negative” and forgetting that `BRP` is also taken with 0. The next row is the evidence of what the branch decided. In this class the programs have no branches: after each line always comes the one below."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 30\n01  STA 31\n02  ADD 31\n03  STA 30\n04  HLT\n30  DAT 6\n31  DAT 1\n```\n\nWhat do mailboxes 30 and 31 hold at the end? Which number was lost first and on which row?",
+      "respuesta_modelo": "30 holds 12 and 31, 6. The 1 is lost on row 01, when `STA` overwrites it.",
+      "explicacion": "30 holds 12 and 31, 6. The 1 is lost on row 01, when `STA` overwrites it. Answering 7 in 30 is using the 1 that mailbox 31 had at the beginning. When `ADD 31` arrives, there is already a 6 there. Before using a place, look for the last row that wrote in it. In this class you will ask the same question about names."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. One recipe says: “Add 3 to the number and double the result.” Another says: “Double the number and add 6.” Someone tested them with 1, 4 and 10, they matched all three times, and writes: “Three equal tests guarantee that they match with any whole number.” Which part would you sign?",
+      "respuesta_modelo": "I would sign that they always match, but not the reason given. Three tests do not cover every number. The calculation with letters guarantees it: twice *n* + 3 is 2*n* + 6, which is what the other recipe does.",
+      "explicacion": "I would sign that they always match, but not the reason given. Three tests do not cover every number. The calculation with letters guarantees it: twice *n* + 3 is 2*n* + 6, which is what the other recipe does. It is easy to stay at one of the two extremes: accepting everything because the conclusion is true or rejecting everything because the reason is bad. They are two things to review separately. In the practice you will use letters again to say with which inputs a program holds."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "17bd29f3eb94",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. In a Python program, `points` is worth 4. The next line says `points = points + 1`. How much is `points` worth after that line?",
+      "opciones": [
+        "4. The sign compares and comparing does not change `points`",
+        "5. It adds 1 to the current value and leaves it in `points`",
+        "Nothing. The equality is false and Python gives an error"
+      ],
+      "explicacion": "5. Python works out the right side first, 4 + 1, and then gives that 5 to the name on the left. The other two options read the `=` as in mathematics, where it states that two things are equal. Here it is an order: “`points` becomes what it was worth plus 1”. If you chose another one before reading, that is to be expected: the sign is the same and it means something else."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case.\n\n```python\ntotal = 8\nprint(\"total\")\ntotal = total + 1\nprint(\"total\", total)\n```\n\nWhat comes out of each `print`?",
+      "respuesta_modelo": "First `total` comes out. Then `total 9` comes out.",
+      "explicacion": "First `total` comes out. Then `total 9` comes out. Between quotes, `\"total\"` is a string and it comes out as it is written. Python does not check whether there is a variable with the same name. Without quotes it is the name, and its value at that moment comes out. Answering 8 for the first output is the most common mistake: the quotes change everything. Answering 8 for the second is forgetting line 3."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case.\n\n```python\nnorth = 5\nsouth = 9\nnorth = south\nprint(north, south)\n```\n\nSomeone predicted `5 5`. What comes out and how did they read line 3?",
+      "respuesta_modelo": "`9 9` comes out. They read the assignment backwards, as if it gave `south` what `north` has. The name that changes is the one on the left.",
+      "explicacion": "`9 9` comes out. They read the assignment backwards, as if it gave `south` what `north` has. The name that changes is the one on the left. Line 3 looks up what `south` is worth, which is 9, and gives it to `north`. `south` stays the same. After that line no name gives 5, so the program can no longer get it back. It is the same as overwriting a mailbox without having copied its number first. To avoid mixing it up, cover the left side, work out the right side and only then look at which name receives the result.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, chapter 3](https://docs.python.org/3.14/tutorial/introduction.html), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}
