@@ -54,24 +54,24 @@ Los 16 puntos de 20 y el mínimo de 2 por criterio son decisiones de diseño de 
 - Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
 - Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo.
 
-**Por qué adivinar todo no alcanza.** Con +1 y −1, adivinar en una afirmación de verdadero o falso suma 0 en promedio, y «No sé» suma 0 siempre. La tabla da la probabilidad de aprobar con la regla completa (16 o más en total y 2 o más en cada criterio), según cuántas de las 20 afirmaciones sabés de verdad y si adivinás todo el resto o decís «No sé».
-
-La probabilidad depende también de un supuesto: cómo se reparten entre los criterios las afirmaciones que sabés. Por eso hay dos columnas para cada caso. En «parejo», lo que no sabés está repartido entre los cinco criterios lo más parejo posible. En «junto», está en la menor cantidad posible de criterios: si sabés 16, las 4 que no sabés son del mismo.
-
-| Sabés | Adivinando, parejo | Adivinando, junto | «No sé», parejo | «No sé», junto |
-|---|---|---|---|---|
-| 0 | 1,7 en 10.000 | 1,7 en 10.000 | 0 | 0 |
-| 10 | 5,0 % | 4,2 % | 0 | 0 |
-| 12 | 13,3 % | 9,8 % | 0 | 0 |
-| 14 | 32,8 % | 23,4 % | 0 | 0 |
-| 16 | 68,8 % | 31,3 % | 100 % | 0 |
-| 17 | 87,5 % | 50 % | 100 % | 0 |
-| 18 | 100 % | 75 % | 100 % | 100 % |
-
-Son cuentas exactas, con probabilidad 1/2 por afirmación adivinada y sin errores en las que sabés. Cualquier otro reparto da un valor entre el de «parejo» y el de «junto».
+**¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
 
 - **Si sabés 16 o más y al menos 2 de cada criterio, te conviene decir «No sé» en el resto:** aprobás seguro. Adivinar puede hacerte perder: con 18, si las 2 que faltan son del mismo criterio y errás las dos, sumás 16 pero ese criterio queda en 0.
 - **Si te falta alguna de las dos cosas, con «No sé» no aprobás.** Adivinando podés aprobar por suerte, como mucho la mitad de las veces. Ese resultado no dice que sepas el tema. «No sé» te muestra qué repasar antes de otro intento.
+
+Esta es la probabilidad de aprobar si adivinás todas las que no sabés:
+
+| Sabés | Probabilidad de aprobar adivinando el resto |
+|---|---|
+| 0 | 2 en 10.000 |
+| 10 | entre 4 % y 5 % |
+| 12 | entre 10 % y 13 % |
+| 14 | entre 23 % y 33 % |
+| 16 | entre 31 % y 69 % |
+| 17 | entre 50 % y 88 % |
+| 18 | entre 75 % y 100 % |
+
+El número más bajo vale cuando las que no sabés se juntan en la menor cantidad posible de criterios. El más alto, cuando están repartidas lo más parejo posible entre los cinco. Las cuentas suponen que cada afirmación adivinada sale bien la mitad de las veces y que no errás ninguna de las que sabés. Los valores están redondeados.
 
 **Cómo está escrito el banco.**
 

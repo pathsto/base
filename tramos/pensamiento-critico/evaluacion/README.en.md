@@ -1,5 +1,5 @@
 ---
-original: f0a36d24fd4a
+original: 68edbfbec9d1
 ---
 
 # Critical Thinking assessment
@@ -58,24 +58,24 @@ The 16 points out of 20 and the minimum of 2 per criterion are design decisions 
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
 - If you do not pass, review and try again with a new draw.
 
-**Why guessing everything is not enough.** With +1 and −1, guessing on a true-or-false statement adds 0 on average, and “I don't know” always adds 0. The table gives the probability of passing under the full rule (16 or more in total and 2 or more in each criterion), depending on how many of the 20 statements you really know and whether you guess all the rest or say “I don't know”.
-
-The probability also depends on an assumption: how the statements you know are spread across the criteria. That is why there are two columns for each case. In “even”, what you do not know is spread across the five criteria as evenly as possible. In “together”, it falls in as few criteria as possible: if you know 16, the 4 you do not know belong to the same one.
-
-| You know | Guessing, even | Guessing, together | “I don't know”, even | “I don't know”, together |
-|---|---|---|---|---|
-| 0 | 1.7 in 10,000 | 1.7 in 10,000 | 0 | 0 |
-| 10 | 5.0% | 4.2% | 0 | 0 |
-| 12 | 13.3% | 9.8% | 0 | 0 |
-| 14 | 32.8% | 23.4% | 0 | 0 |
-| 16 | 68.8% | 31.3% | 100% | 0 |
-| 17 | 87.5% | 50% | 100% | 0 |
-| 18 | 100% | 75% | 100% | 100% |
-
-These are exact figures, with probability 1/2 per guessed statement and no mistakes in the ones you know. Any other spread gives a value between “even” and “together”.
+**Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
 - **If you know 16 or more and at least 2 in each criterion, it pays to say “I don't know” for the rest:** you are sure to pass. Guessing can make you fail: with 18, if the 2 you are missing belong to the same criterion and you get both wrong, you score 16 but that criterion is left at 0.
 - **If you are short of either of the two, you do not pass with “I don't know”.** By guessing you can pass by luck, at most half of the time. That result does not say you know the topic. “I don't know” shows you what to review before another attempt.
+
+This is the probability of passing if you guess every statement you do not know:
+
+| You know | Probability of passing by guessing the rest |
+|---|---|
+| 0 | 2 in 10,000 |
+| 10 | between 4% and 5% |
+| 12 | between 10% and 13% |
+| 14 | between 23% and 33% |
+| 16 | between 31% and 69% |
+| 17 | between 50% and 88% |
+| 18 | between 75% and 100% |
+
+The lower number applies when the statements you do not know fall in as few criteria as possible. The higher one, when they are spread as evenly as possible across the five. The figures assume that each guess is right half of the time and that you make no mistakes in the ones you know. Values are rounded.
 
 **How the bank is written.**
 
