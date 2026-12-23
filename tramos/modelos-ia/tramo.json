@@ -93,7 +93,7 @@
     {
       "numero": 11,
       "titulo": "Capas: combinar señales",
-      "practica": "Armar unidades que suman entradas con pesos y se encienden si pasan un límite. Lograr «y» y «o» con una sola, justificar por qué una sola no alcanza para «una o la otra, pero no las dos» y resolverlo con dos capas. Cambiar un peso, predecir qué filas de la tabla cambian y comprobarlo.",
+      "practica": "Armar unidades que suman entradas con pesos y se encienden si pasan un umbral. Lograr «y» y «o» con una sola, justificar por qué una sola no alcanza para «una o la otra, pero no las dos» y resolverlo con dos capas. Cambiar un peso, predecir qué filas de la tabla cambian y comprobarlo.",
       "carpeta": "11-capas-combinar-senales"
     },
     {

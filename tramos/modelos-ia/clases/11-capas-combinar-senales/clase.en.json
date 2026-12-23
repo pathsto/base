@@ -7,33 +7,33 @@
     "You do not need to have done the earlier classes in this stage or to know about vectors: each calculation is introduced here with an example."
   ],
   "entender": [
-    "How a unit combines signals: it multiplies each input by its weight, adds up and switches on if it passes a limit.",
+    "How a unit combines signals: it multiplies each input by its weight, adds up and switches on if it passes a threshold.",
     "Why no single unit can do “one or the other, but not both”, with any numbers.",
     "How two layers solve it and how far a change in one weight gets."
   ],
   "construir": {
     "que": "A Python program, with no libraries to install, that calculates units and a two-layer network and shows what each one does in the four rows.",
-    "comprobar": "Your network has to give 0, 1, 1 and 0 in rows 0, 0; 0, 1; 1, 0 and 1, 1. Do not compare the weights with those in the solution: there is more than one correct network. With weights 1 and 1, and limit 1, a unit has to do “A and B”. A version that switches on with “greater than or equal” does “A or B” and fails."
+    "comprobar": "Your network has to give 0, 1, 1 and 0 in rows 0, 0; 0, 1; 1, 0 and 1, 1. Do not compare the weights with those in the solution: there is more than one correct network. With weights 1 and 1, and threshold 1, a unit has to do “A and B”. A version that switches on with “greater than or equal” does “A or B” and fails."
   },
   "objetivos": [
-    "Calculate by hand when a unit switches on, including sums equal to the limit.",
-    "Choose weights and a limit for a table and check it in every row.",
+    "Calculate by hand when a unit switches on, including sums equal to the threshold.",
+    "Choose weights and a threshold for a table and check it in every row.",
     "Justify with four conditions that a single unit cannot produce a table.",
     "Build a two-layer network for “one or the other, but not both”.",
     "Predict which rows change, in the middle and in the output, when a weight changes."
   ],
   "bibliografia": {
     "d2l-capas": {
-      "para_que": "In §4.1.1, compare its proof with yours: it adds conditions in pairs and uses a bias instead of a limit. In §4.1.2.3, follow the four rows of its network. You can skip the formulas with matrices and the code."
+      "para_que": "In §4.1.1, compare its proof with yours: it adds conditions in pairs and uses a bias instead of a threshold. In §4.1.2.3, follow the four rows of its network. You can skip the formulas with matrices and the code."
     },
     "slp3": {
-      "para_que": "Link only. In chapter 6, figure 6.4 has weights for “and” and “or” with the same rule as this class: greater than 0 after adding the bias. Turn them into weights and a limit. Do they match the ones in the first reading?"
+      "para_que": "Link only. In chapter 6, figure 6.4 has weights for “and” and “or” with the same rule as this class: greater than 0 after adding the bias. Turn them into weights and a threshold. Do they match the ones in the first reading?"
     }
   },
   "pasos": {
     "previa": {
       "titulo": "Points for two words (5 min)",
-      "texto": "Fictional case. A program has to warn if a sentence is unfavorable. It gives fixed points to “not” and to “bad”, adds up those of the words that appear and warns if the total is greater than a limit. It has to warn with “it is bad” and with “it is not good”. It must not warn with “it is good” or with “it is not bad”. Propose the points and the limit, and test them with the four sentences. Do they work? If not, is it because you did not find the numbers or because they do not exist? Write down what result would make you change your mind."
+      "texto": "Fictional case. A program has to warn if a sentence is unfavorable. It gives fixed points to “not” and to “bad”, adds up those of the words that appear and warns if the total is greater than a threshold. It has to warn with “it is bad” and with “it is not good”. It must not warn with “it is good” or with “it is not bad”. Propose the points and the threshold, and test them with the four sentences. Do they work? If not, is it because you did not find the numbers or because they do not exist? Write down what result would make you change your mind."
     },
     "repaso": {
       "titulo": "A rule, a sum and a nudge (6 min)"

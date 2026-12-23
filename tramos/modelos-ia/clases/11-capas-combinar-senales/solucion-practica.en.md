@@ -15,10 +15,10 @@ The rows go in this order: 0, 0; 0, 1; 1, 0; 1, 1.
 | V | 0, 3, 2, 5 | 0, 1, 0, 1 | when B is 1 |
 | W | 0, −1, −1, −2 | 1, 1, 1, 0 | always, except with both |
 
-- **Ties decide.** In U, B alone adds up to 3, equal to the limit: it does not switch on. The same happens in V with A alone, and in W with both.
+- **Ties decide.** In U, B alone adds up to 3, equal to the threshold: it does not switch on. The same happens in V with A alone, and in W with both.
 - **In V, A does not change any row.** Alone it adds up to 2 and does not pass. With B, the sum was already 3 and passes anyway. Having a weight other than 0 is not enough to influence the output.
-- **“A or B”:** for example, weights 2 and 5, and limit 1. Any three numbers work if the limit is 0 or more and each weight is greater than the limit.
-- **“B and not A”:** for example, weights −1 and 1, and limit 0. It gives 0, 1, 0, 0. Any other one that gives those outputs is valid.
+- **“A or B”:** for example, weights 2 and 5, and threshold 1. Any three numbers work if the threshold is 0 or more and each weight is greater than the threshold.
+- **“B and not A”:** for example, weights −1 and 1, and threshold 0. It gives 0, 1, 0, 0. Any other one that gives those outputs is valid.
 
 It does not prove: that your weights are the best ones. Only that they produce that table.
 
@@ -31,7 +31,7 @@ It does not prove: that your weights are the best ones. Only that they produce t
 | 1, 0 | a ≤ L | a ≤ L |
 | 1, 1 | a + b > L | a + b > L |
 
-**“If A, then B” can be done.** For example, a = −1, b = 1 and L = −1. The sums are 0, 1, −1 and 0, and only −1 is not greater than −1. The limit has to be negative for the unit to switch on with everything at 0.
+**“If A, then B” can be done.** For example, a = −1, b = 1 and L = −1. The sums are 0, 1, −1 and 0, and only −1 is not greater than −1. The threshold has to be negative for the unit to switch on with everything at 0.
 
 **“Both or neither” cannot be done.** By the first condition, L is negative. By the third, a is less than or equal to L, so a is negative too. Adding a negative number to b gives less than b, and b was already less than or equal to L by the second. So a + b is less than L. The fourth asks for it to be greater. They clash with any number.
 
@@ -41,7 +41,7 @@ It does not prove: that there is no other way to calculate that table. Only that
 
 ## 3. Search with a program
 
-**The two parts:** `unit(case, weights, limit)` and `table([a, b], limit) == requested`.
+**The two parts:** `unit(case, weights, threshold)` and `table([a, b], threshold) == requested`.
 
 With `-3, 3`:
 
@@ -65,7 +65,7 @@ both or neither 0
 
 1. There are 7 values for each number: 7 × 7 × 7 = 343 combinations. With `0, 3` there are 4 × 4 × 4 = 64.
 2. There are ten different units that do “A and B” in that range alone. If your weights do not match someone else’s, that does not say that either is wrong.
-3. “If A, then B” goes from 14 to 0. It does not mean it is impossible: in part 2 you found a unit. It needs a negative limit, and that search did not try any.
+3. “If A, then B” goes from 14 to 0. It does not mean it is impossible: in part 2 you found a unit. It needs a negative threshold, and that search did not try any.
 4. The program says that none of the combinations it tried works. It said the same about “if A, then B” in the second run, and there was a solution. The conditions say more: they clash with any number, including those nobody tried.
 
 It does not prove: anything about numbers outside the range or with decimals.
@@ -93,7 +93,7 @@ The original network gives:
 3. The sums of P are 0, −1, 1 and 0. In row 1, 1 the output receives 0 and 1, and adds up to −1. Before, it added up to 0. **The middle changed in two rows and the output in one**: in 1, 1 it was already off and stayed off.
 4. The sums of Q are 0, 2, 1 and 3. Q now switches on with B. In row 0, 1 the output adds up to 1 − 1 = 0.
 
-**Another solution.** For example, P does “A and not B” (1, −1, limit 0), Q does “B and not A” (−1, 1, limit 0) and the output does “P or Q” (1, 1, limit 0):
+**Another solution.** For example, P does “A and not B” (1, −1, threshold 0), Q does “B and not A” (−1, 1, threshold 0) and the output does “P or Q” (1, 1, threshold 0):
 
 ```text
 [0, 0] [0, 0, 0]
@@ -102,7 +102,7 @@ The original network gives:
 [1, 1] [0, 0, 0]
 ```
 
-Another one: P does “at least one”, Q does “not both” (−1, −1, limit −2) and the output does “P and Q” (1, 1, limit 1). Any two-layer network is valid if it meets the request for the middle and gives 0, 1, 1, 0 in the output.
+Another one: P does “at least one”, Q does “not both” (−1, −1, threshold −2) and the output does “P and Q” (1, 1, threshold 1). Any two-layer network is valid if it meets the request for the middle and gives 0, 1, 1, 0 in the output.
 
 It does not prove: that exactly two units are needed in the middle, or that your network is the best one.
 
@@ -116,7 +116,7 @@ I would not sign the recommendation.
 | “never” | 0 | 1 | 3 | 1 |
 | “not” | 1 | 0 | 1 | 1 |
 
-**The triple does not show in the decision.** 1 and 3 both pass the limit 0, and the output is 1 in both cases. With weights 1 and 1 the result would be the same. A weight alone does not say how much it influences: you have to look at it together with the limit and the rows.
+**The triple does not show in the decision.** 1 and 3 both pass the threshold 0, and the output is 1 in both cases. With weights 1 and 1 the result would be the same. A weight alone does not say how much it influences: you have to look at it together with the threshold and the rows.
 
 **The second reason confuses two situations.** The impossible table asks for the output to be 0 in row 1, 1. Here that row does not happen: there is only one previous word and it cannot be “not” and “never” at the same time. Three conditions are left, 0 ≤ L, b > L and a > L, and today’s unit meets them.
 

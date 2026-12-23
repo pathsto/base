@@ -7,7 +7,7 @@ A requested table can be written as four conditions, one per row. If all four ca
 
 ## From the table to the conditions
 
-Let’s call the weight of A **a**, the weight of B **b** and the limit **L**. The sum in each row is always the same calculation:
+Let’s call the weight of A **a**, the weight of B **b** and the threshold **L**. The sum in each row is always the same calculation:
 
 | A | B | Sum |
 | --- | --- | --- |
@@ -51,4 +51,4 @@ At no step did we choose a value. That is why it holds for weights that are whol
 
 It does not say that the table is impossible to calculate. Nor does it say anything about a unit that receives **other** inputs. That is the way out.
 
-> **Source:** the impossibility with the four conditions adapts [Dive into Deep Learning, §4.1.1](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, a limit instead of a bias, another order for reaching the contradiction, and our own “A and B” case.
+> **Source:** the impossibility with the four conditions adapts [Dive into Deep Learning, §4.1.1](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, a threshold instead of a bias, another order for reaching the contradiction, and our own “A and B” case.

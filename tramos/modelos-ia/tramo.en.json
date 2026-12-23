@@ -1,5 +1,5 @@
 {
-  "original": "cfcb7590d43a",
+  "original": "a2776d5922af",
   "titulo": "How AI models work",
   "saber_antes": [
     "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
@@ -72,7 +72,7 @@
     },
     "11": {
       "titulo": "Layers: combining signals",
-      "practica": "Build units that add up weighted inputs and switch on when they pass a limit. Get “and” and “or” with a single one, justify why a single one is not enough for “one or the other, but not both” and solve it with two layers. Change one weight, predict which rows of the table change and check it."
+      "practica": "Build units that add up weighted inputs and switch on when they pass a threshold. Get “and” and “or” with a single one, justify why a single one is not enough for “one or the other, but not both” and solve it with two layers. Change one weight, predict which rows of the table change and check it."
     },
     "12": {
       "titulo": "The whole model and its parameters",

@@ -2,12 +2,12 @@
   "original": "f7e913d92b40",
   "preguntas": {
     "c3-1": {
-      "enunciado": "Go back to your decision from the reading. In the original network, P does “at least one” (weights 1 and 1, limit 0), Q does “both” (1 and 1, limit 1) and the output does “P and not Q” (1 and −1, limit 0). The weight of B in P goes from 1 to 0. Which rows change in P and which ones in the output?",
+      "enunciado": "Go back to your decision from the reading. In the original network, P does “at least one” (weights 1 and 1, threshold 0), Q does “both” (1 and 1, threshold 1) and the output does “P and not Q” (1 and −1, threshold 0). The weight of B in P goes from 1 to 0. Which rows change in P and which ones in the output?",
       "respuesta_modelo": "In both places only row 0, 1 changes. P adds up to 0 and switches off; the output receives 0 and 0, and switches off too. The network now does “A and not B”.",
-      "explicacion": "In both places only row 0, 1 changes. P adds up to 0 and switches off; the output receives 0 and 0, and switches off too. The network now does “A and not B”. In the rows where B is 0, its weight is multiplied by 0. In 1, 1, the sum of P goes down from 2 to 1, but it still passes the limit. The most likely mistake is marking that row as well: the sum changes, and the output of P does not."
+      "explicacion": "In both places only row 0, 1 changes. P adds up to 0 and switches off; the output receives 0 and 0, and switches off too. The network now does “A and not B”. In the rows where B is 0, its weight is multiplied by 0. In 1, 1, the sum of P goes down from 2 to 1, but it still passes the threshold. The most likely mistake is marking that row as well: the sum changes, and the output of P does not."
     },
     "c3-2": {
-      "enunciado": "A network has three units in the middle that receive A and B. They pass on their sum as it is, without comparing it with a limit. Only the output compares. Can it do “one or the other, but not both”?",
+      "enunciado": "A network has three units in the middle that receive A and B. They pass on their sum as it is, without comparing it with a threshold. Only the output compares. Can it do “one or the other, but not both”?",
       "opciones": [
         "Yes, because the output no longer receives A and B, but other inputs",
         "No, but it could if another layer that works like the middle one is added",

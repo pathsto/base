@@ -2,13 +2,13 @@
   "original": "ad29d4921f55",
   "preguntas": {
     "c2-1": {
-      "enunciado": "Fictional case. A device controls a light with two switches. Each switch has a fixed number. The device adds up the numbers of the switches that are up and turns the light on if the total is greater than a limit. If none is up, the total is 0. The request is for the light to be on when both switches are down, and off in the other three cases. Can the numbers and the limit be chosen?",
+      "enunciado": "Fictional case. A device controls a light with two switches. Each switch has a fixed number. The device adds up the numbers of the switches that are up and turns the light on if the total is greater than a threshold. If none is up, the total is 0. The request is for the light to be on when both switches are down, and off in the other three cases. Can the numbers and the threshold be chosen?",
       "opciones": [
-        "Yes, with a negative number on each switch and a negative limit",
+        "Yes, with a negative number on each switch and a negative threshold",
         "No, because with both down the total is 0 and that is not enough to turn it on",
-        "Yes, with a positive number on each switch and a negative limit"
+        "Yes, with a positive number on each switch and a negative threshold"
       ],
-      "explicacion": "Yes, with a negative number on each switch and a negative limit. With both down the total is 0 and the light has to turn on, so the limit is less than 0. Each switch alone has to stay at the limit or below it, so their numbers are negative too. For example, −1 and −1, with limit −1: the totals are 0, −1, −1 and −2, and only 0 is greater than −1. The most likely mistake is believing that a total of 0 cannot turn anything on: it depends on the limit. With positive numbers and a negative limit, the light is always on."
+      "explicacion": "Yes, with a negative number on each switch and a negative threshold. With both down the total is 0 and the light has to turn on, so the threshold is less than 0. Each switch alone has to stay at the threshold or below it, so their numbers are negative too. For example, −1 and −1, with threshold −1: the totals are 0, −1, −1 and −2, and only 0 is greater than −1. The most likely mistake is believing that a total of 0 cannot turn anything on: it depends on the threshold. With positive numbers and a negative threshold, the light is always on."
     },
     "c2-2": {
       "enunciado": "Go back to the blanks in the reading. “One or the other, but not both” needs 0 ≤ L, b > L, a > L and a + b ≤ L. Write the complete reason why the four cannot hold together. At which step do you use the fact that row 0, 0 gives 0?",
@@ -16,9 +16,9 @@
       "explicacion": "a is greater than L and L is 0 or more, so a is positive. Then a + b is greater than b. Since b was already greater than L, a + b is greater than L too. The fourth asks for it to be less than or equal. Row 0, 0 is used at the beginning: it gives 0 ≤ L, and that is why a is positive. It is also valid to add conditions: the second and the third give a + b > 2L, and the first and the fourth, a + b ≤ 2L. There, row 0, 0 is used in the second sum. The most likely mistake is showing that 1 and 1 fail, or a few more numbers. That rules out those numbers. The reason does not choose any, and so it rules them all out. Without row 0, 0 there is no contradiction: with a = −1, b = −1 and L = −2, the other three hold."
     },
     "c2-3": {
-      "enunciado": "The weights are already chosen: a = 2 and b = 5. Which whole-number limits do “A or B”? And which ones do “A and B”? Write the conditions first.",
+      "enunciado": "The weights are already chosen: a = 2 and b = 5. Which whole-number thresholds do “A or B”? And which ones do “A and B”? Write the conditions first.",
       "respuesta_modelo": "For “A or B”: 0 ≤ L, 5 > L, 2 > L and 7 > L. 0 and 1 work. For “A and B”: 0 ≤ L, 5 ≤ L, 2 ≤ L and 7 > L. 5 and 6 work.",
-      "explicacion": "For “A or B”: 0 ≤ L, 5 > L, 2 > L and 7 > L. 0 and 1 work. For “A and B”: 0 ≤ L, 5 ≤ L, 2 ≤ L and 7 > L. 5 and 6 work. The most demanding condition always decides: in “A or B”, passing with the smaller weight; in “A and B”, not passing with the larger one. The most likely mistake is leaving out 0 or 5, or including 2 or 7. They are the ties: 2 is not greater than 2, and 5 is not greater than 5. With limits 2, 3 and 4 the unit switches on when B is 1."
+      "explicacion": "For “A or B”: 0 ≤ L, 5 > L, 2 > L and 7 > L. 0 and 1 work. For “A and B”: 0 ≤ L, 5 ≤ L, 2 ≤ L and 7 > L. 5 and 6 work. The most demanding condition always decides: in “A or B”, passing with the smaller weight; in “A and B”, not passing with the larger one. The most likely mistake is leaving out 0 or 5, or including 2 or 7. They are the ties: 2 is not greater than 2, and 5 is not greater than 5. With thresholds 2, 3 and 4 the unit switches on when B is 1."
     }
   }
 }
