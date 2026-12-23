@@ -1,0 +1,20 @@
+{
+  "original": "f2e9d7e847c2",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A mail service delivered 9 out of 10 light packages on time and 20 out of 40 heavy ones. What percentage did it deliver on time in total? Why isn't it the average of the two percentages?",
+      "respuesta_modelo": "29 out of 50: 58%. The percentages are 90% and 50%, and their average is 70%. They don't match because there were four times as many heavy packages as light ones, and the total is closer to the larger group.",
+      "explicacion": "For the total, you add up the cases and then divide. Averaging percentages gives the same only if the groups have the same size or the same percentage. If you answered 70%, you gave the 10 light ones the same weight as the 40 heavy ones."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A pizzeria drew lots to split its customers between two flyers. It reports: “The p-value is 2 out of every 100, so there's a 98 out of 100 chance that the new flyer works”. What's wrong?",
+      "respuesta_modelo": "It reverses the condition. The 2 was calculated by assuming that the two flyers work equally well: in that case, a difference at least this large would come up in 2 out of every 100 draws. It doesn't say how likely it is that the new flyer works.",
+      "explicacion": "The p-value says how rare the result would be if there were no real difference. It's a reason to doubt that they come to the same, not a probability that the flyer works. It doesn't say whether the difference is large, either."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A theater leaves a form on its website and 4,000 people answer it: 80% want earlier shows. Another theater draws 200 people at random from everyone who bought a ticket during the year, and almost all of them answer. Which of the two results describes its audience better?",
+      "respuesta_modelo": "The one from the 200 drawn at random. The 4,000 chose to answer, and they may be precisely the ones who have a problem with the schedule.",
+      "explicacion": "Having many people doesn't fix how they got there. In the draw, each person who bought a ticket had the same chance of being asked. With 200 there's still a margin of chance, but it can be calculated; which way the form pushes can't be known just by looking at it."
+    }
+  }
+}

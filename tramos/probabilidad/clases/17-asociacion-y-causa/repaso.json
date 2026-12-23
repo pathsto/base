@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un correo entregó a horario 9 de 10 paquetes livianos y 20 de 40 pesados. ¿Qué porcentaje entregó a horario en total? ¿Por qué no es el promedio de los dos porcentajes?",
+      "respuesta_modelo": "29 de 50: el 58 %. Los porcentajes son 90 % y 50 %, y su promedio es 70 %. No coincide porque hubo cuatro veces más paquetes pesados que livianos, y el total se parece más al grupo más grande.",
+      "explicacion": "Para el total se suman los casos y después se divide. Promediar porcentajes da lo mismo solo si los grupos tienen el mismo tamaño o el mismo porcentaje. Si contestaste 70 %, le diste a los 10 livianos el mismo peso que a los 40 pesados."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una pizzería sorteó dos volantes entre sus clientes. Informa: «El valor p es 2 de cada 100, así que hay 98 de cada 100 de que el volante nuevo funcione». ¿Qué está mal?",
+      "respuesta_modelo": "Da vuelta la condición. El 2 se calculó suponiendo que los dos volantes funcionan igual: en ese caso, una diferencia así o más grande saldría en 2 de cada 100 sorteos. No dice qué tan probable es que el volante nuevo funcione.",
+      "explicacion": "El valor p dice qué tan raro sería el resultado si no hubiera diferencia real. Es un motivo para dudar de que den lo mismo, no una probabilidad de que el volante sirva. Tampoco dice si la diferencia es grande."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un teatro deja un formulario en su página y lo contestan 4000 personas: el 80 % quiere funciones más temprano. Otro teatro sortea 200 personas entre todas las que compraron entrada en el año, y contestan casi todas. ¿Cuál de los dos datos describe mejor a su público?",
+      "respuesta_modelo": "El de las 200 sorteadas. Las 4000 eligieron contestar, y pueden ser justo las que tienen un problema con el horario.",
+      "explicacion": "Que sean muchas no corrige cómo llegaron. En el sorteo, cada persona que compró entrada tuvo la misma chance de ser consultada. Con 200 queda un margen de azar, pero se puede calcular; hacia dónde empuja el formulario no se sabe con solo mirarlo."
+    }
+  ]
+}

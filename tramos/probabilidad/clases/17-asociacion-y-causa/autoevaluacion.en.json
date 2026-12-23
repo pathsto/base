@@ -1,0 +1,39 @@
+{
+  "original": "c8dadc98c523",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. At the café on the platform, 30 out of every 100 customers order croissants; at the one in the hall, 20. Someone says it's because of the time of day, since more are ordered in the morning. At both cafés, 60 out of every 100 customers go in the morning. Does the time of day explain the difference?",
+      "opciones": [
+        "Yes: the time of day changes how much is ordered, and that makes it a confounder",
+        "No: both have the same share of morning customers",
+        "No: the time is known after the purchase and you can't split by it"
+      ],
+      "explicacion": "For a third factor to create the difference, it has to matter for the result and, in addition, be spread differently on each side. Here it matters, but the mix is the same. The first option looks at only half of the condition. The time of arrival, besides, comes before the order, so you could split by it; it's just that it wouldn't change the comparison."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A club travels to the airport by two routes and notes how many trips arrive on time. Along the coast: 57 out of 60 at quiet times and 28 out of 40 at rush hour. Through the center: 18 out of 20 at quiet times and 48 out of 80 at rush hour. Each driver chooses the route when setting out. Compare the totals, compare with half the trips at quiet times and half at rush hour, and write what you'd recommend.",
+      "respuesta_modelo": "Totals: coast 85%, center 66%, a difference of 19 points. With half and half: coast (95 + 70) / 2 = 82.5% and center (90 + 60) / 2 = 75%, a difference of 7.5. The coast is still ahead, but more than half of the advantage came from its being used less at rush hour. I'd recommend the coast for now and I'd draw lots for the route on the next trips.",
+      "explicacion": "Splitting doesn't always flip the order: sometimes it shrinks the difference, and sometimes it doesn't change it. It's best to split because the time was already there before choosing and it influences both things. The 7.5 points aren't certain either: the drivers chose, and there are few trips. Recommending something else is valid if you give a reason, such as the cost of the toll."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A magazine puts each month's top scorer on its cover. Out of 12 top scorers, 10 scored fewer goals the following month. The players say that the cover brings bad luck. Explain the fact without the cover and say what you'd expect to find in the month before the one on the cover.",
+      "respuesta_modelo": "She was the top scorer in her best month, which combines her skill with some luck. What usually happens is that she scores fewer goals the following month, with or without a cover. In the previous month I'd also expect fewer goals than in the cover month, and the cover didn't exist yet.",
+      "explicacion": "It's regression to the mean, and it works looking forward and backward, because the month was chosen for being extreme. That's the fact that tells it apart from a cause: the cover can't have lowered the goals of the previous month. It doesn't prove that the cover has no effect at all. For that, you'd have to compare top scorers with and without a cover, chosen by a draw."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A newspaper runs the headline: “People who set three alarms are late more often than those who set one: extra alarms do harm”. What explanation do you propose? Which fact would make you doubt it? Which random draw would test it?",
+      "respuesta_modelo": "Reverse causation: people who were already arriving late started setting more alarms. I'd doubt it if those people arrived on time before adding alarms and started being late afterwards. The draw: among volunteers who use one today, decide by lot who is asked to use three for a month, and compare how many times each group is late.",
+      "explicacion": "You can also defend a third factor, such as having very early schedules or sleeping little, which leads to setting more alarms and to being late. What matters is giving a fact that could contradict your explanation. If the fact you chose can only confirm it, it doesn't test it."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A library draws lots to split 2,000 volunteer members into two groups of 1,000. It sends one group a reading plan by email. Six months later it asks how many books they read. 900 answer from the group without a plan and 400 from the group with a plan, and those with the plan read more, with a p-value below 1 out of every 100. Can you say that the plan makes people read more? Which data would you ask for?",
+      "respuesta_modelo": "Not yet. The groups that were drawn were similar, but the ones who answered don't come from that draw: in the group with the plan, perhaps mostly those who followed it answered. The p-value says that the difference is rare by chance, not why it appeared. I'd ask for a fact that is available for all 2,000, such as recorded loans, and I'd compare the 1,000 with the 1,000.",
+      "explicacion": "The draw spreads what was already there, not what happens afterwards. Here 100 answers are missing on one side and 600 on the other. Besides, even if it held up, it would be about members who volunteered, not about everyone. If you answered that it's enough because there was a draw or because the p-value is small, notice that neither of those says who stopped answering."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A shop wants to know whether free shipping makes people buy again. Each customer chose free shipping in 7 days or paid shipping in 1 day. It has three more facts: (a) which neighborhood they live in, (b) whether the package arrived late, (c) how much they had bought the year before. Which would you split by and which not? Explain by what criterion.",
+      "respuesta_modelo": "I'd split by (a) and by (c): they were already there before choosing the shipping and can influence both the choice and buying again. I wouldn't split by (b): the delay happens afterwards, it may depend on the type of shipping and it's part of how shipping influences whether they come back.",
+      "explicacion": "The question is what was there before and what influences what, not which fact seems most important. The delay matters a lot, and that's precisely why it shouldn't be taken out: if one type of shipping is late more often, that's part of its effect. If the question were a different one, for example how much shipping matters apart from the delay, you'd have to make another comparison and say what you're assuming."
+    }
+  }
+}

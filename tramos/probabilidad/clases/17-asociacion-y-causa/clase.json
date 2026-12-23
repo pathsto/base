@@ -1,0 +1,143 @@
+{
+  "id": "probabilidad/17",
+  "titulo": "Se mueven juntos: ¿uno causa el otro?",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «120 de 200» a un porcentaje y calcular un porcentaje de una cantidad.",
+    "Calcular un promedio.",
+    "No hace falta saber programar ni haber usado una hoja de cálculo: los pasos están acá y hay una salida en papel."
+  ],
+  "entender": [
+    "Por qué un total puede decir lo contrario que cada uno de sus grupos, y cuándo conviene separar y cuándo no.",
+    "Por qué los peores de una vez suelen mejorar a la siguiente aunque nadie haga nada, y qué agrega un sorteo."
+  ],
+  "construir": {
+    "que": "Un análisis de tres titulares con la explicación más apoyada por los datos, otra que sigue en pie y qué las distinguiría, más una prueba con dados donde los peores mejoran sin ninguna causa.",
+    "comprobar": "Sumá las dos filas de cada columna: tiene que dar el total del caso, 1000 paquetes de cada lado. En la prueba con dados, compará el segundo mes de los 6 peores con el de los 6 mejores: los dos grupos tienen que rondar 7, casi siempre entre 5 y 9. Si en la hoja el edificio desparejo te da cerca de 7, revisá que los dos meses usen el mismo dado fijo."
+  },
+  "objetivos": [
+    "Comparar dos grupos con la misma mezcla de casos y explicar por qué puede cambiar el orden al separar.",
+    "Decidir si conviene separar por un tercer dato según qué vino antes y qué influye en qué.",
+    "Reconocer un tercer factor, una causa invertida y una regresión a la media con el dato que apoya cada explicación.",
+    "Proponer un sorteo que distinga dos explicaciones y decir qué no arregla."
+  ],
+  "requiere": [],
+  "minutos": 288,
+  "bibliografia": [
+    {
+      "ref": "simpson",
+      "grupo": "base",
+      "para_que": "Con edición en inglés. La tabla de los cálculos de riñón, para rehacer las divisiones. La edición en inglés suma «Simpson's second paradox»: cuándo la respuesta razonable está en los datos juntos."
+    },
+    {
+      "ref": "julious-simpson",
+      "grupo": "base",
+      "para_que": "En inglés, una página. Cuenta de qué años es cada tratamiento y por qué hace falta un sorteo. Buscá el 83 % que no coincide con su división."
+    },
+    {
+      "ref": "irizarry-causa",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se usan §19.3, sobre causa invertida, y el comienzo de §19.4, que define el factor de confusión."
+    },
+    {
+      "ref": "regresion-media",
+      "grupo": "base",
+      "para_que": "Con edición en inglés. En «Antecedentes conceptuales», un examen que mezcla saber y suerte, como los dados de la lectura."
+    },
+    {
+      "ref": "ims-diseno",
+      "grupo": "base",
+      "para_que": "En inglés. §2.2 dice para qué se sortea y §2.3, por qué observar no alcanza para señalar una causa."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Diez molinetes que mejoraron · 7 min",
+      "texto": "Caso ficticio. Un subte tiene 200 molinetes. En mayo, a los 10 que más se trabaron les pegaron un cartel que dice cómo pasar la tarjeta. En junio, 8 de esos 10 se trabaron menos. La empresa quiere poner el cartel en los 200. Sin buscar nada, escribí qué decidirías y por qué. Después imaginá que el cartel no cambia nada: ¿cuántos de esos 10 esperarías que se trabaran menos en junio? Anotá un número aunque no estés seguro o segura. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Dos respuestas en la misma tabla · 10 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 8 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "¿Qué vino antes? · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Los peores mejoran solos · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cuatro explicaciones para un mismo dato · 155 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de los dos talleres · 18 min",
+      "archivo": "error.md",
+      "pista": "Rehacé las cuentas con las tablas. En las frases que explican un porqué, preguntate qué dato del caso lo apoya.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 30 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Qué explicaciones siguen en pie · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

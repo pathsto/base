@@ -1,0 +1,80 @@
+{
+  "original": "f225d43e3464",
+  "titulo": "They move together: does one cause the other?",
+  "saber_antes": [
+    "Turning “120 out of 200” into a percentage and calculating a percentage of an amount.",
+    "Calculating an average.",
+    "You don't need to know how to program or to have used a spreadsheet: the steps are here and there's a paper alternative."
+  ],
+  "entender": [
+    "Why a total can say the opposite of each of its groups, and when it's best to split and when it isn't.",
+    "Why the worst ones at one time usually improve the next even if nobody does anything, and what a random draw adds."
+  ],
+  "construir": {
+    "que": "An analysis of three headlines with the explanation best supported by the data, another that is still standing and what would tell them apart, plus a test with dice where the worst improve without any cause.",
+    "comprobar": "Add the two rows of each column: they have to give the total in the case, 1,000 packages on each side. In the test with dice, compare the second month of the 6 worst with that of the 6 best: both groups have to be around 7, almost always between 5 and 9. If in the spreadsheet the uneven building comes out close to 7, check that both months use the same fixed die."
+  },
+  "objetivos": [
+    "Compare two groups with the same mix of cases and explain why the order can change when you split them.",
+    "Decide whether it's best to split by a third fact according to what came first and what influences what.",
+    "Recognize a third factor, reverse causation and regression to the mean with the fact that supports each explanation.",
+    "Propose a random draw that tells two explanations apart and say what it doesn't fix."
+  ],
+  "bibliografia": {
+    "simpson": {
+      "para_que": "In Spanish, with an English edition. The kidney stone table, for redoing the divisions. The English edition adds “Simpson's second paradox”: when the sensible answer is in the combined data."
+    },
+    "julious-simpson": {
+      "para_que": "One page. It tells which years each treatment comes from and why a random draw is needed. Look for the 83% that doesn't match its division."
+    },
+    "irizarry-causa": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. The practice uses §19.3, on reversed cause, and the beginning of §19.4, which defines the confounder."
+    },
+    "regresion-media": {
+      "para_que": "In Spanish, with an English edition. In the section on conceptual background, an exam that mixes skill and luck, like the dice in the reading."
+    },
+    "ims-diseno": {
+      "para_que": "§2.2 says what random assignment is for and §2.3, why observing isn't enough to point to a cause."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Ten turnstiles that improved · 7 min",
+      "texto": "Fictional case. A subway system has 200 turnstiles. In May, the 10 that jammed most got a sign explaining how to swipe the card. In June, 8 of those 10 jammed less. The company wants to put the sign on all 200. Without looking anything up, write what you'd decide and why. Then imagine that the sign changes nothing: how many of those 10 would you expect to jam less in June? Note a number even if you aren't sure. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Two answers in the same table · 10 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 8 min"
+    },
+    "lectura-2": {
+      "titulo": "What came first? · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "The worst improve on their own · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Four explanations for the same fact · 155 min"
+    },
+    "error": {
+      "titulo": "The report on the two repair shops · 18 min",
+      "pista": "Redo the calculations with the tables. In the sentences that explain a reason, ask yourself which fact in the case supports it."
+    },
+    "final": {
+      "titulo": "New cases without help · 30 min"
+    },
+    "entrega": {
+      "titulo": "Which explanations are still standing · 20 min"
+    }
+  }
+}

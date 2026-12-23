@@ -1,0 +1,51 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En la cafetería del andén, 30 de cada 100 clientes piden medialunas; en la del hall, 20. Alguien dice que es por la hora, porque a la mañana se piden más. En las dos cafeterías, 60 de cada 100 clientes van a la mañana. ¿La hora explica la diferencia?",
+      "opciones": [
+        "Sí: la hora cambia cuánto se pide, y eso la hace un factor de confusión",
+        "No: las dos tienen la misma parte de clientes de la mañana",
+        "No: la hora se conoce después de la compra y no se puede separar por ella"
+      ],
+      "correcta": 1,
+      "explicacion": "Para que un tercer factor fabrique la diferencia tiene que importar para el resultado y, además, estar repartido de otra forma en cada lado. Acá importa, pero la mezcla es la misma. La primera opción mira solo la mitad de la condición. La hora de llegada, además, es anterior al pedido, así que se podría separar por ella; lo que pasa es que no cambiaría la comparación."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un club viaja al aeropuerto por dos caminos y anota cuántos viajes llegan a tiempo. Por la costa: 57 de 60 en horas tranquilas y 28 de 40 en hora pico. Por el centro: 18 de 20 en horas tranquilas y 48 de 80 en hora pico. Cada chofer elige el camino al salir. Compará los totales, compará con mitad de viajes tranquilos y mitad en hora pico, y escribí qué recomendarías.",
+      "respuesta_modelo": "Totales: costa 85 %, centro 66 %, una diferencia de 19 puntos. Con mitad y mitad: costa (95 + 70) / 2 = 82,5 % y centro (90 + 60) / 2 = 75 %, una diferencia de 7,5. La costa sigue arriba, pero más de la mitad de la ventaja venía de que se usó menos en hora pico. Recomendaría la costa por ahora y sortearía el camino en los próximos viajes.",
+      "explicacion": "Separar no siempre da vuelta el orden: a veces achica la diferencia, y a veces no la cambia. Conviene separar porque la hora ya estaba antes de elegir e influye en las dos cosas. Los 7,5 puntos tampoco son seguros: los choferes eligieron, y son pocos viajes. Vale recomendar otra cosa si se da una razón, como el costo del peaje."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una revista pone en tapa a la goleadora de cada mes. De 12 goleadoras, 10 hicieron menos goles el mes siguiente. Las jugadoras dicen que la tapa trae mala suerte. Explicá el dato sin la tapa y decí qué esperarías encontrar en el mes anterior al de la tapa.",
+      "respuesta_modelo": "Fue goleadora en su mejor mes, que junta lo que sabe con algo de suerte. Lo común es que el mes siguiente haga menos goles, con tapa o sin tapa. En el mes anterior también esperaría menos goles que en el de la tapa, y la tapa todavía no existía.",
+      "explicacion": "Es regresión a la media, y funciona mirando para adelante y para atrás, porque el mes se eligió por ser extremo. Ese es el dato que la distingue de una causa: la tapa no pudo bajar los goles del mes anterior. No prueba que la tapa no moleste nada. Para eso habría que comparar goleadoras con tapa y sin tapa, elegidas por sorteo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un diario titula: «Quienes ponen tres alarmas llegan tarde más seguido que quienes ponen una: las alarmas de más hacen mal». ¿Qué explicación proponés? ¿Qué dato te haría dudar de ella? ¿Qué sorteo la pondría a prueba?",
+      "respuesta_modelo": "Causa invertida: quienes ya llegaban tarde empezaron a poner más alarmas. Dudaría si esas personas llegaban a horario antes de sumar alarmas y empezaron a llegar tarde después. El sorteo: entre voluntarios que hoy usan una, a quiénes se les pide usar tres durante un mes, y comparar cuántas veces llega tarde cada grupo.",
+      "explicacion": "También se puede defender un tercer factor, como tener horarios muy tempranos o dormir poco, que lleva a poner más alarmas y a llegar tarde. Lo importante es dar un dato que podría contradecir tu explicación. Si el dato que elegiste solo puede confirmarla, no la pone a prueba."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una biblioteca sortea a 2000 socios voluntarios en dos grupos de 1000. A un grupo le manda un plan de lectura por correo. A los seis meses pregunta cuántos libros leyeron. Contestan 900 del grupo sin plan y 400 del grupo con plan, y los del plan leyeron más, con un valor p menor que 1 de cada 100. ¿Se puede decir que el plan hace leer más? ¿Qué dato pedirías?",
+      "respuesta_modelo": "No todavía. Los grupos sorteados eran parecidos, pero los que contestaron no salen de ese sorteo: del grupo con plan quizá contestaron sobre todo quienes lo siguieron. El valor p dice que la diferencia es rara por azar, no por qué apareció. Pediría un dato que esté para los 2000, como los préstamos registrados, y compararía a los 1000 contra los 1000.",
+      "explicacion": "El sorteo reparte lo que ya estaba, no lo que pasa después. Acá faltan 100 respuestas de un lado y 600 del otro. Además, si diera bien, hablaría de socios que se ofrecieron, no de todos. Si contestaste que alcanza porque hubo sorteo o porque el valor p es chico, fijate que ninguna de las dos cosas dice quién dejó de contestar."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una tienda quiere saber si el envío gratis hace que la gente vuelva a comprar. Cada cliente eligió envío gratis en 7 días o pago en 1 día. Tiene tres datos más: (a) en qué barrio vive, (b) si el paquete llegó con demora, (c) cuánto había comprado el año anterior. ¿Por cuáles separarías y por cuáles no? Explicá con qué criterio.",
+      "respuesta_modelo": "Separaría por (a) y por (c): ya estaban antes de elegir el envío y pueden influir tanto en la elección como en volver a comprar. No separaría por (b): la demora pasa después, puede depender del tipo de envío y es parte de cómo el envío influye en que vuelvan.",
+      "explicacion": "La pregunta es qué estaba antes y qué influye en qué, no cuál dato parece más importante. La demora importa mucho, y justo por eso no hay que sacarla: si un envío llega tarde más seguido, eso es parte de su efecto. Si la pregunta fuera otra, por ejemplo cuánto influye el envío aparte de la demora, habría que hacer otra comparación y decir qué se supone."
+    }
+  ]
+}

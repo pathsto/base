@@ -1,5 +1,5 @@
 {
-  "original": "722180ee06a5",
+  "original": "a58e179003da",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -180,6 +180,10 @@
     "simpson": {
       "titulo": "Simpson's paradox (Spanish edition)",
       "por_que": "Class 17. In the kidney stone table, compare the treatments by size and then overall. English edition: https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+    },
+    "julious-simpson": {
+      "titulo": "Confounding and Simpson's paradox",
+      "por_que": "Class 17. One page from 1994 that explains the kidney stone example: which years each treatment comes from and why a random draw is needed. Watch out: it prints 83% next to 234/270, which comes to 87%. Link only."
     },
     "regresion-media": {
       "titulo": "Regression toward the mean (Spanish edition)",
