@@ -7,7 +7,7 @@
       "url": "https://web.stanford.edu/~jurafsky/slp3/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para las clases 1 a 5 y 8 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "por_que": "Para las clases 1 a 5 y 8 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.3 (comparar todos los pares y la máscara), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (guardar resultados para no recalcular y tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -375,13 +375,24 @@
       "revisado": null
     },
     {
+      "id": "prefijos-binarios",
+      "titulo": "Definitions of the SI units: The binary prefixes",
+      "autor": "National Institute of Standards and Technology (NIST)",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 13. La tabla, en inglés, da el valor exacto de un GiB y de un GB. Abajo cuenta de dónde viene la confusión entre las dos unidades.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "contexto-largo",
       "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",
       "autor": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni y Percy Liang",
       "url": "https://aclanthology.org/2024.tacl-1.9/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 13. Leé el resumen y la introducción, en inglés: en los modelos que probaron, importaba en qué lugar del texto estaba el dato. Es un resultado de 2024 y puede cambiar.",
+      "por_que": "Para la clase 13. Leé el resumen y la introducción, en inglés: en los modelos que probaron, importaba en qué lugar del texto estaba el dato. Se publicó en 2024, con modelos de 2023, y puede cambiar.",
       "tipo": "articulo",
       "revisado": null
     },

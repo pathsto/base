@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un programa de chat le manda a un modelo, en cada pedido, toda la charla anterior y la pregunta nueva. Cada pregunta tiene 10 palabras y cada respuesta, 90. ¿Cuántas palabras recibe el modelo con la quinta pregunta?",
+      "tipo": "opcion",
+      "opciones": [
+        "10: las de la quinta pregunta, porque las otras ya las recibió",
+        "50: las de las cinco preguntas, porque las respuestas son suyas",
+        "410: las de los cuatro turnos anteriores y las de la pregunta"
+      ],
+      "correcta": 2,
+      "explicacion": "410. Cuatro turnos de 100 palabras son 400, más las 10 de la pregunta nueva. Responder 10 supone que el modelo guarda lo que ya recibió: lo guarda el programa, y por eso lo manda otra vez. Responder 50 deja afuera las respuestas. Las escribió el modelo, pero si no vuelven en el pedido, no las tiene a la vista."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Una charla tiene tres turnos. Las preguntas miden 5, 8 y 6 tokens; las respuestas, 25, 12 y 10. Cada pedido reenvía todo lo anterior. Calculá el último pedido, la suma de los pedidos y la charla completa.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los pedidos son 5, 5 + 25 + 8 = 38 y 38 + 12 + 6 = 56. El último es 56, la suma es 99 y la charla completa, 56 + 10 = 66.",
+      "explicacion": "Los pedidos son 5, 5 + 25 + 8 = 38 y 38 + 12 + 6 = 56. El último es 56, la suma es 99 y la charla completa, 56 + 10 = 66. Si la suma te dio 66, contaste cada mensaje una sola vez y perdiste los reenvíos. Si el segundo pedido te dio 13, faltó la respuesta 1. Si el último te dio 66, metiste la respuesta 3, que todavía no existe cuando se manda ese pedido. Control por mensaje: 5 × 3 + 25 × 2 + 8 × 2 + 12 + 6 = 99."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. El modelo de un chat puede mirar hasta 1000 tokens de una vez. Al terminar la charla, la suma de los pedidos es 3000. Con ese único dato, ¿hubo algún pedido que no entró?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí: la suma de los pedidos es el triple de lo que puede mirar",
+        "No se sabe: hay que ver cuánto medía cada pedido por separado",
+        "No: la suma no se compara con ese máximo, así que todo entró"
+      ],
+      "correcta": 1,
+      "explicacion": "No se sabe. El máximo vale para cada pedido, no para la suma. Pudieron ser pedidos de 300, 450, 600, 750 y 900, y ninguno pasó de 1000, o de 500, 900 y 1600, y el último no entró. La primera opción compara dos números que no van juntos. La tercera lo nota, pero de ahí no sale que todo haya entrado: falta mirar el pedido más largo."
+    }
+  ]
+}

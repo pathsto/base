@@ -1,0 +1,28 @@
+{
+  "original": "654b393a53f3",
+  "preguntas": {
+    "c4-1": {
+      "enunciado": "A model is advertised as “20B” and is stored with 1 byte per number. How much memory do its parameters take up?",
+      "opciones": [
+        "20 GB: it is 20 billion parameters of 1 byte",
+        "20 bytes: the B in the name says how many bytes",
+        "20,000 GB: it is 20 trillion parameters of 1 byte"
+      ],
+      "explicacion": "20 GB. The B stands for billion, a thousand million: 20,000,000,000 × 1 byte. In GiB it is 18.63. Reading “trillion” multiplies everything by a thousand. Reading “bytes” confuses how many numbers there are with how much they take up: with 2 bytes per number, the same 20B would take up 40 GB."
+    },
+    "c4-2": {
+      "enunciado": "Go back to the model with 1200 million parameters at 4 bytes per number and the machine with 4.6 GiB free. Do the parameters fit? What would you say about using it there?",
+      "respuesta_modelo": "They are 4,800,000,000 bytes: 4.8 GB or 4.47 GiB. They fit in 4.6 GiB. From that alone I would not say that it works: there are about 0.13 GiB left for the intermediate results and everything else.",
+      "explicacion": "They are 4,800,000,000 bytes: 4.8 GB or 4.47 GiB. They fit in 4.6 GiB. From that alone I would not say that it works: there are about 0.13 GiB left for the intermediate results and everything else. If you said they do not fit, you compared 4.8 GB with 4.6 GiB, which are different units. If you said it works, you took the memory for the parameters as if it were all that is needed. What comes next is testing it with the longest request you expect, or storing it with fewer bytes per number and measuring how the replies change."
+    },
+    "c4-3": {
+      "enunciado": "A model is loaded on a machine and the chat keeps getting longer. What happens to the memory its parameters take up?",
+      "opciones": [
+        "It grows with each turn, because the model stores the chat there",
+        "It stays the same, because the chat adds or removes no parameters",
+        "It shrinks with each turn, because the chat takes up its room"
+      ],
+      "explicacion": "It stays the same. The parameters were fixed in training, and replying does not change them. The chat arrives as text in each request. What can grow is the memory for the intermediate results, which is added to that of the parameters. That is why a model that was replying well can run out of memory with a longer request."
+    }
+  }
+}

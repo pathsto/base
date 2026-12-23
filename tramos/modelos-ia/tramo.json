@@ -104,6 +104,7 @@
     {
       "numero": 13,
       "titulo": "La ventana de contexto y su costo",
+      "carpeta": "13-ventana-de-contexto",
       "practica": "Llevar la cuenta de tokens de una conversación de cinco turnos en la que cada pedido reenvía lo anterior y señalar qué queda afuera cuando se llena la ventana de contexto (lo máximo que el modelo puede mirar de una vez). Contar cuántos pares de tokens compara la atención al duplicar el texto. Calcular cuánta memoria hace falta solo para guardar los parámetros de un modelo, con los bytes por número como dato."
     },
     {

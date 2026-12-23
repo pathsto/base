@@ -1,0 +1,28 @@
+{
+  "original": "3dfa3a3774b0",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the chat you completed: window 100, reserve 30 and a request with messages of 25, 20, 15, 10 and 12 tokens, from oldest to newest. The program cuts the old part. What is the limit, what is left out and how big is the request that is sent?",
+      "respuesta_modelo": "The limit is 100 − 30 = 70. The full request measures 82 and does not fit. Without the first message there are 57 left, which fit. Only the one of 25 is left out.",
+      "explicacion": "The limit is 100 − 30 = 70. The full request measures 82 and does not fit. Without the first message there are 57 left, which fit. Only the one of 25 is left out. Anyone who says there was no need to cut is comparing 82 with 100 and forgetting the reserve: there would be 18 tokens for a reply that may need 30. If you also removed the one of 20, you went on cutting after it already fitted."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. In a long chat, someone wrote at the beginning that their shop opens at 9. Much later, the assistant suggests a schedule that starts at 7. What would you look at first to find the cause?",
+      "opciones": [
+        "The number of parameters, to see whether the model is too small",
+        "The rule used to choose each token, to see if there was a draw",
+        "The last request that was sent, to see whether the 9 was there"
+      ],
+      "explicacion": "The last request. If the 9 was not there, the model could not take it from there: what has to change is what the program sends. If it was, only then does it make sense to look for another cause. The size of the model and the draw can influence a reply, but neither explains a fact that did not arrive, and looking at them first does not tell you whether it arrived."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A request does not fit in the window. Program X cuts the old part and sends the rest. Program Y says there is an error. Program Z sends a summary of the old part and the rest in full. What can be stated with these facts?",
+      "opciones": [
+        "With Z nothing important is lost: the summary keeps the facts",
+        "Y uses a model with a smaller window than the one in X and Z",
+        "With X and Z a reply may come without showing what was missing"
+      ],
+      "explicacion": "With X and Z a reply may come without showing what was missing. In X, what was cut does not arrive; in Z, what arrives is whatever the summary kept, and it may have left out exactly what was needed. Y may use the same model as the other two: what changes is the program’s rule. Its warning is more annoying, but it does not hide the problem."
+    }
+  }
+}

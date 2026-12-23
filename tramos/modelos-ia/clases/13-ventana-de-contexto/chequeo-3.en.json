@@ -1,0 +1,28 @@
+{
+  "original": "4d8d718a0348",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "A text of 30 tokens gives 465 pairs in an attention where each token looks at the earlier ones and at itself. How many pairs does one of 60 give?",
+      "opciones": [
+        "930",
+        "1830",
+        "1860"
+      ],
+      "explicacion": "1830: 60 × 61 / 2. It also comes out in parts: 465 from each half and 30 × 30 = 900 that cross. 930 comes from doubling the pairs along with the tokens. 1860 comes from multiplying by exactly four: the count always stays a little below."
+    },
+    "c3-2": {
+      "enunciado": "Someone says that a text of 6 tokens gives 36 pairs, because it is 6 by 6. The attention is the one in the reading, with a mask. How many pairs did they count too many, and which ones are they?",
+      "respuesta_modelo": "There are 6 × 7 / 2 = 21 pairs, so they counted 15 too many: those of each token with the ones that come later.",
+      "explicacion": "There are 6 × 7 / 2 = 21 pairs, so they counted 15 too many: those of each token with the ones that come later. The first has 5 that come later, the second 4, and so on: 5 + 4 + 3 + 2 + 1 = 15. The mask covers them. If you got 18, you halved 36: that leaves each token with half of the comparison with itself."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A team changes its model for another that is the same in everything, except that the window is twice as large. It keeps sending the same request of 300 tokens. What happens to the pairs that each attention compares in that request?",
+      "opciones": [
+        "They stay the same: the request has the same tokens",
+        "They go to almost four times: the window doubled",
+        "They go to twice as many: there is twice the room"
+      ],
+      "explicacion": "They stay the same. The pairs come from the tokens that are sent, and there are still 300. The window is a maximum: making it larger lets you send more, it does not force you to. The jump to almost four times appears if the team uses the room and sends 600."
+    }
+  }
+}
