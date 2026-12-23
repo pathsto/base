@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Después de `barrilete`, una tabla da `sube` 0.35, `baja` 0.4 y `<fin>` 0.25, en ese orden. ¿Qué sale si se elige siempre la más probable? ¿Y si se sortea y toca 0.75?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La más probable es `baja`. Con 0.75 sale `<fin>`: las sumas acumuladas son 0.35, 0.75 y 1, y gana la primera que sea mayor que el número.",
+      "explicacion": "La más probable es `baja`. Con 0.75 sale `<fin>`: las sumas acumuladas son 0.35, 0.75 y 1, y gana la primera que sea mayor que el número. El error más probable es contestar `baja` en las dos, porque 0.75 está justo en su borde. El borde es de la opción siguiente."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Un modelo de atención termina de responder. De estos números, ¿cuáles quedan guardados para el próximo texto y cuáles se calculan de nuevo: la tabla de keys, los pesos de atención, los umbrales de las unidades, las probabilidades de salida?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Quedan guardados la tabla de keys y los umbrales: son parámetros. Los pesos de atención y las probabilidades se calculan de nuevo con cada texto.",
+      "explicacion": "Quedan guardados la tabla de keys y los umbrales: son parámetros. Los pesos de atención y las probabilidades se calculan de nuevo con cada texto. El error más probable es contar los pesos de atención como parámetros por el nombre. Dependen de qué tokens haya: con otro texto son otros."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un modelo marca si una foto de un club de canotaje es apta para el folleto. Acierta 41 de 50. De esas 50, 43 no eran aptas. ¿Qué referencia simple usarías y qué decís con estos datos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Decir siempre «no apta»: acierta 43 de 50. El modelo acierta 41, así que con estos datos no mostró que aporte.",
+      "explicacion": "Decir siempre «no apta»: acierta 43 de 50. El modelo acierta 41, así que con estos datos no mostró que aporte. Faltaría ver cuántas de las 7 aptas encontró. El error más probable es quedarse con que 41 de 50 es 82 % y suena alto."
+    }
+  ]
+}

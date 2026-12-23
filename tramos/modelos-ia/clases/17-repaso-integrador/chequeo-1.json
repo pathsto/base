@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. El asistente de una panadería confirma «torta con nueces» y el pedido decía «sin nueces». Quien lo revisa vuelve a mandar el mismo pedido, igual, y otra vez sale «con nueces». ¿Qué podés decir ahora?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo entrenaron con pedidos equivocados: si fuera casualidad, no se repetiría",
+        "El error se repite con ese pedido; todavía no se sabe de dónde viene",
+        "Fue mala suerte las dos veces: la tercera debería salir bien"
+      ],
+      "correcta": 1,
+      "explicacion": "Se sabe que el error se repite con ese texto. Puede venir del entrenamiento, de que «sin nueces» no llegó al modelo o de que esa opción sea la más probable por otro motivo. Todas dan lo mismo al repetir. La primera opción salta de «no parece casualidad» a una causa concreta. La tercera supone un sorteo que nadie comprobó, y un sorteo no compensa los errores anteriores."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Con el modelo del acuario, entran estos 4 tokens: `pulpo turno tarde menú`. Las keys son 3, −1, −1 y 1, y los lugares suman 0, 1, 2 y 0. ¿Qué peso tiene `pulpo`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "0.615. Las comparaciones son 3, 0, 1 y 1; las potencias, 8, 1, 2 y 2, que suman 13; y 8/13 = 0.615.",
+      "explicacion": "0.615. Las comparaciones son 3, 0, 1 y 1; las potencias, 8, 1, 2 y 2, que suman 13; y 8/13 = 0.615. El error más probable es dividir 3 por la suma de las comparaciones, 5. Antes de repartir hay que pasar a potencias de 2."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Un modelo le da 0.92 a `jueves` y escribe «El ensayo es el jueves». Querés saber si es cierto. ¿Qué mirás?",
+      "tipo": "opcion",
+      "opciones": [
+        "La fila completa: si la segunda opción está lejos, el dato está firme",
+        "La sorpresa promedio en textos que no vio: si es baja, el dato vale",
+        "El cronograma de ensayos: la probabilidad no dice si es cierto"
+      ],
+      "correcta": 2,
+      "explicacion": "Si el ensayo es el jueves lo dice el cronograma. La fila cuenta cuánta probabilidad le dio el modelo a cada token, y la sorpresa promedio, cómo le fue con otros textos. Las dos sirven para otras preguntas y ninguna sabe cuándo es este ensayo."
+    }
+  ]
+}

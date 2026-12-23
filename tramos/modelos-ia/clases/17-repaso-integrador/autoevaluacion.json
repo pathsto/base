@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. El asistente de un jardín botánico recibe toda la charla en cada pedido y da un horario de invierno que ya cambió. El horario nuevo se escribió al empezar la charla. Proponé dos causas, una prueba que cambie solo el texto y qué esperás con cada una.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Causa 1: el horario nuevo quedó fuera de la ventana. Causa 2: entra, pero pesa más el horario viejo que aprendió al entrenar. Prueba: abrir una charla nueva solo con el horario nuevo y la pregunta. Con la 1, contesta bien. Con la 2, puede seguir dando el viejo.",
+      "explicacion": "Causa 1: el horario nuevo quedó fuera de la ventana. Causa 2: entra, pero pesa más el horario viejo que aprendió al entrenar. Prueba: abrir una charla nueva solo con el horario nuevo y la pregunta. Con la 1, contesta bien. Con la 2, puede seguir dando el viejo. Si contesta mal también en la charla corta, la ventana no alcanza para explicarlo. Otras causas valen si tu prueba da algo distinto con cada una. El error más probable es repetir el horario al final de la charla larga: puede arreglar el problema con las dos. Si no te salió, volvé a las clases 13 y 15."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Una fila da `rojizo` 0.6, `gris` 0.3 y `pardo` 0.1, en ese orden. Toca 0.70. ¿Qué sale con temperatura 1? ¿Y con 1/2? ¿Le cambió algo a los parámetros del modelo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 1 sale `gris`: las sumas son 0.6, 0.9 y 1. Con 1/2, los cuadrados son 0.36, 0.09 y 0.01, que suman 0.46; `rojizo` queda en 0.783 y sale `rojizo`. Los parámetros no cambian.",
+      "explicacion": "Con 1 sale `gris`: las sumas son 0.6, 0.9 y 1. Con 1/2, los cuadrados son 0.36, 0.09 y 0.01, que suman 0.46; `rojizo` queda en 0.783 y sale `rojizo`. Los parámetros no cambian. El error más probable es olvidarse de volver a dividir después de elevar al cuadrado: con 0.36, 0.45 y 0.46 el 0.70 no le toca a nadie. Si no te salió, volvé a la clase 4."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En 50 mensajes nuevos, el modelo Este acierta 26 y el Oeste, 23. Al sortear esos 50 con repetición, Este deja de ganar en 255 de 1000. La regla escrita antes era preferir a uno solo si deja de ganar en 25 o menos. ¿Qué firmás?",
+      "tipo": "opcion",
+      "opciones": [
+        "No alcanza para preferir a ninguno; con más mensajes la cuenta podría cambiar",
+        "Prefiero a Este: gana en 745 de 1000 sorteos, casi tres de cada cuatro",
+        "Son igual de buenos: la diferencia de 3 aciertos no se sostuvo en los sorteos"
+      ],
+      "correcta": 0,
+      "explicacion": "255 es mucho más que 25, así que la regla dice que no alcanza. Bajar la vara después de ver los números deja de lado la regla. Y no alcanzar para preferir a uno no muestra que sean iguales: puede haber una diferencia que 50 mensajes no dejan ver. Si no te salió, volvé a la clase 16."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Dos modelos dan estas probabilidades al token que de verdad seguía en dos lugares. Uno: 1/2 y 1/8. Dos: 1/4 y 1/4. ¿Cuál tiene menos sorpresa promedio? ¿Alcanza para saber cuál acierta más si se elige siempre la más probable?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Empatan en 2 bits: (1 + 3) / 2 y (2 + 2) / 2. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no.",
+      "explicacion": "Empatan en 2 bits: (1 + 3) / 2 y (2 + 2) / 2. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no. El error más probable es promediar las probabilidades, 0.3125 y 0.25, y concluir que gana Uno. Si no te salió, volvé a la clase 5."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Una unidad recibe tres señales con pesos 1, 1 y −2, y su umbral es 0.5. Cada señal vale 1 si está y 0 si no. Da lo que se pasó del umbral, o 0. ¿Qué da con las dos primeras? ¿Y con las tres? Contalo sin decir que la unidad «se da cuenta» de algo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con las dos primeras, 1 + 1 = 2 y se pasa por 1.5. Con las tres, 1 + 1 − 2 = 0, no llega al umbral y da 0. La tercera resta lo que suman las otras dos.",
+      "explicacion": "Con las dos primeras, 1 + 1 = 2 y se pasa por 1.5. Con las tres, 1 + 1 − 2 = 0, no llega al umbral y da 0. La tercera resta lo que suman las otras dos. El error más probable es contestar que da 2 en el primer caso: falta restar el umbral. Si no te salió, volvé a las clases 11 y 12."
+    }
+  ]
+}
