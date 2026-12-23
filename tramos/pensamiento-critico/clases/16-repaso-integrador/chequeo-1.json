@@ -14,7 +14,7 @@
     },
     {
       "id": "c1-2",
-      "enunciado": "Caso ficticio. El domingo se cayó el toldo de una feria. Uno de sus caños estaba rajado hacía un mes. Minutos antes, en la otra punta de la plaza, había empezado a tocar una banda. ¿Qué ponés como desencadenante?",
+      "enunciado": "Caso ficticio. El domingo se cayó el toldo de una feria. Uno de sus caños estaba rajado hacía un mes. Minutos antes, en la otra punta de la plaza, había empezado a tocar una banda. ¿Qué ponés como trigger?",
       "tipo": "opcion",
       "opciones": [
         "La banda: fue lo último que cambió antes de la caída",

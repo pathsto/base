@@ -14,7 +14,7 @@ Caso **ficticio**. En una cocina comunitaria se cayó un estante el martes, just
 
 | Pregunta | Respuesta | Cómo se llama |
 |---|---|---|
-| ¿Por qué se cayó **ese día** y no antes? | Julia apoyó la lata. | **Desencadenante** (*trigger*): lo que puso en marcha la falla. |
+| ¿Por qué se cayó **ese día** y no antes? | Julia apoyó la lata. | **Trigger** (el desencadenante): lo que puso en marcha la falla. |
 | ¿Qué hacía **posible** que se cayera? | El estante estaba casi en su límite y nadie controlaba el peso. | **Causa** (*root cause*): lo que ya estaba mal y sigue ahí si no se arregla. |
 
 La lata forma parte de la explicación. Con 19 kilos, el estante seguía en su lugar. Decir «la lata no tuvo nada que ver» sería otro error.
@@ -25,13 +25,13 @@ La lata forma parte de la explicación. Con 19 kilos, el estante seguía en su l
 
 Sin la lata, el estante sigue con 19 kilos. Un paquete de 2 kilos también lo tira. Lo que queda ahí esperando es la causa.
 
-Por eso importa la diferencia. «No apoyar más latas» saca un desencadenante y deja lugar para el próximo. Repartir el peso o cambiar los tornillos actúa sobre la causa.
+Por eso importa la diferencia. «No apoyar más latas» saca un trigger y deja lugar para el próximo. Repartir el peso o cambiar los tornillos actúa sobre la causa.
 
 ## Tres cuidados
 
 - **Que algo pase justo antes no alcanza.** Si la lata pesara 100 gramos, el estante habría quedado por debajo de los 20 kilos y habría que buscar otra cosa. Es el «después de esto, entonces por esto» de siempre.
 - **Puede haber más de una causa.** Los tornillos y la falta de control son dos. Encontrar una no cierra la búsqueda.
-- **A veces el desencadenante no se conoce.** Escribí «no sabemos qué la puso en marcha». No pongas lo primero que tengas a mano.
+- **A veces el trigger no se conoce.** Escribí «no sabemos qué la puso en marcha». No pongas lo primero que tengas a mano.
 
 ## Cada informe usa las palabras a su manera
 

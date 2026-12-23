@@ -4,7 +4,7 @@
 
 Un sábado, el proyector de un autocine se apagó en la mitad de la película. Se sabe esto:
 
-- **El registro del proyector** lo guarda el aparato, con el reloj en hora: «22:14, temperatura máxima, apagado automático. 22:41, encendido». En las ocho funciones anteriores no hubo ningún apagado.
+- **El log del proyector** es el registro que guarda el aparato, con el reloj en hora: «22:14, temperatura máxima, apagado automático. 22:41, encendido». En las ocho funciones anteriores no hubo ningún apagado.
 - **El parte de la técnica,** del lunes: «El filtro de aire está tapado. Así, el aparato se recalienta». El manual pide limpiarlo una vez por mes. La última limpieza anotada es de hace siete meses.
 - **El calor:** ese sábado hizo 34 grados. En las ocho anteriores hizo entre 22 y 27.
 - **La gente:** había 80 autos. Pidieron la devolución 12.
@@ -13,10 +13,10 @@ Un sábado, el proyector de un autocine se apagó en la mitad de la película. S
 
 Eva cerró un informe sobre el corte y dejó ocho notas. **Tres tienen un error.**
 
-1. El proyector estuvo apagado 27 minutos, según su registro. El comunicado dice «unos treinta», y eso no lo contradice.
-2. Para la duración junté tres fuentes distintas que coinciden: el registro, el comunicado y el diario.
-3. Es probable que el calor de ese sábado haya sido el desencadenante. Las ocho noches anteriores fueron más frescas y el proyector no se apagó.
-4. Si lo desencadenó el calor, alcanza con suspender las funciones cuando haga más de 30 grados.
+1. El proyector estuvo apagado 27 minutos, según su log. El comunicado dice «unos treinta», y eso no lo contradice.
+2. Para la duración junté tres fuentes distintas que coinciden: el log, el comunicado y el diario.
+3. Es probable que el calor de ese sábado haya sido el trigger. Las ocho noches anteriores fueron más frescas y el proyector no se apagó.
+4. Si el trigger fue el calor, alcanza con suspender las funciones cuando haga más de 30 grados.
 5. Pidieron la devolución 12 de 80 autos, el 15 %. Eso no dice qué les pareció a los otros 68.
 6. No consta ninguna limpieza del filtro en los últimos siete meses. Pudo haber alguna que nadie anotó.
 7. Limpiaron el filtro, y el sábado siguiente, con 23 grados, no se apagó. Eso prueba que era el filtro.

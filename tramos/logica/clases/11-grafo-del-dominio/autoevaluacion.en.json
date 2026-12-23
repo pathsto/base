@@ -1,5 +1,5 @@
 {
-  "original": "7eb9e829cb47",
+  "original": "15f9c25a65df",
   "preguntas": {
     "final-1": {
       "enunciado": "A fictional case. A team builds a dependency graph of a test system, in which each arrow u → z means “a flaw in u reaches z.” Their inventory says: “the web application uses the logging library.” If the library has a flaw, the application that uses it is exposed. Which edge goes in the graph?",

@@ -3,7 +3,7 @@
     {
       "id": "final-1",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Un equipo arma un grafo de dependencias de un sistema de prueba, en el que cada flecha u → z quiere decir «una falla en u alcanza a z». Su inventario dice: «la aplicación web usa la biblioteca de registros». Si la biblioteca tiene una falla, la aplicación que la usa queda expuesta. ¿Qué arista va en el grafo?",
+      "enunciado": "Caso ficticio. Un equipo arma un grafo de dependencias de un sistema de prueba, en el que cada flecha u → z quiere decir «una falla en u alcanza a z». Su inventario dice: «la aplicación web usa la biblioteca de logging (la que guarda el registro de lo que hace un programa)». Si la biblioteca tiene una falla, la aplicación que la usa queda expuesta. ¿Qué arista va en el grafo?",
       "opciones": [
         "biblioteca → aplicación, porque una falla en la biblioteca alcanza a la aplicación que la usa",
         "aplicación → biblioteca, porque la frase nombra primero a la aplicación, que es la que usa",

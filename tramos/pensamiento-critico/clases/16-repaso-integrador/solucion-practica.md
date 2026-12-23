@@ -7,8 +7,8 @@ Tus palabras van a ser otras. En el apéndice D y en el museo, compará el dato 
 | Hecho | «Root Causes» | «Trigger» | Con las preguntas de la clase |
 |---|---|---|---|
 | (a) Se pierde un recurso | Sí | Sí, como *latent bug* | Causa: ya estaba, y seguiría ahí si no lo arreglaban |
-| (b) De golpe busca muchísima gente | Sí, como carga excepcional | Sí, como aumento repentino | Desencadenante: es lo que pasó ese día |
-| (c) La palabra nueva | Sí | No la nombra | Desencadenante: también es de ese día, y llevó las búsquedas al defecto |
+| (b) De golpe busca muchísima gente | Sí, como carga excepcional | Sí, como aumento repentino | Trigger: es lo que pasó ese día |
+| (c) La palabra nueva | Sí | No la nombra | Trigger: también es de ese día, y llevó las búsquedas al defecto |
 
 **El informe no las separa como la clase.** El aumento de búsquedas y el defecto aparecen en los dos renglones. La nota al pie ayuda a entenderlo: «Root Causes» cuenta las circunstancias del incidente, y ahí entra la combinación completa. «Trigger» no tiene nota, así que el apéndice no dice qué entiende por esa palabra. Ninguno está mal. Son dos maneras de ordenar los mismos hechos.
 
@@ -17,10 +17,10 @@ Si en la (c) pusiste «causa», vale si escribiste por qué: que el soneto falta
 **Las tres acciones.**
 
 - *Plug file descriptor leak* actúa sobre el defecto, es decir, sobre la causa.
-- *Add load shedding* hace que un aumento no tire todo. No evita que llegue. Si pusiste que actúa sobre el desencadenante, porque recorta la carga, también vale.
+- *Add load shedding* hace que un aumento no tire todo. No evita que llegue. Si pusiste que actúa sobre el trigger, porque recorta la carga, también vale.
 - *Update playbook* sirve para responder mejor. No toca ni una cosa ni la otra.
 
-Ninguna acción intenta que la gente busque menos. El desencadenante estaba fuera de su control, y el próximo puede ser otro. Lo que sí podían cambiar era el defecto y cuánta carga aguanta el servicio.
+Ninguna acción intenta que la gente busque menos. El trigger estaba fuera de su control, y el próximo puede ser otro. Lo que sí podían cambiar era el defecto y cuánta carga aguanta el servicio.
 
 **Con el defecto arreglado.** «Root Causes» habla de una combinación y aclara que, en un día normal, el defecto solo no se nota. No dice qué habría hecho la carga sola, y «Trigger» tampoco. Si escribiste «no habría pasado nada», dijiste más que esos renglones.
 
@@ -53,7 +53,7 @@ Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido d
 
 1. **Qué se contrastó.** El corte de Cloudflare del 21 de junio de 2022. Las tres afirmaciones las escribió la clase a partir del informe de la empresa y de la medición de Kentik.
 2. **Cada resultado.** Todo leído el 22 de diciembre de 2026.
-   - *Según la empresa, el cambio llegó a todos sus* data centers *a la misma hora.* **Se descarta.** Informe, cronología: 03:56, «We deploy the change to our first location»; 06:27, «The rollout reached the MCP-enabled locations». Si a un lugar llegó a las 03:56 y a otros a las 06:27, no fue a la misma hora. Límite: son horas que da la empresa; no vimos los registros.
+   - *Según la empresa, el cambio llegó a todos sus* data centers *a la misma hora.* **Se descarta.** Informe, cronología: 03:56, «We deploy the change to our first location»; 06:27, «The rollout reached the MCP-enabled locations». Si a un lugar llegó a las 03:56 y a otros a las 06:27, no fue a la misma hora. Límite: son horas que da la empresa; no vimos los logs.
    - *Según la medición de Kentik, el volumen de tráfico hacia Cloudflare cayó cerca de la mitad.* **Se sostiene.** Kentik, primer párrafo: «52% drop in traffic volume to Cloudflare». 52 % es cerca de la mitad. Límite: son las redes que Kentik observa, y mide volumen, no pedidos.
    - *Una alarma avisó del corte antes que ninguna persona.* **No se pudo decidir.** El informe cuenta que a las 06:32 declararon un incidente interno. No dice quién o qué lo notó. La [página de estado](https://www.cloudflarestatus.com/incidents/xvs51y9qs9dj) tampoco. Lo sabría Cloudflare.
 3. **Cuántas fuentes distintas hay.** Dos: Cloudflare, que escribió el informe y la página de estado, y Kentik.

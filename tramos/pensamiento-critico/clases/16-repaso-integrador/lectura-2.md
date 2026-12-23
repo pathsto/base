@@ -17,7 +17,7 @@ El tema engaña. Que haya una hora no quiere decir que el problema sea de cronol
 | De dónde sale una cifra | ¿Qué da el dato si tapo la primera? | Rehacer la cuenta |
 | Cuánto se puede afirmar | ¿La fuerza de la frase sigue a la prueba? | Confirmado, probable, posible |
 | Qué hago con una objeción | Si tiene razón, ¿qué se cae? | Mostrar, acotar o reconocer |
-| Por qué falló algo | ¿Qué la puso en marcha y qué la hizo posible? | Desencadenante y causa |
+| Por qué falló algo | ¿Qué la puso en marcha y qué la hizo posible? | Trigger y causa |
 
 No hace falta memorizarla. Tapá la tercera columna y probá con la segunda.
 

@@ -4,7 +4,7 @@
 
 **Dónde cortar:** al final de la parte 2. No leas la parte 3 hasta tener el reloj listo: trae el argumento nuevo.
 
-## 1. Causa y desencadenante en el apéndice D (25 min)
+## 1. Causa y trigger en el apéndice D (25 min)
 
 Volvé al [apéndice D de *Site Reliability Engineering*](https://sre.google/sre-book/example-postmortem/), en inglés. Es un informe **ficticio** que el libro trae como ejemplo. Un buscador de palabras en las obras de Shakespeare deja de funcionar el día en que aparece un soneto desconocido.
 
@@ -79,7 +79,7 @@ Es un borrador que hicimos para la clase, sobre el corte de Cloudflare del 21 de
 | Pasaje | 03:56, «We deploy the change to our first location»; 06:27, «The rollout reached the MCP-enabled locations». | «52% drop in traffic volume to Cloudflare» | |
 | Veredicto | Se descarta. | Se sostiene. | No se pudo decidir. |
 | Por qué | Hay dos horas y media entre el primer lugar y los del diseño nuevo, que llaman *MCP*. | El informe de Cloudflare dice que el corte afectó al 50 % de los pedidos. Dos fuentes dan casi el mismo número. | No está. |
-| Hasta dónde llega | Las horas son de la empresa. No vimos los registros. | | |
+| Hasta dónde llega | Las horas son de la empresa. No vimos los logs. | | |
 
 - **Objeción, sin contestar:** «Kentik no ve todo internet. ¿Cómo sabés que cayó a la mitad?».
 - **Hallazgo:** «El corte se vio desde afuera de la empresa». Falta a quién le importa y su límite.

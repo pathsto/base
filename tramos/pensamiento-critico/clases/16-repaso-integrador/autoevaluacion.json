@@ -45,11 +45,11 @@
     },
     {
       "id": "final-5",
-      "enunciado": "Caso ficticio. El registro de una bomba de agua dice: «5 de mayo, 02:10 UTC, detenida». Una vecina de una ciudad en UTC−3 cuenta: «Nos quedamos sin agua el 4 de mayo, a eso de las once de la noche». ¿Cómo se comparan?",
+      "enunciado": "Caso ficticio. El log (el registro automático) de una bomba de agua dice: «5 de mayo, 02:10 UTC, detenida». Una vecina de una ciudad en UTC−3 cuenta: «Nos quedamos sin agua el 4 de mayo, a eso de las once de la noche». ¿Cómo se comparan?",
       "tipo": "opcion",
       "opciones": [
         "No coinciden: hay un día de diferencia entre uno y otro",
-        "No se pueden comparar: una es un registro y la otra, un recuerdo",
+        "No se pueden comparar: uno es un log y lo otro, un recuerdo",
         "Son compatibles: 02:10 UTC son las 23:10 del día 4 en esa ciudad"
       ],
       "correcta": 2,
@@ -83,7 +83,7 @@
       "id": "final-8",
       "enunciado": "Caso ficticio. A las 18:00 una radio anuncia un sorteo y la página para anotarse se cae. Entraron 900 personas a la vez. Desde el año pasado se sabía que la página aguanta 300. La radio se enteró a las 18:05, por el llamado de un oyente. Unas 40 personas avisaron que no pudieron anotarse. Proponen: «No anunciemos más sorteos». Separá qué la puso en marcha, qué la hizo posible, cómo se enteraron y a quién afectó. Después contestá la propuesta.",
       "tipo": "abierta",
-      "respuesta_modelo": "La puso en marcha el anuncio, que llevó 900 personas juntas. La hizo posible que la página aguante 300 y que nadie lo resolviera. Se enteraron por un oyente, a las 18:05. Afectó al menos a las 40 que avisaron. Dejar de anunciar saca este desencadenante; cualquier otra cosa que junte más de 300 la tira igual. Haría que aguante más, o que la gente se anote por turnos.",
+      "respuesta_modelo": "La puso en marcha el anuncio, que llevó 900 personas juntas. La hizo posible que la página aguante 300 y que nadie lo resolviera. Se enteraron por un oyente, a las 18:05. Afectó al menos a las 40 que avisaron. Dejar de anunciar saca este trigger; cualquier otra cosa que junte más de 300 la tira igual. Haría que aguante más, o que la gente se anote por turnos.",
       "explicacion": "El error más probable es poner el anuncio como causa y aceptar la propuesta. Otro es escribir «afectó a 40»: son las que avisaron, y pudo haber más. Si propusiste anunciar en tandas mientras se arregla, vale, si dijiste que el límite sigue ahí."
     },
     {

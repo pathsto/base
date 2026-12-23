@@ -20,13 +20,13 @@ Si esperabas que recomendara callar lo que no se sabe, ahí tenés una diferenci
 | 3 | Los cuatro datos figuran en el lugar | Dice lo mismo. Falta que no muestra pagos, y eso achica el problema |
 | 4 | 2 consultas y después 4, sobre 85 y 88 reservas. Eran de personas que no encontraban su comprobante | **Exagera:** «se duplicaron» es cierto, y son dos consultas más, por otro motivo |
 | 5 | Se probaron 10 de 510 | **Tranquiliza de más:** los otros 500 no se probaron |
-| 6 | Nadie revisó el registro de visitas | **Tranquiliza de más:** convierte «no lo buscamos» en «no pasó» |
+| 6 | Nadie revisó el log de visitas | **Tranquiliza de más:** convierte «no lo buscamos» en «no pasó» |
 | 7 | Es el dato del lugar | Dice lo mismo |
 | 8 | Es donde están los pasos | Dice lo mismo |
 
 Son cuatro para corregir: 2, 4, 5 y 6. Si marcaste también la 3 porque le falta lo de los pagos, está bien. En la 3 y la 8 también vale «con menos detalle». En la 4, la 5 y la 6 también vale «no tiene de dónde salir»: en la 4, porque las consultas eran por otra cosa.
 
-**Los límites que faltan.** Son dos. No se sabe qué pasa con los comprobantes que no se probaron: si alguno de los otros 500 de 2025 se viera, sacar solo los de 2026 no alcanzaría. Tampoco se sabe si alguien ajeno los vio: si el registro mostrara cientos de visitas raras, convendría avisar a las personas de esos comprobantes además de sacarlos.
+**Los límites que faltan.** Son dos. No se sabe qué pasa con los comprobantes que no se probaron: si alguno de los otros 500 de 2025 se viera, sacar solo los de 2026 no alcanzaría. Tampoco se sabe si alguien ajeno los vio: si el log mostrara cientos de visitas raras, convendría avisar a las personas de esos comprobantes además de sacarlos.
 
 **La frase 4.** «Hubo 4 consultas sobre comprobantes en la semana del 28 de septiembre y 2 en la anterior, con 88 y 85 reservas». Escrita así, se ve que no ayuda a decidir: eran personas que no encontraban el suyo. Queda afuera.
 
@@ -36,7 +36,7 @@ Son cuatro para corregir: 2, 4, 5 y 6. Si marcaste también la 3 porque le falta
 
 - **Qué puede pasar:** alguien que tenga la dirección de un comprobante puede cambiar el número y ver el de otra persona, con su nombre, su teléfono y el horario en que va a estar en la cancha.
 - **A quién:** a quienes reservaron en 2026: se abrieron los 10 que se probaron, y hay 340 comprobantes. De quienes reservaron en 2025 no se sabe: se probaron 10 de 510 y no se abrió ninguno.
-- **Con qué se sostiene:** 20 comprobantes probados el 5 de octubre. No se probaron los demás ni se revisó el registro de visitas.
+- **Con qué se sostiene:** 20 comprobantes probados el 5 de octubre. No se probaron los demás ni se revisó el log de visitas.
 - **Qué se hace mientras tanto:** sacar de la página los comprobantes de los dos años y entregarlos en la recepción, hasta que el arreglo esté hecho y comprobado.
 
 **Una versión posible**
@@ -47,7 +47,7 @@ Son cuatro para corregir: 2, 4, 5 y 6. Si marcaste también la 3 porque le falta
 
 **No puede faltar:** que se vieron los 10 de 2026, que se probaron solo 20, y que de 2025 quedan casi todos sin probar; qué datos muestran; que no se sabe si alguien los vio; y qué hacer hasta el arreglo.
 
-**No puede afirmar ninguna versión:** que están expuestos todos los clientes; que los de 2025 están bien; que nadie los vio, o que alguien se llevó los datos; ni que con revisar el registro se sabrá todo, porque guarda 30 días.
+**No puede afirmar ninguna versión:** que están expuestos todos los clientes; que los de 2025 están bien; que nadie los vio, o que alguien se llevó los datos; ni que con revisar el log se sabrá todo, porque guarda 30 días.
 
 También se puede recomendar dejarlos hasta el jueves, si el texto dice qué puede pasar en esos días, o sacar solo los de 2026, si dice que de 2025 faltan probar 500. Y se puede decir «es posible» en lugar de «es probable» para los demás de 2026: los 10 que se probaron se vieron, así que la segunda tiene más apoyo.
 

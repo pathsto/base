@@ -1,5 +1,5 @@
 ---
-original: b176928acda9
+original: 52f346dc8df5
 ---
 **Allowed help:** none on your first attempt at each block, with paper and these instructions. When you close each block, documentation: the indicated sections of Levin’s *Discrete Mathematics* and of *Sets, Logic, Computation*, only after you write down what you expect to find.
 

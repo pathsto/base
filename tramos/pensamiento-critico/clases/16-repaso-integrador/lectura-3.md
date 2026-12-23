@@ -56,7 +56,7 @@ En papel, escribí qué hizo bien, qué le falta mostrar y cómo lo dirías vos 
 
 ## Para llevarte
 
-- El desencadenante explica por qué ese día. La causa explica por qué podía pasar, y sigue ahí si no se arregla.
+- El trigger explica por qué ese día. La causa explica por qué podía pasar, y sigue ahí si no se arregla.
 - Antes de resolver, preguntá qué está en duda. El tema no te lo dice.
 - En voz alta: primero la respuesta, después la razón, siempre con datos del caso.
 - Ensayar sin otra persona muestra dónde te trabás. No reemplaza a los pares ni al oral.
