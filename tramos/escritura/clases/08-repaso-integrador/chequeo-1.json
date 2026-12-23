@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un comercio encontró dos errores. En 900 tickets salió el teléfono viejo del local; el nuevo está en el cartel y en la página. A 4 clientes se les cobró dos veces la misma compra. Hoy se puede resolver uno. ¿Qué frase le sirve más a quien decide?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El teléfono viejo salió en 900 tickets, y el cobro doble, en 4: es más grave el del teléfono»",
+        "«A 4 clientes se les cobró dos veces; en 900 tickets salió un teléfono que se puede ver en otro lado»",
+        "«Hay 904 tickets con errores, y conviene resolver primero el error que más veces se repitió»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda dice a cuántos llega cada error y qué les pasa. Con eso se puede elegir. Las otras dos ordenan por cantidad y callan lo que pierde cada cliente. Sumar 904 junta dos problemas que no se parecen. El error más común es creer que el número grande decide solo."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Aviso ficticio, de un programa de dibujo: «Impact: high. On tablets, a crafted file could delete saved drawings. Other devices are unaffected». (*Crafted* es preparado a propósito y *unaffected*, no alcanzado.) Un taller usa el programa en 12 computadoras y una tableta. Alguien dice: «Es *high*, así que están en riesgo los 13 equipos». ¿Qué le pasa a esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "Toma el nivel como alcance: el aviso nombra las tabletas y deja afuera a los demás",
+        "Toma mal el nivel: si llega a uno solo de los 13 equipos, para el taller pasa a ser *low*",
+        "Nada: con un nivel *high* conviene contar todos los equipos hasta que estén actualizados"
+      ],
+      "correcta": 0,
+      "explicacion": "*High* habla de qué puede hacer la falla y de qué hace falta para que ocurra. A cuántos equipos llega lo dice «On tablets». La segunda opción comete el error contrario: el nivel no baja porque tengas una sola tableta. Quien pierda sus dibujos los pierde igual. La tercera parece prudente y contradice al aviso, que dice que los demás equipos no están alcanzados."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá la escuela de música. Escribí el alcance y el impacto de cada problema. Después cambiá un solo dato del lugar para que convenga empezar por el otro.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Aula equivocada: 180 de 200 recordatorios; quien llega ve el aula correcta en la entrada. Turno repetido: 3 de 200 personas; se quedan sin clase por tres semanas. Si no hubiera cartel y las aulas estuvieran en otro edificio, convendría empezar por el aula.",
+      "explicacion": "No importa si no recordaste los números exactos: lo que cuenta es que cada problema tenga las dos respuestas. El dato que cambies tiene que tocar lo que le pasa a la gente. «Que fueran 190 en lugar de 180» no cambia nada."
+    }
+  ]
+}

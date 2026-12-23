@@ -1,0 +1,28 @@
+{
+  "original": "dca177e44683",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A store found two errors. 900 receipts went out with the store’s old phone number; the new one is on the sign and on the website. 4 customers were charged twice for the same purchase. One can be fixed today. Which sentence is more useful to whoever decides?",
+      "opciones": [
+        "“The old phone number was on 900 receipts and the double charge on 4: the phone one is more serious”",
+        "“4 customers were charged twice; 900 receipts had a phone number that can be found somewhere else”",
+        "“There are 904 receipts with errors, and it’s best to fix first the error that came up most often”"
+      ],
+      "explicacion": "The second one says how many each error reaches and what happens to them. With that you can choose. The other two sort by quantity and leave out what each customer loses. Adding up to 904 lumps together two problems that aren’t alike. The most common mistake is to think the big number decides by itself."
+    },
+    "c1-2": {
+      "enunciado": "Fictional advisory, for a drawing program: “Impact: high. On tablets, a crafted file could delete saved drawings. Other devices are unaffected.” (*Crafted* means made that way on purpose.) A workshop uses the program on 12 computers and one tablet. Someone says: “It’s *high*, so all 13 devices are at risk.” What’s wrong with that sentence?",
+      "opciones": [
+        "It takes the level as the scope: the advisory names tablets and leaves the others out",
+        "It gets the level wrong: if it reaches only 1 of the 13 devices, here it becomes *low*",
+        "Nothing: with a *high* level it’s best to count every device until they’re all updated"
+      ],
+      "explicacion": "*High* is about what the flaw can do and what it takes for it to happen. How many devices it reaches is in “On tablets.” The second option makes the opposite mistake: the level doesn’t go down because you have only one tablet. Whoever loses their drawings loses them all the same. The third seems careful and contradicts the advisory, which says the other devices aren’t affected."
+    },
+    "c1-3": {
+      "enunciado": "Remember the music school. Write the scope and the impact of each problem. Then change just one fact about the place so that it’s better to start with the other one.",
+      "respuesta_modelo": "Wrong room: 180 of 200 reminders; people who arrive see the right room at the entrance. Double-booked time: 3 of 200 people; they go without a lesson for three weeks. If there were no sign and the rooms were in another building, it would be better to start with the room.",
+      "explicacion": "It doesn’t matter if you didn’t remember the exact numbers: what counts is that each problem has both answers. The fact you change has to affect what happens to people. “190 instead of 180” changes nothing."
+    }
+  }
+}

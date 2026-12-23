@@ -1,0 +1,84 @@
+{
+  "original": "a2322274589e",
+  "titulo": "Integrative review",
+  "saber_antes": [
+    "From class 1 of this stage: finding in an advisory in English the product, the fixed version and the condition that limits each fact.",
+    "From class 3: writing two notes about the same advisory that don’t contradict each other.",
+    "From classes 2 and 4: writing a technical report with its material, steps, result and what it doesn’t show.",
+    "From classes 5 and 6: writing the executive version and correcting it against the technical one, with the limit that changes the decision.",
+    "From class 7: explaining a finding out loud and answering an objection.",
+    "If you don’t have a finding of your own, the class comes with a prepared one."
+  ],
+  "entender": [
+    "Why how many a problem reaches and what happens to them are two different questions.",
+    "What a report needs so that someone else can check it and it can be published without exposing anyone.",
+    "What a rehearsal on your own shows and what only someone else can show."
+  ],
+  "construir": {
+    "que": "The closed report of a finding, with its technical version, its executive version and its verification report, and another report written against the clock from new evidence.",
+    "comprobar": "Follow the steps of your technical report and compare the result with the one in the executive version. Then look in the folder, and in its history, for a fact that points to a real person: if you deleted a file with a new commit, it’s still there. In the live report, compare each number with the evidence."
+  },
+  "objetivos": [
+    "Distinguish scope and impact in a security advisory in English, and summarize it for whoever administers and for whoever decides.",
+    "Close the two versions of a report with one verification row per result, and take out what can’t be published.",
+    "Write a report without help and against the clock from evidence you haven’t seen before.",
+    "Solve a case out loud or in writing, explain a decision, predict the effect of a change and check it.",
+    "Choose in new cases which of the stage’s criteria is needed."
+  ],
+  "bibliografia": {
+    "avisos": {
+      "para_que": "The source of advisory MFSA 2025-79, which you read in the practice, and of the key that explains what each impact level means."
+    },
+    "datos-repositorio": {
+      "para_que": "Explains why deleted data is still in a repository’s history and what to do first if it has already been published."
+    },
+    "reproducible": {
+      "para_que": "Separates repeating the steps with the same data from doing it with new data. It helps you say what the person who repeated your report checked."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. A club’s system made two mistakes. It sent 300 members a reminder that says tomorrow’s meeting starts at 7:30 p.m. It starts at 7:00, and the first thing is the only vote on the membership fee. It registered 2 members twice for the tournament, and that can be corrected until tomorrow. In fifteen minutes you’re talking to whoever decides. Which one do you bring up first, and why? Write up to four sentences. Then write down what you’d look at before publishing that report on the internet."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "Scope and impact · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Closing a report · 11 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "With the evidence in your hands · 12 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "practica": {
+      "titulo": "The advisory and your report · 110 min"
+    },
+    "practica-2": {
+      "titulo": "A live report · 45 min"
+    },
+    "practica-3": {
+      "titulo": "Oral rehearsal · 31 min"
+    },
+    "error": {
+      "titulo": "The notes before publishing · 20 min"
+    },
+    "final": {
+      "titulo": "New cases from the whole stage · 30 min"
+    },
+    "entrega": {
+      "titulo": "Your closed report, and what’s left · 15 min"
+    }
+  }
+}

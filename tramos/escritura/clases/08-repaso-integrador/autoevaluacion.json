@@ -1,0 +1,73 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Aviso ficticio, de un programa de notas: «Fixed in: 5.3. Version 4.x is not affected unless the import feature is enabled». (*Unless* es a menos que, y *enabled*, activado.) Un equipo tiene la 4.9 con la importación activada. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo alcanza: tiene una versión 4 y cumple la condición que sigue a *unless*",
+        "No lo alcanza: el aviso dice que las versiones 4 no están afectadas",
+        "No se sabe: el aviso no nombra la versión 4.9 ni dice desde cuál pasa"
+      ],
+      "correcta": 0,
+      "explicacion": "*Unless* abre una excepción: las versiones 4 quedan afuera, salvo que tengan activada la importación. Este equipo la tiene. El error más probable es dejar de leer en «not affected». La tercera opción pide un dato que ya está: «4.x» incluye la 4.9."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un informe dice: «Material: la planilla de asistencia. Pasos: 1. Abrí la planilla. 2. Contá las casillas con F. Resultado: 14». Un mes después otra persona sigue los pasos en la misma planilla y le da 19. Las dos contaron bien. ¿Qué le faltaba al informe?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una regla que diga qué casillas cuentan como falta",
+        "El nombre de la persona que hizo la primera cuenta",
+        "La fecha de la planilla y una copia de ese día"
+      ],
+      "correcta": 2,
+      "explicacion": "La planilla siguió creciendo. Sin fecha ni copia, la segunda persona contó otro material. La regla ya está: «casillas con F». Saber quién contó permite preguntarle, y el informe tiene que alcanzar sin preguntas. Que dé distinto no prueba que el primer resultado estuviera mal."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En un club, un termotanque da agua a las duchas y otro, a la cocina. La nota para quien repara dice: «Cambiá la válvula del de la cocina. El de las duchas funciona». La nota para quien decide si hoy se abre dice: «Hoy no hay agua caliente en el club». ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejo las dos: cada persona recibe lo que necesita y con sus palabras",
+        "Corrijo la segunda: falta agua caliente en la cocina y en las duchas hay",
+        "Agrego en la segunda qué válvula hay que cambiar, para que coincidan"
+      ],
+      "correcta": 1,
+      "explicacion": "Las notas pueden tener datos distintos. Acá se contradicen: una dice que las duchas funcionan y la otra, que no hay agua caliente en ningún lado. Quien decide podría cerrar sin motivo. Agregar la válvula suma un dato que no usa y deja el error. Para saber a quién corregir, se vuelve a lo que se comprobó."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Hoy es martes. De 30 auriculares, 6 no suenan. El viernes a la tarde hay un taller con 26 personas y cada una necesita un par. Si se compran, llegan a los dos días, a la mañana. Escribí una frase con el impacto y otra con lo que hay que decidir y hasta cuándo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Quedan 24 pares para 26 personas: si no se consiguen dos más, dos personas no van a poder hacer el taller. Hay que decidir a más tardar el miércoles si se compran dos pares o se piden prestados, porque tardan dos días en llegar.",
+      "explicacion": "«Hay seis auriculares rotos» repite el hallazgo. «No se puede hacer el taller» dice de más. El plazo no está escrito: sale de restar los dos días al viernes. Si pusiste el jueves, llegarían el sábado. Si pusiste hoy, también vale: deja un día de margen."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Se mandaron 3.000 avisos porque un examen se adelantó a mañana. A 30 personas no les llegó. ¿Qué frase le sirve a quien decide si hace falta llamar?",
+      "tipo": "opcion",
+      "opciones": [
+        "«No les llegó a 30 de 3.000 personas, y el examen es mañana»",
+        "«Llegó el 99 % de los avisos: apenas falló una parte mínima»",
+        "«Muchas personas pueden perder el examen de mañana por esto»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera da la cantidad, el total y por qué importa hoy. El 99 % es correcto y, con «apenas», tranquiliza de más: son 30 personas que mañana pueden faltar. «Muchas» preocupa sin decir cuántas, y con 30 llamadas el problema se puede resolver."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Exponés que con el horario nuevo se llega menos tarde: en mayo, 15 de 60 personas; en junio, 6 de 60. Alguien dice: «En junio dejaron de anotar a quienes vienen en el colectivo de las 8, que siempre se demora, y sumaron gente que vive cerca». Es cierto. ¿Qué contestás? Decí qué queda en pie, qué se cae y cómo lo averiguarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Tenés razón: no son las mismas personas, así que retiro que haya sido por el horario. Los números siguen siendo esos: 15 de 60 y 6 de 60. Para saberlo, podemos comparar solo a quienes estuvieron anotados los dos meses.»",
+      "explicacion": "El total es 60 en los dos meses y por eso la comparación parece justa. Cambió quiénes son. Es común defenderse con «los datos están bien»: están bien, y no alcanzan para esa conclusión. Tampoco se puede afirmar lo contrario, que el horario no sirvió. Retirar una parte y decir cómo seguir es una buena respuesta."
+    },
+    {
+      "id": "final-7",
+      "enunciado": "Caso ficticio, sin ayuda. Un taller recibe inscripciones por un formulario. Alguien hizo 50 pruebas: 30 desde una computadora y 20 desde un celular. En 4 de las 20 del celular apareció «Listo» y la inscripción no se guardó. Desde la computadora se guardaron todas. No se sabe por qué. Hoy es lunes y la inscripción cierra el viernes. Hay 140 personas anotadas. Irene decide si se hace algo antes del cierre.\n\n1. Escribí el alcance y el impacto.\n2. Escribí para Irene un resumen de hasta cinco frases.\n3. ¿Qué hacés con cada cosa antes de publicar el informe: la tabla de las 50 pruebas, hecha con nombres inventados; una captura donde se ve el correo de Irene; la lista de las 140 personas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "1. Alcance: 4 de 20 pruebas desde un celular y 0 de 30 desde una computadora. Impacto: la persona cree que se anotó, no figura y puede quedarse sin lugar. 2. «Irene, necesito que decidas hoy si avisamos y damos otra forma de anotarse antes del viernes. En 4 de 20 pruebas desde un celular, el formulario dijo “Listo” y no guardó la inscripción. Desde una computadora se guardaron las 30. No sabemos a cuántas personas les pasó ni por qué: quien no quedó guardado no aparece entre las 140. Recomiendo publicar hoy un aviso para que cada persona confirme si está anotada, y tomar inscripciones también por teléfono hasta que se arregle». 3. La tabla se publica, aclarando que los nombres son inventados. La captura se recorta o se hace de nuevo. La lista no se publica. El informe se publica cuando el formulario esté arreglado y quien lo administra esté de acuerdo.",
+      "explicacion": "No puede faltar que falla desde el celular, sobre cuántas pruebas, y que la persona ve «Listo». Tampoco que no se sabe a cuántas personas reales les pasó. «4 de 50» es correcto y esconde dónde está el problema. «Se perdió el 20 % de las inscripciones» toma una prueba como si fuera lo que pasó con la gente. Revisar las 140 no alcanza: ahí están justo las que sí se guardaron. También vale recomendar que se extienda la inscripción."
+    }
+  ]
+}

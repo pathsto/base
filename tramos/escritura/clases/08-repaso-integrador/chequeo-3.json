@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá el caso del quiosco. Escribí el resultado, qué hiciste con el 5, tu predicción para «5 o más» con lo que dio, y tu respuesta a «la mitad de los recreos del año hay cola».",
+      "tipo": "abierta",
+      "respuesta_modelo": "Hubo cola en 3 de 6 recreos: 8, 6 y 9. El 5 no cuenta, porque la regla dice «más de 5». Con «5 o más» serían 4, porque entra ese recreo. A la frase: «Hubo cola en 3 de los 6 que se anotaron. No sabemos si los demás recreos del año se parecen».",
+      "explicacion": "Si habías contado 4 desde el principio, leíste «más de 5» como «5 o más», y tu predicción no pudo cambiar. Si escribiste la predicción después de contar, probá otra vez con la regla «más de 7»: dan 2, el 8 y el 9."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. En un ensayo predijiste que con una regla nueva iban a quedar 4 pedidos. Contás y quedan 6. ¿Qué decís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Esperaba 4 y son 6: me olvidé de que la regla nueva también suma los del sábado»",
+        "«Son 6. La predicción era una idea aproximada, y con la regla nueva el número subió»",
+        "«Son 6, como se podía esperar: la regla nueva suma también los pedidos del sábado»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera dice qué esperabas, qué dio y qué parte del razonamiento falló. Eso muestra que entendés la regla. La segunda le quita importancia al número y no explica la diferencia. La tercera da la razón correcta y esconde que habías dicho otra cosa. Fallar una predicción no baja el valor del ensayo."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Estás escribiendo un informe con reloj y quedan cinco minutos. El resumen dice 8 y el informe técnico dice 9. Todavía no escribiste la recomendación. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Escribo la recomendación, que es lo que más usa quien decide, y dejo los números como están",
+        "Cambio el resumen para que diga 9, porque el informe técnico es el que tiene la cuenta",
+        "Vuelvo a contar en la evidencia y corrijo el número que esté mal antes de seguir"
+      ],
+      "correcta": 2,
+      "explicacion": "Si no sabés cuál es el correcto, la recomendación puede apoyarse en un número falso. Copiar el 9 hace que las dos partes coincidan, y pueden coincidir en el error: hay que mirar la evidencia. Con el tiempo que quede, una recomendación de una línea alcanza."
+    }
+  ]
+}
