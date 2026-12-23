@@ -1,0 +1,91 @@
+{
+  "original": "861b7bdb6de1",
+  "titulo": "Loops and counters",
+  "saber_antes": [
+    "From programming class 11, say which branch of an `if` with `else` is carried out, also with the exact value of the edge.",
+    "From programming class 10, tell a string from a number and say which object each name refers to.",
+    "From programming class 9, follow a repetition in Little Man Computer and say with which inputs it stops.",
+    "From programming class 7, defend an invariant in three steps and point to which quantity decreases in each round."
+  ],
+  "entender": [
+    "Which lines are repeated in a loop, which are carried out only once and why the counter starts at 0 before the loop.",
+    "Which sentence stays true in each round and why a `for` over a list that does not change ends by itself.",
+    "How to count by category with a dictionary and what happens when two names refer to the same object that changes on the inside."
+  ],
+  "construir": {
+    "que": "A Python program that counts garments by size, also shows the sizes with 0 and gathers those of other sizes in a single number.",
+    "comprobar": "Run it with M, S, XL, M, S, M: it shows 2 of S, 3 of M, 0 of L and 1 in others. With the empty list, everything at 0. A version that starts with the empty dictionary and creates each key fails: it does not show L and adds XL as one more category."
+  },
+  "objetivos": [
+    "Predict the trace of someone else’s Python loop with one row per round, also with the empty list.",
+    "Defend a counter with its invariant and explain what makes the loop end.",
+    "Put the lines of a count in order and count how many orders work.",
+    "Modify a count so that it uses a dictionary and avoid the `KeyError` of a key that does not exist yet.",
+    "Tell a line that changes a list or a dictionary on the inside from one that moves a name."
+  ],
+  "bibliografia": {
+    "python": {
+      "para_que": "After the final check, read section 4.2 and “Lists”, in 3.1.3. Look for what it says about modifying a collection while going through it and what happens when you assign a list to another variable."
+    },
+    "python-estructuras": {
+      "para_que": "Read section 5.5. What happens when you ask for a key that does not exist? The page also shows another way to avoid the error, which we do not use here."
+    },
+    "python-if": {
+      "para_que": "Read sections 8.2 and 8.3. How many times is the list of a `for` worked out? In the Spanish edition, part of 8.3 is in English."
+    },
+    "python-tutor": {
+      "para_que": "Run the practice programs step by step, only when you have the table written. Watch how the red arrow goes back to the `for` line."
+    },
+    "invariante-bucle": {
+      "para_que": "Read the introduction and look for the moments when the sentence has to hold. Compare it with the three steps in the second reading."
+    },
+    "variante-bucle": {
+      "para_que": "Read the first paragraph and relate it to what is left to visit in a list."
+    },
+    "primm": {
+      "para_que": "Read the abstract and recognize in the parts of the practice the five moments it names: predict, run, investigate, modify and make."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Counting the red cards (5 min)",
+      "texto": "Fictional case. You do not need to write any program. A pile has five cards, in this order: red, black, red, red, black. Someone wants to know how many are red and follows this sheet to the letter. “For each card in the pile: set the counter to 0; if the card is red, add 1 to the counter. When there are no cards left, say the counter”. Which number do they say at the end? And if the last card were red? And if the pile were empty? Write down what the counter is after each card, what you would change in the sheet and what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A chain, four cards and a stop (6 min)"
+    },
+    "apertura": {
+      "titulo": "One pile, a single pass (5 min)"
+    },
+    "lectura": {
+      "titulo": "One round per element (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What is repeated (5 min)"
+    },
+    "lectura-2": {
+      "titulo": "Why it ends and why you believe it (9 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What you have already looked at (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "One counter per category (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Keys and names (6 min)"
+    },
+    "practica": {
+      "titulo": "From someone else’s count to yours (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on three loops (20 min)"
+    },
+    "final": {
+      "titulo": "Four new counts (25 min)"
+    },
+    "entrega": {
+      "titulo": "The count you defend (25 min)"
+    }
+  }
+}

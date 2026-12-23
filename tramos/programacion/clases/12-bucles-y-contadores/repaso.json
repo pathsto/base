@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un club cobra «Menor» hasta los 17 años, «General» de 18 a 64 y «Mayor» desde los 65.\n\n```python\nedad = 70\nif edad >= 18:\n    print(\"General\")\nelif edad >= 65:\n    print(\"Mayor\")\nelse:\n    print(\"Menor\")\n```\n\n¿Qué sale? ¿Con qué edades sale «Mayor»? ¿Qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `General`. «Mayor» no sale con ninguna edad, porque desde los 65 también se cumple la primera condición. Hay que preguntar primero por `edad >= 65`.",
+      "explicacion": "Sale `General`. «Mayor» no sale con ninguna edad, porque desde los 65 también se cumple la primera condición. Hay que preguntar primero por `edad >= 65`. El error más probable es contestar `Mayor` porque 70 es mayor que 65. Es cierto, pero Python cumple la primera rama que da `True` y no llega a preguntarlo. En esta clase un `if` se va a cumplir muchas veces, una por vuelta. En cada una se elige una sola rama."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Hay seis cartas tapadas en fila. Buscás el 9 dando vuelta una por vez, y seguís con la próxima solo si la carta no era un 9. Ya diste vuelta cuatro y vas a mirar la quinta. ¿Qué podés asegurar en este momento? ¿Qué te asegura que la búsqueda va a terminar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que el 9 no está entre las cuatro destapadas. Va a terminar porque las tapadas bajan de a una en cada paso y no pueden ser menos de cero.",
+      "explicacion": "Que el 9 no está entre las cuatro destapadas. Va a terminar porque las tapadas bajan de a una en cada paso y no pueden ser menos de cero. No podés asegurar que el 9 esté ni que no esté en la fila: quedan dos cartas sin mirar. El error más probable es contestar una sola de las dos preguntas. La frase que sigue siendo cierta permite confiar en la respuesta. La cantidad que disminuye asegura que vas a llegar a ella. Las dos vuelven hoy, con programas."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En Little Man Computer, `BRZ 04` salta a la línea 04 solo si el acumulador es 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\n¿Se detiene si entra 15? ¿Y si entra 12?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 15 se detiene: el acumulador pasa por 10, 5 y 0. Con 12 no: pasa por 7, 2 y −3, y nunca vale 0.",
+      "explicacion": "Con 15 se detiene: el acumulador pasa por 10, 5 y 0. Con 12 no: pasa por 7, 2 y −3, y nunca vale 0. El error más probable es confundir «se acerca a 0» con «vale 0». En los dos casos el número baja en cada repetición. Lo que cambia es si llega justo al número donde se detiene. Cuando mires una repetición, buscá las dos cosas: qué baja y dónde para."
+    }
+  ]
+}

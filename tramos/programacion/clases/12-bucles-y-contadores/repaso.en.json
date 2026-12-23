@@ -1,0 +1,20 @@
+{
+  "original": "49d8bc472ab9",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A club charges “Junior” up to age 17, “General” from 18 to 64 and “Senior” from 65.\n\n```python\nage = 70\nif age >= 18:\n    print(\"General\")\nelif age >= 65:\n    print(\"Senior\")\nelse:\n    print(\"Junior\")\n```\n\nWhat comes out? With which ages does “Senior” come out? What would you change?",
+      "respuesta_modelo": "`General` comes out. “Senior” does not come out with any age, because from 65 on the first condition also holds. You have to ask about `age >= 65` first.",
+      "explicacion": "`General` comes out. “Senior” does not come out with any age, because from 65 on the first condition also holds. You have to ask about `age >= 65` first. The most likely mistake is answering `Senior` because 70 is greater than 65. That is true, but Python carries out the first branch that gives `True` and never gets to ask it. In this class an `if` will be carried out many times, once per round. In each one, only one branch is chosen."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. There are six face-down cards in a row. You are looking for the 9, turning over one at a time, and you go on to the next one only if the card was not a 9. You have already turned over four and you are about to look at the fifth. What can you claim at this moment? What guarantees that the search will end?",
+      "respuesta_modelo": "That the 9 is not among the four face-up cards. It will end because the face-down cards go down by one in each step and cannot be fewer than zero.",
+      "explicacion": "That the 9 is not among the four face-up cards. It will end because the face-down cards go down by one in each step and cannot be fewer than zero. You cannot claim that the 9 is in the row or that it is not: two cards have not been looked at yet. The most likely mistake is answering only one of the two questions. The sentence that stays true lets you trust the answer. The quantity that decreases guarantees that you will reach it. Both come back today, with programs."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In Little Man Computer, `BRZ 04` jumps to line 04 only if the accumulator is 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\nDoes it stop if 15 comes in? And if 12 comes in?",
+      "respuesta_modelo": "With 15 it stops: the accumulator goes through 10, 5 and 0. With 12 it does not: it goes through 7, 2 and −3, and is never worth 0.",
+      "explicacion": "With 15 it stops: the accumulator goes through 10, 5 and 0. With 12 it does not: it goes through 7, 2 and −3, and is never worth 0. The most likely mistake is confusing “it gets close to 0” with “it is worth 0”. In both cases the number goes down in each repetition. What changes is whether it lands exactly on the number where it stops. When you look at a repetition, look for both things: what goes down and where it stops."
+    }
+  }
+}
