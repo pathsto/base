@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un simulador de Little Man Computer cumple la instrucción del casillero 04, que es una suma. Después muestra 05 en el PC. Alguien anota: «Ya se cumplió la 05». ¿Lo firmarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. La máquina suma 1 al PC al leer, así que el 05 es la próxima dirección que va a leer. La 05 todavía no se cumplió.",
+      "explicacion": "No. La máquina suma 1 al PC al leer, así que el 05 es la próxima dirección que va a leer. La 05 todavía no se cumplió. El error más probable es tomar el PC como un registro de lo que ya pasó. En la tabla de papel anotás de dónde leíste la instrucción; en el simulador ves de dónde se va a leer la siguiente. En esta clase ese número va a dejar de avanzar siempre de a uno."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. La pista de cinco por cinco está libre. Un carrito sale de C4 mirando arriba y tiene que terminar en C2. Su tira dice: «Avanzá. Avanzá. Girá a tu derecha. Avanzá». Alguien informa: «Paró en C2, que era la meta». ¿Dónde para el carrito y qué lo hace parar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para en D2. Pasa por C2 después de la segunda orden, pero sigue: gira y avanza. Lo que lo hace parar es que se acaba la tira, no haber llegado a la meta.",
+      "explicacion": "Para en D2. Pasa por C2 después de la segunda orden, pero sigue: gira y avanza. Lo que lo hace parar es que se acaba la tira, no haber llegado a la meta. Quien obedece al pie de la letra no sabe cuál era la meta. Para revisar un final hay que preguntar qué lo detiene y comparar con el pedido recién ahí. Pasar por el lugar correcto no alcanza."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Una ficha está en el 10 de una recta que sigue por debajo del 0. La hoja dice: «Mientras la ficha esté en un número mayor que 0: retrocedé 4 lugares. Fin». ¿En qué número queda?",
+      "tipo": "opcion",
+      "opciones": [
+        "2",
+        "0",
+        "−2"
+      ],
+      "correcta": 2,
+      "explicacion": "En −2. Pasa por 10, 6 y 2. En 2 la respuesta todavía es sí, así que retrocede una vez más y recién en −2 contesta no. Elegir 2 supone que la hoja evita pasarse. Elegir 0 confunde el número de la pregunta con una parada: desde 10, de a cuatro, nunca cae en 0. La pregunta mira dónde está la ficha ahora, no dónde va a caer."
+    }
+  ]
+}

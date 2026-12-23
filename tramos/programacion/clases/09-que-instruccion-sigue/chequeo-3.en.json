@@ -1,0 +1,24 @@
+{
+  "original": "0a8e16b6d07d",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A wall counter reads 5 and can go up without limit. Each time someone presses the button, it adds 3. A note says: “Press until it reads exactly 12.” Whoever reads it obeys to the letter. What happens?",
+      "opciones": [
+        "They stop when it reads 11, which is the closest it gets",
+        "They never stop",
+        "They stop when it reads 14, because it has gone past 12"
+      ],
+      "explicacion": "They never stop. The counter reads 5, 8, 11, 14, 17… It goes from 11 to 14 and never reads 12. After that it only goes up, so it does not come back either. Choosing 11 or 14 adds to the note something it does not say: “close to 12” or “12 or more”. If the way out depends on an exact number, you have to check that this number is reached and not only that you get closer."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. The sign that goes down by 3 and leaves with `BRZ` comes back. What happens with 12? And with 7? For which integer inputs from 0 to 999 would you sign that it stops?",
+      "respuesta_modelo": "With 12, 12, 9, 6, 3 and 0 go out, and it stops. With 7, 7, 4, 1, −2, −5… go out and it never stops: it goes from 1 to −2 without being 0 and after that it only goes down. I would sign for the multiples of 3, including 0.",
+      "explicacion": "With 12, 12, 9, 6, 3 and 0 go out, and it stops. With 7, 7, 4, 1, −2, −5… go out and it never stops: it goes from 1 to −2 without being 0 and after that it only goes down. I would sign for the multiples of 3, including 0. The way out is opened by an accumulator of exactly 0. In each round it goes down by 3, so it gets closer, but it can skip over it. The test with 6 did not show the problem because 6 is a multiple of 3. Here no situation repeats: each number is new. The reason is that, subtracting 3, only the multiples of 3 land on 0. It holds for this simulator, which accepts negative numbers and does not take `BRZ` with them; in another LMC, what happens after a negative subtraction may be different."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case.\n\n```\n00  LDA 22\n01  OUT\n02  LDA 20\n03  SUB 21\n04  STA 20\n05  BRP 00\n06  HLT\n20  DAT 2\n21  DAT 1\n22  DAT 5\n```\n\nA table shows line 00 three times, and all three times it leaves 5 in the accumulator. Someone writes: “Repeated situation: it never stops.” What would you answer? What goes out in total?",
+      "respuesta_modelo": "That it stops. The situation does not repeat, because mailbox 20 changes: it holds 2, then 1 and then 0. In the third round it is left at −1, `BRP` is not taken and `HLT` is read. 5 goes out three times.",
+      "explicacion": "That it stops. The situation does not repeat, because mailbox 20 changes: it holds 2, then 1 and then 0. In the third round it is left at −1, `BRP` is not taken and `HLT` is read. 5 goes out three times. The most likely mistake is looking only at the PC and the accumulator. In the machine, the situation includes the mailboxes the program uses, and here the one that counts the rounds is 20. On line 05, the accumulator is 1, 0 and −1: with 0 the branch is still taken. That is why there are three outputs and not two.\n\nSources for this block · Adapted from Wikipedia contributors, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, our own programs and cases."
+    }
+  }
+}

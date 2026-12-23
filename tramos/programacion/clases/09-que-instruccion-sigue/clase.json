@@ -1,0 +1,152 @@
+{
+  "id": "programacion/09",
+  "titulo": "Qué instrucción sigue",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 8 de Programación, seguí un programa de Little Man Computer con una fila por instrucción y compará la tabla con el simulador.",
+    "De la clase 7 de Programación, decí qué disminuye en cada vuelta y por qué no puede bajar para siempre.",
+    "De la clase 6 de Programación, seguí una hoja que pregunta y que repite, y reconocé una situación que ya pasó.",
+    "De la clase 5 de Programación, cumplí una tira orden por orden hasta que se acabe."
+  ],
+  "entender": [
+    "Cómo un salto cambia el program counter y qué deja igual.",
+    "Qué hacen BRZ y BRP con un número positivo, con el cero y con uno negativo.",
+    "Por qué una prueba que paró no asegura que el programa pare con todas las entradas."
+  ],
+  "construir": {
+    "que": "Un dictamen sobre un programa con saltos, con una tabla donde el salto se toma y otra donde no, y la razón por la que para o no para.",
+    "comprobar": "Compará el PC con el simulador después de cada salto. En el programa del envío, con 70 pasa de la línea 02 a la 05 y con 30, a la 03. Una tabla que pone 03 en los dos casos falla, aunque el acumulador coincida en esa fila."
+  },
+  "objetivos": [
+    "Predecir a mano una traza en la que el salto se toma y otra en la que no.",
+    "Decidir qué hacen BRA, BRZ y BRP según el acumulador, también con el cero y con un negativo.",
+    "Señalar la primera diferencia entre una tabla y el simulador cuando está en el PC.",
+    "Explicar qué hace parar a un programa y con qué entradas no para."
+  ],
+  "requiere": [
+    "programacion/08"
+  ],
+  "minutos": 275,
+  "bibliografia": [
+    {
+      "ref": "lmc",
+      "grupo": "base",
+      "para_que": "En inglés. El simulador de la clase. Abrilo recién cuando tengas la fila escrita en papel y fijate en el PC después de cada salto."
+    },
+    {
+      "ref": "little-man",
+      "grupo": "base",
+      "para_que": "Después de la final, leé las filas de BRA, BRZ y BRP en «Instrucciones». ¿Qué dice cada una sobre el cero?"
+    },
+    {
+      "ref": "little-man-en",
+      "grupo": "base",
+      "para_que": "En inglés. Después de la final, buscá en la fila de BRZ qué queda sin definir cuando una resta da negativo."
+    },
+    {
+      "ref": "salto",
+      "grupo": "base",
+      "para_que": "Después de la final, buscá los nombres de los dos tipos de salto y clasificá los tres de la clase."
+    },
+    {
+      "ref": "contador-programa",
+      "grupo": "profundizar",
+      "para_que": "Después de la clase, leé la última oración del primer párrafo. ¿Qué otras instrucciones, además de los saltos, cambian el contador?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cinco órdenes y una vuelta (5 min)",
+      "texto": "Caso ficticio. En una oficina, alguien obedece esta hoja al pie de la letra, con una calculadora que también muestra números negativos. Orden 1: escribí 4 en la calculadora. Orden 2: restale 1. Orden 3: si muestra 0 o más, seguí en la orden 2. Orden 4: leé en voz alta lo que muestra. Orden 5: pará. Si no dice otra cosa, después de cada orden sigue la de abajo. El pedido es que diga «cero». ¿Qué número dice? ¿Cuántas veces cumple la orden 2? Anotá qué números muestra la calculadora, si entregarías la hoja y qué prueba te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Tres finales para revisar (5 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Una moneda sobre la hoja (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un salto cambia el PC (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué línea se lee después (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "El cero y los negativos (6 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Quién pregunta primero (4 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué la hace parar (8 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "¿Para o sigue? (5 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Dos caminos por programa (155 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres saltos (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro viajes nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El camino que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

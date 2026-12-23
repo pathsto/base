@@ -78,7 +78,8 @@
     {
       "numero": 9,
       "titulo": "Qué instrucción sigue",
-      "practica": "Predecir a mano una traza con salto y otra sin tomarlo. Contrastar con el simulador y explicar la primera diferencia. Recuperar la condición de parada del robot."
+      "practica": "Predecir a mano una traza con salto y otra sin tomarlo. Contrastar con el simulador y explicar la primera diferencia. Recuperar la condición de parada del robot.",
+      "carpeta": "09-que-instruccion-sigue"
     },
     {
       "numero": 10,
