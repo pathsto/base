@@ -10,12 +10,12 @@ Un servicio de bicicletas públicas tiene 5.000 bicicletas. Calcula que 6 de cad
 El informe trae ocho puntos. **Dos están equivocados.**
 
 1. Después de un aviso del sensor, la probabilidad de tener los frenos gastados pasa de 6 % a 36,5 %.
-2. Si avisan el sensor y el medidor, quedan 216 gastadas y 47 sanas: 82,1 %. Suponemos que fallan por separado.
-3. Si se usa primero el medidor y después el sensor, con los dos avisos también da 82,1 %.
+2. Si avisan el sensor y el medidor, quedan 216 gastadas y 47 sanas: 82,1 %. Suponemos que, entre las gastadas y entre las sanas, fallan por separado.
+3. Con el mismo supuesto, si se usa primero el medidor y después el sensor, los dos avisos también dan 82,1 %.
 4. Las 740 bicicletas marcadas pasaron de nuevo por los adoquines, con las mismas ruedas. Las que suenan otra vez tienen 83,8 %.
 5. Otro mes hubo también 740 marcadas. Pasaron de nuevo por asfalto liso y en el taller se revisaron todas. Volvieron a sonar 240 gastadas y 141 sanas: 63,0 % en ese grupo.
 6. Si la tasa base está entre 4 % y 8 %, el resultado después de un aviso del sensor va de 27,3 % a 43,9 %.
 7. Si el sensor avisa y el medidor no, un resultado cancela al otro y la probabilidad vuelve a 6 %.
-8. El 82,1 % del punto 2 no dice cuántas gastadas se encuentran. Los dos controles juntos marcan 72 de cada 100 gastadas.
+8. El 82,1 % del punto 2 no dice cuántas gastadas se encuentran. Con el mismo supuesto, los dos controles juntos marcan 72 de cada 100 gastadas.
 
 Para cada punto, escribí si lo aceptás y con qué cuenta. En los dos equivocados, mostrá **qué dato del caso lo refuta** y corregí la frase. Antes de abrir la solución, anotá cuál te hizo dudar más.

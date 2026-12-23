@@ -70,8 +70,8 @@ La encargada de los depósitos te pasa el registro. Son 10.000 días de depósit
 
 En los días de mucha humedad se junta agua sobre el piso frío, aunque no haya ninguna pérdida.
 
-Escribile a la encargada una opinión de hasta diez renglones. Tiene que poder rehacer cada número que le des. Va a usarla para decidir si compra más sensores como el segundo.
+Escribile a la encargada una opinión de hasta diez renglones. Tiene que poder rehacer cada número que le des. Va a usarla para decidir si pone un segundo sensor como este en otros depósitos, que hoy tienen solo el 1. Decí para qué lo usaría.
 
-**Para retomar**, pasá tus tres partes a la entrega de la práctica. Después de comparar con la resolución, marcá la primera diferencia y rehacé esa cuenta. Si todo coincide, cambiá un número del registro para que el segundo sensor valga la pena y decí por qué elegiste ese.
+**Para retomar**, pasá tus tres partes a la entrega de la práctica. Después de comparar con la resolución, marcá la primera diferencia y rehacé esa cuenta. Si todo coincide, cambiá la fila «Sin pérdida» para que los dos avisos juntos valgan más. Mantené en 9.900 el total y en 990 los días en que suena cada sensor. Decí qué cambiaste y por qué.
 
 > **Fuentes.** Primera parte: [Teorema de Bayes](https://es.wikipedia.org/w/index.php?title=Teorema_de_Bayes&oldid=175677607), de colaboradores de Wikipedia, versión del 5 de octubre de 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), y [Statistical Thinking for the 21st Century, §11.3](https://statsthinking21.github.io/statsthinking21-core-spanish-site/bayesian-statistics.html), de Russell A. Poldrack, CC BY-NC 2.0, solo enlace y paráfrasis. El caso extremo, la tienda y los depósitos son propios y ficticios.

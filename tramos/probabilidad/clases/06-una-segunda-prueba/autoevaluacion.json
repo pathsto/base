@@ -17,7 +17,7 @@
       "tipo": "abierta",
       "enunciado": "Vivero ficticio con 2.000 plantas. Hay 100 con un hongo. La prueba de hoja da positivo en 80 de esas 100 y en 190 de las 1.900 sanas. La prueba de tierra da positivo en 50 de cada 100 con hongo y en 10 de cada 100 sanas, y falla por otros motivos. ¿Qué probabilidad de tener el hongo hay con las dos positivas? ¿Qué frase tiene que acompañar a ese número?",
       "respuesta_modelo": "40 con hongo y 19 sanas: 40 ÷ 59 = 67,8 %. La frase: «Suponiendo que, entre las plantas sanas y entre las enfermas, la prueba de tierra acierta y falla igual haya dado lo que haya dado la de hoja».",
-      "explicacion": "Después de la hoja quedan 80 y 190, un 29,6 %. Esa es la probabilidad a priori para la segunda prueba. La mitad de 80 son 40 y el 10 % de 190 son 19. Si te dio 20,8 %, volviste a empezar desde las 2.000 plantas y usaste solo la prueba de tierra. La frase puede tener otras palabras, siempre que diga que las dos fallan por separado."
+      "explicacion": "Después de la hoja quedan 80 y 190, un 29,6 %. Esa es la probabilidad a priori para la segunda prueba. La mitad de 80 son 40 y el 10 % de 190 son 19. Si te dio 20,8 %, volviste a empezar desde las 2.000 plantas y usaste solo la prueba de tierra. La frase puede tener otras palabras, siempre que diga que las dos fallan por separado dentro de cada grupo, el de las sanas y el de las enfermas."
     },
     {
       "id": "final-3",
@@ -58,7 +58,7 @@
     {
       "id": "final-6",
       "tipo": "abierta",
-      "enunciado": "Dos detectores ficticios se equivocan por motivos distintos. Cada uno da un aviso falso en 10 de cada 100 días normales. Pensá en 1.000 días normales. ¿Cuántos avisos falsos hay si alcanza con que suene al menos uno? ¿Y si tienen que sonar los dos? ¿Qué cambia si los dos se equivocan siempre los mismos días?",
+      "enunciado": "Dos detectores ficticios se equivocan por motivos distintos. Cada uno da un aviso falso en 10 de cada 100 días normales. En esos días, el segundo se equivoca igual haya sonado o no el primero. Pensá en 1.000 días normales. ¿Cuántos avisos falsos hay si alcanza con que suene al menos uno? ¿Y si tienen que sonar los dos? ¿Y qué cambia si, en cambio, los dos se equivocan siempre los mismos días?",
       "respuesta_modelo": "Al menos uno: 190. Los dos: 10. Si se equivocan siempre los mismos días, 100 con cualquiera de las dos reglas.",
       "explicacion": "Para «al menos uno» conviene contar los días en que no suena ninguno: el primero calla 900, y de esos el segundo calla 810. Entonces 1.000 − 810 = 190. Si sumaste 100 + 100, contaste dos veces los 10 días en que suenan los dos. Cuando los errores caen siempre los mismos días, el segundo detector no cambia nada: ni agrega avisos falsos ni los saca."
     }

@@ -2,7 +2,7 @@
 
 ## Las dos palabras, en dos páginas
 
-**1 y 2.** La probabilidad a priori es P(Aᵢ): en la cancha, 2 %. La probabilidad a posteriori es P(Aᵢ | B): 15,5 %. El tercer renglón de la lista es P(B | Aᵢ), la probabilidad del aviso si hay bengala: 90 %.
+**1 y 2.** La probabilidad a priori es P(Aᵢ): en la cancha, 2 %. La probabilidad a posteriori es P(Aᵢ | B): 15,5 %. El otro renglón de la lista es P(B | Aᵢ), la probabilidad del aviso si hay bengala: 90 %.
 
 **3.** P(B) es la proporción de todas las personas que hacen sonar el arco, con bengala o sin ella: 1.160 de 10.000, 11,6 %.
 
@@ -29,7 +29,7 @@ De 0,0099 % a 49,2 % hay una diferencia enorme, y depende solo de por qué se eq
 
 **1.** A priori, 400 ÷ 20.000 = 2 %. A posteriori, 320 ÷ 2.280 = 14,0 %.
 
-**2.** Las dos avisan en 338 compras, y 240 son robadas: 71,0 %.
+**2.** Los dos avisan en 338 compras, y 240 son robadas: 71,0 %.
 
 | De las 2.280 que marcó A | B avisa | B no avisa |
 |---|---|---|
@@ -66,18 +66,23 @@ Una opinión posible:
 
 > El 47,7 % de la carta no coincide con el registro. En 10.000 días, los dos sensores sonaron juntos 882 veces y en 90 había una pérdida: 10,2 %. Cuando suena el sensor 1, haga lo que haga el otro, son 95 pérdidas en 1.085 días: 8,8 %. El aviso del segundo casi no agrega.
 >
-> Los porcentajes de cada sensor están bien. El problema es que la carta los multiplica. Si se equivocaran por separado, habrían sonado juntos 99 días sin pérdida, el 10 % del 10 % de 9.900. Sonaron juntos 792. Una explicación posible es la humedad, que moja el piso y los hace sonar a los dos. El registro no anota la humedad, así que eso falta comprobarlo.
+> Los porcentajes de cada sensor están bien. El problema es que la carta los multiplica. Si en los días sin pérdida se equivocaran por separado, habrían sonado juntos 99 de esos días, el 10 % del 10 % de 9.900. Sonaron juntos 792. Una explicación posible es la humedad, que moja el piso y los hace sonar a los dos. El registro no anota la humedad, así que eso falta comprobarlo.
 >
-> No compraría más sensores como el segundo para confirmar avisos. Buscaría uno que no dependa del agua en el piso, por ejemplo uno que mida cuánta agua pasa por el caño, y anotaría cuántas veces suena junto con el sensor 1 antes de calcular nada.
+> No pondría un segundo sensor como este para confirmar los avisos del 1, si los otros depósitos se parecen a estos. Buscaría uno que no dependa del agua en el piso, por ejemplo uno que mida cuánta agua pasa por el caño, y anotaría cuántas veces suena junto con el sensor 1 antes de calcular nada.
 
 **De dónde sale el 47,7 %.** Con pérdida, 100 × 0,95 × 0,95 = 90,25. Sin pérdida, 9.900 × 0,10 × 0,10 = 99. Entonces 90,25 ÷ 189,25 = 47,7 %. La cuenta está bien hecha y el supuesto no se cumple.
 
-**Qué no puede faltar en la tuya:** el 10,2 % contado, una comparación que muestre que los sensores no fallan por separado y una respuesta sobre la compra. No hace falta que propongas el mismo aparato.
+**Qué no puede faltar en la tuya:** el 10,2 % contado, una comparación que muestre que, en los días sin pérdida, los sensores no fallan por separado y una respuesta sobre el segundo sensor que diga para qué se usaría. No hace falta que propongas el mismo aparato.
 
-**Qué más vale.** El segundo sensor aporta cuando se calla. Si suena solo el 1, la probabilidad es 5 ÷ 203 = 2,5 %, en lugar de 8,8 %. Si recomendaste el segundo sensor para descartar avisos y lo mostraste con esa cuenta, tu opinión también se sostiene. Con más sensores que se mojan juntos, el problema de los avisos falsos seguiría ahí.
+**Qué más vale.** La recomendación depende de para qué se use el segundo sensor. También se sostiene ponerlo en estos dos casos, si mostrás la cuenta y el costo:
+
+- **Para que no se escape ninguna pérdida.** El sensor 1 solo detecta 95 de las 100. Si se revisa cuando suena cualquiera de los dos, se detectan las 100. A cambio, hay que revisar 1.288 días en lugar de 1.085: 203 más para encontrar 5 pérdidas más.
+- **Para descartar avisos.** Si suena solo el 1, la probabilidad es 5 ÷ 203 = 2,5 %, en lugar de 8,8 %. No revisar esos días ahorra 203 visitas, pero deja pasar 5 de las 100 pérdidas. Y 2,5 % sigue siendo más que el 1 % de un día cualquiera.
+
+Lo que no se sostiene es ponerlo porque dos avisos juntos dan 47,7 %.
 
 **Lo que ninguna cuenta dice.** Un 10,2 % no significa que haya que ignorar la alarma. Que convenga ir a revisar depende también de cuánto cuesta ir y cuánto se pierde si hay agua.
 
-Para que el segundo sensor valga la pena, una opción es cambiar 792 por 99 y poner los otros 693 días en «Solo el 1» y en «Solo el 2». Las columnas quedan en 99, 891, 891 y 8.019. Así cada sensor suena en los mismos 990 días sin pérdida, pero juntos solo en 99.
+**Para que los dos avisos juntos valgan más,** una opción es bajar «Suenan los dos» de 792 a 99. Para que cada sensor siga sonando 990 días, «Solo el 1» y «Solo el 2» suben 693 cada uno, y «Ninguno» baja 693. La fila queda en 99, 891, 891 y 8.019. Con los dos avisos, la probabilidad pasa a 90 ÷ 189 = 47,6 %. Vale cualquier número menor que 792 que mantenga los totales.
 
 > **Fuente.** Resolución propia. El resultado de los tres avisos se cotejó con [Statistical Thinking for the 21st Century, §11.3.5](https://statsthinking21.github.io/statsthinking21-core-spanish-site/bayesian-statistics.html), de Russell A. Poldrack, CC BY-NC 2.0, solo enlace.

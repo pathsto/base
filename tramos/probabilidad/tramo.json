@@ -59,7 +59,7 @@
       "numero": 6,
       "titulo": "Una segunda prueba",
       "carpeta": "06-una-segunda-prueba",
-      "practica": "Ubicar la probabilidad a priori y la a posteriori en «Teorema de Bayes» de Wikipedia. Leer en el §11.3 del libro de Poldrack cómo tres avisos de la misma máquina cambian la probabilidad y marcar dónde los da por independientes. Actualizar la tabla de la clase 5 con un segundo aviso: primero de un detector que falla por otros motivos y después del mismo detector repetido. Explicar por qué el segundo caso no permite multiplicar y rehacer la cuenta con una tasa base mínima y una máxima."
+      "practica": "Ubicar la probabilidad a priori y la a posteriori en «Teorema de Bayes» de Wikipedia. Leer en el §11.3 del libro de Poldrack cómo tres avisos de la misma máquina cambian la probabilidad y marcar dónde los da por independientes. Actualizar una tabla como las de la clase 5 con un segundo aviso: primero de un detector que falla por otros motivos y después del mismo detector repetido. Explicar por qué el segundo caso no permite multiplicar y rehacer la cuenta con una tasa base mínima y una máxima."
     },
     {
       "numero": 7,

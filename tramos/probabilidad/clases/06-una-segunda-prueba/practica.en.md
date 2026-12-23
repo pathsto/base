@@ -1,5 +1,5 @@
 ---
-original: 2d3ea2f25448
+original: 73a4cbb6594b
 ---
 **Allowed help:** none on your first attempt at each part, with paper and an ordinary calculator. In the first part, documentation: the two passages indicated.
 
@@ -73,8 +73,8 @@ The warehouse manager gives you the log. It covers 10,000 warehouse days, and so
 
 On very humid days, water collects on the cold floor even when there’s no leak.
 
-Write the manager an opinion of up to ten lines. They have to be able to redo every number you give them. They’ll use it to decide whether to buy more sensors like the second one.
+Write the manager an opinion of up to ten lines. They have to be able to redo every number you give them. They’ll use it to decide whether to put a second sensor like this one in other warehouses, which now have only sensor 1. Say what it would be used for.
 
-**For next time**, copy your three parts into the practice submission. After comparing with the worked solution, mark the first difference and redo that calculation. If everything matches, change a number in the log so that the second sensor is worth having, and say why you chose that one.
+**For next time**, copy your three parts into the practice submission. After comparing with the worked solution, mark the first difference and redo that calculation. If everything matches, change the “Without a leak” row so that the two alerts together are worth more. Keep the total at 9,900 and the days each sensor goes off at 990. Say what you changed and why.
 
 > **Sources.** First part: [Bayes’ theorem](https://en.wikipedia.org/w/index.php?title=Bayes%27_theorem&oldid=1381079899), by Wikipedia contributors, version of October 19, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and [Statistical Thinking for the 21st Century, §11.3](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), by Russell A. Poldrack, CC BY-NC 2.0, link and paraphrase only. The extreme case, the store and the warehouses are our own and fictional.

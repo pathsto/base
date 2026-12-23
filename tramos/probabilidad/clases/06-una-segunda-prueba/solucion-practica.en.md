@@ -1,5 +1,5 @@
 ---
-original: 3a1aa72bdeb1
+original: a1d284a038b7
 ---
 # Compare with your first attempt
 
@@ -69,18 +69,23 @@ One possible opinion:
 
 > The 47.7% in the letter doesn’t match the log. In 10,000 days, the two sensors went off together 882 times, and in 90 of them there was a leak: 10.2%. When sensor 1 goes off, whatever the other one does, there are 95 leaks in 1,085 days: 8.8%. The second sensor’s alert adds almost nothing.
 >
-> The percentages for each sensor are right. The problem is that the letter multiplies them. If they went wrong separately, they would have gone off together on 99 days without a leak, 10% of 10% of 9,900. They went off together on 792. One possible explanation is humidity, which wets the floor and sets them both off. The log doesn’t record humidity, so that still has to be checked.
+> The percentages for each sensor are right. The problem is that the letter multiplies them. If they went wrong separately on days without a leak, they would have gone off together on 99 of those days, 10% of 10% of 9,900. They went off together on 792. One possible explanation is humidity, which wets the floor and sets them both off. The log doesn’t record humidity, so that still has to be checked.
 >
-> I wouldn’t buy more sensors like the second one to confirm alerts. I’d look for one that doesn’t depend on water on the floor, for example one that measures how much water flows through the pipe, and I’d record how often it goes off together with sensor 1 before calculating anything.
+> I wouldn’t install a second sensor like this one to confirm sensor 1’s alerts, if the other warehouses are like these. I’d look for one that doesn’t depend on water on the floor, for example one that measures how much water flows through the pipe, and I’d record how often it goes off together with sensor 1 before calculating anything.
 
 **Where the 47.7% comes from.** With a leak, 100 × 0.95 × 0.95 = 90.25. Without a leak, 9,900 × 0.10 × 0.10 = 99. So 90.25 ÷ 189.25 = 47.7%. The calculation is done correctly and the assumption doesn’t hold.
 
-**What yours can’t leave out:** the counted 10.2%, a comparison showing that the sensors don’t fail separately, and an answer about the purchase. You don’t have to suggest the same device.
+**What yours can’t leave out:** the counted 10.2%, a comparison showing that, on days without a leak, the sensors don’t fail separately, and an answer about the second sensor that says what it would be used for. You don’t have to suggest the same device.
 
-**What else is valid.** The second sensor helps when it stays silent. If only sensor 1 goes off, the probability is 5 ÷ 203 = 2.5%, instead of 8.8%. If you recommended the second sensor for ruling out alerts and showed it with that calculation, your opinion also holds up. With more sensors that get wet together, the problem of false alerts would still be there.
+**What else is valid.** The recommendation depends on what the second sensor is for. Installing it also holds up in these two cases, if you show the calculation and the cost:
+
+- **So that no leak is missed.** Sensor 1 alone detects 95 of the 100. If someone checks whenever either one goes off, all 100 are detected. In exchange, 1,288 days have to be checked instead of 1,085: 203 more to find 5 more leaks.
+- **To rule out alerts.** If only sensor 1 goes off, the probability is 5 ÷ 203 = 2.5%, instead of 8.8%. Not checking on those days saves 203 visits, but it misses 5 of the 100 leaks. And 2.5% is still more than the 1% of any given day.
+
+What doesn’t hold up is installing it because two alerts together give 47.7%.
 
 **What no calculation says.** 10.2% doesn’t mean the alarm should be ignored. Whether it’s worth going to check also depends on how much it costs to go and how much is lost if there’s water.
 
-To make the second sensor worth having, one option is to change 792 to 99 and put the other 693 days in “Only 1” and in “Only 2.” The columns become 99, 891, 891 and 8,019. That way each sensor goes off on the same 990 days without a leak, but together on only 99.
+**To make the two alerts together worth more,** one option is to lower “Both go off” from 792 to 99. For each sensor to keep going off on 990 days, “Only 1” and “Only 2” go up by 693 each, and “Neither” goes down by 693. The row becomes 99, 891, 891 and 8,019. With both alerts, the probability becomes 90 ÷ 189 = 47.6%. Any number below 792 that keeps the totals is valid.
 
 > **Source.** Our own solution. The result for the three alerts was compared with [Statistical Thinking for the 21st Century, §11.3.5](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), by Russell A. Poldrack, CC BY-NC 2.0, link only.

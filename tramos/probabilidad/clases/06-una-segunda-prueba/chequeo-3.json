@@ -10,19 +10,19 @@
     {
       "id": "c3-2",
       "tipo": "opcion",
-      "enunciado": "Quien organiza ese reparto revisa a mano un paquete si la probabilidad de etiqueta equivocada pasa de 5 %. Con el rango de 7,5 % a 29,6 %, ¿qué le conviene hacer con los paquetes marcados?",
+      "enunciado": "Otro reparto ficticio. Se revisa a mano un paquete si la probabilidad de etiqueta equivocada pasa de 10 %. Para los paquetes marcados, la cuenta dio entre 12 % y 34 %, según la tasa base. ¿Qué conviene hacer con ellos?",
       "opciones": [
-        "Revisarlos, porque las dos puntas pasan de 5 %",
+        "Revisarlos, porque las dos puntas pasan de 10 %",
         "Esperar a medir la tasa, porque el rango es ancho",
         "No revisarlos, porque la mayoría está bien"
       ],
       "correcta": 0,
-      "explicacion": "La decisión es la misma en las dos puntas, así que afinar la tasa no la cambia. Un rango ancho molesta solo cuando el límite cae adentro. Es cierto que la mayoría de los marcados está bien, pero la regla pide revisar desde 5 %, no desde la mitad."
+      "explicacion": "La decisión es la misma en las dos puntas, así que afinar la tasa no la cambia. Un rango ancho molesta solo cuando el límite cae adentro. Es cierto que la mayoría de los marcados está bien, pero la regla pide revisar cuando pasa de 10 %, no de la mitad."
     },
     {
       "id": "c3-3",
       "tipo": "opcion",
-      "enunciado": "El lector vuelve a leer los paquetes marcados. Las etiquetas correctas que marcó están manchadas, y siguen manchadas. Las equivocadas también las vuelve a marcar. ¿Qué pasa con el rango?",
+      "enunciado": "El lector de la primera pregunta vuelve a leer los paquetes que marcó. Las etiquetas correctas que marcó están manchadas, y siguen manchadas. Las equivocadas también las vuelve a marcar. ¿Qué pasa con el rango?",
       "opciones": [
         "Se achica, porque hay dos lecturas en lugar de una",
         "Suben las dos puntas, porque hay un segundo aviso",

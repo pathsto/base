@@ -20,7 +20,7 @@ El rango sirve para decidir qué hacer.
 - Si harías lo mismo en las dos puntas, no hace falta afinar la tasa.
 - Si harías cosas distintas, lo que falta es medir mejor la tasa. Otra cuenta con los mismos datos no lo resuelve.
 
-Con el segundo aviso se hace igual: la tabla completa en cada punta. Si el arco suena y el perro marca, quedan 81 y 99 personas con la tasa mínima, y 324 y 96 con la máxima. El rango va de 45,0 % a 77,1 %, siempre con el supuesto de que fallan por motivos distintos.
+Con el segundo aviso se hace igual: la tabla completa en cada punta. Si el arco suena y el perro marca, quedan 81 y 99 personas con la tasa mínima, y 324 y 96 con la máxima. El rango va de 45,0 % a 77,1 %, siempre con el supuesto de que, dentro de cada fila, el perro acierta y se equivoca igual haya sonado o no el arco.
 
 ## Decidí en un caso nuevo
 

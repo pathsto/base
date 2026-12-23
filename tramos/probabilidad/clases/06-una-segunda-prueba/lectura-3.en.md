@@ -1,5 +1,5 @@
 ---
-original: fc37923c931b
+original: f82e4329218c
 ---
 # When you don’t know the base rate
 
@@ -23,7 +23,7 @@ The range helps you decide what to do.
 - If you’d do the same thing at both ends, you don’t need to pin down the rate.
 - If you’d do different things, what’s missing is a better measurement of the rate. Another calculation with the same data won’t solve it.
 
-You do the same with the second alert: the full table at each end. If the gate beeps and the dog flags, you’re left with 81 and 99 people at the lowest rate, and 324 and 96 at the highest. The range goes from 45.0% to 77.1%, still assuming that they fail for different reasons.
+You do the same with the second alert: the full table at each end. If the gate beeps and the dog flags, you’re left with 81 and 99 people at the lowest rate, and 324 and 96 at the highest. The range goes from 45.0% to 77.1%, still assuming that, within each row, the dog is right and wrong just as often whether or not the gate beeped.
 
 ## Decide in a new case
 

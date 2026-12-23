@@ -1,5 +1,5 @@
 {
-  "original": "d34697d64045",
+  "original": "4619eed65416",
   "preguntas": {
     "c2-1": {
       "enunciado": "A fictional case. The scale at a post office says your package weighs more than allowed. You suspect that this scale always reads too high. Which second check tells you more about the package’s weight?",
@@ -12,8 +12,8 @@
     },
     "c2-2": {
       "enunciado": "At the fictional stadium, the gate beeped for 180 people with a flare and 980 without one. The dog flags 90 out of every 100 with a flare and 10 out of every 100 without one. What is the probability of carrying a flare for someone the gate flagged and the dog didn’t? Why does it come to that number?",
-      "respuesta_modelo": "The dog doesn’t flag 18 with a flare or 882 without one: 18 ÷ 900 = 2.0%. It went back to the starting point because the two detectors have the same percentages, and one said yes and the other said no.",
-      "explicacion": "The dog’s silence carries as much weight as the gate’s alert, in the other direction. It’s a coincidence of these numbers: 90 and 10 for both. With other percentages, an alert and a silence don’t cancel out. The most likely mistake is to answer 15.5%, as if the silence said nothing. The calculation assumes that the two fail for different reasons."
+      "respuesta_modelo": "The dog doesn’t flag 18 with a flare or 882 without one: 18 ÷ 900 = 2.0%. It comes to exactly the starting value because of the numbers in this case. The gate’s alert multiplies the ratio between the two rows by 9 (90 against 10), and the dog’s silence divides it by 9 (10 against 90).",
+      "explicacion": "It’s a coincidence of these numbers, not a rule. It isn’t enough for the two detectors to be the same either: if both flagged 80 out of every 100 with a flare and 10 out of every 100 without one, 32 and 882 people would be left, or 3.5%. To know what’s left, redo the two rows. The most likely mistake is to answer 15.5%, as if the silence said nothing. The calculation assumes that, within each row, the dog is right and wrong just as often whether or not the gate beeped."
     },
     "c2-3": {
       "enunciado": "The gate beeps for 10 out of every 100 people without a flare, and the dog flags 10 out of every 100 people without a flare. What has to be true to say that both are wrong together for 1 out of every 100?",

@@ -16,8 +16,8 @@
       "id": "c2-2",
       "tipo": "abierta",
       "enunciado": "En la cancha ficticia, el arco sonó con 180 personas con bengala y 980 sin bengala. El perro marca a 90 de cada 100 con bengala y a 10 de cada 100 sin bengala. ¿Qué probabilidad de llevar bengala tiene alguien a quien el arco marcó y el perro no? ¿Por qué da ese número?",
-      "respuesta_modelo": "El perro no marca a 18 con bengala ni a 882 sin bengala: 18 ÷ 900 = 2,0 %. Volvió al punto de partida porque los dos detectores tienen los mismos porcentajes y uno dijo que sí y el otro que no.",
-      "explicacion": "El silencio del perro pesa tanto como el aviso del arco, para el otro lado. Es una casualidad de estos números: 90 y 10 en los dos. Con otros porcentajes, un aviso y un silencio no se cancelan. El error más probable es contestar 15,5 %, como si el silencio no dijera nada. La cuenta supone que los dos fallan por motivos distintos."
+      "respuesta_modelo": "El perro no marca a 18 con bengala ni a 882 sin bengala: 18 ÷ 900 = 2,0 %. Da justo el valor del principio por los números de este caso. El aviso del arco multiplica por 9 la relación entre las dos filas (90 contra 10) y el silencio del perro la divide por 9 (10 contra 90).",
+      "explicacion": "Es una casualidad de estos números, no una regla. Tampoco alcanza con que los dos detectores sean iguales: si los dos marcaran a 80 de cada 100 con bengala y a 10 de cada 100 sin bengala, quedarían 32 y 882 personas, un 3,5 %. Para saber cuánto queda, rehacé las dos filas. El error más probable es contestar 15,5 %, como si el silencio no dijera nada. La cuenta supone que, dentro de cada fila, el perro acierta y se equivoca igual haya sonado o no el arco."
     },
     {
       "id": "c2-3",

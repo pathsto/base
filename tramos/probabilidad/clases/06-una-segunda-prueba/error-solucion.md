@@ -7,7 +7,7 @@
 5. **Conservar.** 240 ÷ 381 = 63,0 %. Es el mismo sensor, pero acá nadie multiplicó: se revisaron las bicicletas y se contó. Además cambió la calle, que era la causa de casi todos los avisos falsos.
 6. **Conservar.** Con 4 %: 180 ÷ (180 + 480) = 27,3 %. Con 8 %: 360 ÷ (360 + 460) = 43,9 %.
 7. **Corregir.** Con el sensor sí y el medidor no, quedan 54 gastadas y 423 sanas: 54 ÷ 477 = 11,3 %, casi el doble que 6 %. Un aviso y un silencio se cancelan justo solo con ciertos porcentajes, como en la cancha de la lectura, donde los dos detectores tenían 90 y 10. Acá el medidor deja pasar 20 de cada 100 gastadas y su silencio pesa menos. Una frase correcta: «La probabilidad baja de 36,5 % a 11,3 %».
-8. **Conservar.** 216 de 300 son 72 %. Mira las gastadas, y el 82,1 % mira las marcadas por los dos.
+8. **Conservar.** Con el mismo supuesto del punto 2, 216 de 300 son 72 %. Mira las gastadas, y el 82,1 % mira las marcadas por los dos.
 
 Compará los puntos 4 y 5. Los dos usan el mismo sensor dos veces. La diferencia está en de dónde sale el número: en el 5 se contó y en el 4 se supuso algo que el propio caso contradice. Si aceptaste el 7 porque recordabas la cancha, rehacé las dos filas con el 80 % del medidor.
 
