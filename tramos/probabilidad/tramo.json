@@ -13,21 +13,21 @@
     "Qué permite afirmar una diferencia entre dos grupos y qué explicaciones siguen en pie."
   ],
   "construir": {
-    "que": "Un informe de dos páginas que responda una pregunta con datos públicos y diga cuánta incertidumbre queda, con la hoja de cálculo que permite repetirlo.",
-    "comprobar": "Pasá tu hoja por una tabla de prueba de 10 filas que hayas resuelto a mano, con dos celdas vacías: si cuenta los vacíos como ceros, el promedio no coincide. Después sorteá de nuevo qué fila va en cada grupo, muchas veces. Las diferencias tienen que quedar repartidas alrededor de cero; si casi todas caen del mismo lado, hay un error en la cuenta."
+    "que": "Un informe de hasta dos páginas que responda una pregunta con datos públicos y diga cuánta incertidumbre queda, con la hoja de cálculo que permite repetirlo.",
+    "comprobar": "Pasá tu hoja por una tabla de prueba de 10 filas que hayas resuelto a mano, con valores mayores que cero y dos celdas vacías: si cuenta los vacíos como ceros, el promedio no coincide. Después sorteá de nuevo qué fila va en cada grupo, al menos 1000 veces. El promedio de todas esas diferencias tiene que quedar cerca de cero; si queda lejos comparado con lo que varían entre sí, revisá la cuenta. No hace falta que caiga la mitad de cada lado: con casos raros o grupos de distinto tamaño, puede haber muchas más de un lado."
   },
   "objetivo": "Calcular qué tan probable es algo, estimar a partir de una muestra y decidir con esos números, diciendo siempre qué supone la cuenta y cuánta incertidumbre queda.",
   "contenidos": [
-    "1–4 · Asignar probabilidades: de dónde sale el número, contar casos, «al menos uno», probabilidad condicional e independencia.",
+    "1–4 · Asignar probabilidades: de dónde sale el número, contar casos, probabilidad condicional e independencia, «al menos uno».",
     "5–8 · Decidir con incertidumbre: tasa base, falsos positivos y falsos negativos, teorema de Bayes, valor esperado y umbrales.",
-    "9–12 · Medir la variación: distribución binomial, desvío estándar, mediana y cuartiles, sesgo de la muestra y variación entre muestras.",
-    "13–16 · Sacar conclusiones: intervalos de confianza, pruebas por mezcla al azar, comparaciones múltiples, tamaño de la diferencia, asociación y causa.",
-    "17 · Repaso integrador, fuera de los desafíos.",
-    "Cada idea se practica primero con papel, dados o tarjetas y después con una hoja de cálculo. Python es optativo.",
+    "9–12 · Medir la variación: mediana y cuartiles, primera hoja de cálculo, distribución binomial, desvío estándar, sesgo de la muestra y variación entre muestras.",
+    "13–17 · Sacar conclusiones: intervalos de confianza, pruebas por mezcla al azar, tamaño de la diferencia, comparaciones múltiples, asociación y causa.",
+    "18 · Repaso integrador, fuera de los desafíos.",
+    "Cada idea se practica primero con papel, dados o tarjetas. Desde la clase 9, una hoja de cálculo gratuita, como LibreOffice Calc, sirve para repetirla muchas veces. Python es optativo.",
     "Los ejemplos salen de salud, transporte, encuestas, deporte, comercio y alarmas."
   ],
-  "horas": 85,
-  "proyecto": "Un informe de hasta dos páginas que responde una pregunta con datos públicos, para alguien que tiene que decidir algo. Antes de calcular, escribí la pregunta, qué diferencia te importaría y qué comparación vas a hacer. El informe dice de dónde salen los datos y a quién representan, muestra un gráfico, da una estimación con su intervalo, responde si la diferencia pudo ser azar y propone al menos una explicación alternativa. Usá datos que se puedan descargar sin cuenta y sin información que identifique a personas. Publicá el proyecto en un repositorio con la hoja de cálculo o el programa y un informe de verificación que detalle la evidencia de cada resultado y todas las comparaciones que probaste, también las que no dieron nada. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo y quien mantiene el camino.",
+  "horas": 90,
+  "proyecto": "Un informe de hasta dos páginas que responde una pregunta con datos públicos, para alguien que tiene que decidir algo. Antes de calcular, escribí la pregunta, qué diferencia te importaría y qué comparación vas a hacer. El informe dice de dónde salen los datos y a quién representan, muestra un gráfico, da la diferencia que encontraste con su intervalo, responde si pudo ser azar y propone al menos una explicación alternativa. Usá datos que se puedan descargar sin cuenta y sin información que identifique a personas. Publicá el proyecto en un repositorio con la hoja de cálculo o el programa y un informe de verificación que detalle la evidencia de cada resultado y todas las comparaciones que probaste, también las que no dieron nada. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo y quien mantiene el camino.",
   "evaluacion_sin_ia": "Examen escrito, sin asistencia y con calculadora común: armar la tabla de un aviso a partir de la tasa base, elegir un umbral y defenderlo, leer un intervalo y señalar en un informe nuevo una conclusión que los datos no sostienen. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio (otra tasa base, otra muestra) y comprobarlo. El oral incluye preguntas de dos tramos ya cursados; si cursaste menos de dos, por cada uno que falte hay una pregunta sobre otra unidad de Probabilidad.",
   "clases": [
     {
@@ -42,13 +42,13 @@
     },
     {
       "numero": 3,
-      "titulo": "Al menos uno",
-      "practica": "Seguir la regla de la adición en Ciencia de datos, de Irizarry, §13.5.3, y el complemento en «Paradoja del cumpleaños» de Wikipedia. Calcular la probabilidad de que falle al menos una de varias entregas independientes y comprobarla enumerando los casos. Marcar en un diagrama de conjuntos qué se contó dos veces."
+      "titulo": "Cuando un dato cambia la probabilidad",
+      "practica": "Leer los §§13.3 a 13.5.2 de Ciencia de datos, de Irizarry, y ubicar dónde el ejemplo del juicio supone independencia. Armar una tabla de dos entradas con datos ficticios de lluvia y ausencias. Calcular las dos condicionales, la de A dado B y la de B dado A, y explicar por qué difieren. Multiplicar para obtener la probabilidad de que pasen las dos cosas y comprobarla en la tabla."
     },
     {
       "numero": 4,
-      "titulo": "Cuando un dato cambia la probabilidad",
-      "practica": "Leer los §§13.3 a 13.5.2 de Ciencia de datos, de Irizarry, y ubicar dónde el ejemplo del juicio supone independencia. Armar una tabla de dos entradas con datos ficticios de lluvia y ausencias. Calcular las dos condicionales, la de A dado B y la de B dado A, y explicar por qué difieren."
+      "titulo": "Al menos uno",
+      "practica": "Seguir la regla de la adición en Ciencia de datos, de Irizarry, §13.5.3, y el complemento en «Paradoja del cumpleaños» de Wikipedia. Con la multiplicación de la clase 3, calcular la probabilidad de que falle al menos una de tres entregas independientes y comprobarla con un árbol que tenga la probabilidad de cada rama. Marcar en un diagrama de conjuntos qué se contó dos veces y decir qué cambia si las entregas comparten camión."
     },
     {
       "numero": 5,
@@ -58,7 +58,7 @@
     {
       "numero": 6,
       "titulo": "Una segunda prueba",
-      "practica": "Ubicar la probabilidad a priori y la a posteriori en «Teorema de Bayes» de Wikipedia. Actualizar la tabla de la clase 5 con un segundo aviso, primero de un detector distinto y después del mismo detector repetido. Explicar por qué el segundo caso no permite multiplicar y rehacer la cuenta con una tasa base mínima y una máxima."
+      "practica": "Ubicar la probabilidad a priori y la a posteriori en «Teorema de Bayes» de Wikipedia. Leer en el §11.3 del libro de Poldrack cómo tres avisos de la misma máquina cambian la probabilidad y marcar dónde los da por independientes. Actualizar la tabla de la clase 5 con un segundo aviso: primero de un detector que falla por otros motivos y después del mismo detector repetido. Explicar por qué el segundo caso no permite multiplicar y rehacer la cuenta con una tasa base mínima y una máxima."
     },
     {
       "numero": 7,
@@ -72,46 +72,51 @@
     },
     {
       "numero": 9,
-      "titulo": "Cuánto varía lo que se repite",
-      "practica": "Mirar la distribución binomial en Introduction to Probability, de Grinstead y Snell, en inglés, §3.2. Calcular a mano las probabilidades de 0 a 4 aciertos en 4 intentos, con su media y su desvío estándar. Armar paso a paso una hoja de cálculo que repita el experimento 200 veces y comparar."
+      "titulo": "Mirar los datos antes de resumirlos",
+      "practica": "Leer los §§11.1 a 11.4 de Ciencia de datos, de Irizarry. Dibujar a mano 15 tiempos de espera ficticios, calcular media, mediana y rango intercuartil y cambiar un solo valor por uno enorme. Elegir qué resumen usar para prometer un horario y cuál para calcular el gasto total. Armar paso a paso la primera hoja de cálculo con esos datos: repetir las cuentas, hacer un gráfico y ver qué cambia con una celda vacía y con un cero."
     },
     {
       "numero": 10,
-      "titulo": "Mirar los datos antes de resumirlos",
-      "practica": "Leer los §§11.1 a 11.4 de Ciencia de datos, de Irizarry. Dibujar a mano 15 tiempos de espera ficticios, calcular media, mediana y rango intercuartil y cambiar un solo valor por uno enorme. Elegir qué resumen usar para prometer un horario y cuál para calcular el gasto total, y anotar qué hacer con las celdas vacías."
+      "titulo": "Cuánto varía lo que se repite",
+      "practica": "Mirar la distribución binomial en Introduction to Probability, de Grinstead y Snell, en inglés, §3.2. Calcular a mano las probabilidades de 0 a 4 aciertos en 4 intentos, con su media y su desvío estándar. En la hoja de la clase 9, sumar una columna de números al azar, repetir el experimento 200 veces y comparar con lo calculado."
     },
     {
       "numero": 11,
       "titulo": "A quién representa la muestra",
-      "practica": "Leer en inglés los §§2.1.1 a 2.1.4 de Introduction to Modern Statistics. En tres encuestas ficticias (un club, una app y un barrio), señalar quién no pudo contestar y hacia dónde empuja eso el resultado. Sortear 10 nombres de una lista y compararlos con los 10 primeros."
+      "practica": "Leer el resumen de la lección 14 de Illustrative Mathematics, grado 7, unidad 8, y, para profundizar en inglés, los §§2.1.1 a 2.1.4 de Introduction to Modern Statistics. En tres encuestas ficticias (un club, una app y un barrio), señalar quién no pudo contestar y hacia dónde empuja eso el resultado. Sortear 10 nombres de una lista y compararlos con los 10 primeros."
     },
     {
       "numero": 12,
       "titulo": "Cuánto cambia una estimación",
-      "practica": "Comparar las medias de muestras de 5 y de 10 galletas en la lección 17 de Illustrative Mathematics, grado 7, unidad 8. Sacar 20 muestras de 5 y 20 de 20 papelitos de una bolsa conocida y dibujar las dos nubes. Predecir cuánto se achica la dispersión con cuatro veces más datos y comprobarlo en la hoja de cálculo."
+      "practica": "Comparar las medias de muestras de 5 y de 10 galletas en la lección 17 de Illustrative Mathematics, grado 7, unidad 8. Sacar a mano 10 muestras de 5 papelitos de una bolsa conocida, devolviendo cada papelito antes de sacar el siguiente, y dibujar sus medias. Predecir cuánto se achica la dispersión con cuatro veces más datos y comprobarlo en la hoja de cálculo con 1000 muestras de 5 y 1000 de 20."
     },
     {
       "numero": 13,
       "titulo": "Un intervalo para una proporción",
-      "practica": "Seguir en inglés el §12.3 de Introduction to Modern Statistics. Armar un intervalo del 95 % volviendo a muestrear los propios datos y escribir qué afirma y qué no. Probar el mismo método con 0 fallas en 40 pruebas, ver por qué ahí no sirve y usar la regla del tres de Wikipedia, en inglés."
+      "practica": "Leer cómo se vuelve a muestrear en el §8.5 del libro de Poldrack y cómo se dice un intervalo en el §15.6.2 de Ciencia de datos, de Irizarry. El §12.3 de Introduction to Modern Statistics, en inglés, trae el método paso a paso. Armar un intervalo del 95 % volviendo a muestrear los propios datos y escribir qué afirma y qué no. Probar el mismo método con 0 fallas en 40 pruebas, ver por qué ahí no sirve y usar la regla del tres de Wikipedia, en inglés."
     },
     {
       "numero": 14,
       "titulo": "¿Pudo ser azar?",
-      "practica": "Seguir en inglés el §11.2 de Introduction to Modern Statistics, que mezcla tarjetas. Comparar dos carteles ficticios con 24 tarjetas: mezclar los grupos 20 veces a mano y 1000 en la hoja de cálculo, y contar cuántas veces sale una diferencia igual o mayor. Escribir qué significa esa proporción, el valor p, y qué no."
+      "practica": "Leer el §9.3.5.4 del libro de Poldrack, que revuelve las etiquetas de dos grupos, o el §11.2 de Introduction to Modern Statistics, en inglés, que mezcla tarjetas. Comparar dos carteles ficticios con 24 tarjetas: mezclar los grupos 20 veces a mano y 1000 en la hoja de cálculo, y contar cuántas veces sale una diferencia igual o más grande, a favor de cualquiera de los dos carteles. Escribir qué significa esa proporción, el valor p, y qué no."
     },
     {
       "numero": 15,
-      "titulo": "Muchas comparaciones y diferencias chicas",
-      "practica": "Leer en inglés «The p value and the base rate fallacy» y «Statistical power» de Statistics Done Wrong. Hacer 20 comparaciones entre grupos sorteados, sin ninguna diferencia real, y contar cuántas parecen un hallazgo. Después decidir en dos informes ficticios si faltan datos o si la diferencia es demasiado chica para importar."
+      "titulo": "Cuánto es la diferencia",
+      "practica": "Seguir en inglés el §17.2 de Introduction to Modern Statistics y leer «Statistical power» de Statistics Done Wrong o, en español, los §§10.2 y 10.3 del libro de Poldrack. Volver a muestrear cada grupo por separado, armar en la hoja de cálculo el intervalo del 95 % de una diferencia de proporciones y repetirlo con una de promedios. Fijar antes qué diferencia importaría y decidir en dos informes ficticios si faltan datos o si la diferencia es demasiado chica para importar."
     },
     {
       "numero": 16,
-      "titulo": "Se mueven juntos: ¿uno causa el otro?",
-      "practica": "Leer los §§19.3 y 19.4 de Ciencia de datos, de Irizarry, y la tabla de los cálculos de riñón en «Paradoja de Simpson» de Wikipedia. Rehacer una comparación ficticia separando por un tercer factor. Proponer una explicación por causa invertida y otra por regresión a la media, y decir qué dato o qué sorteo las distinguiría."
+      "titulo": "Muchas comparaciones",
+      "practica": "Leer el §9.4 del libro de Poldrack o, en inglés, «The p value and the base rate fallacy» de Statistics Done Wrong, incluidas las comparaciones múltiples. Predecir cuántas de 20 comparaciones entre grupos sorteados, sin ninguna diferencia real, van a parecer un hallazgo; hacerlas y contarlas. Repetir la tanda varias veces, porque en cerca de una de cada tres no aparece ninguno. Reescribir un informe ficticio que contó solo la comparación más llamativa."
     },
     {
       "numero": 17,
+      "titulo": "Se mueven juntos: ¿uno causa el otro?",
+      "practica": "Leer los §§19.3 y 19.4 de Ciencia de datos, de Irizarry, y la tabla de los cálculos de riñón en «Paradoja de Simpson» de Wikipedia. Rehacer una comparación ficticia separando por un tercer factor. En tres titulares ficticios, reconocer cuál se explica por un tercer factor, cuál por causa invertida y cuál por regresión a la media, y decir qué dato o qué sorteo lo mostraría."
+    },
+    {
+      "numero": 18,
       "titulo": "Repaso integrador",
       "practica": "Sin ayuda, resolver un informe nuevo que mezcla un aviso, una encuesta y una comparación, sin que diga qué método usar. Rehacer una cuenta con otra tasa base y otra con otra muestra, y predecir el resultado antes de calcularlo. Intercalar preguntas de todas las unidades y ensayar el oral con otra instancia."
     }
@@ -154,7 +159,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ]
     }
   ]
