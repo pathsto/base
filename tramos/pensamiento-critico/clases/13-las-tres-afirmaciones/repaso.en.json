@@ -1,0 +1,24 @@
+{
+  "original": "6184737f9d6a",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A committee announces: “It isn't certain that the exhibition will open on Monday.” It adds nothing else. What does that doubt lack? Write it out in full, with an example of your own.",
+      "respuesta_modelo": "It lacks the reason. For example: “It isn't certain that the exhibition will open on Monday, because three of the paintings haven't arrived yet.”",
+      "explicacion": "It already says what the doubt is about: opening on Monday. It doesn't say why it stays open. Without that, the reader doesn't know whether it's a habit or a real problem. The most likely mistake is adding another cautious word, such as “perhaps,” instead of the reason."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. An article says a concert was called off because of the wind and cites the theater's report. You read the whole report: it says what time it was called off and doesn't give the reason. What do you know about the wind?",
+      "opciones": [
+        "That it wasn't the reason: the report cited doesn't mention it",
+        "That it was the reason: the time matches the one in the article",
+        "That it still needs proof: the report doesn't give the reason"
+      ],
+      "explicacion": "The report supports the time and is silent about the reason. It doesn't contradict it. The most likely mistake is crossing out the wind because the citation failed. Accepting it because the time is right is the opposite mistake: each fact gets its own support."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. The record for a museum's main door shows no opening between 2:00 and 5:00. A guard says she came in at 3:00. Is someone lying? What would you find out?",
+      "respuesta_modelo": "You can't tell from this. The guard may have come in through another door, the record may have failed or she may be mixing up the time. I'd find out what other entrances there are and whether the main door's record saves every opening.",
+      "explicacion": "The most likely mistake is choosing one version and erasing the other. First you have to know what that record notes and whether both are about the same door. With that, a missing opening can carry a lot of weight or none."
+    }
+  }
+}

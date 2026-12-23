@@ -1,0 +1,51 @@
+{
+  "original": "ede268a73394",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. “Saturday's puppet show ended before 18:00.” Which result would rule it out?",
+      "opciones": [
+        "The program, printed on Monday, announces the end at 18:15",
+        "A video from Saturday at 18:10 shows the show under way",
+        "Several families said that the show felt very long to them"
+      ],
+      "explicacion": "If it was still going at 18:10, it didn't end before 18:00. The most likely mistake is choosing the program, because it has a time that clashes with the sentence. But it says what was planned on Monday, and the show may have been shorter. Its feeling long doesn't give any time."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. “Last night a cat got into the shed.” The shed has two doors. A camera recorded one of the two all night, without gaps. No cat appears. What happens to the sentence?",
+      "opciones": [
+        "It's ruled out: the camera recorded without gaps and there's no cat",
+        "It's supported: the cat must have used the other door to get in",
+        "It isn't decided: it may have come in through the door nobody recorded"
+      ],
+      "explicacion": "The recording is complete and covers only one door. If the cat had come in through the other one, the video would be the same. The most likely mistake is seeing “all night, without gaps” and not asking what was left out. With both doors recorded, and no other way in, its absence would rule it out. The second option takes the sentence as true and then makes the video fit."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A company that delivers food reports: “On May 5, our app didn't work for 12 minutes.” Write the card: what would support it, what would rule it out, what wouldn't decide it and who would have the evidence.",
+      "respuesta_modelo": "It would be supported if the company's order record shows 12 minutes in a row, that day, in which all orders failed. It would be ruled out if it shows 40 minutes of failures. The company repeating the 12 minutes on social media wouldn't decide it, and neither would the app working today. The company has the evidence and it isn't public, as far as I know.",
+      "explicacion": "Your card may use other results. Check three things. What rules it out has to clash with the 12 minutes: some people having complained isn't enough. “Wouldn't decide it” has to explain why. And if you put that the sentence is doubtful because the evidence is internal, that doesn't follow from the card. Customers' screenshots help, and they show only the moment they were taken."
+    },
+    "final-4": {
+      "enunciado": "Three fictional sentences. Which one is **not** usable for putting to the test, as it's written?",
+      "opciones": [
+        "“At the bottom of the well there's a coin from 1910; nobody ever went down to look”",
+        "“The garden has an energy that calms; anyone who doesn't feel it is distracted”",
+        "“On Tuesday at 4:00 in the morning a white truck went down this empty street”"
+      ],
+      "explicacion": "The second has an answer ready for anyone who says it doesn't calm them. No result goes against it. The other two are hard and can be imagined: emptying the well and going over it, or a camera that recorded the street at that time. The most likely mistake is choosing the coin because nobody looked. That nobody has looked doesn't mean there's nothing to see."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A carpentry workshop's annual report says: “The workshop changes many people's lives, although it sometimes takes years to show.” Explain why it isn't usable as it is. Write a version that is, with a result that would rule it out, and note which part you added.",
+      "respuesta_modelo": "It isn't usable because “changes lives” doesn't say how it's measured and “takes years” always lets you wait a little longer. Version: “Of the 30 people who took the workshop in 2024, at least 10 were working as carpenters a year later.” It would be ruled out if it were 4. The measure, the number and the time limit are ours.",
+      "explicacion": "Your version can measure something else. It has to have a quantity, a group and a moment, and it can't bring another excuse. If your version turned out to be false, it wouldn't show that the workshop is no good: the report didn't say “work as carpenters.” If it turned out to be true, it wouldn't show that the workshop was the reason either. If you answered that the original sentence is false, read it again: nothing shows that, and that's the problem."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A park says: “In May we inspected the merry-go-round.” You noted that May's report would be needed. You asked for it and they answered that it isn't public. You found nothing else. What do you write today?",
+      "opciones": [
+        "According to the park, it was inspected in May; we didn't see the report, because it isn't public",
+        "It wasn't inspected in May: if they had done it, the park would surely have shown us that report",
+        "It was inspected in May, although, as with any fact, there could always be some small mistake in it"
+      ],
+      "explicacion": "The first says who claims it, what's missing and why. The most likely mistake is the second: their not showing you the report can have many reasons, and it rules nothing out. The third takes the inspection as done and adds a general doubt that's no use to anyone."
+    }
+  }
+}

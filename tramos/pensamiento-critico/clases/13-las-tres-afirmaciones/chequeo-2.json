@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá tu respuesta sobre el planetario: «El sábado, la función empezó a las 20 en punto». ¿Por qué no decide la entrada? ¿Qué tendría que marcar el proyector para sostenerla y para descartarla? ¿Por qué no decide el libro de quejas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La entrada no decide porque se compró el jueves: dice a qué hora estaba prevista. La frase se sostendría si el proyector marcara el arranque del sábado a las 20:00 y se descartaría si marcara, por ejemplo, las 20:12. El libro no decide porque pudo haber una demora sin que nadie se quejara.",
+      "explicacion": "Lo más fácil de confundir es la entrada, porque trae la misma hora que la frase. Pero la verías igual aunque la función hubiera empezado tarde. Si pusiste que el libro vacío sostiene la frase, hacete la segunda pregunta: si hubiera empezado diez minutos tarde, ¿lo esperarías vacío igual?"
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un club dice en su página que su sala se inauguró en 1950. Una revista y un folleto turístico dan el mismo año y citan esa página. ¿Qué apoyo tenés para 1950?",
+      "tipo": "opcion",
+      "opciones": [
+        "Una sola fuente, repetida: buscaría un papel de esa época",
+        "Tres fuentes que coinciden: con eso la fecha queda sostenida",
+        "Ninguna que cuente: lo que dice el propio club no vale nada"
+      ],
+      "correcta": 0,
+      "explicacion": "La revista y el folleto tomaron el año de la página. Si la página se equivocó, los tres se equivocan juntos. El error más probable es contar textos en vez de contar orígenes. La tercera va demasiado lejos: el club puede tener razón, y su palabra es un punto de partida. Un acta o una foto con fecha agregaría algo nuevo."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En un edificio, nadie puede retirar la llave del salón sin firmar una planilla. Está la planilla completa del martes, y la firma de Ana no aparece. ¿Qué pasa con «Ana retiró la llave el martes»?",
+      "tipo": "opcion",
+      "opciones": [
+        "No decide: que algo no figure nunca alcanza para descartar",
+        "Queda descartada: si la retiró, su firma tendría que estar",
+        "Queda sostenida: seguro la retiró y se olvidó de firmar"
+      ],
+      "correcta": 1,
+      "explicacion": "Acá la falta pesa, porque sin firma no hay llave y la planilla está completa. El error más probable es aplicar de memoria «no encontrarlo no prueba nada». Eso vale cuando el dato podía faltar. La tercera opción cambia el caso: dice que alguien retiró la llave sin firmar, y eso no se puede."
+    }
+  ]
+}

@@ -340,6 +340,39 @@
       "por_que": "Leé una crítica a la división entre hechos y opiniones para ver con qué frases deja de funcionar.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "heuer-hipotesis",
+      "titulo": "Psychology of Intelligence Analysis (1999)",
+      "autor": "Richards J. Heuer, Jr., Center for the Study of Intelligence, CIA",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-PREX3-PURL-LPS20028/pdf/GOVPUB-PREX3-PURL-LPS20028.pdf",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En los capítulos 4 y 8, leé por qué conviene buscar lo que descarta una explicación y por qué una prueba que encaja con todas no ayuda a elegir. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "infalsable",
+      "titulo": "Falsifiability",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Falsifiability",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Mirá qué es una afirmación que nada puede contradecir y cómo cambia al ponerle un límite.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "popper-sep",
+      "titulo": "Karl Popper (Stanford Encyclopedia of Philosophy)",
+      "autor": "Stephen Thornton",
+      "url": "https://plato.stanford.edu/entries/popper/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé en la sección 4 la diferencia entre que algo se pueda descartar y que un resultado alcance, en la práctica, para descartarlo. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

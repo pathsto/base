@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Alguien dice: «El domingo no entró ningún visitante al jardín botánico». ¿Qué resultado descartaría esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "La página del jardín no aclara si ese domingo abrió",
+        "El contador de la entrada marcó catorce visitantes ese domingo",
+        "Hoy hay una fila de visitantes esperando en la puerta de entrada"
+      ],
+      "correcta": 1,
+      "explicacion": "Si ese domingo entraron catorce, no puede ser cierto que no entró ninguno. La fila de hoy es de otro día y no dice nada del domingo. El silencio de la página tampoco: el jardín pudo estar abierto o cerrado. El error más probable es elegir algo que habla del mismo tema sin mirar si las dos cosas pueden ser ciertas juntas."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. «El viernes, el puesto de la estación vendió más de 100 diarios.» El puesto guarda cada venta. Escribí un resultado que la sostendría, uno que la descartaría y uno que no decidiría.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La sostendría que el registro del viernes sume 130 diarios vendidos. La descartaría que sume 72. No decidiría que el sábado haya vendido 150, porque es otro día.",
+      "explicacion": "Revisá los números: 100 justos también la descarta, porque la frase dice «más de». Si en el descarte pusiste «que sea mentira» o «que no la puedan probar», falta el resultado: qué mirarías y qué verías. Para el último hay muchas respuestas buenas, como que el puesto haya recibido 200 diarios. Recibirlos no es venderlos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Una empresa de transporte dice: «Un técnico revisó la grúa el lunes a la mañana». El parte de esa revisión no está publicado. ¿Qué ponés en la ficha?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que la frase queda descartada, porque la empresa no muestra el parte",
+        "Que es una opinión, porque desde afuera no se puede comprobar",
+        "Que haría falta el parte del lunes, y que lo tiene la empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "La prueba existe o podría existir, y sabés cuál es. Con eso la ficha está completa. El error más probable es tratar el silencio de la empresa como una prueba en contra. Tampoco se vuelve opinión: que vos no puedas ver el parte no cambia lo que dice la frase."
+    }
+  ]
+}

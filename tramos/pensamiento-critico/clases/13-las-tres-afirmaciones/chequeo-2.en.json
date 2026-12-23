@@ -1,0 +1,28 @@
+{
+  "original": "93218fb2e7fc",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about the planetarium: “On Saturday, the show started at 20:00 sharp.” Why doesn't the ticket decide? What would the projector have to show to support it and to rule it out? Why doesn't the complaints book decide?",
+      "respuesta_modelo": "The ticket doesn't decide because it was bought on Thursday: it says what time was planned. The sentence would be supported if the projector showed Saturday's start at 20:00 and ruled out if it showed, for example, 20:12. The book doesn't decide because there may have been a delay without anyone complaining.",
+      "explicacion": "The ticket is the easiest to get wrong, because it has the same time as the sentence. But you'd see it just the same even if the show had started late. If you put that the empty book supports the sentence, ask yourself the second question: if it had started ten minutes late, would you expect it to be empty all the same?"
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A club says on its page that its hall opened in 1950. A magazine and a tourist leaflet give the same year and cite that page. What support do you have for 1950?",
+      "opciones": [
+        "A single source, repeated: I'd look for a paper from that time",
+        "Three sources that agree: with that, the date is supported",
+        "None that counts: what the club itself says is worth nothing"
+      ],
+      "explicacion": "The magazine and the leaflet took the year from the page. If the page got it wrong, all three get it wrong together. The most likely mistake is counting texts instead of counting origins. The third goes too far: the club may be right, and its word is a starting point. Minutes or a dated photo would add something new."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. In a building, nobody can take the key to the hall without signing a sheet. You have the complete sheet for Tuesday, and Ana's signature isn't there. What happens to “Ana took the key on Tuesday”?",
+      "opciones": [
+        "It isn't decided: something not being listed is never enough to rule it out",
+        "It's ruled out: if she had taken it, her signature would have to be there",
+        "It's supported: she surely took it and simply forgot to sign the sheet"
+      ],
+      "explicacion": "Here the absence carries weight, because without a signature there's no key and the sheet is complete. The most likely mistake is applying “not finding it proves nothing” from memory. That holds when the fact could be missing. The third option changes the case: it says someone took the key without signing, and that can't be done."
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "pensamiento-critico/13",
+  "titulo": "Las tres afirmaciones del dossier",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, preguntar qué mirarías para saber si una frase es cierta y qué verías si fuera falsa.",
+    "De la clase 11, copiar el pasaje del informe que corresponde a una frase.",
+    "De la clase 12, decir qué queda abierto y por qué.",
+    "No hace falta leer inglés con soltura. La práctica te dice en qué sección buscar y con qué palabras."
+  ],
+  "entender": [
+    "Por qué conviene escribir la prueba antes de buscarla.",
+    "Qué separa a un resultado que descarta una afirmación de uno que no decide nada."
+  ],
+  "construir": {
+    "que": "Tres fichas, una por cada afirmación de tu dossier, con la prueba que la sostendría, la que la descartaría y quién la tiene.",
+    "comprobar": "Tomá el resultado que descarta cada afirmación e imaginá que lo encontraste: si la afirmación todavía puede ser cierta, hay que cambiarlo. Probá con la ficha resuelta: que el cambio haya fallado no descarta que lo revisaran."
+  },
+  "objetivos": [
+    "Elegir en un informe afirmaciones que alguna prueba podría descartar.",
+    "Escribir qué resultado sostendría y qué resultado descartaría una afirmación, antes de buscarlo.",
+    "Reconocer resultados que no deciden: los que encajan con las dos posibilidades, la prueba que no apareció y la misma fuente repetida.",
+    "Precisar una afirmación vaga, y reformular o cambiar una que nada podría descartar.",
+    "Indicar quién tendría la prueba y si es pública."
+  ],
+  "requiere": [
+    "pensamiento-critico/12"
+  ],
+  "minutos": 245,
+  "bibliografia": [
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. De acá salen las tres afirmaciones de tu dossier."
+    },
+    {
+      "ref": "heuer-hipotesis",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Los capítulos 4 y 8 explican por qué conviene buscar lo que descarta y por qué algunas pruebas no distinguen nada."
+    },
+    {
+      "ref": "infalsable",
+      "grupo": "base",
+      "para_que": "En inglés. De acá salen la idea de afirmación infalsable y el ejemplo de los 150 años. El artículo es largo: mirá «Necessity to strengthen laws to make them falsifiable»."
+    },
+    {
+      "ref": "popper-sep",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. La sección 4 cuenta por qué, en la práctica, un resultado en contra también puede estar equivocado."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El sábado de la ludoteca · 8 min",
+      "texto": "Caso ficticio. La ludoteca de tu barrio publicó: «El sábado abrimos puntual, a las 10. Vinieron más familias que cualquier otro sábado». No averiguaste nada todavía. Para cada una de las dos frases, escribí qué tendrías que ver para aceptarla, qué tendrías que ver para decir que es falsa y quién podría mostrártelo. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "La prueba se escribe antes · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Resultados que no deciden · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando nada puede descartarla · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Elegí las tres afirmaciones de tu dossier · 120 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las fichas del taller de bicicletas · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota, preguntate si verías lo mismo en caso de que la afirmación fuera cierta y en caso de que fuera falsa.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El comienzo de tu dossier · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

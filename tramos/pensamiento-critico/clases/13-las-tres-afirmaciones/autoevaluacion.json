@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. «La obra de títeres del sábado terminó antes de las 18.» ¿Qué resultado la descartaría?",
+      "tipo": "opcion",
+      "opciones": [
+        "El programa, impreso el lunes, anuncia el final a las 18:15",
+        "Un video del sábado a las 18:10 muestra la obra en marcha",
+        "Varias familias contaron que la obra se les hizo muy larga"
+      ],
+      "correcta": 1,
+      "explicacion": "Si a las 18:10 seguía, no terminó antes de las 18. El error más probable es elegir el programa, porque trae una hora que choca con la frase. Pero dice lo que estaba previsto el lunes, y la obra pudo durar menos. Que se haya hecho larga no da ninguna hora."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. «Anoche entró un gato al galpón.» El galpón tiene dos puertas. Una cámara grabó toda la noche, sin cortes, una de las dos. No aparece ningún gato. ¿Qué pasa con la frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "Queda descartada: la cámara grabó sin cortes y no hay gato",
+        "Queda sostenida: el gato tuvo que usar la otra puerta",
+        "No se decide: pudo entrar por la puerta que nadie grabó"
+      ],
+      "correcta": 2,
+      "explicacion": "La grabación está completa y es de una sola puerta. Si el gato hubiera entrado por la otra, el video sería el mismo. El error más probable es ver «toda la noche, sin cortes» y no preguntar qué quedaba afuera. Con las dos puertas grabadas, y sin otra entrada, la falta sí la descartaría. La segunda opción da por cierta la frase y después acomoda el video."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una empresa que reparte comida informa: «El 5 de mayo, nuestra aplicación no funcionó durante 12 minutos». Hacé la ficha: qué la sostendría, qué la descartaría, qué no decidiría y quién tendría la prueba.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La sostendría que el registro de pedidos de la empresa muestre 12 minutos seguidos, ese día, en los que fallaron todos. La descartaría que muestre 40 minutos de fallas. No decidiría que la empresa repita los 12 minutos en sus redes, ni que hoy la aplicación ande. La prueba la tiene la empresa y no es pública, hasta donde sé.",
+      "explicacion": "Tu ficha puede usar otros resultados. Revisá tres cosas. El descarte tiene que chocar con los 12 minutos: que algunas personas se quejaran no alcanza. «No decidiría» tiene que explicar por qué. Y si pusiste que la frase es dudosa porque la prueba es interna, eso no sale de la ficha. Las capturas de pantalla de los clientes ayudan y muestran solo el momento en que las sacaron."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Tres frases ficticias. ¿Cuál **no** sirve para poner a prueba, tal como está escrita?",
+      "tipo": "opcion",
+      "opciones": [
+        "«En el fondo del aljibe hay una moneda de 1910; nadie bajó nunca a mirar»",
+        "«El jardín tiene una energía que calma; quien no la siente está distraído»",
+        "«El martes a las 4 de la mañana pasó un camión blanco por esta calle vacía»"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda tiene una respuesta lista para cualquiera que diga que no lo calma. No hay resultado que vaya en contra. Las otras dos son difíciles y se pueden imaginar: vaciar el aljibe y revisarlo, o una cámara que haya grabado la calle a esa hora. El error más probable es elegir la de la moneda porque nadie miró. Que nadie haya mirado no quiere decir que no haya nada para ver."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. La memoria de un taller de carpintería dice: «El taller le cambia la vida a mucha gente, aunque a veces tarde años en verse». Explicá por qué no sirve como está. Escribí una versión que sí, con un resultado que la descartaría, y anotá qué parte pusiste vos.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No sirve porque «cambia la vida» no dice cómo se mide y «tarda años» deja esperar siempre un poco más. Versión: «De las 30 personas que hicieron el taller en 2024, al menos 10 trabajaban de carpinteras un año después». La descartaría que fueran 4. Pusimos nosotros la medida, el número y el plazo.",
+      "explicacion": "Tu versión puede medir otra cosa. Tiene que tener una cantidad, un grupo y un momento, y no puede traer otra excusa. Si tu versión resultara falsa, no mostraría que el taller no sirve: la memoria no dijo «trabajar de carpintera». Si resultara cierta, tampoco mostraría que haya sido por el taller. Si contestaste que la frase original es falsa, volvé a leerla: no hay nada que lo muestre, y ese es el problema."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Un parque dice: «En mayo revisamos la calesita». Anotaste que haría falta el parte de mayo. Lo pediste y te contestaron que no es público. No encontraste otra cosa. ¿Qué escribís hoy?",
+      "tipo": "opcion",
+      "opciones": [
+        "Según el parque, la revisaron en mayo; no vimos el parte, porque no es público",
+        "No la revisaron en mayo: si lo hubieran hecho, el parque mostraría ese parte",
+        "La revisaron en mayo, aunque como en todo dato podría haber un pequeño error"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera dice quién lo afirma, qué falta y por qué. El error más probable es la segunda: que no te muestren el parte puede tener muchas razones, y no descarta nada. La tercera da la revisión por hecha y agrega una duda general que no le sirve a nadie."
+    }
+  ]
+}

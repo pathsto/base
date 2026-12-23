@@ -1,5 +1,5 @@
 {
-  "original": "8edb6c2402ea",
+  "original": "7bc5d0da557a",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -124,6 +124,18 @@
     "limites-hecho-opinion": {
       "titulo": "The Fact/Opinion Distinction",
       "por_que": "Read a critique of the split between facts and opinions to see which sentences it stops working for."
+    },
+    "heuer-hipotesis": {
+      "titulo": "Psychology of Intelligence Analysis (1999)",
+      "por_que": "In chapters 4 and 8, read why it's worth looking for what rules out an explanation and why evidence that fits all of them doesn't help you choose. Link only."
+    },
+    "infalsable": {
+      "titulo": "Falsifiability",
+      "por_que": "See what a claim that nothing can contradict is, and how it changes when you set a limit."
+    },
+    "popper-sep": {
+      "titulo": "Karl Popper (Stanford Encyclopedia of Philosophy)",
+      "por_que": "In section 4, read about the difference between something being open to refutation and a result being enough, in practice, to refute it. Link only."
     }
   }
 }
