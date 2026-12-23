@@ -95,7 +95,7 @@
       "url": "https://docs.python.org/es/3.14/library/random.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "Para las clases 4 y 16. Consultá `random.choices`, que sortea con pesos, y `random.seed`, que permite repetir el mismo sorteo. En la 16, `random.choices` sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
+      "por_que": "Para la clase 4, mirá `random()`, `Random` y las notas sobre la reproducibilidad. Para la 16, `random.choices`, que sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
       "tipo": "documento",
       "revisado": null
     },
