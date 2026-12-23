@@ -1,0 +1,28 @@
+{
+  "original": "4b87d56dcc9f",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. One step says “Open this month’s spreadsheet” and the next one says “Count the rows.” The folder has two similar spreadsheets. Which check do you add?",
+      "opciones": [
+        "In the first step: “The top should say October 2026”",
+        "In the second step: “You should see exactly 14 rows”",
+        "None: with the wrong spreadsheet, counting would be impossible"
+      ],
+      "explicacion": "You can still count with the other spreadsheet and nobody would notice, so the check goes where the file is chosen. “14 rows” is exactly the number that person has to find. A check helps you recognize the material without giving away the result."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Vera followed your report and complains about step 5: “It’s not clear how to write down the total.” You compare the records. Up to step 1 you have the same thing. In step 2, which says “Keep the week’s orders,” you were left with 18 rows, Monday to Friday, and Vera with 23, Monday to Sunday. What do you correct first, and where does testing start again?",
+      "respuesta_modelo": "Step 2 first: “the week” can be read both ways. It becomes, for example, “Keep the orders from Monday to Friday. You shouldn’t see any from Saturday or Sunday.” Testing starts again from that step. Then I look at whether step 5 needs a change too.",
+      "explicacion": "The complaint shows where Vera got annoyed, not where the difference began. From step 2 on, Vera is working with different rows, and fixing only step 5 would lead to a clearly written total that still differs from yours. If your correction says “Monday to Sunday,” it’s clear too, but then your own count is the one that changes."
+    },
+    "rep-3": {
+      "enunciado": "Fictional notice: “Orders placed from the app before May 3 may have been charged twice.” Which sentence do you write for whoever decides whether to tell the customers?",
+      "opciones": [
+        "“Orders from before May 3 may have been charged twice, according to the notice”",
+        "“Orders made with the app before May 3 were charged twice”",
+        "“Orders from the app before May 3 may have a double charge”"
+      ],
+      "explicacion": "The first one drops the app and adds orders the notice doesn’t mention. The second keeps whom it affects and turns *may have been* into a fact. When you change the words, check what happens, whom it affects and under what condition."
+    }
+  }
+}

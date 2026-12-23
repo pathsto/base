@@ -1,5 +1,5 @@
 {
-  "original": "4f5a26ab38ef",
+  "original": "fab2b5c0f3be",
   "recursos": {
     "escritura": {
       "titulo": "Technical Writing Essentials (2nd edition, 2026)",
@@ -8,6 +8,10 @@
     "resumen": {
       "titulo": "Technical Writing (2017)",
       "por_que": "Use §10.3 to decide what someone who will only read the executive summary needs to know. Review in §2.3 what information each audience needs."
+    },
+    "resumenes": {
+      "titulo": "Online Technical Writing: Executive Summaries and Abstracts (1995-2026 edition)",
+      "por_que": "Compare the paragraph that describes a report with the one that tells its conclusions. In “Executive Summary,” notice who it’s written for and what it leaves out. The site also has a Spanish edition."
     },
     "reproduccion": {
       "titulo": "Cómo informar de fallos de forma efectiva (How to Report Bugs Effectively, 2006 revision)",

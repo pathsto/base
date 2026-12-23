@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso de las copias. Escribí qué frases del borrador no tenían de dónde salir, por qué «la mayoría se abre bien» puede llevar a decidir mal y cómo quedó tu resumen para Hugo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sin respaldo: «Los datos de los socios están a salvo» y «se dañaron por un corte de luz». El informe no sabe por qué fallan. «La mayoría se abre bien» es cierto y no dice cuáles fallan: son las dos más nuevas. Resumen: «Hugo, necesito que decidas si el viernes 7 se borra la computadora de los socios o se espera. El lunes 3 probamos las seis últimas copias y las dos más nuevas, del 20 y el 27 de julio, no se abren. La última que se abre es del 13. Si se borra el viernes sin otra copia, no vamos a poder recuperar de ahí a los 37 socios cargados desde el 14. Tampoco sabemos si las cuatro que se abren están completas, porque nadie las comparó con el original. Recomiendo no borrar nada hasta tener una copia nueva y comparada, que lleva una mañana».",
+      "explicacion": "El total de 4 de 6 no alcanza: importa cuáles son. La frase que anuncia es la primera, «El informe analiza…». Entre los datos que podían quedar afuera están el nombre de los archivos y los cuarenta minutos de la prueba, porque con otro valor Hugo elegiría lo mismo. El mensaje «archivo dañado» también puede quedar afuera. Si lo pusiste, explicá qué haría distinto Hugo con otro mensaje. La mañana que lleva la copia nueva sí entra: si llevara una semana, no llegaría para el viernes. También vale proponer que se pruebe y se compare la copia del lunes 3. Mantener el viernes también se puede defender si la copia nueva se hace y se compara antes."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Alguien tiene que decidir hoy si encarga diez delantales talle M para quienes empiezan el lunes en un taller de cocina. Hay tres cosas que no sabés. ¿Cuál va en el resumen?",
+      "tipo": "opcion",
+      "opciones": [
+        "Qué talle usan las diez personas que empiezan",
+        "Cómo se llamaba el modelo anterior de los delantales",
+        "Quién eligió el color de los delantales que ya hay"
+      ],
+      "correcta": 0,
+      "explicacion": "Si varias personas usan otro talle, el pedido tendría que ser distinto. Las otras dos preguntas pueden interesar y el pedido queda igual con cualquier respuesta. Contar todo lo que no sabés esconde el dato que importa entre los que no. Conviene agregar cómo averiguarlo: preguntarles hoy."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Al revisar tu resumen encontrás esta frase: «Además, el proveedor suele entregar tarde». La escribiste vos. No está en el informe ni recordás de dónde salió, y puede cambiar la decisión. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "La dejo, porque quien decide tiene que conocer ese problema",
+        "La paso a «parece que el proveedor suele entregar tarde»",
+        "La saco hasta revisar las fechas de las entregas anteriores"
+      ],
+      "correcta": 2,
+      "explicacion": "Que pueda cambiar la decisión es un motivo para comprobarla. Así como está, quien decide la leería con la misma confianza que los datos verificados. Agregar «parece» no le da una fuente. Si las fechas la confirman, vuelve al resumen con el dato: «Entregó tarde tres de los últimos cinco pedidos», por ejemplo."
+    }
+  ]
+}

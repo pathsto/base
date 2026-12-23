@@ -1,0 +1,28 @@
+{
+  "original": "a222648012ce",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. The president of a club has to choose one of three quotes today to repair the court, which floods. The president won’t open your report. Which sentence is most useful for choosing?",
+      "opciones": [
+        "“The report compares the three quotes by price, time and materials”",
+        "“Only one of the three includes the drain, which is what’s failing”",
+        "“The standing water was measured at six points after each rainfall”"
+      ],
+      "explicacion": "The first sentence announces a comparison and doesn’t say what was found. The last one tells how it was measured, which helps someone who wants to repeat it. The second carries the finding that separates one quote from the other two. It’s common to pick the first because it sounds like a summary: ask yourself whether the president knows anything new about the quotes after reading it."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Three sentences are about the same report on late orders. Which one announces what it’s about without telling what was found?",
+      "opciones": [
+        "“The causes of delay in 340 orders over three months are analyzed”",
+        "“51 of the 340 orders reviewed arrived late”",
+        "“Most of the delays began in the warehouse, not in delivery”"
+      ],
+      "explicacion": "The first one has a number and a promising word, “causes.” It doesn’t state any cause or say how many orders were late. The last one has no numbers and does tell a finding. Look at what you know after reading, not at whether the sentence sounds precise."
+    },
+    "c1-3": {
+      "enunciado": "Recall the printers case. Write from memory the five parts of the summary for Elvira and what each one said. Why were the steps left out?",
+      "respuesta_modelo": "Decision: renew printer B for a year or return it, before June 19. Finding: in May it did 9 of 212 jobs. Impact: the cooperative pays every month for a machine it used little, and without it there’s no replacement when A fails. Evidence: the May log and what happened on the 12th. Still unknown: how much it was used in December. The steps were left out because Elvira doesn’t use them to choose. The text says where they are.",
+      "explicacion": "It doesn’t matter if you didn’t remember the exact figures. Check whether you missed a whole part. The last one is the easiest to forget, because it shows a gap in your own work. Without it, Elvira would think May stands for the whole year."
+    }
+  }
+}

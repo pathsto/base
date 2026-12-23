@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un paso dice «Abrí la planilla de este mes» y el siguiente, «Contá las filas». En la carpeta hay dos planillas parecidas. ¿Qué control agregás?",
+      "tipo": "opcion",
+      "opciones": [
+        "En el primer paso: «Arriba tiene que decir octubre de 2026»",
+        "En el segundo paso: «Tienen que verse exactamente 14 filas»",
+        "Ninguno: con la planilla equivocada no se podría contar"
+      ],
+      "correcta": 0,
+      "explicacion": "Con la otra planilla se puede contar igual y nadie se entera, así que el control va donde se elige el archivo. «14 filas» es justo el número que esa persona tiene que encontrar. Un control ayuda a reconocer el material sin contar el resultado."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Vera siguió tu informe y se queja del paso 5: «No se entiende cómo anotar el total». Comparás los registros. Hasta el paso 1 tienen lo mismo. En el paso 2, que dice «Dejá los pedidos de la semana», a vos te quedaron 18 filas, de lunes a viernes, y a Vera, 23, de lunes a domingo. ¿Qué corregís primero y desde dónde se vuelve a probar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Primero el paso 2: «la semana» permite las dos lecturas. Queda, por ejemplo, «Dejá los pedidos de lunes a viernes. No tiene que verse ninguno de sábado ni de domingo». Se vuelve a probar desde ese paso. Después miro si el 5 también necesita un cambio.",
+      "explicacion": "La queja señala dónde se molestó Vera, no dónde empezó la diferencia. Desde el paso 2 trabaja con otras filas, y arreglar solo el 5 la llevaría a anotar con claridad un total distinto del tuyo. Si tu corrección dice «de lunes a domingo», también es clara, pero entonces la que cambia es tu cuenta."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Aviso ficticio: «Orders placed from the app before May 3 may have been charged twice». (*Placed from the app* es hechos desde la aplicación y *charged*, cobrados.) ¿Qué frase le escribís a quien decide si se avisa a los clientes?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Los pedidos anteriores al 3 de mayo pueden haberse cobrado dos veces, según el aviso»",
+        "«Los pedidos hechos con la aplicación antes del 3 de mayo se cobraron dos veces»",
+        "«Los pedidos de la aplicación previos al 3 de mayo pueden tener un cobro doble»"
+      ],
+      "correcta": 2,
+      "explicacion": "La primera pierde la aplicación y suma pedidos que el aviso no nombra. La segunda conserva a quién alcanza y convierte *may have been* en un hecho. Al cambiar las palabras, comprobá qué pasa, a quién alcanza y en qué condición."
+    }
+  ]
+}

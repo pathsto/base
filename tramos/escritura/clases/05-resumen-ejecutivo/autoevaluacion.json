@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. En un taller, cada persona elige un informe de una lista y repite la verificación sin conocer el resultado. Tenés que escribir la línea que acompaña a uno de esos informes. ¿Cuál ponés?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Compara el ruido de tres esquinas del barrio, de día y de noche»",
+        "«La esquina de la escuela es la más ruidosa, de día y de noche»",
+        "«Conviene pedir un control del ruido en la esquina de la escuela»"
+      ],
+      "correcta": 0,
+      "explicacion": "Acá hace falta un resumen descriptivo: ayuda a elegir el informe y no adelanta lo que hay que verificar. Las otras dos cuentan el resultado, una directamente y la otra con la recomendación. El resumen ejecutivo no es mejor en general. Sirve cuando alguien tiene que decidir a partir del hallazgo."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Revisaste las 10 linternas de un grupo de caminatas y 3 no encienden. El sábado salen de noche 8 personas. Hace falta una linterna para cada una, y cualquiera de las 10 sirve. ¿Qué frase cuenta el impacto?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Es preocupante: no enciende casi un tercio de las linternas»",
+        "«Para la salida del sábado faltan tres linternas»",
+        "«Para la salida del sábado falta una linterna»"
+      ],
+      "correcta": 2,
+      "explicacion": "Encienden 7 y hacen falta 8: falta una. «Tres» copia el número del hallazgo sin compararlo con lo que se necesita. La primera es correcta y no dice nada sobre el sábado. El dato del lugar puede achicar el problema, como acá, o agrandarlo. Por eso hay que hacer la cuenta."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Hay que decidir si un taller pasa de los martes a los sábados sin perder a quienes ya vienen. El resumen dice: «28 de las 40 personas que contestaron la encuesta prefieren el sábado». Podés agregar un dato más. ¿Cuál?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las 28 personas que prefieren el sábado son el 70 % de las respuestas",
+        "De las 12 personas que vienen los martes, 9 no pueden los sábados",
+        "La encuesta se hizo en papel y estuvo cinco días en la entrada"
+      ],
+      "correcta": 1,
+      "explicacion": "El cambio tiene una condición: no perder a quienes ya vienen. Con el dato de las 9 personas, la decisión puede darse vuelta. El 70 % repite el 28 de 40 con otra forma. Cómo se hizo la encuesta ayuda a entender las respuestas y no dice nada de quienes ya vienen. El dato que apoya la primera idea suele ser el más fácil de elegir: probá también con el que la complica."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Tu resumen dice que 5 de 14 llaves no tienen dueño anotado. Antes de mandarlo, otra persona siguió tu informe y le dieron 7. El paso 3 dice: «Sacá las que no van». Quien decide si se cambian las cerraduras lo espera hoy. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Aviso que el número está en revisión y aclaro el paso 3",
+        "Mando el 5, porque yo conozco mejor esas llaves",
+        "Mando «entre 5 y 7», así quedan los dos resultados"
+      ],
+      "correcta": 0,
+      "explicacion": "El paso 3 permite sacar llaves distintas, así que no se sabe todavía cuál es el número. El 5 puede ser correcto, pero el informe no alcanza para llegar a él. «Entre 5 y 7» parece prudente y convierte una instrucción confusa en un resultado. Si el resumen se apoya en un informe que no se puede repetir, primero se arregla el informe, y quien decide tiene que enterarse de la demora."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una escuela de música recibe consultas por un formulario de su página. Pía comparó la lista que guarda el formulario con los correos que llegaron:\n\n«Qué se verifica: ¿cuántos mensajes enviados del 1 al 14 de octubre de 2026 no llegaron al correo? Material: la lista del formulario y la bandeja de entrada, copiadas el 15 de octubre. Resultado, en otra hoja: 9 de 22. Los 9 tenían un archivo adjunto. Los otros 13 no tenían adjunto y llegaron todos. Qué no demuestra: por qué no llegaron».\n\nDatos del lugar: el lunes 19 de octubre abre la inscripción por ese formulario, y para anotarse hay que adjuntar el comprobante de pago. Los mensajes que no llegan quedan en la lista del formulario, que hoy nadie mira. Los comprobantes también se pueden recibir en la secretaría. El formulario tiene fondo azul y arriba dice «Escribinos». Quique dirige la escuela y tiene que decidir a más tardar el viernes 16 cómo se hace la inscripción.\n\nEscribí el resumen ejecutivo para Quique, de hasta ocho frases. Después anotá un dato que dejaste afuera y por qué, y una frase que sonaría bien y no podés sostener.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Quique, necesito que decidas a más tardar el viernes 16 si el lunes abrimos la inscripción por el formulario o recibimos los comprobantes en la secretaría. Del 1 al 14 de octubre no llegaron al correo 9 de los 22 mensajes enviados. Los 9 tenían un archivo adjunto; los 13 sin adjunto llegaron todos. Para inscribirse hay que adjuntar el comprobante: si sigue pasando lo mismo, las inscripciones no van a llegar al correo, y hoy nadie mira la lista donde quedan. No sabemos por qué pasa. También se podría abrir la inscripción por el formulario y revisar esa lista todos los días. Recomiendo recibir los comprobantes en la secretaría hasta encontrar la causa y comprobar que los mensajes con adjunto llegan. El detalle está en el informe de Pía». Dejé afuera el fondo azul: con cualquier otro color se decidiría lo mismo. No puedo sostener «los archivos son demasiado pesados».",
+      "explicacion": "Revisá cuatro cosas. Primero, que la decisión tenga opciones y plazo. Segundo, que aparezca el adjunto: «9 de 22» solo hace pensar que se pierde menos de la mitad, y en la inscripción todos los mensajes llevan adjunto. Tercero, que digas que no se conoce la causa. Cuarto, que no hayas escrito que las inscripciones se pierden: quedan en la lista. Recomendar el formulario con una revisión diaria también vale, si están los mismos hechos. También vale señalar que no se sabe si la lista guarda los archivos adjuntos: de eso depende que alcance con revisarla. Un solo mensaje de prueba que llegue ayuda y no asegura que lleguen todos."
+    }
+  ]
+}

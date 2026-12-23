@@ -1,0 +1,28 @@
+{
+  "original": "a20ac0b7ada0",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the backups case. Write which sentences in the draft had nothing behind them, why “most of them open fine” can lead to a bad decision and how your summary for Hugo turned out.",
+      "respuesta_modelo": "Nothing behind them: “The members’ data is safe” and “were damaged by a power cut.” The report doesn’t know why they fail. “Most of them open fine” is true and doesn’t say which ones fail: they’re the two newest. Summary: “Hugo, I need you to decide whether the members’ computer is wiped on Friday the 7th or we wait. On Monday the 3rd we tried the last six backups, and the two newest, from July 20 and 27, don’t open. The last one that opens is from the 13th. If it’s wiped on Friday without another backup, we won’t be able to recover from there the 37 members added since the 14th. We don’t know whether the four that open are complete either, because nobody compared them with the original. I recommend not wiping anything until there’s a new backup that has been compared, which takes one morning.”",
+      "explicacion": "The total, 4 of 6, isn’t enough: it matters which ones. The sentence that announces is the first, “The report analyzes…” Facts that could be left out include the file names and the forty minutes of testing, because with another value Hugo would choose the same. The “damaged file” message can stay out too. If you included it, explain what Hugo would do differently with another message. The morning that the new backup takes does go in: if it took a week, it wouldn’t be ready by Friday. You can also suggest testing and comparing Monday the 3rd’s backup. Keeping Friday can also be defended if the new backup is made and compared before then."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Someone has to decide today whether to order ten size M aprons for the people starting a cooking workshop on Monday. There are three things you don’t know. Which one goes in the summary?",
+      "opciones": [
+        "What size the ten people who are starting wear",
+        "What the previous model of the aprons was called",
+        "Who chose the color of the aprons they already have"
+      ],
+      "explicacion": "If several people wear another size, the order would have to be different. The other two questions may be interesting, and the order stays the same whatever the answer. Listing everything you don’t know hides the fact that matters among those that don’t. It helps to add how to find out: ask them today."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. While reviewing your summary you find this sentence: “Also, the supplier usually delivers late.” You wrote it. It isn’t in the report, you don’t remember where it came from, and it could change the decision. What do you do?",
+      "opciones": [
+        "I leave it, because whoever decides has to know about that problem",
+        "I change it to “it seems the supplier usually delivers late”",
+        "I take it out until I’ve checked the dates of earlier deliveries"
+      ],
+      "explicacion": "The fact that it could change the decision is a reason to check it. As it stands, whoever decides would read it with the same trust as the verified facts. Adding “it seems” doesn’t give it a source. If the dates confirm it, it goes back in with the fact: “It delivered three of the last five orders late,” for example."
+    }
+  }
+}

@@ -23,6 +23,17 @@
       "revisado": null
     },
     {
+      "id": "resumenes",
+      "titulo": "Online Technical Writing: Executive Summaries and Abstracts (edición de 1995-2026)",
+      "autor": "David McMurrey",
+      "url": "https://mcmassociates.io/textbook/english/abstrax_english.html",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Compará el párrafo que describe un informe con el que cuenta sus conclusiones. En «Executive Summary», fijate para quién se escribe y qué deja afuera. El sitio también tiene edición en español.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "reproduccion",
       "titulo": "Cómo informar de fallos de forma efectiva (revisión de 2006)",
       "autor": "Simon Tatham",
