@@ -1,0 +1,28 @@
+{
+  "original": "f5476a7e92aa",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your choice about the park: (A) “3 of the 8 benches have a broken board,” all checked on January 10; (B) “The bench by the lake is the prettiest”; (C) “People come less because of the broken benches,” according to a neighbor; (D) “The boards on all 8 benches are the same size: 180 by 10 centimeters,” all measured. Which one did you choose, who does it matter to and what's its limit?",
+      "respuesta_modelo": "A, for whoever decides what to fix first. Limit: “We checked them only once, on January 10.” D is valid too, for whoever buys spare boards. Limit: “We measured the length and the width, not the thickness.” B is a matter of taste and C isn't supported.",
+      "explicacion": "A and D meet the three criteria, and what changes is who they're useful to. The most likely mistake is C, which seems the most important. One person said it, and there's no count of how many people came before. If your limit works for any piece of work, like “there may be errors,” change it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Someone is going to decide whether to rent a tent again. Which finding is most useful to them?",
+      "opciones": [
+        "“The tent is going to break in the next heavy rain.” The person who set it up thinks so",
+        "“Water got in on 4 of the 9 nights we used it.” It's written down for each day",
+        "“The tent has twelve iron stakes.” Two people counted them"
+      ],
+      "explicacion": "It's written down, it changes the decision and its limit is easy to say: nobody knows why the water got in. The most likely mistake is the first. It would be very useful if someone could show it, and for now it's a belief. The stakes are well counted, and with twelve or with ten the decision would be the same."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Finding: “6 of the 20 lamps in the hallway don't turn on. I tested them all on Tuesday.” Which is the best limit in one sentence?",
+      "opciones": [
+        "“There may be other problems that aren't known yet”",
+        "“A check done by a single person can be mistaken”",
+        "“It shows how they were on Tuesday, not why they fail”"
+      ],
+      "explicacion": "It says how far this finding goes: one day, and without the cause. Whoever reads it knows what to ask before buying lamps. The most likely mistake is the second, which is true and works for almost any check. The first warns that something is missing and doesn't say what."
+    }
+  }
+}
