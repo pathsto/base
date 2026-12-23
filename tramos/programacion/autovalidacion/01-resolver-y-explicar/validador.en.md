@@ -1,5 +1,5 @@
 ---
-original: 1eae65f3e2a3
+original: 1810ce68d39f
 ---
 
 Act as the **validator** of a problem-solving exercise. I am going to paste my work, with four parts, and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something is missing, name it and give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -57,7 +57,7 @@ If you can run code, use it for the list and to test the rule with many numbers.
 
 **Objective 1.**
 - What is being looked for: all the stacks of 30 cans, not just one and not the number of rows. Other words are fine.
-- What is not needed: the weight of each can. It is wrong if I say that something that does change the answer is not needed, such as the stack having two rows or more. The window being large can be mentioned too.
+- What is not needed: the weight of each can. It is wrong if I say that something that does change the answer is not needed, such as the stack having two rows or more. That any stack fits in the window is fine too, even if I do not name the weight.
 - The plan: it says what is tried first and how the possibilities are gone through. It can separate them by number of rows, by the top row, by the bottom row or in another way that covers them all. “I will try things” is not a plan.
 
 **Objective 2.** Add up the rows of each stack I wrote and see that each row has one more than the one before. Compare my list with yours. Then look at the reason: it has to say what happens with **each** possibility I rule out and why it is safe to stop looking. If the list is complete and the reason is not, the objective stays at “not yet”.

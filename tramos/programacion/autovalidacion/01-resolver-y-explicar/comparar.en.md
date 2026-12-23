@@ -1,5 +1,5 @@
 ---
-original: a61320201fa7
+original: d7ddef3bcc79
 ---
 
 # For comparison · Solve and explain with the four steps
@@ -11,7 +11,7 @@ Use it to validate your work without an agent, or to review what an agent told y
 ## 1. Understand and plan
 
 - **What is being looked for:** all the different stacks that use 30 cans. A single one does not meet the request.
-- **Which fact is not needed:** the weight. With cans of 400 grams or of a kilo, the stacks are the same. The window being large does not change anything either: it only says that there is no limit on rows.
+- **Which fact is not needed:** the weight. With cans of 400 grams or of a kilo, the stacks are the same. The window being large does not change anything either: it only says that there is no limit on rows. Naming either one is enough.
 - **A plan:** try 2 rows, then 3, then 4 and so on, until not even the smallest stack fits in 30.
 
 It also works to separate them by the top row: starting with 1, with 2, with 3 and so on, until two rows already go over.

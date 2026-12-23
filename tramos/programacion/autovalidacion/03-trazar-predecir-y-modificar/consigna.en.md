@@ -1,10 +1,10 @@
 ---
-original: 7659b4d698bd
+original: 1b0c3b2f17cc
 ---
 
 # Challenge 3 · Trace the machine, predict and modify a program
 
-**Status: draft.** It covers classes 8 to 11 and can be solved with what you have seen up to class 11.
+It covers classes 8 to 11 and can be solved with what you have seen up to class 11.
 
 You get two short programs, one for Little Man Computer and one in Python. Both work in some tests and do not meet their request. You follow them by hand, predict where they fail and modify them. Then you validate your work with an agent or with the solution for comparison. You do not have to wait for anyone.
 
@@ -15,7 +15,7 @@ You get two short programs, one for Little Man Computer and one in Python. Both 
 
 ## The case
 
-Fictional case. A cable car has cabins for 6 people.
+Fictional case. A cable car has cabins for 5 people.
 
 ### The machine program
 
@@ -39,14 +39,14 @@ Someone handed in this program. They tested it with 8 and with 13, and it worked
 20  DAT 0
 21  DAT 0
 22  DAT 1
-23  DAT 6
+23  DAT 5
 ```
 
 Mailbox 20 holds the people still to be carried, 21 counts the cabins, 22 has a 1 and 23, the places in each cabin.
 
 ### The Python program
 
-A sign tells the cabin at the platform whether to go or wait. What comes in is how many people are inside, a whole number from 0 to 6, and how many minutes it has been waiting, a whole number from 0 up.
+A sign tells the cabin at the platform whether to go or wait. What comes in is how many people are inside, a whole number from 0 to 5, and how many minutes it has been waiting, a whole number from 0 up.
 
 - **`Go`,** if the cabin is full, or if it has waited 10 minutes or more and there is at least one person.
 - **`Wait`,** in any other case.
@@ -56,7 +56,7 @@ Someone handed in this program. It also fails with some inputs.
 ```python
 people = int(input("People: "))
 wait = int(input("Wait: "))
-if people < 6 and wait < 10:
+if people < 5 and wait < 10:
     print("Wait")
 else:
     print("Go")
@@ -64,7 +64,7 @@ else:
 
 ## What to do
 
-**1. Follow the machine.** Make the complete table of the machine program when **8** comes in, up to `HLT`. One line per instruction, with five columns: PC, instruction, accumulator, memory that changes and what comes in or goes out. For each `BRP`, write “jumps” or “does not jump”.
+**1. Follow the machine.** Make the complete table of the machine program when **8** comes in, up to `HLT`. One row per instruction, with five columns: PC, instruction, accumulator, memory that changes and what comes in or goes out. For each `BRP`, write “jumps” or “does not jump”.
 
 **2. Predict where it fails.** Write **all** the inputs from 0 to 30 for which that program does not show what was requested, and what it shows for each one. Explain why it fails with those and not with the others. Name the line where it is decided and what the accumulator holds there.
 
@@ -74,18 +74,18 @@ else:
 
 - Complete this table with the program **you got**, without running it: what each condition gives, what comes out and what the sign asks for.
 
-| `people` | `wait` | `people < 6` | `wait < 10` | Comes out | The sign asks for |
+| `people` | `wait` | `people < 5` | `wait < 10` | Comes out | The sign asks for |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0 | | | | |
+| 5 | 0 | | | | |
 | 3 | 10 | | | | |
-| 5 | 9 | | | | |
+| 4 | 9 | | | | |
 | 0 | 15 | | | | |
 
 - Change **only line 3** so that the program works for all the allowed inputs. The other five lines stay the same.
 
 ## What you have to achieve
 
-1. **Your table follows the machine.** All the lines are there, in order, with the accumulator, the memory and each jump as the program leaves them.
+1. **Your table follows the machine.** All the rows are there, in order, with the accumulator, the memory and each jump as the program leaves them.
 2. **Your prediction is exact and has a reason.** It gives all the inputs from 0 to 30 that fail, no extra ones, and which instruction decides it.
 3. **Your machine program meets the request** for any whole number from 0 to 999.
 4. **You predict and fix the condition in Python.** The table is right and your line 3 works for all the allowed inputs.
@@ -104,7 +104,7 @@ A single text with the four parts numbered. The table in part 1 can have one row
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it checked something it did not check, or approve too much. Do not believe it without looking:
 
-- You check **a line of the table** with classes 8 and 9: what that instruction does with the accumulator from the line above. Also in the simulator, with *Next*.
+- You check **a row of the table** with classes 8 and 9: what that instruction does with the accumulator from the row above. Also in the simulator, with *Next*.
 - You check **an input that fails** on paper. Work out how many cabins are needed and follow the program with that number.
 - You check **what it says about your programs** by running that input in the simulator or on Python Tutor.
 - Ask it for the specific input, the expected result and what came out. Do that when it says “achieved” too.
@@ -121,9 +121,9 @@ You decide. It is complete when **all four objectives are “achieved”** and, 
 
 ## If you get stuck
 
-- **The table feels long.** It has fewer than twenty lines. After a jump that is taken, the next line is the one at the address of the jump. Go back to [reading 1 of class 9](../../clases/09-que-instruccion-sigue/lectura-1.en.md).
+- **The table feels long.** It has fewer than twenty rows. After a jump that is taken, the next row is the one at the address of the jump. Go back to [reading 1 of class 9](../../clases/09-que-instruccion-sigue/lectura-1.en.md).
 - **You cannot find inputs that fail.** The program was tested with 8 and with 13. Look for what they have in common and choose a number that is different in that way. Go back to [reading 2 of class 9](../../clases/09-que-instruccion-sigue/lectura-2.en.md).
-- **You fixed some inputs and another one still fails.** Test your program with 0, 1, 5, 6, 7 and 12, and write down what the accumulator holds each time a jump is decided.
+- **You fixed some inputs and another one still fails.** Test your program with 0, 1, 4, 5, 6 and 10, and write down what the accumulator holds each time a jump is decided.
 - **It stopped working when you added a line.** The lines below moved. Check the address of each jump.
 - **The Python condition fixes one case and breaks another.** Write in words when it has to wait and make one line per case. Check the parentheses. Go back to [reading 3 of class 11](../../clases/11-condiciones-como-proposiciones/lectura-3.en.md).
 - **Twenty minutes have gone by and you are not moving forward.** Leave it and come back another day, or open `comparar.en.md` and read only the part where you got stuck.

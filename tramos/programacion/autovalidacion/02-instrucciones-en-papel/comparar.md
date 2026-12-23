@@ -26,7 +26,7 @@ Seguí **tu** hoja, renglón por renglón, con estos pares. Las pilas van de arr
 
 Siete pares no demuestran que sirva para todos. Eso lo hace la parte 3.
 
-**El objetivo 1 queda en «logrado»** si además tus dos pruebas coinciden con lo que hace tu hoja y una de ellas empieza con una pila vacía.
+**El objetivo 1 queda en «logrado»** si además tus dos pruebas coinciden con lo que hace tu hoja, una tiene tres fotos o más en cada pila y la otra empieza con una pila vacía.
 
 ## 2. Dos hojas que cumplen
 

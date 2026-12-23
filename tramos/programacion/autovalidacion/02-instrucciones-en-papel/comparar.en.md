@@ -1,5 +1,5 @@
 ---
-original: 16ec1741b1bb
+original: 754561194377
 ---
 
 # For comparison · Write and justify instructions on paper
@@ -30,7 +30,7 @@ Follow **your** sheet, line by line, with these pairs. The piles go from top to 
 
 Seven pairs do not prove that it works for all of them. Part 3 does that.
 
-**Objective 1 is “achieved”** if your two tests also match what your sheet does and one of them starts with an empty pile.
+**Objective 1 is “achieved”** if your two tests also match what your sheet does, one has three photos or more in each pile and the other starts with an empty pile.
 
 ## 2. Two sheets that work
 

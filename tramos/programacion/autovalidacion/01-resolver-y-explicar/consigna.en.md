@@ -1,10 +1,10 @@
 ---
-original: 30c51b0c8ec3
+original: a156d2a54832
 ---
 
 # Challenge 1 · Solve and explain with the four steps
 
-**Status: draft.** It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
 
 You solve a new problem with Pólya’s four steps: understand, plan, carry out and look back. You write each answer with its reason and validate your work with an agent or with the solution for comparison. You do not have to wait for anyone.
 

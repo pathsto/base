@@ -1,6 +1,6 @@
 # Desafío 1 · Resolver y explicar con los cuatro pasos
 
-**Estado: borrador.** Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
+Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
 Resolvés un problema nuevo con los cuatro pasos de Pólya: entender, planear, ejecutar y mirar atrás. Escribís cada respuesta con su razón y validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 

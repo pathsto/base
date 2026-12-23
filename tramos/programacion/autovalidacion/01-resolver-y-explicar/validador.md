@@ -53,7 +53,7 @@ Si podés ejecutar código, usalo para la lista y para probar la regla con mucha
 
 **Objetivo 1.**
 - Qué se busca: todas las pilas de 30 latas, no una sola ni la cantidad de filas. Vale con otras palabras.
-- Qué sobra: el peso de cada lata. Está mal si digo que sobra algo que sí cambia la respuesta, como que la pila tenga dos filas o más. Que la vidriera sea grande también se puede nombrar.
+- Qué sobra: el peso de cada lata. Está mal si digo que sobra algo que sí cambia la respuesta, como que la pila tenga dos filas o más. Que en la vidriera entre cualquier pila también vale, aunque no nombre el peso.
 - El plan: dice qué se prueba primero y cómo se recorren las posibilidades. Puede separar por cantidad de filas, por la fila de arriba, por la de abajo o de otra manera que las cubra todas. «Voy probando» no es un plan.
 
 **Objetivo 2.** Sumá las filas de cada pila que escribí y mirá que cada fila tenga una más que la anterior. Compará mi lista con la tuya. Después mirá la razón: tiene que decir qué pasa con **cada** posibilidad que descarto y por qué se puede dejar de buscar. Si la lista está completa y la razón no, el objetivo queda en «todavía no».

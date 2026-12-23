@@ -7,7 +7,7 @@ Sirve para validarte sin un agente. También para revisar lo que te contestó un
 ## 1. Entender y planear
 
 - **Qué se busca:** todas las pilas distintas que usan 30 latas. Una sola no cumple el pedido.
-- **Qué dato sobra:** el peso. Con latas de 400 gramos o de un kilo, las pilas son las mismas. Tampoco cambia nada que la vidriera sea grande: solo avisa que no hay un tope de filas.
+- **Qué dato sobra:** el peso. Con latas de 400 gramos o de un kilo, las pilas son las mismas. Tampoco cambia nada que la vidriera sea grande: solo avisa que no hay un tope de filas. Con nombrar uno de los dos alcanza.
 - **Un plan:** probar con 2 filas, después con 3, con 4 y así, hasta que ni la pila más chica entre en 30.
 
 También sirve separar por la fila de arriba: que empiece en 1, en 2, en 3 y así, hasta que dos filas ya se pasen.

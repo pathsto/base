@@ -1,6 +1,6 @@
 # Desafío 3 · Trazar la máquina, predecir y modificar un programa
 
-**Estado: borrador.** Cubre las clases 8 a 11 y se resuelve con lo visto hasta la 11.
+Cubre las clases 8 a 11 y se resuelve con lo visto hasta la 11.
 
 Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Los dos andan en algunas pruebas y no cumplen su pedido. Los seguís a mano, predecís dónde fallan y los modificás. Después validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 
@@ -11,7 +11,7 @@ Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Lo
 
 ## El caso
 
-Caso ficticio. Un teleférico tiene cabinas para 6 personas.
+Caso ficticio. Un teleférico tiene cabinas para 5 personas.
 
 ### El programa de la máquina
 
@@ -35,14 +35,14 @@ Alguien entregó este programa. Lo probó con 8 y con 13, y anduvo.
 20  DAT 0
 21  DAT 0
 22  DAT 1
-23  DAT 6
+23  DAT 5
 ```
 
 El casillero 20 guarda las personas que faltan, el 21 cuenta las cabinas, el 22 tiene un 1 y el 23, los lugares de cada cabina.
 
 ### El programa en Python
 
-Un cartel le avisa a la cabina que está en la plataforma si sale o espera. Entran cuántas personas hay adentro, un entero de 0 a 6, y cuántos minutos lleva esperando, un entero de 0 en adelante.
+Un cartel le avisa a la cabina que está en la plataforma si sale o espera. Entran cuántas personas hay adentro, un entero de 0 a 5, y cuántos minutos lleva esperando, un entero de 0 en adelante.
 
 - **`Salir`,** si la cabina está llena, o si esperó 10 minutos o más y hay por lo menos una persona.
 - **`Esperar`,** en cualquier otro caso.
@@ -52,7 +52,7 @@ Alguien entregó este programa. También falla con algunas entradas.
 ```python
 personas = int(input("Personas: "))
 espera = int(input("Espera: "))
-if personas < 6 and espera < 10:
+if personas < 5 and espera < 10:
     print("Esperar")
 else:
     print("Salir")
@@ -70,11 +70,11 @@ else:
 
 - Completá esta tabla con el programa **recibido**, sin correrlo: qué da cada condición, qué sale y qué pide el cartel.
 
-| `personas` | `espera` | `personas < 6` | `espera < 10` | Sale | El cartel pide |
+| `personas` | `espera` | `personas < 5` | `espera < 10` | Sale | El cartel pide |
 | --- | --- | --- | --- | --- | --- |
-| 6 | 0 | | | | |
+| 5 | 0 | | | | |
 | 3 | 10 | | | | |
-| 5 | 9 | | | | |
+| 4 | 9 | | | | |
 | 0 | 15 | | | | |
 
 - Cambiá **solo la línea 3** para que el programa cumpla con todas las entradas permitidas. Las otras cinco líneas quedan igual.
@@ -119,7 +119,7 @@ Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «lograd
 
 - **La tabla se te hace larga.** Son menos de veinte filas. Después de un salto que se toma, la fila siguiente es la de la dirección del salto. Volvé a la [lectura 1 de la clase 9](../../clases/09-que-instruccion-sigue/lectura-1.md).
 - **No encontrás entradas que fallen.** El programa se probó con 8 y con 13. Buscá qué tienen en común y elegí un número distinto en eso. Volvé a la [lectura 2 de la clase 9](../../clases/09-que-instruccion-sigue/lectura-2.md).
-- **Arreglaste unas entradas y otra sigue fallando.** Probá tu programa con 0, 1, 5, 6, 7 y 12, y anotá cuánto vale el acumulador cada vez que se decide un salto.
+- **Arreglaste unas entradas y otra sigue fallando.** Probá tu programa con 0, 1, 4, 5, 6 y 10, y anotá cuánto vale el acumulador cada vez que se decide un salto.
 - **Al agregar una línea dejó de andar.** Las líneas de abajo se corrieron. Revisá la dirección de cada salto.
 - **La condición de Python arregla un caso y rompe otro.** Escribí en palabras cuándo hay que esperar y hacé una fila por caso. Revisá los paréntesis. Volvé a la [lectura 3 de la clase 11](../../clases/11-condiciones-como-proposiciones/lectura-3.md).
 - **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí `comparar.md` y leé solo la parte en la que te trabaste.

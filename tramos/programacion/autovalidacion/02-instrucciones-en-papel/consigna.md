@@ -1,6 +1,6 @@
 # Desafío 2 · Escribir y justificar instrucciones en papel
 
-**Estado: borrador.** Cubre las clases 5 a 7 y se resuelve con lo visto hasta la 7.
+Cubre las clases 5 a 7 y se resuelve con lo visto hasta la 7.
 
 Escribís una hoja de instrucciones para un pedido nuevo, la seguís como si fueras la máquina y explicás por qué sirve siempre. Después validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 
