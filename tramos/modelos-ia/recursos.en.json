@@ -1,5 +1,5 @@
 {
-  "original": "5c5763d49442",
+  "original": "226b2969264d",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -204,6 +204,14 @@
     "fichas": {
       "titulo": "Model Cards for Model Reporting (2019)",
       "por_que": "For class 16 and the project. The introduction proposes giving each model a card that says what it is for and how it was measured across different groups."
+    },
+    "gsm8k": {
+      "titulo": "GSM8K: Grade School Math",
+      "por_que": "For class 16. It has school math problems for training and for testing, and the saved answers of four 2021 models to each test problem. It is an archived repository: it is not updated."
+    },
+    "ficha-granite": {
+      "titulo": "Granite-4.2-8B: model card (August 25, 2026)",
+      "por_que": "For class 16. It is the card of a published model: the practice takes a few lines to write down what it claims, with what evidence and from what date. The page may change."
     }
   }
 }

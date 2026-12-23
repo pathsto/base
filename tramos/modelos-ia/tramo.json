@@ -124,6 +124,7 @@
     {
       "numero": 16,
       "titulo": "Medir un modelo",
+      "carpeta": "16-medir-un-modelo",
       "practica": "Evaluar respuestas guardadas de dos modelos, con modelo y fecha, contra una referencia simple. Descubrir qué casos ya estaban en el texto de entrenamiento, rehacer la cuenta sin ellos y por grupo, y sortear muchas veces los mismos casos, con repetición, para contar en cuántos sorteos el modelo que ganaba deja de ganar. Decidir con esa cuenta si alcanza para preferir uno, y qué no dice sobre casos de otro tipo. Leer la ficha de un modelo y anotar qué afirma, con qué prueba y en qué fecha."
     },
     {
