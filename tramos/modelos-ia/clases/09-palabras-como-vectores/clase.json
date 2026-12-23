@@ -1,0 +1,135 @@
+{
+  "id": "modelos-ia/09",
+  "titulo": "Palabras como vectores",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, recorré una lista con un `for` y llevá una cuenta en un diccionario.",
+    "De la clase 13 de Programación, seguí un programa partido en funciones: qué recibe y qué devuelve cada una.",
+    "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta.",
+    "Lo demás se explica acá con ejemplos: vector, raíz cuadrada y las piezas de Python del programa."
+  ],
+  "entender": [
+    "Cómo una palabra puede pasar a una lista de números contando qué otras aparecen cerca.",
+    "Por qué se divide por los largos y por qué una lista de ceros no tiene parecido con ninguna.",
+    "Por qué dos palabras de sentido contrario pueden quedar muy cerca."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que cuenta vecinas en una ventana, calcula el parecido entre dos palabras y muestra las más cercanas a una.",
+    "comprobar": "Con las cuatro notas de la práctica y ventana 2 da 0,91 para `abre` y `cierra`, 0,52 para `abre` y `puerta` y 0,58 para `puerta` y `lámpara`. Una lista de ceros tiene que dar `None`. Una versión que no divide por los largos da 5, 4 y 2 y falla."
+  },
+  "objetivos": [
+    "Construir el vector de una palabra con una ventana dada y aplicar una regla fija en los bordes de la frase.",
+    "Calcular el parecido entre dos vectores con producto, largos y división, y señalar cuándo no se puede calcular.",
+    "Comprobar las cuentas a mano con un programa y mostrar qué columnas forman un parecido.",
+    "Encontrar dos palabras cercanas de sentido contrario y explicar el resultado por las palabras que las rodean.",
+    "Decidir si un parecido alcanza para usar una palabra en lugar de otra, según las apariciones y lo que mide."
+  ],
+  "requiere": [],
+  "minutos": 290,
+  "bibliografia": [
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. En el capítulo 5, hacé la tabla que proponen antes de la figura 5.2 y seguí en la sección 5.4 el ejemplo de `cherry`, `digital` e `information`. En la 5.7, el primer punto trata el tamaño de la ventana."
+    },
+    {
+      "ref": "opuestos",
+      "grupo": "base",
+      "para_que": "En inglés. Leé los dos primeros párrafos de la introducción: por qué los opuestos aparecen en lugares parecidos y qué ejemplo dan."
+    },
+    {
+      "ref": "coseno",
+      "grupo": "profundizar",
+      "para_que": "Leé el primer párrafo: qué quieren decir 1, 0 y −1. ¿Por qué en tus tablas nunca salió un número negativo? Ahí «sentido contrario» habla de hacia dónde apuntan los vectores, no de palabras contrarias."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una palabra que no conocés (5 min)",
+      "texto": "Caso ficticio, con una palabra inventada. En unas notas leés: `la tarmuca está sobre la mesa`, `alguien lava la tarmuca` y `la tarmuca está llena de agua`. ¿A qué palabras que conocés se parece `tarmuca`? ¿En qué te fijaste? Un programa que solo puede contar palabras, ¿qué tendría que contar para llegar a algo parecido? Con ese método, ¿`abierta` y `cerrada` quedarían cerca o lejos? Anotá qué nota nueva te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Dos modelos, un final y un recorrido (8 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una palabra, una lista de cuentas (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Quién es vecina de quién (7 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Medir el parecido, paso a paso (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Multiplicar, sacar el largo, dividir (9 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué dice un parecido alto (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Uso no es significado (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "¿Quién queda cerca de quién? (140 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la huerta (40 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La cercanía que defendés (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

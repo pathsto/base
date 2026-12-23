@@ -293,7 +293,18 @@
       "url": "https://es.wikipedia.org/wiki/Similitud_coseno",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
-      "por_que": "Para la clase 9. Consultá la fórmula y qué significa que el resultado esté cerca de 1 o de 0.",
+      "por_que": "Para la clase 9. Consultá en el primer párrafo qué quieren decir los resultados 1, 0 y −1.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "opuestos",
+      "titulo": "Integrating Distributional Lexical Contrast into Word Embeddings for Antonym-Synonym Distinction (ACL 2016)",
+      "autor": "Kim Anh Nguyen, Sabine Schulte im Walde y Ngoc Thang Vu",
+      "url": "https://aclanthology.org/P16-2074/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 9. La introducción, en inglés, explica por qué las palabras de sentido contrario aparecen en lugares parecidos y por qué cuesta separarlas de los sinónimos. El resto, con el método que proponen, es optativo.",
       "tipo": "articulo",
       "revisado": null
     },

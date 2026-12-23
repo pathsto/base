@@ -1,0 +1,24 @@
+{
+  "original": "f7f233769db4",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Two fictional notes in a row: `today the radio plays loud` and `tomorrow the radio rests`. With a window of 2, which are the neighbors of `loud`?",
+      "opciones": [
+        "`radio`, `plays`, `tomorrow` and `the`",
+        "`radio` and `plays`",
+        "`the`, `radio` and `plays`"
+      ],
+      "explicacion": "`radio` and `plays`. They are two places away and one. To the right of `loud` the note ends, and the window does not cross into the next one: `tomorrow` and the second `the` do not count. The first `the` is three places away. At the edge there are fewer neighbors, and that is fine. In the table for `cat` with a window of 1 the gaps are 2 and 4: the second `the` in the first note is two places away."
+    },
+    "c1-2": {
+      "enunciado": "With the same two notes, `today the radio plays loud` and `tomorrow the radio rests`, and a window of 2, write the vector of `radio`. Use the columns `today`, `the`, `plays`, `loud`, `tomorrow` and `rests`, in that order. How do you check the sum?",
+      "respuesta_modelo": "`[1, 2, 1, 1, 1, 1]`. It adds up to 7: 4 neighbors in the first note and 3 in the second.",
+      "explicacion": "`[1, 2, 1, 1, 1, 1]`. It adds up to 7: 4 neighbors in the first note and 3 in the second. `the` has 2 because it is near `radio` in both notes. If you wrote 1, you recorded whether it appears and not how many times. In the second note there is only one word to the right, so there are 3 neighbors and not 4."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Two people count the neighbors of `jug` in the same notes. One writes `[5, 1]` and the other `[1, 5]`. Both counted correctly. What may have happened? What has to be agreed before comparing `jug` with another word?",
+      "respuesta_modelo": "They used the columns in a different order: for example, `water` and `table` one of them, and `table` and `water` the other. It is also valid that they chose different columns or used a different window. They have to agree on all three: which columns are used, in what order and with which window.",
+      "explicacion": "They used the columns in a different order: for example, `water` and `table` one of them, and `table` and `water` the other. It is also valid that they chose different columns or used a different window. They have to agree on all three: which columns are used, in what order and with which window. A vector is a list in which each position has a fixed meaning. Without knowing which, `[5, 1]` says nothing. Both adding up to 6 is not enough to notice the difference. If one person builds `jug` with one order and another builds `glass` with the other, the comparison multiplies counts of `water` by counts of `table`."
+    }
+  }
+}

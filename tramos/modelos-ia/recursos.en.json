@@ -1,5 +1,5 @@
 {
-  "original": "34fb1ab065c6",
+  "original": "a2784c9bbd18",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -107,7 +107,11 @@
     },
     "coseno": {
       "titulo": "Cosine similarity (in Spanish)",
-      "por_que": "For class 9. The article is in Spanish. Look up the formula and what a result close to 1 or to 0 means. In English, use §5.4 of Speech and Language Processing."
+      "por_que": "For class 9. The article is in Spanish. The first paragraph says what the results 1, 0 and −1 mean. In English, use §5.4 of Speech and Language Processing."
+    },
+    "opuestos": {
+      "titulo": "Integrating Distributional Lexical Contrast into Word Embeddings for Antonym-Synonym Distinction (ACL 2016)",
+      "por_que": "For class 9. The introduction explains why words with opposite meanings appear in similar places and why it is hard to separate them from synonyms. The rest, with the method they propose, is optional."
     },
     "d2l-atencion": {
       "titulo": "Dive into Deep Learning · Queries, Keys, and Values",

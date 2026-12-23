@@ -83,6 +83,7 @@
     {
       "numero": 9,
       "titulo": "Palabras como vectores",
+      "carpeta": "09-palabras-como-vectores",
       "practica": "Representar cada palabra con un vector (una lista de números) que cuenta qué palabras aparecen cerca. Calcular a mano el parecido entre tres pares, comprobarlo con un programa, para el que se aprende a calcular una raíz cuadrada, y encontrar dos palabras cercanas que significan lo contrario."
     },
     {

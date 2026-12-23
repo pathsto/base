@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo que cuenta tiene una sorpresa promedio de 1,2 en las notas con las que se armó y 5,1 en notas apartadas. Otro tiene 2,8 y 3,0. La sorpresa mide cuánto se equivoca: menos es mejor. ¿Cuál usarías con notas nuevas del mismo tipo? ¿Qué muestra la distancia entre los dos números de cada uno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El segundo: en las notas que no contó tiene menos sorpresa, 3,0 contra 5,1. La distancia del primero, 3,9, muestra que repite lo que ya vio.",
+      "explicacion": "El segundo: en las notas que no contó tiene menos sorpresa, 3,0 contra 5,1. La distancia del primero, 3,9, muestra que repite lo que ya vio. Elegir por el 1,2 es mirar las notas que el modelo ya tenía anotadas, y las que van a llegar no están ahí. La distancia dice cuál copia más. La elección sale del número de las apartadas. En otros textos, la sorpresa aparece como *loss* o *cross-entropy*."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. En unas notas, `mar` aparece 6 veces. La sigue `calmo` 3 veces, `azul` 1, y 2 veces es la última palabra. Con el token `<fin>` al final de cada nota, ¿qué proporción le toca a `calmo` como próxima palabra? ¿Y si nadie hubiera agregado `<fin>`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con `<fin>`, 3/6 = 0,50. Sin `<fin>`, 3/4 = 0,75.",
+      "explicacion": "Con `<fin>`, 3/6 = 0,50. Sin `<fin>`, 3/4 = 0,75. Sin `<fin>` quedan solo cuatro pares que empiezan con `mar`: los dos finales desaparecen de la cuenta. Las dos filas suman 1, así que la suma no avisa. Hoy también vas a decidir qué pasa en el borde de una nota, con otra regla."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Una lista `palabras` tiene cinco elementos. Un `for j in range(1, 4):` muestra `palabras[j]` solo si `j` es distinto de 2. ¿Qué lugares muestra, contando desde 0? ¿Qué cambia con `range(1, 6)`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Muestra los lugares 1 y 3. Con `range(1, 6)` muestra 1, 3 y 4, y después se detiene con `IndexError`: el lugar 5 no existe.",
+      "explicacion": "Muestra los lugares 1 y 3. Con `range(1, 6)` muestra 1, 3 y 4, y después se detiene con `IndexError`: el lugar 5 no existe. `range(1, 4)` recorre 1, 2 y 3: el último número no entra. Si contaste el 4, tomaste el límite como parte del recorrido. Una lista de cinco va del 0 al 4. Hoy vas a mirar algunos lugares a cada lado de una palabra sin salirte de la lista."
+    }
+  ]
+}

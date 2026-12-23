@@ -1,0 +1,24 @@
+{
+  "original": "aa397c67c269",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Work out the similarity between `[2, 0, 1]` and `[4, 1, 2]`. Write the product, the two lengths with four decimals and the result with two.",
+      "respuesta_modelo": "Product: 8 + 0 + 2 = 10. Lengths: root of 5, 2.2361, and root of 21, 4.5826. Similarity: 10 / 10.2472 = 0.98.",
+      "explicacion": "Product: 8 + 0 + 2 = 10. Lengths: root of 5, 2.2361, and root of 21, 4.5826. Similarity: 10 / 10.2472 = 0.98. It is not 1 because the second one has a 1 in a column where the first has 0. Without that 1 the proportions would be the same, 2 to 1, and it would give 1.00. If you got 1.43, you divided by the sum of the second list’s counts, 7, and not by the lengths. A similarity between counts never goes above 1: if it does, there is a mistake. In the calculation for `cat` and `dog` the numbers are 10, 12 and 10; the other columns give 0 because at least one of the two has 0 there."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. In a list of similarities, `hopefully` appeared only once, alone in its note, and the program stopped when dividing. Someone fixes it so that it writes 0. What would you say?",
+      "opciones": [
+        "That is fine: with no shared neighbors, the similarity with any other word is 0",
+        "It is better to write 1: a list of zeros is equal to another list of zeros",
+        "It is better to write that the data is missing: 0 is the result of a comparison"
+      ],
+      "explicacion": "It is better to write that the data is missing. A 0 appears when both words have neighbors and none match. `hopefully` had no neighbors: there was no comparison. The first option is tempting because the product is indeed 0, but so is the length, and dividing 0 by 0 has no result. If 0 is written, nobody can tell the two cases apart later."
+    },
+    "c2-3": {
+      "enunciado": "The counts for `pencil` are `[1, 2]`. The ones for `pen`, `[10, 20]`. The ones for `eraser`, `[2, 1]`. Without working out roots, with which one does `pencil` have a similarity of 1? What would the products say, and why are they not enough?",
+      "respuesta_modelo": "With `pen`: it has the same proportions, 1 to 2. The products are 50 with `pen` and 4 with `eraser`. Here they point to the same one, but 50 is large mostly because `pen` appears more.",
+      "explicacion": "With `pen`: it has the same proportions, 1 to 2. The products are 50 with `pen` and 4 with `eraser`. Here they point to the same one, but 50 is large mostly because `pen` appears more. A word with counts `[20, 10]` would also give a high product with `pencil`, 40, and it has the proportions of `eraser`. Dividing by the lengths removes that effect. The product being right once does not make it a measure of similarity."
+    }
+  }
+}
