@@ -108,6 +108,7 @@
     {
       "numero": 14,
       "titulo": "De completar a responder",
+      "carpeta": "14-de-completar-a-responder",
       "practica": "Escribir una conversación como el único texto que recibe el modelo, con marcas que indican quién habla, y pegar adentro un documento ajeno que trae una orden: señalar que las marcas son texto que el modelo aprendió a seguir, no una barrera. Volver a entrenar el modelo de pares con ejemplos de pregunta y respuesta, comparar qué genera antes y después, y mostrar con una tabla de votos cómo elegir la respuesta que más gusta puede premiar una falsa."
     },
     {

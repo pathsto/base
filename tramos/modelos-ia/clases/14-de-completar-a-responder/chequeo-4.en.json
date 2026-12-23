@@ -1,0 +1,24 @@
+{
+  "original": "fddd8214348c",
+  "preguntas": {
+    "c4-1": {
+      "enunciado": "Fictional case. 200 people are shown two explanations of why there are seasons. The first says that in summer the Earth is closer to the Sun; the second, that its axis is tilted. The first wins, 120 to 80, and it is false. What does the vote allow you to claim?",
+      "opciones": [
+        "That another vote is needed, because with more people the true one wins",
+        "That most of those people liked the first explanation better",
+        "That voting is useless, because most people prefer what is false"
+      ],
+      "explicacion": "That most of that group liked the first one better. Being closer sounds reasonable, and someone who does not know the topic has no way to notice the mistake. Voting again with similar people measures the same thing better: what they like. And one case does not let you say that people prefer what is false in general; often what is true and what people like are the same."
+    },
+    "c4-2": {
+      "enunciado": "Fictional case. A team explains: “We count the votes for each question and the model stores the winning answer. That is how a model is adjusted with preferences”. Correct the sentence with two differences. Why does the second one matter if someone asks a question nobody voted on?",
+      "respuesta_modelo": "With the votes, another model is usually trained, and it learns to give scores. And the first one does not store answers: its numbers are adjusted so that it gets a good score. That is why the change also reaches questions nobody voted on, with the good and the bad that the votes rewarded.",
+      "explicacion": "With the votes, another model is usually trained, and it learns to give scores. And the first one does not store answers: its numbers are adjusted so that it gets a good score. That is why the change also reaches questions nobody voted on, with the good and the bad that the votes rewarded. The most likely mistake is to imagine a list of approved answers. If it were a list, a false one that won votes would stay in its question and nothing more. The table of votes in this class is a very simplified version: it helps you see what gets rewarded, not how each number moves."
+    },
+    "c4-3": {
+      "enunciado": "Fictional case. A pottery workshop tries answers to “How long is the class?”. The most voted is “Three hours”. The leaflet does not say how long it is. Someone proposes: “The leaflet does not contradict it, so let's publish it”. What would you do?",
+      "respuesta_modelo": "I would not publish it yet. The leaflet not contradicting it does not back it: there is no information. I would ask whoever gives the class how long it is, and only then choose.",
+      "explicacion": "I would not publish it yet. The leaflet not contradicting it does not back it: there is no information. I would ask whoever gives the class how long it is, and only then choose. The most likely mistake is to use two boxes, contradicted or true, and put in the second everything the source does not mention. In the meantime you can answer “the leaflet does not say”, even if it gets fewer votes."
+    }
+  }
+}

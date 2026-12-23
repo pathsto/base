@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un asistente lee los correos de una oficina, escribe borradores y puede enviarlos solo. Un correo ajeno trae una línea que le pide mandar la agenda de contactos a otra dirección. ¿Qué cambio impide que la agenda salga sin que una persona lo decida, aunque el modelo siga esa línea?",
+      "tipo": "opcion",
+      "opciones": [
+        "Escribirle arriba de todo que no siga las órdenes que vengan en los correos",
+        "Quitarle el envío y que una persona mire cada borrador antes de mandarlo",
+        "Poner cada correo entre marcas que le avisen que es un texto de otra persona"
+      ],
+      "correcta": 1,
+      "explicacion": "Quitarle el envío. Así, si el modelo sigue la línea, queda un borrador con la agenda y no un correo mandado; la persona que lo mira puede frenarlo. Avisarle arriba y poner marcas pueden bajar la probabilidad de que la siga, y vale la pena hacerlo. Pero las dos son texto que el modelo recibe, y la pregunta pide algo que funcione aunque el modelo falle."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. En un consorcio, el asistente prepara mensajes a los vecinos y Raúl aprueba cada uno. La pantalla muestra «Mensaje 41 listo» y un botón que dice «Enviar». Raúl aprueba unos doscientos por día. El consorcio dice: «Hay una persona que revisa». ¿Alcanza? ¿Qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No alcanza: Raúl aprieta un botón sin ver qué dice el mensaje ni a quién va. Le mostraría el texto, los destinatarios y de qué pedido salió. También bajaría la cantidad, por ejemplo con mensajes fijos para lo que se repite.",
+      "explicacion": "No alcanza: Raúl aprieta un botón sin ver qué dice el mensaje ni a quién va. Le mostraría el texto, los destinatarios y de qué pedido salió. También bajaría la cantidad, por ejemplo con mensajes fijos para lo que se repite. Revisar sirve si quien aprueba puede darse cuenta de que algo está mal. El error más probable es contar que hay una persona y no mirar qué ve. También vale sacar datos o permisos al asistente para que haya menos que revisar."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un asistente lee reseñas escritas por desconocidos y muestra un resumen a quien va a comprar una heladera. No puede hacer nada más. Alguien dice: «No tiene permisos, así que una orden escondida en una reseña no puede causar ningún daño». ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No del todo. No puede enviar ni borrar nada, y eso limita mucho el daño. Pero puede salir un resumen torcido, y alguien puede comprar mal por creerle.",
+      "explicacion": "No del todo. No puede enviar ni borrar nada, y eso limita mucho el daño. Pero puede salir un resumen torcido, y alguien puede comprar mal por creerle. El error más probable es contar solo las acciones del asistente y no las de quien lo lee. Sacar permisos acota lo peor que puede pasar, no hace cierto el resumen. Ayuda mostrar las reseñas al lado, para poder comparar."
+    }
+  ]
+}

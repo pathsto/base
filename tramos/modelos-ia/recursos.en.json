@@ -1,5 +1,5 @@
 {
-  "original": "34fb1ab065c6",
+  "original": "f2e1bcc1f0d9",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -136,6 +136,22 @@
     "instrucciones": {
       "titulo": "Training language models to follow instructions with human feedback (2022)",
       "por_que": "For class 14. Read the abstract and the introduction: what improved when training with people’s preferences and which errors remained."
+    },
+    "plantillas-chat": {
+      "titulo": "Chat templates (Transformers)",
+      "por_que": "For class 14. The introduction explains how a conversation becomes a single sequence of tokens, with marks that differ from one model to another. The code uses external libraries: you can skip it. The link opens the Spanish edition. English edition: https://huggingface.co/docs/transformers/en/chat_templating"
+    },
+    "ncsc-inyeccion": {
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "por_que": "For class 14. It explains why there is no boundary between instructions and data inside a prompt, and why it is wise to limit what the system can do. It is from December 2025."
+    },
+    "owasp-agencia": {
+      "titulo": "LLM06:2025 Excessive Agency",
+      "por_que": "For class 14. It shows which permissions are too many in an assistant that summarizes emails and which actions a person has to approve. The link opens the Spanish edition. English edition: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM06_ExcessiveAgency.md"
+    },
+    "adulacion": {
+      "titulo": "Towards Understanding Sycophancy in Language Models (ICLR 2024)",
+      "por_que": "For class 14. The abstract reports that people, and the models that learn from their preferences, sometimes choose a pleasing answer over the correct one. It measures models from 2023."
     },
     "por-que-inventan": {
       "titulo": "Why Language Models Hallucinate (2025)",

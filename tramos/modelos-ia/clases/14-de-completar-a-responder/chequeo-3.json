@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En una tabla de pares, la fila `hoy` tiene `llueve` 2 y `sopla` 2. Se siguen sumando 6 ejemplos nuevos de preguntas y respuestas, y en ninguno aparece `hoy`. ¿Qué proporción tiene ahora `llueve` después de `hoy`?",
+      "tipo": "opcion",
+      "opciones": [
+        "La mitad, igual que antes",
+        "Dos de diez, porque hay seis ejemplos más",
+        "Ninguna, porque los ejemplos nuevos reemplazan la fila"
+      ],
+      "correcta": 0,
+      "explicacion": "La mitad: 2 de 4. Cada proporción se saca con el total de su fila, y la fila `hoy` no recibió nada. Elegir dos de diez es dividir por algo que no está en esa fila. Elegir ninguna es pensar que seguir entrenando borra la tabla: acá se suma a la que había. En un modelo grande no hay filas separadas, así que mover sus números puede cambiar también cosas que los ejemplos no traían."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Compará con lo que completaste en la lectura. En los cinco ejemplos de la biblioteca, tres veces la respuesta fue «arriba», por el mapa, y dos fue «abajo», por el libro. Con la regla del más probable, ¿qué contesta la tabla a cada pregunta? ¿Por qué? ¿Se arregla con más ejemplos iguales?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La fila `<asistente>` tiene `arriba` 3 y `abajo` 2. Contesta «arriba» a las dos, y para el libro está mal. No se arregla con más ejemplos: la tabla mira solo `<asistente>`, no de qué era la pregunta.",
+      "explicacion": "La fila `<asistente>` tiene `arriba` 3 y `abajo` 2. Contesta «arriba» a las dos, y para el libro está mal. No se arregla con más ejemplos: la tabla mira solo `<asistente>`, no de qué era la pregunta. Si agregás más ejemplos del libro, «abajo» gana y pasa a estar mal la del mapa. El error más probable es pensar que la tabla vio «libro» y lo tiene en cuenta. Para eso hace falta un modelo que mire más que el último token."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un modelo se entrenó solo para continuar textos de internet. Recibe «¿Cómo llego al museo?» y escribe «¿Cuánto sale la entrada? ¿Abre los lunes?». ¿De dónde puede salir eso? ¿Qué cambiarías? Después del cambio contesta «Tomá el tren hasta la última estación». ¿Qué falta comprobar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En sus textos hay listas de preguntas, así que después de una puede venir otra. Lo seguiría entrenando con ejemplos de pregunta y respuesta. Falta comprobar si ese tren llega al museo.",
+      "explicacion": "En sus textos hay listas de preguntas, así que después de una puede venir otra. Lo seguiría entrenando con ejemplos de pregunta y respuesta. Falta comprobar si ese tren llega al museo. La respuesta nueva muestra que tomó la forma buscada. El error más probable es dar el problema por resuelto porque ahora contesta. Que sea cierto se mira en un mapa o en la página del museo."
+    }
+  ]
+}
