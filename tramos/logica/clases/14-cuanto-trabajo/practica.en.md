@@ -1,5 +1,5 @@
 ---
-original: 3b9966e338df
+original: 465604a6fc56
 ---
 **Allowed help:** no help on the first attempt of each block, with paper, these instructions and the files from Logic 11 to Logic 13. When closing each block, documentation: the sections of Erickson, of Mathematics for Computer Science and of Wikipedia indicated, and the Python documentation for the program of the third block. Before opening the solution or running a program, write down what you expect to see.
 
@@ -88,7 +88,7 @@ if args == ["--todo"]:
             buscar_listas(v)
         if v not in con_m:
             buscar_matriz(v)
-    print("barrido total: el lazo revisa", len(nodos), "nodos y empieza en", ", ".join(empiezan))
+    print("barrido total: el bucle revisa", len(nodos), "nodos y empieza en", ", ".join(empiezan))
 elif len(args) == 1 and args[0] in salen:
     buscar_listas(args[0])
     buscar_matriz(args[0])
@@ -99,7 +99,7 @@ print("con listas: llamadas", cuenta["llamadas"], "· aristas miradas", cuenta["
 print("con matriz: llamadas", len(con_m), "· casillas miradas", cuenta["casillas"])
 ```
 
-It's used like this: `python3 costo.py ana`, `python3 costo.py --todo` or `python3 costo.py --cadena 100 1`. The output stays in Spanish: «búsqueda desde» (search from), «barrido total: el lazo revisa … nodos y empieza en» (full sweep: the loop checks … nodes and starts at), «con listas» (with lists), «con matriz» (with a matrix), «llamadas» (calls), «aristas miradas» (edges looked at) and «casillas miradas» (cells looked at). The sets `con_l` and `con_m` are the marked nodes of each search. Python limits how many calls can be open at the same time, as you saw with `sin_marcas.py`: the `setrecursionlimit` line raises that limit for the chain of 1000 nodes, which opens 1000. Python is free. If you can't install it, do each count by hand, check against the solution and write down that you didn't run the program.
+It's used like this: `python3 costo.py ana`, `python3 costo.py --todo` or `python3 costo.py --cadena 100 1`. The output stays in Spanish: «búsqueda desde» (search from), «barrido total: el bucle revisa … nodos y empieza en» (full sweep: the loop checks … nodes and starts at), «con listas» (with lists), «con matriz» (with a matrix), «llamadas» (calls), «aristas miradas» (edges looked at) and «casillas miradas» (cells looked at). The sets `con_l` and `con_m` are the marked nodes of each search. Python limits how many calls can be open at the same time, as you saw with `sin_marcas.py`: the `setrecursionlimit` line raises that limit for the chain of 1000 nodes, which opens 1000. Python is free. If you can't install it, do each count by hand, check against the solution and write down that you didn't run the program.
 
 1. **From ana.** Before running it, write the four numbers you expect. Run it and compare with the tables of readings 1 and 2.
 2. **Four sources.** Without running it, write the counts from soporte, from diego, from dc-01 and from pc-viejo, with lists and with a matrix. Then run it and explain each difference.

@@ -4,7 +4,7 @@ En Lógica 13 armaste caminos subiendo de padre en padre y los pasaste por `cami
 
 ## Qué se sabe del padre
 
-En el pseudocódigo, `padre(w) ← v` se escribe en un solo lugar: dentro del lazo de `buscar(v)`, que recorre las aristas v → w, y solo si w no estaba marcado. Enseguida `buscar(w)` marca w, y desde ahí la condición «si w no está marcado» da falso. Entonces cada nodo marcado distinto de u tiene **un solo padre**, que no cambia más, y u no tiene padre.
+En el pseudocódigo, `padre(w) ← v` se escribe en un solo lugar: dentro del bucle de `buscar(v)`, que recorre las aristas v → w, y solo si w no estaba marcado. Enseguida `buscar(w)` marca w, y desde ahí la condición «si w no está marcado» da falso. Entonces cada nodo marcado distinto de u tiene **un solo padre**, que no cambia más, y u no tiene padre.
 
 ## La afirmación
 
@@ -18,7 +18,7 @@ Hay que demostrar P(k) para cada k desde 1 hasta la cantidad de marcados.
 
 **Caso base, k = 1.** El primer nodo marcado es u, porque `buscar(u)` es la primera llamada y empieza marcando. La lista es solo u: un camino de largo 0.
 
-**Paso inductivo.** Suponé que P(1), P(2), …, P(k − 1) valen, y sea v el k-ésimo marcado, con k ≥ 2. Como v no es u, `buscar(v)` se llamó desde el lazo de alguna llamada `buscar(p)`, y ahí se anotó padre(v) = p.
+**Paso inductivo.** Suponé que P(1), P(2), …, P(k − 1) valen, y sea v el k-ésimo marcado, con k ≥ 2. Como v no es u, `buscar(v)` se llamó desde el bucle de alguna llamada `buscar(p)`, y ahí se anotó padre(v) = p.
 
 - **(i)** p → v es una arista de `aristas.csv`. *Para completar: ¿por qué?*
 - **(ii)** p se marcó antes que v. *Para completar: ¿por qué?*

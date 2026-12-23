@@ -1,5 +1,5 @@
 ---
-original: 961e61b51622
+original: 0a52c03b1d51
 ---
 # Go back to your first prediction
 
@@ -40,7 +40,7 @@ original: 961e61b51622
 
 1. From ana: with lists, 12 calls and 14 edges looked at; with a matrix, 12 calls and 156 cells. They match the tables of the readings.
 2. From soporte, 11 and 13 with lists, 11 and 143 with a matrix. From diego, 3 and 2, 3 and 39. From dc-01, 1 and 0, 1 and 13. From pc-viejo, 1 and 0, 1 and 13. The calls are the same with both structures; what changes is what each call looks at. If you predicted 0 calls from dc-01, you forgot the source's call.
-3. `python3 costo.py --todo` prints «el lazo revisa 13 nodos y empieza en ana, pc-viejo» (the loop checks 13 nodes and starts at ana, pc-viejo), 13 calls and 14 edges with lists, 13 calls and 169 cells with a matrix. With `nodos.csv` reversed it starts at pc-viejo, dc-01, srv-archivos and ana; the four counts don't change. What changes is where each search starts; the total doesn't, because each node is marked once and each list or row is read once, in any order.
+3. `python3 costo.py --todo` prints «el bucle revisa 13 nodos y empieza en ana, pc-viejo» (the loop checks 13 nodes and starts at ana, pc-viejo), 13 calls and 14 edges with lists, 13 calls and 169 cells with a matrix. With `nodos.csv` reversed it starts at pc-viejo, dc-01, srv-archivos and ana; the four counts don't change. What changes is where each search starts; the total doesn't, because each node is marked once and each list or row is read once, in any order.
 4. With the repeated row, from ana: with lists, 12 calls and 15 edges; with a matrix, 12 and 156. soporte's list stores pc-02 twice and the search looks at both; the cell in soporte's row and pc-02's column already had a 1, and putting another 1 doesn't add cells.
 5. The 13 separate searches add up to 90 calls, 98 edges and 1170 cells: 12 + 11 + 11 + 3 + 1 + 11 + 11 + 2 + 11 + 4 + 11 + 1 + 1 = 90, in the order of `nodos.csv`, and 13 · 90 = 1170. The full sweep costs 13, 14 and 169. The sweep goes through each node once and is useful, for example, to count at how many nodes a search starts; the separate searches say where each one gets to.
 6. The table:

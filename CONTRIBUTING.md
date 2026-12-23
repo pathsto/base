@@ -35,6 +35,6 @@ Para ver el tramo en el sitio dentro de un camino que lo usa, cloná también `c
 
 ## English
 
-This repository follows the [Paths To contribution guide](https://github.com/pathsto/.github/blob/main/CONTRIBUTING.md#english). Classes here have the same shape as in a path; the guides are in Spanish: [how to build a class](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md) and [how to build a challenge](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md). Each track here serves several paths, so do not assume the learner follows a particular one, and never change a published `id`.
+This repository follows the [Paths To contribution guide](https://github.com/pathsto/.github/blob/main/CONTRIBUTING.md#english). Classes here have the same shape as in a path; the guides are in Spanish: [how to build a class](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md) and [how to build a challenge](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md). Each stage here serves several paths, so do not assume the learner follows a particular one, and never change a published `id`.
 
 Before opening a pull request, run `npm run validar -- ../base` from the app (cloned next to this repository): it must end with `Contenido válido`.

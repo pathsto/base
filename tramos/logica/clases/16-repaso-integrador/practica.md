@@ -2,7 +2,7 @@
 
 ## A · Dos idiomas (18 min)
 
-En cuatro minutos escribí de memoria en inglés qué asumís y qué debés demostrar en el paso de una inducción simple que empieza en cero. Después abrí [Levin, cuarta edición, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), en inglés. Buscá la prueba del ejemplo 4.5.3. Durante ocho minutos ubicá la base, la hipótesis y el primer uso algebraico de esa hipótesis. Anotá el índice, la letra que representa un entero y la meta. Cerrá el libro. En seis minutos explicá con palabras propias por qué ese entero puede depender del índice. Reconstruí de memoria la línea que se perdería si quitaras el supuesto.
+En cuatro minutos escribí de memoria en inglés qué suponés y qué debés demostrar en el paso de una inducción simple que empieza en cero. Después abrí [Levin, cuarta edición, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), en inglés. Buscá la prueba del ejemplo 4.5.3. Durante ocho minutos ubicá la base, la hipótesis y el primer uso algebraico de esa hipótesis. Anotá el índice, la letra que representa un entero y la meta. Cerrá el libro. En seis minutos explicá con palabras propias por qué ese entero puede depender del índice. Reconstruí de memoria la línea que se perdería si quitaras el supuesto.
 
 Guardá tu ficha y retomá en B con una hoja en blanco.
 

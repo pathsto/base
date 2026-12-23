@@ -11,7 +11,7 @@ Abrí el [capítulo 5](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05
 1. En §5.4, «Adjacency Lists», ¿en qué lista guarda Erickson cada arista de un grafo dirigido? Anotá el largo de la lista de cada nodo del dominio y sumalos. ¿Qué número de Lógica 11 te da?
 2. En «Adjacency Matrices», buscá la frase sobre cuánto espacio ocupa la matriz «regardless of how many edges the graph actually has». Armá a mano la matriz del dominio, con las filas y las columnas en el orden de `nodos.csv` y el origen en la fila. ¿Cuántas casillas tienen un 1 y cuántas un 0? ¿Qué filas tienen solo ceros? ¿Qué columnas?
 3. En la tabla 5.1, buscá las filas «List v's (out-)neighbors» y «Space». Para las listas, Erickson escribe 1 + deg(v), no solo deg(v). ¿Qué cuenta ese 1? Usá el caso de dc-01 en la búsqueda desde ana.
-4. En §5.5, «Analysis», Erickson dice cuántas veces se ejecuta el lazo marcado (†) y cuánto cuesta la búsqueda si el grafo está en una matriz. ¿A cuál de las cuentas de la clase corresponde el lazo (†)? Erickson escribe una cota con V², y en la lectura 2 desde ana dio 12 · 13. ¿Por qué no coinciden, y por qué no se contradicen?
+4. En §5.5, «Analysis», Erickson dice cuántas veces se ejecuta el bucle marcado (†) y cuánto cuesta la búsqueda si el grafo está en una matriz. ¿A cuál de las cuentas de la clase corresponde el bucle (†)? Erickson escribe una cota con V², y en la lectura 2 desde ana dio 12 · 13. ¿Por qué no coinciden, y por qué no se contradicen?
 5. En §5.6, «Disconnected Graphs», está *WFSAll*, y en la figura 6.2 del capítulo 6, *DFSAll*. ¿Qué dice Erickson de cuántas veces marca cada nodo y mete cada arista en la bolsa? Leé el párrafo que sigue a la figura 6.2 sobre cuántos «components» puede encontrar en un grafo dirigido. En el dominio, recorriendo `nodos.csv` en orden, ¿en qué nodos empieza una búsqueda? ¿Y si lo recorrieras de abajo hacia arriba?
 
 **Para retomar**, guardá la matriz y tus respuestas. Al volver, explicá sin mirar por qué la búsqueda desde ana mira 156 casillas con matriz y 14 aristas con listas.
@@ -22,7 +22,7 @@ Abrí *Mathematics for Computer Science*, de Lehman, Leighton y Meyer, en la [re
 
 1. En §13.7.2, la definición 13.7.9 da O con una constante c y un umbral x₀. ¿Qué papel cumple cada uno? En la proposición 13.7.10, ¿qué c y qué x₀ eligen? Con tus palabras, mostrá con c y n₀ explícitos que la cuenta con listas desde el nodo 1 de la cadena, 2n − 1, es O(n), y que la cuenta con listas desde el nodo 1 del grafo todos con todos, n + n(n − 1), es O(n²).
 2. Mostrá que n² no es O(n): para cualquier c y cualquier n₀ que alguien proponga, encontrá un n ≥ n₀ con n² > c · n.
-3. En §13.7.4, «Constant Confusion», leé el falso teorema 13.7.14 y su falsa demostración. ¿Dónde está el error? Relacionalo con el razonamiento que el video deja planteado, un lazo de n vueltas por el costo de lo de adentro, y con las búsquedas separadas en la cadena, que suman n(n + 1)/2 llamadas.
+3. En §13.7.4, «Constant Confusion», leé el falso teorema 13.7.14 y su falsa demostración. ¿Dónde está el error? Relacionalo con el razonamiento que el video deja planteado, un bucle de n vueltas por el costo de lo de adentro, y con las búsquedas separadas en la cadena, que suman n(n + 1)/2 llamadas.
 4. Abrí de colaboradores de Wikipedia [Cota superior asintótica](https://es.wikipedia.org/w/index.php?title=Cota_superior_asint%C3%B3tica&oldid=172484064), en castellano, sección «Ejemplos». Comprobá con x = 3 y con x = 4 el umbral que da para x + 10 ≤ x². Después mostrá que x + 10 también es O(x), con un c y un x₀ que elijas. ¿Qué dice eso de una cota O que es cierta pero no ajustada?
 
 **Para retomar**, guardá tu respuesta al punto 3. Al volver, decí sin mirar qué tienen que cumplir c y n₀.
@@ -85,7 +85,7 @@ if args == ["--todo"]:
             buscar_listas(v)
         if v not in con_m:
             buscar_matriz(v)
-    print("barrido total: el lazo revisa", len(nodos), "nodos y empieza en", ", ".join(empiezan))
+    print("barrido total: el bucle revisa", len(nodos), "nodos y empieza en", ", ".join(empiezan))
 elif len(args) == 1 and args[0] in salen:
     buscar_listas(args[0])
     buscar_matriz(args[0])
