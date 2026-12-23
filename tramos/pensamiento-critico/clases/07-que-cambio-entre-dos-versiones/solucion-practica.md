@@ -30,7 +30,7 @@ Las cuatro filas admiten otro resultado, si diste la razón:
 - **La tercera.** También vale «son hechos distintos», si leíste la frase como la hora del aviso. En la clase 6 comparaste el cierre con el aviso y eran dos hechos. Acá comparás el cierre con una frase que se puede leer de dos maneras.
 - **La cuarta.** También vale «no alcanza para comparar» o «son hechos distintos», si leíste que el problema se resolvió a las 4:06. El aviso dice cuándo se publicó, no cuándo se resolvió.
 
-Lo que no vale es «la noticia se equivocó por tres minutos» o «por seis».
+En ninguna fila vale un resultado sin su razón, ni «la noticia se equivocó» por tres, seis o veinticuatro minutos. Tampoco vale «el problema se resolvió a las 08:06, porque las horas coinciden».
 
 1. **De dónde sale.** La noticia enlaza la página de estado. Que las horas sean iguales encaja con que la haya tomado de ahí. No es una segunda medición del final. Además, la frase puede leerse como la hora en que se resolvió, y el aviso no da esa hora.
 2. **Las duraciones.** De 2:30 a 4:06 hay unos 96 minutos. De 06:27 a 07:42 hay 75. La primera cuenta va hasta un aviso; la segunda, hasta que se deshizo el último cambio. Ninguna de las dos es «la» duración del corte para cada persona.
@@ -86,7 +86,7 @@ Si pusiste «la versión de hoy es la correcta porque la corrigieron», revisá 
 1. *The Verge*, versión actualizada a las 08:36 UTC del 21 de junio de 2022: la empresa informó que resolvió el problema a las 4:06AM ET. Página de estado de Cloudflare: aviso *Resolved* publicado a las 08:06 UTC.
 2. Coinciden la hora de la noticia y la del aviso: las 4:06AM ET de junio son las 08:06 UTC. El aviso no dice a qué hora se resolvió.
 3. Explicaciones: la noticia tomó la hora de la página de estado, o del tuit de la empresa que se ve en la copia del 22 de junio.
-4. La primera la apoya que esa frase enlace la página. La segunda la apoyaría que el tuit tenga la misma hora, y la debilitaría que tenga otra.
+4. La primera la apoya que esa frase enlace la página. La segunda se debilitaría si el tuit tuviera otra hora. Si tuviera la misma, seguiría siendo posible, pero eso no la separa de la primera.
 5. No se sabe por esta vía cuándo volvió el servicio para cada persona. Lo diría una medición del tráfico hecha por otros.
 
 **Una diferencia**

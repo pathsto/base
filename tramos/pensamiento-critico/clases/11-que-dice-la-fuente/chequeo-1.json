@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un asistente dice: «El museo tiene guardarropa [folleto, página 2]». Leés el folleto completo. La página 2 habla de los horarios y el guardarropa no aparece en ninguna parte. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que el museo no tiene guardarropa, porque la cita resultó falsa",
+        "Que el museo tiene guardarropa, porque el folleto no lo niega",
+        "Que el folleto no lo dice, y que puede haber guardarropa o no"
+      ],
+      "correcta": 2,
+      "explicacion": "El folleto no habla del guardarropa. Eso alcanza para no apoyarte en él, y para nada más. El error más probable es dar el dato por falso, porque encontrar una cita mala enoja y dan ganas de tachar todo. Que la cita falle muestra un problema de la respuesta, no del museo. Tomar el silencio como un sí es el mismo error al revés. Para saberlo, preguntarías en el museo."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un asistente dice: «Los feriados, la pileta cierra a las 14 [cartel]». El cartel dice: «Abierto todos los días de 9 a 20, incluso feriados». ¿Qué marca lleva la frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "No lo dice, porque el cartel no nombra las 14",
+        "Lo contradice, porque los feriados abre hasta las 20",
+        "Lo dice, porque el cartel habla de los feriados"
+      ],
+      "correcta": 1,
+      "explicacion": "Si los feriados está abierto hasta las 20, no puede cerrar a las 14. El error más probable es buscar el número 14, no encontrarlo y marcar «no lo dice». Un pasaje puede contradecir una frase sin repetir sus palabras. Que los dos textos nombren los feriados solo muestra que hablan del mismo tema."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Escribí de memoria las tres marcas y qué anotás al lado de cada una. Después explicá con un ejemplo tuyo por qué «no lo dice» no es lo mismo que «es falso».",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo dice: copio el pasaje que la sostiene. Lo contradice: copio el pasaje que no puede ser cierto si la frase lo es. No lo dice: anoto qué partes leí. Ejemplo: el menú de un bar no dice si hay wifi. Puede haber igual.",
+      "explicacion": "Revisá tu ejemplo: la fuente tiene que quedarse callada sobre el dato. Si tu ejemplo tiene una frase que choca con el dato, es una contradicción. Lo que más se olvida es anotar dónde buscaste. Sin eso, otra persona no puede saber si faltaba o si no llegaste a leerlo."
+    }
+  ]
+}

@@ -243,6 +243,28 @@
       "revisado": null
     },
     {
+      "id": "fever",
+      "titulo": "FEVER: a Large-scale Dataset for Fact Extraction and VERification (NAACL 2018)",
+      "autor": "James Thorne, Andreas Vlachos, Christos Christodoulopoulos y Arpit Mittal",
+      "url": "https://aclanthology.org/N18-1074/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé el resumen y la sección 3.2 para ver cómo se decide si una fuente sostiene una afirmación, la refuta o no trae información suficiente.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "citas-buscadores",
+      "titulo": "Evaluating Verifiability in Generative Search Engines (Findings de EMNLP 2023)",
+      "autor": "Nelson F. Liu, Tianyi Zhang y Percy Liang",
+      "url": "https://aclanthology.org/2023.findings-emnlp.467/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé el resumen para ver cuántas citas de cuatro buscadores con modelos sostenían su frase a comienzos de 2023.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "cautela",
       "titulo": "Academic Phrasebank: Being cautious (sin edición indicada)",
       "autor": "John Morley, The University of Manchester",

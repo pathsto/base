@@ -1,5 +1,5 @@
 ---
-original: 08877fc4630c
+original: d97119e3daf0
 ---
 # Which facts need proof (8 min)
 
@@ -17,7 +17,7 @@ First cut each sentence into parts that say just one thing. Give each part a mar
 - **I have support.** Besides the answer, there's something that shows it. Note what it is.
 - **Not a fact.** It's a judgement or a piece of advice. It can't be checked, but it may rest on facts: note which ones.
 
-If a part comes from others, it's a **conclusion**. When you haven't checked it separately, give it “I have support” only if all the facts it comes from have it and they're enough. Otherwise, “needs proof.”
+If a part comes from others, it's a **conclusion**. When you haven't checked it separately, give it “I have support” only if all the facts it comes from have it and they're enough. Otherwise, “needs proof.” Advice is still “not a fact,” even if it comes from other parts.
 
 “Everyone knows that” isn't support. Many people said the thing about the mirror too.
 

@@ -1,0 +1,28 @@
+{
+  "original": "aa8876cc73a1",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An assistant says: “The museum has a cloakroom [leaflet, page 2].” You read the whole leaflet. Page 2 is about the opening hours and the cloakroom doesn't appear anywhere. What do you note?",
+      "opciones": [
+        "That the museum has no cloakroom, because the citation turned out false",
+        "That the museum has a cloakroom, because the leaflet doesn't deny it",
+        "That the leaflet doesn't say, and there may be a cloakroom or not"
+      ],
+      "explicacion": "The leaflet isn't about the cloakroom. That's enough for you not to rely on it, and for nothing more. The most likely mistake is to take the fact as false, because finding a bad citation is annoying and makes you want to cross everything out. The failed citation shows a problem with the answer, not with the museum. Taking silence as a yes is the same mistake the other way around. To find out, you'd ask at the museum."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. An assistant says: “On public holidays, the pool closes at 14 [sign].” The sign says: “Open every day from 9 to 20, including public holidays.” Which mark does the sentence get?",
+      "opciones": [
+        "Doesn't say it, because the sign doesn't mention 14",
+        "Contradicts it, because on holidays it's open until 20",
+        "Says it, because the sign talks about public holidays"
+      ],
+      "explicacion": "If it's open until 20 on public holidays, it can't close at 14. The most likely mistake is to look for the number 14, not find it and mark “doesn't say it.” A passage can contradict a sentence without repeating its words. Both texts mentioning public holidays only shows that they're about the same topic."
+    },
+    "c1-3": {
+      "enunciado": "Write from memory the three marks and what you note next to each one. Then explain with an example of your own why “doesn't say it” isn't the same as “it's false.”",
+      "respuesta_modelo": "Says it: I copy the passage that supports it. Contradicts it: I copy the passage that can't be true if the sentence is. Doesn't say it: I note which parts I read. Example: a café's menu doesn't say whether there's wifi. There may be some anyway.",
+      "explicacion": "Check your example: the source has to stay silent about the fact. If your example has a sentence that clashes with the fact, it's a contradiction. What people forget most is to note where they looked. Without that, another person can't tell whether it was missing or you didn't get to read it."
+    }
+  }
+}

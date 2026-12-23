@@ -1,0 +1,28 @@
+{
+  "original": "d094e3127eda",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about sentence (d): “If you don't like the game, the shop exchanges it.” The section cited says: “If a piece is missing, the shop exchanges the game.” Which mark did you give it and why?",
+      "respuesta_modelo": "Doesn't say it. The source is about a game with a missing piece and the sentence is about one you don't like. It doesn't say they'd exchange it in that case, or that they wouldn't. Before counting on the exchange, I'd ask at the shop.",
+      "explicacion": "There are two likely mistakes. One is to put “says it” because the section is about exchanges and almost all the words match. The other is to put “contradicts it,” as if the text said “only if a piece is missing.” That word isn't there. The shop may well not exchange it, but that no longer comes from the rules."
+    },
+    "c2-2": {
+      "enunciado": "A complete fictional review: “The play is entertaining for the first ten minutes. After that I wanted to leave. I don't recommend it.” An assistant sums it up: “The review recommends the play: it says it ‘is entertaining’.” Which mark does the summary get?",
+      "opciones": [
+        "Says it: the words in quotation marks are in the review",
+        "Doesn't say it: a review gives opinions and can't be checked",
+        "Contradicts it: the review ends with “I don't recommend it”"
+      ],
+      "explicacion": "The quote is word for word and it's trimmed: the ten minutes and the ending are missing. The most likely mistake is to check that the words exist and stop there. Whether the play is good is an opinion. What the review says, on the other hand, is checked by reading it."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An assistant says: “The course starts on March 4 [program, page 3].” Page 3 has the prices. Page 1 says: “First class: March 4.” What do you do?",
+      "opciones": [
+        "I use the date and correct the citation: it's on page 1",
+        "I rule out the date: the page cited doesn't have it",
+        "I leave it all as it is: the program gives that date"
+      ],
+      "explicacion": "The program supports the date, and the reference leads somewhere else. The most likely mistake is to rule out the fact because it wasn't on the page cited. Leaving it as it is brings a problem too: anyone who wants to check it will go to page 3 and won't find it."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "1549342c4531",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An assistant says a pharmacy is open 24 hours and gives you the address. You walked past the door and the address is right. You didn't look at anything else. What do you note about the opening hours?",
+      "opciones": [
+        "I have support: the answer got the address right",
+        "Needs proof: the address says nothing about the hours",
+        "It's false: if it were true, you'd have seen it in passing"
+      ],
+      "explicacion": "Each fact is supported separately. The most likely mistake is to stretch the correct address to cover the hours. Ruling it out doesn't work either: the case says you didn't look at anything else. You'd check it with the sign on the door or a phone call."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. At a lighthouse, anyone who wants to signs the visitors' book. On May 3 there are no signatures. A guide writes: “Nobody came that day.” Does the book show it? What would you write?",
+      "respuesta_modelo": "It doesn't show it. Signing is optional, so people may have come and not signed. I'd write: “On May 3 there are no signatures in the book.” To find out whether anyone came, I'd look for another record, such as the tickets sold.",
+      "explicacion": "“It isn't written down” and “it didn't happen” are two different things. The most likely mistake is to read the empty line as if it said “zero visits.” It would be different if each person had to sign to get in and someone checked."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “Let's buy the used tent: it's in good condition and costs half as much as a new one.” You open it and there's a tear in the roof. The price is what they said. What happens to the conclusion?",
+      "opciones": [
+        "It loses one of its two reasons and has to be thought through again",
+        "It's now proven that buying the tent is a bad idea",
+        "It stays just as firm, because the price was right"
+      ],
+      "explicacion": "One premise fell and the other still stands. It may be worth it anyway, if the repair is cheap, but no longer for the reasons the argument gave. The most likely mistake is to go from “this reason is false” to “the conclusion is false.”"
+    }
+  }
+}

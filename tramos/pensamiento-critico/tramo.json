@@ -103,6 +103,7 @@
     {
       "numero": 11,
       "titulo": "Qué dice en realidad la fuente",
+      "carpeta": "11-que-dice-la-fuente",
       "practica": "Cotejar las citas de la respuesta con el informe de Cloudflare en inglés. Señalar el pasaje que refuta cada error."
     },
     {

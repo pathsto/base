@@ -14,7 +14,7 @@ Primero cortá cada frase en partes que digan una sola cosa. A cada parte le pon
 - **Tengo apoyo.** Además de la respuesta hay algo que lo muestra. Anotá qué es.
 - **No es un dato.** Es una valoración o un consejo. No se comprueba, pero puede apoyarse en datos: anotá en cuáles.
 
-Si una parte sale de otras, es una **conclusión**. Cuando no la comprobaste aparte, ponele «tengo apoyo» solo si lo tienen todos los datos de los que sale y si con ellos alcanza. Si no, «falta prueba».
+Si una parte sale de otras, es una **conclusión**. Cuando no la comprobaste aparte, ponele «tengo apoyo» solo si lo tienen todos los datos de los que sale y si con ellos alcanza. Si no, «falta prueba». Un consejo sigue siendo «no es un dato», aunque salga de otras partes.
 
 «Eso lo sabe todo el mundo» no es un apoyo. Lo del espejo también lo decía mucha gente.
 
