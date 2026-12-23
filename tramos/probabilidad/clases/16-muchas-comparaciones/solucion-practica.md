@@ -50,7 +50,7 @@ Nadie cambió a las personas ni los libros entre una columna y la otra. Cambió 
 
 El promedio de la tanda fue 1,043, y lo común es que quede entre 0,94 y 1,06.
 
-Fijate en la última fila: 27 queda fuera de su rango. No se cambió por otra. Es la primera que salió. Mirando solo esa fila, 27 o más sale en menos de 1 de cada 100 intentos. Pero miramos cinco filas, y que alguna se salga de su rango pasa en unos 19 de cada 100. Es el tema de esta clase.
+Fijate en la última fila: 27 queda fuera de su rango. No se cambió por otra. Es la primera que salió. Mirando solo esa fila, 27 o más sale en menos de 1 de cada 100 intentos. Pero miramos cinco filas, y que alguna se salga de su rango pasa en unos 18 de cada 100. Es el tema de esta clase.
 
 Las cinco repeticiones, de 344 a 386, están dentro del rango de la primera fila. Con la segunda regla se esperan 122 tandas en cero. En la tanda del programa hubo 116, y lo común es entre 102 y 142.
 

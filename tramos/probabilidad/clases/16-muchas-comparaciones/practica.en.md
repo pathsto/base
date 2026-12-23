@@ -64,7 +64,7 @@ Batch 2
 
 Drawing a trio means choosing one of 20 equal cases. The spreadsheet picks a number from 1 to 20, and 1 stands for trio 456.
 
-**Before you start.** A cell is named by its column and its row: A4 is column A, row 4. `A4:T4` is every cell from A4 to T4. A formula starts with `=`. Here the inputs of a function are separated with semicolons, as in spreadsheets set to use a decimal comma. If yours uses a decimal point and shows an error, try commas: `RANDBETWEEN(1,20)`. If it says it doesn't know the name of a function, use the English name.
+**Before you start.** A cell is named by its column and its row: A4 is column A, row 4. `A4:T4` is every cell from A4 to T4. A formula starts with `=`. In the English formulas, the inputs of a function are separated with commas. If your spreadsheet uses a decimal comma and shows an error, try semicolons: `RANDBETWEEN(1;20)`. If it says it doesn't know the name of a function, use the English name.
 
 Each row, from 4 to 1003, is going to be one batch. Each column, from A to T, is one book.
 
@@ -73,7 +73,7 @@ Each row, from 4 to 1003, is going to be one batch. Each column, from A to T, is
 
 | Cell | In Spanish | With the English names | What it does |
 |---|---|---|---|
-| A4 | `=SI(ALEATORIO.ENTRE(1;20)<=$B$1;1;0)` | `=IF(RANDBETWEEN(1;20)<=$B$1;1;0)` | Draws a whole number from 1 to 20 and gives 1 if it's a finding. The `$` signs make it keep looking at B1 when you copy it |
+| A4 | `=SI(ALEATORIO.ENTRE(1;20)<=$B$1;1;0)` | `=IF(RANDBETWEEN(1,20)<=$B$1,1,0)` | Draws a whole number from 1 to 20 and gives 1 if it's a finding. The `$` signs make it keep looking at B1 when you copy it |
 | U4 | `=SUMA(A4:T4)` | `=SUM(A4:T4)` | How many findings there were in the batch |
 
 3. Copy A4. In the **Name Box**, to the left of the bar where formulas are written, type `A4:T1003` and press Enter: the whole block is selected. Paste. If the spreadsheet warns you that there are already data there, accept replacing them. If yours ends before row 1003, add rows at the end.
@@ -87,11 +87,11 @@ Each row, from 4 to 1003, is going to be one batch. Each column, from A to T, is
 
 | Cell | In Spanish | With the English names | What it does |
 |---|---|---|---|
-| Z4 | `=CONTAR.SI($W$4:$W$1003;Y4)` | `=COUNTIF($W$4:$W$1003;Y4)` | Batches with no finding. Copy it to Z5, Z6 and Z7 |
-| Z8 | `=CONTAR.SI($W$4:$W$1003;">=4")` | `=COUNTIF($W$4:$W$1003;">=4")` | Batches with 4 or more |
+| Z4 | `=CONTAR.SI($W$4:$W$1003;Y4)` | `=COUNTIF($W$4:$W$1003,Y4)` | Batches with no finding. Copy it to Z5, Z6 and Z7 |
+| Z8 | `=CONTAR.SI($W$4:$W$1003;">=4")` | `=COUNTIF($W$4:$W$1003,">=4")` | Batches with 4 or more |
 | Z9 | `=SUMA(Z4:Z8)` | `=SUM(Z4:Z8)` | Check: it has to be 1000 |
 | Z10 | `=PROMEDIO(W4:W1003)` | `=AVERAGE(W4:W1003)` | Findings per batch, on average. If it's 20 or 0, you fixed the column without putting 1 back in B1: put 1 and copy to W4 again |
-| Z12 | `=CONTAR.SI($U$4:$U$1003;0)` | `=COUNTIF($U$4:$U$1003;0)` | Batches at zero in the column that's still live |
+| Z12 | `=CONTAR.SI($U$4:$U$1003;0)` | `=COUNTIF($U$4:$U$1003,0)` | Batches at zero in the column that's still live |
 
 6. Press F9 five times and note Z12 each time. If F9 does nothing, type anything in an empty cell.
 7. **Before touching anything**, note what you expect Z12 to be with the second rule. Then put `2` in B1 and compare.

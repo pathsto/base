@@ -1,5 +1,5 @@
 ---
-original: 380dde05d017
+original: 1e458bb42dad
 ---
 # To compare your calculations
 
@@ -53,7 +53,7 @@ Nobody changed the people or the books between one column and the other. The rul
 
 The average of the batch was 1.043, and it's common for it to be between 0.94 and 1.06.
 
-Look at the last row: 27 falls outside its range. It wasn't swapped for another. It's the first one that came up. Looking only at that row, 27 or more comes up in fewer than 1 out of every 100 attempts. But we looked at five rows, and at least one falls outside its range in about 19 out of every 100. That's what this class is about.
+Look at the last row: 27 falls outside its range. It wasn't swapped for another. It's the first one that came up. Looking only at that row, 27 or more comes up in fewer than 1 out of every 100 attempts. But we looked at five rows, and at least one falls outside its range in about 18 out of every 100. That's what this class is about.
 
 The five repetitions, from 344 to 386, are within the range of the first row. With the second rule, 122 batches at zero are expected. The program's batch had 116, and it's common to get between 102 and 142.
 
