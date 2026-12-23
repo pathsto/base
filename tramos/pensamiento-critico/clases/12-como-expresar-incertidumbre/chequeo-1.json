@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. En el armario de un club había 12 pelotas el viernes. El lunes hay 10 y el candado está roto. Nadie vio nada. ¿Qué mensaje dejás para la comisión?",
+      "tipo": "opcion",
+      "opciones": [
+        "Robaron dos pelotas del armario durante el fin de semana y rompieron el candado",
+        "Faltan dos pelotas del armario y el candado está roto; no sabemos si fue un robo",
+        "Puede que falten algunas pelotas y que quizás haya pasado algo con el candado"
+      ],
+      "correcta": 1,
+      "explicacion": "Que faltan dos y que el candado está roto se ve. Que haya sido un robo es una explicación, y nadie vio nada: alguien pudo llevárselas prestadas y el candado pudo romperse por otra cosa. El error más probable es la primera, porque arma una historia que cierra. La tercera parece la más cuidadosa, pero pone en duda lo que está contado y no le dice a la comisión qué falta."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un informe dice: «Los resultados deben tomarse con cuidado». No agrega nada más. ¿Qué le falta a esa duda? Escribí las dos preguntas que tendría que contestar.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le falta decir sobre qué es la duda y por qué queda abierta. Por ejemplo: «El total de marzo es aproximado, porque se perdió la planilla de una semana».",
+      "explicacion": "Con la frase original no sabés si desconfiar de todo o de un número. Tampoco si hay un problema o si es una fórmula de costumbre. Si contestaste «le falta un porcentaje», pensá qué harías con él sin saber de qué dato habla."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. La balanza de un correo marcó 3,2 kilos. La probaron esa mañana con una pesa y marcó bien. ¿Cómo lo escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "El paquete pesa 3,2 kilos, según la balanza del correo",
+        "El paquete pesaría unos 3 kilos, aunque habría que ver",
+        "El paquete quizás pese 3,2 kilos, si la balanza no falla"
+      ],
+      "correcta": 0,
+      "explicacion": "Tenés un dato que habla justo de eso y ninguna razón para desconfiar: probaron la balanza esa misma mañana. La tercera es la que más tienta, porque cualquier aparato puede fallar. Pero esa duda vale para todas las balanzas y no dice nada de esta. Si la hubieran encontrado mal calibrada, ahí sí la duda iría, con su razón."
+    }
+  ]
+}
