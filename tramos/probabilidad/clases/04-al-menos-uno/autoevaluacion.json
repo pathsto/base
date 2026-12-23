@@ -1,0 +1,55 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "En una encuesta ficticia, el 40 % lee noticias en el celular, el 35 % escucha radio y el 15 % hace las dos cosas. ¿Qué porcentaje no hace ninguna?",
+      "opciones": [
+        "25 %",
+        "40 %",
+        "60 %"
+      ],
+      "correcta": 1,
+      "explicacion": "Al menos una de las dos: 40 + 35 − 15 = 60 %. Ninguna: 100 − 60 = 40 %. El 25 % sale de restar 75 a 100 sin corregir a quienes se contaron dos veces. El 60 % es la respuesta a «al menos una»: falta el último paso."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Una jugadora ficticia convierte el 75 % de sus penales. Va a patear cuatro. Suponé que son independientes. ¿Qué probabilidad hay de que falle al menos uno?",
+      "opciones": [
+        "68,4 %",
+        "100 %",
+        "42,2 %"
+      ],
+      "correcta": 0,
+      "explicacion": "Convierte los cuatro con probabilidad 0,75 × 0,75 × 0,75 × 0,75 = 0,316. Falla al menos uno: 1 − 0,316 = 0,684, el 68,4 %. El 100 % sale de sumar 25 % cuatro veces, y no es seguro que falle: cerca de 32 de cada 100 veces los convierte todos. El 42,2 % es que falle exactamente uno. La independencia es una suposición: el cansancio o los nervios pueden cambiar el siguiente tiro."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Un supermercado ficticio tiene cinco cajas. Según su registro, en el 60 % de las horas funcionaron todas. El encargado escribe: «En el 40 % de las horas no funcionó ninguna». Corregí la frase y explicá qué negó mal.",
+      "respuesta_modelo": "«En el 40 % de las horas no funcionó al menos una caja». El complemento de «funcionaron todas» es «al menos una no funcionó», no «no funcionó ninguna».",
+      "explicacion": "Negar «todas funcionan» da «alguna no funciona», como se vio en Lógica con los cuantificadores. En ese 40 % entran las horas con una caja parada y también las horas con dos, tres, cuatro o las cinco. El dato no dice cómo se reparten. No hizo falta suponer independencia, porque el 60 % se contó."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Dos vuelos ficticios salen del mismo aeropuerto. Cada uno se cancela el 10 % de los días. Cuando se cancela el primero, el segundo también se cancela 6 de cada 10 veces. ¿Qué probabilidad hay de que se cancele al menos uno?",
+      "opciones": [
+        "19 %",
+        "20 %",
+        "6 %",
+        "14 %"
+      ],
+      "correcta": 3,
+      "explicacion": "Saber que se canceló el primero sube la probabilidad del segundo de 10 % a 60 %: no son independientes. Los dos se cancelan el 60 % de ese 10 %, es decir, el 6 % de los días. Al menos uno: 10 + 10 − 6 = 14 %. El 19 % sale de 1 − 0,9 × 0,9, que supone independencia. El 20 % es la suma sin restar. El 6 % es que se cancelen los dos."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Un pronóstico ficticio da 30 % de probabilidad de lluvia para el sábado y 70 % para el domingo. Alguien concluye: «Suman 100 %, así que es seguro que llueve el fin de semana». ¿Qué está suponiendo? ¿Entre qué valores puede estar la probabilidad de que llueva al menos un día? ¿Cuánto da si los días son independientes?",
+      "respuesta_modelo": "Supone que nunca llueve los dos días. Sin ese dato, puede estar entre 70 % y 100 %. Si los días son independientes, 1 − 0,7 × 0,3 = 79 %.",
+      "explicacion": "Sumar sin restar vale solo si no puede llover los dos días. Si cada vez que llueve el sábado también llueve el domingo, al menos un día da 70 %. Si nunca coinciden, da 100 %. Con independencia, no llueve ninguno con probabilidad 0,7 × 0,3 = 0,21, y al menos uno, 0,79. La frase no es imposible, pero nada en el pronóstico la respalda. Si contestaste solo 79 %, faltó decir que supone independencia."
+    }
+  ]
+}

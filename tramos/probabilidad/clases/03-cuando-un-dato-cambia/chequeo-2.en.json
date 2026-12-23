@@ -1,0 +1,29 @@
+{
+  "original": "9ef7091934a8",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "In a fictional club, 40 people swim and 36 of them rent a locker. In total, 120 people in the club rent a locker. You pick at random someone who rents one. How likely is it that they swim?",
+      "opciones": [
+        "30%",
+        "90%",
+        "33%"
+      ],
+      "explicacion": "You know they rent a locker, so the total is those 120 people. Of them, 36 swim: 36/120 = 30%. The 90% comes from 36/40 and answers the question turned around: of those who swim, how many rent. It’s the most common mistake, because both percentages use the same 36 people. The 33% comes from 40/120 and counts as renters 4 people who swim and don’t rent."
+    },
+    "c2-2": {
+      "enunciado": "Fictional tournament: 30% of the matches were played in the rain and, of those matches, 40% ended in a draw. What share of all the matches was played in the rain and ended in a draw?",
+      "opciones": [
+        "40%",
+        "70%",
+        "12%",
+        "We’d need to know whether rain and a draw are independent"
+      ],
+      "explicacion": "Of every 100 matches, 30 were in the rain, and 40% of those 30 is 12. It’s P(rain) × P(draw | rain) = 0.30 × 0.40 = 0.12. You don’t need to know whether they’re independent, because the 40% is already the conditional: it was counted among the matches in the rain. The 40% on its own forgets that its total is 30 matches, not 100. Adding to get 70% mixes two totals."
+    },
+    "c2-3": {
+      "enunciado": "For the reading’s football club, complete the second route to P(W and H) and say which question the conditional you used answers. The team won 30 of 120 matches, and 24 of those 30 were at home.",
+      "respuesta_modelo": "P(W) × P(H | W) = 30/120 × 24/30 = 0.25 × 0.80 = 0.20, which is 24 of 120. The conditional answers: of the matches won, what share was at home?",
+      "explicacion": "Both routes reach the same cell because the middle total cancels: before it was the 60, now it’s the 30. The conditionals, on the other hand, are different: at home they won 40% and, of the wins, 80% were at home. If you multiplied 0.25 × 0.40, you paired P(W) with P(W | H), which has a different given fact. The conditional has to start from what you’ve already used."
+    }
+  }
+}

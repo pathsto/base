@@ -1,0 +1,76 @@
+{
+  "original": "3fd0a3344a5b",
+  "titulo": "What a 30% means",
+  "objetivos": [
+    "Say whether a probability comes from symmetry, from a record or from a forecast, and what it assumes.",
+    "Write a probability as “so many out of 100” and name what is being repeated.",
+    "Judge a forecast by gathering the cases announced with the same percentage.",
+    "Compare the frequency in 20 repetitions with the prediction, without expecting what was missing to be made up."
+  ],
+  "saber_antes": [
+    "Turning a fraction into a percentage: 60 out of 200 is 30%.",
+    "Negating a condition, as in the Logic and discrete mathematics stage: the opposite of “more than 10” is “10 or less.”",
+    "You don't need to know any probability or programming."
+  ],
+  "entender": [
+    "Why a 30% that doesn't happen wasn't a mistake, and what you would need to gather to judge whoever announced it.",
+    "Why the frequency in 20 rolls can stray quite far from the prediction without the die being loaded."
+  ],
+  "construir": {
+    "que": "Four cards that say where a probability comes from, what is repeated and what it assumes, and a record of two batches of 20 rolls compared with the prediction.",
+    "comprobar": "Cover the percentage on each card and read the rest: you should be able to complete “out of 100 what.” Try the one from the club that says “50%, because you either win or you don't”: if you ended up with a supported number, check where you got it."
+  },
+  "bibliografia": {
+    "irizarry-probabilidad": {
+      "para_que": "In Spanish, with an English edition linked from the practice. Link only. The practice uses §13.1.1, three paragraphs with the two ways of defining a probability."
+    },
+    "im-repetir": {
+      "para_que": "In Spanish, with an English edition linked from reading 3. The game of rolling a 1 or a 2 and the frequency written down after each roll come from here. The summary explains why a streak doesn't change the next roll."
+    },
+    "nws-lluvia": {
+      "para_que": "One page. It says what counts as rain and what a 40% does not mean."
+    },
+    "aemet-lluvia": {
+      "para_que": "In Spanish, link only. Look for “Probabilidad de precipitación” (probability of precipitation) and compare it with what the U.S. service counts."
+    },
+    "puntuacion-brier": {
+      "para_que": "In Spanish, with an English edition. More advanced than this class. In the English edition, read the 80% example under “Reliability”; you can skip the formulas."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The rain that never came · 8 min",
+      "texto": "Fictional case. On Monday, an app announced a 30% chance of rain in your neighborhood from 12 to 6 p.m. It didn't rain. Your neighbor says: “They got it wrong.” Without looking anything up, write what you would answer, what that 30% means to you and what you would have to look at to know whether the app forecasts well. Keep it: you'll review it at the end."
+    },
+    "lectura": {
+      "titulo": "Thirty out of a hundred what? · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "How to judge a forecast · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "Twenty rolls aren't a hundred · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Where it comes from and what is repeated · 110 min"
+    },
+    "error": {
+      "titulo": "The co-op's report · 15 min"
+    },
+    "final": {
+      "titulo": "New cases on your own · 20 min"
+    },
+    "entrega": {
+      "titulo": "Your 30%, before and after · 15 min"
+    }
+  }
+}

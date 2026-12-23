@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un sensor de heladera avisa si la temperatura es mayor o igual al umbral, que es 8 grados. Marca justo 8. Alguien la revisa y anda bien. ¿Qué fue ese resultado?",
+      "tipo": "opcion",
+      "opciones": [
+        "Un falso positivo",
+        "Un falso negativo",
+        "Un acierto sin aviso"
+      ],
+      "correcta": 0,
+      "explicacion": "Con 8 y umbral 8 hay empate, y la regla dice que se avisa. Hubo aviso y no había problema: falso positivo. Si elegiste la tercera, usaste la regla «mayor que», que en el empate no avisa. Un falso negativo sería lo contrario: una heladera con problema y sin aviso."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Seis lavarropas con puntaje de desgaste ya se revisaron. Con falla: 4, 7 y 9. Sin falla: 2, 5 y 7. Se avisa si el puntaje es mayor o igual a 7. ¿Cuántos falsos positivos y cuántos falsos negativos hay?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Un falso positivo, el lavarropas sin falla con 7. Un falso negativo, el lavarropas con falla con 4.",
+      "explicacion": "Avisa por los dos que tienen 7 y por el de 9. De esos tres, uno no tenía falla. Sin aviso quedan 2, 4 y 5, y el de 4 tenía falla. Si te dio 0 falsos positivos y 2 falsos negativos, dejaste afuera los empates. Control: con falla hay 3, dos con aviso y uno sin."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Con los mismos casos y la misma regla, se sube el umbral. ¿Qué puede pasar con los errores?",
+      "tipo": "opcion",
+      "opciones": [
+        "Bajan los dos, porque la regla es más exigente",
+        "Suben los falsos positivos y bajan los falsos negativos",
+        "Bajan los falsos positivos y suben los falsos negativos"
+      ],
+      "correcta": 2,
+      "explicacion": "Con un umbral más alto se avisa por menos casos, así que hay menos avisos de más y se escapan más problemas. También puede quedar todo igual, si no había ningún puntaje en el medio. La primera es la que más tienta: «más exigente» suena a «mejor». Pero es exigente para avisar, no para encontrar."
+    }
+  ]
+}

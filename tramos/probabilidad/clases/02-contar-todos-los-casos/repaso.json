@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "En una oficina ficticia, 14 personas viajan en colectivo y 11 en tren. Entre las dos listas hay 20 personas distintas. ¿Cuántas usan los dos transportes?",
+      "opciones": [
+        "25",
+        "3",
+        "5"
+      ],
+      "correcta": 2,
+      "explicacion": "14 + 11 = 25 cuenta dos veces a quienes están en las dos listas. Como las personas distintas son 20, sobran 25 − 20 = 5, y esas son las que se repiten. Es la cuenta de la unión de conjuntos: se suma y se resta la intersección. Si contestaste 3, restaste 14 − 11, que solo compara el tamaño de las listas."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál es la negación de «salió cara en las dos tiradas»?",
+      "opciones": [
+        "En al menos una de las tiradas no salió cara",
+        "En ninguna de las dos tiradas salió cara",
+        "Salió cara en una sola de las tiradas"
+      ],
+      "correcta": 0,
+      "explicacion": "Para que «en las dos» falle alcanza con que falle una. Eso incluye que falle una sola y que fallen las dos. «En ninguna» deja afuera los casos en que salió cara una vez, y «en una sola» deja afuera el caso en que no salió nunca. Al negar un «y», queda un «o»: no salió en la primera o no salió en la segunda."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Un registro ficticio dice que 9 de las últimas 36 entregas llegaron tarde. ¿Cuántas son de cada 100, en esa proporción? ¿Qué tendría que seguir igual para usar ese número el mes que viene?",
+      "respuesta_modelo": "9 ÷ 36 = 0,25, o sea 25 de cada 100. Sirve para el mes que viene si las entregas se parecen a las del registro: el mismo recorrido, el mismo transporte, horarios parecidos.",
+      "explicacion": "Se divide la parte por el total y se multiplica por 100. También se puede simplificar: 9 de 36 es 1 de 4. Si te dio 400, dividiste al revés, 36 ÷ 9. El número sale de lo que ya pasó. Si cambia el recorrido o el transporte, el registro habla de otra situación. En esta clase los números van a salir de otro lado: de contar los casos posibles."
+    }
+  ]
+}

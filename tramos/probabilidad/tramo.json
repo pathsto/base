@@ -33,26 +33,31 @@
     {
       "numero": 1,
       "titulo": "Qué quiere decir un 30 %",
+      "carpeta": "01-que-quiere-decir-un-30",
       "practica": "Revisar en Ciencia de datos, de Irizarry, el §13.1.1 (frecuencia relativa). Decir de dónde sale el número en tres casos (un dado, un registro de colectivos demorados y un pronóstico), reescribirlo como «tantas de cada cien» y nombrar qué se repite. Tirar un dado 20 veces y comparar con lo previsto."
     },
     {
       "numero": 2,
       "titulo": "Contar todos los casos",
+      "carpeta": "02-contar-todos-los-casos",
       "practica": "Comparar la lista, la tabla y el árbol de la lección 8 de Illustrative Mathematics, grado 7, unidad 8. Contar a mano turnos y menús, primero cuando importa el orden y después cuando no. Buscar un caso contado dos veces y otro donde los resultados no son igual de probables."
     },
     {
       "numero": 3,
       "titulo": "Cuando un dato cambia la probabilidad",
+      "carpeta": "03-cuando-un-dato-cambia",
       "practica": "Leer los §§13.3 a 13.5.2 de Ciencia de datos, de Irizarry, y ubicar dónde el ejemplo del juicio supone independencia. Armar una tabla de dos entradas con datos ficticios de lluvia y ausencias. Calcular las dos condicionales, la de A dado B y la de B dado A, y explicar por qué difieren. Multiplicar para obtener la probabilidad de que pasen las dos cosas y comprobarla en la tabla."
     },
     {
       "numero": 4,
       "titulo": "Al menos uno",
+      "carpeta": "04-al-menos-uno",
       "practica": "Seguir la regla de la adición en Ciencia de datos, de Irizarry, §13.5.3, y el complemento en «Paradoja del cumpleaños» de Wikipedia. Con la multiplicación de la clase 3, calcular la probabilidad de que falle al menos una de tres entregas independientes y comprobarla con un árbol que tenga la probabilidad de cada rama. Marcar en un diagrama de conjuntos qué se contó dos veces y decir qué cambia si las entregas comparten camión."
     },
     {
       "numero": 5,
       "titulo": "De la tasa base a la alarma",
+      "carpeta": "05-de-la-tasa-base-a-la-alarma",
       "practica": "Rehacer con personas contadas, sin fórmula, el ejemplo de los alcoholímetros de «Falacia de la frecuencia base» de Wikipedia. Repetir la tabla con una alarma de humo ficticia: predecir cuántos avisos son ciertos, calcularlo y volver a calcularlo con una tasa base diez veces menor."
     },
     {
@@ -70,6 +75,7 @@
     {
       "numero": 8,
       "titulo": "Dónde poner el umbral",
+      "carpeta": "08-donde-poner-el-umbral",
       "practica": "Leer «Punto de corte» en «Sensibilidad y especificidad» de Wikipedia. Con 20 mensajes ficticios ya clasificados y un puntaje para cada uno, contar los errores con tres umbrales. Asignar un costo a cada tipo de error, elegir un umbral y mostrar qué costo o qué tasa base cambiaría la elección."
     },
     {
