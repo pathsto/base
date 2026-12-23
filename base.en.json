@@ -1,5 +1,5 @@
 {
-  "original": "335ab1b357c6",
+  "original": "b14f48870b25",
   "titulo": "Shared Paths To stages",
   "descripcion": "Stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
   "tramos": {
@@ -14,6 +14,9 @@
     },
     "escritura": {
       "titulo": "Writing and technical communication"
+    },
+    "probabilidad": {
+      "titulo": "Probability and statistics"
     },
     "modelos-ia": {
       "titulo": "How AI models work"

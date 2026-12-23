@@ -1,6 +1,6 @@
 # Tramos comunes de Paths To
 
-**Shared stages of [Paths To](https://pathsto.org): critical thinking, programming, logic, writing and how AI models work, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica, escritura y cómo funcionan los modelos de IA, que usan varios caminos, en español y en inglés.**
+**Shared stages of [Paths To](https://pathsto.org): critical thinking, programming, logic, writing, probability and how AI models work, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica, escritura, probabilidad y cómo funcionan los modelos de IA, que usan varios caminos, en español y en inglés.**
 
 Para sumarte, mirá [CONTRIBUTING.md](CONTRIBUTING.md). Cómo validarlo en tu máquina: [abajo](#cómo-contribuir).
 
@@ -18,9 +18,10 @@ Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada cam
 | `programacion` · Resolución de problemas y programación | ninguna | |
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
+| `probabilidad` · Probabilidad y estadística | Lógica | |
 | `modelos-ia` · Cómo funcionan los modelos de IA | Programación y Lógica | |
 
-Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cómo funcionan los modelos de IA tiene el plan en borrador y todavía no tiene clases. Programación tiene dieciséis clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
+Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Probabilidad y estadística y Cómo funcionan los modelos de IA tienen el plan en borrador y todavía no tienen clases. Programación tiene dieciséis clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 ## Cómo sumar un tramo a un camino
 
