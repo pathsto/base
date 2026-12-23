@@ -35,7 +35,8 @@
     {
       "numero": 1,
       "titulo": "Adivinar qué sigue",
-      "practica": "Tapar un texto y adivinar palabra por palabra qué sigue, anotando cuántos intentos hizo falta. Armar a mano una tabla con un puntaje para cada opción y separar qué partes son reglas que escribió una persona y qué partes son números sacados de ejemplos."
+      "practica": "Tapar un texto y adivinar palabra por palabra qué sigue, anotando cuántos intentos hizo falta. Armar a mano una tabla con un puntaje para cada opción y separar qué partes son reglas que escribió una persona y qué partes son números sacados de ejemplos.",
+      "carpeta": "01-adivinar-que-sigue"
     },
     {
       "numero": 2,
