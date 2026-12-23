@@ -114,7 +114,8 @@
     {
       "numero": 15,
       "titulo": "Depurar por hipótesis",
-      "practica": "Localizar un error plantado: comparar la traza esperada con la real a mitad del tramo sospechoso y acotarlo por mitades. Registrar qué hipótesis descarta cada caso y repetir tras corregir."
+      "practica": "Localizar un error plantado: comparar la traza esperada con la real a mitad del tramo sospechoso y acotarlo por mitades. Registrar qué hipótesis descarta cada caso y repetir tras corregir.",
+      "carpeta": "15-depurar-por-hipotesis"
     },
     {
       "numero": 16,

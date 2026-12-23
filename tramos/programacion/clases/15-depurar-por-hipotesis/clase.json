@@ -1,0 +1,157 @@
+{
+  "id": "programacion/15",
+  "titulo": "Depurar por hipótesis",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 14 de Programación, escribí lo esperado a partir del pedido y reconocé un caso que muestra que un programa no cumple.",
+    "De la clase 13 de Programación, seguí una llamada a una función y decí qué recibe y qué devuelve.",
+    "De la clase 12 de Programación, seguí un bucle vuelta por vuelta y decí cuánto tiene que valer un contador en cada una."
+  ],
+  "entender": [
+    "Por qué el lugar donde se ve una falla puede no ser el lugar donde nace.",
+    "Qué descarta cada valor que mirás, y cuándo buscar por mitades puede dejar un error sin encontrar.",
+    "Por qué arreglar el caso que falló no alcanza para decir que el programa quedó corregido."
+  ],
+  "construir": {
+    "que": "Un registro de depuración de un programa ajeno, con hipótesis escritas antes de mirar, la línea donde nace la falla, la corrección y todas las pruebas repetidas.",
+    "comprobar": "El programa del laberinto corregido da 400, 900 y 850 en sus tres pruebas, y 300 cuando una misma pulsera entra tres veces. Restar 50 al resultado también arregla la tercera, pero la primera da 350: si tus pruebas no lo muestran, no repetiste las que andaban."
+  },
+  "objetivos": [
+    "Escribir una hipótesis con el lugar, el valor que se vería si fuera cierta y el que la descarta, antes de mirar.",
+    "Elegir qué valor mirar para partir en dos lo que falta y registrar qué queda después de cada mirada.",
+    "Distinguir dónde se ve una falla de dónde nace, también entre funciones y dentro de un bucle.",
+    "Corregir la causa con un cambio por vez y repetir todas las pruebas, sin los `print` que agregaste para mirar.",
+    "Decidir si una corrección ajena vale para cualquier entrada del pedido o solo para el caso que falló."
+  ],
+  "requiere": [
+    "programacion/14"
+  ],
+  "minutos": 297,
+  "bibliografia": [
+    {
+      "ref": "mit-depurar",
+      "grupo": "base",
+      "para_que": "En inglés, con ejemplos en otro lenguaje, TypeScript. Leé «Find the bug using the scientific method» y «Don’t fix yet». ¿Qué cuatro cosas propone anotar en cada intento? Compará con las columnas de tu registro."
+    },
+    {
+      "ref": "biseccion",
+      "grupo": "base",
+      "para_que": "En inglés. Leé solo «Monotonicity». Explica con versiones de un programa lo que viste con las vueltas de un bucle: ¿qué encuentra la búsqueda si hay más de un cambio?"
+    },
+    {
+      "ref": "regresion",
+      "grupo": "base",
+      "para_que": "En inglés. Leé «Background» hasta el segundo párrafo. Buscá qué llama corrección «fragile» y decí cuáles de las tres de la sala de ensayo lo son."
+    },
+    {
+      "ref": "error-software",
+      "grupo": "base",
+      "para_que": "Leé «Orígenes del término». ¿Qué parte de la historia de la polilla es cierta y qué parte no?"
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré los programas de la práctica recién cuando tengas escrita la hipótesis y el valor que la descarta."
+    },
+    {
+      "ref": "libro-depurar",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé «From Defect to Failure». Usa tres palabras distintas para el error en el código, el valor equivocado y lo que se ve. Buscá las tres en tu registro del laberinto."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Ocho personas y una cuenta (5 min)",
+      "texto": "Caso ficticio. Ocho personas en fila arman un precio. Cada una recibe un número en un papel, hace una sola cuenta y pasa otro papel. En orden: suma 20, resta 40, multiplica por 3, suma 50, multiplica por 2, resta 100, suma 70 y resta 50. Entra 100 y tiene que salir 500. Sale 340. Una sola persona hizo mal su cuenta. Podés pedir los papeles del medio, de a uno. ¿Cuál pedís primero, qué número esperás y qué descartás si coincide? ¿Y si no coincide? Alguien propone que la última persona sume 160 y listo. ¿Lo aceptarías? Decí qué cuenta harías para decidirlo.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una prueba, un None y una vuelta (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Ocho tramos de caño (6 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "La hipótesis antes de mirar (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué valor la descarta (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Partir en dos lo que falta (12 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Dónde mirar después (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Corregir y comprobar que no rompiste otra cosa (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Causa o síntoma (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Del resultado equivocado a la línea (160 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Cuaderno de depuración (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro fallas nuevas (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu informe de depuración (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

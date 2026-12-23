@@ -1,5 +1,5 @@
 {
-  "original": "3a6e317ae24d",
+  "original": "76ecf4b6eb54",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -156,6 +156,26 @@
     "funcion-en": {
       "titulo": "Function (computer programming)",
       "por_que": "It lists reasons for splitting a program into functions and what each call costs."
+    },
+    "mit-depurar": {
+      "titulo": "Reading 13: Debugging",
+      "por_que": "It suggests looking for a bug with hypotheses, a prediction and an observation, and writing down each attempt. The examples are in TypeScript."
+    },
+    "biseccion": {
+      "titulo": "Bisection (software engineering)",
+      "por_que": "“Monotonicity” says what has to be so for a search by halves to find a single change."
+    },
+    "regresion": {
+      "titulo": "Regression testing",
+      "por_que": "It explains why tests are repeated after a change. Spanish edition, different: https://es.wikipedia.org/wiki/Pruebas_de_regresi%C3%B3n"
+    },
+    "error-software": {
+      "titulo": "Software bug (in Spanish)",
+      "por_que": "“Orígenes del término” tells where the word bug comes from. English edition: https://en.wikipedia.org/wiki/Software_bug"
+    },
+    "libro-depurar": {
+      "titulo": "The Debugging Book · Introduction to Debugging",
+      "por_que": "It separates the mistake in the code, the wrong value and the failure you see. Link only."
     },
     "python-tutor": {
       "titulo": "Python Tutor",
