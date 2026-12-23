@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un taller, 10 personas de la mañana tardaron 20 minutos en promedio y 30 de la tarde, 40 minutos en promedio. En cada turno, la mediana fue igual a la media. ¿Qué se puede decir de las 40 personas juntas?",
+      "opciones": [
+        "La media es 30 y la mediana, también.",
+        "La media es 35. La mediana no se puede saber con estos datos.",
+        "La media y la mediana son 35.",
+        "No se puede saber ninguna de las dos."
+      ],
+      "correcta": 1,
+      "explicacion": "**La media es 35 y la mediana no se sabe.** La media vuelve al total: 10 × 20 + 30 × 40 = 1400 minutos, y 1400 ÷ 40 = 35. La mediana depende de cómo quedan los 40 tiempos al ordenarlos, y esos tiempos no están. **30** promedia los dos turnos como si tuvieran la misma cantidad de gente. **Que la mediana sea 35** no se deduce: los datos solo dicen dónde está el medio de cada turno por separado. **Ninguna de las dos** es demasiado: para la media alcanza con los totales."
+    },
+    {
+      "id": "d3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Pesaste 25 cajones sorteados. Después descubrís que la balanza marcaba 40 gramos de más en cada pesada. ¿Qué corregís?",
+      "opciones": [
+        "Le restás 40 gramos a la media. El desvío estándar y el error estándar quedan igual.",
+        "Le restás 40 gramos a la media, al desvío estándar y al error estándar.",
+        "Nada: con 25 cajones los errores se compensan.",
+        "Hay que pesar todo de nuevo, porque el error estándar ya no vale."
+      ],
+      "correcta": 0,
+      "explicacion": "**Solo cambia la media.** Si cada peso baja 40, la media también baja 40. Las distancias entre cada peso y la media quedan igual, así que el desvío no cambia. Tampoco el error estándar, que sale del desvío. **Restarle 40 al desvío** trata una distancia como si fuera un peso. **Que se compensen** vale para errores que van a veces para un lado y a veces para el otro; este va siempre para el mismo. **Pesar de nuevo** no hace falta si el error es siempre de 40 gramos."
+    },
+    {
+      "id": "d3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos listas de cinco esperas, en minutos. Lista A: 10, 10, 10, 10, 60. Lista B: 0, 20, 20, 20, 40. Las dos tienen media 20. ¿Cuál tiene mayor desvío estándar?",
+      "opciones": [
+        "La B, porque tiene más valores distintos.",
+        "Son iguales, porque la media es la misma.",
+        "La A, porque un valor muy lejano pesa mucho al elevar al cuadrado.",
+        "La B, porque en la A casi todos los valores son iguales."
+      ],
+      "correcta": 2,
+      "explicacion": "**La A.** Sus distancias a la media son 10, 10, 10, 10 y 40. Al cuadrado suman 400 + 1600 = 2000. Dividido 5 da 400 y la raíz es 20 minutos. En la B, las distancias son 20, 0, 0, 0 y 20: suman 800, y el desvío es √160, unos 12,6. **Tener más valores distintos** no es estar más lejos de la media. **La misma media** no dice nada de cuánto se apartan. **Que casi todos sean iguales** es cierto en la A, pero ninguno está en 20, y el 60 está a 40."
+    }
+  ]
+}
