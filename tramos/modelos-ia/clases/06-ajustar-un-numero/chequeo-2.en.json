@@ -1,5 +1,5 @@
 {
-  "original": "63f2fc87f598",
+  "original": "ac1007364c85",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. A program looks for the number between 0 and 1 that gives the least error. It starts at any one, tries 0.1 more and 0.1 less, moves if either gives less error and repeats. It stopped at 0.7 because neither 0.6 nor 0.8 gives less. What can you say?",

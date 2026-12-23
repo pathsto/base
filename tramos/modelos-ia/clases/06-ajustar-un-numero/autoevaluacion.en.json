@@ -1,5 +1,5 @@
 {
-  "original": "c6f8b6be7d11",
+  "original": "a4d8896d19f7",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. Three adjustments of the same row, from the same place. The counted proportion is 0.714.\n\n| Adjustment | Step | Stops at | Moves | Average surprise |\n| --- | --- | --- | --- | --- |\n| R | 0.25 | 0.60 | 2 | 0.904 |\n| S | 0.05 | 0.70 | 12 | 0.864 |\n| T | 0.01 | 0.71 | 61 | 0.863 |\n\n1000 similar rows have to be adjusted, with a limit of 20 moves per row. Among the adjustments that fit within the limit, the one with the least surprise is wanted. Which one do you choose?",
