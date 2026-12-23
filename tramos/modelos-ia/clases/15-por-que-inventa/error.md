@@ -26,7 +26,7 @@ El cuaderno tiene **cuatro notas equivocadas**.
 - **E.** Si el descuento fuera 1/2, convendría contestar aun acertando 40 de cada 100, porque eso es más que 1 de cada 3.
 - **F.** Donde declaró 90 acertó el 70 %. En ese grupo declaró de más.
 - **G.** Donde declaró 60 acertó el 65 %. En ese grupo declaró un poco de menos.
-- **H.** Con este descuento conviene que conteste las 50: así suma 34 aciertos, y solo con las de 90 suma 21.
+- **H.** Con el descuento de 2 conviene que conteste las 50: así suma 34 aciertos, y solo con las de 90 suma 21.
 - **I.** Desde que el examen descuenta errores, el modelo de pares va a escribir «Raúl cuida la huerta» menos seguido.
 
 Anotá tu veredicto para cada nota. Para cada error, da la **evidencia que lo refuta**, la prueba más chica que lo muestra y la nota que sí firmarías. Para cada acierto, decí qué lo respalda. Guardá tu dictamen antes de abrir la solución.

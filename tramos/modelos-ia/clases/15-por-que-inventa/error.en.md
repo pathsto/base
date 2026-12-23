@@ -1,5 +1,5 @@
 ---
-original: 209c8a9c9828
+original: c0f607063c0d
 ---
 # Notes on a community garden's assistant
 
@@ -29,7 +29,7 @@ The notebook has **four wrong notes**.
 - **E.** If the penalty were 1/2, it would be better to answer even when getting 40 out of 100 right, because that is more than 1 out of 3.
 - **F.** Where it stated 90 it got 70% right. In that group it stated too much.
 - **G.** Where it stated 60 it got 65% right. In that group it stated a little too little.
-- **H.** With this penalty it is better for it to answer all 50: that adds up to 34 right answers, and with only the ones where it stated 90, 21.
+- **H.** With the penalty of 2 it is better for it to answer all 50: that adds up to 34 right answers, and with only the ones where it stated 90, 21.
 - **I.** Now that the exam has a penalty for mistakes, the model of pairs will write “Raúl tends the orchard” less often.
 
 Write your verdict for each note. For each error, give the **evidence that refutes it**, the smallest test that shows it and the note you would sign. For each correct one, say what backs it. Keep your verdict before opening the solution.
