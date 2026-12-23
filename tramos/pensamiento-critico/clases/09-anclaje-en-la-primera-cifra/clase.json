@@ -1,0 +1,165 @@
+{
+  "id": "pensamiento-critico/09",
+  "titulo": "El anclaje en la primera cifra",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 5, anotar cómo sabe un informe cada dato: si muestra de dónde sale, lo estima, lo afirma o no lo dice.",
+    "De la clase 7, fijarte en qué versión de un texto leíste, porque una cifra puede cambiar después.",
+    "Sumar, multiplicar y sacar un promedio. No hace falta saber estadística."
+  ],
+  "entender": [
+    "Cuándo una cifra nueva sale de los datos y cuándo es la primera con un retoque.",
+    "Qué mostraron los experimentos sobre el anclaje, y qué se cuenta de más sobre ellos."
+  ],
+  "construir": {
+    "que": "Una nota sobre el impacto de un corte real, con cada cifra al lado del dato del que sale.",
+    "comprobar": "Tapá la primera cifra y rehacé la cuenta con el dato que anotaste: tiene que darte lo mismo. Probá con la nota ficticia, que sube del 4 % al 6 % de los pedidos: el informe dice 50 %."
+  },
+  "objetivos": [
+    "Revisar una primera estimación con los datos que llegaron después y mostrar de dónde sale la cifra nueva.",
+    "Distinguir una señal de anclaje de una revisión y de una primera cifra que era buena.",
+    "Explicar qué midió un experimento de anclaje y qué no permite decir sobre una persona.",
+    "Estimar antes de ver la cifra de otra persona y escribir hasta dónde ayuda hacerlo."
+  ],
+  "requiere": [
+    "pensamiento-critico/07"
+  ],
+  "minutos": 256,
+  "bibliografia": [
+    {
+      "ref": "anclaje-manual",
+      "grupo": "base",
+      "para_que": "En inglés. En la práctica se lee hasta «Raising the Anchor and Saying “Ahoy”». Su ejemplo del restaurante no se repitió en un estudio posterior, y la práctica lo revisa."
+    },
+    {
+      "ref": "tversky-kahneman",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La ruleta de la lectura 2 está en la página 1128. El artículo completo puede pedir una suscripción."
+    },
+    {
+      "ref": "muchos-laboratorios",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La réplica en 36 grupos. El anclaje es uno de los trece efectos que probaron."
+    },
+    {
+      "ref": "anclaje-dado",
+      "grupo": "base",
+      "para_que": "En inglés. El estudio del dado y el vino. En la sección 4 comparan números que parecen una pista con números que se saben al azar."
+    },
+    {
+      "ref": "anclaje-incidental",
+      "grupo": "base",
+      "para_que": "En inglés. En la práctica se lee el resumen: es la réplica del restaurante."
+    },
+    {
+      "ref": "consejo-antes",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Compara a quienes estimaron antes de recibir un consejo con quienes estimaron después. El artículo es de pago; el resumen se lee gratis."
+    },
+    {
+      "ref": "taller-sesgos",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El taller con programadores de la lectura 3."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En la práctica se leen «Introduction» y «Incident timeline and impact»."
+    },
+    {
+      "ref": "heuer-hipotesis",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. En el capítulo 12, «Anchoring» cuenta cómo una estimación vieja pesa sobre quien tiene que actualizarla."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una cifra dicha rápido · 8 min",
+      "texto": "Caso ficticio. Un martes, de 9 a 11, falló la página para reservar canchas en un polideportivo. A las 9:10 alguien escribió: «Serán 20 reservas perdidas». Al mediodía te pasan dos datos: en un día normal se hacen 90 reservas entre las 9 y las 11, y ese martes entraron 10. Tenés que poner una cifra en el informe. Sin buscar nada, escribí qué cifra pondrías y cómo la calculaste. Debajo, anotá qué hiciste con los «20» y de qué dudás. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿De dónde sale la cifra nueva? · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué mostraron los experimentos · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Estimar antes de mirar · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Revisá una primera cifra · 130 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La falla de las bicicletas · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada cifra del informe, tapá la primera que se dijo y fijate a qué número llegás con los datos.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una cifra revisada · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. A las 9 calculan que la tormenta dejó 30 árboles caídos en un parque. A las 14 termina el recuento, sector por sector: 34. El informe dice 34. ¿Qué pasó?",
+      "tipo": "opcion",
+      "opciones": [
+        "Hay una señal de anclaje: 34 quedó muy cerca de los 30 del principio",
+        "No se puede usar el 34 hasta tener otro recuento independiente",
+        "La primera cifra era buena, y la del informe sale del recuento"
+      ],
+      "correcta": 2,
+      "explicacion": "Tapá el 30: el recuento da 34 igual. Quedar cerca de la primera cifra no es un error si un dato te deja ahí. La primera opción mira solo la distancia. La segunda pide más de lo que hace falta para escribir la cifra: otro recuento puede mejorar el dato, y mientras tanto el informe dice cómo se contó."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En una estación falló el molinete y la gente pasó sin pagar durante dos horas. La primera cifra fue «unas 100 personas». Después miraron la cámara del primer cuarto de hora y contaron 45. El informe dice: «Ajustamos la cifra a 130». Corregila y escribí de qué depende la tuya.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Pasaron sin pagar unas 360 personas. En el primer cuarto de hora la cámara muestra 45, y la falla duró dos horas, que son ocho cuartos. Depende de que el resto haya sido parecido; falta mirar la cámara completa.»",
+      "explicacion": "No puede faltar la cuenta desde los 45 ni su condición. El 130 sale del 100. No es imposible, porque después pudo pasar poca gente, pero ningún dato lleva a ese número. También vale escribir «por lo menos 45» y pedir el resto de la grabación, si explicás que es un mínimo. Si promediaste 100 y 360, mezclaste una cuenta con una cifra sin origen."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. El lunes, la página de un refugio decía «tenemos 60 perros». El viernes dice «tenemos 45». Una vecina comenta: «El lunes contaron mal». ¿Qué le contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que no se sabe: entre el lunes y el viernes pudo haber adopciones",
+        "Que sí: si el viernes hay 45, los 60 del lunes eran un error",
+        "Que el viernes contaron mal, porque quedaron pegados a los 60"
+      ],
+      "correcta": 0,
+      "explicacion": "Las dos cifras hablan de días distintos y pueden ser ciertas las dos. Acá no hay una estimación que se corrige: puede haber cambiado lo que se cuenta. El error más probable es tratar toda diferencia como una corrección. La tercera ve anclaje sin ningún dato. Para saberlo, preguntaría cuántos perros se fueron esa semana."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Experimento ficticio, con grupos por sorteo. A uno le preguntan si un mástil mide más o menos de 5 metros. Al otro, si mide más o menos de 50. Las medianas son 14 y 15 metros. ¿Qué dice ese resultado?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que en esta prueba casi no se ve un efecto de la primera cifra",
+        "Que las personas de los dos grupos son inmunes al anclaje",
+        "Que el mástil mide entre 14 y 15 metros, porque coinciden"
+      ],
+      "correcta": 0,
+      "explicacion": "El anclaje se busca en la diferencia entre los grupos, y acá es de un metro. La segunda pasa de una prueba a una propiedad de las personas: con otra pregunta podría verse. La tercera confunde coincidir con acertar: los dos grupos pueden equivocarse parecido, y nadie midió el mástil."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Tu grupo se junta mañana para calcular cuánta comida llevar a una excursión. La primera persona que habla suele tirar un número y los demás dicen algo parecido. Proponé cómo empezar la reunión y escribí qué no garantiza tu propuesta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Antes de hablar, cada persona escribe su cifra y el dato del que sale. Después se muestran todas juntas y se discuten los datos de las que más se alejan. No garantiza que la cifra final sea correcta: todas pueden partir del mismo dato malo.",
+      "explicacion": "No puede faltar que se escriba antes de oír un número, ni un límite real. Otras propuestas valen: mandar las cifras por separado a una persona o partir de lo que se comió la última vez. Si propusiste «avisar que tengan cuidado con el anclaje», puede ayudar, pero deja que el primer número se diga igual. Si propusiste promediar, falta mirar de dónde sale cada cifra."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Le escribís a un asistente de IA: «Me dijeron que arreglar esta pérdida sale 90.000. ¿Está bien?». Contesta: «Sí, unos 95.000 es razonable». No agrega nada más. ¿Qué sabés del precio?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que 90.000 está bien: ya lo dicen dos fuentes distintas",
+        "Que es falso: el asistente repite cualquier número que le den",
+        "Nada nuevo todavía: le diste la cifra y no mostró otro dato"
+      ],
+      "correcta": 2,
+      "explicacion": "La respuesta se parece a tu pregunta y no dice de dónde sale. Puede ser correcta, pero no te da una segunda fuente. La primera cuenta dos veces la misma cifra. La segunda va demasiado lejos: que no muestre un dato no vuelve falso el precio. Podrías preguntar de nuevo sin dar el número y, sobre todo, pedir un presupuesto a alguien que vea la pérdida."
+    }
+  ]
+}

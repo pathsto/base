@@ -1,0 +1,28 @@
+{
+  "original": "8abdae59e0e7",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A courtyard has two equal halves. At a glance, someone said there were 10 broken tiles. Then one half was checked and 30 were counted. The other is still unchecked. What do you write about the total?",
+      "opciones": [
+        "About 20: the first figure fell short and should be raised",
+        "About 60, if the other half is similar, and at least 30",
+        "30 in total: it's best to note only the ones counted so far"
+      ],
+      "explicacion": "The count gives 30 in one half. If the other is like it, that's 60, and that condition is written down. The first option goes up from the 10 and ends at an impossible number: 30 have already been counted. It's the easiest mistake to make, because it corrects in the right direction. The third uses a good fact, but presents it as a total when half the check is missing. “At least 30” would be fine."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. To paint a wall, someone estimates 5 liters at a glance. Then it's measured: 60 square meters. The can says one liter covers 10 square meters per coat, and they'll apply two coats. They write: “Let's buy 6 liters.” Where does the 6 come from? What figure does the fact give?",
+      "explicacion": "With the 5 covered, nobody gets to 6 if they include both coats. If you got 6, check that: it's enough for only one coat. In that case your calculation matches their number by chance, and it's still incomplete. If you added a liter as a margin, that's fine too, because it starts from the 12.",
+      "respuesta_modelo": "The 6 comes from the 5, with a bit more. The fact gives 12 liters: 60 meters times two coats is 120, and 120 divided by 10 is 12."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. On Monday they estimate that 40 people will go to a talk. On Wednesday registration closes with 95 signed up, and they change the figure to 90. What happened?",
+      "opciones": [
+        "There was anchoring: the figure changed too much in two days",
+        "There was a revision: the new figure comes from the sign-up list",
+        "There was anchoring: the 90 stayed very close to the list's 95"
+      ],
+      "explicacion": "A fact arrived and the figure moved with it. That's a revision, even though the change is big. The third one is tempting because 90 is right next to 95. But 95 is a fact about that talk: there's a reason to stay close to it. Going down to 90 assumes that some people won't show up, and that should be written down."
+    }
+  }
+}

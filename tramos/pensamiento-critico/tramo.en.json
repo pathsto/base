@@ -1,5 +1,5 @@
 {
-  "original": "2e7e7d045a9d",
+  "original": "9ace6232059d",
   "titulo": "Critical thinking and argumentation",
   "saber_antes": [
     "You can start here. Try reading a news story and saying what happened in your own words."
@@ -69,7 +69,7 @@
     },
     "9": {
       "titulo": "Anchoring on the first figure",
-      "practica": "Identify anchoring in «Anchoring Bias» from Introduction to Philosophy, in English. Review the initial impact estimate against the final report."
+      "practica": "Read «Anchoring» (§9.3) in Cognitive Psychology, by Andrade and Walker, in English, and separate the examples that were repeated from those that weren't. Review a fictional first impact estimate against Cloudflare's final report."
     },
     "10": {
       "titulo": "A convincing answer",
