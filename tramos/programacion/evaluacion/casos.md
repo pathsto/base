@@ -229,6 +229,7 @@ La tuya tiene que dar esto en todas:
 | Lista | Esperado |
 |---|---|
 | `[]` | 0 |
+| `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
 | `[0, 5, 8]` | 1 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
@@ -355,7 +356,7 @@ La tuya tiene que dar esto en todas:
 | `[]` | `[]` | 0 |
 | `[6]` | `[7]` | 0 |
 | `[7]` | `[6, 7]` | 1 |
-| `[6, 6, 7]` | `[6, 7, 7]` | 2 |
+| `[6, 6, 7]` | `[7, 7, 6]` | 2 |
 | `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 
 - **Un arreglo que parece bueno y falla:** contar cada talle una sola vez. Con cuatro izquierdos y tres derechos de talle 7 da 1 en lugar de 3.

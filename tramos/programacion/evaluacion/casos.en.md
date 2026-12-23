@@ -1,5 +1,5 @@
 ---
-original: 65fa755f8559
+original: 53862bae295b
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -233,6 +233,7 @@ Yours has to give this for all of them:
 | List | Expected |
 |---|---|
 | `[]` | 0 |
+| `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
 | `[0, 5, 8]` | 1 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
@@ -359,7 +360,7 @@ Yours has to give this for all of them:
 | `[]` | `[]` | 0 |
 | `[6]` | `[7]` | 0 |
 | `[7]` | `[6, 7]` | 1 |
-| `[6, 6, 7]` | `[6, 7, 7]` | 2 |
+| `[6, 6, 7]` | `[7, 7, 6]` | 2 |
 | `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 
 - **A fix that looks good and fails:** counting each size only once. For four left and three right gloves of size 7 it gives 1 instead of 3.
