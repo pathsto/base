@@ -1,5 +1,5 @@
 ---
-original: 13951c0d51bd
+original: a09c914efedd
 ---
 # Would you sign this sheet? (20 min)
 
@@ -14,7 +14,7 @@ Before counting, mark which ones you'd sign. Then write out the cases for each o
 3. The uniform has a shirt (red, blue or white) and shorts (black or red). All red isn't allowed. That's 5 uniforms.
 4. The snack has a drink (tea, coffee or milk) and something to eat (fruit or cookies). Everything can be combined. That's 6 snacks.
 5. Two different people set up the tables. They are drawn with four identical slips, one per player, and the first slip drawn doesn't go back in the bag. Of the 6 possible pairs, Iris is in 3, so Iris is picked 1 time in 2.
-6. A bag holds three identical slips, one per table: 1, 2 and 3. Iris draws one without looking, puts it back and mixes them, and then Lola draws. Either they get the same table or they get different ones: they match 1 time in 2.
+6. A bag holds three identical slips, one per table: 1, 2 and 3. Iris draws one without looking, puts it back, mixes, and then Lola draws. They get the same table or different ones, so they match 1 time in 2.
 7. The purchasing committee is two different people with the same role, and it has to include Iris, Juan or both. With Iris there are 3 pairs and with Juan there are 3: that's 6 committees.
 8. One person brings the balls on Saturday and one brings them on Sunday. It can be the same person, and it matters who has which day so they can be told. With 4 options per day, that's 4 × 4 = 16 ways.
 

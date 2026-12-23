@@ -1,5 +1,5 @@
 ---
-original: 92ea6de58390
+original: 312ed1dfad7a
 ---
 **Allowed help:** none in any of the four parts, with paper, a basic calculator and these instructions. The first part also requires opening the page indicated. Everything is free and needs no account.
 

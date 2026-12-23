@@ -1,5 +1,5 @@
 {
-  "original": "c1dbbb24897a",
+  "original": "e9d2f8bcd0a4",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -40,6 +40,10 @@
     "irizarry-variables": {
       "titulo": "Introducción a la ciencia de datos, chapter 14: Random variables (in Spanish)",
       "por_que": "Classes 7, 10 and 12. In Spanish. The roulette example separates how much is expected (§14.6) from how much it can vary. For class 12, in §14.8 look for why the average varies less with more data. §14.7 can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html"
+    },
+    "aversion-riesgo": {
+      "titulo": "Risk aversion (Spanish edition)",
+      "por_que": "Class 7. The introduction says why someone may prefer a more predictable result even if the average is worse. The formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Risk_aversion"
     },
     "sensibilidad": {
       "titulo": "Sensitivity and specificity (Spanish edition)",

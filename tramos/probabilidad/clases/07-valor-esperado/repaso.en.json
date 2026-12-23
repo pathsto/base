@@ -1,0 +1,20 @@
+{
+  "original": "62f9ab5501b3",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Out of 1,000 houses, 10 have a water leak. A detector gives a warning in 9 of those 10 and also, by mistake, in 99 of the 990 without a leak. If it gives a warning in one of those houses, is it more likely that there's a leak or that there isn't?",
+      "respuesta_modelo": "That there isn't. There are 9 + 99 = 108 warnings and only 9 are true: 1 out of every 12.",
+      "explicacion": "The detector finds 9 out of every 10 leaks, but that looks at the houses with a leak. Here you have to look at the houses with a warning. As there are many more houses without a leak, their errors add up to more warnings than the true ones, even if they're few in proportion."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Out of every 100 buses on a route, 4 arrive more than ten minutes late. The route makes 250 trips a week. If next week is like the previous ones, how many delays like that do you expect? Can you guarantee there will be exactly that many?",
+      "respuesta_modelo": "10, which is 4% of 250. It can't be guaranteed: it's what is expected, and a week can bring a few more or a few fewer.",
+      "explicacion": "4 out of every 100 is the same as 0.04, and 0.04 × 250 = 10. The calculation uses the proportion from past weeks and assumes it stays the same. Answering “10, for sure” confuses what is expected with what will happen."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a club of 50 people, 40 paid no fines this year and 10 paid 30 pesos each. How much did each person in the club pay on average?",
+      "respuesta_modelo": "6 pesos: 10 × 30 = 300 in total, shared among all 50.",
+      "explicacion": "Averaging 0 and 30 gives 15, but it treats both groups as if they had the same number of people. You have to add up what everyone paid and divide by everyone, including those who paid 0. Notice that nobody paid 6."
+    }
+  }
+}
