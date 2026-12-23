@@ -1,0 +1,159 @@
+{
+  "id": "modelos-ia/13",
+  "titulo": "La ventana de contexto y su costo",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, recorré una lista con un `for` y llevá una cuenta en una variable.",
+    "De la clase 13 de Programación, seguí un programa partido en funciones: qué recibe y qué devuelve cada una.",
+    "De la clase 7 de Lógica, recuperá la suma 1 + 2 + ⋯ + n.",
+    "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta.",
+    "Lo demás se recuerda acá en una o dos frases: qué es un token, qué compara la atención y qué es un parámetro."
+  ],
+  "entender": [
+    "Por qué el último pedido de una charla y la suma de todos los pedidos son números distintos, y para qué sirve cada uno.",
+    "Quién decide qué queda afuera cuando se llena la ventana, y por qué que un dato entre no asegura que la respuesta lo use.",
+    "Por qué duplicar el texto lleva los pares de la atención a casi cuatro veces y no cambia la memoria de los parámetros."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que arma cada pedido de una charla, corta lo viejo cuando no entra y calcula los pares de la atención y la memoria de los parámetros.",
+    "comprobar": "Con la charla de la práctica y sin corte, los pedidos son 12, 26, 43, 57 y 76, y suman 214. Con ventana 70 y reserva 12, el quinto es 56 y quedan 2 mensajes afuera. Una versión que se olvida de la reserva da 64 y falla."
+  },
+  "objetivos": [
+    "Calcular el último pedido, la suma de los pedidos y la charla completa cuando cada pedido reenvía lo anterior.",
+    "Señalar qué queda afuera al llenarse la ventana según la regla del programa, contando la reserva para la respuesta.",
+    "Contar los pares de una atención con máscara y predecir cuánto crecen al duplicar los tokens.",
+    "Calcular la memoria para guardar los parámetros en GB y en GiB, y decir qué no prueba esa cuenta.",
+    "Distinguir un dato que no llegó al modelo de uno que llegó y no se usó, y proponer la prueba."
+  ],
+  "requiere": [],
+  "minutos": 269,
+  "bibliografia": [
+    {
+      "ref": "contexto-largo",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el resumen y la figura 1. ¿Qué dejaron igual y qué movieron para saber si importaba el lugar del dato?"
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés. En el capítulo 7, mirá la figura 7.10 (los pares con la máscara) y, en la sección 7.8, qué se guarda para no recalcular y la tabla con la ventana y los parámetros de varios modelos."
+    },
+    {
+      "ref": "d2l-memoria",
+      "grupo": "base",
+      "para_que": "En inglés. En el comienzo de la sección 5.2, rehacé la cuenta del modelo de 8 mil millones con 4 bytes. ¿Por qué entrenarlo pide cuatro veces más?"
+    },
+    {
+      "ref": "prefijos-binarios",
+      "grupo": "base",
+      "para_que": "En inglés. Buscá en la tabla el valor de un GiB y el de un GB, y leé por qué «megabyte» llegó a tener más de un significado."
+    },
+    {
+      "ref": "tokens-idiomas",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé los tres efectos que lista la introducción. ¿Qué cambia en la ventana si el mismo texto ocupa más tokens en otro idioma?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El estante que no entra (5 min)",
+      "texto": "Caso ficticio. En el primer mensaje le contás a un asistente que tu depósito mide 3 metros de largo. Seguís conversando un buen rato. Al final le pedís un plano, y propone un estante de 4 metros. Escribí dos causas posibles y qué mirarías para distinguir una de la otra. ¿Volver a preguntarle si se acuerda de la medida alcanzaría?",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Dos tablas, un peso y una pila (7 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cada pedido lleva todo de nuevo (6 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Un pedido o la suma (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cuando no entra todo (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué quedó afuera (7 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuántos pares se comparan (6 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "El doble de texto (6 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-4",
+      "tipo": "lectura",
+      "titulo": "Dónde se guardan los parámetros (8 min)",
+      "archivo": "lectura-4.md"
+    },
+    {
+      "id": "chequeo-4",
+      "tipo": "autoevaluacion",
+      "titulo": "Entra, ¿y después? (7 min)",
+      "archivo": "chequeo-4.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "La fiesta del salón (135 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe del vivero (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos nuevos (28 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Lo que llegó al modelo (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
