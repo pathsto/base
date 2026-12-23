@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "Un informe técnico y un resumen ejecutivo del mismo hallazgo de tu dossier.",
-    "comprobar": "Pedile a otra persona que repita los pasos y cotejá su resultado con la evidencia original. Corregí el primer paso ambiguo y revisá si el resumen oculta algún límite del hallazgo."
+    "comprobar": "Dejá pasar unos días y repetí los pasos al pie de la letra, sin mirar el resultado, o pedile a tu asistente que los siga y diga dónde tuvo que adivinar. Cotejá con la evidencia original. Corregí el primer paso ambiguo y revisá si el resumen oculta algún límite del hallazgo."
   },
   "objetivo": "Escribir hallazgos que otra persona pueda reproducir y que quien decide entienda.",
   "contenidos": [
@@ -23,8 +23,8 @@
     "Exposición oral"
   ],
   "horas": 40,
-  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo y quien mantiene el camino.",
-  "evaluacion_sin_ia": "Redactar en vivo y sin asistencia un informe a partir de la evidencia que se entrega en el momento. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos tramos anteriores.",
+  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo validás vos: en pathsto/base, tramos/escritura/evaluacion/validar-proyecto.md trae un prompt para tu asistente y una lista corta para hacerlo sin asistente. Vos decidís si está.",
+  "evaluacion_sin_ia": "Sin asistencia, escribir un informe a partir de evidencia que no viste. Después, en voz alta o por escrito, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Usá un caso de evaluacion/casos.md y, otro día, su variante, y corregite con evaluacion/lista.md. El oral de práctica con tu asistente (evaluacion/examinador.md) y los desafíos son optativos y no frenan lo que sigue.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "examinador": "examinador.md",
@@ -73,7 +73,7 @@
       "numero": 4,
       "titulo": "La versión técnica",
       "carpeta": "04-version-tecnica",
-      "practica": "Identificar el conocimiento previo del lector con «Audience» de Technical Writing One en inglés. Pedir a otra persona que repita la verificación con el informe técnico y corregir el primer paso ambiguo."
+      "practica": "Identificar el conocimiento previo del lector con «Audience» de Technical Writing One en inglés. Repetir la verificación siguiendo el informe técnico al pie de la letra y corregir el primer paso ambiguo."
     },
     {
       "numero": 5,

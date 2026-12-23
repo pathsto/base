@@ -1,6 +1,6 @@
 # Desafío 4 · Probar y depurar bucles y funciones
 
-**Estado: borrador.** Cubre las clases 12 a 15 y se resuelve con lo visto hasta la 15.
+Cubre las clases 12 a 15 y se resuelve con lo visto hasta la 15.
 
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas, lo arreglás y validás tu trabajo con un agente o con los casos para comparar. No hay parte escrita y no hace falta esperar a nadie.
 

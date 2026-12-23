@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una fábrica usa el umbral que menos cuesta. Un año después, un aviso falso cuesta el triple y una falla sin aviso, también el triple. La tasa base y el detector son los mismos. ¿Qué pasa?",
+      "opciones": [
+        "Conviene un umbral más alto, porque los avisos falsos son más caros.",
+        "Conviene un umbral más bajo, porque las fallas sin aviso son más caras.",
+        "Conviene el mismo umbral, y el costo total es el triple.",
+        "Conviene el mismo umbral, y el costo total no cambia."
+      ],
+      "correcta": 2,
+      "explicacion": "**El mismo umbral, a un costo triple.** El costo de cada umbral es la suma de dos partes y las dos se multiplican por 3. Todos los umbrales pasan a costar el triple, así que el más barato sigue siendo el más barato. **Más alto** sería si subiera solo el costo del aviso falso, y **más bajo**, si subiera solo el de la falla sin aviso. Lo que mueve la elección es cuánto vale un error comparado con el otro. **Que el costo no cambie** es falso: se cometen los mismos errores y cada uno sale más caro."
+    },
+    {
+      "id": "d2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un detector de grietas se probó con 5 piezas con grieta y 200 sanas. Con umbral 7 avisó por las 5. El informe dice: «Con el 7 no se escapa ninguna grieta». Suponé que en realidad se le escapa 1 de cada 5. ¿Qué tan seguido una prueba con 5 piezas con grieta saldría así de bien?",
+      "opciones": [
+        "Nunca: se le tendría que haber escapado una de las cinco.",
+        "En unas 33 de cada 100 pruebas.",
+        "En unas 80 de cada 100 pruebas.",
+        "Casi nunca, porque hubo 205 piezas en total."
+      ],
+      "correcta": 1,
+      "explicacion": "**En unas 33 de cada 100.** Reconoce cada grieta con probabilidad 0,8. Si son independientes, reconoce las cinco en 0,8 × 0,8 × 0,8 × 0,8 × 0,8 = 0,33. Entonces la prueba no alcanza para decir «ninguna». **Nunca** confunde el promedio con lo que pasa cada vez: se espera una y puede no haber ninguna. **80 de cada 100** es para una sola pieza. **Las 205 piezas** no ayudan: las 200 sanas dicen cuántos avisos falsos hay y nada de las grietas que se escapan."
+    },
+    {
+      "id": "d2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una alarma avisa si el puntaje es mayor o igual a 7. Probaste cuatro casos: 5 sin falla, 7 con falla, 7 sin falla y 9 con falla. Anotaste 1 falso positivo y 0 falsos negativos. Un agente dice: «Todavía no: son 0 falsos positivos y 1 falso negativo». ¿Qué hacés primero?",
+      "opciones": [
+        "Aplico la regla a cada caso y miro qué pasa con los dos 7.",
+        "Cambio mis números, porque el agente explicó el error.",
+        "Pongo 1 y 1, para quedar en el medio.",
+        "Pruebo con otro umbral hasta que coincidamos."
+      ],
+      "correcta": 0,
+      "explicacion": "**Aplicar la regla caso por caso** muestra de dónde sale la diferencia. Con «mayor o igual», los dos 7 avisan: uno tenía falla y el otro no. Hay 1 falso positivo y 0 falsos negativos, como anotaste. El agente contó como si la regla fuera «mayor que 7». **Cambiar tus números** le cree a una explicación sin comprobarla. **Quedar en el medio** da un par de números que no sale de ninguna regla. **Cambiar el umbral** es contestar otra pregunta."
+    }
+  ]
+}

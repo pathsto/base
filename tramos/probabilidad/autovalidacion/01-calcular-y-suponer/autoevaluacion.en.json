@@ -1,0 +1,35 @@
+{
+  "original": "339ca3f7fdfe",
+  "preguntas": {
+    "d1-1": {
+      "enunciado": "Fictional case. Each of two raffles has 100 numbers and a single winner, drawn separately. You can buy two numbers in the same raffle or one number in each. Which makes it more likely to win at least one prize?",
+      "opciones": [
+        "The two raffles, because you can win two prizes.",
+        "It is the same: two numbers in both cases.",
+        "The same raffle, by very little.",
+        "You cannot know without a record of earlier raffles."
+      ],
+      "explicacion": "**The same raffle, by very little.** Your two numbers cannot win at the same time, so you add: 1/100 + 1/100 = 2%. With one in each, you have to take away the case where you win both: 1 − 0.99 × 0.99 = 1.99%. **Being able to win two prizes** is exactly what lowers “at least one”: that coincidence uses two wins in the same case. **Having two numbers** is not enough to say it is the same: what matters is how much they overlap. **A record** is not needed: in each draw, the 100 numbers have the same chance."
+    },
+    "d1-2": {
+      "enunciado": "Fictional case. A website announces: “Saturday, 30% chance of rain. Sunday, 40%. Both days, 35%”. Knowing nothing else, what can you say?",
+      "opciones": [
+        "It is possible: 35 is between 30 and 40.",
+        "It is not possible: it should be 12%, which is 0.30 × 0.40.",
+        "It is not possible: it should be 70%, which is the sum.",
+        "It is not possible: “both days” cannot be more than 30%."
+      ],
+      "explicacion": "**It cannot be more than 30%.** Every time it rains on both days, it rains on Saturday. So “both days” is a part of “Saturday” and cannot be larger. **Being between 30 and 40** is what an average would do, and this is not one. **The 12%** comes from multiplying, which assumes independence. Nobody has shown it, and rain on one day often has something to do with rain on the next: 25%, for example, would be possible. **The 70%** is the maximum for “at least one day”, which is another question."
+    },
+    "d1-3": {
+      "enunciado": "Fictional case. A bag has 8 slips of paper and 3 say “prize”. You take two without putting any back. You wrote that both have a prize with probability 3/8 × 2/7. An agent answers: “Not yet. I worked it out with a program: it is 3/8 × 3/8”. What do you do first?",
+      "opciones": [
+        "I count the pairs: there are 8 × 7 in total and 3 × 2 with two prizes, and I compare with both calculations.",
+        "I change my calculation, because the agent used a program.",
+        "I tell it that it is wrong and ask it to write “achieved”.",
+        "I ask another agent and go with whatever the majority says."
+      ],
+      "explicacion": "**Counting the pairs** decides it without taking anyone’s word. There are 56 ordered pairs and 6 have two prizes: 6/56, the same as 3/8 × 2/7. The agent’s second 3/8 holds if you put the first slip back. **Using a program** does not help if the program works out a different draw. **Asking it to write “achieved”** shows no calculation: it may give in just because you insisted. **Another agent** can make the same mistake; you can do the count yourself."
+    }
+  }
+}

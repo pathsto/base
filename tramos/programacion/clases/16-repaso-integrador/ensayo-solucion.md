@@ -60,6 +60,6 @@ Sale `3 3`. Con esa lista, la espera más corta es 1. No hace falta `mayor == 0 
 | Con qué listas el cambio no se nota | |
 | La respuesta a una repregunta, con su razón | |
 
-Los renglones vacíos te dicen qué volver a ensayar. Para eso hace falta un caso que no conozcas: pedile a alguien que te arme uno. Una lista completa tampoco reemplaza el oral, porque a vos nadie te repreguntó lo que no se te ocurrió.
+Los renglones vacíos te dicen qué volver a ensayar. Para eso hace falta un caso que no conozcas: usá uno de la evaluación del tramo o pedile a tu asistente que te arme uno, sin la solución.
 
 Todo el material es propio.

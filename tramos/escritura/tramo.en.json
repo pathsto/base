@@ -1,5 +1,5 @@
 {
-  "original": "9d8e0326518a",
+  "original": "a6e25323ed28",
   "titulo": "Writing and technical communication",
   "saber_antes": [
     "In Critical thinking and argumentation, identify the source behind a finding in your dossier and what it leaves unresolved."
@@ -10,7 +10,7 @@
   ],
   "construir": {
     "que": "A technical report and an executive summary of the same finding from your dossier.",
-    "comprobar": "Ask someone to repeat the steps and compare their result with the original evidence. Fix the first ambiguous step and check whether the summary hides a limitation of the finding."
+    "comprobar": "Let a few days go by and repeat the steps to the letter, without looking at the result, or ask your assistant to follow them and say where it had to guess. Compare with the original evidence. Fix the first ambiguous step and check whether the summary hides a limitation of the finding."
   },
   "objetivo": "Write findings that another person can reproduce and that whoever decides understands.",
   "contenidos": [
@@ -21,8 +21,8 @@
     "Communicating risk without alarming",
     "Oral presentation"
   ],
-  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and by the person who maintains the path.",
-  "evaluacion_sin_ia": "Write a report live and without assistance from evidence handed over on the spot. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. The oral exam includes questions from two previous stages.",
+  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: in pathsto/base, tramos/escritura/evaluacion/validar-proyecto.en.md has a prompt for your assistant and a short checklist to do it without one. You decide whether it is done.",
+  "evaluacion_sin_ia": "Without assistance, write a report from evidence you have not seen. Then, out loud or in writing, explain a decision, predict the effect of a change and check it. Use a case from evaluacion/casos.en.md and, on another day, its variant, and grade yourself with evaluacion/lista.en.md. The practice oral with your assistant (evaluacion/examinador.en.md) and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {
       "criterios": {
@@ -49,7 +49,7 @@
     },
     "4": {
       "titulo": "The technical version",
-      "practica": "Identify the reader's prior knowledge with «Audience» from Technical Writing One, in English. Ask another person to repeat the verification with the technical report and correct the first ambiguous step."
+      "practica": "Identify the reader's prior knowledge with «Audience» from Technical Writing One, in English. Repeat the verification following the technical report to the letter and correct the first ambiguous step."
     },
     "5": {
       "titulo": "The executive summary",

@@ -1,5 +1,5 @@
 ---
-original: 6fdc295c7743
+original: 831956ad6a03
 ---
 # Your diagnosis and what is missing
 
@@ -26,7 +26,7 @@ Mark each claim as **backed**, **contradicted** or **not enough evidence**.
 - From the rehearsal: my clearest sentence was… The weakest was… Now I would say it like this…
 - From the project, write “ready”, “missing” or “not yet”: the text with its license; the part it did not see; the measurement next to a baseline; the three errors with their test; what it is not good for; the report.
 
-This class does not pass any of what the project and the oral ask for.
+The project and the stage assessment are validated separately, and you do it yourself.
 
 ## Verification report (2 min)
 

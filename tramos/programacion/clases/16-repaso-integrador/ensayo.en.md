@@ -1,11 +1,11 @@
 ---
-original: 7c3252e6aa37
+original: b3846d622c57
 ---
 # The oral rehearsal
 
 **Allowed help: no help.** Do not read “The case” until you have the clock ready. It is fictional.
 
-It is a rehearsal. It shows you where you get stuck and it does not count as the stage’s oral, not even if you do it with another person.
+It is a rehearsal. It shows you where you get stuck before you do a case from the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/casos.en.md).
 
 ## Get ready (5 min)
 
@@ -15,7 +15,7 @@ You need a clock, paper and a pencil. Choose how you will do it:
 - **Without another person.** Talk out loud all the same, as if you were explaining it to someone. Do not write it beforehand. At the end, answer one follow-up question out loud.
 - **If you do not speak or cannot do it out loud right now.** Choose one of the two above all the same and do it the way you always communicate: with signs, with a text-to-speech app or writing without stopping. If your way takes longer, go on until you finish and write down how long you used. Do not go back to correct. Where it says “say”, go on in your own way.
 
-This way of dividing the time is ours. Whoever gives you the oral may use another.
+This way of dividing the time is ours. You can use another.
 
 | Minutes | What you do |
 | --- | --- |

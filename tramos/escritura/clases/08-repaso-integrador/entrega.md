@@ -29,16 +29,14 @@ No hace falta que esté publicado para entregar esta clase.
 
 ## Anotá lo que todavía falta
 
-Esta clase no aprueba el tramo. Hacen falta el proyecto, el informe en vivo, el oral y los dos desafíos del plan. Marcá qué tenés y qué no:
+Esta clase no cierra el tramo sola. Lo que queda lo hacés y lo validás vos. Marcá qué tenés y qué no:
 
 - El proyecto publicado, con sus dos versiones y el informe de verificación: …
-- La revisión de dos pares, que tienen que haber aprobado el tramo, y de quien mantiene el camino: …
-- El informe en vivo y el oral, ante otra persona: …
-- Los dos desafíos del plan: **hoy no hay ninguno publicado.** Dejalos como «falta».
+- El proyecto validado por mí, con [este prompt o su lista corta](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/validar-proyecto.md): …
+- Un caso nuevo y su variante, otro día, con los cinco criterios logrados: …
+- El examen de verdadero o falso, aprobado: …
 
-Por eso hoy nadie puede aprobar todavía el tramo, aunque tenga todo lo demás.
-
-Para saber si estás listo para seguir, usá la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.md). No reemplaza nada de esta lista.
+Los dos últimos están en la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.md) y te dicen si estás listo para seguir. Los desafíos son para practicar: si los hacés, los validás vos, y no frenan nada.
 
 ## Informe de verificación
 

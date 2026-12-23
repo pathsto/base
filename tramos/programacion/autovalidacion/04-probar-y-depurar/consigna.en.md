@@ -1,10 +1,10 @@
 ---
-original: d769064279c5
+original: 4cea45c529e7
 ---
 
 # Challenge 4 · Test and debug loops and functions
 
-**Status: draft.** It covers classes 12 to 15 and can be solved with what you have seen up to class 15.
+It covers classes 12 to 15 and can be solved with what you have seen up to class 15.
 
 You get a short program that does not meet its request. You write tests that uncover its faults, you fix it, and you validate your work with an agent or with the cases for comparison. There is no written part and you do not have to wait for anyone.
 

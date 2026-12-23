@@ -1,14 +1,14 @@
 ---
-original: 8b81e7c1b8b0
+original: 6107cfc4b4d3
 ---
 # The oral, the project and what's left (10 min)
 
 ## What you're asked to do without help
 
-The stage plan asks for two things without assistance.
+The stage plan asks for two things without assistance. You do and grade both yourself, with the cases and the checklist in the [assessment](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/README.en.md).
 
-- **A written exam**, with a basic calculator: building the table for an alert, choosing a threshold and defending it, reading an interval and finding in a new report a conclusion that the data don't support.
-- **An oral:** solving part of a challenge with new data, explaining a decision, predicting the effect of a change and checking it. It adds questions from two stages you've already taken. For each one you're missing, there's a question on another unit of Probability.
+- **A written part**, with a basic calculator: building the table for an alert, choosing a threshold and defending it, reading an interval and finding in a new report a conclusion that the data don't support.
+- **An oral**, out loud or in writing: explaining a decision, predicting the effect of a change and checking it.
 
 Today's practice is like the written exam. The rehearsal is like the oral.
 
@@ -35,11 +35,14 @@ It's a report of up to two pages that answers a question with public data, for s
 
 If you've already calculated and hadn't written what you were going to compare, don't put an earlier date on it. Say in the report that you chose it after looking.
 
-## What's left before you can pass
+## What's left to close the stage
 
-You need everything: the four challenges, the project, the written exam and the oral. A challenge is a problem without steps or hints that shows whether you've mastered a unit. The ones for this stage aren't published yet, and the project is reviewed by two peers who have already passed the stage, as well as by the person who maintains the path. So nobody can pass the stage yet.
+Two things are left, and you validate both yourself:
 
-In the meantime you can move forward with the project and rehearse. The rehearsal shows you where you get stuck. It doesn't replace anything on that list.
+- **The project**, with [this prompt for your assistant or its short checklist](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/validar-proyecto.en.md).
+- **The assessment**: a new case, its variant on another day and the true-or-false exam.
+
+The challenges are problems without steps or hints, for practice. They don't hold anything back. The rehearsal shows you where you get stuck.
 
 ## Decide without help
 
@@ -54,4 +57,4 @@ Write on paper what his answer is missing and how you'd say it. Keep it for the 
 - Predict the direction, the size and the reason before calculating. Then see what had to stay still.
 - A sentence can hold up in part. Sign the part the data support.
 
-> **Source:** what the exam, the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/probabilidad/tramo.en.json) and from the [guide to the challenges](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 1, in Spanish. The advice and the case are our own.
+> **Source:** what the written part, the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/probabilidad/tramo.en.json). The advice and the case are our own.

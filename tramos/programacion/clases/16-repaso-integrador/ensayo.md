@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** No leas «El caso» hasta tener el reloj listo. Es ficticio.
 
-Es un ensayo. Te muestra dónde te trabás y no cuenta como el oral del tramo, tampoco si lo hacés con otra persona.
+Es un ensayo. Te muestra dónde te trabás antes de hacer un caso de la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/casos.md).
 
 ## Preparar (5 min)
 
@@ -12,7 +12,7 @@ Necesitás un reloj, papel y lápiz. Elegí cómo lo vas a hacer:
 - **Sin otra persona.** Hablá igual en voz alta, como si le explicaras a alguien. No lo escribas antes. Al final, contestá en voz alta una repregunta.
 - **Si no hablás o ahora no podés hacerlo en voz alta.** Elegí igual una de las dos anteriores y hacelo como te comunicás siempre: con señas, con una aplicación que lea en voz alta lo que escribís o escribiendo de corrido. Si tu vía lleva más tiempo, seguí hasta terminar y anotá cuánto usaste. No vuelvas atrás a corregir. Donde dice «decí», seguí por tu vía.
 
-Este reparto es nuestro. Quien te tome el oral puede usar otro.
+Este reparto es nuestro. Podés usar otro.
 
 | Minutos | Qué hacés |
 | --- | --- |

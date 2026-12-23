@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "Dos notas breves por cada aviso de Mozilla: una para quien administra los equipos y otra para quien decide qué hacer.",
-    "comprobar": "Compará cada nota con el aviso y con la lista de equipos: qué pasa, a quién alcanza, en qué condición y qué falta hacer. Después dale cada nota a alguien y preguntale qué haría. Probá con un equipo que no cumple la condición: si una nota lo incluye en el problema y la otra no, hay algo para corregir."
+    "comprobar": "Compará cada nota con el aviso y con la lista de equipos: qué pasa, a quién alcanza, en qué condición y qué falta hacer. Después dale cada nota a alguien y preguntale qué haría, o dejá pasar un rato y contestalo vos usando solo la nota. Probá con un equipo que no cumple la condición: si una nota lo incluye en el problema y la otra no, hay algo para corregir."
   },
   "objetivos": [
     "Elegir los datos de un aviso según lo que tiene que hacer cada persona que lo va a leer.",

@@ -1,5 +1,5 @@
 ---
-original: 14a9264e4ebe
+original: 81e7c327ab5e
 ---
 **Allowed help: none.** Only paper, pencil and the prompts. Fictional cases. For the post office requests use whole 3-cent and 7-cent stamps, unlimited and with no change. What matters is how many of each value you use, not the order. Work from memory first. If you get stuck, keep the attempt, go back to the drawing for 10 and mark where you picked up again.
 
@@ -8,7 +8,7 @@ On each sheet, **before checking**, write what you expect to see and what would 
 ## Calibrating the endings (30 min)
 
 1. **Predict (5 min).** Consider remainders, not new requests: 0, 4, 6, 7 and 9. For each one, predict what will happen if both kinds are still allowed and if only the 3 is allowed.
-2. **Draw (15 min).** Make one row per remainder with the two situations side by side. Draw the possible exits and write down what you add in each success. For each dead end, show someone else, on paper, why no options are left.
+2. **Draw (15 min).** Make one row per remainder with the two situations side by side. Draw the possible exits and write down what you add in each success. For each dead end, write why no options are left, as if you were showing it to someone else.
 3. **Compare (10 min).** Mark which rows change when the 7 is removed. Tell needing nothing apart from needing something you cannot give. Test the difference by going back through a step where you already set a 7 aside.
 
 Keep the five rows. To pick up again, cover your conclusions and rebuild the ones for 0 and 4 from the drawings.

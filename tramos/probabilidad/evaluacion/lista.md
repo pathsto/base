@@ -3,7 +3,7 @@
 Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md), un oral de práctica opcional con tu propio asistente que no decide si aprobaste:
 
 - **Solo o sola:** a partir de lo que escribiste.
-- **Con otra persona:** ella te da un caso que no viste y marca las casillas con lo que escribiste o explicaste.
+- **Con el examinador:** a partir de tus propias frases, copiadas de la charla. Las casillas las marcás vos.
 
 **Cómo se marca.**
 
@@ -19,6 +19,8 @@ No se suma por estilo, por largo ni por usar fórmulas.
 **Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**.
 
 **Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
+
+**El proyecto va aparte.** Lo validás vos con [este prompt o su lista corta](validar-proyecto.md), y decidís vos. Los desafíos son para practicar: no frenan esta regla.
 
 ## 1. Calcular una probabilidad y decir qué supone · esencial
 

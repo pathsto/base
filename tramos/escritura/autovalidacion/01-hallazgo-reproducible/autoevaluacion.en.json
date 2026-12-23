@@ -1,0 +1,35 @@
+{
+  "original": "429f41ac722d",
+  "preguntas": {
+    "d1-1": {
+      "enunciado": "Fictional case. A manual says: “`OUT`: the book left the shelf, to be lent or to be repaired”. Your report asks how many books were lent and tells the reader to count the rows with `OUT`. Two people follow the steps separately and get the same result as you: 14, with the same books. What does that match show?",
+      "opciones": [
+        "That 14 books were lent: three people got the same.",
+        "That the steps are clear. The rule may still be counting something that was not asked.",
+        "That the manual is wrong, because it uses one word for two things.",
+        "Nothing: it has to be repeated by someone who knows the library."
+      ],
+      "explicacion": "**The steps are clear**: three people did the same thing with the same material. The rule does not answer the question, because `OUT` also includes the books that went out for repair. **That 14 were lent** does not follow: all three counts carry the same problem. **The manual** is not wrong: it mentions both things, and the rule missed it. **“Nothing”** is not right either: the match tells you that the text is enough. To review the rule, you go back to the source."
+    },
+    "d1-2": {
+      "enunciado": "Fictional case. You paste your whole report into an assistant, with the result at the end: 6 of 25. It answers: “I followed your steps and got 6 of 25. They are clear”. What do you do to find out whether the steps are enough?",
+      "opciones": [
+        "I believe it: it got the same number by following the steps.",
+        "I ask it whether it is sure it followed them.",
+        "I start a new chat, give it the steps and the material without the result, and ask what it had left at each step.",
+        "I ask it what it would improve in the text."
+      ],
+      "explicacion": "**Taking out the result and asking for the run** makes it possible for it to fail: if a step is not enough, it will get another number or get stuck at a point you can see. **Believing it** is no use, because it already had the 6 of 25 in view and could repeat it without counting. **Asking whether it is sure** gives you another statement, not a test. **Asking for improvements** brings writing advice. It does not tell you whether the steps lead to the result."
+    },
+    "d1-3": {
+      "enunciado": "Fictional case. A report counts the parcels nobody collected. The last step says: “Count rows 4, 9 and 11, which are the ones that were not collected”. Anyone who follows it gets 3. What is the problem with it?",
+      "opciones": [
+        "None: everyone gets the same.",
+        "It is missing a check that says how many there should be at the end.",
+        "It does not say in which order to look at the rows.",
+        "It gives the result and not the rule: nobody can check why it is those rows."
+      ],
+      "explicacion": "**It gives the result instead of the rule.** If row 7 was not collected either, whoever follows the step never finds out. With “count the rows where the Collected column is empty”, they can find a mistake and also use the steps with another spreadsheet. **Everyone getting the same** is not enough: they repeat the number they were given. **A check with the final quantity** gives the result away even more. **The order** does not change how many there are."
+    }
+  }
+}

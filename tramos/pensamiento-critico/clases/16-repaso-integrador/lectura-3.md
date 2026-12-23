@@ -1,12 +1,12 @@
 # Decirlo en voz alta (9 min)
 
-Escribir te deja borrar. En un oral pensás delante de alguien, con el reloj corriendo. Es otra habilidad y se ensaya aparte.
+Escribir te deja borrar. En un oral pensás en el momento, con el reloj corriendo. Es otra habilidad y se ensaya aparte.
 
 ## Qué pide el oral del tramo
 
-Dura 20 minutos y es sin asistencia. Te dan un argumento que no viste. Tenés que desarmarlo, encontrar sus premisas y explicar si justifican la conclusión. También tenés que explicar una decisión, predecir qué pasa si algo cambia y comprobarlo.
+Dura unos 20 minutos, es sin asistencia y te lo tomás vos, en voz alta o por escrito. Abrís un argumento que no viste. Tenés que desarmarlo, encontrar sus premisas y explicar si justifican la conclusión. También tenés que explicar una decisión, predecir qué pasa si algo cambia y comprobarlo. Después te corregís con la lista.
 
-Pide además resolver parte de un desafío del tramo (un problema sin pasos ni pistas, que muestra si dominás una unidad). Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá. Si ya aprobaste al menos dos tramos, el oral suma preguntas de dos de ellos.
+Los casos están en la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/casos.md). Si querés que alguien te repregunte, podés pegarle a tu asistente el [examinador](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/examinador.md). Es optativo.
 
 ## Un reparto para los 20 minutos
 
@@ -20,7 +20,7 @@ Pide además resolver parte de un desafío del tramo (un problema sin pasos ni p
 | 14 a 17 | Decidís y predecís. |
 | 17 a 20 | Mirás el dato nuevo y decís si acertaste y qué no demuestra. |
 
-Es una guía nuestra. Quien te tome el oral puede cambiar el orden.
+Es una guía nuestra. Podés cambiar el orden.
 
 ## Cuatro costumbres que ayudan
 
@@ -29,7 +29,7 @@ Es una guía nuestra. Quien te tome el oral puede cambiar el orden.
 - **Decí lo que no sabés.** «Con esto no alcanza; miraría el cuaderno» es una respuesta.
 - **Si te quedás en blanco,** leé la última oración del argumento y preguntate qué está en duda.
 
-Si te repreguntan, no quiere decir que esté mal. Repetí la pregunta con tus palabras y fijate qué se caería si tuviera razón.
+Si te hacés una repregunta, no quiere decir que esté mal. Repetí la pregunta con tus palabras y fijate qué se caería si tuviera razón.
 
 ## Predecir antes de mirar
 
@@ -37,17 +37,17 @@ Decí la predicción **en voz alta, con un número o un resultado concreto y el 
 
 Acertar no demuestra tu explicación, porque otra puede predecir lo mismo. Fallar no muestra que hayas decidido mal con lo que tenías. En los dos casos decí qué supuesto queda más firme o más flojo.
 
-## Lo que un ensayo no reemplaza
+## Qué queda después de esta clase
 
-| Para aprobar | Qué hacés en esta clase | Qué falta después |
+| Qué | Qué hacés en esta clase | Qué queda después |
 |---|---|---|
-| El dossier | Lo cerrás, con su informe de verificación | Publicarlo en un repositorio, y que lo revisen **dos pares que ya aprobaron el tramo y quien mantiene el camino** |
-| El oral | Lo ensayás con un argumento nuevo | Que **otra persona** te lo tome, con un caso que no viste |
-| Los desafíos | Nada: esta clase no los incluye | Aprobar **los tres** que prevé el plan |
+| El dossier | Lo cerrás, con su informe de verificación | Publicarlo en un repositorio y validarlo con [este prompt o su lista corta](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/validar-proyecto.md) |
+| El oral | Lo ensayás con un argumento nuevo | Un caso de la [evaluación](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/README.md) y, otro día, su variante |
+| El examen de verdadero o falso | Nada | Hacerlo en el sitio |
 
-Hacen falta las tres cosas. Como los desafíos no están publicados, **hoy nadie puede aprobar todavía el tramo**, aunque tenga el dossier publicado y el oral ensayado.
+**Todo lo hacés y lo validás vos.** Hablás en voz alta, con reloj, y te comparás con una lista. Si no hablás o ahora no podés, la práctica trae otras vías. Quien se compara a solas puede no ver algo. Por eso cada criterio pide copiar la frase tuya que lo muestra: si no hay frase, falta.
 
-Si no tenés pares ni a nadie que te tome el oral, podés hacer la clase completa: hablás en voz alta, con reloj, y te comparás con una lista. Si no hablás o ahora no podés, la práctica trae otras vías. Sirve para encontrar dónde te trabás. **No reemplaza a los dos pares, a quien mantiene el camino ni al oral.** Quien se compara solo no ve lo que no sabe buscar, y nadie le repregunta.
+Los desafíos del tramo son problemas sin pasos ni pistas. Son para practicar y no frenan nada.
 
 ## Decidí sin ayuda
 
@@ -62,7 +62,7 @@ En papel, escribí qué hizo bien, qué le falta mostrar y cómo lo dirías vos 
 - El trigger explica por qué ese día. La causa explica por qué podía pasar, y sigue ahí si no se arregla.
 - Antes de resolver, preguntá qué está en duda. El tema no te lo dice.
 - En voz alta: primero la respuesta, después la razón, siempre con datos del caso.
-- Ensayar sin otra persona muestra dónde te trabás. No reemplaza a los pares, a quien mantiene el camino ni al oral.
-- Para aprobar el tramo también hacen falta sus tres desafíos, y hoy no hay ninguno publicado.
+- Ensayar a solas muestra dónde te trabás. Copiá al lado de cada criterio la frase que lo muestra.
+- El proyecto y la evaluación del tramo los validás vos.
 
-> **Fuente:** lo que pide el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/tramo.json), igual que la cantidad de desafíos. Que también haya que aprobarlos está en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. El reparto de los minutos, las costumbres y el caso son propios.
+> **Fuente:** lo que pide el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/tramo.json). El reparto de los minutos, las costumbres y el caso son propios.

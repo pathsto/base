@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. La página de una escuela dice hoy: «Actualizado el viernes. La muestra es en el gimnasio». Una copia del lunes dice «en el patio». Una copia del miércoles ya dice «en el gimnasio». ¿Cuándo cambió el lugar en la página?",
+      "opciones": [
+        "El viernes, porque la página misma da la fecha de la actualización.",
+        "El miércoles, porque de ese día es la primera copia que dice «gimnasio».",
+        "Entre la copia del lunes y la del miércoles.",
+        "No se puede saber nada, porque el aviso y las copias no coinciden."
+      ],
+      "correcta": 2,
+      "explicacion": "**Entre las dos copias** es lo que muestran: el lunes decía una cosa y el miércoles, otra. **El viernes** no puede ser, porque el miércoles ya decía «gimnasio». Ese día habrán cambiado otra cosa, y el aviso no dice qué. **El miércoles** es el día en que se guardó la copia: el cambio pudo ser el martes. **Que no se pueda saber nada** es demasiado: las copias no dan el momento justo, pero sí entre qué días fue."
+    },
+    {
+      "id": "d2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. El reloj de un depósito guardó «3:10, puerta abierta» y «3:25, puerta cerrada». Nadie lo comparó con otro y nadie lo tocó en el medio. Una vecina, con el teléfono en hora, anotó: «3:20, oigo un golpe». ¿Qué podés afirmar?",
+      "opciones": [
+        "Que la puerta estuvo abierta unos 15 minutos, y no si el golpe fue en ese rato.",
+        "Que el golpe se oyó con la puerta abierta, porque 3:20 está entre 3:10 y 3:25.",
+        "Nada: si no se sabe si el reloj andaba en hora, sus dos datos no sirven.",
+        "Que el golpe fue el ruido de la puerta, y uno de los relojes está mal."
+      ],
+      "correcta": 0,
+      "explicacion": "**Los 15 minutos** salen de restar dos horas del mismo reloj. Si adelanta o atrasa, las dos se corren igual y la resta no cambia. Para ubicar el golpe hay que comparar dos relojes, y no se sabe cuánto difieren. **Poner el golpe en el medio** da por hecho que el reloj del depósito estaba en hora. **Decir que no sirve** pierde un dato bueno: la duración. **Que el golpe fuera la puerta** es una posibilidad que ningún dato muestra."
+    },
+    {
+      "id": "d2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un registro en UTC dice «17:40, bomba apagada» y una nota avisa: «Este reloj adelanta 6 minutos». La ciudad usa UTC−3. Anotaste 14:34. Un agente contesta: «Todavía no: son las 14:46, porque hay que sumar los 6 minutos». ¿Qué hacés?",
+      "opciones": [
+        "Pongo 14:46, porque la nota habla de 6 minutos y yo los resté.",
+        "Rehago la cuenta: un reloj que adelanta marca de más, así que se restan. Dejo 14:34 y se lo muestro.",
+        "Pongo 14:40, que queda en el medio de las dos.",
+        "Pongo «hora dudosa», porque el agente y yo no coincidimos."
+      ],
+      "correcta": 1,
+      "explicacion": "**Rehacer la cuenta** lo decide. 17:40 UTC son las 14:40 en la ciudad. Si el reloj adelanta, cuando marca 14:40 todavía son las 14:34. El agente sumó, como si atrasara. **Poner 14:46** cambia una cuenta correcta por una explicación que suena bien. **Las 14:40** ignoran la nota: el promedio de una cuenta buena y una mala no es más seguro. **«Hora dudosa»** inventa una duda: el desacuerdo se resuelve con la nota, que tenés adelante."
+    }
+  ]
+}

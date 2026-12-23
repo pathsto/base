@@ -1,0 +1,35 @@
+{
+  "original": "e3b561b20a2b",
+  "preguntas": {
+    "d1-1": {
+      "enunciado": "Two formulas with the letters P, Q and R are each F in exactly three of their eight rows. A classmate concludes that they are equivalent. What do you answer?",
+      "opciones": [
+        "Yes, they are: they match in the number of Fs and in the number of Ts.",
+        "They are not equivalent: two different formulas cannot have the same number of Fs.",
+        "We do not know yet: we have to see whether the three rows with F are the same.",
+        "We do not know yet: we have to see whether they have the same connectives."
+      ],
+      "explicacion": "**We have to see whether they are the same rows.** Two formulas are equivalent if they match row by row, and the number does not say where the Fs are. **Counting** is not enough: P and Q are each F in four rows and are not equivalent. **That they cannot have the same number** is false too: P → Q and ¬P ∨ Q are F in the same rows. **The connectives** do not decide it: those two use different connectives and are equivalent."
+    },
+    "d1-2": {
+      "enunciado": "Fictional case. You wrote the negation of a statement about a group of bicycles. An agent answers: “Not yet. With a single bicycle, red and with no light, the original statement is T and your negation is F”. You do the calculation and those are the two values. What does that case show?",
+      "opciones": [
+        "It does not show any mistake: there your negation gives the opposite, as it should.",
+        "That your negation is wrong, because it gives F.",
+        "That your negation is right in any group.",
+        "That the original statement is true in any group."
+      ],
+      "explicacion": "**It does not show any mistake.** A negation has to be F when the original is T. To show that yours is wrong, the agent would have to give a group where both have the same value. **Giving F** is not a fault: it is the right value there. **Being right always** does not follow from a single group either: it may fail in another. **The original being always true** does not follow either: the case is about one bicycle."
+    },
+    "d1-3": {
+      "enunciado": "Fictional case. In a library, P(x) means that book x is on loan and M(x), that x has a fine. There is at least one book. We know that ∃x P(x) ∧ ∀x M(x) is false. What can you be sure of?",
+      "opciones": [
+        "No book is on loan and none has a fine.",
+        "There is a book on loan that has no fine.",
+        "No book is on loan and, besides, there is a book with no fine.",
+        "No book is on loan, or there is a book with no fine, or both."
+      ],
+      "explicacion": "**At least one of the two parts fails.** A conjunction is false when either part fails: ∀x ¬P(x) ∨ ∃x ¬M(x). **That none is on loan and none has a fine** is more than we know. **That a book on loan has no fine** is not certain: if none is on loan, the conjunction is already false and that book does not exist. **The third** asks for both parts to fail, and one is enough: with a single book, on loan and with no fine, the conjunction is false and there is a book on loan."
+    }
+  }
+}

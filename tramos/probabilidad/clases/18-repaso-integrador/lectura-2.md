@@ -1,6 +1,6 @@
 # Decilo antes de calcular (9 min)
 
-En el oral te van a cambiar un dato y a pedir qué pasa. Una **predicción** útil tiene tres partes: para qué lado se mueve, más o menos cuánto y por qué. «Va a cambiar» no puede fallar, así que tampoco enseña nada.
+En el oral cambia un dato y tenés que decir qué pasa. Una **predicción** útil tiene tres partes: para qué lado se mueve, más o menos cuánto y por qué. «Va a cambiar» no puede fallar, así que tampoco enseña nada.
 
 ## Un cambio resuelto
 

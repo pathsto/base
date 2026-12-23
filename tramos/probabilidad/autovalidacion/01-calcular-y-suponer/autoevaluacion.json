@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En cada una de dos rifas hay 100 números y un solo ganador, que se sortea aparte. Podés comprar dos números de la misma rifa o un número de cada una. ¿Con cuál es más probable ganar al menos un premio?",
+      "opciones": [
+        "Con las dos rifas, porque se pueden ganar dos premios.",
+        "Es igual: son dos números en los dos casos.",
+        "Con la misma rifa, por muy poco.",
+        "No se puede saber sin un registro de rifas anteriores."
+      ],
+      "correcta": 2,
+      "explicacion": "**Con la misma rifa, por muy poco.** Tus dos números no pueden ganar a la vez, así que se suman: 1/100 + 1/100 = 2 %. Con una de cada una, hay que restar el caso en que ganás las dos: 1 − 0,99 × 0,99 = 1,99 %. **Que se puedan ganar dos premios** es justo lo que baja «al menos uno»: esa coincidencia usa dos aciertos en el mismo caso. **Que sean dos números** no alcanza para decir que es igual: importa cuánto se superponen. **Un registro** no hace falta: en cada sorteo, los 100 números tienen la misma chance."
+    },
+    {
+      "id": "d1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un sitio anuncia: «Sábado, 30 % de lluvia. Domingo, 40 %. Los dos días, 35 %». Sin saber nada más, ¿qué se puede decir?",
+      "opciones": [
+        "Puede ser: 35 está entre 30 y 40.",
+        "No puede ser: tendría que dar 12 %, que es 0,30 × 0,40.",
+        "No puede ser: tendría que dar 70 %, que es la suma.",
+        "No puede ser: «los dos días» no puede pasar de 30 %."
+      ],
+      "correcta": 3,
+      "explicacion": "**No puede pasar de 30 %.** Cada vez que llueve los dos días, llueve el sábado. Entonces «los dos días» es una parte de «el sábado» y no puede ser más grande. **Estar entre 30 y 40** es lo que pasaría con un promedio, y esto no lo es. **El 12 %** sale de multiplicar, que supone independencia. Nadie la mostró, y la lluvia de un día suele tener que ver con la del otro: 25 %, por ejemplo, sería posible. **El 70 %** es el máximo de «al menos un día», otra pregunta."
+    },
+    {
+      "id": "d1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una bolsa tiene 8 papelitos y 3 dicen «premio». Sacás dos sin devolver. Escribiste que los dos tienen premio con probabilidad 3/8 × 2/7. Un agente contesta: «Todavía no. Lo calculé con un programa: es 3/8 × 3/8». ¿Qué hacés primero?",
+      "opciones": [
+        "Cuento los pares: hay 8 × 7 en total y 3 × 2 con dos premios, y comparo con las dos cuentas.",
+        "Cambio mi cuenta, porque el agente usó un programa.",
+        "Le digo que se equivoca y le pido que ponga «logrado».",
+        "Le pregunto a otro agente y me quedo con lo que diga la mayoría."
+      ],
+      "correcta": 0,
+      "explicacion": "**Contar los pares** decide sin creerle a nadie. Son 56 pares en orden y 6 tienen dos premios: 6/56, lo mismo que 3/8 × 2/7. El 3/8 del agente vale si devolvés el primer papelito. **Usar un programa** no sirve si el programa calcula otro sorteo. **Pedirle que ponga «logrado»** no muestra ninguna cuenta: puede ceder solo porque insististe. **Otro agente** puede cometer el mismo error; la cuenta la tenés a mano."
+    }
+  ]
+}

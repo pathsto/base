@@ -21,10 +21,10 @@
     },
     {
       "id": "c3-3",
-      "enunciado": "Caso ficticio. Eugenia publicó su proyecto con la ficha y el informe, y ensayó el oral con una amistad que nunca cursó el tramo. Le salió todo. ¿Qué le falta para aprobar? ¿Para qué le sirvió el ensayo?",
+      "enunciado": "Caso ficticio. Eugenia publicó su proyecto con la ficha y el informe, y ensayó el oral con una amistad que nunca cursó el tramo. Le salió todo. ¿Qué le queda para cerrar el tramo? ¿Para qué le sirvió el ensayo?",
       "tipo": "abierta",
-      "respuesta_modelo": "Le falta que dos pares que ya aprobaron el tramo y quien mantiene el camino revisen el proyecto, rendir el oral y aprobar los cuatro desafíos. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba.",
-      "explicacion": "Le falta que dos pares que ya aprobaron el tramo y quien mantiene el camino revisen el proyecto, rendir el oral y aprobar los cuatro desafíos. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba. El error más probable es contar el ensayo como oral porque hubo otra persona. Tampoco alcanza con que la amistad lea el proyecto: quienes lo revisan tienen que haber aprobado antes."
+      "respuesta_modelo": "Le queda validar el proyecto, con el prompt o con la lista corta, y hacer la evaluación del tramo: un caso nuevo, su variante otro día y el examen de verdadero o falso. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba.",
+      "explicacion": "Le queda validar el proyecto, con el prompt o con la lista corta, y hacer la evaluación del tramo: un caso nuevo, su variante otro día y el examen de verdadero o falso. El ensayo le sirvió para ver qué puede explicar sin ayuda y dónde se traba. El error más probable es contar el ensayo como la evaluación porque salió todo: el caso ya estaba preparado y se hizo una sola vez. Todo lo que queda se puede hacer sin otra persona."
     }
   ]
 }

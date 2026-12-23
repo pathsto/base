@@ -1,5 +1,5 @@
 {
-  "original": "cdcbcad8bdb1",
+  "original": "6d25b7d1d9dd",
   "titulo": "Critical thinking and argumentation",
   "saber_antes": [
     "You can start here. Try reading a news story and saying what happened in your own words."
@@ -21,8 +21,8 @@
     "Plausible but false model answers",
     "How to express uncertainty"
   ],
-  "proyecto": "A dossier that checks three claims about a public incident against their primary sources. It is the same project as in Writing and technical communication, where a finding of your own from the dossier is reported. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and by the person who maintains the path.",
-  "evaluacion_sin_ia": "20-minute oral exam without assistance: take apart a new argument, identify its premises and explain whether they justify the conclusion. In that oral exam, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. If at least two stages have already been passed, the oral exam includes questions from two of them.",
+  "proyecto": "A dossier that checks three claims about a public incident against their primary sources. It is the same project as in Writing and technical communication, where a finding of your own from the dossier is reported. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: in pathsto/base, tramos/pensamiento-critico/evaluacion/validar-proyecto.en.md has a prompt for your assistant and a short checklist to do it without one. You decide whether it is done.",
+  "evaluacion_sin_ia": "About 20 minutes without assistance, out loud or in writing: take apart a new argument, identify its premises and explain whether they justify the conclusion. Also explain a decision, predict the effect of a change and check it. Use a case from evaluacion/casos.en.md and, on another day, its variant, and grade yourself with evaluacion/lista.en.md. The practice oral with your assistant (evaluacion/examinador.en.md) and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {
       "criterios": {

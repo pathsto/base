@@ -1,15 +1,16 @@
 # Evaluación de Resolución de problemas y programación
 
-Cuatro piezas para comprobar lo aprendido en el tramo, sin profesor, y esta página, que dice cómo se usan juntas. Se pueden hacer en papel, sin instalar nada y sin pagar. Una vez que tenés las páginas, los casos y la lista no necesitan internet. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
+Cinco piezas para comprobar lo aprendido en el tramo, sin profesor, y esta página, que dice cómo se usan juntas. Se pueden hacer en papel, sin instalar nada y sin pagar. Una vez que tenés las páginas, los casos y la lista no necesitan internet. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
 | [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada uno trae un pedido, una función que no lo cumple y cinco preguntas, una por criterio. Al final hay un dato para comprobar tu predicción y una tabla para probar tu función. | Vos, con la lista |
-| [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase, la fila o la cuenta tuya que la muestra, y está bien. | Vos u otra persona |
-| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance uno gratuito). Le pide que te tome un oral con un problema nuevo, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
+| [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase, la fila o la cuenta tuya que la muestra, y está bien. | Vos |
+| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Todavía no lo probamos en ningún asistente: puede saltear una regla o equivocarse. Le pide que te tome un oral con un problema nuevo, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
+| [`validar-proyecto.md`](validar-proyecto.md) | Un prompt para que tu asistente mire tu proyecto objetivo por objetivo, y una lista corta para hacerlo sin asistente. | Vos, con esa ayuda |
 
-Todas usan los mismos cinco criterios. Salen de los objetivos y de la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
+Todas menos la última usan los mismos cinco criterios. Salen de los objetivos y de la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
 
 1. Entender el problema y planear (clases 1, 2, 3, 5 y 6).
 2. Seguir código ajeno y predecir la salida (clases 8, 9, 10, 12 y 13).
@@ -23,36 +24,32 @@ Todas usan los mismos cinco criterios. Salen de los objetivos y de la evaluació
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo. Escribí si acertaste y de dónde sale ese resultado. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un problema que te escriba otra persona.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 
 ## Cuándo el tramo cuenta como aprobado para vos
 
-El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez:
+El tramo cuenta como aprobado para vos cuando se cumplen las dos cosas:
 
 - **Los cinco criterios en «logrado» o «destacado»**, con evidencia copiada en la lista, **en un caso nuevo y en su variante**, resueltos en días distintos.
 - **El examen de verdadero o falso aprobado**, por separado: 16 puntos o más de 20 y al menos 2 puntos en cada criterio.
-- **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. El plan de este tramo prevé cuatro y hoy no hay ninguno publicado, así que por ahora esta condición no te pide nada.
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
 Los 16 puntos de 20, el mínimo de 2 por criterio, el día de espera y que alcance con un caso y su variante son decisiones de diseño de Paths To, no resultados de una investigación. Se van a ajustar cuando haya datos de quienes cursen.
 
-## Qué cubre y qué no reemplaza
+## Qué cubre y qué validás aparte
 
 Cubre lo que podés mostrar por tu cuenta con un problema chico: entenderlo, planear, seguir una función ajena, encontrar dónde falla, escribir una que cumpla y defenderla.
 
-**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo o lista para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y esa hoy no se puede cumplir. Todavía no hay ningún desafío publicado, así que hoy nadie puede aprobar todavía el tramo en el camino. Este kit no la reemplaza.
+**Nadie más tiene que aprobarte.** La regla de arriba dice si podés seguir, y la cumplís por tu cuenta. El proyecto y la evaluación final de [`tramo.json`](../tramo.json) también los validás vos:
 
-Para aprobarlo en el camino hacen falta, según [`tramo.json`](../tramo.json) y la guía de desafíos:
+- **El proyecto:** un problema de la [lista común](../../../comun/problemas.md), con su plan, sus predicciones, su programa y su evidencia. Validalo con el prompt de [`validar-proyecto.md`](validar-proyecto.md), que le pegás a tu asistente, o con la lista corta de esa misma página. Después decidís vos si está. No entra en la regla de arriba.
+- **La evaluación final, sin ayuda:** explicar un plan, seguir a mano código ajeno, escribir una variante y predecir el efecto de un cambio. Son los casos de este kit. Los hacés en voz alta o por escrito y te corregís con la [lista](lista.md).
+- **Los desafíos:** problemas sin pasos ni pistas, para practicar. También los validás vos. No frenan «aprobado para vos» ni lo que sigue.
 
-- **Los cuatro desafíos** que prevé el plan, aprobados.
-- **El proyecto:** un problema de la [lista común](../../../comun/problemas.md), con su plan, sus predicciones, su programa y su evidencia. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino.
-- **La evaluación sin asistencia:** explicar el plan, trazar a mano código ajeno línea por línea y escribir una variante.
-- **El oral sin asistencia**, con otra persona: resolver parte de un desafío al azar, con una instancia nueva, justificar una decisión y predecir el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
-
-Los casos se parecen a esas dos últimas partes y sirven para prepararlas. No las reemplazan: acá te corregís vos, y nadie te repregunta. Tampoco tocan todas las clases. Little Man Computer, por ejemplo, aparece solo en el examen.
+Los casos no tocan todas las clases. Little Man Computer, por ejemplo, aparece solo en el examen.
 
 ## El examen de verdadero o falso
 
@@ -96,7 +93,7 @@ El número más bajo vale cuando las que no sabés se juntan en la menor cantida
 
 - Puntaje con descuento por error en exámenes de verdadero o falso: Burton (2004), [Multiple choice and true/false tests: reliability measures and some implications of negative marking](https://doi.org/10.1080/02602930410001689153); Burton (2005), [Multiple-choice and true/false tests: myths and misapprehensions](https://doi.org/10.1080/0260293042003243904). No hay acuerdo sobre usarlo: el resumen de Frary (1988), [Formula Scoring of Multiple-Choice Tests (Correction for Guessing)](https://doi.org/10.1111/j.1745-3992.1988.tb00434.x), dice que se lo considera poco adecuado para la mayoría de las pruebas de aula, y que quien sabe algo y no contesta suele sacar menos. Acá se usa para que «No sé» sea una respuesta honesta en una prueba que se puede repetir, y es una decisión propia.
 - Recuperar de memoria y espaciar los intentos (por eso la variante va otro día): Carpenter, Pan y Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1). Es base para practicar así, no una prueba de que un día sea la espera justa.
-- Cotejar con otra persona: Double, McGrane y Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), encontraron un efecto positivo en promedio frente a no evaluar, y no una diferencia significativa frente a la autoevaluación.
+- Corregirse con una lista: Double, McGrane y Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), encontraron que corregirse entre pares ayuda, en promedio, frente a no evaluar, y no encontraron una diferencia significativa frente a la autoevaluación. Una lista propia puede dar falsa seguridad: por eso cada casilla pide su evidencia.
 - Avanzar por dominio y reintentar: Kulik, Kulik y Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). Encontraron efectos positivos en los exámenes, y también que los programas a ritmo propio suelen bajar la cantidad de personas que terminan los cursos universitarios. No prueba este umbral ni el estudio en soledad.
 - Un asistente general puede mejorar la práctica y empeorar lo que se hace después sin ayuda; uno con límites lo atenuó en ese estudio, con estudiantes de matemática de secundaria: Bastani y colegas (2025), [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). Por eso el examinador es opcional y no decide.
 - De dónde salen los criterios, los niveles y la forma de la devolución: ver «De dónde sale» en la [lista](lista.md).

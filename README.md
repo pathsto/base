@@ -25,6 +25,8 @@ Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathst
 
 Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos. · The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
+Cada tramo se termina sin depender de nadie. En `tramos/<id>/evaluacion/` están los casos, la lista para corregirte y un prompt para validar tu proyecto con tu propio asistente, o a mano si no usás uno. Los desafíos son para practicar y no frenan nada. · You can finish every stage without depending on anyone. In `tramos/<id>/evaluacion/` you'll find the cases, the checklist to grade yourself and a prompt to validate your project with your own assistant, or by hand if you don't use one. The challenges are for practice and don't hold anything back.
+
 ## Cómo sumar un tramo a un camino
 
 En la lista `tramos` de `camino.json`, agregá el tramo con su posición, sus correlativas y el campo `desde` que identifica la base.
@@ -47,7 +49,7 @@ Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de esto
 - [COMO-ARMAR-UNA-CLASE.md](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md): la forma de una clase, qué controla el validador y qué mira una persona.
 - [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md): qué es un desafío, cómo se arma y cómo se corrige.
 - [Idiomas](https://github.com/pathsto/app/blob/main/docs/idiomas.md): cada traducción va al lado de su original y anota de qué versión sale.
-- **Evaluación de cada tramo**: en `tramos/<id>/evaluacion/` van un examinador para pegar en el asistente propio, la misma rúbrica como lista de casillas y un banco de verdadero o falso. El modelo es [el de Pensamiento crítico](tramos/pensamiento-critico/evaluacion/README.md).
+- **Evaluación de cada tramo**: en `tramos/<id>/evaluacion/` van un examinador para pegar en el asistente propio, la misma rúbrica como lista de casillas, un banco de verdadero o falso y `validar-proyecto.md`, con el prompt para que cada persona valide su proyecto. Nadie depende de otra persona para terminar un tramo: no pidas pares, correctores ni un oral con alguien. El modelo es [el de Pensamiento crítico](tramos/pensamiento-critico/evaluacion/README.md).
 
 ### Reglas de la base
 

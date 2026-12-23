@@ -1,5 +1,5 @@
 ---
-original: 9a373569f2ec
+original: e4a7cce56b69
 ---
 # What can be defended in the oral
 
@@ -43,6 +43,6 @@ If you predicted 4 in the first one, you most likely kept P4 as late because it�
 
 The rehearsal works if you end up knowing which move you find hardest. It doesn’t have to have gone well.
 
-If you rehearsed alone, write down that nobody asked you follow-up questions. In the oral they can come at any moment, and that’s what this practice can’t give you.
+If you rehearsed alone, choose the answer that came most easily and ask a question against it. Answer it. Something you had taken for granted often turns up.
 
 > **Source:** the case and its analysis are our own.

@@ -1,13 +1,13 @@
 ---
-original: 97090498d88b
+original: 4082e4c98d15
 ---
 # Oral rehearsal
 
 **Help allowed: no help.** Paper, a clock and a die. If you don’t have a die, use six numbered slips of paper.
 
-In the stage’s oral you solve part of a randomly chosen challenge, with new data. The two Writing challenges are in the plan and **none have been published yet**. That’s why here you rehearse the same moves with a prepared case.
+In the stage’s oral you solve a case with new data, explain a decision, predict and check. Here you rehearse those moves with a prepared case.
 
-**This rehearsal doesn’t replace the oral.** It shows you what you find hard before you take it.
+**It’s a rehearsal.** It shows you what you find hard before you do a case from the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/casos.en.md).
 
 ## Choose how
 
@@ -15,11 +15,11 @@ In the stage’s oral you solve part of a randomly chosen challenge, with new da
 - **Alone, out loud.** Cover the cards and uncover one at a time. If you want, record yourself so you can listen. The recording is for you: it isn’t submitted or published, and you can delete it.
 - **If you don’t speak, or can’t do it out loud right now.** Answer in writing or in sign language, with the same clock and without going back to correct.
 
-All three paths do the same thing and are worth the same as a rehearsal. The oral can also be taken in writing, live, or in another equivalent, supervised form, if you need it. Say beforehand which one.
+All three paths do the same thing and are worth the same, here and in the stage’s assessment.
 
 ## Get ready (8 min)
 
-**Before you start the clock, choose the question from another stage**, without answering it. The oral includes questions from two earlier stages. If you’ve done another one, open the final self-assessment of a class and choose one with the die. If not, you’ll use the one that comes after the cards.
+**Before you start the clock, choose the question from another stage**, without answering it. It’s for review. If you’ve done another one, open the final self-assessment of a class and choose one with the die. If not, you’ll use the one that comes after the cards.
 
 Fictional case. A student center prints course notes. It promises that every order is ready **within 24 hours, 24 included**. Orders come in at the counter or through a form. This is the list of the ones placed from Monday, November 9 to Thursday, November 12, 2026:
 

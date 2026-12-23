@@ -1,5 +1,5 @@
 {
-  "original": "4bbedd079fe5",
+  "original": "a50f599dca42",
   "titulo": "Integrative review: a new problem",
   "saber_antes": [
     "From programming class 15, compare what is expected with what you see at the end of each round and say where a fault starts.",
@@ -10,7 +10,7 @@
   "entender": [
     "Why saying “it is the minimum” calls for two different proofs: that it is enough and that one less is not.",
     "How a reason that starts and goes on speaks about the cases nobody tested, and how the work grows when there is more data.",
-    "What separates what you saw from what you conclude, and what is missing to pass the stage after this class."
+    "What separates what you saw from what you conclude, and what is left to close the stage after this class."
   ],
   "construir": {
     "que": "The plan, the tests, the correction and the defense of a function that says how many helmets a club has to open with, and an oral rehearsal with another case.",

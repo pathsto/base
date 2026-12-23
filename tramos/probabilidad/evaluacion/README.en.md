@@ -1,19 +1,20 @@
 ---
-original: b6428c4500f4
+original: b74a61287e42
 ---
 
 # Probability and statistics assessment
 
-Four pieces to check what you learned in the stage, without a teacher, plus this page, which says how they fit together. The cases are done on paper, with an ordinary calculator, and none of the pieces requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
+Five pieces to check what you learned in the stage, without a teacher, plus this page, which says how they fit together. The cases are done on paper, with an ordinary calculator, and none of the pieces requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 
 | Piece | What it is | Who grades |
 |---|---|---|
 | [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognize an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each one brings an alert, a random draw and a report, with five questions, one per criterion. At the end there is new data to check your prediction. | You, with the checklist |
-| [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You or someone else |
+| [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get a calculation wrong. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+| [`validar-proyecto.en.md`](validar-proyecto.en.md) | A prompt for your assistant to look at your project objective by objective, and a short checklist to do it without an assistant. | You, with that help |
 
-All of them use the same five criteria. They come from the objectives and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
+All of them except the last one use the same five criteria. They come from the objectives and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
 
 1. Compute a probability and say what it assumes (classes 1 to 6).
 2. Choose a threshold and defend it (classes 7 and 8).
@@ -29,7 +30,7 @@ Class 18 reviews all five.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper and a calculator, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** First look only at the new data and write down whether it fits your prediction. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. At the end, compare what you ticked with the confidence you had written down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case you already compared is good practice but doesn't count. If you've used all four, you need someone else to write a case and a variant for you.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case straight after comparing it is good practice but doesn't count. If you've used all four, ask your assistant for a new case and its variant, with the same five criteria, or wait a few weeks and solve a pair again without looking at what you wrote. Either way counts.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
@@ -44,20 +45,19 @@ There is no average: a criterion at “not yet” is not made up for by another 
 
 The 16 points, the minimum of 2 per criterion, the one-day wait and one case plus its variant being enough are design decisions by Paths To, not research results. They will be reviewed when there is data from the people who take the stage.
 
-**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it says whether you are ready to move on, and you can meet it today. The second also requires the challenges, the project and the oral exam. Since no challenges have been published, nobody can pass the stage yet.
+**Nobody else has to pass you.** The rule above says whether you can move on, and you meet it on your own. You also validate the project and the final assessment in [`tramo.json`](../tramo.json) yourself:
 
-## What it covers and what it doesn't replace
+- **The project:** a report of up to two pages that answers a question with public data, with the spreadsheet or program to repeat it. Validate it with the prompt in [`validar-proyecto.en.md`](validar-proyecto.en.md), which you paste into your assistant, or with the short checklist on that same page. Then you decide whether it's done. It isn't part of the rule above.
+- **The final assessment, without help:** build the table for an alert, choose a threshold, read an interval, point out what a report doesn't support and predict a change. Those are the cases in this kit. You do them out loud or in writing and grade yourself with the [checklist](lista.en.md).
+- **The challenges:** problems with no steps or hints, for practice. You validate them yourself too. They don't hold back “passed for you” or anything that comes next.
+
+## What it covers and what you validate separately
 
 It covers what you can show on your own with paper and a calculator: build an alert table, choose a threshold, read an interval, find which part of a report is supported and predict a change.
 
-It doesn't replace anything you need to pass the stage in the path, according to [`tramo.json`](../tramo.json) and the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 1:
+The project is validated separately, as the section above says.
 
-- **The four challenges** in the plan. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet. When there are some, their automated tests will count towards “passed for you” too.
-- **The project:** a report of up to two pages that answers a question with public data. It has to be reviewed by two peers who have passed the stage and by the person who maintains the path. There are no peers who have passed it yet, and who reviews the first projects is still to be decided.
-- **The written exam without assistance.** The cases ask for the same things and help you prepare for it, but here you grade yourself.
-- **The oral exam without assistance**, with another person: solve part of a challenge chosen at random, explain a decision, predict the effect of a change and check it. It adds questions from other stages or from other units of this one.
-
-The cases don't touch every class either. Counting cases, “at least one”, the second test, the median and the p-value appear mostly in the exam. Building an interval and using the spreadsheet are hardly checked here: the project shows them, since it asks for the difference with its interval and for the spreadsheet or program. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+The cases don't touch every class. Counting cases, “at least one”, the second test, the median and the p-value appear mostly in the exam. Building an interval and using the spreadsheet are hardly checked here: the project shows them, since it asks for the difference with its interval and for the spreadsheet or program. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 
 ## The true-or-false exam
 
@@ -101,7 +101,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 - Negative marking in true-or-false tests: Burton (2004), [Multiple choice and true/false tests: reliability measures and some implications of negative marking](https://doi.org/10.1080/02602930410001689153); Burton (2005), [Multiple-choice and true/false tests: myths and misapprehensions](https://doi.org/10.1080/0260293042003243904). There is no agreement on using it: Frary (1988), [Formula Scoring of Multiple-Choice Tests (Correction for Guessing)](https://doi.org/10.1111/j.1745-3992.1988.tb00434.x), explains the method and warns that it is usually seen as unsuitable for most classroom tests, and that people who know something and don't answer tend to score lower. Here it is used so that “I don't know” is an honest answer in a test that can be repeated.
 - Recalling from memory and spacing the attempts (that is why the variant is done on another day): Carpenter, Pan and Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1). It is a basis for practicing this way, not proof that one day is the right wait.
-- Checking with someone else: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), found a positive effect on average compared with no assessment, and no significant difference compared with self-assessment.
+- Grading yourself with a checklist: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), found that peer assessment helps, on average, compared with no assessment, and found no significant difference compared with self-assessment. A checklist of your own can give false confidence: that is why every box asks for its evidence.
 - Moving forward by mastery and trying again: Kulik, Kulik and Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). It brings together 108 evaluations in college and school courses, and warns that self-paced programs often reduce completion rates in college classes. It does not prove this threshold or studying alone.
 - A general assistant can improve practice and make later work without help worse; one with limits reduced that effect in the study: Bastani and colleagues (2025), [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). That is why the examiner is optional and does not decide.
 

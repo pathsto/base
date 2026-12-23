@@ -1,11 +1,11 @@
 ---
-original: 5e6e9786ad2e
+original: 79897c73956f
 ---
 # The oral rehearsal (35 min)
 
 **Help allowed: no help.** A basic calculator, paper and a clock. Don't read “The case” until you have everything ready. It's **fictional**.
 
-It's a rehearsal: it shows you where you get stuck and it doesn't count as the stage's oral, not even if you do it with another person.
+It's a rehearsal: it shows you where you get stuck before you do a case from the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/casos.en.md).
 
 ## Get ready (5 min)
 
@@ -23,7 +23,7 @@ Write A, B and C on three slips of paper. Choose how you'll do it:
 | 12 to 16 | You predict a change and then calculate it |
 | 16 to 20 | You answer two questions from other units |
 
-This way of dividing the time is ours. Whoever gives you the oral may use another.
+This way of dividing the time is ours. You can use another.
 
 ## The case (20 min)
 

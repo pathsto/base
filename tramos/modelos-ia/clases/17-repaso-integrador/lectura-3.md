@@ -2,15 +2,14 @@
 
 ## El oral
 
-Es sin asistencia. Podés usar papel, calculadora y la [tabla de sorpresas](../05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5. El plan del tramo pide:
+Es sin asistencia y te lo tomás vos, en voz alta o por escrito. Podés usar papel, calculadora y la [tabla de sorpresas](../05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5. El plan del tramo pide:
 
 - Predecir el próximo token con una tabla que no viste y calcular cuánto se equivoca en un caso nuevo.
 - Proponer una causa para una respuesta falsa, con los datos a la vista, y decir qué prueba la distinguiría de otra.
-- Explicar una decisión de tu proyecto.
+- Explicar una decisión.
 - Predecir el efecto de un cambio y después comprobarlo.
-- Contestar preguntas de dos tramos que ya hayas cursado.
 
-También pide resolver parte de uno de los desafíos del tramo, elegido al azar y con una instancia nueva. Un desafío es un problema sin pasos ni pistas que muestra si dominás una unidad. Todavía no hay ninguno publicado, así que esa parte no se puede ensayar.
+Los casos están en la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/casos.md), y te corregís con su lista.
 
 ## Tres frases que conviene cambiar
 
@@ -35,11 +34,14 @@ Entrenás un modelo muy chico en Python y publicás su ficha. Fijate que esté c
 | Repositorio público | El programa y un informe de verificación |
 | Ayuda, si hubo | Qué pediste, qué descartaste y cómo comprobaste lo que aceptaste |
 
-## Qué falta para aprobar
+## Qué queda para cerrar el tramo
 
-El proyecto lo revisan dos pares que ya aprobaron el tramo y la persona que mantiene el camino. El oral necesita a otra persona. Y hay que aprobar los cuatro desafíos, que todavía no están publicados. Por eso hoy nadie puede aprobar todavía el tramo, aunque tenga hecho todo lo demás.
+Quedan dos cosas, y las dos las validás vos:
 
-El ensayo de esta clase sirve para encontrar dónde te trabás. No reemplaza nada de eso.
+- **El proyecto**, con [este prompt para tu asistente o su lista corta](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/validar-proyecto.md).
+- **La [evaluación](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/README.md)**: un caso nuevo, su variante otro día y el examen de verdadero o falso.
+
+Los desafíos son problemas sin pasos ni pistas, para practicar. No frenan nada. El ensayo de esta clase sirve para encontrar dónde te trabás.
 
 ## Decidí sin ayuda
 
@@ -53,4 +55,4 @@ Reescribí la explicación para que diga qué cuenta hizo el modelo. Proponé un
 - Una prueba ayuda a elegir entre dos causas si con cada una esperás un resultado distinto. Escribilos antes.
 - Que salga lo que predijiste debilita la otra causa. No descarta las que nadie escribió.
 
-> **Fuente:** lo que piden el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/tramo.json) y de [la guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Las tablas y los casos son propios.
+> **Fuente:** lo que piden el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/tramo.json). Las tablas y los casos son propios.
