@@ -1,0 +1,24 @@
+{
+  "original": "ac62d3a4d085",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A sentence in Spanish and its translation into English have the same number of letters and spaces. A program splits the Spanish one into 14 pieces and the English one into 9. Earlier, that program built its pieces by merging the neighboring letters that repeated the most in some sample texts you have not seen. What can you claim?",
+      "opciones": [
+        "That Spanish needs more pieces than English",
+        "That the merges made better use of the sentence in English",
+        "That the sample texts were all in English"
+      ],
+      "explicacion": "That the merges made better use of the sentence in English. It is what you can see: with the same length, fewer pieces were left. Saying that Spanish needs more is talking about any program, and with another sample the result could be reversed. That the sample was all in English is a possible cause and it is not proven: there could also have been texts in both languages, with sentences more like the English one. To decide it you have to see the sample."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A model receives the word `error` as a single token, 412, and answers that it has two `r` letters. Someone says: “It is broken”. They repeat the question, “three” comes out and they say: “Now it did count them”. What would you answer about each sentence? What test would you do?",
+      "respuesta_modelo": "That it fails does not show that it is broken: it received the number 412, and that number does not say which letters are inside. That it then gets it right does not show that it counted: it could have come from its examples or be chance. I would test with several made-up words, counted by hand beforehand, and write down how many it gets right.",
+      "explicacion": "That it fails does not show that it is broken: it received the number 412, and that number does not say which letters are inside. That it then gets it right does not show that it counted: it could have come from its examples or be chance. I would test with several made-up words, counted by hand beforehand, and write down how many it gets right. With a made-up word it is harder for the answer to have been in the examples already. A single test is not enough, because with numbers this small chance is often right. And even if it gets many right, that shows it answers well in those cases. It does not show how it does it: a made-up word may arrive split into smaller pieces than `error`."
+    },
+    "c3-3": {
+      "enunciado": "These merges were learned from `error terror horror`, in order: `o`+`r`, `r`+`or`, `e`+`r`, `er`+`ror`. The text `Terror!` arrives. Which tokens is it left in? Do you have to count the pairs of `Terror!`? What happens with the `T` and the sign, which were not there?",
+      "respuesta_modelo": "It is left in three: `T`, `error` and `!`. Nothing is counted in the new text: the merges are applied in order. The `T` and the `!` stay separate and come back the same when glued.",
+      "explicacion": "It is left in three: `T`, `error` and `!`. Nothing is counted in the new text: the merges are applied in order. The `T` and the `!` stay separate and come back the same when glued. Step by step: `T e r r or !`, `T e r ror !`, `T er ror !`, `T error !`. If you counted in `Terror!`, no pair repeats and it would be left in seven pieces. The most likely mistake is to look for the whole `terror`: it was never a token, and besides `T` and `t` are different characters.\n\nSources for this block · Applying the learned merges to a new text adapts section 3.2 of [Sennrich, Haddow and Birch](https://aclanthology.org/P16-1162/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary and our own cases. The numbers in the first question and the 412 are made up."
+    }
+  }
+}

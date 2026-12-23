@@ -1,0 +1,85 @@
+{
+  "original": "80d07fb8dee4",
+  "titulo": "Memorizing is not learning",
+  "saber_antes": [
+    "From programming class 12, go through a list with a `for` and keep a count in a dictionary.",
+    "From programming class 13, follow a program split into functions: what each one receives and what it returns.",
+    "From logic classes 11 to 14, run with `python3` a program saved in a folder.",
+    "The rest is recalled here with examples: probability as a count divided by the total, surprise and the pieces of Python in the program."
+  ],
+  "entender": [
+    "Why what is set aside, the vocabulary and the rule for new words are decided before measuring.",
+    "Which sign shows that a model copies instead of predicting, and why adding 1 or lumping many words into `<unknown>` can cover it up.",
+    "Why failing on another topic is not enough to say that the model memorized."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that counts with one, two or three words of context and measures the surprise on seen and unseen text.",
+    "comprobar": "Test it with the four notes from the practice: with an extra of 0.1 it gives 1.75 and 2.27 with one word, and 2.24 and 2.29 with two. Each row has to add up to 1, including the one for a context never seen. A version that does not add the extra to the row total gives sums greater than 1 and fails."
+  },
+  "objetivos": [
+    "Split a text into training and unseen parts, and fix the vocabulary and the rule for new words before measuring.",
+    "Work out probabilities with a small amount added to each count and check that each row adds up to 1.",
+    "Point out from which context length a model improves only on what it has already seen.",
+    "Detect misleading comparisons: a different vocabulary, many unknown words, repeated notes or adding 1.",
+    "Propose more than one cause when a model fails on a text about another topic and name the figure that supports it."
+  ],
+  "bibliografia": {
+    "google-datos": {
+      "para_que": "Read the part about problems with test sets. What does it do with duplicates, and why does it say that a test set wears out?"
+    },
+    "google-sobreajuste": {
+      "para_que": "Look at the figure with the two curves that move apart and find the point that matches your mark in the square."
+    },
+    "slp3": {
+      "para_que": "In chapter 3, read sections 3.5 and 3.6 up to “Add-k smoothing”: what happens as the context gets longer and how much adding 1 takes away from what was counted."
+    },
+    "quijote": {
+      "para_que": "The text from reading 3. If you like, repeat the measurement with other chapters and write down how many unknown words there are."
+    },
+    "sobreajuste": {
+      "para_que": "In Spanish. Read the definition and compare it with your three-word table: which examples does it remember?"
+    },
+    "d2l-cambio": {
+      "para_que": "Read the examples at the start of section 3.6. What changed between the data the model was built with and the later data?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Forty notes and one to come (5 min)",
+      "texto": "Fictional case. A club has 40 short notes from the notebook of a town square. It wants a program that counts which word follows which and predicts the next one in the notes to come. It can look at one, two or three previous words. How would you use the 40 notes to know whether it works with note 41? How many words would you look at? What would you do if the new note has a word that was not there? Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A calculation, a comparison and a split (8 min)"
+    },
+    "lectura": {
+      "titulo": "Split before you measure (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What is decided first (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "More context and a small amount (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Rows that add up to 1 (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "Reading the two columns (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What each number says (8 min)"
+    },
+    "practica": {
+      "titulo": "Does it copy or predict? (150 min)"
+    },
+    "error": {
+      "titulo": "The library report (20 min)"
+    },
+    "final": {
+      "titulo": "Four new models (25 min)"
+    },
+    "entrega": {
+      "titulo": "The context you defend (20 min)"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "2c1c486197b4",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case.\n\n```python\npieces = [\"b\", \"an\", \"a\"]\nprint(len(pieces), pieces[1])\n```\n\nWhat comes out?",
+      "opciones": [
+        "`3 an`",
+        "`3 b`",
+        "`4 an`"
+      ],
+      "explicacion": "`3 an`. The list has three elements and positions start at 0: `pieces[0]` is `b` and `pieces[1]`, `an`. Choosing `3 b` is counting positions from 1. Choosing `4 an` is counting letters: `len` of a list counts elements, and `an` is a single one even though it has two letters."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case.\n\n```python\ncounts = {\"s\": {\"o\": 4, \"a\": 1}, \"o\": {\"l\": 3}}\nfor x in counts[\"s\"]:\n    print(x)\nfor current in counts:\n    for following in counts[current]:\n        if counts[current][following] >= 3:\n            print(current + following)\n```\n\nWhat comes out, line by line?",
+      "respuesta_modelo": "Four lines come out: `o`, `a`, `so` and `ol`.",
+      "explicacion": "Four lines come out: `o`, `a`, `so` and `ol`. The first `for` goes through the dictionary that is in `counts[\"s\"]`. It gives its keys, `o` and `a`, and not the numbers 4 and 1. The most likely mistake is to write the values. To reach the 4 you have to ask for it with both keys: `counts[\"s\"][\"o\"]`. In the second part, the inner loop goes through the keys of each `current`, and the `if` lets through the counts of 3 or more. `sa` is left out because it has 1."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Someone changes the condition of this program to `while i < len(pieces):`, “so as not to lose the last one”.\n\n```python\npieces = [\"s\", \"o\", \"l\"]\ni = 0\nwhile i + 1 < len(pieces):\n    print(pieces[i], pieces[i + 1])\n    i = i + 1\n```\n\nWhat comes out in the original? And with the change? Was the original losing anything?",
+      "respuesta_modelo": "In the original, `s o` and `o l` come out. With the change those two lines come out and then the program stops with an `IndexError`. The original was not losing anything: the `l` already appears as a neighbor of the `o`.",
+      "explicacion": "In the original, `s o` and `o l` come out. With the change those two lines come out and then the program stops with an `IndexError`. The original was not losing anything: the `l` already appears as a neighbor of the `o`. With `i` at 2, `pieces[2]` is the `l` and `pieces[3]` does not exist. With three pieces there are two pairs, not three. What is gone through is pairs, and the last piece has nobody on its right. The change looks cautious because to go through **elements** you do need to reach the last one. With a single piece there are zero pairs: the loop does no rounds and the sum of the counts is 0.\n\nSources for this block · The rules of Python are explained in our own words from [The Python Tutorial, section 3.1.3](https://docs.python.org/3.14/tutorial/introduction.html#lists), and from [Built-in Types, `dict`](https://docs.python.org/3.14/library/stdtypes.html#mapping-types-dict), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}
