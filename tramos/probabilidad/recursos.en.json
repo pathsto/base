@@ -1,5 +1,5 @@
 {
-  "original": "a07bde029a33",
+  "original": "ebff7cf46a8f",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -56,6 +56,10 @@
     "im-muestreo": {
       "titulo": "Grade 7, unit 8, lesson 14: sampling fairly (in Spanish)",
       "por_que": "Class 11. The summary compares drawing 5 names from a bag with taking the first 5 people who walk in, and says who is left out by the second method. English edition: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+    },
+    "eleccion-1936": {
+      "titulo": "1936 United States presidential election (in Spanish)",
+      "por_que": "Class 11. Find the paragraph about The Literary Digest: more than two million answers and the wrong winner. In English, the case is in “Example” at https://en.wikipedia.org/wiki/Participation_bias"
     },
     "im-muestras": {
       "titulo": "Grade 7, unit 8, lesson 17: more about sampling variability (in Spanish)",

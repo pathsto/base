@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En un depósito, las cajas están en pilas altas y las de abajo soportan el peso de las demás. Un control abre siempre las de arriba. Revisó 2.000 y el 2 % estaba aplastado. ¿Qué se puede decir de todo el depósito?",
+      "opciones": [
+        "Que está aplastado cerca del 2 %: con 2.000 cajas, el resultado ya es firme",
+        "Que es probable que esté aplastado más del 2 %",
+        "Que es probable que esté aplastado menos del 2 %"
+      ],
+      "correcta": 1,
+      "explicacion": "Las de abajo nunca se revisan y son las que cargan más peso, así que es razonable esperar más daño ahí. Las 2.000 dicen bastante sobre las cajas de arriba. Seguir abriendo las de arriba no cambia quién queda afuera."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En una carrera largan 1.200 personas y llegan 900. En la meta se pregunta si el recorrido fue demasiado difícil: 135 dicen que sí. (1) ¿Qué porcentaje da y hacia dónde es probable que esté corrido, si se quiere hablar de los 1.200? (2) Después se consigue hablar con los 300 que abandonaron y 180 dicen que sí. ¿Qué porcentaje da el total?",
+      "respuesta_modelo": "(1) 15 %. Es probable que quede corto: faltan quienes abandonaron, y muchos pueden haberlo hecho porque les resultó difícil. (2) 135 + 180 = 315 de 1.200, el 26,25 %.",
+      "explicacion": "Entre quienes abandonaron, el 60 % dijo que sí. Promediar 15 y 60 da 37,5, pero son 900 personas contra 300: hay que contar personas. Acá se pudo comprobar la dirección porque se habló con todos los que faltaban. Lo habitual es quedarse en la parte (1)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Se hizo una encuesta en 200 casas de cuatro barrios. Una caja con 60 formularios se mojó y no se pueden leer. Nadie anotó cuáles eran. ¿Qué pasa con el resultado de los otros 140?",
+      "opciones": [
+        "Queda bien, porque el agua no elige según lo que dice cada formulario",
+        "Queda corrido hacia abajo, porque hay 60 respuestas menos para contar",
+        "Puede estar corrido o no: depende de qué formularios había en esa caja"
+      ],
+      "correcta": 2,
+      "explicacion": "El agua no elige, pero alguien guardó los formularios. Si la caja era de un solo barrio, falta ese barrio. Si estaban mezclados, puede no haber ningún empuje. Un porcentaje no baja porque haya menos respuestas: se divide por las que quedan. El primer paso es averiguar cómo se guardaban."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Arreglar una licuadora cuesta 200 pesos y una garantía que lo paga cuesta 30. En un foro llamado «Contá tu problema», 25 de cada 100 mensajes sobre ese modelo dicen que se rompió. El gasto promedio en arreglos se calcula multiplicando la probabilidad de rotura por el costo. ¿Cuánto da con el dato del foro? ¿Alcanza para decir que la garantía conviene en promedio?",
+      "respuesta_modelo": "Da 0,25 × 200 = 50 pesos, más que los 30 de la garantía. No alcanza: en ese foro escribe sobre todo quien tuvo un problema, así que es probable que el 25 % sea demasiado alto. Hace falta la proporción de roturas entre todas las licuadoras vendidas.",
+      "explicacion": "La cuenta está bien hecha con un número que viene de una muestra corrida. La garantía cuesta menos que el gasto promedio solo si se rompen más de 15 de cada 100, porque 30 ÷ 200 = 0,15. Si en realidad fueran 5 de cada 100, el gasto promedio sería de 10 pesos. Multiplicar no corrige el dato de entrada."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una línea de micros tiene 1.300 abonados. En la lista de teléfonos figuran 1.000: faltan los 300 que se abonaron este año. Se sortean 100 de la lista y contestan los 100. ¿De quiénes permite hablar ese sorteo?",
+      "opciones": [
+        "De los 1.000 de la lista, y no de los 300 que se abonaron este año",
+        "De los 1.300 abonados, porque se eligió al azar y contestaron todos",
+        "De los 100 que contestaron, porque a los demás no se les preguntó"
+      ],
+      "correcta": 0,
+      "explicacion": "El sorteo da la misma probabilidad a quien está en la lista. Quien no figura tiene probabilidad cero, por más que contesten todos. Para eso se hace una muestra: para decir algo de los 1.000 sin llamar a los 1.000. Quedarse solo con los 100 olvida para qué sirvió sortear."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una radio quiere saber cuántos oyentes escuchan el programa de la noche. Pone la pregunta en el programa de la mañana y llaman 4.000 personas: 10 de cada 100 lo escuchan. Alguien propone repetirla hasta tener 40.000 llamados. Otra persona propone sortear 200 abonados de la radio y llamarlos. Decí hacia dónde puede estar corrido el 10, si se puede saber, y qué contestarías a cada propuesta.",
+      "respuesta_modelo": "Faltan quienes solo escuchan de noche, y eso empuja hacia abajo. También llama quien es más fanático de la radio y quizás escucha todo, y eso empuja hacia arriba. Con estos datos no es seguro el lado. Los 40.000 llamados repiten el mismo problema. El sorteo de abonados elige mejor dentro de esa lista, pero deja afuera a oyentes que no son abonados.",
+      "explicacion": "Vale decir «hacia abajo» si explicás que quien escucha solo de noche no puede enterarse de la pregunta y por qué te parece más fuerte que la otra razón. No vale dar una dirección sin razón, ni aceptar los 40.000 porque son más. Tampoco dar por resuelto el sorteo: una lista de abonados no es la lista de oyentes."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "original": "f47ced7c94d6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. In a warehouse, the boxes are in tall stacks and the bottom ones bear the weight of the rest. An inspection always opens the top ones. It checked 2,000 and 2% were crushed. What can you say about the whole warehouse?",
+      "opciones": [
+        "That about 2% are crushed: with 2,000 boxes, the result is already solid",
+        "That more than 2% are probably crushed",
+        "That fewer than 2% are probably crushed"
+      ],
+      "explicacion": "The bottom ones are never checked and carry the most weight, so it's reasonable to expect more damage there. The 2,000 say quite a lot about the top boxes. Opening more top boxes doesn't change which ones are left out."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. 1,200 people start a race and 900 finish. At the finish line they're asked whether the course was too hard: 135 say yes. (1) What percentage does that give, and which way is it probably shifted, if the aim is to talk about all 1,200? (2) Later, the 300 who dropped out are reached and 180 say yes. What percentage does the total give?",
+      "respuesta_modelo": "(1) 15%. It's probably too low: those who dropped out are missing, and many may have done so because they found it hard. (2) 135 + 180 = 315 out of 1,200, 26.25%.",
+      "explicacion": "Among those who dropped out, 60% said yes. Averaging 15 and 60 gives 37.5, but it's 900 people against 300: you have to count people. Here the direction could be checked because everyone who was missing was reached. Usually you're left with part (1)."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A survey was carried out in 200 homes in four neighborhoods. A box with 60 forms got wet and they can't be read. Nobody noted which ones they were. What happens to the result from the other 140?",
+      "opciones": [
+        "It's fine, because water doesn't choose according to what each form says",
+        "It's shifted down, because there are 60 fewer answers to count",
+        "It may be shifted or not: it depends on which forms were in that box"
+      ],
+      "explicacion": "Water doesn't choose, but someone stored the forms. If the box was from a single neighborhood, that neighborhood is missing. If they were mixed, there may be no push at all. A percentage doesn't drop because there are fewer answers: you divide by the ones that are left. The first step is to find out how they were stored."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Repairing a blender costs 200 pesos and a warranty that pays for it costs 30. On a forum called “Tell us your problem”, 25 out of every 100 messages about that model say it broke down. Average spending on repairs is calculated by multiplying the probability of a breakdown by the cost. How much does it give with the forum's figure? Is that enough to say the warranty is worth it on average?",
+      "respuesta_modelo": "It gives 0.25 × 200 = 50 pesos, more than the 30 for the warranty. It isn't enough: on that forum it's mostly people who had a problem who write, so the 25% is probably too high. You need the proportion of breakdowns among all the blenders sold.",
+      "explicacion": "The calculation is done correctly with a number that comes from a biased sample. The warranty costs less than average spending only if more than 15 out of every 100 break down, because 30 ÷ 200 = 0.15. If it were really 5 out of every 100, average spending would be 10 pesos. Multiplying doesn't correct the figure you start from."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A coach line has 1,300 season-ticket holders. The phone list has 1,000 of them: the 300 who joined this year are missing. 100 are drawn at random from the list and all 100 answer. Who does that draw let you talk about?",
+      "opciones": [
+        "The 1,000 on the list, and not the 300 who joined this year",
+        "The 1,300 holders, because they were chosen at random and all answered",
+        "The 100 who answered, because the others weren't asked"
+      ],
+      "explicacion": "The draw gives the same probability to those on the list. Whoever isn't on it has probability zero, even if everyone answers. That's what a sample is for: to say something about the 1,000 without calling all 1,000. Settling for just the 100 forgets why the draw was made."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A radio station wants to know how many of its listeners listen to the evening show. It asks the question on the morning show and 4,000 people call: 10 out of every 100 listen to it. Someone proposes repeating it until there are 40,000 calls. Someone else proposes drawing 200 of the station's subscribers and calling them. Say which way the 10 may be shifted, if you can tell, and what you'd answer to each proposal.",
+      "respuesta_modelo": "Those who only listen in the evening are missing, and that pushes it down. The keenest fans of the station also call, and they may listen to everything, which pushes it up. With these data the side isn't certain. The 40,000 calls repeat the same problem. The draw of subscribers chooses better within that list, but leaves out listeners who aren't subscribers.",
+      "explicacion": "“Down” is fine if you explain that someone who only listens in the evening can't find out about the question, and why that seems stronger to you than the other reason. Giving a direction without a reason isn't fine, nor is accepting the 40,000 because there are more of them. Nor is treating the draw as the complete answer: a list of subscribers isn't the list of listeners."
+    }
+  }
+}

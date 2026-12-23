@@ -1,0 +1,133 @@
+{
+  "id": "probabilidad/11",
+  "titulo": "A quién representa la muestra",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de una cuenta de personas a un porcentaje, y de un porcentaje a personas.",
+    "Negar una condición con «y», y contar quiénes quedan fuera de un grupo, como en Lógica.",
+    "No hace falta haber usado una hoja de cálculo: es optativa y los pasos están en la práctica."
+  ],
+  "entender": [
+    "Por qué importa quién no pudo contestar, y por qué a veces no se puede saber hacia dónde corre eso el resultado.",
+    "Por qué juntar más respuestas del mismo modo no corrige una muestra mal elegida.",
+    "Por qué un sorteo puede salir raro y seguir siendo un buen método."
+  ],
+  "construir": {
+    "que": "Una ficha para tres encuestas, con quién falta y hacia dónde empuja, y dos sorteos de 10 nombres comparados con los 10 primeros de la lista.",
+    "comprobar": "En cada ficha, buscá la mejor razón para el lado contrario: si es tan buena como la tuya, la respuesta es «no se sabe». En el sorteo tiene que haber 10 números distintos. No hace falta que den la mitad en colectivo: unos 94 de cada 100 sorteos dan entre 3 y 7, y uno fuera de ese rango también vale."
+  },
+  "objetivos": [
+    "Identificar quién no pudo contestar una encuesta o no la contestó.",
+    "Explicar hacia dónde empuja esa ausencia el resultado, o por qué no se puede saber.",
+    "Explicar por qué más respuestas juntadas del mismo modo no corrigen el sesgo.",
+    "Sortear 10 nombres de una lista y comparar el sorteo con tomar los 10 primeros."
+  ],
+  "minutos": 242,
+  "bibliografia": [
+    {
+      "ref": "im-muestreo",
+      "grupo": "base",
+      "para_que": "El resumen compara sacar nombres de una bolsa con tomar a los primeros que llegan. Se usa en la parte 1 de la práctica. Tiene edición en inglés."
+    },
+    {
+      "ref": "ims-diseno",
+      "grupo": "base",
+      "para_que": "En inglés. De §§2.1.1 y 2.1.4 salen población, muestra, sorteo y falta de respuesta. Para seguir, §2.1.5 muestra otras maneras de sortear."
+    },
+    {
+      "ref": "eleccion-1936",
+      "grupo": "base",
+      "para_que": "El caso real de la lectura 3: más de dos millones de respuestas y un pronóstico equivocado. Leé el párrafo sobre la encuesta de The Literary Digest."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El cartel de la panadería · 6 min",
+      "texto": "Caso ficticio. Una panadería pone un cartel en el mostrador con la pregunta «¿Te sirve nuestro horario?». Contestan 50 personas y 45 dicen que sí: el 90 %. La dueña quiere saber qué piensa todo el barrio. Sin buscar nada, escribí qué le dirías sobre ese 90 % y si algo cambiaría al juntar 500 respuestas con el mismo cartel. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Quién quedó afuera · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cuando no se sabe hacia dónde · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Más respuestas o mejor elegidas · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Tres encuestas y un sorteo · 120 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la biblioteca · 18 min",
+      "archivo": "error.md",
+      "pista": "Para cada frase, fijate de quiénes habla y quiénes pudieron contestar.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 23 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "A quién le falta la voz · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
