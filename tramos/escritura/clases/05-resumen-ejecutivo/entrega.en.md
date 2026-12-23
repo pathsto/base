@@ -1,5 +1,5 @@
 ---
-original: 6237cc794928
+original: 19af1df3ee26
 ---
 # One page for whoever decides
 
@@ -22,7 +22,7 @@ Use the one about the cultural center or one about a finding from your dossier. 
 - Next to each sentence, where it comes from: report, fact about the place or recommendation.
 - Where the technical report is.
 
-Add a correct fact that you left out and why it didn’t change the decision.
+Add a correct fact that you left out, which other value you tried and why it didn’t change the decision.
 
 If you used a finding of your own, check that the summary and the report give the same result. Replace real people’s data with codes.
 

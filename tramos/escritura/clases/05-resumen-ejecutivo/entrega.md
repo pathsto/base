@@ -19,7 +19,7 @@ Usá el del centro cultural o el de un hallazgo de tu dossier. Incluí:
 - Al lado de cada frase, de dónde sale: informe, dato del lugar o recomendación.
 - Dónde está el informe técnico.
 
-Agregá un dato correcto que dejaste afuera y por qué no cambiaba la decisión.
+Agregá un dato correcto que dejaste afuera, con qué otro valor lo probaste y por qué no cambiaba la decisión.
 
 Si usaste un hallazgo propio, comprobá que el resumen y el informe digan el mismo resultado. Reemplazá por códigos los datos de personas reales.
 

@@ -4,7 +4,7 @@ En la clase 4 escribiste para quien repite la verificación. El **resumen ejecut
 
 En la clase 3 elegiste datos de un aviso ajeno para cada lector. Ahora el hallazgo es tuyo. Quien decide no vio la evidencia, así que el resumen también tiene que mostrarle en qué te apoyás y qué no pudiste averiguar.
 
-Hay dos maneras de resumir un informe, y se confunden fácil:
+En esta clase comparamos dos maneras de resumir un informe, que se confunden fácil:
 
 | | Resumen descriptivo | Resumen ejecutivo |
 |---|---|---|

@@ -1,11 +1,13 @@
 ---
-original: f40198a00dba
+original: 030977e7d292
 ---
 # From your report to a decision
 
 **Help allowed: none** for choosing the facts and writing. **Documentation** for unfamiliar terms: you can use a dictionary. Don’t use page translators or assistants. Paper or a text file is enough. You don’t need to create accounts or install anything.
 
 Keep the first version of everything. If you correct something, write next to it what made you change it.
+
+If you’re going to do it in two sessions, stop after “Write the executive summary.”
 
 ## Two books, two ways of naming them (25 min)
 
@@ -68,13 +70,13 @@ You found out these facts about the place:
 - On Monday, September 7, a new enrollment period opens and more data will be added to the folder.
 - Bruno administers it. Removing someone’s access takes a few minutes, and Bruno can give it back the same day.
 - Bruno thinks A6 belongs to whoever enters the workshop schedules, but hasn’t checked.
-- The folder was created in 2023 and takes up very little space.
+- The folder was created in 2023 and is named `inscripciones`.
 
 Amelia coordinates the center and decides whose access is removed. Friday, September 4 is Amelia’s last day in the office before enrollment.
 
 1. Check the result against the table. Write down who decides, at least two options and by when.
 2. Write the impact in one sentence. Then write two others: one that only repeats the finding and another that says more than the facts show.
-3. Write down how many facts you think will go in the summary. Then make a table with eight facts, from the report and from the place. For each one, answer: “If it were different, could it change what’s best to decide?” Mark whether it goes in.
+3. Write down how many facts you think will go in the summary. Then make a table with eight facts, from the report and from the place. For each one, answer: “If it were different, could it change what’s best to decide?” Write down which other value you tried and mark whether it goes in.
 4. Write the executive summary, of up to eight sentences, with the five parts. If you recommend something, make it clear that it’s your recommendation.
 5. Also write the descriptive summary of the same report, in one or two sentences. Underline what Amelia knows with the executive one and not with this one.
 
@@ -84,7 +86,7 @@ With a finding of your own, do the same five points. In the table for point 3, u
 
 ## Test it with someone who hasn’t read the report (35 min)
 
-First, go through your executive summary. Next to each sentence, write where it comes from: report, fact about the place or recommendation. If one doesn’t come from anywhere, correct it.
+First, go through your executive summary. Next to each sentence, write where it comes from: report, fact about the place or recommendation. Anything from the table counts as report. If one doesn’t come from anywhere, correct it.
 
 Then write down what you expect the reader to answer. Choose a path.
 
@@ -136,7 +138,7 @@ Fabio added this breakdown:
 
 Fabio also wrote down:
 
-- The reader is model L-20 and takes eight seconds per payment.
+- The reader is gray and is kept in a drawer under the counter.
 - The same reader will be used at the fair.
 - Taking cash requires $20,000 in change and one more person at the stall.
 - The reader can be taken to the square where the fair will be on Tuesday the 10th at 5 p.m. and tested for an hour.

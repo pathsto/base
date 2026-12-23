@@ -7,7 +7,7 @@ original: 705006ced057
 
 Correction: “We don’t know whether the pieces were lost during the loans or were already missing, because we don’t count when lending.”
 
-It’s easy to accept because it looks like another way of saying number 2. “Came back with missing pieces” tells what was seen. “Were lost while members had the games on loan” adds when it happened.
+It’s easy to accept because it looks like another way of saying number 2. “Came back with missing pieces” tells what was seen. “Were lost during the time the games were on loan” adds when it happened.
 
 **Number 5 has an error.** The seven are loans, not games. In the table there are three different games: J03, J08 and J15. At $5,000 each, that’s $15,000.
 

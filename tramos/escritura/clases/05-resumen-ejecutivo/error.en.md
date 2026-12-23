@@ -1,5 +1,5 @@
 ---
-original: 25846b86c076
+original: 40a66d276527
 ---
 # The boxes that come back incomplete (20 min)
 
@@ -23,6 +23,7 @@ original: 25846b86c076
 Gina found out these facts about the place:
 
 - Completing a game costs $5,000, no matter how many pieces are missing.
+- So far, none of the games that came back with missing pieces has been completed.
 - Counting the pieces in a box takes about 3 minutes.
 - From Monday, October 5, they could also be counted when a game is lent. Sofía decides that.
 
@@ -31,7 +32,7 @@ Someone wrote this summary for Sofía and numbered the sentences. **Two have an 
 1. Sofía, I need you to decide whether from Monday, October 5 we also count the pieces when we lend each game.
 2. In September, 7 of the 48 loans came back with missing pieces.
 3. Game J03 came back incomplete four times, more than any other.
-4. The missing pieces were lost while members had the games on loan.
+4. The missing pieces were lost during the time the games were on loan.
 5. Completing the games that came back with missing pieces would cost $35,000.
 6. With September’s number of loans, counting when lending as well would take about two and a half hours a month.
 7. Before buying replacements someone has to look in the boxes, because the log doesn’t say which piece is missing.

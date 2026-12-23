@@ -1,5 +1,5 @@
 ---
-original: c088a6ef0bcf
+original: d3580a72db98
 ---
 # Tell what you found (8 min)
 
@@ -7,7 +7,7 @@ In class 4 you wrote for whoever repeats the verification. The **executive summa
 
 In class 3 you chose facts from someone else’s advisory for each reader. Now the finding is yours. Whoever decides hasn’t seen the evidence, so the summary also has to show them what you’re relying on and what you couldn’t find out.
 
-There are two ways to summarize a report, and they’re easy to mix up:
+In this class we compare two ways to summarize a report that are easy to mix up:
 
 | | Descriptive summary | Executive summary |
 |---|---|---|

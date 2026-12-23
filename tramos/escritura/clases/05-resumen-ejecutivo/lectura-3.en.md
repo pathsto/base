@@ -1,5 +1,5 @@
 ---
-original: 7ee6b284fff5
+original: a66b6cb0c855
 ---
 # Which evidence goes in and what’s still unknown (9 min)
 
@@ -7,8 +7,12 @@ A report has many facts and the summary carries few. To choose them, put each on
 
 **If this fact were different, could it change what’s best to decide?**
 
+Try other values that could happen in that place, including a very different one.
+
 - If it could, it goes in the summary, with its date or its source.
 - If not, it stays in the report.
+
+Sometimes the total and one of its parts tell different stories. Look at which one is most like the situation being decided: the same time, the same place or the same people.
 
 The same test works for what you don’t know. There are always facts missing, and a list of all of them doesn’t help. Tell **the one that could change the decision** and, if you know, how to find it out and how long that would take.
 
@@ -24,7 +28,7 @@ If a sentence doesn’t come from any of the three, take it out or check it firs
 
 ## A case to decide
 
-Fictional case. An association saves a backup of its members file every Monday. On Friday, August 7, 2026, the computer that holds the original will be wiped so it can be donated. Hugo can confirm that date or move it to a later one. Iris tried the backups on Monday the 3rd:
+Fictional case. An association saves a backup of its members file every Monday. On Friday, August 7, 2026, the computer that holds the original will be wiped so it can be donated. Hugo can confirm that date or move it to a later one. Iris tried the backups on the morning of Monday the 3rd, before that day’s was made:
 
 > **What is being verified.** Which of the last six backups open?
 >
@@ -38,7 +42,7 @@ Iris also wrote down:
 
 - Since July 14, 37 new members have been added.
 - The backup program shows the message “damaged file.”
-- The disk holds one terabyte and is almost empty.
+- Each backup is named `socios-` plus the date.
 - Making a new backup and comparing it with the original takes one morning.
 - Trying the six backups took Iris forty minutes.
 
@@ -52,7 +56,7 @@ Before you go on, write:
 2. Which sentences don’t come from anywhere.
 3. Why “most of them open fine,” which is true, can lead Hugo to a bad decision.
 4. A new summary, of up to seven sentences, with the five parts.
-5. Two of Iris’s facts that you left out, and what the test gave for each one.
+5. Two of Iris’s facts that you left out, and which other value you tried for each one.
 
 Don’t look further down until you’ve finished. Then move on to the next step, “Recall without looking.”
 

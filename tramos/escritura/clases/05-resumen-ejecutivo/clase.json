@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "Un resumen ejecutivo de un hallazgo, con la decisión pendiente, el impacto, la evidencia y lo que falta saber.",
-    "comprobar": "Dale solo el resumen a otra persona y preguntale qué hay que decidir, qué pasa si no se hace nada, en qué dato se apoya y qué no se sabe. Después buscá de dónde sale cada frase. Probá con una que suene bien, como «los datos están a salvo»: si no sale del informe, de un dato del lugar ni de tu recomendación, sobra."
+    "comprobar": "Dale solo el resumen a otra persona y preguntale qué hay que decidir, qué pasa si no se hace nada, en qué dato se apoya y qué no se sabe. Si no tenés a quién pedírselo, contestá vos esas preguntas después de una pausa, solo con el texto. Después buscá de dónde sale cada frase. Probá con una que suene bien, como «los datos están a salvo»: si no sale del informe, de un dato del lugar ni de tu recomendación, sobra."
   },
   "objetivos": [
     "Distinguir un resumen que anuncia de qué trata un informe de uno que cuenta qué se encontró.",

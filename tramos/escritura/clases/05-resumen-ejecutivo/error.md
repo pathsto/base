@@ -20,6 +20,7 @@
 Gina averiguó estos datos del lugar:
 
 - Completar un juego cuesta $5.000, sin importar cuántas piezas falten.
+- Hasta hoy no se completó ninguno de los juegos que volvieron con faltantes.
 - Contar las piezas de una caja lleva unos 3 minutos.
 - Desde el lunes 5 de octubre se podría contar también al prestar. Lo decide Sofía.
 

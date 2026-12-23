@@ -4,6 +4,8 @@
 
 Conservá la primera versión de todo. Si corregís algo, escribí al lado qué te hizo cambiar.
 
+Si la vas a hacer en dos sesiones, cortá después de «Escribir el resumen ejecutivo».
+
 ## Dos libros, dos maneras de nombrarlos (25 min)
 
 Vas a leer dos textos cortos en inglés:
@@ -65,13 +67,13 @@ Averiguaste estos datos del lugar:
 - El lunes 7 de septiembre abre una inscripción nueva y se van a cargar más datos en la carpeta.
 - Bruno la administra. Sacar un acceso le lleva unos minutos y lo puede devolver el mismo día.
 - Bruno cree que A6 es de quien carga los horarios de los talleres. No lo comprobó.
-- La carpeta se creó en 2023 y ocupa muy poco espacio.
+- La carpeta se creó en 2023 y se llama `inscripciones`.
 
 Amelia coordina el centro y decide a quién se le saca el acceso. El viernes 4 de septiembre es su último día en la oficina antes de la inscripción.
 
 1. Comprobá el resultado con la tabla. Escribí quién decide, al menos dos opciones y hasta cuándo.
 2. Escribí el impacto en una frase. Después escribí otras dos: una que solo repita el hallazgo y otra que diga más de lo que muestran los datos.
-3. Anotá cuántos datos creés que van a entrar en el resumen. Después hacé una tabla con ocho datos, del informe y del lugar. Con cada uno, contestá: «Si fuera otro, ¿podría cambiar lo que conviene decidir?». Marcá si va.
+3. Anotá cuántos datos creés que van a entrar en el resumen. Después hacé una tabla con ocho datos, del informe y del lugar. Con cada uno, contestá: «Si fuera otro, ¿podría cambiar lo que conviene decidir?». Anotá con qué otro valor probaste y marcá si va.
 4. Escribí el resumen ejecutivo, de hasta ocho frases, con las cinco partes. Si recomendás algo, que se note que es tu recomendación.
 5. Escribí también el resumen descriptivo del mismo informe, en una o dos frases. Subrayá qué sabe Amelia con el ejecutivo y no con este.
 
@@ -81,7 +83,7 @@ Con un hallazgo propio, hacé los mismos cinco puntos. En la tabla del 3 poné l
 
 ## Probarlo con quien no leyó el informe (35 min)
 
-Primero, recorré tu resumen ejecutivo. Al lado de cada frase, anotá de dónde sale: informe, dato del lugar o recomendación. Si alguna no sale de ningún lado, corregila.
+Primero, recorré tu resumen ejecutivo. Al lado de cada frase, anotá de dónde sale: informe, dato del lugar o recomendación. Lo que sale de la tabla cuenta como informe. Si alguna no sale de ningún lado, corregila.
 
 Después anotá qué esperás que conteste quien lo lea. Elegí un camino.
 
@@ -133,7 +135,7 @@ Fabio agregó este detalle:
 
 También anotó:
 
-- El lector es el modelo L-20 y tarda ocho segundos por cobro.
+- El lector es gris y se guarda en un cajón del mostrador.
 - En la feria se va a usar el mismo lector.
 - Para recibir efectivo hacen falta $20.000 en cambio y una persona más en el puesto.
 - El lector se puede llevar a la plaza de la feria el martes 10 a las 17 y probarlo una hora.
