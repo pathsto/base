@@ -44,6 +44,8 @@ No demuestra: que pase con cualquier tabla. Eso sale de la razón, que la suma n
 
 ## 3. Con el programa
 
+**Dónde está cada cuenta:** los pesos, en el comentario 2; el vector de `primero`, en el 3, donde `suma` empieza con `ultimo`; la unidad en 0, en el 4.
+
 **Las tres partes:** `posiciones[lugar][1]`, `query` y `value`.
 
 ```text

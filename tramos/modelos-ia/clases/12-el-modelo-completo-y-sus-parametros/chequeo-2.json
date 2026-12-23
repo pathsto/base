@@ -12,12 +12,12 @@
       "enunciado": "Caso ficticio. Otro modelo tiene dos unidades y llega a ellas con (0.5, 1). La primera tiene pesos 1 y 2 y umbral 3. La segunda, pesos −1 y 2 y umbral 1. ¿Qué dan?",
       "tipo": "opcion",
       "opciones": [
-        "La primera da 2.5 y la segunda, 1.5",
         "La primera da 0 y la segunda, 0.5",
+        "La primera da 2.5 y la segunda, 1.5",
         "La primera da −0.5 y la segunda, 0.5",
         "La primera da 0 y la segunda, 1"
       ],
-      "correcta": 1,
+      "correcta": 0,
       "explicacion": "La primera da 0 y la segunda, 0.5. En la primera, 0.5 + 2 = 2.5 no llega a 3. En la segunda, −0.5 + 2 = 1.5 pasa el umbral por 0.5. Dar 2.5 y 1.5 es olvidarse de los umbrales. Dar −0.5 es restar el umbral y no cortar en 0. Dar 1 es usar la versión que solo dice si se encendió. Acá importa cuánto se pasó."
     },
     {

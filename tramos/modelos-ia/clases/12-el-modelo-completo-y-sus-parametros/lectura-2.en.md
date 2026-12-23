@@ -1,5 +1,5 @@
 ---
-original: a0d6d230baea
+original: 8ca149a54163
 ---
 # From the average to the probabilities
 
@@ -19,7 +19,7 @@ Attention gives (3.5, 0). To that you add the vector `first` came in with, (0, 1
 
 ## The layer of units
 
-A **unit** multiplies each input by a weight, adds and compares with its threshold, the number it has to go over. In the simplest version it gives 1 or 0: it switches on or it does not. Here it gives **how far it went over the threshold**, and 0 if it did not go over. The threshold is still there: it is subtracted, and anything left negative becomes 0. That way, when the unit goes over the threshold, a small change in the input also shows in the output.
+A **unit** multiplies each input by a weight, adds and compares with its threshold, the number it has to go over. In the simplest version it gives 1 or 0: it switches on or it does not. Here it gives **how far it went over the threshold**, and 0 if it did not go over. The threshold is still there: it is subtracted, and anything left negative becomes 0. For example, with threshold 1.5: if the sum is 5.5, the unit that only switches on gives 1 and this one gives 4. If the sum goes up to 5.6, the first stays at 1 and this one goes to 4.1. That way, when the unit goes over the threshold, a small change in the input also shows in the output.
 
 This model has one layer of two units:
 
