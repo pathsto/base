@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Dos personas cuentan las ventanas rotas de un edificio en la misma foto y las dos anotan 3. Una nombra tres del frente. La otra, dos del frente y una del costado. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Las dos contaron 3, así que el dato está confirmado»",
+        "«Coincide el total, pero hay ventanas para revisar»",
+        "«Una de las dos contó mal, así que el dato no sirve»"
+      ],
+      "correcta": 1,
+      "explicacion": "El total coincide y las ventanas no, así que todavía no se reprodujo el resultado. Tampoco sabés que alguien haya contado mal: pueden haber usado reglas distintas para decir que una ventana está rota. Hay que mirar las que difieren y qué decidió cada persona en ellas."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Hoy hay que imprimir el boletín del barrio. La nota para quien arregla la impresora dice: «Imprime, pero el cartucho que queda no alcanza para el boletín». La nota para quien decide si se imprime hoy dice: «Ya se arregló la impresora». ¿Qué cambiás y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cambio la nota para quien decide: «La impresora ya imprime, pero el cartucho que queda no alcanza para el boletín. Para imprimirlo hoy hay que conseguir otro». La primera versión calla justo el dato que cambia la decisión.",
+      "explicacion": "Las dos notas pueden traer datos distintos, y «ya se arregló» es cierto. El problema es que, con esa frase sola, la persona mandaría a imprimir. Para revisar una omisión, preguntate qué haría alguien que solo leyó esa nota."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Aviso ficticio: «A crafted link could close the app if notifications are enabled». *Crafted* es preparado a propósito y *enabled*, activado. ¿Qué resumen dice lo mismo?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Con las notificaciones activadas, cualquier enlace puede cerrar la aplicación»",
+        "«Un enlace preparado puede cerrar la aplicación, con o sin notificaciones»",
+        "«Con las notificaciones activadas, un enlace preparado puede cerrar la aplicación»"
+      ],
+      "correcta": 2,
+      "explicacion": "El aviso pone dos límites: el enlace está preparado y las notificaciones están activadas. La primera frase pierde uno y la segunda, el otro. Las dos agrandan el problema. Al resumir, contá las condiciones del original y buscá cada una en tu frase."
+    }
+  ]
+}

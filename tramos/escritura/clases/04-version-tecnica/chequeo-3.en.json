@@ -1,0 +1,28 @@
+{
+  "original": "f31f51bf7f9c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to the case of Fermín and Zoe. At which step did they part ways? Did the text allow it? Write the correction, what you do with step 3 and where you start testing again.",
+      "respuesta_modelo": "They parted ways at step 2: Fermín was left with 9 entries and Zoe with 11. The text allowed it, because June has four Saturdays and it doesn’t say which one. Correction: “Keep only the entries from Saturday, June 13. The Day column should say 13 in all of them.” I also correct the question at the beginning. I leave step 3 alone: Zoe hesitated and read it correctly, because exactly 10 p.m. isn’t after 10 p.m. I test again from step 2.",
+      "explicacion": "The 5 of 11 catches the eye and only appears at step 4. It’s the consequence of having chosen another Saturday, and it doesn’t contradict the 3 of 9. Adding “exactly 10 p.m. isn’t marked” to step 3 does no harm, as long as it doesn’t replace the correction to step 2. If you wrote “you should be left with 9 entries” as a check, that works too: it’s the total to review and doesn’t say how many are after 10 p.m."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A step says: “Count the rows that say Expired in the Status column.” There are 6 in the screenshot. The person following it counted 5 and, on going over it again, found one they had skipped. What do you do with the step?",
+      "opciones": [
+        "Rewrite it: if someone got it wrong, it isn’t clear",
+        "Leave it: it already said what to count and where",
+        "Complete it: it has to say that there are 6 rows"
+      ],
+      "explicacion": "The text didn’t allow leaving out a row that says “Expired,” and the person found the slip themselves. Rewriting it wouldn’t have prevented it. Saying that there are 6 would have, at the cost of giving away the result before the verification. If the same thing happened to several people, then it would be worth reviewing how the screenshot is presented."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Bruno got stuck at step 3 of your report. You explained out loud what you meant, and Bruno went on and reached your same result. You didn’t change the text. What do you know now about step 3?",
+      "opciones": [
+        "That it’s clear: Bruno reached the same result",
+        "That it isn’t needed: Bruno didn’t have to read it",
+        "That the text alone wasn’t enough for Bruno"
+      ],
+      "explicacion": "What worked was your explanation, and the next person won’t hear it. Bruno’s result supports the count, not the wording. The step isn’t unnecessary either, because it was needed to go on. Put what you said into the text and give it to someone who hasn’t heard it."
+    }
+  }
+}

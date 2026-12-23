@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Escribís cómo revisar un pago en el sistema del club. Lo va a repetir Olga, contadora desde hace veinte años, que nunca abrió ese sistema. ¿Qué tiene que traer el informe para que no necesite preguntarte?",
+      "tipo": "opcion",
+      "opciones": [
+        "Qué es un pago pendiente y cómo se calcula",
+        "En qué pantalla del sistema figura cada pago",
+        "Nada más: con su oficio lo va a encontrar"
+      ],
+      "correcta": 1,
+      "explicacion": "Olga sabe de pagos y no conoce esa pantalla. Explicarle qué es un pago pendiente le hace leer algo que maneja mejor que vos. Confiar en su oficio la obliga a buscar o a adivinar. El oficio dice qué conceptos conoce. Para saber qué le falta, fijate qué tan cerca está de este sistema."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Rita armó la carpeta de fotos del club hace cuatro años y no volvió a abrirla. Otras personas la siguieron usando. Va a repetir una verificación con esas fotos. ¿Qué suponés al escribir el paso que las busca?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que conoce la carpeta, porque la armó",
+        "Que no sabe abrir ninguna carpeta",
+        "Que puede no saber dónde está cada foto"
+      ],
+      "correcta": 2,
+      "explicacion": "Haberla armado la acercó al tema, y pasaron dos cosas: el tiempo y los cambios que hicieron otros. Por eso conviene escribir la ubicación. Suponer que no sabe abrir una carpeta es ir demasiado lejos: nada indica que haya olvidado eso. El error más común es anotar «lo conoce» sin preguntarse desde cuándo."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá el caso del medidor. ¿Qué dato necesitaba Inés y no Tomás? ¿Cuál les faltaba a los dos? ¿Cuál no iba en los pasos? Explicá cada respuesta con la resta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Inés necesitaba saber que las cifras rojas son litros: hace falta para la cuenta y ella nunca leyó un medidor. A los dos les faltaba saber qué foto era la primera, porque ninguno las sacó. En los pasos no iba la sospecha de una pérdida: para restar no hace falta.",
+      "explicacion": "También sirve decir que «saber restar» no iba, porque los dos ya lo saben. Son dos motivos distintos para dejar algo afuera: no hace falta para la tarea, o hace falta y la persona ya lo sabe. Si pusiste la sospecha en los pasos, fijate qué haría Inés distinto al leerla."
+    }
+  ]
+}

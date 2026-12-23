@@ -1,0 +1,46 @@
+{
+  "original": "2d9df04fd8e8",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Two people will repeat the same check of an emergency button, separately and without talking to each other. Dana does it every month. Leo has never seen that button. You’re going to send a single report. Which one?",
+      "opciones": [
+        "The one that’s enough for Leo, even if Dana gets extra sentences",
+        "The one that’s enough for Dana, who knows the most about the topic",
+        "One in between, which explains half of what Leo doesn’t know yet"
+      ],
+      "explicacion": "Dana can read a sentence that’s already familiar and get the same result. Leo can’t guess the missing one, and can’t ask Dana either. The one in between seems fair and leaves Leo without the other half. With a single text for several people, the starting point is whoever knows the topic least."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A report says: “1. Open the Minutes folder. 2. Open the May minutes. 3. Count the signatures.” The folder contains `mayo.pdf` and `mayo-corregida.pdf`, both with signatures. Which step most needs a check?",
+      "opciones": [
+        "Step 1: if the folder doesn’t open, nothing can be done",
+        "Step 2: with the wrong minutes you can still count",
+        "Step 3: it’s the step where you get the result"
+      ],
+      "explicacion": "Someone who opens the other minutes counts signatures and doesn’t notice. If the folder doesn’t open, the person can tell without being told. In step 3, the only possible check would say how many signatures there are, and that’s the result. Something like “You should see the word *Corrected* below the date” works, if those are the minutes you used."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You compare your record with Ada’s. Step 1: Ada sorted the list by name, which the text didn’t ask for, and was left with the same 20 rows as you. Step 2: you both had the same 14 left. Step 3: you were left with 9 and Ada with 11. Step 4: you got 3 and Ada got 5. Which step do you check first?",
+      "opciones": [
+        "Step 1: there Ada did something the text didn’t ask for",
+        "Step 4: there Ada got a different result from yours",
+        "Step 3: there Ada was left with other rows than you"
+      ],
+      "explicacion": "Sorting the list didn’t change any rows, so that step needs nothing. Step 4 works with what step 3 left, and you don’t know yet whether it’s right or wrong. The first difference that matters is the one that changes what’s left. Only then ask whether the text allowed what Ada did."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Your report counts entries on a web page. You saved a copy, and step 1 says: “Open the copy. You should see 13 entries.” Someone tells you: “I went to the page and I see 14, so I stopped.” What do you ask them to do first?",
+      "opciones": [
+        "Open the copy and see how many entries it has",
+        "Go on with the 14, because they’re the newest",
+        "Change the 13 to a 14 and start over again"
+      ],
+      "explicacion": "They used the page and the step asked for the copy: that’s different material. The page may have changed after you saved it. Going on with 14 answers another question, and changing the number covers up the difference without explaining it. The check worked, because they stopped before counting. If the copy also has 14, then your count has to be reviewed."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. On Friday, November 6, 2026, a school copied the spreadsheet for its bicycle parking. Each row has arrival, departure and whether there was a lock:\n\nB1: arrived on the 2nd, left on the 2nd, with a lock. B2: arrived on the 2nd, left on the 2nd, no lock. B3: arrived on the 2nd, left on the 3rd, no lock. B4: arrived on the 3rd, left on the 4th, with a lock. B5: arrived on the 3rd, left on the 5th, no lock. B6: arrived on the 4th, departure empty, no lock. B7: arrived on the 5th, left on the 5th, no lock.\n\nAn empty departure means the bicycle was still there when the spreadsheet was copied. The question is how many spent at least one night without a lock. The draft says: “1. Open the spreadsheet. You should see 7 rows. 2. Mark the ones that stayed. 3. Among the marked ones, count those without a lock and write down their codes.” Amparo followed it. Amparo is the new doorkeeper, uses spreadsheets and doesn’t know this one. At step 2 Amparo marked only B6, “the only one still here,” and got 1 of 7.\n\nWrite who the report is for, which step you correct first and why, how it reads now, what you do with step 3, what the result is and how you’d test it again if there’s nobody else.",
+      "respuesta_modelo": "Who it’s for: someone who uses spreadsheets and has never seen this one. I correct step 2 first. “The ones that stayed” can mean the ones still there or the ones that spent a night, and the text allowed what Amparo did. It now reads: “2. Mark the rows where the departure date is later than the arrival date, or is empty. Empty means the bicycle was still there on November 6. No marked row should have two identical dates.” I leave step 3 alone: Amparo applied it correctly to the only row marked. Result, on another sheet: 3 of 7, B3, B5 and B6. To test it with nobody else, I let some time pass, follow the text to the letter from step 2 and write down what I do that the step doesn’t say. In the report I make it clear that I tested it myself and that someone else still has to.",
+      "explicacion": "Check four things. First, that your step 2 marks B3, B4, B5 and B6: if B6 is missing, you didn’t explain the empty departure. Second, that the check doesn’t say how many spent the night without a lock, because that’s the number being looked for. Saying that 4 are left marked is fine. Third, that you didn’t change step 3 because of the 1 of 7, which came from the step before. Fourth, that you don’t treat the text as tested because it worked for you. “3 of 4” works too, if you make it clear that 4 is the number that spent a night, and so does other wording, if someone who doesn’t know the spreadsheet gets to the same rows."
+    }
+  }
+}

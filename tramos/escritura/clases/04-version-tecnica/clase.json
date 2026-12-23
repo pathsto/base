@@ -1,0 +1,132 @@
+{
+  "id": "escritura/04",
+  "titulo": "La versión técnica",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 2 de este tramo: escribir un hallazgo con su material, sus pasos y su resultado, y reconocer un paso que admite dos lecturas.",
+    "De la clase 3: elegir los datos según lo que tiene que hacer quien lee."
+  ],
+  "entender": [
+    "Por qué el mismo paso le alcanza a una persona y deja trabada a otra.",
+    "Por qué se corrige primero el paso donde empezó la diferencia y no el que más molestó."
+  ],
+  "construir": {
+    "que": "Un informe técnico para una persona definida, el registro de un intento de seguirlo y el primer paso ambiguo corregido.",
+    "comprobar": "Dale el informe sin el resultado a otra persona, o seguilo vos anotando todo lo que hacés y el texto no dice. Compará paso por paso qué quedó en cada uno. Probá con una entrada dudosa, como un componente llamado «Graphics: Text»: si dos personas la tratan distinto, falta una regla."
+  },
+  "objetivos": [
+    "Decidir qué explicar en un informe técnico según lo que hace falta para la tarea y lo que ya sabe quien la va a hacer.",
+    "Escribir pasos con su lugar, su acción y un control que no adelante el resultado.",
+    "Encontrar el primer paso ambiguo en el registro de un intento, corregirlo y decir qué falta volver a probar."
+  ],
+  "requiere": [
+    "escritura/03"
+  ],
+  "minutos": 295,
+  "bibliografia": [
+    {
+      "ref": "audiencia",
+      "grupo": "base",
+      "para_que": "En inglés. De «Audience» salen la resta entre lo que hace falta y lo que ya se sabe, y las preguntas sobre quién lee. «Lists and tables» recomienda empezar cada paso con un verbo."
+    },
+    {
+      "ref": "avisos",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale el aviso de la práctica, MFSA 2026-75."
+    },
+    {
+      "ref": "bugzilla",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En «Writing precise steps to reproduce», compará el ejemplo preciso con el impreciso y buscá en cada paso el lugar y la acción."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. Sos la única persona que sabe reiniciar el equipo de internet del club. Mañana lo va a hacer Alma, que nunca entró en ese cuarto, y no vas a poder atender el teléfono. Escribile los pasos, inventando los detalles que necesites. Después marcá en cuál creés que se va a trabar y anotá qué sabés vos que Alma no sabe.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Lo que hace falta menos lo que ya sabe · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Dónde, qué hacer y qué se tiene que ver · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "El paso donde se separan · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un informe, un intento y una corrección · 175 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las reservas sin seña · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El primer paso que corregiste · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
