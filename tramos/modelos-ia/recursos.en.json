@@ -1,9 +1,9 @@
 {
-  "original": "5ca4d1748c12",
+  "original": "5c5763d49442",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
-      "por_que": "For classes 1 to 5 and 8 to 14. The chapters are free to download as PDF. Read only the section each class asks for: §1.2.2 (guessing what comes next), §2.4 (tokens), §§3.1–3.6 (counting pairs and measuring), the start of §3.7 (measuring in bits), §§5.2–5.4 (count vectors), §§6.1–6.2 (units and layers), §7.1 (attention, with query, key and value), §7.3 (comparing every pair, and the mask), §7.4 (vector and position), §7.6 (choosing the next token), §7.8 (storing results so as not to recalculate, and table of sizes and parameter totals) and §§8.1–8.3 (from completing to answering). It is a draft: section numbers may change."
+      "por_que": "For classes 1 to 14. The chapters are free to download as PDF. Read only the section each class asks for: §1.2.2 (guessing what comes next), §2.4 (tokens), §§3.1–3.6 (counting pairs and measuring), the start of §3.7 (measuring in bits), §§5.2–5.4 (count vectors), §§6.1–6.2 (units and layers), §7.1 (attention, with query, key and value), §7.2 (the whole block), §7.3 (comparing every pair, and the mask), §7.4 (vector and position), §7.5 (from a vector to one score per token), §7.6 (choosing the next token), §7.8 (storing results so as not to recalculate, and table of sizes and parameter totals) and §§8.1–8.3 (from completing to answering). It is a draft: section numbers may change."
     },
     "google-lenguaje": {
       "titulo": "Machine Learning Crash Course · Introduction to Large Language Models",
@@ -107,15 +107,35 @@
     },
     "coseno": {
       "titulo": "Cosine similarity (in Spanish)",
-      "por_que": "For class 9. The article is in Spanish. Look up the formula and what a result close to 1 or to 0 means. In English, use §5.4 of Speech and Language Processing."
+      "por_que": "For class 9. The article is in Spanish. The first paragraph says what the results 1, 0 and −1 mean. In English, use §5.4 of Speech and Language Processing."
+    },
+    "opuestos": {
+      "titulo": "Integrating Distributional Lexical Contrast into Word Embeddings for Antonym-Synonym Distinction (ACL 2016)",
+      "por_que": "For class 9. The introduction explains why words with opposite meanings appear in similar places and why it is hard to separate them from synonyms. The rest, with the method they propose, is optional."
     },
     "d2l-atencion": {
       "titulo": "Dive into Deep Learning · Queries, Keys, and Values",
       "por_que": "For classes 10 and 12. It presents attention as a dictionary lookup that returns a weighted average instead of a single value. The code uses external libraries: you can skip it."
     },
+    "d2l-puntajes": {
+      "titulo": "Dive into Deep Learning · Attention Scoring and Masking",
+      "por_que": "For class 10. It shows how two vectors are compared by multiplying position by position, why the scores are divided by a fixed number and how what follows is left out. The code uses external libraries: you can skip it."
+    },
+    "atencion-no-explica": {
+      "titulo": "Attention is not Explanation (NAACL 2019)",
+      "por_que": "For class 10. The abstract says that, in the models they tested, attention weights often did not agree with other measures of which word mattered."
+    },
+    "atencion-si-explica": {
+      "titulo": "Attention is not not Explanation (EMNLP 2019)",
+      "por_que": "For class 10. The abstract replies to the previous paper: it depends on what you call an explanation, and it proposes tests to decide."
+    },
+    "d2l-posicion": {
+      "titulo": "Dive into Deep Learning · Positional Information",
+      "por_que": "For class 12. The start of §10.4 shows that attention without position gives the same vectors even if the order of the words changes, and three ways to add position. It uses matrices: following the idea is enough. The code uses external libraries: you can skip it."
+    },
     "d2l-capas": {
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
-      "por_que": "For class 11. In §4.1, look at why a single unit does not solve “one or the other, but not both” (called XOR there) and how two of them do. Its units let the number through when it is positive, instead of switching on or off. The code uses external libraries: you can skip it."
+      "por_que": "For classes 11 and 12. In §4.1, look at why a single unit does not solve “one or the other, but not both” (called XOR there) and how two of them do. Its units let the number through when it is positive, instead of switching on or off. The code uses external libraries: you can skip it."
     },
     "d2l-parametros": {
       "titulo": "Dive into Deep Learning · Model Construction",
@@ -140,6 +160,22 @@
     "instrucciones": {
       "titulo": "Training language models to follow instructions with human feedback (2022)",
       "por_que": "For class 14. Read the abstract and the introduction: what improved when training with people’s preferences and which errors remained."
+    },
+    "plantillas-chat": {
+      "titulo": "Chat templates (Transformers)",
+      "por_que": "For class 14. The introduction explains how a conversation becomes a single sequence of tokens, with marks that differ from one model to another. The code uses external libraries: you can skip it. The link opens the Spanish edition. English edition: https://huggingface.co/docs/transformers/en/chat_templating"
+    },
+    "ncsc-inyeccion": {
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "por_que": "For class 14. It explains why there is no boundary between instructions and data inside a prompt, and why it is wise to limit what the system can do. It is from December 2025."
+    },
+    "owasp-agencia": {
+      "titulo": "LLM06:2025 Excessive Agency",
+      "por_que": "For class 14. It shows which permissions are too many in an assistant that summarizes emails and which actions a person has to approve. The link opens the Spanish edition. English edition: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM06_ExcessiveAgency.md"
+    },
+    "adulacion": {
+      "titulo": "Towards Understanding Sycophancy in Language Models (ICLR 2024)",
+      "por_que": "For class 14. The abstract reports that people, and the models that learn from their preferences, sometimes choose a pleasing answer over the correct one. It measures models from 2023."
     },
     "por-que-inventan": {
       "titulo": "Why Language Models Hallucinate (2025)",

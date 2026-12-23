@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo guarda puntajes para tres opciones: 5, 4 y 4. Para tener probabilidades eleva 2 a cada puntaje y divide por el total. ¿Qué probabilidades da? ¿Y con los puntajes 1, 0 y 0?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las dos filas dan 0.5, 0.25 y 0.25. En la primera, las potencias son 32, 16 y 16, sobre 64. En la segunda, 2, 1 y 1, sobre 4.",
+      "explicacion": "Las dos filas dan 0.5, 0.25 y 0.25. En la primera, las potencias son 32, 16 y 16, sobre 64. En la segunda, 2, 1 y 1, sobre 4. Lo que cuenta es la diferencia entre puntajes, no su tamaño: restar 4 a los tres no cambia el reparto. El error más probable es darle 0 a las opciones con puntaje 0. Elevar 2 a 0 da 1, y por eso reciben su parte. Hoy vas a usar la misma cuenta para repartir otra cosa."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un programa cuenta cuántas veces aparecieron tres palabras cerca de otra, siempre las mismas tres y en el mismo orden. A `abierto` le da el vector [4, 2, 0]; a `cerrado`, [4, 2, 0]; a `candado`, [1, 0, 3]. ¿Qué dos palabras se parecen más para el programa? ¿Se puede decir que significan lo mismo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`abierto` y `cerrado`: tienen las mismas cuentas. No se puede decir que signifiquen lo mismo. Aparecieron cerca de las mismas palabras, y en este caso significan lo contrario.",
+      "explicacion": "`abierto` y `cerrado`: tienen las mismas cuentas. No se puede decir que signifiquen lo mismo. Aparecieron cerca de las mismas palabras, y en este caso significan lo contrario. El error más probable es leer «parecido» como «sinónimo». Ese vector resume dónde se usó la palabra, no qué quiere decir. Hoy también vas a comparar vectores: conviene recordar qué cuenta se hizo antes de ponerle un significado al número."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "¿Qué muestra este programa? Seguilo a mano, vuelta por vuelta.\n\n```python\npesos = [1, 3, 4]\ntotal = 0\nfor peso in pesos:\n    total = total + peso\n    print(peso / total)\n```\n\n¿Sirve para que los tres resultados sumen 1?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo.",
+      "explicacion": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo. En la primera vuelta el total es 1; en la segunda, 4; recién en la tercera es 8. Para que sumen 1 hay que tener el total antes de dividir. Una forma son dos bucles: uno que junte el total y otro que divida cada peso por 8. Quedan 0.125, 0.375 y 0.5. Si escribiste esos tres, leíste lo que el programa debería hacer y no lo que hace."
+    }
+  ]
+}

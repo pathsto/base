@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un aparato maneja una luz con dos llaves. Cada llave tiene un número fijo. El aparato suma los números de las llaves que están arriba y prende la luz si el total es mayor que un umbral. Si no hay ninguna arriba, el total es 0. Se pide que la luz esté prendida cuando las dos llaves están abajo, y apagada en los otros tres casos. ¿Se pueden elegir los números y el umbral?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí, con un número negativo en cada llave y un umbral negativo",
+        "No, porque con las dos abajo el total es 0 y no alcanza para prender",
+        "Sí, con un número positivo en cada llave y un umbral negativo"
+      ],
+      "correcta": 0,
+      "explicacion": "Sí, con un número negativo en cada llave y un umbral negativo. Con las dos abajo el total es 0 y la luz tiene que prender, así que el umbral es menor que 0. Cada llave sola tiene que quedar en el umbral o por debajo, así que sus números también son negativos. Por ejemplo, −1 y −1, con umbral −1: los totales son 0, −1, −1 y −2, y solo 0 es mayor que −1. El error más probable es creer que con total 0 no se puede prender nada: depende del umbral. Con números positivos y un umbral negativo, la luz queda siempre prendida."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Retomá los huecos de la lectura. Para «una o la otra, pero no las dos» hacen falta 0 ≤ L, b > L, a > L y a + b ≤ L. Escribí la razón completa por la que no se pueden cumplir las cuatro. ¿En qué paso usás que la fila 0, 0 da 0?",
+      "tipo": "abierta",
+      "respuesta_modelo": "a es mayor que L y L es 0 o más, así que a es positivo. Entonces a + b es mayor que b. Como b ya era mayor que L, a + b también es mayor que L. La cuarta pide que sea menor o igual. La fila 0, 0 se usa al principio: da 0 ≤ L, y de ahí sale que a es positivo. También vale sumar condiciones: la segunda y la tercera dan a + b > 2L, y la primera y la cuarta, a + b ≤ 2L. Ahí la fila 0, 0 se usa en la segunda suma.",
+      "explicacion": "a es mayor que L y L es 0 o más, así que a es positivo. Entonces a + b es mayor que b. Como b ya era mayor que L, a + b también es mayor que L. La cuarta pide que sea menor o igual. La fila 0, 0 se usa al principio: da 0 ≤ L, y de ahí sale que a es positivo. También vale sumar condiciones: la segunda y la tercera dan a + b > 2L, y la primera y la cuarta, a + b ≤ 2L. Ahí la fila 0, 0 se usa en la segunda suma. El error más probable es mostrar que fallan 1 y 1, o algunos números más. Eso descarta esos números. La razón no elige ninguno, y por eso los descarta a todos. Sin la fila 0, 0 no hay contradicción: con a = −1, b = −1 y L = −2, las otras tres se cumplen."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Los pesos ya están elegidos: a = 2 y b = 5. ¿Qué umbrales enteros hacen «A o B»? ¿Y cuáles hacen «A y B»? Escribí primero las condiciones.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para «A o B»: 0 ≤ L, 5 > L, 2 > L y 7 > L. Sirven 0 y 1. Para «A y B»: 0 ≤ L, 5 ≤ L, 2 ≤ L y 7 > L. Sirven 5 y 6.",
+      "explicacion": "Para «A o B»: 0 ≤ L, 5 > L, 2 > L y 7 > L. Sirven 0 y 1. Para «A y B»: 0 ≤ L, 5 ≤ L, 2 ≤ L y 7 > L. Sirven 5 y 6. Decide siempre la condición más exigente: en «A o B», pasar con el peso más chico; en «A y B», no pasar con el más grande. El error más probable es dejar afuera el 0 o el 5, o incluir el 2 o el 7. Son los empates: 2 no es mayor que 2, y 5 no es mayor que 5. Con umbrales 2, 3 y 4 la unidad se enciende cuando B vale 1."
+    }
+  ]
+}

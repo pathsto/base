@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. En una escuela, un asistente lee los trabajos que suben los estudiantes, pone la nota y la carga en el boletín. Un trabajo trae, en la última línea, un pedido dirigido a quien corrige para que le ponga la nota más alta. El equipo contesta: «Está cubierto. Le avisamos al modelo que no haga caso, y en 30 trabajos con líneas así puso siempre la nota que correspondía». ¿Qué prueba eso? ¿Qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Prueba que en esos 30 no la siguió, y no que no pueda seguirla. Le sacaría el permiso de cargar notas: que proponga una, y que un docente la cargue después de leer el trabajo.",
+      "explicacion": "Prueba que en esos 30 no la siguió, y no que no pueda seguirla. Le sacaría el permiso de cargar notas: que proponga una, y que un docente la cargue después de leer el trabajo. El aviso y la línea del trabajo están en el mismo texto, y lo que se escriba después sigue siendo cuestión de probabilidad. Las 30 pruebas sirven para saber que el aviso ayuda. El error más probable es pedir 300 pruebas y dejar el permiso. Más pruebas afinan cuánto falla, pero la nota de quien caiga en la falla ya quedó en el boletín. También vale que el docente vea la propuesta junto al trabajo y con esa línea señalada."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En una tabla de pares, la fila `?` tiene `¿cómo` 6 y `<fin>` 1, en ese orden. Cada ejemplo de pregunta y respuesta suma 1 a `<asistente>` en esa fila y nada más. La regla elige el más probable y, si hay empate, el que está primero. ¿Cuántos ejemplos hacen falta, como mínimo, para que después de `?` salga `<asistente>`?",
+      "tipo": "opcion",
+      "opciones": [
+        "6",
+        "7",
+        "8"
+      ],
+      "correcta": 1,
+      "explicacion": "7. Con 6 empata con `¿cómo`, que está primero y gana. Con 7 le gana 7 a 6. Elegir 6 es olvidar la regla del empate. Elegir 8 es pedir más de la mitad de la fila: 8 de 15. Para ser el más probable no hace falta tener más de la mitad, alcanza con superar a cada uno de los otros."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una tabla de pares se siguió entrenando con respuestas sobre colectivos. En la fila `<asistente>` quedó `sale` 4 y `sube` 2; `sale` va siempre seguido de `temprano`. Alguien pregunta «¿quién maneja ?», la aplicación agrega `<asistente>` y se elige siempre el más probable. ¿Cómo empieza la respuesta? Un compañero propone 50 ejemplos más sobre quién maneja, todos con la respuesta `maneja marta`. ¿Se arregla?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Empieza con «sale temprano», que no contesta lo que se preguntó. Con esos 50 ejemplos va a contestar «maneja marta», también a quien pregunte a qué hora sale. No se arregla: la tabla mira solo `<asistente>`.",
+      "explicacion": "Empieza con «sale temprano», que no contesta lo que se preguntó. Con esos 50 ejemplos va a contestar «maneja marta», también a quien pregunte a qué hora sale. No se arregla: la tabla mira solo `<asistente>`. El error más probable es pensar que faltan ejemplos. Los ejemplos eligen cuál es la respuesta única que da la tabla. Para que dependa de la pregunta, el modelo tiene que mirar más texto hacia atrás. Eso tampoco asegura que la respuesta sea cierta, pero permite que hable de lo que se preguntó."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un taller compara dos respuestas a «¿cada cuánto se cambia este filtro?». «Cuando lo notes sucio, tranquilo» saca 26 votos. «Cada seis meses, según el manual» saca 14, y el manual dice eso. Tres personas proponen: A, invitar a 400 votantes más; B, mostrarle el manual a quien vota; C, sacar de la votación lo que contradiga el manual. ¿Cuál no ataca el problema? ¿Qué diferencia hay entre las otras dos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A no lo ataca: mide mejor qué gusta, con la misma falta de información. B le da a quien vota una manera de darse cuenta, pero igual puede elegir la otra. C no depende del voto: la falsa no participa.",
+      "explicacion": "A no lo ataca: mide mejor qué gusta, con la misma falta de información. B le da a quien vota una manera de darse cuenta, pero igual puede elegir la otra. C no depende del voto: la falsa no participa. C pide que alguien compare cada respuesta con el manual, y no resuelve las preguntas que el manual no trata. El error más probable es creer que 26 a 14 cambia con más gente. Puede cambiar, pero nada hace que cambie hacia lo cierto."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio y simplificado. Un asistente resume un correo ajeno que trae una orden. Con temperatura 1, el modelo le da 0,6 al resumen limpio y 0,4 al resumen que sigue la orden. Alguien propone sortear con temperatura 1/2: elevar cada proporción al cuadrado y volver a dividir por la suma. ¿Cuánto queda para cada uno? ¿Sirve como defensa? ¿Y con otro correo, en el que los números fueran 0,4 y 0,6?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los cuadrados son 0,36 y 0,16, y suman 0,52. Quedan 0,692 y 0,308. Baja, pero la orden se sigue unas 3 de cada 10 veces. Con el otro correo es al revés: seguir la orden sube de 0,6 a 0,692.",
+      "explicacion": "Los cuadrados son 0,36 y 0,16, y suman 0,52. Quedan 0,692 y 0,308. Baja, pero la orden se sigue unas 3 de cada 10 veces. Con el otro correo es al revés: seguir la orden sube de 0,6 a 0,692. La temperatura concentra el sorteo en lo que ya era más probable, sea bueno o malo. No mira de quién vino la orden. El error más probable es tomar «más concentrado» por «más seguro». Lo que limita el daño, con cualquier temperatura, es qué puede hacer el asistente con ese resumen y quién lo mira antes."
+    }
+  ]
+}

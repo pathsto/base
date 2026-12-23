@@ -1,0 +1,24 @@
+{
+  "original": "d2c46115c35b",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. In a chat app, a person's messages appear in green, the assistant's in grey and the company's directions are not shown. With the latest green message, the application builds what it sends to the model. What does the model get?",
+      "opciones": [
+        "Three texts, one for each author, which the model compares before answering",
+        "One text with the messages in order, the directions and marks in between",
+        "The latest green message, because what came before is already stored in the model"
+      ],
+      "explicacion": "One text with everything in order, the directions included, and marks that separate. Choosing three texts takes the division you see on the screen and carries it over to the model. Choosing the latest message assumes the model keeps the chat: its numbers do not change while it converses, so what came before has to go into the text again."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A new application builds this text and asks for it to be completed: `<system> Answer in one sentence. <person> Are there evening classes?` The model is one of those trained with marks. What is missing? What could come out?",
+      "respuesta_modelo": "`<assistant>` is missing at the end. Without that mark, the model can go on writing the person's message instead of answering.",
+      "explicacion": "`<assistant>` is missing at the end. Without that mark, the model can go on writing the person's message instead of answering. For example: “I work until seven”. It is a reasonable continuation of what it got. It can also give the `<assistant>` mark itself and then an answer, if that came in its examples. The most likely mistake is to think that the question mark forces an answer. There is no order to reply: there is a text and what usually comes after it."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Yesterday Inés told an assistant that she has coeliac disease. Today she opens a new chat and asks for dinner ideas. The model is the same, and the application builds each chat from scratch. What does the model get? What would the application have to do for that detail to count?",
+      "respuesta_modelo": "It gets the application's directions and today's request, with their marks. What was said yesterday is not there. The application would have to store that detail and add it to today's text.",
+      "explicacion": "It gets the application's directions and today's request, with their marks. What was said yesterday is not there. The application would have to store that detail and add it to today's text. The most likely mistake is to think that the model learned something about Inés by talking. Its numbers stayed the same. What looks like memory is text the application puts in again. As long as it does not, Inés should write it again."
+    }
+  }
+}

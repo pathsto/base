@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Un programa cuenta qué palabras rodean a cada palabra en miles de notas. Encuentra dos que están rodeadas casi siempre por las mismas. ¿Qué podés afirmar solo con eso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que se usan en lugares parecidos de esas notas",
+        "Que quieren decir algo parecido en esas notas",
+        "Que suelen aparecer juntas en esas notas"
+      ],
+      "correcta": 0,
+      "explicacion": "Que se usan en lugares parecidos. Es lo único que el programa midió. Que quieran decir algo parecido es posible, y muchas veces pasa, pero `llega` y `sale` también comparten vecinas y son lo contrario. Que aparezcan juntas es otra medida: `gata` y `perra` tenían 0,87 sin compartir ninguna nota."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Volvé al banco. `desactivar` tiene 0,95 con `activar` y 210 apariciones; `encender`, 0,71 y 40. ¿Dejarías que el programa cambie `activar` por la más cercana? ¿Sirve subir el mínimo a 0,90? ¿Qué control agregarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. La más cercana es la contraria y la respuesta saldría al revés de lo pedido. Subir el mínimo a 0,90 lo empeora: deja a `desactivar` y saca a `encender`. Agregaría pares revisados por una persona, o preguntar antes de cambiar la palabra.",
+      "explicacion": "No. La más cercana es la contraria y la respuesta saldría al revés de lo pedido. Subir el mínimo a 0,90 lo empeora: deja a `desactivar` y saca a `encender`. Agregaría pares revisados por una persona, o preguntar antes de cambiar la palabra. Las 210 apariciones tampoco ayudan: dicen que el uso está bien medido, y el uso es justo lo que comparten los contrarios. Otra salida válida es no cambiar la palabra y contestar que no hay respuesta. Lo que no alcanza es ajustar un número que mide otra cosa."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Dos palabras tienen estas cuentas en las columnas `la`, `barco` y `horno`: `[5, 1, 0]` y `[6, 0, 1]`. El parecido es 0,97. ¿Qué columna lo forma? ¿Cuánto da sin ella? ¿Qué dirías del 0,97?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo forma `la`: 5 × 6 = 30, y las otras aportan 0. Sin `la` quedan `[1, 0]` y `[0, 1]`: parecido 0. El 0,97 dice que las dos van cerca de `la`, y poco más.",
+      "explicacion": "Lo forma `la`: 5 × 6 = 30, y las otras aportan 0. Sin `la` quedan `[1, 0]` y `[0, 1]`: parecido 0. El 0,97 dice que las dos van cerca de `la`, y poco más. La cuenta de 0,97 es correcta. El problema es leerla como si hablara de barcos y hornos. Sacar `la` tampoco da la verdad: quedan dos cuentas en total, muy pocas para decidir. Sirve para ver en qué se apoyaba el número."
+    }
+  ]
+}
