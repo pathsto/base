@@ -1,5 +1,5 @@
 ---
-original: 21f05da9ec15
+original: 6301a14dbc2a
 ---
 # What the p-value says and what it doesn't (10 min)
 
@@ -11,11 +11,11 @@ A program counted all the possible deals. If the invitation changes nothing, a d
 
 | Sentence | Does the calculation support it? |
 |---|---|
-| “If the invitations came to the same, a difference at least this large would come up in about 7 out of every 100 draws.” | Yes. It's what was counted. |
-| “There are 7 chances in 100 that the invitations come to the same, that is, that it was chance.” | No. It reverses the condition. |
-| “There are 93 chances in 100 that the first invitation works better.” | No. It subtracts the previous sentence, already wrong, from 100. Besides, if they didn't come to the same, the better one could be the second. |
+| “If the invitations worked equally well, a difference at least this large would come up in about 7 out of every 100 draws.” | Yes. It's what was counted. |
+| “There are 7 chances in 100 that the invitations work equally well, that is, that it was chance.” | No. It reverses the condition. |
+| “There are 93 chances in 100 that the first invitation works better.” | No. It subtracts the previous sentence, already wrong, from 100. Besides, if they didn't work equally well, the better one could be the second. |
 
-The second one is a frequent confusion. The calculation **starts by assuming** that the invitations come to the same. It can't say afterwards how likely that is.
+The second one is a frequent confusion. The calculation **starts by assuming** that the invitations work equally well. It can't say afterwards how likely that is.
 
 ## Why it can't be reversed
 
@@ -34,11 +34,11 @@ Look at two tests, also fictional, with the same percentages:
 | 10 | 6 (60%) | 4 (40%) | 66 out of every 100 |
 | 100 | 60 (60%) | 40 (40%) | less than 1 out of every 100 |
 
-In the first row, the p-value is high because there are few people: with 10 and 10, chance alone gives a difference of 2 or more in two out of every three draws. It doesn't show that the posters come to the same. It shows that this test **isn't enough to tell them apart**.
+In the first row, the p-value is high because there are few people: with 10 and 10, chance alone gives a difference of 2 or more in two out of every three draws. It doesn't show that the posters work equally well. It shows that this test **isn't enough to tell them apart**.
 
 ## There's no magic number
 
-You'll read that a result “is significant” if the p-value is below 5 out of every 100. It's a custom in many fields, and each one can choose another limit. A 4.9 and a 5.1 say almost the same, even if they fall on different sides.
+You'll read that a result “is statistically significant” if the p-value is below 5 out of every 100. It's a convention in many fields, and each one can choose another cutoff. A 4.9 and a 5.1 say almost the same, even if they fall on different sides.
 
 Besides, “significant” doesn't mean important. The p-value doesn't say whether the difference is large or whether it's worth what it costs.
 
@@ -48,4 +48,4 @@ So, instead of “it passed” or “it didn't pass”, write three things: the 
 
 **Fictional** case. A café draws lots to split 20 people between two chalkboard signs and gets a p-value of 35 out of every 100. Complete: “This test doesn't show that ______, and it doesn't show that ______ either, because ______”. Write it down before the check.
 
-> **Source:** that the p-value is calculated assuming there's no difference, that it isn't the probability of that assumption and that it doesn't measure importance is told in our own words, based on [Statistical Thinking for the 21st Century, §9.3.7](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 2.0. Link only. That 5% is a custom that can change with the field is in [§11.3 of Introduction to Modern Statistics](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, in English, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The cases and the calculations are our own.
+> **Source:** that the p-value is calculated assuming there's no difference, that it isn't the probability of that assumption and that it doesn't measure importance is told in our own words, based on [Statistical Thinking for the 21st Century, §9.3.7](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 2.0. Link only. That 5% is a convention that can change with the field is in [§11.3 of Introduction to Modern Statistics](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, in English, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The cases and the calculations are our own.

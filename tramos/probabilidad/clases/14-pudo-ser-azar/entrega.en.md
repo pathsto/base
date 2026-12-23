@@ -5,7 +5,7 @@ original: 732d5e13ad46
 
 ## Before and after
 
-- Go back to what you wrote about the swimming club's messages, 7 against 4. A program counted all the deals: if the messages came to the same, a difference of 3 or more, in favor of either, would come up in 37 out of every 100 draws. Compare that 37 with the number you noted.
+- Go back to what you wrote about the swimming club's messages, 7 against 4. A program counted all the deals: if the messages worked equally well, a difference of 3 or more, in favor of either, would come up in 37 out of every 100 draws. Compare that 37 with the number you noted.
 - Write whether your first answer said too much, said too little or holds up.
 - Choose **one decision or one sentence you'd change now**. Write: before, I put… Now I put… What made me change it was…
 - If you don't change any, say which other answer you ruled out and with which calculation.

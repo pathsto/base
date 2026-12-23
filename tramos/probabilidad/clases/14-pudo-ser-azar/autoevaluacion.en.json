@@ -36,7 +36,7 @@
     },
     "final-6": {
       "enunciado": "Fictional case. A veterinary clinic drew lots to split 16 clients between two appointment reminders, 8 and 8. With the first, 6 came; with the second, 3. The p-value, in both directions, is 31 out of every 100. Write three or four sentences for the owner, who doesn't know statistics: what happened, what the 31 means, what can't be claimed and what you'd do.",
-      "respuesta_modelo": "With the first reminder 6 out of 8 came and with the second, 3 out of 8. If both worked equally well, the draw alone would give a difference at least this large about 31 out of every 100 times. With 16 clients we can't say that the first is better, or that they come to the same. I'd use the first for now and keep drawing lots for the next appointments.",
+      "respuesta_modelo": "With the first reminder 6 out of 8 came and with the second, 3 out of 8. If both worked equally well, the draw alone would give a difference at least this large about 31 out of every 100 times. With 16 clients we can't say that the first is better, or that they work equally well. I'd use the first for now and keep drawing lots for the next appointments.",
       "explicacion": "Check four things: that the numbers from the test are there, that the 31 appears with its condition, that you don't say either “it works” or “they're the same” and that the decision has a reason. Using either one while testing is also valid. If you wrote “31% that it's a coincidence”, the condition is missing: the calculation assumes that they work equally well."
     }
   }

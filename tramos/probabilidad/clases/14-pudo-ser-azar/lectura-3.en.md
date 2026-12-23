@@ -1,5 +1,5 @@
 ---
-original: 930677f6a17b
+original: 150c5ccdaa9a
 ---
 # More shuffles aren't more people (8 min)
 
@@ -39,7 +39,7 @@ And if none comes up in 20 shuffles, write “0 out of 20”. That doesn't mean 
 
 - Shuffling the cards repeats the draw as if the poster changed nothing. That's how you see which differences chance alone produces.
 - The p-value is how often a difference at least as large comes up, in favor of either, **if the poster changes nothing**. It isn't the probability that it was chance or that the poster works.
-- A high value doesn't prove that the posters come to the same. There may be too few people. No limit, not even 5%, separates true from false on its own.
+- A high value doesn't prove that the posters work equally well. There may be too few people. No cutoff, not even 5%, separates true from false on its own.
 - More shuffles sharpen the number. They don't add people or replace a draw that wasn't done.
 
 > **Source:** that shuffling assumes the observations can be exchanged, and that this fails with families, is told in our own words, based on [Statistical Thinking for the 21st Century, §9.3.5.4.1](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 2.0. Link only. The cases and the table are our own.
