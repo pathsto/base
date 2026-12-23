@@ -1,5 +1,5 @@
 ---
-original: 210faf7abe75
+original: da67e89d8074
 ---
 # Quartiles, promises and totals (9 min)
 
@@ -24,7 +24,7 @@ The “more or less” matters: 15 data points can't be divided exactly into fou
 
 The **interquartile range** (IQR) is the subtraction: 34 − 26 = **8 minutes**. It says how much space, more or less, the middle half of the data takes up. The 188 doesn't make it bigger. If we subtracted the smallest from the largest, we'd get 166, almost all of it because of a single delivery.
 
-We chose this rule because, with an **odd** number of data points, it gives the same as `QUARTILE.INC`, the function used by the spreadsheet in the practice. With an even number there may be a small difference. Another function, `QUARTILE.EXC`, would give 25 and 35 here. Neither is wrong. What you have to do is say which one you used and not mix two rules in a comparison.
+We chose this rule because, with an **odd** number of data points, it gives the same as `QUARTILE.INC`, the function used by the spreadsheet in the practice. With an **even** number, the median isn't one of the data points: split the list into two equal halves, without adding anything. There the sheet may give something different. Another function, `QUARTILE.EXC`, would give 25 and 35 here. Neither is wrong. What you have to do is say which one you used and not mix two rules in a comparison.
 
 ## Mean or median? It depends on the decision
 

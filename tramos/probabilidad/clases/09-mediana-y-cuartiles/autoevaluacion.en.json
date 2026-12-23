@@ -1,5 +1,5 @@
 {
-  "original": "4a3036279d33",
+  "original": "8ac6db383e62",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A collection received seven contributions, in pesos: 20, 10, 600, 15, 25, 10, 20. The person organizing it wants to (a) write in the next request how much a person in the middle of the group gives and (b) estimate how much would come in from 50 similar contributions. Which summary do you use in each case and what does it give? What would you add in (b)?",
@@ -38,8 +38,8 @@
       "enunciado": "Fictional case. In 15 readings of a house's daily water use, one is ten times larger than the others. Before choosing a summary, what do you do with that value?",
       "opciones": [
         "I delete it: with a value like that, the mean doesn't describe any day",
-        "I find out what happened that day and say what I did with the value",
-        "I leave it without mentioning it: the median will hardly change"
+        "I leave it without mentioning it: the median will hardly change",
+        "I find out what happened that day and say what I did with the value"
       ],
       "explicacion": "It may be a reading error or a real water leak, and in that case it's the most important of the 15 data points. Deleting it without finding out may hide the leak. So may using the median and keeping quiet: the summary looks tidy and whoever reads it doesn't find out. If you can't find out, it's worth showing the result with that value and without it."
     }

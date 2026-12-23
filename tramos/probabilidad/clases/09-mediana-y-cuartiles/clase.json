@@ -25,12 +25,12 @@
     "Predecir qué cambia con una celda vacía y qué cambia con un cero."
   ],
   "requiere": [],
-  "minutos": 255,
+  "minutos": 265,
   "bibliografia": [
     {
       "ref": "irizarry-robustos",
       "grupo": "base",
-      "para_que": "Solo enlace, con edición en inglés. En la práctica se leen los §§11.1 a 11.4: una altura mal cargada cambia el promedio y casi no la mediana. El código se puede saltear."
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se leen los §§11.1 a 11.4: una altura mal cargada cambia el promedio y casi no la mediana. Del código alcanza con mirar los resultados del promedio y la mediana."
     },
     {
       "ref": "libreoffice-estadisticas",
@@ -104,7 +104,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Quince esperas, a mano y en la hoja · 134 min",
+      "titulo": "Quince esperas, a mano y en la hoja · 144 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

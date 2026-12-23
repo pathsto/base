@@ -67,7 +67,7 @@ Esta tabla sale de un programa propio que imita esas funciones. No son capturas 
 
 En el gráfico, con A un punto queda muy arriba y los demás se aplastan abajo. Con B falta un punto y con C aparece uno sobre el cero.
 
-**Cuartiles en B.** Con 14 datos, la regla de papel da 8 y 18, y la hoja, 8,25 y 17,5. Las dos cuentas están bien hechas: con cantidad par, `CUARTIL.INC` busca una posición entre dos datos y la regla de las mitades no.
+**Cuartiles en B.** Con 14 datos, las mitades son 4, 6, 7, **8**, 9, 11, 12 y 13, 14, 16, **18**, 19, 25, 27: la regla de papel da 8 y 18, y la hoja, 8,25 y 17,5. Si sumaste el 12,5 a las dos mitades, te dio 8,5 y 17. La del papel y la de la hoja están bien hechas: con cantidad par, `CUARTIL.INC` busca una posición entre dos datos y la regla de las mitades no.
 
 ## 5. El club
 

@@ -1,5 +1,5 @@
 ---
-original: f262f9a5ccda
+original: c27de5e49f3c
 ---
 # To compare your calculations
 
@@ -70,7 +70,7 @@ This table comes from our own program, which imitates those functions. These are
 
 In the chart, with A one point is very high and the others are flattened at the bottom. With B a point is missing and with C one appears on the zero.
 
-**Quartiles in B.** With 14 data points, the paper rule gives 8 and 18, and the sheet, 8.25 and 17.5. Both calculations are done correctly: with an even number, `QUARTILE.INC` looks for a position between two data points and the rule of halves doesn't.
+**Quartiles in B.** With 14 data points, the halves are 4, 6, 7, **8**, 9, 11, 12 and 13, 14, 16, **18**, 19, 25, 27: the paper rule gives 8 and 18, and the sheet, 8.25 and 17.5. If you added the 12.5 to both halves, you got 8.5 and 17. The paper one and the sheet one are both done correctly: with an even number, `QUARTILE.INC` looks for a position between two data points and the rule of halves doesn't.
 
 ## 5. The club
 

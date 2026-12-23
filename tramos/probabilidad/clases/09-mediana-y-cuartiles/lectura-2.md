@@ -21,7 +21,7 @@ El «más o menos» importa: 15 datos no se dividen justo en cuatro. Por eso **h
 
 El **rango intercuartil** (*interquartile range*, IQR) es la resta: 34 − 26 = **8 minutos**. Dice cuánto ocupa, más o menos, la mitad del medio de los datos. El 188 no lo agranda. Si restáramos el mayor y el menor, daría 166, casi todo por una sola entrega.
 
-Elegimos esta regla porque, con una cantidad **impar** de datos, da lo mismo que `QUARTILE.INC`, la función que usa la hoja de cálculo de la práctica. Con una cantidad par puede haber una diferencia chica. Otra función, `QUARTILE.EXC`, acá daría 25 y 35. Ninguna está mal. Lo que hay que hacer es decir cuál se usó y no mezclar dos reglas en una comparación.
+Elegimos esta regla porque, con una cantidad **impar** de datos, da lo mismo que `QUARTILE.INC`, la función que usa la hoja de cálculo de la práctica. Con una cantidad **par**, la mediana no es un dato de la lista: partila en dos mitades iguales, sin agregar nada. Ahí la hoja puede dar algo distinto. Otra función, `QUARTILE.EXC`, acá daría 25 y 35. Ninguna está mal. Lo que hay que hacer es decir cuál se usó y no mezclar dos reglas en una comparación.
 
 ## ¿Media o mediana? Depende de la decisión
 

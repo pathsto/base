@@ -51,10 +51,10 @@
       "enunciado": "Caso ficticio. En 15 lecturas del consumo diario de agua de una casa, una es diez veces mayor que las otras. Antes de elegir un resumen, ¿qué hacés con ese valor?",
       "opciones": [
         "Lo borro: con un valor así, la media no describe ningún día",
-        "Averiguo qué pasó ese día y digo qué hice con el dato",
-        "Lo dejo sin mencionarlo: la mediana casi no va a cambiar"
+        "Lo dejo sin mencionarlo: la mediana casi no va a cambiar",
+        "Averiguo qué pasó ese día y digo qué hice con el dato"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "Puede ser un error de lectura o una pérdida de agua de verdad, y en ese caso es el dato más importante de los 15. Borrarlo sin averiguar puede esconderla. Usar la mediana y callarlo, también: el resumen queda prolijo y quien lo lee no se entera. Si no se puede averiguar, conviene mostrar el resultado con ese valor y sin él."
     }
   ]

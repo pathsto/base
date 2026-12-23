@@ -1,4 +1,4 @@
-# Quince esperas, a mano y en la hoja (134 min)
+# Quince esperas, a mano y en la hoja (144 min)
 
 **Ayuda permitida: documentación.** En la parte 1 se lee un capítulo, y en la 4 podés consultar la ayuda de la hoja de cálculo. Las partes 2, 3 y 5 van **sin ayuda**, con papel y calculadora común. Todos los casos son **ficticios**, salvo el ejemplo del libro de la parte 1. Podés cortar entre una parte y otra.
 
@@ -6,7 +6,7 @@
 
 ## 1. Un dato que no puede ser (12 min)
 
-Leé los §§11.1 a 11.4 de [Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/robust-summaries.html), de Irizarry. Salteá el código y todo lo que hable de «desviación estándar» o «distribución normal», que no vimos. Las alturas están en **pies**: 6 pies son unos 183 cm. Al final del §11.4 dice «180 pulgadas», pero el dato es de 180 pies.
+Leé los §§11.1 a 11.4 de [Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/robust-summaries.html), de Irizarry. Del código, mirá solo los números que salen debajo de `mean` y de `median`: son el promedio y la mediana, con punto decimal. Salteá el resto del código y lo que hable de «desviación estándar», que no vimos. En el §11.4, donde dice que los datos «se distribuyen normalmente», leé «tienen cierta forma»: con eso alcanza para la pregunta 3. Las alturas están en **pies**: 6 pies son unos 183 cm. Al final del §11.4 dice «180 pulgadas», pero el dato es de 180 pies.
 
 1. Anotá el promedio y la mediana de las 500 alturas. ¿Cuál de los dos describe mejor a un varón del grupo y cuál es el dato que los separa?
 2. Suponé que esa altura era de 6 pies y se cargó mal. Al corregirla, ¿cuánto baja el promedio? Es una cuenta con los 500 datos.
@@ -43,18 +43,18 @@ Usá los datos con 177. Hay dos decisiones:
 
 **Para retomar:** guardá las dos elecciones con sus números.
 
-## 4. Tu primera hoja de cálculo (45 min)
+## 4. Tu primera hoja de cálculo (55 min)
 
 Antes de abrir el programa, poné al lado tus resultados de la parte 2 **con 27**, no con 177. Son lo que la hoja tiene que devolver.
 
-### Abrir y cargar (12 min)
+### Abrir y cargar (15 min)
 
 1. Abrí LibreOffice y elegí **Hoja de cálculo de Calc**. Aparece una cuadrícula vacía.
 2. Hacé clic en la celda A1, escribí `minutos` y apretá Enter. El cursor baja a A2.
 3. Escribí los 15 datos **ordenados**, uno por celda, con Enter después de cada uno. Van de A2 a A16. Solo el número, sin «min».
 4. Guardá con **Archivo ▸ Guardar**. Ponele `esperas` y dejá el formato que propone.
 
-### Escribir las cuentas (15 min)
+### Escribir las cuentas (20 min)
 
 En la columna C va el nombre de cada cuenta y en la D, la fórmula. Si tu programa está en inglés, usá la última columna.
 
@@ -80,8 +80,11 @@ Compará con el papel. Si algo no coincide:
 | La fórmula escrita, sin resultado | Que empiece con `=` |
 | «Cuántos» no da 15 | Una celda vacía, un número escrito con texto o un rango mal escrito |
 | «Cuántos» da 15 y el total no | Un dato mal copiado: comparalos de a uno |
+| Todo coincide menos Q1 o Q3 | En la hoja, que Q1 lleve un 1 y Q3, un 3. En el papel, que la mediana esté en las dos mitades |
 
-### Hacer un gráfico (6 min)
+**Podés cortar acá.** Guardá el archivo. Al volver, la media tiene que seguir dando 14.
+
+### Hacer un gráfico (8 min)
 
 1. Seleccioná de A1 a A16: hacé clic en A1 y arrastrá hasta A16.
 2. Elegí **Insertar ▸ Gráfico**. En el asistente, elegí **Línea**, después **Solo puntos**, y **Finalizar**.

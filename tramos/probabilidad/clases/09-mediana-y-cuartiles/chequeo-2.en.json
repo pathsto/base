@@ -1,12 +1,12 @@
 {
-  "original": "4a972222335b",
+  "original": "30912fbd5e2a",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. An office paid for 15 taxi trips. Ordered by price, the one in the middle cost 20 pesos. The average was 32, because there were two very long trips. It expects to make another 15 similar ones, including how many are long. How much money should it plan for to pay for them?",
       "opciones": [
         "300 pesos: 15 trips at 20, because that's the price in the middle",
-        "480 pesos: 15 trips at 32, because the long ones also get paid",
-        "390 pesos: 15 trips at 26, a value in between the two"
+        "390 pesos: 15 trips at 26, a value in between the two",
+        "480 pesos: 15 trips at 32, because the long ones also get paid"
       ],
       "explicacion": "The 15 trips cost 15 × 32 = 480, and if the next ones are similar, so is the total. With 300, exactly what the long trips cost would be missing. Averaging the two summaries doesn't answer any question: the 26 is neither the value in the middle nor the one that gives back the total. It's the same at the takeaway: 60 × 40 × 2 = 4,800 pesos, with the mean."
     },

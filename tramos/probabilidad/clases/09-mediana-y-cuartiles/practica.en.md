@@ -1,7 +1,7 @@
 ---
-original: 16c30fad1e07
+original: 69ecb615123f
 ---
-# Fifteen waits, by hand and in the sheet (134 min)
+# Fifteen waits, by hand and in the sheet (144 min)
 
 **Help allowed: documentation.** In part 1 you read a chapter, and in part 4 you can look things up in the spreadsheet's help. Parts 2, 3 and 5 are done **without help**, with paper and an ordinary calculator. All the cases are **fictional**, except the book's example in part 1. You can take a break between parts.
 
@@ -9,7 +9,7 @@ original: 16c30fad1e07
 
 ## 1. A value that can't be right (12 min)
 
-Read §§12.1 to 12.4 of [Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html), by Irizarry. Skip the code and everything about “standard deviation” or “normally distributed” data, which we haven't seen. The heights are in **feet**: 6 feet is about 183 cm. The end of §12.4 says “180 inches”, but the value is 180 feet.
+Read §§12.1 to 12.4 of [Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html), by Irizarry. In the code, look only at the numbers that come out below `mean` and `median`: they're the average and the median. Skip the rest of the code and anything about “standard deviation”, which we haven't seen. In §12.4, where it says the data are “normally distributed”, read “have a certain shape”: that's enough for question 3. The heights are in **feet**: 6 feet is about 183 cm. The end of §12.4 says “180 inches”, but the value is 180 feet.
 
 1. Write down the average and the median of the 500 heights. Which of the two better describes a male in the group, and which data point sets them apart?
 2. Suppose that height was 6 feet and was entered wrongly. When it's corrected, how much does the average drop? It's a calculation with all 500 data points.
@@ -46,18 +46,18 @@ Use the data with 177. There are two decisions:
 
 **To pick up later:** keep the two choices with their numbers.
 
-## 4. Your first spreadsheet (45 min)
+## 4. Your first spreadsheet (55 min)
 
 Before opening the program, put your results from part 2 beside you **with 27**, not with 177. They're what the sheet has to give back.
 
-### Open and enter the data (12 min)
+### Open and enter the data (15 min)
 
 1. Open LibreOffice and choose **Calc Spreadsheet**. An empty grid appears.
 2. Click cell A1, type `minutes` and press Enter. The cursor moves down to A2.
 3. Type the 15 data points **in order**, one per cell, pressing Enter after each one. They go from A2 to A16. Only the number, without “min”.
 4. Save with **File ▸ Save**. Call it `waits` and leave the format it suggests.
 
-### Write the calculations (15 min)
+### Write the calculations (20 min)
 
 Column C holds the name of each calculation and column D, the formula. If your program is in Spanish, use the last column.
 
@@ -83,8 +83,11 @@ Compare with the paper. If something doesn't match:
 | The formula as you typed it, with no result | That it starts with `=` |
 | “How many” isn't 15 | An empty cell, a number typed with text or a wrongly typed range |
 | “How many” is 15 and the total is wrong | A wrongly copied data point: compare them one by one |
+| Everything matches except Q1 or Q3 | In the sheet, that Q1 has a 1 and Q3, a 3. On paper, that the median is in both halves |
 
-### Make a chart (6 min)
+**You can stop here.** Save the file. When you come back, the mean should still be 14.
+
+### Make a chart (8 min)
 
 1. Select from A1 to A16: click A1 and drag to A16.
 2. Choose **Insert ▸ Chart**. In the wizard, choose **Line**, then **Points only**, and **Finish**.

@@ -6,10 +6,10 @@
       "enunciado": "Caso ficticio. Una oficina pagó 15 viajes en taxi. Ordenados por precio, el del medio costó 20 pesos. El promedio fue de 32, porque hubo dos viajes muy largos. Espera hacer otros 15 parecidos, también en cuántos son largos. ¿Cuánta plata conviene calcular para pagarlos?",
       "opciones": [
         "300 pesos: 15 viajes de 20, porque es el precio del medio",
-        "480 pesos: 15 viajes de 32, porque los largos también se pagan",
-        "390 pesos: 15 viajes de 26, un valor intermedio entre los dos"
+        "390 pesos: 15 viajes de 26, un valor intermedio entre los dos",
+        "480 pesos: 15 viajes de 32, porque los largos también se pagan"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "Los 15 viajes costaron 15 × 32 = 480, y si los próximos se parecen, el total también. Con 300 faltaría justamente lo de los viajes largos. Promediar los dos resúmenes no responde ninguna pregunta: el 26 no es ni el valor del medio ni el que devuelve el total. En la rotisería pasa lo mismo: 60 × 40 × 2 = 4.800 pesos, con la media."
     },
     {

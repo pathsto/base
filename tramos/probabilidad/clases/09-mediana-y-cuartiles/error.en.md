@@ -5,7 +5,7 @@ original: 6d7d976f4963
 
 **Help allowed: no help, with paper and an ordinary calculator.** The whole case is **fictional**.
 
-A city phone line books turns for the swimming pool. A sheet keeps how many minutes each call of one morning lasted. There were 14, but the last one was cut off and wasn't recorded: its cell is **empty**. The other 13, already in order:
+A city phone line books slots for the swimming pool. A sheet keeps how many minutes each call of one morning lasted. There were 14, but the last one was cut off and wasn't recorded: its cell is **empty**. The other 13, already in order:
 
 2, 3, 3, 5, 6, 6, 8, 9, 10, 12, 14, 20, 97
 

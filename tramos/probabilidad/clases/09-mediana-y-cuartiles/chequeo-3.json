@@ -3,7 +3,7 @@
     {
       "id": "c3-1",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. En una columna hay cinco celdas: 6, 4, una vacía, 10 y 0. ¿Qué da la función que calcula el promedio de las cinco?",
+      "enunciado": "Caso ficticio. En una columna hay cinco celdas: 6, 4, una vacía, 10 y 0. ¿Qué da la función `PROMEDIO` aplicada a ese rango?",
       "opciones": [
         "4",
         "5",
@@ -15,7 +15,7 @@
     {
       "id": "c3-2",
       "tipo": "abierta",
-      "enunciado": "El contador de la biblioteca se quedó sin batería el jueves y guardó un 0, pero la biblioteca abrió como siempre. ¿Qué dejás en la celda y qué aclarás al lado de la media?",
+      "enunciado": "Caso ficticio. El contador de la biblioteca se quedó sin batería el jueves y guardó un 0, pero la biblioteca abrió como siempre. ¿Qué dejás en la celda y qué aclarás al lado de la media?",
       "respuesta_modelo": "La dejo vacía, porque ese 0 no es una medición. Aclaro que la media sale de los días en que el contador funcionó, cuántos fueron y que falta el jueves.",
       "explicacion": "Entró gente y nadie la contó. Con el 0, la media bajaría por una falla del aparato y no porque haya ido menos gente. Si la biblioteca hubiera estado cerrada y querés la media por día de la semana, ahí el 0 sería correcto. No alcanza con mirar la celda: hay que saber qué pasó."
     },

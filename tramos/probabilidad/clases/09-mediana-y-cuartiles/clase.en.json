@@ -1,5 +1,5 @@
 {
-  "original": "fd490d497d78",
+  "original": "8b6a03bdc7da",
   "titulo": "Look at the data before summarizing",
   "saber_antes": [
     "Putting numbers in order from smallest to largest and calculating an average with a calculator.",
@@ -24,7 +24,7 @@
   ],
   "bibliografia": {
     "irizarry-robustos": {
-      "para_que": "Link only, in Spanish; the English edition is linked in the readings. The practice uses §§12.1 to 12.4 of the English edition: one wrongly entered height changes the average and hardly changes the median. The code can be skipped."
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. The practice uses §§12.1 to 12.4 of the English edition: one wrongly entered height changes the average and hardly changes the median. In the code, looking at the results for the average and the median is enough."
     },
     "libreoffice-estadisticas": {
       "para_que": "The official LibreOffice help, in both languages. It says what AVERAGE, MEDIAN and QUARTILE.INC do, and that the first two ignore text and empty cells."
@@ -60,7 +60,7 @@
       "titulo": "Without going back to the text · 5 min"
     },
     "practica": {
-      "titulo": "Fifteen waits, by hand and in the sheet · 134 min"
+      "titulo": "Fifteen waits, by hand and in the sheet · 144 min"
     },
     "error": {
       "titulo": "The report on the calls · 20 min",
