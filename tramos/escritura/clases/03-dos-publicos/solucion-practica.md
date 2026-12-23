@@ -12,10 +12,10 @@ Tus notas pueden tener otro orden, otro tono y otra recomendación. Lo que tiene
 
 Datos que faltan en las cabeceras:
 
-- **2026-67:** «We are aware that exploit code for this is public however we are not aware of any attacks in the wild abusing this flaw». Hay código público para aprovechar la falla y Mozilla no tiene noticia de ataques.
+- **2026-67:** «We are aware that exploit code for this is public however we are not aware of any attacks in the wild abusing this flaw». Hay un exploit público (código para aprovechar la falla) y Mozilla no tiene noticia de ataques.
 - **2026-08:** «If the user had additionally allowed loading of the remote content». Además de descifrar el correo, la persona tiene que haber permitido el contenido remoto. También sirve otra condición de la descripción, como que la persona tenga que pedir descifrar el mensaje.
 
-La pregunta 4 admite las dos respuestas. La cabecera de 2026-08 no muestra que la falla alcanza solo a quien hace ciertas cosas, y alguien podría frenar a todo el equipo. La de 2026-67 no dice que el código ya es público, y alguien podría dejarlo para otro día. Tu respuesta sirve si nombra la decisión que cambiaría.
+La pregunta 4 admite las dos respuestas. La cabecera de 2026-08 no muestra que la falla alcanza solo a quien hace ciertas cosas, y alguien podría frenar a todo el equipo. La de 2026-67 no dice que el exploit ya es público, y alguien podría dejarlo para otro día. Tu respuesta sirve si nombra la decisión que cambiaría.
 
 ## Primer aviso: la computadora de la caja
 
@@ -25,7 +25,7 @@ Rosa tiene que actualizar C1, C2 y C4 y revisar C5. Omar tiene que decidir a qu�
 |---|---|---|---|
 | Versión 152.0.6 | Sí | No | Es el número que Rosa va a comparar |
 | C1, C2 y C4 atrasadas, C5 sin revisar | Sí | Sí | Para Omar alcanza con saber cuántas son y que una es la caja |
-| Código público, sin ataques conocidos | Sí | Sí | Cambia cuánto conviene esperar |
+| Exploit público, sin ataques conocidos | Sí | Sí | Cambia cuánto conviene esperar |
 | *Critical* | Sí | Sí, explicado | La palabra sola no le dice qué puede pasar |
 | Códigos CVE | Sí | No | Sirven para buscar |
 | Nombres de los componentes | No | No | No cambian la actualización ni el horario |
@@ -35,7 +35,7 @@ Otras marcas también valen si explicás para qué usaría el dato esa persona. 
 
 **Nota para Rosa**
 
-> Actualizá Firefox a la versión 152.0.6 en C1, C2 y C4, y revisá qué versión tiene C5. C3 ya está al día. La 152.0.6 corrige CVE-2026-15718 y CVE-2026-15719, las dos *critical*, el nivel de las fallas que permiten ejecutar código de un atacante. Mozilla dice que hay código público para aprovecharlas y que no tiene noticia de ataques. Empezá por C2 y C4; para C1, la caja, esperá el horario de Omar. Cuando termines, anotá la versión de cada equipo.
+> Actualizá Firefox a la versión 152.0.6 en C1, C2 y C4, y revisá qué versión tiene C5. C3 ya está al día. La 152.0.6 corrige CVE-2026-15718 y CVE-2026-15719, las dos *critical*, el nivel de las fallas que permiten ejecutar código de un atacante. Mozilla dice que hay exploits públicos para las dos y que no tiene noticia de ataques. Empezá por C2 y C4; para C1, la caja, esperá el horario de Omar. Cuando termines, anotá la versión de cada equipo.
 
 **Nota para Omar**
 

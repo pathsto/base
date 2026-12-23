@@ -1,5 +1,5 @@
 ---
-original: f0507564cc0c
+original: 3cf128cea91c
 ---
 # Three cards to compare
 

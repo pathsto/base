@@ -31,7 +31,7 @@ La introducción usa palabras sin medida. Elegí dos que hayas subrayado y busc�
 
 Para cada una, anotá qué encontraste, en qué parte está y si mide exactamente lo mismo que decía la introducción.
 
-Después hacé una comprobación propia. La primera oración da una cantidad de centros de datos. En «Background» están nombrados por ciudad. Anotá cuántos esperás contar, contalos y escribí **qué demuestra esa cuenta y qué no**.
+Después hacé una comprobación propia. La primera oración da una cantidad de data centers. En «Background» están nombrados por ciudad. Anotá cuántos esperás contar, contalos y escribí **qué demuestra esa cuenta y qué no**.
 
 **Para retomar:** guardá las dos búsquedas y la cuenta.
 

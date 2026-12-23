@@ -1,5 +1,5 @@
 {
-  "original": "f1c18bc43a5e",
+  "original": "29e44685acbf",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -112,6 +112,26 @@
     "python-errores": {
       "titulo": "The Python Tutorial (3.14) · Errors and Exceptions (in Spanish)",
       "por_que": "Sections 8.1 and 8.2 tell the program that cannot be read apart from the one that fails when it runs. English edition: https://docs.python.org/3.14/tutorial/errors.html"
+    },
+    "python-preguntas": {
+      "titulo": "Python Frequently Asked Questions (3.14) · Programming (in Spanish)",
+      "por_que": "It tells parameters from arguments and explains why a change in a list is seen from another name. English edition: https://docs.python.org/3.14/faq/programming.html"
+    },
+    "python-return": {
+      "titulo": "The Python Language Reference (3.14) · Simple statements (in Spanish)",
+      "por_que": "Section 7.6, “La declaración return”, says what a call returns and when it returns `None`. English edition: https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement"
+    },
+    "subrutina": {
+      "titulo": "Subroutine (in Spanish)",
+      "por_que": "It tells how the main program pauses, the subroutine works and the program picks up where it was."
+    },
+    "grafo-dependencias": {
+      "titulo": "Dependency graph",
+      "por_que": "It shows with a calculator which calculations go first and why there can be more than one order."
+    },
+    "funcion-en": {
+      "titulo": "Function (computer programming)",
+      "por_que": "It lists reasons for splitting a program into functions and what each call costs."
     },
     "python-tutor": {
       "titulo": "Python Tutor",

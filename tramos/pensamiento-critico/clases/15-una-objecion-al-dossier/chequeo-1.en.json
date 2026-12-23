@@ -1,0 +1,28 @@
+{
+  "original": "e5bf9c70a189",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A dog grooming salon says: “Each bath takes us about 40 minutes. We timed ten with the wall clock.” Someone objects: “That clock keeps stopping.” What is it aimed at?",
+      "opciones": [
+        "The evidence: timed like that, nobody knows how long they took",
+        "The premise: it shows that those baths took less time",
+        "The step: ten baths aren't enough to talk about all of them"
+      ],
+      "explicacion": "If the clock stops, the 40 minutes are left without being shown. They can still be true. The most likely mistake is the second: the objection doesn't bring another measurement, so it doesn't say the fact is false. The third is a good objection, and it's a different one. Whoever mentioned the clock said nothing about how many baths were timed."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. You wrote: “On Sundays it's a good idea to go to the record fair early. This Sunday, at 10:00 there were 5 people and at 12:00 there were 60.” Someone answers: “What would you know, you went only once.” Write the objection in its strongest version and say what it's aimed at.",
+      "respuesta_modelo": "“A single Sunday doesn't show what the others are like: that day there may have been something special at noon.” It's aimed at the step. It accepts the 5 and the 60 people, and says that what happens every Sunday doesn't come out of that.",
+      "explicacion": "“What would you know” goes, because it's about you, and the reason stays. The most likely mistake is answering the tone or putting that it's aimed at the evidence. Nobody doubted your count. If your version added an example of what may have happened, note that you put it there."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. “On Friday we sold 30 juices and on Thursday, 12, according to the register. More juices are sold on Fridays.” Which of these objections is aimed at the step?",
+      "opciones": [
+        "“On Friday it was 28: two sales were canceled afterwards”",
+        "“The register also records water and coffee as juice”",
+        "“That Friday was very hot. Others may be different”"
+      ],
+      "explicacion": "It accepts the 30 and the 12, and says you can't go from one Friday to “Fridays.” The first is aimed at the premise: it brings another number. The second, at the evidence: the register mixes things and doesn't show how many juices there were. The most likely mistake is choosing the first because it corrects something. With 28, the conclusion has the same support as before."
+    }
+  }
+}

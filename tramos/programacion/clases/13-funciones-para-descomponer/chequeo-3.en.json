@@ -1,0 +1,24 @@
+{
+  "original": "edaf96194adb",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. To charge for a purchase you have to add up the products and, if the sum reaches 10000, take off 1000. Two people are going to do one part each. In which arrangement does each part receive everything it needs?",
+      "opciones": [
+        "The first adds up the products and looks at the sum on their own screen, without handing it over. The second takes off 1000 if it applies",
+        "The first receives the products and hands over the sum. The second receives any sum and hands over what has to be charged",
+        "The first adds up, takes the discount off if it applies and hands over the result. The second receives that number and decides whether the discount is still due"
+      ],
+      "explicacion": "The second option. Each part has something coming in and something going out, and the one that takes off the discount can be tested with 9999 and with 10000 without any product. In the first, the second person does not receive the sum. In the third they receive a number that is not enough to decide: 9500 can be a purchase of 9500 or one of 10500 with the discount already taken off. If you chose the third before reading, maybe you thought that one more control helps. A part can only control with what it receives."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A cinema opens another screen if the tickets sold in the day reach 200. `add_up(sales)` receives the list and returns the total. There are two versions of the decision:\n\n```python\ndef worth_it_a(sales):\n    return add_up(sales) >= 200\ndef worth_it_b(total):\n    return total >= 200\n```\n\nWhat arrows does each one have? If `add_up` is not written yet, which one can you test and with which values?",
+      "respuesta_modelo": "`worth_it_a` has an arrow to `add_up`. `worth_it_b` has none. Without `add_up` you can test `worth_it_b`: with 199 it returns `False` and with 200, `True`.",
+      "explicacion": "`worth_it_a` has an arrow to `add_up`. `worth_it_b` has none. Without `add_up` you can test `worth_it_b`: with 199 it returns `False` and with 200, `True`. Version A can be defined, but when called it stops with a `NameError`. Both versions work once `add_up` exists. With A, whoever uses it passes the list and does not deal with adding up. With B, the boundary is tested with a number and the sum can be reused. The most likely mistake is saying that B is incomplete because it does not add up. Its job is to decide; adding up belongs to another function."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A program calls `add_up(sales)` and then `count(sales)`. Each one goes through the list once. The list has 300 sales. Someone says: “That is 90000 visits, because it is 300 times 300. They have to be merged into a single function.” How many visits is it? Would you do it?",
+      "respuesta_modelo": "It is 600: 300 in the first and 300 in the second. One pass comes after the other, so they are added. Merging them would bring it down to 300. It is not required: in exchange, each function would no longer be tested on its own.",
+      "explicacion": "It is 600: 300 in the first and 300 in the second. One pass comes after the other, so they are added. Merging them would bring it down to 300. It is not required: in exchange, each function would no longer be tested on its own. Multiplying would be right if the whole list were gone through **for each** sale. Here it is gone through twice in total. Deciding to merge them is valid if you give a reason, for example a list so long that the difference shows when you measure it. Counting visits says that it is half, not whether it matters. The figure of 90000 is no use as a reason.\n\nSources for this block · The dependency graph and the reasons for splitting are an adaptation of Wikipedia contributors, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) and [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, and our own programs and cases."
+    }
+  }
+}

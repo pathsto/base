@@ -1,0 +1,29 @@
+{
+  "original": "0977e073d98d",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case.\n\n```python\ndef go_up(n):\n    return n + 1\ndef double(n):\n    return n * 2\nprint(go_up(double(3)), double(go_up(3)))\n```\n\nWhat comes out?",
+      "opciones": [
+        "`8 7`",
+        "`7 8`",
+        "`7 7`"
+      ],
+      "explicacion": "`7 8`. Python first works out what is between the inner parentheses. In the first one, `double(3)` returns 6 and `go_up(6)`, 7. In the second, `go_up(3)` returns 4 and `double(4)`, 8. Choosing `8 7` is carrying them out in the order they are read, from left to right. Choosing `7 7` assumes that joining the same parts always gives the same. The order in which they are joined is tested too."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A club charges 800 per class and takes off 500 from 4 classes up.\n\n```python\ndef fee():\n    classes = int(input(\"Classes: \"))\n    if classes >= 4:\n        print(classes * 800 - 500)\n    else:\n        print(classes * 800)\n```\n\nThe function shows each fee correctly. Now the club wants to show **the sum** for two siblings, one with 3 classes and the other with 4. Someone writes `print(fee() + fee())`. What happens? Rewrite the function and the last line.",
+      "respuesta_modelo": "It asks for the two values, shows 2400 and 2700 and stops with a `TypeError`: each call returned `None` and they cannot be added. The function has to receive `classes` as a parameter, without `input`, and change each `print` to `return`. The last line becomes `print(fee(3) + fee(4))` and `5100` comes out.",
+      "explicacion": "It asks for the two values, shows 2400 and 2700 and stops with a `TypeError`: each call returned `None` and they cannot be added. The function has to receive `classes` as a parameter, without `input`, and change each `print` to `return`. The last line becomes `print(fee(3) + fee(4))` and `5100` comes out. The calculation was right. What was missing was for the result to come back to the program. Changing only the `print`s to `return` and leaving the `input` also gives 5100 if someone types 3 and 4. It meets the request, but to test the boundary you have to type on the keyboard every time. With a parameter, `fee(3)` and `fee(4)` are tested on their own. Turning `None` into a number is no use: the 2400 is already lost."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. `is_weekend` has to say whether a day, from 1 to 7, is 6 or 7.\n\n```python\ndef is_weekend(day):\n    return day == 6 or 7\ndef rate(day):\n    if is_weekend(day):\n        return 900\n    return 600\nprint(rate(6), rate(7))\n```\n\n`900 900` comes out. Someone writes: “I tested the join with both weekend days. The two functions are right.” Would you sign it? Say which test is missing, which function has the fault and what you would correct.",
+      "respuesta_modelo": "No. A day that is neither 6 nor 7 is missing: `rate(3)` returns 900 and it should be 600. The fault is in `is_weekend`. To the right of the `or` there is a 7 on its own, which counts as true. Line 2 has to say `return day == 6 or day == 7`.",
+      "explicacion": "No. A day that is neither 6 nor 7 is missing: `rate(3)` returns 900 and it should be 600. The fault is in `is_weekend`. To the right of the `or` there is a 7 on its own, which counts as true. Line 2 has to say `return day == 6 or day == 7`. `rate` is right: it does what `is_weekend` tells it. You can see that by testing `is_weekend(3)` on its own. It should return `False` and it returns 7. With 7 it also returns 7, and not `True`; only with 6 does it give `True`. Correcting `rate` would hide the fault somewhere else: any other function that uses `is_weekend` would still be wrong. The two tests in the report were days that had to give 900. Neither could show that it always gives 900."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A program says whether a record fits in 45 minutes.\n\n```python\ndef add_up(songs):\n    total = 0\n    for s in songs:\n        total = total + s\n    return total\ndef cap():\n    return 45\ndef fits(total):\n    return total <= cap()\ndef record(songs):\n    return fits(add_up(songs))\nprint(record([20, 15, 10]))\n```\n\nDraw the arrows and say what comes out. Which functions can you test if `add_up` is not written yet? If you had to remove one function, which would it be and what is lost?",
+      "respuesta_modelo": "`True` comes out: the sum is 45 and the cap is included. The arrows go from `record` to `add_up`, from `record` to `fits` and from `fits` to `cap`. Without `add_up` you can test `cap` and `fits`. I would remove `cap`: it receives nothing and always returns 45. The name is lost, and you get it back with a variable `cap = 45` inside `fits`.",
+      "explicacion": "`True` comes out: the sum is 45 and the cap is included. The arrows go from `record` to `add_up`, from `record` to `fits` and from `fits` to `cap`. Without `add_up` you can test `cap` and `fits`. I would remove `cap`: it receives nothing and always returns 45. The name is lost, and you get it back with a variable `cap = 45` inside `fits`. Removing `record` and writing `fits(add_up([20, 15, 10]))` on the last line can also be defended. It is a single join and it is used once. What is lost is being able to ask for the answer with the list and nothing else. What it is better not to remove is `add_up` or `fits`: each one has a different job and its own tests. For `fits`, the boundary is 45 against 46. If you answered that `fits` cannot be tested without `add_up`, look at the arrow: it receives a number, not the list. The number of functions does not decide. What each one lets you do decides."
+    }
+  }
+}

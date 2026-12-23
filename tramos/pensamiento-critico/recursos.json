@@ -78,6 +78,39 @@
       "revisado": null
     },
     {
+      "id": "objecion",
+      "titulo": "Objection (argument)",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Objection_%28argument%29",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé «Inference objection»: cómo se objeta una conclusión sin discutir ninguna de sus premisas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contraargumento",
+      "titulo": "Counterargument",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Counterargument",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Mirá en «Responding» qué se puede hacer con una objeción además de rebatirla.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "hombre-de-paja",
+      "titulo": "Straw man",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Straw_man",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé el comienzo y «Steelmanning»: contestar algo que nadie dijo, y su contrario, buscar la versión más fuerte de lo que te dicen.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "argumentacion-sep",
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
       "autor": "Catarina Dutilh Novaes",

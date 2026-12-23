@@ -14,7 +14,7 @@ Tus palabras pueden ser otras. Tienen que coincidir las horas, dónde está cada
 | 06:51 | Hacen un primer cambio en un *router* para verificar la causa. | Cronología | Qué efecto tuvo. |
 | 06:57 | Publican que identificaron el problema y que están aplicando un arreglo. | Página de estado | A qué hora lo identificaron. |
 | 06:58 | Encuentran y entienden la causa. Empiezan a deshacer el cambio. | Cronología | Si algún centro ya había vuelto. |
-| 06:58 | Vuelve el primer centro de datos. | Introducción | Cuál fue y qué lo hizo volver. |
+| 06:58 | Vuelve el primer data center. | Introducción | Cuál fue y qué lo hizo volver. |
 | Sin hora | El problema reaparece por momentos, porque unas personas deshacen lo que otras ya habían arreglado. | Cronología, en la entrada de las 07:42 | Cuántas veces y dónde. Va entre las 06:58 y las 07:42. |
 | 07:20 | Publican que aplicaron un arreglo y que están mirando los resultados. | Página de estado | Si el arreglo ya estaba en todos los lugares. |
 | 07:42 | Terminan de deshacer el último cambio. | Cronología | Cuándo volvió cada centro. |
@@ -25,7 +25,7 @@ Tus palabras pueden ser otras. Tienen que coincidir las horas, dónde está cada
 
 Otro hecho sin hora que podías elegir: costó más llegar a los equipos afectados y usaron procedimientos de respaldo. Va después de las 06:27.
 
-**Sobre todas las filas.** El informe no dice si cada hora salió de un registro o si alguien la anotó. En la página de estado sabemos algo más: es la hora de cada publicación. Las dos fuentes son de la misma empresa.
+**Sobre todas las filas.** El informe no dice si cada hora salió de un log o si alguien la anotó. En la página de estado sabemos algo más: es la hora de cada publicación. Las dos fuentes son de la misma empresa.
 
 **La predicción.** De las tres horas de la introducción, las tres están en la lista. Las 06:27 cuentan lo mismo. Las 07:42 cuentan hechos distintos que encajan bien: terminan el último arreglo y, a esa hora, ya anda todo. Las 06:58 cuentan hechos distintos y no se explica cómo encajan.
 
@@ -47,7 +47,7 @@ También podías elegir 06:57 y 06:58. Una es la hora de publicar que ya sabían
 
 También puede ser que una de las dos horas esté redondeada o mal puesta. **Con lo que hay no se puede elegir**, y no alcanza para decir que el informe tiene un error.
 
-**Qué lo resolvería.** El tráfico de cada centro, minuto a minuto, entre las 06:50 y las 07:05, junto con el registro de qué se deshizo en cada equipo.
+**Qué lo resolvería.** El tráfico de cada centro, minuto a minuto, entre las 06:50 y las 07:05, junto con el log de qué se deshizo en cada equipo.
 
 **El gráfico.** Los pedidos totales caen poco después de las 06:27, quedan bajos y empiezan a subir cerca de las 07:00. No contradice ninguna de las dos frases. Tampoco decide, porque suma todos los centros: no se ve cuál volvió ni por qué. Además, la hora se lee a ojo.
 

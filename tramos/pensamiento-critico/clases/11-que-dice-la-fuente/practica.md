@@ -12,7 +12,7 @@ La fuente es el informe [Cloudflare outage on June 21, 2022](https://blog.cloudf
 | *deploy*, *rollout* | Poner un cambio en funcionamiento, de a un lugar por vez. |
 | *older architecture* | El diseño anterior. |
 | *busiest locations* | Los lugares con más actividad. |
-| MCP | El nombre interno de los 19 centros de datos con el diseño nuevo. |
+| MCP | El nombre interno de los 19 data centers con el diseño nuevo. |
 | *spines* | Equipos que conectan todo adentro de esos centros. |
 | *revert* | Deshacer un cambio. |
 | *dry-run* | Un ensayo que muestra qué haría un cambio, sin aplicarlo. |

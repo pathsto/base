@@ -21,7 +21,7 @@ También valen otros pasajes que decidan lo mismo. En la 2, «you may have been 
 | 1. No fue un ataque | Lo dice | «not the result of an attack» |
 | 2. Siguió funcionando en todo el mundo | Lo contradice | «In other locations, Cloudflare continued to operate normally» |
 | 3. Primero los 19 centros | Lo contradice | 03:56, «our first location», con el diseño anterior. 06:27, «reached the MCP-enabled locations» |
-| 4. Costó llegar y usaron un respaldo | Lo dice | «added difficulty in reaching the affected locations» y «backup procedures» |
+| 4. Costó llegar y usaron procedimientos de respaldo | Lo dice | «added difficulty in reaching the affected locations» y «backup procedures» |
 | 5. Avisó un cliente | No lo dice | Hay que leer la lista y el resto del texto |
 | 6. Hubo un ensayo previo | Lo dice, con otra cita | «includes a dry-run of the change», en «Technical description» |
 | 7. Ya habían terminado las mejoras | Lo contradice | «We have already started working on the changes», en «Conclusion» |
