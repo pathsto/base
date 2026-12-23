@@ -1,6 +1,6 @@
 # Leer las dos columnas
 
-Ahora un texto de verdad: el *Quijote*. El programa contó los capítulos 11 a 20 de la primera parte, unas 31.000 palabras. Se midió en los capítulos 21 y 22. La regla para las desconocidas, fijada antes: las palabras que aparecen una sola vez en el entrenamiento se cuentan como `<desconocido>`. Quedan 2075 tokens posibles. El extra es 0,01.
+Ahora un texto de verdad: el *Quijote*. El programa contó los capítulos 11 a 20 de la primera parte, unas 31.000 palabras. Se midió en los capítulos 21 y 22. La regla para las desconocidas, fijada antes: las palabras que aparecen una sola vez en el entrenamiento se cuentan como `<desconocido>`. Así ese token también tiene cuentas, cosa que no pasa si solo se reserva. Quedan 2075 tokens posibles. En lo no visto, 1359 de las 8434 predicciones son `<desconocido>`. El extra es 0,01.
 
 | Contexto | Sorpresa en entrenamiento | Sorpresa en lo no visto |
 | --- | --- | --- |
@@ -24,9 +24,9 @@ El corte está en el paso de una palabra a dos: desde ahí, alargar solo ayuda e
 | 2 palabras | 9,65 | 10,27 |
 | 3 palabras | 9,94 | 10,85 |
 
-La columna de entrenamiento ya no baja. Las cuentas guardadas son las mismas; lo que se sumó las tapa.
+La columna de entrenamiento ya no baja. Las cuentas guardadas son las mismas; lo que se sumó las tapa. Cuánto tapa depende de las cuentas de cada fila y del tamaño del vocabulario. En un texto corto, 0,1 también puede alcanzar.
 
-**Juntar muchas palabras en `<desconocido>` baja el número.** Si se mandan ahí todas las que aparecen menos de 100 veces, la sorpresa en lo no visto con una palabra pasa de 7,33 a 2,85. Pero ahora 4521 de las 8434 predicciones son `<desconocido>`; antes eran 1359. Acertar «acá va alguna palabra rara» es más fácil que acertar cuál. Dos sorpresas se comparan solo con el mismo vocabulario y los mismos tokens para predecir.
+**Juntar muchas palabras en `<desconocido>` baja el número.** Si se mandan ahí todas las que aparecen menos de 100 veces, la sorpresa en lo no visto con una palabra pasa de 7,33 a 2,85. Pero ahora son `<desconocido>` 4521 predicciones, más de la mitad; antes eran 1359. Acertar «acá va alguna palabra rara» es más fácil que acertar cuál. Dos sorpresas se comparan solo con el mismo vocabulario y los mismos tokens para predecir.
 
 **No todo error es memorizar.** Un texto de otro tema trae palabras que faltan y combinaciones distintas. Eso falla aunque el modelo no haya copiado nada. Para comparar sirve el **reparto parejo**: si las 2075 opciones recibieran lo mismo, la sorpresa sería 11,02. Un número cercano a ese dice que el modelo casi no aporta. Uno mayor, que apostó por otras palabras.
 

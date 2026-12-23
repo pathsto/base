@@ -1,5 +1,5 @@
 ---
-original: 0b5cfd82ce78
+original: 04bd08a8e4a4
 ---
 # More context and a small amount
 
@@ -53,7 +53,7 @@ This is the note `the bus leaves late`, with an extra of 0.1. Copy it and fill i
 | `leaves` | 0.1 / 2 | 4.32 | 0.1 / 2 | 4.32 |
 | `late` | ____ / 3 | 1.45 | ____ / ____ | 3.32 |
 | `<end>` | 2.1 / 3 | 0.51 | 1.1 / 2 | 0.86 |
-| Average | | 1.75 | | 2.19 |
+| Average | | 1.75 | | 2.20 |
 
 - With two words, `late` costs more because ____.
 - On this note, the context of ____ did better.

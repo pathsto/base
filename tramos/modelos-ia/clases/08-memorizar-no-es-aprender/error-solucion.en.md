@@ -1,5 +1,5 @@
 ---
-original: 76d1aabd8d7d
+original: 3798a7858351
 ---
 # What each number measures
 
@@ -19,7 +19,7 @@ I would correct **K, O, Q and R**.
 
 **P is correct.** 5.22 is greater than 4.81. With three words most of the contexts have no row (18 out of 25), and the model gets closer to the even split. O and P talk about the same measurement: P compares it with a reference and O gives it a cause without proof.
 
-**Q is false.** They are not the same words: now 17 of the 54 are `<unknown>`, against 2, and there are 14 options instead of 28. Smallest test: count the unknown ones with each rule. I would sign: “With the minimum at 5 the task is easier; 1.67 and 2.20 are not comparable”.
+**Q is false.** They are not the same words: now 17 of the 54 are `<unknown>`, against 2, and there are 14 options instead of 28. Smallest test: count the unknown ones with each rule. On the 37 predictions that are still known words, measured separately, the surprise goes up from 0.98 to 1.61. I would sign: “With the minimum at 5 the task is easier; 1.67 and 2.20 are not comparable”.
 
 **R is false.** Without the 2 unknown ones there are 52 predictions left. The two that were removed cost a lot. Smallest test: count how many numbers go into the average. I would sign: “On the 52 known words the surprise is 2.00; on all 54, 2.20, with 2 unknown ones”.
 

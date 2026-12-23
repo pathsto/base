@@ -50,7 +50,7 @@ Esta es la nota `el micro sale tarde`, con extra 0,1. Copiala y completá los es
 | `sale` | 0,1 / 2 | 4,32 | 0,1 / 2 | 4,32 |
 | `tarde` | ____ / 3 | 1,45 | ____ / ____ | 3,32 |
 | `<fin>` | 2,1 / 3 | 0,51 | 1,1 / 2 | 0,86 |
-| Promedio | | 1,75 | | 2,19 |
+| Promedio | | 1,75 | | 2,20 |
 
 - Con dos palabras, `tarde` cuesta más porque ____.
 - En esta nota le fue mejor al contexto de ____.

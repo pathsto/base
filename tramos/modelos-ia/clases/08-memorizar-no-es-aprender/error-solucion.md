@@ -16,7 +16,7 @@ Corregiría **K, O, Q y R**.
 
 **P es correcta.** 5,25 es mayor que 4,81. Con tres palabras la mayoría de los contextos no tiene fila (17 de 24), y el modelo se acerca al reparto parejo. O y P hablan de la misma medida: P compara con una referencia y O le pone una causa sin prueba.
 
-**Q es falsa.** No son las mismas palabras: ahora 15 de las 52 son `<desconocido>`, contra 2, y hay 14 opciones en lugar de 28. Prueba mínima: contar las desconocidas con cada regla. Firmaría: «Con el mínimo en 5 la tarea es más fácil; 1,52 y 2,23 no se comparan».
+**Q es falsa.** No son las mismas palabras: ahora 15 de las 52 son `<desconocido>`, contra 2, y hay 14 opciones en lugar de 28. Prueba mínima: contar las desconocidas con cada regla. En las 37 predicciones que siguen siendo palabras conocidas, medidas aparte, la sorpresa sube de 1,51 a 1,56. Firmaría: «Con el mínimo en 5 la tarea es más fácil; 1,52 y 2,23 no se comparan».
 
 **R es falsa.** Sin las 2 desconocidas quedan 50 predicciones. Se sacaron justo dos que costaban mucho. Prueba mínima: contar cuántos números entran en el promedio. Firmaría: «En las 50 palabras conocidas la sorpresa es 2,06; en las 52, 2,23, con 2 desconocidas».
 

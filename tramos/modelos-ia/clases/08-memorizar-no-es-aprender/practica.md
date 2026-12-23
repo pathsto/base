@@ -200,7 +200,7 @@ NO_VISTO = [
 ]
 ```
 
-Antes de medir, escribí en tu hoja un acta corta con lo que ya está decidido: qué notas quedan afuera, de dónde sale el vocabulario, qué pasa con una palabra nueva, el extra (0,01) y qué contextos se comparan (1, 2 y 3). Comprobá que ninguna de las 10 esté también entre las 30. Esa acta no se cambia después de ver los números.
+Antes de medir, escribí en tu hoja un acta corta con lo que ya está decidido: qué notas quedan afuera, de dónde sale el vocabulario, qué pasa con una palabra nueva, el extra (0,01, más chico que el 0,1 de las cuentas a mano) y qué contextos se comparan (1, 2 y 3). Comprobá que ninguna de las 10 esté también entre las 30. Esa acta no se cambia después de ver los números.
 
 Predecí: al pasar de una palabra a tres, ¿qué hace la sorpresa en cada parte? ¿Qué resultado te haría cambiar de idea?
 
@@ -238,12 +238,16 @@ def filas(prueba, largo):
 tabla(NO_VISTO, 0.01, 1)
 for largo in [1, 2, 3]:
     filas(NO_VISTO, largo)
+
+vocabulario = armar_vocabulario(ENTRENAMIENTO, 1)
+cuentas = contar(ENTRENAMIENTO, vocabulario, 1)
+print("nunca visto:", suma_de_fila(cuentas, vocabulario, "nunca visto", 0.01))
 ```
 
 La primera tabla muestra el contexto, la sorpresa en entrenamiento y la sorpresa en lo no visto.
 
 - Marcá desde qué contexto alargar ayuda solo en lo ya visto.
-- ¿Cuántas filas suman 1? ¿Qué contextos entraron en esa cuenta y cuál comprobaste aparte, en la parte 2?
+- ¿Cuántas filas suman 1? ¿Qué contextos entraron en esa cuenta y qué comprueba la última línea de la salida?
 - Con tres palabras, ¿qué parte de las filas tiene un solo siguiente? ¿Qué tiene que ver con tu marca?
 - Elegí un contexto. Escribí un límite de esa elección.
 

@@ -1,5 +1,5 @@
 ---
-original: 609e88f76b45
+original: 70f1e3f1a9a8
 ---
 # The library report
 
@@ -41,6 +41,15 @@ the man reads the blue book in the drawer
 marta asks for a story
 ```
 
+About another topic, a train station:
+
+```text
+the train leaves at night
+the rain wets the platform
+a guard reads the clock
+the train arrives with a delay
+```
+
 The vocabulary comes from the 20 notes, with no minimum: 28 possible tokens, with `<end>` and `<unknown>`.
 
 | Context | Training, extra 0.01 | Unseen, extra 0.01 | Training, extra 1 | Unseen, extra 1 |
@@ -50,7 +59,7 @@ The vocabulary comes from the 20 notes, with no minimum: 28 possible tokens, wit
 | 3 words | 0.91 | 3.07 | 3.44 | 3.96 |
 
 - In the unseen text there are 54 predictions and 2 are `<unknown>`.
-- 4 notes from a train station were also measured, with an extra of 0.01: 5.95 with one word and 5.22 with three. They are 25 predictions and 14 are `<unknown>`.
+- On the 4 notes from the station, with an extra of 0.01, the surprise is 5.95 with one word and 5.22 with three. They are 25 predictions and 14 are `<unknown>`.
 - With a minimum of 5 appearances there are 14 possible tokens left and 17 of the 54 predictions are `<unknown>`. The unseen surprise, with one word, is 1.67.
 - The even split among 28 tokens has a surprise of 4.81.
 

@@ -1,5 +1,5 @@
 ---
-original: 60d2e8244183
+original: f7fd7506d853
 ---
 # What it copied and what it predicted
 
@@ -91,17 +91,18 @@ extra: 0.01 possible words: 43
   new contexts: 12 out of 92
 3 rows: 145 sum to 1: 145 only one follower: 128
   new contexts: 29 out of 92
+never seen: 1.0
 ```
 
 **The mark is at two words.** From one to two, the surprise goes down in training from 1.65 to 1.10 and up on the unseen text from 2.73 to 3.22. From two to three it goes on the same way: 0.95 and 3.62. None of the 10 sentences is repeated among the 30.
 
-**The rows add up to 1:** 42 out of 42, 89 out of 89 and 145 out of 145. They are the contexts that appeared in the training text. You checked the one for a context never seen in part 2, with `"never seen"`.
+**The rows add up to 1:** 42 out of 42, 89 out of 89 and 145 out of 145. They are the contexts that appeared in the training text. The last line checks one that never appeared: it gives 1 too.
 
 **A single follower:** 128 of the 145 three-word rows, against 27 of the 42 one-word rows. Those rows remember a single continuation. In the unseen text, 29 of the 92 three-word contexts have no row, and there the model splits evenly.
 
 **I would choose one word.** With one there is already a distance between the two columns, so it is not free of copying either. Limit: it was chosen by looking at the 10 sentences set aside, and 2.73 may be optimistic. To report a final number you need new sentences.
 
-Was it luck in the split? It was tried with 200 random splits of the same 40 sentences. In all 200, the surprise went down in training and up on the unseen text in both steps. That does not show that it happens with another text or with a longer one.
+Was it luck in the split? It was tried with 2000 random splits of the same 40 sentences. In 1997, the surprise went down in training and up on the unseen text in both steps. In all 2000, one word was the best on the unseen text. That does not show that it happens with another text or with a longer one.
 
 ## 4. Adding 1
 
@@ -113,6 +114,8 @@ extra: 1 possible words: 43
 ```
 
 The counts are the same. The way they are shared out changed: adding 1 puts 43 on the total of each row, and many rows have a single count. Now the training column goes up, from 3.56 to 3.86. With this output alone you would say that a longer context makes everything worse, and you would not see that the three-word table copies. Besides, both columns are worse than with 0.01.
+
+You do not need to go as far as 1. In the square, with 0.1 the training column gives 2.16, 1.93 and 2.04: it no longer keeps going down. The rows have few counts, and 0.1 × 43 adds 4.3 to the total of each one. That is why 0.01 is used here. The unseen column still picks one word: 2.79, 3.17 and 3.66.
 
 ## 5. Unknown words and another topic
 
@@ -137,7 +140,11 @@ unknown: 55 out of 92
 surprise: 0.54 the others: 1.74
 ```
 
-The unknown ones go from 1 to 5 and to 55 out of 92. With the minimum at 8 there are 4 possible tokens left, and six out of ten predictions are `<unknown>`. The surprise goes down to 1.02 because the question became easier. **I would answer:** “It does not predict better: it deleted the words. And since the vocabulary is another one, 1.02 and 2.73 are not comparable”.
+The unknown ones go from 1 to 5 and to 55 out of 92.
+
+**Why each one costs less.** With the minimum at 1, `<unknown>` has no count at all: it only gets the extra, and the single one there costs 12.88. With 3 it has already been counted in training, and the average goes down to 2.12. That comes from the rule, not from knowing the new words.
+
+**Why 8 is not a good choice.** With the minimum at 8 there are 4 possible tokens left, and six out of ten predictions are `<unknown>`. The surprise goes down to 1.02 because the question became easier. **I would answer:** “It does not predict better: it deleted the words. And since the vocabulary is another one, 1.02 and 2.73 are not comparable”. To show it, the 37 predictions that are still known words were measured separately, with one word of context. There the surprise goes up from 0.77 to 1.74. The drop in the average comes from the ones that became `<unknown>`.
 
 ```text
 extra: 0.01 possible words: 43
@@ -152,7 +159,7 @@ even split: 5.43
 **Two facts that point to another cause:**
 
 - 20 of the 47 tokens are unknown and average 10.64. The others, 2.90. Words such as `oven` or `dough` are missing, and that happens with any context.
-- With one word the surprise is already 6.19. If the problem were only copying long contexts, the shortest one should do well.
+- The table is the same in both measurements. With one word it gives 2.73 on the new sentences from the square and 6.19 on the kitchen. What the model stored did not change; the text did.
 
 What is not proved: how much each cause weighs. The ones that are not unknown also cost more than in the square, 2.90 against 2.62. There may be new combinations there and also bets copied from the square.
 

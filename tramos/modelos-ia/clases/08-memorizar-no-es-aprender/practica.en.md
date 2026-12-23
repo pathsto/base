@@ -1,5 +1,5 @@
 ---
-original: d5aa9362f6c8
+original: d720ce27b01a
 ---
 # Does it copy or predict?
 
@@ -203,7 +203,7 @@ UNSEEN = [
 ]
 ```
 
-Before measuring, write on your sheet a short record of what has already been decided: which notes are left out, where the vocabulary comes from, what happens with a new word, the extra (0.01) and which contexts are compared (1, 2 and 3). Check that none of the 10 is also among the 30. That record does not change after you see the numbers.
+Before measuring, write on your sheet a short record of what has already been decided: which notes are left out, where the vocabulary comes from, what happens with a new word, the extra (0.01, smaller than the 0.1 in the calculations by hand) and which contexts are compared (1, 2 and 3). Check that none of the 10 is also among the 30. That record does not change after you see the numbers.
 
 Predict: going from one word to three, what does the surprise do in each part? What result would make you change your mind?
 
@@ -241,12 +241,16 @@ def check_rows(test_lines, length):
 table(UNSEEN, 0.01, 1)
 for length in [1, 2, 3]:
     check_rows(UNSEEN, length)
+
+vocabulary = build_vocabulary(TRAINING, 1)
+counts = count(TRAINING, vocabulary, 1)
+print("never seen:", row_sum(counts, vocabulary, "never seen", 0.01))
 ```
 
 The first table shows the context, the training surprise and the unseen surprise.
 
 - Mark from which context on a longer one helps only with what was already seen.
-- How many rows add up to 1? Which contexts were included in that check, and which one did you check separately, in part 2?
+- How many rows add up to 1? Which contexts were included in that check, and what does the last line of the output check?
 - With three words, what share of the rows has a single follower? What does it have to do with your mark?
 - Choose a context. Write a limit of that choice.
 

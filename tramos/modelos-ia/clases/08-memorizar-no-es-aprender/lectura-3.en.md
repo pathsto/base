@@ -1,9 +1,9 @@
 ---
-original: 839ee3579339
+original: a276bb5117f2
 ---
 # Reading the two columns
 
-Now a real text: *Don Quixote*, in English. The program counted chapters 11 to 20 of the first part, about 33,000 words. It was measured on chapters 21 and 22. The rule for unknown words, set beforehand: words that appear only once in the training text are counted as `<unknown>`. That leaves 2073 possible tokens. The extra is 0.01.
+Now a real text: *Don Quixote*, in English. The program counted chapters 11 to 20 of the first part, about 33,000 words. It was measured on chapters 21 and 22. The rule for unknown words, set beforehand: words that appear only once in the training text are counted as `<unknown>`. That way this token has counts too, which does not happen if it is only reserved. That leaves 2073 possible tokens. In the unseen text, 1114 of the 9237 predictions are `<unknown>`. The extra is 0.01.
 
 | Context | Training surprise | Unseen surprise |
 | --- | --- | --- |
@@ -27,9 +27,9 @@ The cut is at the step from one word to two: from there on, a longer context onl
 | 2 words | 9.74 | 10.46 |
 | 3 words | 9.95 | 10.88 |
 
-The training column no longer goes down. The stored counts are the same; what was added covers them up.
+The training column no longer goes down. The stored counts are the same; what was added covers them up. How much it covers depends on the counts in each row and on the size of the vocabulary. In a short text, 0.1 can also be enough.
 
-**Lumping many words into `<unknown>` lowers the number.** If every word that appears fewer than 100 times is sent there, the unseen surprise with one word goes from 7.68 to 3.33. But now 4492 of the 9237 predictions are `<unknown>`; before there were 1114. Getting “some rare word goes here” right is easier than getting which one. Two surprises are only compared with the same vocabulary and the same tokens to predict.
+**Lumping many words into `<unknown>` lowers the number.** If every word that appears fewer than 100 times is sent there, the unseen surprise with one word goes from 7.68 to 3.33. But now 4492 predictions are `<unknown>`, almost half; before there were 1114. Getting “some rare word goes here” right is easier than getting which one. Two surprises are only compared with the same vocabulary and the same tokens to predict.
 
 **Not every error is memorizing.** A text about another topic brings missing words and different combinations. That fails even if the model has not copied anything. The **even split** is useful for comparing: if the 2073 options all got the same, the surprise would be 11.02. A number close to that says the model contributes almost nothing. A higher one says it bet on other words.
 

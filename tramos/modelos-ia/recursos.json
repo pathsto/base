@@ -7,7 +7,7 @@
       "url": "https://web.stanford.edu/~jurafsky/slp3/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para las clases 1 a 5 y 9 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "por_que": "Para las clases 1 a 5 y 8 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
       "tipo": "documento",
       "revisado": null
     },

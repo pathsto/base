@@ -38,6 +38,15 @@ el lector mira el libro azul en el cajón
 marta pide un cuento
 ```
 
+De otro tema, una estación de tren:
+
+```text
+el tren sale de noche
+la lluvia moja el andén
+un guarda mira el reloj
+el tren llega con demora
+```
+
 El vocabulario sale de las 20 notas, sin mínimo: 28 tokens posibles, con `<fin>` y `<desconocido>`.
 
 | Contexto | Entrenamiento, extra 0,01 | No visto, extra 0,01 | Entrenamiento, extra 1 | No visto, extra 1 |
@@ -47,7 +56,7 @@ El vocabulario sale de las 20 notas, sin mínimo: 28 tokens posibles, con `<fin>
 | 3 palabras | 0,96 | 2,90 | 3,53 | 3,95 |
 
 - En lo no visto hay 52 predicciones y 2 son `<desconocido>`.
-- También se midieron 4 notas de una estación de tren, con extra 0,01: 5,96 con una palabra y 5,25 con tres. Son 24 predicciones y 13 son `<desconocido>`.
+- En las 4 notas de la estación, con extra 0,01, la sorpresa es 5,96 con una palabra y 5,25 con tres. Son 24 predicciones y 13 son `<desconocido>`.
 - Con un mínimo de 5 apariciones quedan 14 tokens posibles y 15 de las 52 predicciones son `<desconocido>`. La sorpresa en lo no visto, con una palabra, es 1,52.
 - El reparto parejo entre 28 tokens tiene una sorpresa de 4,81.
 
