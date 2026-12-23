@@ -1,5 +1,5 @@
 {
-  "original": "4656e718d536",
+  "original": "f7e913d92b40",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to your decision from the reading. In the original network, P does “at least one” (weights 1 and 1, limit 0), Q does “both” (1 and 1, limit 1) and the output does “P and not Q” (1 and −1, limit 0). The weight of B in P goes from 1 to 0. Which rows change in P and which ones in the output?",

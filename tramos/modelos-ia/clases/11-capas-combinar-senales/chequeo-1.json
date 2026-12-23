@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c1-1",
-      "enunciado": "Una unidad tiene peso 3 para A, peso 2 para B y límite 3. Se enciende si la suma es mayor que el límite. ¿Cuándo se enciende?",
+      "enunciado": "Una unidad tiene peso 3 para A, peso 2 para B y umbral 3. Se enciende si la suma es mayor que el umbral. ¿Cuándo se enciende?",
       "tipo": "opcion",
       "opciones": [
         "Con A y B, y también con A sola",
@@ -10,21 +10,21 @@
         "Con cualquiera de las dos, y con ambas"
       ],
       "correcta": 1,
-      "explicacion": "Solo con A y B. Las sumas son 0 con ninguna, 2 con B, 3 con A y 5 con las dos. A sola llega justo al límite, y la igualdad no enciende. Elegir también «A sola» es leer la regla como «mayor o igual». Elegir «cualquiera de las dos» es mirar que los pesos son positivos y no hacer la suma. Los pesos son distintos entre sí, y aun así la tabla es la de «A y B»."
+      "explicacion": "Solo con A y B. Las sumas son 0 con ninguna, 2 con B, 3 con A y 5 con las dos. A sola llega justo al umbral, y la igualdad no enciende. Elegir también «A sola» es leer la regla como «mayor o igual». Elegir «cualquiera de las dos» es mirar que los pesos son positivos y no hacer la suma. Los pesos son distintos entre sí, y aun así la tabla es la de «A y B»."
     },
     {
       "id": "c1-2",
-      "enunciado": "Caso ficticio. A dos personas les piden una unidad para «A y B». Ana entrega pesos 4 y 4, y límite 7. Luz entrega pesos 1 y 6, y límite 6. Alguien dice que una de las dos se equivocó, porque los números no se parecen. ¿Cómo lo resolvés?",
+      "enunciado": "Caso ficticio. A dos personas les piden una unidad para «A y B». Ana entrega pesos 4 y 4, y umbral 7. Luz entrega pesos 1 y 6, y umbral 6. Alguien dice que una de las dos se equivocó, porque los números no se parecen. ¿Cómo lo resolvés?",
       "tipo": "abierta",
       "respuesta_modelo": "Con las cuatro filas. Las sumas de Ana son 0, 4, 4 y 8; las de Luz, 0, 6, 1 y 7. En los dos casos solo pasa la última suma: las dos unidades están bien.",
-      "explicacion": "Con las cuatro filas. Las sumas de Ana son 0, 4, 4 y 8; las de Luz, 0, 6, 1 y 7. En los dos casos solo pasa la última suma: las dos unidades están bien. El error más probable es comparar pesos. Lo pedido es una tabla, y varios pesos distintos pueden hacer la misma. En la de Luz, B sola suma 6, que es igual al límite y no enciende: esa es la fila que conviene revisar con más cuidado."
+      "explicacion": "Con las cuatro filas. Las sumas de Ana son 0, 4, 4 y 8; las de Luz, 0, 6, 1 y 7. En los dos casos solo pasa la última suma: las dos unidades están bien. El error más probable es comparar pesos. Lo pedido es una tabla, y varios pesos distintos pueden hacer la misma. En la de Luz, B sola suma 6, que es igual al umbral y no enciende: esa es la fila que conviene revisar con más cuidado."
     },
     {
       "id": "c1-3",
-      "enunciado": "Una unidad tiene pesos 1 y 1, y límite 1. Al copiar el programa, alguien escribe `if suma >= limite:` en lugar de `if suma > limite:`. ¿Qué tabla hace ahora? ¿En qué filas se nota?",
+      "enunciado": "Una unidad tiene pesos 1 y 1, y umbral 1. Al copiar el programa, alguien escribe `if suma >= umbral:` en lugar de `if suma > umbral:`. ¿Qué tabla hace ahora? ¿En qué filas se nota?",
       "tipo": "abierta",
-      "respuesta_modelo": "Hace «A o B». Se nota en las dos filas con una sola entrada en 1: la suma da 1, igual al límite, y ahora enciende.",
-      "explicacion": "Hace «A o B». Se nota en las dos filas con una sola entrada en 1: la suma da 1, igual al límite, y ahora enciende. Con `>` hacía «A y B». Las filas 0, 0 y 1, 1 dan lo mismo con las dos versiones, así que probar solo esas no descubre el cambio. Lo que separa `>` de `>=` es una suma igual al límite."
+      "respuesta_modelo": "Hace «A o B». Se nota en las dos filas con una sola entrada en 1: la suma da 1, igual al umbral, y ahora enciende.",
+      "explicacion": "Hace «A o B». Se nota en las dos filas con una sola entrada en 1: la suma da 1, igual al umbral, y ahora enciende. Con `>` hacía «A y B». Las filas 0, 0 y 1, 1 dan lo mismo con las dos versiones, así que probar solo esas no descubre el cambio. Lo que separa `>` de `>=` es una suma igual al umbral."
     }
   ]
 }

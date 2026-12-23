@@ -1,5 +1,5 @@
 {
-  "original": "6c3d14948db6",
+  "original": "a50239c607a3",
   "preguntas": {
     "final-1": {
       "enunciado": "Three units receive A and B. They switch on if the sum is greater than the limit.\n\n| Unit | Weight of A | Weight of B | Limit |\n| --- | --- | --- | --- |\n| J | 4 | 4 | 4 |\n| K | 1 | 5 | 1 |\n| M | 5 | 2 | 6 |\n\nWhich ones produce the same table?",

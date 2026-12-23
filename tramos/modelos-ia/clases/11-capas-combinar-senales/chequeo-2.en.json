@@ -1,5 +1,5 @@
 {
-  "original": "3b9fb9e94df0",
+  "original": "ad29d4921f55",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. A device controls a light with two switches. Each switch has a fixed number. The device adds up the numbers of the switches that are up and turns the light on if the total is greater than a limit. If none is up, the total is 0. The request is for the light to be on when both switches are down, and off in the other three cases. Can the numbers and the limit be chosen?",

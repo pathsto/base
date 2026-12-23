@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Tres unidades reciben A y B. Se encienden si la suma es mayor que el límite.\n\n| Unidad | Peso de A | Peso de B | Límite |\n| --- | --- | --- | --- |\n| J | 4 | 4 | 4 |\n| K | 1 | 5 | 1 |\n| M | 5 | 2 | 6 |\n\n¿Cuáles hacen la misma tabla?",
+      "enunciado": "Tres unidades reciben A y B. Se encienden si la suma es mayor que el umbral.\n\n| Unidad | Peso de A | Peso de B | Umbral |\n| --- | --- | --- | --- |\n| J | 4 | 4 | 4 |\n| K | 1 | 5 | 1 |\n| M | 5 | 2 | 6 |\n\n¿Cuáles hacen la misma tabla?",
       "tipo": "opcion",
       "opciones": [
         "Las tres",
@@ -11,28 +11,28 @@
         "K y M"
       ],
       "correcta": 2,
-      "explicacion": "J y M: las dos hacen «A y B». Las sumas de J son 0, 4, 4 y 8, y solo 8 pasa 4. Las de M son 0, 2, 5 y 7, y solo 7 pasa 6. Las de K son 0, 5, 1 y 6: pasan 5 y 6, así que se enciende cuando B vale 1. Juntar K y M es fijarse en que un peso es mucho mayor que el otro. Juntar J y K es ver que el límite coincide con un peso, sin hacer las sumas."
+      "explicacion": "J y M: las dos hacen «A y B». Las sumas de J son 0, 4, 4 y 8, y solo 8 pasa 4. Las de M son 0, 2, 5 y 7, y solo 7 pasa 6. Las de K son 0, 5, 1 y 6: pasan 5 y 6, así que se enciende cuando B vale 1. Juntar K y M es fijarse en que un peso es mucho mayor que el otro. Juntar J y K es ver que el umbral coincide con un peso, sin hacer las sumas."
     },
     {
       "id": "final-2",
-      "enunciado": "Hay tres señales: A, B y C. Hace falta encender la salida cuando **exactamente una** vale 1. ¿Puede hacerlo una sola unidad? Si no puede, armá una red de dos capas con pesos y límites.",
+      "enunciado": "Hay tres señales: A, B y C. Hace falta encender la salida cuando **exactamente una** vale 1. ¿Puede hacerlo una sola unidad? Si no puede, armá una red de dos capas con pesos y umbrales.",
       "tipo": "abierta",
-      "respuesta_modelo": "Una sola no puede. Si C vale 0, la tabla que queda para A y B es «una o la otra, pero no las dos», y sus condiciones se contradicen. Con dos capas: P con pesos 1, 1, 1 y límite 0; Q con pesos 1, 1, 1 y límite 1; salida con pesos 1 y −1, y límite 0.",
-      "explicacion": "Una sola no puede. Si C vale 0, la tabla que queda para A y B es «una o la otra, pero no las dos», y sus condiciones se contradicen. Con dos capas: P con pesos 1, 1, 1 y límite 0; Q con pesos 1, 1, 1 y límite 1; salida con pesos 1 y −1, y límite 0. P se enciende con al menos una y Q, con al menos dos. «P y no Q» es exactamente una. Con las tres en 1, las sumas son 3 y 3, las dos se encienden y la salida suma 0. Vale cualquier otra red que acierte las ocho filas. El error más probable es pensar que con más entradas una unidad tiene más margen: el peso de C no ayuda en las filas donde C vale 0."
+      "respuesta_modelo": "Una sola no puede. Si C vale 0, la tabla que queda para A y B es «una o la otra, pero no las dos», y sus condiciones se contradicen. Con dos capas: P con pesos 1, 1, 1 y umbral 0; Q con pesos 1, 1, 1 y umbral 1; salida con pesos 1 y −1, y umbral 0.",
+      "explicacion": "Una sola no puede. Si C vale 0, la tabla que queda para A y B es «una o la otra, pero no las dos», y sus condiciones se contradicen. Con dos capas: P con pesos 1, 1, 1 y umbral 0; Q con pesos 1, 1, 1 y umbral 1; salida con pesos 1 y −1, y umbral 0. P se enciende con al menos una y Q, con al menos dos. «P y no Q» es exactamente una. Con las tres en 1, las sumas son 3 y 3, las dos se encienden y la salida suma 0. Vale cualquier otra red que acierte las ocho filas. El error más probable es pensar que con más entradas una unidad tiene más margen: el peso de C no ayuda en las filas donde C vale 0."
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Esta red tiene que hacer «una o la otra, pero no las dos», y a la salida le falta un peso, w.\n\n| Unidad | Recibe | Pesos | Límite |\n| --- | --- | --- | --- |\n| P | A y B | 3 y 3 | 2 |\n| Q | A y B | 2 y 3 | 4 |\n| Salida | P y Q | 4 y w | 3 |\n\nAlguien dice: «w tiene que ser −4, para que compense justo el 4 de P». ¿Qué valores enteros de w sirven? ¿Qué tabla hace la red con w = 0?",
+      "enunciado": "Caso ficticio. Esta red tiene que hacer «una o la otra, pero no las dos», y a la salida le falta un peso, w.\n\n| Unidad | Recibe | Pesos | Umbral |\n| --- | --- | --- | --- |\n| P | A y B | 3 y 3 | 2 |\n| Q | A y B | 2 y 3 | 4 |\n| Salida | P y Q | 4 y w | 3 |\n\nAlguien dice: «w tiene que ser −4, para que compense justo el 4 de P». ¿Qué valores enteros de w sirven? ¿Qué tabla hace la red con w = 0?",
       "tipo": "abierta",
       "respuesta_modelo": "Sirve cualquier entero desde −1 para abajo; −4 es uno de ellos. Con w = 0 la red hace «A o B».",
-      "explicacion": "Sirve cualquier entero desde −1 para abajo; −4 es uno de ellos. Con w = 0 la red hace «A o B». P se enciende con al menos una y Q, solo con las dos. Con una sola, a la salida le llega 1 y 0: suma 4 y se enciende, sin importar w. Con las dos suma 4 + w, que tiene que ser menor o igual que 3. Con w = −1 da 3, igual al límite, y queda apagada. El error más probable es buscar que la suma dé 0, porque así salía en un ejemplo. Alcanza con que no pase el límite. Con w = 0, la fila de las dos suma 4 y se enciende."
+      "explicacion": "Sirve cualquier entero desde −1 para abajo; −4 es uno de ellos. Con w = 0 la red hace «A o B». P se enciende con al menos una y Q, solo con las dos. Con una sola, a la salida le llega 1 y 0: suma 4 y se enciende, sin importar w. Con las dos suma 4 + w, que tiene que ser menor o igual que 3. Con w = −1 da 3, igual al umbral, y queda apagada. El error más probable es buscar que la suma dé 0, porque así salía en un ejemplo. Alcanza con que no pase el umbral. Con w = 0, la fila de las dos suma 4 y se enciende."
     },
     {
       "id": "final-4",
-      "enunciado": "Caso ficticio. Se pide una unidad que se encienda cuando al menos dos de tres señales valen 1. Alguien entrega pesos 2, 1 y 1, y límite 2. Dice que probó las filas 000, 001, 010, 100, 101, 110 y 111, y que todas dieron bien. ¿Cuántas filas tiene la tabla? ¿Firmás? ¿Cuántas habría que probar si se suma una cuarta señal?",
+      "enunciado": "Caso ficticio. Se pide una unidad que se encienda cuando al menos dos de tres señales valen 1. Alguien entrega pesos 2, 1 y 1, y umbral 2. Dice que probó las filas 000, 001, 010, 100, 101, 110 y 111, y que todas dieron bien. ¿Cuántas filas tiene la tabla? ¿Firmás? ¿Cuántas habría que probar si se suma una cuarta señal?",
       "tipo": "abierta",
       "respuesta_modelo": "La tabla tiene 8 filas y falta 011. Ahí la suma es 1 + 1 = 2, que no es mayor que 2: queda apagada y tendría que encenderse. No firmo. Con cuatro señales serían 16.",
-      "explicacion": "La tabla tiene 8 filas y falta 011. Ahí la suma es 1 + 1 = 2, que no es mayor que 2: queda apagada y tendría que encenderse. No firmo. Con cuatro señales serían 16. Las siete filas probadas dan bien, y aun así la unidad está mal. Cada señal nueva duplica las filas, porque puede valer 0 o 1 en cada caso anterior: 2 × 2 × 2 = 8. Contar cuántas tendría que haber es la forma de notar la que falta. Se arregla, por ejemplo, con pesos 1, 1 y 1, y límite 1. Bajar el límite a 1 con los mismos pesos no sirve: 100 suma 2 y se encendería."
+      "explicacion": "La tabla tiene 8 filas y falta 011. Ahí la suma es 1 + 1 = 2, que no es mayor que 2: queda apagada y tendría que encenderse. No firmo. Con cuatro señales serían 16. Las siete filas probadas dan bien, y aun así la unidad está mal. Cada señal nueva duplica las filas, porque puede valer 0 o 1 en cada caso anterior: 2 × 2 × 2 = 8. Contar cuántas tendría que haber es la forma de notar la que falta. Se arregla, por ejemplo, con pesos 1, 1 y 1, y umbral 1. Bajar el umbral a 1 con los mismos pesos no sirve: 100 suma 2 y se encendería."
     }
   ]
 }

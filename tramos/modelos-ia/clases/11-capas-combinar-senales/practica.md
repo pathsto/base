@@ -4,7 +4,7 @@
 
 **Qué necesitás.** Papel y Python 3 en tu máquina, sin instalar bibliotecas. Vas a usar un solo archivo, `capas.py`. Correlo desde la terminal, parado en esa carpeta: `python3 capas.py`, o `py capas.py` en Windows. **Si no podés usar Python,** hacé igual las partes 1, 2, 4 y 5 en papel. En la 3, escribí las predicciones y, después de guardar la práctica, compará con las salidas de la solución. Anotá que no lo corriste.
 
-**La regla no cambia:** una unidad se enciende si la suma es **mayor** que el límite. Usá números enteros.
+**La regla no cambia:** una unidad se enciende si la suma es **mayor** que el umbral. Usá números enteros.
 
 **Antes de cada comprobación,** escribí qué esperás y qué te haría cambiar de idea. No borres la predicción. Cerrá cada parte con algo que tu prueba no demuestra.
 
@@ -12,7 +12,7 @@
 
 ## 1. Unidades a mano (20 min)
 
-| Unidad | Peso de A | Peso de B | Límite |
+| Unidad | Peso de A | Peso de B | Umbral |
 | --- | --- | --- | --- |
 | U | 2 | 3 | 3 |
 | V | 2 | 3 | 2 |
@@ -20,10 +20,10 @@
 
 1. Para cada una, calculá las cuatro sumas y las cuatro salidas. Escribí con palabras cuándo se enciende.
 2. En V, A tiene peso 2. ¿Cambia la salida en alguna fila cuando A pasa de 0 a 1? Explicá por qué.
-3. Elegí pesos y límite para «A o B», sin repetir los de la lectura. Hacé lo mismo para «B y no A».
-4. Copiá en `capas.py` el programa de la primera lectura. Cambiá los pesos y el límite de la última línea para comprobar tus cinco unidades.
+3. Elegí pesos y umbral para «A o B», sin repetir los de la lectura. Hacé lo mismo para «B y no A».
+4. Copiá en `capas.py` el programa de la primera lectura. Cambiá los pesos y el umbral de la última línea para comprobar tus cinco unidades.
 
-**Si una fila no coincide,** compará primero la suma. Si la suma es igual al límite, la salida es 0.
+**Si una fila no coincide,** compará primero la suma. Si la suma es igual al umbral, la salida es 0.
 
 **Para retomar:** guardá las cinco tablas y `capas.py`.
 
@@ -39,7 +39,7 @@ Alguien pide dos tablas, cada una con una sola unidad. Una se puede hacer y la o
 | 1 | 1 | 1 | 1 |
 
 1. Escribí las cuatro condiciones de cada tabla, con a, b y L.
-2. Para la que se puede, da pesos y límite, y comprobá las cuatro filas.
+2. Para la que se puede, da pesos y umbral, y comprobá las cuatro filas.
 3. Para la que no, mostrá que las condiciones chocan, sin elegir ningún número.
 
 **Si no encontrás por dónde empezar,** mirá la fila 0, 0. ¿Qué signo tiene que tener L?
@@ -48,14 +48,14 @@ Alguien pide dos tablas, cada una con una sola unidad. Una se puede hacer y la o
 
 ## 3. Buscar con un programa (30 min)
 
-El programa va a probar todos los pesos y límites enteros de −3 a 3, y contar cuántas unidades hacen cada tabla. Agregá esto al final de `capas.py`. Faltan dos partes, marcadas con `____`.
+El programa va a probar todos los pesos y umbrales enteros de −3 a 3, y contar cuántas unidades hacen cada tabla. Agregá esto al final de `capas.py`. Faltan dos partes, marcadas con `____`.
 
 - `range(-3, 4)` recorre de −3 a 3: el último número no entra.
-- Los tres `for`, uno adentro del otro, prueban cada combinación de a, b y límite.
+- Los tres `for`, uno adentro del otro, prueban cada combinación de a, b y umbral.
 - `==` entre dos listas da `True` si tienen los mismos valores en el mismo orden.
 
 ```python
-def tabla(pesos, limite):
+def tabla(pesos, umbral):
     salidas = []
     for caso in casos:
         salidas.append(____)
@@ -65,7 +65,7 @@ def contar(pedida, desde, hasta):
     cantidad = 0
     for a in range(desde, hasta + 1):
         for b in range(desde, hasta + 1):
-            for limite in range(desde, hasta + 1):
+            for umbral in range(desde, hasta + 1):
                 if ____:
                     cantidad = cantidad + 1
     return cantidad
@@ -88,7 +88,7 @@ Escribí las predicciones antes de correr.
 3. Cambiá `-3, 3` por `0, 3` en la última línea. ¿Qué tabla pasa a dar 0? ¿Quiere decir que una unidad no puede hacerla?
 4. Dos tablas dan 0 en las dos corridas. ¿Qué sabés por el programa y qué sabés por las condiciones?
 
-**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si sale `NameError: name 'pesos' is not defined`,** mirá la segunda parte: adentro de `contar` los pesos se llaman `a` y `b`, y `tabla` los espera juntos en una lista. Si Python te sugiere otro nombre, no lo uses. **Con `-3, 3`, «A y B» tiene que dar 10.** Si da otro número, revisá que la primera parte llame a `unidad` con `caso`, `pesos` y `limite`. **Si a los diez minutos no te sale,** anotá qué hueco te faltó, borrá de `capas.py` lo que agregaste en esta parte y seguí con la 4. Cuando guardes la práctica, compará con las dos líneas de la solución.
+**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si sale `NameError: name 'pesos' is not defined`,** mirá la segunda parte: adentro de `contar` los pesos se llaman `a` y `b`, y `tabla` los espera juntos en una lista. Si Python te sugiere otro nombre, no lo uses. **Con `-3, 3`, «A y B» tiene que dar 10.** Si da otro número, revisá que la primera parte llame a `unidad` con `caso`, `pesos` y `umbral`. **Si a los diez minutos no te sale,** anotá qué hueco te faltó, borrá de `capas.py` lo que agregaste en esta parte y seguí con la 4. Cuando guardes la práctica, compará con las dos líneas de la solución.
 
 **Para retomar:** guardá las dos salidas. **Este es un buen lugar para cortar.**
 
@@ -124,7 +124,7 @@ for caso in casos:
 
 ## 5. El informe de las palabras que invierten (20 min)
 
-Caso ficticio. Un programa lee frases cortas y decide si tiene que invertir el sentido de cada palabra, como en «no malo» o «nunca malo». Mira solo **la palabra anterior**. A vale 1 si esa palabra es «no». B vale 1 si esa palabra es «nunca». Hoy usa una sola unidad, con peso 1 para A, peso 3 para B y límite 0.
+Caso ficticio. Un programa lee frases cortas y decide si tiene que invertir el sentido de cada palabra, como en «no malo» o «nunca malo». Mira solo **la palabra anterior**. A vale 1 si esa palabra es «no». B vale 1 si esa palabra es «nunca». Hoy usa una sola unidad, con peso 1 para A, peso 3 para B y umbral 0.
 
 El informe dice: «El peso de "nunca" es 3 y el de "no" es 1, así que "nunca" influye el triple en la decisión. Además, hay que invertir cuando aparece una o la otra, pero nunca se dan las dos. Es la tabla que una sola unidad no puede hacer. Recomendamos pasar a dos capas».
 

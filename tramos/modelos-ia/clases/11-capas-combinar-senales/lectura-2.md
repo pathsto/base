@@ -4,7 +4,7 @@ Una tabla pedida se puede escribir como cuatro condiciones, una por fila. Si las
 
 ## De la tabla a las condiciones
 
-Llamemos **a** al peso de A, **b** al peso de B y **L** al límite. La suma de cada fila es siempre la misma cuenta:
+Llamemos **a** al peso de A, **b** al peso de B y **L** al umbral. La suma de cada fila es siempre la misma cuenta:
 
 | A | B | Suma |
 | --- | --- | --- |
@@ -48,4 +48,4 @@ En ningún paso elegimos un valor. Por eso vale para pesos enteros, con decimale
 
 No dice que la tabla sea imposible de calcular. Tampoco dice nada de una unidad que reciba **otras** entradas. Por ahí se sale.
 
-> **Fuente:** la imposibilidad con las cuatro condiciones adapta [Dive into Deep Learning, §4.1.1](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, límite en lugar de sesgo, otro orden para llegar a la contradicción, y el caso «A y B» propio.
+> **Fuente:** la imposibilidad con las cuatro condiciones adapta [Dive into Deep Learning, §4.1.1](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, umbral en lugar de sesgo, otro orden para llegar a la contradicción, y el caso «A y B» propio.
