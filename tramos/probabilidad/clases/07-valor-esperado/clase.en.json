@@ -1,10 +1,10 @@
 {
-  "original": "ee8d136fdd1a",
+  "original": "29097bbb8eac",
   "titulo": "How much you expect to gain or lose",
   "saber_antes": [
     "Turning “5 out of every 100” into 0.05 and calculating a percentage of an amount.",
     "Adding, subtracting and multiplying with negative numbers, using an ordinary calculator.",
-    "Negating a condition with “and” and counting the elements of a union, as in Logic."
+    "Negating a condition with “and”, as in Logic."
   ],
   "entender": [
     "Why the expected value is the average of many repetitions and not what will happen next time.",

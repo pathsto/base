@@ -43,8 +43,9 @@ Una tienda vende un lavarropas. Suponé esto:
 | Peor gasto posible | | |
 
 4. ¿Con qué precio de la garantía daría lo mismo, en promedio, comprarla o no?
+5. Escribí a quién le sirve mirar cada fila de la tabla. ¿Comprarías esta garantía? Decí en cuál de los dos números te apoyás.
 
-**Para retomar:** guardá la tabla.
+**Para retomar:** guardá la tabla y tu respuesta.
 
 ## 3. Treinta compras con dados (30 min)
 
@@ -53,10 +54,10 @@ Cada tirada de dos dados es la compra de **una persona distinta**, sin garantía
 1. **Antes de tirar**, anotá cuántas fallas esperás ver en 30 compras y qué promedio de gasto te haría dudar de la cuenta de la parte 2.
 2. Tirá 30 veces. Anotá cada tirada y marcá los dobles seis.
 3. Calculá el gasto promedio: fallas × 360 ÷ 30.
-4. Comparalo con el valor esperado de la parte 2 y con los 25 pesos de la garantía. ¿En tu tanda convenía haberla comprado?
+4. Comparalo con el valor esperado de la parte 2 y con los 25 pesos de la garantía. En tu tanda, ¿las 30 personas juntas habrían gastado menos con la garantía?
 5. Escribí qué muestra tu tanda sobre el 1 de cada 36 y **qué no muestra**.
 
-No tires de nuevo porque el resultado te parezca raro. Una tanda sin fallas vale, y una con tres también. Si te dieron cinco o más, fijate si contaste como falla un solo seis: tienen que ser dos. Si contaste bien, dejala como está.
+No tires de nuevo porque el resultado te parezca raro. Una tanda sin fallas vale, y una con tres o cuatro también. Si te dieron cinco o más, fijate si contaste como falla un solo seis: tienen que ser dos. Si contaste bien, dejala como está.
 
 Si no podés sortear, usá esta tanda. La sorteó un programa y es la primera que salió:
 

@@ -1,10 +1,10 @@
 {
-  "original": "f0bff0b3039b",
+  "original": "62f9ab5501b3",
   "preguntas": {
     "rep-1": {
-      "enunciado": "Fictional case. Out of 200 parcels, 14 arrived late, 9 arrived broken and 4 arrived late and broken. How many arrived on time and in one piece?",
-      "respuesta_modelo": "181. With some problem there were 14 + 9 − 4 = 19, and 200 − 19 = 181.",
-      "explicacion": "The 4 that arrived late and broken are in both groups. If you add 14 + 9, you count them twice and end up with 177. “On time and in one piece” is the opposite of “late or broken”: that's why you subtract the union, 19, from the total."
+      "enunciado": "Fictional case. Out of 1,000 houses, 10 have a water leak. A detector gives a warning in 9 of those 10 and also, by mistake, in 99 of the 990 without a leak. If it gives a warning in one of those houses, is it more likely that there's a leak or that there isn't?",
+      "respuesta_modelo": "That there isn't. There are 9 + 99 = 108 warnings and only 9 are true: 1 out of every 12.",
+      "explicacion": "The detector finds 9 out of every 10 leaks, but that looks at the houses with a leak. Here you have to look at the houses with a warning. As there are many more houses without a leak, their errors add up to more warnings than the true ones, even if they're few in proportion."
     },
     "rep-2": {
       "enunciado": "Fictional case. Out of every 100 buses on a route, 4 arrive more than ten minutes late. The route makes 250 trips a week. If next week is like the previous ones, how many delays like that do you expect? Can you guarantee there will be exactly that many?",

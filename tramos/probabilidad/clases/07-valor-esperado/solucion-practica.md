@@ -4,7 +4,7 @@
 
 (1 − 2 + 3 − 4 + 5 − 6) ÷ 6 = −3 ÷ 6 = **−0,5**. También vale sumar los seis productos por 1/6.
 
-Quedó más cerca la simulación de 10.000 tiradas. El −0,57 no muestra un error: con 100 tiradas es normal quedar a unas centésimas, o a más. Si predijiste cero porque hay tres números que ganan y tres que pierden, contaste cuántas veces pasa cada cosa, pero no cuánto: los pares suman 12 y los impares, 9.
+Quedó más cerca la simulación de 10.000 tiradas. El −0,57 no muestra un error: con 100 tiradas es normal quedar a varias décimas de −0,5. En unas 70 de cada 100 tandas de 100 tiradas, el promedio cae entre −0,9 y −0,1. El −0,57 quedó más cerca que la mayoría. Si predijiste cero porque hay tres números que ganan y tres que pierden, contaste cuántas veces pasa cada cosa, pero no cuánto: los pares suman 12 y los impares, 9.
 
 ## 2. La garantía
 
@@ -27,6 +27,8 @@ Si te dio 180 en vez de 10, promediaste 360 y 0 como si fueran igual de probable
 
 **A quién le sirve cada número.** El promedio, a la empresa que vende muchas garantías y a quien puede pagar 360 pesos sin problemas. El peor gasto, a quien compra una sola y no tiene de dónde sacarlos. Para esa persona, pagar 15 pesos de más en promedio puede ser una buena decisión.
 
+Comprarla o no: las dos decisiones valen si la razón usa el número que corresponde. «La compro porque en promedio ahorro» no vale, porque en promedio cuesta 15 más. «No la compro porque no va a fallar» tampoco: falla 1 de cada 36.
+
 ## 3. Las treinta compras
 
 En promedio se espera menos de una falla: 30 ÷ 36 es cerca de 0,83. Con la fórmula del punto 3, cada falla suma 12 pesos al promedio.
@@ -42,6 +44,8 @@ Esto es lo que se puede esperar, calculado con otro programa y redondeado al ent
 | 2 | 24 | 15 |
 | 3 | 36 | 4 |
 | 4 o más | 48 o más | 1 |
+
+Buscá en la tabla el promedio que anotaste antes de tirar. Si dijiste que dudarías con 0 o con 24, fijate que salen en 43 y en 15 de cada 100 tandas aunque la cuenta esté bien. Un 48 o más es raro, cerca de 1 de cada 100: da motivo para revisar el conteo, no para tirar de nuevo.
 
 - **El promedio nunca da justo 10.** Va de a 12, así que ninguna tanda de 30 puede coincidir con el valor esperado.
 - **Lo más frecuente es no ver ninguna falla.** Si te pasó, el gasto promedio fue 0, y eso no quiere decir que la falla no exista.
@@ -68,7 +72,11 @@ La cuenta es la misma para cada bicicleta. Sin seguro, el gasto esperado es 0,04
 
 **B. Se puede asegurar.** En promedio Lucía paga 8 pesos de más, pero no puede reponer una bicicleta de 500 con 60 de reserva, y sin bicicleta no trabaja. Cambiaría la decisión tener ahorros, otra bicicleta o alguien que le preste una. No asegurarla y juntar plata también se puede defender, si decís qué haría mientras tanto en caso de robo.
 
-**C. No alcanza con repetir la respuesta de A.** Son las mismas 300 bicicletas y el mismo gasto esperado, 6.000. Lo que cambia es que ya no son 300 casos separados: un solo robo puede llevarse todas. El promedio de muchos casos protege cuando las pérdidas llegan repartidas. Acá la peor pérdida es de 150.000 pesos y la reserva es de 20.000. Se puede asegurar por 8.400, o repartir las bicicletas en varios lugares y volver a algo parecido a A. No asegurar y dejar todo igual solo se defiende si aparece otro modo de pagar los 150.000.
+**C. No alcanza con repetir la respuesta de A.** Son las mismas 300 bicicletas y el mismo gasto esperado, 6.000. Lo que cambia es que ya no son 300 casos separados: un solo robo puede llevarse todas.
+
+Pensá el caso extremo, en el que siempre se llevan todas o ninguna. Para que cada bicicleta siga teniendo 4 de cada 100, el galpón se tiene que vaciar en 4 de cada 100 años: 0,04 × 150.000 = 6.000 por año en promedio, igual que en A. Pero en 96 de cada 100 años se pierde 0, y en los otros 4, 150.000.
+
+El promedio de muchos casos protege cuando las pérdidas llegan repartidas. Acá la peor pérdida es de 150.000 pesos y la reserva es de 20.000. Se puede asegurar por 8.400, o repartir las bicicletas en varios lugares y volver a algo parecido a A. No asegurar y dejar las 300 en el galpón se defiende si aparece otro modo de pagar los 150.000, o un dato que muestre que no se pueden perder más de 40 juntas, por ejemplo jaulas separadas con candado. Sin ninguno de los dos, no.
 
 **No puede faltar:** el gasto esperado de cada situación, la pérdida que cada parte no podría pagar y, en C, que los robos no son independientes.
 

@@ -1,5 +1,5 @@
 ---
-original: 232af7324a41
+original: e3ae9c0b6fde
 ---
 # Two sentences to correct
 
@@ -14,7 +14,7 @@ original: 232af7324a41
 - **Sentence 4:** the insurance gives back the 900, but the 240 has already been paid.
 - **Sentence 5:** it compares the cash box with the worst loss of each option. 500 covers 240 and doesn't cover 900.
 - **Sentence 6:** 1,000 × 240 = 240,000, and 1,000 × 0.20 × 900 = 180,000.
-- **Sentence 8:** the average doesn't change, because each fair still has 20 out of every 100. What changes is that it rains at all of them or at none. Assuming the rain covers the whole city, 1,000 × 900 = 900,000.
+- **Sentence 8:** the average doesn't change, because each fair still has 20 out of every 100. What changes is that the same rain can reach many of them, or all. If it reaches them all, 1,000 × 900 = 900,000. The sentence says “might”, and that's enough to accept it.
 - **Sentence 9:** with 30 out of every 100, the insurance gives back 0.30 × 900 = 270 on average and costs 240. The expected values would be 150 without insurance and 180 with it.
 
 The report doesn't say whether to buy the insurance. With these facts both decisions can be defended: not buying it, if the cash box can stand losing 900; buying it, if it can't.

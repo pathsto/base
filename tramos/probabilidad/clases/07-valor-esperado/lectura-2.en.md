@@ -23,7 +23,7 @@ The table also shows the other thing that changes: the worst loss drops from 600
 
 ## Two people, the same numbers
 
-**Ema doesn't buy it.** Ema has savings and, if the fridge breaks down, can pay the 600 without failing to pay for something else. Over the years, Ema buys many appliances. Paying extra for each warranty, those differences add up. **The average** is the useful figure here.
+**Ema doesn't buy it.** Ema has savings and, if the fridge breaks down, can pay the 600 without failing to pay for something else. Over the years, Ema buys many appliances. If Ema pays extra for each warranty, those differences add up. **The average** is the useful figure here.
 
 **Raúl buys it.** Raúl sells packed meals, keeps the food in that fridge and has 100 pesos put aside. Those 600 pesos would be impossible to pay, and without a fridge there's no work. Raúl pays 15 pesos extra on average and, in exchange, isn't exposed to an expense that can't be covered. **The worst loss** is the useful figure here.
 

@@ -1,5 +1,5 @@
 ---
-original: 71fd1f81376e
+original: 09bb1e74ccc7
 ---
 # One warranty, thirty purchases (110 min)
 
@@ -46,8 +46,9 @@ A store sells a washing machine. Assume this:
 | Worst possible spending | | |
 
 4. At what price of the warranty would buying it or not come to the same, on average?
+5. Write who needs each row of the table. Would you buy this warranty? Say which of the two numbers you rely on.
 
-**To pick up later:** keep the table.
+**To pick up later:** keep the table and your answer.
 
 ## 3. Thirty purchases with dice (30 min)
 
@@ -56,10 +57,10 @@ Each roll of two dice is a purchase by **a different person**, without the warra
 1. **Before rolling**, note how many failures you expect to see in 30 purchases and which average spending would make you doubt the calculation in part 2.
 2. Roll 30 times. Write down each roll and mark the double sixes.
 3. Calculate the average spending: failures × 360 ÷ 30.
-4. Compare it with the expected value from part 2 and with the 25 pesos of the warranty. In your batch, would it have paid to buy it?
+4. Compare it with the expected value from part 2 and with the 25 pesos of the warranty. In your batch, would the 30 people together have spent less with the warranty?
 5. Write what your batch shows about the 1 out of every 36 and **what it doesn't show**.
 
-Don't roll again because the result looks odd to you. A batch without failures is valid, and so is one with three. If you got five or more, check whether you counted a single six as a failure: it takes two. If you counted right, leave it as it is.
+Don't roll again because the result looks odd to you. A batch without failures is valid, and so is one with three or four. If you got five or more, check whether you counted a single six as a failure: it takes two. If you counted right, leave it as it is.
 
 If you have no way to draw at random, use this batch. A program drew it and it's the first one that came up:
 

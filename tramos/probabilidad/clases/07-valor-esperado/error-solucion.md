@@ -11,7 +11,7 @@
 - **La 4:** el seguro devuelve los 900, pero los 240 ya se pagaron.
 - **La 5:** compara la caja con la peor pérdida de cada opción. 500 cubre 240 y no cubre 900.
 - **La 6:** 1.000 × 240 = 240.000, y 1.000 × 0,20 × 900 = 180.000.
-- **La 8:** el promedio no cambia, porque cada fiesta sigue teniendo 20 de cada 100. Lo que cambia es que llueve en todas o en ninguna. Si suponés que la lluvia abarca toda la ciudad, 1.000 × 900 = 900.000.
+- **La 8:** el promedio no cambia, porque cada fiesta sigue teniendo 20 de cada 100. Lo que cambia es que una misma lluvia puede alcanzar a muchas, o a todas. Si las alcanza a todas, 1.000 × 900 = 900.000. La frase dice «podría», y eso alcanza para aceptarla.
 - **La 9:** con 30 de cada 100, el seguro devuelve en promedio 0,30 × 900 = 270 y cuesta 240. Los valores esperados serían 150 sin seguro y 180 con seguro.
 
 El informe no dice si hay que comprar el seguro. Con estos datos se defienden las dos decisiones: no comprarlo, si la caja aguanta perder 900; comprarlo, si no.
