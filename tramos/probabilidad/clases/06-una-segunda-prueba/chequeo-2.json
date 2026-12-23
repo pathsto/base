@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. La balanza de un correo dice que tu paquete pesa más de lo permitido. Sospechás que esa balanza siempre marca de más. ¿Qué segundo control te dice más sobre el peso del paquete?",
+      "opciones": [
+        "Pesarlo otra vez en la misma balanza, con más cuidado",
+        "Pesarlo en otra balanza, calibrada aparte de la primera",
+        "Pesarlo cinco veces en la misma balanza y promediar"
+      ],
+      "correcta": 1,
+      "explicacion": "Si la balanza marca de más, va a marcar de más la segunda vez y las cinco del promedio. Promediar ayuda cuando el error cambia de una pesada a otra, y acá sospechás que es siempre el mismo. Otra balanza también puede equivocarse, pero no hay motivo para que tenga justo esa falla. Pasa lo mismo con cualquier aviso: importa menos cuántas veces se repite que por qué podría estar mal."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "En la cancha ficticia, el arco sonó con 180 personas con bengala y 980 sin bengala. El perro marca a 90 de cada 100 con bengala y a 10 de cada 100 sin bengala. ¿Qué probabilidad de llevar bengala tiene alguien a quien el arco marcó y el perro no? ¿Por qué da ese número?",
+      "respuesta_modelo": "El perro no marca a 18 con bengala ni a 882 sin bengala: 18 ÷ 900 = 2,0 %. Volvió al punto de partida porque los dos detectores tienen los mismos porcentajes y uno dijo que sí y el otro que no.",
+      "explicacion": "El silencio del perro pesa tanto como el aviso del arco, para el otro lado. Es una casualidad de estos números: 90 y 10 en los dos. Con otros porcentajes, un aviso y un silencio no se cancelan. El error más probable es contestar 15,5 %, como si el silencio no dijera nada. La cuenta supone que los dos fallan por motivos distintos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "El arco suena con 10 de cada 100 personas sin bengala, y el perro marca a 10 de cada 100 personas sin bengala. ¿Qué tiene que pasar para decir que los dos se equivocan juntos con 1 de cada 100?",
+      "opciones": [
+        "Que el arco y el perro nunca se equivoquen con la misma persona",
+        "Que el arco y el perro tengan el mismo porcentaje de avisos falsos",
+        "Que el perro marque a 10 de cada 100, también entre las que marcó el arco"
+      ],
+      "correcta": 2,
+      "explicacion": "El 1 % sale de tomar el 10 % de quienes ya hicieron sonar el arco sin llevar bengala. Hace falta que el perro mantenga su 10 % justo en ese grupo. Si nunca se equivocaran con la misma persona, los errores juntos serían 0. Y tener el mismo porcentaje no alcanza: el arco repetido también lo tiene."
+    }
+  ]
+}

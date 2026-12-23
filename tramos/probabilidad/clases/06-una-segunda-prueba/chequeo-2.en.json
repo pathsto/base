@@ -1,0 +1,28 @@
+{
+  "original": "d34697d64045",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "A fictional case. The scale at a post office says your package weighs more than allowed. You suspect that this scale always reads too high. Which second check tells you more about the package’s weight?",
+      "opciones": [
+        "Weighing it again on the same scale, more carefully",
+        "Weighing it on another scale, calibrated separately",
+        "Weighing it five times on the same scale and averaging"
+      ],
+      "explicacion": "If the scale reads too high, it will read too high the second time and all five times in the average. Averaging helps when the error changes from one weighing to the next, and here you suspect it’s always the same. Another scale can be wrong too, but there’s no reason for it to have exactly that fault. The same goes for any alert: how many times it’s repeated matters less than why it could be wrong."
+    },
+    "c2-2": {
+      "enunciado": "At the fictional stadium, the gate beeped for 180 people with a flare and 980 without one. The dog flags 90 out of every 100 with a flare and 10 out of every 100 without one. What is the probability of carrying a flare for someone the gate flagged and the dog didn’t? Why does it come to that number?",
+      "respuesta_modelo": "The dog doesn’t flag 18 with a flare or 882 without one: 18 ÷ 900 = 2.0%. It went back to the starting point because the two detectors have the same percentages, and one said yes and the other said no.",
+      "explicacion": "The dog’s silence carries as much weight as the gate’s alert, in the other direction. It’s a coincidence of these numbers: 90 and 10 for both. With other percentages, an alert and a silence don’t cancel out. The most likely mistake is to answer 15.5%, as if the silence said nothing. The calculation assumes that the two fail for different reasons."
+    },
+    "c2-3": {
+      "enunciado": "The gate beeps for 10 out of every 100 people without a flare, and the dog flags 10 out of every 100 people without a flare. What has to be true to say that both are wrong together for 1 out of every 100?",
+      "opciones": [
+        "That the gate and the dog are never wrong about the same person",
+        "That the gate and the dog have the same percentage of false alerts",
+        "That the dog flags 10 out of every 100, also among those the gate flagged"
+      ],
+      "explicacion": "The 1% comes from taking 10% of those who already made the gate beep without carrying a flare. The dog has to keep its 10% in exactly that group. If they were never wrong about the same person, there would be 0 joint errors. And having the same percentage isn’t enough: the same gate used twice has it too."
+    }
+  }
+}

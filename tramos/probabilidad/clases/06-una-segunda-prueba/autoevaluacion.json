@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Colectivo ficticio. Una cámara avisa que hay demasiados pasajeros. A veces cuenta como persona a una mochila grande, y a las cámaras de todas las marcas les pasa. Sonó el aviso. ¿Qué segundo control aporta más?",
+      "opciones": [
+        "Otra cámara, de otra marca, puesta al lado de la primera",
+        "El peso total del colectivo, medido en las ruedas",
+        "El mismo video, revisado de nuevo por el programa"
+      ],
+      "correcta": 1,
+      "explicacion": "El peso puede fallar, pero una mochila no pesa como una persona, así que no repite el error de la cámara. La otra marca es la trampa: es un aparato distinto que se confunde con lo mismo. El programa con el mismo video da la misma respuesta. Que el control sea nuevo importa menos que el motivo de sus errores."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Vivero ficticio con 2.000 plantas. Hay 100 con un hongo. La prueba de hoja da positivo en 80 de esas 100 y en 190 de las 1.900 sanas. La prueba de tierra da positivo en 50 de cada 100 con hongo y en 10 de cada 100 sanas, y falla por otros motivos. ¿Qué probabilidad de tener el hongo hay con las dos positivas? ¿Qué frase tiene que acompañar a ese número?",
+      "respuesta_modelo": "40 con hongo y 19 sanas: 40 ÷ 59 = 67,8 %. La frase: «Suponiendo que, entre las plantas sanas y entre las enfermas, la prueba de tierra acierta y falla igual haya dado lo que haya dado la de hoja».",
+      "explicacion": "Después de la hoja quedan 80 y 190, un 29,6 %. Esa es la probabilidad a priori para la segunda prueba. La mitad de 80 son 40 y el 10 % de 190 son 19. Si te dio 20,8 %, volviste a empezar desde las 2.000 plantas y usaste solo la prueba de tierra. La frase puede tener otras palabras, siempre que diga que las dos fallan por separado."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Taller ficticio. Con un aviso, la probabilidad de falla en un motor da 6 % si la tasa de partida es la mínima y 40 % si es la máxima. Nadie midió la tasa. Te preguntan qué probabilidad hay. ¿Qué contestás?",
+      "opciones": [
+        "23 %, que es el punto medio entre las dos cuentas",
+        "40 %, que es la cuenta más prudente de las dos",
+        "Entre 6 % y 40 %, y que falta medir la tasa"
+      ],
+      "correcta": 2,
+      "explicacion": "El rango dice lo que se sabe y qué dato falta. El 23 % sale de suponer que las dos tasas pesan igual, y nadie dijo eso. Actuar como si fuera 40 % puede ser una decisión prudente, pero es una decisión: si contestás 40 %, quien escucha cree que eso es lo que dio la cuenta."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Carrera ficticia. Entre 1.000 corredores que hicieron todo el recorrido, el control del chip sospechó por error de 100 y el control de fotos, de otros tantos: 100. Hay 80 que están en las dos listas. ¿Podés multiplicar 10 % por 10 % para saber cuántos caen en los dos controles por error?",
+      "opciones": [
+        "No, porque juntos marcan a 80, no a 10",
+        "Sí, porque cada control se equivoca con 100",
+        "No, porque los dos porcentajes son iguales"
+      ],
+      "correcta": 0,
+      "explicacion": "Multiplicando esperarías 10 de 1.000 y se contaron 80. Los dos controles se equivocan casi siempre con las mismas personas. Si los casos están contados, usá el conteo aunque los aparatos parezcan distintos. Que los porcentajes sean iguales no tiene nada que ver: dos controles que fallan por separado también pueden tener 10 % cada uno."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Encuesta ficticia a 200 clientes. Se fueron 20, y 18 de ellos se habían quejado. Entre los 180 que se quedaron, se quejaron 45. Un informe dice: «De cada 100 clientes que se quejan, 90 se van». ¿Qué número va en lugar de 90?",
+      "opciones": [
+        "22,5, porque se quejaron 45 de los 200",
+        "28,6, porque se fueron 18 de los 63 que se quejaron",
+        "9, porque se quejaron y se fueron 18 de los 200"
+      ],
+      "correcta": 1,
+      "explicacion": "La frase habla de quienes se quejan, que son 18 + 45 = 63. De ellos se fueron 18: 28,6 %. El informe usó el 90 % al revés: 18 de los 20 que se fueron se habían quejado. El 9 % es P(se queja y se va), sobre todos los clientes. El 22,5 % cuenta a los que se quejaron y se quedaron."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Dos detectores ficticios se equivocan por motivos distintos. Cada uno da un aviso falso en 10 de cada 100 días normales. Pensá en 1.000 días normales. ¿Cuántos avisos falsos hay si alcanza con que suene al menos uno? ¿Y si tienen que sonar los dos? ¿Qué cambia si los dos se equivocan siempre los mismos días?",
+      "respuesta_modelo": "Al menos uno: 190. Los dos: 10. Si se equivocan siempre los mismos días, 100 con cualquiera de las dos reglas.",
+      "explicacion": "Para «al menos uno» conviene contar los días en que no suena ninguno: el primero calla 900, y de esos el segundo calla 810. Entonces 1.000 − 810 = 190. Si sumaste 100 + 100, contaste dos veces los 10 días en que suenan los dos. Cuando los errores caen siempre los mismos días, el segundo detector no cambia nada: ni agrega avisos falsos ni los saca."
+    }
+  ]
+}

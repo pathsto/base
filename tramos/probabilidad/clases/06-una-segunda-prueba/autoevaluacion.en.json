@@ -1,0 +1,51 @@
+{
+  "original": "a6bc58b3b302",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional bus. A camera gives an alert that there are too many passengers. Sometimes it counts a large backpack as a person, and this happens with cameras of every brand. The alert went off. Which second check adds the most?",
+      "opciones": [
+        "Another camera, from another brand, placed next to the first",
+        "The total weight of the bus, measured at the wheels",
+        "The same video, checked again by the program"
+      ],
+      "explicacion": "The weight can be wrong, but a backpack doesn’t weigh as much as a person, so it doesn’t repeat the camera’s mistake. The other brand is the trap: it’s a different device that gets confused by the same thing. The program gives the same answer with the same video. Whether the check is new matters less than the reason for its mistakes."
+    },
+    "final-2": {
+      "enunciado": "A fictional plant nursery with 2,000 plants. 100 have a fungus. The leaf test is positive for 80 of those 100 and for 190 of the 1,900 healthy ones. The soil test is positive for 50 out of every 100 with the fungus and for 10 out of every 100 healthy ones, and it fails for other reasons. What is the probability of having the fungus when both are positive? What sentence has to go with that number?",
+      "respuesta_modelo": "40 with the fungus and 19 healthy: 40 ÷ 59 = 67.8%. The sentence: “Assuming that, among the healthy plants and among the sick ones, the soil test is right and wrong just as often whatever the leaf test said.”",
+      "explicacion": "After the leaf test, 80 and 190 are left, or 29.6%. That’s the prior probability for the second test. Half of 80 is 40, and 10% of 190 is 19. If you got 20.8%, you started again from the 2,000 plants and used only the soil test. The sentence can use other words, as long as it says that the two fail separately."
+    },
+    "final-3": {
+      "enunciado": "A fictional workshop. With one alert, the probability of a fault in an engine comes to 6% if the starting rate is the lowest and 40% if it’s the highest. Nobody measured the rate. You’re asked what the probability is. What do you answer?",
+      "opciones": [
+        "23%, which is the midpoint between the two calculations",
+        "40%, which is the more cautious of the two calculations",
+        "Between 6% and 40%, and that the rate still has to be measured"
+      ],
+      "explicacion": "The range says what is known and which figure is missing. The 23% comes from assuming that both rates carry the same weight, and nobody said that. Acting as if it were 40% can be a cautious decision, but it’s a decision: if you answer 40%, whoever is listening thinks that’s what the calculation gave."
+    },
+    "final-4": {
+      "enunciado": "A fictional race. Among 1,000 runners who completed the whole course, the chip check wrongly suspected 100, and the photo check wrongly suspected 100 as well. There are 80 who are on both lists. Can you multiply 10% by 10% to find out how many are wrongly caught by both checks?",
+      "opciones": [
+        "No, because together they flag 80, not 10",
+        "Yes, because each check is wrong about 100",
+        "No, because the two percentages are the same"
+      ],
+      "explicacion": "By multiplying you’d expect 10 out of 1,000, and 80 were counted. The two checks are almost always wrong about the same people. If the cases have been counted, use the count, even if the devices look different. The percentages being the same has nothing to do with it: two checks that fail separately can also have 10% each."
+    },
+    "final-5": {
+      "enunciado": "A fictional survey of 200 customers. 20 left, and 18 of them had complained. Among the 180 who stayed, 45 complained. A report says, “Out of every 100 customers who complain, 90 leave.” Which number should go in place of 90?",
+      "opciones": [
+        "22.5, because 45 of the 200 complained",
+        "28.6, because 18 of the 63 who complained left",
+        "9, because 18 of the 200 complained and left"
+      ],
+      "explicacion": "The sentence is about those who complain, who are 18 + 45 = 63. Of those, 18 left: 28.6%. The report used the 90% the wrong way around: 18 of the 20 who left had complained. The 9% is P(complains and leaves), over all the customers. The 22.5% counts the ones who complained and stayed."
+    },
+    "final-6": {
+      "enunciado": "Two fictional detectors go wrong for different reasons. Each one gives a false alert on 10 out of every 100 normal days. Think of 1,000 normal days. How many false alerts are there if it’s enough for at least one to go off? What if both have to go off? What changes if both always go wrong on the same days?",
+      "respuesta_modelo": "At least one: 190. Both: 10. If they always go wrong on the same days, 100 with either rule.",
+      "explicacion": "For “at least one,” it’s easier to count the days when neither goes off: the first is silent on 900, and of those the second is silent on 810. So 1,000 − 810 = 190. If you added 100 + 100, you counted the 10 days when both go off twice. When the errors always fall on the same days, the second detector changes nothing: it neither adds false alerts nor removes them."
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "probabilidad/06",
+  "titulo": "Una segunda prueba",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Calcular un porcentaje de una cantidad y pasar una fracción a porcentaje con una calculadora común.",
+    "De Lógica 04, separar quiénes están en un conjunto, en los dos o en ninguno.",
+    "Leer P(A | B) como «probabilidad de A dado B»: entre los casos donde pasó B, en cuántos pasó A. El repaso lo recuerda con un ejemplo."
+  ],
+  "entender": [
+    "Cómo cambia lo que sabías cuando llega un aviso, y por qué el resultado sirve de punto de partida para el aviso siguiente.",
+    "Por qué un segundo aviso vale mucho si falla por otros motivos y puede no valer nada si repite el mismo error.",
+    "Por qué una tasa de partida dudosa da un rango de respuestas y no un promedio."
+  ],
+  "construir": {
+    "que": "Una tabla que se actualiza con un segundo aviso, en dos versiones, con su rango y una opinión escrita sobre dos sensores que suenan juntos.",
+    "comprobar": "En tu tabla, supon\u00e9 que el segundo control repite la respuesta del primero con cada caso. El porcentaje tiene que quedar igual que después del primer aviso: si sube, estás multiplicando donde no se puede."
+  },
+  "objetivos": [
+    "Distinguir la probabilidad a priori de la probabilidad a posteriori en una tabla de casos contados.",
+    "Actualizar una tabla con un segundo aviso y decir qué supone la cuenta.",
+    "Decidir si dos avisos se pueden multiplicar, según por qué falla cada detector o según los casos contados.",
+    "Informar un rango de respuestas cuando la tasa de partida solo se conoce entre un mínimo y un máximo."
+  ],
+  "requiere": [],
+  "minutos": 248,
+  "bibliografia": [
+    {
+      "ref": "bayes",
+      "grupo": "base",
+      "para_que": "La sección «Teorema» tiene la fórmula y dice qué parte es a priori y cuál a posteriori."
+    },
+    {
+      "ref": "poldrack-bayes",
+      "grupo": "base",
+      "para_que": "Solo enlace. El §11.3 calcula qué dicen tres avisos seguidos de la misma máquina. En la práctica buscás dónde los trata como intentos separados."
+    },
+    {
+      "ref": "irizarry-probabilidad",
+      "grupo": "profundizar",
+      "para_que": "Solo enlace. El §13.5.2 muestra, con barbas y bigotes, cuánto se equivoca quien multiplica dos cosas que suelen ir juntas."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El arco sonó dos veces · 8 min",
+      "texto": "Caso ficticio. En la entrada de una cancha, 2 de cada 100 personas llevan una bengala. Un arco que detecta metal suena con 90 de cada 100 que llevan bengala y con 10 de cada 100 que no llevan. Suena con una persona. Hay dos maneras de seguir: que pase otra vez por el mismo arco, o que la huela un perro entrenado, que acierta y se equivoca con los mismos porcentajes. Supongamos que el segundo control también avisa. Sin hacer cuentas, estimá cuántas de cada 100 personas en esa situación llevan bengala: después del primer aviso, después de dos avisos del arco y después de un aviso del arco y uno del perro. Escribí por qué. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Lo que sabías antes y después · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "¿Se puede multiplicar? · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando no conocés la tasa · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Dos avisos en papel · 125 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de los frenos · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada punto que usa dos controles, armá la fila de bicicletas con frenos gastados y la de frenos sanos antes de mirar el porcentaje.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu estimación y tu cuenta · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
