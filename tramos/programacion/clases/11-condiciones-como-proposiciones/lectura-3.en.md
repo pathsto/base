@@ -1,5 +1,5 @@
 ---
-original: 9f326b7c9de9
+original: 7fe9c2cad0bc
 ---
 # Joining conditions and negating them
 
@@ -8,6 +8,8 @@ Fictional case. A rehearsal room is lent to anyone who is a member **and** has p
 - `member and paid` gives `True` only if both are true.
 - `member or paid` gives `True` if at least one is true. Both is fine too.
 - `not member` gives the opposite value.
+
+When there are no parentheses, Python groups the comparisons first, then `not`, then `and` and finally `or`. That is why `not member and paid` is read as `(not member) and paid` and negates only `member`. If in doubt, use parentheses.
 
 ## When is it not lent?
 
@@ -35,7 +37,7 @@ paid = True
 print(not (member and paid), not member or not paid, not member and not paid)
 ```
 
-With two conditions, the four rows are all the cases there are. That is why testing is enough here. Tables are built step by step in [Logic class 1](../../logica/01/), with T and F instead of `True` and `False`.
+With two conditions, the four rows are all the cases there are. That is why testing is enough here. Tables are built step by step in Logic class 1, with T and F instead of `True` and `False`.
 
 ## Negating a comparison
 
@@ -46,9 +48,7 @@ The opposite of “more than 300” is not “less than 300”. It is “300 or 
 
 ## Each side, complete
 
-Python resolves the comparisons first, then `not`, then `and` and finally `or`. That is why `not member and paid` negates only `member`. If in doubt, use parentheses.
-
-In everyday language we say “the month is 1 or 2”. But `month == 1 or 2` does not say that. On the left of the `or` is `month == 1`. On the right is the 2, on its own. Where a condition goes, Python takes 0 as false and any other number as true. So the right side always counts as true and the condition holds with any month. In the versions we tested no warning appears. The correct way is to repeat the comparison: `month == 1 or month == 2`.
+In everyday language we say “the month is 1 or 2”. But `month == 1 or 2` does not say that. On the left of the `or` is `month == 1`. On the right is the 2, on its own. Where a condition goes, Python takes 0 as false and any other number as true. So the right side always counts as true and the condition holds with any month. If you show it with `print` and the month is not 1, `2` comes out and not `True`: it counts as true, but it is still a 2. In the versions we tested no warning appears. The correct way is to repeat the comparison: `month == 1 or month == 2`.
 
 ## Decide before testing
 

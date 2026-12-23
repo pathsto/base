@@ -1,5 +1,5 @@
 ---
-original: 53e6d180cb8b
+original: dff040da7739
 ---
 # From someone else’s condition to yours
 
@@ -14,7 +14,7 @@ original: 53e6d180cb8b
 
 Your program is sent to its server, so do not type personal data. If a notice asking for donations appears, close it and go on.
 
-**If it does not open**, use the console at [python.org/shell](https://www.python.org/shell/). Type the lines in order. After a colon it also moves the line in by itself, and three dots (`...`) appear while the `if` is still open. To close it, press *Enter* on an empty line before the first line that no longer belongs to that `if`. That is when it is carried out. To start another program, type `exit()`, press *Enter* and reload the page. If you only reload it, the earlier names are still there. **If you cannot use either**, do everything on paper and compare with the solution, which has the tables and the outputs. Write down that you did not run it.
+**If it does not open**, use the console at [python.org/shell](https://www.python.org/shell/). Type the lines in order. After a colon it also moves the line in by itself, and three dots (`...`) appear while the `if` is still open. Before typing `elif` or `else`, press the backspace key once, as in Python Tutor. To close it, press *Enter* on an empty line before the first line that no longer belongs to that `if`. That is when it is carried out. To start another program, type `exit()`, press *Enter* and reload the page. If you only reload it, the earlier names are still there. **If you cannot use either**, do everything on paper and compare with the solution, which has the tables and the outputs. Write down that you did not run it.
 
 **If Python gives a `SyntaxError` or an `IndentationError`**, check three things on the line it marks and on the one above: the colon, the four spaces, and that `elif` and `else` start in the same column as their `if`. In Python Tutor, the message appears below the program.
 
@@ -126,18 +126,18 @@ else:
 
 - Rewrite it so that the first branch is the “Do not get on” one, without using `not`. Predict and run 99, 100, 140 and 141.
 - Someone did it with `height < 100 and height > 140`. With which heights does it say “Do not get on”?
-- Now anyone under 100 can get on with an adult. The maximum of 140 still holds for everyone. Add after line 1 `adult = input("With an adult? (yes/no): ")`, where the answer is `yes` or `no`, in lowercase. Change the condition of the original program. Test 90 with `yes`, 90 with `no`, 150 with `yes` and 150 with `no`.
+- Now anyone under 100 can get on with an adult. The maximum of 140 still holds for everyone. Add after line 1 `adult = input("With an adult? (yes/no): ")`, where the answer is `yes` or `no`, in lowercase. Change the condition of the original program. Test 90 with `yes`, 90 with `no`, 120 with `no`, 150 with `yes` and 150 with `no`.
 
 **Create a variant.** The sign at a park shows **a single** notice:
 
 - `Closed`, with a wind of 60 or more.
-- `Take care`, if it is not closed and the wind is 40 or more, or it is raining.
+- `Take care`, if it is not closed and at least one of these two things happens: the wind is 40 or more, or it is raining.
 - `Open`, in all other cases.
 
 The program receives the wind, a whole number, and then whether it is raining, with `yes` or `no`.
 
 - Write the plan in words and the program.
-- Choose at least six tests. They have to go through all the branches and through both wind boundaries, with the exact value and the one next to it. Predict them all before running.
+- Choose at least six tests. They have to go through all the branches and through both wind boundaries, with the exact value and the one next to it. At least one has to give a different notice only because it is raining. Predict them all before running.
 - Explain why more than one notice cannot come out and why the sign cannot stay empty.
 
 **To pick up again:** keep your program and its tests. Use a clean sheet for the last job.

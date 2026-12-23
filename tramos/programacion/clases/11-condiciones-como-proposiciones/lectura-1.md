@@ -18,7 +18,7 @@ print("Listo")
 - `True`, si es verdadera.
 - `False`, si es falsa.
 
-Van con mayúscula y sin comillas, porque no son strings, es decir, pedazos de texto. Su tipo se llama `bool`, o **booleano**. Las proposiciones se trabajan a fondo en la [clase 1 de Lógica](../../logica/01/). No hace falta haberla hecho.
+Van con mayúscula y sin comillas, porque no son strings, es decir, pedazos de texto. Su tipo se llama `bool`, o **booleano**. Las proposiciones se trabajan a fondo en la clase 1 de Lógica. No hace falta haberla hecho.
 
 ## Las ramas
 

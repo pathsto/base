@@ -1,5 +1,5 @@
 {
-  "original": "6f65ce92ea48",
+  "original": "7e8509cbbaa9",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -183,7 +183,7 @@
     },
     "python-expresiones": {
       "titulo": "The Python Language Reference (3.14) · Expressions (in Spanish)",
-      "por_que": "It defines comparisons, `and`, `or` and `not`, and in which order they are resolved. English edition: https://docs.python.org/3.14/reference/expressions.html"
+      "por_que": "It defines comparisons, `and`, `or` and `not`, and how they are grouped when there are no parentheses. English edition: https://docs.python.org/3.14/reference/expressions.html"
     },
     "python-tipos": {
       "titulo": "The Python Standard Library (3.14) · Built-in Types (in Spanish)",

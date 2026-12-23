@@ -1,5 +1,5 @@
 ---
-original: bc835adf7a68
+original: ce951790b93f
 ---
 # Which branch and why
 
@@ -39,7 +39,7 @@ The original lends in a single case: valid and with no fine.
 
 **The proposals.** `not valid and fine` is wrong in the first row and in the fourth. `not valid and not fine`, in the first and in the third. In those rows they give `False`, so the program would lend when it should not. Both fail with a valid card and a fine, and that case alone rules both out.
 
-**The other library:** `debt != 0 or books >= 3`. With debt 0 and 2 books it gives `False`: it lends. With debt 0 and 3 books it gives `True`: it does not lend. The 3 is the boundary. Writing `books > 3` would lend a fourth book. Since books are whole, `books > 2` also works.
+**The other library:** `debt != 0 or books >= 3`. With debt 0 and 2 books it gives `False`: it lends. With debt 0 and 3 books it gives `True`: it does not lend. The 3 is the boundary. Writing `books > 3` would lend a fourth book. Since books are whole, `books > 2` also works. In the first part `debt > 0` is fine if the debt is never negative. The task does not say so: write it down as an assumption.
 
 It does not show: that the rule is the one the library wants. The four rows guarantee that two conditions give the same, not that the request is well written.
 
@@ -120,8 +120,11 @@ else:
 | --- | --- | --- | --- |
 | 90 | `yes` | `Get on` | `Get on` |
 | 90 | `no` | `Do not get on` | `Do not get on` |
+| 120 | `no` | `Get on` | `Get on` |
 | 150 | `yes` | `Do not get on` | `Get on` |
 | 150 | `no` | `Do not get on` | `Get on` |
+
+The row for 120 rules out `adult == "yes" and height <= 140`, which gets the other four right.
 
 Without the parentheses, Python joins the `and` first: `height >= 100 or (adult == "yes" and height <= 140)`. Then 150 gets in through the left side. Repeating the maximum also works: `height >= 100 and height <= 140 or adult == "yes" and height <= 140`.
 
@@ -147,7 +150,7 @@ else:
 | 60 | `no` | `Closed` |
 | 60 | `yes` | `Closed` |
 
-The row for 60 with rain matters. If you asked about “take care” first, that notice would come out and the park would stay open. With `elif`, the order is part of the answer.
+The two rows for 39 show what the rain changes: without the second one, a program that does not look at it would seem correct. The row for 60 with rain matters too. If you asked about “take care” first, that notice would come out and the park would stay open. With `elif`, the order is part of the answer.
 
 A program that asks in another order also complies, if each condition says everything it needs. For example, starting with `wind < 40 and rain == "no"` for `Open`, going on with `elif wind < 60` for `Take care` and leaving `Closed` in the `else`. Compare it with the table, not with the text of this solution.
 

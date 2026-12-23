@@ -502,7 +502,7 @@
       "url": "https://docs.python.org/es/3.14/reference/expressions.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "Define las comparaciones, `and`, `or` y `not`, y en qué orden se resuelven. Edición en inglés: https://docs.python.org/3.14/reference/expressions.html",
+      "por_que": "Define las comparaciones, `and`, `or` y `not`, y cómo se agrupan cuando no hay paréntesis. Edición en inglés: https://docs.python.org/3.14/reference/expressions.html",
       "tipo": "documento",
       "revisado": null
     },

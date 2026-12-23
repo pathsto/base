@@ -1,5 +1,5 @@
 ---
-original: 634f3e2d0b00
+original: aa86662dce8f
 ---
 # One condition, two paths
 
@@ -21,7 +21,7 @@ print("Done")
 - `True`, if it is true.
 - `False`, if it is false.
 
-They have a capital letter and no quotes, because they are not strings, that is, pieces of text. Their type is called `bool`, or **Boolean**. Propositions are covered in depth in [Logic class 1](../../logica/01/). You do not need to have done it.
+They have a capital letter and no quotes, because they are not strings, that is, pieces of text. Their type is called `bool`, or **Boolean**. Propositions are covered in depth in Logic class 1. You do not need to have done it.
 
 ## The branches
 

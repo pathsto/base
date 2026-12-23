@@ -11,7 +11,7 @@
 
 Tu programa se envía a su servidor, así que no escribas datos personales. Si aparece un aviso que pide donaciones, cerralo y seguí.
 
-**Si no abre**, usá la consola de [python.org/shell](https://www.python.org/shell/). Escribí las líneas en orden. Después de los dos puntos también corre sola el renglón, y aparecen tres puntos (`...`) mientras el `if` sigue abierto. Para cerrarlo, apretá *Enter* en un renglón vacío antes de la primera línea que ya no es de ese `if`. Ahí se cumple. Para empezar otro programa, escribí `exit()`, apretá *Enter* y recargá la página. Si solo la recargás, los nombres de antes siguen ahí. **Si no podés usar ninguna**, hacé todo en papel y compará con la solución, que trae las tablas y las salidas. Anotá que no lo corriste.
+**Si no abre**, usá la consola de [python.org/shell](https://www.python.org/shell/). Escribí las líneas en orden. Después de los dos puntos también corre sola el renglón, y aparecen tres puntos (`...`) mientras el `if` sigue abierto. Antes de escribir `elif` o `else`, apretá una vez la tecla de borrar, igual que en Python Tutor. Para cerrarlo, apretá *Enter* en un renglón vacío antes de la primera línea que ya no es de ese `if`. Ahí se cumple. Para empezar otro programa, escribí `exit()`, apretá *Enter* y recargá la página. Si solo la recargás, los nombres de antes siguen ahí. **Si no podés usar ninguna**, hacé todo en papel y compará con la solución, que trae las tablas y las salidas. Anotá que no lo corriste.
 
 **Si Python da un `SyntaxError` o un `IndentationError`**, revisá tres cosas en la línea que marca y en la de arriba: los dos puntos, los cuatro espacios y que `elif` y `else` empiecen en la misma columna que su `if`. En Python Tutor, el mensaje sale debajo del programa.
 
@@ -123,18 +123,18 @@ else:
 
 - Reescribilo para que la primera rama sea la de «No sube», sin usar `not`. Predecí y corré 99, 100, 140 y 141.
 - Alguien lo hizo con `altura < 100 and altura > 140`. ¿Con qué alturas dice «No sube»?
-- Ahora quien mide menos de 100 puede subir con un adulto. El máximo de 140 sigue valiendo para todos. Agregá después de la línea 1 `adulto = input("¿Con adulto? (si/no): ")`, donde se contesta `si`, sin tilde, o `no`. Cambiá la condición del programa original. Probá 90 con `si`, 90 con `no`, 150 con `si` y 150 con `no`.
+- Ahora quien mide menos de 100 puede subir con un adulto. El máximo de 140 sigue valiendo para todos. Agregá después de la línea 1 `adulto = input("¿Con adulto? (si/no): ")`, donde se contesta `si`, sin tilde, o `no`. Cambiá la condición del programa original. Probá 90 con `si`, 90 con `no`, 120 con `no`, 150 con `si` y 150 con `no`.
 
 **Creá una variante.** El cartel de un parque muestra **un solo** aviso:
 
 - `Cerrado`, con viento de 60 o más.
-- `Con cuidado`, si no está cerrado y hay viento de 40 o más, o llueve.
+- `Con cuidado`, si no está cerrado y pasa al menos una de estas dos cosas: el viento es de 40 o más, o llueve.
 - `Abierto`, en los demás casos.
 
 El programa recibe el viento, un número entero, y después si llueve, con `si` o `no`.
 
 - Escribí el plan en palabras y el programa.
-- Elegí al menos seis pruebas. Tienen que pasar por todas las ramas y por los dos bordes del viento, con el valor justo y el de al lado. Predecí todas antes de correr.
+- Elegí al menos seis pruebas. Tienen que pasar por todas las ramas y por los dos bordes del viento, con el valor justo y el de al lado. Al menos una tiene que dar otro aviso solo porque llueve. Predecí todas antes de correr.
 - Explicá por qué no puede salir más de un aviso ni quedar el cartel vacío.
 
 **Para retomar:** guardá tu programa y sus pruebas. Usá una hoja limpia para el último encargo.

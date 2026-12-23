@@ -1,5 +1,5 @@
 {
-  "original": "a7a919467dd3",
+  "original": "0eca1c532292",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case.\n\n```python\nstamps = 30\nif stamps >= 10:\n    prize = \"coffee\"\nelif stamps >= 20:\n    prize = \"cake\"\nelif stamps >= 30:\n    prize = \"lunch\"\nelse:\n    prize = \"nothing\"\nprint(prize)\n```\n\nWhat comes out?",
@@ -18,7 +18,7 @@
     "c2-3": {
       "enunciado": "Fictional case.\n\n```python\nlevel = 2\nif level < 5:\n    level = level + 4\nif level > 5:\n    level = 0\nprint(level)\n```\n\nWhat comes out? And if line 4 said `elif level > 5:`? A classmate says: “The two conditions cannot be true at the same time, so it makes no difference.” What would you answer?",
       "respuesta_modelo": "`0` comes out. With `elif`, `6` comes out. The conditions cannot be true for the same number, but between one and the other `level` changed from 2 to 6.",
-      "explicacion": "`0` comes out. With `elif`, `6` comes out. The conditions cannot be true for the same number, but between one and the other `level` changed from 2 to 6. The classmate is right about one part: no number is less than 5 and greater than 5. What is missing is looking at when each one is worked out. The first uses the 2 and the second, the 6 left by the branch. To say that `if` and `elif` give the same you need two things: that the conditions do not hold together and that the first branch does not change what the second one looks at.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.1](https://docs.python.org/3.14/tutorial/controlflow.html#if-statements), and [Compound statements, section 8.1](https://docs.python.org/3.14/reference/compound_stmts.html#the-if-statement), by the Python Software Foundation. Link only. Our own programs and cases."
+      "explicacion": "`0` comes out. With `elif`, `6` comes out. The conditions cannot be true for the same number, but between one and the other `level` changed from 2 to 6. The classmate is right about one part: no number is less than 5 and greater than 5. What is missing is looking at when each one is worked out. The first uses the 2 and the second, the 6 left by the branch. This program has no `else`. In a case like this, two things are enough to guarantee that `if` and `elif` give the same: that the conditions do not hold together and that the first branch does not change what the second one looks at. If the second `if` has an `else`, they are not enough: that `else` is also carried out after the first branch.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.1](https://docs.python.org/3.14/tutorial/controlflow.html#if-statements), and [Compound statements, section 8.1](https://docs.python.org/3.14/reference/compound_stmts.html#the-if-statement), by the Python Software Foundation. Link only. Our own programs and cases."
     }
   }
 }

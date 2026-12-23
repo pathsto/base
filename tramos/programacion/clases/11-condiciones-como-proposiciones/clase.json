@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Un programa de Python que recibe el viento y si llueve, y muestra un solo aviso entre tres.",
-    "comprobar": "Correlo con 39, 40, 59 y 60 de viento, sin lluvia: muestra Abierto, Con cuidado, Con cuidado y Cerrado. Con 60 y lluvia tiene que mostrar Cerrado. Una versión que pregunta primero por Con cuidado, sin excluir el viento de 60 o más, muestra ese aviso y falla."
+    "comprobar": "Correlo con 39, 40, 59 y 60 de viento, sin lluvia: muestra Abierto, Con cuidado, Con cuidado y Cerrado. Con 39 y lluvia tiene que mostrar Con cuidado; con 60 y lluvia, Cerrado. Una versión que pregunta primero por Con cuidado, sin excluir el viento de 60 o más, muestra ese aviso y falla."
   },
   "objetivos": [
     "Predecir qué rama se cumple en un programa ajeno, incluido el valor justo del borde.",
@@ -27,7 +27,7 @@
   "requiere": [
     "programacion/10"
   ],
-  "minutos": 276,
+  "minutos": 282,
   "bibliografia": [
     {
       "ref": "python",
@@ -42,7 +42,7 @@
     {
       "ref": "python-expresiones",
       "grupo": "base",
-      "para_que": "Buscá en la sección 6.11 qué valores cuentan como falsos y explicá con eso `mes == 1 or 2`. En la 6.17, mirá en qué orden aparecen `or`, `and` y `not`."
+      "para_que": "Buscá en la sección 6.11 qué valores cuentan como falsos y explicá con eso `mes == 1 or 2`. En la 6.17, mirá cuál de los tres, `or`, `and` o `not`, se agrupa primero."
     },
     {
       "ref": "python-tipos",
@@ -119,13 +119,13 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Unir condiciones y negarlas (10 min)",
+      "titulo": "Unir condiciones y negarlas (14 min)",
       "archivo": "lectura-3.md"
     },
     {
       "id": "chequeo-3",
       "tipo": "autoevaluacion",
-      "titulo": "Lo contrario, completo (5 min)",
+      "titulo": "Lo contrario, completo (7 min)",
       "archivo": "chequeo-3.json",
       "sin_ia": true
     },

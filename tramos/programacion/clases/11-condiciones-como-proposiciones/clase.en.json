@@ -1,5 +1,5 @@
 {
-  "original": "be0687105d07",
+  "original": "405d9d6c1e59",
   "titulo": "Conditions as propositions",
   "saber_antes": [
     "From programming class 10, follow a Python program line by line and convert a value that comes in with `int`.",
@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "A Python program that receives the wind and whether it is raining, and shows a single notice out of three.",
-    "comprobar": "Run it with 39, 40, 59 and 60 of wind, with no rain: it shows Open, Take care, Take care and Closed. With 60 and rain it has to show Closed. A version that asks about Take care first, without excluding a wind of 60 or more, shows that notice and fails."
+    "comprobar": "Run it with 39, 40, 59 and 60 of wind, with no rain: it shows Open, Take care, Take care and Closed. With 39 and rain it has to show Take care; with 60 and rain, Closed. A version that asks about Take care first, without excluding a wind of 60 or more, shows that notice and fails."
   },
   "objetivos": [
     "Predict which branch is carried out in someone else’s program, including the exact value at the boundary.",
@@ -30,7 +30,7 @@
       "para_que": "Read section 8.1, which is very short. Look for the sentence that says what happens with the conditions after the first true one."
     },
     "python-expresiones": {
-      "para_que": "Look in section 6.11 for which values count as false and use that to explain `month == 1 or 2`. In 6.17, see in which order `or`, `and` and `not` appear."
+      "para_que": "Look in section 6.11 for which values count as false and use that to explain `month == 1 or 2`. In 6.17, see which of the three, `or`, `and` or `not`, is grouped first."
     },
     "python-tipos": {
       "para_que": "Look for the `bool` type. How many values does it have?"
@@ -69,10 +69,10 @@
       "titulo": "One chain or two questions (5 min)"
     },
     "lectura-3": {
-      "titulo": "Joining conditions and negating them (10 min)"
+      "titulo": "Joining conditions and negating them (14 min)"
     },
     "chequeo-3": {
-      "titulo": "The opposite, complete (5 min)"
+      "titulo": "The opposite, complete (7 min)"
     },
     "practica": {
       "titulo": "From someone else’s condition to yours (150 min)"

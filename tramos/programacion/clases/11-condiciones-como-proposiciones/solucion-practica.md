@@ -36,7 +36,7 @@ El original presta en un solo caso: vigente y sin multa.
 
 **Las propuestas.** `not vigente and multa` se equivoca en la primera fila y en la cuarta. `not vigente and not multa`, en la primera y en la tercera. En esas filas dan `False`, así que el programa prestaría cuando no corresponde. Las dos fallan con carnet vigente y multa, y ese caso solo descarta a ambas.
 
-**La otra biblioteca:** `deuda != 0 or libros >= 3`. Con deuda 0 y 2 libros da `False`: se presta. Con deuda 0 y 3 libros da `True`: no se presta. El 3 es el borde. Escribir `libros > 3` prestaría un cuarto libro. Como los libros son enteros, `libros > 2` también sirve.
+**La otra biblioteca:** `deuda != 0 or libros >= 3`. Con deuda 0 y 2 libros da `False`: se presta. Con deuda 0 y 3 libros da `True`: no se presta. El 3 es el borde. Escribir `libros > 3` prestaría un cuarto libro. Como los libros son enteros, `libros > 2` también sirve. En la primera parte vale `deuda > 0` si la deuda nunca es negativa. La consigna no lo dice: anotalo como supuesto.
 
 No demuestra: que la regla sea la que quiere la biblioteca. Las cuatro filas aseguran que dos condiciones dan lo mismo, no que el pedido esté bien escrito.
 
@@ -117,8 +117,11 @@ else:
 | --- | --- | --- | --- |
 | 90 | `si` | `Sube` | `Sube` |
 | 90 | `no` | `No sube` | `No sube` |
+| 120 | `no` | `Sube` | `Sube` |
 | 150 | `si` | `No sube` | `Sube` |
 | 150 | `no` | `No sube` | `Sube` |
+
+La fila de 120 descarta `adulto == "si" and altura <= 140`, que acierta en las otras cuatro.
 
 Sin los paréntesis, Python une primero el `and`: `altura >= 100 or (adulto == "si" and altura <= 140)`. Entonces 150 entra por el lado izquierdo. También sirve escribirla repitiendo el máximo: `altura >= 100 and altura <= 140 or adulto == "si" and altura <= 140`.
 
@@ -144,7 +147,7 @@ else:
 | 60 | `no` | `Cerrado` |
 | 60 | `si` | `Cerrado` |
 
-La fila de 60 con lluvia importa. Si preguntaras primero por «con cuidado», saldría ese aviso y el parque quedaría abierto. Con `elif`, el orden forma parte de la respuesta.
+Las dos filas de 39 muestran lo que cambia la lluvia: sin la segunda, un programa que no la mire parecería correcto. La fila de 60 con lluvia también importa. Si preguntaras primero por «con cuidado», saldría ese aviso y el parque quedaría abierto. Con `elif`, el orden forma parte de la respuesta.
 
 También cumple un programa que pregunte en otro orden, si cada condición dice todo lo que hace falta. Por ejemplo, empezar con `viento < 40 and lluvia == "no"` para `Abierto`, seguir con `elif viento < 60` para `Con cuidado` y dejar `Cerrado` en el `else`. Comparalo con la tabla, no con el texto de esta solución.
 

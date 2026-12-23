@@ -6,6 +6,8 @@ Caso ficticio. Una sala de ensayo se presta a quien es socio **y** tiene la cuot
 - `socio or cuota` da `True` si al menos una es verdadera. También vale con las dos.
 - `not socio` da el valor contrario.
 
+Cuando no hay paréntesis, Python agrupa primero las comparaciones, después `not`, después `and` y al final `or`. Por eso `not socio and cuota` se lee `(not socio) and cuota` y niega solo a `socio`. Si dudás, poné paréntesis.
+
 ## ¿Cuándo no se presta?
 
 Mucha gente contesta: «cuando no es socio y no tiene la cuota al día». Con dos condiciones hay cuatro casos. Los ponemos todos en una **tabla de verdad**: una fila por caso y una columna por condición.
@@ -32,7 +34,7 @@ cuota = True
 print(not (socio and cuota), not socio or not cuota, not socio and not cuota)
 ```
 
-Con dos condiciones, las cuatro filas son todos los casos que hay. Por eso acá probar alcanza. Las tablas se arman paso a paso en la [clase 1 de Lógica](../../logica/01/), con V y F en lugar de `True` y `False`.
+Con dos condiciones, las cuatro filas son todos los casos que hay. Por eso acá probar alcanza. Las tablas se arman paso a paso en la clase 1 de Lógica, con V y F en lugar de `True` y `False`.
 
 ## Negar una comparación
 
@@ -43,9 +45,7 @@ Lo contrario de «más de 300» no es «menos de 300». Es «300 o menos». El b
 
 ## Cada lado, entero
 
-Python resuelve primero las comparaciones, después `not`, después `and` y al final `or`. Por eso `not socio and cuota` niega solo a `socio`. Si dudás, poné paréntesis.
-
-En castellano decimos «el mes es 1 o 2». Pero `mes == 1 or 2` no dice eso. A la izquierda del `or` está `mes == 1`. A la derecha está el 2, solo. Donde va una condición, Python toma el 0 como falso y cualquier otro número como verdadero. Así, el lado derecho siempre vale como verdadero y la condición se cumple con cualquier mes. En las versiones que probamos no aparece ningún aviso. Lo correcto es repetir la comparación: `mes == 1 or mes == 2`.
+En castellano decimos «el mes es 1 o 2». Pero `mes == 1 or 2` no dice eso. A la izquierda del `or` está `mes == 1`. A la derecha está el 2, solo. Donde va una condición, Python toma el 0 como falso y cualquier otro número como verdadero. Así, el lado derecho siempre vale como verdadero y la condición se cumple con cualquier mes. Si la mostrás con `print` y el mes no es 1, sale `2` y no `True`: cuenta como verdadero, pero sigue siendo un 2. En las versiones que probamos no aparece ningún aviso. Lo correcto es repetir la comparación: `mes == 1 or mes == 2`.
 
 ## Decidí antes de probar
 
