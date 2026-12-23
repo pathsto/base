@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio.\n\n```python\ndef saludo(nombre):\n    print(\"Hola\", nombre)\nprint(\"Uno\")\nsaludo(\"Ana\")\nprint(\"Dos\")\n```\n\n¿En qué orden salen las líneas?",
+      "tipo": "opcion",
+      "opciones": [
+        "`Hola Ana`, `Uno`, `Dos`",
+        "`Uno`, `Dos`, `Hola Ana`",
+        "`Uno`, `Hola Ana`, `Dos`"
+      ],
+      "correcta": 2,
+      "explicacion": "`Uno`, `Hola Ana`, `Dos`. Las líneas 1 y 2 definen la función y no muestran nada. La línea 4 la llama: ahí se cumple el cuerpo, y recién cuando termina sigue la línea 5. Poner `Hola Ana` primero es leer el programa de arriba hacia abajo como si definir ya fuera llamar. Ponerlo al final supone que el programa sigue sin esperar a la función."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio.\n\n```python\ndef area(lado):\n    cuenta = lado * lado\n    return cuenta\nlado = 3\nprint(area(5))\nprint(lado)\nprint(cuenta)\n```\n\n¿Qué sale y dónde se detiene? ¿Cuál es el parámetro y cuál es el argumento de la línea 5?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `25` y `3`, y se detiene en la línea 7 con un `NameError`. El parámetro es `lado`, el de la línea 1, y el argumento es 5.",
+      "explicacion": "Salen `25` y `3`, y se detiene en la línea 7 con un `NameError`. El parámetro es `lado`, el de la línea 1, y el argumento es 5. Adentro de la llamada, `lado` se refiere a 5. El `lado` de la línea 4 es otro nombre y sigue en 3. Contestar `9` en la primera salida es usar el de afuera aunque se haya pasado un 5. `cuenta` se creó adentro y no existe afuera, aunque la función ya haya terminado bien. Lo que volvió fue el valor 25, no el nombre."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio.\n\n```python\ndef agregar(total):\n    total = total + 50\n    return total\ntotal = 100\nagregar(total)\nprint(total)\n```\n\nAlguien esperaba 150. ¿Qué sale? La función, ¿hizo mal la cuenta? Cambiá una sola línea para que salga 150.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `100`. La función hizo bien la cuenta y devolvió 150, pero la línea 5 no guarda ese valor y se pierde. Se arregla con `total = agregar(total)` en la línea 5.",
+      "explicacion": "Sale `100`. La función hizo bien la cuenta y devolvió 150, pero la línea 5 no guarda ese valor y se pierde. Se arregla con `total = agregar(total)` en la línea 5. El `total` de adentro y el de afuera son dos nombres. La línea 2 mueve el de adentro. Para que el resultado llegue afuera hay que usar lo que devuelve la llamada. También sirve `print(agregar(total))` en la línea 6: muestra 150, aunque el `total` de afuera sigue en 100.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.8](https://docs.python.org/es/3.14/tutorial/controlflow.html#defining-functions), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}
