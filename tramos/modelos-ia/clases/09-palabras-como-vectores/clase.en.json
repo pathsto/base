@@ -1,0 +1,54 @@
+{
+  "original": "6feafda85cbe",
+  "titulo": "Words as vectors",
+  "saber_antes": [
+    "From programming class 12, go through a list with a `for` and keep a count in a dictionary.",
+    "From programming class 13, follow a program split into functions: what each one receives and what it returns.",
+    "From logic classes 11 to 14, run with `python3` a program saved in a folder.",
+    "The rest is explained here with examples: vector, square root and the pieces of Python in the program."
+  ],
+  "entender": [
+    "How a word can become a list of numbers by counting which others appear nearby.",
+    "Why you divide by the lengths and why a list of zeros has no similarity with any other.",
+    "Why two words with opposite meanings can end up very close."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that counts neighbors in a window, works out the similarity between two words and shows the closest ones to a word.",
+    "comprobar": "With the four notes from the practice and a window of 2 it gives 0.91 for `opens` and `closes`, 0.52 for `opens` and `door`, and 0.58 for `door` and `lamp`. A list of zeros has to give `None`. A version that does not divide by the lengths gives 5, 4 and 2 and fails."
+  },
+  "objetivos": [
+    "Build the vector of a word with a given window and apply a fixed rule at the edges of the sentence.",
+    "Work out the similarity between two vectors with product, lengths and division, and point out when it cannot be calculated.",
+    "Check hand calculations with a program and show which columns make up a similarity.",
+    "Find two close words with opposite meanings and explain the result by the words around them.",
+    "Decide whether a similarity is enough to use one word in place of another, based on the appearances and on what it measures."
+  ],
+  "bibliografia": {
+    "slp3": {
+      "para_que": "In chapter 5, make the table they propose before Figure 5.2, and in section 5.4 follow the example of `cherry`, `digital` and `information`. In 5.7, the first point deals with the size of the window."
+    },
+    "opuestos": {
+      "para_que": "Read the first two paragraphs of the introduction: why opposites appear in similar places and which example they give."
+    },
+    "coseno": {
+      "para_que": "In Spanish. Read the first paragraph: what 1, 0 and −1 mean. Why did a negative number never come up in your tables? There, “sentido contrario” (opposite direction) is about where the vectors point, not about words with opposite meanings."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A word you do not know (5 min)",
+      "texto": "Fictional case, with a made-up word. In some notes you read: `the tarmuca is on the table`, `someone washes the tarmuca` and `the tarmuca is full of water`. Which words you know is `tarmuca` similar to? What did you look at? A program that can only count words, what would it have to count to reach something similar? With that method, would `open` and `closed` end up close or far apart? Write down which new note would make you change your mind."
+    },
+    "repaso": { "titulo": "Two models, an ending and a run (8 min)" },
+    "lectura": { "titulo": "A word, a list of counts (9 min)" },
+    "chequeo-1": { "titulo": "Who is whose neighbor (7 min)" },
+    "lectura-2": { "titulo": "Measuring similarity, step by step (10 min)" },
+    "chequeo-2": { "titulo": "Multiply, take the length, divide (9 min)" },
+    "lectura-3": { "titulo": "What a high similarity says (10 min)" },
+    "chequeo-3": { "titulo": "Use is not meaning (7 min)" },
+    "practica": { "titulo": "Who ends up close to whom? (140 min)" },
+    "error": { "titulo": "The garden report (40 min)" },
+    "final": { "titulo": "Five new cases (25 min)" },
+    "entrega": { "titulo": "The closeness you defend (20 min)" }
+  }
+}

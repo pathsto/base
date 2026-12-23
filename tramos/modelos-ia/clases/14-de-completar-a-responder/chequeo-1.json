@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. En una aplicación de chat, los mensajes de una persona salen en verde, los del asistente en gris y las indicaciones de la empresa no se muestran. Con el último mensaje verde, la aplicación arma lo que le manda al modelo. ¿Qué le llega?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tres textos, uno por cada autor, que el modelo compara antes de contestar",
+        "Un texto con los mensajes en orden, las indicaciones y marcas en el medio",
+        "El último mensaje verde, porque lo anterior ya quedó guardado en el modelo"
+      ],
+      "correcta": 1,
+      "explicacion": "Un texto con todo en orden, las indicaciones incluidas, y marcas que separan. Elegir tres textos es llevar al modelo la división que se ve en la pantalla. Elegir el último mensaje es suponer que el modelo se queda con la charla: sus números no cambian cuando conversa, así que lo anterior tiene que volver a entrar en el texto."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Una aplicación nueva arma este texto y pide que se complete: `<sistema> Contestá en una frase. <persona> ¿Hay clases de noche?` El modelo es de los que se entrenaron con marcas. ¿Qué falta? ¿Qué podría salir?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Falta `<asistente>` al final. Sin esa marca, el modelo puede seguir escribiendo el mensaje de la persona en lugar de contestar.",
+      "explicacion": "Falta `<asistente>` al final. Sin esa marca, el modelo puede seguir escribiendo el mensaje de la persona en lugar de contestar. Por ejemplo: «Trabajo hasta las siete». Es una continuación razonable de lo que recibió. También puede dar él mismo la marca `<asistente>` y después una respuesta, si eso venía en sus ejemplos. El error más probable es pensar que el signo de pregunta obliga a contestar. No hay ninguna orden de responder: hay un texto y lo que suele venir detrás."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Ayer Inés le contó a un asistente que es celíaca. Hoy abre un chat nuevo y le pide ideas para la cena. El modelo es el mismo, y la aplicación arma cada chat desde cero. ¿Qué recibe el modelo? ¿Qué tendría que hacer la aplicación para que el dato cuente?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Recibe las indicaciones de la aplicación y el pedido de hoy, con sus marcas. Lo de ayer no está. La aplicación tendría que guardar ese dato y agregarlo al texto de hoy.",
+      "explicacion": "Recibe las indicaciones de la aplicación y el pedido de hoy, con sus marcas. Lo de ayer no está. La aplicación tendría que guardar ese dato y agregarlo al texto de hoy. El error más probable es pensar que el modelo aprendió algo de Inés al conversar. Sus números quedaron iguales. Lo que parece memoria es texto que la aplicación vuelve a poner. Mientras no lo haga, conviene que Inés lo escriba otra vez."
+    }
+  ]
+}

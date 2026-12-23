@@ -1,0 +1,20 @@
+{
+  "original": "abbbbf65b2ea",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A model that counts has an average surprise of 1.2 on the notes it was built with and 5.1 on notes set aside. Another one has 2.8 and 3.0. Surprise measures how wrong it is: less is better. Which one would you use with new notes of the same kind? What does the distance between the two numbers of each one show?",
+      "respuesta_modelo": "The second: on the notes it did not count it has less surprise, 3.0 against 5.1. The distance in the first one, 3.9, shows that it repeats what it has already seen.",
+      "explicacion": "The second: on the notes it did not count it has less surprise, 3.0 against 5.1. The distance in the first one, 3.9, shows that it repeats what it has already seen. Choosing by the 1.2 is looking at the notes the model already had written down, and the ones to come are not there. The distance says which one copies more. The choice comes from the number for the notes set aside. In other texts, surprise appears as *loss* or *cross-entropy*."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. In some notes, `sea` appears 6 times. It is followed by `calm` 3 times, by `blue` once, and 2 times it is the last word. With the token `<end>` at the end of each note, what proportion does `calm` get as the next word? And if nobody had added `<end>`?",
+      "respuesta_modelo": "With `<end>`, 3/6 = 0.50. Without `<end>`, 3/4 = 0.75.",
+      "explicacion": "With `<end>`, 3/6 = 0.50. Without `<end>`, 3/4 = 0.75. Without `<end>` only four pairs starting with `sea` are left: the two endings disappear from the count. Both rows add up to 1, so the sum gives no warning. Today you will also decide what happens at the edge of a note, with another rule."
+    },
+    "rep-3": {
+      "enunciado": "A list `words` has five elements. A `for j in range(1, 4):` shows `words[j]` only if `j` is different from 2. Which places does it show, counting from 0? What changes with `range(1, 6)`?",
+      "respuesta_modelo": "It shows places 1 and 3. With `range(1, 6)` it shows 1, 3 and 4, and then it stops with `IndexError`: place 5 does not exist.",
+      "explicacion": "It shows places 1 and 3. With `range(1, 6)` it shows 1, 3 and 4, and then it stops with `IndexError`: place 5 does not exist. `range(1, 4)` goes through 1, 2 and 3: the last number is not included. If you counted 4, you took the limit as part of the run. A list of five goes from 0 to 4. Today you will look at some places on each side of a word without leaving the list."
+    }
+  }
+}

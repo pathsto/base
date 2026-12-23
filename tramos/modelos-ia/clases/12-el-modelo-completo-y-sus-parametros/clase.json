@@ -1,0 +1,144 @@
+{
+  "id": "modelos-ia/12",
+  "titulo": "El modelo completo y sus parámetros",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Programación, seguí una función con un `for`, un `if` y un diccionario. Leer una lista por lugar se presenta en la práctica.",
+    "Del tramo de Lógica, compará cómo crece una cuenta cuando se duplican los datos.",
+    "No hace falta haber guardado archivos de otras clases: la tabla de pares, la atención, las unidades y la sorpresa se recuerdan acá en una o dos frases."
+  ],
+  "entender": [
+    "Qué cuentas llevan de un texto a las probabilidades del próximo token en un modelo con vectores, posición, atención y una capa de unidades.",
+    "Para qué sirven por separado la query (consulta), la key (clave) y el value (valor) de un token.",
+    "Qué números son parámetros, cuáles se calculan con cada texto y cuándo el orden de las palabras puede cambiar el resultado."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que sigue el último token de un texto por un modelo de 40 parámetros y los cuenta tabla por tabla.",
+    "comprobar": "Rehacé a mano `pan té primero`: `pan` tiene que dar 0.640. Sin posición, esa frase y `té pan primero` dan lo mismo en todos los decimales que se muestran, con `té` en 0.585 en las dos. El conteo a mano y el del programa dan 40. Una versión que cuenta los pesos de la atención da 43, y una que se olvida de los umbrales, 38. Una que responde bien las dos frases puede estar mal: probala también con la misma comida repetida."
+  },
+  "objetivos": [
+    "Calcular a mano el recorrido de un token, desde su vector hasta las probabilidades del siguiente.",
+    "Distinguir qué hacen la query, la key y el value en una frase.",
+    "Predecir y comprobar si cambia el resultado al intercambiar dos palabras anteriores, con posición y sin ella.",
+    "Contar los parámetros de un modelo tabla por tabla y separarlos de lo que se calcula con cada texto.",
+    "Elegir una prueba que descubra un cambio que solo parece correcto."
+  ],
+  "requiere": [],
+  "minutos": 273,
+  "bibliografia": [
+    {
+      "ref": "d2l-atencion",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el comienzo de §10.1 y la figura 10.1.1: una query, tres keys y tres values. Rehacé el promedio final con los pesos de la figura. Ahí la comparación se hace con distancias, no multiplicando y sumando: tomá los pesos como dato. El código se puede saltear."
+    },
+    {
+      "ref": "d2l-posicion",
+      "grupo": "base",
+      "para_que": "En inglés. En el comienzo de §10.4, antes de §10.4.1, buscá el ejemplo de las dos frases con las mismas tres palabras. En §10.4.2.1, qué pasa con los lugares que no aparecieron al entrenar. Podés saltear las demostraciones y el código."
+    },
+    {
+      "ref": "d2l-capas",
+      "grupo": "base",
+      "para_que": "En inglés. En §4.1, mirá la función que deja pasar un número cuando es positivo y da 0 si no: es la cuenta de las unidades de esta clase, con el umbral ya restado."
+    },
+    {
+      "ref": "d2l-parametros",
+      "grupo": "base",
+      "para_que": "En inglés. Leé solo el comienzo de §5.1.5.2 y rehacé con calculadora el primer sumando. ¿Qué es el 256 que se suma al final?"
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. Compará el recorrido de la clase con la figura 7.16 y anotá qué piezas faltan acá. En §7.8, la figura 7.24 trae los tamaños de GPT-2 XL."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cuál vino primero (8 min)",
+      "texto": "Caso ficticio. Un programa recibe dos comidas y la palabra «primero», y tiene que decir cuál vino antes. Con «té pan primero» la respuesta es té. Con «pan té primero», pan. El programa solo sabe multiplicar, sumar y comparar números, y guarda una lista de números para cada palabra, siempre la misma. ¿Qué cuenta le harías hacer para que las dos frases den distinto? Decí qué números tendría que guardar y cuáles calcularía cada vez que recibe una frase. Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Partes, umbrales y tablas que crecen (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Tres papeles para una palabra (10 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué busca y qué aporta (6 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Del promedio a las probabilidades (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Una unidad en cero (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué números se ajustan (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Guardado o calculado (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un token de punta a punta (145 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre un modelo de colores (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro modelos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El token que seguiste (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

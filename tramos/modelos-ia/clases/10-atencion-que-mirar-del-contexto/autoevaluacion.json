@@ -1,0 +1,38 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Una frase tiene cuatro tokens, y cada uno mira hacia atrás y a sí mismo. Alguien cambió un solo vector y volvió a calcular. Los resultados 1 y 2 quedaron iguales, con todos los decimales. Los resultados 3 y 4 cambiaron. ¿Qué tokens podés descartar con seguridad?",
+      "tipo": "opcion",
+      "opciones": [
+        "Solo el cuarto",
+        "El primero, el segundo y el cuarto",
+        "El primero y el cuarto",
+        "Ninguno, sin conocer los vectores"
+      ],
+      "correcta": 2,
+      "explicacion": "El primero y el cuarto. El resultado 1 es el vector del primer token: si hubiera cambiado, se vería. El cuarto solo entra en la última cuenta, y el resultado 3 cambió. Lo más probable es que haya sido el tercero, pero el segundo no se puede descartar: a veces el cambio de peso y el del promedio se compensan y el resultado queda igual. Es raro, y para descartarlo habría que ver los pesos o los vectores. Elegir «ninguno» es pasar por alto lo que la regla asegura con cualquier vector."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. `sopa` tiene el vector (3, 0) y `fría`, que viene después, (1, 1). Una persona anotó que el resultado de `fría` es (4, 1). Calculalo. ¿Cómo se puede ver que (4, 1) está mal sin rehacer toda la cuenta?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los puntajes son 3 y 2; las potencias, 8 y 4; los pesos, 0.667 y 0.333. El resultado es (2.333, 0.333). Un promedio no puede pasar del número más grande que promedia: entre 3 y 1 no sale 4.",
+      "explicacion": "Los puntajes son 3 y 2; las potencias, 8 y 4; los pesos, 0.667 y 0.333. El resultado es (2.333, 0.333). Un promedio no puede pasar del número más grande que promedia: entre 3 y 1 no sale 4. La persona sumó los vectores sin multiplicarlos por sus pesos. Este control sirve en cualquier fila: cada número del resultado tiene que quedar entre el más chico y el más grande de los que entraron en esa posición. No alcanza para probar que está bien: (2, 0.5) también cae adentro y es incorrecto."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En una frase, dos tokens anteriores tienen el mismo vector, (1, 2), y el actual tiene otro. En la versión A de un programa, los pesos de los tres son 0.6, 0.1 y 0.3. En la versión B, que reparte de otra manera, son 0.1, 0.6 y 0.3. Los vectores que se promedian son los mismos. ¿En qué cambia el resultado? Con estos datos, ¿queda probado que en A importó la primera palabra y en B, la segunda? Si no, ¿qué harías para saberlo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No cambia: en las dos, (1, 2) entra multiplicado por 0.7 en total y el vector actual, por 0.3. Lo que sigue recibe lo mismo, así que esta salida no permite decir qué palabra importó. Para saberlo, cambiaría una palabra por vez en cada versión y compararía.",
+      "explicacion": "No cambia: en las dos, (1, 2) entra multiplicado por 0.7 en total y el vector actual, por 0.3. Lo que sigue recibe lo mismo, así que esta salida no permite decir qué palabra importó. Para saberlo, cambiaría una palabra por vez en cada versión y compararía. El error más probable es pasar del peso más alto a la palabra que importó. Como estos dos vectores son iguales, los dos repartos dan lo mismo. Si contestaste que en A un cambio en la primera palabra puede mover más el resultado, porque entra con 0.6, es una buena hipótesis. Falta probarla: al cambiar el vector también pueden cambiar los pesos, y después vienen más cuentas."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un equipo entrena un modelo que predice el próximo token. En textos que apartó antes, sin repetidos, la sorpresa promedio es 0.04 bits. Cuando lo ponen a escribir desde cero, sale cualquier cosa. Una persona dice: «memorizó el entrenamiento». Otra dice: «al medir, cada token mira también los que siguen». ¿Cuál explica mejor los datos? ¿Qué prueba corta harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La segunda. Si hubiera memorizado, tendría una sorpresa alta en los textos apartados. Cambiaría el último token de un texto y miraría los resultados anteriores: si alguno se mueve, está mirando hacia adelante.",
+      "explicacion": "La segunda. Si hubiera memorizado, tendría una sorpresa alta en los textos apartados. Cambiaría el último token de un texto y miraría los resultados anteriores: si alguno se mueve, está mirando hacia adelante. Una sorpresa de 0.04 quiere decir que casi siempre le daba a la respuesta una probabilidad cercana a 1, también en textos nuevos. Eso es raro en una predicción y fácil si la respuesta está a la vista. Al escribir no hay nada adelante, y la ayuda desaparece. El error más probable es decir «memorizó» ante cualquier modelo que mide bien y falla después."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "modelos-ia/10",
+  "titulo": "Atención: qué mirar del contexto",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Programación, seguí una función con un `for`, un `if` y una lista, y encontrá en qué vuelta cambia cada variable.",
+    "Multiplicá, sumá y dividí con decimales y con números negativos, con calculadora.",
+    "De las clases 5 y 8 de este tramo, decí qué quiere decir una sorpresa promedio baja y por qué se mide en textos que el modelo no vio. Se usa solo en la autoevaluación final.",
+    "No hace falta haber guardado archivos de otras clases: los vectores y el paso de puntajes a pesos se recuerdan acá con un ejemplo."
+  ],
+  "entender": [
+    "Qué cuenta hace la atención: comparar vectores, repartir pesos que suman 1 y promediar.",
+    "Por qué cada token mira solo hacia atrás y a sí mismo, y qué resultados puede mover un cambio en cada lugar.",
+    "Qué dice un peso de atención y por qué no alcanza para explicar una respuesta."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que calcula los pesos y los resultados de la atención de una frase corta, con vectores de dos números.",
+    "comprobar": "Calculá a mano las tres filas de la práctica y compará cada peso y cada resultado con la salida. Después cambiá el último token: las filas 1 y 2 tienen que quedar igual. Una versión que mira también hacia adelante da bien la última fila de la frase original, pero con este cambio se le mueven las otras dos."
+  },
+  "objetivos": [
+    "Calcular a mano los pesos y el resultado de cada token de una frase de tres.",
+    "Justificar por qué un token no se compara con los que siguen.",
+    "Predecir qué resultados puede mover un cambio y comprobarlo con un programa.",
+    "Distinguir qué dice un peso de atención de qué influyó en una salida."
+  ],
+  "requiere": [],
+  "minutos": 243,
+  "bibliografia": [
+    {
+      "ref": "d2l-puntajes",
+      "grupo": "base",
+      "para_que": "En inglés. En §10.2.1, buscá por qué se dividen los puntajes por un número que depende del largo de los vectores. En §10.2.2.2, qué lugares deja mirar la *causal mask*, que acá es la regla de mirar «solo hacia atrás». Usa matrices; podés saltear el código."
+    },
+    {
+      "ref": "d2l-atencion",
+      "grupo": "base",
+      "para_que": "En inglés. En §10.1.1, seguí el ejemplo con tres pares de vectores. Usa vectores distintos para comparar y para promediar, y otra cuenta de parecido. En §10.1.3, leé la primera advertencia: ¿qué muestra un peso y qué no?"
+    },
+    {
+      "ref": "atencion-no-explica",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el resumen: ¿con qué compararon los pesos y qué encontraron en los modelos que probaron?"
+    },
+    {
+      "ref": "atencion-si-explica",
+      "grupo": "base",
+      "para_que": "En inglés. Leé el resumen, que responde al anterior: ¿qué objeción le hace, qué pruebas propone y qué dice que el trabajo anterior no demuestra?"
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En §7.1.1, la versión simplificada (ecuaciones 7.6 a 7.8) es la cuenta de esta clase, con la base e. Lo que sigue separa los tres papeles de cada token."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres resúmenes para una frase (6 min)",
+      "texto": "Caso ficticio. Un programa lee «la gata duerme» de izquierda a derecha. Después de cada palabra arma un resumen de dos números, y con ese resumen adivina la palabra que sigue. ¿Qué palabras dejarías que mire para el resumen de «gata»? Inventá una forma de mezclar varias palabras en un resumen que siempre tenga el mismo tamaño. Si alguien cambia «duerme» por otra palabra, ¿cuáles de los tres resúmenes tendrían que cambiar? ¿Y si cambia «la»? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un reparto, dos vectores y un bucle (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Comparar, repartir y promediar (9 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Del puntaje al promedio (7 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Solo hacia atrás (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué se puede mirar (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué mueve un cambio y qué dicen los pesos (9 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Hasta dónde llega un cambio (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De tres vectores a tres resultados (120 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre luis cierra puertas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Lo que mira cada token (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

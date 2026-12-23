@@ -1,0 +1,34 @@
+{
+  "original": "0cf42a9ab569",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "The counts for `violin` are `[2, 1, 0]`. The ones for `viola`, `[3, 1, 0]`. The ones for `piano`, `[6, 6, 3]`. The ones for `bassoon`, `[0, 0, 0]`. Order the other three by their similarity to `violin`. What order would the product alone give?",
+      "respuesta_modelo": "`viola`: 7 / (2.2361 × 3.1623) = 0.99. `piano`: 18 / (2.2361 × 9) = 0.89. `bassoon` does not go in the order: it has no counts in those columns. The product alone would give `piano` 18, `viola` 7 and `bassoon` 0: it puts `piano` first, and gives `bassoon` a place it does not have.",
+      "explicacion": "`viola`: 7 / (2.2361 × 3.1623) = 0.99. `piano`: 18 / (2.2361 × 9) = 0.89. `bassoon` does not go in the order: it has no counts in those columns. The product alone would give `piano` 18, `viola` 7 and `bassoon` 0: it puts `piano` first, and gives `bassoon` a place it does not have. The length of `piano` is the root of 81, 9. Its counts are higher in every column, and that is why it wins on the product. After dividing, it falls behind `viola`. Putting `bassoon` last with 0 is treating missing data as a measurement."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. In a lost property office, `lost` and `found` have a similarity of 0.96, with 300 appearances each. There are two proposals. The first: that the program delete a notice as a duplicate if only one of those words is swapped for the other. The second: that it show those notices together to the person at the desk. For which one is the 0.96 enough?",
+      "opciones": [
+        "For both: there are many appearances of each word",
+        "For neither: the two words mean the opposite",
+        "For the second: the program only puts the notices together there"
+      ],
+      "explicacion": "For the second. Sharing neighbors, such as scarves and umbrellas, is exactly what is needed to propose comparing one notice with another. To delete one, they would have to say the same, and they say the opposite. The 300 appearances make the measurement of use firmer, and do not turn it into a measurement of meaning. Being opposites does not make the number useless either: it depends on what is done with it and on who checks."
+    },
+    "final-3": {
+      "enunciado": "A single note: `the wave rises and the wave falls`. With a window of 3, build the row for `wave` with the columns `the`, `wave`, `rises`, `and` and `falls`. Which number changes with a window of 4, and why?",
+      "respuesta_modelo": "With a window of 3: `[3, 0, 2, 2, 1]`, which adds up to 8. With a window of 4 only the `wave` column changes, from 0 to 2: the two `wave` are four places apart and each one sees the other.",
+      "explicacion": "With a window of 3: `[3, 0, 2, 2, 1]`, which adds up to 8. With a window of 4 only the `wave` column changes, from 0 to 2: the two `wave` are four places apart and each one sees the other. The first `wave` has `the` on the left and `rises`, `and` and `the` on the right: 4. The second has `rises`, `and` and `the` on the left and `falls` on the right: 4. If you put 2 in `wave` from the start, you counted its own place. If you left it at 0 with a window of 4, you applied the rule too widely: the place is skipped, not the word."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. For `very` there are two tables from the same text. The table of pairs, which counts which word came right after: `well` 6, `badly` 2. The table of neighbors, with a window of 2: `sings` 5, `well` 6, `badly` 2, `today` 3. You want the probability that `well` is the next one after `very`. Which table do you use, what does it give and why is the other one no use?",
+      "respuesta_modelo": "The table of pairs: 6 / 8 = 0.75. The table of neighbors mixes what comes before and after, one or two places away; dividing 6 by 16 gives 0.38 and does not answer what comes next.",
+      "explicacion": "The table of pairs: 6 / 8 = 0.75. The table of neighbors mixes what comes before and after, one or two places away; dividing 6 by 16 gives 0.38 and does not answer what comes next. Both tables come from counting the same text and answer different questions. The table of pairs keeps the order: what came after. The table of neighbors loses it, and in exchange it is useful for comparing words with each other. The 6 is the same in both because here `well` was never near `very` in another place, and that does not always happen."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A team has 20 pairs of words that a person marked as “used the same way” or “not”. It tries 12 windows, keeps the one that agrees on 19 of the 20 and reports: “It gets 95% right on new words”. What is wrong and what would you do?",
+      "respuesta_modelo": "The 20 pairs were used to choose the window, so 19 out of 20 may be optimistic. I would measure the chosen window on other pairs, marked and set aside beforehand, that were not used to choose.",
+      "explicacion": "The 20 pairs were used to choose the window, so 19 out of 20 may be optimistic. I would measure the chosen window on other pairs, marked and set aside beforehand, that were not used to choose. Among 12 attempts, one may happen to agree with exactly those 20 pairs by luck. The 20 are useful for comparing windows. To report what to expect you need others, and more than 20 if possible: with so few, a single pair moves the result by 5 points. It is the same problem as choosing a model with the same notes that are later used to present it."
+    }
+  }
+}

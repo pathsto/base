@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Calculá el parecido entre `[2, 0, 1]` y `[4, 1, 2]`. Escribí el producto, los dos largos con cuatro decimales y el resultado con dos.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Producto: 8 + 0 + 2 = 10. Largos: raíz de 5, 2,2361, y raíz de 21, 4,5826. Parecido: 10 / 10,2472 = 0,98.",
+      "explicacion": "Producto: 8 + 0 + 2 = 10. Largos: raíz de 5, 2,2361, y raíz de 21, 4,5826. Parecido: 10 / 10,2472 = 0,98. No da 1 porque el segundo tiene 1 en una columna donde el primero tiene 0. Sin ese 1 serían las mismas proporciones, 2 a 1, y daría 1,00. Si llegaste a 1,43, dividiste por la suma de las cuentas del segundo, 7, y no por los largos. Un parecido entre cuentas nunca pasa de 1: si pasa, hay un error. En la cuenta de `gata` y `perra` van 10, 12 y 10; las otras columnas dan 0 porque alguna de las dos tiene 0 ahí."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. En un listado de parecidos, `ojalá` apareció una sola vez, sola en su nota, y el programa se detuvo al dividir. Alguien lo arregla para que anote 0. ¿Qué le dirías?",
+      "tipo": "opcion",
+      "opciones": [
+        "Está bien: sin vecinas en común, el parecido con cualquier otra es 0",
+        "Conviene anotar 1: una lista de ceros es igual a otra lista de ceros",
+        "Conviene anotar que falta el dato: 0 es el resultado de una comparación"
+      ],
+      "correcta": 2,
+      "explicacion": "Conviene anotar que falta el dato. Un 0 aparece cuando las dos palabras tienen vecinas y ninguna coincide. `ojalá` no tuvo vecinas: no hubo comparación. La primera opción es tentadora porque el producto sí da 0, pero el largo también, y dividir 0 por 0 no tiene un resultado. Si se anota 0, después nadie puede separar los dos casos."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Las cuentas de `lápiz` son `[1, 2]`. Las de `birome`, `[10, 20]`. Las de `goma`, `[2, 1]`. Sin calcular raíces, ¿con cuál tiene `lápiz` un parecido de 1? ¿Qué dirían los productos, y por qué no alcanzan?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con `birome`: tiene las mismas proporciones, 1 a 2. Los productos son 50 con `birome` y 4 con `goma`. Acá señalan a la misma, pero 50 es grande sobre todo porque `birome` aparece más.",
+      "explicacion": "Con `birome`: tiene las mismas proporciones, 1 a 2. Los productos son 50 con `birome` y 4 con `goma`. Acá señalan a la misma, pero 50 es grande sobre todo porque `birome` aparece más. Una palabra con cuentas `[20, 10]` también daría un producto alto con `lápiz`, 40, y tiene las proporciones de `goma`. Dividir por los largos saca ese efecto. Que el producto acierte una vez no lo vuelve una medida del parecido."
+    }
+  ]
+}

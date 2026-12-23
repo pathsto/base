@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Dos notas ficticias seguidas: `hoy la radio suena fuerte` y `mañana la radio calla`. Con ventana 2, ¿cuáles son las vecinas de `fuerte`?",
+      "tipo": "opcion",
+      "opciones": [
+        "`radio`, `suena`, `mañana` y `la`",
+        "`radio` y `suena`",
+        "`la`, `radio` y `suena`"
+      ],
+      "correcta": 1,
+      "explicacion": "`radio` y `suena`. Están a dos lugares y a uno. A la derecha de `fuerte` termina la nota, y la ventana no pasa a la siguiente: `mañana` y el segundo `la` no cuentan. El primer `la` está a tres lugares. En el borde hay menos vecinas, y eso está bien. En la tabla de `gata` con ventana 1 van 2 y 4: el segundo `la` de la primera nota está a dos lugares."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Con las mismas dos notas, `hoy la radio suena fuerte` y `mañana la radio calla`, y ventana 2, escribí el vector de `radio`. Usá las columnas `hoy`, `la`, `suena`, `fuerte`, `mañana` y `calla`, en ese orden. ¿Cómo controlás la suma?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`[1, 2, 1, 1, 1, 1]`. Suma 7: 4 vecinas en la primera nota y 3 en la segunda.",
+      "explicacion": "`[1, 2, 1, 1, 1, 1]`. Suma 7: 4 vecinas en la primera nota y 3 en la segunda. `la` lleva 2 porque está cerca de `radio` en las dos notas. Si escribiste 1, anotaste si aparece y no cuántas veces. En la segunda nota a la derecha hay una sola palabra, así que son 3 vecinas y no 4."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Dos personas cuentan las vecinas de `jarra` en las mismas notas. Una escribe `[5, 1]` y la otra, `[1, 5]`. Las dos contaron bien. ¿Qué pudo pasar? ¿Qué hay que acordar antes de comparar `jarra` con otra palabra?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Usaron las columnas en distinto orden: por ejemplo, `agua` y `mesa` una, y `mesa` y `agua` la otra. También vale que hayan elegido columnas distintas o que hayan usado otra ventana. Hay que acordar las tres cosas: qué columnas se usan, en qué orden y con qué ventana.",
+      "explicacion": "Usaron las columnas en distinto orden: por ejemplo, `agua` y `mesa` una, y `mesa` y `agua` la otra. También vale que hayan elegido columnas distintas o que hayan usado otra ventana. Hay que acordar las tres cosas: qué columnas se usan, en qué orden y con qué ventana. Un vector es una lista en la que cada posición tiene un significado fijo. Sin saber cuál, `[5, 1]` no dice nada. Que las dos sumen 6 no alcanza para notar la diferencia. Si una arma `jarra` con un orden y otra arma `vaso` con el otro, la comparación multiplica cuentas de `agua` por cuentas de `mesa`."
+    }
+  ]
+}
