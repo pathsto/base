@@ -1,5 +1,5 @@
 {
-  "original": "5d79d02c7bc4",
+  "original": "d74c392b0e7f",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -233,7 +233,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If they all come from the same article, there is one source repeated. You need to find the origin. Classes 4 and 11."
+      "explicacion": "If they all come from the same article, there is one source repeated. You need to find the origin. Classes 4, 11 and 14."
     },
     "vf-evi-07": {
       "enunciado": "When assessing a claim, it helps to say in advance what evidence would rule it out.",
@@ -260,7 +260,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "“Not recorded” is not “did not happen”. The source may simply not have recorded it. Classes 6 and 14."
+      "explicacion": "“Not recorded” is not “did not happen”. The source may simply not have recorded it. Classes 6 and 13."
     },
     "vf-evi-10": {
       "enunciado": "“The update may have caused the outage” expresses more certainty than “the update caused the outage”.",
@@ -395,7 +395,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "That way it can be checked afterwards to see which part of the reasoning failed or held. Class 12."
+      "explicacion": "That way it can be checked afterwards to see which part of the reasoning failed or held. Class 13."
     },
     "vf-dec-05": {
       "enunciado": "If a prediction comes true, the explanation behind it is proven.",

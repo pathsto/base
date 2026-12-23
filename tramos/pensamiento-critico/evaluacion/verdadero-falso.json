@@ -310,7 +310,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Si todas salen de la misma nota, hay una sola fuente repetida. Hay que buscar el origen. Clases 4 y 11."
+      "explicacion": "Si todas salen de la misma nota, hay una sola fuente repetida. Hay que buscar el origen. Clases 4, 11 y 14."
     },
     {
       "id": "vf-evi-07",
@@ -346,7 +346,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "«No consta» no es «no ocurrió». La fuente puede no haberlo registrado. Clases 6 y 14."
+      "explicacion": "«No consta» no es «no ocurrió». La fuente puede no haberlo registrado. Clases 6 y 13."
     },
     {
       "id": "vf-evi-10",
@@ -526,7 +526,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Así se puede comprobar después y ver qué parte del razonamiento falló o se sostuvo. Clase 12."
+      "explicacion": "Así se puede comprobar después y ver qué parte del razonamiento falló o se sostuvo. Clase 13."
     },
     {
       "id": "vf-dec-05",
