@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Para llegar a un lugar, el tren tarda siempre 40 minutos. El colectivo tarda 20 minutos en 80 de cada 100 viajes y 90 en los otros 20. Calculá el tiempo esperado del colectivo. Después decidí qué tomaría alguien que hace ese viaje todos los días y puede llegar a cualquier hora, y qué tomaría alguien que rinde un examen dentro de una hora.",
+      "respuesta_modelo": "Colectivo: 0,80 × 20 + 0,20 × 90 = 34 minutos. Quien viaja todos los días y puede llegar a cualquier hora toma el colectivo: ahorra 6 minutos por viaje en promedio. Quien rinde toma el tren: el colectivo lo deja afuera en 20 de cada 100 viajes.",
+      "explicacion": "Los números son los mismos y las decisiones, distintas. A quien repite el viaje le sirve el promedio. A quien rinde, saber que el peor caso son 90 minutos y que tiene 60. También puede preferir el tren quien viaja todos los días y valora saber a qué hora llega: le cuesta 6 minutos en promedio. Elegir el colectivo para el examen «porque tarda menos en promedio» usa el número equivocado."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una tienda en línea mira 100 pedidos: 90 dejaron 30 pesos cada uno, 8 no dejaron nada y 2 se perdieron en el envío, con una pérdida de 500 cada uno. ¿Cuál es el valor esperado por pedido?",
+      "opciones": [
+        "30 pesos",
+        "17 pesos",
+        "37 pesos"
+      ],
+      "correcta": 1,
+      "explicacion": "90 × 30 = 2.700; 8 × 0 = 0; 2 × (−500) = −1.000. Quedan 1.700 entre 100 pedidos: 17. El 30 es lo que pasa más seguido, no el promedio. Da 37 si sumás los envíos perdidos en vez de restarlos."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un bolso se pierde en 2 de cada 100 vuelos de una aerolínea, y la aerolínea paga 300 pesos por cada uno: 6 de gasto esperado por bolso. En una tanda de 20 bolsos sorteada con papelitos no se perdió ninguno y el gasto promedio dio 0. ¿Qué muestra ese 0?",
+      "opciones": [
+        "Que el gasto esperado es menor que 6",
+        "Que los papelitos no estaban bien mezclados",
+        "Que en 20 casos la pérdida puede no aparecer"
+      ],
+      "correcta": 2,
+      "explicacion": "En 20 bolsos se espera menos de una pérdida: 0,4. Con pérdidas independientes, 0,98 multiplicado por sí mismo 20 veces da cerca de 0,67, así que unas dos de cada tres tandas terminan en 0. No es motivo para bajar el 6 ni para sospechar del sorteo."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos empresas aseguran 1.000 casas cada una contra inundación. Las casas tienen todas la misma probabilidad de inundarse, el mismo precio de seguro y el mismo pago. Las de la primera están en 50 ciudades alejadas. Las de la segunda, en la orilla de un mismo río. ¿Qué cambia entre las dos empresas?",
+      "opciones": [
+        "Cuánto esperan pagar por año en promedio",
+        "Cuánto puede alejarse de ese promedio un año cualquiera",
+        "Nada: con 1.000 casas, las dos terminan cerca del promedio"
+      ],
+      "correcta": 1,
+      "explicacion": "El valor esperado es igual, porque cada casa tiene la misma probabilidad y el mismo pago. En la orilla del río, si se inunda una es probable que se inunden muchas: casi todos los años paga nada o poco, y algún año paga casi todo junto. Mil casos ayudan cuando son independientes, y estos no lo son."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una garantía paga el arreglo de un horno si falla dentro del segundo año **y** no tuvo golpes. De 200 hornos, 20 fallan en ese año, y 5 de esos 20 tuvieron un golpe. Arreglarlo cuesta 400 pesos. Escribí cuándo la garantía **no** paga y calculá cuánto ahorra en arreglos, en promedio, quien la compra.",
+      "respuesta_modelo": "No paga si el horno no falla en ese año **o** tuvo un golpe. Cubre 20 − 5 = 15 de cada 200. El ahorro promedio es de 15 × 400 ÷ 200 = 30 pesos.",
+      "explicacion": "Al negar «falla y sin golpes», la «y» pasa a «o»: alcanza con que falte una de las dos condiciones. Si usás las 20 fallas te da 40, porque contás 5 arreglos que la garantía no cubre. Y al comparar las peores pérdidas, tené en cuenta que con garantía todavía podrías pagar 400, si hubo un golpe."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. A un taller de costura le ofrecen un pedido grande. En 90 de cada 100 pedidos así se ganan 200 pesos; en los otros 10 la tela viene fallada y se pierden 1.000. El taller tiene 300 pesos en la caja. Calculá el valor esperado y defendé las dos decisiones, aceptar y rechazar, cada una con su dato. ¿Qué preguntarías antes de decidir?",
+      "respuesta_modelo": "Valor esperado: 0,90 × 200 + 0,10 × (−1.000) = 80 pesos. Aceptar se defiende si el taller hace muchos pedidos así y puede absorber alguno malo. Rechazar se defiende porque la caja de 300 no cubre una pérdida de 1.000. Preguntaría si se puede revisar la tela antes, compartir la pérdida o conseguir un préstamo.",
+      "explicacion": "Es la garantía vista al revés: acá el promedio es favorable y la peor pérdida es el problema. Un valor esperado positivo no alcanza para decir «conviene»: si el primer pedido sale mal, el taller no llega a hacer los siguientes, que son los que darían el promedio. Tampoco alcanza con decir «se pueden perder 1.000» sin decir que la caja tiene 300."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "1c3283b7790c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. One model of water heater leaks in 2 out of every 100 cases and repairing it costs 500 pesos: an expected cost of 10. Someone checks 50 installed ones and finds 3 leaking, an average cost of 30. What do you conclude?",
+      "opciones": [
+        "That it can happen with 50 cases: more are needed before changing the 2 out of every 100",
+        "That the 2 out of every 100 is wrong: the average came out three times as high",
+        "That they miscounted: with 50 cases the average has to be close to 10"
+      ],
+      "explicacion": "With 2 out of every 100, three cases or more appear in about 8 out of every 100 batches of 50. It's infrequent, but it isn't enough to take the 2 as false. It doesn't confirm it either: if the average stays near 30 as more cases are added, then there is a reason to review it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A fairground game with no money involved adds up points. Under rule A you get 9 or 11 points, half and half. Under rule B you get 1,000 points in 1 out of every 100 plays and 0 in the rest. Both have an expected value of 10. After 20 plays, with which one is the average more likely to be close to 10?",
+      "opciones": [
+        "Neither in particular: they have the same expected value",
+        "Rule B, because one hit brings many points",
+        "Rule A, because no result is far from 10"
+      ],
+      "explicacion": "With A, the average always stays between 9 and 11. With B, the most likely result is no hit in 20 plays and an average of 0; a single hit already takes it to 50. The expected value tells you where the average is heading, not how many repetitions it takes to see it."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A shop says: “We sold 40 water heaters and none came back, so the warranty won't cost us anything.” The factory reports that 1 out of every 50 fails. What do you answer?",
+      "respuesta_modelo": "That with 40 sales less than one failure is expected, 0.8, so seeing none is compatible with 1 out of every 50. The expected cost per heater isn't zero: it's 0.02 times whatever the repair costs.",
+      "explicacion": "With no failure in 40, each heater worked well with probability 0.98. Multiplied by itself 40 times, it gives about 0.45: it happens in about 45 out of every 100 batches, if the failures are independent. Something uncommon not having happened yet doesn't make it impossible."
+    }
+  }
+}
