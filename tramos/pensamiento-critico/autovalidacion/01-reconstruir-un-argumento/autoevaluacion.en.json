@@ -1,0 +1,35 @@
+{
+  "original": "bc20ae6b5cfe",
+  "preguntas": {
+    "d1-1": {
+      "enunciado": "Fictional case. “The cardboard model weighed 3 kilos on Monday and 4 on Tuesday. So someone added a piece to it.” Which situation shows that the conclusion does not follow?",
+      "opciones": [
+        "Nobody weighed it on Monday: the 3 kilos are a guess.",
+        "A leak wet it during the night and the cardboard soaked up a kilo of water.",
+        "Tuesday's scale reads a kilo too much: the model weighed 3.",
+        "Someone added a one-kilo tower to it on Tuesday morning."
+      ],
+      "explicacion": "**The leak** leaves both reasons standing: it weighed 3 and then 4. The conclusion is false, because nobody added a piece. **That nobody weighed it** and **that the scale is wrong** change one of the reasons. They are good doubts, but they answer another question: whether the reasons are true. **The tower** makes the conclusion true, so it breaks nothing."
+    },
+    "d1-2": {
+      "enunciado": "Fictional case. You reconstructed this argument: “We have to change the lock. It gets stuck every day, and a lock that gets stuck ends up breaking”. You wrote “it makes sense to change the lock” as the conclusion. An agent answers: “Not yet. The conclusion is ‘ends up breaking’, because it is at the end”. What do you do first?",
+      "opciones": [
+        "I change the card, because the agent explained its reason.",
+        "I answer that the card is right and ask it to write “achieved”.",
+        "I paste the card into another agent and go with what two out of three say.",
+        "I read the lines with “therefore” one way and then the other, and see which supports which."
+      ],
+      "explicacion": "**Reading with “therefore”** checks what the agent said against the text. “It gets stuck and will break; therefore, it makes sense to change it” is reasonable. The other way round it is not: that it makes sense to change it is no reason for it to break. Your card was right, and the place in the text does not decide. **Changing the card** accepts a false rule because it came with an explanation. **Asking for “achieved”** shows nothing. **Voting among agents** counts opinions: two can repeat the same mistake."
+    },
+    "d1-3": {
+      "enunciado": "Fictional case. There are 8 keys on a ring. “I tried three and none of them opens the padlock. None of the eight opens it.” Which correction goes exactly as far as the reasons go?",
+      "opciones": [
+        "“None of the three I tried opens it. There are five left to try.”",
+        "“Nothing is known about the keys yet.”",
+        "“The one that opens it is among the five that are left.”",
+        "“Almost certainly none of the eight opens it.”"
+      ],
+      "explicacion": "**The first one** says everything that was tried and marks what is missing. **“Nothing is known”** falls short: three keys are already known. **“It is among the five”** takes for granted that one of them opens it, and nobody showed that: the ring may be for another padlock. **“Almost certainly”** softens the conclusion, but it is still talking about five keys nobody tried."
+    }
+  }
+}
