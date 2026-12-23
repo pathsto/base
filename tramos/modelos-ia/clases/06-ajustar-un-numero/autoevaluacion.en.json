@@ -1,0 +1,34 @@
+{
+  "original": "a4d8896d19f7",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Three adjustments of the same row, from the same place. The counted proportion is 0.714.\n\n| Adjustment | Step | Stops at | Moves | Average surprise |\n| --- | --- | --- | --- | --- |\n| R | 0.25 | 0.60 | 2 | 0.904 |\n| S | 0.05 | 0.70 | 12 | 0.864 |\n| T | 0.01 | 0.71 | 61 | 0.863 |\n\n1000 similar rows have to be adjusted, with a limit of 20 moves per row. Among the adjustments that fit within the limit, the one with the least surprise is wanted. Which one do you choose?",
+      "opciones": [
+        "R",
+        "S",
+        "T"
+      ],
+      "explicacion": "S. T has the least surprise, but 61 moves do not fit within the limit. Between R and S, which do fit, S gives 0.864 against 0.904. Choosing T is looking only at the error. Choosing R is looking only at the cost, when the limit already leaves room for something better. The difference between S and T is 0.001. On the other rows the numbers will change: before adjusting all 1000, it is worth trying the step on a few of them."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. After “full”, “stop” came 1 time and “moon” 6 times. p is the probability of “stop”, it starts at 0.3 and the step is 0.1. Do the adjustment by hand until it stops. Say how much each place gives, which neighbor is not tried and how far it ends up from the counted proportion.\n\n| Probability | 0.1 | 0.2 | 0.3 | 0.4 | 0.6 | 0.7 | 0.8 | 0.9 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Surprise | 3.322 | 2.322 | 1.737 | 1.322 | 0.737 | 0.515 | 0.322 | 0.152 |",
+      "respuesta_modelo": "0.3 gives 0.690 and 0.4 gives 0.821. It goes to 0.2, which gives 0.608, and then to 0.1, which gives 0.605. From there, 0 is not tried and 0.2 gives more: it stops at 0.1 with 2 moves. The proportion is 1 out of 7, 0.143, and it ends up 0.043 away.",
+      "explicacion": "0.3 gives 0.690 and 0.4 gives 0.821. It goes to 0.2, which gives 0.608, and then to 0.1, which gives 0.605. From there, 0 is not tried and 0.2 gives more: it stops at 0.1 with 2 moves. The proportion is 1 out of 7, 0.143, and it ends up 0.043 away. The calculations are (1.737 + 6 × 0.515) ÷ 7, (1.322 + 6 × 0.737) ÷ 7, (2.322 + 6 × 0.322) ÷ 7 and (3.322 + 6 × 0.152) ÷ 7. If you stopped at 0.2 because “it is already close to 0.143”, you decided with the proportion and not with the surprise. A difference of 1 in the last decimal is fine."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In their version of `adjust`, someone wrote the `for` line like this:\n\n```python\nfor neighbor in [round(p + step, 1), round(p - step, 1)]:\n```\n\nThey tested it with a row of 2 and 1, from 0.5 with step 0.1. It gave `[0.7, 2]`, the same as the original, and they accepted it. What changed? Write a call with the same row that shows the fault, with what each version returns.",
+      "respuesta_modelo": "It rounds the neighbors to one decimal. With `adjust(0.5, 0.01, 2, 1)`, 0.51 and 0.49 become 0.5 again and that version gives `[0.5, 0]`. The original gives `[0.67, 17]`. Step 0.05 works too: it gives `[0.7, 2]` against `[0.65, 3]`.",
+      "explicacion": "It rounds the neighbors to one decimal. With `adjust(0.5, 0.01, 2, 1)`, 0.51 and 0.49 become 0.5 again and that version gives `[0.5, 0]`. The original gives `[0.67, 17]`. Step 0.05 works too: it gives `[0.7, 2]` against `[0.65, 3]`. Their test used a step with one decimal, exactly the case where that rounding does no harm. That two versions agree in one case does not say that they do the same thing."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. In a text, after “feels”, “cold” came all 3 times. An adjustment from 0.5 with step 0.01 gave `[0.99, 49]`, with average surprise 0.014. The report says: “The model is hardly ever wrong, and it learned from the data that ‘hot’ follows ‘feels’ 1% of the time”. Which claims do the data support? Propose a test for each one.",
+      "respuesta_modelo": "Neither of them. The surprise of 0.014 was measured on the same 3 cases used for adjusting: it still has to be measured on a text it did not see. The 1% comes from the step and the edge, not from the data, where “hot” does not appear: with step 0.05 the same adjustment stops at 0.95 and leaves it 5%. It is also valid to say that the first one holds only for those 3 cases, if you make clear that it says nothing about a new text.",
+      "explicacion": "Neither of them. The surprise of 0.014 was measured on the same 3 cases used for adjusting: it still has to be measured on a text it did not see. The 1% comes from the step and the edge, not from the data, where “hot” does not appear: with step 0.05 the same adjustment stops at 0.95 and leaves it 5%. It is also valid to say that the first one holds only for those 3 cases, if you make clear that it says nothing about a new text. What the data do support is shorter: in those 3 cases “cold” always came next, and the adjustment reached the last place it could try. The most likely mistake is accepting the 1% because it is a small number and seems cautious. A number that changes when you change the step is not something the data said."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An adjustment goes from 0.1 to 0.7, and it always stops exactly at 0.7. With step 0.1 it makes 6 moves and with step 0.05 it makes 12. Predict how many it makes with 0.01 and with 0.005. How does the work grow each time the step is halved?",
+      "respuesta_modelo": "60 and 120. The same distance has to be covered, 0.6, so the moves are 0.6 divided by the step. With half the step, twice the moves.",
+      "explicacion": "60 and 120. The same distance has to be covered, 0.6, so the moves are 0.6 divided by the step. With half the step, twice the moves. The most likely mistake is always adding 6, as if it were 6, 12, 18 and 24. That looks at the difference between the first two rows and not at where it comes from. It is the question of how the work grows: each extra decimal of precision multiplies the moves by 10. That is why halving the step only when needed saves so much."
+    }
+  }
+}

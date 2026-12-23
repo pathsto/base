@@ -1,0 +1,24 @@
+{
+  "original": "2e8da9f45090",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case.\n\n```python\nstock = {\"bread\": 2}\nshelf = stock\nshelf[\"bread\"] = shelf[\"bread\"] + 1\nprint(stock[\"bread\"])\n```\n\nWhat comes out?",
+      "opciones": [
+        "`2`",
+        "`3`",
+        "`KeyError: 'bread'`"
+      ],
+      "explicacion": "`3` comes out. Line 2 does not copy the dictionary: `stock` and `shelf` are two names for the same one. Line 3 changes it on the inside and the change is seen through both names. Choosing `2` is assuming that `shelf` is a copy. There is no `KeyError`, because the key `\"bread\"` exists. Today you will use this effect on purpose, to add in a row of a table."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This function should return the sum of a list.\n\n```python\ndef total(numbers):\n    result = 0\n    for number in numbers:\n        result = result + number\n        return result\n\nprint(total([4, 1, 3]))\n```\n\nWhat comes out? What would you change?",
+      "respuesta_modelo": "`4` comes out. You have to take four spaces away from the `return`, so that it is outside the loop. Then `8` comes out.",
+      "explicacion": "`4` comes out. You have to take four spaces away from the `return`, so that it is outside the loop. Then `8` comes out. The `return` ends the call as soon as it is carried out. As it is in the body of the `for`, that happens in the first round. The most likely mistake is to answer `8` because the sum is written correctly. It is, but it never gets to the second round."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A directed graph has 5 nodes and 6 edges, with no repeated edges. How many cells does its adjacency matrix have and how many are 1? How many entries do its adjacency lists store in total? A sixth node with no edges is added: what changes?",
+      "respuesta_modelo": "The matrix has 25 cells and 6 are 1. The lists store 6 entries. With the sixth node, the matrix goes to 36 cells and the entries in the lists are still 6.",
+      "explicacion": "The matrix has 25 cells and 6 are 1. The lists store 6 entries. With the sixth node, the matrix goes to 36 cells and the entries in the lists are still 6. The matrix has a place for each possible pair, whether there is an edge or not. The lists store only the edges that exist. The most likely mistake is to multiply 5 × 6. Today's table has the same choice: drawing a cell for each pair of words or storing only the pairs that appeared."
+    }
+  }
+}

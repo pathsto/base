@@ -1,0 +1,24 @@
+{
+  "original": "5755fb076e44",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Text: `pan panal`. You start from separate characters and do **one** merge, with the rules of the class. How does it look? The space is written `_`.",
+      "opciones": [
+        "`p an _ p an a l`",
+        "`pan _ pan a l`",
+        "`pa n _ pa n a l`"
+      ],
+      "explicacion": "`pa n _ pa n a l`. `p`+`a` and `a`+`n` are tied, with 2 each, and `p`+`a` wins because it appears first in the text. Choosing `p an _ p an a l` is resolving the tie the wrong way round. Choosing `pan _ pan a l` is doing two merges: `pan` is formed only in the second one, when `pa`+`n` has 2. After each merge you count again."
+    },
+    "c1-2": {
+      "enunciado": "Text: `aaaaaa`, six equal letters. How many times is the pair `a`+`a` counted? How many pieces are left after merging it? Someone says: “Each merge removes as many pieces as the count said”. Does that hold here?",
+      "respuesta_modelo": "It is counted 5 times and 3 pieces are left: `aa aa aa`. The sentence does not hold here: the count was 5 and 3 are gone.",
+      "explicacion": "It is counted 5 times and 3 pieces are left: `aa aa aa`. The sentence does not hold here: the count was 5 and 3 are gone. With six pieces there are five pairs of neighbors, and all of them are `a`+`a`. But each letter can be used in only one merge, so three are formed. The sentence holds when the appearances of the pair do not share any piece, as in `banana bandana`: `a`+`n` had 4 and it went from 14 pieces to 10. The most likely mistake is to count 3 pairs, the ones that will be merged. The rule asks you to count all the neighbors."
+    },
+    "c1-3": {
+      "enunciado": "Someone looks at the pieces `ban`, `ana` and `d` and says: “The program found the syllables”. With `actor doctor`, the second merge forms `cto`. Would you agree with them? What does the procedure look at and what would change the pieces?",
+      "respuesta_modelo": "No. The procedure only counts which neighbors repeat. Sometimes the result matches a syllable or a word, and sometimes it does not. The pieces change if the text used to count the pairs changes, and also with a different number of merges or another tie rule.",
+      "explicacion": "No. The procedure only counts which neighbors repeat. Sometimes the result matches a syllable or a word, and sometimes it does not. The pieces change if the text used to count the pairs changes, and also with a different number of merges or another tie rule. `cto` is not a syllable of `actor`, which is divided ac-tor, and neither is `ana` one of `banana`. They come out because those letters appear together twice. With some pieces the match does exist, and that is why the explanation looks good. To put it to the test you need a case where the two ideas give something different, and `cto` is one.\n\nSources for this block · The procedure adapts section 3.2 of [Neural Machine Translation of Rare Words with Subword Units](https://aclanthology.org/P16-1162/), by Rico Sennrich, Barry Haddow and Alexandra Birch, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary, tie rule and our own cases."
+    }
+  }
+}

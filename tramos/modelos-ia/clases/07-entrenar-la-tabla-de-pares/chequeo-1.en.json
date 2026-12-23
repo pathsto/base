@@ -1,0 +1,24 @@
+{
+  "original": "192a5e5ffe3e",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. In a raffle, 70 tickets are shared among three people according to their score. There is only one rule: each point of difference doubles the number of tickets. On Monday the scores are 1, 2 and 3. On Tuesday they are 101, 102 and 103. On which day does the third person get more tickets?",
+      "opciones": [
+        "On Tuesday, because the scores are much higher",
+        "They get the same number on both days",
+        "On Monday, because 3 is three times 1 and 103 is barely above 101"
+      ],
+      "explicacion": "They get the same number on both days: 40. The split is 10, 20 and 40, because there is always one point between one person and the next. Choosing Tuesday is looking at the size of the scores, and the rule only uses the differences. Choosing Monday is dividing scores by each other: 3 is three times 1, but two points of difference mean four times as many, on both days. The same happens with powers of 2: adding 100 to the whole row multiplies each power and the total by the same number."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A row has the scores 1, 0 and −1. Calculate the three probabilities. Someone says that the third option cannot be chosen, because its score is negative. Are they right?",
+      "respuesta_modelo": "The powers are 2, 1 and 0.5, and the total is 3.5. That gives 0.571, 0.286 and 0.143. They are not right: on average, the third one comes up 1 in every 7 times.",
+      "explicacion": "The powers are 2, 1 and 0.5, and the total is 3.5. That gives 0.571, 0.286 and 0.143. They are not right: on average, the third one comes up 1 in every 7 times. A negative score gives a power smaller than 1, but greater than 0. If you got a negative probability, you divided the scores instead of the powers. The differences are the same as in the reading, and that is why 4/7, 2/7 and 1/7 come back."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Someone says that `2 ** 0.5` is 1, because it is half of 2. Show them with a multiplication that it cannot be. Which two whole numbers is it between?",
+      "respuesta_modelo": "Two half-point rises have to give the same as one rise of a whole point: the result, multiplied by itself, has to give 2. And 1 × 1 is 1. It is between 1 and 2, close to 1.414.",
+      "explicacion": "Two half-point rises have to give the same as one rise of a whole point: the result, multiplied by itself, has to give 2. And 1 × 1 is 1. It is between 1 and 2, close to 1.414. The mistake is reading `**` as if it were a multiplication: 2 times 0.5 is indeed 1. You can also see it in the table from the reading: `2 ** 0` is 1 and `2 ** 1` is 2, so half a point falls between those two."
+    }
+  }
+}

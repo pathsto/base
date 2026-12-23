@@ -1,0 +1,29 @@
+{
+  "original": "a9c8bd3ef24c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case, with invented numbers. A model does not count: it adjusts its scores in successive passes over the same training text. It always looks at one word of context and always uses the same vocabulary.\n\n| Passes | Training | Unseen |\n| --- | --- | --- |\n| 10 | 4.1 | 4.3 |\n| 100 | 2.8 | 3.4 |\n| 1000 | 1.9 | 4.0 |\n\nFor new notes of the same kind, which version would you use? What happened between 100 and 1000? Can you publish 3.4 as what to expect with new notes?",
+      "respuesta_modelo": "I would use the one with 100 passes: it has the lowest surprise on the unseen text. Between 100 and 1000 it kept going down in training and went up on the unseen text: it began to copy. I would not publish 3.4 as a final number, because those notes were used for choosing; I would measure on others.",
+      "explicacion": "I would use the one with 100 passes: it has the lowest surprise on the unseen text. Between 100 and 1000 it kept going down in training and went up on the unseen text: it began to copy. I would not publish 3.4 as a final number, because those notes were used for choosing; I would measure on others. The context does not change here. What changes is how much the model was adjusted, and the sign is the same: one column goes down and the other goes up. Choosing 1000 because of the 1.9 rewards copying. Choosing 10 because its two columns are close leaves a model that still predicts badly. The cut fell somewhere between 10 and 1000: with three measurements you cannot tell whether 200 passes would be better than 100."
+    },
+    "final-2": {
+      "enunciado": "Fictional case, with invented numbers. A model has 32 possible tokens. Its surprise is 4.9 in training and 4.9 on the unseen text, with 0 unknown ones. What best describes what is going on?",
+      "opciones": [
+        "It learned little: it is close to an even split among the 32 tokens",
+        "It generalizes well: it predicts what is new as well as what it had seen",
+        "It memorized: that is why the training surprise does not go below 4.9"
+      ],
+      "explicacion": "It learned little. An even split among 32 gives 1/32, and you have to halve 1 five times to get there: surprise 5. The model improves on that by barely 0.1. The two columns matching shows that it does not copy, and that makes the second option tempting. But predicting equally badly on both parts is not being useful for what is new. If it had memorized, the training surprise would be much lower than the one on the unseen text."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In the training text, `close to` was followed by `the` 2 times and nothing else. `to` was followed by `the` 5 times and `a` 3. The vocabulary has 8 tokens and the extra is 0.5. `close to a` appears in the unseen text. Work out the probability of `a` with one word of context and with two. Check that the two-word row adds up to 1. What does this case show, and what does it not prove?",
+      "respuesta_modelo": "With one: (3 + 0.5) / (8 + 4) = 3.5/12, about 0.29. With two: 0.5 / (2 + 4) = 0.5/6, about 0.08. The two-word row: `the` gets 2.5/6 and the other seven 0.5/6 each; 2.5 + 3.5 = 6, and 6/6 = 1. It shows that the long context was left with two cases and lost what had been seen after `to`. It does not prove that one word is better in the whole text: it is a single prediction.",
+      "explicacion": "With one: (3 + 0.5) / (8 + 4) = 3.5/12, about 0.29. With two: 0.5 / (2 + 4) = 0.5/6, about 0.08. The two-word row: `the` gets 2.5/6 and the other seven 0.5/6 each; 2.5 + 3.5 = 6, and 6/6 = 1. It shows that the long context was left with two cases and lost what had been seen after `to`. It does not prove that one word is better in the whole text: it is a single prediction. The 4 comes from 0.5 × 8: the extra is added once per token, not once per word that has already appeared. If you used 0.5 × 2 in the one-word row, your eight probabilities add up to more than 1. To choose the context you need the average over the whole unseen text. There may be other sentences where `close to` helps."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A model with two words of context writes by drawing at random. With each row it makes intervals: in `the door`, `opens` goes from 0 to 0.6, `closes` from 0.6 to 0.9 and `creaks` from 0.9 to 1. The numbers 0.72 and 0.95 come up for two different sentences. Which word follows in each one? The two complete sentences turn out to be the same as sentences in the training text. Someone says: “It writes well, so it learned”. What would you measure to find out, and what result would contradict it?",
+      "respuesta_modelo": "`closes` comes out with 0.72 and `creaks` with 0.95. I would measure the surprise on sentences it did not count, set aside beforehand, and compare it with the one in training and with a context of one word. It would be contradicted if the unseen one were much higher than the training one and worse than with one word.",
+      "explicacion": "`closes` comes out with 0.72 and `creaks` with 0.95. I would measure the surprise on sentences it did not count, set aside beforehand, and compare it with the one in training and with a context of one word. It would be contradicted if the unseen one were much higher than the training one and worse than with one word. The draw does not always take the most likely one: `opens` has 0.6 and did not come out. A sentence sounding right does not tell predicting from copying, and here both were already in the training text. That is a hint of copying, not a proof: a table that predicts well can also repeat a short sentence. What helps to tell them apart is comparing seen with unseen."
+    }
+  }
+}
