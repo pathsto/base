@@ -1,0 +1,29 @@
+{
+  "original": "df90c96d35b9",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A company has thousands of fire extinguishers. It drew 50 at random, tested them and they all worked. What can be said about the rest?",
+      "opciones": [
+        "That they all work, because none of the 50 failed",
+        "That up to about 6 out of every 100 could fail",
+        "That nothing is known until they're all tested"
+      ],
+      "explicacion": "With the rule of three, 3 ÷ 50 = 0.06. If 6 out of every 100 failed, a sample of 50 with no failures would come up in about 5 out of every 100 draws. That's why higher percentages are left out, with 95% confidence. Zero failures doesn't prove that they all work, but it does say something: it would be very rare to see it if, for example, 1 out of every 5 failed."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Four workshops tested bicycle brakes and none found any failures. They want to talk about all the brakes in their storeroom with the rule of three. Which one can use it?",
+      "opciones": [
+        "The one that tested the same brake 100 times",
+        "The one that tested the 100 brakes on top of the pile, all from one delivery",
+        "The one that tested 100 brakes drawn at random from the whole storeroom",
+        "The one that tested 5 brakes drawn at random from the whole storeroom"
+      ],
+      "explicacion": "The rule needs many independent tests of whatever you want to talk about. Testing one brake 100 times is about that brake. Those from one delivery may share a defect, or its absence. With 5 drawn at random the choice is well made, but 3 ÷ 5 gives 60% and the approximation is poor: the source recommends it with more than 30."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. An app made 75 independent test payments and none failed. Someone reports: “The bootstrap gives 0% to 0%”. Why does it give that and what would you put instead?",
+      "respuesta_modelo": "It gives that because there's no failure among the 75 data points to draw again. I'd put: with 95% confidence, at most about 4% of payments fail.",
+      "explicacion": "3 ÷ 75 = 0.04. The 0 to 0 isn't a very precise result: it's the method with nothing to show. And the 4% is an upper limit. Writing “4% fail” would be another mistake, because the real value may be much smaller, even 0. It also assumes that real payments resemble the test ones."
+    }
+  }
+}

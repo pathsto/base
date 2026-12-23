@@ -101,6 +101,7 @@
     {
       "numero": 13,
       "titulo": "Un intervalo para una proporción",
+      "carpeta": "13-intervalo-para-una-proporcion",
       "practica": "Leer cómo se vuelve a muestrear en el §8.5 del libro de Poldrack y cómo se dice un intervalo en el §15.6.2 de Ciencia de datos, de Irizarry. El §12.3 de Introduction to Modern Statistics, en inglés, trae el método paso a paso. Armar un intervalo del 95 % volviendo a muestrear los propios datos y escribir qué afirma y qué no. Probar el mismo método con 0 fallas en 40 pruebas, ver por qué ahí no sirve y usar la regla del tres de Wikipedia, en inglés."
     },
     {

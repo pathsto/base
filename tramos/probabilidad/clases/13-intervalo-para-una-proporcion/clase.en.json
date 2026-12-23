@@ -1,0 +1,87 @@
+{
+  "original": "57eb85fe3000",
+  "titulo": "An interval for a proportion",
+  "saber_antes": [
+    "Turning “9 out of 50” into 0.18 and 18%, and multiplying a number by itself several times with an ordinary calculator.",
+    "Counting and sorting data in a table. The spreadsheet is built step by step in the practice.",
+    "What it means for two things to be independent. The class recalls it in one sentence."
+  ],
+  "entender": [
+    "Why the 95% is about how often the method gets it right and not about the probability that the value is in your interval.",
+    "Why 0 failures in 40 tests don't show that nothing fails, and which upper limit can be given."
+  ],
+  "construir": {
+    "que": "A 95% interval for a percentage, made with 1,000 resamples in a spreadsheet or from a table, with two sentences that say what it claims and what it doesn't.",
+    "comprobar": "With 12 cases out of 40, the average of the 1,000 counts has to be close to 12, and the interval, close to 17.5% to 45%. Then put 0 cases: every count has to be 0. If not, the formula isn't looking at the cell with the cases. If your interval is much narrower, check that each resample has 40 data points and that you left out 25 resamples at each end."
+  },
+  "objetivos": [
+    "Build a 95% confidence interval for a percentage by resampling your own data.",
+    "Explain what the 95% claims and correct a sentence that attributes it to the value you're looking for.",
+    "Decide whether a proposed value is compatible with an interval.",
+    "Use the rule of three when there are zero cases and say what it assumes.",
+    "Point out when the interval doesn't work: a badly chosen sample, tests that aren't independent or very few cases."
+  ],
+  "bibliografia": {
+    "ims-intervalos": {
+      "para_que": "In English. The method comes from §§12.1 and 12.3: the bag with your own data, the resample of the same size and the 2.5th and 97.5th percentiles."
+    },
+    "ims-confianza": {
+      "para_que": "In English. The sentence about 1 in 20 intervals comes from §13.6.2, and §13.6.3 says which wording is incorrect. The formulas before that can be skipped."
+    },
+    "irizarry-inferencia": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the practice, where you read the paragraph in §15.6.2: what changes from one sample to another is the interval."
+    },
+    "poldrack-remuestreo": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the practice. The second paragraph of §8.5.1 says what the method assumes and why it's riskier with small samples."
+    },
+    "regla-del-tres": {
+      "para_que": "In English. The introduction has the rule, from how many tests it's a good approximation and two examples."
+    },
+    "ayuda-calc-azar": {
+      "para_que": "The RANDBETWEEN function in the practice's spreadsheet. The link is to the Spanish edition; the English one, linked in the practice, also explains how to fix the numbers."
+    },
+    "poldrack-efecto": {
+      "para_que": "Link only, in Spanish, with an English edition. In §10.1.4, the same method builds an interval for an average instead of a percentage."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Forty thermos flasks from a batch · 7 min",
+      "texto": "Fictional case. A shop receives a batch of 5,000 thermos flasks. It draws 40 at random, fills them with water and 6 leak. The seller says: “Then 15% of the batch leaks”. Without looking anything up, write between which two percentages you think the whole batch's is and why. Then imagine that none of the 40 had leaked: what would you say about the other 4,960? Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Resampling your own data · 10 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "What the 95% claims · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "When none of them failed · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "Twelve out of forty, and zero out of forty · 155 min"
+    },
+    "error": {
+      "titulo": "The library's report · 18 min",
+      "pista": "Redo each number in the report with the table or the calculator. In the sentences with a percentage, ask yourself what it's a percentage of: the loans, the draws or the method."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your interval and what it says · 20 min"
+    }
+  }
+}

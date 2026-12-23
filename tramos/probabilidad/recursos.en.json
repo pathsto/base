@@ -1,5 +1,5 @@
 {
-  "original": "cd1e78d6267b",
+  "original": "ceedda7f0e8d",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -112,6 +112,14 @@
     "irizarry-inferencia": {
       "titulo": "Introducción a la ciencia de datos, chapter 15: Statistical inference (in Spanish)",
       "por_que": "Class 13. In Spanish. §15.6.2 says what the 95% claims and which wording is incorrect: what changes from one sample to another is the interval. It computes the interval with a different formula, which can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
+    },
+    "ims-confianza": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 13: Inference with mathematical models",
+      "por_que": "Class 13. In §13.6.2, 25 intervals from 25 samples of the same population: find the one that doesn't contain the real value. §13.6.3 says how an interval is worded and which wording is incorrect. What comes before uses the normal distribution and can be skipped."
+    },
+    "ayuda-calc-azar": {
+      "titulo": "LibreOffice Calc help: mathematical functions, RANDBETWEEN (in Spanish)",
+      "por_que": "Class 13. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included. The English edition also says that it always recalculates and how to fix the numbers with Paste Special: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
     },
     "regla-del-tres": {
       "titulo": "Rule of three (statistics)",

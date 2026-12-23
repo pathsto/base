@@ -309,6 +309,28 @@
       "por_que": "Clase 13. §15.6.2 dice qué afirma el 95 % y qué frase es incorrecta: lo que cambia de una muestra a otra es el intervalo. Calcula el intervalo con otra fórmula, que se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
     },
     {
+      "id": "ims-confianza",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 13: Inference with mathematical models",
+      "url": "https://openintro-ims.netlify.app/foundations-mathematical",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 13. En §13.6.2, 25 intervalos de 25 muestras de la misma población: buscá el que no contiene el valor real. §13.6.3 dice cómo se expresa un intervalo y qué forma de hablar es incorrecta. Lo anterior usa la distribución normal y se puede saltear."
+    },
+    {
+      "id": "ayuda-calc-azar",
+      "titulo": "Ayuda de LibreOffice Calc: funciones matemáticas, ALEATORIO.ENTRE",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html",
+      "tipo": "documento",
+      "autor": "The Document Foundation",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos. La edición en inglés dice además que se recalcula siempre y cómo dejar fijos los números con Pegado especial: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    {
       "id": "regla-del-tres",
       "titulo": "Rule of three (statistics)",
       "url": "https://en.wikipedia.org/wiki/Rule_of_three_(statistics)",

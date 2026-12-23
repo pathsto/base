@@ -1,0 +1,28 @@
+{
+  "original": "dd689742a3bd",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A school drew 60 families at random and 21 walk there. To make a resample, someone draws the 60 slips from the bag without putting any back. What do they get?",
+      "opciones": [
+        "Always 21 that walk",
+        "A count that changes a little each time",
+        "A new sample of 60 families"
+      ],
+      "explicacion": "If they don't put any back, they draw every slip and the 21 marked ones are always there. The order changes, not the count. For the count to vary, each slip has to go back before the next one is drawn. And neither way gets you new families: the bag only has the 60 that already answered."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Out of 100 lamps drawn at random, 13 arrived dented. In 1,000 resamples, 21 gave 6 dented or fewer and 26 gave 7. At the other end, 12 gave 21 or more and 19 gave 20. What is the 95% interval?",
+      "respuesta_modelo": "From 7% to 20%.",
+      "explicacion": "You have to remove 25 from each end. At the bottom, 21 aren't enough and with the 26 that give 7 you reach 47: the cutoff falls at 7. At the top, 12 aren't enough and with the 19 that give 20 you reach 31: it falls at 20. Since the sample is 100, 7 and 20 are already percentages. If you removed 50 from each end, you kept the middle 90%."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A gym drew 50 people at random and built an interval with 1,000 resamples. It thinks it's wide. What would make it narrower without promising a precision it doesn't have?",
+      "opciones": [
+        "Making 100,000 resamples of those 50 people",
+        "Making resamples of 200 slips with those 50 people",
+        "Drawing 200 people and building the interval again"
+      ],
+      "explicacion": "A narrower interval needs more data, and the data are the people asked. With 100,000 resamples the cutoffs become more stable, not closer to each other. Drawing 200 slips from a bag of 50 does give a narrower interval on paper, but it's false: it pretends that 200 people were asked. That's why the resample is the same size as the sample."
+    }
+  }
+}
