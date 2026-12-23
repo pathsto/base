@@ -1,5 +1,5 @@
 ---
-original: b15ebca0ebee
+original: a7816e69c804
 ---
 # Oral rehearsal
 
@@ -15,9 +15,11 @@ In the stage’s oral you solve part of a randomly chosen challenge, with new da
 - **Alone, out loud.** Cover the cards and uncover one at a time. If you want, record yourself so you can listen. The recording is for you: it isn’t submitted or published, and you can delete it.
 - **If you don’t speak, or can’t do it out loud right now.** Answer in writing, in sign language or with a text-to-speech reader, with the same clock and without going back to correct.
 
-All three paths do the same thing and are worth the same as a rehearsal.
+All three paths do the same thing and are worth the same as a rehearsal. The oral can also be taken in writing, live, or in another equivalent, supervised form, if you need it. Say beforehand which one.
 
 ## Get ready (8 min)
+
+**Before you start the clock, choose the question from another stage**, without answering it. The oral includes questions from two earlier stages. If you’ve done another one, open the final self-assessment of a class and choose one with the die. If not, you’ll use the one that comes after the cards.
 
 Fictional case. A student center prints course notes. It promises that every order is ready **within 24 hours, 24 included**. Orders come in at the counter or through a form. This is the list of the ones placed from Monday, November 9 to Thursday, November 12, 2026:
 
@@ -40,12 +42,12 @@ Berna coordinates the center and wants to know how many orders were late and wha
 
 With the clock running, prepare on paper the result, the fact that supports it and a limit. Single words are fine. Don’t read the cards yet.
 
-## First round (12 min)
+## First round (13 min)
 
 1. **Solve (3 min).** Tell Berna the result and a conclusion.
 2. **Explain (2 min).** Name a decision you made when counting or comparing, and which alternative you ruled out.
 3. **Predict and check (3 min).** Roll the die and find the change. Say a number and why. Only then count.
-4. **Answer (4 min).** Roll again and find the question. Then answer the one from another stage.
+4. **Answer (5 min).** Roll again and find the question. Then answer the one from another stage.
 
 | Die | Change |
 |---|---|
@@ -59,7 +61,7 @@ With the clock running, prepare on paper the result, the fact that supports it a
 | 3 or 4 | “How many are going to be late next week?” |
 | 5 or 6 | “Why do the late ones take so long?” |
 
-**From another stage.** The oral includes questions from two earlier stages. If you’ve done another one, open the final self-assessment of a class, choose a question with the die and answer it. If not, use this one, from Critical thinking: “Two students say that the form loses orders. The same person told both of them. How many observations do you have and what do you write to Berna?”
+**From another stage**, if you didn’t choose one. It’s from Critical thinking: “Two students say that the form loses orders. The same person told both of them. How many observations do you have and what do you write to Berna?”
 
 ## Compare with yourself (5 min)
 
@@ -72,9 +74,11 @@ Answer with what you said, not with what you meant to say. If someone listened t
 - Did I answer what I was asked?
 - Did I say “I don’t know” where I didn’t, and how to find out?
 
-Choose **just one thing** to change.
+Choose **just one thing** to change next time.
 
-## Second round (10 min)
+## Second round, if you want
+
+It’s optional: it takes about 9 minutes, which aren’t counted in the class. Do it **before you open the worked solution**, which shows what each change gives. It can be another day.
 
 Repeat with a change and a question you haven’t had. Start straight from the prediction. See whether what you chose changed.
 
@@ -82,8 +86,8 @@ If you ran out of words, write down which move it was in and try only that one a
 
 ## Compare (5 min)
 
-In the practice field, leave which path you used, your two predictions with their results, what you answered and the thing you changed. Don’t upload recordings. Then open the worked solution.
+In the practice field, leave which path you used, your prediction with its result, what you answered and the thing you want to change. If you did the second round, say whether it changed. Don’t upload recordings. Then open the worked solution.
 
-**To pick this up again**, keep what you wrote down. Another day, repeat it with the change and the question you have left.
+**To pick this up again**, keep what you wrote down. If you leave the second round for another day, leave the worked solution unopened too.
 
 > **Source:** the case, the cards and the list are our own. The moves come from this stage’s assessment.

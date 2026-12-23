@@ -26,10 +26,10 @@ Antes de publicar, Ramiro dejó estas notas. **Tres tienen un error.** Una nota 
 2. El programador deja sin agua a Sur el 6 % de las veces: se secaron 18 de sus 300 plantas.
 3. El impacto es que Sur pasa un día sin agua, y en dos de esas seis veces hubo plantas que se secaron.
 4. Que Elena haya contado también 6 respalda la cuenta. No explica por qué el agua no llegó a Sur esos días.
-5. Antes de contar anoté que esperaba 3 y me dio 6. Dejo los dos números en el informe de verificación.
-6. Como Elena llegó al mismo número por su cuenta, sabemos que el log mide bien los litros de cada sector.
-7. En `riego.log` hay solo fechas, horas y litros por sector. Con el permiso de la huerta, se puede publicar así.
-8. Ya borré `contactos.csv` con un commit nuevo, así que puedo publicar este repositorio.
+5. Antes de contar anoté que esperaba 3 y me dio 6: en septiembre, Sur se quedó sin agua el doble de veces que en un mes común.
+6. Elena y yo contamos con el mismo log. Si el programador anotara mal los litros, las dos cuentas darían 6 igual.
+7. Ya borré `contactos.csv` con un commit nuevo, así que puedo publicar este repositorio.
+8. En `riego.log` hay solo fechas, horas y litros por sector. Con el permiso de la huerta, se puede publicar así.
 9. En el resumen no puse los pasos. Sí puse que no sabemos la causa, porque puede cambiar si conviene comprar otro programador.
 
 Marcá primero las tres que revisarías antes y por qué. Después, para cada error, copiá **el dato que lo desmiente o el que falta** y escribí la corrección. Para las demás, anotá qué las respalda.

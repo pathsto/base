@@ -1,14 +1,14 @@
 ---
-original: 04ce8c49d1ce
+original: 08b5d0fccef3
 ---
 # Scope and impact (8 min)
 
-This is the last class of the stage. You’ll close your report, write another one against the clock and rehearse the oral. It takes about five and a half hours. You can split it into four sessions:
+This is the last class of the stage. You’ll close your report, write another one against the clock and rehearse the oral. It takes about five and a quarter hours. You can split it into four sessions:
 
 - Up to the third check: 64 minutes.
-- The advisory and your report: 105 minutes, or 40 and 65 if you stop after the advisory.
-- The live report and the oral rehearsal: 85 minutes, or 45 and 40.
-- The notes with errors, the new cases and the submission: 75 minutes.
+- The advisory and your report: 110 minutes, or 40 and 70 if you stop after the advisory.
+- The live report and the oral rehearsal: 76 minutes, or 45 and 31.
+- The notes with errors, the new cases and the submission: 65 minutes.
 
 We start with two questions that often get mixed up:
 
@@ -36,7 +36,7 @@ The order doesn’t come from the biggest number or from the strongest word. It 
 
 ## The word “Impact” in an advisory
 
-Mozilla’s security advisories carry a level: *critical*, *high*, *moderate* or *low*. According to its key, the level describes **what the flaw makes possible**. *Low*, for example, is for minor flaws, such as “minor data leaks.”
+Mozilla’s security advisories carry a level: *critical*, *high*, *moderate* or *low*. According to its key, the level combines **what the flaw makes possible** and **what it takes for it to happen**. *Moderate*, for example, is for flaws that would be more serious if they didn’t need an uncommon configuration or complicated or unlikely steps. *Low* is for minor flaws, such as “minor data leaks.”
 
 The level doesn’t say:
 

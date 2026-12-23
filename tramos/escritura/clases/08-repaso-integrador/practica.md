@@ -23,7 +23,7 @@ Antes de abrir el aviso, anotá cuántos de los cuatro equipos esperás que alca
 
 1. Copiá de la cabecera el producto, la versión corregida, el impacto y la fecha.
 2. Leé la descripción y armá dos columnas: **alcance** e **impacto**. En cada una, copiá las palabras del aviso que lo dicen.
-3. Revisá los equipos uno por uno. ¿A cuál llega hoy? En los demás, escribí qué lo deja afuera: la versión, el uso o el producto.
+3. Revisá los equipos uno por uno. ¿Llega hoy? Escribí sí, no o no se sabe, y qué palabra del aviso o dato de la tabla lo muestra.
 4. Anotá tres cosas que querrías saber y el aviso no dice. No las completes con lo que te parezca probable.
 5. Escribí una nota para Elba y otra para Matías, de hasta seis frases cada una. Si recomendás algo, que se note.
 6. Poné las dos notas lado a lado. ¿Coinciden en qué pasa, a quién llega y en qué condición?
@@ -36,11 +36,11 @@ Si la página no abre, usá esta copia del 22 de diciembre de 2026 y anotalo:
 
 **Para retomar**, guardá las dos columnas y las notas.
 
-## Cerrar el informe (55 min)
+## Cerrar el informe (60 min)
 
 **Si tenés las dos versiones de un hallazgo tuyo**, cerralas acá con los seis puntos de abajo. En el 1, compará todas las frases de tu versión ejecutiva con la técnica. Si te falta una versión, o no tenés un hallazgo, cerrá este.
 
-Caso ficticio. Una sociedad de fomento presta una sala de ensayo. Las reservas entran por un formulario. Lila coordina la sala y te dio permiso para revisar. Escribiste esta **versión técnica**, que está bien:
+Caso ficticio. Una sociedad de fomento presta una sala de ensayo. Las reservas entran por un formulario. Lila coordina la sala y te dio permiso para revisar. Escribiste esta **versión técnica**, con la cuenta bien hecha:
 
 > **Para quién.** Para alguien que usa planillas y no conoce la sala.
 >
@@ -75,6 +75,7 @@ Datos del lugar:
 
 - El martes 20 pediste en el formulario, con permiso de Lila, un horario que ya estaba ocupado. Lo aceptó sin avisar. Después lo cancelaste. Guardaste una captura.
 - El lunes 5 de octubre se cambió el formulario. Nadie miró las reservas anteriores.
+- El viernes 23, Lila les confirma a los grupos los horarios de la semana siguiente.
 - Confirmar las reservas a mano lleva unos diez minutos por día.
 - El arreglo del formulario estaría listo el lunes 2 de noviembre.
 
@@ -93,7 +94,7 @@ En la carpeta que pensás publicar hay esto:
 - `notas.txt`, con la dirección y la contraseña del panel del formulario.
 - Dos commits. En el primero guardaste todo. En el segundo borraste `notas.txt`. Todavía no publicaste nada.
 
-1. **Las dos versiones.** Anotá cuántas frases del borrador esperás corregir. Después revisalas una por una y buscá qué límite falta.
+1. **Las dos versiones.** Anotá cuántas frases del borrador esperás corregir. Después revisalas una por una. Buscá también qué le falta a cada versión.
 2. **La ejecutiva.** Escribila corregida, de hasta ocho frases, con el alcance, el impacto y una medida.
 3. **La verificación.** Armá la tabla de cuatro columnas de la segunda lectura, con una fila por resultado. Con este caso, al menos dos: las reservas que se pisan y lo que hizo el formulario.
 4. **La ayuda.** Escribí qué se pidió, qué se descartó y por qué, y cómo se comprobó lo que se aceptó. Si con tu hallazgo no tuviste ayuda, escribí eso.

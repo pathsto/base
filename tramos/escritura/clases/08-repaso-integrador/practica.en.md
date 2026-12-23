@@ -1,5 +1,5 @@
 ---
-original: 4146c76e10d4
+original: 0143dc27f301
 ---
 # The advisory and your report
 
@@ -26,7 +26,7 @@ Before you open the advisory, write down how many of the four devices you expect
 
 1. Copy from the header the product, the fixed version, the impact and the date.
 2. Read the description and set up two columns: **scope** and **impact**. In each one, copy the words from the advisory that say it.
-3. Go through the devices one by one. Which one does it reach today? For the others, write what leaves them out: the version, the use or the product.
+3. Go through the devices one by one. Does it reach each one today? Write yes, no or not known, and which word in the advisory or fact in the table shows it.
 4. Write down three things you’d like to know and the advisory doesn’t say. Don’t fill them in with what seems likely to you.
 5. Write a note for Elba and another for Matías, up to six sentences each. If you recommend something, make it clear that it’s a recommendation.
 6. Put the two notes side by side. Do they agree on what happens, who it reaches and under what condition?
@@ -39,11 +39,11 @@ If the page doesn’t open, use this copy from December 22, 2026 and write down 
 
 **To pick this up again**, keep the two columns and the notes.
 
-## Closing the report (55 min)
+## Closing the report (60 min)
 
 **If you have the two versions of a finding of your own**, close them here with the six points below. In point 1, compare every sentence of your executive version with the technical one. If you’re missing a version, or you don’t have a finding, close this one.
 
-Fictional case. A neighborhood association lends out a rehearsal room. Bookings come in through a form. Lila coordinates the room and gave you permission to check. You wrote this **technical version**, which is fine:
+Fictional case. A neighborhood association lends out a rehearsal room. Bookings come in through a form. Lila coordinates the room and gave you permission to check. You wrote this **technical version**, with the count done correctly:
 
 > **Who it’s for.** Someone who uses spreadsheets and doesn’t know the room.
 >
@@ -78,6 +78,7 @@ Facts about the place:
 
 - On Tuesday the 20th, with Lila’s permission, you used the form to ask for a time that was already taken. It accepted it without a warning. Then you canceled it. You saved a screenshot.
 - On Monday, October 5, the form was changed. Nobody looked at the bookings before that.
+- On Friday the 23rd, Lila confirms the following week’s times to the groups.
 - Confirming bookings by hand takes about ten minutes a day.
 - The fix for the form should be ready on Monday, November 2.
 
@@ -96,7 +97,7 @@ The folder you plan to publish has this in it:
 - `notas.txt`, with the address and password of the form’s admin panel.
 - Two commits. In the first you saved everything. In the second you deleted `notas.txt`. You haven’t published anything yet.
 
-1. **The two versions.** Write down how many sentences of the draft you expect to correct. Then check them one by one and look for the limit that’s missing.
+1. **The two versions.** Write down how many sentences of the draft you expect to correct. Then check them one by one. Look also for what each version is missing.
 2. **The executive version.** Write it corrected, in up to eight sentences, with the scope, the impact and a measure.
 3. **The verification.** Set up the four-column table from the second reading, with one row per result. With this case, at least two: the bookings that overlap and what the form did.
 4. **The help.** Write what was asked for, what was rejected and why, and how what was accepted was checked. If you had no help with your own finding, write that.

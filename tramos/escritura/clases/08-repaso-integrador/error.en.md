@@ -1,5 +1,5 @@
 ---
-original: 7b794e902bcb
+original: b1b829ccaf8a
 ---
 # The notes before publishing (20 min)
 
@@ -29,10 +29,10 @@ Before publishing, Ramiro left these notes. **Three have an error.** A note has 
 2. The timer leaves South without water 6% of the time: 18 of its 300 plants dried up.
 3. The impact is that South goes a day without water, and on two of those six occasions there were plants that dried up.
 4. Elena also counting 6 supports the count. It doesn’t explain why the water didn’t get to South on those days.
-5. Before counting I wrote down that I expected 3, and I got 6. I’m leaving both numbers in the verification report.
-6. Since Elena got to the same number independently, we know that the log measures each section’s liters correctly.
-7. `riego.log` has only dates, times and liters per section. With the garden’s permission, it can be published as it is.
-8. I’ve already deleted `contactos.csv` with a new commit, so I can publish this repository.
+5. Before counting I wrote down that I expected 3, and I got 6: in September, South went without water twice as often as in an ordinary month.
+6. Elena and I counted with the same log. If the timer wrote down the liters wrong, both counts would still give 6.
+7. I’ve already deleted `contactos.csv` with a new commit, so I can publish this repository.
+8. `riego.log` has only dates, times and liters per section. With the garden’s permission, it can be published as it is.
 9. I left the steps out of the summary. I did put in that we don’t know the cause, because it can change whether it’s worth buying another timer.
 
 First mark the three you’d check first and why. Then, for each error, copy **the fact that contradicts it or the one that’s missing** and write the correction. For the others, write down what supports them.

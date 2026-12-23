@@ -1,5 +1,5 @@
 {
-  "original": "5428b559e27d",
+  "original": "f418dd644364",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional advisory, for a notes program: “Fixed in: 5.3. Version 4.x is not affected unless the import feature is enabled.” A team has 4.9 with importing turned on. What do you write down?",
@@ -29,7 +29,7 @@
       "explicacion": "The notes can have different facts. Here they contradict each other: one says the showers work and the other, that there’s no hot water anywhere. Whoever decides could close for no reason. Adding the valve puts in a fact they don’t use and leaves the error. To know which one to correct, you go back to what was checked."
     },
     "final-4": {
-      "enunciado": "Fictional case. Today is Tuesday. Of 30 pairs of headphones, 6 have no sound. On Friday there’s a workshop with 26 people and each one needs a pair. If they’re bought, they take two days to arrive. Write one sentence with the impact and another with what has to be decided and by when.",
+      "enunciado": "Fictional case. Today is Tuesday. Of 30 pairs of headphones, 6 have no sound. On Friday afternoon there’s a workshop with 26 people and each one needs a pair. If they’re bought, they arrive two days later, in the morning. Write one sentence with the impact and another with what has to be decided and by when.",
       "respuesta_modelo": "That leaves 24 pairs for 26 people: if two more aren’t found, two people won’t be able to do the workshop. By Wednesday at the latest, someone has to decide whether to buy two pairs or borrow them, because they take two days to arrive.",
       "explicacion": "“There are six broken pairs of headphones” repeats the finding. “The workshop can’t be held” says too much. The deadline isn’t written down: it comes from taking the two days off Friday. If you wrote Thursday, they’d arrive on Saturday. If you wrote today, that works too: it leaves a day to spare."
     },
@@ -49,17 +49,8 @@
     },
     "final-7": {
       "enunciado": "Fictional case, no help. A workshop takes registrations through a form. Someone ran 50 tests: 30 from a computer and 20 from a phone. In 4 of the 20 from the phone, “Done” appeared and the registration wasn’t saved. From the computer they were all saved. It isn’t known why. Today is Monday and registration closes on Friday. There are 140 people registered. Irene decides whether something is done before it closes.\n\n1. Write the scope and the impact.\n2. Write Irene a summary of up to five sentences.\n3. What do you do with each of these before publishing the report: the table of the 50 tests, done with made-up names; a screenshot where Irene’s email can be seen; the list of the 140 people?",
-      "respuesta_modelo": "1. Scope: 4 of 20 tests from a phone and 0 of 30 from a computer. Impact: the person thinks they’ve registered, isn’t on the list and may be left without a place. 2. “Irene, I need you to decide today whether we tell people and give them another way to register before Friday. In 4 of 20 tests from a phone, the form said ‘Done’ and didn’t save the registration. From a computer, all 30 were saved. We don’t know how many people it happened to or why: anyone who wasn’t saved doesn’t show up among the 140. I recommend posting a notice today so that everyone confirms whether they’re registered, and taking registrations by phone call too until it’s fixed.” 3. The table gets published, saying that the names are made up. The screenshot gets cropped or taken again. The list doesn’t get published.",
+      "respuesta_modelo": "1. Scope: 4 of 20 tests from a phone and 0 of 30 from a computer. Impact: the person thinks they’ve registered, isn’t on the list and may be left without a place. 2. “Irene, I need you to decide today whether we tell people and give them another way to register before Friday. In 4 of 20 tests from a phone, the form said ‘Done’ and didn’t save the registration. From a computer, all 30 were saved. We don’t know how many people it happened to or why: anyone who wasn’t saved doesn’t show up among the 140. I recommend posting a notice today so that everyone confirms whether they’re registered, and taking registrations by phone call too until it’s fixed.” 3. The table gets published, saying that the names are made up. The screenshot gets cropped or taken again. The list doesn’t get published. The report gets published once the form is fixed and whoever administers it agrees.",
       "explicacion": "You can’t leave out that it fails from the phone, out of how many tests, and that the person sees “Done.” Nor that it isn’t known how many real people it happened to. “4 of 50” is correct and hides where the problem is. “20% of registrations were lost” takes a test as if it were what happened to people. Checking the 140 isn’t enough: those are precisely the ones that were saved. Recommending a longer registration period works too."
-    },
-    "final-8": {
-      "enunciado": "Fictional case. Three newspapers report that a bridge was closed because of a crack. All three quote the same statement from the city, and none sent anyone to look. What do you write?",
-      "opciones": [
-        "“Three different sources confirm that the bridge was closed because of a crack”",
-        "“There’s no information at all about the reason why the bridge was closed”",
-        "“The city says it was because of a crack; the three newspapers repeat it”"
-      ],
-      "explicacion": "The three newspapers draw on the same statement: there’s a single origin, counted three times. The first option counts articles and not observations. The second goes to the other extreme: there’s one fact, what the city said. Naming who says it lets you look later for the report by whoever inspected the bridge."
     }
   }
 }

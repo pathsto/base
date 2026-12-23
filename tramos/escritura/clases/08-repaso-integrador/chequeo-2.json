@@ -4,7 +4,7 @@
       "id": "c2-1",
       "enunciado": "Recuperá las dos celdas de las notebooks que completaste. ¿Cómo se comprobó que 3 de las 5 encienden con otro cargador? ¿Qué no demuestra?",
       "tipo": "abierta",
-      "respuesta_modelo": "Se enchufaron las cinco con un cargador que funcionaba en las otras, y encendieron 3. No demuestra si el problema es el cargador propio o la batería: nadie probó sus cargadores ni abrió las notebooks. Tampoco qué tienen las otras 2.",
+      "respuesta_modelo": "Raúl enchufó las cinco con un cargador que funcionaba en las otras, y encendieron 3. Nadie lo repitió. No demuestra si el problema es el cargador propio o la batería: nadie probó sus cargadores ni abrió las notebooks. Tampoco qué tienen las otras 2.",
       "explicacion": "Lo más común es escribir «tienen mal la batería» o «tienen mal el cargador». Las dos causas explican lo que se vio, y con esa prueba no se separan. Si pusiste que Nina repitió esta parte, revisá el caso: repitió la primera cuenta."
     },
     {
@@ -17,7 +17,7 @@
         "Sigue en un commit anterior: hay que limpiar el historial y avisar a quien corresponda"
       ],
       "correcta": 2,
-      "explicacion": "Un commit nuevo cambia la carpeta de hoy y deja la versión anterior en el historial. Además, en una hora alguien pudo copiarla. La primera opción es el error más probable, porque en la pantalla el archivo desapareció. La segunda se ocupa de un buscador y deja el archivo donde estaba."
+      "explicacion": "Un commit nuevo cambia la carpeta de hoy y deja la versión anterior en el historial. Además, en una hora alguien pudo copiarla, y el sitio puede guardar la versión vieja aunque limpies el historial: hay que pedirle que la saque. La primera opción es el error más probable, porque en la pantalla el archivo desapareció. La segunda se ocupa de un buscador y deja el archivo donde estaba."
     },
     {
       "id": "c2-3",

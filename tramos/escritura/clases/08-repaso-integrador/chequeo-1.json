@@ -22,7 +22,7 @@
         "Nada: con un nivel *high* conviene contar todos los equipos hasta que estén actualizados"
       ],
       "correcta": 0,
-      "explicacion": "*High* habla de qué puede hacer la falla. A cuántos equipos llega lo dice «On tablets». La segunda opción comete el error contrario: el nivel no baja porque tengas una sola tableta. Quien pierda sus dibujos los pierde igual. La tercera parece prudente y contradice al aviso, que dice que los demás equipos no están alcanzados."
+      "explicacion": "*High* habla de qué puede hacer la falla y de qué hace falta para que ocurra. A cuántos equipos llega lo dice «On tablets». La segunda opción comete el error contrario: el nivel no baja porque tengas una sola tableta. Quien pierda sus dibujos los pierde igual. La tercera parece prudente y contradice al aviso, que dice que los demás equipos no están alcanzados."
     },
     {
       "id": "c1-3",

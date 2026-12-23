@@ -30,7 +30,7 @@
   "requiere": [
     "escritura/07"
   ],
-  "minutos": 329,
+  "minutos": 315,
   "bibliografia": [
     {
       "ref": "avisos",
@@ -57,7 +57,7 @@
       "id": "previa",
       "tipo": "pregunta_previa",
       "titulo": "Antes de leer, sin ayuda · 7 min",
-      "texto": "Situación ficticia. El sistema de un club cometió dos errores. A 300 socios les mandó un recordatorio que dice que la reunión empieza a las 19, y empieza a las 19:30. A 2 socios les borró la inscripción al torneo, que cierra hoy. En quince minutos hablás con quien decide. ¿Cuál contás primero y por qué? Escribí hasta cuatro frases. Después anotá qué mirarías antes de publicar ese informe en internet.",
+      "texto": "Situación ficticia. El sistema de un club cometió dos errores. A 300 socios les mandó un recordatorio que dice que la reunión de mañana empieza a las 19:30. Empieza a las 19, y lo primero es la única votación de la cuota. A 2 socios los anotó dos veces en el torneo, y eso se puede corregir hasta mañana. En quince minutos hablás con quien decide. ¿Cuál contás primero y por qué? Escribí hasta cuatro frases. Después anotá qué mirarías antes de publicar ese informe en internet.",
       "sin_ia": true
     },
     {
@@ -109,7 +109,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "El aviso y tu informe · 105 min",
+      "titulo": "El aviso y tu informe · 110 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -125,7 +125,7 @@
     {
       "id": "practica-3",
       "tipo": "practica",
-      "titulo": "Ensayo del oral · 40 min",
+      "titulo": "Ensayo del oral · 31 min",
       "archivo": "practica-3.md",
       "entrega": true,
       "solucion": "solucion-practica-3.md"
@@ -140,14 +140,14 @@
     {
       "id": "final",
       "tipo": "autoevaluacion",
-      "titulo": "Casos nuevos de todo el tramo · 35 min",
+      "titulo": "Casos nuevos de todo el tramo · 30 min",
       "archivo": "autoevaluacion.json",
       "sin_ia": true
     },
     {
       "id": "entrega",
       "tipo": "entrega",
-      "titulo": "Tu informe cerrado, y lo que falta · 20 min",
+      "titulo": "Tu informe cerrado, y lo que falta · 15 min",
       "plantilla": "entrega.md",
       "va_a": "progreso"
     }

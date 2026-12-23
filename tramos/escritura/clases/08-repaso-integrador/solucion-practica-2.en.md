@@ -1,5 +1,5 @@
 ---
-original: b3b6b8aa8ae0
+original: cf6645cd00fa
 ---
 # One possible report, and how to check yours
 
@@ -7,23 +7,23 @@ original: b3b6b8aa8ae0
 
 **Summary**
 
-> Aldo, I need you to decide on Monday the 9th whether the computer gets reinstalled on Tuesday. Today the backups aren’t enough: the ones from the 6th, 7th and 8th copied 0 files, even though the log says “OK.” The last one with files is from Thursday the 5th and has 45 of the 48 recordings. If we reinstall as things are, at least 3 are lost, and maybe more, because of the 5 that were tested, one gave an error. I recommend copying the whole folder to the external disk on Monday night, after saving the last show, and checking that the copy has all the files and that they play. It takes two hours. If there isn’t time, it’s better to move the reinstallation to Tuesday the 17th.
+> Aldo, I need you to decide today, Thursday the 12th, before 6 p.m., whether we show this film or the other one on Saturday. At 4 of the 8 points checked, the subtitle appears 6 seconds late: they’re the last four, from 0:58:15 on. Of the 45 people signed up, 38 need the subtitles, and like this the second half may be hard for them to follow. We don’t know why it happens or what the last 24 minutes are like, because nobody watched them. I recommend announcing this film, having Vilma correct the file on Friday and having all of it watched in the hall. If anything fails, we announce the change before noon on Saturday.
 
 **Technical report**
 
-> **What is being verified.** How many of the 7 backups from November 2 to 8, 2026 have files, and how many recordings does the last one with files cover?
+> **What is being verified.** At how many of the 8 points checked is the subtitle late, and in which part of the film are they?
 >
-> **Material.** `backup.log`, copied on Sunday the 8th at 10:00 a.m., and the `grabaciones` folder, looked at at the same time.
+> **Material.** The table from the test on Tuesday, November 10, 2026, done in the hall. The film runs for 2 hours.
 >
-> **Steps.**
-> 1. Open `backup.log`. You should see 7 lines, from November 2 to 8.
-> 2. In each one, read the number after *files copied*. Don’t use *status*: it says OK in all seven.
-> 3. Count the ones that have 0 and write down their dates.
-> 4. Find the last one with a number greater than 0 and compare it with the number of files in the folder.
+> **Steps.** A subtitle is late if it appears more than 2 seconds after the voice.
+> 1. Open the table. You should see 8 points, from 0:05:10 to 1:35:27.
+> 2. For each one, subtract the time the sentence is heard from the time the subtitle appears. Write down the seconds.
+> 3. Count the ones that come to more than 2 and write down their numbers.
+> 4. Write down the last point that’s on time and the first one that’s late.
 >
-> **Result.** 3 of 7 backups have 0 files: the 6th, 7th and 8th. The last one with files is from the 5th: 45. The folder has 48. 3 are missing. Of 5 files from that backup that were opened, 1 gave an error: `2026-10-20.wav`.
+> **Result.** The differences are 0, 0, 1, 0, 6, 6, 6 and 6 seconds. 4 of 8 are late: points 5 to 8. The last one on time is at 0:44:50 and the first late one, at 0:58:15.
 >
-> **What it doesn’t show.** Why it copied 0 files. What state the 40 that weren’t opened are in. Whether the original of `2026-10-20.wav` is damaged too.
+> **What it doesn’t show.** Why it falls behind. The exact moment it starts, between 0:44:50 and 0:58:15. What the film is like after 1:35:27. Whether correcting the file fixes it.
 
 ## How to check others
 
@@ -31,27 +31,27 @@ Your report can have another order, other words and another recommendation. Look
 
 | It has to be there | Why |
 |---|---|
-| The 6th, 7th and 8th copied 0 files | It’s the finding. “OK” doesn’t say that anything was copied |
-| 45 of 48 | It’s what the last backup with files covers |
-| 1 of 5 gave an error and 40 are still unopened | Without this, 45 looks like a safe number |
-| Reinstalling deletes the folder | It’s the impact: afterward there’s nowhere to get them from |
-| A measure before deleting | Aldo decides on Monday |
+| 4 of 8, the last four, 6 seconds | It’s the finding. “Half” alone doesn’t say that it’s the second part |
+| 38 of the 45 people need the subtitles | It’s the impact: whose screening it changes |
+| Nothing after 1:35:27 was checked | Without this, it looks as if the whole film was checked |
+| A measure with a date | Aldo decides today and the screening is on Saturday |
 
 | It can’t say | Why |
 |---|---|
-| “7 of 7 backups went well” | It copies the *status* and doesn’t look at how many files there are |
-| “They’ve failed since the disk was replaced,” as a cause | It happened at the same time. Nobody checked it. As a possibility to look into, it’s fine |
-| “20% of the recordings are damaged” | They’re 5 files and it doesn’t say how they were chosen |
-| “3 recordings were lost” | They’re still in the folder. They’d be lost on reinstalling |
+| “0 errors, so they’re fine” | The program looks at how the file is written. It doesn’t compare it with the film |
+| “It worked in the hall” | On Wednesday 30 minutes were watched, and the delay shows up later |
+| “The delay starts at exactly 0:58:15” | It starts somewhere between 0:44:50 and 0:58:15 |
+| “It was the new computer” | It happened around the same time. Nobody checked it. As a possibility to look into, it’s fine |
+| “Nobody is going to understand the film” | It’s 38 of 45, and the first part was on time at the points checked |
 
-**Other reports that work.** Someone can verify only “how many backups have files?” and answer 4 of 7. That works if they then say that none of them has all 48. Recommending a move to the 17th directly works too. In that case there’s one more thing to say: if the backups stay at 0, the one from Thursday the 5th gets deleted once seven newer ones have piled up. Waiting isn’t enough without copying the folder.
+**Other reports that work.** You can also recommend announcing the other film: its subtitles have already been watched all the way through. If you chose that one, say what is given up. Answering “they work for the first part and not for the second” is fine too, if you say how far was checked.
 
-**A fine detail.** If you recommend copying on Monday morning, that night’s recording is missing. It doesn’t invalidate your report: write it down and correct the time.
+**A fine detail.** If you recommended correcting the file and didn’t ask for the whole film to be watched, the fix still has to be checked. It doesn’t invalidate your report: write it down and add it.
 
-The window and the names of the other files stay out.
+The 60 chairs stay out: the 45 people fit, and that wasn’t in doubt.
 
 **If you ran out of time,** look at what you wrote first. With the result and its limit, the report is already useful. If you started with the material and didn’t get to the result, change the order next time.
 
-**If you didn’t see the zeros,** it’s not unusual: “OK” appears seven times. Write down at what point in the reading you could have found them.
+**If you stopped at “Errors: 0” or at Wednesday’s test,** it’s not unusual: both sound as if everything is fine. Write down which question would have helped you. For example: “what did this test look at, and how far?”
 
 > **Source:** the case and its analysis are our own.

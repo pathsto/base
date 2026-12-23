@@ -38,7 +38,7 @@
     },
     {
       "id": "final-4",
-      "enunciado": "Caso ficticio. Hoy es martes. De 30 auriculares, 6 no suenan. El viernes hay un taller con 26 personas y cada una necesita un par. Si se compran, tardan dos días en llegar. Escribí una frase con el impacto y otra con lo que hay que decidir y hasta cuándo.",
+      "enunciado": "Caso ficticio. Hoy es martes. De 30 auriculares, 6 no suenan. El viernes a la tarde hay un taller con 26 personas y cada una necesita un par. Si se compran, llegan a los dos días, a la mañana. Escribí una frase con el impacto y otra con lo que hay que decidir y hasta cuándo.",
       "tipo": "abierta",
       "respuesta_modelo": "Quedan 24 pares para 26 personas: si no se consiguen dos más, dos personas no van a poder hacer el taller. Hay que decidir a más tardar el miércoles si se compran dos pares o se piden prestados, porque tardan dos días en llegar.",
       "explicacion": "«Hay seis auriculares rotos» repite el hallazgo. «No se puede hacer el taller» dice de más. El plazo no está escrito: sale de restar los dos días al viernes. Si pusiste el jueves, llegarían el sábado. Si pusiste hoy, también vale: deja un día de margen."
@@ -66,20 +66,8 @@
       "id": "final-7",
       "enunciado": "Caso ficticio, sin ayuda. Un taller recibe inscripciones por un formulario. Alguien hizo 50 pruebas: 30 desde una computadora y 20 desde un celular. En 4 de las 20 del celular apareció «Listo» y la inscripción no se guardó. Desde la computadora se guardaron todas. No se sabe por qué. Hoy es lunes y la inscripción cierra el viernes. Hay 140 personas anotadas. Irene decide si se hace algo antes del cierre.\n\n1. Escribí el alcance y el impacto.\n2. Escribí para Irene un resumen de hasta cinco frases.\n3. ¿Qué hacés con cada cosa antes de publicar el informe: la tabla de las 50 pruebas, hecha con nombres inventados; una captura donde se ve el correo de Irene; la lista de las 140 personas?",
       "tipo": "abierta",
-      "respuesta_modelo": "1. Alcance: 4 de 20 pruebas desde un celular y 0 de 30 desde una computadora. Impacto: la persona cree que se anotó, no figura y puede quedarse sin lugar. 2. «Irene, necesito que decidas hoy si avisamos y damos otra forma de anotarse antes del viernes. En 4 de 20 pruebas desde un celular, el formulario dijo “Listo” y no guardó la inscripción. Desde una computadora se guardaron las 30. No sabemos a cuántas personas les pasó ni por qué: quien no quedó guardado no aparece entre las 140. Recomiendo publicar hoy un aviso para que cada persona confirme si está anotada, y tomar inscripciones también por teléfono hasta que se arregle». 3. La tabla se publica, aclarando que los nombres son inventados. La captura se recorta o se hace de nuevo. La lista no se publica.",
+      "respuesta_modelo": "1. Alcance: 4 de 20 pruebas desde un celular y 0 de 30 desde una computadora. Impacto: la persona cree que se anotó, no figura y puede quedarse sin lugar. 2. «Irene, necesito que decidas hoy si avisamos y damos otra forma de anotarse antes del viernes. En 4 de 20 pruebas desde un celular, el formulario dijo “Listo” y no guardó la inscripción. Desde una computadora se guardaron las 30. No sabemos a cuántas personas les pasó ni por qué: quien no quedó guardado no aparece entre las 140. Recomiendo publicar hoy un aviso para que cada persona confirme si está anotada, y tomar inscripciones también por teléfono hasta que se arregle». 3. La tabla se publica, aclarando que los nombres son inventados. La captura se recorta o se hace de nuevo. La lista no se publica. El informe se publica cuando el formulario esté arreglado y quien lo administra esté de acuerdo.",
       "explicacion": "No puede faltar que falla desde el celular, sobre cuántas pruebas, y que la persona ve «Listo». Tampoco que no se sabe a cuántas personas reales les pasó. «4 de 50» es correcto y esconde dónde está el problema. «Se perdió el 20 % de las inscripciones» toma una prueba como si fuera lo que pasó con la gente. Revisar las 140 no alcanza: ahí están justo las que sí se guardaron. También vale recomendar que se extienda la inscripción."
-    },
-    {
-      "id": "final-8",
-      "enunciado": "Caso ficticio. Tres diarios publican que un puente se cerró por una grieta. Los tres citan el mismo comunicado del municipio, y ninguno mandó a nadie a mirar. ¿Qué escribís?",
-      "tipo": "opcion",
-      "opciones": [
-        "«Tres fuentes distintas confirman que el puente se cerró por una grieta»",
-        "«No hay ningún dato sobre el motivo por el que se cerró el puente»",
-        "«El municipio dice que fue por una grieta; los tres diarios lo repiten»"
-      ],
-      "correcta": 2,
-      "explicacion": "Los tres diarios salen del mismo comunicado: hay un solo origen, contado tres veces. La primera opción cuenta notas y no observaciones. La segunda se va al otro extremo: hay un dato, lo que dijo el municipio. Nombrar quién lo dice permite buscar después el informe de quien revisó el puente."
     }
   ]
 }

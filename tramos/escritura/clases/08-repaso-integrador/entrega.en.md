@@ -1,5 +1,5 @@
 ---
-original: 969305ac20ca
+original: 2484b06eab92
 ---
 # Your closed report, and what’s left
 
@@ -16,7 +16,7 @@ Go back to what you wrote in the opening question about the reminders and the to
 
 ## Submit the closed report
 
-Use your own or the one about the rehearsal room. Replace real people’s data with codes. Don’t paste passwords or private addresses.
+Use your own or the one about the rehearsal room. If you already left it in the practice, don’t copy it: write down where it is and what you changed afterward. Replace real people’s data with codes. Don’t paste passwords or private addresses.
 
 - The technical version, or where to find it.
 - The corrected executive version, with the scope and the impact.
@@ -28,7 +28,7 @@ It doesn’t have to be published for you to submit this class.
 ## Describe the two rehearsals
 
 - **Live report:** how far I got in 35 minutes, how much more time I used and what was missing according to the list.
-- **Oral:** which path I used, a prediction with its result and the thing I changed between one round and the other. Don’t submit recordings.
+- **Oral:** which path I used, a prediction with its result and the thing I want to change, or that I changed if I did the second round. Don’t submit recordings.
 
 ## Write down what’s still left
 

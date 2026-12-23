@@ -12,9 +12,11 @@ En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos
 - **A solas, en voz alta.** Tapá las tarjetas y descubrí una por vez. Si querés, grabate para escucharte. La grabación es para vos: no se entrega ni se publica, y la podés borrar.
 - **Si no hablás o ahora no podés hacerlo en voz alta.** Contestá por escrito, con señas o con un lector de texto, con el mismo reloj y sin volver atrás a corregir.
 
-Las tres vías hacen lo mismo y valen igual como ensayo.
+Las tres vías hacen lo mismo y valen igual como ensayo. El oral también se puede dar por escrito en vivo o con otra modalidad equivalente y supervisada, si la necesitás. Avisá antes cuál.
 
 ## Prepararte (8 min)
+
+**Antes de poner el reloj, elegí la pregunta de otro tramo**, sin contestarla. El oral incluye preguntas de dos tramos anteriores. Si hiciste otro, abrí la autoevaluación final de una clase y elegí una con el dado. Si no, vas a usar la que está después de las tarjetas.
 
 Caso ficticio. Un centro de estudiantes imprime apuntes. Promete que cada pedido está listo **a las 24 horas o antes**. Los pedidos llegan por el mostrador o por un formulario. Esta es la lista de los que se pidieron del lunes 9 al jueves 12 de noviembre de 2026:
 
@@ -37,12 +39,12 @@ Berna coordina el centro y quiere saber cuántos pedidos se entregaron tarde y q
 
 Con el reloj, prepará en papel el resultado, el dato que lo respalda y un límite. Pueden ser palabras sueltas. Todavía no leas las tarjetas.
 
-## Primera vuelta (12 min)
+## Primera vuelta (13 min)
 
 1. **Resolver (3 min).** Contale a Berna el resultado y una conclusión.
 2. **Explicar (2 min).** Nombrá una decisión que tomaste al contar o al comparar, y qué alternativa descartaste.
 3. **Predecir y comprobar (3 min).** Tirá el dado y buscá el cambio. Decí un número y por qué. Recién después contá.
-4. **Contestar (4 min).** Tirá otra vez y buscá la pregunta. Después contestá la de otro tramo.
+4. **Contestar (5 min).** Tirá otra vez y buscá la pregunta. Después contestá la de otro tramo.
 
 | Dado | Cambio |
 |---|---|
@@ -56,7 +58,7 @@ Con el reloj, prepará en papel el resultado, el dato que lo respalda y un lími
 | 3 o 4 | «¿Cuántos van a llegar tarde la semana que viene?» |
 | 5 o 6 | «¿Por qué tardan los que tardan?» |
 
-**De otro tramo.** El oral incluye preguntas de dos tramos anteriores. Si hiciste otro, abrí la autoevaluación final de una clase, elegí una pregunta con el dado y contestala. Si no, usá esta, de Pensamiento crítico: «Dos estudiantes cuentan que el formulario pierde pedidos. A las dos se lo dijo la misma persona. ¿Cuántas observaciones tenés y qué le escribís a Berna?».
+**De otro tramo**, si no elegiste una. Es de Pensamiento crítico: «Dos estudiantes cuentan que el formulario pierde pedidos. A las dos se lo dijo la misma persona. ¿Cuántas observaciones tenés y qué le escribís a Berna?».
 
 ## Comparate (5 min)
 
@@ -69,9 +71,11 @@ Contestá con lo que dijiste, no con lo que quisiste decir. Si alguien te escuch
 - ¿Contesté lo que me preguntaron?
 - ¿Dije «no lo sé» donde no lo sabía, y cómo averiguarlo?
 
-Elegí **una sola cosa** para cambiar.
+Elegí **una sola cosa** para cambiar la próxima vez.
 
-## Segunda vuelta (10 min)
+## Segunda vuelta, si querés
+
+Es opcional: lleva unos 9 minutos, que no están contados en la clase. Hacela **antes de abrir la resolución**, que muestra lo que da cada cambio. Puede ser otro día.
 
 Repetí con un cambio y una pregunta que no te hayan tocado. Empezá directo por la predicción. Fijate si cambió lo que elegiste.
 
@@ -79,8 +83,8 @@ Si te quedaste sin palabras, anotá en qué movimiento fue y probá solo ese otr
 
 ## Contrastá (5 min)
 
-En el campo de práctica dejá qué vía usaste, tus dos predicciones con su resultado, lo que contestaste y la cosa que cambiaste. No subas grabaciones. Después abrí la resolución.
+En el campo de práctica dejá qué vía usaste, tu predicción con su resultado, lo que contestaste y la cosa que querés cambiar. Si hiciste la segunda vuelta, contá si cambió. No subas grabaciones. Después abrí la resolución.
 
-**Para retomar**, guardá lo que anotaste. Otro día, repetilo con el cambio y la pregunta que te quedaron.
+**Para retomar**, guardá lo que anotaste. Si dejás la segunda vuelta para otro día, dejá también la resolución sin abrir.
 
 > **Fuente:** el caso, las tarjetas y la lista son propios. Los movimientos salen de la evaluación de este tramo.

@@ -13,7 +13,7 @@ Recuperá lo que escribiste en la pregunta previa sobre los recordatorios y el t
 
 ## Entregá el informe cerrado
 
-Usá el tuyo o el de la sala de ensayo. Reemplazá por códigos los datos de personas reales. No pegues contraseñas ni direcciones privadas.
+Usá el tuyo o el de la sala de ensayo. Si ya lo dejaste en la práctica, no lo copies: anotá dónde está y qué cambiaste después. Reemplazá por códigos los datos de personas reales. No pegues contraseñas ni direcciones privadas.
 
 - La versión técnica, o dónde encontrarla.
 - La versión ejecutiva corregida, con el alcance y el impacto.
@@ -25,7 +25,7 @@ No hace falta que esté publicado para entregar esta clase.
 ## Contá los dos ensayos
 
 - **Informe en vivo:** hasta dónde llegué en 35 minutos, cuánto más usé y qué me faltó según la lista.
-- **Oral:** qué vía usé, una predicción con su resultado y la cosa que cambié entre una vuelta y la otra. No entregues grabaciones.
+- **Oral:** qué vía usé, una predicción con su resultado y la cosa que quiero cambiar, o que cambié si hice la segunda vuelta. No entregues grabaciones.
 
 ## Anotá lo que todavía falta
 

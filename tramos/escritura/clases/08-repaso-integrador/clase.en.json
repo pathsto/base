@@ -1,5 +1,5 @@
 {
-  "original": "fceeeb8f80fc",
+  "original": "a2322274589e",
   "titulo": "Integrative review",
   "saber_antes": [
     "From class 1 of this stage: finding in an advisory in English the product, the fixed version and the condition that limits each fact.",
@@ -39,7 +39,7 @@
   "pasos": {
     "previa": {
       "titulo": "Before you read, on your own · 7 min",
-      "texto": "Fictional situation. A club’s system made two mistakes. It sent 300 members a reminder that says the meeting starts at 7:00 p.m., and it starts at 7:30. It deleted 2 members’ registration for the tournament, which closes today. In fifteen minutes you’re talking to whoever decides. Which one do you bring up first, and why? Write up to four sentences. Then write down what you’d look at before publishing that report on the internet."
+      "texto": "Fictional situation. A club’s system made two mistakes. It sent 300 members a reminder that says tomorrow’s meeting starts at 7:30 p.m. It starts at 7:00, and the first thing is the only vote on the membership fee. It registered 2 members twice for the tournament, and that can be corrected until tomorrow. In fifteen minutes you’re talking to whoever decides. Which one do you bring up first, and why? Write up to four sentences. Then write down what you’d look at before publishing that report on the internet."
     },
     "repaso": {
       "titulo": "Review of earlier classes · 8 min"
@@ -63,22 +63,22 @@
       "titulo": "Recall without looking · 6 min"
     },
     "practica": {
-      "titulo": "The advisory and your report · 105 min"
+      "titulo": "The advisory and your report · 110 min"
     },
     "practica-2": {
       "titulo": "A live report · 45 min"
     },
     "practica-3": {
-      "titulo": "Oral rehearsal · 40 min"
+      "titulo": "Oral rehearsal · 31 min"
     },
     "error": {
       "titulo": "The notes before publishing · 20 min"
     },
     "final": {
-      "titulo": "New cases from the whole stage · 35 min"
+      "titulo": "New cases from the whole stage · 30 min"
     },
     "entrega": {
-      "titulo": "Your closed report, and what’s left · 20 min"
+      "titulo": "Your closed report, and what’s left · 15 min"
     }
   }
 }

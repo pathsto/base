@@ -1,11 +1,11 @@
 # Alcance e impacto (8 min)
 
-Esta es la última clase del tramo. Vas a cerrar tu informe, escribir otro con reloj y ensayar el oral. Lleva unas cinco horas y media. Podés repartirla en cuatro sesiones:
+Esta es la última clase del tramo. Vas a cerrar tu informe, escribir otro con reloj y ensayar el oral. Lleva unas cinco horas y cuarto. Podés repartirla en cuatro sesiones:
 
 - Hasta el tercer chequeo: 64 minutos.
-- El aviso y tu informe: 105 minutos, o 40 y 65 si cortás después del aviso.
-- El informe en vivo y el ensayo del oral: 85 minutos, o 45 y 40.
-- Las notas con errores, los casos nuevos y la entrega: 75 minutos.
+- El aviso y tu informe: 110 minutos, o 40 y 70 si cortás después del aviso.
+- El informe en vivo y el ensayo del oral: 76 minutos, o 45 y 31.
+- Las notas con errores, los casos nuevos y la entrega: 65 minutos.
 
 Empezamos por dos preguntas que se mezclan seguido:
 
@@ -33,7 +33,7 @@ El orden no sale del número más grande ni de la palabra más fuerte. Sale de j
 
 ## La palabra «Impact» en un aviso
 
-Los avisos de seguridad de Mozilla traen un nivel: *critical*, *high*, *moderate* o *low*. Según su clave, el nivel describe **qué permite hacer la falla**. *Low*, por ejemplo, es para fallas menores, como «minor data leaks», fugas chicas de datos.
+Los avisos de seguridad de Mozilla traen un nivel: *critical*, *high*, *moderate* o *low*. Según su clave, el nivel combina **qué permite hacer la falla** y **qué hace falta para que ocurra**. *Moderate*, por ejemplo, es para fallas que serían más graves si no pidieran una configuración poco común o pasos complicados o improbables. *Low* es para fallas menores, como «minor data leaks», fugas chicas de datos.
 
 El nivel no dice:
 
