@@ -35,7 +35,7 @@ En la primera fila, el valor p es alto porque hay pocas personas: con 10 y 10, e
 
 ## No hay un número mágico
 
-Vas a leer que un resultado «es significativo» si el valor p es menor que 5 de cada 100. Es una costumbre de muchas disciplinas, y cada una puede elegir otro límite. Un 4,9 y un 5,1 dicen casi lo mismo, aunque caigan de distinto lado.
+Vas a leer que un resultado «es significativo» (*statistically significant*) si el valor p es menor que 5 de cada 100. Es una costumbre de muchas disciplinas, y cada una puede elegir otro umbral. Un 4,9 y un 5,1 dicen casi lo mismo, aunque caigan de distinto lado.
 
 Además, «significativo» no quiere decir importante. El valor p no dice si la diferencia es grande ni si vale lo que cuesta.
 

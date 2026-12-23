@@ -31,7 +31,7 @@ La manera de contar es la misma: tabla por tabla, filas por columnas. Cambian lo
 
 **Pasos que acá faltan.** Los modelos reales hacen varias atenciones a la vez y apilan muchos bloques de atención y unidades. Dividen las comparaciones por un número fijo, que depende del largo de la key, antes de pasarlas a pesos. Vuelven a sumar la entrada después de las unidades y ajustan la escala de los vectores entre paso y paso. Suelen usar potencias de *e*, un número cercano a 2.718, en lugar de 2, y muchos meten la posición de otra manera.
 
-**Otros nombres.** En otros textos vas a ver *embedding* por el vector de un token, *logits* por los puntajes, *softmax* por pasarlos a partes que suman 1 y *bias* por el umbral con el signo cambiado.
+**Otros nombres.** En otros textos vas a ver *embedding* por el vector de un token, *logits* por los puntajes, *softmax* por pasarlos a partes que suman 1, *ReLU* por el recorte que deja en 0 lo negativo y *bias* por el umbral con el signo cambiado.
 
 ## Cuándo cuenta el orden
 
@@ -46,4 +46,4 @@ Suponé que se intercambian dos palabras anteriores a la última. **Sin posició
 - Sumar la posición permite que el orden cuente. No asegura que cuente siempre: depende de las tablas.
 - Son parámetros los números guardados en las tablas, también los que valen 0. Los pesos de la atención se calculan con cada texto.
 
-> **Fuentes:** el conteo tabla por tabla adapta [Dive into Deep Learning, §5.1.5.2](https://d2l.ai/chapter_builders-guide/model-construction.html), y lo que pasa sin posición, [§10.4.1](https://d2l.ai/chapter_attention/positional-information.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, tamaños y ejemplos propios. Los tamaños de GPT-2 XL, que faltan datos de modelos comerciales y las piezas que acá no están salen de [Speech and Language Processing, §§7.1, 7.2, 7.4, 7.5 y 7.8](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace. La multiplicación, 50 000 × 1600, es propia.
+> **Fuentes:** el conteo tabla por tabla adapta [Dive into Deep Learning, §5.1.5.2](https://d2l.ai/chapter_builders-guide/model-construction.html), y lo que pasa sin posición, [§10.4.1](https://d2l.ai/chapter_attention/positional-information.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, tamaños y ejemplos propios. El nombre *ReLU* está en [§4.1.2.2](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html) del mismo libro. Los tamaños de GPT-2 XL, que faltan datos de modelos comerciales y las piezas que acá no están salen de [Speech and Language Processing, §§7.1, 7.2, 7.4, 7.5 y 7.8](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace. La multiplicación, 50 000 × 1600, es propia.

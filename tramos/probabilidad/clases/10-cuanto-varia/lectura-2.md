@@ -12,7 +12,7 @@ Sumamos todos los aciertos y los repartimos entre las tandas:
 
 ## Después, cuánto se apartan
 
-Una tanda con 3 aciertos quedó a 0,2 del promedio. Una con 0, a 2,8. ¿Cuánto es lo habitual? El **desvío estándar** (*standard deviation*) lo resume en cuatro pasos:
+Una tanda con 3 aciertos quedó a 0,2 del promedio. Una con 0, a 2,8. ¿Cuánto es lo habitual? El **desvío estándar** (*standard deviation*), o desviación estándar, lo resume en cuatro pasos:
 
 1. Medir a qué distancia del promedio queda cada resultado.
 2. Elevar esa distancia al cuadrado, es decir, multiplicarla por sí misma.

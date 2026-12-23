@@ -1,7 +1,7 @@
 {
   "id": "probabilidad/10",
   "titulo": "Cuánto varía lo que se repite",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "saber_antes": [
     "Pasar de «7 de cada 10» a 0,7 y multiplicar decimales con una calculadora que tenga raíz cuadrada.",

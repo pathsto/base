@@ -1,5 +1,5 @@
 {
-  "original": "b341e38b7c80",
+  "original": "53c130b3d57d",
   "titulo": "The whole model and its parameters",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, an `if` and a dictionary. Reading a list by place is introduced in the practice.",
@@ -66,7 +66,7 @@
       "titulo": "Stored or calculated (7 min)"
     },
     "practica": {
-      "titulo": "One token from start to finish (145 min)"
+      "titulo": "One token from start to finish (155 min)"
     },
     "error": {
       "titulo": "Notes on a model of colors (20 min)"

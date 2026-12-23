@@ -1,5 +1,5 @@
 ---
-original: d041bfc09942
+original: 50225093f7c3
 ---
 # To compare your calculations
 
@@ -46,9 +46,9 @@ The **exact value** comes from counting all the deals: 269,152 out of 2,704,156,
 | 20 shuffles | from 0 to 5: from 0% to 25% |
 | 1,000 shuffles | from 81 to 118: from 8.1% to 11.8% |
 
-Compare your five repetitions with the second row. They all come from the same 24 data points. What moves around is the approximation, not what the people did.
+Compare your five repetitions with the second row. Your predictions are there too: with 1,000 shuffles, the percentage changes less from one batch to the next than with 20. They all come from the same 24 data points. What moves around is the approximation, not what the people did.
 
-**If you got close to 50 out of 1,000**, you counted only the shuffles in favor of A. The exact value for a single side is 4.98%, half. Look at what happens if someone uses 5% as a border: with one side it “passes” and with both it doesn't, and the data are the same. That's why the side is decided beforehand.
+**If you got close to 50 out of 1,000**, you counted only the shuffles in favor of A. The exact value for a single side is 4.98%, half. Look at what happens if someone uses 5% as a cutoff: with one side it “passes” and with both it doesn't, and the data are the same. That's why the side is decided beforehand.
 
 **If you got close to 12 out of 1,000**, you used “greater than 5” and left out the ones that give exactly 5.
 
@@ -93,4 +93,4 @@ What doesn't hold up is saying that A was proven to be better, or that it was pr
 
 The smaller p-value is in the report with the worse design. If you believed the ice cream shop more because 4 is less than 5, that's the mistake this part was looking for.
 
-> **Source:** the data in part 4 come from [Statistical Thinking for the 21st Century, §9.3.5.4](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 2.0, link only, and from [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The other calculations and batches come from our own programs.
+> **Source:** the data in part 4 come from [Statistical Thinking for the 21st Century, §9.3.5.4](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 4.0, link only, and from [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The other calculations and batches come from our own programs.

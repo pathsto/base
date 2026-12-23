@@ -43,9 +43,9 @@ El **valor exacto** sale de contar todos los repartos: 269.152 de 2.704.156, o s
 | 20 mezclas | de 0 a 5: de 0 % a 25 % |
 | 1000 mezclas | de 81 a 118: de 8,1 % a 11,8 % |
 
-Compará tus cinco repeticiones con la segunda fila. Todas salen de los mismos 24 datos. Lo que baila es la aproximación, no lo que hicieron las personas.
+Compará tus cinco repeticiones con la segunda fila. Ahí están también tus predicciones: con 1000 mezclas, el porcentaje cambia menos de una tanda a otra que con 20. Todas salen de los mismos 24 datos. Lo que baila es la aproximación, no lo que hicieron las personas.
 
-**Si te dio cerca de 50 de 1000**, contaste solo las mezclas a favor de A. El valor exacto de un solo lado es 4,98 %, la mitad. Fijate qué pasa si alguien usa el 5 % como frontera: con un lado «pasa» y con los dos, no, y los datos son los mismos. Por eso el lado se decide antes.
+**Si te dio cerca de 50 de 1000**, contaste solo las mezclas a favor de A. El valor exacto de un solo lado es 4,98 %, la mitad. Fijate qué pasa si alguien usa el 5 % como umbral: con un lado «pasa» y con los dos, no, y los datos son los mismos. Por eso el lado se decide antes.
 
 **Si te dio cerca de 12 de 1000**, usaste «mayor que 5» y dejaste afuera las que dan justo 5.
 

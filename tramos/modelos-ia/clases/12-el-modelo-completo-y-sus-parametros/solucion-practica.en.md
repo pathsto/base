@@ -1,5 +1,5 @@
 ---
-original: 3e2fbe9ef1fa
+original: c62c7e91a0ea
 ---
 # One token, forty parameters
 
@@ -46,6 +46,8 @@ The table works for both sentences. Each token takes the same key, the same valu
 It does not show: that this happens with any table. That comes from the reason, that the sum does not depend on the order, and it holds for a model with a single block.
 
 ## 3. With the program
+
+**Where each calculation is:** the weights, in comment 2; the vector of `first`, in 3, where `total_sum` starts with `last`; the unit set to 0, in 4.
 
 **The three parts:** `positions[place][1]`, `query` and `value`.
 
