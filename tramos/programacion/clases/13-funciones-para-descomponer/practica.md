@@ -16,7 +16,7 @@ Tu programa se envía a su servidor, así que no escribas datos personales. Si a
 
 **Antes de correr** escribí qué sale y qué te haría cambiar de idea. **Al comparar**, pará en la primera diferencia y no borres tu predicción. Cerrá cada parte con algo que tus pruebas no demuestran.
 
-**Podés hacer la clase en dos sesiones.** Cortá al terminar la parte 2.
+**Podés hacer la clase en varias sesiones.** Los mejores lugares para cortar son tres: antes de empezar esta práctica, al terminar la parte 2 y al terminar la parte 5, antes del error plantado.
 
 ## 1. Predecí y corré (30 min)
 
@@ -56,7 +56,7 @@ Copiá la tabla y seguila hasta que salga la primera línea.
 
 ## 2. Investigá qué cambia afuera (30 min)
 
-`append` agrega un valor al final de una lista. Si `caja` se refiere a `[1, 2]`, después de `caja.append(3)` esa misma lista es `[1, 2, 3]`.
+`append` agrega un elemento al final de la lista, como en la clase 12.
 
 ```python
 def recargo(monto):
@@ -115,13 +115,13 @@ def sumar(minutos):
 
 - Escribí tu orden de cada juego y predecí qué sale. Después corré.
 - En el juego A, ¿qué sale si usás la tira que sobra en lugar de la que corresponde?
-- En el juego B, hacé un punto por cada función y uno por cada una de las dos líneas sin correr. Dibujá flechas hacia lo que cada punto necesita para cumplirse.
+- En el juego B, hacé un punto por cada función y uno por cada una de las otras dos líneas sin espacios adelante: la que empieza con `total =` y la del `print`. Dibujá flechas hacia lo que cada punto necesita para cumplirse.
 - Decí si cada juego admite un solo orden. Si admite más, escribilos todos. En el B, usá las flechas para justificarlo.
 - Probá `aviso` sola con 60 y con 61.
 
 **Para retomar:** pegá o copiá los órdenes que sirvieron.
 
-## 4. Modificá y dividí tu plan (40 min)
+## 4. Modificá y dividí tu plan (45 min)
 
 **Modificá.** En el juego B, el límite de 60 está fijo. Hacé que `aviso` lo reciba como segundo parámetro, `limite`. Cambiá también la llamada para que salga lo mismo que antes. Probá `aviso(60, 60)`, `aviso(61, 60)` y `aviso(61, 90)`.
 
@@ -131,15 +131,13 @@ def sumar(minutos):
 - Cuántas ventas fueron de 1000 o más.
 - El premio para quienes vendieron: 500 por cada una de esas ventas. Si en total se juntó menos de 5000, el premio es 0.
 
-Para contar, empezá un nombre en 0 y sumale 1 cada vez que se cumpla la condición. Por ejemplo, con `cuantas = 0` antes del `for`, adentro va un `if` y debajo `cuantas = cuantas + 1`.
-
 1. **Plan.** Antes de escribir Python, anotá cada función en un renglón: nombre, qué recibe y qué devuelve. Dibujá las flechas.
-2. **Pruebas a mano.** Para cada función, dos llamadas con el valor que esperás. Buscá los bordes: 1000 y 5000.
+2. **Pruebas a mano.** Para cada función, dos llamadas con el valor que esperás. Buscá los bordes: 1000 y 5000. Para la que cuenta, poné en la misma lista una venta de 999 y una de 1000. Para la que suma, incluí una venta chica.
 3. **Cada parte sola.** Escribí una función, probala y recién después pasá a la siguiente. Empezá por una que no necesite a otras. Si una prueba da distinto, no sigas: rehacé esa función con lápiz, línea por línea, con el mismo valor.
-4. **Todo junto.** Corré el programa con `[1000, 2500, 1500]`, con `[1000, 2500, 1499]` y con `[]`. Predecí las nueve salidas.
+4. **Todo junto.** Corré el programa con `[1000, 3001, 999]`, con `[1000, 3000, 999]` y con `[]`. Predecí las nueve salidas.
 5. **Con lápiz.** ¿Cuántas veces recorre la lista tu programa? ¿Cuántas visitas son con 4 ventas? ¿Y con 8?
 
-Alguien quiere agregar dos funciones a su plan: `es_grande(venta)`, que devuelve `venta >= 1000`, y `por_venta()`, que devuelve 500. Decidí qué harías con cada una y por qué.
+Alguien quiere agregar a su plan `es_grande(venta)`, que devuelve `venta >= 1000`. Decidí qué harías y por qué.
 
 **Para retomar:** guardá tu plan, tus flechas y tus pruebas. Usá una hoja limpia para el último encargo.
 
@@ -163,6 +161,6 @@ El informe dice: «Probé `estadia` sola con 2 noches y 5 personas, y `descuento
 
 Autorizá, rechazá o poné una condición. Entregá lo que firmarías, con tu evidencia y su límite.
 
-**Para retomar:** guardá el dictamen antes de abrir las soluciones. Dejá escrito qué esperás que la solución confirme o contradiga.
+**Para retomar:** guardá el dictamen antes de abrir las soluciones. Si cortás acá, la próxima sesión empieza con el error plantado. Dejá escrito qué esperás que la solución confirme o contradiga.
 
 Lo que hacen `append` y el `+` entre listas se explica con palabras propias a partir de [El tutorial de Python, sección 3.1.3](https://docs.python.org/es/3.14/tutorial/introduction.html#lists), de la Python Software Foundation. Solo enlace. Los programas, datos y encargos son propios. De Python Tutor, de Philip Guo, solo se describe el uso.

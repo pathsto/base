@@ -2,7 +2,7 @@
 
 Caso ficticio. Una imprenta arma cuadernillos. Quiere saber cuántos ganchos usa un pedido: 1 por cuadernillo, o 2 si tiene 40 páginas o más. Conoce las páginas de cada capítulo y la cantidad de copias.
 
-Los capítulos llegan en una **lista**: varios valores en orden, entre corchetes, como `[15, 20, 5]`. Para recorrerla, `for p in capitulos:` cumple las líneas corridas una vez por cada valor, y en cada vuelta `p` se refiere al que toca.
+Los capítulos llegan en una lista, como `[15, 20, 5]`, y se recorren con el `for` de la clase 12.
 
 ```python
 def sumar(capitulos):
@@ -31,7 +31,9 @@ pedido → sumar
 pedido → ganchos
 ```
 
-Eso es un **grafo de dependencias**. `sumar` y `ganchos` no necesitan a ninguna otra, así que se pueden probar primero. `pedido` va al final. Entre `sumar` y `ganchos` no hay flecha: `ganchos` recibe un número y no le importa quién lo calculó.
+Eso es un **grafo de dependencias** (*dependency graph*). Acá la flecha quiere decir «llama a». En otro grafo puede querer decir «si falla, afecta a», y entonces va al revés. Antes de leer un grafo, fijate qué dice su flecha.
+
+`sumar` y `ganchos` no necesitan a ninguna otra, así que se pueden probar primero. `pedido` va al final. Entre `sumar` y `ganchos` no hay flecha: `ganchos` recibe un número y no le importa quién lo calculó.
 
 ## Probar cada parte sola
 
@@ -42,10 +44,11 @@ Eso es un **grafo de dependencias**. `sumar` y `ganchos` no necesitan a ninguna 
 | `ganchos(39)` | 1 |
 | `ganchos(40)` | 2 |
 | `pedido([15, 20, 5], 3)` | 6 |
+| `pedido([15, 20], 3)` | 3 |
 
 Para probar el borde de `ganchos` escribís 40 y listo. Si todo estuviera junto, tendrías que inventar capítulos que sumen 40. Y si algo da mal, sabés en qué función buscar primero.
 
-La última fila hace falta igual. Las dos partes pueden estar bien y la unión, mal: por ejemplo, si `pedido` le pasara las copias a `ganchos` en lugar de las páginas.
+Las dos filas de `pedido` hacen falta igual, porque las partes pueden estar bien y la unión, mal. Si `pedido` le pasara a `ganchos` las copias en lugar de las páginas, la primera daría 3 en lugar de 6. Si contara juntas las páginas de las tres copias, esa daría bien, pero con `[15, 20]` saldría 6 en lugar de 3.
 
 ## Cuándo una función está de más
 
@@ -85,4 +88,4 @@ Caso ficticio. Un cine abre otra sala si las entradas vendidas en el día llegan
 - Los nombres creados adentro no existen afuera.
 - Probá cada parte sola, empezando por las que no necesitan a otras. Después probá la unión.
 
-El `for` y las listas se explican con palabras propias a partir de [El tutorial de Python, secciones 3.1.3](https://docs.python.org/es/3.14/tutorial/introduction.html#lists) [y 4.2](https://docs.python.org/es/3.14/tutorial/controlflow.html#for-statements), de la Python Software Foundation. Solo enlace. El grafo de dependencias y las razones para partir son una adaptación de colaboradores de Wikipedia, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) y [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: resumen, criterios para no partir de más, programas, tabla y ejemplos propios.
+El grafo de dependencias y las razones para partir son una adaptación de colaboradores de Wikipedia, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) y [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: resumen, criterios para no partir de más, programas, tabla y ejemplos propios.

@@ -1,15 +1,15 @@
 {
-  "original": "9eed40d563bb",
+  "original": "939b005b852b",
   "preguntas": {
     "rep-1": {
-      "enunciado": "Fictional case. A game gives a medal according to the points.\n\n```python\npoints = 90\nif points >= 50:\n    medal = \"bronze\"\nelif points >= 80:\n    medal = \"gold\"\nelse:\n    medal = \"none\"\nprint(medal)\n```\n\nWhat comes out? What would you change so that 90 gives `gold` and 60 still gives `bronze`?",
-      "respuesta_modelo": "`bronze` comes out. `90 >= 50` gives `True`, that branch is carried out and the other condition is not looked at. You have to ask about 80 first and about 50 after that.",
-      "explicacion": "`bronze` comes out. `90 >= 50` gives `True`, that branch is carried out and the other condition is not looked at. You have to ask about 80 first and about 50 after that. Answering `gold` is choosing the condition that best describes the 90. Python keeps the first one that holds. It also works if the first condition says `points >= 50 and points < 80`. In this class you will see another way of cutting a path short before reaching the lines below."
+      "enunciado": "Fictional case. A till notes three sales.\n\n```python\ntotal = 0\nfor v in [40, 0, 25]:\n    total = 0\n    total = total + v\nprint(total)\n```\n\nWhat comes out? Which line would you remove so that it gives the sum?",
+      "respuesta_modelo": "`25` comes out, the last sale. Line 3 wipes the sum on every round. Without it, `65` comes out. Line 1 has to stay: if you remove that one, the result is still 25.",
+      "explicacion": "`25` comes out, the last sale. Line 3 wipes the sum on every round. Without it, `65` comes out. Line 1 has to stay: if you remove that one, the result is still 25. Answering `65` is reading what the program meant to do and not what it does. The two `total = 0` lines are written the same, but one is carried out once and the other, three times. Today you will write sums and counts inside functions, and there too it matters where each one starts."
     },
     "rep-2": {
       "enunciado": "Fictional case.\n\n```python\nbase = 20\ncopy = base\ncopy = copy + 1\nprint(base, copy)\n```\n\nWhat comes out? How many names refer to the 20 after line 2 and how many after line 3?",
       "respuesta_modelo": "`20 21` comes out. After line 2, two: `base` and `copy` refer to the same 20. After line 3, one: `copy` moved to a 21 and `base` stayed where it was.",
-      "explicacion": "`20 21` comes out. After line 2, two: `base` and `copy` refer to the same 20. After line 3, one: `copy` moved to a 21 and `base` stayed where it was. Answering `21 21` assumes that the two names were tied together. Assigning moves a single name, the one on the left. When a function receives a value something similar happens, and there you will draw these arrows again."
+      "explicacion": "`20 21` comes out. After line 2, two: `base` and `copy` refer to the same 20. After line 3, one: `copy` moved to a 21 and `base` stayed where it was. Answering `21 21` assumes that the two names were tied together. Making a name refer to something else moves only that name. When a function receives a value something similar happens, and there you will draw these arrows again."
     },
     "rep-3": {
       "enunciado": "Fictional case. You have to say in how many ways 13 cents can be paid with stamps of 3 and of 7, regardless of the order. Someone breaks the problem in two: the ways that use some 3 and the ways that use some 7. They find one in each part, add them and answer 2. Is that right? If not, how would you split it?",

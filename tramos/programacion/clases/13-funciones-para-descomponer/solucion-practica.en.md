@@ -1,5 +1,5 @@
 ---
-original: 434496e1cfc4
+original: dc22485702c7
 ---
 # What goes in, what comes back and what depends on what
 
@@ -38,7 +38,7 @@ B: None
 500
 ```
 
-The function shows the sum and returns `None`. The `1400` comes out first, because Python has to finish the call before carrying out the `print` outside.
+The function shows the result and returns `None`. The `1400` comes out first, because Python has to finish the call before carrying out the `print` outside.
 
 **With `total(10)`** `A: 1400` comes out and it stops on line 10:
 
@@ -59,10 +59,10 @@ It does not show: what happens with negative quantities. The request does not sa
 | Just when `note_down(orders)` starts | `orders` and `items` go to the same list |
 | Just when line 2 finishes, in the call on line 8 | `bill` is still at the 300; `amount` moved to a 350 |
 
-When each call starts, the parameter refers to the same object as the argument. Class 10 showed it with two names: assigning one name to another does not make a second 40. What comes next is different:
+When each call starts, the parameter refers to the same object as the argument. Class 10 showed it with two names: `copy = bookings` does not make another 40. Class 12 showed it with a list. What comes next is different:
 
-- Line 2 is an **assignment**. It works out a 350 and moves the arrow of `amount`. The 300 does not change and `bill` is still there.
-- Line 5 **assigns nothing**. It changes the list from the inside. Since `orders` refers to that same list, the change is seen from outside.
+- Line 2 **moves a name**. It works out a 350 and the arrow of `amount` goes to that number. The 300 does not change and `bill` is still there.
+- Line 5 does not move any arrow: it **changes the object**. The list changes on the inside. Since `orders` refers to that same list, the change is seen from outside.
 
 **For `350` to come out:** line 8 becomes `bill = surcharge(bill)`. Changing line 10 to `print(surcharge(bill))` also works.
 
@@ -70,7 +70,7 @@ When each call starts, the parameter refers to the same object as the argument. 
 
 **With `items = items + [50]`** the last output is `[100, 200]`. `+` makes another list and the assignment moves only `items`. It is the same thing that happened with `amount`.
 
-**The corrected sentence:** “In both cases, the parameter refers to the same object as the argument. Assigning inside changes nothing outside. Changing a list from the inside does. A number cannot be changed from the inside.”
+**The corrected sentence:** “In both cases, the parameter refers to the same object as the argument. Making the name inside refer to something else changes nothing outside. Changing the object on the inside, with `append` or with `count[key] = value`, does. A number cannot be changed on the inside.”
 
 It does not show: that it is always better to avoid `append` inside a function. It shows that you have to know whether the function changes what it receives.
 
@@ -87,7 +87,7 @@ def fine(days):
 print(fine(7), fine(10))
 ```
 
-In the other, `extra = days - 7` goes before the `if`. The sum is always done, even if sometimes it is not used, and the result is the same. The line with the call always goes last, because before that `fine` does not exist.
+In the other, `extra = days - 7` goes before the `if`. The calculation is always done, even if sometimes it is not used, and the result is the same. The line with the call always goes last, because before that `fine` does not exist.
 
 `    print(extra * 20)` is left over. In place of the `return`, `60` and then `0 None` come out.
 
@@ -156,7 +156,7 @@ def prize(total, big):
     if total < 5000:
         return 0
     return big * 500
-sales = [1000, 2500, 1500]
+sales = [1000, 3001, 999]
 total = add_up(sales)
 big = count_big(sales)
 print(total)
@@ -168,7 +168,7 @@ No function calls another: there are no arrows between them. The lines at the en
 
 | Call | Returns |
 | --- | --- |
-| `add_up([1000, 2500, 1500])` | 5000 |
+| `add_up([1000, 3001, 999])` | 5000 |
 | `add_up([])` | 0 |
 | `count_big([999, 1000])` | 1 |
 | `count_big([])` | 0 |
@@ -177,27 +177,26 @@ No function calls another: there are no arrows between them. The lines at the en
 
 | List | Collected | Sales of 1000 or more | Prize |
 | --- | --- | --- | --- |
-| `[1000, 2500, 1500]` | 5000 | 3 | 1500 |
-| `[1000, 2500, 1499]` | 4999 | 3 | 0 |
+| `[1000, 3001, 999]` | 5000 | 2 | 1000 |
+| `[1000, 3000, 999]` | 4999 | 2 | 0 |
 | `[]` | 0 | 0 | 0 |
 
-**In pencil:** this split goes through the list twice. With 4 sales that is 8 visits and with 8, 16. If the list doubles, so do the visits. A single function that adds and counts on the same pass would make 4 and 8.
+The sale of 999 is there on purpose. Without it, a program that counts every sale, or that adds up only the big ones, would look right.
+
+**In pencil:** this split goes through the list twice. With 4 sales that is 8 visits and with 8, 16. If the list doubles, so do the visits. A single function that adds and counts in the same round would make 4 and 8.
 
 **Your split can be another one.** For example, `prize(sales)` can call `add_up` and `count_big`. It is valid, it has two arrows and it goes through the list four times if the other two results are also asked for outside. To check yours:
 
 1. It gives the nine outputs in the table.
 2. Each function can be described in one sentence that says what it receives and what it returns.
 3. The ones that others need return their result with `return`. Showing it is not enough.
-4. Each function uses only its parameters and what it creates inside. That way it is tested on its own.
-5. Your tests for each function include the boundaries that belong to it: 1000 for the one that counts and 5000 for the one with the prize.
+4. Each function uses only its parameters, what it creates inside and the functions it calls. It is tested on its own, or after the ones it needs.
+5. Your tests for each function include the boundaries that belong to it: 999 and 1000 for the one that counts, and 4999 and 5000 for the one with the prize. The one that adds up is tested with some small sale.
 6. The number of times you noted for going through the list matches the `for` loops that are carried out.
 
-A program with a single function or with none can get the nine outputs right. It meets the request, but not the instruction to test each part on its own.
+A program with a single function or with none can also give the nine outputs. In that case it passes these tests, but it does not meet the instruction to test each part on its own.
 
-**The two proposed functions:**
-
-- `per_sale()` is one too many. It receives nothing, always returns 500 and makes you look somewhere else for a number that is understood where it is. If you want the 500 to have a name, a variable inside `prize` is enough.
-- `is_big(sale)` can be defended or discarded. For: the boundary of 1000 stays in one place and is tested with two numbers, without making lists. Against: it is a comparison that already reads well in the `if`, and it is used only once. What counts is the reason you give.
+**The proposed function:** `is_big(sale)` can be defended or discarded. For: the boundary of 1000 stays in one place and is tested with two numbers, without making lists. Against: it is a comparison that already reads well in the `if`, and it is used only once. What counts is the reason you give.
 
 It does not show: that your split is the best one. It shows that it complies and that it can be checked in parts.
 

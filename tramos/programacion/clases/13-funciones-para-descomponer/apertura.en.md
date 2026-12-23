@@ -3,7 +3,7 @@ original: 1f3f525b17a6
 ---
 # A card that works for you
 
-You are going to ask a card to do a sum. You need a sheet, a pencil and three slips of paper. If someone is with you, have them play the card. If not, play both parts.
+You are going to ask a card to do a calculation. You need a sheet, a pencil and three slips of paper. If someone is with you, have them play the card. If not, play both parts.
 
 Copy the two cards onto separate slips:
 
@@ -20,8 +20,8 @@ Carry out the plan with card A and then with card B. Using what you heard is not
 
 Answer on paper:
 
-- At which step does the plan get stuck with card B? Was the card’s sum wrong?
-- Before step 1, did card A do any sum?
+- At which step does the plan get stuck with card B? Was the card’s calculation wrong?
+- Before step 1, did card A do any calculation?
 - If you now give a 5 to card A, what do you have to change on the card?
 - How would you check card A without doing the rest of the plan?
 

@@ -56,10 +56,10 @@ Salen `300` y `[100, 200, 50]`.
 | Apenas empieza `anotar(pedidos)` | `pedidos` y `lista` van a la misma lista |
 | Apenas termina la línea 2, en la llamada de la línea 8 | `cuenta` sigue en el 300; `monto` pasó a un 350 |
 
-Al empezar cada llamada, el parámetro se refiere al mismo objeto que el argumento. La clase 10 lo mostró con dos nombres: `copia = reserva` no hace otro 40. Lo que sigue es distinto:
+Al empezar cada llamada, el parámetro se refiere al mismo objeto que el argumento. La clase 10 lo mostró con dos nombres: `copia = reserva` no hace otro 40. La clase 12 lo mostró con una lista. Lo que sigue es distinto:
 
-- La línea 2 es una **asignación**. Calcula un 350 y mueve la flecha de `monto`. El 300 no cambia y `cuenta` sigue ahí.
-- La línea 5 **no asigna nada**. Cambia por dentro la lista. Como `pedidos` se refiere a esa misma lista, el cambio se ve desde afuera.
+- La línea 2 **mueve un nombre**. Calcula un 350 y la flecha de `monto` pasa a ese número. El 300 no cambia y `cuenta` sigue ahí.
+- La línea 5 no mueve ninguna flecha: **cambia el objeto**. La lista cambia por dentro. Como `pedidos` se refiere a esa misma lista, el cambio se ve desde afuera.
 
 **Para que salga `350`:** la línea 8 pasa a ser `cuenta = recargo(cuenta)`. También sirve cambiar la línea 10 por `print(recargo(cuenta))`.
 
@@ -67,7 +67,7 @@ Al empezar cada llamada, el parámetro se refiere al mismo objeto que el argumen
 
 **Con `lista = lista + [50]`** la última salida es `[100, 200]`. `+` arma otra lista y la asignación mueve solo `lista`. Es lo mismo que pasó con `monto`.
 
-**La frase corregida:** «En los dos casos, el parámetro se refiere al mismo objeto que el argumento. Asignar adentro no cambia nada afuera. Cambiar por dentro una lista, sí. Un número no se puede cambiar por dentro».
+**La frase corregida:** «En los dos casos, el parámetro se refiere al mismo objeto que el argumento. Hacer que el nombre de adentro se refiera a otra cosa no cambia nada afuera. Cambiar el objeto por dentro, con `append` o con `cuenta[clave] = valor`, sí. Un número no se puede cambiar por dentro».
 
 No demuestra: que siempre convenga evitar `append` adentro de una función. Muestra que hay que saber si la función cambia lo que recibe.
 
@@ -153,7 +153,7 @@ def premio(total, grandes):
     if total < 5000:
         return 0
     return grandes * 500
-ventas = [1000, 2500, 1500]
+ventas = [1000, 3001, 999]
 total = sumar(ventas)
 grandes = contar_grandes(ventas)
 print(total)
@@ -165,7 +165,7 @@ Ninguna función llama a otra: no hay flechas entre ellas. Las líneas del final
 
 | Llamada | Devuelve |
 | --- | --- |
-| `sumar([1000, 2500, 1500])` | 5000 |
+| `sumar([1000, 3001, 999])` | 5000 |
 | `sumar([])` | 0 |
 | `contar_grandes([999, 1000])` | 1 |
 | `contar_grandes([])` | 0 |
@@ -174,9 +174,11 @@ Ninguna función llama a otra: no hay flechas entre ellas. Las líneas del final
 
 | Lista | Se juntó | Ventas de 1000 o más | Premio |
 | --- | --- | --- | --- |
-| `[1000, 2500, 1500]` | 5000 | 3 | 1500 |
-| `[1000, 2500, 1499]` | 4999 | 3 | 0 |
+| `[1000, 3001, 999]` | 5000 | 2 | 1000 |
+| `[1000, 3000, 999]` | 4999 | 2 | 0 |
 | `[]` | 0 | 0 | 0 |
+
+La venta de 999 está a propósito. Sin ella, un programa que cuenta todas las ventas, o que suma solo las grandes, parecería correcto.
 
 **Con lápiz:** esta división recorre la lista dos veces. Con 4 ventas son 8 visitas y con 8, 16. Si la lista se duplica, las visitas también. Una sola función que sume y cuente en la misma vuelta haría 4 y 8.
 
@@ -185,16 +187,13 @@ Ninguna función llama a otra: no hay flechas entre ellas. Las líneas del final
 1. Da las nueve salidas de la tabla.
 2. Cada función se puede describir en una frase que diga qué recibe y qué devuelve.
 3. Las que otras necesitan devuelven su resultado con `return`. No alcanza con que lo muestren.
-4. Cada función usa solo sus parámetros y lo que crea adentro. Así se prueba sola.
-5. Tus pruebas de cada función incluyen los bordes que le tocan: 1000 para la que cuenta y 5000 para la del premio.
+4. Cada función usa solo sus parámetros, lo que crea adentro y las funciones a las que llama. Se prueba sola, o después de las que necesita.
+5. Tus pruebas de cada función incluyen los bordes que le tocan: 999 y 1000 para la que cuenta, y 4999 y 5000 para la del premio. La que suma se prueba con alguna venta chica.
 6. El número de recorridos que anotaste coincide con los `for` que se cumplen.
 
-Un programa con una sola función o con ninguna puede dar bien las nueve salidas. Cumple el pedido, pero no la consigna de probar cada parte sola.
+Un programa con una sola función o con ninguna también puede dar las nueve salidas. En ese caso pasa estas pruebas, pero no cumple la consigna de probar cada parte sola.
 
-**Las dos funciones propuestas:**
-
-- `por_venta()` está de más. No recibe nada, devuelve siempre 500 y obliga a buscar en otro lado un número que se entiende en su lugar. Si querés que el 500 tenga nombre, alcanza con una variable adentro de `premio`.
-- `es_grande(venta)` se puede defender o descartar. A favor: el borde de 1000 queda en un lugar y se prueba con dos números, sin armar listas. En contra: es una comparación que ya se lee bien en el `if`, y se usa una sola vez. Cuenta la razón que des.
+**La función propuesta:** `es_grande(venta)` se puede defender o descartar. A favor: el borde de 1000 queda en un lugar y se prueba con dos números, sin armar listas. En contra: es una comparación que ya se lee bien en el `if`, y se usa una sola vez. Cuenta la razón que des.
 
 No demuestra: que tu división sea la mejor. Demuestra que cumple y que se puede comprobar por partes.
 

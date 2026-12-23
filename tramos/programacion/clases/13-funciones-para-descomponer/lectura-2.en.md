@@ -1,9 +1,9 @@
 ---
-original: 4f262845b7bf
+original: c548deb35535
 ---
 # Returning is not showing
 
-These two functions do the same sum. They are the two cards from the opening, without the 3.
+These two functions do the same calculation. They are the two cards from the opening, without the 3.
 
 ```python
 def double_a(n):
@@ -76,4 +76,4 @@ Copy this on your sheet and complete it:
 
 Keep your answers for the check.
 
-The Python rules are explained in our own words from [The Python Tutorial, section 4.8](https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions), and [Simple statements, the return statement](https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement), by the Python Software Foundation. Link only. The programs and the outputs are our own.
+The Python rules are explained in our own words from [The Python Tutorial, section 4.8](https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions), and [Simple statements, section 7.6](https://docs.python.org/3.14/reference/simple_stmts.html#the-return-statement), by the Python Software Foundation. Link only. The programs and the outputs are our own.

@@ -73,4 +73,4 @@ Copiá en tu hoja y completá:
 
 Guardá tus respuestas para el chequeo.
 
-Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.8](https://docs.python.org/es/3.14/tutorial/controlflow.html#defining-functions), y [Sentencias simples, la sentencia return](https://docs.python.org/es/3.14/reference/simple_stmts.html#the-return-statement), de la Python Software Foundation. Solo enlace. Los programas y las salidas son propios.
+Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.8](https://docs.python.org/es/3.14/tutorial/controlflow.html#defining-functions), y [Declaraciones simples, sección 7.6](https://docs.python.org/es/3.14/reference/simple_stmts.html#the-return-statement), de la Python Software Foundation. Solo enlace. Los programas y las salidas son propios.

@@ -1,5 +1,5 @@
 ---
-original: 02541f0c462d
+original: e8f3b423554d
 ---
 # From someone else’s function to your plan
 
@@ -19,7 +19,7 @@ Your program is sent to its server, so do not type personal data. If a notice as
 
 **Before running** write what comes out and what would make you change your mind. **When comparing**, stop at the first difference and do not erase your prediction. Close each part with something your tests do not show.
 
-**You can do the class in two sessions.** Stop when you finish part 2.
+**You can do the class in several sessions.** There are three best places to stop: before starting this practice, when you finish part 2 and when you finish part 5, before the planted error.
 
 ## 1. Predict and run (30 min)
 
@@ -59,7 +59,7 @@ Copy the table and continue it until the first line comes out.
 
 ## 2. Investigate what changes outside (30 min)
 
-`append` adds a value at the end of a list. If `box` refers to `[1, 2]`, after `box.append(3)` that same list is `[1, 2, 3]`.
+`append` adds an element at the end of the list, as in class 12.
 
 ```python
 def surcharge(amount):
@@ -118,13 +118,13 @@ def add_up(minutes):
 
 - Write your order for each game and predict what comes out. Then run it.
 - In game A, what comes out if you use the leftover strip instead of the right one?
-- In game B, make a point for each function and one for each of the two lines that are not moved in. Draw arrows to what each point needs in order to be carried out.
+- In game B, make a point for each function and one for each of the other two lines with no spaces in front: the one that starts with `total =` and the one with `print`. Draw arrows to what each point needs in order to be carried out.
 - Say whether each game allows only one order. If it allows more, write them all. In B, use the arrows to justify it.
 - Test `notice` on its own with 60 and with 61.
 
 **To pick up again:** stick down or copy the orders that worked.
 
-## 4. Modify and split your plan (40 min)
+## 4. Modify and split your plan (45 min)
 
 **Modify.** In game B, the limit of 60 is fixed. Make `notice` receive it as a second parameter, `limit`. Change the call too so that the same as before comes out. Test `notice(60, 60)`, `notice(61, 60)` and `notice(61, 90)`.
 
@@ -134,15 +134,13 @@ def add_up(minutes):
 - How many sales were of 1000 or more.
 - The prize for the sellers: 500 for each of those sales. If less than 5000 was collected in total, the prize is 0.
 
-To count, start a name at 0 and add 1 to it each time the condition holds. For example, with `how_many = 0` before the `for`, an `if` goes inside and below it `how_many = how_many + 1`.
-
 1. **Plan.** Before writing Python, note each function on one line: name, what it receives and what it returns. Draw the arrows.
-2. **Tests by hand.** For each function, two calls with the value you expect. Look for the boundaries: 1000 and 5000.
+2. **Tests by hand.** For each function, two calls with the value you expect. Look for the boundaries: 1000 and 5000. For the one that counts, put a sale of 999 and one of 1000 in the same list. For the one that adds up, include a small sale.
 3. **Each part on its own.** Write one function, test it and only then go on to the next. Start with one that needs no others. If a test gives something different, do not go on: redo that function in pencil, line by line, with the same value.
-4. **All together.** Run the program with `[1000, 2500, 1500]`, with `[1000, 2500, 1499]` and with `[]`. Predict the nine outputs.
+4. **All together.** Run the program with `[1000, 3001, 999]`, with `[1000, 3000, 999]` and with `[]`. Predict the nine outputs.
 5. **In pencil.** How many times does your program go through the list? How many visits is that with 4 sales? And with 8?
 
-Someone wants to add two functions to their plan: `is_big(sale)`, which returns `sale >= 1000`, and `per_sale()`, which returns 500. Decide what you would do with each one and why.
+Someone wants to add `is_big(sale)` to their plan, which returns `sale >= 1000`. Decide what you would do and why.
 
 **To pick up again:** keep your plan, your arrows and your tests. Use a clean sheet for the last job.
 
@@ -166,6 +164,6 @@ The report says: “I tested `stay` on its own with 2 nights and 5 people, and `
 
 Approve, reject or set a condition. Hand in what you would sign, with your evidence and its limit.
 
-**To pick up again:** keep your ruling before opening the solutions. Write down what you expect the solution to confirm or contradict.
+**To pick up again:** keep your ruling before opening the solutions. If you stop here, the next session starts with the planted error. Write down what you expect the solution to confirm or contradict.
 
 What `append` and `+` between lists do is explained in our own words from [The Python Tutorial, section 3.1.3](https://docs.python.org/3.14/tutorial/introduction.html#lists), by the Python Software Foundation. Link only. The programs, data and jobs are our own. Of Python Tutor, by Philip Guo, only its use is described.

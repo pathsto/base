@@ -1,11 +1,11 @@
 ---
-original: 25662a36cc54
+original: 420abfd47c3a
 ---
 # Splitting into functions
 
 Fictional case. A print shop makes booklets. It wants to know how many staples an order uses: 1 per booklet, or 2 if it has 40 pages or more. It knows the pages in each chapter and the number of copies.
 
-The chapters arrive in a **list**: several values in order, between square brackets, such as `[15, 20, 5]`. To go through it, `for p in chapters:` carries out the moved-in lines once for each value, and on each pass `p` refers to the one whose turn it is.
+The chapters arrive in a list, such as `[15, 20, 5]`, and are gone through with the `for` from class 12.
 
 ```python
 def add_up(chapters):
@@ -34,7 +34,9 @@ order → add_up
 order → staples
 ```
 
-That is a **dependency graph**. `add_up` and `staples` need no other function, so they can be tested first. `order` goes last. There is no arrow between `add_up` and `staples`: `staples` receives a number and does not care who worked it out.
+That is a **dependency graph**. Here the arrow means “calls”. In another graph it may mean “if it fails, it affects”, and then it goes the other way. Before reading a graph, check what its arrow says.
+
+`add_up` and `staples` need no other function, so they can be tested first. `order` goes last. There is no arrow between `add_up` and `staples`: `staples` receives a number and does not care who worked it out.
 
 ## Test each part on its own
 
@@ -45,10 +47,11 @@ That is a **dependency graph**. `add_up` and `staples` need no other function, s
 | `staples(39)` | 1 |
 | `staples(40)` | 2 |
 | `order([15, 20, 5], 3)` | 6 |
+| `order([15, 20], 3)` | 3 |
 
 To test the boundary of `staples` you write 40 and that is it. If everything were together, you would have to invent chapters that add up to 40. And if something comes out wrong, you know which function to look at first.
 
-The last row is needed anyway. Both parts can be right and the join, wrong: for example, if `order` passed the copies to `staples` instead of the pages.
+The two `order` rows are needed anyway, because the parts can be right and the join, wrong. If `order` passed the copies to `staples` instead of the pages, the first would give 3 instead of 6. If it counted the pages of all three copies together, that one would come out right, but with `[15, 20]` it would give 6 instead of 3.
 
 ## When a function is one too many
 
@@ -81,11 +84,11 @@ If one function adds up the list and another counts its values, the list is gone
 
 Fictional case. A cinema opens another screen if the tickets sold in the day reach 200. There is already a function `add_up(sales)`. To decide, someone writes `worth_it(sales)`, which calls `add_up`. Someone else writes `worth_it(total)`, which receives the sum already done. Draw the arrows of each version. Which one can be tested if `add_up` is not written yet? Keep your decision for the check.
 
-## To take away
+## To take with you
 
 - Defining keeps; calling makes it work. The argument goes in through the parameter.
 - `return` returns a value and ends the call. `print` only shows. Without `return`, `None` comes back.
 - Names created inside do not exist outside.
 - Test each part on its own, starting with the ones that need no others. Then test the join.
 
-`for` and lists are explained in our own words from [The Python Tutorial, sections 3.1.3](https://docs.python.org/3.14/tutorial/introduction.html#lists) [and 4.2](https://docs.python.org/3.14/tutorial/controlflow.html#for-statements), by the Python Software Foundation. Link only. The dependency graph and the reasons for splitting are an adaptation of Wikipedia contributors, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) and [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, criteria for not splitting too much, and our own programs, table and examples.
+The dependency graph and the reasons for splitting are an adaptation of Wikipedia contributors, [Dependency graph](https://en.wikipedia.org/w/index.php?title=Dependency_graph&oldid=1384855970) and [Function (computer programming)](https://en.wikipedia.org/w/index.php?title=Function_(computer_programming)&oldid=1392708025). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, criteria for not splitting too much, and our own programs, table and examples.

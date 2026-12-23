@@ -2,17 +2,17 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Caso ficticio. Un juego da una medalla según los puntos.\n\n```python\npuntos = 90\nif puntos >= 50:\n    medalla = \"bronce\"\nelif puntos >= 80:\n    medalla = \"oro\"\nelse:\n    medalla = \"ninguna\"\nprint(medalla)\n```\n\n¿Qué sale? ¿Qué cambiarías para que 90 dé `oro` y 60 siga dando `bronce`?",
+      "enunciado": "Caso ficticio. Una caja anota tres ventas.\n\n```python\ntotal = 0\nfor v in [40, 0, 25]:\n    total = 0\n    total = total + v\nprint(total)\n```\n\n¿Qué sale? ¿Qué línea sacarías para que dé la suma?",
       "tipo": "abierta",
-      "respuesta_modelo": "Sale `bronce`. `90 >= 50` da `True`, se cumple esa rama y la otra condición no se mira. Hay que preguntar primero por 80 y después por 50.",
-      "explicacion": "Sale `bronce`. `90 >= 50` da `True`, se cumple esa rama y la otra condición no se mira. Hay que preguntar primero por 80 y después por 50. Contestar `oro` es elegir la condición que mejor describe el 90. Python se queda con la primera que se cumple. También sirve que la primera condición diga `puntos >= 50 and puntos < 80`. En esta clase vas a ver otra manera de cortar un camino antes de llegar a las líneas de abajo."
+      "respuesta_modelo": "Sale `25`, la última venta. La línea 3 borra la suma en cada vuelta. Sin ella sale `65`. La línea 1 tiene que quedar: si sacás esa, el resultado sigue siendo 25.",
+      "explicacion": "Sale `25`, la última venta. La línea 3 borra la suma en cada vuelta. Sin ella sale `65`. La línea 1 tiene que quedar: si sacás esa, el resultado sigue siendo 25. Contestar `65` es leer lo que el programa quiso hacer y no lo que hace. Las dos líneas `total = 0` se escriben igual, pero una se cumple una vez y la otra, tres. Hoy vas a escribir sumas y conteos adentro de funciones, y ahí también importa dónde empieza cada uno."
     },
     {
       "id": "rep-2",
       "enunciado": "Caso ficticio.\n\n```python\nbase = 20\ncopia = base\ncopia = copia + 1\nprint(base, copia)\n```\n\n¿Qué sale? ¿Cuántos nombres se refieren al 20 después de la línea 2 y cuántos después de la 3?",
       "tipo": "abierta",
       "respuesta_modelo": "Sale `20 21`. Después de la línea 2, dos: `base` y `copia` se refieren al mismo 20. Después de la 3, uno: `copia` pasó a un 21 y `base` quedó donde estaba.",
-      "explicacion": "Sale `20 21`. Después de la línea 2, dos: `base` y `copia` se refieren al mismo 20. Después de la 3, uno: `copia` pasó a un 21 y `base` quedó donde estaba. Contestar `21 21` supone que los dos nombres quedaron atados. Asignar mueve un solo nombre, el de la izquierda. Cuando una función recibe un valor pasa algo parecido, y ahí vas a volver a dibujar estas flechas."
+      "explicacion": "Sale `20 21`. Después de la línea 2, dos: `base` y `copia` se refieren al mismo 20. Después de la 3, uno: `copia` pasó a un 21 y `base` quedó donde estaba. Contestar `21 21` supone que los dos nombres quedaron atados. Hacer que un nombre se refiera a otra cosa mueve solo ese nombre. Cuando una función recibe un valor pasa algo parecido, y ahí vas a volver a dibujar estas flechas."
     },
     {
       "id": "rep-3",

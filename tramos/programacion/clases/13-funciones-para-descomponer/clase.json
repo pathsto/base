@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "estado": "borrador",
   "saber_antes": [
+    "De la clase 12 de Programación, seguí un `for` con un contador y decí qué pasa cuando dos nombres se refieren a una misma lista.",
     "De la clase 11 de Programación, seguí un `if` con su `else` y probá el valor justo del borde.",
     "De la clase 10 de Programación, dibujá a qué objeto se refiere cada nombre después de una asignación.",
     "De la clase 2 de Programación, partí un problema en partes que no se superpongan y volvé a juntarlas."
@@ -15,7 +16,7 @@
   ],
   "construir": {
     "que": "Un programa de Python partido en funciones que recibe las ventas de una rifa y muestra cuánto se juntó, cuántas ventas fueron grandes y el premio.",
-    "comprobar": "Probá cada función sola y después el programa. Con 1000, 2500 y 1500 muestra 5000, 3 y 1500; con 1000, 2500 y 1499, 4999, 3 y 0; sin ventas, 0, 0 y 0. Una versión que no cuenta la venta de 1000 justos muestra 2 en las dos primeras y falla."
+    "comprobar": "Probá cada función sola y después el programa. Con 1000, 3001 y 999 muestra 5000, 2 y 1000; con 1000, 3000 y 999, 4999, 2 y 0; sin ventas, 0, 0 y 0. Una versión que no cuenta la venta de 1000 justos muestra 1 en las dos primeras, y una que cuenta todas muestra 3. Las dos fallan."
   },
   "objetivos": [
     "Predecir en qué orden se cumplen las líneas de un programa ajeno con funciones y qué vale cada nombre adentro y afuera.",
@@ -25,9 +26,9 @@
     "Justificar cuándo una función de más complica y contar cuántas veces se recorre una lista."
   ],
   "requiere": [
-    "programacion/11"
+    "programacion/12"
   ],
-  "minutos": 284,
+  "minutos": 289,
   "bibliografia": [
     {
       "ref": "python",
@@ -42,7 +43,7 @@
     {
       "ref": "python-return",
       "grupo": "base",
-      "para_que": "Leé los primeros párrafos de «La sentencia return». ¿Qué se devuelve cuando no hay nada escrito a la derecha?"
+      "para_que": "Leé los primeros párrafos de la sección 7.6, «La declaración return». ¿Qué se devuelve cuando no hay nada escrito a la derecha?"
     },
     {
       "ref": "python-objetos",
@@ -85,7 +86,7 @@
     {
       "id": "repaso",
       "tipo": "autoevaluacion",
-      "titulo": "Una medalla, dos nombres y una partición (6 min)",
+      "titulo": "Una suma, dos nombres y una partición (6 min)",
       "archivo": "repaso.json",
       "sin_ia": true
     },
@@ -137,7 +138,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "De la función ajena a tu plan (150 min)",
+      "titulo": "De la función ajena a tu plan (155 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

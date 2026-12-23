@@ -39,14 +39,14 @@ print(final(puntos))
 print(puntos)
 ```
 
-- **J.** En el horno, `Listo` no sale con ningún peso, porque los dos caminos devuelven algo antes de llegar a esa línea.
+- **J.** En el horno, `Listo` sale con 2 kilos, porque la condición da `False` y la llamada sigue hasta el final.
 - **K.** En el horno, `minutos(3)` devuelve 60, porque la línea 4 está fuera del `if` y se cumple siempre.
 - **L.** En la kermés, lo primero que sale es `12`, y lo muestra la función.
-- **M.** En la kermés, el `total` de la línea 6 no se mezcla con la suma: la función usa otro nombre que se escribe igual.
-- **N.** En la kermés, `resultado` se refiere al 12 que calculó la función.
+- **M.** En la kermés, `resultado` se refiere al 12 que calculó la función.
+- **N.** En la kermés, el `total` de la línea 6 no se mezcla con la suma: la función usa otro nombre que se escribe igual.
 - **O.** En la kermés, si la línea 5 dijera `return total`, saldría una sola línea: `10 12`.
 - **P.** En el marcador, la última salida es `15`, porque la línea 2 le suma 5 a `puntos`.
-- **Q.** En el marcador, si se define `final` antes que `bono`, el programa se detiene con un `NameError`.
+- **Q.** En el marcador, si se define `final` antes que `bono`, salen los mismos dos números.
 - **R.** En el marcador, `bono` se puede probar sola con cualquier número, aunque `final` todavía no esté escrita.
 
 Anotá tu veredicto para cada nota antes de hacer las tablas. Después hacelas y comprobá en Python Tutor. Si no lo podés abrir, alcanza con las tablas. Para cada error, citá la línea y el valor que lo refutan, y escribí una nota que sí firmarías. Para cada acierto, señalá qué lo respalda. Guardá tu dictamen antes de abrir la solución.
