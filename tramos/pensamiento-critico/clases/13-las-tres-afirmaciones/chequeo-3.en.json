@@ -1,0 +1,28 @@
+{
+  "original": "4e7f59832f98",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your decisions about the tool lending: (A) “In May we lent 120 tools”; (B) “Lending tools brings the neighborhood together, even if many people don't realize it”; (C) “The blue drill was already broken when it was returned,” with no photo or note. What did you do with each one?",
+      "respuesta_modelo": "A is usable: it would be ruled out by a list of May's loans that adds up to another number. B isn't usable as it is: “brings together” doesn't say how it's measured and the ending brings the excuse. I'd rewrite it, for example: “In May, neighbors from more than 15 buildings borrowed tools” (my measure), or change it. C is usable: it would be ruled out by a video of the return in which the drill works. I'd note that nobody has that evidence.",
+      "explicacion": "C is the most misleading, because it seems nothing can be done with it. You can say what evidence would decide it, and that sets it apart from B. If you rewrote B another way, check that your version has a result that would rule it out and that you noted the measure is yours. If you changed it for another one, that's fine too."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. “The new sign makes people greet each other more, even if it doesn't always show.” Which version can be put to the test?",
+      "opciones": [
+        "“The new sign makes people greet each other more, whether it shows or not”",
+        "“The new sign greatly improves how all the people who live in the building get along”",
+        "“The week after the sign, the doorman counted more greetings than the week before”"
+      ],
+      "explicacion": "The third is ruled out if he counted the same number or fewer. The first keeps the excuse in other words. The second removes it and leaves “greatly improves,” which doesn't say how much or in what. Notice something else: the third says there were more greetings, not that they were because of the sign. It's a smaller version, and the measure was added by whoever rewrote it."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. “The club's founder planted this tree in 1960.” You don't know of any photo or letter from that day. What do you note?",
+      "opciones": [
+        "Usable: a letter from that year could decide it, if there is one",
+        "Not usable: it was so long ago that nobody can check it today",
+        "Usable, and it counts as true as long as nobody shows anything against it"
+      ],
+      "explicacion": "You can imagine something that would rule it out: a photo from 1955 in which the tree is already big. That makes it usable, even if the evidence is hard to get. The most likely mistake is the second, which confuses hard with impossible. The third turns “nobody has ruled it out” into “it's true.”"
+    }
+  }
+}

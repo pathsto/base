@@ -1,0 +1,79 @@
+{
+  "original": "0e581f86a9e8",
+  "titulo": "The dossier's three claims",
+  "saber_antes": [
+    "From class 1, asking what you'd look at to find out whether a sentence is true and what you'd see if it were false.",
+    "From class 11, copying the passage in the report that corresponds to a sentence.",
+    "From class 12, saying what stays open and why.",
+    "You don't need to be used to technical reports. The practice tells you which section to look in and which words to search for."
+  ],
+  "entender": [
+    "Why it helps to write down the evidence before looking for it.",
+    "What separates a result that rules out a claim from one that decides nothing."
+  ],
+  "construir": {
+    "que": "Three cards, one for each claim in your dossier, with the evidence that would support it, the evidence that would rule it out and who has it.",
+    "comprobar": "Take the result that rules out each claim and imagine you found it: if the claim can still be true, it has to be changed. Try it with the worked card: that the change failed doesn't rule out that it was reviewed."
+  },
+  "objetivos": [
+    "Choose claims in a report that some evidence could rule out.",
+    "Write which result would support a claim and which would rule it out, before looking for it.",
+    "Recognize results that don't decide: those that fit both possibilities, the evidence that didn't turn up and the same source repeated.",
+    "Rewrite or change a claim that nothing could rule out.",
+    "State who would have the evidence and whether it's public."
+  ],
+  "bibliografia": {
+    "incidente": {
+      "para_que": "In English, link only. The three claims in your dossier come from here."
+    },
+    "heuer-hipotesis": {
+      "para_que": "In English, link only. Chapters 4 and 8 explain why it's worth looking for what rules something out and why some evidence doesn't distinguish anything."
+    },
+    "infalsable": {
+      "para_que": "In English. The idea of an unfalsifiable claim and the 150-year example come from here. The article is long: look at “Necessity to strengthen laws to make them falsifiable.”"
+    },
+    "popper-sep": {
+      "para_que": "In English, link only. Section 4 tells why, in practice, a result against a claim can also be mistaken."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The toy library's Saturday · 8 min",
+      "texto": "Fictional case. Your neighborhood's toy library published: “On Saturday we opened right on time, at 10:00. More families came than on any other Saturday.” You haven't found anything out yet. For each of the two sentences, write what you'd have to see to accept it, what you'd have to see to say it's false and who could show it to you. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "The evidence is written down first · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Results that don't decide · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "When nothing can rule it out · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Choose the three claims for your dossier · 120 min"
+    },
+    "error": {
+      "titulo": "The bicycle workshop's cards · 20 min",
+      "pista": "For each note, ask yourself whether you'd see the same thing if the claim were true and if it were false."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "The beginning of your dossier · 20 min"
+    }
+  }
+}

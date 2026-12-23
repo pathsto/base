@@ -1,0 +1,28 @@
+{
+  "original": "630307a3b060",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Someone says: “On Sunday no visitor entered the botanical garden.” Which result would rule that sentence out?",
+      "opciones": [
+        "The garden's page doesn't make clear whether it opened that Sunday",
+        "The counter at the entrance showed fourteen visitors that Sunday",
+        "Today there's a line of visitors waiting at the garden's entrance"
+      ],
+      "explicacion": "If fourteen came in that Sunday, it can't be true that none did. Today's line is from another day and says nothing about Sunday. Neither does the page's silence: the garden may have been open or closed. The most likely mistake is choosing something about the same topic without checking whether both things can be true together."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. “On Friday, the station newsstand sold more than 100 newspapers.” The stand saves every sale. Write a result that would support it, one that would rule it out and one that wouldn't decide it.",
+      "respuesta_modelo": "It would be supported if Friday's record adds up to 130 newspapers sold. It would be ruled out if it adds up to 72. It wouldn't decide that 150 were sold on Saturday, because that's another day.",
+      "explicacion": "Check the numbers: exactly 100 rules it out too, because the sentence says “more than.” If for ruling it out you put “that it's a lie” or “that they can't prove it,” the result is missing: what you'd look at and what you'd see. For the last one there are many good answers, such as the stand having received 200 newspapers. Receiving them isn't selling them."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A transport company says: “A technician inspected the crane on Monday morning.” The report of that inspection isn't published. What do you put on the card?",
+      "opciones": [
+        "That the sentence is ruled out, because the company doesn't show the report",
+        "That it's an opinion, because it can't be checked from the outside",
+        "That Monday's report would be needed, and that the company has it"
+      ],
+      "explicacion": "The evidence exists or could exist, and you know what it is. With that, the card is complete. The most likely mistake is treating the company's silence as evidence against it. It doesn't become an opinion either: your not being able to see the report doesn't change what the sentence says."
+    }
+  }
+}

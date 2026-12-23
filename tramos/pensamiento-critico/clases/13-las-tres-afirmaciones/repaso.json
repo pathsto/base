@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Una comisión avisa: «No es seguro que la muestra abra el lunes». No agrega nada más. ¿Qué le falta a esa duda? Escribila completa, con un ejemplo tuyo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le falta la razón. Por ejemplo: «No es seguro que la muestra abra el lunes, porque todavía no llegaron tres de los cuadros».",
+      "explicacion": "Ya dice sobre qué es la duda: la apertura del lunes. Falta por qué queda abierta. Sin eso, quien lee no sabe si es una costumbre o un problema de verdad. El error más probable es agregar otra palabra prudente, como «quizás», en vez de la razón."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Una nota dice que un recital se suspendió por el viento y cita el parte del teatro. Leés el parte completo: dice a qué hora se suspendió y no da el motivo. ¿Qué sabés del viento?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que no fue el motivo: el parte citado no lo menciona",
+        "Que fue el motivo: la hora coincide con la de la nota",
+        "Que sigue faltando prueba: el parte no da el motivo"
+      ],
+      "correcta": 2,
+      "explicacion": "El parte sostiene la hora y se queda callado sobre el motivo. No lo contradice. El error más probable es tachar el viento porque la cita falló. Aceptarlo porque la hora está bien es el error opuesto: cada dato se apoya por separado."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. El registro de la puerta principal de un museo no muestra ninguna apertura entre las 2 y las 5. Una guardia dice que entró a las 3. ¿Alguien miente? ¿Qué averiguarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se puede saber con esto. La guardia pudo entrar por otra puerta, el registro pudo fallar o ella puede confundir la hora. Averiguaría qué otras entradas hay y si el registro de la puerta principal guarda todas las aperturas.",
+      "explicacion": "El error más probable es elegir una versión y borrar la otra. Antes hay que saber qué anota ese registro y si las dos hablan de la misma puerta. Con eso, la falta de una apertura puede pesar mucho o nada."
+    }
+  ]
+}

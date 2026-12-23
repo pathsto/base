@@ -115,6 +115,7 @@
     {
       "numero": 13,
       "titulo": "Las tres afirmaciones del dossier",
+      "carpeta": "13-las-tres-afirmaciones",
       "practica": "Elegir tres afirmaciones del informe de Cloudflare en inglés y precisar qué prueba permitiría sostener o descartar cada una."
     },
     {
