@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. El pedido dice: «Con más de 8 puntos se gana». `gana(puntos)` devuelve `puntos > 8`. Alguien escribió la prueba `print(gana(8), True)` y sale `False True`. ¿Qué corregís? ¿Qué otra prueba agregarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La prueba. 8 no es más de 8, así que se espera `False`, y eso devuelve. Agregaría `gana(9)`, donde se espera `True`.",
+      "explicacion": "La prueba. 8 no es más de 8, así que se espera `False`, y eso devuelve. Agregaría `gana(9)`, donde se espera `True`. El programa cumple en los dos casos. Si cambiás la función por `puntos >= 8` para que la prueba pase, rompés algo que andaba. Hoy vas a buscar errores adentro de un programa. Antes de empezar hay que estar seguro de que la falla existe, y eso lo decide el pedido."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio.\n\n```python\ndef quita(n):\n    print(n - 5)\nr = quita(20)\nprint(r)\n```\n\n¿Qué sale? ¿Qué cambiarías para que `r` se refiera al 15?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `15` y `None`. La función muestra el 15 y no lo devuelve. Hace falta `return n - 5` en la línea 2.",
+      "explicacion": "Salen `15` y `None`. La función muestra el 15 y no lo devuelve. Hace falta `return n - 5` en la línea 2. Con ese cambio sale una sola línea, `15`: la del último `print`. Contestar `15` y `15` es creer que lo que se muestra también vuelve. Hoy vas a agregar un `print` para mirar un valor. Es útil justamente porque no cambia lo que la función devuelve. Por eso se agrega y no reemplaza al `return`."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Este programa tiene que contar las notas de 6 o más.\n\n```python\nbien = 0\nfor nota in [7, 4, 6, 9]:\n    if nota >= 6:\n        bien = bien + 1\nprint(bien)\n```\n\nSin correrlo, ¿cuánto tiene que valer `bien` al terminar la vuelta 3? ¿Qué frase sobre `bien` es cierta al terminar cualquier vuelta?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tiene que valer 2: entre 7, 4 y 6 hay dos notas de 6 o más. La frase es: `bien` es la cantidad de notas de 6 o más entre las ya recorridas.",
+      "explicacion": "Tiene que valer 2: entre 7, 4 y 6 hay dos notas de 6 o más. La frase es: `bien` es la cantidad de notas de 6 o más entre las ya recorridas. Esa frase es el invariante. Sirve para saber qué valor corresponde en el medio del recorrido, sin esperar al final. Contestar 3 es dar el resultado de la lista entera. Contestar 1 es tratar el 6 como si no llegara. Hoy vas a comparar valores del medio, y para eso necesitás poder calcularlos sin mirar qué hace el programa."
+    }
+  ]
+}

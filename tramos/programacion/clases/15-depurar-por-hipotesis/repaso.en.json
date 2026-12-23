@@ -1,0 +1,20 @@
+{
+  "original": "440216b2be5a",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. The request says: “With more than 8 points you win”. `wins(points)` returns `points > 8`. Someone wrote the test `print(wins(8), True)` and `False True` comes out. What do you correct? Which other test would you add?",
+      "respuesta_modelo": "The test. 8 is not more than 8, so `False` is expected, and that is what it returns. I would add `wins(9)`, where `True` is expected.",
+      "explicacion": "The test. 8 is not more than 8, so `False` is expected, and that is what it returns. I would add `wins(9)`, where `True` is expected. The program meets the request in both cases. If you change the function to `points >= 8` so that the test passes, you break something that worked. Today you are going to look for mistakes inside a program. Before starting you have to be sure that the failure exists, and that is decided by the request."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case.\n\n```python\ndef take_off(n):\n    print(n - 5)\nr = take_off(20)\nprint(r)\n```\n\nWhat comes out? What would you change so that `r` refers to 15?",
+      "respuesta_modelo": "`15` and `None` come out. The function shows the 15 and does not return it. Line 2 needs `return n - 5`.",
+      "explicacion": "`15` and `None` come out. The function shows the 15 and does not return it. Line 2 needs `return n - 5`. With that change a single line comes out, `15`: the one from the last `print`. Answering `15` and `15` is believing that what is shown also comes back. Today you are going to add a `print` to look at a value. It is useful precisely because it does not change what the function returns. That is why it is added and does not replace the `return`."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. This program has to count the grades of 6 or more.\n\n```python\ngood = 0\nfor grade in [7, 4, 6, 9]:\n    if grade >= 6:\n        good = good + 1\nprint(good)\n```\n\nWithout running it, what does `good` have to be at the end of pass 3? Which sentence about `good` is true at the end of any pass?",
+      "respuesta_modelo": "It has to be 2: among 7, 4 and 6 there are two grades of 6 or more. The sentence is: `good` is the number of grades of 6 or more among the ones already gone through.",
+      "explicacion": "It has to be 2: among 7, 4 and 6 there are two grades of 6 or more. The sentence is: `good` is the number of grades of 6 or more among the ones already gone through. That sentence is the invariant. It tells you which value is right in the middle of the loop, without waiting for the end. Answering 3 is giving the result for the whole list. Answering 1 is treating the 6 as if it did not reach. Today you are going to compare values in the middle, and for that you need to be able to work them out without looking at what the program does."
+    }
+  }
+}

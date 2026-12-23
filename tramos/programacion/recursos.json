@@ -430,6 +430,61 @@
       "revisado": null
     },
     {
+      "id": "mit-depurar",
+      "titulo": "Reading 13: Debugging",
+      "autor": "Rob Miller y Max Goldman, con colaboradores · MIT, curso 6.031",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/13-debugging/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Propone buscar un error con hipótesis, una predicción y una observación, y anotar cada intento. Los ejemplos están en TypeScript.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "biseccion",
+      "titulo": "Bisection (software engineering)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bisection_(software_engineering)",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "«Monotonicity» dice qué tiene que cumplirse para que buscar por mitades encuentre un solo cambio.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "regresion",
+      "titulo": "Regression testing",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Regression_testing",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Explica por qué se repiten las pruebas después de un cambio. Edición en español, distinta: https://es.wikipedia.org/wiki/Pruebas_de_regresi%C3%B3n",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "error-software",
+      "titulo": "Error de software",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Error_de_software",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«Orígenes del término» cuenta de dónde viene la palabra bug. Edición en inglés: https://en.wikipedia.org/wiki/Software_bug",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "libro-depurar",
+      "titulo": "The Debugging Book · Introduction to Debugging",
+      "autor": "Andreas Zeller",
+      "url": "https://www.debuggingbook.org/html/Intro_Debugging.html",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "por_que": "Separa el error en el código, el valor equivocado y la falla que se ve. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python-tutor",
       "titulo": "Python Tutor",
       "autor": "Philip Guo",

@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un programa cuenta los invitados de una lista. Con 12 nombres da 11. La hipótesis es: «Siempre saltea el último de la lista». Se corre con una lista de un solo nombre y da 1, lo esperado. ¿Qué se puede decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Queda descartada: con un solo nombre, saltear el último daría 0",
+        "Sigue en pie: con un solo nombre no hay un último que saltear",
+        "Queda descartada, y el programa cumple con listas cortas"
+      ],
+      "correcta": 0,
+      "explicacion": "Queda descartada. Con un solo nombre, ese es el primero y también el último. Si siempre salteara el último, daría 0. Dio 1. La segunda opción protege la hipótesis cambiándola: «saltea el último, salvo que haya uno solo» es otra hipótesis, y habría que probarla con dos nombres. La tercera acierta con el descarte y agrega algo que nadie probó: se corrió una sola lista corta. Todavía hay que explicar por qué 12 da 11. Por ejemplo, puede haber un nombre repetido."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. El pedido de una linterna dice: «Empieza con la carga en 100. Recibís qué se hizo en cada hora, en no más de 8 horas. Cada `\"uso\"` resta 10. Cada `\"recarga\"` la deja en 100. Devolvé la carga del final».\n\n```python\ndef carga(horas):\n    nivel = 100\n    for hora in horas:\n        if hora == \"recarga\":\n            nivel = nivel + 10\n        else:\n            nivel = nivel - 10\n    return nivel\nprint(carga([\"uso\", \"uso\", \"recarga\"]), 100)\nprint(carga([\"uso\", \"uso\", \"recarga\", \"recarga\"]), 100)\n```\n\nSalen `90 100` y `100 100`. Alguien dice: «La segunda pasa, así que la primera recarga se procesa bien». Armá la tabla de la segunda lista, con lo esperado y lo que se ve al terminar cada vuelta. ¿Tiene razón? Corregí y decí qué volverías a correr.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Se espera 90, 80, 100 y 100. Se ve 90, 80, 90 y 100. La vuelta 3 está mal y en la 4 las dos cuentas llegan a 100. La línea 5 suma 10 y el pedido dice que la recarga la deja en 100: va `nivel = 100`. Vuelvo a correr las dos pruebas.",
+      "explicacion": "No. Se espera 90, 80, 100 y 100. Se ve 90, 80, 90 y 100. La vuelta 3 está mal y en la 4 las dos cuentas llegan a 100. La línea 5 suma 10 y el pedido dice que la recarga la deja en 100: va `nivel = 100`. Vuelvo a correr las dos pruebas. La primera prueba muestra la falla porque termina justo en esa recarga. En la segunda, otra recarga suma los 10 que faltaban y el final queda igual. Un resultado que coincide no dice cómo se llegó. Con la corrección salen 100 y 100. Conviene agregar `[\"recarga\"]`, donde se espera 100: sin corregir daba 110, una carga que no existe. En cambio, `[\"uso\", \"recarga\"]` no sirve para buscar: da 100 con el error y sin él."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. El pedido dice: «El barco tiene 60 asientos. Recibís cuántas personas hay en cada grupo. Devolvé los asientos que quedan. Si no alcanzan, 0».\n\n```python\ndef ocupados(grupos):\n    total = 0\n    for grupo in grupos:\n        total = total + grupo\n        return total\ndef quedan(grupos):\n    libres = 60 - ocupados(grupos)\n    if libres < 0:\n        return 0\n    return libres\nprint(quedan([10, 15, 5]), 30)\n```\n\nSale `50 30`. ¿Dónde se ve y dónde nace? Hay tres propuestas:\n\n- **A.** En la línea 5, dejar el `return` con cuatro espacios.\n- **B.** En la línea 7, escribir `libres = 60 - ocupados(grupos) - 20`.\n- **C.** No usar `ocupados`: en `quedan`, empezar con `libres = 60`, restar cada grupo con un `for` y dejar el `if` como está.\n\n¿Cuáles cumplen el pedido? Mostrá una prueba que descarte a las demás.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se ve en `quedan`, que devuelve 50. Nace en la línea 5: el `return` está adentro del bucle, así que `ocupados` devuelve 10, el primer grupo, y no 30. Cumplen A y C. B no: con `[10]` se espera 50 y da 30.",
+      "explicacion": "Se ve en `quedan`, que devuelve 50. Nace en la línea 5: el `return` está adentro del bucle, así que `ocupados` devuelve 10, el primer grupo, y no 30. Cumplen A y C. B no: con `[10]` se espera 50 y da 30. El valor que separa las dos funciones es `ocupados([10, 15, 5])`. Si diera 30, habría que mirar `quedan`. B resta los 20 que faltaban en ese caso. A y C se escriben distinto y dan lo mismo con cualquier lista, porque restar los grupos de a uno o todos juntos deja la misma cantidad. C tiene un costo: `ocupados` sigue mal y otra parte del programa la puede usar. Eso es una razón para preferir A, no para decir que C no cumple. Con cualquiera de las dos hay que correr también la lista vacía, donde se espera 60. Antes se detenía con un `TypeError`, porque sin ninguna vuelta `ocupados` devolvía `None`. Y una que no alcance, como `[50, 20]`, donde se espera 0."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. El pedido dice: «Cada día de campamento cuesta 1000. La merienda suma 150 por día. El traslado suma 200, una sola vez».\n\n```python\ndef campamento(dias):\n    estadia = dias * 1000\n    merienda = dias * 100\n    return estadia + merienda + 300\nprint(campamento(2), 2500)\nprint(campamento(4), 4800)\n```\n\nSalen `2500 2500` y `4700 4800`. Rita mira `merienda` con 4 días: se espera 600 y se ve 400. Corrige la línea 3 y ahora salen `2600 2500` y `4900 4800`. «Antes fallaba una y ahora fallan las dos. La deshago», dice. ¿Qué le contestás? ¿Cómo seguís?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que no la deshaga. Con la corrección, `merienda` da 600 con 4 días y 300 con 2, lo que dice el pedido. Hay un segundo error: ahora sobran 100 en las dos pruebas. La línea 4 suma 300 y el traslado cuesta 200. Con ese cambio salen 2500 y 4800.",
+      "explicacion": "Que no la deshaga. Con la corrección, `merienda` da 600 con 4 días y 300 con 2, lo que dice el pedido. Hay un segundo error: ahora sobran 100 en las dos pruebas. La línea 4 suma 300 y el traslado cuesta 200. Con ese cambio salen 2500 y 4800. Con 2 días, los dos errores se tapaban: la merienda cobraba 100 de menos y el traslado, 100 de más. Esa prueba pasaba por casualidad. La cantidad de pruebas que fallan no dice si una corrección es buena. Lo dice comparar el valor que tocaste con el pedido. La hipótesis nueva se puede escribir así: «Sobra una cantidad fija. Si es cierta, con 1 día también sobran 100. La descarta que dé 1350». Con la línea 3 corregida, `campamento(1)` da 1450. Deshacer un cambio está bien cuando no ayudó o cuando su valor no coincide con el pedido, y acá coincide."
+    }
+  ]
+}

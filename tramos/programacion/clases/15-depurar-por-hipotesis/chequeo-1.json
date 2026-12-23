@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un programa suma las ventas del día. Con 400, 300, 200 y 100, en ese orden, tiene que dar 1000 y da 900. Luz sospecha que saltea siempre la última venta. Iván sospecha que saltea las ventas de 100. ¿Qué lista permite decidir entre los dos?",
+      "tipo": "opcion",
+      "opciones": [
+        "400, 300, 200 y 100 otra vez, para ver si vuelve a dar 900",
+        "300, 400, 200 y 100, para ver si el orden de las primeras importa",
+        "100, 400, 300 y 200, para ver si da 800 o 900"
+      ],
+      "correcta": 2,
+      "explicacion": "100, 400, 300 y 200. Si tiene razón Luz, falta el 200 y da 800. Si tiene razón Iván, falta el 100 y da 900. Con las otras dos listas la última venta es la de 100, así que las dos sospechas anuncian 900 y ninguna se cae. Repetir la misma prueba parece prudente y no agrega nada: ya sabías que daba 900. Si con la tercera lista diera otra cosa, por ejemplo 1000, se caerían las dos. Antes de correr, escribí qué daría con cada hipótesis. Si dan lo mismo, elegí otro caso."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. El pedido dice: «Sumá los pesos. Si pasan de 100, contestá `\"exceso\"`. Si no, `\"bien\"`».\n\n```python\ndef cargar(pesos):\n    total = 0\n    for peso in pesos:\n        total = peso\n    return total\ndef aviso(pesos):\n    if cargar(pesos) > 100:\n        return \"exceso\"\n    return \"bien\"\nprint(aviso([60, 50]), \"exceso\")\n```\n\nSale `bien exceso`. ¿Dónde se ve la falla? Escribí dos hipótesis en lugares distintos y un solo valor que decida entre ellas. ¿Dónde nace?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se ve en `aviso`, que contesta `bien`. Hipótesis 1: `cargar` da mal. Hipótesis 2: `cargar` da bien y `aviso` decide mal. Decide el valor de `cargar([60, 50])`: se espera 110. Devuelve 50, así que la segunda queda descartada para este caso. Nace en la línea 4, que reemplaza el total en lugar de sumarle.",
+      "explicacion": "Se ve en `aviso`, que contesta `bien`. Hipótesis 1: `cargar` da mal. Hipótesis 2: `cargar` da bien y `aviso` decide mal. Decide el valor de `cargar([60, 50])`: se espera 110. Devuelve 50, así que la segunda queda descartada para este caso. Nace en la línea 4, que reemplaza el total en lugar de sumarle. `aviso` hizo lo correcto con un 50: no pasa de 100. Quien empieza por la línea que contestó mal suele tocar el 100 de la línea 7, y con eso rompe una función que andaba. Si `cargar` hubiera devuelto 110, se descartaba la primera hipótesis y había que mirar `aviso`. La corrección es `total = total + peso`. Tus hipótesis pueden decir otra cosa, siempre que un mismo valor no las deje en pie a las dos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. En un registro hay dos hipótesis:\n\n1. «Algo anda mal en el bucle».\n2. «`contar([4, 4])` devuelve menos de 2».\n\n¿Cuál se puede descartar con una sola mirada y qué valor lo haría? Reescribí la otra como quieras para que también se pueda. Después, supongamos que `contar([4, 4])` devuelve 1 y se esperaba 2. ¿Ya sabés en qué línea está el bug?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La segunda: la descarta ver 2. La primera se puede reescribir así: «El bucle no cuenta el segundo 4. Si es cierta, al terminar la vuelta 2 el contador sigue en 1. La descarta ver 2». Ver 1 no dice la línea: achica el lugar a `contar`.",
+      "explicacion": "La segunda: la descarta ver 2. La primera se puede reescribir así: «El bucle no cuenta el segundo 4. Si es cierta, al terminar la vuelta 2 el contador sigue en 1. La descarta ver 2». Ver 1 no dice la línea: achica el lugar a `contar`. «Algo anda mal» no anuncia ningún valor, así que cualquier cosa que veas la deja en pie. Parece prudente y no ayuda a buscar. Con la segunda, ver 1 confirma lo que anunciaba, pero dentro de `contar` hay varias líneas que lo pueden causar. Hace falta otra hipótesis, más chica. Tu versión de la primera puede ser distinta: comprobá que diga un lugar, un valor que se vería y uno que la descarta.\n\nFuentes del bloque · La hipótesis con su predicción adapta [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), del curso 6.031 del MIT, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programa propios."
+    }
+  ]
+}
