@@ -2,7 +2,9 @@
 
 **Ayuda permitida: documentación.** Podés usar calculadora común y el capítulo que se indica en la parte 1. Las cuentas y las decisiones son sin ayuda, y las partes 2, 3 y 4 se hacen sin volver a las lecturas en el primer intento.
 
-Necesitás papel y diez papelitos iguales. En cada cuenta escribí primero la fracción, después el porcentaje con un decimal. Si te da una diferencia de una unidad en ese último decimal, está bien: es el redondeo. Podés cortar entre una parte y otra.
+Necesitás papel y diez papelitos iguales. En cada cuenta escribí primero la fracción, después el porcentaje con un decimal. Si te da una diferencia de una unidad en ese último decimal, está bien: es el redondeo.
+
+Son 160 minutos en cuatro partes. Podés cortar al terminar cualquiera y retomar otro día con tus anotaciones.
 
 ## 1. El juicio del libro (35 min)
 

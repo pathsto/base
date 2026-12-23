@@ -1,11 +1,13 @@
 ---
-original: 1ca1b1f6f2cb
+original: 0770dfd07210
 ---
 # What's the total? (160 min)
 
 **Help allowed: documentation.** You can use a basic calculator and the chapter indicated in part 1. The calculations and decisions are without help, and parts 2, 3 and 4 are done without going back to the readings on the first attempt.
 
-You need paper and ten identical slips of paper. In each calculation write the fraction first, then the percentage with one decimal. If you're off by one unit in that last decimal, that's fine: it's the rounding. You can take a break between one part and the next.
+You need paper and ten identical slips of paper. In each calculation write the fraction first, then the percentage with one decimal. If you're off by one unit in that last decimal, that's fine: it's the rounding.
+
+It's 160 minutes in four parts. You can stop at the end of any of them and pick up another day with your notes.
 
 ## 1. The book's trial (35 min)
 
