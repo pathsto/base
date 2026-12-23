@@ -27,7 +27,7 @@ Sobre los pasos: McMurrey dice que el método no se resume. §10.3 no dice nada 
 | 4 de 10 cuentas no figuran en el equipo | Sí: si fueran cero, no habría nada que decidir | Sí |
 | A6 entró el 27 de agosto | Sí: si no se usara desde marzo, no haría falta tratarla aparte | Sí |
 | A4, A5 y A9 no entran desde julio o antes | Sí: si hubieran entrado ayer, convendría preguntar también por ellas | Sí |
-| A4 y A6 pueden editar | Sí: si solo pudieran ver, no podrían cambiar los datos | Sí |
+| A4 y A6 pueden editar | Sí: si solo pudieran ver, esperar unos días por A6 tendría menos riesgo | Sí |
 | La carpeta tiene nombres, teléfonos y direcciones | Sí: sin datos personales habría menos apuro | Sí. El 86 acompaña y muestra a cuántas personas alcanza |
 | El lunes 7 abre la inscripción | Sí: si abriera en dos meses, habría tiempo para averiguar todo antes | Sí |
 | Un acceso se puede devolver el mismo día | Sí: si llevara dos semanas, convendría preguntar antes de sacarlo | Sí |
