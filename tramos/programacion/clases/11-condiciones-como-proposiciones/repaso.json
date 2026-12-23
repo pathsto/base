@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio.\n\n```python\ndias = input(\"Días: \")\nprint(dias + dias)\n```\n\nAlguien escribe 6. ¿Qué sale? ¿Qué cambiarías para que muestre 12?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `66`. `input` devuelve un string y `+` pega los strings. Para que muestre 12 hay que convertir: `dias = int(input(\"Días: \"))`.",
+      "explicacion": "Sale `66`. `input` devuelve un string y `+` pega los strings. Para que muestre 12 hay que convertir: `dias = int(input(\"Días: \"))`. Contestar 12 supone que Python reconoce las cifras como un número. Lo que entra es un string hasta que alguien lo convierte. En esta clase vas a comparar datos que entran, y ahí el tipo también decide."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. En Little Man Computer, `BRP 07` salta a la línea 07 si el acumulador es 0 o positivo.\n\n```\n00  INP\n01  STA 21\n02  LDA 20\n03  SUB 21\n04  BRP 07\n05  LDA 22\n06  BRA 08\n07  LDA 23\n08  OUT\n09  HLT\n20  DAT 18\n21  DAT 0\n22  DAT 0\n23  DAT 1\n```\n\nEntra un número de 0 a 999. ¿Con cuáles sale 1? ¿Qué pasa con 18 justo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale 1 con los números de 0 a 18. Con 18 el acumulador queda en 0, `BRP` salta y sale 1.",
+      "explicacion": "Sale 1 con los números de 0 a 18. Con 18 el acumulador queda en 0, `BRP` salta y sale 1. La línea 03 hace 18 menos lo que entró. El resultado es 0 o positivo cuando entró 18 o menos. El error más probable es leer la resta al revés y contestar «desde 18». El otro es dejar afuera el 18: `BRP` también salta con 0. En esta clase, esa misma decisión se escribe en una sola línea y el valor justo sigue siendo el que hay que mirar."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un número empieza en 7. La hoja dice:\n\n```\n1  Si el número es menor que 10:\n2      Sumale 5\n3  Si el número es 10 o más:\n4      Restale 3\n5  Fin\n```\n\n¿En qué número termina? ¿Y si la línea 3 dijera «Si no:»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Termina en 9: 7 pasa a 12, la línea 3 pregunta por el 12 y le resta 3. Con «Si no:» termina en 12, porque esa parte es solo para cuando la línea 1 se contestó que no.",
+      "explicacion": "Termina en 9: 7 pasa a 12, la línea 3 pregunta por el 12 y le resta 3. Con «Si no:» termina en 12, porque esa parte es solo para cuando la línea 1 se contestó que no. Quien contesta 12 en el primer caso supone que las dos preguntas miran el 7 del comienzo. Una pregunta nueva mira el número de ahora. «Si no» no pregunta nada: depende de la respuesta que ya se dio. En Python vas a encontrar la misma diferencia."
+    }
+  ]
+}

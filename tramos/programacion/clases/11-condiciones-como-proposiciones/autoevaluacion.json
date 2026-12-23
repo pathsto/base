@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio.\n\n```python\nturno = 12\nif turno > 12:\n    print(\"A\")\nif turno >= 12:\n    print(\"B\")\nelif turno == 12:\n    print(\"C\")\nelse:\n    print(\"D\")\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`B` y después `C`",
+        "Solo `B`",
+        "Solo `D`"
+      ],
+      "correcta": 1,
+      "explicacion": "Solo `B`. `12 > 12` da `False`, así que no sale `A`. La línea 4 empieza otra pregunta y `12 >= 12` da `True`. El `elif` y el `else` son de esa segunda pregunta y se saltan. Elegir `B` y `C` es olvidar que `elif` se mira solo si lo anterior falló, aunque `12 == 12` sea verdadero. Elegir `D` es dejar el 12 afuera de `>=`."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Una bomba de agua se apaga si el tanque está lleno o si no hay luz. El programa actual dice `if lleno or not luz:` y ahí la apaga. Alguien quiere escribir primero la rama donde **sigue andando** y propone `if not lleno or luz:`. ¿Lo aceptarías? Mostrá los casos que lo deciden y escribí la condición que firmarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. La correcta es `if not lleno and luz:`. La propuesta falla en dos casos. Con el tanque lleno y con luz da `True` y la bomba seguiría andando. Con el tanque sin llenar y sin luz también da `True`.",
+      "explicacion": "No. La correcta es `if not lleno and luz:`. La propuesta falla en dos casos. Con el tanque lleno y con luz da `True` y la bomba seguiría andando. Con el tanque sin llenar y sin luz también da `True`. La negación de `lleno or not luz` da vuelta las dos partes y cambia el `or` por `and`. `not luz` pasa a `luz`. Quien hizo la propuesta dio vuelta bien las partes y dejó el conector. En los otros dos casos las dos condiciones coinciden: sin llenar y con luz sigue andando; lleno y sin luz se apaga. Si solo se hubieran probado esos, parecería correcta. También vale `if not (lleno or not luz):`."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. La etiqueta de un armario dice 07. El armario se abre solo si alguien escribe **exactamente lo que dice la etiqueta**.\n\n```python\ncodigo = input(\"Código: \")\nif codigo == 7:\n    print(\"Abierto\")\nelse:\n    print(\"Cerrado\")\n```\n\nCon 07 sale `Cerrado`. Ana propone convertir con `int` en la línea 1. Bruno propone cambiar la línea 2 por `if codigo == \"07\":`. Con cualquiera de las dos, 07 abre. ¿Cuál cumple el pedido? ¿Qué prueba las separa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La de Bruno. La prueba es escribir 7. Con la de Ana, `int` convierte `7` y `07` en el mismo número y el armario se abre con los dos. Con la de Bruno, `\"7\"` y `\"07\"` son strings distintos y solo abre 07.",
+      "explicacion": "La de Bruno. La prueba es escribir 7. Con la de Ana, `int` convierte `7` y `07` en el mismo número y el armario se abre con los dos. Con la de Bruno, `\"7\"` y `\"07\"` son strings distintos y solo abre 07. Las dos encontraron la causa: se comparaba un string con un número, y eso da `False` sin ningún error. Convertir con `int` suele ser lo que hace falta cuando el dato es una cantidad. Acá las cifras son un código y el 0 de adelante importa. Probar solo con 07 no alcanza, porque las dos propuestas abren. Hace falta un valor que tenga que quedar afuera. Además, con la de Ana, una letra detiene el programa con un `ValueError`."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un programa ajusta los litros de un tanque.\n\n```python\nlitros = int(input(\"Litros: \"))\nif litros < 20:\n    litros = litros + 30\nif litros >= 40:\n    litros = litros - 10\nprint(litros)\n```\n\nAlguien cambia la línea 4 por `elif litros >= 40:`. Prueba los dos programas con 5, con 25 y con 60, ve las mismas salidas y escribe: «Son equivalentes. Ningún número es menor que 20 y también 40 o más». ¿Lo firmarías? Si no, decí con qué números enteros dan distinto.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con 10, el original da 30 y el otro, 40. Dan distinto con los enteros de 10 a 19: la primera rama los lleva a 40 o más, y con dos `if` la segunda pregunta también se cumple.",
+      "explicacion": "No. Con 10, el original da 30 y el otro, 40. Dan distinto con los enteros de 10 a 19: la primera rama los lleva a 40 o más, y con dos `if` la segunda pregunta también se cumple. La frase sobre los números es cierta, pero habla de un mismo valor. Entre las dos preguntas, `litros` cambió. Para que la segunda se cumpla después de la primera hace falta que el número sea menor que 20 y que, sumándole 30, llegue a 40. Eso es de 10 en adelante. El 9 queda en 39 y no cambia; el 20 no entra en la primera rama. Las tres pruebas coincidían: 5 no llega a 40, y 25 y 60 no pasan por la primera rama. Para rechazar «son equivalentes» alcanza un número. Para decir cuáles son todos, hace falta el razonamiento."
+    }
+  ]
+}

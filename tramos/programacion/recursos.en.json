@@ -1,5 +1,5 @@
 {
-  "original": "188aeb992d0b",
+  "original": "6f65ce92ea48",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -176,6 +176,26 @@
     "bucle-infinito": {
       "titulo": "Infinite loop (in Spanish)",
       "por_que": "It separates a repetition that never ends by mistake from one written that way on purpose. English edition: https://en.wikipedia.org/wiki/Infinite_loop"
+    },
+    "python-if": {
+      "titulo": "The Python Language Reference (3.14) · Compound statements (in Spanish)",
+      "por_que": "Section 8.1 says which branch is carried out and what happens with the conditions that follow. English edition: https://docs.python.org/3.14/reference/compound_stmts.html"
+    },
+    "python-expresiones": {
+      "titulo": "The Python Language Reference (3.14) · Expressions (in Spanish)",
+      "por_que": "It defines comparisons, `and`, `or` and `not`, and in which order they are resolved. English edition: https://docs.python.org/3.14/reference/expressions.html"
+    },
+    "python-tipos": {
+      "titulo": "The Python Standard Library (3.14) · Built-in Types (in Spanish)",
+      "por_que": "It describes the `bool` type and its two values. English edition: https://docs.python.org/3.14/library/stdtypes.html"
+    },
+    "de-morgan": {
+      "titulo": "De Morgan's laws (in Spanish)",
+      "por_que": "It writes the two laws in words and with symbols."
+    },
+    "de-morgan-en": {
+      "titulo": "De Morgan's laws",
+      "por_que": "It writes the two laws in English and makes clear that the “or” includes the case where both hold."
     }
   }
 }

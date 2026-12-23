@@ -1,0 +1,29 @@
+{
+  "original": "b4d8e0f163e9",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case.\n\n```python\nturn = 12\nif turn > 12:\n    print(\"A\")\nif turn >= 12:\n    print(\"B\")\nelif turn == 12:\n    print(\"C\")\nelse:\n    print(\"D\")\n```\n\nWhat comes out?",
+      "opciones": [
+        "`B` and then `C`",
+        "Only `B`",
+        "Only `D`"
+      ],
+      "explicacion": "Only `B`. `12 > 12` gives `False`, so `A` does not come out. Line 4 starts another question and `12 >= 12` gives `True`. The `elif` and the `else` belong to that second question and are skipped. Choosing `B` and `C` is forgetting that `elif` is looked at only if the previous one failed, even though `12 == 12` is true. Choosing `D` is leaving 12 out of `>=`."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A water pump turns off if the tank is full or if there is no power. The current program says `if full or not power:` and turns it off there. Someone wants to write first the branch where it **keeps running** and proposes `if not full or power:`. Would you accept it? Show the cases that decide it and write the condition you would sign.",
+      "respuesta_modelo": "No. The correct one is `if not full and power:`. The proposal fails in two cases. With the tank full and with power it gives `True` and the pump would keep running. With the tank not full and without power it also gives `True`.",
+      "explicacion": "No. The correct one is `if not full and power:`. The proposal fails in two cases. With the tank full and with power it gives `True` and the pump would keep running. With the tank not full and without power it also gives `True`. The negation of `full or not power` flips both parts and changes the `or` to `and`. `not power` becomes `power`. Whoever made the proposal flipped the parts correctly and left the connective. In the other two cases both conditions match: not full and with power it keeps running; full and without power it turns off. If only those had been tested, it would look correct. `if not (full or not power):` is also right."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. The label on a locker says 07. The locker opens only if someone types **exactly what the label says**.\n\n```python\ncode = input(\"Code: \")\nif code == 7:\n    print(\"Open\")\nelse:\n    print(\"Closed\")\n```\n\nWith 07, `Closed` comes out. Ana proposes converting with `int` on line 1. Bruno proposes changing line 2 to `if code == \"07\":`. With either of them, 07 opens it. Which one meets the request? Which test tells them apart?",
+      "respuesta_modelo": "Bruno’s. The test is typing 7. With Ana’s, `int` converts `7` and `07` into the same number and the locker opens with both. With Bruno’s, `\"7\"` and `\"07\"` are different strings and only 07 opens it.",
+      "explicacion": "Bruno’s. The test is typing 7. With Ana’s, `int` converts `7` and `07` into the same number and the locker opens with both. With Bruno’s, `\"7\"` and `\"07\"` are different strings and only 07 opens it. Both found the cause: a string was being compared with a number, and that gives `False` with no error. Converting with `int` is usually what you need when the value is a quantity. Here the digits are a code and the leading 0 matters. Testing only with 07 is not enough, because both proposals open it. You need a value that has to be left out. Besides, with Ana’s, a letter stops the program with a `ValueError`."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A program adjusts the liters in a tank.\n\n```python\nliters = int(input(\"Liters: \"))\nif liters < 20:\n    liters = liters + 30\nif liters >= 40:\n    liters = liters - 10\nprint(liters)\n```\n\nSomeone changes line 4 to `elif liters >= 40:`. They test both programs with 5, with 25 and with 60, see the same outputs and write: “They are equivalent. No number is less than 20 and also 40 or more.” Would you sign it? If not, say with which whole numbers they give different results.",
+      "respuesta_modelo": "No. With 10, the original gives 30 and the other, 40. They differ with the whole numbers from 10 to 19: the first branch takes them to 40 or more, and with two `if`s the second question also holds.",
+      "explicacion": "No. With 10, the original gives 30 and the other, 40. They differ with the whole numbers from 10 to 19: the first branch takes them to 40 or more, and with two `if`s the second question also holds. The sentence about the numbers is true, but it talks about one same value. Between the two questions, `liters` changed. For the second one to hold after the first, the number has to be less than 20 and, with 30 added, reach 40. That is from 10 up. The 9 is left at 39 and does not change; the 20 does not enter the first branch. The three tests matched: 5 does not reach 40, and 25 and 60 do not go through the first branch. To reject “they are equivalent” one number is enough. To say which ones they all are, you need the reasoning."
+    }
+  }
+}

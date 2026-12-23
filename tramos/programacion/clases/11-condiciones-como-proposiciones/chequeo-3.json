@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Una luz se prende si la puerta está abierta y el motor está en marcha. En cualquier otro caso queda apagada. ¿Qué frase dice **todos** los casos en que queda apagada, y ninguno más?",
+      "tipo": "opcion",
+      "opciones": [
+        "La puerta está cerrada o el motor está parado, o las dos cosas",
+        "La puerta está cerrada y el motor está parado, las dos cosas",
+        "La puerta está cerrada o el motor está parado, pero no las dos"
+      ],
+      "correcta": 0,
+      "explicacion": "Puerta cerrada o motor parado, o las dos cosas. La luz necesita las dos condiciones, así que alcanza con que falte una para que quede apagada. Son tres casos: solo la puerta cerrada, solo el motor parado, y las dos cosas. La frase con «y» nombra uno solo de los tres. La que dice «pero no las dos» se olvida justo de ese. Si antes de leer elegiste la de la «y», es el error más común: se niega cada parte y se deja la «y» como estaba. Al negar una «y», queda una «o»."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un local abre los días 6 y 7.\n\n```python\ndia = 2\nif dia == 6 or 7:\n    print(\"Abierto\")\nelse:\n    print(\"Cerrado\")\n```\n\n¿Qué sale? ¿Con qué días saldría `Cerrado`? ¿Cómo lo arreglarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Abierto`. No sale `Cerrado` con ningún día. El 7 solo, a la derecha del `or`, vale siempre como verdadero. Se arregla con `if dia == 6 or dia == 7:`.",
+      "explicacion": "Sale `Abierto`. No sale `Cerrado` con ningún día. El 7 solo, a la derecha del `or`, vale siempre como verdadero. Se arregla con `if dia == 6 or dia == 7:`. Leído en castellano, «el día es 6 o 7» suena bien. Python lee dos partes: `dia == 6`, que es falsa, y `7`, que no compara nada. Donde va una condición, cualquier número distinto de 0 se toma como verdadero. Poner paréntesis, `dia == (6 or 7)`, tampoco sirve: con 7 sale `Cerrado`. Un local que nunca cierra se descubre probando un día que tendría que estar cerrado."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. La ventana del invernadero queda cerrada de 18 a 25 grados, los dos incluidos. En cualquier otro caso se abre. Para abrirla, alguien escribió `temp < 18 and temp > 25`. ¿Con qué temperaturas se abre? ¿Cuál es la condición correcta y qué da con 18 y con 25?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se abre nunca: ningún número es menor que 18 y mayor que 25. La correcta es `temp < 18 or temp > 25`. Con 18 y con 25 da `False`, así que queda cerrada.",
+      "explicacion": "No se abre nunca: ningún número es menor que 18 y mayor que 25. La correcta es `temp < 18 or temp > 25`. Con 18 y con 25 da `False`, así que queda cerrada. Cerrada es `temp >= 18 and temp <= 25`. Al negarla se dan vuelta las dos comparaciones y el `and` pasa a `or`. Quien escribió la otra dio vuelta las comparaciones y se olvidó del conector. Los bordes también cambian de lado: `>=` pasa a `<`, sin el igual. Si quedara `temp <= 18`, la ventana se abriría con 18 y el pedido dice que no. Con 17 y con 26 se abre.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [Expresiones, secciones 6.11 y 6.17](https://docs.python.org/es/3.14/reference/expressions.html#boolean-operations), de la Python Software Foundation. Solo enlace. Las leyes son una adaptación de colaboradores de Wikipedia, [Leyes de De Morgan](https://es.wikipedia.org/w/index.php?title=Leyes_de_De_Morgan&oldid=171562783) y [De Morgan's laws](https://en.wikipedia.org/w/index.php?title=De_Morgan%27s_laws&oldid=1389812199), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: resumen y casos propios."
+    }
+  ]
+}
