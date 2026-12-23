@@ -1,5 +1,5 @@
 ---
-original: 3c1271605b31
+original: b01be8c9181e
 ---
 # More answers or better chosen ones (10 min)
 
@@ -23,7 +23,7 @@ In this batch, with more answers at 11 the result moved closer to 10. The 800 ar
 
 ## What a draw does
 
-In a draw like pulling names out of a bag, each person on the list has the same probability of coming up. It doesn't depend on what time they ride, whether they feel like it or who the interviewer knows.
+In a draw like pulling names out of a bag, each person on the list has the same probability of coming up. It doesn't depend on what time they ride, whether they feel like it or who the interviewer knows. The group that comes up this way is called a **random sample**.
 
 Look at the last two rows: one gave 52 and the other 44.5. Neither gave 49, and the larger one ended up slightly further away. **A draw done properly can turn out odd.** The difference from asking at 11 is that nothing always pushes it toward the same side: another draw may land above or below.
 

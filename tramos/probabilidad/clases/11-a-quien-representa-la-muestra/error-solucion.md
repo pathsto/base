@@ -1,6 +1,6 @@
 # Dos frases para corregir
 
-**La 5 confunde más respuestas con mejor elegidas.** De los 3.000 socios, 1.800 no fueron ningún día de lunes a viernes en todo el año. Quedan 1.200. Aunque contestara hasta el último de ellos, la hoja seguiría sin decir nada de los otros 1.800, que son la mayoría. Corrección: «Con 1.200 respuestas, el resultado va a describir a quienes van de lunes a viernes».
+**La 5 confunde más respuestas con mejor elegidas.** De los 3.000 socios, 1.800 no fueron ningún día de lunes a viernes en todo el año. Quedan 1.200. Aunque contestara hasta el último de ellos, la hoja seguiría sin decir nada de los otros 1.800, que son la mayoría. Corrección: «Con 1.200 respuestas, el resultado describiría a quienes van de lunes a viernes».
 
 **La 8 juzga el sorteo por el resultado.** En 13 de cada 100 sorteos salen 44 o menos que trabajan, aunque en la lista sean la mitad. Que salgan 44 es algo normal. Repetirlo hasta que dé cerca de 50 sería elegir el resultado. Corrección: «Trabajan 44 de los 100 sorteados, una diferencia que el azar puede dar; el sorteo vale».
 

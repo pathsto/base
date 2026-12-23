@@ -1,5 +1,5 @@
 ---
-original: 48a841415646
+original: d92797a91c3f
 ---
 # Three surveys and a draw (120 min)
 
@@ -9,7 +9,7 @@ original: 48a841415646
 
 ## 1. The first to arrive (15 min)
 
-Read only the “Summary” of [Illustrative Mathematics lesson 14, grade 7, unit 8](https://im.kendallhunt.com/MS/students/2/8/14/index.html). It's at the end of the page, after the activities. It compares two ways of choosing 5 students from a class of 25: pulling 5 names out of a bag or taking the first 5 who walk through the door. If the page doesn't open, that's enough to go on.
+Read only the “Summary” of [Illustrative Mathematics lesson 14, grade 7, unit 8](https://im.kendallhunt.com/MS/students/2/8/14/index.html). It comes after the activities, before the glossary. It compares two ways of choosing 5 students from a class of 25: pulling 5 names out of a bag or taking the first 5 who walk through the door. If the page doesn't open, that's enough to go on.
 
 1. Who will hardly ever be chosen if you take the first 5?
 2. Write a question where that would shift the result, and which way.
@@ -32,6 +32,8 @@ For each one, write a card with:
 2. Who couldn't answer, or didn't.
 3. Which way that pushes the result, with your reason and the best reason you can find for the other side. If these data aren't enough to tell, write why.
 4. One change in the way of asking that would help.
+
+If you can't find a reason, write who is missing and go on to the next card. Come back to that one before opening the solution.
 
 Then answer: if the club leaves the sheet in the same place at the same hours until it has 250 answers, what gets fixed and what doesn't?
 
@@ -65,7 +67,7 @@ A course has 40 people enrolled. Enrollment was in person, in the neighborhood, 
 6. Compare the two draws with each other, with the first 10 and with the 40.
 7. Imagine a draw gives you 2 people who go by bus, the same as the first 10. Are the two methods now equally good? Would you draw again?
 
-Don't repeat a draw because the result looks odd to you. Both count, whatever comes up. The only thing to check is that there are 10 different numbers.
+Don't repeat a draw because the result looks odd to you. Both count, whatever comes up. Check how you did it: that the slips were mixed and that there are 10 different numbers. Only if you find a mistake there, fix it and draw again.
 
 ### With the spreadsheet (optional)
 
@@ -74,7 +76,7 @@ The steps are for LibreOffice Calc, which is free.
 1. Type 1 in cell A1 and 2 in A2. Select both and drag the small square at the corner down to A40. You should have the numbers from 1 to 40.
 2. In B1 type `=RAND()`. If your functions are in Spanish, it's `=ALEATORIO()`. It gives a random number between 0 and 1. Copy B1 down to B40. Nothing goes between the parentheses, so here it doesn't matter whether your settings separate with a comma or a semicolon. Decimals show with a point or a comma depending on those settings.
 3. Those numbers change on their own every time the sheet recalculates. To fix them, select B1:B40, copy and, without moving the selection, open **Edit ▸ Paste Special ▸ Paste Special**. Leave only **Numbers** checked and accept. Click on B1: it should show a number and not the formula.
-4. Select A1:B40, open **Data ▸ Sort** and choose column B, ascending. The first row holds data, not headings.
+4. Select A1:B40, open **Data ▸ Sort** and choose column B, ascending. The first row holds data, not headings. Then check two things. The order of column A should have changed: if it stayed the same, only column B was sorted. And B1 should hold the smallest number in column B: if it doesn't, the first row was taken as a heading. In either case, undo and sort again with both columns selected and the headings option off.
 5. The first 10 numbers in column A are your draw. Copy them onto paper. For the second one, repeat steps 2 to 4.
 
 In Excel and Google Sheets the idea is the same: the function is also `RAND` in English, and when pasting you choose to paste values only. If something doesn't work, switch to the slips of paper or the draws already made.
@@ -83,7 +85,7 @@ In Excel and Google Sheets the idea is the same: the function is also `RAND` in 
 
 ## 4. A new case (20 min)
 
-A health center has 5,000 people registered. It wants to know what share had trouble getting an appointment, to decide whether to open a phone line. Today appointments can only be booked on the website. It has two surveys:
+A health center has 15,000 people registered. It wants to know what share had trouble getting an appointment, to decide whether to open a phone line. Today appointments can only be booked on the website. It has two surveys:
 
 - **A.** A form that appears when an appointment is confirmed on the website. Each person can answer it once. There are 3,000 answers and 240 say they had trouble.
 - **B.** 200 people were drawn at random from the register and called once, in the afternoon. 110 picked up and 44 said they had trouble.
@@ -92,8 +94,10 @@ The director proposes: “Let's add the two together. That's 284 out of 3,110, a
 
 There's money for just one more thing. Write what you'd answer the director, which one you rely on more, what still isn't known and what you'd spend that money on.
 
+**To pick up later:** keep your answer to the director.
+
 ## 5. Compare (10 min)
 
 On the site, paste the three cards, the two draws with their counts and your answer to the director. Before opening the solution, mark which of the three directions you're least sure of and why. Then compare.
 
-> **Source:** the comparison between pulling names out of a bag and taking the first who walk in is from [Illustrative Mathematics lesson 14](https://im.kendallhunt.com/MS/students/2/8/14/index.html), grade 7, unit 8, by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary and our own questions. The spreadsheet steps follow LibreOffice help on [RAND](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html), [Paste Special](https://help.libreoffice.org/latest/en-US/text/shared/01/02070000.html) and [Sort](https://help.libreoffice.org/latest/en-US/text/scalc/01/12030000.html). The surveys, the list and their numbers are our own.
+> **Source:** the comparison between pulling names out of a bag and taking the first who walk in is from [Illustrative Mathematics lesson 14](https://im.kendallhunt.com/MS/students/2/8/14/index.html), grade 7, unit 8, by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary and our own questions. The spreadsheet steps follow LibreOffice help on [RAND](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html), [Paste Special](https://help.libreoffice.org/latest/en-US/text/shared/01/02070000.html) and [Sort](https://help.libreoffice.org/latest/en-US/text/scalc/01/12030000.html), by The Document Foundation, [MPL 2.0](https://www.mozilla.org/MPL/2.0/), told in our own words. The surveys, the list and their numbers are our own.

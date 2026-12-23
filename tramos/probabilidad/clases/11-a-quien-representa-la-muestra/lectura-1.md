@@ -23,7 +23,7 @@ Esa tendencia de un método a dar un número corrido hacia un mismo lado se llam
 
 ## Tres preguntas, en este orden
 
-1. **¿De quién quiero hablar?** De los 2.000 pasajeros habituales.
+1. **¿De quién, o de qué, quiero hablar?** De los 2.000 pasajeros habituales.
 2. **¿Quién no pudo contestar, o no contestó?** Quienes viajan en hora pico.
 3. **¿Qué contestarían ellos, comparados con los que sí contestaron?** «Sí» más seguido. Por eso el 10 queda corto.
 
@@ -31,7 +31,7 @@ En la segunda pregunta hay tres lugares donde mirar:
 
 - **La lista.** Hay gente que no figura: el socio nuevo, quien no usa la app.
 - **El momento o el lugar.** Figura, pero la pregunta no le llega: trabaja a esa hora, viaja en otra.
-- **La respuesta.** Le llega y no contesta.
+- **La respuesta.** Le llega y no contesta. A veces contesta más quien tiene una queja, y falta quien no tuvo ningún problema.
 
 La tercera pregunta es la que da la dirección. Hace falta una razón que una a los que faltan con la respuesta. «Faltan los de la hora pico» no alcanza. «Faltan los de la hora pico, que son los que viajan apretados» sí.
 

@@ -9,19 +9,19 @@
 
 ## 2. Tres encuestas
 
-| | Dio | De quién se quiere hablar | Quién falta |
+| | Dio | De quién o de qué se quiere hablar | Quién falta |
 |---|---|---|---|
 | Club | 72 de 90, 80 % | Los 600 socios | Quien no va de lunes a viernes a la mañana, y quien fue y no completó la hoja |
 | App | 1.200 de 3.000, 40 % | Los 40.000 viajes pedidos | Los cancelados, y los terminados en los que se cerró la pregunta |
 | Barrio | 30 de 120, 25 % | Las 2.400 casas | 180 de las 300 sorteadas, donde nadie abrió |
 
-**Club: probablemente empuja hacia arriba.** A quien no le sirven los horarios le cuesta más estar ahí para decirlo. La mejor razón para el otro lado es que quien va a la mañana quiera quejarse y por eso complete la hoja. Es posible, pero también podría quejarse quien va a la tarde y no la ve. Si para vos las dos razones pesan igual y lo explicaste, «no se sabe» también vale. Ayudaría sortear socios de la lista y llamarlos en distintos horarios.
+**Club: probablemente empuja hacia arriba.** A quien no le sirven los horarios le cuesta más estar ahí para decirlo. La mejor razón para el otro lado es que quien va a la mañana quiera quejarse y por eso complete la hoja. Es posible, y es la misma razón que pesa en la app. Acá parece más débil: a quien va a la mañana ese horario le sirve al menos en parte, y a quien no puede ir ninguna de esas mañanas la hoja no le llega. Si para vos las dos razones pesan igual y lo explicaste, «no se sabe» también vale. Ayudaría sortear socios de la lista y llamarlos en distintos horarios.
 
 **App: no se puede saber.** Quien tuvo un problema tiene más motivo para contestar, y eso empuja hacia arriba. Los viajes cancelados pueden ser un problema y nunca reciben la pregunta, y eso empuja hacia abajo. No sabemos cuántos se cancelan. Ayudaría mandar la pregunta a viajes sorteados entre todos los pedidos, también los cancelados.
 
 Si contestaste «hacia arriba» porque no contaste los cancelados como problema, está bien si lo escribiste. Cambia de qué se quiere hablar.
 
-**Barrio: probablemente empuja hacia abajo.** Un martes a las 10 es más difícil encontrar a alguien en una casa donde todos salen a trabajar, y ahí es más probable que alguien viaje en colectivo. El sorteo de las casas estuvo bien: el problema llegó después, con las 180 que no abrieron. La razón para el otro lado es que quienes salen a trabajar vayan en auto o a pie. Si te parece igual de fuerte, «no se sabe» también vale, con esa razón escrita. Ayudaría volver a las 180 a la noche o el fin de semana.
+**Barrio: probablemente empuja hacia abajo.** Un martes a las 10 es más difícil encontrar a alguien en una casa donde todos salen a trabajar, y ahí es más probable que alguien viaje en colectivo. El sorteo de las casas estuvo bien: el problema llegó después, con las 180 que no abrieron. Hay razones para el otro lado. Quienes salen a trabajar pueden ir en auto o a pie. Y donde vive más gente es más fácil que alguien abra y también que alguien viaje en colectivo. Si una de esas, u otra que hayas escrito, te parece igual de fuerte, «no se sabe» también vale. Ayudaría volver a las 180 a la noche o el fin de semana.
 
 **El club con 250 respuestas.** El resultado va a cambiar menos por quién pasó justo ese día. No se arregla lo principal: quien no puede ir a esa hora sigue sin ver la hoja.
 
@@ -31,7 +31,7 @@ Si contestaste «hacia arriba» porque no contaste los cancelados como problema,
 
 1. Van en colectivo 20 de 40, **50 de cada 100**. De las 10 primeras, 2: **20 de cada 100**.
 2. Quien vive cerca puede llegar antes a anotarse, y le hace menos falta el colectivo. Vale otra razón que una el orden con la forma de viajar.
-3. Lo que más sale es 5. ¿Desde qué cantidad dudar? Mirá la tabla que sigue y buscá la que anotaste.
+3. Lo que más sale es 5. Ninguna cantidad prueba que el sorteo estuvo mal hecho. Una muy rara, como 0 o 10, es un motivo para revisar cómo mezclaste, no para cambiar el resultado. Buscá en la tabla que sigue la cantidad que anotaste.
 
 **Los dos sorteos del programa.** En el primero salieron 36, 33, 37 y 11 con C: **4 de 10**. En el segundo, 20, 33 y 35: **3 de 10**. Los tuyos pueden ser muy distintos.
 

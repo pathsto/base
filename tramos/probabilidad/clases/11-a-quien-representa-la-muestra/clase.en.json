@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "A card for each of three surveys, with who is missing and which way that pushes the result, and two draws of 10 names compared with the first 10 on the list.",
-    "comprobar": "On each card, look for the best reason for the opposite side: if it's as good as yours, the answer is “you can't tell”. In the draw there have to be 10 different numbers. Half of them don't have to go by bus: about 94 out of every 100 draws give between 3 and 7, and one outside that range is valid too."
+    "comprobar": "On each card, look for the best reason for the opposite side: if it's as good as yours, the answer is “you can't tell”. In the draw there have to be 10 different numbers. The draw doesn't have to come out half by bus: about 94 out of every 100 draws give between 3 and 7, and one outside that range is valid too."
   },
   "objetivos": [
     "Identify who couldn't answer a survey or didn't answer it.",

@@ -20,7 +20,7 @@ En esta tanda, con más respuestas a las 11 el resultado se fue acercando a 10. 
 
 ## Qué hace un sorteo
 
-En un sorteo como sacar nombres de una bolsa, cada persona de la lista tiene la misma probabilidad de salir. No depende de a qué hora viaja, si tiene ganas o a quién conoce quien pregunta.
+En un sorteo como sacar nombres de una bolsa, cada persona de la lista tiene la misma probabilidad de salir. No depende de a qué hora viaja, si tiene ganas o a quién conoce quien pregunta. El grupo que sale así se llama **muestra aleatoria** (*random sample*).
 
 Mirá las dos últimas filas: una dio 52 y la otra 44,5. Ninguna dio 49, y la más grande quedó un poco más lejos. **Un sorteo bien hecho puede salir raro.** La diferencia con preguntar a las 11 es que nada lo empuja siempre hacia el mismo lado: otro sorteo puede quedar por arriba o por abajo.
 

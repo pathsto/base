@@ -6,7 +6,7 @@
 
 ## 1. Los primeros que llegan (15 min)
 
-Leé solo el «Resumen» de la [lección 14 de Illustrative Mathematics, grado 7, unidad 8](https://im.kendallhunt.com/MS_ES/students/2/8/14/index.html). Está al final de la página, después de las actividades. Compara dos maneras de elegir a 5 estudiantes de una clase de 25: sacar 5 nombres de una bolsa o tomar a los 5 primeros que entran por la puerta. Si la página no abre, con eso alcanza para seguir.
+Leé solo el «Resumen» de la [lección 14 de Illustrative Mathematics, grado 7, unidad 8](https://im.kendallhunt.com/MS_ES/students/2/8/14/index.html). Está después de las actividades, antes del glosario. Compara dos maneras de elegir a 5 estudiantes de una clase de 25: sacar 5 nombres de una bolsa o tomar a los 5 primeros que entran por la puerta. Si la página no abre, con eso alcanza para seguir.
 
 1. ¿Quién casi nunca va a salir elegido si se toma a los 5 primeros?
 2. Escribí una pregunta en la que eso correría el resultado y hacia qué lado.
@@ -25,10 +25,12 @@ Leé solo el «Resumen» de la [lección 14 de Illustrative Mathematics, grado 7
 
 Para cada una, armá una ficha con:
 
-1. De quién se quiere hablar y qué porcentaje dio.
+1. De quién o de qué se quiere hablar y qué porcentaje dio.
 2. Quién no pudo contestar, o no contestó.
 3. Hacia dónde empuja eso el resultado, con tu razón y con la mejor razón que encuentres para el otro lado. Si con estos datos no se puede saber, escribí por qué.
 4. Un cambio en la forma de preguntar que ayudaría.
+
+Si no encontrás una razón, escribí quién falta y seguí con la próxima ficha. Volvé a esa antes de abrir la resolución.
 
 Después contestá: si el club deja la hoja en el mismo lugar y horario hasta juntar 250 respuestas, ¿qué se arregla y qué no?
 
@@ -62,7 +64,7 @@ Un curso tiene 40 personas anotadas. La inscripción se hizo en persona, en el b
 6. Compará los dos sorteos entre sí, con las 10 primeras y con las 40.
 7. Imaginá que un sorteo te da 2 personas en colectivo, igual que las 10 primeras. ¿Los dos métodos pasan a ser igual de buenos? ¿Sortearías de nuevo?
 
-No repitas un sorteo porque el resultado te parezca raro. Los dos valen, salgan como salgan. Lo único para revisar es que haya 10 números distintos.
+No repitas un sorteo porque el resultado te parezca raro. Los dos valen, salgan como salgan. Revisá cómo lo hiciste: que los papelitos estuvieran mezclados y que haya 10 números distintos. Solo si encontrás una falla ahí, corregila y sorteá de nuevo.
 
 ### Con la hoja de cálculo (optativo)
 
@@ -71,7 +73,7 @@ Los pasos son para LibreOffice Calc, que es gratuito.
 1. Escribí 1 en la celda A1 y 2 en A2. Seleccioná las dos y arrastrá el cuadradito de la esquina hasta A40. Tienen que quedar los números del 1 al 40.
 2. En B1 escribí `=ALEATORIO()`. Si tus funciones están en inglés, es `=RAND()`. Da un número al azar entre 0 y 1. Copiá B1 hasta B40. No lleva nada entre los paréntesis, así que acá no importa si tu configuración separa con coma o con punto y coma. Los decimales se ven con coma o con punto según esa configuración.
 3. Esos números cambian solos cada vez que la hoja recalcula. Para dejarlos fijos, seleccioná B1:B40, copiá y, sin mover la selección, abrí **Editar ▸ Pegado especial ▸ Pegado especial**. Dejá marcado solo **Números** y aceptá. Tocá B1: tiene que mostrar un número y no la fórmula.
-4. Seleccioná A1:B40, abrí **Datos ▸ Ordenar** y elegí la columna B, ascendente. La primera fila tiene datos, no títulos.
+4. Seleccioná A1:B40, abrí **Datos ▸ Ordenar** y elegí la columna B, ascendente. La primera fila tiene datos, no títulos. Después controlá dos cosas. El orden de la columna A tiene que haber cambiado: si quedó igual, se ordenó solo la columna B. Y en B1 tiene que estar el número más chico de la columna B: si no está, la primera fila se tomó como título. En cualquiera de los dos casos, deshacé y ordená de nuevo con las dos columnas seleccionadas y sin la opción de títulos.
 5. Los 10 primeros números de la columna A son tu sorteo. Copialos en papel. Para el segundo, repetí los pasos 2 a 4.
 
 En Excel y en Google Sheets la idea es la misma: la función también es `RAND` en inglés, y al pegar se elige pegar solo los valores. Si algo no te sale, pasá a los papelitos o a los sorteos hechos.
@@ -80,7 +82,7 @@ En Excel y en Google Sheets la idea es la misma: la función también es `RAND` 
 
 ## 4. Un caso nuevo (20 min)
 
-Un centro de salud tiene 5.000 personas registradas. Quiere saber qué parte tuvo dificultades para conseguir turno, para decidir si abre una línea telefónica. Hoy los turnos se piden solo por la web. Tiene dos encuestas:
+Un centro de salud tiene 15.000 personas registradas. Quiere saber qué parte tuvo dificultades para conseguir turno, para decidir si abre una línea telefónica. Hoy los turnos se piden solo por la web. Tiene dos encuestas:
 
 - **A.** Un formulario que aparece al confirmar un turno en la web. Cada persona puede contestarlo una vez. Hay 3.000 respuestas y 240 dicen que tuvieron dificultades.
 - **B.** Se sortearon 200 personas del registro y se las llamó una vez, a la tarde. Atendieron 110 y 44 dijeron que tuvieron dificultades.
@@ -89,8 +91,10 @@ El director propone: «Sumemos las dos. Son 284 de 3.110, un 9 %. No hace falta 
 
 Hay plata para una sola cosa más. Escribí qué le contestás al director, en cuál te apoyás más, qué no se sabe todavía y en qué gastarías esa plata.
 
+**Para retomar:** guardá tu respuesta al director.
+
 ## 5. Contrastar (10 min)
 
 En el sitio, pegá las tres fichas, los dos sorteos con sus cuentas y tu respuesta al director. Antes de abrir la resolución, marcá de cuál de las tres direcciones estás menos seguro o segura y por qué. Después compará.
 
-> **Fuente:** la comparación entre sacar nombres de una bolsa y tomar a los primeros que entran es de la [lección 14 de Illustrative Mathematics](https://im.kendallhunt.com/MS_ES/students/2/8/14/index.html), grado 7, unidad 8, de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen y preguntas propias. Los pasos de la hoja siguen la ayuda de LibreOffice sobre [ALEATORIO](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html), [Pegado especial](https://help.libreoffice.org/latest/es/text/shared/01/02070000.html) y [Ordenar](https://help.libreoffice.org/latest/es/text/scalc/01/12030000.html). Las encuestas, la lista y sus números son propios.
+> **Fuente:** la comparación entre sacar nombres de una bolsa y tomar a los primeros que entran es de la [lección 14 de Illustrative Mathematics](https://im.kendallhunt.com/MS_ES/students/2/8/14/index.html), grado 7, unidad 8, de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen y preguntas propias. Los pasos de la hoja siguen la ayuda de LibreOffice sobre [ALEATORIO](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html), [Pegado especial](https://help.libreoffice.org/latest/es/text/shared/01/02070000.html) y [Ordenar](https://help.libreoffice.org/latest/es/text/scalc/01/12030000.html), de The Document Foundation, [MPL 2.0](https://www.mozilla.org/MPL/2.0/), contada con palabras propias. Las encuestas, la lista y sus números son propios.

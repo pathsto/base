@@ -1,5 +1,5 @@
 ---
-original: f76d7f11e3d6
+original: 23b4ae556e4c
 ---
 # Who was left out (8 min)
 
@@ -26,7 +26,7 @@ That tendency of a method to give a number shifted toward the same side is calle
 
 ## Three questions, in this order
 
-1. **Who do I want to talk about?** The 2,000 regular passengers.
+1. **Who, or what, do I want to talk about?** The 2,000 regular passengers.
 2. **Who couldn't answer, or didn't?** Those who ride at rush hour.
 3. **What would they answer, compared with those who did?** “Yes” more often. That's why the 10 is too low.
 
@@ -34,7 +34,7 @@ For the second question there are three places to look:
 
 - **The list.** Some people aren't on it: the new member, whoever doesn't use the app.
 - **The time or the place.** They're on it, but the question doesn't reach them: they work at that hour, or ride at another.
-- **The answer.** It reaches them and they don't answer.
+- **The answer.** It reaches them and they don't answer. Sometimes people with a complaint answer more, and those who had no problem are missing.
 
 The third question is the one that gives the direction. You need a reason that connects the missing people with the answer. “The rush-hour riders are missing” isn't enough. “The rush-hour riders are missing, and they're the ones who ride packed” is.
 

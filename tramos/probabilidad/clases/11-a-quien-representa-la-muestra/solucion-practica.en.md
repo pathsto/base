@@ -1,5 +1,5 @@
 ---
-original: f12f2d48aeb5
+original: c463c6ba19a5
 ---
 # To compare your answers
 
@@ -18,13 +18,13 @@ original: f12f2d48aeb5
 | App | 1,200 out of 3,000, 40% | The 40,000 rides booked | The canceled ones, and the completed ones where the question was closed |
 | Neighborhood | 30 out of 120, 25% | The 2,400 homes | 180 of the 300 drawn, where nobody opened |
 
-**Club: it's probably pushed up.** Someone the hours don't suit is less able to be there to say so. The best reason for the other side is that people who come in the morning want to complain and that's why they fill in the sheet. It's possible, but someone who comes in the afternoon and never sees it could want to complain too. If both reasons weigh the same for you and you explained why, “you can't tell” is also valid. It would help to draw members from the list and call them at different times.
+**Club: it's probably pushed up.** Someone the hours don't suit is less able to be there to say so. The best reason for the other side is that people who come in the morning want to complain and that's why they fill in the sheet. It's possible, and it's the same reason that counts in the app. Here it seems weaker: the hours suit people who come in the morning at least in part, and the sheet never reaches those who can't come on any of those mornings. If both reasons weigh the same for you and you explained why, “you can't tell” is also valid. It would help to draw members from the list and call them at different times.
 
 **App: you can't tell.** Someone who had a problem has more reason to answer, and that pushes it up. Canceled rides may be a problem and never get the question, and that pushes it down. We don't know how many are canceled. It would help to send the question to rides drawn at random from all those booked, canceled ones included.
 
 If you answered “up” because you didn't count canceled rides as a problem, that's fine if you wrote it. It changes what you want to talk about.
 
-**Neighborhood: it's probably pushed down.** On a Tuesday at 10 it's harder to find someone in a home where everyone goes out to work, and that's where someone is more likely to take the bus. The draw of homes was fine: the problem came later, with the 180 that didn't open. The reason for the other side is that people who go out to work may drive or walk. If it seems just as strong to you, “you can't tell” is also valid, with that reason written down. It would help to go back to the 180 in the evening or at the weekend.
+**Neighborhood: it's probably pushed down.** On a Tuesday at 10 it's harder to find someone in a home where everyone goes out to work, and that's where someone is more likely to take the bus. The draw of homes was fine: the problem came later, with the 180 that didn't open. There are reasons for the other side. People who go out to work may drive or walk. And where more people live, it's easier for someone to open the door and also for someone to take the bus. If one of those, or another one you wrote, seems just as strong to you, “you can't tell” is also valid. It would help to go back to the 180 in the evening or at the weekend.
 
 **The club with 250 answers.** The result will change less depending on who happened to come by that day. The main thing isn't fixed: whoever can't go at those hours still doesn't see the sheet.
 
@@ -34,7 +34,7 @@ If you answered “up” because you didn't count canceled rides as a problem, t
 
 1. 20 out of 40 go by bus, **50 out of every 100**. Of the first 10, 2: **20 out of every 100**.
 2. Someone who lives nearby can get there earlier to enroll, and needs the bus less. Any other reason that connects the order with how people travel is fine.
-3. The most frequent result is 5. From which number on should you doubt? Look at the table below and find the one you noted.
+3. The most frequent result is 5. No number proves the draw was done badly. A very rare one, such as 0 or 10, is a reason to check how you mixed, not to change the result. Find the number you noted in the table below.
 
 **The program's two draws.** In the first, 36, 33, 37 and 11 came up with a B: **4 out of 10**. In the second, 20, 33 and 35: **3 out of 10**. Yours can be very different.
 
