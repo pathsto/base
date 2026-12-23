@@ -6,7 +6,7 @@ En esta clase cada palabra es un token. Es una simplificación: los modelos que 
 
 ## Los datos
 
-Cada token llega como un **vector**: una lista de números. Acá son dos números por token, inventados para que las cuentas salgan a mano. En un modelo son muchos más y salen de los ejemplos.
+Cada token llega como un **vector**: una lista de números. Acá son dos números por token, inventados para que las cuentas salgan a mano. En un modelo son muchos más y salen de los ejemplos. En esta clase los decimales van con punto, como en Python: la coma separa los números de un vector.
 
 | Lugar | Token | Vector |
 | --- | --- | --- |
@@ -24,11 +24,11 @@ Se compara `duerme` con cada token anterior y consigo mismo. La cuenta es siempr
 - Con `gata`: 1 × 1 + 1 × 0 = 1
 - Consigo mismo: 1 × 1 + 1 × 1 = 2
 
-El puntaje sube cuando los dos vectores tienen números grandes en la misma posición. Por eso depende también del tamaño de los números, no solo de cuánto se parecen los vectores.
+La cuenta se llama **producto** (*dot product*). El puntaje sube cuando los dos vectores tienen números grandes y del mismo signo en la misma posición; con signos opuestos, baja. Si ya mediste el parecido entre dos palabras, es el primer paso de esa cuenta. Acá no se divide por los largos, y por eso el puntaje depende también del tamaño de los números.
 
 ## Paso 2: repartir
 
-Los puntajes se convierten en **pesos** que suman 1. Es la cuenta que un modelo usa para pasar de puntajes a probabilidades: elevá 2 a cada puntaje y dividí por el total. Por ejemplo, los puntajes 0, 1 y 2 dan 1, 2 y 4, que divididos por 7 son 0.143, 0.286 y 0.571.
+Los puntajes se convierten en **pesos** (*weights*) que suman 1. Es la cuenta que un modelo usa para pasar de puntajes a probabilidades: elevá 2 a cada puntaje y dividí por el total. Por ejemplo, los puntajes 0, 1 y 2 dan 1, 2 y 4, que divididos por 7 son 0.143, 0.286 y 0.571.
 
 Con los puntajes de `duerme`:
 
@@ -49,7 +49,7 @@ Multiplicá cada vector por su peso y sumá, por separado, los primeros números
 
 El resultado de `duerme` es (0.75, 0.75). Tiene dos números, como los vectores del comienzo, pero ahora lleva algo de cada token. El modelo sigue calculando con ese vector hasta llegar a las probabilidades de lo que sigue.
 
-Nadie decidió qué palabra importa. Son multiplicaciones, sumas y una división.
+Nadie marcó a mano qué palabra importa: los pesos salen de los vectores, con multiplicaciones, sumas, potencias y divisiones.
 
 ## Qué cambia en un modelo
 

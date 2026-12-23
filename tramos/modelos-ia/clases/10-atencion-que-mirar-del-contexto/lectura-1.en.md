@@ -1,5 +1,5 @@
 ---
-original: 27b3eb9bb270
+original: 7031e879159c
 ---
 # Compare, share out and average
 
@@ -9,7 +9,7 @@ In this class each word is a token. That is a simplification: the models you use
 
 ## The data
 
-Each token arrives as a **vector**: a list of numbers. Here there are two numbers per token, invented so that you can do the calculations by hand. In a model there are many more, and they come from the examples.
+Each token arrives as a **vector**: a list of numbers. Here there are two numbers per token, invented so that you can do the calculations by hand. In a model there are many more, and they come from the examples. In this class decimals are written with a point, as in Python: the comma separates the numbers of a vector.
 
 | Place | Token | Vector |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ We are going to calculate the result for `sleeps`, the third one.
 - With `cat`: 1 × 1 + 1 × 0 = 1
 - With itself: 1 × 1 + 1 × 1 = 2
 
-The score goes up when both vectors have large numbers in the same position. So it also depends on the size of the numbers, not only on how alike the vectors are.
+The calculation is called the **dot product**. The score goes up when both vectors have large numbers with the same sign in the same position; with opposite signs, it goes down. If you have already measured how alike two words are, it is the first step of that calculation. Here you do not divide by the lengths, and that is why the score also depends on the size of the numbers.
 
 ## Step 2: share out
 
@@ -52,7 +52,7 @@ Multiply each vector by its weight and add up the first numbers and the second n
 
 The result for `sleeps` is (0.75, 0.75). It has two numbers, like the vectors at the start, but now it carries something from each token. The model keeps calculating with that vector until it reaches the probabilities of what comes next.
 
-Nobody decided which word matters. These are multiplications, additions and one division.
+Nobody marked by hand which word matters: the weights come from the vectors, through multiplications, additions, powers and divisions.
 
 ## What changes in a model
 

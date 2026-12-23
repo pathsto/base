@@ -18,7 +18,7 @@ Corregiría **B, E, F e I**.
 
 **H es correcta.** Se cambió una sola cosa, y el programa elige siempre la palabra más probable, sin sorteo. El puntaje de (0, −1) con `puertas` es 1, igual que antes, y por eso los pesos no se mueven. El resultado sí: pasa a (0.615, −0.846). Vale para esta frase y este reemplazo.
 
-**I no tiene respaldo.** El peso dice que 0.615 del promedio sale del vector de `puertas`. No dice qué hicieron las cuentas siguientes, que no se muestran, ni qué habría salido con otra palabra. **Prueba mínima:** cambiar cada palabra por separado y comparar las probabilidades de `despacio`. Firmaría: «`puertas` es la que más pesa en este promedio. Falta probar cuál influyó más en la salida».
+**I no tiene respaldo.** El peso dice que el vector de `puertas` entra en el promedio multiplicado por 0.615. No dice qué hicieron las cuentas siguientes, que no se muestran, ni qué habría salido con otra palabra. **Prueba mínima:** cambiar cada palabra por separado y comparar las probabilidades de `despacio`. Firmaría: «`puertas` es la que más pesa en este promedio. Falta probar cuál influyó más en la salida».
 
 ## Qué mirar
 

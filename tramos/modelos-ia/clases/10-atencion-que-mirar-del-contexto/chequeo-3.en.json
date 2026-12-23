@@ -1,5 +1,5 @@
 {
-  "original": "25bdb54b49ca",
+  "original": "237caf0ac497",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. In a three-token sentence, the middle one is replaced by another with a different vector. Each token looks backwards and at itself. Which results can that change move?",
@@ -12,8 +12,8 @@
     },
     "c3-2": {
       "enunciado": "Fictional case. An article shows a sentence: “the key does not turn because it is rusty”. In the row for `rusty`, the highest weight is that of `key`, 0.7. The caption says: “The model understood that the rusty thing is the key”. What does that 0.7 say? With what test would you see whether `key` influenced what the model wrote next?",
-      "respuesta_modelo": "It says that 0.7 of that average comes from the vector of `key`. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next.",
-      "explicacion": "It says that 0.7 of that average comes from the vector of `key`. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next. The most likely mistake is accepting the caption because it matches what a person understands when reading. A weight that looks reasonable to us is still one number from one of many calculations. And if the output changes, the test holds for that sentence and that replacement."
+      "respuesta_modelo": "It says that the vector of `key` goes into that average multiplied by 0.7. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next.",
+      "explicacion": "It says that the vector of `key` goes into that average multiplied by 0.7. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next. The most likely mistake is accepting the caption because it matches what a person understands when reading. A weight that looks reasonable to us is still one number from one of many calculations. If the output changes, the test holds for that sentence and that replacement. If it does not change, that does not prove that `key` never has an influence either."
     },
     "c3-3": {
       "enunciado": "Fictional case. A model that looks only backwards has already calculated the attention for the first four tokens of a text. It writes the fifth and has to go on. Which of the four results does it have to calculate again? And if each token looked at the whole text?",

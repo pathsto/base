@@ -16,9 +16,9 @@ Los dos primeros no se mueven **nunca**, sea cual sea el vector nuevo. No hace f
 
 ## Cambiar el primero
 
-El primer token entra en las tres cuentas, así que un cambio ahí **puede** mover los tres resultados. «Puede» no es «va a». Para saber qué pasa en un caso hay que calcular.
+El primer token entra en las tres cuentas. El resultado 1 es su propio vector, así que cambia siempre que cambia el vector. El 2 y el 3 **pueden** moverse, y «pueden» no es «van a»: para saberlo hay que calcular.
 
-Un cambio llega por dos caminos:
+A esos dos, el cambio les llega por dos caminos:
 
 - **Por el peso.** El vector nuevo da otro puntaje, y se reparte distinto.
 - **Por el promedio.** Aunque el peso quede igual, lo que se promedia es otro vector.
@@ -27,13 +27,15 @@ Si mirás un solo camino, podés anunciar que nada cambió cuando sí cambió.
 
 ## Qué dice un peso
 
-En la cuenta de `duerme`, `gata` pesa 0.25. Quiere decir que un cuarto del promedio sale del vector de `gata`. Nada más.
+En la cuenta de `duerme`, `gata` pesa 0.25. Quiere decir que el vector de `gata` entra en el promedio multiplicado por 0.25. Nada más.
 
 **Un peso no dice cuánto aportó.** Un token con el vector (0, 0) puede pesar 0.5 y no sumar nada: la mitad de (0, 0) es (0, 0).
 
-**Un peso no dice por qué el modelo contestó algo.** Después de este promedio vienen más cuentas, y en un modelo grande hay muchas atenciones. En 2019, un grupo probó modelos que trabajan con texto: con frecuencia, los pesos no coincidían con otras formas de medir qué palabra importaba, y con pesos muy distintos se llegaba a predicciones equivalentes. Otro grupo respondió que depende de qué se llame explicación y propuso otras pruebas. Con cualquiera de las dos posturas, mirar los pesos no alcanza.
+**Un peso solo no dice por qué el modelo contestó algo.** Después de este promedio vienen más cuentas, y en un modelo grande hay muchas atenciones. En 2019, un grupo probó modelos con atención que clasificaban textos o respondían preguntas, no modelos que escriben de a un token. Con frecuencia, los pesos no coincidían con otras formas de medir qué palabra importaba, y se podían encontrar pesos muy distintos que daban predicciones equivalentes. Concluyó que esos pesos no sirven como explicación. Otro grupo respondió que depende de qué se llame explicación, propuso cuatro pruebas para ver cuándo sirven y sostuvo que el primer trabajo no demuestra que sean inútiles.
 
-**Qué prueba dice más.** Cambiá la palabra, dejá igual el resto y volvé a correr. Si la salida cambia, esa palabra influyó en ese caso. Compará las probabilidades, o elegí siempre la más probable: si se sortea, la salida puede cambiar sola.
+En esta clase no hace falta elegir una postura. Usamos una regla prudente, que es nuestra: un peso alto, sin otra prueba, no alcanza para decir por qué el modelo contestó algo.
+
+**Qué prueba dice más.** Cambiá la palabra, dejá igual el resto y volvé a correr. Si la salida cambia, esa palabra influyó en ese caso. Si no cambia, no queda probado que no influya: con otro reemplazo, u otra frase, puede cambiar. Compará las probabilidades, o elegí siempre la más probable: si se sortea, la salida puede cambiar sola.
 
 ## Decidí antes de probar
 
@@ -44,6 +46,6 @@ Alguien cambia el primer token de una frase de tres y ve que el segundo resultad
 - La atención compara, reparte pesos que suman 1 y promedia vectores.
 - Un puntaje 0 o negativo también recibe algo de peso.
 - En los modelos que escriben de a un token, cada resultado usa su token y los anteriores. Cambiar uno nunca mueve los resultados de antes; los otros puede moverlos.
-- Un peso dice qué parte del promedio sale de cada vector. Para saber si una palabra influyó en la salida, cambiala y compará.
+- Un peso dice por cuánto se multiplica cada vector antes de sumar, no cuánto aporta ni por qué salió una respuesta. Para poner a prueba si una palabra influyó, cambiala y compará la salida.
 
-> **Fuente:** que un peso grande puede aportar cero adapta [Dive into Deep Learning, §10.1.3](https://d2l.ai/chapter_attention/queries-keys-values.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Las dos posturas de 2019 resumen [Attention is not Explanation](https://aclanthology.org/N19-1357/), de Sarthak Jain y Byron C. Wallace, y [Attention is not not Explanation](https://aclanthology.org/D19-1002/), de Sarah Wiegreffe y Yuval Pinter, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen con palabras propias y ejemplos propios.
+> **Fuente:** que un peso grande puede aportar cero, y que hace falta probar con cambios para saber qué influye, adaptan [Dive into Deep Learning, §10.1.3](https://d2l.ai/chapter_attention/queries-keys-values.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Las dos posturas de 2019 resumen [Attention is not Explanation](https://aclanthology.org/N19-1357/), de Sarthak Jain y Byron C. Wallace, y [Attention is not not Explanation](https://aclanthology.org/D19-1002/), de Sarah Wiegreffe y Yuval Pinter, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen con palabras propias y ejemplos propios.

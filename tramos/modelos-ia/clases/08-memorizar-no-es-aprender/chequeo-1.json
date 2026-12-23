@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Dos programas adivinan la palabra que falta en unas notas. Se armaron con las mismas 50 notas y se probaron también con otras 50, del mismo tipo, apartadas desde el principio.\n\n- El programa A falla 1 de cada 10 en las primeras y 6 de cada 10 en las apartadas.\n- El programa B falla 3 de cada 10 en las primeras y 4 de cada 10 en las apartadas.\n\nMañana llegan notas nuevas del mismo tipo. ¿Cuál usarías?",
+      "tipo": "opcion",
+      "opciones": [
+        "El A: es el que menos falla en las notas con las que se armó",
+        "El B: es el que menos falla en las notas que no se usaron",
+        "Cualquiera: sumando las dos partes, fallan 7 de cada 20"
+      ],
+      "correcta": 1,
+      "explicacion": "El B. Las notas de mañana se parecen a las apartadas en algo decisivo: ningún programa las usó para armarse. Ahí B falla menos. Elegir A es premiar lo que ya tenía anotado. Sumar las dos partes mezcla dos preguntas distintas: cuánto repite y cuánto predice. La primera columna igual sirve: la distancia entre 1 y 6 muestra que A copia más. Si las notas de mañana fueran de otro tipo, esta prueba no alcanzaría."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. El entrenamiento son dos notas: `sale el sol` y `sale la luna`. Lo no visto es una: `sale la lluvia`. La regla es reservar un `<desconocido>`. ¿Cuántos tokens tiene el vocabulario? ¿Cómo se lee la nota nueva y cuántas desconocidas hay sobre cuántas predicciones?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El vocabulario tiene 7: `sale`, `el`, `sol`, `la`, `luna`, `<fin>` y `<desconocido>`. La nota se lee `sale la <desconocido> <fin>`: 1 desconocida en 4 predicciones.",
+      "explicacion": "El vocabulario tiene 7: `sale`, `el`, `sol`, `la`, `luna`, `<fin>` y `<desconocido>`. La nota se lee `sale la <desconocido> <fin>`: 1 desconocida en 4 predicciones. Si contaste 8, metiste `lluvia`: esa palabra está solo en lo no visto y el vocabulario sale del entrenamiento. Si dijiste 3 predicciones, faltó el `<fin>`: el modelo también tiene que predecir dónde termina la nota."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Alguien aparta 10 notas. Prueba 20 versiones de su programa, mide cada una en esas 10 y publica la sorpresa de la mejor como lo que se puede esperar con notas nuevas. Ninguna versión contó las 10 notas. ¿Qué le dirías?",
+      "tipo": "opcion",
+      "opciones": [
+        "Está bien: ninguna versión contó esas notas, así que siguen siendo no vistas",
+        "Está mal: había que medir las 20 versiones en las notas de entrenamiento",
+        "El número puede ser optimista: esas 10 notas sirvieron para elegir la versión"
+      ],
+      "correcta": 2,
+      "explicacion": "El número puede ser optimista. Es cierto que ninguna versión contó las 10 notas, y por eso sirven para comparar versiones. Pero la ganadora se eligió por cómo le fue justo ahí, y una parte de esa ventaja puede ser suerte. Para informar qué esperar hacen falta notas que no hayan servido ni para contar ni para elegir. Medir en el entrenamiento sería peor: ahí gana la que más copia."
+    }
+  ]
+}

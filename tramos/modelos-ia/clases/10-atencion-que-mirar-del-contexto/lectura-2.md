@@ -12,7 +12,7 @@ Cada token se compara consigo mismo y con los anteriores, nunca con los que sigu
 | `gata` | sí | sí | no |
 | `duerme` | sí | sí | sí |
 
-Es la regla de los modelos que escriben de a un token. Hay otros, hechos para otras tareas, que miran hacia los dos lados.
+Es la regla de los modelos que escriben de a un token. En los textos en inglés se llama *causal mask*. Hay otros, hechos para otras tareas, que miran hacia los dos lados.
 
 ## Por qué
 

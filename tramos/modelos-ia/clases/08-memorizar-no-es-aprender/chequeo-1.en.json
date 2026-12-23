@@ -1,0 +1,28 @@
+{
+  "original": "5d3f020eb534",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Two programs guess the missing word in some notes. They were built with the same 50 notes and were also tested on another 50, of the same kind, set aside from the start.\n\n- Program A is wrong 1 time in 10 on the first ones and 6 in 10 on the ones set aside.\n- Program B is wrong 3 times in 10 on the first ones and 4 in 10 on the ones set aside.\n\nTomorrow new notes of the same kind arrive. Which one would you use?",
+      "opciones": [
+        "A: it is the one that is wrong least on the notes it was built with",
+        "B: it is the one that is wrong least on the notes that were not used",
+        "Either: adding up both parts, they are wrong 7 times in 20"
+      ],
+      "explicacion": "B. Tomorrow’s notes are like the ones set aside in one decisive way: neither program was built with them. That is where B is wrong less. Choosing A rewards what it had already written down. Adding up both parts mixes two different questions: how much it repeats and how much it predicts. The first column is still useful: the distance between 1 and 6 shows that A copies more. If tomorrow’s notes were of another kind, this test would not be enough."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The training text is two notes: `out comes sun` and `out goes moon`. The unseen text is one: `out goes rain`. The rule is to reserve an `<unknown>`. How many tokens does the vocabulary have? How is the new note read, and how many unknown ones are there out of how many predictions?",
+      "respuesta_modelo": "The vocabulary has 7: `out`, `comes`, `sun`, `goes`, `moon`, `<end>` and `<unknown>`. The note is read as `out goes <unknown> <end>`: 1 unknown in 4 predictions.",
+      "explicacion": "The vocabulary has 7: `out`, `comes`, `sun`, `goes`, `moon`, `<end>` and `<unknown>`. The note is read as `out goes <unknown> <end>`: 1 unknown in 4 predictions. If you counted 8, you put in `rain`: that word is only in the unseen text and the vocabulary comes from the training text. If you said 3 predictions, the `<end>` was missing: the model also has to predict where the note ends."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Someone sets aside 10 notes. They try 20 versions of their program, measure each one on those 10 and publish the surprise of the best one as what can be expected with new notes. No version counted the 10 notes. What would you tell them?",
+      "opciones": [
+        "It is fine: no version counted those notes, so they are still unseen",
+        "It is wrong: the 20 versions should be measured on the training notes",
+        "The number may be optimistic: those 10 notes were used to choose the version"
+      ],
+      "explicacion": "The number may be optimistic. It is true that no version counted the 10 notes, and that is why they are good for comparing versions. But the winner was chosen for how it did right there, and part of that advantage may be luck. To report what to expect you need notes that were used neither for counting nor for choosing. Measuring on the training text would be worse: the one that copies most wins there."
+    }
+  }
+}

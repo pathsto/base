@@ -22,10 +22,10 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. En una frase, dos tokens anteriores tienen el mismo vector, (1, 2), y el actual tiene otro. En la versión A de un programa, los pesos de los tres son 0.6, 0.1 y 0.3. En la versión B, que reparte de otra manera, son 0.1, 0.6 y 0.3. Los vectores que se promedian son los mismos. ¿En qué cambia el resultado? ¿Se puede decir que en A importa la primera palabra y en B, la segunda?",
+      "enunciado": "Caso ficticio. En una frase, dos tokens anteriores tienen el mismo vector, (1, 2), y el actual tiene otro. En la versión A de un programa, los pesos de los tres son 0.6, 0.1 y 0.3. En la versión B, que reparte de otra manera, son 0.1, 0.6 y 0.3. Los vectores que se promedian son los mismos. ¿En qué cambia el resultado? Con estos datos, ¿queda probado que en A importó la primera palabra y en B, la segunda? Si no, ¿qué harías para saberlo?",
       "tipo": "abierta",
-      "respuesta_modelo": "No cambia: en las dos, 0.7 del promedio es (1, 2) y 0.3 es el vector actual. Los pesos son distintos y lo que sigue recibe lo mismo, así que esos pesos no alcanzan para decir qué palabra importó.",
-      "explicacion": "No cambia: en las dos, 0.7 del promedio es (1, 2) y 0.3 es el vector actual. Los pesos son distintos y lo que sigue recibe lo mismo, así que esos pesos no alcanzan para decir qué palabra importó. El error más probable es contar una historia distinta para cada versión. Si el resto de las cuentas es igual, la salida también. Es un caso chico de algo que se vio en modelos más grandes: repartos muy distintos con predicciones equivalentes."
+      "respuesta_modelo": "No cambia: en las dos, (1, 2) entra multiplicado por 0.7 en total y el vector actual, por 0.3. Lo que sigue recibe lo mismo, así que esta salida no permite decir qué palabra importó. Para saberlo, cambiaría una palabra por vez en cada versión y compararía.",
+      "explicacion": "No cambia: en las dos, (1, 2) entra multiplicado por 0.7 en total y el vector actual, por 0.3. Lo que sigue recibe lo mismo, así que esta salida no permite decir qué palabra importó. Para saberlo, cambiaría una palabra por vez en cada versión y compararía. El error más probable es pasar del peso más alto a la palabra que importó. Como estos dos vectores son iguales, los dos repartos dan lo mismo. Si contestaste que en A un cambio en la primera palabra puede mover más el resultado, porque entra con 0.6, es una buena hipótesis. Falta probarla: al cambiar el vector también pueden cambiar los pesos, y después vienen más cuentas."
     },
     {
       "id": "final-4",

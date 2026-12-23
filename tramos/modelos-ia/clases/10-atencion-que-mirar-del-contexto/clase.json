@@ -6,6 +6,7 @@
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `if` y una lista, y encontrá en qué vuelta cambia cada variable.",
     "Multiplicá, sumá y dividí con decimales y con números negativos, con calculadora.",
+    "De las clases 5 y 8 de este tramo, decí qué quiere decir una sorpresa promedio baja y por qué se mide en textos que el modelo no vio. Se usa solo en la autoevaluación final.",
     "No hace falta haber guardado archivos de otras clases: los vectores y el paso de puntajes a pesos se recuerdan acá con un ejemplo."
   ],
   "entender": [
@@ -29,7 +30,7 @@
     {
       "ref": "d2l-puntajes",
       "grupo": "base",
-      "para_que": "En inglés. En §10.2.1, buscá por qué se dividen los puntajes por un número que depende del largo de los vectores. En §10.2.2.2, qué lugares deja mirar la regla que acá es «solo hacia atrás». Usa matrices; podés saltear el código."
+      "para_que": "En inglés. En §10.2.1, buscá por qué se dividen los puntajes por un número que depende del largo de los vectores. En §10.2.2.2, qué lugares deja mirar la *causal mask*, que acá es la regla de mirar «solo hacia atrás». Usa matrices; podés saltear el código."
     },
     {
       "ref": "d2l-atencion",
@@ -44,7 +45,7 @@
     {
       "ref": "atencion-si-explica",
       "grupo": "base",
-      "para_que": "En inglés. Leé el resumen, que responde al anterior: ¿qué objeción le hace y qué pruebas propone?"
+      "para_que": "En inglés. Leé el resumen, que responde al anterior: ¿qué objeción le hace, qué pruebas propone y qué dice que el trabajo anterior no demuestra?"
     },
     {
       "ref": "slp3",
@@ -67,7 +68,7 @@
     {
       "id": "repaso",
       "tipo": "autoevaluacion",
-      "titulo": "Un reparto, una medida y un bucle (6 min)",
+      "titulo": "Un reparto, dos vectores y un bucle (6 min)",
       "archivo": "repaso.json",
       "sin_ia": true
     },

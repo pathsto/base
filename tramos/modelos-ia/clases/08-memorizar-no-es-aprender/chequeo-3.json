@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé a los programas R y S. R tiene 1,2 en entrenamiento y 4,6 en lo no visto; S, 2,9 y 3,3. ¿Cuál usarías con notas nuevas del mismo tipo? ¿Cuál copia más? ¿Qué cambia si las notas son de otro tema?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Usaría S: tiene menos sorpresa en lo no visto. R copia más: 3,4 de distancia entre las dos partes, contra 0,4. Si las notas son de otro tema, esta medida no alcanza: hay que medir en notas de ese tema y contar las palabras desconocidas.",
+      "explicacion": "Usaría S: tiene menos sorpresa en lo no visto. R copia más: 3,4 de distancia entre las dos partes, contra 0,4. Si las notas son de otro tema, esta medida no alcanza: hay que medir en notas de ese tema y contar las palabras desconocidas. Elegir R por el 1,2 es mirar solo lo que ya vio. La distancia dice cuál copia más; la elección sale de la columna de lo no visto. Las dos coinciden acá, pero no siempre: un programa con 5,0 y 5,0 no tiene distancia y es peor que los dos. S se eligió para notas como las apartadas, y eso no se traslada a otro tema."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio, con números inventados. Dos equipos miden en el mismo texto no visto, de 1000 predicciones. El equipo Norte informa una sorpresa de 6,1 con 40 desconocidas. El equipo Sur informa 3,9 con 520 desconocidas. ¿Qué se puede decir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sur predice mejor: midió en el mismo texto y su sorpresa es más baja",
+        "Norte predice mejor: conoce más palabras y por eso tiene menos desconocidas",
+        "No se puede decidir: con reglas distintas, no predicen los mismos tokens"
+      ],
+      "correcta": 2,
+      "explicacion": "No se puede decidir. El texto es el mismo, pero Sur convirtió más de la mitad en un solo token, y adivinar «una desconocida» es más fácil que adivinar cuál. Eso puede explicar el 3,9 sin que prediga mejor. Tampoco gana Norte por conocer más palabras: una lista larga no dice qué tan bien las reparte. Para comparar, los dos tienen que usar el mismo vocabulario y la misma regla, y volver a medir."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio, con números inventados. Un modelo entrenado con recetas mide 3,0 en recetas no vistas y 8,5 en partes del clima. En el clima, 300 de las 800 palabras son desconocidas. Tiene 1024 tokens posibles, así que un reparto parejo da 10. Alguien concluye: «Memorizó las recetas». ¿Qué le contestás? ¿Qué medirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que ese número no lo prueba. Más de un tercio de las palabras del clima no estaban en el entrenamiento, y también cambian las combinaciones. Mediría aparte las desconocidas y las otras. Para ver si copia, compararía la sorpresa en las recetas del entrenamiento con la de las recetas no vistas.",
+      "explicacion": "Que ese número no lo prueba. Más de un tercio de las palabras del clima no estaban en el entrenamiento, y también cambian las combinaciones. Mediría aparte las desconocidas y las otras. Para ver si copia, compararía la sorpresa en las recetas del entrenamiento con la de las recetas no vistas. El error más común es tomar toda la diferencia como memorización. La señal de que copia está en otra comparación: mismo tipo de texto, visto contra no visto. Acá falta ese dato. Que 8,5 sea menor que 10 dice que algo de lo contado todavía sirve en el clima, no que el modelo sepa del tema."
+    }
+  ]
+}

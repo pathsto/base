@@ -1,5 +1,5 @@
 ---
-original: b7885565d98a
+original: 63b629c6ca9c
 ---
 # Only backwards
 
@@ -15,7 +15,7 @@ Each token is compared with itself and with the earlier ones, never with the one
 | `cat` | yes | yes | no |
 | `sleeps` | yes | yes | yes |
 
-This is the rule in models that write one token at a time. There are others, made for other tasks, that look both ways.
+This is the rule in models that write one token at a time. In other texts it is called a **causal mask**. There are others, made for other tasks, that look both ways.
 
 ## Why
 

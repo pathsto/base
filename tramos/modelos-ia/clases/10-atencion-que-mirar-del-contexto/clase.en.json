@@ -1,9 +1,10 @@
 {
-  "original": "cfaf689a7566",
+  "original": "e34855bec307",
   "titulo": "Attention: what to look at in the context",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, an `if` and a list, and find on which turn each variable changes.",
     "Multiply, add and divide with decimals and with negative numbers, using a calculator.",
+    "From classes 5 and 8 of this stage, say what a low average surprise means and why it is measured on texts the model has not seen. It is only used in the final self-assessment.",
     "You do not need to have saved files from other classes: vectors and the step from scores to weights are recalled here with an example."
   ],
   "entender": [
@@ -23,7 +24,7 @@
   ],
   "bibliografia": {
     "d2l-puntajes": {
-      "para_que": "In §10.2.1, look for why the scores are divided by a number that depends on the length of the vectors. In §10.2.2.2, which places the rule called “only backwards” here lets you look at. It uses matrices; you can skip the code."
+      "para_que": "In §10.2.1, look for why the scores are divided by a number that depends on the length of the vectors. In §10.2.2.2, which places the *causal mask*, the rule called “only backwards” here, lets you look at. It uses matrices; you can skip the code."
     },
     "d2l-atencion": {
       "para_que": "In §10.1.1, follow the example with three pairs of vectors. It uses different vectors for comparing and for averaging, and another calculation of similarity. In §10.1.3, read the first caveat: what does a weight show and what does it not?"
@@ -32,7 +33,7 @@
       "para_que": "Read the abstract: what did they compare the weights with, and what did they find in the models they tested?"
     },
     "atencion-si-explica": {
-      "para_que": "Read the abstract, which replies to the previous one: what objection does it raise and what tests does it propose?"
+      "para_que": "Read the abstract, which replies to the previous one: what objection does it raise, what tests does it propose and what does it say the earlier paper does not prove?"
     },
     "slp3": {
       "para_que": "Link only. In §7.1.1, the simplified version (equations 7.6 to 7.8) is the calculation in this class, with base e. What follows separates the three roles of each token."
@@ -44,7 +45,7 @@
       "texto": "Fictional case. A program reads “the cat sleeps” from left to right. After each word it builds a summary of two numbers, and with that summary it guesses the next word. Which words would you let it look at for the summary of “cat”? Invent a way to mix several words into a summary that always has the same size. If someone changes “sleeps” to another word, which of the three summaries would have to change? And if they change “the”? Write down what result would make you change your mind."
     },
     "repaso": {
-      "titulo": "Sharing out, a measurement and a loop (6 min)"
+      "titulo": "Sharing out, two vectors and a loop (6 min)"
     },
     "lectura": {
       "titulo": "Compare, share out and average (9 min)"

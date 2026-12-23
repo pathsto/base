@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un modelo le daba 0,2 al token que siguió. Sin tabla, ¿dónde cae la sorpresa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Entre 1 y 2 bits",
+        "Entre 2 y 3 bits",
+        "Entre 4 y 5 bits"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre 2 y 3 bits. 0,2 es 1/5, y está entre 1/4 y 1/8: con dos mitades quedás en 0,25, todavía arriba, y con la tercera te pasás. La tabla da 2,32. Quien contesta entre 4 y 5 suele pensar en el 5 de 1/5, pero la sorpresa cuenta mitades y no en cuántas partes se divide. Quien contesta entre 1 y 2 se quedó una mitad antes."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Un token tuvo 6 bits de sorpresa y otro, 4. ¿Cuántas veces más probabilidad le daba el modelo al segundo? ¿Qué probabilidad le daba a cada uno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cuatro veces más. Al primero, 1/64; al segundo, 1/16.",
+      "explicacion": "Cuatro veces más. Al primero, 1/64; al segundo, 1/16. Son 2 bits de diferencia, o sea dos mitades: 1/16 → 1/32 → 1/64. Una vez y media más, que sale de dividir 6 por 4, es el error más probable. Los bits se restan y las probabilidades se dividen."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Dos modelos leyeron «abrí la» y el texto seguía con «puerta». El modelo P le daba 1/4 a «puerta» y 3/4 a «ventana». El modelo Q le daba 1/4 a «puerta» y repartía el resto entre treinta palabras. ¿Cuál tuvo más sorpresa en este token?",
+      "tipo": "opcion",
+      "opciones": [
+        "P, porque estaba casi seguro de otra palabra",
+        "Q, porque dudaba entre muchas palabras",
+        "Los dos tuvieron la misma sorpresa"
+      ],
+      "correcta": 2,
+      "explicacion": "Los dos, 2 bits. La cuenta usa solo la probabilidad de lo que siguió, y era 1/4 en los dos. Es cierto que P estaba más inclinado por otra palabra y que Q tenía más opciones abiertas, pero nada de eso entra en la sorpresa de este token. Se va a notar en otros: si en otro texto sigue «ventana», P va a tener mucha menos sorpresa que Q."
+    }
+  ]
+}

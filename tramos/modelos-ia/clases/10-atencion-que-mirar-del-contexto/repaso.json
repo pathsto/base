@@ -9,17 +9,17 @@
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. Un programa que adivina la palabra que sigue acertó 98 de 100 veces en un texto que no estaba en el entrenamiento. Después se descubre que, en cada pregunta, el programa recibía la oración completa, con la palabra que tenía que adivinar. ¿Qué demuestra el 98? ¿Cómo lo medirías de nuevo?",
+      "enunciado": "Caso ficticio. Un programa cuenta cuántas veces aparecieron tres palabras cerca de otra, siempre las mismas tres y en el mismo orden. A `abierto` le da el vector [4, 2, 0]; a `cerrado`, [4, 2, 0]; a `candado`, [1, 0, 3]. ¿Qué dos palabras se parecen más para el programa? ¿Se puede decir que significan lo mismo?",
       "tipo": "abierta",
-      "respuesta_modelo": "No demuestra que sepa predecir: tenía la respuesta a la vista. Lo mediría otra vez con textos no vistos, dándole solo las palabras anteriores a la que tiene que adivinar.",
-      "explicacion": "No demuestra que sepa predecir: tenía la respuesta a la vista. Lo mediría otra vez con textos no vistos, dándole solo las palabras anteriores a la que tiene que adivinar. El error más probable es confiar porque el texto no se usó para entrenar. Eso descarta que lo haya memorizado, pero no que copie la respuesta de la misma pregunta. Son dos trampas distintas, y cada una necesita su control."
+      "respuesta_modelo": "`abierto` y `cerrado`: tienen las mismas cuentas. No se puede decir que signifiquen lo mismo. Aparecieron cerca de las mismas palabras, y en este caso significan lo contrario.",
+      "explicacion": "`abierto` y `cerrado`: tienen las mismas cuentas. No se puede decir que signifiquen lo mismo. Aparecieron cerca de las mismas palabras, y en este caso significan lo contrario. El error más probable es leer «parecido» como «sinónimo». Ese vector resume dónde se usó la palabra, no qué quiere decir. Hoy también vas a comparar vectores: conviene recordar qué cuenta se hizo antes de ponerle un significado al número."
     },
     {
       "id": "rep-3",
       "enunciado": "¿Qué muestra este programa? Seguilo a mano, vuelta por vuelta.\n\n```python\npesos = [1, 3, 4]\ntotal = 0\nfor peso in pesos:\n    total = total + peso\n    print(peso / total)\n```\n\n¿Sirve para que los tres resultados sumen 1?",
       "tipo": "abierta",
       "respuesta_modelo": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo.",
-      "explicacion": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo. En la primera vuelta el total es 1; en la segunda, 4; recién en la tercera es 8. Para que sumen 1 hacen falta dos bucles: uno que junte el total y otro que divida cada peso por 8. Así quedan 0.125, 0.375 y 0.5. Si escribiste esos tres, leíste lo que el programa debería hacer y no lo que hace."
+      "explicacion": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo. En la primera vuelta el total es 1; en la segunda, 4; recién en la tercera es 8. Para que sumen 1 hay que tener el total antes de dividir. Una forma son dos bucles: uno que junte el total y otro que divida cada peso por 8. Quedan 0.125, 0.375 y 0.5. Si escribiste esos tres, leíste lo que el programa debería hacer y no lo que hace."
     }
   ]
 }

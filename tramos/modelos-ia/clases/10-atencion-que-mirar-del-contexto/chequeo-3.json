@@ -16,8 +16,8 @@
       "id": "c3-2",
       "enunciado": "Caso ficticio. Un artículo muestra una frase: «la llave no gira porque está oxidada». En la fila de `oxidada`, el peso más alto es el de `llave`, 0.7. El epígrafe dice: «El modelo entendió que lo oxidado es la llave». ¿Qué dice ese 0.7? ¿Con qué prueba verías si `llave` influyó en lo que el modelo escribió después?",
       "tipo": "abierta",
-      "respuesta_modelo": "Dice que 0.7 de ese promedio sale del vector de `llave`. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue.",
-      "explicacion": "Dice que 0.7 de ese promedio sale del vector de `llave`. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue. El error más probable es aceptar el epígrafe porque coincide con lo que una persona entiende al leer. Un peso que nos parece razonable sigue siendo un número de una de las muchas cuentas. Y si la salida cambia, la prueba vale para esa frase y ese reemplazo."
+      "respuesta_modelo": "Dice que el vector de `llave` entra en ese promedio multiplicado por 0.7. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue.",
+      "explicacion": "Dice que el vector de `llave` entra en ese promedio multiplicado por 0.7. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue. El error más probable es aceptar el epígrafe porque coincide con lo que una persona entiende al leer. Un peso que nos parece razonable sigue siendo un número de una de las muchas cuentas. Si la salida cambia, la prueba vale para esa frase y ese reemplazo. Si no cambia, tampoco prueba que `llave` no influya nunca."
     },
     {
       "id": "c3-3",

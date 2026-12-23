@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un modelo tiene 20 tokens posibles y suma 0,5 a cada cuenta. Llega un contexto que nunca apareció en el entrenamiento. ¿Qué probabilidad le da a cada token?",
+      "tipo": "opcion",
+      "opciones": [
+        "0, porque no hay ninguna cuenta para dividir",
+        "1/20, porque todos reciben la misma cantidad",
+        "0,5, porque es lo que se suma a cada cuenta"
+      ],
+      "correcta": 1,
+      "explicacion": "1/20. Todas las cuentas son 0 y el total también. Queda 0,5 / (0,5 × 20), que es 1/20, y las veinte suman 1. Contestar 0,5 es olvidarse de dividir: veinte veces 0,5 suman 10. Contestar 0 es lo que pasaría sin el extra. Fijate que 0,5 no aparece en el resultado: en una fila vacía, cualquier extra mayor que 0 da el mismo reparto parejo."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Volvé a las notas de la parada:\n\n```text\nel tren sale tarde\nel tren llega tarde\nel tren sale lleno\nel micro llega hoy\n```\n\nEl vocabulario tiene 10 tokens y el extra es 0,1. Llega `el tren llega hoy`. ¿Qué probabilidad recibe `hoy` con una palabra de contexto y con dos? ¿Con cuál hay menos sorpresa y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con una, la fila `llega` tiene `tarde` 1 y `hoy` 1: 1,1 / 3, cerca de 0,37. Con dos, la fila `tren llega` tiene solo `tarde` 1: 0,1 / 2 = 0,05. Hay menos sorpresa con una, porque junta lo que siguió a `llega` en las dos notas donde aparece.",
+      "explicacion": "Con una, la fila `llega` tiene `tarde` 1 y `hoy` 1: 1,1 / 3, cerca de 0,37. Con dos, la fila `tren llega` tiene solo `tarde` 1: 0,1 / 2 = 0,05. Hay menos sorpresa con una, porque junta lo que siguió a `llega` en las dos notas donde aparece. Con dos palabras, el modelo recuerda una sola nota, la del tren que llega tarde, y le apuesta casi todo a eso. Si pusiste 1/10 en el segundo caso, trataste a `tren llega` como un contexto nuevo: tiene fila, con una cuenta. Lo que no se contó es que lo siga `hoy`."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En el mismo modelo, alguien suma 0,1 a cada cuenta pero divide por el total de la fila, sin agregarle nada. ¿Cuánto suman las diez probabilidades de la fila `el`, que tiene `tren` 3 y `micro` 1? ¿Por qué importa si después se mide la sorpresa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Suman 5/4, o sea 1,25. Las cuentas con extra dan 3,1 + 1,1 + 8 × 0,1 = 5, y se dividen por 4. Importa porque cada probabilidad queda más alta de lo que corresponde y la sorpresa baja sin que el modelo prediga mejor.",
+      "explicacion": "Suman 5/4, o sea 1,25. Las cuentas con extra dan 3,1 + 1,1 + 8 × 0,1 = 5, y se dividen por 4. Importa porque cada probabilidad queda más alta de lo que corresponde y la sorpresa baja sin que el modelo prediga mejor. Si contestaste 1, revisá el total: el extra se sumó diez veces arriba y ninguna abajo. Por eso conviene sumar la fila antes de medir: un reparto que pasa de 1 regala puntos. Con un contexto nunca visto el error se nota enseguida, porque hay que dividir por 0."
+    }
+  ]
+}

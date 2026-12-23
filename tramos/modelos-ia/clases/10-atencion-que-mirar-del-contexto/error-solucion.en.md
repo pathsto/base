@@ -1,5 +1,5 @@
 ---
-original: 17c0de32bc32
+original: 58abfa98a53a
 ---
 # What the calculations support
 
@@ -21,7 +21,7 @@ I would correct **B, E, F and I**.
 
 **H is correct.** Only one thing was changed, and the program always chooses the most likely word, with no draw. The score of (0, −1) with `doors` is 1, the same as before, and that is why the weights do not move. The result does: it becomes (0.615, −0.846). It holds for this sentence and this replacement.
 
-**I has no support.** The weight says that 0.615 of the average comes from the vector of `doors`. It does not say what the later calculations did, which are not shown, or what would have come out with another word. **Smallest test:** change each word separately and compare the probabilities of `slowly`. I would sign: “`doors` weighs most in this average. Which one had more influence on the output is still to be tested”.
+**I has no support.** The weight says that the vector of `doors` goes into the average multiplied by 0.615. It does not say what the later calculations did, which are not shown, or what would have come out with another word. **Smallest test:** change each word separately and compare the probabilities of `slowly`. I would sign: “`doors` weighs most in this average. Which one had more influence on the output is still to be tested”.
 
 ## What to look at
 
