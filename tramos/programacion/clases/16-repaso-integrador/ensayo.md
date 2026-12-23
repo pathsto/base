@@ -8,9 +8,9 @@ Es un ensayo. Te muestra dónde te trabás y no cuenta como el oral del tramo, t
 
 Necesitás un reloj, papel y lápiz. Elegí cómo lo vas a hacer:
 
-- **Con otra persona.** Dale esta página. Ella mira el reloj, te hace dos de las repreguntas y te lee el resultado del cambio recién cuando ya dijiste tu predicción. No hace falta que sepa programar.
-- **Sin otra persona.** Hablá igual en voz alta, como si le explicaras a alguien. No lo escribas antes. Al terminar, contestá en voz alta una repregunta.
-- **Si no hablás o ahora no podés hacerlo en voz alta.** Hacelo como te comunicás siempre: con señas, con un lector de texto o escribiendo de corrido. Usá el mismo reloj y no vuelvas atrás a corregir. Donde dice «decí», seguí por tu vía.
+- **Con otra persona.** Abran esta página las dos personas. Vos no bajes hasta el final: ahí está el resultado del cambio. La otra persona mira el reloj, te lee ese resultado recién cuando ya dijiste tu predicción y te hace una de las repreguntas. No hace falta que sepa programar.
+- **Sin otra persona.** Hablá igual en voz alta, como si le explicaras a alguien. No lo escribas antes. Al final, contestá en voz alta una repregunta.
+- **Si no hablás o ahora no podés hacerlo en voz alta.** Elegí igual una de las dos anteriores y hacelo como te comunicás siempre: con señas, con una aplicación que lea en voz alta lo que escribís o escribiendo de corrido. Si tu vía lleva más tiempo, seguí hasta terminar y anotá cuánto usaste. No vuelvas atrás a corregir. Donde dice «decí», seguí por tu vía.
 
 Este reparto es nuestro. Quien te tome el oral puede usar otro.
 
@@ -20,7 +20,7 @@ Este reparto es nuestro. Quien te tome el oral puede usar otro.
 | 3 a 9 | Trazás la función, línea por línea |
 | 9 a 13 | Decidís si se puede usar y lo justificás |
 | 13 a 16 | Escribís la variante |
-| 16 a 20 | Predecís el efecto del cambio y recién después mirás el resultado |
+| 16 a 20 | Predecís el efecto del cambio, mirás el resultado y contestás una repregunta |
 
 ## El caso (20 min)
 
@@ -49,9 +49,9 @@ def descanso(turnos):
 4. Escribí una variante que devuelva la espera **más larga**. Si nadie repite, sigue siendo 0.
 5. Alguien cambia la función: pone la línea 11 adentro de un `else:` del `if` de la línea 7. Así, `ultimo[p] = dia` se cumple solo la primera vez que aparece cada persona. Decí qué va a devolver con la misma lista del punto 2 y por qué. Decí también con qué listas estás seguro de que no cambia nada. Después mirá el resultado, al final de la página.
 
-**Repreguntas:** «¿Por qué `menor` puede empezar en 0 sin confundirse con una espera?». «¿Cuántas vueltas da con 30 días? ¿Y con 60?». «Acertaste la predicción. ¿Qué demuestra eso?».
+**Repreguntas, para elegir una:** «¿Por qué `menor` puede empezar en 0 sin confundirse con una espera?». «¿Cuántas vueltas da con 30 días? ¿Y con 60?». «Acertaste la predicción. ¿Qué demuestra eso?».
 
-Si te trabás más de un minuto, anotá dónde y pasá a lo siguiente. A los 20 minutos, pará: lo que quedó afuera también es un resultado.
+Si te trabás más de un minuto, anotá dónde y pasá a lo siguiente. A los 20 minutos, pará, salvo que tu vía lleve más tiempo. Lo que quedó afuera también es un resultado.
 
 ## Anotar y comparar (10 min)
 

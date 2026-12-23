@@ -1,5 +1,5 @@
 ---
-original: dfd6064a69fc
+original: 5e81a583ff95
 ---
 # Closing the stage
 
@@ -32,8 +32,9 @@ Copy the table and complete it with “ready”, “missing” or “not yet”.
 | Two peers who passed the stage reviewed it | |
 | Another person gave me the oral, with a case I had not seen | |
 | In the oral I solved part of one of the stage’s challenges (none are published today) | |
+| I passed the stage’s four challenges (none are published today) | |
 
-This class does not complete the last three lines, even if you did all of it and even if you rehearsed with someone. If you do not have anyone yet, leave them as “not yet”.
+This class does not complete the last four lines, even if you did all of it and even if you rehearsed with someone. If you do not have anyone yet, leave them as “not yet”.
 
 ## Verification report (5 min)
 

@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "saber_antes": [
+    "De la clase 15 de Programación, compará lo esperado con lo que se ve al terminar cada vuelta y decí dónde nace una falla.",
     "De la clase 14 de Programación, escribí lo esperado a partir del pedido y encontrá un contraejemplo.",
     "De la clase 13 de Programación, seguí una llamada a una función y decí qué devuelve.",
     "De la clase 12 de Programación, trazá un bucle sobre una lista y decí qué frase vale al terminar cada vuelta."
@@ -15,7 +16,7 @@
   ],
   "construir": {
     "que": "El plan, las pruebas, la corrección y la defensa de una función que dice con cuántos cascos tiene que abrir un club, y un ensayo del oral con otro caso.",
-    "comprobar": "Con `[-3, 2, -4, 5, -2]` se espera 5, con `[-1, -1]` se espera 2 y con la lista vacía, 0. La función que recibís devuelve 11, 3 y 0. Tu defensa tiene que mostrar que con lo que devuelve la corregida alcanza y que con uno menos no."
+    "comprobar": "Con `[4, -6, 3]` se espera 2 y con la lista vacía, 0. Una función que suma todos los movimientos da 0 con `[-2, 2]`, y se espera 2. Tu defensa tiene que mostrar que con lo que devuelve la corregida alcanza y que con uno menos no."
   },
   "objetivos": [
     "Planear sin ayuda un caso nuevo y mostrar por qué un resultado es el mínimo.",
@@ -25,7 +26,7 @@
     "Ensayar el oral y decir qué falta para cerrar el proyecto."
   ],
   "requiere": [
-    "programacion/14"
+    "programacion/15"
   ],
   "minutos": 293,
   "bibliografia": [

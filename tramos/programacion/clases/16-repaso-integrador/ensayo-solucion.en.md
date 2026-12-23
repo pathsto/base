@@ -1,5 +1,5 @@
 ---
-original: 6ef1c5508e2c
+original: cbbc3e973c22
 ---
 # One answer for the rehearsal
 
@@ -61,6 +61,7 @@ print(longest_rest(["Eva", "Raúl", "Noé", "Eva", "Raúl", "Raúl"]), 3)
 | A variant that meets the request, and how you would check it | |
 | The prediction with a number and its reason, **before** looking | |
 | With which lists the change goes unnoticed | |
+| The answer to a follow-up question, with its reason | |
 
 The empty lines tell you what to rehearse again. For that you need a case you do not know: ask someone to make one for you. A complete checklist does not replace the oral either, because nobody asked you about what did not occur to you.
 

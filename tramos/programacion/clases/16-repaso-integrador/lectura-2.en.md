@@ -1,5 +1,5 @@
 ---
-original: 47b1efff1214
+original: 0e3aa96989da
 ---
 # One reason for all the cases
 
@@ -36,9 +36,9 @@ Both ways leave the chairs the same. What changes is the work, and above all how
 | --- | --- | --- |
 | 5 | 5 | 15 |
 | 10 | 10 | 55 |
-| 20 | 20 | 210 |
+| 20 | 20 | ____ |
 
-When the chairs double, the trolley travels double. One at a time, almost four times as much. To avoid adding up the whole row there is a shortcut: 1 + 2 + … + 20 is half of 20 × 21. If you write the sum and below it the same one backwards, each column gives 21, and there are 20 columns.
+When the chairs double, the trolley travels double. One at a time, it grows in another way: you will complete the last row yourself. To avoid adding everything up there is a shortcut: 1 + 2 + … + 10 is half of 10 × 11. If you write the sum and below it the same one backwards, each column gives 11, and there are 10 columns.
 
 Doing something **once per item** is not the same as **starting over with each item**.
 

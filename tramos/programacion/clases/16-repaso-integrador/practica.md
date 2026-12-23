@@ -17,7 +17,7 @@ Un club presta cascos de bici. Como hay cascos prestados de días anteriores, du
 Los movimientos son números enteros. Lo que se devuelve se puede volver a prestar enseguida.
 
 1. **Entender (5 min).** Escribí el pedido con tus palabras: qué entra, qué sale y qué no importa. ¿Importa el orden? Mostralo con dos listas que tengan los mismos números.
-2. **Casos chicos (10 min).** Resolvé a mano `[-2]`, `[2, -2]`, `[4, -6, 3]`, `[-3, 2, -4, 5, -2]` y `[]`. Para cada una mostrá las dos mitades: que con tu número alcanza y qué retiro se queda corto con uno menos.
+2. **Casos chicos (10 min).** Resolvé a mano `[-2]`, `[2, -2]`, `[4, -6, 3]`, `[-3, 2, -4, 5, -2]` y `[]`. Para cada una mostrá las dos mitades: que con tu número alcanza y qué retiro se queda corto con uno menos. Si tu número es 0, decí por qué no hace falta mirar uno menos.
 3. **Tres atajos (10 min).** Alguien propone tres maneras rápidas. Para cada una buscá una lista en la que falle y decí si pide cascos de más o de menos.
    - Atajo 1: sumá todos los movimientos. Si da negativo, abrí con lo que falta. Si no, con 0.
    - Atajo 2: abrí con el retiro más grande.
@@ -62,14 +62,14 @@ En la línea 7, `hay` es negativo, así que restarlo suma: si `sumados` es 0 y `
 
 1. **Probar (8 min).** Escribí tu predicción para tus cinco listas y para los casos chicos de la parte 1. Después comprobá. Si alguna no coincide con lo esperado, primero releé el pedido. Cuando tengas un contraejemplo, buscá el más corto que puedas y decí por qué no hay uno más corto.
 2. **Informar (3 min).** Entrada, lo esperado con la frase del pedido y lo que devuelve.
-3. **Ubicar (6 min).** Hacé la tabla de tu contraejemplo. ¿En qué vuelta la función deja de hacer lo que cuenta su autor? Escribí en una oración **con qué listas falla**, no solo con cuál.
+3. **Ubicar (6 min).** Hacé la tabla de tu contraejemplo. ¿En qué vuelta la función deja de hacer lo que cuenta su autor? Decí qué valor miraste. Escribí en una oración **con qué listas falla**, no solo con cuál.
 4. **Tres propuestas (8 min).** Antes de comprobar, predecí para cada una qué devuelve con tu contraejemplo y con `[-3, 2, -4, 5, -2]`. Volvé a la función original entre una y otra.
    - Propuesta A: que la línea 7 diga `sumados = -hay`.
    - Propuesta B: agregar `hay = 0` después de la línea 7, adentro del `if`.
    - Propuesta C: que la línea 6 diga `if -hay > sumados:` y la 7, `sumados = -hay`.
 5. **Defender (10 min).** Elegí una que corrija la función, escribila entera y volvé a hacer **todas** las pruebas. Después defendela para cualquier lista: qué frase vale al terminar cada vuelta, por qué empieza, por qué sigue y por qué termina. Cerrá con las dos mitades: por qué con lo que devuelve alcanza y por qué con uno menos no.
 
-Si no encontrás un contraejemplo en los primeros quince minutos, probá con dos retiros seguidos.
+**Si te trabás.** Si a los ocho minutos no pudiste acortar el contraejemplo, probá con listas de dos movimientos. Si en cinco minutos no te sale la frase de la defensa, completá esta: «Para los movimientos ya recorridos, `sumados` es ____ y `hay` es ____».
 
 **Para retomar:** guardá el informe, tus predicciones y la defensa.
 
@@ -94,10 +94,10 @@ En la última línea, el signo menos cambia el signo: si `minimo` es −4, devue
 - El club pregunta: «En el armario nunca hay −5 cascos. ¿Podemos usar una función que anota números imposibles?». Autorizá, rechazá o poné una condición, con tus pruebas y una razón.
 - Una semana después, el club pide algo más: **«Que en todo momento, también al abrir, haya por lo menos 2 cascos en el armario»**. Hay dos propuestas. **D:** que la última línea diga `return 2 - minimo`. **E:** que la línea 3 diga `minimo = -2`. Predecí qué devuelve cada una con `[-3, 2, -4, 5, -2]` y con `[5, -4]`, y después comprobá. ¿Cuál cumple el pedido nuevo? ¿Por qué?
 
-**Segunda (8 min).** Una tercera persona trabaja en papel. Para saber cuántos cascos hay después de cada movimiento, vuelve a sumar la lista desde el primero hasta ese. Al final elige el más bajo.
+**Segunda (8 min).** Una tercera persona trabaja en papel. Para saber cuántos cascos hay después de cada movimiento, vuelve a sumar la lista desde el primero hasta ese. Al final elige el más bajo, contando también el 0 del principio, y abre con lo que falta para que ese quede en 0.
 
 - ¿Su respuesta va a ser distinta de la tuya?
-- Contá cuántos números lee en total con 5 movimientos. Predecí cuántos con 10 y con 20, y después calculalos. Compará con recorrer la lista una sola vez.
+- Contá cuántos números lee en total con 4 movimientos. Predecí cuántos con 8 y con 16, y después calculalos. Compará con recorrer la lista una sola vez.
 - ¿Se lo dirías al club como un error?
 
 **Para retomar:** guardá todo. Antes de abrir la solución, escribí qué parte de tu defensa te parece más floja. Después compará. Si hay una diferencia, buscá primero la fila o la frase en la que aparece.

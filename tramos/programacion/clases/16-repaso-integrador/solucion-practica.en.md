@@ -1,5 +1,5 @@
 ---
-original: 9c372c8e8ca0
+original: 41b860e72d26
 ---
 # One way to solve the helmets
 
@@ -63,6 +63,8 @@ The three tests in the message are true: it returns 2, 2 and 0. You can sign: �
 
 In round 1 one helmet is missing and it is added: right. With that helmet added, the cupboard is at 0, and in round 2 **one** more is missing. The function never wrote down in `stock` the one it added. It sees −2 and adds two: it charges again a debt that was already paid.
 
+If you answered round 1, that is valid too: `stock` is left at −1 there and, with the added helmet, it should be 0. Round 2 is the first one where `added` is wrong. With another list, they are the first and the second round with a negative level.
+
 **Which lists it fails with.** With those that have two or more negative levels, counting from 0. They do not have to be two withdrawals: with `[-2, 1]` the levels are −2 and −1, 2 is expected and it returns 3. Nor is it enough to have two withdrawals: `[6, -2, -5, 4, -3]` has three and comes out right, because only one level is negative. The three tests in the message had one negative level or none. When it fails, it asks for too many.
 
 With `[-3, 2, -4, 5, -2]` the expected result is 5 and it returns 11: `added` goes through 3, 4, 9, 9 and 11.
@@ -113,7 +115,7 @@ print(opening([6, -2, -5, 4, -3]), 1)
 
 **Both halves** are inside the sentence. It is enough, because no moment is below 0. One less is not, because the last time some were added the cupboard was left at exactly 0: with one less, one would have been missing. If none were ever added, it returns 0 and there is nothing less than 0.
 
-If you chose C, the sentence changes: “`stock` is the level counting from 0 and `added` is the largest debt there was”.
+If you chose C, the sentence changes: “`stock` is the level counting from 0 and `added` is the largest debt there was”. It starts: with no moves, both are 0. It goes on: if the new level is the largest debt, it is saved. If not, the earlier one is still the largest. The two halves are the ones for `opening_b`, in part 4: it is the same plan.
 
 **What is left untested.** That the club writes down the moves in the order in which they happened. If the list is written down wrong, the function gives a right answer to another question.
 
@@ -144,14 +146,14 @@ It gives the same as the corrected function with all the lists on this page. The
 
 **D meets it.** Two more helmets at opening are two more at each moment: the lowest goes from 0 to 2. With one less it would be at 1. **E does not meet it.** It only makes sure that you never open with fewer than 2. With the first list it opens with 5 and in round 3 the cupboard is at 0. With `[5, -4]` it goes unnoticed, because that day you could open with 0.
 
-**The third person** reaches the same answer if they also count the 0 at the beginning: they look at the same levels. What changes is the work.
+**The third person** reaches the same answer: they look at the same levels. What changes is the work.
 
 | Moves | Only once | Going back to the beginning |
 | --- | --- | --- |
-| 5 | 5 | 1 + 2 + 3 + 4 + 5 = 15 |
-| 10 | 10 | 55 |
-| 20 | 20 | 210 |
+| 4 | 4 | 1 + 2 + 3 + 4 = 10 |
+| 8 | 8 | 36 |
+| 16 | 16 | 136 |
 
-It is the corridor from the second reading in other clothes. It is not a mistake: the request says nothing about the work. I would mention it to the club as an improvement. On paper, with 20 moves, you notice it.
+It is the corridor from the second reading in other clothes. It is not a mistake: the request says nothing about the work. I would mention it to the club as an improvement. On paper, with 16 moves, you notice it.
 
 The programs, the tables and the reasons are our own.

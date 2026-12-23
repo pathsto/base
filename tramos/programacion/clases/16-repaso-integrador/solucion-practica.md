@@ -60,6 +60,8 @@ Las tres pruebas del mensaje son ciertas: devuelve 2, 2 y 0. Se puede firmar: «
 
 En la vuelta 1 falta un casco y se suma: bien. Con ese casco agregado, el armario queda en 0, y en la vuelta 2 falta **uno** más. La función nunca anotó en `hay` el que agregó. Ve −2 y suma dos: cobra otra vez una deuda que ya estaba paga.
 
+Si contestaste la vuelta 1, también vale: ahí `hay` queda en −1 y, con el casco agregado, tendría que quedar en 0. La vuelta 2 es la primera en la que `sumados` da mal. Con otra lista, son la primera y la segunda vuelta con un nivel negativo.
+
 **Con qué listas falla.** Con las que tienen dos o más niveles negativos, contando desde 0. No hace falta que sean dos retiros: con `[-2, 1]` los niveles son −2 y −1, se espera 2 y devuelve 3. Tampoco alcanza con tener dos retiros: `[6, -2, -5, 4, -3]` tiene tres y da bien, porque un solo nivel es negativo. Las tres pruebas del mensaje tenían un nivel negativo o ninguno. Cuando falla, pide de más.
 
 Con `[-3, 2, -4, 5, -2]` se espera 5 y devuelve 11: `sumados` pasa por 3, 4, 9, 9 y 11.
@@ -110,7 +112,7 @@ Salen `2 2`, `2 2`, `5 5`, `2 2`, `0 0`, `1 1`, `2 2`, `2 2`, `0 0` y `1 1`.
 
 **Las dos mitades** están adentro de la frase. Alcanza, porque ningún momento queda por debajo de 0. Con uno menos no, porque la última vez que se sumó, el armario quedó en 0 justo: con uno menos habría faltado uno. Si nunca se sumó, devuelve 0 y no hay menos que 0.
 
-Si elegiste C, la frase cambia: «`hay` es el nivel contando desde 0 y `sumados` es la deuda más grande que hubo».
+Si elegiste C, la frase cambia: «`hay` es el nivel contando desde 0 y `sumados` es la deuda más grande que hubo». Empieza: sin movimientos, las dos son 0. Sigue: si el nivel nuevo es la deuda más grande, se guarda. Si no, la anterior sigue siendo la más grande. Las dos mitades son las de `abrir_b`, en la parte 4: es el mismo plan.
 
 **Qué queda sin probar.** Que el club anote los movimientos en el orden en que pasaron. Si la lista está mal anotada, la función contesta bien otra pregunta.
 
@@ -141,14 +143,14 @@ Da lo mismo que la función corregida con todas las listas de esta página. La r
 
 **Cumple D.** Dos cascos más al abrir son dos más en cada momento: el más bajo pasa de 0 a 2. Con uno menos quedaría en 1. **E no cumple.** Solo hace que nunca se abra con menos de 2. Con la primera lista abre con 5 y en la vuelta 3 el armario queda en 0. Con `[5, -4]` no se nota, porque ese día se podía abrir con 0.
 
-**La tercera persona** llega a la misma respuesta si también cuenta el 0 del principio: mira los mismos niveles. Lo que cambia es el trabajo.
+**La tercera persona** llega a la misma respuesta: mira los mismos niveles. Lo que cambia es el trabajo.
 
 | Movimientos | Una sola vez | Volviendo al principio |
 | --- | --- | --- |
-| 5 | 5 | 1 + 2 + 3 + 4 + 5 = 15 |
-| 10 | 10 | 55 |
-| 20 | 20 | 210 |
+| 4 | 4 | 1 + 2 + 3 + 4 = 10 |
+| 8 | 8 | 36 |
+| 16 | 16 | 136 |
 
-Es el pasillo de la segunda lectura con otra ropa. No es un error: el pedido no dice nada del trabajo. Se lo comentaría al club como una mejora. En papel, con 20 movimientos, se nota.
+Es el pasillo de la segunda lectura con otra ropa. No es un error: el pedido no dice nada del trabajo. Se lo comentaría al club como una mejora. En papel, con 16 movimientos, se nota.
 
 Los programas, las tablas y las razones son propios.

@@ -33,9 +33,9 @@ Las dos maneras dejan las sillas igual. Cambia el trabajo, y sobre todo cómo cr
 | --- | --- | --- |
 | 5 | 5 | 15 |
 | 10 | 10 | 55 |
-| 20 | 20 | 210 |
+| 20 | 20 | ____ |
 
-Al duplicar las sillas, el carrito camina el doble. De a una, casi cuatro veces más. Para no sumar toda la fila hay un atajo: 1 + 2 + … + 20 es la mitad de 20 × 21. Si escribís la suma y abajo la misma al revés, cada columna da 21, y hay 20 columnas.
+Al duplicar las sillas, el carrito camina el doble. De a una crece de otra manera: la última fila la vas a completar vos. Para no sumar todo hay un atajo: 1 + 2 + … + 10 es la mitad de 10 × 11. Si escribís la suma y abajo la misma al revés, cada columna da 11, y hay 10 columnas.
 
 Hacer algo **una vez por dato** no es lo mismo que **volver a empezar con cada dato**.
 

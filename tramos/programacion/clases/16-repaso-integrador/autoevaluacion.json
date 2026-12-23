@@ -21,15 +21,15 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Hay dos maneras de ordenar fichas. La manera A tarda 100 pasos en preparar la mesa y después 1 por ficha. La B no prepara nada, y tarda 1 paso con la primera ficha, 2 con la segunda, 3 con la tercera, y así. Con 10 fichas, B hace 55 pasos y A, 110. ¿Cuál hace menos pasos con 20 fichas?",
+      "enunciado": "Caso ficticio. Hay dos maneras de archivar recibos. La manera A tarda 30 pasos en preparar las carpetas y después 1 por recibo. La B no prepara nada, y tarda 1 paso con el primer recibo, 2 con el segundo, 3 con el tercero, y así. Con 6 recibos, B hace 21 pasos y A, 36. Alguien dice: «B ahorra 15 pasos, así que conviene siempre». ¿Qué le contestás?",
       "tipo": "opcion",
       "opciones": [
-        "B: con el doble de fichas hace 110 pasos, y A hace 220",
-        "B: con el doble de fichas hace 110 pasos, y A hace 120",
-        "A: hace 120 pasos, y B hace 210 con esas 20 fichas"
+        "Es cierto: con 12 recibos B sigue haciendo 15 pasos menos que A",
+        "No: con 12 recibos empatan, porque las dos hacen 42 pasos",
+        "No: con 12 recibos A hace 42 pasos y B hace 78"
       ],
       "correcta": 2,
-      "explicacion": "A. Prepara la mesa una sola vez: 100 + 20 = 120. B suma 1 + 2 + … + 20 = 210. Duplicar los pasos de B se olvida de que cada ficha nueva cuesta más que las anteriores. Duplicar los de A cuenta la preparación dos veces. Con 10 fichas ganaba B y con 20 gana A: saber cuál conviene con pocas no alcanza para decidir con muchas."
+      "explicacion": "A hace 42 y B, 78. A prepara las carpetas una sola vez: 30 + 12. B suma 1 + 2 + … + 12 = 78. El empate sale de duplicar los 21 pasos de B, y se olvida de que cada recibo nuevo cuesta más que los anteriores. La ventaja de 15 tampoco se mantiene, por la misma razón. Saber cuál conviene con pocos recibos no alcanza para decidir con muchos."
     },
     {
       "id": "final-4",
@@ -47,7 +47,7 @@
     },
     {
       "id": "final-6",
-      "enunciado": "Caso ficticio. El ventilador de un aula se enciende solamente cuando esta condición da `True`:\n\n```python\ncalor and (gente or pedido)\n```\n\nEl ventilador funciona bien. Hay gente en el aula y está apagado. ¿Qué se puede asegurar?",
+      "enunciado": "Caso ficticio. El ventilador de un aula está encendido cuando esta condición da `True` y apagado cuando da `False`:\n\n```python\ncalor and (gente or pedido)\n```\n\nEl ventilador funciona bien. Hay gente en el aula y está apagado. ¿Qué se puede asegurar?",
       "tipo": "opcion",
       "opciones": [
         "Que no hace calor",

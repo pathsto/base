@@ -24,7 +24,7 @@
       "enunciado": "Caso ficticio. Vuelve el pasillo: la silla 1 va a 1 metro de la pila, la 2 a 2 metros, y así. Las llevás de a una y contás solo la ida. Alguien calcula: «Con 10 sillas caminé 55 metros. Con 20 van a ser 110». ¿Cuánto suman las 10 sillas nuevas? ¿Por qué no da 110?",
       "tipo": "abierta",
       "respuesta_modelo": "Las 10 nuevas suman 155 metros: van de la 11, a 11 metros, a la 20, a 20 metros. En total son 55 + 155 = 210. No da 110 porque cada silla nueva queda más lejos que cualquiera de las primeras 10.",
-      "explicacion": "Las 10 nuevas suman 155 metros: van de la 11, a 11 metros, a la 20, a 20 metros. En total son 55 + 155 = 210. No da 110 porque cada silla nueva queda más lejos que cualquiera de las primeras 10. Una manera corta de sumarlas: cada silla nueva está 10 metros más lejos que su par de la primera tanda, y son 10, así que suman 55 + 100. El doble sería cierto si cada silla costara lo mismo, como un viaje siempre igual. Esa cuenta sirve para «una vez por dato», no para «volver a empezar con cada dato»."
+      "explicacion": "Las 10 nuevas suman 155 metros: van de la 11, a 11 metros, a la 20, a 20 metros. En total son 55 + 155 = 210. No da 110 porque cada silla nueva queda más lejos que cualquiera de las primeras 10. Una manera corta de sumarlas: cada silla nueva está 10 metros más lejos que su par de la primera tanda, y son 10, así que suman 55 + 100. El total es casi el cuádruple de 55. El doble sería cierto si cada silla costara lo mismo, como un viaje siempre igual. Esa cuenta sirve para «una vez por dato», no para «volver a empezar con cada dato»."
     }
   ]
 }

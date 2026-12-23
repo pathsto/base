@@ -1,5 +1,5 @@
 ---
-original: 3db619acdf86
+original: 59723f91513d
 ---
 # The club’s helmets
 
@@ -20,7 +20,7 @@ A club lends bike helmets. Since there are helmets on loan from earlier days, du
 The moves are whole numbers. What is returned can be lent again right away.
 
 1. **Understand (5 min).** Write the request in your own words: what goes in, what comes out and what does not matter. Does the order matter? Show it with two lists that have the same numbers.
-2. **Small cases (10 min).** Solve `[-2]`, `[2, -2]`, `[4, -6, 3]`, `[-3, 2, -4, 5, -2]` and `[]` by hand. For each one show both halves: that your number is enough and which withdrawal falls short with one less.
+2. **Small cases (10 min).** Solve `[-2]`, `[2, -2]`, `[4, -6, 3]`, `[-3, 2, -4, 5, -2]` and `[]` by hand. For each one show both halves: that your number is enough and which withdrawal falls short with one less. If your number is 0, say why there is no need to look at one less.
 3. **Three shortcuts (10 min).** Someone proposes three quick ways. For each one look for a list where it fails and say whether it asks for too many helmets or too few.
    - Shortcut 1: add up all the moves. If the result is negative, open with what is missing. If not, with 0.
    - Shortcut 2: open with the largest withdrawal.
@@ -57,7 +57,7 @@ On line 7, `stock` is negative, so subtracting it adds: if `added` is 0 and `sto
 
 2. There cannot be −1 helmets in the cupboard. What does it mean for `stock` to be −1?
 3. Which part of the list did not change `added`? Why?
-4. The person who wrote it adds: “I tested it with `[4, -6, 3]`, with `[-2, 2]` and with `[]`. All three come out right”. Check it by following the three calls. What would you sign up to here? Write it in one sentence.
+4. The person who wrote it adds: “I tested it with `[4, -6, 3]`, with `[-2, 2]` and with `[]`. All three come out right”. Check it by following the three calls. What would you be willing to sign at this point? Write it in one sentence.
 
 **To pick it up again:** keep the table and your sentence. **This is a good place to stop.**
 
@@ -65,14 +65,14 @@ On line 7, `stock` is negative, so subtracting it adds: if `added` is 0 and `sto
 
 1. **Test (8 min).** Write your prediction for your five lists and for the small cases in part 1. Then check. If any does not match the expected result, first read the request again. When you have a counterexample, look for the shortest one you can and say why there is no shorter one.
 2. **Report (3 min).** Input, expected result with the sentence from the request, and what it returns.
-3. **Locate (6 min).** Make the table for your counterexample. In which round does the function stop doing what its author says? Write in one sentence **which lists it fails with**, not just which one.
+3. **Locate (6 min).** Make the table for your counterexample. In which round does the function stop doing what its author says? Say which value you looked at. Write in one sentence **which lists it fails with**, not just which one.
 4. **Three proposals (8 min).** Before checking, predict for each one what it returns with your counterexample and with `[-3, 2, -4, 5, -2]`. Go back to the original function between one and the next.
    - Proposal A: line 7 says `added = -stock`.
    - Proposal B: add `stock = 0` after line 7, inside the `if`.
    - Proposal C: line 6 says `if -stock > added:` and line 7, `added = -stock`.
 5. **Defend (10 min).** Choose one that corrects the function, write it out in full and do **all** the tests again. Then defend it for any list: which sentence holds at the end of each round, why it starts, why it goes on and why it ends. Close with both halves: why what it returns is enough and why one less is not.
 
-If you do not find a counterexample in the first fifteen minutes, try two withdrawals in a row.
+**If you get stuck.** If after eight minutes you have not been able to shorten the counterexample, try lists with two moves. If after five minutes the sentence for the defense does not come, complete this one: “For the moves already covered, `added` is ____ and `stock` is ____”.
 
 **To pick it up again:** keep the report, your predictions and the defense.
 
@@ -97,10 +97,10 @@ On the last line, the minus sign changes the sign: if `lowest` is −4, it retur
 - The club asks: “There are never −5 helmets in the cupboard. Can we use a function that writes down impossible numbers?”. Authorize it, reject it or set a condition, with your tests and a reason.
 - A week later, the club asks for something more: **“At every moment, also when we open, there must be at least 2 helmets in the cupboard”**. There are two proposals. **D:** the last line says `return 2 - lowest`. **E:** line 3 says `lowest = -2`. Predict what each one returns with `[-3, 2, -4, 5, -2]` and with `[5, -4]`, and then check. Which one meets the new request? Why?
 
-**Second (8 min).** A third person works on paper. To know how many helmets there are after each move, they add up the list again from the first one to that one. At the end they choose the lowest.
+**Second (8 min).** A third person works on paper. To know how many helmets there are after each move, they add up the list again from the first one to that one. At the end they choose the lowest, counting the 0 at the beginning too, and open with what is missing for that one to be at 0.
 
 - Will their answer be different from yours?
-- Count how many numbers they read in total with 5 moves. Predict how many with 10 and with 20, and then work them out. Compare with going through the list only once.
+- Count how many numbers they read in total with 4 moves. Predict how many with 8 and with 16, and then work them out. Compare with going through the list only once.
 - Would you report it to the club as a mistake?
 
 **To pick it up again:** keep everything. Before opening the solution, write which part of your defense seems weakest to you. Then compare. If there is a difference, first look for the row or the sentence where it appears.

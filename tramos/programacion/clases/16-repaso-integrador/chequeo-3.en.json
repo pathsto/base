@@ -1,5 +1,5 @@
 {
-  "original": "66c03e8748a9",
+  "original": "13e1877c2b61",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. Dani tells you: “Yesterday I ran the function with `[5, 1]` and it gave 3”. The request expects 2. Today you run it with `[5, 1]` and it gives 2. You did not see what Dani did. What do you write down?",
@@ -16,9 +16,9 @@
       "explicacion": "The prediction came after looking, so nobody knows whether they thought it. With another change, I would first say a number and the reason, for example by following the round that changes. Only then would I run it and compare. Repeating the same change is no use: they already know the result. They also rush the second part. Even with the prediction done well, being right once supports their explanation and does not prove it: they may have got the number right for another reason. That is why the reason weighs more than the number."
     },
     "c3-3": {
-      "enunciado": "Fictional case. Vera wants to close the project. She has the plan on paper, the program, the look back and five tests that match. She wrote the expected result of each test by copying what the program showed. Two friends who have not taken the stage read everything and understood it. She rehearsed the oral in front of the mirror. What is missing and what can she do now?",
-      "respuesta_modelo": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. She can choose another problem from the common list and start on paper.",
-      "explicacion": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. She can choose another problem from the common list and start on paper. The five tests cannot show a mistake, because the expected results came from the program. Giving them an earlier date would be inventing evidence. Her friends’ reading is useful to know whether it can be understood, and the mirror, to find where she gets stuck. Neither is what the plan asks for."
+      "enunciado": "Fictional case. Vera wants to close the project. Vera has the plan on paper, the program, the look back and five tests that match, and wrote the expected result of each test by copying what the program showed. Two friends who have not taken the stage read everything and understood it. Vera rehearsed the oral in front of the mirror. What is missing and what can Vera do now?",
+      "respuesta_modelo": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. The stage’s challenges are missing too, and none are published today.",
+      "explicacion": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. Vera can choose another problem from the shared list and start on paper. The stage’s challenges are missing too, and none are published today. The five tests cannot show a mistake, because the expected results came from the program. Giving them an earlier date would be inventing evidence. The friends’ reading is useful to know whether it can be understood, and the mirror, to find where Vera gets stuck. Neither is what the plan asks for."
     }
   }
 }

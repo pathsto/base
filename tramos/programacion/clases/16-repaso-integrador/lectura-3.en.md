@@ -1,5 +1,5 @@
 ---
-original: 1f2e00c71200
+original: 08706cbaa41d
 ---
 # How much you know and how you say it
 
@@ -49,7 +49,13 @@ If you already wrote the code and have no earlier predictions, do not make up a 
 
 ## What is missing to pass
 
-With all that ready, two things are missing that you cannot do on your own: having **two peers who passed the stage** review the project, and **the oral with another person**. In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace either of the two.
+With all that ready, three things are missing:
+
+- Having **two peers who passed the stage** review the project. You cannot do it on your own.
+- **The oral with another person.** You cannot do that alone either.
+- **The stage’s challenges.** The plan includes four and you have to pass them all. None are published today, so the stage cannot be passed in full yet.
+
+In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the three.
 
 ## Decide without help
 

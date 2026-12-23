@@ -21,10 +21,10 @@
     },
     {
       "id": "c1-3",
-      "enunciado": "Caso ficticio. Una función recibe el número de un día de la semana, del 1 al 7, y dice si la biblioteca abre. Alguien escribió lo esperado para los siete días a partir del pedido, la corrió con los siete y coincidieron. ¿Puede escribir «cumple siempre»? ¿Y si la función recibiera cualquier número entero y hubiera probado los mismos siete?",
+      "enunciado": "Caso ficticio. `separacion(a, b)` tiene que devolver cuánto hay entre dos números enteros, sin signo menos. No viste el código. Corriste `separacion(4, 9)` y devolvió −5. Bea escribe: «No cumple». Caro escribe: «Cumple siempre que el primer número sea el más grande». ¿Cuál de las dos frases queda mostrada con lo que viste? ¿Qué haría falta para la otra?",
       "tipo": "abierta",
-      "respuesta_modelo": "En el primer caso, sí: el pedido solo admite siete entradas y las probó todas. En el segundo, no: quedan números sin probar. Puede escribir que cumple con esos siete o buscar una razón que valga para todos.",
-      "explicacion": "En el primer caso, sí: el pedido solo admite siete entradas y las probó todas. En el segundo, no: quedan números sin probar. Puede escribir que cumple con esos siete o buscar una razón que valga para todos. Contestar que las pruebas nunca alcanzan es llevar una regla buena demasiado lejos. No alcanzan cuando quedan entradas afuera. Con pocas entradas, probarlas todas es una manera completa de mostrarlo. Eso sí: vale para esa función y ese pedido. Si alguien cambia una línea, hay que volver a probar las siete."
+      "respuesta_modelo": "La de Bea: se esperaba 5 y devolvió −5, y con un caso alcanza. La de Caro no queda mostrada ni descartada. Habla de infinitos pares, así que hace falta una razón que salga de leer el código.",
+      "explicacion": "La de Bea: se esperaba 5 y devolvió −5, y con un caso alcanza. La de Caro no queda mostrada ni descartada. Habla de infinitos pares, así que hace falta una razón que salga de leer el código. El −5 hace pensar que la función resta el segundo del primero. Si fuera así, Caro tendría razón. Pero eso es una sospecha sobre un código que no viste. El caso de 4 y 9 no refuta su frase, porque ahí el primero es el más chico. Probar con 9 y 4 tampoco la muestra: si sale 5, habla de ese par. Si saliera otra cosa, ese solo caso la descartaría."
     }
   ]
 }

@@ -29,8 +29,9 @@ Copiá la tabla y completala con «listo», «falta» o «todavía no». Si no e
 | Lo revisaron dos pares que aprobaron el tramo | |
 | Otra persona me tomó el oral, con un caso que no había visto | |
 | Resolví en el oral parte de un desafío del tramo (hoy no hay ninguno publicado) | |
+| Aprobé los cuatro desafíos del tramo (hoy no hay ninguno publicado) | |
 
-Esta clase no completa los tres últimos renglones, aunque la hayas hecho entera y aunque hayas ensayado con alguien. Si todavía no tenés con quién, dejalos en «todavía no».
+Esta clase no completa los cuatro últimos renglones, aunque la hayas hecho entera y aunque hayas ensayado con alguien. Si todavía no tenés con quién, dejalos en «todavía no».
 
 ## Informe de verificación (5 min)
 

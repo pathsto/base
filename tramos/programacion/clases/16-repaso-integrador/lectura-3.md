@@ -46,7 +46,13 @@ Si ya escribiste el código y no tenés predicciones anteriores, no les inventes
 
 ## Lo que falta para aprobar
 
-Con todo eso listo faltan dos cosas que no podés hacer por tu cuenta: que **dos pares que aprobaron el tramo** revisen el proyecto, y **el oral con otra persona**. En esta clase vas a ensayar el oral. Sirve para encontrar dónde te trabás. No reemplaza ninguna de las dos.
+Con todo eso listo faltan tres cosas:
+
+- Que **dos pares que aprobaron el tramo** revisen el proyecto. No lo podés hacer por tu cuenta.
+- **El oral con otra persona.** Tampoco.
+- **Los desafíos del tramo.** El plan prevé cuatro y hay que aprobarlos todos. Hoy no hay ninguno publicado, así que el tramo todavía no se puede aprobar completo.
+
+En esta clase vas a ensayar el oral. Sirve para encontrar dónde te trabás. No reemplaza ninguna de las tres.
 
 ## Decidí sin ayuda
 
