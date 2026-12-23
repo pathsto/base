@@ -1,0 +1,24 @@
+{
+  "original": "bb1b5c08cbb2",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A calculation has 12 steps in a row. Each one uses only the result of the one before. The end is wrong. You already looked after step 3 and it matches. You can look at only one more point before stopping. Which one leaves you the fewest steps to check, even in the worst case?",
+      "opciones": [
+        "After step 8",
+        "After step 6",
+        "After step 4"
+      ],
+      "explicacion": "After 8. What fails starts between 4 and 12, which are nine steps. If it does not match at 8, five are left: from 4 to 8. If it matches, four are left: from 9 to 12. With 6, the worst case leaves six: from 7 to 12. It is half of the twelve, and you had already left three of those behind. With 4 you may be lucky and finish at once, but the worst case leaves eight. The half is taken from what is left. Looking after 7 would also leave five in the worst case."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Back to the game: add up the jumps, add 10, leave 50 at most, double and subtract 5.\n\n```python\ndef mark(jumps):\n    total = 0\n    for jump in jumps:\n        total = total + jump\n    total = total - 10\n    if total > 50:\n        total = 50\n    total = total * 2\n    total = total - 5\n    return total\nprint(mark([20, 15]), 85)\n```\n\n`45 85` comes out. What did you see after the cap and after the loop, and where does the mistake start? Why does it not show with `[40, 30]`?",
+      "respuesta_modelo": "After the cap 45 is expected and you see 25: the mistake starts there or before. After the loop 35 is expected and you see 35: it starts on line 5, which subtracts the bonus instead of adding it, or in the cap. With 25 the cap does nothing, so it is line 5. With `[40, 30]`, 95 is expected and 95 comes out: 60 and 80 both go over 50, and the cap leaves them equal.",
+      "explicacion": "After the cap 45 is expected and you see 25: the mistake starts there or before. After the loop 35 is expected and you see 35: it starts on line 5, which subtracts the bonus instead of adding it, or in the cap. With 25 the cap does nothing, so it is line 5. With `[40, 30]`, 95 is expected and 95 comes out: 60 and 80 both go over 50, and the cap leaves them equal. Between the two looks there are two steps left. You can separate them with a third one, after line 5: 45 is expected and you see 25. You can also reason it out, as here. If you had looked after the cap with `[40, 30]`, you would have seen 50 and 50. It is true that it matches, and it does not mean that line 5 is right. For searching, choose a case in which the failure shows."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A program goes through 80 purchases and collects points. The total can never go over 500: if it does, it stays at 500. At the end it is wrong. Ana looks at the end of pass 40: 500 is expected and she sees 500. She writes: “Passes 1 to 40 are right. I search from 41 to 80”. Which part holds? How could there have been a mistake on pass 10 without her seeing it?",
+      "respuesta_modelo": "Searching from 41 to 80 holds: if the total is the only thing that goes from one pass to the next and it is right there, what fails at the end starts later. It does not hold that the first 40 are right. On 10 too little may have been added and, further on, both calculations reached 500. The cap made them equal.",
+      "explicacion": "Searching from 41 to 80 holds: if the total is the only thing that goes from one pass to the next and it is right there, what fails at the end starts later. It does not hold that the first 40 are right. On 10 too little may have been added and, further on, both calculations reached 500. The cap made them equal. One value that matches says something about that point. It does not check the path. If Ana corrects what she finds after 40 and another list still fails, it may be that first mistake. To avoid calling it clean, it is enough to write “on pass 40 it matches”. Rejecting everything Ana says is also going too far: searching from 41 on, for example at 60, is a good step. If the program kept something else between passes, for example the previous purchase, you would have to look at that too.\n\nSources for this block · Looking in the middle adapts [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), from MIT course 6.031, and when it is not enough, [Bisection (software engineering)](https://en.wikipedia.org/w/index.php?title=Bisection_(software_engineering)&oldid=1388732152), by Wikipedia contributors. Both, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and program."
+    }
+  }
+}

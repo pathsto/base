@@ -1,0 +1,24 @@
+{
+  "original": "5665c653e5aa",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A program counts rainy days. In a week with 3 rainy days it gave 4. Someone added `- 1` to the result and now it gives 3. Nobody knows where the extra day came from. What is the best thing to do?",
+      "opciones": [
+        "Leave it and repeat the same week, to confirm that it gives 3",
+        "Test a week with no rain and look at which pass the extra day appears on",
+        "Subtract 1 only when the program gives 4, so as not to touch the other results"
+      ],
+      "explicacion": "Test a week with no rain and look at where the extra day appears. There, 0 is expected on every pass, so the first different value points to the place. If the extra day does not appear, you also learned something: it depends on the week, and always subtracting 1 would break others. Repeating the same week will give 3 because the `- 1` was put there for that. Subtracting only with 4 fixes the symptom in one case and gives the wrong answer for a week that really has 4 days. Without knowing where the difference comes from, there is no reason to believe that it is always 1."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Back to the tournament: add up the points, from 0 to 10, without counting the lowest game.\n\n```python\ndef without_worst(points):\n    total = 0\n    worst = 0\n    for p in points:\n        total = total + p\n        if p < worst:\n            worst = p\n    return total - worst\nprint(without_worst([8, 3, 5]), 13)\n```\n\n`16 13` comes out. Dina suggests `return total - worst - 3`. Elio suggests starting with `worst = 10`. Where does the failure start? Which one do you accept and with which other list do you separate them?",
+      "respuesta_modelo": "It starts on line 3: no score is less than 0, so `worst` stays at 0. I accept Elio’s. With `[9, 9, 6]`, 18 is expected: his gives 18 and Dina’s, 21.",
+      "explicacion": "It starts on line 3: no score is less than 0, so `worst` stays at 0. I accept Elio’s. With `[9, 9, 6]`, 18 is expected: his gives 18 and Dina’s, 21. Dina subtracts the 3 because it was the lowest game in that list. With Elio’s, the first score under 10 replaces the 10. If they are all 10, the lowest is 10 and it is also right. His reason holds for any list of the request, because the request says that the points go from 0 to 10. If it set no maximum, starting at 10 would be another made-up number. There are other lists that separate them: any whose lowest game is not worth 3 will do."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A program has six tests and test 2 fails. You changed two lines at once. Now 2 passes and 5 fails, which passed before. What do you know about each change? How do you go on?",
+      "respuesta_modelo": "About each change separately, nothing: one may have fixed 2 and the other broken 5, or a single change may have done both. I undo one, run all six tests and write it down. Then I try the other one alone.",
+      "explicacion": "About each change separately, nothing: one may have fixed 2 and the other broken 5, or a single change may have done both. I undo one, run all six tests and write it down. Then I try the other one alone. Keeping both because 2 now passes leaves a broken test. Undoing everything and guessing again loses what you learned. It may also be that one change is right and 5 shows a second mistake that was hidden before. To find out you have to look at the values of 5 with that change alone and compare them with the request. That is why it is better to change one thing at a time: each result has a single possible explanation among your changes.\n\nSources for this block · Correcting the cause, one bug at a time and repeating all the tests adapts [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), from MIT course 6.031, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and programs."
+    }
+  }
+}

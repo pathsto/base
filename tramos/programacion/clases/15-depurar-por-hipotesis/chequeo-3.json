@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Un programa cuenta los días de lluvia. En una semana con 3 días de lluvia dio 4. Alguien le agregó `- 1` al resultado y ahora da 3. Nadie sabe de dónde salía el día de más. ¿Qué conviene hacer?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejarlo y repetir la misma semana, para confirmar que da 3",
+        "Probar una semana sin lluvia y mirar en qué vuelta aparece el día de más",
+        "Restar 1 solo cuando el programa da 4, para no tocar los demás resultados"
+      ],
+      "correcta": 1,
+      "explicacion": "Probar una semana sin lluvia y mirar dónde aparece el día de más. Ahí se espera 0 en todas las vueltas, así que el primer valor distinto señala el lugar. Si el día de más no aparece, también aprendiste algo: depende de la semana, y restar 1 siempre rompería otras. Repetir la misma semana va a dar 3 porque el `- 1` está puesto para eso. Restar solo con 4 arregla el síntoma en un caso y da mal una semana que de verdad tenga 4 días. Sin saber de dónde sale la diferencia, no hay razón para creer que siempre es 1."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Vuelve el torneo: sumar los puntos, de 0 a 10, sin contar la partida más baja.\n\n```python\ndef sin_la_peor(puntos):\n    total = 0\n    peor = 0\n    for p in puntos:\n        total = total + p\n        if p < peor:\n            peor = p\n    return total - peor\nprint(sin_la_peor([8, 3, 5]), 13)\n```\n\nSale `16 13`. Dina propone `return total - peor - 3`. Elio propone empezar con `peor = 10`. ¿Dónde nace la falla? ¿Cuál aceptás y con qué otra lista las separás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Nace en la línea 3: ningún puntaje es menor que 0, así que `peor` se queda en 0. Acepto la de Elio. Con `[9, 9, 6]` se espera 18: la suya da 18 y la de Dina, 21.",
+      "explicacion": "Nace en la línea 3: ningún puntaje es menor que 0, así que `peor` se queda en 0. Acepto la de Elio. Con `[9, 9, 6]` se espera 18: la suya da 18 y la de Dina, 21. Dina resta el 3 porque era la partida más baja de esa lista. Con la de Elio, el primer puntaje menor que 10 reemplaza al 10. Si todos son 10, la más baja es 10 y también da bien. Su razón vale para cualquier lista del pedido, porque el pedido dice que los puntos van de 0 a 10. Si no pusiera un máximo, empezar en 10 sería otro número inventado. Hay otras listas que las separan: sirve cualquiera cuya partida más baja no valga 3."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un programa tiene seis pruebas y falla la 2. Cambiaste dos líneas a la vez. Ahora la 2 pasa y falla la 5, que antes pasaba. ¿Qué sabés de cada cambio? ¿Cómo seguís?",
+      "tipo": "abierta",
+      "respuesta_modelo": "De cada cambio por separado, nada: uno pudo arreglar la 2 y el otro romper la 5, o un solo cambio pudo hacer las dos cosas. Deshago uno, corro las seis pruebas y anoto. Después pruebo el otro solo.",
+      "explicacion": "De cada cambio por separado, nada: uno pudo arreglar la 2 y el otro romper la 5, o un solo cambio pudo hacer las dos cosas. Deshago uno, corro las seis pruebas y anoto. Después pruebo el otro solo. Quedarse con los dos porque la 2 ya pasa deja una prueba rota. Deshacer todo y volver a adivinar pierde lo que aprendiste. También puede pasar que un cambio sea correcto y la 5 muestre un segundo error que antes estaba tapado. Para saberlo hay que mirar los valores de la 5 con ese cambio solo y compararlos con el pedido. Por eso conviene cambiar una cosa por vez: cada resultado tiene una sola explicación posible entre tus cambios.\n\nFuentes del bloque · Corregir la causa, un error por vez y repetir todas las pruebas adapta [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), del curso 6.031 del MIT, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programas propios."
+    }
+  ]
+}

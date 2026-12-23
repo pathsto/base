@@ -1,0 +1,24 @@
+{
+  "original": "e66b85a64c0c",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A program adds up the sales of the day. With 400, 300, 200 and 100, in that order, it has to give 1000 and gives 900. Luz suspects that it always skips the last sale. Iván suspects that it skips the sales of 100. Which list lets you decide between the two?",
+      "opciones": [
+        "400, 300, 200 and 100 again, to see whether it gives 900 once more",
+        "300, 400, 200 and 100, to see whether the order of the first ones matters",
+        "100, 400, 300 and 200, to see whether it gives 800 or 900"
+      ],
+      "explicacion": "100, 400, 300 and 200. If Luz is right, the 200 is missing and it gives 800. If Iván is right, the 100 is missing and it gives 900. With the other two lists the last sale is the one of 100, so both suspicions announce 900 and neither falls. Repeating the same test looks prudent and adds nothing: you already knew it gave 900. If the third list gave something else, for example 1000, both would fall. Before running, write what each hypothesis would give. If they give the same, choose another case."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The request says: “Add up the weights. If they go over 100, answer `\"excess\"`. If not, `\"fine\"`”.\n\n```python\ndef load(weights):\n    total = 0\n    for weight in weights:\n        total = weight\n    return total\ndef notice(weights):\n    if load(weights) > 100:\n        return \"excess\"\n    return \"fine\"\nprint(notice([60, 50]), \"excess\")\n```\n\n`fine excess` comes out. Where does the failure show? Write two hypotheses in different places and a single value that decides between them. Where does it start?",
+      "respuesta_modelo": "It shows in `notice`, which answers `fine`. Hypothesis 1: `load` is wrong. Hypothesis 2: `load` is right and `notice` decides wrongly. The value of `load([60, 50])` decides: 110 is expected. It returns 50, so the second one is ruled out for this case. It starts on line 4, which replaces the total instead of adding to it.",
+      "explicacion": "It shows in `notice`, which answers `fine`. Hypothesis 1: `load` is wrong. Hypothesis 2: `load` is right and `notice` decides wrongly. The value of `load([60, 50])` decides: 110 is expected. It returns 50, so the second one is ruled out for this case. It starts on line 4, which replaces the total instead of adding to it. `notice` did the right thing with a 50: it does not go over 100. People who start with the line that gave the wrong answer often touch the 100 on line 7, and with that they break a function that worked. If `load` had returned 110, the first hypothesis would be ruled out and you would have to look at `notice`. The correction is `total = total + weight`. Your hypotheses may say something else, as long as one value does not leave both standing."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a log there are two hypotheses:\n\n1. “Something is wrong in the loop”.\n2. “`count([4, 4])` returns less than 2”.\n\nWhich one can be ruled out with a single look and what value would do it? Rewrite the other one however you like so that it can be too. Then, suppose that `count([4, 4])` returns 1 and 2 was expected. Do you already know which line the bug is on?",
+      "respuesta_modelo": "The second one: seeing 2 rules it out. The first can be rewritten like this: “The loop does not count the second 4. If it is true, at the end of pass 2 the counter is still at 1. Seeing 2 rules it out”. Seeing 1 does not tell you the line: it narrows the place to `count`.",
+      "explicacion": "The second one: seeing 2 rules it out. The first can be rewritten like this: “The loop does not count the second 4. If it is true, at the end of pass 2 the counter is still at 1. Seeing 2 rules it out”. Seeing 1 does not tell you the line: it narrows the place to `count`. “Something is wrong” announces no value, so anything you see leaves it standing. It looks prudent and does not help the search. With the second one, seeing 1 confirms what it announced, but inside `count` there are several lines that can cause it. You need another hypothesis, a smaller one. Your version of the first may be different: check that it names a place, a value you would see and one that rules it out.\n\nSources for this block · The hypothesis with its prediction adapts [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), from MIT course 6.031, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and program."
+    }
+  }
+}

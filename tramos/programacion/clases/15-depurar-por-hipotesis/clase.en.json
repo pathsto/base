@@ -1,0 +1,87 @@
+{
+  "original": "764c41406b28",
+  "titulo": "Debugging with hypotheses",
+  "saber_antes": [
+    "From programming class 14, write the expected result from the request and recognize a case that shows that a program does not meet it.",
+    "From programming class 13, follow a call to a function and say what it receives and what it returns.",
+    "From programming class 12, follow a loop pass by pass and say what a counter has to be on each one."
+  ],
+  "entender": [
+    "Why the place where a failure shows may not be the place where it starts.",
+    "What each value you look at rules out, and when searching by halves can leave a mistake unfound.",
+    "Why fixing the case that failed is not enough to say that the program is corrected."
+  ],
+  "construir": {
+    "que": "A debugging log of someone else’s program, with hypotheses written before looking, the line where the failure starts, the correction and all the tests repeated.",
+    "comprobar": "The corrected maze program gives 400, 900 and 850 in its three tests, and 300 when the same wristband comes in three times. Subtracting 50 from the result also fixes the third, but the first gives 350: if your tests do not show it, you did not repeat the ones that worked."
+  },
+  "objetivos": [
+    "Write a hypothesis with the place, the value you would see if it were true and the one that rules it out, before looking.",
+    "Choose which value to look at to split what is left in two and log what is left after each look.",
+    "Tell where a failure shows from where it starts, also between functions and inside a loop.",
+    "Correct the cause with one change at a time and repeat all the tests, without the `print` lines you added for looking.",
+    "Decide whether someone else’s correction holds for any input of the request or only for the case that failed."
+  ],
+  "bibliografia": {
+    "mit-depurar": {
+      "para_que": "With examples in another language, TypeScript. Read “Find the bug using the scientific method” and “Don’t fix yet”. Which four things does it suggest writing down on each attempt? Compare with the columns of your log."
+    },
+    "biseccion": {
+      "para_que": "Read only “Monotonicity”. It explains with versions of a program what you saw with the passes of a loop: what does the search find if there is more than one change?"
+    },
+    "regresion": {
+      "para_que": "Read “Background” up to the second paragraph. Look for what it calls a “fragile” fix and say which of the three for the laundry are fragile."
+    },
+    "error-software": {
+      "para_que": "In Spanish; the card links the English edition. Read “Orígenes del término”. Which part of the story of the moth is true and which is not?"
+    },
+    "python-tutor": {
+      "para_que": "Run the programs of the practice only when you have written the hypothesis and the value that rules it out."
+    },
+    "libro-depurar": {
+      "para_que": "Read “From Defect to Failure”. It uses three different words for the mistake in the code, the wrong value and what you see. Look for the three in your maze log."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Eight people and one calculation (5 min)",
+      "texto": "Fictional case. Eight people in a line work out a price. Each one receives a number on a slip, does a single calculation and passes on another slip. In order: add 20, subtract 40, multiply by 3, add 50, multiply by 2, subtract 100, add 70 and subtract 50. 100 goes in and 500 has to come out. 340 comes out. A single person did their calculation wrong. You can ask for the slips in the middle, one at a time. Which one do you ask for first, what number do you expect and what do you rule out if it matches? And if it does not match? Someone suggests that the last person should add 160 and that is that. Would you accept it? Say which calculation you would do to decide."
+    },
+    "repaso": {
+      "titulo": "A test, a None and a pass (6 min)"
+    },
+    "apertura": {
+      "titulo": "Eight stretches of pipe (6 min)"
+    },
+    "lectura": {
+      "titulo": "The hypothesis before looking (9 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Which value rules it out (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Splitting what is left in two (12 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Where to look next (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Correcting and checking that you broke nothing else (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Cause or symptom (7 min)"
+    },
+    "practica": {
+      "titulo": "From the wrong result to the line (160 min)"
+    },
+    "error": {
+      "titulo": "Debugging notebook (20 min)"
+    },
+    "final": {
+      "titulo": "Four new failures (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your debugging report (25 min)"
+    }
+  }
+}

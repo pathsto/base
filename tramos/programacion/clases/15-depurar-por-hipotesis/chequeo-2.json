@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Una cuenta tiene 12 pasos en fila. Cada uno usa solo el resultado del anterior. El final da mal. Ya miraste después del paso 3 y coincide. Podés mirar un solo punto más antes de cortar. ¿Cuál te deja menos pasos para revisar, aun en el peor caso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Después del paso 8",
+        "Después del paso 6",
+        "Después del paso 4"
+      ],
+      "correcta": 0,
+      "explicacion": "Después del 8. Lo que falla nace entre el 4 y el 12, que son nueve pasos. Si en el 8 no coincide, quedan cinco: del 4 al 8. Si coincide, quedan cuatro: del 9 al 12. Con el 6, el peor caso deja seis: del 7 al 12. Es la mitad de los doce, y tres de esos ya los habías dejado atrás. Con el 4 podés tener suerte y terminar enseguida, pero el peor caso deja ocho. La mitad se toma de lo que falta. Mirar después del 7 también dejaría cinco en el peor caso."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve el juego: sumar los saltos, agregar 10, dejar 50 como máximo, duplicar y restar 5.\n\n```python\ndef marca(saltos):\n    total = 0\n    for salto in saltos:\n        total = total + salto\n    total = total - 10\n    if total > 50:\n        total = 50\n    total = total * 2\n    total = total - 5\n    return total\nprint(marca([20, 15]), 85)\n```\n\nSale `45 85`. ¿Qué viste después del tope y después del bucle, y dónde nace el error? ¿Por qué con `[40, 30]` no se nota?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Después del tope se espera 45 y se ve 25: el error nace ahí o antes. Después del bucle se espera 35 y se ve 35: nace en la línea 5, que resta el regalo en lugar de sumarlo, o en el tope. Con 25 el tope no hace nada, así que es la línea 5. Con `[40, 30]` se espera 95 y sale 95: 60 y 80 pasan los dos de 50, y el tope los deja iguales.",
+      "explicacion": "Después del tope se espera 45 y se ve 25: el error nace ahí o antes. Después del bucle se espera 35 y se ve 35: nace en la línea 5, que resta el regalo en lugar de sumarlo, o en el tope. Con 25 el tope no hace nada, así que es la línea 5. Con `[40, 30]` se espera 95 y sale 95: 60 y 80 pasan los dos de 50, y el tope los deja iguales. Entre las dos miradas quedan dos pasos. Podés separarlos con una tercera, después de la línea 5: se espera 45 y se ve 25. También podés razonarlo, como acá. Si con `[40, 30]` hubieras mirado después del tope, habrías visto 50 y 50. Es cierto que coincide, y no quiere decir que la línea 5 esté bien. Para buscar, elegí un caso en el que la falla se vea."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un programa recorre 80 compras y junta puntos. El total nunca puede pasar de 500: si pasa, queda en 500. Al final da mal. Ana mira al terminar la vuelta 40: se espera 500 y se ve 500. Anota: «Las vueltas 1 a 40 están bien. Busco de la 41 a la 80». ¿Qué parte se sostiene? ¿Cómo pudo haber un error en la vuelta 10 sin que ella lo vea?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se sostiene buscar de la 41 a la 80: si el total es lo único que pasa de una vuelta a la otra y ahí está bien, lo que falla al final nace después. No se sostiene que las primeras 40 estén bien. En la 10 se pudo sumar de menos y, más adelante, las dos cuentas llegaron a 500. El tope las igualó.",
+      "explicacion": "Se sostiene buscar de la 41 a la 80: si el total es lo único que pasa de una vuelta a la otra y ahí está bien, lo que falla al final nace después. No se sostiene que las primeras 40 estén bien. En la 10 se pudo sumar de menos y, más adelante, las dos cuentas llegaron a 500. El tope las igualó. Que un valor coincida dice algo de ese punto. No revisa el camino. Si Ana corrige lo que encuentra después de la 40 y otra lista sigue fallando, puede ser ese primer error. Para no darlo por limpio, alcanza con anotar «en la vuelta 40 coincide». Rechazar todo lo que dice Ana también es exagerado: buscar de la 41 en adelante, por ejemplo en la 60, es un buen paso. Si el programa guardara algo más entre vueltas, por ejemplo la compra anterior, habría que mirar eso también.\n\nFuentes del bloque · Mirar en el medio adapta [Reading 13: Debugging](https://web.mit.edu/6.031/www/sp22/classes/13-debugging/), del curso 6.031 del MIT, y cuándo no alcanza, [Bisection (software engineering)](https://en.wikipedia.org/w/index.php?title=Bisection_(software_engineering)&oldid=1388732152), de colaboradores de Wikipedia. Los dos en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos y programa propios."
+    }
+  ]
+}
