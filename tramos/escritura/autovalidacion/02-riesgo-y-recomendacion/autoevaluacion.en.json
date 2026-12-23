@@ -1,0 +1,25 @@
+{
+  "original": "5c3d23ebc765",
+  "preguntas": {
+    "d2-1": {
+      "enunciado": "Fictional case. Before a fair you checked 12 of the 40 canopies, and 3 had a worn rope. You recommended not putting up the ones that had not been checked, and only the good ones were put up. The fair ended without problems. Someone says: “See? You exaggerated”. What do you answer?",
+      "opciones": [
+        "“On the contrary: nothing happening proves that the measure prevented an accident.”",
+        "“You're right: if nothing happened, there was no risk.”",
+        "“We don't know what would have happened with the other canopies. What I recommended came from 3 of 12, and that is still true.”",
+        "“I'd rather always exaggerate: it's better than falling short.”"
+      ],
+      "explicacion": "**Going back to what was known** is the right thing to do: 3 of 12 with a worn rope and 28 not checked. A recommendation is judged by the data available when it was decided. **“It prevented an accident”** says more than was seen: with the other canopies, perhaps nothing would have happened either. **“There was no risk”** turns a good outcome into proof, and the canopies that had not been checked were not even put up. **“Always exaggerate”** accepts a criticism the data do not support, and makes people believe you less next time."
+    },
+    "d2-2": {
+      "enunciado": "Fictional case. Tomorrow at 10:00 it will be decided whether a kayak outing goes ahead on Saturday or moves to Sunday. Today you can find out just one thing before you recommend. Which one do you choose?",
+      "opciones": [
+        "How much wind is forecast for Saturday and Sunday. The forecast comes out today at 20:00, and above 25 km/h nobody goes out.",
+        "How many people went kayaking last year. The list is in the office.",
+        "Why a paddle broke in March. The person who fixed it will answer on Monday.",
+        "What brand the life jackets are. It takes a minute to look, and they have all been checked."
+      ],
+      "explicacion": "**The wind** meets both conditions: it can change which day is better and it is known before 10:00. **How many people went** can be found out in time and does not help to choose between Saturday and Sunday. **The March paddle** arrives on Monday, after the decision and the outing. **The brand** is the quickest and leaves the decision the same, because the life jackets have already been checked. When there is time for only one fact, look for the one that can change the recommendation and arrives before the decision."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "d2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Antes de una feria revisaste 12 de los 40 toldos y 3 tenían una soga gastada. Recomendaste no armar los que faltaba revisar, y se armaron solo los sanos. La feria terminó sin problemas. Alguien dice: «¿Viste? Exageraste». ¿Qué contestás?",
+      "opciones": [
+        "«Al contrario: que no pasara nada demuestra que la medida evitó un accidente.»",
+        "«Tenés razón: si no pasó nada, el riesgo no existía.»",
+        "«No sabemos qué habría pasado con los otros toldos. Lo que recomendé salía de 3 de 12, y eso sigue siendo cierto.»",
+        "«Prefiero exagerar siempre: es mejor que quedarse corto.»"
+      ],
+      "correcta": 2,
+      "explicacion": "**Volver a lo que se sabía** es lo que corresponde: 3 de 12 con la soga gastada y 28 sin revisar. Una recomendación se juzga con los datos que había al decidir. **«Evitó un accidente»** dice más de lo que se vio: con los otros toldos quizás tampoco pasaba nada. **«El riesgo no existía»** convierte un buen resultado en una prueba, y los toldos que faltaba revisar ni siquiera se armaron. **«Exagerar siempre»** acepta un reproche que los datos no sostienen, y hace que la próxima vez te crean menos."
+    },
+    {
+      "id": "d2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Mañana a las 10 se decide si una salida en kayak se hace el sábado o se pasa al domingo. Hoy podés averiguar una sola cosa antes de recomendar. ¿Cuál elegís?",
+      "opciones": [
+        "Cuánto viento anuncian para el sábado y el domingo. El pronóstico sale hoy a las 20, y con más de 25 km/h no se sale.",
+        "Cuántas personas salieron en kayak el año pasado. La lista está en la oficina.",
+        "Por qué se rompió un remo en marzo. Quien lo arregló contesta el lunes.",
+        "De qué marca son los chalecos. Se mira en un minuto, y todos están revisados."
+      ],
+      "correcta": 0,
+      "explicacion": "**El viento** cumple las dos condiciones: puede cambiar el día que conviene y se sabe antes de las 10. **Cuántas personas salieron** se consigue a tiempo y no ayuda a elegir entre sábado y domingo. **El remo de marzo** llega el lunes, después de decidir y de la salida. **La marca** es lo más rápido y deja la decisión igual, porque los chalecos ya están revisados. Cuando el tiempo alcanza para un solo dato, buscá el que puede cambiar la recomendación y llega antes que la decisión."
+    }
+  ]
+}
