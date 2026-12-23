@@ -1,0 +1,51 @@
+{
+  "original": "9a149df4794c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Irene thinks her team loses more when it plays in the white shirt. Which search would show her if she's wrong?",
+      "opciones": [
+        "Note the results of all the matches, in the white shirt and in the blue one",
+        "Look up the year's defeats and count how many were in the white shirt",
+        "Ask other fans which defeats in the white shirt they remember"
+      ],
+      "explicacion": "To know whether it loses more in white you have to compare with blue, and count the wins too. The second is the most tempting because it uses numbers: if it almost always played in white, almost all the defeats will be in white, even if the color changes nothing. The third asks for memories from one side only. If it does lose more in white, Irene keeps her idea, and she'd still have to see whether it was playing stronger rivals."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. You think a magazine copied a date wrong. Monday's magazine says: “The talk is on the 12th, according to the library.” The library's page today says it's on the 15th. You can check only one thing. Which one would show you if you're wrong?",
+      "opciones": [
+        "Other issues of the magazine, to see whether it's often wrong",
+        "The library's page once more, to confirm the 15th",
+        "The library's page, in a copy from that Monday"
+      ],
+      "explicacion": "If Monday's copy says the 12th, the magazine copied correctly and the page changed later. That goes against your idea. Looking at today's page repeats what you already know. Looking for other errors in the magazine is the most tempting: one is sure to turn up, and it says nothing about this date. Two things come together here: looking for facts against your idea and remembering that a page changes. If there's no copy, you can ask the library whether they moved the talk."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A neighbor says: “The train delays are because of the work at the station.” Last week the work was stopped, with all the tracks clear, and there were the same delays. Which sentence says only what that fact shows?",
+      "opciones": [
+        "The work has nothing to do with the delays there have been on the train",
+        "Last week there were delays with the work stopped; about the others we don't know",
+        "Last week doesn't count, because the work happened to be stopped"
+      ],
+      "explicacion": "The week with the work stopped and the tracks clear is exactly where an error would show, so it's the one that counts most. It shows that there can be delays for another reason. It doesn't show that the work has never delayed a train. The most likely mistake is the first one: going from “it doesn't explain this” to “it doesn't explain anything.” The third leaves the fact out because it's the one that gets in the way."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. You're part of a library and you want it to open on Sundays. You put a sheet at the entrance. There are 9 messages in favor and 9 against. In your report you wrote: “People are asking for the library to open on Sundays (9 messages). There were also some complaints, from the usual ones.” How did you treat them differently? Rewrite it and say what you'd look for to know whether you're wrong.",
+      "respuesta_modelo": "I counted the messages in favor and called them “people.” I gave no number for the others and dismissed them because of who they are. Version: “On the sheet there were 9 messages in favor and 9 against. Anyone who wanted to could fill it in, so we don't know what the rest think.” To know whether I'm wrong, I'd open on two trial Sundays and count how many people come. Beforehand, I'd write down how few would make me change my mind.",
+      "explicacion": "The number in your report wasn't false: the bias was in how you counted each side. If you left “people” for both, the limit is missing: nobody knows how many saw the sheet and didn't write. You can still want it to open. What changes is what you say the messages show. The search can be another one, if it has a result that would make you change."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Pablo thinks water gets into the laundry room through the terrace drain, which was blocked. He figured that, if he was wrong, water would also get in with the drain clean. He cleaned it: it rained three times and nothing got in. He blocked it on purpose, threw a bucket of water and water got in. During the three rains, the laundry room window was closed. A friend tells him: “That was your idea from the start, so you can't trust it.” Write what Pablo notes and what he answers.",
+      "respuesta_modelo": "He notes: “I keep my idea that water gets in through the drain when it's blocked. I looked for facts against it in three rains with the drain clean and nothing got in. With the drain blocked and a bucket of water, it did. I didn't test what happens if it rains with the window open.” He answers: “Its being my idea is a reason to check it, and I checked it where it could fail. If you know another place where it would show, I'll look.”",
+      "explicacion": "The first explanation can be the right one. Here it passed three rains it could have failed. There has to be a limit. The window is the one the case gives: water could also get in there at other times. It's also valid to note that we don't know whether the three rains were heavy. If you agreed with the friend, look for a fact in the case that goes against the drain. There isn't one. If you wrote that it's proven that water gets in only through the drain, the “only” says too much."
+    },
+    "final-6": {
+      "enunciado": "Go back to the experiment with the three numbers. Which sentence best tells what it showed?",
+      "opciones": [
+        "That people don't want to find out they were wrong",
+        "That testing cases in favor always leads to a false conclusion",
+        "That in that game, testing only cases in favor didn't let the error show"
+      ],
+      "explicacion": "The rule was wider than what almost everyone imagined, and that's why each case in favor got a “yes.” The second is the most tempting because it sounds like the moral of the story. In other problems a case in favor can get a “no” and correct you. The first is about what people want, and the experiment looked at which numbers they tried. Ten of the people who failed at the first announcement got it right at the next."
+    }
+  }
+}

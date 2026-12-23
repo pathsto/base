@@ -1,0 +1,28 @@
+{
+  "original": "823f9d4170a6",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. “Let's take the beach umbrella: there are no trees at that beach.” Write the conclusion, the premise and something the sentence takes for granted without saying it.",
+      "respuesta_modelo": "Conclusion: it's a good idea to take the umbrella. Premise: there are no trees at that beach. It takes for granted that, without trees, there won't be any other shade.",
+      "explicacion": "The most likely mistake is taking the last thing said as the conclusion. Ask what they want to convince you of. What you found taken for granted may be something else, such as that the group wants to be in the shade. It has to be something needed to get to the conclusion."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Three news sites say a footbridge was closed because of a crack. All three quote the city, and nobody else mentions the crack. What do you have about the reason for the closing?",
+      "opciones": [
+        "Three sources that agree, so the reason is confirmed",
+        "A single source, the city, told by three news sites",
+        "No source, because news sites don't inspect footbridges"
+      ],
+      "explicacion": "The fact comes from a single place and it's worth writing it that way: “according to the city.” The most likely mistake is counting texts. Three copies show that the city said it, and none of them shows the crack. The last one throws out too much: the city is a source, and what's missing is seeing what it relies on."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A club counts how many people came to a talk. Which note is most useful to whoever is going to use the number?",
+      "opciones": [
+        "“Perhaps this amount should be taken with some care”",
+        "“Nothing is certain yet about how many people came”",
+        "“We don't know if it was 60: two people counted differently”"
+      ],
+      "explicacion": "It says what the doubt is about and why it's open. With that, whoever reads it can ask for the two counts. The most likely mistake is the first: it sounds cautious and works for any number. The second erases what is known, that there were two counts and that they're around a number."
+    }
+  }
+}

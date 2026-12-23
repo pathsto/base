@@ -1,0 +1,28 @@
+{
+  "original": "5458284fb9cb",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. You say a rope is 30 meters long and that you measured it with your tape. Someone tells you: “That tape is stretched, it measures wrong.” Which reply deals with that?",
+      "opciones": [
+        "“I measured it three times, and all three times I got 30 meters”",
+        "“I compared the tape with a new ruler and they read the same”",
+        "“I measured it slowly, with someone else holding the end”"
+      ],
+      "explicacion": "It's about the tape, which is what they objected to. The most likely mistake is the first: a stretched tape gives you the same thing all three times. The third tells that you measured carefully, and nobody said otherwise. Suppose each answer is true and see whether the tape can be stretched all the same."
+    },
+    "c2-2": {
+      "enunciado": "Go back to what you wrote about the flamingos. The ranger counted on the north shore, always at 8:00, on the first Sunday of three months: 120, 140 and 130 this year; 90, 100 and 95 last year. (a) “If you counted at different times, you can't compare.” (b) “You counted only the north shore.” How do you answer each one? Why doesn't “I counted very slowly” answer (b)?",
+      "respuesta_modelo": "(a), with a fact: the time was written down and all six times it was 8:00. With (b), I narrow it: “On the north shore, on the Sundays I counted, there were more flamingos this winter than last winter.” “I counted very slowly” is about how the count was done there. Nothing is known yet about the other shore.",
+      "explicacion": "The most likely mistake is defending the whole sentence because the numbers are good. They are, for that shore. If you also put that it was three Sundays a year, you found another objection. There's no need to take out the sentence: one part is well shown."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. You wrote: “The air mattress is losing air. The leak is in the valve.” You inflated it at night and in the morning it was flat on the floor, with the valve closed. Someone tells you: “That shows it's losing air. It doesn't show where.” What do you do?",
+      "opciones": [
+        "I keep that it's losing air and take out that it's the valve",
+        "I keep both: the valve is the part that usually fails",
+        "I take out both until I find where it's losing air"
+      ],
+      "explicacion": "The objection is right about one of the two sentences, and the other still stands with your evidence. The most likely mistake is the second. That it usually fails is a good reason to look there first, and it doesn't show that this time it's that. The third throws out something you did see, and that the person objecting accepts too."
+    }
+  }
+}

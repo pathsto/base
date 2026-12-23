@@ -1,0 +1,168 @@
+{
+  "id": "programacion/13",
+  "titulo": "Funciones para descomponer",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 12 de Programación, seguí un `for` con un contador y decí qué pasa cuando dos nombres se refieren a una misma lista.",
+    "De la clase 11 de Programación, seguí un `if` con su `else` y probá el valor justo del borde.",
+    "De la clase 10 de Programación, dibujá a qué objeto se refiere cada nombre después de una asignación.",
+    "De la clase 2 de Programación, partí un problema en partes que no se superpongan y volvé a juntarlas."
+  ],
+  "entender": [
+    "Qué pasa al definir una función y qué pasa al llamarla, y qué nombres existen adentro y afuera.",
+    "Por qué mostrar un resultado no es devolverlo y qué queda sin cumplir después de `return`.",
+    "Cómo decidir qué separar en funciones, qué parte depende de cuál y por qué cada una se prueba sola antes de juntarlas."
+  ],
+  "construir": {
+    "que": "Un programa de Python partido en funciones que recibe las ventas de una rifa y muestra cuánto se juntó, cuántas ventas fueron grandes y el premio.",
+    "comprobar": "Probá cada función sola y después el programa. Con 1000, 3001 y 999 muestra 5000, 2 y 1000; con 1000, 3000 y 999, 4999, 2 y 0; sin ventas, 0, 0 y 0. Una versión que no cuenta la venta de 1000 justos muestra 1 en las dos primeras, y una que cuenta todas muestra 3. Las dos fallan."
+  },
+  "objetivos": [
+    "Predecir en qué orden se cumplen las líneas de un programa ajeno con funciones y qué vale cada nombre adentro y afuera.",
+    "Distinguir una función que devuelve de una que muestra y corregir la que no devuelve lo que otra parte necesita.",
+    "Reconstruir una función ajena con sus líneas mezcladas y justificar qué órdenes sirven.",
+    "Dividir un plan propio en funciones, dibujar qué parte depende de cuál y probar cada una antes de juntarlas.",
+    "Justificar cuándo una función de más complica y contar cuántas veces se recorre una lista."
+  ],
+  "requiere": [
+    "programacion/12"
+  ],
+  "minutos": 289,
+  "bibliografia": [
+    {
+      "ref": "python",
+      "grupo": "base",
+      "para_que": "Después de la final, leé el comienzo de la sección 4.8. Buscá qué dice de una función que no tiene `return` y dónde quedan guardados los nombres que se crean adentro."
+    },
+    {
+      "ref": "python-preguntas",
+      "grupo": "base",
+      "para_que": "Leé las respuestas sobre argumentos y parámetros, y sobre la lista `y` que también cambia la `x`. Compará la segunda con tus dibujos de la parte 2 de la práctica."
+    },
+    {
+      "ref": "python-return",
+      "grupo": "base",
+      "para_que": "Leé los primeros párrafos de la sección 7.6, «La declaración return». ¿Qué se devuelve cuando no hay nada escrito a la derecha?"
+    },
+    {
+      "ref": "python-objetos",
+      "grupo": "base",
+      "para_que": "Buscá en la sección 3.1 qué diferencia hay entre un objeto que puede cambiar y uno que no. Usala para explicar la parte 2 de la práctica."
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré los programas de la práctica paso a paso, recién cuando tengas las predicciones escritas. Mirá cuándo aparece y cuándo desaparece el recuadro de cada llamada."
+    },
+    {
+      "ref": "subrutina",
+      "grupo": "base",
+      "para_que": "Leé «Concepto de subrutina». Buscá qué hace el programa principal mientras trabaja la subrutina."
+    },
+    {
+      "ref": "grafo-dependencias",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la definición y el ejemplo de la calculadora. ¿Qué orden de cuentas permite y por qué puede haber más de uno?"
+    },
+    {
+      "ref": "funcion-en",
+      "grupo": "base",
+      "para_que": "En inglés. Leé «Advantages» y «Disadvantages». Marcá cuáles de esas razones se cumplen en tu programa de la rifa."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una cuenta entre varias personas (5 min)",
+      "texto": "Caso ficticio. Un local vende camisetas a 3000 cada una. Desde 10 camisetas descuenta 5000 del total. Después agrega 2000 de envío, pero el envío es gratis si el total ya descontado llega a 30000. Vas a repartir la cuenta entre personas que no se ven: cada una recibe un papel con datos, hace su parte y entrega otro papel. ¿Cuántas personas usarías? ¿Qué recibe y qué entrega cada una? ¿Cómo comprobarías el trabajo de una sola, sin esperar a las demás? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una suma, dos nombres y una partición (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Una tarjeta que trabaja para vos (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Definir no es llamar (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Adentro y afuera (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Devolver no es mostrar (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué vuelve (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Partir en funciones (14 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Quién necesita a quién (8 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la función ajena a tu plan (155 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres programas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro programas nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La división que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

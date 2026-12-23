@@ -1,5 +1,5 @@
 ---
-original: ba7dbce3f78e
+original: b9e6f16af5b6
 ---
 # The verdict comes from the passage (9 min)
 
@@ -9,11 +9,15 @@ You already know what evidence you're looking for. Now you find it, read it and 
 - **Ruled out.** You found a passage that can't be true if the claim is true as well.
 - **Couldn't be decided.** No passage is enough for one or the other. It always comes with the reason.
 
+In class 3, we said that an **argument** “holds up” when its reasons are true and its conclusion follows from them; here, “supported” is said of a **claim**, and it means that a passage shows it.
+
 ## The source closest to the event
 
 A **primary source** gives you the information first-hand: it was produced by whoever measured, recorded, saw or did what you want to know about. A **secondary** one tells it based on another. For example, to find out how many people got on a train, the punched tickets are primary and the news story that mentions them is secondary.
 
 It depends on the question. If you want to know what the newspaper published, the story is the primary one.
+
+There can be more than one for the same question, and some are more direct than others. What a device saved at the time is usually closer than what someone tells afterwards, even though both are first-hand.
 
 Being primary doesn't make it accurate. A witness can be mistaken and a clock can be wrong. It's the best place to look, and it gets checked too.
 

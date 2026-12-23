@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. «Llevemos la sombrilla: en esa playa no hay árboles.» Escribí la conclusión, la premisa y algo que la frase da por supuesto sin decirlo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Conclusión: conviene llevar la sombrilla. Premisa: en esa playa no hay árboles. Da por supuesto que, sin árboles, no va a haber otra sombra.",
+      "explicacion": "El error más probable es tomar como conclusión lo último que se dice. Preguntá de qué te quieren convencer. Tu supuesto puede ser otro, como que el grupo quiere estar a la sombra. Tiene que ser algo que haga falta para llegar a la conclusión."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Tres portales dicen que una pasarela se cerró por una grieta. Los tres citan al municipio, y nadie más habla de la grieta. ¿Qué tenés sobre el motivo del cierre?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tres fuentes que coinciden, así que el motivo está confirmado",
+        "Una sola fuente, el municipio, contada por tres portales",
+        "Ninguna fuente, porque los portales no revisan pasarelas"
+      ],
+      "correcta": 1,
+      "explicacion": "El dato sale de un solo lugar y conviene escribirlo así: «según el municipio». El error más probable es contar textos. Tres copias muestran que el municipio lo dijo, y ninguna muestra la grieta. La última tira de más: el municipio sí es una fuente, y falta ver en qué se apoya."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un club cuenta cuánta gente vino a una charla. ¿Qué aclaración le sirve más a quien va a usar el número?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Quizás habría que tomar esta cantidad con cuidado»",
+        "«Todavía no hay nada seguro sobre cuánta gente vino»",
+        "«No sabemos si fueron 60: dos personas contaron distinto»"
+      ],
+      "correcta": 2,
+      "explicacion": "Dice sobre qué es la duda y por qué está abierta. Con eso, quien lee puede pedir las dos cuentas. El error más probable es la primera: suena prudente y sirve para cualquier número. La segunda borra lo que sí se sabe, que hubo dos cuentas y que andan cerca de un número."
+    }
+  ]
+}
