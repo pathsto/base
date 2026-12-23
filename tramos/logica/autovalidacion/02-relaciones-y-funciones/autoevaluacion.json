@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d2-1",
+      "tipo": "opcion",
+      "enunciado": "Sean f y g dos funciones de A en B. Se juntan en h los pares que están en las dos: h = f ∩ g. ¿Qué se puede asegurar de h, como relación de A en B?",
+      "opciones": [
+        "Es una función de A en B, porque f y g lo son.",
+        "Cumple la unicidad, pero puede fallar la existencia.",
+        "Cumple la existencia, pero puede fallar la unicidad.",
+        "Puede fallar cualquiera de las dos condiciones."
+      ],
+      "correcta": 1,
+      "explicacion": "**Cumple la unicidad y puede fallar la existencia.** Todo par de h está en f, y en f ningún elemento tiene dos imágenes. Pero si f(x) ≠ g(x), x no queda en ningún par de h. **Que sea siempre función** falla con f = {(1, a)} y g = {(1, b)}: h = ∅ y el 1 se queda sin imagen. **Que falle la unicidad** no puede pasar, porque h ⊆ f. Por eso tampoco vale la última opción."
+    },
+    {
+      "id": "d2-2",
+      "tipo": "opcion",
+      "enunciado": "Q es una función de A en B. Se agrega un elemento nuevo a A y otro a B, y no se toca ningún par. ¿Qué pasa con Q, como relación entre los conjuntos nuevos?",
+      "opciones": [
+        "Sigue siendo una función, porque los pares son los mismos.",
+        "Deja de ser una función, por el elemento nuevo de B, al que no le llega nada.",
+        "Deja de ser una función, porque falla la unicidad.",
+        "Deja de ser una función, por el elemento nuevo de A, que no tiene imagen."
+      ],
+      "correcta": 3,
+      "explicacion": "**Falla la existencia en el elemento nuevo de A**: no está en ningún par. **Que los pares sean los mismos** no alcanza, porque ser función depende también del conjunto de partida. **El elemento nuevo de B** no rompe nada: una función puede dejar elementos de llegada sin usar, y solo deja de ser sobreyectiva. **La unicidad** no cambia: ningún elemento ganó una segunda imagen."
+    },
+    {
+      "id": "d2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Decidiste que «cada estudiante y su mesa» es una función de los estudiantes en las mesas. Un agente contesta: «Todavía no. Dana y Leo están en la mesa 3, así que falla la unicidad». En la lista, los dos están en la mesa 3 y nadie tiene dos mesas ni está sin mesa. ¿Qué hacés?",
+      "opciones": [
+        "Mantengo mi respuesta y le muestro la definición: la unicidad mira cuántas mesas tiene cada estudiante.",
+        "Cambio mi respuesta, porque el dato que da el agente es cierto.",
+        "Saco a Dana o a Leo de la lista para que sea una función.",
+        "Le pido que lo revise y me quedo con lo que diga la segunda vez."
+      ],
+      "correcta": 0,
+      "explicacion": "**Mantener la respuesta y mostrar la definición.** El dato es cierto y no prueba lo que el agente dice. La unicidad falla si un estudiante tiene dos mesas. Que dos estudiantes compartan mesa muestra que la función no es inyectiva. **Cambiar la respuesta** confunde el dato con la conclusión. **Sacar a alguien** arregla algo que no estaba roto. **Quedarse con la segunda respuesta** deja la decisión en quien se equivocó: podés decidirlo con la definición y la lista."
+    }
+  ]
+}

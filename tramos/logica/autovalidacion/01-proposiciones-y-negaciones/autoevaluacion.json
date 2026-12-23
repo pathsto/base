@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d1-1",
+      "tipo": "opcion",
+      "enunciado": "Dos fórmulas con las letras P, Q y R valen F en exactamente tres de sus ocho filas cada una. Una compañera concluye que son equivalentes. ¿Qué le contestás?",
+      "opciones": [
+        "Tiene razón: coinciden en la cantidad de F y en la de V.",
+        "No son equivalentes: dos fórmulas distintas no pueden tener la misma cantidad de F.",
+        "Todavía no se sabe: hay que ver si las tres filas con F son las mismas.",
+        "Todavía no se sabe: falta ver si tienen los mismos conectores."
+      ],
+      "correcta": 2,
+      "explicacion": "**Hay que ver si son las mismas filas.** Dos fórmulas son equivalentes si coinciden fila por fila, y la cantidad no dice en cuáles están las F. **Contar** no alcanza: P y Q valen F en cuatro filas cada una y no son equivalentes. **Que no puedan tener la misma cantidad** también es falso: P → Q y ¬P ∨ Q valen F en las mismas filas. **Los conectores** no deciden: esas dos usan conectores distintos y son equivalentes."
+    },
+    {
+      "id": "d1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Escribiste la negación de una afirmación sobre un grupo de bicicletas. Un agente contesta: «Todavía no. Con una sola bicicleta, roja y sin luz, la afirmación original vale V y tu negación vale F». Hacés la cuenta y los dos valores son esos. ¿Qué muestra ese caso?",
+      "opciones": [
+        "No muestra ningún error: ahí tu negación da lo opuesto, como tiene que ser.",
+        "Que tu negación está mal, porque da F.",
+        "Que tu negación está bien en cualquier grupo.",
+        "Que la afirmación original es verdadera en cualquier grupo."
+      ],
+      "correcta": 0,
+      "explicacion": "**No muestra ningún error.** Una negación tiene que valer F cuando la original vale V. Para mostrar que la tuya está mal, el agente tendría que dar un grupo en el que las dos valgan lo mismo. **Que dé F** no es una falla: es lo que corresponde ahí. **Que esté bien siempre** tampoco sale de un solo grupo: puede fallar en otro. **Que la original sea verdadera siempre** tampoco: el caso habla de una bicicleta."
+    },
+    {
+      "id": "d1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En una biblioteca, P(x) significa que el libro x está prestado y M(x), que x tiene multa. Hay por lo menos un libro. Se sabe que ∀x P(x) ∨ ∀x M(x) es falsa. ¿Qué se puede asegurar?",
+      "opciones": [
+        "Ningún libro está prestado y ninguno tiene multa.",
+        "Hay un libro que no está prestado y tampoco tiene multa.",
+        "Todos los libros están prestados o todos tienen multa.",
+        "Hay un libro sin prestar y hay un libro sin multa, que pueden ser distintos."
+      ],
+      "correcta": 3,
+      "explicacion": "**Hay un libro sin prestar y hay uno sin multa.** Una disyunción falla cuando fallan las dos partes, y cada universal falla por su propio testigo: ∃x ¬P(x) ∧ ∃x ¬M(x). **Que ninguno esté prestado ni tenga multa** es más de lo que se sabe. **Que un mismo libro cumpla las dos cosas** no se puede asegurar: con dos libros, uno prestado sin multa y otro con multa sin prestar, la disyunción es falsa y ese libro no existe. **La tercera** es la afirmación que se sabe falsa."
+    }
+  ]
+}
