@@ -89,6 +89,17 @@
       "revisado": null
     },
     {
+      "id": "riesgo-numeros",
+      "titulo": "Communicating Risks and Benefits: An Evidence-Based User's Guide (2011)",
+      "autor": "Baruch Fischhoff, Noel T. Brewer y Julie S. Downs (editores), U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/about-fda/reports/communicating-risks-and-benefits-evidence-based-users-guide",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "por_que": "En el capítulo 7, buscá «Provide absolute risks, not just relative risks» y fijate qué cambia al ver las cantidades. Los ejemplos son médicos: usalos para entender el número, no para decidir sobre un tratamiento.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "audiencia",
       "titulo": "Technical Writing One (introducción de 2025)",
       "autor": "Google for Developers",

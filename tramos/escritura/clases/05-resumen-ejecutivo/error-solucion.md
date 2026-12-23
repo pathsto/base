@@ -1,6 +1,6 @@
 # Una causa que nadie vio y cuatro juegos de más
 
-**La 4 tiene un error.** El informe dice que las piezas se cuentan al volver y que, al prestar, nadie abre la caja. Un juego que volvió incompleto pudo haber salido incompleto. El dato que haría falta es la cuenta al momento de prestarlo, y no existe.
+**La 4 tiene un error.** El informe dice que las piezas se cuentan al volver y que, al prestar, nadie abre la caja. Un juego que volvió incompleto pudo haber salido incompleto. El dato que haría falta es la cuenta al momento de prestarlo, y no existe. Además, J03 y J08 volvieron incompletos más de una vez y nadie los completó: después de la primera, ya salían incompletos.
 
 Corrección: «No sabemos si las piezas se perdieron durante los préstamos o si ya faltaban, porque no contamos al prestar».
 

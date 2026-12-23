@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso del vestuario. Escribí qué frases exageran o tranquilizan de más, con el dato que lo muestra, y cómo quedó tu versión para Ramona.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Exagera «Se arruinó casi la mitad del vestuario»: son 5 de 12 cajas revisadas, sobre 40 que hay, y la ropa está húmeda. Nadie dijo que se arruinó. Tranquilizan de más «Las de los estantes están secas» y «No hace falta revisar nada más»: esas 28 no se abrieron. Versión nueva: «Ramona, necesito que decidas a más tardar el miércoles 17 si movemos a la sala seca las 12 cajas del piso o solo las cinco húmedas. El lunes encontramos ropa húmeda en 5 de esas 12. La 3 y la 8 se usan el sábado, y la ropa tarda dos días en secarse: si no se mueven a tiempo, puede no estar lista. No abrimos las 28 de los estantes, así que no sabemos cómo están. Una de esas, la 25, también se usa el sábado. No sabemos de dónde viene el agua. Recomiendo mover hoy las 12, dejarlas ahí hasta saber de dónde viene el agua, y abrir hoy la 25; la sala está libre hasta fin de mes».",
+      "explicacion": "También se puede recomendar mover solo las cinco o las 40. No puede faltar que las 28 de los estantes no se abrieron ni que hay función el sábado. No puede afirmar que la ropa se arruinó, que los estantes están secos ni que hay una gotera. «Cinco de las doce cajas del piso tienen ropa húmeda» estaba bien. El color de las cajas no cambia nada."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Hoy viste que el índice de un archivo de fotos tiene 6 fechas equivocadas entre las primeras 50 fichas. Hay 400. La semana que viene se decide si se vuelve a cargar todo. Nadie sale perjudicado si se espera. Un manual de emergencias recomienda publicar enseguida lo confirmado. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Aviso ya que el índice está mal, porque el manual pide rapidez",
+        "Reviso más fichas antes de la decisión y digo cuántas miré",
+        "Espero a tener las 400 revisadas para no decir nada incompleto"
+      ],
+      "correcta": 1,
+      "explicacion": "El manual pide rapidez cuando esperar puede costar vidas. Acá hay una semana, y revisar más fichas mejora la decisión. La primera toma una regla de otra situación y además pasa de 6 fichas a todo el índice. La tercera puede dejar a quien decide sin ningún dato si las 400 no llegan a tiempo. Decir cuántas miraste permite decidir con una revisión parcial."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un negocio tiene tres balanzas. Hoy se probaron con pesas de 100 gramos, de un kilo y de cinco kilos: dos marcaron bien siempre y una marcó de más. La persona que las arregla viene el jueves. ¿Qué medida provisoria escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Usar solo las dos que marcaron bien hasta que la otra se arregle y se pruebe»",
+        "«Usar solo las dos que marcaron bien; con eso el problema queda resuelto»",
+        "«No usar ninguna balanza hasta nuevo aviso, para evitar cualquier error»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera dice qué hacer y hasta cuándo, y se apoya en la prueba de hoy. La segunda pide lo mismo y promete de más: la balanza sigue marcando mal y nadie sabe por qué. La última no tiene final y deja al negocio sin pesar, aunque dos balanzas marcaron bien. Si ninguna hubiera pasado la prueba, sí convendría parar."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "escritura/06",
+  "titulo": "Riesgo e incertidumbre",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 3 de este tramo: comprobar que dos notas sobre lo mismo no se contradigan.",
+    "De la clase 4: escribir un informe técnico con su material, sus pasos, su resultado y lo que no demuestra.",
+    "De la clase 5: escribir un resumen ejecutivo con la decisión pendiente, el hallazgo, el impacto, la evidencia y lo que falta saber.",
+    "De la clase 12 de Pensamiento crítico: separar en una conclusión lo confirmado de lo que sigue abierto."
+  ],
+  "entender": [
+    "Por qué una frase tranquila puede engañar tanto como una alarmante.",
+    "Qué puede cambiar entre la versión técnica y la ejecutiva, y qué límite tiene que estar en las dos."
+  ],
+  "construir": {
+    "que": "La versión ejecutiva de un hallazgo, corregida contra la técnica, con el riesgo y lo que conviene hacer mientras tanto.",
+    "comprobar": "Leé cada frase de la ejecutiva y buscá en la técnica o en los datos del lugar qué la sostiene. Probá con dos: «afecta a todos» y «no hubo consecuencias». Si nadie midió a todos ni buscó consecuencias, ninguna de las dos puede quedar."
+  },
+  "objetivos": [
+    "Comparar la versión técnica y la ejecutiva de un hallazgo, y distinguir un detalle que se puede quitar de una contradicción o de un límite que falta.",
+    "Escribir un riesgo con qué puede pasar, a quién, con qué se sostiene y qué hacer mientras tanto.",
+    "Corregir frases que exageran y frases que tranquilizan de más, con el dato que las desmiente o el que les falta.",
+    "Mostrar un número relativo, como «el doble», con las cantidades de las que sale."
+  ],
+  "requiere": [
+    "escritura/05"
+  ],
+  "minutos": 303,
+  "bibliografia": [
+    {
+      "ref": "riesgo",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En la práctica se lee «Messages and Audiences», actualizado en 2018. De ahí sale que los hechos no cambian de un público a otro, y que hay que decir qué se sabe, qué no y qué se está haciendo para averiguarlo."
+    },
+    {
+      "ref": "riesgo-numeros",
+      "grupo": "base",
+      "para_que": "En inglés. El capítulo 6 muestra por qué «el doble» no dice cuánto es, y el 7 recomienda no dar solo el número relativo."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. En un gimnasio probaste 8 de los 30 casilleros. Dos se abrieron con la llave de otro casillero. No sabés si alguien lo aprovechó. Alicia decide si hoy se siguen usando. Escribile hasta cuatro frases. Después marcá cuál podría asustar de más y cuál podría tranquilizar de más.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Dos versiones, los mismos hechos · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Ni más grande ni más chico · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué hacer mientras tanto · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Una versión contra la otra · 180 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La puerta que a veces no cierra · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Un riesgo del tamaño que muestran los datos · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

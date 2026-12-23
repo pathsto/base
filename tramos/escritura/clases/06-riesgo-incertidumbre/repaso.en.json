@@ -1,0 +1,24 @@
+{
+  "original": "161d638f3ca1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A neighbor shows you the first sentence of a summary: “The report studies 80 complaints about the street lighting and explains the reasons for them.” Your neighbor has to decide what to fix first. What’s missing from that sentence, and what would you ask whoever wrote it?",
+      "respuesta_modelo": "It says what the report is about and not what was found. I’d ask what the most common reason was and in how many of the 80 complaints it appears.",
+      "explicacion": "The 80 makes the sentence look informative. It says how many complaints were looked at, not what they showed. To check, ask yourself what your neighbor would fix first after reading it: there’s no way to know yet. It’s also valid to ask which streets they’re on or which are most urgent, as long as you’re asking for a result."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A report ends like this: “It isn’t certain that the work will finish in June.” The reader has to book a hall for July. What do you add to that doubt so that it’s useful?",
+      "respuesta_modelo": "The reason it’s still open. For example: “It isn’t certain that the work will finish in June, because the pipes haven’t arrived yet.”",
+      "explicacion": "The sentence says what the doubt is about and not why it exists. With the reason, the reader can ask when the pipes arrive and decide whether to book. It’s common to add more caution, such as “perhaps” or “maybe”: that repeats the doubt and doesn’t explain it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. This step is in a report: “Count the broken tables in the hall.” One person counted 4 and another, 6. Both looked at the same tables on the same day. The two tables that make the difference have a loose leg. What do you do?",
+      "opciones": [
+        "I report that there are between 4 and 6 broken tables",
+        "I make clear in the step whether a loose leg counts",
+        "I go with 6, because it’s the more cautious number"
+      ],
+      "explicacion": "Both people saw the same thing and read the word “broken” differently. Until the step says what counts, no number is any use for comparing. “Between 4 and 6” turns an unclear instruction into a result. Choosing the higher one looks careful and changes the rule without saying so."
+    }
+  }
+}

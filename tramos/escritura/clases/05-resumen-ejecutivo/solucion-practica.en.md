@@ -1,5 +1,5 @@
 ---
-original: 06099aa7c01d
+original: bb5edd964f10
 ---
 # Compare what the reader can decide
 
@@ -30,7 +30,7 @@ About the steps: McMurrey says the method isn’t summarized. §10.3 says nothin
 | 4 of 10 accounts aren’t on the team list | Yes: if it were zero, there’d be nothing to decide | Yes |
 | A6 logged in on August 27 | Yes: if it hadn’t been used since March, there’d be no need to treat it separately | Yes |
 | A4, A5 and A9 haven’t logged in since July or earlier | Yes: if they’d logged in yesterday, it would be worth asking about them too | Yes |
-| A4 and A6 can edit | Yes: if they could only view, they couldn’t change the data | Yes |
+| A4 and A6 can edit | Yes: if they could only view, waiting a few days on A6 would be less risky | Yes |
 | The folder has names, phone numbers and addresses | Yes: without personal data there’d be less of a rush | Yes. The 86 goes with it and shows how many people are affected |
 | Enrollment opens on Monday the 7th | Yes: if it opened in two months, there’d be time to find everything out first | Yes |
 | Access can be given back the same day | Yes: if it took two weeks, it would be better to ask before removing it | Yes |

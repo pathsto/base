@@ -1,0 +1,24 @@
+{
+  "original": "0eca1c532292",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case.\n\n```python\nstamps = 30\nif stamps >= 10:\n    prize = \"coffee\"\nelif stamps >= 20:\n    prize = \"cake\"\nelif stamps >= 30:\n    prize = \"lunch\"\nelse:\n    prize = \"nothing\"\nprint(prize)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`lunch`",
+        "`cake`",
+        "`coffee`"
+      ],
+      "explicacion": "`coffee`. `30 >= 10` gives `True`, that branch is carried out and the other conditions are not looked at. Choosing `lunch` is looking for the condition that best describes the 30, as a person would. Python does not look for the best one: it keeps the first one that holds. For 30 to give `lunch`, the conditions go from the most demanding to the least demanding: 30, 20, 10."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The parking lot with two `if`s is back.\n\n```python\nhours = int(input(\"Hours: \"))\nif hours <= 1:\n    price = 500\nif hours <= 4:\n    price = 1500\nelse:\n    price = 3000\nprint(\"Price:\", price)\n```\n\nWhat comes out with 1, with 3 and with 5? With which hours does the price change compared with the `elif` program?",
+      "respuesta_modelo": "`Price: 1500` comes out with 1 and with 3, and `Price: 3000` with 5. It changes up to 1 hour: line 3 sets 500, but the second question also holds and overwrites it with 1500.",
+      "explicacion": "`Price: 1500` comes out with 1 and with 3, and `Price: 3000` with 5. It changes up to 1 hour: line 3 sets 500, but the second question also holds and overwrites it with 1500. Answering 500 for 1 hour assumes that after one branch Python skips the rest. That happens with `elif`. A new `if` starts another question. From 2 hours up the first condition is false and both programs do the same. That is why a test with 3 and another with 5 do not find it."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case.\n\n```python\nlevel = 2\nif level < 5:\n    level = level + 4\nif level > 5:\n    level = 0\nprint(level)\n```\n\nWhat comes out? And if line 4 said `elif level > 5:`? A classmate says: “The two conditions cannot be true at the same time, so it makes no difference.” What would you answer?",
+      "respuesta_modelo": "`0` comes out. With `elif`, `6` comes out. The conditions cannot be true for the same number, but between one and the other `level` changed from 2 to 6.",
+      "explicacion": "`0` comes out. With `elif`, `6` comes out. The conditions cannot be true for the same number, but between one and the other `level` changed from 2 to 6. The classmate is right about one part: no number is less than 5 and greater than 5. What is missing is looking at when each one is worked out. The first uses the 2 and the second, the 6 left by the branch. This program has no `else`. In a case like this, two things are enough to guarantee that `if` and `elif` give the same: that the conditions do not hold together and that the first branch does not change what the second one looks at. If the second `if` has an `else`, they are not enough: that `else` is also carried out after the first branch.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.1](https://docs.python.org/3.14/tutorial/controlflow.html#if-statements), and [Compound statements, section 8.1](https://docs.python.org/3.14/reference/compound_stmts.html#the-if-statement), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

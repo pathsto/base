@@ -90,7 +90,8 @@
     {
       "numero": 11,
       "titulo": "Condiciones como proposiciones",
-      "practica": "Ordenar un if ajeno antes de escribir otro. Negar una condición compuesta con las leyes de De Morgan y contrastar las ramas con una tabla de verdad (Lógica)."
+      "practica": "Ordenar un if ajeno antes de escribir otro. Negar una condición compuesta con las leyes de De Morgan y contrastar las ramas con una tabla de verdad (Lógica).",
+      "carpeta": "11-condiciones-como-proposiciones"
     },
     {
       "numero": 12,

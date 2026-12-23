@@ -1,0 +1,24 @@
+{
+  "original": "4209b200e304",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A game asks for “at least 10 points” to move up a level. The program says `if points > 10:`. With which score does it do something different from what was asked?",
+      "opciones": [
+        "9",
+        "10",
+        "11"
+      ],
+      "explicacion": "10. “At least 10” includes 10, but `10 > 10` gives `False`. The condition has to be `points >= 10`. With 9 both conditions give `False` and with 11, both give `True`: nothing shows there. The only value that tells `>` apart from `>=` is the boundary. Check in the request whether it is included and then test exactly that one."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case.\n\n```python\nstock = 4\nif stock < 5:\n    print(\"Order\")\n    stock = stock + 10\nelse:\n    print(\"Enough\")\nprint(stock)\n```\n\nSomeone says: “After line 4, `stock` is no longer less than 5. So `Enough` also comes out.” What comes out? What would you answer?",
+      "respuesta_modelo": "`Order` and `14` come out. The condition was worked out only once, on line 2, and it gave `True`. The `else` belongs to that question, which is not asked again.",
+      "explicacion": "`Order` and `14` come out. The condition was worked out only once, on line 2, and it gave `True`. The `else` belongs to that question, which is not asked again. It is true that `stock` became 14. The mistake is believing that the `else` looks again. A condition is true or false when it is worked out, and that result chooses the branch. Line 7 is not moved in, so it is always carried out and shows the new value."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Someone types 18.\n\n```python\nage = input(\"Age: \")\nif age == 18:\n    print(\"Exactly\")\nelse:\n    print(\"Other\")\n```\n\nWhat comes out? What would happen if line 2 said `age >= 18`? How would you fix it?",
+      "respuesta_modelo": "`Other` comes out. `age` refers to the string `\"18\"`, which is not equal to the number 18. With `>=` the program stops on line 2 with a `TypeError`. It is fixed by converting on line 1: `age = int(input(\"Age: \"))`.",
+      "explicacion": "`Other` comes out. `age` refers to the string `\"18\"`, which is not equal to the number 18. With `>=` the program stops on line 2 with a `TypeError`. It is fixed by converting on line 1: `age = int(input(\"Age: \"))`. The first case is the most dangerous one, because no error is in sight: `==` answers `False` and the program goes on through the wrong branch. With `>=`, Python stops because it cannot order a string and a number. A program reaching the end does not mean that it compared what you wanted.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.1](https://docs.python.org/3.14/tutorial/controlflow.html#if-statements), and [Expressions, section 6.10](https://docs.python.org/3.14/reference/expressions.html#comparisons), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}
