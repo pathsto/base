@@ -1,5 +1,5 @@
 {
-  "original": "1ddd0b1b569c",
+  "original": "aa85e45f9dd7",
   "titulo": "How AI models work",
   "saber_antes": [
     "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
@@ -29,6 +29,27 @@
   ],
   "proyecto": "A very small language model in Python, with no libraries to install, trained on your machine on a text of your own or in the public domain. Submit the program, the text with its origin and license, and a card of one or two pages: what the model predicts, which part of the text it did not see, how wrong it is there compared with a simple baseline, three errors with their likely cause and the test that supports it, and what it is not good for. Publish everything in a repository with a verification report that details the evidence for each result and lets others repeat it. You do not need an account, a payment or a GPU (the card usually used to train large models). If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and the person who maintains the path.",
   "evaluacion_sin_ia": "Without assistance, with paper, a calculator and the surprise table from class 5: predict the next token with a new table and work out the error on an unseen case. Propose a cause for a false answer, with the model’s data in view, and say which test would tell it apart from another possible cause. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision from the project, predict the effect of a change and check it. The oral exam includes questions from two stages already taken.",
+  "evaluacion": {
+    "verdadero_falso": {
+      "criterios": {
+        "vf-pre": {
+          "nombre": "Predict the next token"
+        },
+        "vf-med": {
+          "nombre": "Measure the error on what it didn't see"
+        },
+        "vf-ctx": {
+          "nombre": "Follow what gets in from the context and what the model does with it"
+        },
+        "vf-cau": {
+          "nombre": "Propose a cause and a test that sets it apart"
+        },
+        "vf-dec": {
+          "nombre": "Decide with the measurement and predict a change"
+        }
+      }
+    }
+  },
   "clases": {
     "1": {
       "titulo": "Guessing what comes next",
