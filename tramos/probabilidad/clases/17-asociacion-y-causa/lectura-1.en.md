@@ -1,5 +1,5 @@
 ---
-original: b36e56fc058f
+original: 9e8a7a606b0a
 ---
 # Two answers in the same table (10 min)
 
