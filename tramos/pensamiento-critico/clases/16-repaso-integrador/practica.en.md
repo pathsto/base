@@ -1,5 +1,5 @@
 ---
-original: 7b895ed9210b
+original: 8aef777ddcfe
 ---
 # Close the dossier and rehearse the oral (130 min)
 
@@ -63,7 +63,7 @@ The project asks for a report that details the evidence for each result. One pag
 > 5. **The strongest objection,** the answer and what changed.
 > 6. **The finding,** who it matters to and its limit.
 > 7. **Help received:** what I asked for, what I ruled out and why, and how I checked what I accepted. If there was none, “I received no help.”
-> 8. **What's missing:** who reviewed it. If nobody has, that's what you write.
+> 8. **How you validated it:** what you checked it with and what you couldn't check.
 
 From texts without an open license copy short phrases, with their link. Don't include anyone's personal data.
 

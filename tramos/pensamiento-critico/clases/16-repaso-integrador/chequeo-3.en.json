@@ -1,5 +1,5 @@
 {
-  "original": "73d142933092",
+  "original": "12785c994483",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to what you wrote about Bauti and the chess table. The argument: “Let's take away the table on Mondays. Last Monday only one person used it.” Bauti answers: “It's wrong. It's a fallacy, generalizing from few cases.” What went well, what's missing and how would you say it?",
@@ -18,11 +18,11 @@
     "c3-3": {
       "enunciado": "You rehearsed without anyone else, with a clock, and checked four of the five criteria on the list. What can you say?",
       "opciones": [
-        "That you know where you got stuck, and still need someone to examine you",
-        "That you've already passed, because four out of five is more than most",
+        "That you know where you got stuck, and still need to practice that with another case",
+        "That you're done, because four out of five is more than most",
         "That it was no use, because nobody was there to correct you"
       ],
-      "explicacion": "The rehearsal shows what you said and where you got stuck. It doesn't show how you answer when someone asks you a follow-up, or what you missed when comparing. The most likely mistake is the second: this class's list is for comparing yourself, and the oral is given by someone else. The last one throws away a rehearsal that did show you something to improve. To pass the stage you also need the dossier reviewed by two peers and by the person who maintains the path, and the three challenges, which haven't been published yet."
+      "explicacion": "The rehearsal shows what you said and where you got stuck. You practice the missing criterion with a case you haven't seen. The most likely mistake is the second: criteria aren't averaged, and four achieved don't make up for the missing one. The last one throws away a rehearsal that did show you something to improve. In the stage assessment, all five have to be achieved in a new case and in its variant, on another day. You grade yourself, with the checklist."
     }
   }
 }

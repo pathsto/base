@@ -1,19 +1,20 @@
 ---
-original: c18b0fb27c1d
+original: 1abc66d56cbf
 ---
 
 # Critical Thinking assessment
 
-Five pieces to check what you learned in the stage, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
+Six pieces to check what you learned in the stage, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 
 | Piece | What it is | Who grades |
 |---|---|---|
 | [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case has five questions, one per criterion, and at the end a piece of data to check your prediction. | You, with the checklist |
-| [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence of yours that shows it. | You or someone else |
-| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (a free one works too). It gives you an oral exam with new cases, asks follow-up questions and gives you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+| [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence of yours that shows it. | You |
+| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get something wrong. It gives you an oral exam with new cases, asks follow-up questions and gives you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+| [`validar-proyecto.en.md`](validar-proyecto.en.md) | A prompt for your assistant to look at your project objective by objective, and a short checklist to do it without an assistant. | You, with that help |
 
-All of them use the same five criteria. Criteria 1, 2 and 5 come from the final assessment in [`tramo.json`](../tramo.json), and criteria 3 and 4 from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty). All five are **essential**:
+All of them except the last one use the same five criteria. Criteria 1, 2 and 5 come from the final assessment in [`tramo.json`](../tramo.json), and criteria 3 and 4 from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty). All five are **essential**:
 
 1. Reconstruct an argument.
 2. Judge whether the premises justify the conclusion.
@@ -27,23 +28,26 @@ All of them use the same five criteria. Criteria 1, 2 and 5 come from the final 
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** Read “To compare” and tick the [checklist](lista.en.md). A box counts only with the sentence of yours copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
 ## When the stage counts as passed for you
 
-The stage counts as passed for you when all three things are true at the same time:
+The stage counts as passed for you when both things are true:
 
 - **All five criteria at “achieved” or “outstanding”**, with evidence copied into the checklist, **in a new case and in its variant**, solved on different days.
 - **The true-or-false exam passed**, separately: 16 points or more out of 20 and at least 2 points in each criterion.
-- **The challenge tests**, if the stage has challenges with automated tests. The plan for this stage has three challenges and none have been published yet, so for now this condition asks nothing of you.
 
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
 The 16 points out of 20 and the minimum of 2 per criterion are design decisions by Paths To, not thresholds set by research. They will be adjusted when there is data from the people who take the stage.
 
-**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and it asks for three other things: the dossier, reviewed by two peers who have already passed the stage and by the person who maintains the path; the three challenges planned in [`tramo.json`](../tramo.json), all passed; and the 20-minute oral exam given by another person. This kit does not replace them. Since no challenge has been published yet, nobody can pass the stage in the path for now.
+**Nobody else has to pass you.** The rule above says whether you can move on, and you meet it on your own. You also validate the project and the final assessment in [`tramo.json`](../tramo.json) yourself:
+
+- **The project:** a dossier that checks three claims about a public incident against their primary sources, with its report. Validate it with the prompt in [`validar-proyecto.en.md`](validar-proyecto.en.md), which you paste into your assistant, or with the short checklist on that same page. Then you decide whether it's done. It isn't part of the rule above.
+- **The final assessment, without help:** take apart an argument you haven't seen, explain a decision, predict the effect of a change and check it. Those are the cases in this kit. You do them out loud or in writing and grade yourself with the [checklist](lista.en.md).
+- **The challenges:** problems with no steps or hints, for practice. You validate them yourself too. They don't hold back “passed for you” or anything that comes next.
 
 ## The true-or-false exam
 
@@ -88,7 +92,7 @@ The lower number applies when the statements you do not know fall in as few crit
 - Negative marking and the option not to answer in true-or-false tests: Burton (2004), [Multiple choice and true/false tests: reliability measures and some implications of negative marking](https://doi.org/10.1080/02602930410001689153); Burton (2005), [Multiple-choice and true/false tests: myths and misapprehensions](https://doi.org/10.1080/0260293042003243904); Lesage, Valcke and Sabbe (2013), [Scoring methods for multiple choice assessment in higher education](https://doi.org/10.1016/j.stueduc.2013.07.001); Frary (1988), [Formula Scoring of Multiple-Choice Tests (Correction for Guessing)](https://doi.org/10.1111/j.1745-3992.1988.tb00434.x).
 - Analytic rubric, levels and feedback per criterion: see “Where it comes from” in the [checklist](lista.en.md). Rubrics help to assess more consistently if they have examples and clear criteria: Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).
 - Recalling from memory and spacing the attempts (that is why the variant is done on another day): Carpenter, Pan and Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1). It is a good basis for practice, not proof that it transfers to distant cases.
-- Checking with someone else and with a checklist: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), with positive effects on average and a lot of variation between studies. A checklist of your own can give false confidence; that is why evidence is asked for and compared with the confidence you wrote down.
+- Grading yourself with a checklist: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), found that peer assessment helps, on average, compared with no assessment, and found no significant difference compared with self-assessment. A checklist of your own can give false confidence: that is why every box asks for its evidence.
 - Moving forward by mastery and trying again: Kulik, Kulik and Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). It summarises programmes with support; it does not prove the specific threshold or self-study alone.
 - A general assistant can improve practice and make later work without help worse; one with limits reduced that effect in the study: Bastani and colleagues (2025), [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). That is why the examiner is optional and does not decide.
 - Checking without help what was practised with help: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 6.

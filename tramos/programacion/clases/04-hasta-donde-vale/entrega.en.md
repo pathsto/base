@@ -1,5 +1,5 @@
 ---
-original: 505c199bf0d2
+original: 6b3845c09875
 ---
 # Your decision and its proof
 
@@ -14,7 +14,7 @@ Our own rubric. Mark each point as **checked**, **incomplete** or **contradicted
 - **Start and step forward.** Which part of the staircase report did I uphold and which did I correct? What evidence backs each decision?
 - **Complete list.** What check from the token game backs my list for 30? How is it similar to my check at the post office and how does it change?
 - **Conditions.** Did I tell what a real envelope carries apart from what could be prepared with that amount?
-- **New case.** Which proof from the final check would still work if one piece of data changed? Say which one you would change and show the limit to whoever reviews it.
+- **New case.** Which proof from the final check would still work if one piece of data changed? Say which one you would change and where the limit is.
 
 Close with the decision you now defend, the shortest proof that supports it and something that proof does not let you claim.
 

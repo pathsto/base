@@ -1,6 +1,6 @@
 # Con la evidencia en la mano (12 min)
 
-En la evaluación del tramo te dan evidencia que no viste y escribís un informe en el momento. En el oral resolvés algo, explicás una decisión, predecís qué pasa si algo cambia y lo comprobás. Todo sin asistencia.
+En la evaluación del tramo abrís un caso con evidencia que no viste y escribís un informe en el momento. En el oral resolvés algo, explicás una decisión, predecís qué pasa si algo cambia y lo comprobás. Lo hacés sin asistencia, en voz alta o por escrito, y te corregís con la lista.
 
 ## Escribir con reloj
 
@@ -19,7 +19,7 @@ Un informe corto y completo vale más que uno largo sin límites.
 - **Resolver.** Decí el resultado con su cantidad y sobre cuántos.
 - **Explicar.** Nombrá una decisión que tomaste y la alternativa que descartaste.
 - **Predecir.** Antes de comprobar, decí qué esperás y por qué. Tiene que poder fallar: «va a cambiar un poco» no se puede comprobar; «van a ser 4» sí.
-- **Comprobar.** Hacelo delante de quien escucha y compará. Si no dio lo que esperabas, decí qué parte del razonamiento falló. Una predicción equivocada y bien explicada muestra más que una correcta sin razón.
+- **Comprobar.** Hacé la cuenta y compará. Si no dio lo que esperabas, decí qué parte del razonamiento falló. Una predicción equivocada y bien explicada muestra más que una correcta sin razón.
 
 Si no sabés algo, decilo y contá cómo lo averiguarías. Si una objeción muestra que tu conclusión no se sostiene, cambiala.
 
@@ -37,11 +37,11 @@ En papel, sin mirar más abajo:
 
 Guardá el papel para el chequeo.
 
-## Qué se puede ensayar a solas y qué no
+## Hacerlo a solas
 
-Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza la revisión de dos pares y de quien mantiene el camino, el informe en vivo ni el oral.** Otra persona puede ver lo que vos ya no ves y preguntarte lo que no esperabas.
+Podés hacer toda esta clase, y todo el tramo, sin otra persona. Lo que cuesta más a solas es ver lo que ya no ves. Dos cosas ayudan: dejar pasar un día antes de releer, y copiar al lado de cada criterio la frase tuya que lo muestra.
 
-Para aprobar el tramo hacen falta el proyecto, el informe en vivo, el oral y los dos desafíos que prevé el plan. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Como no hay ninguno publicado, **hoy nadie puede aprobar todavía el tramo**. Sí podés avanzar con el proyecto y ensayar el informe en vivo y el oral.
+Para cerrar el tramo quedan el proyecto, que validás con [este prompt o su lista corta](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/validar-proyecto.md), y la [evaluación](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.md): un caso, su variante otro día y el examen de verdadero o falso. Los desafíos son problemas sin pasos ni pistas, para practicar. No frenan nada.
 
 ## Para llevarte
 
@@ -51,4 +51,4 @@ Para aprobar el tramo hacen falta el proyecto, el informe en vivo, el oral y los
 - Primero el resultado y su límite. Lo demás, si queda tiempo.
 - Una predicción se dice antes de comprobar.
 
-> **Fuente:** el orden para escribir, los consejos para cada movimiento y el caso son propios. Los cuatro movimientos salen de la evaluación de este tramo. La cantidad de desafíos está en el [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/tramo.json), y que haya que aprobarlos, en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1.
+> **Fuente:** el orden para escribir, los consejos para cada movimiento y el caso son propios. Los cuatro movimientos salen de la evaluación de este tramo.

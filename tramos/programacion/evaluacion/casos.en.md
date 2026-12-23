@@ -1,5 +1,5 @@
 ---
-original: 53862bae295b
+original: 40eff5c80625
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -22,7 +22,7 @@ Allow about an hour and a quarter to answer and another half hour to compare and
 
 If you have Python at hand afterwards, you can run your function with the tests in “To compare”. You don't need to.
 
-If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new problems and does not decide whether you passed.
+If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new problems and does not decide whether you passed. We haven't tested it in any assistant yet.
 
 ---
 

@@ -26,14 +26,10 @@ Copiá la tabla y completala con «listo», «falta» o «todavía no». Si no e
 | La evidencia de cada prueba, también de las que fallaron | |
 | La mirada atrás: qué cambié, por qué y qué límites quedan | |
 | Si hubo ayuda: qué pedí, qué descarté y cómo comprobé lo que acepté | |
-| Lo revisaron dos pares, que tienen que haber aprobado el tramo | |
-| Lo revisó quien mantiene el camino | |
-| Sin asistencia, expliqué el plan, tracé a mano código ajeno y escribí una variante | |
-| Otra persona me tomó el oral, con un caso que no había visto | |
-| Resolví en el oral parte de un desafío del tramo, al azar y con una instancia nueva (hoy no hay ninguno publicado) | |
-| Aprobé los cuatro desafíos del tramo (hoy no hay ninguno publicado) | |
+| Lo validé con [el prompt o su lista corta](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/validar-proyecto.md) y decidí que está | |
+| Hice la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/README.md): un caso, su variante otro día y el examen de verdadero o falso | |
 
-Esta clase no completa los seis últimos renglones, aunque la hayas hecho entera y aunque hayas ensayado con alguien. Si todavía no tenés con quién, dejalos en «todavía no». Los dos de los desafíos hoy quedan así para cualquiera: por eso nadie puede aprobar todavía el tramo.
+Los dos últimos renglones se hacen después de esta clase, y los validás vos. Los desafíos son para practicar y no frenan nada.
 
 ## Informe de verificación (5 min)
 

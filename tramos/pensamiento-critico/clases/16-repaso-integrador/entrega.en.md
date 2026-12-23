@@ -1,5 +1,5 @@
 ---
-original: fba24af826ec
+original: 051687ca505d
 ---
 # The closed dossier and the rehearsed oral (20 min)
 
@@ -21,7 +21,7 @@ original: fba24af826ec
 - Note your prediction, the fact and what explains the difference.
 - Compare your confidence with the list. Where did you think you knew more than you showed?
 
-## What you still need to pass
+## What's left to close the stage
 
 Copy the table and complete it. “Not yet” is an answer.
 
@@ -29,15 +29,11 @@ Copy the table and complete it. “Not yet” is an answer.
 |---|---|
 | My dossier is about three claims I checked myself | |
 | It's published in a repository, with its report | |
-| Two peers who have already passed the stage reviewed it | |
-| The person who maintains the path reviewed it | |
-| I passed the stage's three challenges (none have been published yet) | |
-| Another person gave me the oral with a case I hadn't seen | |
-| In the oral I solved part of one of those challenges | |
+| I validated it with [the prompt or its short checklist](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/validar-proyecto.en.md) and decided it's done | |
+| I solved a new case and its variant, on another day, with all five criteria achieved | |
+| I passed the true-or-false exam | |
 
-This class doesn't complete the last five lines, even if you did all of it. If you rehearsed with another person, it was practice and not the stage's oral. If you don't have anyone yet, leave them as “not yet.”
-
-The two lines about the challenges are “not yet” for everyone today. That's why nobody can pass the stage yet, even with the dossier published.
+The last two lines don't come from this class. You do and validate all of it yourself. The stage's challenges are for practice and don't hold anything back.
 
 To go on there's the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/README.en.md). It has true-or-false questions and cases with their variant. Leave the cases for when you're going to solve them for real: once read, they're no longer new. The checklist tells you which classes to review depending on what you found hard.
 

@@ -1,5 +1,5 @@
 ---
-original: 40e96a66b241
+original: 9c7306665e9d
 ---
 # Compare what can be supported
 
@@ -67,7 +67,7 @@ Your answers will be different. These are two examples:
 
 If the sentence that worried them most is “can change the number and see someone else’s,” leave it. It’s worrying and it’s true.
 
-If you answered it yourself, the result is a guide and doesn’t replace another person: you already knew the case. Note that in the submission.
+If you answered it yourself, the result is a guide: you already knew the case and may have filled something in from memory. Note that in the submission.
 
 ## The weekend of the USB drive
 

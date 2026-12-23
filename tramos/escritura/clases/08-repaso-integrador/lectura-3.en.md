@@ -1,9 +1,9 @@
 ---
-original: c20855055aad
+original: bb6b86320379
 ---
 # With the evidence in your hands (12 min)
 
-In the stage’s assessment you’re given evidence you haven’t seen and you write a report on the spot. In the oral you solve something, explain a decision, predict what happens if something changes and check it. All of it unassisted.
+In the stage’s assessment you open a case with evidence you haven’t seen and write a report on the spot. In the oral you solve something, explain a decision, predict what happens if something changes and check it. You do it unassisted, out loud or in writing, and grade yourself with the checklist.
 
 ## Writing against the clock
 
@@ -22,7 +22,7 @@ A short, complete report is worth more than a long one without limits.
 - **Solve.** Say the result with its amount and out of how many.
 - **Explain.** Name a decision you made and the alternative you ruled out.
 - **Predict.** Before checking, say what you expect and why. It has to be able to fail: “it’ll change a little” can’t be checked; “there’ll be 4” can.
-- **Check.** Do it in front of whoever is listening, and compare. If it didn’t come out as you expected, say which part of the reasoning failed. A wrong prediction that’s well explained shows more than a right one with no reason.
+- **Check.** Do the count and compare. If it didn’t come out as you expected, say which part of the reasoning failed. A wrong prediction that’s well explained shows more than a right one with no reason.
 
 If you don’t know something, say so and explain how you’d find out. If an objection shows that your conclusion doesn’t hold, change it.
 
@@ -40,11 +40,11 @@ On paper, without looking further down:
 
 Keep the paper for the check.
 
-## What you can rehearse alone and what you can’t
+## Doing it on your own
 
-You can do this whole class without anyone else. You’ll find mistakes of your own and you’ll get there with more confidence. **That doesn’t replace the review by two peers and by the person who maintains the path, the live report or the oral.** Someone else can see what you no longer see and ask you what you didn’t expect.
+You can do this whole class, and the whole stage, without anyone else. What’s harder alone is seeing what you no longer see. Two things help: letting a day go by before rereading, and copying next to each criterion the sentence of yours that shows it.
 
-Passing the stage takes the project, the live report, the oral and the two challenges in the plan. A challenge is a problem with no steps or hints, which shows whether you’ve mastered a unit. Since none have been published yet, **nobody can pass the stage yet**. You can still move forward with the project and rehearse the live report and the oral.
+To close the stage there’s the project, which you validate with [this prompt or its short checklist](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/validar-proyecto.en.md), and the [assessment](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.en.md): a case, its variant on another day and the true-or-false exam. The challenges are problems with no steps or hints, for practice. They don’t hold anything back.
 
 ## Takeaways
 
@@ -54,4 +54,4 @@ Passing the stage takes the project, the live report, the oral and the two chall
 - The result and its limit first. The rest, if there’s time left.
 - A prediction is said before checking.
 
-> **Source:** the order for writing, the advice for each move and the case are our own. The four moves come from this stage’s assessment. The number of challenges is in the [stage plan](https://github.com/pathsto/base/blob/main/tramos/escritura/tramo.en.json), and that you have to pass them is in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1.
+> **Source:** the order for writing, the advice for each move and the case are our own. The four moves come from this stage’s assessment.

@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Calculadora común, papel y reloj. No leas «El caso» hasta tener todo listo. Es **ficticio**.
 
-Es un ensayo: muestra dónde te trabás y no cuenta como el oral del tramo, tampoco si lo hacés con otra persona.
+Es un ensayo: muestra dónde te trabás antes de hacer un caso de la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/probabilidad/evaluacion/casos.md).
 
 ## Preparar (5 min)
 
@@ -20,7 +20,7 @@ Escribí A, B y C en tres papelitos. Elegí cómo lo vas a hacer:
 | 12 a 16 | Predecís un cambio y después lo calculás |
 | 16 a 20 | Contestás dos preguntas de otras unidades |
 
-El reparto es nuestro. Quien te tome el oral puede usar otro.
+El reparto es nuestro. Podés usar otro.
 
 ## El caso (20 min)
 

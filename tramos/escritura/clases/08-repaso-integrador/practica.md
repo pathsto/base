@@ -114,7 +114,7 @@ En la carpeta que pensás publicar hay esto:
 
 Si una respuesta es no, corregí eso y volvé a contestar esa pregunta. Si la cuenta no da lo mismo, buscá el primer paso donde te separaste. Si no aparece nada, anotalo: no inventes una corrección.
 
-La lista te ayuda a encontrar lo que falta. **No reemplaza la revisión de dos pares y de quien mantiene el camino.** Si lo cerraste sin otra persona, escribí en el informe de verificación «repetido solo por quien lo escribió».
+La lista te ayuda a encontrar lo que falta. Con eso alcanza para cerrarlo. Si lo cerraste sin otra persona, escribí en el informe de verificación «repetido solo por quien lo escribió».
 
 **Para retomar**, guardá la carpeta como quedó y lo que falta.
 

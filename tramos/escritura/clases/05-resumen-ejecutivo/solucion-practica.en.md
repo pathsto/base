@@ -1,5 +1,5 @@
 ---
-original: bb5edd964f10
+original: bdd2da56d599
 ---
 # Compare what the reader can decide
 
@@ -63,7 +63,7 @@ Your answers will be different. These are two examples of what can turn up:
 
 If they asked how you counted, it’s enough to say which lists you compared and what date they’re from. The steps stay in the report.
 
-If you answered the questions yourself, the result is a guide and doesn’t replace another person: you already knew the case. Say so in your submission.
+If you answered the questions yourself, the result is a guide: you already knew the case and may have filled something in from memory. Say so in your submission.
 
 ## The night of the fair
 

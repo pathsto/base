@@ -1,5 +1,5 @@
 ---
-original: b3cef9b7eef9
+original: 15de23aec179
 ---
 
 # Cases to check yourself in Writing and technical communication
@@ -17,7 +17,7 @@ Allow about an hour and a quarter to answer and another half hour to compare and
 
 Your texts don't have to look like the ones in “To compare”. The facts have to match. The order, the words and the recommendation can be different.
 
-If a criterion ends up as “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with a new case and doesn't decide whether you passed.
+If a criterion ends up as “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with a new case and doesn't decide whether you passed. We haven't tested it in any assistant yet.
 
 ---
 

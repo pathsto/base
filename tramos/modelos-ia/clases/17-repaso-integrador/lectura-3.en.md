@@ -1,19 +1,18 @@
 ---
-original: fe8b64564389
+original: 965a75b7d70c
 ---
 # Saying it without help and closing the stage
 
 ## The oral
 
-It is without assistance. You can use paper, a calculator and the [surprise table](../05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5. The stage plan asks you to:
+It is without assistance and you give it to yourself, out loud or in writing. You can use paper, a calculator and the [surprise table](../05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5. The stage plan asks you to:
 
 - Predict the next token with a table you have not seen and work out how wrong it is on a new case.
 - Propose a cause for a false answer, with the data in front of you, and say which test would tell it apart from another one.
-- Explain a decision from your project.
+- Explain a decision.
 - Predict the effect of a change and then check it.
-- Answer questions from two stages you have already taken.
 
-It also asks you to solve part of one of the stage’s challenges, chosen at random and with a new instance. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so that part cannot be rehearsed.
+The cases are in the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/casos.en.md), and you grade yourself with its checklist.
 
 ## Three sentences worth changing
 
@@ -38,11 +37,14 @@ You train a very small model in Python and publish its card. Check that each pie
 | Public repository | The program and a verification report |
 | Help, if there was any | What you asked for, what you rejected and how you checked what you accepted |
 
-## What is missing to pass
+## What is left to close the stage
 
-The project is reviewed by two peers who have already passed the stage and by the person who maintains the path. The oral needs another person. And you have to pass the four challenges, which have not been published yet. That is why nobody can pass the stage yet, even with everything else done.
+Two things are left, and you validate both yourself:
 
-The rehearsal in this class is useful for finding where you get stuck. It does not replace any of that.
+- **The project**, with [this prompt for your assistant or its short checklist](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/validar-proyecto.en.md).
+- **The [assessment](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/README.en.md)**: a new case, its variant on another day and the true-or-false exam.
+
+The challenges are problems with no steps or hints, for practice. They do not hold anything back. The rehearsal in this class is useful for finding where you get stuck.
 
 ## Decide without help
 
@@ -56,4 +58,4 @@ Rewrite the explanation so that it says which calculation the model did. Propose
 - A test helps you choose between two causes if you expect a different result with each one. Write them down first.
 - Getting what you predicted weakens the other cause. It does not rule out the ones nobody wrote down.
 
-> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/tramo.en.json) and from [the challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), in Spanish, section 1. The tables and the cases are our own.
+> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/tramo.en.json). The tables and the cases are our own.

@@ -3,7 +3,7 @@
 Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md), un oral de práctica opcional con tu propio asistente que no decide si aprobaste:
 
 - **Solo o sola:** a partir de lo que escribiste o grabaste.
-- **Con otra persona:** ella te da un caso que no viste y marca las casillas después, con tus textos y la grabación a la vista.
+- **Con el examinador:** a partir de tus propias frases, copiadas de la charla. Las casillas las marcás vos.
 
 **Cómo se marca.**
 
@@ -17,6 +17,8 @@ No se suma por estilo, largo ni fluidez. Un texto con errores de ortografía o f
 **Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**.
 
 **Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
+
+**El proyecto va aparte.** Lo validás vos con [este prompt o su lista corta](validar-proyecto.md), y decidís vos. Los desafíos son para practicar: no frenan esta regla.
 
 ## 1. Leer la fuente con sus condiciones · esencial
 
@@ -95,7 +97,7 @@ Predecir una vez mal no baja el quinto criterio. Lo que se mira es si la predicc
 
 ## De dónde sale
 
-- Los cinco criterios salen de [el programa del tramo](../tramo.json). El objetivo pide hallazgos que otra persona pueda reproducir (2) y que quien decide entienda (3). «Entender» y los contenidos suman la documentación en inglés (1) y el riesgo sin exagerar (4). La evaluación sin ayuda pide redactar en vivo un informe con evidencia que se entrega en el momento (1 a 4) y, en el oral, explicar una decisión, predecir el efecto de un cambio y comprobarlo (5).
+- Los cinco criterios salen de [el programa del tramo](../tramo.json). El objetivo pide hallazgos que otra persona pueda reproducir (2) y que quien decide entienda (3). «Entender» y los contenidos suman la documentación en inglés (1) y el riesgo sin exagerar (4). La evaluación sin ayuda pide escribir un informe a partir de evidencia que no viste (1 a 4) y, después, explicar una decisión, predecir el efecto de un cambio y comprobarlo (5).
 - Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([la guía de desafíos de Paths To](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 5).
 - Pedir la frase que prueba cada casilla y anotar la confianza antes de comparar responde a un riesgo: una lista propia sin evidencia puede dar falsa seguridad. Es la regla del kit de validación de [la misma guía](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 - Las rúbricas analíticas, propias del tema y con ejemplos ayudan a corregir de manera más consistente, y no alcanzan solas para que la corrección sea válida: Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).

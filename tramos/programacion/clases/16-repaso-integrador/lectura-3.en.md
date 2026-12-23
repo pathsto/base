@@ -1,5 +1,5 @@
 ---
-original: dfe8e10d4ee2
+original: b706140308a7
 ---
 # How much you know and how you say it
 
@@ -20,9 +20,9 @@ A reason can be wrong too. That is why it is written down, so that another perso
 
 ## The oral
 
-It is without assistance. You explain a plan, trace by hand code you have not seen, write a variant, justify a decision and predict the effect of a change **before** checking it. If you have already passed at least two stages, it adds questions from two of them.
+It is without assistance and you give it to yourself, out loud or in writing. You explain a plan, trace by hand code you have not seen, write a variant, justify a decision and predict the effect of a change **before** checking it.
 
-The plan also asks you to solve part of one of the stage’s challenges, chosen at random and with a new instance. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so that part cannot be rehearsed here.
+The cases are in the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/casos.en.md), and you grade yourself with its checklist.
 
 Three habits help:
 
@@ -47,18 +47,14 @@ The project is about **one of the three problems on the [shared list](https://gi
 
 If you already wrote the code and have no earlier predictions, do not make up a date for them. Choose another problem from the list and start on paper.
 
-## What is missing to pass
+## What is left to close the stage
 
-With all that ready, four things are missing:
+With all that ready, two things are left, and you validate both yourself:
 
-- Having **two peers and the person who maintains the path** review the project. The peers need to have passed the stage first. You cannot do it on your own.
-- **The assessment without assistance:** explain the plan, trace someone else’s code by hand and write a variant.
-- **The oral with another person.** You cannot do that on your own either.
-- **The stage’s challenges.** The plan includes four and you have to pass them all. None have been published yet.
+- **The project**, with [this prompt for your assistant or its short checklist](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/validar-proyecto.en.md).
+- **The [assessment](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/README.en.md)**: a new case, its variant on another day and the true-or-false exam.
 
-That is why nobody can pass the stage yet, even with everything else done.
-
-In this class you will rehearse the oral. It is useful for finding where you get stuck. It does not replace any of the four.
+The challenges are problems with no steps or hints, for practice. They do not hold anything back. In this class you will rehearse the oral, to find where you get stuck.
 
 ## Decide without help
 
@@ -73,4 +69,4 @@ Write on paper what the answer lacks and how you would repeat it with another ch
 - Doing something once per item and starting over with each item grow very differently.
 - Write what you saw, what you conclude and what would make you change your mind. The prediction goes first.
 
-> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.en.json) and from [the challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), in Spanish, section 1. The tables, the habits and the case are our own.
+> **Source:** what the oral and the project ask for comes from the [stage plan](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.en.json). The tables, the habits and the case are our own.

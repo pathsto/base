@@ -1,5 +1,5 @@
 ---
-original: 3d95c7a20e4c
+original: d123dbb7684d
 ---
 
 # Checklist for Problem solving and programming
@@ -7,7 +7,7 @@ original: 3d95c7a20e4c
 It is the stage's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), a practice with a new problem or the [examiner](examinador.en.md), an optional practice oral with your own assistant that does not decide whether you passed:
 
 - **On your own:** from what you wrote.
-- **With someone else:** they give you a problem you have not seen and tick the boxes based on what you wrote or explained.
+- **With the examiner:** from your own sentences, copied from the chat. You tick the boxes yourself.
 
 **How to tick.**
 
@@ -23,6 +23,8 @@ Nothing is added for style, for length or for writing a shorter function. A sign
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well, done without being asked. If any “Achieved” box is missing, it is **not yet**.
 
 **All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+
+**The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
 ## 1. Understand the problem and plan · essential
 
@@ -64,7 +66,7 @@ Outstanding:
 
 Achieved:
 
-- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and neither I nor whoever checked it found an allowed input for which it fails.
+- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and I didn't find an allowed input for which it fails.
 - [ ] I traced it by hand with my counterexample, with the calculations in view, and now it gives the expected result.
 - [ ] I traced it with two other inputs, one of them a boundary, with the expected result written beforehand, and it matches.
 

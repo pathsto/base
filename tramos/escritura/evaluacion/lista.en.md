@@ -1,5 +1,5 @@
 ---
-original: a8639a82e656
+original: ceed035cad3b
 ---
 
 # Checklist for Writing and technical communication
@@ -7,7 +7,7 @@ original: a8639a82e656
 It's the stage's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), a practice with a new case or the [examiner](examinador.en.md), an optional practice oral with your own assistant that doesn't decide whether you passed:
 
 - **On your own:** from what you wrote or recorded.
-- **With another person:** they give you a case you haven't seen and tick the boxes afterwards, with your texts and the recording at hand.
+- **With the examiner:** from your own sentences, copied from the chat. You tick the boxes yourself.
 
 **How to tick.**
 
@@ -21,6 +21,8 @@ Style, length and fluency don't add anything. A text with spelling mistakes or c
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” one is ticked too, done without being asked. If any “Achieved” box is missing, it's **not yet**.
 
 **All five criteria are essential.** To count the stage as passed for you, all five have to be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There's no grade and no average: a “not yet” in one criterion isn't made up for by another that's outstanding.
+
+**The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
 ## 1. Read the source with its conditions · essential
 
@@ -99,7 +101,7 @@ One wrong prediction doesn't lower the fifth criterion. What counts is whether t
 
 ## Where it comes from
 
-- The five criteria come from [the stage's program](../tramo.json). The goal asks for findings that another person can reproduce (2) and that whoever decides understands (3). “Understand” and the contents add technical documentation (1) and risk without exaggeration (4). The unassisted assessment asks for a report written live from evidence handed over on the spot (1 to 4) and, in the oral, for explaining a decision, predicting the effect of a change and checking it (5).
+- The five criteria come from [the stage's program](../tramo.json). The goal asks for findings that another person can reproduce (2) and that whoever decides understands (3). “Understand” and the contents add technical documentation (1) and risk without exaggeration (4). The unassisted assessment asks for a report written from evidence you haven't seen (1 to 4) and, afterwards, for explaining a decision, predicting the effect of a change and checking it (5).
 - The three levels and the rule of grading only what was shown are the ones in the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5).
 - Asking for the sentence that proves each box and noting your confidence before comparing responds to a risk: a checklist of your own without evidence can give false confidence. It's the rule of the validation kit in [the same guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 - Analytic, topic-specific rubrics with examples help to grade more consistently, and aren't enough on their own to make the grading valid: Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).

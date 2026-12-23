@@ -36,7 +36,7 @@ Ninguna acción intenta que la gente busque menos. El trigger estaba fuera de su
 | La objeción | Está en su versión más fuerte y la respuesta le quita fuerza, o la ficha cambió. | La respuesta es cierta y la objeción sigue igual. |
 | El hallazgo | Nombra a quién le importa, y su límite habla de este hallazgo. | El límite sirve para cualquier trabajo. |
 | La ayuda | Dice qué se pidió, qué se descartó y por qué, y cómo se comprobó lo aceptado. | Dice «usé ayuda» y nada más. |
-| La revisión | Dice quién lo revisó, o que nadie lo revisó. | Da a entender que está aprobado. |
+| La revisión | Dice con qué lo validaste y qué no pudiste comprobar. | Da a entender que otra persona lo aprobó. |
 
 Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido decidir.
 
@@ -61,7 +61,7 @@ Tres veredictos iguales no son un problema. Tampoco que ninguno se haya podido d
 5. **Objeción.** «Kentik no ve todo internet, así que su 52 % no muestra cuánto cayó en total». Respuesta: tiene razón sobre el total. La afirmación ya decía «según la medición de Kentik», y se agregó el límite de las redes que observa.
 6. **Hallazgo.** «Una empresa de afuera midió, en las redes que observa, una caída del 52 % en el volumen de tráfico hacia Cloudflare». Le importa a quien revisa los cortes de un proveedor: puede buscar una medición externa, además del informe del proveedor. Límite: «Mide volumen de tráfico, no cuántos pedidos ni cuántas personas».
 7. **Ayuda recibida.** Un diccionario de inglés, para *drop* y *rollout*. No se usó un asistente.
-8. **Qué falta.** Nadie lo revisó. Es un ejemplo de la clase y no cuenta como proyecto de nadie.
+8. **Cómo se validó.** Con las preguntas de «Revisar», ficha por ficha. No se pudo comprobar quién o qué avisó primero del corte, ni ver los logs de la empresa. Es un ejemplo de la clase y no cuenta como proyecto de nadie.
 
 Si en la objeción sacaste la ficha 2, cediste de más: el 52 % sigue siendo lo que midió Kentik.
 
@@ -78,7 +78,7 @@ Marcá un renglón solo si podés copiar al lado la frase que dijiste.
 - [ ] **Decidí, predije y comprobé.** Justifiqué la decisión con datos del caso. Di números antes de mirar. Después dije si acerté, por qué, y qué no demuestra el dato.
 - [ ] **Terminé en 20 minutos o menos,** y sé dónde me trabé.
 
-Los cinco primeros siguen los criterios de la [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.md), más cortos. Comparada con la grabación o con lo que anotaste, muestra lo que dijiste. No muestra qué contestarías si alguien te repregunta algo que no esperabas.
+Los cinco primeros siguen los criterios de la [lista del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/lista.md), más cortos. Comparada con la grabación o con lo que anotaste, muestra lo que dijiste. Para encontrar lo que se te pasó, hacele una pregunta en contra a tu mejor frase y contestala.
 
 ### Una respuesta posible
 

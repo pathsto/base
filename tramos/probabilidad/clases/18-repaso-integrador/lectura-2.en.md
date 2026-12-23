@@ -1,9 +1,9 @@
 ---
-original: a327d50e6089
+original: 3facdadc17ce
 ---
 # Say it before you calculate (9 min)
 
-In the oral they'll change a fact and ask you what happens. A useful **prediction** has three parts: which way it moves, roughly how much and why. “It will change” can't fail, so it doesn't teach anything either.
+In the oral a fact changes and you have to say what happens. A useful **prediction** has three parts: which way it moves, roughly how much and why. “It will change” can't fail, so it doesn't teach anything either.
 
 ## A worked change
 

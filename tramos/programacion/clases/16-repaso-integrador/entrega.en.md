@@ -1,5 +1,5 @@
 ---
-original: 07b6056d49ae
+original: a027a6496e82
 ---
 # Closing the stage
 
@@ -29,14 +29,10 @@ Copy the table and complete it with “ready”, “missing” or “not yet”.
 | The evidence for each test, including the ones that failed | |
 | The look back: what I changed, why and what limits remain | |
 | If there was help: what I asked for, what I rejected and how I checked what I accepted | |
-| Two peers, who need to have passed the stage first, reviewed it | |
-| The person who maintains the path reviewed it | |
-| Without assistance, I explained the plan, traced someone else’s code by hand and wrote a variant | |
-| Another person gave me the oral, with a case I had not seen | |
-| In the oral I solved part of one of the stage’s challenges, chosen at random and with a new instance (none have been published yet) | |
-| I passed the stage’s four challenges (none have been published yet) | |
+| I validated it with [the prompt or its short checklist](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/validar-proyecto.en.md) and decided it is done | |
+| I did the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/README.en.md): a case, its variant on another day and the true-or-false exam | |
 
-This class does not complete the last six lines, even if you did all of it and even if you rehearsed with someone. If you do not have anyone yet, leave them as “not yet”. The two about the challenges stay that way for everyone today: that is why nobody can pass the stage yet.
+The last two lines are done after this class, and you validate them yourself. The challenges are for practice and do not hold anything back.
 
 ## Verification report (5 min)
 

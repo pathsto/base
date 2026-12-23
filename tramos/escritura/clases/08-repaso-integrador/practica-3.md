@@ -2,9 +2,9 @@
 
 **Ayuda permitida: sin ayuda.** Papel, un reloj y un dado. Si no tenés dado, usá seis papelitos numerados.
 
-En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos nuevos. Los dos desafíos de Escritura figuran en el plan y **hoy no hay ninguno publicado**. Por eso acá ensayás los mismos movimientos con un caso preparado.
+En el oral del tramo resolvés un caso con datos nuevos, explicás una decisión, predecís y comprobás. Acá ensayás esos movimientos con un caso preparado.
 
-**Este ensayo no reemplaza al oral.** Te muestra qué te cuesta antes de darlo.
+**Es un ensayo.** Te muestra qué te cuesta antes de hacer un caso de la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/casos.md).
 
 ## Elegí cómo
 
@@ -12,11 +12,11 @@ En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos
 - **A solas, en voz alta.** Tapá las tarjetas y descubrí una por vez. Si querés, grabate para escucharte. La grabación es para vos: no se entrega ni se publica, y la podés borrar.
 - **Si no hablás o ahora no podés hacerlo en voz alta.** Contestá por escrito o con señas, con el mismo reloj y sin volver atrás a corregir.
 
-Las tres vías hacen lo mismo y valen igual como ensayo. El oral también se puede dar por escrito en vivo o con otra modalidad equivalente y supervisada, si la necesitás. Avisá antes cuál.
+Las tres vías hacen lo mismo y valen igual, acá y en la evaluación del tramo.
 
 ## Prepararte (8 min)
 
-**Antes de poner el reloj, elegí la pregunta de otro tramo**, sin contestarla. El oral incluye preguntas de dos tramos anteriores. Si hiciste otro, abrí la autoevaluación final de una clase y elegí una con el dado. Si no, vas a usar la que está después de las tarjetas.
+**Antes de poner el reloj, elegí la pregunta de otro tramo**, sin contestarla. Sirve para repasar. Si hiciste otro, abrí la autoevaluación final de una clase y elegí una con el dado. Si no, vas a usar la que está después de las tarjetas.
 
 Caso ficticio. Un centro de estudiantes imprime apuntes. Promete que cada pedido está listo **a las 24 horas o antes**. Los pedidos llegan por el mostrador o por un formulario. Esta es la lista de los que se pidieron del lunes 9 al jueves 12 de noviembre de 2026:
 

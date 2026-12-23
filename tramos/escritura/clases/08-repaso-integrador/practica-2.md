@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Ni asistentes, ni apuntes, ni clases anteriores. Papel o un archivo de texto, y un reloj. **La evidencia está más abajo: no la leas hasta poner el reloj.**
 
-En la evaluación te la entrega otra persona. Acá la descubrís vos. Si tenés con quién, pedile que tome el tiempo.
+En la evaluación del tramo se hace igual: abrís el caso con el reloj en marcha.
 
 ## Leer y escribir (35 min)
 

@@ -64,7 +64,7 @@ Tus respuestas van a ser distintas. Estos son dos ejemplos:
 
 Si la frase que más le preocupó es «puede cambiar el número y ver el de otra persona», dejala. Preocupa y es cierta.
 
-Si lo contestaste vos, el resultado orienta y no reemplaza a otra persona: ya conocías el caso. Anotalo en la entrega.
+Si lo contestaste vos, el resultado orienta: ya conocías el caso y pudiste completar algo de memoria. Anotalo en la entrega.
 
 ## La memoria del fin de semana
 

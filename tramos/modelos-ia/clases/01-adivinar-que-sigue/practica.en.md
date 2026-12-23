@@ -1,5 +1,5 @@
 ---
-original: b6967e1996a8
+original: 861da5f7150a
 ---
 # From the covered page to the table
 
@@ -20,7 +20,7 @@ original: b6967e1996a8
 3. Put the card over the third line and only then move the sheet down one line. The card covers that line and the sheet, everything below it.
 4. To uncover a word, slide the card to the right. When you finish the line, repeat step 3 with the next one.
 
-If you read with a screen reader, you do not need paper: move forward one word at a time. If you cannot move the papers, ask someone to do the uncovering.
+If you read with a screen reader, you do not need paper: move forward one word at a time. If you cannot move the papers, do it that way too, or ask someone to do the uncovering.
 
 **The game (30 min).** It is 20 words. Copy this table. The example row is made up: the context was “The train arrived”.
 

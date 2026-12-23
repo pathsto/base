@@ -60,7 +60,7 @@ El proyecto pide un informe que detalle la evidencia de cada resultado. Una cari
 > 5. **La objeción más fuerte,** la respuesta y qué cambió.
 > 6. **El hallazgo,** a quién le importa y su límite.
 > 7. **Ayuda recibida:** qué pedí, qué descarté y por qué, y cómo comprobé lo que acepté. Si no hubo, «no recibí ayuda».
-> 8. **Qué falta:** quién lo revisó. Si no lo revisó nadie, se escribe así.
+> 8. **Cómo lo validaste:** con qué lo comprobaste y qué no pudiste comprobar.
 
 De los textos sin licencia abierta copiá frases breves, con su enlace. No pongas datos personales de nadie.
 

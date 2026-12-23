@@ -17,9 +17,9 @@ Una razón también puede estar equivocada. Por eso va escrita, para que otra pe
 
 ## El oral
 
-Es sin asistencia. Explicás un plan, trazás a mano código que no viste, escribís una variante, justificás una decisión y predecís el efecto de un cambio **antes** de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
+Es sin asistencia y te lo tomás vos, en voz alta o por escrito. Explicás un plan, trazás a mano código que no viste, escribís una variante, justificás una decisión y predecís el efecto de un cambio **antes** de comprobarlo.
 
-El plan pide además resolver parte de un desafío del tramo, al azar y con una instancia nueva. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá.
+Los casos están en la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/casos.md), y te corregís con su lista.
 
 Tres costumbres ayudan:
 
@@ -44,18 +44,14 @@ El proyecto es sobre **uno de los tres problemas de la [lista común](https://gi
 
 Si ya escribiste el código y no tenés predicciones anteriores, no les inventes una fecha. Elegí otro problema de la lista y empezá por el papel.
 
-## Lo que falta para aprobar
+## Lo que queda para cerrar el tramo
 
-Con todo eso listo faltan cuatro cosas:
+Con todo eso listo quedan dos cosas, y las dos las validás vos:
 
-- Que **dos pares y quien mantiene el camino** revisen el proyecto. Los pares tienen que haber aprobado el tramo. No lo podés hacer por tu cuenta.
-- **La evaluación sin asistencia:** explicar el plan, trazar a mano código ajeno y escribir una variante.
-- **El oral con otra persona.** Tampoco lo podés hacer por tu cuenta.
-- **Los desafíos del tramo.** El plan prevé cuatro y hay que aprobarlos todos. Hoy no hay ninguno publicado.
+- **El proyecto**, con [este prompt para tu asistente o su lista corta](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/validar-proyecto.md).
+- **La [evaluación](https://github.com/pathsto/base/blob/main/tramos/programacion/evaluacion/README.md)**: un caso nuevo, su variante otro día y el examen de verdadero o falso.
 
-Por eso hoy nadie puede aprobar todavía el tramo, aunque tenga todo lo demás.
-
-En esta clase vas a ensayar el oral. Sirve para encontrar dónde te trabás. No reemplaza ninguna de las cuatro.
+Los desafíos son problemas sin pasos ni pistas, para practicar. No frenan nada. En esta clase vas a ensayar el oral, para encontrar dónde te trabás.
 
 ## Decidí sin ayuda
 
@@ -70,4 +66,4 @@ Escribí en papel qué le falta a su respuesta y cómo la repetirías con otro c
 - Hacer algo una vez por dato y volver a empezar con cada dato crecen muy distinto.
 - Escribí lo que viste, lo que concluís y qué te haría cambiar de idea. La predicción va antes.
 
-> **Fuente:** lo que piden el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.json) y de [la guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. Las tablas, las costumbres y el caso son propios.
+> **Fuente:** lo que piden el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/programacion/tramo.json). Las tablas, las costumbres y el caso son propios.

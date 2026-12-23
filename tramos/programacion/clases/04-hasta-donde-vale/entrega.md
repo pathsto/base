@@ -11,7 +11,7 @@ Rúbrica propia. Marcá cada punto como **comprobado**, **incompleto** o **contr
 - **Comienzo y avance.** ¿Qué parte del informe de la escalera sostuve y cuál corregí? ¿Qué evidencia respalda cada decisión?
 - **Lista completa.** ¿Qué control del juego de fichas respalda mi lista de 30? ¿En qué se parece a mi control del correo y en qué cambia?
 - **Condiciones.** ¿Distinguí lo que lleva un sobre real de lo que se podría preparar con ese importe?
-- **Caso nuevo.** ¿Qué prueba de la final seguiría sirviendo al cambiar un dato? Indicá cuál cambiarías y mostrale el límite a quien revisa.
+- **Caso nuevo.** ¿Qué prueba de la final seguiría sirviendo al cambiar un dato? Indicá cuál cambiarías y dónde está el límite.
 
 Cerrá con la decisión que ahora defendés, la prueba más breve que la sostiene y algo que esa prueba no permite afirmar.
 

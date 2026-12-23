@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Podés usar papel, calculadora y la tabla de sorpresas de la clase 5. No leas «El caso» hasta tener el reloj listo. Es ficticio.
 
-Es un ensayo. Te muestra dónde te trabás y no vale como oral del tramo, aunque lo hagas con otra persona. Tampoco incluye los desafíos ni las preguntas de otros dos tramos. Para esas, otro día, elegí una pregunta de la autoevaluación final de dos tramos que ya cursaste y contestala en voz alta.
+Es un ensayo. Te muestra dónde te trabás antes de hacer un caso de la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/modelos-ia/evaluacion/casos.md). Para repasar otros tramos, otro día, elegí una pregunta de la autoevaluación final de dos que ya cursaste y contestala en voz alta.
 
 ## Preparar (5 min)
 
@@ -12,7 +12,7 @@ Elegí cómo lo vas a hacer:
 - **Sin otra persona.** Hablá en voz alta igual, como si se lo explicaras a alguien. No lo escribas antes. Si podés, grabate para comparar después, y borrá la grabación al terminar. Al final contestá una repregunta.
 - **Si no hablás o ahora no podés hacerlo en voz alta.** Elegí una de las dos de arriba y hacelo como te comunicás siempre: en señas, con una aplicación que lea lo que escribís o escribiendo de corrido. Si tu forma lleva más tiempo, seguí hasta terminar y anotá cuánto usaste.
 
-Este reparto del tiempo es nuestro. Quien tome tu oral puede usar otro.
+Este reparto del tiempo es nuestro. Podés usar otro.
 
 | Minutos | Qué hacés |
 | --- | --- |

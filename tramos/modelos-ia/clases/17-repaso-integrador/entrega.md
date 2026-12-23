@@ -23,7 +23,7 @@ Marcá cada afirmación como **respaldada**, **contradicha** o **sin prueba sufi
 - Del ensayo: mi frase más clara fue… La más floja fue… Ahora la diría así…
 - Del proyecto, escribí «listo», «falta» o «todavía no»: el texto con su licencia; la parte que no vio; la medida al lado de una referencia; los tres errores con su prueba; para qué no sirve; el informe.
 
-Esta clase no aprueba nada de lo que piden el proyecto y el oral.
+El proyecto y la evaluación del tramo se validan aparte, y lo hacés vos.
 
 ## Informe de verificación (2 min)
 
