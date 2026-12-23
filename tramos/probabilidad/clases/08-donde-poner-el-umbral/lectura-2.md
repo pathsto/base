@@ -4,7 +4,7 @@ Con las bicicletas del bloque anterior, el umbral 4 manda tres al taller de más
 
 ## Lo que se puede decidir sin costos
 
-Una sola cosa: descartar. Con umbral 5 hay 3 falsos positivos y 1 falso negativo. Con umbral 4 hay los mismos 3 falsos positivos y ningún falso negativo. El 5 pierde, cueste lo que cueste cada error.
+Una sola cosa: descartar. Con umbral 5 hay 3 falsos positivos y 1 falso negativo. Con umbral 4 hay los mismos 3 falsos positivos y ningún falso negativo. El 5 pierde, cueste lo que cueste cada error, mientras ninguno sea gratis.
 
 Entre el 4, el 6 y el 9 no pasa eso: cada uno gana en un error y pierde en el otro. Quien elige el que tiene menos errores en total también está usando costos: supone que los dos errores cuestan lo mismo.
 

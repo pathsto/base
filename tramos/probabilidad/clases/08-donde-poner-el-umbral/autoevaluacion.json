@@ -43,12 +43,12 @@
       "enunciado": "Caso ficticio. Un informe dice: «Probamos todos los umbrales con 20 correos y el 62 fue el más barato: 35 minutos. En los próximos 20 correos, el 62 también va a ser el más barato». ¿Qué le falta?",
       "tipo": "opcion",
       "opciones": [
-        "Probar el 62 con correos que no se usaron para elegirlo",
+        "Comparar el 62 con otros umbrales en correos nuevos",
         "Volver a hacer la cuenta con los mismos 20 correos",
         "Probar también algunos umbrales entre el 62 y el 63"
       ],
       "correcta": 0,
-      "explicacion": "El 62 se eligió porque salía barato justo con esos 20. Con otros 20, los puntajes caen en otros lugares y puede ganar otro umbral. Repetir la cuenta con los mismos correos solo muestra que no hubo un error al sumar. La tercera no agrega nada: el informe dice que ya probó todos los umbrales."
+      "explicacion": "El 62 se eligió porque salía barato justo con esos 20. Con otros 20, los puntajes caen en otros lugares y puede ganar otro umbral. Aunque vuelva a ganar, eso no garantiza que gane siempre. Repetir la cuenta con los mismos correos solo muestra que no hubo un error al sumar. La tercera no agrega nada: el informe dice que ya probó todos los umbrales."
     },
     {
       "id": "final-6",

@@ -18,8 +18,8 @@ sin falla     o   o   o       oo          o
 
 Cada X o cada o es una bicicleta. Las dos «o» juntas son dos bicicletas con puntaje 5.
 
-- **Falso positivo**: hay aviso y la bicicleta estaba bien. Fue al taller de más.
-- **Falso negativo**: no hay aviso y la bicicleta tenía una falla. Siguió en la calle.
+- **Falso positivo** (*false positive*): hay aviso y la bicicleta estaba bien. Fue al taller de más.
+- **Falso negativo** (*false negative*): no hay aviso y la bicicleta tenía una falla. Siguió en la calle.
 
 «Positivo» quiere decir que hubo aviso, no que sea una buena noticia.
 

@@ -1,5 +1,5 @@
 ---
-original: fec72a12fc82
+original: ae663ab467e0
 ---
 # Two sentences to correct
 
@@ -20,7 +20,7 @@ Correction: “With that base rate 9 is best, even though it misses more billing
 - **Sentence 1** applies the tie rule correctly. The alerts are 6, 7 and 9, with an error, and 6 and 8, without one: five.
 - **Sentence 2** counts the ones below 6 among those with an error. There's one, the 3.
 - **Sentence 3** describes the change and doesn't say which threshold is better. That's the difference from sentence 4.
-- **Sentence 5** uses the costs and limits itself to the twelve purchases.
+- **Sentence 5** also chooses a threshold, but it does so with the costs and limits itself to the twelve purchases: 5 × 2 = 10, 2 × 2 + 15 = 19 and 3 × 15 = 45.
 - **Sentence 6** spreads 40 purchases with an error over 4, and 960 without an error over 8. It assumes that scores are spread out in the supermarket as in the test.
 - **Sentence 8** doesn't say the threshold is wrong: it says what's missing before trusting it.
 

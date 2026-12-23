@@ -32,7 +32,7 @@ Que el sistema acierta y se equivoca en la calle en la misma proporción que en 
 
 La raya separa lo que se pregunta del grupo en el que se cuenta. Repesar cambia el tamaño de los grupos y deja quietas esas dos proporciones. Si en la calle hay otro modelo de bicicleta que da puntajes distintos, la cuenta ya no vale.
 
-Y un límite más: un umbral elegido con diez o veinte casos puede no ser el mejor en los siguientes, así que hay que probarlo con casos nuevos antes de confiar en él.
+Y un límite más: un umbral elegido con diez o veinte casos puede no ser el mejor en los siguientes, así que hay que compararlo con otros en casos nuevos antes de confiar en él.
 
 ## Decidí sin ayuda
 

@@ -1,5 +1,5 @@
 ---
-original: eb144f93c216
+original: fe93ecea0380
 ---
 # Putting a cost on each error (9 min)
 
@@ -7,7 +7,7 @@ With the bikes from the previous section, threshold 4 sends three to the worksho
 
 ## What you can decide without costs
 
-Just one thing: what to discard. With threshold 5 there are 3 false positives and 1 false negative. With threshold 4 there are the same 3 false positives and no false negatives. Threshold 5 loses, whatever each error costs.
+Just one thing: what to discard. With threshold 5 there are 3 false positives and 1 false negative. With threshold 4 there are the same 3 false positives and no false negatives. Threshold 5 loses, whatever each error costs, as long as neither is free.
 
 That doesn't happen among 4, 6 and 9: each one wins on one error and loses on the other. Someone who picks the one with the fewest errors in total is using costs too: they're assuming both errors cost the same.
 

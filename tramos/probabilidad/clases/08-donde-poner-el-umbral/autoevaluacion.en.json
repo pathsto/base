@@ -1,5 +1,5 @@
 {
-  "original": "ccdd0af1b0c6",
+  "original": "ee0785ca86b0",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A program used to alert if the score was greater than or equal to 60. After an update, it alerts if it's greater than 60. The threshold and the cases are the same. What can change?",
@@ -32,11 +32,11 @@
     "final-5": {
       "enunciado": "Fictional case. A report says: “We tried every threshold with 20 emails and 62 was the cheapest: 35 minutes. For the next 20 emails, 62 will be the cheapest too.” What's missing?",
       "opciones": [
-        "Testing 62 on emails that weren't used to choose it",
+        "Comparing 62 with other thresholds on new emails",
         "Doing the calculation again with the same 20 emails",
         "Trying some thresholds between 62 and 63 as well"
       ],
-      "explicacion": "62 was chosen because it came out cheap for exactly those 20. With another 20, the scores fall in other places and another threshold may win. Repeating the calculation with the same emails only shows there was no mistake in the adding up. The third option adds nothing: the report says every threshold was already tried."
+      "explicacion": "62 was chosen because it came out cheap for exactly those 20. With another 20, the scores fall in other places and another threshold may win. Even if it wins again, that doesn't guarantee it will always win. Repeating the calculation with the same emails only shows there was no mistake in the adding up. The third option adds nothing: the report says every threshold was already tried."
     },
     "final-6": {
       "enunciado": "Fictional case. A workshop uses the threshold that costs the least. Faults become half as frequent. The detector, the costs and the way scores are spread out in each group don't change. What can happen to the best threshold?",

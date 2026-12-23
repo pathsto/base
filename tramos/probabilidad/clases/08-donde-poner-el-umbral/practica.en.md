@@ -1,5 +1,5 @@
 ---
-original: db6f3e459872
+original: af6993db5b4f
 ---
 # Choose the threshold for a message filter (120 min)
 
@@ -15,7 +15,7 @@ These two situations are summarized from the Spanish Wikipedia. They're examples
 - **B.** There's an epidemic, and a positive result leads to the person being isolated, so they don't infect others.
 
 1. For each one, write down which error you most want to avoid, the false positive or the false negative, and whether that pushes the threshold up or down.
-2. Open [Sensitivity and specificity](https://en.wikipedia.org/wiki/Sensitivity_and_specificity) and read the first paragraph of “Graphical illustration.” *Sensitive* means it alerts in most of the cases that have what you're looking for. *Specific* means it doesn't alert in most of the ones that don't. Which of the two grows when the cutoff moves right, toward line B? Compare with what you wrote down.
+2. Open [Sensitivity and specificity](https://en.wikipedia.org/wiki/Sensitivity_and_specificity) and read the first paragraph of “Graphical illustration.” *Sensitive* means it alerts in most of the cases that have what you're looking for. *Specific* means it doesn't alert in most of the ones that don't. Which of the two grows when you raise the threshold? In the graph, that means moving right, toward line B. Compare with what you wrote down.
 3. The Spanish edition says that in clinical practice a specificity above 80% is considered good. From what you read in this class, which two facts are missing to know whether that's enough in a given case?
 
 You can skip the rest of the article. If the page doesn't open, answer 1 and 3 and carry on: the rest of the practice doesn't need it.
@@ -77,7 +77,7 @@ In the test, half were scams. The inbox gets **10 scams out of every 100 message
 
 1. Think of 1000 messages in the inbox. How many are scams and how many are legitimate? How many does each scam in the test stand for, and how many does each legitimate message?
 2. Work out the cost per 1000 messages with 30, 50 and 70. Choose.
-3. Check whether there's a better one among all the thresholds. Start with threshold 6, which alerts for all 20 messages. Then move up to the next score on your list. If the message you left behind was legitimate, the cost goes down; if it was a scam, it goes up. By how much in each case? If you leave behind two messages with the same score, add both changes. Finish at 98, which never alerts.
+3. Check whether there's a better one among all the thresholds. Start with threshold 6, which alerts for all 20 messages, and work out its cost per 1000. Then move up to the next score on your list. If the message you left behind was legitimate, the cost goes down; if it was a scam, it goes up. By how much in each case? If you leave behind two messages with the same score, add both changes. Finish at 98, which never alerts.
 4. Check: when you reach 30, 50 and 70 you have to have the costs from point 2, and at 98, the cost of missing all 100 scams. If they don't match, review the last message you left behind.
 5. Another inbox gets 2 scams out of every 100 messages. Work out the cost per 1000 with 30, 50 and 70. Does the choice change?
 6. Write what this calculation assumes about the scores of the messages that arrive.

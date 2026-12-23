@@ -1,5 +1,5 @@
 ---
-original: 890bbf69156d
+original: bcd377923cda
 ---
 # To compare your calculations
 
@@ -8,8 +8,8 @@ All the calculations are exact, except where it says “about.”
 ## 1. Which error you'd rather avoid
 
 1. **A:** avoid the false positive, which would mean operating on someone who doesn't need it. It pushes the threshold up. **B:** avoid the false negative, which would mean not isolating someone who is infectious. It pushes the threshold down.
-2. When the cutoff moves right, toward line B, specificity grows and sensitivity falls: there are fewer false positives and more false negatives. That's the direction for A. For B, it's the other way.
-3. **The base rate** and **the cost of each error** are missing. With a specificity of 80% there's an alert for 20 out of every 100 people who don't have what you're looking for. If almost nobody has it, those 20 are most of the alerts. If each false alert also leads to something serious, it isn't enough.
+2. When you raise the threshold, toward line B in the graph, specificity grows and sensitivity falls, or they stay the same: there are fewer false positives and more false negatives, or the same number. That's the direction for A; for B, it's the opposite. In other words: a very specific test for the first case and a very sensitive one for the second.
+3. **The base rate** and **the cost of each error** are missing. With a specificity of 80% there's an alert for 20 out of every 100 people who don't have what you're looking for. If almost nobody has it, those 20 are most of the alerts. If each false alert also leads to something serious, it isn't enough. If you wrote down sensitivity, that's valid too: without it you don't know how many cases are missed. You still need the base rate and the costs to do the calculation.
 
 If in A you also thought about the harm of not operating on someone who needs it, you're right that it exists. The example assumes it weighs less; with other costs, the choice changes.
 
@@ -51,7 +51,7 @@ In points 1 and 2, the winner among the three also wins among all the thresholds
 | 70 | 0 | 5 × 10 = 50 | 50 × 40 = 2000 |
 
    Threshold 50 is best. In the test it was 30: with more legitimate messages, false alerts weigh more.
-3. Leaving a legitimate message behind lowers the cost by 90 × 5 = 450. Leaving a scam behind raises it by 10 × 40 = 400.
+3. Threshold 6 alerts for all 20 messages: 10 false positives and no false negatives. It costs 10 × 90 × 5 = 4500. Leaving a legitimate message behind lowers the cost by 90 × 5 = 450. Leaving a scam behind raises it by 10 × 40 = 400.
 
 | Threshold | Cost | Threshold | Cost |
 |---|---|---|---|
@@ -74,7 +74,7 @@ In points 1 and 2, the winner among the three also wins among all the thresholds
 
 With these costs and these 20 messages, 30 wins if scams are more than 20 out of every 100. 50 wins between about 7.7 and 20 out of every 100. 70 wins below that. You didn't have to find this.
 
-Choosing with 20 messages has a limit: the one that won here may not win with the next ones. You have to test it on other messages that are already classified.
+Choosing with 20 messages has a limit: the one that won here may not win with the next ones. You have to compare it with other thresholds on new messages that are already classified.
 
 ## 5. The hotel
 
@@ -92,7 +92,7 @@ Of the three, 3 is best. It's true that leaks are rare and that this pushes the 
 
 > Of the three, 3 is best. Per 1000 bathrooms, 7 avoids almost all the unnecessary visits, but it leaves 24 leaks without an alert: 14,640 minutes against 3840 with 3. Threshold 5 costs 6240. I'd switch to 5 if a leak without an alert cost less than 300 minutes, not 600. With 3 there would be 384 unnecessary visits per 1000 bathrooms: we need to see whether the team can make them or whether it stops paying attention to the alert. The test had only 10 bathrooms with a leak, and I don't know what happens with other thresholds.
 
-**It must include:** threshold 3, all three costs or at least those of 3 and 7, a change that would move the choice and a limit.
+**It must include:** that with the given costs 3 wins, all three costs or at least those of 3 and 7, a change that would move the choice and a limit.
 
 **Other changes that work:** going to look takes more than 20 minutes, or leaks are fewer than about 2 out of every 100 bathrooms. Both make 5 beat 3. It's also fine to choose another threshold if you explain a cost missing from the table, such as nobody being able to make 384 visits, and show how the calculation changes.
 

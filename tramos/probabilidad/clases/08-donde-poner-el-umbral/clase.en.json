@@ -1,5 +1,5 @@
 {
-  "original": "33df8392a761",
+  "original": "8cdcac63814b",
   "titulo": "Where to set the threshold",
   "saber_antes": [
     "From Logic 01 and 04, negating a condition and working out the intersection and the complement of two groups of cases.",
@@ -59,7 +59,7 @@
     },
     "error": {
       "titulo": "The checkout report · 20 min",
-      "pista": "Separate what each sentence counts from what it concludes. Check both parts against the table."
+      "pista": "Redo each number with the table and the costs. Then see whether the sentence says something that number doesn't support."
     },
     "final": {
       "titulo": "New cases without help · 25 min"

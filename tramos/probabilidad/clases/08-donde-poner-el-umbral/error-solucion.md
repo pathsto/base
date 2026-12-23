@@ -17,7 +17,7 @@ Corrección: «Con esa tasa base conviene el 9, aunque deja escapar más errores
 - **La 1** aplica bien la regla del empate. Avisan 6, 7 y 9, con error, y 6 y 8, sin error: cinco.
 - **La 2** cuenta los que quedan por debajo de 6 entre los que tienen error. Es uno, el de 3.
 - **La 3** describe el cambio y no dice cuál umbral es mejor. Ahí se diferencia de la 4.
-- **La 5** usa los costos y se limita a las doce compras.
+- **La 5** también elige un umbral, pero lo hace con los costos y se limita a las doce compras: 5 × 2 = 10, 2 × 2 + 15 = 19 y 3 × 15 = 45.
 - **La 6** reparte 40 compras con error entre 4, y 960 sin error entre 8. Supone que los puntajes se reparten en el supermercado como en la prueba.
 - **La 8** no dice que el umbral esté mal: dice qué falta para confiar en él.
 

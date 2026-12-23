@@ -107,7 +107,7 @@
       "tipo": "error_plantado",
       "titulo": "El informe de la caja · 20 min",
       "archivo": "error.md",
-      "pista": "Separá lo que cada frase cuenta de lo que concluye. Revisá las dos partes con la tabla.",
+      "pista": "Rehacé cada número con la tabla y los costos. Después fijate si la frase dice algo que ese número no sostiene.",
       "solucion": "error-solucion.md"
     },
     {

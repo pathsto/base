@@ -1,5 +1,5 @@
 ---
-original: c5ff9b028e7d
+original: 9f4fdff0864f
 ---
 # The cases you tested and the ones that arrive (10 min)
 
@@ -35,7 +35,7 @@ That on the street the system gets things right and wrong in the same proportion
 
 The bar separates what you're asking from the group you're counting in. Reweighting changes the size of the groups and leaves those two proportions alone. If the street has another bike model that gets different scores, the calculation no longer holds.
 
-And one more limit: a threshold chosen with ten or twenty cases may not be the best for the next ones, so you have to test it on new cases before trusting it.
+And one more limit: a threshold chosen with ten or twenty cases may not be the best for the next ones, so you have to compare it with others on new cases before trusting it.
 
 ## Decide without help
 

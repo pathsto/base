@@ -12,7 +12,7 @@ Estas dos situaciones están resumidas de Wikipedia. Son ejemplos para pensar el
 - **B.** Hay una epidemia y un resultado positivo lleva a aislar a la persona, para que no contagie.
 
 1. Para cada una, anotá qué error querés evitar más, el falso positivo o el falso negativo, y si eso empuja el umbral hacia arriba o hacia abajo.
-2. Abrí [Sensibilidad y especificidad](https://es.wikipedia.org/wiki/Sensibilidad_y_especificidad) y leé los dos últimos párrafos de «Punto de corte». *Sensible* quiere decir que avisa en la mayoría de los casos que tienen lo que se busca. *Específica*, que no avisa en la mayoría de los que no lo tienen. Compará con lo que anotaste.
+2. Abrí [Sensibilidad y especificidad](https://es.wikipedia.org/wiki/Sensibilidad_y_especificidad) y leé los dos últimos párrafos de «Punto de corte». *Sensible* (*sensitive*) quiere decir que avisa en la mayoría de los casos que tienen lo que se busca. *Específica* (*specific*), que no avisa en la mayoría de los que no lo tienen. ¿Cuál de las dos crece cuando subís el umbral? Compará con lo que anotaste.
 3. El artículo dice que en clínica una especificidad de más del 80 % se considera buena. Con lo que leíste en esta clase, ¿qué dos datos faltan para saber si alcanza en un caso dado?
 
 Podés saltear las curvas ROC. Si la página no abre, contestá 1 y 3 y seguí: el resto de la práctica no la necesita.
@@ -74,7 +74,7 @@ En la prueba, la mitad eran estafas. En la casilla llegan **10 estafas de cada 1
 
 1. Pensá en 1000 mensajes de la casilla. ¿Cuántas son estafas y cuántos, legítimos? ¿A cuántos representa cada estafa de la prueba, y a cuántos cada legítimo?
 2. Calculá el costo cada 1000 mensajes con 30, 50 y 70. Elegí.
-3. Revisá si entre todos los umbrales hay uno mejor. Empezá con umbral 6, que avisa por los 20 mensajes. Después subí al puntaje siguiente de tu lista. Si el mensaje que dejaste atrás era legítimo, el costo baja; si era una estafa, sube. ¿Cuánto, en cada caso? Si dejás atrás dos mensajes con el mismo puntaje, sumá los dos cambios. Terminá en 98, que no avisa nunca.
+3. Revisá si entre todos los umbrales hay uno mejor. Empezá con umbral 6, que avisa por los 20 mensajes, y calculá su costo cada 1000. Después subí al puntaje siguiente de tu lista. Si el mensaje que dejaste atrás era legítimo, el costo baja; si era una estafa, sube. ¿Cuánto, en cada caso? Si dejás atrás dos mensajes con el mismo puntaje, sumá los dos cambios. Terminá en 98, que no avisa nunca.
 4. Control: al llegar a 30, 50 y 70 tenés que tener los costos del punto 2, y en 98, el costo de dejar pasar las 100 estafas. Si no coincide, revisá el último mensaje que dejaste atrás.
 5. En otra casilla llegan 2 estafas de cada 100 mensajes. Calculá el costo cada 1000 con 30, 50 y 70. ¿Cambia la elección?
 6. Escribí qué supone esta cuenta sobre los puntajes de los mensajes que llegan.

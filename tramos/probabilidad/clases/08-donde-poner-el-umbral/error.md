@@ -23,9 +23,9 @@ La tabla está bien. Con eso, una persona escribió un informe de ocho frases. *
 2. Con umbral 6 se escapa una sola compra con error de cobro, que es la que tiene 3 puntos.
 3. Al subir el umbral de 6 a 9 los falsos positivos bajan de 2 a 0 y los falsos negativos suben de 1 a 3.
 4. El umbral 6 es mejor que el 3 sin mirar los costos: suma 3 errores contra 5.
-5. En estas doce compras, con los costos dados, el umbral 3 cuesta 10 minutos y el 6 cuesta 19.
+5. En estas doce compras, con los costos dados, conviene el umbral 3: cuesta 10 minutos, contra 19 del 6 y 45 del 9.
 6. En 1000 compras del supermercado, cada compra con error de la prueba representa a 10 y cada una sin error, a 120.
 7. Con esa tasa base conviene el umbral 9, así que con el 9 se escapan menos errores de cobro que con el 6.
-8. Antes de usar el umbral elegido hay que probarlo con otras compras ya revisadas, porque salió de solo doce.
+8. Antes de usar el umbral elegido hay que compararlo con otros en compras nuevas ya revisadas, porque salió de solo doce.
 
 Para cada frase, escribí si la aceptás y por qué. En las dos que tienen un error, señalá qué parte está mal, **qué número del caso lo muestra** y cómo la corregirías. Antes de abrir la solución, anotá cuál te hizo dudar más.

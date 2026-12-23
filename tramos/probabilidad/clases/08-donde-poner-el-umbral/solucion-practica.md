@@ -5,8 +5,8 @@ Todas las cuentas son exactas, salvo donde dice «cerca de».
 ## 1. Qué error preferís evitar
 
 1. **A:** evitar el falso positivo, que sería operar a alguien que no lo necesita. Empuja el umbral hacia arriba. **B:** evitar el falso negativo, que sería dejar sin aislar a alguien que contagia. Empuja el umbral hacia abajo.
-2. El artículo dice lo mismo con otras palabras: prueba muy específica para el primer caso y muy sensible para el segundo.
-3. Faltan **la tasa base** y **el costo de cada error**. Con una especificidad del 80 % hay aviso en 20 de cada 100 personas que no tienen lo que se busca. Si casi nadie lo tiene, esos 20 son la mayoría de los avisos. Si además cada aviso falso lleva a algo grave, no alcanza.
+2. Al subir el umbral crece la especificidad y baja la sensibilidad, o quedan igual: hay menos falsos positivos y más falsos negativos, o los mismos. Esa es la dirección para A; para B, es la contraria. El artículo lo dice con otras palabras: prueba muy específica para el primer caso y muy sensible para el segundo.
+3. Faltan **la tasa base** y **el costo de cada error**. Con una especificidad del 80 % hay aviso en 20 de cada 100 personas que no tienen lo que se busca. Si casi nadie lo tiene, esos 20 son la mayoría de los avisos. Si además cada aviso falso lleva a algo grave, no alcanza. Si anotaste la sensibilidad, también vale: sin ella no sabés cuántos casos se escapan. Igual hacen falta la tasa base y los costos para hacer la cuenta.
 
 Si en A pensaste también en el daño de no operar a quien lo necesita, tenés razón en que existe. El ejemplo supone que pesa menos; con otros costos, la elección cambia.
 
@@ -48,7 +48,7 @@ En los puntos 1 y 2, el ganador entre los tres gana también entre todos los umb
 | 70 | 0 | 5 × 10 = 50 | 50 × 40 = 2000 |
 
    Conviene el 50. En la prueba convenía el 30: con más mensajes legítimos, los avisos falsos pesan más.
-3. Dejar atrás un legítimo baja el costo 90 × 5 = 450. Dejar atrás una estafa lo sube 10 × 40 = 400.
+3. El umbral 6 avisa por los 20 mensajes: 10 falsos positivos y ningún falso negativo. Cuesta 10 × 90 × 5 = 4500. Dejar atrás un legítimo baja el costo 90 × 5 = 450. Dejar atrás una estafa lo sube 10 × 40 = 400.
 
 | Umbral | Costo | Umbral | Costo |
 |---|---|---|---|
@@ -71,7 +71,7 @@ En los puntos 1 y 2, el ganador entre los tres gana también entre todos los umb
 
 Con estos costos y estos 20 mensajes, el 30 gana si las estafas son más de 20 de cada 100. El 50 gana entre cerca de 7,7 y 20 de cada 100. El 70 gana por debajo de eso. No hacía falta encontrarlo.
 
-Elegir con 20 mensajes tiene un límite: el que ganó acá puede no ganar con los próximos. Hay que probarlo con otros mensajes ya clasificados.
+Elegir con 20 mensajes tiene un límite: el que ganó acá puede no ganar con los próximos. Hay que compararlo con otros umbrales en mensajes nuevos ya clasificados.
 
 ## 5. El hotel
 
@@ -89,7 +89,7 @@ Entre los tres, conviene el 3. Es verdad que las pérdidas son raras y que eso e
 
 > Entre los tres conviene el 3. Cada 1000 baños, el 7 evita casi todas las visitas de más, pero deja 24 pérdidas sin aviso: 14.640 minutos contra 3840 con el 3. El 5 cuesta 6240. Cambiaría al 5 si una pérdida sin aviso costara menos de 300 minutos, y no 600. Con el 3 habría 384 visitas de más cada 1000 baños: hay que ver si el equipo puede hacerlas o si deja de prestarle atención al aviso. La prueba tuvo solo 10 baños con pérdida y no sé qué pasa con otros umbrales.
 
-**No puede faltar:** el 3, los tres costos o al menos el del 3 y el del 7, un cambio que mueva la elección y un límite.
+**No puede faltar:** que con los costos dados gana el 3, los tres costos o al menos el del 3 y el del 7, un cambio que mueva la elección y un límite.
 
 **Otros cambios que valen:** que ir a mirar lleve más de 20 minutos, o que las pérdidas sean menos de cerca de 2 de cada 100 baños. Los dos hacen que el 5 le gane al 3. También vale elegir otro umbral si explicás un costo que falta en la tabla, como que nadie pueda hacer 384 visitas, y mostrás cómo cambia la cuenta.
 
