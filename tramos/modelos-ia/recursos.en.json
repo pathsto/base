@@ -1,0 +1,101 @@
+{
+  "original": "8d5c9fefc169",
+  "recursos": {
+    "slp3": {
+      "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
+      "por_que": "For classes 1, 2, 3, 4, 5, 9, 10, 11, 12 and 13. The chapters are free to download as PDF. Read only the section each class asks for: §1.2.2 (guessing what comes next), §2.4 (tokens), §§3.1–3.6 (counting pairs and measuring), §§5.2–5.4 (count vectors), §§6.1–6.2 (units and layers), §7.1 (attention), §7.6 (choosing the next token), §7.8 (counting parameters) and §§8.1–8.3 (from completing to answering). It is a draft: section numbers may change."
+    },
+    "google-lenguaje": {
+      "titulo": "Machine Learning Crash Course · Introduction to Large Language Models",
+      "por_que": "For classes 1 and 3. It shows what a language model is, a table of probabilities for completing a sentence and why a longer context runs out of examples."
+    },
+    "bpe": {
+      "titulo": "Neural Machine Translation of Rare Words with Subword Units (ACL 2016)",
+      "por_que": "For class 2. Section 3.2 explains how to merge the most frequent pair and includes a short program. Do the merges by hand first and then compare."
+    },
+    "minbpe": {
+      "titulo": "minbpe",
+      "por_que": "For class 2. The README shows a minimal example that trains, turns a text into tokens and puts it back together. Use it to check your program."
+    },
+    "tokens-idiomas": {
+      "titulo": "Language Model Tokenizers Introduce Unfairness Between Languages (NeurIPS 2023)",
+      "por_que": "For classes 2 and 12. The introduction shows that the same text can take up many more tokens in one language than in another. The figures are for the models measured in 2023."
+    },
+    "n-grama": {
+      "titulo": "N-gram (in Spanish)",
+      "por_que": "For class 3. The article is in Spanish. It reviews what a pair of consecutive items is and how it is used to predict the next one. In English, use §3.1 of Speech and Language Processing."
+    },
+    "python-random": {
+      "titulo": "random: pseudo-random numbers in Python",
+      "por_que": "For class 4. Look up `random.choices`, which draws with weights, and `random.seed`, which lets you repeat the same draw. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/random.html"
+    },
+    "softmax": {
+      "titulo": "Softmax function (in Spanish)",
+      "por_que": "For classes 4 and 7. The article is in Spanish. Look at the example with numbers and the part on temperature. It uses powers of another number (e, about 2.718) instead of 2; the procedure is the same. In English, use §3.1 of Dive into Deep Learning."
+    },
+    "google-descenso": {
+      "titulo": "Machine Learning Crash Course · Gradient descent",
+      "por_que": "For class 6. Read the list of steps and the error curves. You can skip the expandable part with derivatives: the class tries each side instead of using them."
+    },
+    "google-paso": {
+      "titulo": "Machine Learning Crash Course · Hyperparameters",
+      "por_que": "For class 6. The part on the learning rate uses curves to show what happens with a step that is too small or too large. There the step depends on the slope and can bounce; in the class version it stops."
+    },
+    "d2l-softmax": {
+      "titulo": "Dive into Deep Learning · Softmax Regression",
+      "por_que": "For class 7. Section 3.1 explains how to turn scores into probabilities and how to measure the error. It uses matrices and derivatives; following the idea is enough."
+    },
+    "google-sobreajuste": {
+      "titulo": "Machine Learning Crash Course · Overfitting",
+      "por_que": "For class 8. Compare the two error curves: the one for what the model saw and the one for what it did not see."
+    },
+    "sobreajuste": {
+      "titulo": "Overfitting (in Spanish)",
+      "por_que": "For class 8. The article is in Spanish. It reviews the difference between fitting the examples and working on new cases. In English, use the Google page on overfitting."
+    },
+    "d2l-cambio": {
+      "titulo": "Dive into Deep Learning · Environment and Distribution Shift",
+      "por_que": "For classes 8 and 15. The examples at the start of section 3.6 show models that measured well and failed when the data changed."
+    },
+    "coseno": {
+      "titulo": "Cosine similarity (in Spanish)",
+      "por_que": "For class 9. The article is in Spanish. Look up the formula and what a result close to 1 or to 0 means. In English, use §5.4 of Speech and Language Processing."
+    },
+    "d2l-atencion": {
+      "titulo": "Dive into Deep Learning · Queries, Keys, and Values",
+      "por_que": "For class 10. It presents attention as a dictionary lookup that returns a weighted average instead of a single value."
+    },
+    "contexto-largo": {
+      "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",
+      "por_que": "For class 12. Read the abstract and the introduction: in the models they tested, it mattered where in the text the fact was. It is a result from 2024 and may change."
+    },
+    "google-ajuste": {
+      "titulo": "Machine Learning Crash Course · Fine-tuning, distillation, and prompt engineering",
+      "por_que": "For class 13. The part on fine-tuning (training a model further with examples of a task) separates changing the parameters from changing the text it receives."
+    },
+    "instrucciones": {
+      "titulo": "Training language models to follow instructions with human feedback (2022)",
+      "por_que": "For class 13. Read the abstract and the introduction: what improved when training with people’s preferences and which errors remained."
+    },
+    "por-que-inventan": {
+      "titulo": "Why Language Models Hallucinate (2025)",
+      "por_que": "For class 14. Read the introduction: why a model fails on facts it saw only once and why an exam that takes no points off for errors rewards guessing. The proofs are optional."
+    },
+    "calibracion": {
+      "titulo": "On Calibration of Modern Neural Networks (ICML 2017)",
+      "por_que": "For class 14. The introduction compares how confident a model says it is with how often it is right. It measures models that classify images and texts."
+    },
+    "google-datos": {
+      "titulo": "Machine Learning Crash Course · Dividing the original dataset",
+      "por_que": "For classes 8 and 15. It shows how cases repeated between training and test inflate a result and why a test wears out when it is used many times."
+    },
+    "contaminacion": {
+      "titulo": "NLP Evaluation in trouble (Findings of EMNLP 2023)",
+      "por_que": "For class 15. Sections 1 to 4 separate the ways a model may have seen the test before taking it and how to detect that."
+    },
+    "fichas": {
+      "titulo": "Model Cards for Model Reporting (2019)",
+      "por_que": "For class 15 and the project. The introduction proposes giving each model a card that says what it is for and how it was measured across different groups."
+    }
+  }
+}

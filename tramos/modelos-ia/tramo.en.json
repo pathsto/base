@@ -1,0 +1,111 @@
+{
+  "original": "69e8f6c2511f",
+  "titulo": "How AI models work",
+  "saber_antes": [
+    "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
+    "Read a truth table, say whether a rule is a function and compare how the work grows when the data doubles.",
+    "You do not need to know probability, derivatives or matrices: whatever is used gets built here, starting from counting and dividing."
+  ],
+  "entender": [
+    "What a language model does with a text: it splits it into tokens (pieces of text), gives each possible continuation a probability and picks one.",
+    "How those numbers come from examples and why a model can be right very often on what it has already seen and fail on what is new.",
+    "Why it can write something false with complete fluency and how to measure how often it is wrong before trusting it."
+  ],
+  "construir": {
+    "que": "A very small language model in Python, with no libraries to install, trained on a text of your own or in the public domain, and its card: what it predicts, how it was measured and where it fails.",
+    "comprobar": "Compare the table the program learned with the one you get by counting the pairs in the same text: they should look alike. Then measure the error on a text the model did not see. A version measured on its own training text, or that skips the pairs it never saw, looks better than it is: check that your measurement catches it."
+  },
+  "objetivo": "Predict by hand what a small language model can write, train it with a short program, measure how wrong it is on a text it has not seen and explain where each error comes from.",
+  "contenidos": [
+    "Next-token prediction and tokenization",
+    "Counting, probabilities and choosing by drawing",
+    "Error, training and generalization",
+    "Vectors, attention and layers",
+    "Context window, parameters and cost",
+    "From completing text to answering requests",
+    "Made-up answers and confidence",
+    "Evaluation, repeated cases and model cards"
+  ],
+  "proyecto": "A very small language model in Python, with no libraries to install, trained on your machine on a text of your own or in the public domain. Submit the program, the text with its origin and license, and a card of one or two pages: what the model predicts, which part of the text it did not see, how wrong it is there compared with a simple baseline, three errors with their cause and what it is not good for. Publish everything in a repository with a verification report that details the evidence for each result and lets others repeat it. You do not need an account, a payment or a GPU (the card usually used to train large models). If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and the person who maintains the path.",
+  "evaluacion_sin_ia": "Without assistance, with paper and a calculator: predict the next token with a new table, work out the error on an unseen case and give the cause of a false answer. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision from the project, predict the effect of a change and check it. The oral exam includes questions from two stages already taken.",
+  "clases": {
+    "1": {
+      "titulo": "Guessing what comes next",
+      "practica": "Cover a text and guess what comes next word by word, writing down how many tries it took. Build by hand a table with a score for each option and separate the parts that are rules a person wrote from the parts that are numbers taken from examples."
+    },
+    "2": {
+      "titulo": "From text to tokens",
+      "practica": "Split a short text into tokens (the pieces of text a model works with) by merging by hand, over and over, the pair of neighboring pieces that repeats the most. Write the program that does it, check that joining the tokens gives back the original text and compare how many tokens the same sentence uses in two languages."
+    },
+    "3": {
+      "titulo": "Counting to predict",
+      "practica": "Count which token follows each one in a small text and turn the counts into proportions. Make the table by hand with twelve words, then with a short program, and check that every row adds up to 1."
+    },
+    "4": {
+      "titulo": "Choosing the next token",
+      "practica": "Generate a sentence with the table from class 3 and a given list of random numbers: first always with the most likely option and then by drawing. Recalculate one row by hand with temperature (the number that makes the draw more even or more concentrated) and predict which sentence changes."
+    },
+    "5": {
+      "titulo": "Measuring how wrong it is",
+      "practica": "Work out by hand the surprise of each real continuation: how many times 1 has to be halved to reach the probability the model gave to what actually came next. Average it over two tables to decide which one predicts better, and solve what to do with a pair that never appeared."
+    },
+    "6": {
+      "titulo": "Adjusting a number using the error",
+      "practica": "Adjust a single probability with small nudges: try a bit more and a bit less, and keep whatever lowers the average surprise. Do five steps by hand, continue with a program and compare a large step, which stops far away, with a small one, which takes longer. Check the end result against the counted proportion."
+    },
+    "7": {
+      "titulo": "Training the table of pairs",
+      "practica": "Turn any scores into probabilities with powers of 2 (scores 0, 1 and 2 give 1, 2 and 4, which are divided by 7). Use a program to train every score in the table of pairs, without counting, and check that it gets close to the counted table from class 3."
+    },
+    "8": {
+      "titulo": "Memorizing is not learning",
+      "practica": "Split a text into a part for training and another the model does not see. Measure the surprise on both while the context grows from one to three words, and point out where the model starts repeating instead of learning. Then try it on a text about another topic."
+    },
+    "9": {
+      "titulo": "Words as vectors",
+      "practica": "Represent each word with a vector (a list of numbers) that counts which words appear nearby. Work out by hand how alike three pairs are, check it with a program and find two words that are close but mean the opposite."
+    },
+    "10": {
+      "titulo": "Attention: what to look at in the context",
+      "practica": "Work out by hand the attention for a sentence of three tokens with vectors of two numbers: compare each token with the earlier ones, turn the similarities into weights that add up to 1 and average. Change a distant word and predict which result moves before running the program."
+    },
+    "11": {
+      "titulo": "Layers: combining signals",
+      "practica": "Build units that add up weighted inputs and switch on when they pass a limit. Get “and” and “or” with a single one, justify why a single one is not enough for “one or the other, but not both” and solve it with two layers. Draw the model’s full route, from tokens to probabilities, and count its parameters (the numbers adjusted during training)."
+    },
+    "12": {
+      "titulo": "The context window and its cost",
+      "practica": "Keep the token count of a five-turn conversation where each request resends everything before it, and point out what is left out when the context window (the most the model can look at in one go) fills up. Count how many pairs of tokens attention compares when the text doubles and work out how much memory a model’s parameters take up."
+    },
+    "13": {
+      "titulo": "From completing to answering",
+      "practica": "Write a conversation as the single text the model receives, with marks that show who is speaking. Retrain the pair model with question-and-answer examples, compare what it generates before and after, and show with a table of votes how choosing the answer people like most can reward a false one."
+    },
+    "14": {
+      "titulo": "Why it makes things up",
+      "practica": "Train the pair model only on true sentences and list every sentence it can generate until a false one turns up. Work out by hand when guessing pays off in an exam that takes no points off for errors and compare, in saved answers, how confident a model says it is with how often it is right."
+    },
+    "15": {
+      "titulo": "Measuring a model",
+      "practica": "Evaluate saved answers from two models against a simple baseline. Find which cases were already in the training text, redo the count without them and by group, and decide whether the difference holds with so few cases. Read a model’s card and note what it claims, with what evidence and on what date."
+    },
+    "16": {
+      "titulo": "Integrative review",
+      "practica": "Take a small model that is already trained and a new text, and follow one prediction from the tokens to the choice, doing the calculations by hand. Mix questions from the four units, diagnose three errors with their cause and rehearse the oral exam without help on another instance."
+    }
+  },
+  "desafios": {
+    "1": {
+      "titulo": "Build a model that counts and predict what it will write"
+    },
+    "2": {
+      "titulo": "Train a model and detect what it memorized"
+    },
+    "3": {
+      "titulo": "Follow a token through attention, layers and the context window"
+    },
+    "4": {
+      "titulo": "Diagnose why a model fails from its answers"
+    }
+  }
+}
