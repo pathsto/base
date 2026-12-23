@@ -53,6 +53,7 @@
     {
       "numero": 5,
       "titulo": "De la tasa base a la alarma",
+      "carpeta": "05-de-la-tasa-base-a-la-alarma",
       "practica": "Rehacer con personas contadas, sin fórmula, el ejemplo de los alcoholímetros de «Falacia de la frecuencia base» de Wikipedia. Repetir la tabla con una alarma de humo ficticia: predecir cuántos avisos son ciertos, calcularlo y volver a calcularlo con una tasa base diez veces menor."
     },
     {

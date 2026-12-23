@@ -1,0 +1,127 @@
+{
+  "id": "probabilidad/05",
+  "titulo": "De la tasa base a la alarma",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo Lógica y matemática discreta: contar una unión, una intersección y un complemento (clase 4), y saber que la recíproca de «si pasa A, pasa B» es otra afirmación (clase 2).",
+    "Calcular un porcentaje de una cantidad y pasar de una fracción a un porcentaje. No hace falta saber de probabilidad ni programar."
+  ],
+  "entender": [
+    "Por qué un detector que se equivoca poco puede dar más avisos falsos que ciertos.",
+    "Por qué el mismo detector da avisos más o menos creíbles según a quiénes se les aplique."
+  ],
+  "construir": {
+    "que": "Dos tablas de una misma alarma ficticia con distinta tasa base, y una nota corta que corrige una conclusión llevada de un grupo a otro.",
+    "comprobar": "Sumá cada fila y cada columna de tus tablas: tienen que dar su total. Probá el método con el ejemplo de los alcoholímetros de Wikipedia: es cierto cerca del 2 % de los avisos. Si te da 95 %, contaste entre las personas sobrias y no entre las que recibieron el aviso."
+  },
+  "objetivos": [
+    "Armar con personas contadas la tabla de cuatro casillas de un detector, a partir de la tasa base y de sus dos porcentajes.",
+    "Calcular qué parte de los avisos es cierta y distinguirla de cuánto reconoce el detector.",
+    "Predecir y comprobar cómo cambia ese resultado cuando cambia la tasa base.",
+    "Escribir qué supone la cuenta y qué no permite decidir sobre el uso del detector."
+  ],
+  "requiere": [],
+  "minutos": 211,
+  "bibliografia": [
+    {
+      "ref": "frecuencia-base",
+      "grupo": "base",
+      "para_que": "De acá sale el ejemplo de los alcoholímetros de la práctica y la idea de contar personas. Alcanza con «Ejemplo 1». Tiene edición en inglés."
+    },
+    {
+      "ref": "sensibilidad",
+      "grupo": "profundizar",
+      "para_que": "Los nombres técnicos de dos porcentajes de la clase: la sensibilidad es cuánto reconoce el detector, y la especificidad, con cuántos de los que no lo tienen se queda callado. Alcanza con «Definición». Tiene edición en inglés."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un mensaje del banco · 8 min",
+      "texto": "Caso ficticio. A una amiga le llega un mensaje de su banco: «Detectamos una compra que puede ser un fraude». En la página del banco dice que el sistema reconoce 99 de cada 100 compras fraudulentas y que solo se equivoca con 1 de cada 100 compras normales. Tu amiga dice: «Entonces hay un 99 % de seguridad de que me robaron». Sin buscar nada, escribí si coincidís y por qué. Anotá qué número pondrías vos y si te falta algún dato para calcularlo. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 6 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cuatro casillas para un aviso · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "El mismo detector, otra gente · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decidí sin ayuda · 10 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Contá los avisos · 95 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de los pedidos · 15 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md",
+      "pista": "Para cada porcentaje, buscá en la tabla el número por el que se dividió y fijate si es el grupo que nombra la frase."
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 20 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu respuesta al banco · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "original": "75e23fb4e87d",
+  "titulo": "From the base rate to the alarm",
+  "objetivos": [
+    "Build a detector’s four-box table by counting people, from the base rate and its two percentages.",
+    "Work out what part of the alerts are true and tell it apart from how much the detector catches.",
+    "Predict and check how that result changes when the base rate changes.",
+    "Write down what the calculation assumes and what it can’t decide about using the detector."
+  ],
+  "saber_antes": [
+    "From the Logic and discrete mathematics stage: counting a union, an intersection and a complement (class 4), and knowing that the converse of “if A happens, B happens” is a different statement (class 2).",
+    "Computing a percentage of a quantity and turning a fraction into a percentage. You don’t need to know probability or how to program."
+  ],
+  "entender": [
+    "Why a detector that rarely makes mistakes can give more false alerts than true ones.",
+    "Why the same detector gives more or less believable alerts depending on who it’s applied to."
+  ],
+  "construir": {
+    "que": "Two tables of the same fictional alarm with different base rates, and a short note that corrects a conclusion carried over from one group to another.",
+    "comprobar": "Add up each row and each column of your tables: they must match their totals. Try the method on Wikipedia’s breathalyzer example: about 2% of the alerts are true. If you get 95%, you counted within the sober people and not within those who got the alert."
+  },
+  "bibliografia": {
+    "frecuencia-base": {
+      "para_que": "The breathalyzer example in the practice and the idea of counting people come from here. “Example 2: Drunk drivers” is enough in the English edition; in the Spanish one it’s Example 1."
+    },
+    "sensibilidad": {
+      "para_que": "The technical names for two percentages in this class: sensitivity is how much the detector catches, and specificity, how many of those who don’t have it get no alert. The definitions are enough. In Spanish, with an English edition."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A message from the bank · 8 min",
+      "texto": "Fictional case. A friend gets a message from the bank: “We’ve detected a purchase that may be fraudulent.” The bank’s website says the system catches 99 out of every 100 fraudulent purchases and makes a mistake with only 1 out of every 100 normal ones. Your friend says: “So it’s 99% certain that I’ve been robbed.” Without looking anything up, write whether you agree and why. Write down what number you’d give and whether you’re missing any information to calculate it. Save it: you’ll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 6 min"
+    },
+    "lectura": {
+      "titulo": "Four boxes for an alert · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "The same detector, different people · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Decide without help · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Count the alerts · 95 min"
+    },
+    "error": {
+      "titulo": "The report on the orders · 15 min",
+      "pista": "For each percentage, find in the table the number it was divided by and check whether that’s the group the sentence names."
+    },
+    "final": {
+      "titulo": "New cases without help · 20 min"
+    },
+    "entrega": {
+      "titulo": "Your answer about the bank · 20 min"
+    }
+  }
+}

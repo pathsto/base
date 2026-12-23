@@ -1,0 +1,28 @@
+{
+  "original": "e492814193b5",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "At a fictional concert, a reader checks the tickets. It flags 90 out of every 100 duplicate tickets and, by mistake, 10 out of every 100 good ones. Out of every 1,000 people, 10 bring a duplicate ticket. The reader flags Ema, who went through like anyone else. Which is more likely?",
+      "opciones": [
+        "That Ema’s ticket is a duplicate",
+        "That Ema’s ticket is good",
+        "Both are equally likely"
+      ],
+      "explicacion": "Count 1,000 people. Of the 10 with a duplicate ticket, the reader flags 9. Of the 990 with a good ticket, it flags 99 by mistake. That’s 108 alerts and only 9 are true: 8%. If you chose the duplicate, you used the 90 out of every 100, which is counted within the duplicate tickets and not within the alerts."
+    },
+    "c1-2": {
+      "enunciado": "At the same fictional concert, Leo brings a duplicate ticket, the reader doesn’t flag it and Leo gets in. Which box does this go in?",
+      "opciones": [
+        "True negative",
+        "False positive",
+        "False negative"
+      ],
+      "explicacion": "First look at whether there was an alert: there wasn’t, so it’s negative. Then, at whether the reader was right: it wasn’t, because the ticket was a duplicate, so it’s false. A true negative would be a good ticket with no alert. A false positive would be a good ticket with an alert."
+    },
+    "c1-3": {
+      "enunciado": "In a fictional test with 500 people, a detector gave 40 alerts. 30 were true. In total, 50 people had what it was looking for. Write what 30 / 40 and 30 / 50 count, and which of the two matters to someone who has just received an alert.",
+      "respuesta_modelo": "30 / 40 = 75%: of the people with an alert, how many have it, P(has it | alert). 30 / 50 = 60%: of the people who have it, how many get an alert, P(alert | has it). The first one matters to someone who received an alert.",
+      "explicacion": "The 30 is the same: people who have it and received an alert. What changes is the group. Someone who received an alert is among the 40. The other 20 people who have it, 50 − 30, are false negatives. If you swapped the two fractions, look at the words right after “of the people”: they name the group you divide by."
+    }
+  }
+}

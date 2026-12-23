@@ -1,0 +1,46 @@
+{
+  "original": "fb2ab28d8dbf",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional bus company is testing a sensor that alerts when the driver is drowsy. It catches 80 out of every 100 trips with drowsiness and gives an alert by mistake on 5 out of every 100 trips without it. There is drowsiness on 2 out of every 100 trips. Over 1,000 trips, what part of the trips with an alert have drowsiness?",
+      "opciones": [
+        "16 out of 20",
+        "16 out of 65",
+        "65 out of 1,000"
+      ],
+      "explicacion": "There are 20 trips with drowsiness and the sensor alerts on 16. Of the 980 without it, it alerts by mistake on 49. That’s 16 + 49 = 65 trips with an alert, and 16 are true: 25%. 16 out of 20 is what the sensor catches, counted within the trips with drowsiness. 65 out of 1,000 says on what part of the trips it goes off. The 49 false alerts don’t tell you whether it’s worth using: you’d still have to compare the cost of an extra stop with the cost of a drowsy trip with no alert."
+    },
+    "final-2": {
+      "enunciado": "A fictional device looks for water leaks in homes. It gives an alert in 95 out of every 100 homes with a leak and in 5 out of every 100 without one. You want to know what part of its alerts are true in your city. Which of these pieces of information, on its own, is enough to complete the calculation?",
+      "opciones": [
+        "How many homes were checked in the city",
+        "How many alerts the device gave in the city",
+        "What part of the homes checked have a leak"
+      ],
+      "explicacion": "The base rate is missing. With it you can pick any total, build the table and work out the percentage. The number of homes checked doesn’t say how many have a leak. The number of alerts isn’t enough on its own either: 100 alerts among 200 homes and 100 alerts among 2,000 tell different stories."
+    },
+    "final-3": {
+      "enunciado": "Another fictional device is broken and never gives an alert. It was tested in 1,000 homes, 10 of them with a water leak. The brochure says: “It was right in 99% of homes.” What do you say about the brochure?",
+      "opciones": [
+        "The 99% is worked out correctly, and it didn’t find any of the 10 leaks",
+        "The 99% is worked out wrong, because a broken device can’t be right",
+        "The 99% is worked out correctly, and so it will find almost all leaks"
+      ],
+      "explicacion": "By never giving an alert, it’s right about the 990 homes with no leak: 990 out of 1,000 is 99%. The 10 with a leak are false negatives. When what you’re looking for is rare, the overall percentage of correct answers can be extremely high even if the device finds nothing. You have to look at the boxes separately: here, it catches 0 out of 10."
+    },
+    "final-4": {
+      "enunciado": "A fictional website that sells tickets uses a filter to detect automated accounts. It catches 90 out of every 100 and makes a mistake with 5 out of every 100 accounts that belong to people. On an ordinary day, 1 out of every 100 accounts is automated; on the day of a premiere, 10 out of every 100. Predict on which day an alert is more believable. Then work it out with 2,000 accounts per day. What information would show that your premiere calculation is wrong?",
+      "respuesta_modelo": "On the premiere day. Ordinary day: 18 true alerts and 99 false ones, 18 out of 117, 15%. Premiere: 180 true and 90 false, 180 out of 270, 67%. The calculation would be wrong if, when checking accounts by hand that day, the filter caught far fewer than 90 out of every 100, made many more mistakes, or the base rate were different.",
+      "explicacion": "The filter is the same. At the premiere there are ten times more automated accounts and almost the same number of people, so true alerts go up and false ones barely go down. If you predicted no difference, you looked only at the filter. The calculation assumes it catches the same proportion on both days. That may not be so, for example if a different kind of automated account shows up that day, and you check it by reviewing some of the accounts by hand. It’s enough for your answer to name one of those pieces of information."
+    },
+    "final-5": {
+      "enunciado": "A fictional detector of counterfeit bills always gives an alert when a bill is counterfeit: it never misses one. With good bills, it sometimes gives an alert by mistake. You run a bill through and there’s no alert. What can you conclude?",
+      "opciones": [
+        "That it’s good",
+        "That it’s probably good, but it may be a false negative",
+        "Nothing, because the base rate isn’t known"
+      ],
+      "explicacion": "If the bill were counterfeit, the detector would have given an alert. It didn’t, so the bill is good. That holds for any base rate, because the false negatives box is zero. The second option would be correct if the detector missed some. What you couldn’t conclude is the reverse: if there is an alert, the bill may be counterfeit or it may be a false positive, and there you do need the base rate. All of this rests on the detector really never missing one, as the question says."
+    }
+  }
+}
