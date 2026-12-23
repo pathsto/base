@@ -1,0 +1,74 @@
+{
+  "original": "0c3967f3c4ec",
+  "titulo": "The executive summary",
+  "saber_antes": [
+    "From class 3 of this stage: choosing the facts according to what the reader has to do, and keeping what happens, whom it affects and under what condition.",
+    "From class 4: writing a technical report with its question, material, steps, result and what it doesn’t show."
+  ],
+  "entender": [
+    "Why a text can summarize a report well and still be no use for deciding.",
+    "How to get from a finding to what changes for a specific place."
+  ],
+  "construir": {
+    "que": "An executive summary of a finding, with the pending decision, the impact, the evidence and what’s still unknown.",
+    "comprobar": "Give someone else only the summary and ask them what has to be decided, what happens if nothing is done, which fact it rests on and what isn’t known. Then find where each sentence comes from. Test it with one that sounds good, such as “the data is safe”: if it doesn’t come from the report, a fact about the place or your recommendation, it doesn’t belong."
+  },
+  "objetivos": [
+    "Tell a summary that announces what a report is about from one that tells what was found.",
+    "Write the impact of a finding using a fact about the place, without repeating the finding or saying more than it shows.",
+    "Choose the evidence and the missing fact according to whether they could change the decision, and check where each sentence comes from."
+  ],
+  "bibliografia": {
+    "resumenes": {
+      "para_que": "The source of the difference between a summary that describes and one that informs, and of the idea that the executive summary leaves out the method. It’s one of the readings in the practice."
+    },
+    "resumen": {
+      "para_que": "In the practice, compare how §10.3 defines the two kinds of summary. Link only: its license doesn’t allow commercial use."
+    },
+    "publicos": {
+      "para_que": "“Organize the information” recommends starting with the purpose and the most important point, and leaving background for the end."
+    },
+    "audiencia": {
+      "para_que": "In “Audience,” go back to the subtraction from class 4 and do it for whoever decides: what do they need to know in order to choose, and don’t know yet?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. For two weeks you wrote down every power cut at a party hall. There were five, always with the oven and the air conditioning on at the same time. There’s a birthday party on Saturday. Teresa decides how the hall is used and won’t read your notes. Write Teresa up to four sentences. Then mark which one says what has to be decided, and write down something you don’t know that could change the decision."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "Tell what you found · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "What changes for that place · 8 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Which evidence goes in and what’s still unknown · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "From your report to a decision · 175 min"
+    },
+    "error": {
+      "titulo": "The boxes that come back incomplete · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "One page for whoever decides · 20 min"
+    }
+  }
+}

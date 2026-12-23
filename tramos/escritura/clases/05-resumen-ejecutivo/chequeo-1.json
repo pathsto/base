@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. La presidenta de un club tiene que elegir hoy uno de tres presupuestos para arreglar la cancha, que se inunda. No va a abrir tu informe. ¿Qué frase le sirve más para elegir?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El informe compara los tres presupuestos por precio, plazo y materiales»",
+        "«Solo uno de los tres incluye el desagüe, que es lo que está fallando»",
+        "«Se midió el agua acumulada en seis puntos después de cada lluvia»"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera frase anuncia una comparación y no dice qué se encontró. La última cuenta cómo se midió, que le sirve a quien quiera repetirlo. La segunda trae el hallazgo que separa un presupuesto de los otros dos. Es común elegir la primera porque suena a resumen: preguntate si, después de leerla, la presidenta sabe algo nuevo sobre los presupuestos."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Tres frases hablan del mismo informe sobre pedidos demorados. ¿Cuál anuncia de qué trata, sin contar qué se encontró?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Se analizan las causas de demora en 340 pedidos de tres meses»",
+        "«Llegaron tarde 51 de los 340 pedidos que se revisaron»",
+        "«La mayoría de las demoras empezó en el depósito, no en el reparto»"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera tiene un número y una palabra prometedora, «causas». No dice ninguna causa ni cuántos pedidos llegaron tarde. La última no trae números y sí cuenta un hallazgo. Fijate en qué se sabe después de leer, no en si la frase suena precisa."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá el caso de las impresoras. Escribí de memoria las cinco partes del resumen para Elvira, con lo que decía cada una. ¿Por qué quedaron afuera los pasos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Decisión: renovar por un año la impresora B o devolverla, antes del 19 de junio. Hallazgo: en mayo hizo 9 de 212 trabajos. Impacto: se paga todos los meses por una máquina que se usó poco, y sin ella no hay reemplazo cuando falla la A. Evidencia: el registro de mayo y lo que pasó el día 12. Falta saber: cuánto se usó en diciembre. Los pasos quedaron afuera porque Elvira no los usa para elegir. El texto dice dónde están.",
+      "explicacion": "No importa si no recordaste las cifras exactas. Fijate si te faltó una parte entera. La que más se olvida es la última, porque deja ver un hueco del trabajo propio. Sin ella, Elvira creería que mayo representa todo el año."
+    }
+  ]
+}

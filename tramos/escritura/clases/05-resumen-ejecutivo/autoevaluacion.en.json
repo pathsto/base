@@ -1,0 +1,46 @@
+{
+  "original": "acf19bac2fb2",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. In a workshop, each person picks a report from a list and repeats the verification without knowing the result. You have to write the line that goes with one of those reports. Which one do you use?",
+      "opciones": [
+        "“Compares the noise at three street corners, by day and by night”",
+        "“The corner by the school is the noisiest, by day and by night”",
+        "“A noise check should be requested at the corner by the school”"
+      ],
+      "explicacion": "Here you need a descriptive summary: it helps people pick the report and doesn’t give away what has to be verified. The other two reveal the result, one directly and the other through the recommendation. The executive summary isn’t better in general. It’s useful when someone has to decide based on the finding."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. You checked a hiking group’s 10 flashlights and 3 don’t turn on. On Saturday 8 people are going out at night, each with a flashlight from those 10. Which sentence tells the impact?",
+      "opciones": [
+        "“It’s worrying: almost a third of the flashlights don’t turn on”",
+        "“Three flashlights are missing for Saturday’s outing”",
+        "“One flashlight is missing for Saturday’s outing”"
+      ],
+      "explicacion": "Seven turn on and 8 are needed: one is missing. “Three” copies the number from the finding without comparing it with what’s needed. The first is correct and says nothing about Saturday. The fact about the place can make the problem smaller, as it does here, or bigger. That’s why you have to work it out."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. Someone has to decide whether a workshop moves from Tuesdays to Saturdays without losing the people who already come. The summary says: “28 of the 40 people who answered the survey prefer Saturday.” You can add one more fact. Which one?",
+      "opciones": [
+        "The 28 people who prefer Saturday are 70% of the answers",
+        "Of the 12 people who come on Tuesdays, 9 can’t come on Saturdays",
+        "The survey was on paper and spent five days at the entrance"
+      ],
+      "explicacion": "The move has a condition: not losing the people who already come. The fact about the 9 people can turn the decision around. The 70% repeats the 28 of 40 in another form. How the survey was done goes in the report. The fact that supports the first idea is usually the easiest to pick: try the one that complicates it too."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Your summary says that 5 of 14 keys have no owner written down. Before you send it, someone else followed your report and got 7. Step 3 says: “Take out the ones that don’t belong.” Whoever decides whether to change the locks expects it today. What do you do?",
+      "opciones": [
+        "I say the number is under review and clarify step 3",
+        "I send the 5, because I know those keys better",
+        "I send “between 5 and 7,” so both results are included"
+      ],
+      "explicacion": "Step 3 lets people take out different keys, so the number isn’t known yet. The 5 may be right, but the report isn’t enough to reach it. “Between 5 and 7” looks careful and turns a confusing instruction into a result. If the summary rests on a report that can’t be repeated, the report gets fixed first, and whoever decides has to hear about the delay."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A music school gets inquiries through a form on its website. Pía compared the list the form keeps with the emails that arrived:\n\n“What is being verified: how many messages sent from October 1 to 14, 2026 didn’t reach the email inbox? Material: the form’s list and the inbox, copied on October 15. Result, on another sheet: 9 of 22. All 9 had an attachment. The other 13 had no attachment and all arrived. What it doesn’t show: why they didn’t arrive.”\n\nFacts about the place: on Monday, October 19, enrollment opens through that form, and to sign up people have to attach their proof of payment. Messages that don’t arrive stay in the form’s list, which nobody looks at today. Proof of payment can also be received at the office. The form has six fields and a blue background. Quique runs the school and has to decide by Friday the 16th at the latest how enrollment will work.\n\nWrite the executive summary for Quique, in up to eight sentences. Then write down one fact you left out and why, and one sentence that would sound good and that you can’t support.",
+      "respuesta_modelo": "“Quique, I need you to decide by Friday the 16th at the latest whether we open enrollment on Monday through the form or take proof of payment at the office. From October 1 to 14, 9 of the 22 messages sent didn’t reach the inbox. All 9 had an attachment; the 13 without one all arrived. To enroll, people have to attach their proof of payment: if the same thing keeps happening, enrollments won’t reach the inbox and nobody will notice. We don’t know why it happens. The messages stay in the form’s list, so we could also open it and check that list every day. I recommend taking proof of payment at the office until a test message with an attachment arrives properly. The details are in Pía’s report.” I left out the six fields: with a different number, the decision would be the same. I can’t support “the files are too large.”",
+      "explicacion": "Check four things. First, that the decision has options and a deadline. Second, that the attachment appears: “9 of 22” by itself suggests that fewer than half are lost, and in enrollment every message carries an attachment. Third, that you say the cause isn’t known. Fourth, that you didn’t write that enrollments are lost: they stay in the list. Recommending the form with a daily check also works, if the same facts are there. A single test message that arrives helps and doesn’t guarantee that all of them will."
+    }
+  }
+}

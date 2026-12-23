@@ -1,0 +1,137 @@
+{
+  "id": "escritura/05",
+  "titulo": "El resumen ejecutivo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 3 de este tramo: elegir los datos según lo que tiene que hacer quien lee y conservar qué pasa, a quién alcanza y en qué condición.",
+    "De la clase 4: escribir un informe técnico con su pregunta, su material, sus pasos, su resultado y lo que no demuestra."
+  ],
+  "entender": [
+    "Por qué un texto puede resumir bien un informe y no servir para decidir.",
+    "Cómo se pasa de un hallazgo a lo que cambia para un lugar concreto."
+  ],
+  "construir": {
+    "que": "Un resumen ejecutivo de un hallazgo, con la decisión pendiente, el impacto, la evidencia y lo que falta saber.",
+    "comprobar": "Dale solo el resumen a otra persona y preguntale qué hay que decidir, qué pasa si no se hace nada, en qué dato se apoya y qué no se sabe. Después buscá de dónde sale cada frase. Probá con una que suene bien, como «los datos están a salvo»: si no sale del informe, de un dato del lugar ni de tu recomendación, sobra."
+  },
+  "objetivos": [
+    "Distinguir un resumen que anuncia de qué trata un informe de uno que cuenta qué se encontró.",
+    "Escribir el impacto de un hallazgo a partir de un dato del lugar, sin repetir el hallazgo ni decir más de lo que muestra.",
+    "Elegir la evidencia y el dato que falta según si podrían cambiar la decisión, y comprobar de dónde sale cada frase."
+  ],
+  "requiere": [
+    "escritura/04"
+  ],
+  "minutos": 295,
+  "bibliografia": [
+    {
+      "ref": "resumenes",
+      "grupo": "base",
+      "para_que": "En inglés, con edición en español. De acá salen la diferencia entre el resumen que describe y el que informa, y la idea de que el ejecutivo deja afuera el método. Es una de las lecturas de la práctica."
+    },
+    {
+      "ref": "resumen",
+      "grupo": "base",
+      "para_que": "En inglés. En la práctica, compará cómo define §10.3 los dos tipos de resumen. Solo enlace: su licencia no permite el uso comercial."
+    },
+    {
+      "ref": "publicos",
+      "grupo": "base",
+      "para_que": "En inglés. «Organize the information» recomienda empezar por el propósito y lo más importante, y dejar el contexto para el final."
+    },
+    {
+      "ref": "audiencia",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En «Audience», volvé a la resta de la clase 4 y hacela para quien decide: ¿qué necesita saber para elegir y todavía no sabe?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Antes de leer, sin ayuda · 7 min",
+      "texto": "Situación ficticia. Durante dos semanas anotaste cada corte de luz de un salón de fiestas. Hubo cinco, siempre con el horno y el aire acondicionado encendidos juntos. El sábado hay un cumpleaños. Teresa decide cómo se usa el salón y no va a leer tus anotaciones. Escribile hasta cuatro frases. Después marcá cuál le dice qué tiene que decidir y anotá algo que vos no sabés y que podría cambiar su decisión.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Repaso de clases anteriores · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Contar lo que encontraste · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué cambia para ese lugar · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué evidencia va y qué falta saber · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De tu informe a una decisión · 175 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las cajas que vuelven incompletas · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una página para quien decide · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

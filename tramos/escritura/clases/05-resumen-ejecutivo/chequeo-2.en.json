@@ -1,0 +1,28 @@
+{
+  "original": "4c71b4ac3e49",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the summary you completed for Berta and write it out in full. Then mark which facts came from Ulises’s report and which came from the place.",
+      "respuesta_modelo": "“Berta, I need you to decide by May 29 at the latest whether we book another room for the taken days or rehearse fewer times. The hall is taken on three of the eight rehearsal Thursdays, according to the calendar copied on May 14. If we do nothing, we’re left with five rehearsals and without the last one before the concert. Booking all three days costs $24,000. We still don’t know whether the other group would change a date.” From the report: the three Thursdays out of eight, the date of the calendar and what’s still unknown. From the place: the deadline, the price and the fact that July 23 is the last rehearsal.",
+      "explicacion": "Other options work too, such as booking only July 23 for $8,000 or asking the other group to switch. If you wrote “we lose three rehearsals,” that’s correct and it misses what matters most: one of the three is the last one. If you wrote “we won’t be ready for the concert,” no fact supports that."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Finding: 2 of the 5 computers in a classroom take 10 minutes to start. Facts about the place: the class lasts 40 minutes, all five are used and they’re turned on when it begins. Which sentence tells the impact?",
+      "opciones": [
+        "“There’s a major problem: two of the five computers are very slow”",
+        "“With two computers this slow, the class can’t be held”",
+        "“At two of the five workstations, a quarter of the class is lost”"
+      ],
+      "explicacion": "Ten out of 40 minutes is a quarter. The third sentence joins the delay with the length of the class. The first repeats the finding and adds emphasis. The second says more than the facts show: three workstations work and the other two still have 30 minutes. Look for the fact about the place in your sentence; if it isn’t there, it’s still the finding."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A summary ends like this: “The course is short 12 pairs of headphones. A decision is needed.” The person who gets it replies: “What decision?” What do you add?",
+      "opciones": [
+        "That the situation is urgent and affects the whole course",
+        "Which options they have to choose between and by when",
+        "How the headphones were counted and in which cupboard"
+      ],
+      "explicacion": "The person already knows something needs solving. What’s missing is what they can do: for example, buy before Friday or split the course into two shifts. Saying it’s urgent hurries them without showing the options. How the headphones were counted goes in the technical report."
+    }
+  }
+}

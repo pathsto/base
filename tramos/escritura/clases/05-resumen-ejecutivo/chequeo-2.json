@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Recuperá el resumen que completaste para Berta y escribilo entero. Después marcá qué datos salieron del informe de Ulises y cuáles del lugar.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Berta, necesito que decidas a más tardar el 29 de mayo si reservamos otra sala para los días ocupados o ensayamos menos veces. El salón está ocupado en tres de los ocho jueves de ensayo, según el calendario copiado el 14 de mayo. Si no hacemos nada, nos quedamos con cinco ensayos y sin el último antes del concierto. Reservar los tres días cuesta $24.000. Falta saber si el otro grupo cambiaría alguna fecha». Del informe: los tres jueves de ocho, la fecha del calendario y lo que falta saber. Del lugar: el plazo, el precio y que el 23 de julio es el último ensayo.",
+      "explicacion": "También valen otras opciones, como reservar solo el 23 de julio por $8.000 o pedirle un cambio al otro grupo. Si escribiste «nos quedamos sin tres ensayos», es correcto y se pierde lo que más pesa: uno de los tres es el último. Si pusiste «no vamos a llegar al concierto», eso no sale de ningún dato."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Hallazgo: 2 de las 5 computadoras de un aula tardan 10 minutos en encender. Datos del lugar: la clase dura 40 minutos, se usan las cinco y se encienden al empezar. ¿Qué frase cuenta el impacto?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Hay un problema importante: dos de las cinco computadoras son muy lentas»",
+        "«Con dos computadoras así de lentas, la clase no se puede dar»",
+        "«En dos de los cinco puestos se pierde un cuarto de la clase»"
+      ],
+      "correcta": 2,
+      "explicacion": "Diez de 40 minutos es un cuarto. La tercera frase une la demora con lo que dura la clase. La primera repite el hallazgo y le agrega énfasis. La segunda dice más de lo que muestran los datos: hay tres puestos que funcionan y quedan 30 minutos en los otros dos. Buscá el dato del lugar en tu frase; si no está, todavía es el hallazgo."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un resumen termina así: «Faltan 12 pares de auriculares para el curso. Es necesario tomar una decisión». Quien lo recibe responde: «¿Qué decisión?». ¿Qué le agregás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que la situación es urgente y afecta a todo el curso",
+        "Entre qué opciones tiene que elegir y hasta cuándo",
+        "Cómo se contaron los auriculares y en qué armario"
+      ],
+      "correcta": 1,
+      "explicacion": "La persona ya sabe que hay algo que resolver. Le falta saber qué puede hacer: por ejemplo, comprar antes del viernes o armar dos turnos. Decir que es urgente la apura sin mostrarle las opciones. Cómo se contaron va en el informe técnico."
+    }
+  ]
+}
