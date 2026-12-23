@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Dos entregas ficticias comparten camión. Una falla en el 40 % de las mañanas y la otra, en el 25 %. No sabés cuántas veces fallan juntas. ¿Qué podés decir de «falla al menos una»?",
+      "opciones": [
+        "Que da 55 %",
+        "Que está entre 40 % y 55 %",
+        "Que está entre 40 % y 65 %",
+        "Que está entre 55 % y 65 %"
+      ],
+      "correcta": 2,
+      "explicacion": "Si todas las mañanas que falla la segunda también falla la primera, da 40 %. Si nunca coinciden, da 40 + 25 = 65 %. Sin saber cuánto coinciden, solo se puede dar ese rango. El 55 % sale de 1 − 0,6 × 0,75 y es correcto **si** son independientes, pero nadie lo dijo y comparten camión. Entre 40 % y 55 % da por hecho que, por compartir camión, fallan juntas al menos tanto como si fueran independientes. Entre 55 % y 65 % da por hecho que fallan juntas eso o menos. Los datos no dicen ninguna de las dos cosas. Esta es también la respuesta de «Decidí sin ayuda»."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Tres entregas ficticias comparten camión. El registro de 400 mañanas dice que en 300 no falló ninguna. ¿En qué porcentaje de esas mañanas falló al menos una?",
+      "opciones": [
+        "No se puede saber, porque no son independientes",
+        "El 25 %, porque el resto de las mañanas tuvo alguna falla",
+        "El 57,8 %, porque hay que multiplicar por las tres entregas"
+      ],
+      "correcta": 1,
+      "explicacion": "400 − 300 = 100 mañanas con al menos una falla, el 25 %. Restar del total no pide independencia: cada mañana tuvo alguna falla o no tuvo ninguna. La independencia haría falta para averiguar cuántas mañanas salen sin fallas **multiplicando**, y acá ese número ya está contado. El 57,8 % sale de 1 − 0,75 × 0,75 × 0,75, que toma el 75 % como si fuera el de cada entrega y no el de las tres juntas."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Alguien dice: «Las tres entregas van en camiones distintos, así que puedo multiplicar». ¿Qué está dando por hecho? Nombrá algo que podría hacerlas fallar juntas igual y qué dato pedirías.",
+      "respuesta_modelo": "Da por hecho que son independientes. Una tormenta, o una demora en el depósito, puede atrasar las tres. Pediría un registro que diga, para cada mañana, cuáles fallaron.",
+      "explicacion": "Camiones distintos sacan una causa común y pueden dejar otras: el clima, el depósito, un corte de calles, un error en la lista de direcciones. Multiplicar puede ser una aproximación razonable, pero hay que decir que es una suposición. Un total por entrega no alcanza para revisarla, porque no muestra cuántas veces coincidieron."
+    }
+  ]
+}

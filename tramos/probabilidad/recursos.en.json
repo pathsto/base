@@ -1,13 +1,49 @@
 {
-  "original": "ebff7cf46a8f",
+  "original": "e81d6d89bf15",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
       "por_que": "Classes 1, 3 and 4. In Spanish. Read relative frequency in §13.1.1, independence and conditional probabilities in §§13.3 to 13.5.2 and the addition rule in §13.5.3. The code is in R and can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
     },
+    "im-repetir": {
+      "titulo": "Grade 7, unit 8, lesson 4: estimating probabilities through repeated experiments (in Spanish)",
+      "por_que": "Class 1. In activity 4.2, a die is rolled 20 times and the frequency is written down after each roll. The summary says why a streak doesn't change the next roll. English edition: https://im.kendallhunt.com/MS/students/2/8/4/index.html"
+    },
+    "nws-lluvia": {
+      "titulo": "Precipitation Probability",
+      "por_que": "Class 1. A one-page document that says what amount counts as rain, where and in what period, and why a 40% is not about area or duration."
+    },
+    "aemet-lluvia": {
+      "titulo": "Forecast by municipality: help page (in Spanish)",
+      "por_que": "Class 1. Look for “Probabilidad de precipitación” (probability of precipitation): it counts any amount, unlike the U.S. service. Link only."
+    },
+    "puntuacion-brier": {
+      "titulo": "Brier score (Spanish edition)",
+      "por_que": "Class 1, further reading. The section on Murphy's decomposition groups the forecasts that share a percentage and compares them with what happened. The formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Brier_score"
+    },
+    "probabilidad-condicional": {
+      "titulo": "Conditional probability (Spanish edition)",
+      "por_que": "Class 3. In the example with two dice, follow how the total drops from 36 cases to 10 once you know the sum is no greater than 5. The formal definitions can be skipped. English edition: https://en.wikipedia.org/wiki/Conditional_probability"
+    },
+    "independencia-probabilidad": {
+      "titulo": "Independence, in probability (Spanish edition)",
+      "por_que": "Class 3. In the section on the reason for the definition, see why a fact that doesn't change the probability lets you multiply directly. The properties can be skipped. English edition: https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+    },
+    "sentencia-1968": {
+      "titulo": "Opinion of the California Supreme Court, March 11, 1968 (68 Cal.2d 319)",
+      "por_que": "Class 3. A real trial where probabilities were multiplied without data and without showing independence. Look for “product rule” and notes 14 and 15. It names the people in the case and describes their appearance in the language of the time. Link only."
+    },
     "im-casos": {
       "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",
       "por_que": "Class 2. In activity 8.2, compare the list, the table and the tree: all three must give the same cases. In 8.3, count the pairs of vegetables: lettuce and tomato is the same pair as tomato and lettuce. English edition: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
+    },
+    "espacio-muestral": {
+      "titulo": "Sample space (Spanish edition)",
+      "por_que": "Class 2. The example with two coins shows that heads then tails and tails then heads are two cases. The English edition adds two dice with 36 equally likely pairs: https://en.wikipedia.org/wiki/Sample_space"
+    },
+    "im-varios-pasos": {
+      "titulo": "Grade 7, unit 8, lesson 9: multi-step experiments (in Spanish)",
+      "por_que": "Class 2. In 9.4, two cards are drawn without putting the first one back. The summary says when dividing favorable cases by total cases is valid. English edition: https://im.kendallhunt.com/MS/students/2/8/9/index.html"
     },
     "cumpleanos": {
       "titulo": "Birthday problem (Spanish edition)",
@@ -40,6 +76,10 @@
     "sensibilidad": {
       "titulo": "Sensitivity and specificity (Spanish edition)",
       "por_que": "Class 8. The section on the cutoff point shows when one type of error is preferable to the other. Careful: the 80% it calls good does not fit every case; it depends on the base rate and the cost. It does not count errors at several thresholds: that calculation is our own development, based on class 7. The English edition does not say which error to prefer; its “Graphical illustration” shows what is lost and gained when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    "google-umbral": {
+      "titulo": "Thresholds and the confusion matrix (Spanish edition)",
+      "por_que": "Class 8. A spam filter and a control for moving the threshold and seeing how the errors change. It says why 0.5 does not work if one error costs more than the other or if one group is much larger, but it does not do the calculation. It alerts only if the score is above the threshold; the class also alerts on a tie. English edition: https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=en"
     },
     "irizarry-robustos": {
       "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",

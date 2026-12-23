@@ -1,5 +1,5 @@
 {
-  "original": "f31c419b966e",
+  "original": "582490ec9e8e",
   "titulo": "Probability and statistics",
   "saber_antes": [
     "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
@@ -50,7 +50,7 @@
     },
     "6": {
       "titulo": "A second test",
-      "practica": "Locate the prior and the posterior probability in Wikipedia's “Bayes' theorem”. Read in §11.3 of Poldrack's book how three alerts from the same machine change the probability, and mark where it takes them as independent. Update the table from class 5 with a second alert: first from a detector that fails for other reasons and then from the same detector repeated. Explain why multiplying is not allowed in the second case and redo the calculation with a lowest and a highest base rate."
+      "practica": "Locate the prior and the posterior probability in Wikipedia's “Bayes' theorem”. Read in §11.3 of Poldrack's book how three alerts from the same machine change the probability, and mark where it takes them as independent. Update a table like the ones in class 5 with a second alert: first from a detector that fails for other reasons and then from the same detector repeated. Explain why multiplying is not allowed in the second case and redo the calculation with a lowest and a highest base rate."
     },
     "7": {
       "titulo": "How much you expect to gain or lose",

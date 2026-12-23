@@ -1,0 +1,28 @@
+{
+  "original": "d36c509c29bd",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Two fair coins are flipped and neither influences the other. How often do you get one heads and one tails, no matter which coin shows which?",
+      "opciones": [
+        "1 time in 3",
+        "1 time in 2",
+        "1 time in 4"
+      ],
+      "explicacion": "There are four cases with the same weight: heads and heads, heads and tails, tails and heads, tails and tails. Two of the four have one of each: 2/4, or 1 in 2. If you chose 1 in 3, you counted “two heads, two tails or one of each” as if they carried the same weight, and the last one comes from two cases. If you chose 1 in 4, you counted only one of the two orders."
+    },
+    "c3-2": {
+      "enunciado": "The fair's sign says you win with 2, 3, 4, 10, 11 or 12 when adding two dice. If the dice are fair and one doesn't influence the other, what's the probability of winning? Write how many cells each sum contributes.",
+      "respuesta_modelo": "2, 3 and 4 contribute 1, 2 and 3 cells; 10, 11 and 12 contribute 3, 2 and 1. That's 12 of 36, or 1 in 3, about 33 out of 100.",
+      "explicacion": "The sign counted sums: 6 out of 11, about 55 out of 100. The 11 sums exist, but the winning ones are precisely those that come from fewer cells. The five losing ones, from 5 to 9, add up to 4 + 5 + 6 + 5 + 4 = 24. Check it: 12 + 24 = 36. Whether it's worth playing also depends on what it costs and what it pays, which the sign doesn't say."
+    },
+    "c3-3": {
+      "enunciado": "An alarm can be working or broken. What does that count of two cases let you claim about the probability that it's broken?",
+      "opciones": [
+        "That it's 1 in 2, because one of the two cases is “broken”",
+        "That it's less than 1 in 2, because alarms usually work",
+        "Nothing yet: a reason for the weight of each case, or a record, is missing"
+      ],
+      "explicacion": "Counting two cases doesn't tell you how much weight each one carries. With a fair die there's a reason, its faces are alike; with “working or broken” there isn't. It may be true that it's less than 1 in 2, but that doesn't come from the count: it comes from what you already know or assume about alarms. To claim it you'd need data, such as a record of inspections."
+    }
+  }
+}

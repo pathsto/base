@@ -1,0 +1,24 @@
+{
+  "original": "3ce2e38d7ad5",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "A system was tested with half the cases with a fault and half without. On the street, 4 out of every 100 have a fault. When you reweight, what is assumed to stay the same?",
+      "opciones": [
+        "Out of every 100 alerts, how many are true",
+        "Out of every 100 cases, how many false alerts there are",
+        "Out of every 100 cases with a fault, how many get an alert"
+      ],
+      "explicacion": "Reweighting changes how many cases there are in each group. What you leave alone is what happens within each group: P(alert | fault) and P(alert | no fault). The other two mix both groups, so they change with the base rate. With more cases without a fault there are more false alerts per 100 cases, and a smaller share of the alerts is true."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. An alert was tested with 5 delayed deliveries and 10 on time. There was 1 false negative and there were 3 false positives. In reality, 10 out of every 100 deliveries are delayed. How many false negatives and how many false positives do you expect per 100 deliveries?",
+      "respuesta_modelo": "2 false negatives and 27 false positives. Each delayed delivery in the test stands for 10 ÷ 5 = 2, and each one on time, for 90 ÷ 10 = 9.",
+      "explicacion": "False negatives are delayed deliveries, so they count as 2 each: 1 × 2 = 2. False positives are deliveries on time: 3 × 9 = 27. The most likely mistake is to swap them, because “false positive” sounds as if the case had the problem. It assumes that scores are spread out in reality as in the test."
+    },
+    "c3-3": {
+      "enunciado": "The bikes from the reading, with 4 faults out of every 100, 1 hour per false positive and 20 hours per false negative. Per 100 bikes, threshold 4 gives 48 false positives and no false negatives; threshold 6, 16 and 1; threshold 9, none and 3. Which threshold did you choose and with what costs?",
+      "respuesta_modelo": "Threshold 6. Threshold 4 costs 48 hours, 6 costs 16 + 20 = 36 and 9 costs 3 × 20 = 60.",
+      "explicacion": "With 3 hours per fault, 9 was best. With 20, missing three faults is too expensive. If you chose 4 because faults became very expensive, the direction is right, but the calculation was missing: 48 unnecessary trips to the workshop weigh more than one fault on the street. Threshold 6 also wins among all ten thresholds."
+    }
+  }
+}

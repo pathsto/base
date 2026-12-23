@@ -1,0 +1,52 @@
+{
+  "original": "4d2823ed7307",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional survey of 300 people: 200 are under 40 and 50 use a recipe app. Of those 50, 40 are under 40. A headline says: “8 in 10 people under 40 use the app.” What share of the people under 40 use it?",
+      "opciones": [
+        "80%, as the headline says",
+        "20%, because it’s 40 out of 200",
+        "13.3%, because it’s 40 out of 300"
+      ],
+      "explicacion": "The headline turned the sentence around. What the data show is that 8 in 10 **app users** are under 40 (40/50). Of the people under 40, who are 200, 40 use it: 20%. The 13.3% is the probability of both things at once, with the whole survey as the total. To avoid the trap, find out who the sentence is about and put that group at the bottom."
+    },
+    "final-2": {
+      "enunciado": "A fictional box inspection: 10% have a crooked label and 20% have loose tape. Of those with a crooked label, 60% also have loose tape. What share of all the boxes has both faults?",
+      "opciones": [
+        "6%",
+        "2%",
+        "12%",
+        "30%"
+      ],
+      "explicacion": "The 60% was counted among the boxes with a crooked label, so it goes with the 10%: 0.10 × 0.60 = 0.06. Of every 1,000 boxes, 100 have a crooked label and 60 of those have loose tape. The 2% multiplies 0.10 × 0.20 and assumes independence, which doesn’t hold here: loose tape goes from 20% to 60%. The 12% pairs the 60% with the 20%, which isn’t its given fact. The 30% adds instead of looking for the boxes with both."
+    },
+    "final-3": {
+      "enunciado": "A fictional company has 40 vehicles: 25 electric ones and 10 vans. **All** the vans are electric. You pick a vehicle at random. What are P(electric | van) and P(van | electric), in that order?",
+      "opciones": [
+        "100% and 100%",
+        "62.5% and 25%",
+        "100% and 40%"
+      ],
+      "explicacion": "“All the vans are electric” is an inclusion: every van is in the group of electric vehicles. Among the 10 vans, all 10 are electric: 100%. The other way around, among the 25 electric vehicles there are 10 vans: 40%. Choosing 100% for both means reading the converse, “all the electric vehicles are vans,” which nobody said. 62.5% (25/40) and 25% (10/40) are the probabilities without any given fact."
+    },
+    "final-4": {
+      "enunciado": "A fictional cinema recorded its screenings: 35% sold out, and so did 35% of the subtitled ones. 20% of the screenings are subtitled. What share of all the screenings is subtitled and sold out? Could you multiply 20% by 35% if you’d been given only the overall 35%? Explain why.",
+      "respuesta_modelo": "7%: 0.20 × 0.35. The calculation works because I know that 35% of the subtitled ones sold out too. With only the overall 35%, I’d have to assume that being subtitled changes nothing, and I’d have no way to show it.",
+      "explicacion": "Here both multiplications give the same number, and what matters is what allows you to do each one. With the conditional, the result comes from the data. With the overall 35%, it would come from an assumption that could have been false. Since the 35% is the same with and without the fact, in this record the two things are independent. If you answered “7%” without saying which of the two 35% figures you used, you’re missing that part."
+    },
+    "final-5": {
+      "enunciado": "In a fictional neighborhood, 50 out of 100 people have a dog and 50 out of 100 have a yard. Someone concludes: “25 out of 100 have both.” Build two tables of 100 people with those same totals: one where it’s true and one where it isn’t. What would you ask the neighborhood to decide?",
+      "respuesta_modelo": "True: 25 with both, 25 dog only, 25 yard only, 25 neither. False: 40 with both, 10 dog only, 10 yard only, 40 neither. I’d ask how many of the people with a yard have a dog.",
+      "explicacion": "The totals on the outside aren’t enough to fill in the cells on the inside. In the second table, any number from 0 to 50 other than 25 works, as long as the rows and columns add up to 50. The calculation 50% × 50% picks just one of all those tables, the independent one. It also works to ask how many people with a dog have a yard, or how many have both. Asking again how many have a dog doesn’t help: you already know that."
+    },
+    "final-6": {
+      "enunciado": "In a fictional school, 36 of the 60 people who live nearby walk there. Overall, 20% of the school walks. Another school, in another city, wants to know how many of its 90 people who live nearby walk. What do you tell them?",
+      "opciones": [
+        "To count them: those numbers describe other people and another city",
+        "That it’s 54, because the 60% holds even if the total changes",
+        "That it’s 18, because the overall 20% is safer than the 60%"
+      ],
+      "explicacion": "The 60% came from counting 60 people in one place. To use it somewhere else you need a reason to believe they’re alike, and here there is none: distances, streets or weather may differ. 54 is the right arithmetic (0.60 × 90) on an assumption nobody showed; you can say “if it were the same as there, it would be 54,” with the “if” up front. 18 adds another problem: it uses the percentage for the whole school for a group that lives nearby."
+    }
+  }
+}

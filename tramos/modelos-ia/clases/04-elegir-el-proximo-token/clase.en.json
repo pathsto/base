@@ -1,0 +1,80 @@
+{
+  "original": "24cc9fe8524f",
+  "titulo": "Choosing the next token",
+  "saber_antes": [
+    "From programming class 12, follow a `for` and a `while` and count with a dictionary.",
+    "From programming class 13, say what a function receives and what it returns.",
+    "From logic class 6, say whether a rule gives each input a single output.",
+    "You do not need to have done any other class in this stage: the table is given and how to read it is explained. You do not need to know probability either."
+  ],
+  "entender": [
+    "Why giving proportions and choosing a token are two separate steps.",
+    "Why always choosing the most likely option can keep going round in circles and what changes when you draw.",
+    "What temperature does to a row and why lowering it does not make an answer more true.",
+    "What a seed repeats and what it does not improve."
+  ],
+  "construir": {
+    "que": "A Python program that generates sentences from a table of pairs, a list of numbers and a temperature.",
+    "comprobar": "Compare its sentences with the six you made by hand. With list B and temperature 1, “the rain wets the cat sleeps and watches” has to come out, cut by the limit. A version that uses `<=` at the boundary gives “the rain”, and one that does not divide again fails with list A and temperature 2."
+  },
+  "objetivos": [
+    "Generate a sentence by hand with the most-likely rule and point out whether it ends or goes round in circles.",
+    "Draw tokens with a given list of numbers, applying the boundary rule.",
+    "Recalculate a row with temperature 1/2 and 2, and predict which sentence changes.",
+    "Complete a program that repeats the draw with a seed and check it against the calculations done by hand.",
+    "Reject or set conditions on a report that takes the seed or the temperature as proof of being right."
+  ],
+  "bibliografia": {
+    "slp3": {
+      "para_que": "After the final check, read §7.6 up to the end of §7.6.3 and look at its figure with different temperatures. Which rows in the practice look like those columns? §3.4 has the draw with intervals from the second reading."
+    },
+    "python-random": {
+      "para_que": "Read “Notes on Reproducibility”. Look for the two things Python promises will not change between versions. The class uses `random()` and not `choices` because of that promise. English edition: https://docs.python.org/3.14/library/random.html"
+    },
+    "softmax": {
+      "para_que": "The link opens the Spanish article. In English, read the section “Reinforcement learning” in https://en.wikipedia.org/wiki/Softmax_function. There, actions are chosen instead of tokens. Compare what it says about a very high and a very low temperature with your rows."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A hundred sentences and one word (5 min)",
+      "texto": "Fictional case. A program read a short text and counted which word came after “the”: “cat” 5 times, “window” 3 times and “rain” 2 times. Now it has to write a hundred sentences that start with “the”. Is it better always to put the same word after “the” or to keep changing it? What rule would you use to choose it? Write down what is gained and what is lost with your rule. If tomorrow someone wants to get exactly the same hundred sentences, what would you need to have kept? Write what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A loop, some turns and a museum (6 min)"
+    },
+    "apertura": {
+      "titulo": "Ten slips in a cup (8 min)"
+    },
+    "lectura": {
+      "titulo": "Always the most likely one (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Ties and circles (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "Drawing according to the proportions (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Who owns the boundary (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "More even or more concentrated (12 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What temperature moves (8 min)"
+    },
+    "practica": {
+      "titulo": "From the table to the sentence (130 min)"
+    },
+    "error": {
+      "titulo": "Notes on a harbor table (20 min)"
+    },
+    "final": {
+      "titulo": "Five new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "The choice you defend (20 min)"
+    }
+  }
+}

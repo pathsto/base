@@ -1,0 +1,43 @@
+{
+  "original": "f686e20402f3",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "In a fictional survey, 40% read news on their phone, 35% listen to the radio and 15% do both. What percentage does neither?",
+      "opciones": [
+        "25%",
+        "40%",
+        "60%"
+      ],
+      "explicacion": "At least one of the two: 40 + 35 − 15 = 60%. Neither: 100 − 60 = 40%. The 25% comes from subtracting 75 from 100 without correcting for the people counted twice. The 60% is the answer to “at least one”: the last step is missing."
+    },
+    "final-2": {
+      "enunciado": "A fictional player scores 75% of her penalty kicks. She's going to take four. Assume they're independent. What's the probability that she misses at least one?",
+      "opciones": [
+        "68.4%",
+        "100%",
+        "42.2%"
+      ],
+      "explicacion": "She scores all four with probability 0.75 × 0.75 × 0.75 × 0.75 = 0.316. She misses at least one: 1 − 0.316 = 0.684, 68.4%. The 100% comes from adding 25% four times, and it isn't certain that she'll miss: about 32 out of every 100 times she scores them all. The 42.2% is that she misses exactly one. Independence is an assumption: tiredness or nerves can change the next shot."
+    },
+    "final-3": {
+      "enunciado": "A fictional supermarket has five checkouts. According to its record, during 60% of the hours all of them were working. The manager writes: “During 40% of the hours none was working.” Correct the sentence and explain what was negated wrongly.",
+      "respuesta_modelo": "“During 40% of the hours at least one checkout wasn't working.” The complement of “all were working” is “at least one wasn't working,” not “none was working.”",
+      "explicacion": "Negating “all work” gives “some don't work,” as seen in Logic with quantifiers. That 40% includes the hours with one checkout down and also the hours with two, three, four or all five. The data don't say how they're split. There was no need to assume independence, because the 60% was counted."
+    },
+    "final-4": {
+      "enunciado": "Two fictional flights leave from the same airport. Each one is canceled on 10% of the days. When the first is canceled, the second is also canceled 6 out of every 10 times. What's the probability that at least one is canceled?",
+      "opciones": [
+        "19%",
+        "20%",
+        "6%",
+        "14%"
+      ],
+      "explicacion": "Knowing that the first was canceled raises the probability of the second from 10% to 60%: they aren't independent. Both are canceled on 60% of that 10%, that is, on 6% of the days. At least one: 10 + 10 − 6 = 14%. The 19% comes from 1 − 0.9 × 0.9, which assumes independence. The 20% is the sum without subtracting. The 6% is that both are canceled."
+    },
+    "final-5": {
+      "enunciado": "A fictional forecast gives a 30% probability of rain for Saturday and 70% for Sunday. Someone concludes: “They add up to 100%, so it's certain to rain over the weekend.” What are they assuming? Between which values can the probability of rain on at least one day be? What is it if the days are independent?",
+      "respuesta_modelo": "They assume that it never rains on both days. Without that information, it can be between 70% and 100%. If the days are independent, 1 − 0.7 × 0.3 = 79%.",
+      "explicacion": "Adding without subtracting holds only if it can't rain on both days. If every time it rains on Saturday it also rains on Sunday, at least one day gives 70%. If they never coincide, it gives 100%. With independence, it rains on neither with probability 0.7 × 0.3 = 0.21, and on at least one, 0.79. The sentence isn't impossible, but nothing in the forecast supports it. If you answered only 79%, you didn't say that it assumes independence."
+    }
+  }
+}

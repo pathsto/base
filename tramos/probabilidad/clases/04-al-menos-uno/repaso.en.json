@@ -1,0 +1,24 @@
+{
+  "original": "537a6ff43e04",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional book club. 18 people read the novel and 15, the short stories. Altogether they're 26 different people. How many read both? How do you know?",
+      "respuesta_modelo": "7. Adding 18 + 15 gives 33, which is 7 more than the 26 people there are. Those 7 were counted twice.",
+      "explicacion": "18 + 15 = 33, and there are only 26 people. The 7 extra are the ones who went on both lists. It's the union count from Logic: |A ∪ B| = |A| + |B| − |A ∩ B|. If you put 3, you subtracted 18 − 15, and that subtraction doesn't say how many are repeated."
+    },
+    "rep-2": {
+      "enunciado": "Fictional plant nursery. Someone says: “All the pots have a label.” It's false. What is certain to be the case?",
+      "opciones": [
+        "No pot has a label",
+        "At least one pot doesn't have a label",
+        "Exactly one pot doesn't have a label"
+      ],
+      "explicacion": "For “all have one” to be false, a single pot without a label is enough. There may be one, several or none with a label: all three situations make it false. “No pot has a label” is one of those situations, not the only one. “Exactly one” also says more than you know."
+    },
+    "rep-3": {
+      "enunciado": "Fictional warehouse with 800 boxes. 20% leave in the morning. Of those that leave in the morning, 25% are fragile. What percentage of the 800 leaves in the morning and is fragile? Show the amounts.",
+      "respuesta_modelo": "5%. 20% of 800 is 160 boxes, and 25% of 160 is 40. 40 out of 800 is 5%.",
+      "explicacion": "The 25% is taken on the 160 that leave in the morning, not on the 800. With numbers from 0 to 1 it's 0.20 × 0.25 = 0.05. If you put 45%, you added two percentages computed on different totals. If you put 25%, you forgot that it's only about one part."
+    }
+  }
+}

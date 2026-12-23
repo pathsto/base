@@ -23,6 +23,7 @@
     "Explicar por qué más respuestas juntadas del mismo modo no corrigen el sesgo.",
     "Sortear 10 nombres de una lista y comparar el sorteo con tomar los 10 primeros."
   ],
+  "requiere": [],
   "minutos": 242,
   "bibliografia": [
     {

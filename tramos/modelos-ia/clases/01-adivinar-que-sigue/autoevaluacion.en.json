@@ -1,0 +1,38 @@
+{
+  "original": "f37e908b0ad6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Two tables were built by counting, each one with ten sentences. For “Once upon a” it gave: time 9, hill 1. For “I like the” it gave: beach 3, movies 3, sea 2, park 2. In each group of ten, in how many sentences was the continuation **not** “time” and in how many was it **not** “beach”?",
+      "opciones": [
+        "1 and 7",
+        "9 and 3",
+        "1 and 3"
+      ],
+      "explicacion": "1 and 7. Out of ten sentences, 9 went on with “time”, so in 1 something else followed. With “beach” 3 went on, and in 7 another one followed. Answering 9 and 3 is counting the times it did. Answering 1 and 3 is subtracting in the first table and forgetting to in the second. “Beach” is first, and even so in most of those sentences another word followed. Being first does not mean following almost always."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A program completes “The museum opens at ___”. You are told that it only counts examples, one point for each, and that it suggests the option with the highest score. It has 20 examples and suggests “ten”. They add 30 that say “nine”, it builds the table again and it still suggests “ten”. Do you believe it? Do the calculation, name two possible explanations and say what you would look at to tell them apart.",
+      "respuesta_modelo": "I do not believe it. “Ten” can have 20 points at most and “nine” has at least 30. If it only counted the 50, it would suggest “nine”. There may be a rule that raises “ten” or lowers “nine”, or it may not have read the new examples. I would look at the score of “nine” and of “ten”, and I would add examples of a third option: if that does not move either, most likely it is not reading them.",
+      "explicacion": "I do not believe it. “Ten” can have 20 points at most and “nine” has at least 30. If it only counted the 50, it would suggest “nine”. There may be a rule that raises “ten” or lowers “nine”, or it may not have read the new examples. I would look at the score of “nine” and of “ten”, and I would add examples of a third option: if that does not move either, most likely it is not reading them. If that one does move, the explanation of the rule gains strength. What we saw rules out “it only counts these 50 examples”. It does not prove there is a rule: to claim that, the second test is missing. Saying straight away “there is a rule” is the most common leap."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A library completes “I am looking for a book about ___” with a calculation over 40 requests: one point per request and no other rule. It gives: cooking 14, travel 9, poetry 0. Which of these things was set directly by a person?",
+      "opciones": [
+        "That “cooking” ends up above “travel”",
+        "That an old request is worth the same as a new one",
+        "That “poetry” has 0, without a single request for it"
+      ],
+      "explicacion": "That an old request is worth the same as a new one. It was decided by whoever chose the calculation: they could have given more points to the recent ones. That “cooking” beats “travel” and that “poetry” has 0 are results: with other requests they would change without touching the program. Even if there is no rule about any particular topic, the way of counting is also a decision."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A restaurant completes “For dessert I want ___”. There is one rule: what is sold out is worth 0.\n\n```python\ndef score(examples, sold_out, option):\n    total = 0\n    if option == sold_out:\n        total = 0\n    for e in examples:\n        if e == option:\n            total = total + 1\n    return total\nprint(score([\"flan\", \"sorbet\", \"flan\"], \"flan\", \"flan\"))\n```\n\nThe flan is sold out. What should come out and what does come out? Why? Correct it and say which call you would use to check that you did not break the count.",
+      "respuesta_modelo": "0 should come out and `2` comes out. The rule sets `total` to 0 when it was already worth 0, and then the loop counts the two “flan”. The `if`, with its line, has to be moved after the loop and before the `return`. With “flan” sold out, `score([\"flan\", \"sorbet\", \"flan\"], \"flan\", \"sorbet\")` has to keep giving 1.",
+      "explicacion": "0 should come out and `2` comes out. The rule sets `total` to 0 when it was already worth 0, and then the loop counts the two “flan”. The `if`, with its line, has to be moved after the loop and before the `return`. With “flan” sold out, `score([\"flan\", \"sorbet\", \"flan\"], \"flan\", \"sorbet\")` has to keep giving 1. Changing line 4 to `return 0` also works: the call ends there and never gets to count. The rule was written, but it had no effect. That is why it is not enough to see that the `if` is there: you have to test an option that is sold out **and** has examples. With one that is sold out and has no examples it would give 0 anyway and the fault would not show. To check the count, another call also works if the option is not sold out and has examples: with “sorbet” sold out, “flan” has to give 2."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Use the same five options, movies, bank, dentist, doctor and club, for two contexts: “I’m going to the ___” and “I have a toothache. I’m going to the ___”. Give them scores from 0 to 10 and say what changed in the shape of the table. Where do your numbers come from? What would you do so that they come from examples?",
+      "respuesta_modelo": "“I’m going to the”: movies 6, bank 5, doctor 5, club 5, dentist 4. With the toothache: dentist 10, doctor 4, bank 1, movies 0, club 0. Before they were all close and now one is left at the top. I wrote the numbers, by feel. So that they come from examples I would gather real sentences that start like that and count how many go on with each option, separately for each context.",
+      "explicacion": "One possible example. “I’m going to the”: movies 6, bank 5, doctor 5, club 5, dentist 4. With the toothache: dentist 10, doctor 4, bank 1, movies 0, club 0. Before they were all close and now one is left at the top. I wrote the numbers, by feel. So that they come from examples I would gather real sentences that start like that and count how many go on with each option, separately for each context. Your numbers may be different. Check three things: that with the toothache the doubt goes down, that “dentist” goes up and that you said you put them down yourself, by feel. If you gather the examples of the two contexts in a single count, you lose exactly what the toothache adds."
+    }
+  }
+}

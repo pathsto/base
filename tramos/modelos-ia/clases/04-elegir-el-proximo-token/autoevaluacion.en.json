@@ -1,0 +1,34 @@
+{
+  "original": "4d3f37836797",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A program always writes the most likely option in the row and gets stuck repeating “very very very”. Someone raises the temperature to 2 and touches nothing else. What happens?",
+      "opciones": [
+        "It keeps repeating the same thing, because the order in each row does not change",
+        "It stops repeating, because the proportions end up more even",
+        "It is cut sooner, because `<end>` has a larger proportion than before"
+      ],
+      "explicacion": "It keeps repeating the same thing. The proportions do end up more even and `<end>`, if it is in the row, may go up. The other two options start from something true. But the rule looks only at which one is highest, and the root does not change the order. For temperature to show you have to draw. First ask which rule does the choosing and then what temperature does to it."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. In the reports on a river, `level` is followed by `rises` 16 times and `falls` 9. The number 0.60 comes up. Which token comes out with temperature 1/2, with 1 and with 2? Someone says: “With temperature 2, `falls` became the most likely one”. Are they right?",
+      "respuesta_modelo": "With 1/2 and with 1 `rises` comes out; with 2 `falls` does. With temperature 1 the proportions are 0.64 and 0.36. With 1/2 the squares, 0.4096 and 0.1296, add up to 0.5392 and you get 0.760 and 0.240. With 2 the roots, 0.8 and 0.6, add up to 1.4 and you get 0.571 and 0.429. They are not right: `falls` is still below `rises`.",
+      "explicacion": "With 1/2 and with 1 `rises` comes out; with 2 `falls` does. With temperature 1 the proportions are 0.64 and 0.36. With 1/2 the squares, 0.4096 and 0.1296, add up to 0.5392 and you get 0.760 and 0.240. With 2 the roots, 0.8 and 0.6, add up to 1.4 and you get 0.571 and 0.429. They are not right: `falls` is still below `rises`. `falls` came out because 0.60 ended up on the other side of the boundary, which went from 0.64 to 0.571. One result of a draw does not say which option was the most likely. If you got `rises` with temperature 2, check whether you divided again: 0.8 without dividing is also greater than 0.60."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A team tests a model with one question and 50 seeds, from 1 to 50. It answers correctly in 4. They publish: “With seed 37, which is one of the 4, the model is right. We are leaving it fixed for every question”. What would you tell them? Which number would you publish?",
+      "respuesta_modelo": "That seed 37 only repeats the numbers with which that question came out right. With another question, those numbers fall in other rows and there is no reason to expect a correct answer. I would publish 4 out of 50, with the question, the temperature and the seeds that were tried.",
+      "explicacion": "That seed 37 only repeats the numbers with which that question came out right. With another question, those numbers fall in other rows and there is no reason to expect a correct answer. I would publish 4 out of 50, with the question, the temperature and the seeds that were tried. Choosing the seed after looking at the answers is choosing the answer. The team did that, and they already knew which one was correct. Leaving a seed fixed lets another person repeat the test, and for that it is fine. 4 out of 50 does not say how it does with other questions either: it is about just one."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. This program has to give three random numbers. The first one for seed 3, rounded, is 0.238.\n\n```python\nimport random\ndef make_list(seed):\n    numbers = []\n    while len(numbers) < 3:\n        chance = random.Random(seed)\n        numbers.append(round(chance.random(), 3))\n    return numbers\nprint(make_list(3))\n```\n\n`len(numbers)` says how many elements the list has. What comes out? Which line would you move? In a table, `ha` is followed by `ha` 3 times and `<end>` once, and you draw with those three numbers starting from `ha`. Which sentence do you get?",
+      "respuesta_modelo": "`[0.238, 0.238, 0.238]` comes out. On each turn a new generator is built with the same seed, and it starts again with the first number. You have to move `chance = random.Random(seed)` before the `while`. With those three numbers “ha ha ha ha” comes out, because 0.238 is always less than 0.75.",
+      "explicacion": "`[0.238, 0.238, 0.238]` comes out. On each turn a new generator is built with the same seed, and it starts again with the first number. You have to move `chance = random.Random(seed)` before the `while`. With those three numbers “ha ha ha ha” comes out, because 0.238 is always less than 0.75. The most likely error is to expect three different numbers because the line is carried out three times. It is the same fault as setting a counter to 0 inside the loop: each turn erases the progress made. It does not show in a single draw. You uncover it by asking for two in a row. With the line in its place, 0.238, 0.544 and 0.37 come out."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A program draws until `<end>` comes out, with no limit: `while current != \"<end>\":`. Its table says that `very` is followed by `very` 2 times and `good` once, and that `good` is always followed by `<end>`. It starts at `very`. Someone says: “With the most-likely rule it would not end, but by drawing it is certain to end before 10 words”. Which part is true? What would you add?",
+      "respuesta_modelo": "The first one is true: `very` has 0.667 and would always win. The second is not. On each turn `very` can come out again, so no number of words is ensured. I would add a limit, for example counting the words and going on only if there are fewer than 10.",
+      "explicacion": "The first one is true: `very` has 0.667 and would always win. The second is not. On each turn `very` can come out again, so no number of words is ensured. I would add a limit, for example counting the words and going on only if there are fewer than 10. Most often it ends soon, and that is why the fault may not show in several tests. What happens almost always is not a guarantee. To make sure that a loop ends you need something that moves towards an end on each turn. Here the word counter provides that, not the draw. A sentence cut by the limit is best marked as cut."
+    }
+  }
+}
