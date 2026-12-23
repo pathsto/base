@@ -1,0 +1,28 @@
+{
+  "original": "2609309fc70c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the first 10 flips of a fair coin, 2 heads came up. You are going to flip it 10 more times. How many heads do you predict in those 10?",
+      "explicacion": "The coin keeps no score: in 10 new flips you predict about 5. Those who say 8 expect what was missing to be made up. Those who say 2 believe the streak goes on. With about 5 more, the total ends up near 7 out of 20: 35%, closer to half than the initial 20%, and nothing was made up.\n\nAdapted from [Grade 7, Unit 8, Lesson 4](https://im.kendallhunt.com/MS/students/2/8/4/index.html), by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The idea was reworked with our own case.",
+      "opciones": [
+        "About 8, to get back to half",
+        "About 5, as in any batch",
+        "About 2, because few are coming up"
+      ]
+    },
+    "c3-2": {
+      "enunciado": "Find what you wrote about the person who got a 1 or a 2 on 10 out of 20 rolls and says their die is loaded. What would you answer, and what would you ask for?",
+      "explicacion": "10 is more than the 6 or 7 predicted, but it isn't odd. Don't tell them “your die is fine” either: a slightly loaded die can also give 10. Deciding in advance how many rolls to make keeps them from stopping just when the result proves them right. If you suggested another way of gathering more rolls, that works too.",
+      "respuesta_modelo": "That 10 out of 20 is within what a fair die gives: more than 90 out of 100 batches give between 3 and 10, both ends included. It doesn't prove the die is loaded, or that it is fair. I would ask for another, longer batch, with the number of rolls decided before starting."
+    },
+    "c3-3": {
+      "enunciado": "Two people roll the same fair die. One makes 20 rolls and the other 200. Which one is more likely to end up with a frequency of 1 or 2 above 50%?",
+      "explicacion": "The prediction is 33% for both, but with 20 rolls the frequency strays much more. Going above 50% means getting 11 or more in 20, which happens in about 4 out of 100 batches. In 200 you would need more than 100, and that almost never happens. The die being the same doesn't make the two batches alike.",
+      "opciones": [
+        "The one with 20 rolls",
+        "The one with 200 rolls",
+        "Both the same"
+      ]
+    }
+  }
+}

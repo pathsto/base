@@ -1,0 +1,28 @@
+{
+  "original": "bb7b438146ae",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A club has 50 people. 20 swim, 15 row and 8 do both. How many do neither?",
+      "opciones": [
+        "15",
+        "23",
+        "7"
+      ],
+      "explicacion": "The people who swim or row are 20 + 15 − 8 = 27: you subtract 8 because those who do both are on both lists. Outside that union there are 50 − 27 = 23. If you got 15, you added 20 + 15 without subtracting. If you got 7, that’s the number of people who row but don’t swim. Try drawing the two circles and placing the 8 in the middle first. In this class those same regions will be the cells of a table."
+    },
+    "rep-2": {
+      "enunciado": "A fictional library rule that always holds: “If someone works here, they have a card.” Lucía has a card. What follows?",
+      "opciones": [
+        "That Lucía works at the library",
+        "That Lucía doesn’t work at the library",
+        "Neither that she works there nor that she doesn’t"
+      ],
+      "explicacion": "The rule goes from working to having a card. Reading it backwards is using the converse, which is a different claim: plenty of people who only borrow books may have a card too. It doesn’t follow that Lucía doesn’t work there either, because those who work there have one. The most common mistake is the first option. In this class you’ll see the same mix-up with percentages."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A sign says: “30% off… on 1 in 5 products.” The store has 400 products. How many are discounted? What total does your calculation use?",
+      "respuesta_modelo": "80 products. That’s 1/5 of 400, or 20%. The total is the store’s products.",
+      "explicacion": "The 30% is about the price: its total is what each product costs. The number of products comes from “1 in 5,” and its total is the 400. If you answered 120, you applied the 30% to the products. Two percentages in the same sentence can have different totals, and it’s worth writing down what each one is a percentage of before using it."
+    }
+  }
+}

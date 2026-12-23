@@ -1,0 +1,28 @@
+{
+  "original": "749253b22e70",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional club. 50 people go swimming, 40 wear glasses and 10 do both. Among those who wear glasses, what part goes swimming?",
+      "opciones": [
+        "20%",
+        "25%",
+        "11%"
+      ],
+      "explicacion": "The question asks about those who wear glasses, so the group is 40 people: 10 out of 40 is 25%. The 20% comes from 10 out of 50 and answers a different question: among those who go swimming, what part wears glasses. The 11% comes from dividing by 90, which adds the two groups and counts twice the 10 people who are in both. Before dividing, look in the question for the group you’re counting within."
+    },
+    "rep-2": {
+      "enunciado": "The same fictional club has 200 people. 50 go swimming, 40 wear glasses and 10 do both. How many go swimming and don’t wear glasses? How many do neither?",
+      "respuesta_modelo": "40 go swimming and don’t wear glasses. 120 do neither.",
+      "explicacion": "Swimming without glasses is a difference: 50 − 10 = 40. For “neither,” first count the union: 50 + 40 − 10 = 80. The rest is the complement: 200 − 80 = 120. If you got 110, you added 50 + 40 and counted twice the 10 people who do both."
+    },
+    "rep-3": {
+      "enunciado": "Fictional office rule: “If the printer is out of paper, the red light goes on.” The red light is on. What can you conclude from the rule alone?",
+      "opciones": [
+        "That it’s out of paper",
+        "That it isn’t out of paper",
+        "That it may or may not be out of paper"
+      ],
+      "explicacion": "The rule says what happens when there’s no paper. It doesn’t say that’s the only reason for the light to go on: it could also go on because a sheet got jammed. Going from “red light” to “out of paper” uses the converse, which is a different statement. If the light were off, you could conclude that there is paper."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un programa escribe siempre la opción más probable de la fila y se queda repitiendo «muy muy muy». Alguien sube la temperatura a 2 y no toca nada más. ¿Qué pasa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sigue repitiendo lo mismo, porque el orden de cada fila no cambia",
+        "Deja de repetir, porque las proporciones quedan más parejas",
+        "Se corta antes, porque `<fin>` tiene más proporción que antes"
+      ],
+      "correcta": 0,
+      "explicacion": "Sigue repitiendo lo mismo. Las proporciones quedan más parejas y `<fin>`, si está en la fila, puede subir. Las otras dos opciones parten de algo cierto. Pero la regla mira solo cuál es la más alta, y la raíz no cambia el orden. Para que la temperatura se note hace falta sortear. Primero preguntá qué regla elige y después qué le hace la temperatura."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En los partes de un río, después de `nivel` viene `sube` 16 veces y `baja` 9. Sale el número 0,60. ¿Qué token sale con temperatura 1/2, con 1 y con 2? Alguien dice: «Con temperatura 2, `baja` pasó a ser lo más probable». ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 1/2 y con 1 sale `sube`; con 2 sale `baja`. Con temperatura 1 las proporciones son 0,64 y 0,36. Con 1/2 los cuadrados, 0,4096 y 0,1296, suman 0,5392 y quedan 0,760 y 0,240. Con 2 las raíces, 0,8 y 0,6, suman 1,4 y quedan 0,571 y 0,429. No tiene razón: `baja` sigue por debajo de `sube`.",
+      "explicacion": "Con 1/2 y con 1 sale `sube`; con 2 sale `baja`. Con temperatura 1 las proporciones son 0,64 y 0,36. Con 1/2 los cuadrados, 0,4096 y 0,1296, suman 0,5392 y quedan 0,760 y 0,240. Con 2 las raíces, 0,8 y 0,6, suman 1,4 y quedan 0,571 y 0,429. No tiene razón: `baja` sigue por debajo de `sube`. Que haya salido `baja` se debe a que 0,60 quedó del otro lado del borde, que pasó de 0,64 a 0,571. Un resultado de un sorteo no dice cuál era la opción más probable. Si te dio `sube` con temperatura 2, fijate si volviste a dividir: 0,8 sin dividir también es mayor que 0,60."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un equipo prueba un modelo con una pregunta y 50 semillas, de la 1 a la 50. En 4 responde bien. Publican: «Con la semilla 37, que es una de las 4, el modelo acierta. La dejamos fija para todas las preguntas». ¿Qué les dirías? ¿Qué número publicarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que la semilla 37 solo repite los números con los que esa pregunta salió bien. Con otra pregunta, esos números caen en otras filas y no hay razón para esperar un acierto. Publicaría 4 de 50, con la pregunta, la temperatura y las semillas que se probaron.",
+      "explicacion": "Que la semilla 37 solo repite los números con los que esa pregunta salió bien. Con otra pregunta, esos números caen en otras filas y no hay razón para esperar un acierto. Publicaría 4 de 50, con la pregunta, la temperatura y las semillas que se probaron. Elegir la semilla después de mirar las respuestas es elegir la respuesta. Lo hizo el equipo, que ya sabía cuál era la correcta. Dejar una semilla fija sirve para que otra persona repita la prueba, y para eso está bien. 4 de 50 tampoco dice cómo le va con otras preguntas: habla de una sola."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Este programa tiene que dar tres números al azar. El primero de la semilla 3, redondeado, es 0.238.\n\n```python\nimport random\ndef lista(semilla):\n    numeros = []\n    while len(numeros) < 3:\n        azar = random.Random(semilla)\n        numeros.append(round(azar.random(), 3))\n    return numeros\nprint(lista(3))\n```\n\n`len(numeros)` dice cuántos elementos tiene la lista. ¿Qué sale? ¿Qué línea moverías? En una tabla, después de `ja` viene `ja` 3 veces y `<fin>` 1, y se sortea con esos tres números desde `ja`. ¿Qué frase da?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `[0.238, 0.238, 0.238]`. En cada vuelta se arma un generador nuevo con la misma semilla, que empieza otra vez por el primer número. Hay que mover `azar = random.Random(semilla)` antes del `while`. Con esos tres números sale «ja ja ja ja», porque 0,238 es siempre menor que 0,75.",
+      "explicacion": "Sale `[0.238, 0.238, 0.238]`. En cada vuelta se arma un generador nuevo con la misma semilla, que empieza otra vez por el primer número. Hay que mover `azar = random.Random(semilla)` antes del `while`. Con esos tres números sale «ja ja ja ja», porque 0,238 es siempre menor que 0,75. El error más probable es esperar tres números distintos porque la línea se cumple tres veces. Es la misma falla que poner un contador en 0 adentro del bucle: cada vuelta borra lo que había avanzado. No se ve en un solo sorteo. Se descubre pidiendo dos seguidos. Con la línea en su lugar salen 0.238, 0.544 y 0.37."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un programa sortea hasta que sale `<fin>`, sin límite: `while actual != \"<fin>\":`. Su tabla dice que después de `muy` viene `muy` 2 veces y `bien` 1, y que después de `bien` viene `<fin>` siempre. Empieza en `muy`. Alguien dice: «Con la regla de la más probable no terminaría, pero sorteando seguro termina antes de las 10 palabras». ¿Qué parte es cierta? ¿Qué agregarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La primera es cierta: `muy` tiene 0,667 y ganaría siempre. La segunda no. En cada vuelta puede volver a salir `muy`, así que ninguna cantidad de palabras está asegurada. Agregaría un límite, por ejemplo contar las palabras y seguir solo si son menos de 10.",
+      "explicacion": "La primera es cierta: `muy` tiene 0,667 y ganaría siempre. La segunda no. En cada vuelta puede volver a salir `muy`, así que ninguna cantidad de palabras está asegurada. Agregaría un límite, por ejemplo contar las palabras y seguir solo si son menos de 10. Lo más común es que termine pronto, y por eso la falla puede no verse en varias pruebas. Lo que pasa casi siempre no es una garantía. Para asegurar que un bucle termina hace falta algo que avance en cada vuelta hacia un final. Acá eso lo da el contador de palabras, no el sorteo. Una frase cortada por el límite conviene marcarla como cortada."
+    }
+  ]
+}

@@ -35,7 +35,8 @@
     {
       "numero": 1,
       "titulo": "Adivinar qué sigue",
-      "practica": "Tapar un texto y adivinar palabra por palabra qué sigue, anotando cuántos intentos hizo falta. Armar a mano una tabla con un puntaje para cada opción y separar qué partes son reglas que escribió una persona y qué partes son números sacados de ejemplos."
+      "practica": "Tapar un texto y adivinar palabra por palabra qué sigue, anotando cuántos intentos hizo falta. Armar a mano una tabla con un puntaje para cada opción y separar qué partes son reglas que escribió una persona y qué partes son números sacados de ejemplos.",
+      "carpeta": "01-adivinar-que-sigue"
     },
     {
       "numero": 2,
@@ -50,7 +51,8 @@
     {
       "numero": 4,
       "titulo": "Elegir el próximo token",
-      "practica": "Generar una frase con la tabla de la clase 3 y una lista de números al azar ya dada: primero siempre con la opción más probable y después por sorteo. Recalcular a mano una fila con temperatura (el número que hace el sorteo más parejo o más concentrado): elevar cada proporción al cuadrado o sacarle la raíz, y volver a dividir para que sumen 1. Predecir qué frase cambia y repetir el sorteo con un programa y una semilla fija (el número que permite repetir los mismos resultados)."
+      "practica": "Generar una frase con la tabla de la clase 3 y una lista de números al azar ya dada: primero siempre con la opción más probable y después por sorteo. Recalcular a mano una fila con temperatura (el número que hace el sorteo más parejo o más concentrado): elevar cada proporción al cuadrado o sacarle la raíz, y volver a dividir para que sumen 1. Predecir qué frase cambia y repetir el sorteo con un programa y una semilla fija (el número que permite repetir los mismos resultados).",
+      "carpeta": "04-elegir-el-proximo-token"
     },
     {
       "numero": 5,

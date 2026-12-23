@@ -1,0 +1,28 @@
+{
+  "original": "ff3af06b2575",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the online survey from the reading, what part of the marked responses comes from people who didn’t read?",
+      "opciones": [
+        "80 out of 100, 80%",
+        "80 out of 2,000, 4%",
+        "80 out of 270, 30%"
+      ],
+      "explicacion": "Out of 2,000 people, 100 didn’t read and the filter marks 80 of them. Of the 1,900 who did read, it marks 190 by mistake. There are 270 marked responses, and 80 out of 270 is 30%. 80 out of 100 is what the filter catches among those who didn’t read. 80 out of 2,000 divides by all the responses, including the unmarked ones."
+    },
+    "c3-2": {
+      "enunciado": "In that same survey, someone deletes all the marked responses. What happens?",
+      "opciones": [
+        "190 from people who read are gone, and 20 from people who didn’t read are left",
+        "270 from people who didn’t read are gone, and none are left",
+        "80 from people who didn’t read are gone, and no others are lost"
+      ],
+      "explicacion": "The 80 correct marks are deleted, and so are the 190 false positives. That leaves 1,730 responses, and 20 of them are false negatives: people who didn’t read and weren’t marked. The second option treats every mark as if it were true. The third forgets the false positives."
+    },
+    "c3-3": {
+      "enunciado": "Someone concludes: “Out of every 100 marks, 70 are wrong. The filter is useless.” Which part is supported by the table, and what’s missing to reach that conclusion?",
+      "respuesta_modelo": "The table supports that 190 out of 270 marks, about 70%, are false. To say it’s useless you’d need to know how much each mistake costs and what is done with a mark: rereading those 270 responses doesn’t cost the same as deleting them.",
+      "explicacion": "The filter does separate something: without looking at the mark, 5 out of every 100 people didn’t read; among the marked ones, about 30 out of every 100. If the marks are used to choose what to reread, 270 is far fewer than 2,000. If they’re used to delete, 190 good responses are lost. The most likely mistake is to go from “most are false” to “it’s useless” without saying what it’s used for. Claiming that it is useful, without knowing those costs, has the same problem."
+    }
+  }
+}
