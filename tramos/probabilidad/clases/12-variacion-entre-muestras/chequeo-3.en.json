@@ -1,0 +1,24 @@
+{
+  "original": "c1eb9bd3f90e",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A radio station asks its listeners to call in and say how many hours of radio they listen to per day. 5,000 call and the mean is 3.2. Another survey draws 150 people at random from the whole city, all of them answer and the mean is 1.4. Which would you use to estimate how much the city listens?",
+      "opciones": [
+        "3.2, because it comes from many more people",
+        "1.4, even though the sample is smaller",
+        "The average of the two, which uses all the data"
+      ],
+      "explicacion": "The people who call the station already listen to it, and those who listen a lot call more. Another 5,000 calls would again give close to 3.2: the number is firm and answers a different question. The average of the two mixes an estimate of the city with one of the listeners. With 150 people drawn at random the mean can vary, but around the city's value."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. To find out how high the players in a league jump, 20 jumps are measured for each of 5 players. Someone calculates the standard error by dividing by √100. What's the problem?",
+      "respuesta_modelo": "The 100 jumps aren't independent: they come from 5 players. For the league, the sample is closer to 5 pieces of data than to 100, so the calculation gives a standard error that's too small.",
+      "explicacion": "Two jumps by the same player are more alike than two jumps by different players. If five very tall ones happened to be drawn, all 100 jumps will be high. For the league, what matters is how many players were drawn. The 20 jumps help to know each one better."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You read: “We asked 8,000 people. They take 41 minutes on average to get to work, with a standard error of 0.3”. What does the 0.3 tell you, and what would you ask whoever published it?",
+      "respuesta_modelo": "It says that, if it were repeated in the same way, the mean would change very little. It doesn't say whether those people represent the rest. I'd ask how they were chosen, who couldn't be reached and how many didn't answer.",
+      "explicacion": "The 0.3 makes the 41 look certain, and it's only about the luck of the draw, if there was one. Asking for “more people” doesn't settle the doubt: with 8,000 the variation is already small. What's missing is where they came from."
+    }
+  }
+}

@@ -177,6 +177,39 @@
       "por_que": "Clases 7 y 10. En §6.1, el juego del dado compara el promedio simulado con el valor esperado. En §3.2, mirá cómo cambia la forma de la binomial con n y p. Es más avanzado que el tramo. Solo enlace."
     },
     {
+      "id": "desviacion-tipica",
+      "titulo": "Desviación típica",
+      "url": "https://es.wikipedia.org/wiki/Desviaci%C3%B3n_t%C3%ADpica",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 10. El ejemplo de las ocho notas muestra los pasos: distancias, cuadrados, promedio y raíz. La regla del 68 % aparece con su condición: datos con forma de campana. Las demás fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Standard_deviation"
+    },
+    {
+      "id": "tiros-libres",
+      "titulo": "The Hot (Invisible?) Hand: Can Time Sequence Patterns of Success/Failure in Sports Be Modeled as Repeated Random Independent Trials?",
+      "url": "https://doi.org/10.1371/journal.pone.0024532",
+      "tipo": "documento",
+      "autor": "Gur Yaari y Shmuel Eisenmann",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 10. En la tabla 2, compará el primer y el segundo tiro libre de cada serie: el segundo entra más en las cinco temporadas. El resto del estudio, sobre las rachas, es más avanzado que el tramo."
+    },
+    {
+      "id": "calc-funciones",
+      "titulo": "Ayuda de LibreOffice Calc: Funciones matemáticas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html",
+      "tipo": "documento",
+      "autor": "Colaboradores de LibreOffice",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 10. En ALEATORIO, buscá cuándo cambia el número y cómo dejarlo fijo. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    {
       "id": "irizarry-variables",
       "titulo": "Introducción a la ciencia de datos, capítulo 14: Variables aleatorias",
       "url": "https://rafalab.dfci.harvard.edu/dslibro/variables-aleatorias.html",
@@ -232,6 +265,17 @@
       "por_que": "Clase 9. En §§11.1 a 11.4, un solo dato mal cargado cambia el promedio y no la mediana. Solo enlace. Edición en inglés, §§12.1 a 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
     },
     {
+      "id": "libreoffice-estadisticas",
+      "titulo": "Ayuda de LibreOffice: Funciones estadísticas, cuarta parte",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html",
+      "tipo": "documento",
+      "autor": "Colaboradores de LibreOffice (The Document Foundation)",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 9. Buscá PROMEDIO, MEDIANA y CUARTIL.INC: cómo se escriben y que las dos primeras ignoran el texto y las celdas vacías. Al lado está CUARTIL.EXC, que hace otra cuenta. Algunas frases están sin traducir. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
+    },
+    {
       "id": "anscombe",
       "titulo": "Cuarteto de Anscombe",
       "url": "https://es.wikipedia.org/wiki/Cuarteto_de_Anscombe",
@@ -263,6 +307,17 @@
       "idioma": "es",
       "revisado": null,
       "por_que": "Clase 11. El resumen compara sacar 5 nombres de una bolsa con tomar a los 5 primeros que entran, y dice a quién deja afuera lo segundo. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+    },
+    {
+      "id": "eleccion-1936",
+      "titulo": "Elecciones presidenciales de Estados Unidos de 1936",
+      "url": "https://es.wikipedia.org/wiki/Elecciones_presidenciales_de_Estados_Unidos_de_1936",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 11. Buscá el párrafo de The Literary Digest: más de dos millones de respuestas y un ganador equivocado. En inglés, el caso está en «Example» de https://en.wikipedia.org/wiki/Participation_bias"
     },
     {
       "id": "im-muestras",
@@ -307,6 +362,39 @@
       "idioma": "es",
       "revisado": null,
       "por_que": "Clase 13. §15.6.2 dice qué afirma el 95 % y qué frase es incorrecta: lo que cambia de una muestra a otra es el intervalo. Calcula el intervalo con otra fórmula, que se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
+    },
+    {
+      "id": "ims-confianza",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 13: Inference with mathematical models",
+      "url": "https://openintro-ims.netlify.app/foundations-mathematical",
+      "tipo": "documento",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 13. En §13.6.2, 25 intervalos de 25 muestras de la misma población: buscá el que no contiene el valor real. §13.6.3 dice cómo se expresa un intervalo y qué forma de hablar es incorrecta. Lo anterior usa la distribución normal y se puede saltear."
+    },
+    {
+      "id": "ayuda-calc-azar",
+      "titulo": "Ayuda de LibreOffice Calc: funciones matemáticas, ALEATORIO.ENTRE",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html",
+      "tipo": "documento",
+      "autor": "The Document Foundation",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. Buscá ALEATORIO.ENTRE: los dos extremos están incluidos, se recalcula siempre y se puede dejar fijo con Pegado especial. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    {
+      "id": "ayuda-calc-percentil",
+      "titulo": "Ayuda de LibreOffice Calc: funciones estadísticas, PERCENTIL",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html",
+      "tipo": "documento",
+      "autor": "The Document Foundation",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 13. Buscá PERCENTIL: el segundo dato va de 0 a 1, así que el percentil 2,5 se pide con 0,025. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     {
       "id": "regla-del-tres",
@@ -372,7 +460,7 @@
       "licencia": "CC-BY-4.0",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clase 16. El ejemplo de los cien remedios une la tasa base con el valor p: contá cuántos de los hallazgos son falsos."
+      "por_que": "Clases 14 y 16. El ejemplo de los cien remedios une la tasa base con el valor p: contá cuántos de los hallazgos son falsos."
     },
     {
       "id": "sdw-potencia",

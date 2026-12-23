@@ -1,0 +1,20 @@
+{
+  "original": "a70df76ede14",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Five waits, in minutes: 4, 30, 5, 6 and 5. What are the average and the median? Which would you use to describe a common wait?",
+      "respuesta_modelo": "The average is 10 and the median, 5. For a common wait, the median: four of the five took 6 minutes or less.",
+      "explicacion": "The median is the value left in the middle when the data are put in order: 4, 5, 5, 6, 30. The 30 raises the average and hardly moves the median. If you answered 10, notice that no wait was close to that number. To work out the total time, the average is the useful one."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A lift is out of order 1 day in every 10. The one in the building across the street, also 1 in every 10. Someone calculates that both fail together 1 day in every 100. What are they assuming? Describe a situation in which the calculation falls short.",
+      "respuesta_modelo": "It assumes they're independent: that one failing doesn't change the probability of the other failing. It falls short if they share something, for example the electricity on the block: in a power cut both fail.",
+      "explicacion": "0.1 × 0.1 = 0.01 uses the same 0.1 for the second even though you already know the first failed. If they fail for the same cause, the probability of the second given that the first failed is higher. To know by how much, you need a record of both, day by day."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A stall calculated that each sale leaves 15 pesos on average. In the first 10 sales of the day the average was 2. Is the 15 wrong? What would you look at?",
+      "respuesta_modelo": "From that alone you can't know. Ten sales are few and the average can be far off. I'd look at which results are possible and how far they are from 15, and collect more sales.",
+      "explicacion": "If each sale leaves between 14 and 16, an average of 2 is impossible and there's a mistake. If some leave 100 and others lose 50, a 2 in ten sales may be chance. One fact is missing to decide: how much a sale varies."
+    }
+  }
+}

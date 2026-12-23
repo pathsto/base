@@ -1,0 +1,28 @@
+{
+  "original": "2a30720d12ea",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fair coin is tossed four times. Which is more likely: two heads and two tails, or three of one side and one of the other, no matter which side the three are?",
+      "opciones": [
+        "Two and two",
+        "Three and one",
+        "Both are equally likely"
+      ],
+      "explicacion": "There are 16 paths and they all weigh the same. Six have two heads. With three of one side there are eight: four with three heads and four with three tails. That's 8 out of 16 against 6 out of 16. The most common mistake is to think that the most even result has to be the most likely. Two heads is more likely than three heads, but here “three and one” puts two results together."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A remote control opens the gate in 9 out of every 10 attempts, and each attempt is independent. In four attempts, what is the probability that it opens exactly three times?",
+      "opciones": [
+        "About 0.07",
+        "About 0.66",
+        "About 0.29"
+      ],
+      "explicacion": "One path with three hits and one miss is worth 0.9 × 0.9 × 0.9 × 0.1 = 0.0729. The miss can be in any of the four places: 4 × 0.0729 = 0.2916. If you answered 0.07, you used a single path. The 0.66 is the probability that it opens all four times."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. At a station, 1 out of every 5 passengers misses the connection. Four people arrive on the same train. Someone calculates that all four miss it with probability 0.2 × 0.2 × 0.2 × 0.2 = 0.0016. Which assumption makes you doubt? Will the real probability be higher or lower?",
+      "respuesta_modelo": "Independence: if the train is late, it's late for all four. One of them missing the connection makes it more likely that the others miss it, so the probability that they all miss it is higher than 0.0016.",
+      "explicacion": "The 1 in 5 can be right and the multiplication wrong. How much higher it is can't be known from these data: you'd need a record for each train. At the extreme, if either everyone or no one misses it, it would be 0.2."
+    }
+  }
+}

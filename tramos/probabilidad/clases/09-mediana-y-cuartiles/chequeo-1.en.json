@@ -1,0 +1,24 @@
+{
+  "original": "7cc59d5abfbc",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Seven buses arrived with these minutes of delay, in the order they came: 9, 2, 14, 3, 6, 2, 13. What is the median?",
+      "opciones": [
+        "3 minutes",
+        "6 minutes",
+        "7 minutes"
+      ],
+      "explicacion": "In order they are 2, 2, 3, 6, 9, 13, 14, and the fourth is 6. The 3 is the one in the middle of the list **before ordering it**: that's the most common mistake. The 7 is the mean: 49 ÷ 7."
+    },
+    "c1-2": {
+      "enunciado": "In that same list (9, 2, 14, 3, 6, 2, 13), one of the two buses written down with 2 actually arrived 142 minutes late. What are the mean and the median now? Why did the median move this time?",
+      "respuesta_modelo": "The mean goes from 7 to 27: 49 + 140 = 189, and 189 ÷ 7 = 27. The median goes from 6 to 9, because the ordered list is now 2, 3, 6, 9, 13, 14, 142. It moved because a data point that was below the middle went above it.",
+      "explicacion": "The median moved just one place, to the value next to it. It would be the same if the delay were 142 or 1,000. The mean, on the other hand, would keep going up. Saying “the median never changes” is an exaggeration: what it has is a limit."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. At a hairdresser's, 12 appointments had a mean of 40 minutes and a median of 40 minutes. Someone says: “So most appointments last about 40.” Can you be sure? If you think not, make up twelve durations that show it.",
+      "respuesta_modelo": "You can't be sure. For example, six appointments of 20 minutes and six of 60: they add up to 480, the mean is 480 ÷ 12 = 40 and the median is the average of 20 and 60, also 40. No appointment lasted close to 40.",
+      "explicacion": "The mean and the median being equal doesn't say that the data are close to that value. Your example works if it meets three conditions: there are twelve, they add up to 480 and the two in the middle average 40. To know what the real appointments are like, you have to look at the data."
+    }
+  }
+}

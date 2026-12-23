@@ -1,0 +1,20 @@
+{
+  "original": "93daf900dee0",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A shop gets three deliveries a day, from three different companies. Each one arrives in good condition 95 out of every 100 times, and one failing doesn't change what happens with the others. On how many out of every 100 days do all three arrive in good condition?",
+      "respuesta_modelo": "On about 86 out of every 100: 0.95 × 0.95 × 0.95 = 0.857.",
+      "explicacion": "For all three things to happen, you multiply the probabilities, and that works because the deliveries are independent. Answering 95 looks at a single delivery. Answering 85 subtracts 5 three times: it's close, but it counts the days when two fail more than once. With 25 deliveries, that subtraction would give less than 0."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A cinema drew 40 of the year's screenings at random and 14 started late. How many out of every 100 is that? Which screenings is that number about: the 40 or all of the year's?",
+      "respuesta_modelo": "35 out of every 100. It's a fact about the 40. For all of the year's screenings it's an estimate, which may not match.",
+      "explicacion": "14 ÷ 40 = 0.35. Since the 40 were drawn at random, the number can be used to estimate the year's, but another 40 screenings could have given something different. Writing “35% of the year's screenings started late” skips over that jump."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Two alarms in a warehouse use the same battery. Each one sounds when it should 9 out of every 10 times. Someone calculates that both sound 81 out of every 100 times. Do you accept the calculation?",
+      "respuesta_modelo": "Not with these facts. 0.9 × 0.9 assumes they're independent, and if the battery runs out both fail together.",
+      "explicacion": "The multiplication is done correctly, but it doesn't apply. If the battery were the only cause of failure, both would sound 90 out of every 100 times, not 81. Before multiplying, look for something the two share."
+    }
+  }
+}

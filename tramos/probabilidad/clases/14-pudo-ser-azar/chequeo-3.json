@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos personas tienen los mismos datos de una prueba de carteles y mezclan a mano 20 veces cada una. Una cuenta 1 diferencia igual o más grande que la observada y la otra, 4. Tienen que informar un valor p. ¿Qué hacen?",
+      "opciones": [
+        "Buscar quién mezcló mal, porque los datos son los mismos",
+        "Informar el 1 de 20, porque es la prueba más fuerte",
+        "Mezclar muchas más veces e informar lo que dé"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 20 mezclas, que a una le dé 1 y a otra 4 es lo que se espera del azar. Se puede revisar cómo mezclaron, pero esa diferencia no muestra un error. Elegir el resultado que más gusta hace parecer más firme la prueba de lo que es."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una librería probó dos vidrieras con 16 personas. Con 1000 mezclas, el valor p dio 30 de cada 100. Alguien propone hacer 100.000 mezclas para tener «más evidencia». ¿Qué se gana?",
+      "opciones": [
+        "Un valor p más preciso, con la misma evidencia sobre las vidrieras",
+        "Un valor p más chico, porque el azar se va compensando",
+        "Una prueba equivalente a haber consultado a más personas"
+      ],
+      "correcta": 0,
+      "explicacion": "Con más mezclas el número se acerca al valor exacto, que puede ser un poco más o un poco menos de 30. No baja por repetir. Lo que se sabe de las vidrieras sigue saliendo de 16 personas. Para distinguirlas mejor hay que sumar personas."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la escuela ficticia: un cartel en la entrada de primaria, otro en la de secundaria y un valor p muy chico. ¿Qué se puede decir y qué no? ¿Cómo probarías los carteles?",
+      "respuesta_modelo": "Se puede decir que esa diferencia es difícil de explicar por un reparto al azar de las respuestas. No se puede decir que la causa sea el cartel, porque las familias de cada puerta también son distintas. Probaría sorteando, por ejemplo, qué cartel va en cada puerta cada día, o qué familia recibe cada texto.",
+      "explicacion": "El valor p chico descarta poco si no hubo sorteo: habla de repartos al azar, y acá no los hubo. En secundaria, muchos llegan solos y a otra hora. También vale otra forma de sorteo, siempre que el azar decida quién ve qué cartel. Si se sortean días, lo que se mezcla después son los días."
+    }
+  ]
+}

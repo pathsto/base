@@ -1,0 +1,28 @@
+{
+  "original": "126831ddc9ed",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A cinema wants to know whether the 11 p.m. showing suits the neighborhood. It asks people as they leave that showing, and 88% say the time suits them. Which way is the 88% more likely to be shifted, if the aim is to talk about the whole neighborhood?",
+      "opciones": [
+        "Up: those the time doesn't suit were hardly there",
+        "Down: at that hour people are tired and answer in a bad mood",
+        "Neither way: everyone who left the showing was asked"
+      ],
+      "explicacion": "Those who don't go at 11 p.m. are missing, and many don't go precisely because that time doesn't suit them. Asking everyone who leaves covers that showing well, and the showing isn't the neighborhood. Tiredness might change an answer or two, but it's a much weaker reason than not having been there."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A swimming pool asks only those who swim at 7 in the morning, and wants to talk about all its members. For which of these questions does it matter least that the others are missing?",
+      "opciones": [
+        "What time do you go to bed?",
+        "Do the opening hours suit you?",
+        "Do you write with your left hand?"
+      ],
+      "explicacion": "There's no known reason for early swimmers to write with their left hand more or less than others. Bedtime and opinions about the opening hours, on the other hand, have a lot to do with swimming at 7. The bias depends on the question and not only on who is missing."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A store writes to those who bought twice or more and asks whether they'd buy again. 96% say yes. It wants to know what share of **all** its customers would come back. Say who it wants to talk about, who is missing and which way that pushes the result.",
+      "respuesta_modelo": "It wants to talk about everyone who ever bought. Those who bought only once are missing and, among those with two or more purchases, the ones who didn't answer. It pushes the result up: someone who already came back once is more likely to say they'd come back.",
+      "explicacion": "The list was built with a condition very similar to the answer being sought. If you only said “there are too few” or “it isn't reliable”, you're missing the reason that connects those who aren't there with what they'd say. How far the 96 would drop can't be known from these data."
+    }
+  }
+}

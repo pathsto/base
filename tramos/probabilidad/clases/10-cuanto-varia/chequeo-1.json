@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Se tira cuatro veces una moneda pareja. ¿Qué es más probable: que salgan dos caras y dos cecas, o que salgan tres de un lado y una del otro, sin importar de qué lado son las tres?",
+      "opciones": [
+        "Dos y dos",
+        "Tres y una",
+        "Las dos cosas son igual de probables"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay 16 caminos y todos pesan igual. Seis tienen dos caras. Con tres de un lado hay ocho: cuatro con tres caras y cuatro con tres cecas. Son 8 de 16 contra 6 de 16. El error más común es pensar que lo más parejo tiene que ser lo más probable. Dos caras es más probable que tres caras, pero acá «tres y una» junta dos resultados."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un control remoto abre el portón en 9 de cada 10 intentos, y cada intento es independiente. En cuatro intentos, ¿cuál es la probabilidad de que abra exactamente tres veces?",
+      "opciones": [
+        "Cerca de 0,07",
+        "Cerca de 0,66",
+        "Cerca de 0,29"
+      ],
+      "correcta": 2,
+      "explicacion": "Un camino con tres aciertos y una falla vale 0,9 × 0,9 × 0,9 × 0,1 = 0,0729. La falla puede estar en cualquiera de los cuatro lugares: 4 × 0,0729 = 0,2916. Si contestaste 0,07, usaste un solo camino. El 0,66 es la probabilidad de que abra las cuatro veces."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En una estación, 1 de cada 5 pasajeros pierde la combinación. Cuatro personas llegan en el mismo tren. Alguien calcula que las cuatro la pierden con probabilidad 0,2 × 0,2 × 0,2 × 0,2 = 0,0016. ¿Qué supuesto te hace dudar? ¿La probabilidad real será mayor o menor?",
+      "respuesta_modelo": "El de independencia: si el tren llega tarde, llega tarde para las cuatro. Que una pierda la combinación hace más probable que la pierdan las otras, así que la probabilidad de que la pierdan todas es mayor que 0,0016.",
+      "explicacion": "El 1 de cada 5 puede ser correcto y la multiplicación, no. Cuánto mayor es no se puede saber con estos datos: haría falta un registro por tren. En el extremo, si siempre la pierden todas o ninguna, sería 0,2."
+    }
+  ]
+}

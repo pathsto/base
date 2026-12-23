@@ -1,0 +1,43 @@
+{
+  "original": "6225fb406903",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A card reader rejects 1 out of every 5 payments. In one morning there are three payments. Calculate the probability that it rejects exactly one. What are you assuming? What would change if the three payments were made with the same card?",
+      "respuesta_modelo": "Three paths: the rejection can be the first, the second or the third. Each is worth 0.2 × 0.8 × 0.8 = 0.128. In total, 0.384. It assumes the same probability and independence. With the same card, if it's damaged all three payments can fail together and the calculation doesn't hold.",
+      "explicacion": "With three attempts the tree has 8 paths and 3 of them lead to “exactly one”, not 4. If you got 0.128, you counted a single path. If you got 0.512, you used four. The 1 in 5 can hold for the customers as a whole and not for one card in particular."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A pharmacy noted its deliveries over 10 days: on 8 there were 4 orders and on 2 there were 9. The average is 5. What is the standard deviation?",
+      "opciones": [
+        "2.5 orders",
+        "4 orders",
+        "2 orders"
+      ],
+      "explicacion": "The distances are 1 and 4; squared, 1 and 16. (8 × 1 + 2 × 16) ÷ 10 = 4, and the root is 2. If you answered 4, you missed the root. If you answered 2.5, you averaged 1 and 4 as if there were as many days of one kind as of the other."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A warehouse has three smoke detectors. Each one gives a warning in 8 out of every 10 fires. In how many fires does at least one give a warning, if they're independent? Then you find out that all three are plugged into the same socket. Which part of your answer still holds?",
+      "respuesta_modelo": "None gives a warning in 0.2 × 0.2 × 0.2 = 0.008, so some do in 0.992: about 99 out of every 100. With the same socket you can no longer multiply. All that's certain is that some give a warning in at least 80 out of every 100.",
+      "explicacion": "“At least one” puts together one, two and three warnings. It's better to calculate “none” and subtract, instead of adding up paths. Subtracting from 1 always holds; multiplying asks for independence. If a power cut turns off all three together, the result can go down to the 80% of a single detector."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A sheet draws 200 sets. A rare result has probability 0.0123, so 2.5 sets are expected. There were 5. What do you conclude?",
+      "opciones": [
+        "The formula is wrong, because twice the expected number came out",
+        "It's compatible: it was less than two standard deviations of the count away",
+        "The rare result is actually twice as likely"
+      ],
+      "explicacion": "√(200 × 0.0123 × 0.9877) = 1.56. The difference, 2.5, is 1.6 standard deviations. Five or more comes out in about 10 out of every 100 sheets. “Twice as many” sounds like a lot, but with numbers this small two or three extra sets are enough. This sheet doesn't let you change the probability either: more sets are needed."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Two suppliers take 5 days on average. The standard deviation of the first is half a day and that of the second, 3 days. The second is cheaper. Which fact would you look at to choose if you're buying the food for a party? And if you're restocking boxes for a warehouse that always has plenty? Is the standard deviation enough to say in what percentage of deliveries the second takes more than 8 days?",
+      "respuesta_modelo": "For the party, the standard deviation: the first is better, because it can't be late. For the warehouse the average is enough, and the second can be defended on price. The standard deviation isn't enough for that percentage: you have to count the deliveries of more than 8 days in the record.",
+      "explicacion": "The average is the same, so what separates them is how far off they are and how much a delay costs. For the warehouse, choosing the first is also valid if you say what is gained from the regularity. Eight days is one standard deviation above 5, and it's tempting to say that “16 out of every 100” are beyond it. That comes from the bell-shape rule, and nobody said these deliveries have that shape."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. An alarm gives a false warning 1 night in every 10. In the last four nights it gave three. Calculate the probability of three or more false warnings in four nights and decide what you'd do. Does anything change if you know that the company has 1,000 identical alarms and shows you this one because it stood out?",
+      "respuesta_modelo": "Exactly three: 4 × 0.1 × 0.1 × 0.1 × 0.9 = 0.0036. Four: 0.0001. In total, 0.0037: 37 out of every 10,000. With a single alarm it's rare: I'd check whether something changed, for example a storm lasting several days. Among 1,000 alarms, about 4 like this are expected by chance, so seeing one is no surprise.",
+      "explicacion": "You have to add three and four, and count four paths for three. The 0.0037 assumes independent nights. A storm or a worn battery ties them together, and it's the first thing to look at. The second part changes the reading, not the calculation: if someone picks the most striking out of 1,000, finding something rare is to be expected. Checking it anyway is reasonable; what you can't do is take it as proven that it's broken."
+    }
+  }
+}

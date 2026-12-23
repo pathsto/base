@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un taller de cerámica sortea dos esmaltes entre 6 piezas, 3 y 3. Con el primero se rajan las 3 y con el segundo, ninguna. Hay 20 formas de repartir las 6 piezas en dos grupos de 3, contando qué grupo recibe cada esmalte. ¿Cuánto vale el valor p, sin haber elegido un lado antes? ¿Qué le decís a quien quiere tirar el primer esmalte?",
+      "respuesta_modelo": "2 de 20, el 10 %: un reparto deja las 3 rajadas con el primer esmalte y otro, con el segundo. Es la diferencia más grande posible y aun así sale en 1 de cada 10 sorteos si el esmalte no cambia nada. Le diría que hay un motivo para sospechar, y que pruebe más piezas antes de afirmarlo.",
+      "explicacion": "Con 6 piezas, 3 y 3, ningún resultado puede dar menos de 10 %. No es un defecto del esmalte ni de la cuenta: hay muy pocos repartos posibles. Si te dio 1 de 20, contaste un solo lado. Dejar de usarlo por las dudas también se puede defender, si se dice que es por precaución y no porque esté probado."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En una prueba con 20 personas por cartel, el rojo le ganó al azul por 7. Alguien arma una hoja con 1000 mezclas, y casi todas las diferencias quedan entre 1 y 13 a favor del rojo, alrededor de 7. ¿Qué conclusión sacás?",
+      "opciones": [
+        "El rojo funciona, porque gana en casi todas las mezclas",
+        "La hoja no está mezclando los dos grupos entre sí",
+        "Faltan mezclas: con más, el promedio se iría acercando a 0"
+      ],
+      "correcta": 1,
+      "explicacion": "Al mezclar se borra la relación entre cartel y respuesta, así que las diferencias tienen que caer a los dos lados de 0. Si giran alrededor de 7, cada respuesta sigue con su cartel. Pasa, por ejemplo, si la hoja sortea dentro de cada grupo y devuelve cada tarjeta. Eso sirve para otra pregunta, cuánto puede variar la diferencia, y no para ver qué da el azar cuando el cartel no cambia nada. Más vueltas repetirían el mismo error. Y que «gane» el rojo ahí no agrega nada: es el resultado original otra vez."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una tienda en línea sortea dos colores de botón entre 20.000 visitas, 10.000 y 10.000. Con el verde compran 5100 y con el gris, 4900. El valor p es menor que 1 de cada 100. Cambiar todos los botones es caro. ¿Qué informe es correcto?",
+      "opciones": [
+        "La diferencia es difícil de explicar solo por el sorteo, y es de 2 compras cada 100 visitas",
+        "La diferencia es grande: un valor p tan chico solo aparece con cambios importantes",
+        "La diferencia no cuenta: 51 % y 49 % son casi iguales, así que tiene que ser azar"
+      ],
+      "correcta": 0,
+      "explicacion": "Son dos preguntas distintas: si el azar solo la explica con facilidad y si es grande. Con muchas visitas, una diferencia chica puede dar un valor p muy bajo. Que sea chica tampoco la vuelve azar. Si 2 compras más cada 100 visitas pagan el cambio, lo decide la cuenta de costos."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una app para dejar de llegar tarde ofrece un recordatorio optativo. De 50 personas que lo activaron, 35 llegaron a horario; de 50 que no, 22. El valor p es de 1,5 de cada 100. La empresa dice: «El recordatorio funciona». ¿Qué otra explicación queda en pie? ¿Cómo lo probarías?",
+      "respuesta_modelo": "Quienes lo activaron lo eligieron: pueden ser personas que ya se esforzaban más por llegar a horario. Lo probaría sorteando a quién se le ofrece o se le activa el recordatorio, y comparando los dos grupos.",
+      "explicacion": "El valor p dice que un reparto al azar rara vez da una diferencia así. Pero acá nadie repartió al azar: cada persona eligió. El número no distingue entre un recordatorio que ayuda y dos grupos que ya eran distintos antes de activarlo. Las dos cosas pueden ser ciertas a la vez."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una agencia probó 1000 cambios de cartel, cada uno con un sorteo. En realidad, 100 cambiaban algo y 900 no cambiaban nada. De los 100, 60 dieron un valor p de 5 % o menos. De los 900, también 45. La agencia presenta solo los que dieron 5 % o menos. ¿En qué parte de esos el cartel no cambia nada? ¿Por qué no es el 5 %?",
+      "respuesta_modelo": "Presenta 60 + 45 = 105, y en 45 el cartel no cambia nada: 45 de 105, cerca del 43 %. El 5 % se cuenta entre los 900 que no cambian nada; el 43 %, entre los 105 presentados.",
+      "explicacion": "Es la misma cuenta que la de una alarma con muchos avisos falsos: importa cuántos casos hay de cada tipo antes de probar. P(5 % o menos | no cambia nada) es 45 de 900. P(no cambia nada | 5 % o menos) es 45 de 105. Por eso un valor p chico no es la probabilidad de que haya sido azar. El 43 % depende de los números del caso: con otra cantidad de carteles útiles sería otro."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una veterinaria sorteó dos recordatorios de turno entre 16 clientes, 8 y 8. Con el primero vinieron 6 y con el segundo, 3. El valor p, hacia los dos lados, es de 31 de cada 100. Escribí tres o cuatro frases para la dueña, que no sabe estadística: qué pasó, qué quiere decir el 31, qué no se puede afirmar y qué harías.",
+      "respuesta_modelo": "Con el primer recordatorio vinieron 6 de 8 y con el segundo, 3 de 8. Si los dos funcionaran igual, el sorteo solo daría una diferencia así o más grande en unas 31 de cada 100 veces. Con 16 clientes no podemos decir que el primero sea mejor, ni tampoco que den lo mismo. Usaría el primero por ahora y seguiría sorteando los próximos turnos.",
+      "explicacion": "Revisá cuatro cosas: que estén los números de la prueba, que el 31 aparezca con su condición, que no digas ni «funciona» ni «dan igual» y que la decisión tenga una razón. También vale usar cualquiera de los dos mientras se prueba. Si escribiste «31 % de que sea casualidad», falta la condición: la cuenta supone que funcionan igual."
+    }
+  ]
+}

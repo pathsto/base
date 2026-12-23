@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una empresa tiene miles de matafuegos. Sorteó 50, los probó y anduvieron todos. ¿Qué se puede decir de los demás?",
+      "opciones": [
+        "Que andan todos, porque no falló ninguno de los 50",
+        "Que podrían fallar hasta unos 6 de cada 100",
+        "Que no se sabe nada hasta probarlos a todos"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la regla del tres, 3 ÷ 50 = 0,06. Si fallaran 6 de cada 100, una muestra de 50 sin fallas saldría en cerca de 5 de cada 100 sorteos. Por eso los porcentajes más altos se dejan afuera, con un 95 % de confianza. Cero fallas no prueba que anden todos, pero algo dice: sería muy raro verlo si fallara, por ejemplo, 1 de cada 5."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Cuatro talleres probaron frenos de bicicleta y ninguno encontró fallas. Quieren hablar de todos los frenos de su depósito con la regla del tres. ¿Cuál puede usarla?",
+      "opciones": [
+        "El que probó 100 veces un mismo freno",
+        "El que probó los 100 frenos de arriba de la pila, todos de una misma entrega",
+        "El que probó 100 frenos sorteados en todo el depósito",
+        "El que probó 5 frenos sorteados en todo el depósito"
+      ],
+      "correcta": 2,
+      "explicacion": "La regla necesita muchas pruebas independientes de aquello sobre lo que se quiere hablar. Probar 100 veces un freno habla de ese freno. Los de una misma entrega pueden compartir un defecto o su ausencia. Con 5 sorteados, la elección está bien hecha, pero 3 ÷ 5 da 60 % y la aproximación es mala: la fuente la recomienda con más de 30."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una app hizo 75 pagos de prueba independientes y no falló ninguno. Alguien informa: «El bootstrap da de 0 % a 0 %». ¿Por qué da eso y qué pondrías en su lugar?",
+      "respuesta_modelo": "Da eso porque entre los 75 datos no hay ninguna falla para volver a sacar. Pondría: con un 95 % de confianza, falla como mucho cerca del 4 % de los pagos como los de prueba.",
+      "explicacion": "3 ÷ 75 = 0,04. El 0 a 0 no es un resultado muy preciso: es el método sin nada que mostrar. Y el 4 % es un tope. Escribir «falla el 4 %» sería otro error, porque el valor real puede ser mucho más chico, incluso 0. También supone que los pagos de verdad se parecen a los de prueba."
+    }
+  ]
+}

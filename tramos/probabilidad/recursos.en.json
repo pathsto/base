@@ -1,5 +1,5 @@
 {
-  "original": "cd1e78d6267b",
+  "original": "8c6af8fbd92f",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -65,6 +65,18 @@
       "titulo": "Introduction to Probability (version of July 4, 2006)",
       "por_que": "Classes 7 and 10. In §6.1, the dice game compares the simulated average with the expected value. In §3.2, see how the shape of the binomial changes with n and p. It is more advanced than this stage. Link only."
     },
+    "desviacion-tipica": {
+      "titulo": "Standard deviation (Spanish edition)",
+      "por_que": "Class 10. The example with eight marks shows the steps: distances, squares, average and root. The 68% rule appears with its condition: bell-shaped data. The other formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Standard_deviation"
+    },
+    "tiros-libres": {
+      "titulo": "The Hot (Invisible?) Hand: Can Time Sequence Patterns of Success/Failure in Sports Be Modeled as Repeated Random Independent Trials?",
+      "por_que": "Class 10. In table 2, compare the first and second free throw of each pair: the second goes in more often in all five seasons. The rest of the study, about streaks, is more advanced than this stage."
+    },
+    "calc-funciones": {
+      "titulo": "LibreOffice Calc Help: Mathematical Functions (Spanish edition)",
+      "por_que": "Class 10. Under RAND (ALEATORIO in Spanish), find when the number changes and how to keep it fixed. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
     "irizarry-variables": {
       "titulo": "Introducción a la ciencia de datos, chapter 14: Random variables (in Spanish)",
       "por_que": "Classes 7, 10 and 12. In Spanish. The roulette example separates how much is expected (§14.6) from how much it can vary. For class 12, in §14.8 look for why the average varies less with more data. §14.7 can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html"
@@ -85,6 +97,10 @@
       "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",
       "por_que": "Class 9. In Spanish. In §§11.1 to 11.4, a single wrong entry changes the mean and not the median. Link only. English edition, §§12.1 to 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
     },
+    "libreoffice-estadisticas": {
+      "titulo": "LibreOffice Help: Statistical Functions Part Four (Spanish edition)",
+      "por_que": "Class 9. Look for AVERAGE, MEDIAN and QUARTILE.INC: how they are written, and that the first two ignore text and empty cells. Next to them is QUARTILE.EXC, which does a different calculation. In the Spanish edition some sentences are left untranslated. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
+    },
     "anscombe": {
       "titulo": "Anscombe's quartet (Spanish edition)",
       "por_que": "Class 9. Four datasets with the same summaries and very different charts. English edition: https://en.wikipedia.org/wiki/Anscombe%27s_quartet"
@@ -96,6 +112,10 @@
     "im-muestreo": {
       "titulo": "Grade 7, unit 8, lesson 14: sampling fairly (in Spanish)",
       "por_que": "Class 11. The summary compares drawing 5 names from a bag with taking the first 5 people who walk in, and says who is left out by the second method. English edition: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+    },
+    "eleccion-1936": {
+      "titulo": "1936 United States presidential election (in Spanish)",
+      "por_que": "Class 11. Find the paragraph about The Literary Digest: more than two million answers and the wrong winner. In English, the case is in “Example” at https://en.wikipedia.org/wiki/Participation_bias"
     },
     "im-muestras": {
       "titulo": "Grade 7, unit 8, lesson 17: more about sampling variability (in Spanish)",
@@ -112,6 +132,18 @@
     "irizarry-inferencia": {
       "titulo": "Introducción a la ciencia de datos, chapter 15: Statistical inference (in Spanish)",
       "por_que": "Class 13. In Spanish. §15.6.2 says what the 95% claims and which wording is incorrect: what changes from one sample to another is the interval. It computes the interval with a different formula, which can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
+    },
+    "ims-confianza": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 13: Inference with mathematical models",
+      "por_que": "Class 13. In §13.6.2, 25 intervals from 25 samples of the same population: find the one that doesn't contain the real value. §13.6.3 says how an interval is worded and which wording is incorrect. What comes before uses the normal distribution and can be skipped."
+    },
+    "ayuda-calc-azar": {
+      "titulo": "LibreOffice Calc help: mathematical functions, RANDBETWEEN (in Spanish)",
+      "por_que": "Class 13. Look for ALEATORIO.ENTRE (RANDBETWEEN): both ends are included, it always recalculates and it can be fixed with Paste Special. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    "ayuda-calc-percentil": {
+      "titulo": "LibreOffice Calc help: statistical functions, PERCENTILE (in Spanish)",
+      "por_que": "Class 13. Look for PERCENTIL (PERCENTILE): the second argument goes from 0 to 1, so you ask for the 2.5th percentile with 0.025. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     "regla-del-tres": {
       "titulo": "Rule of three (statistics)",
@@ -135,7 +167,7 @@
     },
     "sdw-valor-p": {
       "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
-      "por_que": "Class 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
+      "por_que": "Classes 14 and 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
     },
     "sdw-potencia": {
       "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",

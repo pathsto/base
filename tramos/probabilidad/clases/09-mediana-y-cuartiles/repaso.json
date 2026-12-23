@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un sensor avisa si alguien entra a un depósito de noche. Con el ajuste A, en un mes se le escapó 1 entrada y dio 6 avisos sin que hubiera nadie. Con el ajuste B, se le escaparon 3 y dio 1 aviso de más. Una entrada que se escapa cuesta 10 minutos de trabajo y un aviso de más, 2. ¿Qué ajuste conviene en ese mes? ¿Y si la entrada que se escapa costara 4?",
+      "respuesta_modelo": "Con 10, el A: 1 × 10 + 6 × 2 = 22 minutos, contra 3 × 10 + 1 × 2 = 32. Con 4, el B: 3 × 4 + 1 × 2 = 14, contra 1 × 4 + 6 × 2 = 16.",
+      "explicacion": "El error más probable es elegir el B las dos veces porque se equivoca menos: 4 errores contra 7. Contar errores supone que todos cuestan lo mismo. Los datos no cambiaron entre una pregunta y la otra; cambió lo que cuesta cada error, y con eso la decisión."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De cada 20 bicicletas eléctricas de un modelo, 1 falla por año, y arreglarla cuesta 400 pesos. Un seguro que paga el arreglo cuesta 30. ¿Cuánto más paga en promedio quien lo compra? ¿A quién le puede servir igual?",
+      "respuesta_modelo": "Paga 10 pesos más en promedio: el gasto esperado en arreglos es 400 ÷ 20 = 20 y el seguro cuesta 30. Le puede servir a quien no podría pagar 400 de una vez.",
+      "explicacion": "El promedio reparte los 400 entre las 20 bicicletas, aunque 19 no hayan gastado nada. Sirve para calcular el gasto de muchas. Quien tiene una sola no gasta 20: gasta 0 o 400."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En 8 viajes, un camión gastó en promedio 25 litros. En el viaje siguiente gastó 70. ¿Cuántos litros gastó en total en los 9 viajes? ¿Cuál es el nuevo promedio?",
+      "respuesta_modelo": "270 litros: 8 × 25 = 200, más 70. El nuevo promedio es 270 ÷ 9 = 30.",
+      "explicacion": "Un promedio multiplicado por la cantidad devuelve el total, y con el total se rehace la cuenta. Si te dio 47,5, promediaste 25 y 70 como si pesaran lo mismo, pero el 25 representa ocho viajes y el 70, uno."
+    }
+  ]
+}

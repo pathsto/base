@@ -1,0 +1,28 @@
+{
+  "original": "0fa291789a16",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Two people have the same data from a poster test and each shuffles 20 times by hand. One counts 1 difference at least as large as the observed one and the other counts 4. They have to report a p-value. What do they do?",
+      "opciones": [
+        "Look for who shuffled badly, because the data are the same",
+        "Report the 1 out of 20, because it's the strongest evidence",
+        "Shuffle many more times and report whatever comes out"
+      ],
+      "explicacion": "With 20 shuffles, one person getting 1 and another getting 4 is what you'd expect from chance. They can check how they shuffled, but that difference doesn't show a mistake. Choosing the result you like best makes the evidence look firmer than it is."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A bookshop tested two window displays with 16 people. With 1,000 shuffles, the p-value was 30 out of every 100. Someone suggests doing 100,000 shuffles to have “more evidence”. What is gained?",
+      "opciones": [
+        "A more precise p-value, with the same evidence about the displays",
+        "A smaller p-value, because chance gradually evens out",
+        "A test equivalent to having asked more people"
+      ],
+      "explicacion": "With more shuffles the number gets closer to the exact value, which may be a little more or a little less than 30. It doesn't go down by repeating. What is known about the displays still comes from 16 people. To tell them apart better, you have to add people."
+    },
+    "c3-3": {
+      "enunciado": "Go back to the fictional school: one poster at the primary entrance, another at the secondary entrance and a very small p-value. What can be said and what can't? How would you test the posters?",
+      "respuesta_modelo": "It can be said that this difference is hard to explain by a random deal of the answers. It can't be said that the poster is the cause, because the families at each door are different too. I'd test by drawing lots, for example, for which poster goes on each door each day, or for which family gets each text.",
+      "explicacion": "The small p-value rules out little if there was no draw: it's about random deals, and here there weren't any. In secondary school, many arrive on their own and at another time. Another kind of draw is also valid, as long as chance decides who sees which poster. If you draw lots by day, what you shuffle afterwards is the days."
+    }
+  }
+}
