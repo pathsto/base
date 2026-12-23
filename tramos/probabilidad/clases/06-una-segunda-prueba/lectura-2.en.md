@@ -47,4 +47,4 @@ Another brand or a new device isn’t enough to say “other reasons.” Two gat
 
 The gate beeped for a person and the dog did **not** flag them. On your sheet, use the other column of the dog’s table and calculate the probability that they’re carrying a flare. Compare the result with the 2% at the start and work out why it comes to that. You’ll need it in the check.
 
-> **Source.** Our own explanation, with a fictional case. The idea of chaining results, where what comes out of one calculation is the starting point for the next, is in [§11.3 of Russell A. Poldrack’s book](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), CC BY-NC 2.0, link only.
+> **Source.** Our own explanation, with a fictional case. The idea of chaining results, where what comes out of one calculation is the starting point for the next, is in [§11.3 of Russell A. Poldrack’s book](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), CC BY-NC 4.0, link only.

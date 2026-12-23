@@ -1,7 +1,7 @@
 {
   "id": "probabilidad/14",
   "titulo": "¿Pudo ser azar?",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "estado": "borrador",
   "saber_antes": [
     "Pasar de «9 de 12» a un porcentaje, y restar con números negativos.",

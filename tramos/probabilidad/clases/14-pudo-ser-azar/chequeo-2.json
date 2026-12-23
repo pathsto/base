@@ -28,8 +28,8 @@
       "id": "c2-3",
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Dos comercios probaron el mismo cambio de cartel, cada uno con 50 personas. A uno le dio un valor p de 4,8 de cada 100 y escribió «funciona». Al otro le dio 5,3 y escribió «no funciona». ¿Los resultados se contradicen? ¿Qué pondrías en lugar de esas palabras?",
-      "respuesta_modelo": "No se contradicen: 4,8 y 5,3 son casi iguales. Los separa un límite elegido por costumbre. Pondría la diferencia que vio cada uno, su valor p y que fueron 50 personas, y diría que falta información para afirmar que funciona o que no.",
-      "explicacion": "Un límite puede servir para decidir algo que se fijó de antemano, pero no convierte un resultado en verdadero ni al vecino en falso. Además, «no funciona» afirma algo que un valor p más alto no muestra. También vale contestar que conviene juntar más personas."
+      "respuesta_modelo": "No se contradicen: 4,8 y 5,3 son casi iguales. Los separa un umbral elegido por costumbre. Pondría la diferencia que vio cada uno, su valor p y que fueron 50 personas, y diría que falta información para afirmar que funciona o que no.",
+      "explicacion": "Un umbral puede servir para decidir algo que se fijó de antemano, pero no convierte un resultado en verdadero ni al vecino en falso. Además, «no funciona» afirma algo que un valor p más alto no muestra. También vale contestar que conviene juntar más personas."
     }
   ]
 }

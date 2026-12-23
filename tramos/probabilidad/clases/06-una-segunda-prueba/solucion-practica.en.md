@@ -88,4 +88,4 @@ What doesn’t hold up is installing it because two alerts together give 47.7%.
 
 **To make the two alerts together worth more,** one option is to lower “Both go off” from 792 to 99. For each sensor to keep going off on 990 days, “Only 1” and “Only 2” go up by 693 each, and “Neither” goes down by 693. The row becomes 99, 891, 891 and 8,019. With both alerts, the probability becomes 90 ÷ 189 = 47.6%. Any number below 792 that keeps the totals is valid.
 
-> **Source.** Our own solution. The result for the three alerts was compared with [Statistical Thinking for the 21st Century, §11.3.5](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), by Russell A. Poldrack, CC BY-NC 2.0, link only.
+> **Source.** Our own solution. The result for the three alerts was compared with [Statistical Thinking for the 21st Century, §11.3.5](https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html), by Russell A. Poldrack, CC BY-NC 4.0, link only.
