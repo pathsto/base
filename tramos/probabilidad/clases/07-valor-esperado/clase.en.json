@@ -1,0 +1,74 @@
+{
+  "original": "ee8d136fdd1a",
+  "titulo": "How much you expect to gain or lose",
+  "saber_antes": [
+    "Turning “5 out of every 100” into 0.05 and calculating a percentage of an amount.",
+    "Adding, subtracting and multiplying with negative numbers, using an ordinary calculator.",
+    "Negating a condition with “and” and counting the elements of a union, as in Logic."
+  ],
+  "entender": [
+    "Why the expected value is the average of many repetitions and not what will happen next time.",
+    "Why a purchase that loses on average can be a good decision for one person and not for another."
+  ],
+  "construir": {
+    "que": "A table comparing buying a warranty with not buying it, with the average and the worst spending for each option, and a batch of 30 purchases drawn with dice.",
+    "comprobar": "Count people instead of using probabilities: out of 36 purchases there's one repair of 360 pesos, so without the warranty it's 10 per person. If you got 180, you averaged 360 and 0 as if they were equally likely. With the dice, the average doesn't have to be 10: in about 43 out of every 100 batches of 30 no failure appears."
+  },
+  "objetivos": [
+    "Calculate the expected value of a decision with gains and losses, by counting cases and with probabilities.",
+    "Explain what an expected value says and what it doesn't say about the next case.",
+    "Compare the average with the worst loss and say who needs each number.",
+    "Simulate 30 purchases and explain why their average can be far from the expected value."
+  ],
+  "bibliografia": {
+    "grinstead-snell": {
+      "para_que": "In English, link only. The practice uses the start of §6.1: the dice game, with its calculation and two simulations."
+    },
+    "irizarry-variables": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. Read the start of §14.6: which average gets close to the expected value. The formulas and the code can be skipped."
+    },
+    "aversion-riesgo": {
+      "para_que": "In Spanish; the English edition is linked in reading 2. The introduction explains why someone may prefer a worse but more predictable average. The formulas can be skipped."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A warranty for the coffee maker · 6 min",
+      "texto": "Fictional case. You buy a coffee maker for 900 pesos and at the till you're offered an extended warranty for 30. You're told that 6 out of every 100 break down in that period and that repairing one costs 250. Without looking anything up, write whether you'd buy it and which number you decide with. Then imagine someone who would decide the opposite: what reason would they have? Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "An average with unequal weights · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "The average and the worst loss · 10 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "When the average doesn't show yet · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "One warranty, thirty purchases · 110 min"
+    },
+    "error": {
+      "titulo": "The insurance for the fair · 18 min",
+      "pista": "For each number, ask yourself whether it's about a single fair or the average of many, and how many cases are behind it."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and the number behind it · 20 min"
+    }
+  }
+}

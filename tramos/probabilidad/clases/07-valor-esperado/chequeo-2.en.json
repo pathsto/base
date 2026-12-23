@@ -1,0 +1,28 @@
+{
+  "original": "1a5d75f4160a",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Out of every 100 laptops of one model, 4 break down in the second year. The repair costs 500 pesos and the warranty, 35. Nora has just one, works with it and couldn't pay for the repair. Omar could pay for it without trouble. Nora buys the warranty and Omar doesn't. What do you say?",
+      "opciones": [
+        "Nora is wrong: the warranty costs more than what is spent on repairs on average",
+        "Omar is wrong: 500 pesos is much more than 35, so it's better to be covered",
+        "Both decisions hold up: the numbers are the same, but a breakdown doesn't hit them equally"
+      ],
+      "explicacion": "On average, 0.04 × 500 = 20 pesos is spent on repairs, and the warranty costs 35. For Omar, looking at that is enough. Nora pays 15 extra on average and avoids an expense that would be impossible to cover. Comparing only 500 with 35 forgets that 96 out of every 100 don't break down."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A company gave a warranty on 5,000 water pumps installed in different places. 1 out of every 100 fails and each repair costs 300 pesos. It has to decide how much money to set aside for the year's repairs. Which number should it start from?",
+      "opciones": [
+        "15,000 pesos, because it expects about 50 failures",
+        "300 pesos, because it's the worst that can happen with one pump",
+        "1,500,000 pesos, because they could all fail"
+      ],
+      "explicacion": "0.01 × 5,000 = 50 failures, and 50 × 300 = 15,000. With so many separate cases, the total usually stays close to that number, and it's wise to add a margin because there may be more than 50. The worst case of a single pump says nothing about the whole group. All 5,000 failing would be a risk to look at if something linked them, such as the same faulty part."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Repairing a phone screen costs 200 pesos, and it breaks on 6 out of every 100 per year. At what price would an insurance that pays for everything come to the same, on average, whether you buy it or not? What would you say about one that costs 20?",
+      "respuesta_modelo": "It would come to the same at 12 pesos, because 0.06 × 200 = 12. The one at 20 costs 8 pesos more on average. It may suit someone who couldn't pay 200 at once.",
+      "explicacion": "The break-even price is the average expense the insurance avoids. With the fridge in the reading it was 30 pesos for the same reason. Going over it doesn't make it a bad purchase for everyone: it says how much is paid, on average, for not being exposed to the 200."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "original": "501b890ecde6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. To get to a place, the train always takes 40 minutes. The bus takes 20 minutes on 80 out of every 100 trips and 90 on the other 20. Calculate the expected time of the bus. Then decide what someone who makes the trip every day and can arrive at any time would take, and what someone with an exam in an hour would take.",
+      "respuesta_modelo": "Bus: 0.80 × 20 + 0.20 × 90 = 34 minutes. Whoever travels every day and can arrive at any time takes the bus: it saves 6 minutes per trip on average. Whoever has the exam takes the train: with the bus they miss it on 20 out of every 100 trips.",
+      "explicacion": "The numbers are the same and the decisions are different. Whoever repeats the trip needs the average. Whoever has the exam needs to know that the worst case is 90 minutes and that they have 60. Someone who travels every day and values knowing when they'll arrive may also prefer the train: it costs them 6 minutes on average. Choosing the bus for the exam “because it takes less on average” uses the wrong number."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. An online shop looks at 100 orders: 90 left 30 pesos each, 8 left nothing and 2 were lost in delivery, with a loss of 500 each. What is the expected value per order?",
+      "opciones": [
+        "30 pesos",
+        "17 pesos",
+        "37 pesos"
+      ],
+      "explicacion": "90 × 30 = 2,700; 8 × 0 = 0; 2 × (−500) = −1,000. That leaves 1,700 among 100 orders: 17. The 30 is what happens most often, not the average. You get 37 if you add the lost deliveries instead of subtracting them."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A bag gets lost on 2 out of every 100 flights of an airline, and the airline pays 300 pesos for each one: an expected cost of 6 per bag. In a batch of 20 bags drawn with slips of paper none was lost and the average cost was 0. What does that 0 show?",
+      "opciones": [
+        "That the expected cost is lower than 6",
+        "That the slips weren't mixed well",
+        "That in 20 cases the loss may not appear"
+      ],
+      "explicacion": "In 20 bags, less than one loss is expected: 0.4. With independent losses, 0.98 multiplied by itself 20 times gives about 0.67, so about two out of every three batches end in 0. It's no reason to lower the 6 or to suspect the draw."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Two companies insure 1,000 houses each against flooding. All the houses have the same probability of flooding, the same insurance price and the same payout. The first company's are in 50 cities far apart. The second company's are on the bank of the same river. What changes between the two companies?",
+      "opciones": [
+        "How much they expect to pay per year on average",
+        "How far from that average any given year can be",
+        "Nothing: with 1,000 houses, both end up near the average"
+      ],
+      "explicacion": "The expected value is the same, because each house has the same probability and the same payout. On the river bank, if one floods it's likely that many do: almost every year it pays nothing or little, and some year it pays almost everything at once. A thousand cases help when they're independent, and these aren't."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A warranty pays for repairing an oven if it fails within the second year **and** hasn't been knocked. Out of 200 ovens, 20 fail in that year, and 5 of those 20 had been knocked. The repair costs 400 pesos. Write when the warranty does **not** pay and calculate how much a buyer saves on repairs, on average.",
+      "respuesta_modelo": "It doesn't pay if the oven doesn't fail in that year **or** has been knocked. It covers 20 − 5 = 15 out of every 200. The average saving is 15 × 400 ÷ 200 = 30 pesos.",
+      "explicacion": "When you negate “fails and hasn't been knocked”, the “and” becomes “or”: it's enough for one of the two conditions to be missing. If you use all 20 failures you get 40, because you count 5 repairs the warranty doesn't cover. And when comparing the worst losses, keep in mind that with the warranty you could still pay 400, if the oven was knocked."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A sewing workshop is offered a large order. On 90 out of every 100 orders like it, 200 pesos are gained; on the other 10 the fabric is faulty and 1,000 are lost. The workshop has 300 pesos in the cash box. Calculate the expected value and defend both decisions, accepting and turning it down, each with its fact. What would you ask before deciding?",
+      "respuesta_modelo": "Expected value: 0.90 × 200 + 0.10 × (−1,000) = 80 pesos. Accepting can be defended if the workshop takes many orders like it and can absorb a bad one. Turning it down can be defended because a cash box of 300 doesn't cover a loss of 1,000. I'd ask whether the fabric can be checked first, the loss shared or a loan obtained.",
+      "explicacion": "It's the warranty seen the other way round: here the average is favorable and the worst loss is the problem. A positive expected value isn't enough to say “it's worth it”: if the first order goes wrong, the workshop never gets to the next ones, which are what would give the average. Saying “1,000 can be lost” isn't enough either without saying that the cash box holds 300."
+    }
+  }
+}

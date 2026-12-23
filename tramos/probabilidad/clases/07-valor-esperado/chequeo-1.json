@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. El valor esperado de lo que gana una jornada de taxi es de 120 pesos. ¿Qué quiere decir?",
+      "opciones": [
+        "Que la mayoría de las jornadas deja unos 120 pesos",
+        "Que muchas jornadas, promediadas, dan cerca de 120 pesos",
+        "Que una jornada normal deja 120 pesos o más"
+      ],
+      "correcta": 1,
+      "explicacion": "El valor esperado es un promedio de muchas repeticiones. Puede pasar que casi ninguna jornada deje 120: por ejemplo, si la mayoría deja 200 y unas pocas pierden mucho por una rotura. Tampoco es un mínimo."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una verdulería compra un cajón de frutillas. De cada 10 cajones, 7 dejan una ganancia de 40 pesos y 3 se echan a perder y dan una pérdida de 60. ¿Cuál es el valor esperado por cajón?",
+      "opciones": [
+        "46 pesos",
+        "−10 pesos",
+        "10 pesos"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 10 cajones: 7 × 40 = 280 de ganancia y 3 × 60 = 180 de pérdida. Quedan 100, o sea 10 por cajón. Da 46 si sumás la pérdida como si fuera ganancia. Da −10 si promediás 40 y −60 como si pasaran igual de seguido."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una peluquería escribe: «De cada 100 días, 50 dejan 80 pesos y 30 dejan 20 pesos. El valor esperado es de 46 pesos por día». ¿Qué le falta a la cuenta?",
+      "respuesta_modelo": "Faltan 20 de cada 100 días. Las probabilidades suman 0,80 y no 1, así que no se sabe el valor esperado hasta saber qué dejan esos días.",
+      "explicacion": "La cuenta 0,50 × 80 + 0,30 × 20 = 46 trata a los 20 días que faltan como si dejaran 0. Puede ser, pero nadie lo dijo. Si en esos días se pierden 50 pesos, por ejemplo, el valor esperado baja a 36. Antes de multiplicar, sumá las probabilidades."
+    }
+  ]
+}

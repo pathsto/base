@@ -1,0 +1,132 @@
+{
+  "id": "probabilidad/07",
+  "titulo": "Cuánto se espera ganar o perder",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «5 de cada 100» a 0,05 y calcular un porcentaje de una cantidad.",
+    "Sumar, restar y multiplicar con números negativos, con una calculadora común.",
+    "Negar una condición con «y» y contar los elementos de una unión, como en Lógica."
+  ],
+  "entender": [
+    "Por qué el valor esperado es el promedio de muchas repeticiones y no lo que va a pasar la próxima vez.",
+    "Por qué una compra que pierde en promedio puede ser una buena decisión para alguien y no para otra persona."
+  ],
+  "construir": {
+    "que": "Una tabla que compare comprar una garantía con no comprarla, con el gasto promedio y el peor gasto de cada opción, y una tanda de 30 compras sorteada con dados.",
+    "comprobar": "Contá las personas en vez de usar probabilidades: de 36 compras hay un arreglo de 360 pesos, así que sin garantía son 10 por persona. Si te dio 180, promediaste 360 y 0 como si fueran igual de probables. Con los dados no hace falta que el promedio dé 10: en unas 43 de cada 100 tandas de 30 no aparece ninguna falla."
+  },
+  "objetivos": [
+    "Calcular el valor esperado de una decisión con ganancias y pérdidas, contando casos y con probabilidades.",
+    "Explicar qué dice un valor esperado y qué no dice sobre el próximo caso.",
+    "Comparar el promedio con la peor pérdida y decir a quién le sirve cada número.",
+    "Simular 30 compras y explicar por qué su promedio puede quedar lejos del valor esperado."
+  ],
+  "minutos": 233,
+  "bibliografia": [
+    {
+      "ref": "grinstead-snell",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En la práctica se usa el comienzo de §6.1: el juego del dado, con su cuenta y dos simulaciones."
+    },
+    {
+      "ref": "irizarry-variables",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. Leé el comienzo de §14.6: qué promedio se acerca al valor esperado. Las fórmulas y el código se pueden saltear."
+    },
+    {
+      "ref": "aversion-riesgo",
+      "grupo": "base",
+      "para_que": "La introducción explica por qué alguien puede preferir un promedio peor pero más previsible. Las fórmulas se pueden saltear."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una garantía para la cafetera · 6 min",
+      "texto": "Caso ficticio. Comprás una cafetera de 900 pesos y en la caja te ofrecen una garantía extendida por 30. Te dicen que 6 de cada 100 se rompen en ese período y que arreglarla cuesta 250. Sin buscar nada, escribí si la comprarías y con qué número lo decidís. Después imaginá a alguien que decidiría lo contrario: ¿qué razón tendría? Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un promedio con pesos distintos · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "El promedio y la peor pérdida · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando el promedio todavía no se ve · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Una garantía, treinta compras · 110 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El seguro de la fiesta · 18 min",
+      "archivo": "error.md",
+      "pista": "Para cada número, preguntate si habla de una sola fiesta o del promedio de muchas, y cuántos casos hay detrás.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y el número que la sostiene · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

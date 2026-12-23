@@ -1,0 +1,20 @@
+{
+  "original": "f0bff0b3039b",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Out of 200 parcels, 14 arrived late, 9 arrived broken and 4 arrived late and broken. How many arrived on time and in one piece?",
+      "respuesta_modelo": "181. With some problem there were 14 + 9 − 4 = 19, and 200 − 19 = 181.",
+      "explicacion": "The 4 that arrived late and broken are in both groups. If you add 14 + 9, you count them twice and end up with 177. “On time and in one piece” is the opposite of “late or broken”: that's why you subtract the union, 19, from the total."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Out of every 100 buses on a route, 4 arrive more than ten minutes late. The route makes 250 trips a week. If next week is like the previous ones, how many delays like that do you expect? Can you guarantee there will be exactly that many?",
+      "respuesta_modelo": "10, which is 4% of 250. It can't be guaranteed: it's what is expected, and a week can bring a few more or a few fewer.",
+      "explicacion": "4 out of every 100 is the same as 0.04, and 0.04 × 250 = 10. The calculation uses the proportion from past weeks and assumes it stays the same. Answering “10, for sure” confuses what is expected with what will happen."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a club of 50 people, 40 paid no fines this year and 10 paid 30 pesos each. How much did each person in the club pay on average?",
+      "respuesta_modelo": "6 pesos: 10 × 30 = 300 in total, shared among all 50.",
+      "explicacion": "Averaging 0 and 30 gives 15, but it treats both groups as if they had the same number of people. You have to add up what everyone paid and divide by everyone, including those who paid 0. Notice that nobody paid 6."
+    }
+  }
+}

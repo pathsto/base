@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 200 paquetes, 14 llegaron tarde, 9 llegaron rotos y 4 llegaron tarde y rotos. ¿Cuántos llegaron a horario y enteros?",
+      "respuesta_modelo": "181. Con algún problema hubo 14 + 9 − 4 = 19, y 200 − 19 = 181.",
+      "explicacion": "Los 4 que llegaron tarde y rotos están en los dos grupos. Si sumás 14 + 9, los contás dos veces y te quedan 177. «A horario y entero» es lo contrario de «tarde o roto»: por eso se resta la unión, 19, del total."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De cada 100 colectivos de una línea, 4 llegan con más de diez minutos de atraso. La línea hace 250 viajes por semana. Si la semana próxima se parece a las anteriores, ¿cuántos atrasos así esperás? ¿Podés asegurar que va a haber justo esa cantidad?",
+      "respuesta_modelo": "10, el 4 % de 250. No se puede asegurar: es lo que se espera, y una semana puede traer algunos más o algunos menos.",
+      "explicacion": "4 de cada 100 es lo mismo que 0,04, y 0,04 × 250 = 10. La cuenta usa la proporción de semanas pasadas y supone que se mantiene. Contestar «10, seguro» confunde lo que se espera con lo que va a pasar."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un club de 50 personas, 40 no pagaron multas este año y 10 pagaron 30 pesos cada una. ¿Cuánto pagó en promedio cada persona del club?",
+      "respuesta_modelo": "6 pesos: 10 × 30 = 300 en total, repartidos entre las 50.",
+      "explicacion": "Promediar 0 y 30 da 15, pero trata a los dos grupos como si tuvieran la misma cantidad de gente. Hay que sumar lo que pagaron todos y dividir por todos, también por quienes pagaron 0. Fijate que nadie pagó 6."
+    }
+  ]
+}
