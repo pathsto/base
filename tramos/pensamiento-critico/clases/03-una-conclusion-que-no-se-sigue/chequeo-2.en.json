@@ -1,0 +1,28 @@
+{
+  "original": "c5ff405b81c7",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the fictional field trip: “It left late because the bus arrived twenty minutes after the agreed time. So taking attendance didn't delay anything.” What case breaks the argument, and what would you have to show for it to follow?",
+      "respuesta_modelo": "It could be that the bus arrived twenty minutes late, that they only took attendance then, and that they left thirty-five minutes late. You'd have to show that attendance had already been taken when the bus arrived, or that they left as soon as it arrived.",
+      "explicacion": "The late bus is true and it's a cause. What hasn't been shown is that it's the only one. If you wrote “maybe the bus arrived on time,” you changed the reason instead of accepting it. The argument not being enough doesn't prove that attendance caused a delay either: it only tells you what's left to check."
+    },
+    "c2-2": {
+      "enunciado": "A fictional case. “The plant on the balcony lacked water or it lacked sun. It didn't lack water. So it lacked sun.” What would help most to know whether the conclusion is true?",
+      "opciones": [
+        "Confirming with someone else that it was watered as its species needs",
+        "Finding another plant in the building that did go short of water",
+        "Measuring how much sun it gets and comparing it with what it needs"
+      ],
+      "explicacion": "It goes straight to the option that's left. Confirming the watering makes something already accepted firmer and leaves out pests, cold or worn-out soil. Another plant that went short of water says nothing about this one. When a list may be incomplete, ruling one option out more thoroughly doesn't prove the other."
+    },
+    "c2-3": {
+      "enunciado": "A fictional case. “We saw Eva put the envelope in the desk, which has only two drawers. Nobody has touched it since. It isn't in the top one. So it's in the bottom one.” Does the conclusion follow?",
+      "opciones": [
+        "Yes, because there's no other possible place",
+        "No, because it's a false dilemma",
+        "No, because nobody opened the bottom one"
+      ],
+      "explicacion": "It has the form of a false dilemma, but here the list is complete and the argument says why: there are two drawers and nobody touched the envelope. If you accept the reasons, no case breaks it. Opening the bottom one would be a good way to check the reasons, and it isn't needed for the conclusion to follow from them."
+    }
+  }
+}

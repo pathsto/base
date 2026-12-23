@@ -1,0 +1,28 @@
+{
+  "original": "17d704c3d455",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional case. “We put rubber on the steps, and since then nobody has slipped. The rubber prevented slips.” In which situation are the first two things true and the conclusion false?",
+      "opciones": [
+        "Yesterday someone slipped on a step with rubber",
+        "Nobody used to slip before the rubber either",
+        "Several people misstepped and the rubber held them"
+      ],
+      "explicacion": "If nobody slipped before and nobody was going to slip now, the rubber didn't prevent anything, and both facts still stand. In the first option someone slipped: that changes one of the reasons instead of accepting it. In the third, the conclusion is true. To build a case that breaks the argument, leave the reasons alone and move only the conclusion."
+    },
+    "c1-2": {
+      "enunciado": "A fictional case. “On Tuesday, the hostel switched soap. On Thursday, stained towels came out. The new soap is staining them.” Which fact would support the conclusion most?",
+      "opciones": [
+        "That Thursday, in the same machine, the ones washed with the old soap came out clean",
+        "The first stains showed up two days after the soap was switched, and not before that",
+        "The owner checked Thursday's towels and confirmed that all of them had come out stained"
+      ],
+      "explicacion": "It compares two washes from the same day and the same machine that differ in the soap. That makes it harder to blame the machine or the water. The second option repeats the order, which was already there. The third confirms a reason, and nobody doubted the stains: making a reason firmer doesn't fill the gap between it and the conclusion."
+    },
+    "c1-3": {
+      "enunciado": "A fictional case. In the morning, Teo says, “I dreamed I missed the bus, so I'm going to miss it today.” And he does. Did the conclusion follow? Was it false? What reason would have supported it better?",
+      "respuesta_modelo": "It didn't follow: people often dream things that don't happen. It wasn't false either, because he missed it. Knowing that he left home when the bus was already at the stop would have supported it better.",
+      "explicacion": "These are two separate questions. You can reach something true with a reason that doesn't work. The most common mistake is judging the argument by how the story ended: missing the bus doesn't turn the dream into a good reason."
+    }
+  }
+}

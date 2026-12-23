@@ -1,5 +1,5 @@
 {
-  "original": "7bc5d0da557a",
+  "original": "3564764328c3",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -20,6 +20,14 @@
     "metodos-logica": {
       "titulo": "Fundamental Methods of Logic (2017)",
       "por_que": "Use §1.3 to find premises the text doesn't state and to tell an argument from an explanation. In §1.5, follow with arrows what supports what."
+    },
+    "causa-unica": {
+      "titulo": "Fallacy of the single cause",
+      "por_que": "Read the definition and why it's considered a relative of the false dilemma. It's a short article and it may change."
+    },
+    "falacias-sep": {
+      "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
+      "por_que": "In section 1, go through the most cited fallacies and notice which ones people debate are really fallacies. Link only."
     },
     "argumentacion-sep": {
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",

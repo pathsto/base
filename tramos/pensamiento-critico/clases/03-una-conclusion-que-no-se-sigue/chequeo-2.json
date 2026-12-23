@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la excursión ficticia: «Salió tarde porque el micro llegó veinte minutos después de lo pactado. Así que pasar lista no demoró nada». ¿Qué caso rompe el argumento y qué habría que mostrar para que se siga?",
+      "respuesta_modelo": "Pudo pasar que el micro llegara veinte minutos tarde y que recién entonces pasaran lista, y salieran a los treinta y cinco. Habría que mostrar que la lista ya estaba hecha cuando llegó el micro, o que salieron apenas llegó.",
+      "explicacion": "El micro tarde es cierto y es una causa. Lo que no está mostrado es que sea la única. Si escribiste «quizá el micro llegó a horario», cambiaste la razón en vez de aceptarla. Que el argumento no alcance tampoco prueba que la lista haya demorado: solo dice qué falta mirar."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «A la planta del balcón le faltó agua o le faltó sol. Agua no le faltó. Así que le faltó sol.» ¿Qué ayudaría más a saber si la conclusión es cierta?",
+      "opciones": [
+        "Confirmar con otra persona que la regaron como pide su especie",
+        "Buscar otra planta del edificio a la que le haya faltado el agua",
+        "Medir cuánto sol recibe y compararlo con lo que pide su especie"
+      ],
+      "correcta": 2,
+      "explicacion": "Va directo a la opción que quedó. Confirmar el riego vuelve más firme algo ya aceptado y deja afuera las plagas, el frío o la tierra agotada. Otra planta con falta de agua no dice nada de esta. Cuando una lista puede estar incompleta, descartar mejor una opción no prueba la otra."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «Vimos a Eva guardar el sobre en el escritorio, que tiene solo dos cajones. Desde entonces no lo tocó nadie. En el de arriba no está. Así que está en el de abajo.» ¿Se sigue la conclusión?",
+      "opciones": [
+        "Sí, porque no queda otro lugar posible",
+        "No, porque es un falso dilema",
+        "No, porque nadie abrió el de abajo"
+      ],
+      "correcta": 0,
+      "explicacion": "Tiene la forma del falso dilema, pero acá la lista está completa y el argumento dice por qué: son dos cajones y nadie tocó el sobre. Si aceptás las razones, no hay ningún caso que lo rompa. Abrir el de abajo sería una buena manera de revisar las razones, y no hace falta para que la conclusión se siga de ellas."
+    }
+  ]
+}

@@ -56,6 +56,28 @@
       "revisado": null
     },
     {
+      "id": "causa-unica",
+      "titulo": "Fallacy of the single cause",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fallacy_of_the_single_cause",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé la definición y por qué se la considera pariente del falso dilema. Es un artículo corto y puede cambiar.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "falacias-sep",
+      "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
+      "autor": "Hans Hansen",
+      "url": "https://plato.stanford.edu/entries/fallacies/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Recorré en la sección 1 las falacias más citadas y fijate en cuáles se discute si de verdad lo son. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "argumentacion-sep",
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
       "autor": "Catarina Dutilh Novaes",

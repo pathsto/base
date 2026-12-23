@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «Pusimos una goma en los escalones y desde entonces nadie se resbaló. La goma evitó resbalones.» ¿En qué situación las dos primeras cosas son ciertas y la conclusión es falsa?",
+      "opciones": [
+        "Ayer alguien se resbaló en un escalón con goma",
+        "Antes de poner la goma tampoco se resbalaba nadie",
+        "Varias personas pisaron mal y la goma las frenó"
+      ],
+      "correcta": 1,
+      "explicacion": "Si nadie se resbalaba antes ni se iba a resbalar ahora, la goma no evitó nada, y los dos datos siguen en pie. En la primera opción alguien se resbaló: eso cambia una de las razones en vez de aceptarla. En la tercera, la conclusión es cierta. Para armar un caso que rompa el argumento, dejá quietas las razones y mové solo la conclusión."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «El martes, el hostel cambió de jabón. El jueves salieron toallas manchadas. Las mancha el jabón nuevo.» ¿Qué dato apoyaría más la conclusión?",
+      "opciones": [
+        "Ese jueves, en la misma máquina, las lavadas con el jabón viejo salieron limpias",
+        "Las primeras manchas aparecieron dos días después de cambiar el jabón, no antes",
+        "El dueño revisó las toallas del jueves y confirmó que estaban todas manchadas"
+      ],
+      "correcta": 0,
+      "explicacion": "Compara dos lavados del mismo día y de la misma máquina que se distinguen por el jabón. Así cuesta más echarles la culpa a la máquina o al agua. La segunda opción repite el orden, que ya estaba. La tercera confirma una razón, y nadie dudaba de las manchas: hacer más firme una razón no llena el salto hasta la conclusión."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. A la mañana, Teo dice: «Soñé que perdía el colectivo, así que hoy lo voy a perder». Y lo pierde. ¿Se seguía la conclusión? ¿Era falsa? ¿Qué razón la habría apoyado mejor?",
+      "respuesta_modelo": "No se seguía: muchas veces se sueña algo y no pasa. Tampoco era falsa, porque lo perdió. La habría apoyado mejor saber que salió de su casa cuando el colectivo ya estaba en la parada.",
+      "explicacion": "Son dos preguntas separadas. Se puede llegar a algo cierto con una razón que no sirve. El error más común es mirar cómo terminó la historia para juzgar el argumento: que haya perdido el colectivo no convierte al sueño en una buena razón."
+    }
+  ]
+}

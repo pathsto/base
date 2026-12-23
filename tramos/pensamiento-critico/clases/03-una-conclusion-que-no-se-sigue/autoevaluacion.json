@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «La librería se quedó sin luz porque se quemó un fusible. Así que la cantidad de aparatos enchufados no tuvo nada que ver.» ¿Qué situación rompe el argumento?",
+      "opciones": [
+        "El fusible estaba sano y lo que falló fue un cable de la calle",
+        "El fusible se quemó por la cantidad de aparatos enchufados",
+        "El fusible ya estaba gastado y había un solo aparato enchufado"
+      ],
+      "correcta": 1,
+      "explicacion": "Deja en pie el fusible quemado y muestra que la cantidad de aparatos también contó. Si el fusible estaba sano, cambiaste la razón. Con un solo aparato y un fusible gastado, la conclusión sería cierta. Encontrar el fusible responde una pregunta y abre otra: por qué se quemó."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «Según la cámara del pasillo, el cuadro se cayó a las 9:15. Según la misma cámara, el camión de la mudanza llegó a las 9:40. Así que la llegada del camión no tiró el cuadro.» ¿Se sigue? Si no, escribí un caso que lo rompa. Si sí, decí por qué y qué no dice.",
+      "respuesta_modelo": "Se sigue. La llegada fue 25 minutos después de la caída, y algo que pasa después no causa lo que ya pasó. Las dos horas salen del mismo reloj. No dice qué tiró el cuadro.",
+      "explicacion": "Usa el orden, y por eso puede parecer «después de esto, entonces por esto». Va al revés: usa el orden para descartar. Si escribiste «quizá el camión llegó antes», cambiaste una razón. Es una buena pregunta para revisar la cámara, pero no muestra que la conclusión no se siga."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «En mayo abrió un gimnasio en la cuadra y en junio la verdulería vendió más fruta que en abril. Vendió más gracias al gimnasio.» ¿Qué dato debilita más esa conclusión?",
+      "opciones": [
+        "El gimnasio abrió recién a fines de mayo, unos días antes de que empezara junio",
+        "En junio, la verdulería también vendió más verdura que en los meses anteriores",
+        "Las verdulerías de barrios sin gimnasio tuvieron en junio el mismo aumento"
+      ],
+      "correcta": 2,
+      "explicacion": "Si el aumento fue igual donde no hay gimnasio, algo más general lo explica, como la temporada. La fecha de apertura sigue siendo anterior a junio. Vender más verdura encaja con las dos explicaciones: la clientela del gimnasio también puede comprarla. Buscá siempre qué pasó donde la supuesta causa no estaba. Aun así, el gimnasio pudo sumar algún cliente."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Comunicado ficticio de un club de ajedrez: «El domingo nuestra página no abrió, una vergüenza. O nos atacaron o la empresa que la aloja falló. Revisamos y no hubo ningún ataque. Por lo tanto, falló la empresa. Cambiemos de empresa.» Escribí la conclusión final y la intermedia, marcá la valoración y decí qué falta para que la intermedia se siga.",
+      "respuesta_modelo": "Final: conviene cambiar de empresa. Intermedia: falló la empresa. Valoración: «una vergüenza». Falta mostrar que no había otra posibilidad, por ejemplo que el club no hubiera pagado la dirección de la página o hubiera borrado algo. También serviría evidencia directa, como el registro de fallas de la empresa de ese domingo.",
+      "explicacion": "Se mezclan tres clases y nadie te avisa cuál toca. «Por lo tanto» marca la intermedia. La valoración no sostiene nada: podés sacarla y el argumento queda igual. Si pediste revisar mejor el ataque, reforzaste lo ya descartado. Y si concluiste que la empresa no falló, fuiste más lejos de lo que muestran los datos."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «El vecino de arriba cambió la ducha el mes pasado y ahora mi techo tiene una mancha de humedad. Es por su ducha.» Alguien muestra que el argumento no alcanza. ¿Qué se puede decir ahora?",
+      "opciones": [
+        "La ducha sigue entre las causas posibles",
+        "La ducha queda descartada como causa",
+        "La mancha tiene más de una causa"
+      ],
+      "correcta": 0,
+      "explicacion": "Mostrar que las razones no alcanzan te devuelve a no saber. Para descartar la ducha haría falta otro dato, por ejemplo que la mancha estuviera antes del cambio. Decir que hay más de una causa también es una conclusión nueva, y nadie dio razones para ella. Lo que toca es buscar: cerrar el agua de esa ducha unos días y ver si la mancha avanza."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Hay que elegir globos para una fiesta. A: «Inflé 3 de los 40 globos de la bolsa. A la hora, los 3 seguían inflados. Así que los 40 aguantan una hora». B: «Inflé los 40. A la hora, los 40 seguían inflados. Así que los 40 aguantaron una hora». ¿Cuál se sigue? Para la otra, escribí un caso que la rompa y bajá la conclusión.",
+      "respuesta_modelo": "Se sigue B: los miró a todos y no dice más que lo que vio. A no: el cuarto globo podría estar pinchado, y los tres que probó seguirían inflados. Conclusión más baja: «los 3 que probé aguantaron una hora; de los otros 37 no sé».",
+      "explicacion": "A no tiene ninguna de las tres falacias de la clase, y la prueba funciona igual. Tres globos buenos son una razón a favor; no alcanzan para hablar de cada uno de los 40. No hace falta saber el nombre para decir qué falta: inflar los demás, o aceptar que alguno puede fallar y llevar de repuesto."
+    }
+  ]
+}
