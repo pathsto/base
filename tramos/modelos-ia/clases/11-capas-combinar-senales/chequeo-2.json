@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un aparato maneja una luz con dos llaves. Cada llave tiene un número fijo. El aparato suma los números de las llaves que están arriba y prende la luz si el total es mayor que un límite. Se pide que la luz esté prendida cuando hay una sola llave arriba, cualquiera de las dos, y apagada cuando están las dos arriba o las dos abajo. ¿Se pueden elegir los números y el límite?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí, si una de las dos llaves tiene un número negativo",
+        "No, con ningún número ni ningún límite",
+        "Sí, si el límite queda entre el número de una llave y la suma de las dos"
+      ],
+      "correcta": 1,
+      "explicacion": "No, con ningún número ni ningún límite. Con las dos abajo el total es 0 y la luz está apagada, así que el límite es 0 o más. Cada llave sola tiene que pasarlo, así que los dos números son positivos. Juntos suman más que cada uno, y también lo pasan. Si una llave tiene un número negativo, esa llave sola no prende la luz. Un límite entre el número de una y la suma de las dos cumple otro pedido: prender solo con las dos arriba."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Retomá los huecos de la lectura. Para «una o la otra, pero no las dos» hacen falta 0 ≤ L, b > L, a > L y a + b ≤ L. Escribí la razón completa por la que no se pueden cumplir las cuatro. ¿En qué paso usás que la fila 0, 0 da 0?",
+      "tipo": "abierta",
+      "respuesta_modelo": "a es mayor que L y L es 0 o más, así que a es positivo. Entonces a + b es mayor que b. Como b ya era mayor que L, a + b también es mayor que L. La cuarta pide que sea menor o igual. La fila 0, 0 se usa al principio: da 0 ≤ L, y de ahí sale que a es positivo.",
+      "explicacion": "a es mayor que L y L es 0 o más, así que a es positivo. Entonces a + b es mayor que b. Como b ya era mayor que L, a + b también es mayor que L. La cuarta pide que sea menor o igual. La fila 0, 0 se usa al principio: da 0 ≤ L, y de ahí sale que a es positivo. El error más probable es mostrar que fallan 1 y 1, o algunos números más. Eso descarta esos números. La razón no elige ninguno, y por eso los descarta a todos. Sin la fila 0, 0 no hay contradicción: con a = −1, b = −1 y L = −2, las otras tres se cumplen."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Los pesos ya están elegidos: a = 2 y b = 5. ¿Qué límites enteros hacen «A o B»? ¿Y cuáles hacen «A y B»? Escribí primero las condiciones.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para «A o B»: 0 ≤ L, 5 > L, 2 > L y 7 > L. Sirven 0 y 1. Para «A y B»: 0 ≤ L, 5 ≤ L, 2 ≤ L y 7 > L. Sirven 5 y 6.",
+      "explicacion": "Para «A o B»: 0 ≤ L, 5 > L, 2 > L y 7 > L. Sirven 0 y 1. Para «A y B»: 0 ≤ L, 5 ≤ L, 2 ≤ L y 7 > L. Sirven 5 y 6. Decide siempre la condición más exigente: en «A o B», pasar con el peso más chico; en «A y B», no pasar con el más grande. El error más probable es dejar afuera el 0 o el 5, o incluir el 2 o el 7. Son los empates: 2 no es mayor que 2, y 5 no es mayor que 5. Con límites 2, 3 y 4 la unidad se enciende cuando B vale 1."
+    }
+  ]
+}

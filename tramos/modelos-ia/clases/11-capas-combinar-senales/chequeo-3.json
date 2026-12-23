@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Retomá tu decisión de la lectura. En la red original, P hace «al menos una» (pesos 1 y 1, límite 0), Q hace «las dos» (1 y 1, límite 1) y la salida hace «P y no Q» (1 y −1, límite 0). El peso de B en P pasa de 1 a 0. ¿Qué filas cambian en P y cuáles en la salida?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En los dos lugares cambia solo la fila 0, 1. P suma 0 y se apaga; a la salida le llega 0 y 0, y también se apaga. La red queda haciendo «A y no B».",
+      "explicacion": "En los dos lugares cambia solo la fila 0, 1. P suma 0 y se apaga; a la salida le llega 0 y 0, y también se apaga. La red queda haciendo «A y no B». En las filas donde B vale 0, su peso se multiplica por 0. En la 1, 1, la suma de P baja de 2 a 1, pero sigue pasando el límite. El error más probable es marcar también esa fila: la suma cambia, y la salida de P no."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Una red tiene tres unidades en el medio que reciben A y B. Pasan su suma tal cual, sin compararla con un límite. Solo la salida compara. ¿Puede hacer «una o la otra, pero no las dos»?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sí, porque la salida ya no recibe A y B, sino otras entradas",
+        "No, pero podría si se agrega otra capa que funcione como la del medio",
+        "No, porque el total sigue siendo tantas veces A más tantas veces B"
+      ],
+      "correcta": 2,
+      "explicacion": "No, porque el total sigue siendo tantas veces A más tantas veces B. Por ejemplo, si el medio pasa 2A + B, A − B y 3B, y la salida suma las dos primeras y resta la tercera, queda 3A − 3B. Eso es una sola unidad con pesos 3 y −3, y ninguna unidad sola hace esa tabla. Es cierto que la salida recibe otros números, pero no dicen nada que una suma directa no pudiera decir. Otra capa que también pase sumas cambia cuántas veces entra cada señal, no la forma de la cuenta."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Dos redes reciben A y B. En las filas 0, 0; 0, 1; 1, 0 y 1, 1, las dos dan 0, 1, 1 y 0 en la salida. Pero sus unidades del medio se encienden en filas distintas. Alguien dice: «una de las dos está mal». ¿Qué le contestarías? ¿Qué pasaría si a las dos les cambiás el mismo peso?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las dos hacen lo pedido: hay más de una manera de repartir el trabajo entre las capas. Con el mismo cambio pueden dejar de coincidir, porque ese peso cumple otra tarea en cada una. Hay que rehacer cada tabla.",
+      "explicacion": "Las dos hacen lo pedido: hay más de una manera de repartir el trabajo entre las capas. Con el mismo cambio pueden dejar de coincidir, porque ese peso cumple otra tarea en cada una. Hay que rehacer cada tabla. Lo pedido es la salida en las cuatro filas. Lo del medio no estaba en el pedido, así que no hay con qué decir que está mal. El error contrario es creer que, como coinciden en la salida, son la misma red: coinciden con estos pesos y en estas filas."
+    }
+  ]
+}

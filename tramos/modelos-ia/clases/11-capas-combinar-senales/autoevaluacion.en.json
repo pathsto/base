@@ -1,0 +1,30 @@
+{
+  "original": "6c3d14948db6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Three units receive A and B. They switch on if the sum is greater than the limit.\n\n| Unit | Weight of A | Weight of B | Limit |\n| --- | --- | --- | --- |\n| J | 4 | 4 | 4 |\n| K | 1 | 5 | 1 |\n| M | 5 | 2 | 6 |\n\nWhich ones produce the same table?",
+      "opciones": [
+        "All three",
+        "J and K",
+        "J and M",
+        "K and M"
+      ],
+      "explicacion": "J and M: both do “A and B”. The sums of J are 0, 4, 4 and 8, and only 8 passes 4. Those of M are 0, 2, 5 and 7, and only 7 passes 6. Those of K are 0, 5, 1 and 6: 5 and 6 pass, so it switches on when B is 1. Pairing K and M means noticing that one weight is much larger than the other. Pairing J and K means seeing that the limit matches a weight, without doing the sums."
+    },
+    "final-2": {
+      "enunciado": "There are three signals: A, B and C. The output has to switch on when **exactly one** is 1. Can a single unit do it? If it cannot, build a two-layer network with weights and limits.",
+      "respuesta_modelo": "A single one cannot. If C is 0, the table that is left for A and B is “one or the other, but not both”, and its conditions contradict each other. With two layers: P with weights 1, 1, 1 and limit 0; Q with weights 1, 1, 1 and limit 1; output with weights 1 and −1, and limit 0.",
+      "explicacion": "A single one cannot. If C is 0, the table that is left for A and B is “one or the other, but not both”, and its conditions contradict each other. With two layers: P with weights 1, 1, 1 and limit 0; Q with weights 1, 1, 1 and limit 1; output with weights 1 and −1, and limit 0. P switches on with at least one and Q, with at least two. “P and not Q” is exactly one. With all three at 1, the sums are 3 and 3, both switch on and the output adds up to 0. Any other network that gets the eight rows right is valid. The most likely mistake is thinking that with more inputs a unit has more room: the weight of C does not help in the rows where C is 0."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. This network has to do “one or the other, but not both”, and the output is missing a weight, w.\n\n| Unit | Receives | Weights | Limit |\n| --- | --- | --- | --- |\n| P | A and B | 3 and 3 | 2 |\n| Q | A and B | 2 and 3 | 4 |\n| Output | P and Q | 4 and w | 3 |\n\nSomeone says: “w has to be −4, so that it exactly makes up for the 4 of P”. Which whole-number values of w work? Which table does the network produce with w = 0?",
+      "respuesta_modelo": "Any whole number from −1 down works; −4 is one of them. With w = 0 the network does “A or B”.",
+      "explicacion": "Any whole number from −1 down works; −4 is one of them. With w = 0 the network does “A or B”. P switches on with at least one and Q, only with both. With a single one, the output receives 1 and 0: it adds up to 4 and switches on, whatever w is. With both it adds up to 4 + w, which has to be less than or equal to 3. With w = −1 it is 3, equal to the limit, and it stays off. The most likely mistake is aiming for a sum of 0, because that is how it came out in an example. It is enough for it not to pass the limit. With w = 0, the row with both adds up to 4 and switches on."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. The request is for a unit that switches on when at least two out of three signals are 1. Someone hands in weights 2, 1 and 1, and limit 2. They say they tested rows 000, 001, 010, 100, 101, 110 and 111, and that all of them came out right. How many rows does the table have? Do you sign? How many would have to be tested if a fourth signal is added?",
+      "respuesta_modelo": "The table has 8 rows and 011 is missing. There the sum is 1 + 1 = 2, which is not greater than 2: it stays off and it should switch on. I do not sign. With four signals there would be 16.",
+      "explicacion": "The table has 8 rows and 011 is missing. There the sum is 1 + 1 = 2, which is not greater than 2: it stays off and it should switch on. I do not sign. With four signals there would be 16. The seven rows tested come out right, and even so the unit is wrong. Each new signal doubles the rows, because it can be 0 or 1 in each earlier case: 2 × 2 × 2 = 8. Counting how many there should be is how you notice the missing one. It can be fixed, for example, with weights 1, 1 and 1, and limit 1. Lowering the limit to 1 with the same weights does not work: 100 adds up to 2 and would switch on."
+    }
+  }
+}

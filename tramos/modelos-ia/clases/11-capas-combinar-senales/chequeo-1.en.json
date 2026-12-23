@@ -1,0 +1,24 @@
+{
+  "original": "60ad26f94fd9",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A unit has weight 3 for A, weight 2 for B and limit 3. It switches on if the sum is greater than the limit. When does it switch on?",
+      "opciones": [
+        "With A and B, and also with A alone",
+        "Only with A and B",
+        "With either one, and with both"
+      ],
+      "explicacion": "Only with A and B. The sums are 0 with neither, 2 with B, 3 with A and 5 with both. A alone lands exactly on the limit, and being equal does not switch it on. Choosing “A alone” as well means reading the rule as “greater than or equal”. Choosing “either one” means seeing that the weights are positive and not doing the sum. The weights are different from each other, and even so the table is the one for “A and B”."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Two people are asked for a unit for “A and B”. Ana hands in weights 4 and 4, and limit 7. Luz hands in weights 1 and 6, and limit 6. Someone says that one of the two made a mistake, because the numbers look nothing alike. How do you settle it?",
+      "respuesta_modelo": "With the four rows. Ana’s sums are 0, 4, 4 and 8; Luz’s are 0, 6, 1 and 7. In both cases only the last one passes. Both units are right.",
+      "explicacion": "With the four rows. Ana’s sums are 0, 4, 4 and 8; Luz’s are 0, 6, 1 and 7. In both cases only the last one passes. Both units are right. The most likely mistake is comparing weights. What was requested is a table, and several different weights can produce the same one. In Luz’s unit, B alone adds up to 6, which is equal to the limit and does not switch it on: that is the row to check most carefully."
+    },
+    "c1-3": {
+      "enunciado": "A unit has weights 1 and 1, and limit 1. When copying the program, someone writes `if total >= limit:` instead of `if total > limit:`. Which table does it produce now? In which rows does it show?",
+      "respuesta_modelo": "It does “A or B”. It shows in the two rows with a single input at 1: the sum is 1, equal to the limit, and now it switches on.",
+      "explicacion": "It does “A or B”. It shows in the two rows with a single input at 1: the sum is 1, equal to the limit, and now it switches on. With `>` it did “A and B”. Rows 0, 0 and 1, 1 give the same with both versions, so testing only those does not reveal the change. What separates `>` from `>=` is a sum equal to the limit."
+    }
+  }
+}
