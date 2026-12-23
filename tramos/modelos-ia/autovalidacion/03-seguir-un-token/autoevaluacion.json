@@ -37,7 +37,7 @@
         "El último mensaje llega partido en dos: `seco` y después `granizo`."
       ],
       "correcta": 0,
-      "explicacion": "**`granizo seco`** modifica lo que entra: `viento granizo seco ahora`. Son las mismas palabras en otros lugares, reciben otra posición y la suma pasa de −0,25 a 1,097. La respuesta pasa a ser `tapar`, con 0,349. **`helada helada`** queda afuera, igual que el mensaje al que reemplaza. **Un mensaje más viejo** también queda afuera. En los dos casos al modelo le llega el mismo texto, y con el mismo texto da las mismas probabilidades. **Partir el último en dos** no cambia los tokens ni el orden: se saca `granizo helada` y entran los mismos cuatro."
+      "explicacion": "**`granizo seco`** modifica lo que entra: `viento granizo seco ahora`. Son las mismas palabras en otros lugares, reciben otra posición y la suma pasa de −0,25 a 1,097. La respuesta pasa a ser `tapar`, con 0,348. **`helada helada`** queda afuera, igual que el mensaje al que reemplaza. **Un mensaje más viejo** también queda afuera. En los dos casos al modelo le llega el mismo texto, y con el mismo texto da las mismas probabilidades. **Partir el último en dos** no cambia los tokens ni el orden: se saca `granizo helada` y entran los mismos cuatro."
     }
   ]
 }

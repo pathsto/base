@@ -1,5 +1,5 @@
 {
-  "original": "75daf9a5def6",
+  "original": "70c10921c5e9",
   "preguntas": {
     "d3-1": {
       "enunciado": "In the challenge model, the vectors of `frost`, (2, 0), and `hail`, (1, 0), have cosine 1. They go in place 1 of `frost dry hail now` and of `hail dry hail now`. Do they weigh the same there?",
@@ -29,7 +29,7 @@
         "Another message, `wind`, comes in before all of them.",
         "The last message comes in split in two: `dry` and then `hail`."
       ],
-      "explicacion": "**`hail dry`** alters what gets in: `wind hail dry now`. They are the same words in other places, they get another position and the sum goes from −0.25 to 1.097. The answer becomes `cover`, with 0.349. **`frost frost`** is left out, just like the message it replaces. **An older message** is left out too. In both cases the model receives the same text, and with the same text it gives the same probabilities. **Splitting the last one in two** changes neither the tokens nor the order: `hail frost` is taken out and the same four get in."
+      "explicacion": "**`hail dry`** alters what gets in: `wind hail dry now`. They are the same words in other places, they get another position and the sum goes from −0.25 to 1.097. The answer becomes `cover`, with 0.348. **`frost frost`** is left out, just like the message it replaces. **An older message** is left out too. In both cases the model receives the same text, and with the same text it gives the same probabilities. **Splitting the last one in two** changes neither the tokens nor the order: `hail frost` is taken out and the same four get in."
     }
   }
 }
