@@ -55,7 +55,7 @@
     {
       "ref": "busqueda-profundidad",
       "grupo": "base",
-      "para_que": "En castellano; en inglés está como «Depth-first search». En «Ejemplo», qué pasa si la búsqueda no recuerda los nodos ya visitados; en «Pseudocódigo», el array de padres."
+      "para_que": "En castellano; en inglés está como «Depth-first search». En «Ejemplo», qué pasa si la búsqueda no recuerda los nodos ya visitados; en «Pseudocódigo», el array (la lista) de padres."
     },
     {
       "ref": "aritmetica-modular",
