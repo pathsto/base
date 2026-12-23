@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "La fila tiene los puntajes 0, 1 y 2. ¿Qué probabilidades quedan con temperatura 2? ¿La fila quedó más pareja o más concentrada que con temperatura 1, que da 0.143, 0.286 y 0.571?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los puntajes quedan en 0, 0.5 y 1. Las potencias son 1, 1.414 y 2, y el total, 4.414. Las probabilidades son 0.227, 0.320 y 0.453. Quedó más pareja.",
+      "explicacion": "Los puntajes quedan en 0, 0.5 y 1. Las potencias son 1, 1.414 y 2, y el total, 4.414. Las probabilidades son 0.227, 0.320 y 0.453. Quedó más pareja. Las diferencias entre puntajes se achicaron a la mitad, y por eso las opciones se acercan. El error más probable es dividir por 2 las probabilidades: así suman 0.5 y no cambia cuántas veces más probable es una que otra. Primero se dividen los puntajes y recién después se calculan las potencias."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Un modelo repite casi siempre la misma palabra. Los puntajes de la fila son 9, 3 y 0. Querés que las otras dos salgan más seguido, sin cambiar cuál es la más probable. ¿Qué hacés con los tres puntajes antes de calcular las potencias?",
+      "tipo": "opcion",
+      "opciones": [
+        "Multiplicarlos por 3",
+        "Sumarles 3",
+        "Dividirlos por 3"
+      ],
+      "correcta": 2,
+      "explicacion": "Dividirlos por 3. Quedan 3, 1 y 0: la primera sigue siendo la más probable y baja de 0.983 a 0.727. Sumar 3 da 12, 6 y 3, con las mismas diferencias, y la fila no cambia. Multiplicar por 3 da 27, 9 y 0, y la primera se lleva casi todo. Dividir por 3 es usar temperatura 3. El error más probable con la suma es pensar que ayuda más a los puntajes chicos: 3 puntos más parecen mucho para el 0 y poco para el 9, pero a los tres les multiplican la potencia por 8."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Una fila tiene dos opciones, con probabilidades 2/3 y 1/3. No tenés los puntajes. ¿Podés saber cómo queda con temperatura 1/2? Calculalo o decí qué te falta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sí. Los cuadrados son 4/9 y 1/9, y suman 5/9. Al dividir quedan 4/5 y 1/5.",
+      "explicacion": "Sí. Los cuadrados son 4/9 y 1/9, y suman 5/9. Al dividir quedan 4/5 y 1/5. Con temperatura 1/2 alcanza con elevar al cuadrado y volver a dividir. También sale con puntajes: 2/3 es el doble de 1/3, así que hay 1 punto de diferencia. Con 1 y 0 divididos por 1/2 quedan 2 y 0, con potencias 4 y 1. No hace falta saber cuáles eran los puntajes guardados, porque cualquier par con 1 punto de diferencia da lo mismo. Si te quedaron 4/9 y 1/9, faltó volver a dividir.\n\nFuentes del bloque · [Dive into Deep Learning, §3.1.3.2](https://d2l.ai/chapter_linear-classification/softmax-regression.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos propios."
+    }
+  ]
+}

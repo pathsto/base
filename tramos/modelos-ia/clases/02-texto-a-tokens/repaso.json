@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio.\n\n```python\nletras = [\"s\", \"o\", \"s\"]\ncuenta = {}\nfor letra in letras:\n    if letra in cuenta:\n        cuenta[letra] = cuenta[letra] + 1\n    else:\n        cuenta[letra] = 1\nprint(cuenta)\nprint(cuenta[\"m\"])\n```\n\n¿Qué sale y cómo termina? ¿Cuánto vale la `m`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `{'s': 2, 'o': 1}` y después el programa se detiene con `KeyError: 'm'`. La `m` no vale nada: no es una clave.",
+      "explicacion": "Sale `{'s': 2, 'o': 1}` y después el programa se detiene con `KeyError: 'm'`. La `m` no vale nada: no es una clave. El error más probable es contestar que vale 0. Que una letra no haya aparecido no crea su clave. Por eso, antes de sumar hay que preguntar si la clave está, y crearla si falta. Hoy lo vas a hacer dos veces seguidas, porque va a haber un diccionario adentro de otro."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Esta función tendría que devolver una lista nueva con un punto al final de cada palabra.\n\n```python\ndef con_punto(palabras):\n    nuevas = []\n    for palabra in palabras:\n        nuevas.append(palabra + \".\")\nfrases = con_punto([\"sol\", \"mar\"])\nprint(frases)\n```\n\n¿Qué sale? ¿Qué línea agregarías y con cuántos espacios adelante?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `None`. Hay que agregar `return nuevas` después del bucle, con cuatro espacios.",
+      "explicacion": "Sale `None`. Hay que agregar `return nuevas` después del bucle, con cuatro espacios. La función arma bien la lista y no la devuelve, así que `frases` se refiere a `None`. Los espacios importan: con ocho, el `return` queda adentro del `for`, termina la llamada en la primera vuelta y sale `['sol.']`. Las funciones de hoy tienen esta forma: arman una lista nueva y la devuelven al terminar el recorrido."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Dos personas siguen esta regla: «Elegí la palabra que más se repite en el texto». Con `sol mar sol` las dos eligen `sol`. Con `mar sol sol mar`, una elige `sol` y la otra, `mar`. ¿Alguna se equivocó? ¿La regla es una función? ¿Qué le agregarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Ninguna se equivocó: las dos palabras aparecen dos veces. Así escrita, la regla no es una función, porque a un mismo texto le corresponden dos respuestas. Hay que decir qué hacer en un empate, por ejemplo elegir la que aparece primero.",
+      "explicacion": "Ninguna se equivocó: las dos palabras aparecen dos veces. Así escrita, la regla no es una función, porque a un mismo texto le corresponden dos respuestas. Hay que decir qué hacer en un empate, por ejemplo elegir la que aparece primero. Una función le da a cada entrada una sola salida. Con `sol mar sol` no se nota el problema, porque no hay empate. También valdría otra regla, como la primera en orden alfabético. Lo que no alcanza es «elegí cualquiera»: dos personas podrían seguir dando respuestas distintas. Hoy vas a encontrar empates a cada rato."
+    }
+  ]
+}

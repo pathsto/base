@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo se ajusta con empujones: prueba un número un poco más alto y un poco más bajo, mide el error promedio en cada caso y se queda con lo que lo baja. Ahora el error es 1.20. Con un poco más da 1.25 y con un poco menos, 1.22. ¿Qué hace? ¿Quiere decir que ese número es el mejor posible?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo deja como está, porque ninguna de las dos pruebas baja el error. No quiere decir que sea el mejor: puede haber uno mejor más cerca que el tamaño del empujón.",
+      "explicacion": "Lo deja como está, porque ninguna de las dos pruebas baja el error. No quiere decir que sea el mejor: puede haber uno mejor más cerca que el tamaño del empujón. El error más probable es elegir 1.22 porque es la más baja de las dos pruebas. Hay que compararlas también con el valor actual. Para saber si hay algo mejor cerca, se prueba con un empujón más chico. Hoy vas a hacer lo mismo con muchos números a la vez."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Una tabla guarda cuántas veces siguió una palabra a otra. Es un diccionario que tiene otro diccionario adentro.\n\n```python\ncuentas = {\"buen\": {\"día\": 3, \"viaje\": 1}}\nprint(cuentas[\"buen\"][\"día\"])\nprint(cuentas[\"buen\"][\"provecho\"])\n```\n\n¿Qué sale? ¿Qué proporción de las veces siguió «día» a «buen»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `3` y después el programa se detiene con `KeyError: 'provecho'`. La proporción es 3/4, o 0.75.",
+      "explicacion": "Sale `3` y después el programa se detiene con `KeyError: 'provecho'`. La proporción es 3/4, o 0.75. `cuentas[\"buen\"]` es la fila de «buen», y el segundo corchete busca adentro de esa fila. El error más probable es esperar un 0 en la última línea: una clave que nadie creó no vale 0, no existe. Para la proporción se divide por el total de la fila, 3 + 1."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Alguien quiere comparar una fila antes y después de cambiarla.\n\n```python\nfila = {\"sol\": 0, \"mar\": 0}\nantes = fila\nfila[\"sol\"] = 2\nprint(antes)\n```\n\n¿Qué sale? ¿Sirve para comparar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `{'sol': 2, 'mar': 0}`. No sirve: `antes` y `fila` se refieren al mismo diccionario.",
+      "explicacion": "Sale `{'sol': 2, 'mar': 0}`. No sirve: `antes` y `fila` se refieren al mismo diccionario. El error más probable es creer que `antes = fila` hace una copia. Solo le pone otro nombre al mismo diccionario, y el cambio se ve por los dos. Para guardar el estado anterior hace falta un diccionario nuevo, con los valores copiados uno por uno. En la práctica vas a cambiar filas de puntajes, y conviene saber cuándo cambiás la guardada."
+    }
+  ]
+}

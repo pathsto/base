@@ -1,0 +1,20 @@
+{
+  "original": "315c691dbce1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case.\n\n```python\nletters = [\"s\", \"o\", \"s\"]\ncount = {}\nfor letter in letters:\n    if letter in count:\n        count[letter] = count[letter] + 1\n    else:\n        count[letter] = 1\nprint(count)\nprint(count[\"m\"])\n```\n\nWhat comes out and how does it finish? How much is `m` worth?",
+      "respuesta_modelo": "`{'s': 2, 'o': 1}` comes out and then the program stops with `KeyError: 'm'`. `m` is worth nothing: it is not a key.",
+      "explicacion": "`{'s': 2, 'o': 1}` comes out and then the program stops with `KeyError: 'm'`. `m` is worth nothing: it is not a key. The most likely mistake is to answer that it is worth 0. A letter that has not appeared does not create its key. That is why, before adding, you have to ask whether the key is there, and create it if it is missing. Today you will do that twice in a row, because there will be one dictionary inside another."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This function should return a new list with a full stop at the end of each word.\n\n```python\ndef with_stop(words):\n    new_words = []\n    for word in words:\n        new_words.append(word + \".\")\nphrases = with_stop([\"sun\", \"sea\"])\nprint(phrases)\n```\n\nWhat comes out? Which line would you add and with how many spaces in front?",
+      "respuesta_modelo": "`None` comes out. `return new_words` has to be added after the loop, with four spaces.",
+      "explicacion": "`None` comes out. `return new_words` has to be added after the loop, with four spaces. The function builds the list correctly and does not return it, so `phrases` refers to `None`. The spaces matter: with eight, the `return` ends up inside the `for`, ends the call in the first round and `['sun.']` comes out. Today’s functions have this shape: they build a new list and return it when they finish going through."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Two people follow this rule: “Choose the word that repeats the most in the text”. With `sun sea sun` both choose `sun`. With `sea sun sun sea`, one chooses `sun` and the other, `sea`. Was either of them wrong? Is the rule a function? What would you add to it?",
+      "respuesta_modelo": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because the same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first.",
+      "explicacion": "Neither was wrong: both words appear twice. Written like that, the rule is not a function, because the same text has two answers. It has to say what to do in a tie, for example choosing the one that appears first. A function gives each input a single output. With `sun sea sun` the problem does not show, because there is no tie. Another rule would also be valid, such as the first in alphabetical order. What is not enough is “choose any of them”: two people could still give different answers. Today you will run into ties all the time."
+    }
+  }
+}
