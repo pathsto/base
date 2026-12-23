@@ -1,5 +1,5 @@
 {
-  "original": "29e44685acbf",
+  "original": "3a6e317ae24d",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -92,6 +92,30 @@
     "variante-bucle": {
       "titulo": "Loop variant",
       "por_que": "The first paragraph explains why a quantity that decreases and cannot go down forever guarantees that a repetition ends."
+    },
+    "mit-testing": {
+      "titulo": "Reading 3: Testing",
+      "por_que": "It explains why you cannot test everything and how to choose a few cases that make the program fail. The examples are in TypeScript."
+    },
+    "contraejemplo": {
+      "titulo": "Counterexample (in Spanish)",
+      "por_que": "It defines counterexample and shows a statement that falls with a single case. English edition: https://en.wikipedia.org/wiki/Counterexample"
+    },
+    "valores-limite": {
+      "titulo": "Boundary-value analysis",
+      "por_que": "It uses the months of the year to show which values surround each boundary."
+    },
+    "programador-humilde": {
+      "titulo": "The Humble Programmer (EWD340)",
+      "por_que": "A 1972 lecture. One paragraph tells showing that there are bugs apart from showing that there are none. Link only."
+    },
+    "sesgo-confirmacion": {
+      "titulo": "Confirmation bias (in Spanish)",
+      "por_que": "The first paragraph describes the tendency to look for what confirms an earlier idea. English edition: https://en.wikipedia.org/wiki/Confirmation_bias"
+    },
+    "pruebas-software": {
+      "titulo": "Software testing (in Spanish)",
+      "por_que": "“Principios de las pruebas” sums up in seven points what you can expect from testing a program. English edition: https://en.wikipedia.org/wiki/Software_testing"
     },
     "busqueda-binaria": {
       "titulo": "Binary search (in Spanish)",

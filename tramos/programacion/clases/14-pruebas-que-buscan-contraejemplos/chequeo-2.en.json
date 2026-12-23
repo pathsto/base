@@ -1,0 +1,24 @@
+{
+  "original": "caf88b197a78",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A car park is free up to 30 minutes, with 30 included. After that it costs 500. It charges by whole minutes. Leo suspects that in the program they wrote `minutes <= 31` instead of `minutes <= 30`. With which time can he find out?",
+      "opciones": [
+        "With 30 minutes",
+        "With 29 minutes",
+        "With 31 minutes"
+      ],
+      "explicacion": "With 31. According to the request 500 is paid, and with `minutes <= 31` it would be free. With 29 and with 30 both conditions give free, so they do not tell them apart. Choosing 30 is the most common: it is the boundary, and if the suspicion were `minutes < 30` it would be the right test. That is why you test the boundary and both sides. Each one uncovers a different mistake."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Back to the school that asks whether **all** the grades are 6 or more.\n\n```python\ndef all_good(grades):\n    for grade in grades:\n        if grade >= 6:\n            return True\n    return False\n```\n\nWrite a counterexample. Why were `[8, 7]` and `[3, 4]` not counterexamples? What would you do with the empty list?",
+      "respuesta_modelo": "`[8, 3]`: `False` is expected and it returns `True`. The function answers with the first grade of 6 or more and does not look at the rest, that is, it says whether **some** grade reaches 6. In `[8, 7]` all of them do and in `[3, 4]` none does, and there “all” and “some” give the same answer. With `[]` it returns `False`, but the request does not say what it should be: you have to ask.",
+      "explicacion": "`[8, 3]`: `False` is expected and it returns `True`. The function answers with the first grade of 6 or more and does not look at the rest, that is, it says whether **some** grade reaches 6. In `[8, 7]` all of them do and in `[3, 4]` none does, and there “all” and “some” give the same answer. With `[]` it returns `False`, but the request does not say what it should be: you have to ask. Any list that mixes grades from both sides works, in any order. `[3, 8]` also returns `True`. With the empty one it is tempting to make up the expected result. In logic, “all” is usually said to be true if there are none, and that may not suit a school. If nobody decided it, it is not a counterexample: it is a pending question."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A museum charges 50 per person, and 40 per person from 20 up. Marta tested 10 groups, from 1 to 10 people. Iván tested three: 19, 20 and 21. Everything was right for both of them. Who has a better reason to trust the discount condition? Write a wrong program, in words, that passes Marta’s tests and not Iván’s, and another that passes both.",
+      "respuesta_modelo": "Iván. His three cases are where the request changes its rule. A program that never gives the discount passes Marta’s ten tests and fails with 20 and with 21. A program that charges correctly up to 100 people and wrongly from 101 passes both sets.",
+      "explicacion": "Iván. His three cases are where the request changes its rule. A program that never gives the discount passes Marta’s ten tests and fails with 20 and with 21. A program that charges correctly up to 100 people and wrongly from 101 passes both sets. Marta has more tests, but all ten ask the same thing: what happens far from the discount. There are many possible answers for the two programs. To check yours, work out what it would return with each person’s cases. The second program shows Iván’s limit: he chose better and did not test every group either.\n\nSources for this block · The choice of cases adapts [Reading 3: Testing](https://web.mit.edu/6.031/www/sp22/classes/03-testing/), from MIT course 6.031, and [Boundary-value analysis](https://en.wikipedia.org/w/index.php?title=Boundary-value_analysis&oldid=1359209013), by Wikipedia contributors. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases and programs."
+    }
+  }
+}

@@ -254,6 +254,72 @@
       "revisado": null
     },
     {
+      "id": "mit-testing",
+      "titulo": "Reading 3: Testing",
+      "autor": "Rob Miller y Max Goldman, con colaboradores · MIT, curso 6.031",
+      "url": "https://web.mit.edu/6.031/www/sp22/classes/03-testing/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Explica por qué no se puede probar todo y cómo elegir pocos casos que hagan fallar al programa. Los ejemplos están en TypeScript.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contraejemplo",
+      "titulo": "Contraejemplo",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Contraejemplo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Define contraejemplo y muestra una frase que se cae con un solo caso. Edición en inglés: https://en.wikipedia.org/wiki/Counterexample",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "valores-limite",
+      "titulo": "Boundary-value analysis",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boundary-value_analysis",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Muestra con los meses del año qué valores rodean cada límite.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "programador-humilde",
+      "titulo": "The Humble Programmer (EWD340)",
+      "autor": "Edsger W. Dijkstra",
+      "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Conferencia de 1972. Un párrafo separa mostrar que hay errores de mostrar que no los hay. Solo enlace.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "sesgo-confirmacion",
+      "titulo": "Sesgo de confirmación",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Sesgo_de_confirmaci%C3%B3n",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "El primer párrafo describe la tendencia a buscar lo que confirma una idea previa. Edición en inglés: https://en.wikipedia.org/wiki/Confirmation_bias",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "pruebas-software",
+      "titulo": "Pruebas de software",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Pruebas_de_software",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "«Principios de las pruebas» resume en siete puntos qué se puede esperar de probar un programa. Edición en inglés: https://en.wikipedia.org/wiki/Software_testing",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "busqueda-binaria",
       "titulo": "Búsqueda binaria",
       "autor": "Colaboradores de Wikipedia",

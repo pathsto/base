@@ -1,0 +1,20 @@
+{
+  "original": "1c9e0823f33c",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. `days_left` has to say how many days are left to reach 30. If it has already been reached, 0.\n\n```python\ndef days_left(days):\n    if days < 30:\n        return 30 - days\nprint(days_left(28))\nprint(days_left(30))\n```\n\nWhat comes out? What would you add?",
+      "respuesta_modelo": "`2` and `None` come out. With 30 the condition gives `False`, the function reaches the end without a `return` and returns `None`. `return 0` is missing as the last line of the body, with four spaces.",
+      "explicacion": "`2` and `None` come out. With 30 the condition gives `False`, the function reaches the end without a `return` and returns `None`. `return 0` is missing as the last line of the body, with four spaces. Answering that nothing comes out with 30 is forgetting that `print` always shows something. Answering `0` is reading what the statement asks for instead of what the code does. Today you are going to write those two things in separate columns."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This program has to count the days with no sales.\n\n```python\nzeros = 0\nfor v in [0, 4, 0]:\n    if v == 0:\n        zeros = 1\nprint(zeros)\n```\n\nWhat comes out and what should come out? Write a list of three numbers, with at least one 0, with which this fault does not show.",
+      "respuesta_modelo": "`1` comes out and it should be `2`. Line 4 sets `zeros` to 1 each time, instead of adding 1 to it. It does not show if there is a single 0, for example `[4, 0, 6]`.",
+      "explicacion": "`1` comes out and it should be `2`. Line 4 sets `zeros` to 1 each time, instead of adding 1 to it. It does not show if there is a single 0, for example `[4, 0, 6]`. It is corrected with `zeros = zeros + 1`. With a list that has no 0 it would not show either. With those lists the wrong program and the correct one give the same, so running them warns you of nothing. A result being correct once does not say that the program is."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. An elevator does **not** start if there are more than 6 people or if the door is open. `is_open` is `True` or `False`. For it to start, someone wrote `people < 6 and not is_open`. Is it the correct condition? If not, show a case that proves it and write the one you would sign.",
+      "respuesta_modelo": "No. With 6 people and the door closed it has to start, because 6 is not more than 6, and that condition gives `False`. The correct one is `people <= 6 and not is_open`.",
+      "explicacion": "No. With 6 people and the door closed it has to start, because 6 is not more than 6, and that condition gives `False`. The correct one is `people <= 6 and not is_open`. When you negate “more than 6” you get “6 or fewer”, and the “or” becomes `and`. The second part is right. With 5 and with 7 people the two conditions give the same. The only value that tells them apart is 6, with the door closed: with the door open, both give `False`."
+    }
+  }
+}

@@ -108,7 +108,8 @@
     {
       "numero": 14,
       "titulo": "Pruebas que buscan contraejemplos",
-      "practica": "Poner en duda código ajeno o sugerido (Pensamiento crítico). Predecir salidas en un límite y a ambos lados, buscar un contraejemplo y anotar qué queda sin probar."
+      "practica": "Poner en duda código ajeno o sugerido (Pensamiento crítico). Predecir salidas en un límite y a ambos lados, buscar un contraejemplo y anotar qué queda sin probar.",
+      "carpeta": "14-pruebas-que-buscan-contraejemplos"
     },
     {
       "numero": 15,
