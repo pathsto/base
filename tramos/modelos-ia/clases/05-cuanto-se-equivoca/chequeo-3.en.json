@@ -1,0 +1,24 @@
+{
+  "original": "e14b7bc757d4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In a test of ten tokens, model A gave probability 0 to four of the ones that followed. Model B, to only one, which was also one of those four. Which way of measuring shows that difference?",
+      "opciones": [
+        "Averaging, in each model, the tokens it did not give 0 to",
+        "Averaging, in both, only the six tokens that neither gave 0 to",
+        "Adding 1 to all the counts in both and averaging the ten tokens"
+      ],
+      "explicacion": "Adding 1 to all the counts in both and averaging the ten. That way each token a model took to be impossible shows up as a big surprise: four in A and one in B. The first way measures A on six tokens and B on nine, and it erases A’s four worst failures. The second one looks fair, because it uses the same tokens, but those six are exactly the ones where neither failed like that: the difference you are looking for was left out."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A list has 6 tokens. The row for “moon” has these counts: full 5, new 5, and 0 in the other four. In the test “red” followed, which is on the list. Add 1 to each count. What probability do “red” and “full” have now? What is the surprise of “red”?",
+      "respuesta_modelo": "The total goes from 10 to 16. “Red” has 1/16 and “full”, 6/16 = 0.375. The surprise of “red” is 4 bits.",
+      "explicacion": "The total goes from 10 to 16. “Red” has 1/16 and “full”, 6/16 = 0.375. The surprise of “red” is 4 bits. Check: 6 + 6 + 4 × 1 = 16, the row adds up to 1. If you got 1/11, you added 1 only to “red” and gave it something for free because you knew it was the one that followed. If you got 1/12, you added 2 to the total instead of 6: the options with 0 have to be counted too. “Full” went down from 0.5 to 0.375."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A report says: “We added 1 to each count in model A, because it had zeros. Not in B, because it did not need it. A averaged 2.4 bits and B, 1.9, over the same twenty tokens”. Do you accept the comparison? What would you ask for?",
+      "respuesta_modelo": "No. Adding 1 takes probability away from the known pairs, and only A paid that cost. I would ask for 1 to be added in both, with the same list of tokens, and for the measurement to be done again.",
+      "explicacion": "No. Adding 1 takes probability away from the known pairs, and only A paid that cost. I would ask for 1 to be added in both, with the same list of tokens, and for the measurement to be done again. B may well still win: what fails is the test, not necessarily the conclusion. The twenty tokens are the same, so that part is fine. Using the same rule in both is part of measuring on equal terms, just like using the same text."
+    }
+  }
+}

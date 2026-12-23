@@ -89,6 +89,28 @@
       "revisado": null
     },
     {
+      "id": "d2l-sorpresa",
+      "titulo": "Dive into Deep Learning · Information Theory",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 5. En §25.1.1.1, en inglés, está la sorpresa con un ejemplo de cartas; en §25.1.2.1, qué pasa cuando un modelo declara imposible algo que ocurre; en §25.1.2.3, el promedio con el nombre de cross-entropy. Usa fórmulas y código con bibliotecas externas: podés saltearlos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "perplejidad",
+      "titulo": "Perplejidad",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Perplejidad",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 5. Muestra en español otra forma de escribir la sorpresa promedio, que se usa para comparar modelos de lenguaje. Tiene fórmulas: alcanza con la introducción y con «Perplejidad por palabra».",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "google-descenso",
       "titulo": "Machine Learning Crash Course · Gradient descent",
       "autor": "Google for Developers",

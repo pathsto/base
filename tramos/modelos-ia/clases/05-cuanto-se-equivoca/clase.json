@@ -1,0 +1,146 @@
+{
+  "id": "modelos-ia/05",
+  "titulo": "Medir cuánto se equivoca",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Programación, seguí una función con un bucle, una lista y un diccionario, y decí qué devuelve cuando no llega a un `return`.",
+    "De Lógica, compará cómo crece una cuenta cuando se duplica el dato: el doble, uno más o mucho más.",
+    "Dividí una cuenta por el total de su fila y pasala a decimales con una calculadora. No hace falta saber probabilidad ni logaritmos."
+  ],
+  "entender": [
+    "Cómo se mide cuánto se equivoca un modelo de lenguaje a partir de la probabilidad que le daba a lo que de verdad siguió.",
+    "Por qué un modelo que acierta más veces puede predecir peor un texto.",
+    "Por qué una probabilidad de 0 no se puede saltear y qué hay que decidir antes de medir."
+  ],
+  "construir": {
+    "que": "Una comparación entre dos modelos de pares sobre las mismas frases, hecha a mano y con un programa corto, y un dictamen que diga cuál predijo mejor ese texto.",
+    "comprobar": "Con las frases de la parte 3 y sumando 1 a cada cuenta, el modelo corto promedia cerca de 2,50 bits y el largo, de 1,67. Probá también un modelo que espera siempre el mismo token: si tu medición le da 0,0, está salteando lo que no esperaba; con los siete tokens tiene que dar cerca de 3,03, peor que repartir parejo."
+  },
+  "objetivos": [
+    "Calcular la sorpresa de una probabilidad contando mitades, decir entre qué enteros cae y buscar el valor intermedio en una tabla.",
+    "Comparar dos modelos por su sorpresa promedio sobre los mismos tokens y explicar por qué contar aciertos puede elegir al otro.",
+    "Decidir, antes de medir, qué hacer con un par que nunca apareció, y aplicarlo igual a los dos modelos.",
+    "Completar y correr un programa que mide la sorpresa promedio, y explicar cada diferencia con la cuenta hecha a mano.",
+    "Dictaminar sobre un informe que compara promedios sacados de tokens distintos."
+  ],
+  "requiere": [],
+  "minutos": 282,
+  "bibliografia": [
+    {
+      "ref": "d2l-sorpresa",
+      "grupo": "base",
+      "para_que": "En inglés. En §25.1.1.1, el ejemplo de las cartas y la regla de que bajar la probabilidad a la mitad suma un bit; en §25.1.2.1, qué pasa cuando un modelo declara imposible algo que ocurre; en §25.1.2.3, el promedio con el nombre de cross-entropy. Usa fórmulas: alcanza con esas frases."
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En el capítulo 3: §3.3, por qué se comparan modelos por la probabilidad que le dan a un texto y por qué se normaliza por la cantidad de tokens; §3.6.1, sumar 1 a todas las cuentas; el comienzo de §3.7, la medida en bits."
+    },
+    {
+      "ref": "perplejidad",
+      "grupo": "profundizar",
+      "para_que": "En castellano; en inglés está como «Perplexity». Después de la clase: es otra forma de escribir el mismo promedio, 2 elevado a la sorpresa promedio. Buscá qué quiere decir que un modelo se confunda «como si tuviese que elegir» entre cierta cantidad de palabras y comparalo con repartir parejo."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Dos teclados y un mensaje · 8 min",
+      "texto": "Caso ficticio. Dos teclados proponen la palabra que sigue. Cada uno contó, en diez ocasiones parecidas, qué palabra había seguido. Alguien ya había escrito «parece que» y siguió con «hoy llueve mucho acá». Esto había contado cada teclado para las cuatro palabras que de verdad siguieron. Norte: «hoy», 5 de 10; «llueve», 4 de 10; «mucho», 0 de 10; «acá», 5 de 10. Sur, en el mismo orden: 4 de 10, 3 de 10, 2 de 10 y 4 de 10. Inventá una cuenta que resuma en un solo número cuánto se equivocó cada teclado en este mensaje. ¿Cuál elegirías? ¿Qué hacés con «mucho», que Norte no había visto nunca en ese lugar? Escribí tu cuenta, el resultado de los dos y una duda que te quede. No hay una respuesta esperada.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Mitades, ceros y proporciones · 6 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Una tira que se dobla · 5 min",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cuántas mitades hay hasta ahí · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "tabla",
+      "tipo": "lectura",
+      "titulo": "La tabla de sorpresas · 4 min",
+      "archivo": "tabla-de-sorpresas.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Un número para todo el texto · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá y decidí · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Lo que el modelo daba por imposible · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Medir sin saltear · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De una fila a una decisión · 145 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres mediciones · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El modelo que elegís y por qué · 25 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

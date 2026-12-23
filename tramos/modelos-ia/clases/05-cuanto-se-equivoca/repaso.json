@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Tenés una soga de 32 metros. La cortás al medio, te quedás con una mitad y repetís. ¿Cuántos cortes hacen falta para llegar a 1 metro? ¿Y si la soga midiera el doble?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cinco cortes: 32 → 16 → 8 → 4 → 2 → 1. Con 64 metros, seis: uno más.",
+      "explicacion": "Cinco cortes: 32 → 16 → 8 → 4 → 2 → 1. Con 64 metros, seis: uno más. El error más común es esperar que el doble de soga pida el doble de cortes. El largo se duplica y los cortes suben de a uno. Es la misma idea de Lógica y de Programación: antes de decir cómo crece una cuenta, duplicá el dato y mirá qué pasa. Hoy vas a contar mitades otra vez, pero empezando en 1."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Este programa cuenta qué token siguió a «el». Un token es un pedazo de texto; acá, una palabra.\n\n```python\nfila = {\"gato\": 3, \"perro\": 1}\ndef cuenta(token):\n    if token in fila:\n        return fila[token]\nprint(cuenta(\"gato\"))\nprint(cuenta(\"tren\"))\n```\n\n¿Qué sale? Si «tren» no siguió nunca, ¿qué debería devolver la función y cómo lo arreglás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `3` y `None`. Debería devolver `0`, porque siguió cero veces. Se agrega `return 0` como última línea de la función.",
+      "explicacion": "Salen `3` y `None`. Debería devolver `0`, porque siguió cero veces. Se agrega `return 0` como última línea de la función. Con «tren» la condición da `False`, la función termina sin un `return` y devuelve `None`. No son lo mismo: `0` es un número con el que se pueden hacer cuentas y `None` avisa que no hay valor. Hoy va a importar la diferencia al revés: va a haber una medida para la que no existe ningún número, y ahí anotar 0 sería el error."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En un texto, después de «el» siguió «gato» 3 veces y «perro» 1 vez, y ninguna otra palabra. Un modelo que solo cuenta usa la proporción: las veces que siguió cada palabra, dividido por el total. ¿Qué proporción le da a cada una? ¿Cuál le da a «tren»? ¿Qué comprobarías antes de seguir?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Gato, 3/4. Perro, 1/4. Tren, 0/4 = 0. Comprobaría que la fila sume 1: 3/4 + 1/4 + 0 = 1.",
+      "explicacion": "Gato, 3/4. Perro, 1/4. Tren, 0/4 = 0. Comprobaría que la fila sume 1: 3/4 + 1/4 + 0 = 1. Se divide por 4, el total de la fila, y no por las dos palabras distintas que aparecieron. Que «tren» tenga 0 quiere decir que no siguió en ese texto. No dice que no pueda seguir en otro."
+    }
+  ]
+}

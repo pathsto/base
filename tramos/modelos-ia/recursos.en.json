@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "0f3d3b526e1f",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -32,6 +32,14 @@
     "softmax": {
       "titulo": "Softmax function (in Spanish)",
       "por_que": "For classes 4 and 7. The article is in Spanish. Look at the example with numbers and the part on temperature. It uses powers of another number (e, about 2.718) instead of 2; the procedure is the same. In English, use §3.1 of Dive into Deep Learning."
+    },
+    "d2l-sorpresa": {
+      "titulo": "Dive into Deep Learning · Information Theory",
+      "por_que": "For class 5. §25.1.1.1 has surprise with an example of cards; §25.1.2.1, what happens when a model declares impossible something that happens; §25.1.2.3, the average under the name cross-entropy. It uses formulas and code with external libraries: you can skip them."
+    },
+    "perplejidad": {
+      "titulo": "Perplexity (in Spanish)",
+      "por_que": "For class 5. The article is in Spanish. It shows another way of writing average surprise, used to compare language models. It has formulas: the introduction and “Perplejidad por palabra” are enough. In English, use §3.3 of Speech and Language Processing."
     },
     "google-descenso": {
       "titulo": "Machine Learning Crash Course · Gradient descent",
