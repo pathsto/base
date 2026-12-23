@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En una frase de tres tokens se reemplaza el del medio por otro con un vector distinto. Cada token mira hacia atrás y a sí mismo. ¿Qué resultados puede mover ese cambio?",
+      "tipo": "opcion",
+      "opciones": [
+        "El segundo y el tercero",
+        "Solo el segundo",
+        "El primero y el tercero, que son sus vecinos"
+      ],
+      "correcta": 0,
+      "explicacion": "El segundo y el tercero. El token del medio entra en su propia cuenta y en la del que viene después. El primero no lo mira, así que su resultado no puede cambiar. Elegir solo el segundo es olvidarse de que el tercero también lo usa. Elegir los vecinos es pensar en la distancia, y acá lo que importa es quién viene antes."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un artículo muestra una frase: «la llave no gira porque está oxidada». En la fila de `oxidada`, el peso más alto es el de `llave`, 0.7. El epígrafe dice: «El modelo entendió que lo oxidado es la llave». ¿Qué dice ese 0.7? ¿Con qué prueba verías si `llave` influyó en lo que el modelo escribió después?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Dice que 0.7 de ese promedio sale del vector de `llave`. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue.",
+      "explicacion": "Dice que 0.7 de ese promedio sale del vector de `llave`. No dice qué entendió ni qué hizo después. Cambiaría `llave` por otra palabra, dejaría igual el resto y compararía las probabilidades de lo que sigue. El error más probable es aceptar el epígrafe porque coincide con lo que una persona entiende al leer. Un peso que nos parece razonable sigue siendo un número de una de las muchas cuentas. Y si la salida cambia, la prueba vale para esa frase y ese reemplazo."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un modelo que mira solo hacia atrás ya calculó la atención de los cuatro primeros tokens de un texto. Escribe el quinto y tiene que seguir. ¿Cuáles de los cuatro resultados tiene que calcular otra vez? ¿Y si cada token mirara el texto entero?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Ninguno: el quinto no entra en las cuentas de los anteriores. Solo hay que calcular el del quinto. Si cada token mirara el texto entero, habría que rehacer los cuatro.",
+      "explicacion": "Ninguno: el quinto no entra en las cuentas de los anteriores. Solo hay que calcular el del quinto. Si cada token mirara el texto entero, habría que rehacer los cuatro. El error más probable es pensar que el texto cambió y por eso cambia todo. Agregar un token al final es como cambiar el último: lo anterior no lo mira. Sin la regla, cada token nuevo entra en todas las cuentas, y los pesos de cada fila se reparten de nuevo.\n\nFuentes del bloque · [Dive into Deep Learning, §10.1.3](https://d2l.ai/chapter_attention/queries-keys-values.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos propios."
+    }
+  ]
+}

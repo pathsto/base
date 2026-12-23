@@ -1,0 +1,24 @@
+{
+  "original": "25bdb54b49ca",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In a three-token sentence, the middle one is replaced by another with a different vector. Each token looks backwards and at itself. Which results can that change move?",
+      "opciones": [
+        "The second and the third",
+        "Only the second",
+        "The first and the third, which are its neighbors"
+      ],
+      "explicacion": "The second and the third. The middle token goes into its own calculation and into that of the one after it. The first one does not look at it, so its result cannot change. Choosing only the second is forgetting that the third uses it too. Choosing the neighbors is thinking about distance, and here what matters is which one comes before."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. An article shows a sentence: “the key does not turn because it is rusty”. In the row for `rusty`, the highest weight is that of `key`, 0.7. The caption says: “The model understood that the rusty thing is the key”. What does that 0.7 say? With what test would you see whether `key` influenced what the model wrote next?",
+      "respuesta_modelo": "It says that 0.7 of that average comes from the vector of `key`. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next.",
+      "explicacion": "It says that 0.7 of that average comes from the vector of `key`. It does not say what it understood or what it did next. I would change `key` to another word, leave the rest the same and compare the probabilities of what comes next. The most likely mistake is accepting the caption because it matches what a person understands when reading. A weight that looks reasonable to us is still one number from one of many calculations. And if the output changes, the test holds for that sentence and that replacement."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A model that looks only backwards has already calculated the attention for the first four tokens of a text. It writes the fifth and has to go on. Which of the four results does it have to calculate again? And if each token looked at the whole text?",
+      "respuesta_modelo": "None: the fifth does not go into the calculations of the earlier ones. Only the result for the fifth is needed. If each token looked at the whole text, all four would have to be redone.",
+      "explicacion": "None: the fifth does not go into the calculations of the earlier ones. Only the result for the fifth is needed. If each token looked at the whole text, all four would have to be redone. The most likely mistake is thinking that the text changed and so everything changes. Adding a token at the end is like changing the last one: what came before does not look at it. Without the rule, each new token goes into every calculation, and the weights in each row are shared out again.\n\nSources for this block · [Dive into Deep Learning, §10.1.3](https://d2l.ai/chapter_attention/queries-keys-values.html), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases."
+    }
+  }
+}

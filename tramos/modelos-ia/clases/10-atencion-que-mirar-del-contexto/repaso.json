@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo guarda puntajes para tres opciones: 5, 4 y 4. Para tener probabilidades eleva 2 a cada puntaje y divide por el total. ¿Qué probabilidades da? ¿Y con los puntajes 1, 0 y 0?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las dos filas dan 0.5, 0.25 y 0.25. En la primera, las potencias son 32, 16 y 16, sobre 64. En la segunda, 2, 1 y 1, sobre 4.",
+      "explicacion": "Las dos filas dan 0.5, 0.25 y 0.25. En la primera, las potencias son 32, 16 y 16, sobre 64. En la segunda, 2, 1 y 1, sobre 4. Lo que cuenta es la diferencia entre puntajes, no su tamaño: restar 4 a los tres no cambia el reparto. El error más probable es darle 0 a las opciones con puntaje 0. Elevar 2 a 0 da 1, y por eso reciben su parte. Hoy vas a usar la misma cuenta para repartir otra cosa."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Un programa que adivina la palabra que sigue acertó 98 de 100 veces en un texto que no estaba en el entrenamiento. Después se descubre que, en cada pregunta, el programa recibía la oración completa, con la palabra que tenía que adivinar. ¿Qué demuestra el 98? ¿Cómo lo medirías de nuevo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No demuestra que sepa predecir: tenía la respuesta a la vista. Lo mediría otra vez con textos no vistos, dándole solo las palabras anteriores a la que tiene que adivinar.",
+      "explicacion": "No demuestra que sepa predecir: tenía la respuesta a la vista. Lo mediría otra vez con textos no vistos, dándole solo las palabras anteriores a la que tiene que adivinar. El error más probable es confiar porque el texto no se usó para entrenar. Eso descarta que lo haya memorizado, pero no que copie la respuesta de la misma pregunta. Son dos trampas distintas, y cada una necesita su control."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "¿Qué muestra este programa? Seguilo a mano, vuelta por vuelta.\n\n```python\npesos = [1, 3, 4]\ntotal = 0\nfor peso in pesos:\n    total = total + peso\n    print(peso / total)\n```\n\n¿Sirve para que los tres resultados sumen 1?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo.",
+      "explicacion": "Muestra `1.0`, `0.75` y `0.5`. No sirve: suman 2.25. Divide antes de tener el total completo. En la primera vuelta el total es 1; en la segunda, 4; recién en la tercera es 8. Para que sumen 1 hacen falta dos bucles: uno que junte el total y otro que divida cada peso por 8. Así quedan 0.125, 0.375 y 0.5. Si escribiste esos tres, leíste lo que el programa debería hacer y no lo que hace."
+    }
+  ]
+}

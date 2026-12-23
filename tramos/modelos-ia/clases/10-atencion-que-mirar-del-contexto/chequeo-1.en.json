@@ -1,0 +1,24 @@
+{
+  "original": "e0af9ee9d902",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A token is compared with two earlier ones and with itself. The scores are 0, 0 and 2, in that order. What weight does the first one get?",
+      "opciones": [
+        "0, because its score is 0",
+        "1/6",
+        "1/3, because there are three tokens"
+      ],
+      "explicacion": "1/6. The powers are 1, 1 and 4, and the total, 6. Choosing 0 is using the score as if it were the weight: raising 2 to 0 gives 1, and that token goes into the average with a sixth. Choosing 1/3 is sharing out equally without looking at the scores, and the third one has a higher score."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. `bread` has the vector (0, 2) and `with`, which comes after it, (1, 1). Calculate the weights and the result for `with`. Someone says that `with` has to weigh more, because no vector is more like `with` than itself. Are they right?",
+      "respuesta_modelo": "Both scores are 2, the weights are 0.5 and 0.5, and the result, (0.5, 1.5). They are not right: both weigh the same.",
+      "explicacion": "Both scores are 2, the weights are 0.5 and 0.5, and the result, (0.5, 1.5). They are not right: both weigh the same. With `bread`: 1 × 0 + 1 × 2 = 2. With itself: 1 × 1 + 1 × 1 = 2. The score also depends on the size of the numbers, and `bread` has a 2. If you got (0.5, 0.5), you used the weights as the result: you still have to multiply each vector by its weight and add up."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. The weights of a token are already calculated: 0.2, 0.3 and 0.5. The vectors being averaged are (0, 0), (4, −2) and (2, 2), in that order. What result do you get? Someone says: “the first one is all zeros, so taking it out changes nothing”. Are they right?",
+      "respuesta_modelo": "The result is (2.2, 0.4). They are not right: the first one adds nothing, but it takes 0.2 of the shares. Without it, the other two weigh more and the result changes.",
+      "explicacion": "The result is (2.2, 0.4). They are not right: the first one adds nothing, but it takes 0.2 of the shares. Without it, the other two weigh more and the result changes. First number: 0.3 × 4 + 0.5 × 2 = 2.2. Second: 0.3 × (−2) + 0.5 × 2 = 0.4. Without the first one, the weights become 0.3/0.8 = 0.375 and 0.5/0.8 = 0.625, and the result is (2.75, 0.5). The most likely mistake is looking only at what each vector adds and forgetting that the weights are shared among all of them.\n\nSources for this block · [Dive into Deep Learning, §10.1.1 and §10.2.1](https://d2l.ai/chapter_attention/attention-scoring.html), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases."
+    }
+  }
+}

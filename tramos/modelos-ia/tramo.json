@@ -80,6 +80,7 @@
     {
       "numero": 10,
       "titulo": "Atención: qué mirar del contexto",
+      "carpeta": "10-atencion-que-mirar-del-contexto",
       "practica": "Calcular a mano la atención de una frase de tres tokens con vectores de dos números: comparar cada token consigo mismo y con los anteriores (multiplicar posición por posición y sumar), pasar los resultados a pesos que suman 1 y promediar. Cambiar el primer token y después el último, y predecir en cada caso qué resultados se mueven antes de correr el programa."
     },
     {

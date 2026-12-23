@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "262cc65c0063",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -64,6 +64,18 @@
     "d2l-atencion": {
       "titulo": "Dive into Deep Learning · Queries, Keys, and Values",
       "por_que": "For classes 10 and 12. It presents attention as a dictionary lookup that returns a weighted average instead of a single value. The code uses external libraries: you can skip it."
+    },
+    "d2l-puntajes": {
+      "titulo": "Dive into Deep Learning · Attention Scoring and Masking",
+      "por_que": "For class 10. It shows how two vectors are compared by multiplying position by position, why the scores are divided by a fixed number and how what follows is left out. The code uses external libraries: you can skip it."
+    },
+    "atencion-no-explica": {
+      "titulo": "Attention is not Explanation (NAACL 2019)",
+      "por_que": "For class 10. The abstract says that, in the models they tested, attention weights often did not agree with other measures of which word mattered."
+    },
+    "atencion-si-explica": {
+      "titulo": "Attention is not not Explanation (EMNLP 2019)",
+      "por_que": "For class 10. The abstract replies to the previous paper: it depends on what you call an explanation, and it proposes tests to decide."
     },
     "d2l-capas": {
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",

@@ -177,6 +177,39 @@
       "revisado": null
     },
     {
+      "id": "d2l-puntajes",
+      "titulo": "Dive into Deep Learning · Attention Scoring and Masking",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_attention/attention-scoring.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. En inglés, muestra cómo se comparan dos vectores multiplicando posición por posición, por qué se dividen los puntajes por un número fijo y cómo se deja afuera lo que sigue. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "atencion-no-explica",
+      "titulo": "Attention is not Explanation (NAACL 2019)",
+      "autor": "Sarthak Jain y Byron C. Wallace",
+      "url": "https://aclanthology.org/N19-1357/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. El resumen, en inglés, cuenta que en los modelos que probaron los pesos de atención muchas veces no coincidían con otras medidas de qué palabra importaba.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "atencion-si-explica",
+      "titulo": "Attention is not not Explanation (EMNLP 2019)",
+      "autor": "Sarah Wiegreffe y Yuval Pinter",
+      "url": "https://aclanthology.org/D19-1002/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. El resumen, en inglés, responde al artículo anterior: depende de qué se llame explicación, y propone pruebas para decidirlo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "d2l-capas",
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
       "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un token se compara con dos anteriores y consigo mismo. Los puntajes son 0, 0 y 2, en ese orden. ¿Qué peso recibe el primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "0, porque su puntaje es 0",
+        "1/6",
+        "1/3, porque son tres tokens"
+      ],
+      "correcta": 1,
+      "explicacion": "1/6. Las potencias son 1, 1 y 4, y el total, 6. Elegir 0 es usar el puntaje como si fuera el peso: elevar 2 a 0 da 1, y ese token entra en el promedio con un sexto. Elegir 1/3 es repartir en partes iguales sin mirar los puntajes, y el tercero tiene uno más alto."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. `pan` tiene el vector (0, 2) y `con`, que viene después, (1, 1). Calculá los pesos y el resultado de `con`. Alguien dice que `con` tiene que pesar más, porque ningún vector se parece a `con` más que él mismo. ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los dos puntajes son 2, los pesos son 0.5 y 0.5, y el resultado, (0.5, 1.5). No tiene razón: pesan lo mismo.",
+      "explicacion": "Los dos puntajes son 2, los pesos son 0.5 y 0.5, y el resultado, (0.5, 1.5). No tiene razón: pesan lo mismo. Con `pan`: 1 × 0 + 1 × 2 = 2. Consigo mismo: 1 × 1 + 1 × 1 = 2. El puntaje depende también del tamaño de los números, y `pan` tiene un 2. Si te dio (0.5, 0.5), usaste los pesos como resultado: falta multiplicar cada vector por su peso y sumar."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Los pesos de un token ya están calculados: 0.2, 0.3 y 0.5. Los vectores que se promedian son (0, 0), (4, −2) y (2, 2), en ese orden. ¿Qué resultado da? Alguien dice: «el primero es todo ceros, así que sacarlo no cambia nada». ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El resultado es (2.2, 0.4). No tiene razón: el primero no suma nada, pero se lleva 0.2 del reparto. Sin él, los otros dos pesan más y el resultado cambia.",
+      "explicacion": "El resultado es (2.2, 0.4). No tiene razón: el primero no suma nada, pero se lleva 0.2 del reparto. Sin él, los otros dos pesan más y el resultado cambia. Primer número: 0.3 × 4 + 0.5 × 2 = 2.2. Segundo: 0.3 × (−2) + 0.5 × 2 = 0.4. Sin el primero, los pesos quedan en 0.3/0.8 = 0.375 y 0.5/0.8 = 0.625, y el resultado es (2.75, 0.5). El error más probable es mirar solo lo que cada vector suma y olvidarse de que los pesos se reparten entre todos.\n\nFuentes del bloque · [Dive into Deep Learning, §10.1.1 y §10.2.1](https://d2l.ai/chapter_attention/attention-scoring.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos propios."
+    }
+  ]
+}

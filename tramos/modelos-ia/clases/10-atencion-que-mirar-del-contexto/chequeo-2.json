@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Un programa practica con textos completos: en cada lugar tiene que adivinar la palabra que sigue. Después de leer la segunda palabra de un texto de cinco, arma un resumen y con él adivina la tercera. ¿Cuál es la mayor cantidad de palabras que puede mirar para ese resumen sin que la práctica pierda sentido?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las cinco: cuanto más contexto tenga, mejor va a aprender a adivinar",
+        "Solo la segunda, porque es la que está justo antes de la que tiene que adivinar",
+        "La primera y la segunda, porque son las que ya pasaron"
+      ],
+      "correcta": 2,
+      "explicacion": "La primera y la segunda. Con las cinco, el resumen incluye la tercera, que es la respuesta: puede acertar copiando y no va a saber qué hacer cuando escriba y esa palabra todavía no exista. Es cierto que más contexto suele ayudar, pero solo si es contexto que va a tener al escribir. Con la segunda sola no hay trampa, pero deja afuera algo que sí puede usar: la pregunta pedía la mayor cantidad."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "En `la gata duerme`, los vectores son `la` (0, 1), `gata` (1, 0) y `duerme` (1, 1). ¿Qué pesos y qué resultado te dieron para `gata`? ¿Por qué `duerme` no está en la cuenta?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los puntajes son 0 y 1; las potencias, 1 y 2; los pesos, 0.333 y 0.667. El resultado es (0.667, 0.333). `duerme` viene después de `gata`.",
+      "explicacion": "Los puntajes son 0 y 1; las potencias, 1 y 2; los pesos, 0.333 y 0.667. El resultado es (0.667, 0.333). `duerme` viene después de `gata`. Si te dio (0.8, 0.6), miraste también hacia adelante. Si te dio (1, 0), le diste peso 0 a `la` por su puntaje 0. Los dos errores dejan números creíbles, así que conviene escribir primero con quiénes se compara cada token."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En un equipo dicen: «al escribir, el token que sigue todavía no existe, así que nadie puede mirarlo. La regla de no mirar hacia adelante está de más: saquémosla del entrenamiento». ¿Qué parte es cierta y qué parte no?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Es cierto que al escribir no hay nada adelante para mirar. Pero al entrenar el texto está completo, y sin la regla cada resultado incluye la respuesta que tiene que predecir.",
+      "explicacion": "Es cierto que al escribir no hay nada adelante para mirar. Pero al entrenar el texto está completo, y sin la regla cada resultado incluye la respuesta que tiene que predecir. El modelo practicaría con una ayuda que después no tiene. El error está en pasar de un momento al otro: la regla hace falta justo donde lo que sigue sí existe.\n\nFuentes del bloque · [Dive into Deep Learning, §10.2.2](https://d2l.ai/chapter_attention/attention-scoring.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Casos propios."
+    }
+  ]
+}

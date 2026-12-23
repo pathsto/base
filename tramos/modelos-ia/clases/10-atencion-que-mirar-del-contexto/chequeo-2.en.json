@@ -1,0 +1,24 @@
+{
+  "original": "3b3de88ff04f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A program practices with complete texts: at each place it has to guess the next word. After reading the second word of a five-word text, it builds a summary and uses it to guess the third. What is the largest set of words it can look at for that summary without the practice losing its point?",
+      "opciones": [
+        "All five: the more context it has, the better it will learn to guess",
+        "Only the second, because it is the one right before the one it has to guess",
+        "The first and the second, because they are the ones already read"
+      ],
+      "explicacion": "The first and the second. With all five, the summary includes the third, which is the answer: it can get it right by copying and will not know what to do when it writes and that word does not exist yet. It is true that more context usually helps, but only if it is context it will have when writing. With the second one alone there is no cheating, but it leaves out something it can use: the question asked for the largest set."
+    },
+    "c2-2": {
+      "enunciado": "In `the cat sleeps`, the vectors are `the` (0, 1), `cat` (1, 0) and `sleeps` (1, 1). What weights and what result did you get for `cat`? Why is `sleeps` not in the calculation?",
+      "respuesta_modelo": "The scores are 0 and 1; the powers, 1 and 2; the weights, 0.333 and 0.667. The result is (0.667, 0.333). `sleeps` comes after `cat`.",
+      "explicacion": "The scores are 0 and 1; the powers, 1 and 2; the weights, 0.333 and 0.667. The result is (0.667, 0.333). `sleeps` comes after `cat`. If you got (0.8, 0.6), you also looked ahead. If you got (1, 0), you gave `the` a weight of 0 because of its score of 0. Both mistakes leave believable numbers, so it helps to write first which tokens each one is compared with."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A team says: “when writing, the next token does not exist yet, so nobody can look at it. The rule about not looking ahead is unnecessary: let us take it out of training”. Which part is true and which is not?",
+      "respuesta_modelo": "It is true that when writing there is nothing ahead to look at. But in training the text is complete, and without the rule each result includes the answer it has to predict.",
+      "explicacion": "It is true that when writing there is nothing ahead to look at. But in training the text is complete, and without the rule each result includes the answer it has to predict. The model would practice with help it will not have later. The mistake is moving from one moment to the other: the rule is needed exactly where what follows does exist.\n\nSources for this block · [Dive into Deep Learning, §10.2.2](https://d2l.ai/chapter_attention/attention-scoring.html), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Our own cases."
+    }
+  }
+}

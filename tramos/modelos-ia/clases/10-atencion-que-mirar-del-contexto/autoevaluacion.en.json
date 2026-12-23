@@ -1,0 +1,30 @@
+{
+  "original": "af65266a5fdd",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A sentence has four tokens, and each one looks backwards and at itself. Someone changed a single vector and calculated again. Results 1 and 2 stayed the same, to the last decimal. Results 3 and 4 changed. Which tokens can you rule out for certain?",
+      "opciones": [
+        "Only the fourth",
+        "The first, the second and the fourth",
+        "The first and the fourth",
+        "None, without knowing the vectors"
+      ],
+      "explicacion": "The first and the fourth. Result 1 is the vector of the first token: if it had changed, you would see it. The fourth only goes into the last calculation, and result 3 changed. It was most likely the third, but the second cannot be ruled out: sometimes the change in the weight and the change in the average cancel out and the result stays the same. It is rare, and to rule it out you would need to see the weights or the vectors. Choosing “none” misses what the rule guarantees with any vector."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. `soup` has the vector (3, 0) and `cold`, which comes after it, (1, 1). Someone wrote down that the result for `cold` is (4, 1). Calculate it. How can you see that (4, 1) is wrong without redoing the whole calculation?",
+      "respuesta_modelo": "The scores are 3 and 2; the powers, 8 and 4; the weights, 0.667 and 0.333. The result is (2.333, 0.333). An average cannot go above the largest number it averages: 3 and 1 cannot give 4.",
+      "explicacion": "The scores are 3 and 2; the powers, 8 and 4; the weights, 0.667 and 0.333. The result is (2.333, 0.333). An average cannot go above the largest number it averages: 3 and 1 cannot give 4. The person added up the vectors without multiplying them by their weights. This check works on any row: each number in the result has to be between the smallest and the largest of the ones that went into that position. It is not enough to prove it is right: (2, 0.5) also falls inside and is wrong."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In a sentence, two earlier tokens have the same vector, (1, 2), and the current one has another. In version A of a program, the weights of the three are 0.6, 0.1 and 0.3. In version B, which shares out in another way, they are 0.1, 0.6 and 0.3. The vectors being averaged are the same. How does the result change? Can you say that in A the first word matters and in B, the second?",
+      "respuesta_modelo": "It does not change: in both, 0.7 of the average is (1, 2) and 0.3 is the current vector. The weights are different and what comes next receives the same, so those weights are not enough to say which word mattered.",
+      "explicacion": "It does not change: in both, 0.7 of the average is (1, 2) and 0.3 is the current vector. The weights are different and what comes next receives the same, so those weights are not enough to say which word mattered. The most likely mistake is telling a different story for each version. If the rest of the calculations are the same, so is the output. It is a small case of something seen in larger models: very different shares with equivalent predictions."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A team trains a model that predicts the next token. On texts set aside beforehand, with no repeats, the average surprise is 0.04 bits. When they have it write from scratch, nonsense comes out. One person says: “it memorized the training text”. Another says: “when it is measured, each token also looks at the ones that follow”. Which explains the data better? What short test would you do?",
+      "respuesta_modelo": "The second. If it had memorized, it would have a high surprise on the texts set aside. I would change the last token of a text and look at the earlier results: if any of them moves, it is looking ahead.",
+      "explicacion": "The second. If it had memorized, it would have a high surprise on the texts set aside. I would change the last token of a text and look at the earlier results: if any of them moves, it is looking ahead. A surprise of 0.04 means that it almost always gave the answer a probability close to 1, also on new texts. That is rare in a prediction and easy if the answer is in plain sight. When writing there is nothing ahead, and the help disappears. The most likely mistake is saying “it memorized” about any model that measures well and fails later."
+    }
+  }
+}
