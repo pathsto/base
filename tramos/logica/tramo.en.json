@@ -1,5 +1,5 @@
 {
-  "original": "43091989a567",
+  "original": "f0b3af2184f3",
   "titulo": "Logic and discrete mathematics",
   "saber_antes": [
     "You can start here. Try reading an “if… then…” rule and pointing out when it applies."
@@ -23,6 +23,17 @@
   ],
   "proyecto": "An algorithm that finds attack paths in a given graph of a test domain. You can present it in pseudocode with a hand trace or as a program. In both cases, prove why it works. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage.",
   "evaluacion_sin_ia": "Written exam of proofs, without assistance. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. The oral exam includes questions from two stages already taken; if you have taken fewer than two, for each missing stage there is a question on a different unit of Logic that you have already studied.",
+  "evaluacion": {
+    "verdadero_falso": {
+      "criterios": {
+        "vf-reg": { "nombre": "Prove or disprove a rule" },
+        "vf-rel": { "nombre": "Decide about relations and functions" },
+        "vf-ind": { "nombre": "Prove it for every n" },
+        "vf-gra": { "nombre": "Justify what can be reached in a graph" },
+        "vf-bus": { "nombre": "Defend a search and predict a change" }
+      }
+    }
+  },
   "clases": {
     "1": {
       "titulo": "Propositions and connectives",
