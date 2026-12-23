@@ -1,0 +1,455 @@
+{
+  "original": "8439cfdf6fa9",
+  "preguntas": {
+    "vf-cal-01": {
+      "enunciado": "Two fair dice are rolled. A sum of 7 is as likely as a sum of 4 or 10.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Out of 36 squares, 6 add up to 7. Three add up to 4 and another three to 10: also 6. Class 2."
+    },
+    "vf-cal-02": {
+      "enunciado": "The first traffic light is red 40% of the time and the second, 30%. They are independent, so I find at least one of them red 70% of the time.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Adding counts the trips with both lights red twice. Neither is red in 0.6 × 0.7 = 42% of the trips, so at least one is red in 58%. Class 4."
+    },
+    "vf-cal-03": {
+      "enunciado": "In a building, 30% of the apartments have a balcony, and 12% have a balcony and a barbecue. So 40% of the apartments with a balcony have a barbecue.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Among the apartments with a balcony, 12 out of every 30 have a barbecue: 40%. The 12% is counted over the whole building and the 40%, over those with a balcony. Class 3."
+    },
+    "vf-cal-04": {
+      "enunciado": "At a plant, 10 out of every 100 bottles have a loose cap. A check flags 90 out of every 100 loose ones and 10 out of every 100 tight ones. If it flags a bottle, the cap is loose 9 times out of 10.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Out of 1,000 bottles, it flags 90 of the 100 loose ones and 90 of the 900 tight ones. Half of the 180 flagged bottles have a loose cap. The 90 out of 100 is counted among the loose ones. Class 5."
+    },
+    "vf-cal-05": {
+      "enunciado": "A check flagged 30 out of 500 parts, and 24 of those 30 were faulty. There were 40 faulty parts in all. Among the ones it didn't flag, about 3 out of every 100 are faulty.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It missed 40 − 24 = 16 faulty parts, and 500 − 30 = 470 parts were left without a flag. 16 out of 470 is 3.4%. Class 5."
+    },
+    "vf-cal-06": {
+      "enunciado": "A fault is present in 2 out of every 100 engines and, among those flagged by a check, in 20 out of every 100. To add a second check to the flagged ones, you start from 20 out of every 100.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "What you know after the first piece of data is the starting point for the second. The 2 out of every 100 describes all the engines, and now you only look at the flagged ones. Class 6."
+    },
+    "vf-cal-07": {
+      "enunciado": "An app forecast “70% chance of rain” for 40 different days, and it rained on 28. The 12 dry days are enough to say that those 70% forecasts were off.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A 70% forecast says that out of every 100 days like that, about 70 have rain. 28 out of 40 is exactly 70%: the 12 dry days were part of the forecast. Class 1."
+    },
+    "vf-cal-08": {
+      "enunciado": "A parcel goes through four offices and is delayed at each one 5 out of every 100 times, with no link between them. Fewer than 20 out of every 100 parcels have at least one delay.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With no delay at all, 0.95 × 0.95 × 0.95 × 0.95 = 81.5 out of every 100 arrive. With at least one, 18.5. Class 4."
+    },
+    "vf-cal-09": {
+      "enunciado": "A club has 30 left-handed people, and 6 of them do fencing. In all, 24 people do fencing. So 1 out of every 5 people who do fencing is left-handed.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Among those who do fencing, 6 out of 24 are left-handed: 1 out of every 4. The 1 out of 5 is the other way round: how many of the left-handed people do fencing, 6 out of 30. Class 3."
+    },
+    "vf-cal-10": {
+      "enunciado": "Out of 8 people, 2 are chosen for the same task. You can form 56 different pairs.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "8 × 7 = 56 counts each pair twice: Ana and Beto is the same pair as Beto and Ana. There are 28. Class 2."
+    },
+    "vf-umb-01": {
+      "enunciado": "A false alert costs 2 pesos and a fault with no alert, 30. The threshold that gives 40 false alerts and misses 1 fault costs less than the one that gives 5 and misses 4.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first costs 40 × 2 + 1 × 30 = 110. The second, 5 × 2 + 4 × 30 = 130. Class 8."
+    },
+    "vf-umb-02": {
+      "enunciado": "Threshold A gives 8 false positives and 2 false negatives. Threshold B, 2 and 4. If a false negative costs ten times as much as a false positive, B is the better choice.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With costs 1 and 10, A costs 8 + 20 = 28 and B, 2 + 40 = 42. B has fewer errors in all, and more of the expensive ones. Class 8."
+    },
+    "vf-umb-03": {
+      "enunciado": "An insurance policy costs 50 pesos a year and pays in full for a 900-peso repair, which is needed in 4 out of every 100 cases. On average, buying it is cheaper than paying for the repairs.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Without insurance, the average spend is 0.04 × 900 = 36 pesos a year, less than 50. It may still suit someone who can't pay 900 all at once. Class 7."
+    },
+    "vf-umb-04": {
+      "enunciado": "A sensor alerts if the score is greater than or equal to 7. If the threshold drops to 5, it still alerts in every case where it alerted before.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A score that reaches 7 also reaches 5. Lowering the threshold adds alerts and removes none. Class 8."
+    },
+    "vf-umb-05": {
+      "enunciado": "When its threshold went up from 40 to 60, a detector gave fewer false alerts. That same change also makes it miss fewer cases.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "When the threshold goes up, cases with a score from 40 to 59 no longer get an alert. It misses the same number or more, never fewer. Class 8."
+    },
+    "vf-umb-06": {
+      "enunciado": "A stall makes 90 pesos at 6 out of every 10 fairs and loses 60 at the other 4. On average it makes 30 pesos per fair, even if it never makes exactly 30 at any of them.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Over 10 fairs: 6 × 90 − 4 × 60 = 300, which is 30 per fair. It's an average and doesn't have to match what any one fair brings in. Class 7."
+    },
+    "vf-umb-07": {
+      "enunciado": "A detector was tested on 50 cases with a fault and 50 without. On the street, 10 out of every 100 have a fault. When you carry the errors over to the street, each false positive in the test weighs more than each false negative.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Out of 100 cases on the street, 90 have no fault: each of the 50 in the test stands for 1.8. The other 10 have a fault: each one stands for 0.2. Class 8."
+    },
+    "vf-umb-08": {
+      "enunciado": "A workshop uses the threshold that costs least. Faults become half as frequent, and nothing else changes. The best threshold is now lower than before.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With fewer faults, false positives weigh more than before. That pushes the threshold up or leaves it where it is. Class 8."
+    },
+    "vf-umb-09": {
+      "enunciado": "Threshold A gives 6 false positives and 3 false negatives. Threshold B, 5 and 4. If no error is free, you don't need to know the costs to discard B.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "B has one false positive fewer and one false negative more. If the false positive is the expensive one, B is better; if it's the false negative, A is. Class 8."
+    },
+    "vf-umb-10": {
+      "enunciado": "A family spends 60 pesos a month on repairs on average. That figure alone doesn't tell you whether 500 pesos in savings will cover next month's repairs.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The average doesn't say how much a bad month can cost. It may come from many months with no spending and one of 2,000 pesos. Class 7."
+    },
+    "vf-int-01": {
+      "enunciado": "The 95% interval for a difference goes from −3 to 9 points. That shows that the same thing happens in both groups.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "0 is inside, and so are 5 and 9. The data don't tell those possibilities apart, and they don't show that the difference is 0. Class 15."
+    },
+    "vf-int-02": {
+      "enunciado": "In a town, 200 families were drawn at random. With 95% confidence, between 41% and 55% have a vegetable garden. That isn't enough to claim that it's more than half.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "There are values below 50% inside the interval, such as 43%. The sample is compatible with more than half and with less. Class 13."
+    },
+    "vf-int-03": {
+      "enunciado": "Before a randomized trial, someone wrote down that 10 points mattered. The 95% interval for the difference goes from 1 to 4. The data point to a difference that falls short of what mattered.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "0 is outside, so there is a difference. The upper end, 4, is far from 10. Class 15."
+    },
+    "vf-int-04": {
+      "enunciado": "From a very large choir, 80 members are drawn at random. The 95% interval for the average age goes from 38 to 44. So 95 out of every 100 members are between 38 and 44.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The interval is about the average age of the whole choir, not about each member's age. There may be many people aged 20 and 70. Class 13."
+    },
+    "vf-int-05": {
+      "enunciado": "Out of thousands of envelopes, 300 were drawn at random and none was open. With 95% confidence, at most about 1 out of every 100 is open.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With zero cases, the rule of three works: 3 ÷ 300 = 0.01. It's an upper limit, not an estimate. Class 13."
+    },
+    "vf-int-06": {
+      "enunciado": "With 1,000 resamples, the interval goes from 20% to 40%. If you make 4,000 resamples of the same data, its width drops to about half.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "More resamples make the two ends steadier and add no data. For half the width, you need to draw about four times as many cases. Class 13."
+    },
+    "vf-int-07": {
+      "enunciado": "A laboratory publishes 200 properly made 95% intervals, each from a different random draw. You'd expect about 10 of them not to contain the value they were looking for.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The method gets it right in about 95 out of every 100 draws. In 200, it fails in about 10, and nobody knows which ones. Class 13."
+    },
+    "vf-int-08": {
+      "enunciado": "On a newspaper's website 9,000 people answer, and the interval is 2 points wide. In a random draw from the whole city, all 100 people chosen answer, and it's 19 wide. To talk about the city, the first is the better choice.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first is narrow and talks about people who visit that website and want to answer. More answers don't correct who was left out. Class 13."
+    },
+    "vf-int-09": {
+      "enunciado": "One group's 95% interval goes from 50% to 60% and another's, from 59% to 69%. Since they overlap, the interval for the difference has to contain 0.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Overlapping doesn't settle it. If each group was drawn separately, the difference is 9 points and its interval goes from about 2 to 16: 0 is outside. Class 15."
+    },
+    "vf-int-10": {
+      "enunciado": "A shop asks the same question to 50 customers drawn at random and then, separately, to another 200. You'd expect the second interval to be about half as wide as the first.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With four times as many cases, the variation between samples is divided by the square root of 4, which is 2. Class 12."
+    },
+    "vf-inf-01": {
+      "enunciado": "The p-value of a randomized test is 2 out of 100. So the probability that the change doesn't work is 2 out of 100.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The p-value starts by assuming that the change does nothing and says how often a difference like this or larger would come up. It doesn't say how likely that assumption is. Class 14."
+    },
+    "vf-inf-02": {
+      "enunciado": "Two recipes were assigned at random to 60 loaves. If they gave the same result, a difference like this or larger would come up in 30 out of every 100 draws. Chance is enough to explain it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A difference that comes up 30 out of every 100 times when the recipes change nothing is common. It doesn't show that the recipes give the same result either. Class 14."
+    },
+    "vf-inf-03": {
+      "enunciado": "In a record of 90 squares, those with more fountains also have more pigeons. That is enough to expect more pigeons in a square where a fountain is added.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Large squares may have more fountains and more pigeons too. To know what a fountain does, you'd have to choose at random which squares get one. Class 17."
+    },
+    "vf-inf-04": {
+      "enunciado": "Sixty packages are tested against the usual one, each with its own random draw and a rule that lets through 5 out of every 100 useless packages. If none changes anything, about 3 findings are expected.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "60 × 0.05 = 3, on average. Finding three wouldn't be unusual even if no package works. Class 16."
+    },
+    "vf-inf-05": {
+      "enunciado": "Half of the people who started a course dropped out. Among those who finished it, 90% recommend it. That makes it possible to estimate that about 90% of those who started it recommend it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The half that dropped out is missing, and they may have left because of something they didn't like. The 90% is only about those who got to the end. Class 11."
+    },
+    "vf-inf-06": {
+      "enunciado": "A random draw decided which customers were sent a reminder. With it, a larger share paid on time: the 95% interval goes from 6 to 24 points. That difference can be attributed to it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The draw spreads everything else out by chance, including what nobody measured, and 0 is well outside the interval. Class 17."
+    },
+    "vf-inf-07": {
+      "enunciado": "In May, the 10 people with the most errors in an office took a course. In June those same people made, on average, half as many errors. That drop can be attributed to the course.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "They were chosen for a very bad month, and after a month like that the usual thing is one closer to the average, with or without a course. What's missing is people with just as many errors and no course. Class 17."
+    },
+    "vf-inf-08": {
+      "enunciado": "A report shows only the best of 25 flyers, with a p-value of 3 out of 100. Knowing that 25 were tested changes how striking that 3 is.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If none worked, a 3 for a flyer chosen beforehand would be unusual. The lowest of 25 being 3 or less happens in about half of the batches. Class 16."
+    },
+    "vf-inf-09": {
+      "enunciado": "Ten changes were tested and, with the Bonferroni correction, none was left as a finding. That is proof that the 10 do no more than changing nothing.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The correction asks for a clearer difference so as to avoid false findings. In exchange, it can miss a change that works. Class 16."
+    },
+    "vf-inf-10": {
+      "enunciado": "From the full list of 800 members, 50 are drawn at random, and all 50 answer. That makes it possible to estimate what the club thinks, even though 750 weren't asked.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The draw from the full list gave everyone the same chance, and no answer is missing. What remains is the variation of a sample of 50, which gets reported. Class 11."
+    },
+    "vf-cam-01": {
+      "enunciado": "Where there are 20 cases out of every 100, 60 out of every 100 alerts are true. The same detector moves to a place with 2 cases out of every 100. There, that share doesn't change: about 60 out of every 100 are true.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "There are ten times fewer cases to find and more people to get wrong. If it's right and wrong as often as before, about 11 out of every 100 are true. Class 5."
+    },
+    "vf-cam-02": {
+      "enunciado": "What a detector looks for becomes twice as common, and the detector doesn't change. The share of its alerts that are true goes up, and the share of cases it catches stays the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "There are more cases to find and fewer to get wrong, so the alerts improve. How much it catches is counted only among the cases, and that didn't change. Class 5."
+    },
+    "vf-cam-03": {
+      "enunciado": "Five trips cost 10, 12, 13, 15 and 20 pesos. If the one that cost 20 goes up to 200, the median stays at 13 and the mean goes up by 36.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The middle one is still 13. The sum goes up by 180 pesos, which shared among 5 trips is 36. Class 9."
+    },
+    "vf-cam-04": {
+      "enunciado": "Nine people waited 10 minutes and another waited 110. If you leave out the one who waited 110, the median drops more than the mean.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The mean drops from 20 to 10. The median was 10 and is still 10. Class 9."
+    },
+    "vf-cam-05": {
+      "enunciado": "A machine fails 1 out of every 10 times, and each use is independent. In the next 100 uses there are 13 failures. That alone isn't enough to say it got worse.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "10 are expected, with a deviation of √(100 × 0.1 × 0.9) = 3. Thirteen is one deviation away, which is common. Class 10."
+    },
+    "vf-cam-06": {
+      "enunciado": "With 100 people drawn at random, the standard error of a mean is 4 minutes. Drawing 200 is enough to bring it down to 2.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The standard error is divided by the square root of how many times more data there are. To divide it by 2 you need four times as many: 400 people. Class 12."
+    },
+    "vf-cam-07": {
+      "enunciado": "A scale reads 1 kilo too much every time. Drawing 400 crates at random instead of 100 reduces the variation of the mean and leaves that extra kilo in.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With four times as many crates, the means end up closer together, around a value that is off by 1 kilo. Class 12."
+    },
+    "vf-cam-08": {
+      "enunciado": "A fair coin is tossed 10 times and then another 1,000. Getting heads on 70 out of every 100 tosses or more is equally likely in both batches.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "In 10 tosses, 7 heads or more come up in 17 out of every 100 batches. In 1,000 you expect 500, with a deviation of about 16: reaching 700 is almost impossible. Class 10."
+    },
+    "vf-cam-09": {
+      "enunciado": "Each attempt works half of the time and doesn't depend on the others. Going from 100 to 200 attempts, the standard deviation of the count grows to less than double.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 100 it's √(100 × 0.5 × 0.5) = 5 and with 200, √(200 × 0.5 × 0.5) = 7.1. It grows with the square root: 1.4 times. Class 10."
+    },
+    "vf-cam-10": {
+      "enunciado": "A spreadsheet averages 10 expenses, all greater than zero, and one empty cell that isn't counted. If you type a 0 in that cell, the average stays the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The sum is the same and it's now divided by 11 instead of 10: the average drops. Class 9."
+    }
+  }
+}
