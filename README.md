@@ -1,6 +1,6 @@
 # Tramos comunes de Paths To
 
-**Shared tracks of [Paths To](https://pathsto.org): critical thinking, programming, logic, writing and how AI models work, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica, escritura y cómo funcionan los modelos de IA, que usan varios caminos, en español y en inglés.**
+**Shared stages of [Paths To](https://pathsto.org): critical thinking, programming, logic, writing and how AI models work, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica, escritura y cómo funcionan los modelos de IA, que usan varios caminos, en español y en inglés.**
 
 Para sumarte, mirá [CONTRIBUTING.md](CONTRIBUTING.md). Cómo validarlo en tu máquina: [abajo](#cómo-contribuir).
 

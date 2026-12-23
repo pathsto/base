@@ -7,7 +7,7 @@
       "url": "https://web.stanford.edu/~jurafsky/slp3/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para las clases 1, 2, 3, 4, 5, 9, 10, 11, 12 y 13. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención), §7.6 (elegir el próximo token), §7.8 (contar parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "por_que": "Para las clases 1 a 5 y 9 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -40,7 +40,7 @@
       "url": "https://github.com/karpathy/minbpe",
       "licencia": "MIT",
       "idioma": "en",
-      "por_que": "Para la clase 2. El README, en inglés, muestra un ejemplo mínimo que entrena, convierte un texto en tokens y lo vuelve a armar. Usalo para contrastar tu programa.",
+      "por_que": "Para la clase 2. El README, en inglés, muestra un ejemplo mínimo que entrena, convierte un texto en tokens y lo vuelve a armar. Usalo para contrastar tu programa; no hace falta instalarlo.",
       "tipo": "documento",
       "revisado": null
     },
@@ -51,7 +51,7 @@
       "url": "https://arxiv.org/abs/2305.15425",
       "licencia": "CC-BY-NC-SA-4.0",
       "idioma": "en",
-      "por_que": "Para las clases 2 y 12. La introducción, en inglés, muestra que el mismo texto puede ocupar muchos más tokens en un idioma que en otro. Los números son de los modelos que midieron en 2023.",
+      "por_que": "Para las clases 2 y 13. La introducción, en inglés, muestra que el mismo texto puede ocupar muchos más tokens en un idioma que en otro. Los números son de los modelos que midieron en 2023.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -73,7 +73,7 @@
       "url": "https://docs.python.org/es/3.14/library/random.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "Para la clase 4. Consultá `random.choices`, que sortea con pesos, y `random.seed`, que permite repetir el mismo sorteo. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
+      "por_que": "Para las clases 4 y 16. Consultá `random.choices`, que sortea con pesos, y `random.seed`, que permite repetir el mismo sorteo. En la 16, `random.choices` sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
       "tipo": "documento",
       "revisado": null
     },
@@ -117,7 +117,7 @@
       "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 7. La sección 3.1, en inglés, explica cómo pasar puntajes a probabilidades y cómo medir el error. Usa matrices y derivadas; alcanza con seguir la idea.",
+      "por_que": "Para la clase 7. La sección 3.1, en inglés, explica cómo pasar puntajes a probabilidades y cómo medir el error. Usa matrices y derivadas; alcanza con seguir la idea. El código usa bibliotecas externas: podés saltearlo.",
       "tipo": "documento",
       "revisado": null
     },
@@ -150,7 +150,7 @@
       "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "Para las clases 8 y 15. Los ejemplos del comienzo de la sección 3.6, en inglés, muestran modelos que medían bien y fallaron cuando cambiaron los datos.",
+      "por_que": "Para las clases 8 y 16. Los ejemplos del comienzo de la sección 3.6, en inglés, muestran modelos que medían bien y fallaron cuando cambiaron los datos. El código usa bibliotecas externas: podés saltearlo.",
       "tipo": "documento",
       "revisado": null
     },
@@ -172,7 +172,40 @@
       "url": "https://d2l.ai/chapter_attention/queries-keys-values.html",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 10. Presenta la atención, en inglés, como una búsqueda en un diccionario que devuelve un promedio con pesos en lugar de un solo valor.",
+      "por_que": "Para las clases 10 y 12. Presenta la atención, en inglés, como una búsqueda en un diccionario que devuelve un promedio con pesos en lugar de un solo valor. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-capas",
+      "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 11. En §4.1, en inglés, mirá por qué una sola unidad no resuelve «una o la otra, pero no las dos» (ahí se llama XOR) y cómo se resuelve con dos. Sus unidades dejan pasar el número cuando es positivo, en lugar de encenderse o no. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-parametros",
+      "titulo": "Dive into Deep Learning · Model Construction",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_builders-guide/model-construction.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 12. Leé solo el comienzo de §5.1.5.2, en inglés: cuenta los parámetros de una red chica, capa por capa. Esa red no tiene atención. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "d2l-memoria",
+      "titulo": "Dive into Deep Learning · Parameters, State, and Memory",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_builders-guide/parameters-state-memory.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 13. Leé el comienzo de §5.2, en inglés: muestra cuánta memoria ocupan los parámetros de un modelo de 8 mil millones con 4 bytes por número. Entrenarlo pide más. El código usa bibliotecas externas: podés saltearlo.",
       "tipo": "documento",
       "revisado": null
     },
@@ -183,7 +216,7 @@
       "url": "https://aclanthology.org/2024.tacl-1.9/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 12. Leé el resumen y la introducción, en inglés: en los modelos que probaron, importaba en qué lugar del texto estaba el dato. Es un resultado de 2024 y puede cambiar.",
+      "por_que": "Para la clase 13. Leé el resumen y la introducción, en inglés: en los modelos que probaron, importaba en qué lugar del texto estaba el dato. Es un resultado de 2024 y puede cambiar.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -194,7 +227,7 @@
       "url": "https://developers.google.com/machine-learning/crash-course/llm/tuning",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 13. La parte sobre fine-tuning (seguir entrenando un modelo con ejemplos de una tarea), en inglés, distingue cambiar los parámetros de cambiar el texto que recibe.",
+      "por_que": "Para la clase 14. La parte sobre fine-tuning (seguir entrenando un modelo con ejemplos de una tarea), en inglés, distingue cambiar los parámetros de cambiar el texto que recibe.",
       "tipo": "documento",
       "revisado": null
     },
@@ -205,7 +238,7 @@
       "url": "https://arxiv.org/abs/2203.02155",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para la clase 13. Leé el resumen y la introducción, en inglés: qué mejoró al entrenar con preferencias de personas y qué errores siguieron.",
+      "por_que": "Para la clase 14. Leé el resumen y la introducción, en inglés: qué mejoró al entrenar con preferencias de personas y qué errores siguieron.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -216,7 +249,7 @@
       "url": "https://arxiv.org/abs/2509.04664",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 14. Leé la introducción, en inglés: por qué un modelo falla con datos que vio una sola vez y por qué un examen que no descuenta errores premia adivinar. Las demostraciones son optativas.",
+      "por_que": "Para la clase 15. Leé la introducción, en inglés: por qué un modelo falla con datos que vio una sola vez y por qué un examen que no descuenta errores premia adivinar. Las demostraciones son optativas.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -227,7 +260,18 @@
       "url": "https://proceedings.mlr.press/v70/guo17a.html",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para la clase 14. La introducción, en inglés, compara la seguridad que declara un modelo con las veces que acierta. Mide modelos que clasifican imágenes y textos.",
+      "por_que": "Para la clase 15. La introducción, en inglés, compara la probabilidad que un clasificador le da a su respuesta con las veces que acierta. Mide modelos que clasifican imágenes y documentos: no es lo mismo que la seguridad que un modelo de lenguaje escribe en su respuesta.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "seguridad-declarada",
+      "titulo": "Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs (ICLR 2024)",
+      "autor": "Miao Xiong y otros",
+      "url": "https://arxiv.org/abs/2306.13063",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Leé el resumen, en inglés: en los modelos que probaron, la seguridad que declaraban con palabras tendía a ser mayor que sus aciertos. Es un resultado de 2024 y puede cambiar.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -238,7 +282,18 @@
       "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para las clases 8 y 15. Muestra, en inglés, cómo los casos repetidos entre entrenamiento y prueba inflan un resultado y por qué una prueba se gasta si se la usa muchas veces.",
+      "por_que": "Para las clases 8 y 16. Muestra, en inglés, cómo los casos repetidos entre entrenamiento y prueba inflan un resultado y por qué una prueba se gasta si se la usa muchas veces.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ims-sorteos",
+      "titulo": "Introduction to Modern Statistics (2.ª edición), capítulo 12: Confidence intervals with bootstrapping",
+      "autor": "Mine Çetinkaya-Rundel y Johanna Hardin",
+      "url": "https://openintro-ims.netlify.app/foundations-bootstrapping",
+      "licencia": "CC-BY-SA-3.0",
+      "idioma": "en",
+      "por_que": "Para la clase 16. En §12.1, en inglés, seguí cómo se vuelven a sortear los propios datos, con repetición, para ver cuánto cambia un resultado. Alcanza con la idea: el intervalo que calcula después no se usa acá.",
       "tipo": "documento",
       "revisado": null
     },
@@ -249,7 +304,7 @@
       "url": "https://aclanthology.org/2023.findings-emnlp.722/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 15. Las secciones 1 a 4, en inglés, distinguen formas en que un modelo pudo haber visto la prueba antes de rendirla y cómo detectarlo.",
+      "por_que": "Para la clase 16. Las secciones 1 a 4, en inglés, distinguen formas en que un modelo pudo haber visto la prueba antes de rendirla y cómo detectarlo.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -260,7 +315,7 @@
       "url": "https://arxiv.org/abs/1810.03993",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para la clase 15 y para el proyecto. La introducción, en inglés, propone acompañar cada modelo con una ficha que diga para qué sirve y cómo se midió en distintos grupos.",
+      "por_que": "Para la clase 16 y para el proyecto. La introducción, en inglés, propone acompañar cada modelo con una ficha que diga para qué sirve y cómo se midió en distintos grupos.",
       "tipo": "articulo",
       "revisado": null
     }
