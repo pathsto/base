@@ -72,7 +72,7 @@
       "id": "previa",
       "tipo": "pregunta_previa",
       "titulo": "Un archivo por día · 10 min",
-      "texto": "Caso ficticio. Un sistema de prueba guarda sus registros en siete archivos, uno por día de la semana: 0 para el lunes, 1 para el martes y así hasta 6 para el domingo. Cada registro tiene un número d, la cantidad de días desde un lunes de referencia, y va al archivo que indica el resto de dividir d por 7. Un registro tiene d = 40 y otro, de antes del lunes de referencia, d = −30. ¿A qué archivo va cada uno? ¿Van al mismo? ¿Hay una manera de saberlo sin calcular los dos restos? Guardá tu respuesta.",
+      "texto": "Caso ficticio. Un sistema de prueba guarda sus logs (los registros de lo que va haciendo) en siete archivos, uno por día de la semana: 0 para el lunes, 1 para el martes y así hasta 6 para el domingo. Cada registro tiene un número d, la cantidad de días desde un lunes de referencia, y va al archivo que indica el resto de dividir d por 7. Un registro tiene d = 40 y otro, de antes del lunes de referencia, d = −30. ¿A qué archivo va cada uno? ¿Van al mismo? ¿Hay una manera de saberlo sin calcular los dos restos? Guardá tu respuesta.",
       "sin_ia": true
     },
     {

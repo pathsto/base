@@ -12,7 +12,7 @@
     "Por qué la inversa de una función es otra función solo cuando la función es inyectiva y sobreyectiva, y por qué con más entradas que salidas siempre hay dos entradas con la misma imagen."
   ],
   "construir": {
-    "que": "Un dictamen sobre la tabla de códigos de verificación de un servidor de descargas ficticio: si la tabla es una función, qué archivos comparten código y qué se puede asegurar cuando un código coincide.",
+    "que": "Un dictamen sobre la tabla de checksums (códigos de verificación) de un servidor de descargas ficticio: si la tabla es una función, qué archivos comparten código y qué se puede asegurar cuando un código coincide.",
     "comprobar": "Cotejá cada fila y cada columna de la tabla con lo que afirmás y después con la resolución. Probá con el código 17: si encontrás un solo archivo con ese código, miraste solo una fila y no toda la columna."
   },
   "objetivos": [

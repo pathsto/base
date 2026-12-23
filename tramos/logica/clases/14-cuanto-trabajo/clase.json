@@ -30,12 +30,12 @@
     {
       "ref": "erickson-grafos",
       "grupo": "base",
-      "para_que": "En inglés. El libro tiene licencia CC BY 4.0; los apuntes del mismo autor, otra más restrictiva. En §5.4, las listas y la matriz de adyacencia y la tabla 5.1, que compara el costo de cada operación; en §5.5, «Analysis», cuántas veces se recorre la lista de cada nodo marcado; en §5.6, «Disconnected Graphs», el envoltorio *WFSAll* que recorre el grafo entero."
+      "para_que": "En inglés. El libro tiene licencia CC BY 4.0; los apuntes del mismo autor, otra más restrictiva. En §5.4, las listas y la matriz de adyacencia y la tabla 5.1, que compara el costo de cada operación; en §5.5, «Analysis», cuántas veces se recorre la lista de cada nodo marcado; en §5.6, «Disconnected Graphs», el wrapper (la función que envuelve a otra) *WFSAll*, que recorre el grafo entero."
     },
     {
       "ref": "erickson-dfs",
       "grupo": "base",
-      "para_que": "En inglés, del mismo libro, con la misma licencia. En la figura 6.2, el envoltorio *DFSAll*, y en el párrafo que la sigue, por qué en un grafo dirigido la cantidad de búsquedas que empieza depende del orden de los nodos."
+      "para_que": "En inglés, del mismo libro, con la misma licencia. En la figura 6.2, el wrapper *DFSAll*, y en el párrafo que la sigue, por qué en un grafo dirigido la cantidad de búsquedas que empieza depende del orden de los nodos."
     },
     {
       "ref": "dfs-mit",

@@ -135,7 +135,7 @@
     {
       "numero": 16,
       "titulo": "Repaso integrador",
-      "practica": "Distinguir causa y desencadenante en el apéndice D de Site Reliability Engineering en inglés. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
+      "practica": "Distinguir causa y trigger (lo que puso en marcha la falla) en el apéndice D de Site Reliability Engineering en inglés. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }
   ],
   "desafios": [

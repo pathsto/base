@@ -54,7 +54,7 @@ Las afirmaciones 1 a 3 son los problemas 1.4, 1.5 y 1.7 de [Sets, Logic, Computa
 
 Volvé a la red de prueba ficticia de las lecturas, con sus ocho equipos. Sumamos I, los equipos que figuran en el inventario.
 
-| Equipo | E: responde desde internet | S: datos sensibles | C: copia de seguridad | M: monitoreo | I: en el inventario |
+| Equipo | E: responde desde internet | S: datos sensibles | C: tiene un backup | M: monitoreo | I: en el inventario |
 |---|---|---|---|---|---|
 | web | V | F | V | V | V |
 | vpn | V | V | F | V | V |
@@ -68,11 +68,11 @@ Volvé a la red de prueba ficticia de las lecturas, con sus ocho equipos. Sumamo
 Un compañero preparó estas afirmaciones para la responsable de sistemas.
 
 - (i) «Todos los equipos que responden desde internet figuran en el inventario.»
-- (ii) «En la lista de prioridad, E ∩ S, solo vpn no tiene copia de seguridad.»
+- (ii) «En la lista de prioridad, E ∩ S, solo vpn no tiene ningún backup.»
 - (iii) «(E ∪ S) \ M = (E \ M) ∪ (S \ M), y vale para cualquier E, S y M.»
 - (iv) «E \ (S ∩ C) = (E \ S) ∩ (E \ C), y vale para cualquier E, S y C.»
 
-La responsable propone sacar dev de la red. Así, dice, todos los expuestos quedan inventariados y monitoreados, y la política «todo equipo con datos sensibles tiene copia» se cumple.
+La responsable propone sacar dev de la red. Así, dice, todos los expuestos quedan inventariados y monitoreados, y la política «todo equipo con datos sensibles tiene un backup» se cumple.
 
 Redactá un dictamen. Para cada afirmación, escribila con conjuntos, decidí si es verdadera en este cuadro y, en (iii) y (iv), si vale siempre. Justificalo con conectores o con un contraejemplo. Para (i), decí qué conjunto habría que mostrar no vacío para sostener que falla. Incluí tu opinión sobre la propuesta, con evidencia. Otra persona tiene que poder reproducir cada conjunto que des con el cuadro.
 
