@@ -29,11 +29,17 @@ El programa también está en los casilleros: una instrucción en el 00, otra en
 flowchart TD
   accTitle: Qué hace la máquina con cada instrucción
   accDescr: La máquina empieza con el PC en 00. Lee el casillero que marca el PC, suma 1 al PC y pregunta si es HLT. Con sí, para. Con no, cumple la instrucción y vuelve a leer el casillero que marca el PC.
-  ini([Empezá con el PC en 00]) --> l["Leé el casillero que marca el PC"]
-  l --> s["Sumá 1 al PC"]
-  s --> q{"¿Es HLT?"}
-  q -- sí --> fin([Pará])
-  q -- no --> e["Cumplí la instrucción"]
+  ini([Empezá con el PC en 00])
+  s["Sumá 1 al PC"]
+  q{"¿Es HLT?"}
+  l["Leé el casillero que marca el PC"]
+  fin([Pará])
+  e["Cumplí la instrucción"]
+  ini --> l
+  l --> s
+  s --> q
+  q -- sí --> fin
+  q -- no --> e
   e --> l
 ```
 

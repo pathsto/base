@@ -1,5 +1,5 @@
 ---
-original: bdda362a251f
+original: 170b07f9eb64
 ---
 # One row per instruction
 
@@ -32,11 +32,17 @@ The program is in the mailboxes too: one instruction in 00, another in 01 and so
 flowchart TD
   accTitle: What the machine does with each instruction
   accDescr: The machine starts with the PC at 00. It reads the mailbox the PC points to, adds 1 to the PC and asks whether it is HLT. With yes, it stops. With no, it carries out the instruction and goes back to reading the mailbox the PC points to.
-  ini([Start with the PC at 00]) --> l["Read the mailbox the PC points to"]
-  l --> s["Add 1 to the PC"]
-  s --> q{"Is it HLT?"}
-  q -- yes --> fin([Stop])
-  q -- no --> e["Carry out the instruction"]
+  ini([Start with the PC at 00])
+  s["Add 1 to the PC"]
+  q{"Is it HLT?"}
+  l["Read the mailbox the PC points to"]
+  fin([Stop])
+  e["Carry out the instruction"]
+  ini --> l
+  l --> s
+  s --> q
+  q -- yes --> fin
+  q -- no --> e
   e --> l
 ```
 
