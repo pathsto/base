@@ -1,5 +1,5 @@
 ---
-original: 1b6158fad33b
+original: 68dc09e584f2
 ---
 
 # Critical Thinking assessment
@@ -37,13 +37,13 @@ The stage counts as passed for you when all three things are true at the same ti
 
 - **All five criteria at “achieved” or “outstanding”**, with evidence copied into the checklist, **in a new case and in its variant**, solved on different days.
 - **The true-or-false exam passed** (16 points or more out of 20), separately.
-- **The challenge tests**, if the stage has challenges with automated tests. This stage has none.
+- **The challenge tests**, if the stage has challenges with automated tests. The plan for this stage has three challenges and none are published today, so for now this condition asks nothing of you.
 
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
 The threshold of 16 out of 20 is a design decision by Paths To, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
 
-To pass the stage in the path you also need the dossier, reviewed by two peers who have already passed the stage, and the 20-minute oral exam given by another person. This kit does not replace them.
+To pass the stage in the path you also need three things: the dossier, reviewed by two peers who have already passed the stage; the three challenges planned in [`tramo.json`](../tramo.json), all passed; and the 20-minute oral exam given by another person. This kit does not replace them. Since no challenge is published today, the stage cannot be fully passed in the path yet.
 
 ## The true-or-false exam
 

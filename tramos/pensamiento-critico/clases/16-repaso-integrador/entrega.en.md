@@ -1,5 +1,5 @@
 ---
-original: 099e8b3cf194
+original: 41a68e54d596
 ---
 # The closed dossier and the rehearsed oral (20 min)
 
@@ -30,10 +30,13 @@ Copy the table and complete it. “Not yet” is an answer.
 | My dossier is about three claims I checked myself | |
 | It's published in a repository, with its report | |
 | Two peers who have already passed the stage reviewed it | |
+| I passed the stage's three challenges (none are published today) | |
 | Another person gave me the oral with a case I hadn't seen | |
-| In the oral I solved part of one of the stage's challenges (none are published today) | |
+| In the oral I solved part of one of those challenges | |
 
-This class doesn't complete the last three lines, even if you did all of it. If you rehearsed with another person, it was practice and not the stage's oral. If you don't have anyone yet, leave them as “not yet.”
+This class doesn't complete the last four lines, even if you did all of it. If you rehearsed with another person, it was practice and not the stage's oral. If you don't have anyone yet, leave them as “not yet.”
+
+The two lines about the challenges are “not yet” for everyone today. That's why the stage can't be fully passed yet, even if you have everything else.
 
 To go on there's the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/README.en.md). It has true-or-false questions and cases with their variant. Leave the cases for when you're going to solve them for real: once read, they're no longer new. The checklist tells you which classes to review depending on what you found hard.
 
