@@ -17,7 +17,7 @@
         "Hay que dividir el 5 por la cantidad de clientes que participaron"
       ],
       "correcta": 1,
-      "explicacion": "Cada noche fue otra oportunidad de que el azar bajara el valor p, y paró justo cuando pasó. Los carteles son dos, pero las ocasiones de encontrar algo fueron nueve. No son independientes, porque cada noche incluye los datos anteriores: no vale multiplicar 0,95 nueve veces. Se evita fijando antes cuántos clientes van a participar. La cantidad de clientes no es la cantidad de comparaciones."
+      "explicacion": "Cada noche fue otra oportunidad de que el azar bajara el valor p, y paró justo cuando pasó. Los carteles son dos, pero las ocasiones de encontrar algo fueron nueve. No son independientes, porque cada noche incluye los datos anteriores: no vale multiplicar 0,95 nueve veces. Decir que fueron nueve no arregla el 4: solo permite leerlo bien. Se evita fijando antes cuántos clientes van a participar. La cantidad de clientes no es la cantidad de comparaciones."
     },
     {
       "id": "final-3",
@@ -29,7 +29,7 @@
         "Que son más de los que suele dar el azar, sin saber cuáles sirven"
       ],
       "correcta": 2,
-      "explicacion": "Si los 40 fueran inútiles se esperarían 2, y 6 o más saldrían en cerca de 1 de cada 100 tandas. Hay motivo para pensar que alguno sirve. Pero también se espera algún hallazgo falso entre los 6, y la cuenta no dice cuál. Se pueden probar de nuevo esos 6, o mirar cuáles pasan un límite de 5 ÷ 40 = 0,125 de cada 100."
+      "explicacion": "Si los 40 fueran inútiles se esperarían 2, y 6 o más saldrían en cerca de 1 de cada 100 tandas. Hay motivo para pensar que alguno sirve. Pero también se espera algún hallazgo falso entre los 6, y la cuenta no dice cuál. Se pueden probar de nuevo esos 6, o mirar cuáles pasan un umbral de 5 ÷ 40 = 0,125 de cada 100."
     },
     {
       "id": "final-4",
@@ -41,8 +41,8 @@
     {
       "id": "final-5",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Un hotel probó 5 cambios en la recepción, cada uno con un sorteo aparte, y se propuso usar un 5 % en total. Los valores p fueron 0,4, 3, 20, 41 y 77 de cada 100. ¿Cuáles pasan la corrección? El gerente dice: «Entonces el primero funciona con 98 % de seguridad, y el segundo no sirve». Corregí las dos partes.",
-      "respuesta_modelo": "El límite es 5 ÷ 5 = 1 de cada 100: pasa solo el 0,4. No se puede decir «98 % de seguridad»: el valor p, corregido o no, se calcula suponiendo que el cambio no hace nada. Del segundo no se puede decir que no sirva: no pasó la regla, y con el límite más bajo se escapan más cambios que sí funcionan.",
+      "enunciado": "Caso ficticio. Un hotel probó 5 cambios en la recepción, cada uno con un sorteo aparte, y se propuso usar un 5 % en total. Los valores p fueron 0,4; 3; 20; 41 y 77 de cada 100. ¿Cuáles pasan la corrección? El gerente dice: «Entonces el primero funciona con 98 % de seguridad, y el segundo no sirve». Corregí las dos partes.",
+      "respuesta_modelo": "El umbral es 5 ÷ 5 = 1 de cada 100: pasa solo el 0,4. No se puede decir «98 % de seguridad»: el valor p, corregido o no, se calcula suponiendo que el cambio no hace nada. Del segundo no se puede decir que no sirva: no pasó la regla, y con el umbral más bajo se escapan más cambios que sí funcionan.",
       "explicacion": "El 98 sale de multiplicar 0,4 por 5, que da 2, y restarlo de 100. La multiplicación es válida; restar da vuelta la condición. Para el primero podés decir que un resultado así es difícil de explicar por azar, aun contando las cinco comparaciones. Falta ver si la diferencia es grande. El segundo queda como pista."
     },
     {
@@ -50,7 +50,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Una feria sorteó dos planos entre 300 visitantes y miró 9 cosas: cuánto tardaron, si se perdieron, cuánto gastaron y otras seis. No había elegido ninguna antes. Solo el gasto dio un valor p bajo, 2 de cada 100. Escribí cuatro o cinco frases para la organizadora, que no sabe estadística: qué pasó, por qué el 2 dice menos de lo que parece, qué no se puede afirmar y qué harías.",
       "respuesta_modelo": "Comparamos dos planos en 9 cosas y solo en el gasto vimos una diferencia llamativa. Si los planos dieran lo mismo, una diferencia así en el gasto saldría en 2 de cada 100 sorteos. Pero miramos nueve cosas sin elegir una antes, y con nueve oportunidades es más fácil que alguna se destaque por azar. No podemos afirmar que el plano haga gastar más, ni tampoco que no. Repetiría el sorteo en la próxima feria, mirando solo el gasto.",
-      "explicacion": "Revisá que estén el 9, que no se había elegido antes, el 2 con su condición y una propuesta. El límite corregido es 5 ÷ 9 = 0,56 de cada 100, y 2 no llega. Si escribiste que un hallazgo falso sale en 37 de cada 100 ferias, falta un aviso: esa cuenta pide independencia, y las nueve cosas son de los mismos visitantes. También vale usar ya el plano que dio más gasto si cuestan lo mismo, si decís que es una pista."
+      "explicacion": "Revisá que estén el 9, que no se había elegido antes, el 2 con su condición y una propuesta. Con un 5 % en total, el umbral corregido sería 5 ÷ 9 = 0,56 de cada 100, y 2 no llega. Si escribiste que un hallazgo falso sale en 37 de cada 100 ferias, falta un aviso: esa cuenta pide independencia, y las nueve cosas son de los mismos visitantes. También vale usar ya el plano que dio más gasto si cuestan lo mismo, si decís que es una pista."
     }
   ]
 }

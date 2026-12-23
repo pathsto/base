@@ -1,5 +1,5 @@
 ---
-original: ef03ed094669
+original: f7e629cb1a19
 ---
 # Asking for more, and what is lost (8 min)
 
@@ -21,7 +21,7 @@ You have to count **all** the comparisons that could have been chosen, including
 
 When you ask for more evidence, more changes that do work slip through.
 
-**At the museum, all of them do.** With 6 visitors per painting, the smallest possible p-value is 1 in 20. It never gets to 1 in 400, however good the sign is. With 12 visitors, 6 and 6, there are 924 deals and the smallest is 1 in 924: there it's possible.
+**At the museum, all of them do.** With 6 visitors per painting and only one side counted, the smallest possible p-value is 1 in 20; with both sides, 2 in 20. It never gets to 1 in 400, however good the sign is. With 12 visitors, 6 and 6, there are 924 deals and the smallest is 1 in 924, or 2 in 924 with both sides: there it's possible.
 
 **In larger tests, many do.** Take a change that really works: with it, 60 out of every 100 people respond, and without it, 40. A program calculated how often it shows in tests of 200 people, 100 and 100:
 
@@ -30,7 +30,7 @@ When you ask for more evidence, more changes that do work slip through.
 | P-value of 5% or less | 79 out of every 100 tests | 21 |
 | P-value of 0.25% or less | 36 out of every 100 tests | 64 |
 
-Lowering the limit swaps one mistake for another: fewer false findings and more missed findings. To reduce both at once you need more people.
+Lowering the cutoff swaps one mistake for another: fewer false findings and more missed findings. To reduce both at once you need more people.
 
 ## What to choose
 
@@ -50,6 +50,6 @@ In both cases you report how many comparisons there were. Correcting doesn't rep
 - With 20 comparisons where there's nothing to find and 5% each, 1 false finding is expected on average. If they're independent, in about 36 out of every 100 batches none appears.
 - The 5% comes from the rule someone chose. With another rule, both numbers change.
 - A report has to say how many comparisons were made or could have been chosen. Choosing after looking counts as having made them all.
-- Dividing the limit by the number of comparisons reduces false findings and makes more changes that work slip through. What is left as a lead is tested with new data.
+- Dividing the cutoff by the number of comparisons reduces false findings and makes more changes that work slip through. What is left as a lead is tested with new data.
 
-> **Source:** the correction and what is lost by using it are in [Statistics Done Wrong, “The p value and the base rate fallacy”](https://www.statisticsdonewrong.com/p-value.html), by Alex Reinhart, in English, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and in [Statistical Thinking for the 21st Century, §9.4](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 2.0, link only. Changes: other cases, the ceiling given by the sum and the calculations of what slips through, made with our own program.
+> **Source:** the correction and what is lost by using it are in [Statistics Done Wrong, “The p value and the base rate fallacy”](https://www.statisticsdonewrong.com/p-value.html), by Alex Reinhart, in English, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and in [Statistical Thinking for the 21st Century, §9.4](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), by Russell A. Poldrack, CC BY-NC 4.0, link only. Changes: other cases, the ceiling given by the sum and the calculations of what slips through, made with our own program.

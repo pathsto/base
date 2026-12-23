@@ -18,7 +18,7 @@ Hay que contar **todas** las comparaciones que se podían elegir, también las q
 
 Al pedir más prueba se escapan más cambios que sí funcionan.
 
-**En el museo, se escapan todos.** Con 6 visitantes por cuadro, el valor p más chico posible es 1 de 20. Nunca llega a 1 de 400, por bueno que sea el cartel. Con 12 visitantes, 6 y 6, hay 924 repartos y el más chico es 1 de 924: ahí sí se puede.
+**En el museo, se escapan todos.** Con 6 visitantes por cuadro y un solo lado, el valor p más chico posible es 1 de 20; con los dos lados, 2 de 20. Nunca llega a 1 de 400, por bueno que sea el cartel. Con 12 visitantes, 6 y 6, hay 924 repartos y el más chico es 1 de 924, o 2 de 924 con los dos lados: ahí sí se puede.
 
 **En pruebas más grandes, se escapan muchos.** Supongamos un cambio que sirve de verdad: con él responden 60 de cada 100 personas y sin él, 40. Un programa calculó en cuántas pruebas de 200 personas, 100 y 100, se nota:
 
@@ -27,7 +27,7 @@ Al pedir más prueba se escapan más cambios que sí funcionan.
 | Valor p de 5 % o menos | 79 de cada 100 pruebas | 21 |
 | Valor p de 0,25 % o menos | 36 de cada 100 pruebas | 64 |
 
-Bajar el límite cambia un error por otro: menos hallazgos falsos y más hallazgos perdidos. Para bajar los dos a la vez hacen falta más personas.
+Bajar el umbral cambia un error por otro: menos hallazgos falsos y más hallazgos perdidos. Para bajar los dos a la vez hacen falta más personas.
 
 ## Qué conviene
 
@@ -47,6 +47,6 @@ Caso **ficticio**. Una app de colectivos probó 30 textos nuevos para sus avisos
 - Con 20 comparaciones sin nada que encontrar y un 5 % cada una, se espera 1 hallazgo falso en promedio. Si son independientes, en unas 36 de cada 100 tandas no aparece ninguno.
 - El 5 % sale de la regla que alguien eligió. Con otra regla cambian los dos números.
 - Un informe tiene que decir cuántas comparaciones se hicieron o se podían elegir. Elegir después de mirar cuenta como haberlas hecho todas.
-- Dividir el límite por la cantidad de comparaciones reduce los hallazgos falsos y hace que se escapen más cambios que sirven. Lo que quedó como pista se prueba con datos nuevos.
+- Dividir el umbral por la cantidad de comparaciones reduce los hallazgos falsos y hace que se escapen más cambios que sirven. Lo que quedó como pista se prueba con datos nuevos.
 
 > **Fuente:** la corrección y lo que se pierde al usarla están en [Statistics Done Wrong, «The p value and the base rate fallacy»](https://www.statisticsdonewrong.com/p-value.html), de Alex Reinhart, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), y en [Statistical Thinking for the 21st Century, §9.4](https://statsthinking21.github.io/statsthinking21-core-spanish-site/hypothesis-testing.html), de Russell A. Poldrack, CC BY-NC 2.0, solo enlace. Cambios: otros casos, el techo de la suma y las cuentas de lo que se escapa, hechas con un programa propio.

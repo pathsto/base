@@ -24,12 +24,12 @@
     "Reconocer cuándo una sola cuenta esconde muchas comparaciones."
   ],
   "requiere": [],
-  "minutos": 279,
+  "minutos": 286,
   "bibliografia": [
     {
       "ref": "poldrack-azar",
       "grupo": "base",
-      "para_que": "Solo enlace, con edición en inglés. En §9.4 hace muchas pruebas sin ningún efecto y aplica una corrección. Hay un número que no cierra: en la práctica lo buscás."
+      "para_que": "Solo enlace, con edición en inglés. En §9.4 hace muchas pruebas sin ningún efecto y aplica una corrección. La figura y el texto no usan la misma cantidad de pruebas: en la práctica buscás la diferencia."
     },
     {
       "ref": "sdw-valor-p",
@@ -98,7 +98,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Mil tandas sin nada que encontrar · 150 min",
+      "titulo": "Mil tandas sin nada que encontrar · 155 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -114,7 +114,7 @@
     {
       "id": "final",
       "tipo": "autoevaluacion",
-      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "titulo": "Casos nuevos sin ayuda · 30 min",
       "archivo": "autoevaluacion.json",
       "sin_ia": true
     },

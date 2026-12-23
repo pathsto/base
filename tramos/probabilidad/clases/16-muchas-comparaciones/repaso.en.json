@@ -9,11 +9,11 @@
     "rep-2": {
       "enunciado": "Fictional case. A cinema drew lots to split 60 people between two posters. The p-value of the difference is 8 out of every 100. What does that 8 say?",
       "opciones": [
-        "In how many draws out of every 100 a difference at least this large would come up if the posters came to the same",
-        "In how many cases out of every 100 the posters come to the same when a difference like this one is seen",
+        "In how many draws out of every 100 a difference at least this large would come up if the posters worked equally well",
+        "In how many cases out of every 100 the posters work equally well when a difference like this one is seen",
         "In how many people out of every 100 the poster changed the decision to buy a ticket"
       ],
-      "explicacion": "The p-value is calculated assuming that the posters come to the same, and it counts how often a result like this comes up. The second option reverses the condition: to know that you'd need another fact, how often a poster changes anything. The third confuses how rare the difference is with how large it is."
+      "explicacion": "The p-value is calculated assuming that the posters work equally well, and it counts how often a result like this comes up. The second option reverses the condition: to know that you'd need another fact, how often a poster changes anything. The third confuses how rare the difference is with how large it is."
     },
     "rep-3": {
       "enunciado": "Fictional case. A post office receives 50 parcels a day and, according to its records, 4 out of every 100 come without a sender. How many without a sender do you expect per day, on average? Does a day with none show that the records are wrong?",

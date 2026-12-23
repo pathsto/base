@@ -38,7 +38,7 @@ Supongamos que el club no calcula doce valores p. Mira la tabla de aciertos, ve 
 
 No. Si alguna de las doce iba a cumplir la regla, casi siempre es la que se destaca en la tabla. Entonces un hallazgo falso aparece casi tan seguido como si hubiera calculado las doce. Lo que importa no es cuántas cuentas se hicieron, sino **entre cuántas se podía elegir** al ver los datos.
 
-Pasa lo mismo al buscar, después de mirar, el día, la edad o el barrio donde la diferencia se nota más.
+Pasa lo mismo al buscar, después de mirar, el día, la edad o el barrio donde la diferencia se nota más. Cuenta cada ocasión en la que podías quedarte con el resultado, aunque los datos sean en parte los mismos.
 
 La salida es usar los datos vistos para elegir la pregunta y **datos nuevos** para contestarla. Con otros jugadores y la rutina 7 fijada de antemano, hay una sola comparación. Ahí el 5 de cada 100 vuelve a decir lo que parece.
 

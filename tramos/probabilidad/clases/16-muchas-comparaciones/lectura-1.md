@@ -24,11 +24,13 @@ Antes de medir, el museo había fijado una **regla**: tomar en serio un cartel s
 
 Si el cartel no cambia nada, los 20 son igual de probables. Solo uno cumple la regla: 456. Es 1 de 20, o sea **5 de cada 100**.
 
-Ese es el **valor p** del cuadro 8: la frecuencia con la que sale un resultado así, o más llamativo, *si el cartel no cambia nada*. A un resultado que cumple la regla lo vamos a llamar **hallazgo**. Si sale solo por el sorteo, es un **hallazgo falso**.
+Ese es el **valor p** (*p-value*) del cuadro 8: la frecuencia con la que sale un resultado así, o más llamativo, *si el cartel no cambia nada*. A un resultado que cumple la regla lo vamos a llamar **hallazgo**. Si sale solo por el sorteo, es un **hallazgo falso**, un caso de **falso positivo** (*false positive*).
+
+En otras pruebas se cuentan las diferencias a favor de cualquiera de los dos grupos, porque nadie dijo antes cuál importaba. Acá se cuenta un solo lado porque el museo lo eligió **antes** de medir. Si lo hubiera elegido al ver los datos, habría que contar también el trío 123, y el valor p sería de 10 de cada 100.
 
 ## Veinte comparaciones
 
-Ahora supongamos que los 20 carteles no sirven para nada. Cada cuadro tiene igual 5 de cada 100 de dar un hallazgo.
+Hacer muchas pruebas y mirar cuáles se destacan trae un problema que se llama **comparaciones múltiples** (*multiple comparisons*). Para verlo, supongamos que los 20 carteles no sirven para nada. Cada cuadro tiene igual 5 de cada 100 de dar un hallazgo.
 
 **¿Cuántos se esperan?** Imaginá 1000 museos que hacen lo mismo. Son 20.000 comparaciones. El 5 % da 1000 hallazgos falsos, uno por museo en promedio:
 
@@ -66,4 +68,4 @@ El promedio sigue siendo 1: 50 × 20 = 1000 hallazgos en 1000 museos. Pero ahora
 - **El 1 esperado** vale aunque las comparaciones estén relacionadas.
 - **El 36 %** pide que sean independientes.
 
-> **Fuente:** la cuenta de 20 comparaciones con un límite de 5 % y su 64 % de encontrar algo por azar están en [Statistics Done Wrong, «The p value and the base rate fallacy»](https://www.statisticsdonewrong.com/p-value.html), de Alex Reinhart, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: otro caso, tríos contados, la distribución completa y el caso de los mismos visitantes. El museo y sus números son propios.
+> **Fuente:** la cuenta de 20 comparaciones con un umbral de 5 % y su 64 % de encontrar algo por azar están en [Statistics Done Wrong, «The p value and the base rate fallacy»](https://www.statisticsdonewrong.com/p-value.html), de Alex Reinhart, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: otro caso, tríos contados, la distribución completa y el caso de los mismos visitantes. El museo y sus números son propios.

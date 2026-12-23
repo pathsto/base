@@ -1,9 +1,9 @@
 ---
-original: c54b3bb3f515
+original: 4009b3bbf67a
 ---
 # Two sentences to correct
 
-**Sentence 3 counts only the ones that looked promising.** It's true that three settings gave less than 20: 2, 7 and 9. It's also true that 5 ÷ 3 is 1.7. But those three were chosen **after** seeing the results. All ten had their chance to stand out, and all ten count. The calculation shows it: with a limit of 1.7 in ten tests, false findings could appear in about 16 out of every 100 batches, not in 5. Correction: “You divide 5 by 10: the limit is 0.5 out of every 100”. Setting 2 doesn't pass either limit. That's why the mistake doesn't show in the conclusion.
+**Sentence 3 counts only the ones that looked promising.** It's true that three settings gave less than 20: 2, 7 and 9. It's also true that 5 ÷ 3 is 1.7. But those three were chosen **after** seeing the results. All ten had their chance to stand out, and all ten count. The calculation shows it: with a cutoff of 1.7 in ten tests, false findings could appear in about 16 out of every 100 batches, not in 5. Correction: “You divide 5 by 10: the cutoff is 0.5 out of every 100”. Setting 2 doesn't pass either cutoff. That's why the mistake doesn't show in the conclusion.
 
 **Sentence 6 asks for independence for an average that doesn't need it.** Each useless setting still has 5 chances in 100 of giving a false finding, in the same houses or in others. Adding up the ten gives 0.5 all the same. Think of the extreme case: if all ten always gave the same, in 5 out of every 100 batches there'd be ten false findings and in 95, none. That's 50 in 100 batches: half per batch. Correction: “Half a false finding on average would still be expected; what you could no longer be sure of is the 40 out of every 100”.
 

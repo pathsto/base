@@ -1,5 +1,5 @@
 {
-  "original": "722180ee06a5",
+  "original": "b5b529262769",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -155,7 +155,7 @@
     },
     "poldrack-azar": {
       "titulo": "Statistical Thinking for the 21st Century, chapter 9: Hypothesis testing (Spanish edition)",
-      "por_que": "Classes 14 and 16. In §9.3.5.4 the labels of two groups of 5 are shuffled; it uses the t statistic and one direction, but in class the difference is enough, counted in both. In §9.3.7, what a p-value does not mean. In §9.4, what happens when many tests are run. Careful: it talks about a million, but its 500 false findings correspond to 10,000 tests. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html"
+      "por_que": "Classes 14 and 16. In §9.3.5.4 the labels of two groups of 5 are shuffled; it uses the t statistic and one direction, but in class the difference is enough, counted in both. In §9.3.7, what a p-value does not mean. In §9.4, what happens when many tests are run. Careful: in §9.4 the figure and the text don't use the same number of tests; class 16 works on this. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html"
     },
     "ims-dos-proporciones": {
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 17: Inference for comparing two proportions",

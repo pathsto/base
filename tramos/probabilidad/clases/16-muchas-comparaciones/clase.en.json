@@ -1,5 +1,5 @@
 {
-  "original": "33a26d6683e2",
+  "original": "b3b82eea58e5",
   "titulo": "Many comparisons",
   "saber_antes": [
     "Turning “5 out of every 100” into 5% and 0.05, and multiplying a number by itself several times with an ordinary calculator.",
@@ -23,7 +23,7 @@
   ],
   "bibliografia": {
     "poldrack-azar": {
-      "para_que": "Link only, in Spanish; the English edition is linked in the readings. §9.4 runs many tests with no effect at all and applies a correction. One number doesn't fit: you look for it in the practice."
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. §9.4 runs many tests with no effect at all and applies a correction. The figure and the text don't use the same number of tests: you look for the difference in the practice."
     },
     "sdw-valor-p": {
       "para_que": "In English. The part “If at first you don't succeed, try, try again” does the calculation with 20 and with 45 comparisons, and says what is lost by correcting. You can use it in the practice instead of the other one."
@@ -56,14 +56,14 @@
       "titulo": "Without going back to the text · 7 min"
     },
     "practica": {
-      "titulo": "A thousand batches with nothing to find · 150 min"
+      "titulo": "A thousand batches with nothing to find · 155 min"
     },
     "error": {
       "titulo": "Ten settings for an alarm · 18 min",
       "pista": "Redo the calculations and, for each sentence, ask yourself what needs the tests to be independent and when each thing was chosen."
     },
     "final": {
-      "titulo": "New cases without help · 28 min"
+      "titulo": "New cases without help · 30 min"
     },
     "entrega": {
       "titulo": "Your report with all the comparisons · 20 min"

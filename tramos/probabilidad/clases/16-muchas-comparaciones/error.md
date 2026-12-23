@@ -12,12 +12,12 @@ Con eso, una persona escribió un informe de nueve frases. **Dos tienen un error
 
 1. Si ningún ajuste cambia nada, se espera medio hallazgo falso por tanda en promedio, aunque en ninguna tanda haya medio.
 2. Si ningún ajuste cambia nada, en cerca de 40 de cada 100 tandas como esta aparece al menos un hallazgo falso.
-3. Solo tres ajustes dieron menos de 20, así que para corregir se divide 5 por 3: el límite queda en 1,7 de cada 100.
+3. Solo tres ajustes dieron menos de 20, así que para corregir se divide 5 por 3: el umbral queda en 1,7 de cada 100.
 4. Multiplicar el 3 del ajuste 2 por las diez comparaciones da 30 de cada 100, y leído así deja de llamar la atención.
 5. Que los otros nueve ajustes no cumplan la regla no muestra que sean inútiles.
 6. Con las mismas casas y un solo sorteo para los diez, ya no se esperaría medio hallazgo falso en promedio.
-7. Si la empresa hubiera mirado los datos y calculado solo el valor p del ajuste 2, ese 3 tendría el mismo problema.
-8. Una prueba nueva del ajuste 2 solo, con otras casas, puede usar el límite de 5 de cada 100.
+7. Si la empresa hubiera mirado los datos y calculado solo el valor p del ajuste 2, ese 3 seguiría siendo uno elegido entre diez.
+8. Una prueba nueva del ajuste 2 solo, con otras casas, puede usar el umbral de 5 de cada 100.
 9. Un informe que nombrara solo el ajuste 2 estaría incompleto, y eso no alcanzaría para decir que alguien quiso engañar.
 
 Para cada frase, escribí si la aceptás y con qué cuenta o razón. En las dos que tienen un error, señalá qué parte está mal, **qué cuenta o qué dato lo muestra** y cómo la corregirías. Antes de abrir la solución, anotá cuál te hizo dudar más.

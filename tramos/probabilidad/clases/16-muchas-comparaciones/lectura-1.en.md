@@ -1,5 +1,5 @@
 ---
-original: d28e5ddfcab5
+original: 0477837dc4e7
 ---
 # Twenty paintings and no effect (10 min)
 
@@ -27,11 +27,13 @@ How often does that happen if the sign changes nothing? Put the 6 visitors in or
 
 If the sign changes nothing, all 20 are equally likely. Only one meets the rule: 456. That's 1 in 20, or **5 out of every 100**.
 
-That's the **p-value** of painting 8: how often a result like this one, or a more striking one, comes up *if the sign changes nothing*. We'll call a result that meets the rule a **finding**. If it comes up only because of the draw, it's a **false finding**.
+That's the **p-value** of painting 8: how often a result like this one, or a more striking one, comes up *if the sign changes nothing*. We'll call a result that meets the rule a **finding**. If it comes up only because of the draw, it's a **false finding**, a kind of **false positive**.
+
+Other tests count the differences in favor of either group, because nobody said beforehand which one mattered. Here only one side counts because the museum chose it **before** measuring. If it had chosen it on seeing the data, trio 123 would have to count too, and the p-value would be 10 out of every 100.
 
 ## Twenty comparisons
 
-Now suppose that none of the 20 signs does anything. Each painting still has 5 chances in 100 of giving a finding.
+Running many tests and looking at which ones stand out brings a problem called **multiple comparisons**. To see it, suppose that none of the 20 signs does anything. Each painting still has 5 chances in 100 of giving a finding.
 
 **How many are expected?** Imagine 1,000 museums doing the same. That's 20,000 comparisons. 5% of them give 1,000 false findings, one per museum on average:
 
@@ -69,4 +71,4 @@ The average is still 1: 50 × 20 = 1,000 findings in 1,000 museums. But now 950 
 - **The expected 1** holds even if the comparisons are related.
 - **The 36%** needs them to be independent.
 
-> **Source:** the calculation for 20 comparisons with a 5% limit, and the 64% chance of finding something by chance, are in [Statistics Done Wrong, “The p value and the base rate fallacy”](https://www.statisticsdonewrong.com/p-value.html), by Alex Reinhart, in English, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: another case, counted trios, the full distribution and the case of the same visitors. The museum and its numbers are our own.
+> **Source:** the calculation for 20 comparisons with a 5% cutoff, and the 64% chance of finding something by chance, are in [Statistics Done Wrong, “The p value and the base rate fallacy”](https://www.statisticsdonewrong.com/p-value.html), by Alex Reinhart, in English, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: another case, counted trios, the full distribution and the case of the same visitors. The museum and its numbers are our own.

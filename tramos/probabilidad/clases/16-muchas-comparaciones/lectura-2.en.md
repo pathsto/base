@@ -1,5 +1,5 @@
 ---
-original: 27e27831715b
+original: 24652741847f
 ---
 # The report that tells only one (9 min)
 
@@ -41,7 +41,7 @@ Suppose the club doesn't calculate twelve p-values. It looks at the table of sho
 
 No. If any of the twelve was going to meet the rule, it's almost always the one that stands out in the table. So a false finding appears almost as often as if the club had calculated all twelve. What matters isn't how many calculations were made, but **how many there were to choose from** when looking at the data.
 
-The same happens when, after looking, you search for the day, the age or the neighborhood where the difference shows most.
+The same happens when, after looking, you search for the day, the age or the neighborhood where the difference shows most. Every occasion on which you could have kept the result counts, even if some of the data are the same.
 
 The way out is to use the data you've seen to choose the question and **new data** to answer it. With other players and routine 7 set in advance, there's a single comparison. Then the 5 out of every 100 means what it seems to mean again.
 
