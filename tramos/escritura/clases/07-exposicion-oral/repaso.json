@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Mañana tenés que contar en una reunión esta frase de un informe: «Las quejas subieron un 50 %». ¿Qué le pedís antes a quien la escribió y para qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las cantidades: cuántas quejas hubo antes y cuántas después, sobre cuántas personas o ventas y en qué período. De 2 a 3 y de 200 a 300 son el mismo 50 %, y no piden lo mismo.",
+      "explicacion": "El porcentaje es correcto y no dice de qué tamaño es el problema. Es común pedir solo el número de ahora: sin el de antes no se puede comprobar el 50 %. Si también cambió la cantidad de ventas, quizás se queja la misma parte de la gente."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. La versión técnica dice: «Se revisaron 12 de las 20 ventanas y 2 tienen el vidrio roto». La ejecutiva dice: «Hay dos ventanas rotas». Esta tarde se encargan los vidrios. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Agrego en la ejecutiva que quedan 8 sin revisar",
+        "Corrijo la ejecutiva, porque contradice a la técnica",
+        "Dejo las dos como están, porque dicen lo mismo"
+      ],
+      "correcta": 0,
+      "explicacion": "Las dos versiones cuentan los mismos dos vidrios, así que no se contradicen. A la ejecutiva le falta un límite que puede cambiar el pedido: si entre las otras 8 hay más rotas, se compran vidrios de menos. El error más probable es comparar solo si las frases coinciden y no mirar qué va a hacer quien lee."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En un aula no funcionan 4 de los 20 enchufes. Mañana hay un taller con 18 computadoras que necesitan estar enchufadas toda la clase, una en cada enchufe. Quien organiza el taller te pregunta: «¿Y eso qué cambia?». Contestale en una o dos frases.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Quedan 16 enchufes para 18 computadoras: si no se arreglan o no se suman enchufes antes de mañana, dos personas no van a poder usar la suya.",
+      "explicacion": "«Hay cuatro enchufes rotos» repite lo que ya sabe. «No se puede dar el taller» dice de más: 16 personas sí pueden trabajar. La respuesta sale de unir lo que encontraste con un dato del lugar, las 18 computadoras."
+    }
+  ]
+}

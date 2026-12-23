@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="sans-serif" font-size="15">
+  <rect x="1" y="1" width="478" height="298" rx="6" fill="#ffffff" stroke="#444444" stroke-width="2"/>
+  <text x="16" y="28" fill="#222222" text-anchor="start" font-size="14">Aparatos arreglados</text>
+  <line x1="70" y1="240" x2="460" y2="240" stroke="#222222" stroke-width="2"/>
+  <text x="62" y="245" fill="#222222" text-anchor="end">30 %</text>
+  <line x1="70" y1="202" x2="460" y2="202" stroke="#cccccc" stroke-width="1"/>
+  <text x="62" y="207" fill="#222222" text-anchor="end">40 %</text>
+  <line x1="70" y1="164" x2="460" y2="164" stroke="#cccccc" stroke-width="1"/>
+  <text x="62" y="169" fill="#222222" text-anchor="end">50 %</text>
+  <line x1="70" y1="126" x2="460" y2="126" stroke="#cccccc" stroke-width="1"/>
+  <text x="62" y="131" fill="#222222" text-anchor="end">60 %</text>
+  <line x1="70" y1="88" x2="460" y2="88" stroke="#cccccc" stroke-width="1"/>
+  <text x="62" y="93" fill="#222222" text-anchor="end">70 %</text>
+  <line x1="70" y1="50" x2="460" y2="50" stroke="#cccccc" stroke-width="1"/>
+  <text x="62" y="55" fill="#222222" text-anchor="end">80 %</text>
+  <rect x="120" y="50" width="90" height="190" fill="#1f5f8f"/>
+  <text x="165" y="260" fill="#222222" text-anchor="middle">Con turno</text>
+  <rect x="320" y="217.2" width="90" height="22.8" fill="#1f5f8f"/>
+  <text x="365" y="260" fill="#222222" text-anchor="middle">Sin turno</text>
+</svg>

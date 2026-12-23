@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="sans-serif" font-size="15">
+  <rect x="1" y="1" width="478" height="298" rx="6" fill="#ffffff" stroke="#444444" stroke-width="2"/>
+  <text x="16" y="28" fill="#222222" text-anchor="start" font-size="14">Transmisiones con algún corte</text>
+  <line x1="60" y1="240" x2="460" y2="240" stroke="#222222" stroke-width="2"/>
+  <text x="52" y="245" fill="#222222" text-anchor="end">0</text>
+  <line x1="60" y1="192.5" x2="460" y2="192.5" stroke="#cccccc" stroke-width="1"/>
+  <text x="52" y="197.5" fill="#222222" text-anchor="end">5</text>
+  <line x1="60" y1="145" x2="460" y2="145" stroke="#cccccc" stroke-width="1"/>
+  <text x="52" y="150" fill="#222222" text-anchor="end">10</text>
+  <line x1="60" y1="97.5" x2="460" y2="97.5" stroke="#cccccc" stroke-width="1"/>
+  <text x="52" y="102.5" fill="#222222" text-anchor="end">15</text>
+  <line x1="60" y1="50" x2="460" y2="50" stroke="#cccccc" stroke-width="1"/>
+  <text x="52" y="55" fill="#222222" text-anchor="end">20</text>
+  <rect x="115" y="154.5" width="90" height="85.5" fill="#1f5f8f"/>
+  <text x="160" y="147.5" fill="#222222" text-anchor="middle" font-weight="bold">9 de 20</text>
+  <text x="160" y="260" fill="#222222" text-anchor="middle">Wifi</text>
+  <rect x="315" y="221" width="90" height="19" fill="#1f5f8f"/>
+  <text x="360" y="214" fill="#222222" text-anchor="middle" font-weight="bold">2 de 20</text>
+  <text x="360" y="260" fill="#222222" text-anchor="middle">Cable</text>
+</svg>

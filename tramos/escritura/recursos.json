@@ -100,6 +100,17 @@
       "revisado": null
     },
     {
+      "id": "graficos",
+      "titulo": "Data visualisation: charts (consulta de 2026)",
+      "autor": "Government Analysis Function, Reino Unido",
+      "url": "https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/",
+      "licencia": "OGL-UK-3.0",
+      "idioma": "en",
+      "por_que": "Compará «Do not break the numerical axis on bar charts» con «Breaking the y-axis», que habla de las líneas, y fijate por qué la regla cambia. Sus imágenes no se pueden reutilizar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "audiencia",
       "titulo": "Technical Writing One (introducción de 2025)",
       "autor": "Google for Developers",

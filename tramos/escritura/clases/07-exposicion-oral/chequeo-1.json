@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. La barrera de un estacionamiento se trabó 14 veces en octubre. Ernestina tiene que decidir en qué turno pone a una persona para levantarla a mano. Tenés dos minutos para contárselo y un solo gráfico. ¿Cuál le mostrás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Un cartel con la frase «Falta una persona a la mañana»",
+        "Una lista de las 14 trabas, con su fecha, su hora y su duración",
+        "Una barra por turno: mañana 11, tarde 2 y noche 1"
+      ],
+      "correcta": 2,
+      "explicacion": "Ernestina elige un turno, y las barras le dejan ver en cuál se trabó más. El cartel trae tu conclusión y ningún dato para comprobarla. La lista tiene toda la evidencia, pero en dos minutos obliga a contar las trabas mientras te escucha: llevala por si pregunta cuánto duró cada una. Las barras cuentan trabas. Para decir que la barrera falla más seguido a la mañana haría falta saber cuántas veces se usó en cada turno."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Seguimos con la barrera. Ya presentaste la decisión y mostrás las tres barras. ¿Qué decís primero sobre el gráfico?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Cada barra es un turno. La altura cuenta las trabas de octubre»",
+        "«Once, dos y uno. Con eso ya tenemos las catorce de octubre»",
+        "«Se entiende solo: hace falta una persona a la mañana»"
+      ],
+      "correcta": 0,
+      "explicacion": "Primero, qué es cada barra y qué cuenta su altura. Después, dónde mirar. La segunda opción lee números sin decir qué son. La tercera salta a la conclusión y deja que cada persona adivine el resto. Es fácil saltear esta frase, porque a quien hizo el gráfico le parece obvia."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá el caso de las remeras. Sin mirar, escribí qué dato sostenía la conclusión, por qué se podían comparar los dos grupos y qué límite se dijo en voz alta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se mancharon 12 de 40 en la mesa y 3 de 40 en la soga. Se podían comparar porque eran remeras iguales, la misma cantidad en cada grupo, y se repartieron al azar. El límite: se probaron remeras blancas y el pedido era de negras.",
+      "explicacion": "Si recordaste «muchas más en la mesa» sin los números, te quedó la conclusión y se perdió el dato. No hace falta que coincidan las palabras. Tiene que haber dos cantidades, sobre cuántas y algo que no se probó."
+    }
+  ]
+}
