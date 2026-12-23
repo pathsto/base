@@ -21,7 +21,7 @@ Sirve para validarte sin un agente. También para revisar lo que te contestó un
 
 **Si te dio 1,1 de cada 100,** contaste solo las mezclas a favor de la lona. Antes de empezar habían anotado que contaban los dos lados.
 
-**Si hiciste tu propio sorteo,** el valor p puede dar entre 1,7 y 3,7 de cada 100. La punta baja puede caer entre 2 y 8, y la alta, entre 36 y 42. Repetimos el sorteo muchas veces con un programa para sacar esos márgenes. El valor p exacto, contando todos los repartos, es 2,7.
+**Si hiciste tu propio sorteo,** el valor p puede dar entre 1,2 y 4,3 de cada 100, contando los dos lados. La punta baja puede caer entre 2 y 8, y la alta, entre 36 y 42. Repetimos el sorteo muchas veces con un programa para sacar esos márgenes. El valor p exacto, contando todos los repartos, es 2,7.
 
 ## 2. Las cuatro conclusiones
 
@@ -49,7 +49,7 @@ Hay más de una decisión razonable. Comprar una parte y seguir sorteando es una
 
 ## 3. Cómo decidir
 
-- **Objetivo 1, logrado:** 22 puntos, 2,4 de cada 100 y de 6 a 38. Tu frase empieza con «si la lona no cambiara nada» o algo que diga lo mismo.
+- **Objetivo 1, logrado:** 22 puntos, 2,4 de cada 100 y de 6 a 38 (o dentro de los márgenes de la parte 1, si sorteaste vos). Tu frase empieza con «si la lona no cambiara nada» o algo que diga lo mismo.
 - **Objetivo 2, logrado:** dijiste que el 0 queda afuera y el 10, adentro, y tu decisión reconoce que puede no llegar a 10.
 - **Objetivo 3, logrado:** aparecen las seis ideas, 0,3 y 26 de cada 100, y por qué junio pesa más que mayo.
 - **Objetivo 4, logrado:** comparaste dentro de cada terreno, dijiste por qué el total se da vuelta y nombraste algo que julio no demuestra.

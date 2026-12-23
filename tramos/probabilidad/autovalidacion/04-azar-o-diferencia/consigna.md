@@ -66,12 +66,12 @@ Un programa hizo dos cosas con los datos de junio. Las dos tablas restan **sin l
 
 Un solo texto con cuatro partes, una por conclusión del informe. En cada una escribí **la cuenta o el dato**, **qué está mal** y **la frase que sí firmarías**.
 
-- **Mayo.** Cuántos hallazgos se esperarían en seis pruebas si ninguna idea sirviera, y en cuántas de cada 100 tandas así aparecería al menos uno.
+- **Mayo.** Cuántos hallazgos se esperarían en seis pruebas si ninguna idea sirviera, y en cuántas de cada 100 tandas así aparecería al menos uno. Decí también por qué junio pesa más que mayo.
 - **El valor p de junio.** El número, contado en la tabla de mezclas, y una frase que diga qué significa.
 - **La compra.** El intervalo del 95 %, sacando las 25 remuestras más bajas y las 25 más altas. Después, qué le recomendás al campamento.
 - **Julio.** Los porcentajes que hacen falta y qué dato pedirías o qué prueba harías.
 
-No hace falta sortear nada. Si querés repetir las mil mezclas o las mil remuestras con las hojas de las clases 14 y 15, tu valor p puede dar entre 1,7 y 3,7 de cada 100, y las puntas del intervalo pueden moverse unos 2 puntos. Es otro sorteo, no un error.
+No hace falta sortear nada. Si querés repetir las mil mezclas o las mil remuestras con las hojas de las clases 14 y 15, tu valor p puede dar entre 1,2 y 4,3 de cada 100. La punta baja del intervalo puede caer entre 2 y 8, y la alta, entre 36 y 42. Anotá que contaste los dos lados. Es otro sorteo, no un error.
 
 ## Validá tu trabajo
 

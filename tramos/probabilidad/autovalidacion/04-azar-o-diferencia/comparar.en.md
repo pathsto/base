@@ -1,5 +1,5 @@
 ---
-original: 868739dbcfe6
+original: 47f0e0dc15d3
 ---
 
 # For comparison · Decide whether a difference may be chance and what it does not let you conclude
@@ -25,7 +25,7 @@ Use it to validate your work without an agent, or to review what an agent told y
 
 **If you got 1.1 in 100,** you counted only the shuffles in favor of the tarp. Before starting they had written down that they would count both sides.
 
-**If you did your own draw,** the p-value can come out between 1.7 and 3.7 in 100. The low end can fall between 2 and 8, and the high end between 36 and 42. We repeated the draw many times with a program to get those margins. The exact p-value, counting every possible split, is 2.7.
+**If you did your own draw,** the p-value can come out between 1.2 and 4.3 in 100, counting both sides. The low end can fall between 2 and 8, and the high end between 36 and 42. We repeated the draw many times with a program to get those margins. The exact p-value, counting every possible split, is 2.7.
 
 ## 2. The four conclusions
 
@@ -53,7 +53,7 @@ There is more than one reasonable decision. Buying some and going on with draws 
 
 ## 3. How to decide
 
-- **Objective 1, achieved:** 22 points, 2.4 in 100 and from 6 to 38. Your sentence starts with “if the tarp changed nothing” or something that says the same.
+- **Objective 1, achieved:** 22 points, 2.4 in 100 and from 6 to 38 (or within the margins in part 1, if you did your own draw). Your sentence starts with “if the tarp changed nothing” or something that says the same.
 - **Objective 2, achieved:** you said that 0 is outside and 10 is inside, and your decision recognizes that it might not reach 10.
 - **Objective 3, achieved:** the six ideas, 0.3 and 26 in 100 are there, and why June counts for more than May.
 - **Objective 4, achieved:** you compared within each kind of ground, said why the total is reversed and named something July does not prove.

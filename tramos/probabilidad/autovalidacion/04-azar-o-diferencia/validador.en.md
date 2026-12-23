@@ -1,5 +1,5 @@
 ---
-original: 36e3545fd692
+original: 49d70d9e0e06
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -69,9 +69,9 @@ Do this before validating. Do not show it to me.
 
 ## How you validate
 
-- **Objective 1.** The difference, the p-value, both ends of the interval and the sentence are needed. If I say I used the tables, the numbers have to come out of them exactly. If I say I did my own draw, a p-value from 1.7 to 3.7 in 100, a low end from 2 to 8 points and a high end from 36 to 42 are fine. That tolerance comes from repeating a thousand shuffles and a thousand resamples many times with these data. Counting only one side does not meet it. The sentence has to take for granted that the tarp changes nothing and talk about how often a difference like that or larger comes up.
+- **Objective 1.** The difference, the p-value, both ends of the interval and the sentence are needed. If I say I used the tables, the numbers have to come out of them exactly. If I say I did my own draw, a p-value from 1.2 to 4.3 in 100, a low end from 2 to 8 points and a high end from 36 to 42 are fine, and I have to say that I counted both sides. That tolerance comes from repeating a thousand shuffles and a thousand resamples many times with these data. Counting only one side does not meet it. The sentence has to take for granted that the tarp changes nothing and talk about how often a difference like that or larger comes up.
 - **Objective 2.** It has to say where 0 and 10 fall in relation to the interval, and that the 22 points belong to this trial and are not guaranteed. There is more than one reasonable decision: buying, buying some and going on measuring, or drawing more tents. Any of them is fine if it recognizes that the improvement might not reach 10.
-- **Objective 3.** It has to say that there were six trials, give the expected false findings and the probability of at least one, and conclude that May left a lead. It also has to say why June counts for more: it was a single comparison, chosen beforehand, with new tents. Saying that those two May numbers are a maximum, because with small groups the rule lets through a little less, is fine.
+- **Objective 3.** It has to say that there were six trials, give the expected false findings and the probability of at least one, and conclude that May left a lead. It also has to say why June counts for more, with at least one reason: it was a single comparison, it was chosen beforehand or it had new tents. Saying that those two May numbers are a maximum, because with small groups the rule lets through a little less, is fine.
 - **Objective 4.** It has to compare percentages within each kind of ground, say that tarps were used mostly on low ground, and that the ground was there first and affects getting wet. It also has to say that July does not **prove** that the tarp works either: families chose, and there may be other differences. If it says July proves that the tarp works, that is missing.
 
 **Example of a sentence for the p-value, with another case.** Two posters were assigned by a draw and the p-value was 9 in 100.

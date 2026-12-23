@@ -1,5 +1,5 @@
 ---
-original: 84ef6d1f2bbc
+original: f655f35b0f18
 ---
 
 # Challenge 4 · Decide whether a difference may be chance and what it does not let you conclude
@@ -70,12 +70,12 @@ A program did two things with the June data. Both tables subtract **without tarp
 
 A single text with four parts, one per conclusion of the report. In each one write **the calculation or the detail**, **what is wrong** and **the sentence you would sign**.
 
-- **May.** How many findings would be expected in six trials if no idea worked, and in how many of every 100 such sets at least one would appear.
+- **May.** How many findings would be expected in six trials if no idea worked, and in how many of every 100 such sets at least one would appear. Also say why June counts for more than May.
 - **The June p-value.** The number, counted in the table of shuffles, and a sentence that says what it means.
 - **The purchase.** The 95% interval, taking out the 25 lowest and the 25 highest resamples. Then, what you recommend to the campsite.
 - **July.** The percentages you need and which piece of data you would ask for or which trial you would run.
 
-You do not need to draw anything. If you want to repeat the thousand shuffles or the thousand resamples with the sheets of classes 14 and 15, your p-value can come out between 1.7 and 3.7 in 100, and the ends of the interval can move by about 2 points. It is another draw, not a mistake.
+You do not need to draw anything. If you want to repeat the thousand shuffles or the thousand resamples with the sheets of classes 14 and 15, your p-value can come out between 1.2 and 4.3 in 100. The low end of the interval can fall between 2 and 8, and the high end between 36 and 42. Write down that you counted both sides. It is another draw, not a mistake.
 
 ## Validate your work
 
