@@ -45,7 +45,7 @@
     },
     {
       "id": "final-5",
-      "enunciado": "Ayer una app anunció 90 % de lluvia para tu barrio y no cayó una gota. Un vecino la desinstala: «No sirve». ¿Qué le contestás y qué dato le pedirías para juzgarla?",
+      "enunciado": "Caso ficticio. Ayer una app anunció 90 % de lluvia para tu barrio y no cayó una gota. Un vecino la desinstala: «No sirve». ¿Qué le contestás y qué dato le pedirías para juzgarla?",
       "tipo": "abierta",
       "respuesta_modelo": "Un 90 % anuncia que unos 10 de cada 100 días como ese no llueve, y ayer pudo ser uno. Un día no alcanza. Le pediría todos los días en que esa app anunció 90 % para el barrio y en cuántos llovió, con lo que ella cuenta como lluvia.",
       "explicacion": "Es el mismo criterio que con el 30 %, aunque acá el resultado sorprende más. Que sorprenda es un motivo para mirar los demás días, no una prueba. Tampoco se puede asegurar que la app sirva: si en los días de «90 %» llovió 60 de cada 100 veces, el vecino tendría razón, por otro motivo."

@@ -1,5 +1,5 @@
 ---
-original: 063dcb872e77
+original: beefced9df11
 ---
 # The co-op's report (15 min)
 
@@ -16,11 +16,11 @@ A co-op delivers vegetables to people's homes and gathered these facts:
 
 With that, someone wrote a report of six sentences. **Two contain an error.**
 
-1. In a raffle like this one, Marta's numbers win 5 times out of 100.
+1. In a raffle like this one, Marta's numbers have a 5% probability of winning.
 2. The fact that it didn't rain on Saturday isn't enough to say the forecast was bad.
-3. On the new route, 30 out of 100 deliveries will arrive after 1 p.m.
+3. On the new route, the probability that a delivery arrives after 1 p.m. is 30%.
 4. When the service announced 30%, it rained 28 times out of 100: close to what it announced.
-5. On Saturday, the 30% didn't mean that it would rain for 30% of the morning.
+5. If they announce 30% again for next Saturday, that won't mean it will rain for 30% of the morning.
 6. In the next 20 rolls, the 6 will come up more than usual and things will even out.
 
 For each sentence, write whether you accept it and why. For the two that contain an error, point out which part is wrong, **which fact or calculation shows it** and how you would correct it. Before opening the solution, write down which one made you hesitate most.

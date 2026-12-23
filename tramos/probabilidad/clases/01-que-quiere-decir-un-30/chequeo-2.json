@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c2-1",
-      "enunciado": "Una app anuncia la lluvia en porcentajes. ¿Qué cuenta sirve para saber si sus «30 %» están bien puestos?",
+      "enunciado": "Caso ficticio. Una app anuncia la lluvia en porcentajes. ¿Qué cuenta sirve para saber si sus «30 %» están bien puestos?",
       "tipo": "opcion",
       "opciones": [
         "Sumar una falla por cada día con 30 % en que llovió",
@@ -10,7 +10,7 @@
         "Contar en cuántos de todos los días con 30 % llovió"
       ],
       "correcta": 2,
-      "explicacion": "Un 30 % anuncia unos 30 días con lluvia y unos 70 sin lluvia de cada 100. Los dos resultados están previstos, así que ninguno es una falla por sí solo. Lo que se compara es la proporción: si llovió cerca de 30 de cada 100 veces, los «30 %» están bien puestos. El error más común es leer el 30 % como «no va a llover» y contar fallas."
+      "explicacion": "Un 30 % anuncia unos 30 días con lluvia y unos 70 sin lluvia de cada 100. Los dos resultados están previstos, así que ninguno es una falla por sí solo. Lo que se compara es la proporción: si en muchos días llovió cerca de 30 de cada 100 veces, los datos apoyan esos «30 %». Con pocos días, apenas son compatibles. El error más común es leer el 30 % como «no va a llover» y contar fallas."
     },
     {
       "id": "c2-2",
@@ -21,7 +21,7 @@
     },
     {
       "id": "c2-3",
-      "enunciado": "Dos servicios anunciaron 40 % de lluvia para la misma tarde. Cayeron unas gotas y uno dice que llovió y el otro que no. ¿Qué mirás primero?",
+      "enunciado": "Caso ficticio. Dos servicios anunciaron 40 % de lluvia para la misma tarde. Cayeron unas gotas y uno dice que llovió y el otro que no. ¿Qué mirás primero?",
       "tipo": "opcion",
       "opciones": [
         "Qué cantidad cuenta cada uno",

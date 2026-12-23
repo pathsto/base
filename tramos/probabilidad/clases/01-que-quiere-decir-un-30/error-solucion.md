@@ -8,11 +8,11 @@ En las dos, el número está bien calculado o se podría calcular bien. Lo que f
 
 ## Por qué las otras están bien
 
-- **La 1** sale por simetría: 40 números iguales y 2 son de Marta. 2 de 40 es 5 de cada 100 sorteos.
+- **La 1** sale por simetría: 40 números iguales y 2 son de Marta. 2 de 40 es 5 %, o 5 de cada 100 sorteos.
 - **La 2** no dice que el pronóstico fuera bueno. Dice que un solo día no alcanza, y es así: un 30 % anuncia que muchas veces no va a llover.
 - **La 4** agrupa los días con el mismo número: 14 de 50 es 28 de cada 100. Dice «se parece», no «queda demostrado».
 - **La 5** separa la probabilidad de la duración. El 30 % habla de si llueve en esa franja, no de cuánto tiempo llueve.
 
-La 3 se parece a la 4, porque las dos pasan un registro a «de cada 100». La diferencia es que la 4 habla de los casos anotados y la 3, de otros que todavía no ocurrieron y van a ser distintos.
+La 3 se parece a la 4, porque las dos sacan un porcentaje de un registro. La diferencia es que la 4 habla de los casos anotados y la 3, de otros que todavía no ocurrieron y van a ser distintos.
 
 > **Fuente:** que el porcentaje no indica cuánto tiempo llueve está en [Precipitation Probability](https://www.weather.gov/media/pah/WeatherEducation/pop.pdf) (en inglés), National Weather Service, dominio público. El caso y las frases son propios.

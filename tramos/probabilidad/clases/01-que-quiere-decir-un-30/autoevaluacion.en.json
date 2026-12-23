@@ -1,5 +1,5 @@
 {
-  "original": "77cf5a91e6ac",
+  "original": "dd60b00baed7",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional data. A player scored 24 of the 30 penalties she took this season. Tomorrow she takes one. Which reading of the 80% holds up?",
@@ -34,7 +34,7 @@
       "respuesta_modelo": "To the first: the die keeps no score. If it is fair, on the next roll the 4 is still 1 out of 6, about 17 out of 100. To the second: in 12 rolls you predict about 2 fours, and getting none can happen with a fair die. It would take more rolls."
     },
     "final-5": {
-      "enunciado": "Yesterday an app announced a 90% chance of rain in your neighborhood and not a drop fell. A neighbor uninstalls it: “It's useless.” What do you answer, and what would you ask for to judge it?",
+      "enunciado": "Fictional case. Yesterday an app announced a 90% chance of rain in your neighborhood and not a drop fell. A neighbor uninstalls it: “It's useless.” What do you answer, and what would you ask for to judge it?",
       "explicacion": "It is the same criterion as with the 30%, although here the result is more surprising. Surprise is a reason to look at the other days, not proof. You can't claim that the app is any good either: if it rained 60 times out of 100 on the “90%” days, the neighbor would be right, for a different reason.",
       "respuesta_modelo": "A 90% announces that on about 10 out of 100 days like that one it won't rain, and yesterday may have been one of them. One day isn't enough. I would ask for all the days when that app announced 90% for the neighborhood and on how many it rained, using what the app counts as rain."
     },

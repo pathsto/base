@@ -1,5 +1,5 @@
 {
-  "original": "57440d12570b",
+  "original": "2609309fc70c",
   "preguntas": {
     "c3-1": {
       "enunciado": "In the first 10 flips of a fair coin, 2 heads came up. You are going to flip it 10 more times. How many heads do you predict in those 10?",
@@ -13,7 +13,7 @@
     "c3-2": {
       "enunciado": "Find what you wrote about the person who got a 1 or a 2 on 10 out of 20 rolls and says their die is loaded. What would you answer, and what would you ask for?",
       "explicacion": "10 is more than the 6 or 7 predicted, but it isn't odd. Don't tell them “your die is fine” either: a slightly loaded die can also give 10. Deciding in advance how many rolls to make keeps them from stopping just when the result proves them right. If you suggested another way of gathering more rolls, that works too.",
-      "respuesta_modelo": "That 10 out of 20 is within what a fair die gives: more than 90 out of 100 batches give between 3 and 10. It doesn't prove the die is loaded, or that it is fair. I would ask for another, longer batch, with the number of rolls decided before starting."
+      "respuesta_modelo": "That 10 out of 20 is within what a fair die gives: more than 90 out of 100 batches give between 3 and 10, both ends included. It doesn't prove the die is loaded, or that it is fair. I would ask for another, longer batch, with the number of rolls decided before starting."
     },
     "c3-3": {
       "enunciado": "Two people roll the same fair die. One makes 20 rolls and the other 200. Which one is more likely to end up with a frequency of 1 or 2 above 50%?",

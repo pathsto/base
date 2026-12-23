@@ -1,5 +1,5 @@
 ---
-original: 97bcd5a2c9ca
+original: c49f1ce5d07c
 ---
 # Where it comes from and what is repeated (110 min)
 
@@ -9,7 +9,7 @@ Round percentages to the nearest whole number. A difference of 1 from rounding i
 
 ## 1. Two definitions on one page (12 min)
 
-Open [Introduction to Data Science, Chapter 13](https://rafalab.dfci.harvard.edu/dsbook/probability.html) and read only **§13.1.1, “Relative frequency.”** It is three paragraphs long. “Independently” there means that what comes up one time doesn't change what comes up another time.
+Open [Introduction to Data Science, Chapter 13](https://rafalab.dfci.harvard.edu/dsbook/probability.html) and read only **§13.1.1, “Relative frequency.”** It is three paragraphs long. “Event” there means the same as in the reading. “Independently” there means that what comes up one time doesn't change what comes up another time.
 
 1. The bead example gives 40%. Which sentence in the text allows you to count 2 out of 5? Look for the condition the five outcomes must meet.
 2. The third paragraph defines probability through repetition. Write down the three things it asks of that repetition. Which one can nobody meet?
@@ -54,7 +54,7 @@ A **fictional** weather service published forecasts for your neighborhood. Here 
 - **Announced at 30%:** • – – • – – – – – – • • – – – • – • – •
 - **Announced at 70%:** • – • • – – • – • – – • – – • • – – • –
 
-With 20 cases, the observed number strays from the prediction by chance alone. This table shows the values between which more than 90 out of 100 batches of 20 fall, if the announced percentage is right. Use it in parts 3 and 4.
+With 20 cases, the observed number can stray from the prediction by pure chance, even if the announced percentage is right. This table shows the values between which more than 90 out of 100 batches of 20 fall, if the announced percentage is right. Use it in parts 3 and 4.
 
 | Probability | Predicted in 20 | More than 90 out of 100 batches give between |
 |---|---|---|
@@ -63,6 +63,8 @@ With 20 cases, the observed number strays from the prediction by chance alone. T
 | 2 out of 6 (33%) | 6.7 | 3 and 10 |
 | 50% | 10 | 6 and 14 |
 | 70% | 14 | 11 and 17 |
+
+Both ends are included: at 30%, 3 and 9 are inside; 2 and 10 are outside. The ranges were calculated exactly; you don't need to know how for this class.
 
 1. Before counting, look at the two rows and write down which one looks worse to you.
 2. Count the days with rain in each row and turn them into “out of 100.”
@@ -96,7 +98,7 @@ Event A: “a 1 or a 2 comes up.”
 5. Do the second batch and work out the frequency of each one and of all 40 together.
 6. Write two sentences: what your rolls show and what they **don't** show about your die or your slips.
 
-If a batch falls outside the range, don't delete it or repeat it until it “comes out right”: it is a possible result. Check that you counted all 20 and, if you used slips, that you put them back and mixed them. If you find a mistake in the procedure, write it down and do another full batch. If you don't find one, leave it as it is.
+Wherever each batch falls, check that you counted all 20 and, if you used slips, that you put them back and mixed them. If you find a mistake in the procedure, write it down and do another full batch. If you don't find one, leave it as it is, even if it fell outside the range: it is a possible result. Don't delete it or repeat it until it “comes out right.”
 
 **To pick up later:** keep the original rolls and both tables.
 
@@ -110,4 +112,4 @@ Your sister wants to know her chance of winning on the next spin. Write her an a
 
 Paste into the site your four cards, the counts from part 3, the tables from part 4 and your answer about the wheel. Mark the one you feel least sure about and say why. Then open the worked solution and compare.
 
-> **Sources:** part 1 uses [Introduction to Data Science, §13.1.1](https://rafalab.dfci.harvard.edu/dsbook/probability.html), by Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), linked and summarized in our own words. Part 4 adapts activity 4.2 of [Grade 7, Unit 8, Lesson 4](https://im.kendallhunt.com/MS/students/2/8/4/index.html), by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: a cut every 5 rolls, a second batch and the version with slips. The cases, the data and the table of ranges are our own.
+> **Sources:** part 1 uses [Introduction to Data Science, §13.1.1](https://rafalab.dfci.harvard.edu/dsbook/probability.html), by Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), link only; the fallback summary is our own. Part 4 adapts activity 4.2 of [Grade 7, Unit 8, Lesson 4](https://im.kendallhunt.com/MS/students/2/8/4/index.html), by Illustrative Mathematics and Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: a cut every 5 rolls, a second batch and the version with slips. The cases, the data and the table of ranges are our own.

@@ -22,7 +22,7 @@ La cuenta que pone a prueba un «30 %» es esta: tomá **todos** los días en qu
 | Servicio A | 100 | 32 | 32 |
 | Servicio B | 100 | 61 | 61 |
 
-Los «30 %» de A se parecen a lo que pasó. Los de B se quedaron muy cortos: cuando decía 30, llovió 61 veces. Cuando los porcentajes anunciados se parecen a lo que después pasa, se dice que el pronóstico está bien **calibrado**.
+Los «30 %» de A se parecen a lo que pasó. Los de B se quedaron muy cortos: cuando decía 30, llovió 61 veces. Cuando los porcentajes anunciados se parecen a lo que después pasa, se dice que el pronóstico está bien **calibrado** (*calibrated*).
 
 Fijate qué *no* hicimos con A: no contamos como fallas los 68 días sin lluvia. Esos días son parte de lo que anuncia un 30 %.
 

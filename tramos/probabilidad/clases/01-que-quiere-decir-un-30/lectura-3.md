@@ -2,7 +2,9 @@
 
 En un dado común hay 6 caras. Si ninguna tiene ventaja, sacar 1 o 2 tiene una probabilidad de 2 de 6: 33 de cada 100 tiradas, redondeado. ¿Qué esperás ver en 20?
 
-La cuenta da 20 × 2 ÷ 6 = 6,67. Entonces, 6 o 7 veces. Pero eso es lo previsto, no una promesa. Estas son tres tandas de 20 tiradas, sorteadas con un programa que imita un dado parejo:
+La cuenta da 20 × 2 ÷ 6 = 6,67. Entonces, 6 o 7 veces. Pero eso es lo previsto, no una promesa. Estas son tres tandas de 20 tiradas, sorteadas con un programa que imita un dado parejo.
+
+La **frecuencia** (*frequency*) es la parte de las tiradas en que salió lo que buscabas: 7 de 20 es 35 %. Se mide en una tanda; la probabilidad es lo previsto.
 
 | Tanda | Veces que salió 1 o 2 | Frecuencia |
 |---|---|---|
@@ -10,9 +12,9 @@ La cuenta da 20 × 2 ÷ 6 = 6,67. Entonces, 6 o 7 veces. Pero eso es lo previsto
 | Segunda | 5 de 20 | 25 % |
 | Tercera | 6 de 20 | 30 % |
 
-El dado imitado era siempre el mismo y la frecuencia cambió igual. Con 20 tiradas, más de 90 de cada 100 tandas dan entre 3 y 10 veces: entre 15 % y 50 %. Las demás caen afuera, y también son tandas de un dado parejo.
+El dado imitado era siempre el mismo y la frecuencia cambió igual. Con 20 tiradas, más de 90 de cada 100 tandas dan entre 3 y 10 veces, contando el 3 y el 10: entre 15 % y 50 %. Las demás caen afuera, y también son tandas de un dado parejo.
 
-Con más tiradas, la frecuencia suele quedar más cerca. Con 200, más de 90 de cada 100 tandas dan entre 56 y 78 veces: entre 28 % y 39 %. «Suele» no quiere decir «siempre»: una tanda larga puede salir rara, y una frecuencia que venía cerca se puede alejar por un rato.
+Con más tiradas, la frecuencia suele quedar más cerca. Con 200, más de 90 de cada 100 tandas dan entre 56 y 78 veces, también con los extremos incluidos: entre 28 % y 39 %. «Suele» no quiere decir «siempre»: una tanda larga puede salir rara, y una frecuencia que venía cerca se puede alejar por un rato.
 
 ## Lo que faltó no se compensa
 

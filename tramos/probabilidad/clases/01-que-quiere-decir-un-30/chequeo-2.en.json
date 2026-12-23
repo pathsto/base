@@ -1,9 +1,9 @@
 {
-  "original": "9d6d4d5c1490",
+  "original": "50b02854829c",
   "preguntas": {
     "c2-1": {
-      "enunciado": "An app announces rain in percentages. Which count tells you whether its “30%” forecasts are well set?",
-      "explicacion": "A 30% announces about 30 days with rain and about 70 without, out of 100. Both results are expected, so neither is a miss on its own. What you compare is the proportion: if it rained close to 30 times out of 100, the “30%” forecasts are well set. The most common mistake is to read 30% as “it won't rain” and count misses.",
+      "enunciado": "Fictional case. An app announces rain in percentages. Which count tells you whether its “30%” forecasts hold up?",
+      "explicacion": "A 30% announces about 30 days with rain and about 70 without, out of 100. Both results are expected, so neither is a miss on its own. What you compare is the proportion: if over many days it rained close to 30 times out of 100, the data support those “30%” forecasts. With only a few days, they are merely compatible. The most common mistake is to read 30% as “it won't rain” and count misses.",
       "opciones": [
         "Add a miss for each 30% day when it rained",
         "Add a miss for each 30% day when it didn't rain",
@@ -16,7 +16,7 @@
       "respuesta_modelo": "It rained on 82 out of 100. That is close to what was announced, because it is near 80. There were 9 dry days, and they aren't misses: an 80% already announces about 20 out of 100 without rain."
     },
     "c2-3": {
-      "enunciado": "Two services announced a 40% chance of rain for the same afternoon. A few drops fell; one says it rained and the other says it didn't. What do you check first?",
+      "enunciado": "Fictional case. Two services announced a 40% chance of rain for the same afternoon. A few drops fell; one says it rained and the other says it didn't. What do you check first?",
       "explicacion": "Before judging, you need to know what each one announced. The NWS counts from about 0.25 mm, and AEMET, in its forecast by municipality, counts any amount: the same drops can be rain for only one of them. Duration isn't part of either definition, and what happened last week doesn't tell you what they count.",
       "opciones": [
         "What amount each one counts",

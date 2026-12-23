@@ -20,7 +20,7 @@ Tus palabras pueden ser otras. Fijate que en cada respuesta esté el dato que la
 
 **Ficha 2.** El renglón es el de lunes a viernes, porque el martes se parece a esos días. El de todos los viajes da 25 %: mezcla los sábados, que casi no tienen demoras. Con 60 viajes, el 30 % es una estimación y no un valor exacto.
 
-**Ficha 4.** «Se gana o no se gana» cuenta dos resultados sin mostrar que sean igual de probables. Además, «no se gana» junta el empate y la derrota. Le pediría el registro de partidos parecidos (contra rivales de ese nivel, en esa cancha) o el pronóstico de alguien cuyos aciertos se puedan revisar. Si tu ficha dice «pronóstico, sin ninguna razón que lo sostenga», también vale.
+**Ficha 4.** «Se gana o no se gana» cuenta dos resultados sin mostrar que sean igual de probables. Además, «no se gana» junta el empate y la derrota. Le pediría el registro de partidos parecidos (contra rivales de ese nivel, en esa cancha) o el pronóstico de alguien cuyos aciertos se puedan revisar. Si tu ficha dice «pronóstico, sin ninguna razón que lo sostenga», también vale. Y vale «simetría, pero sin razón para suponerla»: es la cuenta que hace el volante. Lo que no vale es darle apoyo al 50 %.
 
 ## 3. El servicio meteorológico
 
@@ -36,7 +36,7 @@ Tus palabras pueden ser otras. Fijate que en cada respuesta esté el dato que la
 
 ## 4. Las tiradas
 
-Tu tanda va a ser distinta. Lo previsto es 6 o 7 de 20, y entre 3 y 10 no sorprende. Unas 6 de cada 100 tandas de un dado parejo caen fuera de ese rango: si te tocó una, no hiciste nada mal.
+Tu tanda va a ser distinta. Lo previsto es 6 o 7 de 20, y entre 3 y 10, contando el 3 y el 10, no sorprende. Unas 6 de cada 100 tandas de un dado parejo caen fuera de ese rango: si te tocó una, no hiciste nada mal.
 
 Esta es una resolución con tiradas sorteadas por un programa que imita un dado parejo:
 
@@ -66,4 +66,4 @@ Una respuesta posible: «Contá con unas 8 de cada 100, no con 20. El cartel cue
 
 Contar 1 de 5 es tentador porque parece un caso de simetría, y la foto muestra que no lo es. También se puede medir qué parte de la vuelta ocupa el sector: si da cerca de 8 de cada 100, las dos maneras se apoyan. Decir solo «menos de 20 %» es correcto, pero deja sin usar el registro.
 
-> **Fuentes:** la parte 1 resume con palabras propias [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). La parte 4 adapta la actividad 4.2 de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Las respuestas son propias.
+> **Fuentes:** la parte 1 usa [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es), solo enlazado. La parte 4 adapta la actividad 4.2 de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Las respuestas son propias.

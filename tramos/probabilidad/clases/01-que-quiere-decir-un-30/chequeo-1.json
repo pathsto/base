@@ -14,7 +14,7 @@
     },
     {
       "id": "c1-2",
-      "enunciado": "«Mi equipaje llega o se pierde. Son dos resultados, así que hay 50 % de probabilidad de que se pierda». ¿Qué le falta a esa cuenta?",
+      "enunciado": "Caso ficticio. «Mi equipaje llega o se pierde. Son dos resultados, así que hay 50 % de probabilidad de que se pierda». ¿Qué le falta a esa cuenta?",
       "tipo": "opcion",
       "opciones": [
         "Una razón para tratarlos como iguales",
@@ -26,7 +26,7 @@
     },
     {
       "id": "c1-3",
-      "enunciado": "Un servicio anuncia para mañana 10 % de probabilidad de tormenta en tu ciudad. Mañana pasa una sola vez. ¿De cada 100 qué? ¿Qué supone ese número?",
+      "enunciado": "Caso ficticio. Un servicio anuncia para mañana 10 % de probabilidad de tormenta en tu ciudad. Mañana pasa una sola vez. ¿De cada 100 qué? ¿Qué supone ese número?",
       "tipo": "abierta",
       "respuesta_modelo": "10 de cada 100 días en los que ese servicio anuncia 10 %. Supone que sus «10 %» están bien puestos.",
       "explicacion": "Lo que se repite no es «mañana», sino los pronósticos con el mismo número. Si escribiste «10 de cada 100 días del año», hablaste de otra cosa: con qué frecuencia hay tormentas en general, que saldría de un registro. También vale «100 días con condiciones como las de mañana»: es la misma idea, si aclarás que el parecido lo decide quien pronostica."

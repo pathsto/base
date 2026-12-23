@@ -1,5 +1,5 @@
 ---
-original: 5fdc6630d3fb
+original: 3441b3303fbf
 ---
 # Thirty out of a hundred what? (8 min)
 
@@ -19,7 +19,7 @@ All three cases are **fictional**, and in all three the number is 30%.
 |---|---|---|---|
 | Draw | Counting the possible outcomes | Draws from the full, well-mixed bag | That every slip is equally likely |
 | Bus | Counting recorded cases | Trips on that line | That the next trips are like the recorded ones |
-| Rain | The forecaster estimates it | Days when that service announces 30% | That its “30%” forecasts are well set |
+| Rain | The forecaster estimates it | Days when that service announces 30% | That its “30%” forecasts can be trusted |
 
 The last column is the easiest one to forget. If one slip is bigger, if the bus route changes or if the service exaggerates, the arithmetic can be right and the number still be useless.
 
@@ -36,4 +36,4 @@ Something that may or may not happen is called an **event**. We give it a letter
 
 It goes from 0% (it can't happen) to 100% (it is certain). Before you write P(A), write the phrase “30 out of 100 *what*.” If you can't finish it, you don't yet know what the number says.
 
-> **Source:** the two ways of defining a probability, counting equally likely outcomes or repeating many times, are told in our own words from [Introduction to Data Science, §13.1.1](https://rafalab.dfci.harvard.edu/dsbook/probability.html), by Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The three cases, the table and the part about forecasts are our own.
+> **Read it at the source:** the two ways of defining a probability, counting equally likely outcomes or repeating many times, are in [Introduction to Data Science, §13.1.1](https://rafalab.dfci.harvard.edu/dsbook/probability.html), by Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), link only. The explanation, the three cases and the table are our own.

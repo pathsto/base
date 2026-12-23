@@ -1,11 +1,13 @@
 ---
-original: 0042e560444b
+original: cdaabb41937c
 ---
 # Twenty rolls aren't a hundred (8 min)
 
 An ordinary die has 6 faces. If none has an advantage, rolling a 1 or a 2 has a probability of 2 out of 6: 33 out of 100 rolls, rounded. What do you expect to see in 20?
 
-The calculation gives 20 × 2 ÷ 6 = 6.67. So, 6 or 7 times. But that is what you predict, not a promise. Here are three batches of 20 rolls, drawn with a program that imitates a fair die:
+The calculation gives 20 × 2 ÷ 6 = 6.67. So, 6 or 7 times. But that is what you predict, not a promise. Here are three batches of 20 rolls, drawn with a program that imitates a fair die.
+
+The **frequency** is the share of the rolls that gave what you were looking for: 7 out of 20 is 35%. You measure it in a batch; the probability is what you predict.
 
 | Batch | Times a 1 or 2 came up | Frequency |
 |---|---|---|
@@ -13,9 +15,9 @@ The calculation gives 20 × 2 ÷ 6 = 6.67. So, 6 or 7 times. But that is what yo
 | Second | 5 out of 20 | 25% |
 | Third | 6 out of 20 | 30% |
 
-The imitated die was always the same and the frequency still changed. With 20 rolls, more than 90 out of 100 batches give between 3 and 10: between 15% and 50%. The rest fall outside, and they are batches from a fair die too.
+The imitated die was always the same and the frequency still changed. With 20 rolls, more than 90 out of 100 batches give between 3 and 10, counting 3 and 10 themselves: between 15% and 50%. The rest fall outside, and they are batches from a fair die too.
 
-With more rolls, the frequency usually ends up closer. With 200, more than 90 out of 100 batches give between 56 and 78: between 28% and 39%. “Usually” doesn't mean “always”: a long batch can turn out odd, and a frequency that was close can drift away for a while.
+With more rolls, the frequency usually ends up closer. With 200, more than 90 out of 100 batches give between 56 and 78, again counting both ends: between 28% and 39%. “Usually” doesn't mean “always”: a long batch can turn out odd, and a frequency that was close can drift away for a while.
 
 ## What was missing isn't made up
 

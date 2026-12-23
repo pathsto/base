@@ -6,7 +6,7 @@ Redondeá los porcentajes al entero. Una diferencia de 1 por el redondeo vale.
 
 ## 1. Dos definiciones en una página (12 min)
 
-Abrí [Introducción a la ciencia de datos, capítulo 13](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html) y leé solo el **§13.1.1, «Frecuencia relativa»**. Son tres párrafos. «Independientemente» quiere decir ahí que lo que sale una vez no cambia lo que sale en otra.
+Abrí [Introducción a la ciencia de datos, capítulo 13](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html) y leé solo el **§13.1.1, «Frecuencia relativa»**. Son tres párrafos. Lo que ahí se llama «evento» es lo que en la lectura llamamos suceso. «Independientemente» quiere decir ahí que lo que sale una vez no cambia lo que sale en otra.
 
 1. El ejemplo de las canicas da un 40 %. ¿Qué frase del texto permite contar 2 de 5? Buscá la condición que tienen que cumplir los cinco resultados.
 2. El tercer párrafo define la probabilidad repitiendo. Anotá qué tres cosas pide de esa repetición. ¿Cuál no puede cumplir nadie?
@@ -51,7 +51,7 @@ Un servicio meteorológico **ficticio** publicó pronósticos para tu barrio. Ac
 - **Anunciados con 30 %:** • – – • – – – – – – • • – – – • – • – •
 - **Anunciados con 70 %:** • – • • – – • – • – – • – – • • – – • –
 
-Con 20 casos, el número observado se aparta de lo previsto solo por azar. Esta tabla dice entre qué valores caen más de 90 de cada 100 tandas de 20, si el porcentaje anunciado es correcto. Usala en las partes 3 y 4.
+Con 20 casos, el número observado puede apartarse de lo previsto por puro azar, aunque el porcentaje anunciado sea correcto. Esta tabla dice entre qué valores caen más de 90 de cada 100 tandas de 20, si el porcentaje anunciado es correcto. Usala en las partes 3 y 4.
 
 | Probabilidad | Previsto en 20 | Más de 90 de cada 100 tandas dan entre |
 |---|---|---|
@@ -60,6 +60,8 @@ Con 20 casos, el número observado se aparta de lo previsto solo por azar. Esta 
 | 2 de 6 (33 %) | 6,7 | 3 y 10 |
 | 50 % | 10 | 6 y 14 |
 | 70 % | 14 | 11 y 17 |
+
+Los dos extremos están incluidos: con 30 %, 3 y 9 caen adentro; 2 y 10, afuera. Los rangos se calcularon de forma exacta; cómo se hace esa cuenta no hace falta para esta clase.
 
 1. Antes de contar, mirá las dos filas y anotá cuál te parece peor.
 2. Contá los días con lluvia de cada fila y pasalos a «de cada 100».
@@ -93,7 +95,7 @@ Suceso A: «sale 1 o 2».
 5. Hacé la segunda tanda y calculá la frecuencia de cada una y la de las 40 juntas.
 6. Escribí dos frases: qué muestran tus tiradas y qué **no** muestran sobre tu dado o tus papelitos.
 
-Si una tanda cae fuera del rango, no la borres ni la repitas hasta que «dé bien»: es un resultado posible. Revisá que hayas contado las 20 y, si usaste papelitos, que los hayas devuelto y mezclado. Si encontrás un error de procedimiento, anotalo y hacé otra tanda completa. Si no encontrás ninguno, dejala como está.
+Caiga donde caiga cada tanda, revisá que hayas contado las 20 y, si usaste papelitos, que los hayas devuelto y mezclado. Si encontrás un error de procedimiento, anotalo y hacé otra tanda completa. Si no encontrás ninguno, dejala como está, también si cayó fuera del rango: es un resultado posible. No la borres ni la repitas hasta que «dé bien».
 
 **Para retomar:** guardá las tiradas originales y las dos tablas.
 
@@ -107,4 +109,4 @@ Tu hermana quiere saber qué probabilidad tiene de ganar en el próximo giro. Es
 
 Pegá en el sitio las cuatro fichas, los conteos de la parte 3, las tablas de la parte 4 y tu respuesta sobre la ruleta. Marcá cuál te dejó menos seguro o segura y por qué. Después abrí la resolución y compará.
 
-> **Fuentes:** la parte 1 usa [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es), enlazado y resumido con palabras propias. La parte 4 adapta la actividad 4.2 de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: cortes cada 5 tiradas, una segunda tanda y la versión con papelitos. Los casos, los datos y la tabla de rangos son propios.
+> **Fuentes:** la parte 1 usa [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es), solo enlazado; el resumen de respaldo es propio. La parte 4 adapta la actividad 4.2 de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: cortes cada 5 tiradas, una segunda tanda y la versión con papelitos. Los casos, los datos y la tabla de rangos son propios.

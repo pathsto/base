@@ -1,5 +1,5 @@
 {
-  "original": "5588bfe3819d",
+  "original": "c52d66ec2e72",
   "preguntas": {
     "c1-1": {
       "enunciado": "In a fictional record, 45 of a deli's 150 orders went out with a wrong item. What does that number say?",
@@ -11,7 +11,7 @@
       ]
     },
     "c1-2": {
-      "enunciado": "“My luggage either arrives or gets lost. That's two outcomes, so there's a 50% chance it gets lost.” What is missing from that calculation?",
+      "enunciado": "Fictional case. “My luggage either arrives or gets lost. That's two outcomes, so there's a 50% chance it gets lost.” What is missing from that calculation?",
       "explicacion": "Counting outcomes works when none has an advantage, as with a fair die. Here nobody showed that getting lost and arriving are equally likely. Adding “arrives late” doesn't fix it: with three outcomes, the same calculation would give 33%, just as unsupported. And refining the number doesn't help if you don't know where it comes from. You would need a record of similar luggage.",
       "opciones": [
         "A reason to treat them as equal",
@@ -20,9 +20,9 @@
       ]
     },
     "c1-3": {
-      "enunciado": "A service announces a 10% chance of a storm in your city tomorrow. Tomorrow happens only once. Out of 100 what? What does that number assume?",
+      "enunciado": "Fictional case. A service announces a 10% chance of a storm in your city tomorrow. Tomorrow happens only once. Out of 100 what? What does that number assume?",
       "explicacion": "What is repeated isn't “tomorrow” but the forecasts with the same number. If you wrote “10 out of 100 days in the year,” you described something else: how often there are storms in general, which would come from a record. “100 days with conditions like tomorrow's” is also fine: it is the same idea, as long as you say that the forecaster decides what counts as alike.",
-      "respuesta_modelo": "10 out of 100 days on which that service announces 10%. It assumes that its “10%” forecasts are well set."
+      "respuesta_modelo": "10 out of 100 days on which that service announces 10%. It assumes that its “10%” forecasts can be trusted."
     }
   }
 }

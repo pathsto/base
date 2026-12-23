@@ -26,11 +26,11 @@ La simetría pide que ningún resultado tenga ventaja. Que haya dos resultados p
 
 ## Cómo se escribe
 
-Lo que puede pasar o no pasar se llama **suceso**. Le ponemos una letra y decimos con palabras qué significa:
+Lo que puede pasar o no pasar se llama **suceso** (*event*). Le ponemos una letra y decimos con palabras qué significa:
 
 - A: «el papelito que saco dice premio».
 - P(A) = 30 % = 0,30. Se lee «la probabilidad de A es 30 %».
 
 Va de 0 % (no puede pasar) a 100 % (pasa seguro). Antes de escribir P(A), escribí la frase «30 de cada 100 *qué*». Si no podés completarla, todavía no sabés qué dice el número.
 
-> **Fuente:** las dos maneras de definir una probabilidad, contar resultados igual de probables o repetir muchas veces, están contadas con palabras propias a partir de [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Los tres casos, la tabla y la parte del pronóstico son propios.
+> **Para leer en la fuente:** las dos maneras de definir una probabilidad, contar resultados igual de probables o repetir muchas veces, están en [Introducción a la ciencia de datos, §13.1.1](https://rafalab.dfci.harvard.edu/dslibro/probabilidad.html), de Rafael A. Irizarry, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es), solo enlazado. La explicación, los tres casos y la tabla son propios.

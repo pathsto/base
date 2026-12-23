@@ -1,5 +1,5 @@
 ---
-original: 968305cf913d
+original: 397e860c6024
 ---
 # How to judge a forecast (9 min)
 

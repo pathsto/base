@@ -16,7 +16,7 @@
       "id": "c3-2",
       "enunciado": "Recuperá lo que escribiste sobre quien sacó 1 o 2 en 10 de 20 tiradas y dice que su dado está cargado. ¿Qué le contestarías y qué le pedirías?",
       "tipo": "abierta",
-      "respuesta_modelo": "Que 10 de 20 entra en lo que da un dado parejo: más de 90 de cada 100 tandas dan entre 3 y 10. No prueba que esté cargado, ni que sea parejo. Le pediría otra tanda más larga, con la cantidad de tiradas decidida antes de empezar.",
+      "respuesta_modelo": "Que 10 de 20 entra en lo que da un dado parejo: más de 90 de cada 100 tandas dan entre 3 y 10, y los dos extremos cuentan. No prueba que esté cargado, ni que sea parejo. Le pediría otra tanda más larga, con la cantidad de tiradas decidida antes de empezar.",
       "explicacion": "10 es más que los 6 o 7 previstos, pero no es raro. Tampoco le digas «tu dado está bien»: un dado apenas cargado también puede dar 10. Fijar antes cuántas tiradas va a hacer evita parar justo cuando el resultado le da la razón. Si pusiste otra manera de juntar más tiradas, también sirve."
     },
     {

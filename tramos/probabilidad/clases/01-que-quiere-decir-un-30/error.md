@@ -13,11 +13,11 @@ Una cooperativa reparte verdura a domicilio y juntó estos datos:
 
 Con eso, alguien escribió un informe de seis frases. **Dos tienen un error.**
 
-1. En un sorteo como este, los números de Marta ganan 5 de cada 100 veces.
+1. En un sorteo como este, los números de Marta tienen una probabilidad de 5 % de ganar.
 2. Que el sábado no haya llovido no alcanza para decir que el pronóstico estuvo mal.
-3. Con el recorrido nuevo, 30 de cada 100 entregas van a llegar después de las 13.
+3. Con el recorrido nuevo, la probabilidad de que una entrega llegue después de las 13 es 30 %.
 4. Cuando el servicio anunció 30 %, llovió 28 de cada 100 veces: se parece a lo anunciado.
-5. El sábado, el 30 % no quería decir que fuera a llover durante el 30 % de la mañana.
+5. Si para el sábado que viene anuncian otra vez 30 %, eso no va a querer decir que llueva durante el 30 % de la mañana.
 6. En las próximas 20 tiradas, el 6 va a salir más de lo habitual y se va a emparejar.
 
 Para cada frase, escribí si la aceptás y por qué. En las dos que tienen un error, señalá qué parte está mal, **qué dato o qué cuenta lo muestra** y cómo la corregirías. Antes de abrir la solución, anotá cuál te hizo dudar más.
