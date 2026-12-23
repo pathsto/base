@@ -1,9 +1,9 @@
 ---
-original: 4272ec3556b7
+original: 066c3815f1fb
 ---
 # Look for the evidence and write the verdicts (130 min)
 
-**Allowed help: none for deciding and writing the verdicts.** To understand the English you can use the table below, a dictionary or a translator. For searching you can use any search engine. You can take a break between one part and the next.
+**Allowed help: none for deciding and writing the verdicts.** To understand the English you can use the table below, a dictionary or a translator. For searching you can use any search engine. You can take a break between one part and the next. If you do the class in two sessions, stop after part 3.
 
 You're going to take your three claims from class 13 about the Cloudflare outage of June 21, 2022, look for the evidence and give each one a verdict. If you don't find any public evidence, the work can be completed all the same.
 
@@ -24,7 +24,7 @@ You're going to take your three claims from class 13 about the Cloudflare outage
 Have your three cards from class 13 at hand. If you don't have them, use these claims from the report and write for each one what would support it and what would rule it out:
 
 - At 06:32 UTC they declared an internal incident.
-- The change reached a first location at 03:56 UTC and didn't affect any.
+- At 03:56 UTC, the change didn't affect any data center.
 - At 07:42 UTC all the data centers were working.
 
 For each one, note which verdict you expect and why. Don't change “Would support it” or “Would rule it out” after looking. If you see they were wrong, cross out, correct and write what made you change.
@@ -43,7 +43,7 @@ If the page doesn't open, answer 3 with what you read in the class.
 
 ## 3. Look for it (45 min)
 
-These sources about that day can be opened today. The copies are from the Internet Archive, in case the page has changed.
+On December 22, 2026, these sources about that day could be opened. The copies are from the Internet Archive, in case the page has changed.
 
 | Where | What it is | What it may be useful for |
 |---|---|---|
@@ -97,8 +97,8 @@ These are all the documents that were obtained:
 
 1. **A newspaper, March 9.** “The train was stopped for 50 minutes, the company reported. There were 120 passengers on board.”
 2. **A tourism page, March 10.** “It was less than an hour, with 120 passengers on board. The track had been inspected the week before.”
-3. **The locomotive's speed record.** The device saves it every minute, and it works well. “3/8. 11:03, 22 km/h. From 11:04 to 12:19, 0 km/h in every minute. 12:20, 6 km/h.”
-4. **The conductor's sheet.** The conductor punches a ticket for each person who gets on, babies included. “3/8. Terminal, 10:20: 98 get on. Intermediate station, 10:45: 25 get on, 3 get off.” There were no more stops before the tree.
+3. **The locomotive's speed record.** It belongs to the company. The device saves it every minute, and it works well. “3/8. 11:03, 22 km/h. From 11:04 to 12:19, 0 km/h in every minute. 12:20, 6 km/h.”
+4. **The conductor's sheet.** It belongs to the company too. The conductor punches a ticket for each person who gets on, babies included. “3/8. Terminal, 10:20: 98 get on. Intermediate station, 10:45: 25 get on, 3 get off.” There were no more stops before the tree.
 5. **A neighbor's photo, March 8.** A dry tree, fallen across the track, in front of the train.
 6. **An email from the company, March 15.** “The inspection report is an internal document. We don't share it.”
 
@@ -115,7 +115,7 @@ A summary of what they said on December 22, 2026, in our own words:
 - **Status page.** At 06:43 UTC it says that the incident was declared around 06:34. At 06:57, that they identified the problem. At 07:20, that they applied a fix. At 07:51, that they're still watching. At 08:06, that it's resolved.
 - **Kentik.** A partial outage from 06:29 UTC, of about 30 minutes. The volume of traffic to Cloudflare fell by 52% and began to come back at 07:01. Japan's fell almost to zero. It comes from data from the networks Kentik observes. The chart shows the traffic minute by minute, from 06:00 to 07:55, with no numbers on the vertical axis.
 - ***The Verge*.** User reports started around 2:30AM ET (06:30 UTC). The company reported that it resolved the issue at 4:06AM ET (08:06 UTC).
-- ***Computer Weekly*.** According to DownDetector, which gathers user reports, it began just before 7.15am. The company reported a fix at 8.20am. It doesn't say which time zone. In a statement, the company talks about a change in the network.
+- ***Computer Weekly*.** According to DownDetector, which gathers user reports, it began just before 7.15am. According to the status page, which the story cites, the company rolled out a fix at 8.20am. It doesn't say which time zone the times are in. In a statement, the company talks about a change in the network.
 - ***iTnews*.** It tells the company's report and quotes it: 06:27, the 19 data centers, the 50% of requests.
 
 > **Source:** the [report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) is by Tom Strickx and Jeremy Hartman, Cloudflare; the notices, by Cloudflare Status; the measurement, by Doug Madory, Kentik; the news stories, by Jon Porter (*The Verge*), Caroline Donnelly (*Computer Weekly*) and Richard Chirgwin (*iTnews*). None has an open license: they're linked, brief phrases are quoted and they're told in our own words. The text by Ohio State University Libraries is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The train case and the instructions are our own.

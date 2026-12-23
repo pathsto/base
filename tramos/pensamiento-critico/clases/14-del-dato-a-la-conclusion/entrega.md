@@ -2,7 +2,7 @@
 
 ## Antes y después
 
-- Recuperá lo que escribiste sobre la heladería. La nota del diario repite el cartel. La foto de la fila no cuenta helados. La caja guarda ventas, y en una venta pueden ir varios helados: con 430 ventas no se puede decir si fueron 500, más o menos. Haría falta la cantidad de cada venta.
+- Recuperá lo que escribiste sobre la heladería. La nota del diario repite el cartel. La foto de la fila no cuenta helados. La caja guarda ventas, y en una venta pueden ir varios helados: con 430 ventas no se puede decir si fueron 500, más de 500 o menos. Haría falta la cantidad de cada venta.
 - Elegí **un veredicto que cambies ahora**, en ese caso o en tus fichas. Escribí: antes puse… Ahora pongo… El pasaje que me hizo cambiarlo fue…
 - Si no cambiás ninguno, elegí el que más te costó y contá qué otro veredicto descartaste y por qué.
 

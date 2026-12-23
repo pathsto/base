@@ -1,5 +1,5 @@
 ---
-original: aa89c51c484e
+original: 847b238a8603
 ---
 # To review your verdicts
 
@@ -12,11 +12,11 @@ You chose your claims, so your cards will be different. Review them first with t
 | Claim | It's the same one you chose. If you changed it, both versions and the reason are there. | You kept adjusting it to what you found. |
 | Source | It says who produced the fact, when, and who it belongs to. | You put the news story that copied it, or “the internet.” |
 | Passage | They're words from the source, and someone else can find them. If you describe a chart, you say what can be seen. | Your summary is there instead of the passage. |
-| Verdict | It's one of the three, and reading the passage gets you to it. | You need to add “surely…” |
+| Verdict | It's one of the three, and reading the passage gets you to it. If you added a smaller sentence, it has its own. | You need to add “surely…” |
 | Why | It connects the passage with what you'd noted in “Would support it” or “Would rule it out.” | It repeats the verdict in other words. |
 | How far it goes | It says which part wasn't shown. If it wasn't decided, it says what's missing, who would have it and where you looked. | It's empty, or you put “it isn't public” without anyone having said so. “I didn't find it” is enough. |
 
-**One more check.** If you put “supported” and your only passage is from the report, review it. With that passage you know what the company says. The verdict is “couldn't be decided; according to the company…,” unless your claim is about something in plain view in the report itself, like the lines of the change that it publishes.
+**One more check.** If you put “supported” and your only passages are from the report or the status page, review it. With those passages you know what the company says. The verdict is “couldn't be decided; according to the company…,” unless your claim is about something in plain view in the report itself, like the lines of the change that it publishes.
 
 **If all three were left undecided,** that's fine. It often happens with a report about something that took place behind closed doors. Your dossier shows how far it can be checked, and that's a finding.
 
@@ -30,11 +30,13 @@ You chose your claims, so your cards will be different. Review them first with t
 
 - **When it started.** Look at card 1.
 - **When it ended or how long it lasted.** Kentik says about 30 minutes and the report goes up to 07:42. Before saying that they contradict each other, look at what each one takes as the end. Kentik takes it as resolved at 07:01, when the traffic **begins to return**. The report tells of fixes until 07:42. The measurement doesn't decide whether all the data centers were working at 07:42, because it adds up the traffic of all of them.
-- **The 06:32 declaration.** The status page says “approximately 06:34AM UTC.” It's from the same company and was written a few minutes later. With that “approximately,” two minutes don't rule it out. They don't support it to the minute either. It's left as “according to the company, between 06:32 and 06:34.”
-- **The 03:56 change.** Kentik's chart starts at 06:00. It couldn't be decided with that.
+- **The 06:32 declaration.** The status page says “approximately 06:34AM UTC.” It's from the same company and was written a few minutes later. With that “approximately,” two minutes don't rule it out. They don't support it to the minute either. It's left as “according to the company”: the report says 06:32 and the status page, around 06:34.
+- **The 03:56 change.** Kentik's chart starts at 06:00. It couldn't be decided with that. According to the company, it didn't affect any.
 - **Which data centers went down.** Kentik says that traffic to the ones in Japan appeared to fall almost to zero. It fits with Tokyo and Osaka, which are on the report's list. It says nothing about the other 17.
+- **A quantity, like the 19 data centers or the 4% of the network.** The report gives the number and the list of the 19. It doesn't show the record of which ones went down or how it worked out the 4%. If you didn't find another count, it's left as “according to the company.” For the 50% of requests, look at card 2.
 - **The cause, or that it wasn't an attack.** The news stories that tell it quote the company. The fall in traffic would look the same with another cause. It couldn't be decided from outside. The report publishes the lines of the change, and that makes it possible to check the explanation. It doesn't show what happened in the equipment.
 - **What was done or planned inside.** Most likely it's left as “according to the company.”
+- **What would have happened.** There's no record of something that didn't happen. Without a test that repeats the change, it couldn't be decided. Note which trial would be needed and who could run it.
 
 If you found another source and it takes you to another verdict, it's valid by the same criteria.
 
@@ -49,13 +51,13 @@ These are the three claims from the example in class 13.
 | Claim | The outage started at 06:27 UTC. |
 | Source | Kentik's measurement, June 21, 2022. It's another company and it uses data from the networks it observes. |
 | Passage | “Beginning at 6:29 UTC.” In the chart, the traffic runs steady and plunges just before 06:30. |
-| Verdict | Supported, with a two-minute difference. |
-| Why | I'd noted that a fall at 06:27 or a very few minutes later would support it. It would be ruled out if it was already down at 06:15 or stayed normal until 06:40. The chart shows neither of those two things. |
+| Verdict | Couldn't be decided to the minute. According to the company, it was at 06:27. A smaller sentence is supported: “The outage started shortly before 06:30 UTC.” |
+| Why | I'd noted that a fall at 06:27 or a very few minutes later would support it. When I saw the 6:29, I realized that's enough for “around 06:27,” not for the exact minute. It doesn't rule it out either: it wasn't already down at 06:15 or still normal until 06:40, and the fall may have taken time to show in the total traffic. |
 | How far it goes | Only the company gives the exact minute. Kentik adds up all the traffic to Cloudflare, so each data center can't be seen. |
 
 **What I found against it.** *Computer Weekly* says that, according to DownDetector, it began just before 7.15am. It doesn't say the time zone. The same story puts at 8.20am a fix that the status page published at 07:20 UTC. So it seems to use one hour more than UTC, and that would be just before 06:15 UTC. *The Verge* also cites DownDetector and says around 06:30 UTC. I didn't see the original reports and I can't explain the difference. It isn't enough to rule the claim out: they're two different accounts of the same site, and in Kentik's measurement the traffic stays normal after 06:15. It's noted.
 
-“Couldn't be decided to the minute” is also valid, if your claim was about the exact minute.
+If you put “supported, with a two-minute difference,” that's valid if you'd noted that margin before looking and the card says so. Without the margin in view, someone reading the passage doesn't get to that verdict.
 
 **Card 2**
 

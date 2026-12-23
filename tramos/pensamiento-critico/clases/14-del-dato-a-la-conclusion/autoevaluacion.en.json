@@ -1,5 +1,5 @@
 {
-  "original": "fd34cb17239e",
+  "original": "163244124f79",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. “In April, the fountain in the square worked every day.” The control panel notes each day whether it ran. You get the sheets from April 1 to 20: it ran on all those days. The other sheets got wet and can't be read. Which verdict do you put?",
@@ -20,7 +20,7 @@
       "explicacion": "The newspaper took the number from the organizers. The surveyor measured it separately, and with that the sentence is supported. The most likely mistake is counting texts. The third confuses matching with copying: two measurements made separately that match are exactly what you'd like to find."
     },
     "final-3": {
-      "enunciado": "Fictional case. A town council says: “On Monday, the mobile library stopped at four schools.” The vehicle's GPS saves each stop with its address, and it works well. Monday's: School 3, School 11, gas station, School 8. The planned route, published on Friday, names four schools. Write the verdict card.",
+      "enunciado": "Fictional case. A town council says: “On Monday, the mobile library stopped at four schools.” The vehicle's GPS, which belongs to the council, saves each stop with its address, and it works well. Monday's: School 3, School 11, gas station, School 8. The planned route, published on Friday, names four schools. Write the verdict card.",
       "respuesta_modelo": "Source: the vehicle's GPS, Monday; it belongs to the council. Passage: School 3, School 11, gas station, School 8. Verdict: ruled out. Why: there are four stops and three schools. How far it goes: it doesn't say why one was missed.",
       "explicacion": "There are two traps. The GPS has four stops, and if you count without reading it looks like a match. And the planned route says four schools, but it was written before: it tells the plan. If you put “couldn't be decided” because the GPS belongs to the council, think about which record would be closer to the event."
     },

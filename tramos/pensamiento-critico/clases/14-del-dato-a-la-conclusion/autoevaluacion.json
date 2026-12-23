@@ -26,7 +26,7 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Un municipio dice: «El lunes, la biblioteca móvil paró en cuatro escuelas». El GPS del vehículo guarda cada parada con su dirección, y anda bien. Las del lunes: Escuela 3, Escuela 11, estación de servicio, Escuela 8. El recorrido previsto, publicado el viernes, nombra cuatro escuelas. Escribí la ficha de veredicto.",
+      "enunciado": "Caso ficticio. Un municipio dice: «El lunes, la biblioteca móvil paró en cuatro escuelas». El GPS del vehículo, que es del municipio, guarda cada parada con su dirección, y anda bien. Las del lunes: Escuela 3, Escuela 11, estación de servicio, Escuela 8. El recorrido previsto, publicado el viernes, nombra cuatro escuelas. Escribí la ficha de veredicto.",
       "tipo": "abierta",
       "respuesta_modelo": "Fuente: el GPS del vehículo, lunes; es del municipio. Pasaje: Escuela 3, Escuela 11, estación de servicio, Escuela 8. Veredicto: se descarta. Por qué: son cuatro paradas y tres escuelas. Hasta dónde llega: no dice por qué faltó una.",
       "explicacion": "Hay dos trampas. El GPS tiene cuatro paradas, y si contás sin leer parece que coincide. Y el recorrido previsto dice cuatro escuelas, pero se escribió antes: cuenta el plan. Si pusiste «no se pudo decidir» porque el GPS es del municipio, pensá qué registro estaría más cerca del hecho."

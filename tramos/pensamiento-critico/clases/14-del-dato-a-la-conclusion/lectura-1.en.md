@@ -1,5 +1,5 @@
 ---
-original: 6e28a16ac318
+original: ba7dbce3f78e
 ---
 # The verdict comes from the passage (9 min)
 
@@ -24,7 +24,7 @@ Being primary doesn't make it accurate. A witness can be mistaken and a clock ca
 - **Would support it:** that the transmitter's record has no interruption on Friday between 8:00 and 20:00.
 - **Would rule it out:** that it has one.
 
-The transmitter saves every start and every interruption by itself, and it works well. This is the **verdict card**:
+The station's transmitter saves every start and every interruption by itself, and it works well. This is the **verdict card**:
 
 | Line | What goes in it |
 |---|---|

@@ -42,7 +42,7 @@ Caso **ficticio**. Un acuario publicó: «El martes nos visitaron más de 800 pe
 
 - **(a)** Una radio: «Más de 800 visitantes el martes, contó el acuario».
 - **(b)** La empresa de colectivos: el martes bajaron 610 pasajeros en la parada del acuario.
-- **(c)** El molinete de la entrada del acuario, que suma uno por persona y anda bien. El martes: 874.
+- **(c)** El molinete de la entrada del acuario, que cuenta una sola vez a cada visitante y anda bien. El martes: 874.
 
 Escribí en papel: «La (a) no suma porque ______. La (b) no decide porque ______. Con la (c), el veredicto es ______, y en la ficha anoto que ______».
 

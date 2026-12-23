@@ -1,5 +1,5 @@
 ---
-original: d1b1bb31a181
+original: 6cd26cae7698
 ---
 # Follow the fact to its origin (9 min)
 
@@ -45,7 +45,7 @@ If you find one piece of evidence for and another against, both go on the card, 
 
 - **(a)** A radio station: “More than 800 visitors on Tuesday, the aquarium said.”
 - **(b)** The bus company: on Tuesday 610 passengers got off at the aquarium stop.
-- **(c)** The turnstile at the aquarium entrance, which adds one per person and works well. Tuesday: 874.
+- **(c)** The turnstile at the aquarium entrance, which counts each visitor only once and works well. Tuesday: 874.
 
 Write on paper: “(a) doesn't add anything because ______. (b) doesn't decide because ______. With (c), the verdict is ______, and on the card I note that ______.”
 

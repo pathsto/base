@@ -1,11 +1,11 @@
 ---
-original: 5fee46f7f819
+original: 00b7954d6e33
 ---
 # Three cards for your dossier (20 min)
 
 ## Before and after
 
-- Go back to what you wrote about the ice cream shop. The newspaper story repeats the sign. The photo of the line doesn't count ice creams. The register saves sales, and one sale can include several ice creams: with 430 sales you can't say whether there were 500, more or fewer. You'd need the quantity in each sale.
+- Go back to what you wrote about the ice cream shop. The newspaper story repeats the sign. The photo of the line doesn't count ice creams. The register saves sales, and one sale can include several ice creams: with 430 sales you can't say whether there were exactly 500, more than 500 or fewer. You'd need the quantity in each sale.
 - Choose **one verdict you'd change now**, in that case or on your cards. Write: before, I put… Now I put… The passage that made me change it was…
 - If you don't change any, choose the one you found hardest and say which other verdict you ruled out and why.
 

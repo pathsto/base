@@ -1,6 +1,6 @@
 # Buscá las pruebas y escribí los veredictos (130 min)
 
-**Ayuda permitida: sin ayuda para decidir y escribir los veredictos.** Para entender el inglés podés usar la tabla de abajo, un diccionario o un traductor. Para buscar podés usar cualquier buscador. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para decidir y escribir los veredictos.** Para entender el inglés podés usar la tabla de abajo, un diccionario o un traductor. Para buscar podés usar cualquier buscador. Podés cortar entre una parte y otra. Si hacés la clase en dos sesiones, cortá al terminar la parte 3.
 
 Vas a tomar tus tres afirmaciones de la clase 13 sobre el corte de Cloudflare del 21 de junio de 2022, buscar las pruebas y ponerle un veredicto a cada una. Si no encontrás ninguna prueba pública, el trabajo se completa igual.
 
@@ -21,7 +21,7 @@ Vas a tomar tus tres afirmaciones de la clase 13 sobre el corte de Cloudflare de
 Poné a mano tus tres fichas de la clase 13. Si no las tenés, usá estas afirmaciones del informe y escribí para cada una qué la sostendría y qué la descartaría:
 
 - A las 06:32 UTC declararon un incidente interno.
-- El cambio llegó a un primer lugar a las 03:56 UTC y no afectó a ninguno.
+- A las 03:56 UTC, el cambio no afectó a ningún *data center*.
 - A las 07:42 UTC funcionaban todos los *data centers*.
 
 Para cada una, anotá qué veredicto esperás y por qué. No cambies «La sostendría» ni «La descartaría» después de buscar. Si ves que estaban mal, tachá, corregí y escribí qué te hizo cambiar.
@@ -40,7 +40,7 @@ Si la página no abre, contestá la 3 con lo que leíste en la clase.
 
 ## 3. Buscar (45 min)
 
-Hoy se pueden abrir estas fuentes sobre ese día. Las copias son de Internet Archive, por si la página cambió.
+El 22 de diciembre de 2026 se podían abrir estas fuentes sobre ese día. Las copias son de Internet Archive, por si la página cambió.
 
 | Dónde | Qué es | Para qué puede servir |
 |---|---|---|
@@ -94,8 +94,8 @@ Estos son todos los papeles que se consiguieron:
 
 1. **Un diario, 9 de marzo.** «El tren estuvo parado 50 minutos, informó la empresa. Viajaban 120 pasajeros.»
 2. **Una página de turismo, 10 de marzo.** «Fue menos de una hora, con 120 pasajeros a bordo. La vía había sido recorrida la semana anterior.»
-3. **El registro de velocidad de la locomotora.** Lo guarda el aparato cada minuto, y anda bien. «8/3. 11:03, 22 km/h. De 11:04 a 12:19, 0 km/h en todos los minutos. 12:20, 6 km/h.»
-4. **La planilla de la guarda.** Corta un boleto a cada persona que sube, bebés incluidos. «8/3. Terminal, 10:20: suben 98. Estación intermedia, 10:45: suben 25, bajan 3.» No hubo más paradas antes del árbol.
+3. **El registro de velocidad de la locomotora.** Es de la empresa. Lo guarda el aparato cada minuto, y anda bien. «8/3. 11:03, 22 km/h. De 11:04 a 12:19, 0 km/h en todos los minutos. 12:20, 6 km/h.»
+4. **La planilla de la guarda.** También es de la empresa. La guarda corta un boleto a cada persona que sube, bebés incluidos. «8/3. Terminal, 10:20: suben 98. Estación intermedia, 10:45: suben 25, bajan 3.» No hubo más paradas antes del árbol.
 5. **La foto de una vecina, 8 de marzo.** Un árbol seco, caído sobre la vía, delante del tren.
 6. **Un correo de la empresa, 15 de marzo.** «El parte de la recorrida es un documento interno. No lo compartimos.»
 
@@ -112,7 +112,7 @@ Resumen de lo que decían el 22 de diciembre de 2026, con palabras nuestras:
 - **Página de estado.** A las 06:43 UTC avisa que el incidente se declaró cerca de las 06:34. A las 06:57, que identificaron el problema. A las 07:20, que aplicaron un arreglo. A las 07:51, que siguen mirando. A las 08:06, que está resuelto.
 - **Kentik.** Corte parcial desde las 06:29 UTC, de unos 30 minutos. El volumen de tráfico hacia Cloudflare cayó un 52 % y empezó a volver a las 07:01. El de Japón cayó casi a cero. Sale de datos de las redes que Kentik observa. El gráfico muestra el tráfico minuto a minuto, de 06:00 a 07:55, sin números en el eje vertical.
 - ***The Verge*.** Los avisos de usuarios empezaron cerca de las 2:30AM ET (06:30 UTC). La empresa informó que lo resolvió a las 4:06AM ET (08:06 UTC).
-- ***Computer Weekly*.** Según DownDetector, que junta avisos de usuarios, empezó poco antes de las 7.15am. La empresa informó un arreglo a las 8.20am. No dice en qué huso. En una declaración, la empresa habla de un cambio en la red.
+- ***Computer Weekly*.** Según DownDetector, que junta avisos de usuarios, empezó poco antes de las 7.15am. Según la página de estado, que la nota cita, la empresa aplicó un arreglo a las 8.20am. No dice en qué huso están las horas. En una declaración, la empresa habla de un cambio en la red.
 - ***iTnews*.** Cuenta el informe de la empresa y lo cita: las 06:27, los 19 *data centers*, el 50 % de los pedidos.
 
 > **Fuente:** el [informe](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) es de Tom Strickx y Jeremy Hartman, Cloudflare; los avisos, de Cloudflare Status; la medición, de Doug Madory, Kentik; las noticias, de Jon Porter (*The Verge*), Caroline Donnelly (*Computer Weekly*) y Richard Chirgwin (*iTnews*). Ninguno tiene licencia abierta: se enlazan, se citan frases breves y se cuentan con palabras propias. El texto de Ohio State University Libraries tiene licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). El caso del tren y las consignas son propios.

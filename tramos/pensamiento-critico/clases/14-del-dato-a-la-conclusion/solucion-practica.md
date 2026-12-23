@@ -9,11 +9,11 @@ Elegiste tus afirmaciones, así que tus fichas van a ser distintas. Revisalas pr
 | Afirmación | Es la misma que elegiste. Si la cambiaste, están las dos versiones y la razón. | La fuiste acomodando a lo que encontraste. |
 | Fuente | Dice quién produjo el dato, cuándo y a quién pertenece. | Pusiste la noticia que lo copió, o «internet». |
 | Pasaje | Son palabras de la fuente, y otra persona las encuentra. Si describís un gráfico, decís qué se ve. | Está tu resumen en lugar del pasaje. |
-| Veredicto | Es uno de los tres, y se llega a él leyendo el pasaje. | Hace falta agregar «seguro que…». |
+| Veredicto | Es uno de los tres, y se llega a él leyendo el pasaje. Si sumaste una frase más chica, tiene el suyo. | Hace falta agregar «seguro que…». |
 | Por qué | Une el pasaje con lo que habías anotado en «La sostendría» o «La descartaría». | Repite el veredicto con otras palabras. |
 | Hasta dónde llega | Dice qué parte quedó sin mostrar. Si no se decidió, dice qué falta, quién lo tendría y dónde buscaste. | Está vacío, o pusiste «no es pública» sin que nadie lo haya dicho. Alcanza con «no la encontré». |
 
-**Un control más.** Si pusiste «se sostiene» y tu único pasaje es del informe, revisalo. Con ese pasaje sabés qué dice la empresa. El veredicto es «no se pudo decidir; según la empresa…», salvo que tu afirmación sea sobre algo que está a la vista en el propio informe, como los renglones del cambio que publica.
+**Un control más.** Si pusiste «se sostiene» y tus únicos pasajes son del informe o de la página de estado, revisalo. Con esos pasajes sabés qué dice la empresa. El veredicto es «no se pudo decidir; según la empresa…», salvo que tu afirmación sea sobre algo que está a la vista en el propio informe, como los renglones del cambio que publica.
 
 **Si las tres quedaron sin decidir,** está bien. Pasa seguido con un informe sobre algo que ocurrió puertas adentro. Tu dossier muestra hasta dónde se puede comprobar, y eso es un hallazgo.
 
@@ -27,11 +27,13 @@ Elegiste tus afirmaciones, así que tus fichas van a ser distintas. Revisalas pr
 
 - **Cuándo empezó.** Mirá la ficha 1.
 - **Cuándo terminó o cuánto duró.** Kentik dice unos 30 minutos y el informe llega hasta las 07:42. Antes de decir que se contradicen, mirá qué toma cada uno como final. Kentik lo da por resuelto a las 07:01, cuando el tráfico **empieza a volver**. El informe cuenta arreglos hasta las 07:42. La medición no decide si a las 07:42 andaban todos los *data centers*, porque suma el tráfico de todos.
-- **La declaración de las 06:32.** La página de estado dice «approximately 06:34AM UTC». Es de la misma empresa y se escribió a los pocos minutos. Con ese «approximately», dos minutos no la descartan. Tampoco la sostienen al minuto. Queda «según la empresa, entre las 06:32 y las 06:34».
-- **El cambio de las 03:56.** El gráfico de Kentik empieza a las 06:00. No se pudo decidir con eso.
+- **La declaración de las 06:32.** La página de estado dice «approximately 06:34AM UTC». Es de la misma empresa y se escribió a los pocos minutos. Con ese «approximately», dos minutos no la descartan. Tampoco la sostienen al minuto. Queda «según la empresa»: el informe dice 06:32 y la página de estado, cerca de las 06:34.
+- **El cambio de las 03:56.** El gráfico de Kentik empieza a las 06:00. No se pudo decidir con eso. Según la empresa, no afectó a ninguno.
 - **Cuáles *data centers* cayeron.** Kentik cuenta que el tráfico hacia los de Japón pareció caer casi a cero. Encaja con Tokio y Osaka, que están en la lista del informe. De los otros 17 no dice nada.
+- **Una cantidad, como los 19 *data centers* o el 4 % de la red.** El informe da el número y la lista de los 19. No muestra el registro de cuáles cayeron ni cómo calculó el 4 %. Si no encontraste otra cuenta, queda «según la empresa». Para el 50 % de los pedidos, mirá la ficha 2.
 - **La causa, o que no fue un ataque.** Las noticias que lo cuentan citan a la empresa. La caída del tráfico se vería igual con otra causa. No se pudo decidir desde afuera. El informe publica los renglones del cambio, y eso permite revisar la explicación. No muestra qué pasó en los equipos.
 - **Lo que se hizo o se planeó adentro.** Lo más probable es que quede «según la empresa».
+- **Lo que habría pasado.** No hay un registro de algo que no pasó. Sin una prueba que repita el cambio, no se pudo decidir. Anotá qué ensayo haría falta y quién podría hacerlo.
 
 Si encontraste otra fuente y te lleva a otro veredicto, vale con los mismos criterios.
 
@@ -46,13 +48,13 @@ Son las tres afirmaciones del ejemplo de la clase 13.
 | Afirmación | El corte empezó a las 06:27 UTC. |
 | Fuente | Medición de Kentik, 21 de junio de 2022. Es otra empresa y usa datos de las redes que observa. |
 | Pasaje | «Beginning at 6:29 UTC». En el gráfico, el tráfico viene parejo y se desploma justo antes de las 06:30. |
-| Veredicto | Se sostiene, con dos minutos de diferencia. |
-| Por qué | Había anotado que la sostendría una caída a las 06:27 o muy pocos minutos después. La descartaría que ya estuviera caído a las 06:15 o siguiera normal hasta las 06:40. El gráfico no muestra ninguna de esas dos cosas. |
+| Veredicto | No se pudo decidir al minuto. Según la empresa, fue a las 06:27. Se sostiene una frase más chica: «El corte empezó poco antes de las 06:30 UTC». |
+| Por qué | Había anotado que la sostendría una caída a las 06:27 o muy pocos minutos después. Al ver el 6:29 noté que eso alcanza para «cerca de las 06:27», no para el minuto exacto. Tampoco la descarta: no estaba caído a las 06:15 ni seguía normal hasta las 06:40, y la caída pudo tardar en notarse en el tráfico total. |
 | Hasta dónde llega | El minuto exacto lo da solo la empresa. Kentik suma todo el tráfico hacia Cloudflare, así que no se ve cada *data center*. |
 
 **Lo que encontré en contra.** *Computer Weekly* cuenta que, según DownDetector, empezó poco antes de las 7.15am. No dice el huso. La misma nota pone a las 8.20am un arreglo que la página de estado publicó a las 07:20 UTC. Entonces parece usar una hora más que UTC, y serían poco antes de las 06:15 UTC. *The Verge* también cita DownDetector y dice cerca de las 06:30 UTC. No vi los avisos originales y no puedo explicar la diferencia. No alcanza para descartarla: son dos relatos distintos de un mismo sitio, y en la medición de Kentik el tráfico sigue normal después de las 06:15. Queda anotado.
 
-También vale «no se pudo decidir al minuto», si tu afirmación era sobre el minuto exacto.
+Si pusiste «se sostiene, con dos minutos de diferencia», vale si antes de buscar habías anotado ese margen y la ficha lo dice. Sin el margen a la vista, quien lee el pasaje no llega a ese veredicto.
 
 **Ficha 2**
 

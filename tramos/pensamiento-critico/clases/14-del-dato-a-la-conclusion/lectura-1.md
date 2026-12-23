@@ -21,7 +21,7 @@ Caso **ficticio**. Una radio de barrio dice: «El viernes transmitimos de 8 a 20
 - **La sostendría:** que el registro del transmisor no tenga ningún corte el viernes entre las 8 y las 20.
 - **La descartaría:** que tenga uno.
 
-El transmisor guarda solo cada encendido y cada corte, y anda bien. Esta es la **ficha de veredicto**:
+El transmisor de la radio guarda solo cada encendido y cada corte, y anda bien. Esta es la **ficha de veredicto**:
 
 | Renglón | Qué va |
 |---|---|
