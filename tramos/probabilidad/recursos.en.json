@@ -1,0 +1,121 @@
+{
+  "original": "a07bde029a33",
+  "recursos": {
+    "irizarry-probabilidad": {
+      "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
+      "por_que": "Classes 1, 3 and 4. In Spanish. Read relative frequency in §13.1.1, independence and conditional probabilities in §§13.3 to 13.5.2 and the addition rule in §13.5.3. The code is in R and can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
+    },
+    "im-casos": {
+      "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",
+      "por_que": "Class 2. In activity 8.2, compare the list, the table and the tree: all three must give the same cases. In 8.3, count the pairs of vegetables: lettuce and tomato is the same pair as tomato and lettuce. English edition: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
+    },
+    "cumpleanos": {
+      "titulo": "Birthday problem (Spanish edition)",
+      "por_que": "Class 4. The section on estimating the probability first computes that nobody matches and then subtracts from one. English edition: https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    "frecuencia-base": {
+      "titulo": "Base rate fallacy (Spanish edition)",
+      "por_que": "Class 5. The breathalyzer example reaches the result by counting drivers and then with the formula. English edition: https://en.wikipedia.org/wiki/Base_rate_fallacy"
+    },
+    "bayes": {
+      "titulo": "Bayes' theorem (Spanish edition)",
+      "por_que": "Class 6. In the section on the theorem, find what was known before the data and what is known after. The history is optional. English edition: https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    },
+    "poldrack-bayes": {
+      "titulo": "Statistical Thinking for the 21st Century, chapter 11: Bayesian statistics (Spanish edition)",
+      "por_que": "Class 6. In §11.3, a bag gives three alerts in the same machine, and the posterior probability of one analysis becomes the prior of the next. It multiplies as if the three tests were independent and does not discuss it: what happens when the detector repeats the same mistake is our own development, based on classes 3 and 5. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/bayesian-statistics.html"
+    },
+    "grinstead-snell": {
+      "titulo": "Introduction to Probability (version of July 4, 2006)",
+      "por_que": "Classes 7 and 10. In §6.1, the dice game compares the simulated average with the expected value. In §3.2, see how the shape of the binomial changes with n and p. It is more advanced than this stage. Link only."
+    },
+    "irizarry-variables": {
+      "titulo": "Introducción a la ciencia de datos, chapter 14: Random variables (in Spanish)",
+      "por_que": "Classes 7, 10 and 12. In Spanish. The roulette example separates how much is expected (§14.6) from how much it can vary. For class 12, in §14.8 look for why the average varies less with more data. §14.7 can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html"
+    },
+    "aversion-riesgo": {
+      "titulo": "Risk aversion (Spanish edition)",
+      "por_que": "Class 7. The introduction says why someone may prefer a more predictable result even if the average is worse. The formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Risk_aversion"
+    },
+    "sensibilidad": {
+      "titulo": "Sensitivity and specificity (Spanish edition)",
+      "por_que": "Class 8. The section on the cutoff point shows when one type of error is preferable to the other. Careful: the 80% it calls good does not fit every case; it depends on the base rate and the cost. It does not count errors at several thresholds: that calculation is our own development, based on class 7. The English edition does not say which error to prefer; its “Graphical illustration” shows what is lost and gained when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    "irizarry-robustos": {
+      "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",
+      "por_que": "Class 9. In Spanish. In §§11.1 to 11.4, a single wrong entry changes the mean and not the median. Link only. English edition, §§12.1 to 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
+    },
+    "anscombe": {
+      "titulo": "Anscombe's quartet (Spanish edition)",
+      "por_que": "Class 9. Four datasets with the same summaries and very different charts. English edition: https://en.wikipedia.org/wiki/Anscombe%27s_quartet"
+    },
+    "ims-diseno": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 2: Study design",
+      "por_que": "Classes 11 and 17. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
+    },
+    "im-muestreo": {
+      "titulo": "Grade 7, unit 8, lesson 14: sampling fairly (in Spanish)",
+      "por_que": "Class 11. The summary compares drawing 5 names from a bag with taking the first 5 people who walk in, and says who is left out by the second method. English edition: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+    },
+    "im-muestras": {
+      "titulo": "Grade 7, unit 8, lesson 17: more about sampling variability (in Spanish)",
+      "por_que": "Class 12. In the summary, compare the means of 20 samples of 5 cookies with those of 20 samples of 10. English edition: https://im.kendallhunt.com/MS/students/2/8/17/index.html"
+    },
+    "ims-intervalos": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 12: Confidence intervals with bootstrapping",
+      "por_que": "Class 13. In §12.1, follow how a bag with your own data is resampled and why the interval is not enough to prove the consultant right. §12.3 sums up the method."
+    },
+    "poldrack-remuestreo": {
+      "titulo": "Statistical Thinking for the 21st Century, chapter 8: Resampling and simulation (Spanish edition)",
+      "por_que": "Class 13. In §8.5 your own data are resampled, putting each one back before drawing the next. Look for what the method assumes and why it fails more often with small samples. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html"
+    },
+    "irizarry-inferencia": {
+      "titulo": "Introducción a la ciencia de datos, chapter 15: Statistical inference (in Spanish)",
+      "por_que": "Class 13. In Spanish. §15.6.2 says what the 95% claims and which wording is incorrect: what changes from one sample to another is the interval. It computes the interval with a different formula, which can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/inference.html"
+    },
+    "regla-del-tres": {
+      "titulo": "Rule of three (statistics)",
+      "por_que": "Class 13. The introduction says what can be claimed when something did not happen even once in n trials, and from what n the approximation is good."
+    },
+    "ims-azar": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 11: Hypothesis testing with randomization",
+      "por_que": "Class 14. In §11.2 cards are shuffled to see what differences chance produces. The example counts differences in only one direction; the class counts both. In §11.3, copy the definition of p-value and mark its condition."
+    },
+    "poldrack-azar": {
+      "titulo": "Statistical Thinking for the 21st Century, chapter 9: Hypothesis testing (Spanish edition)",
+      "por_que": "Classes 14 and 16. In §9.3.5.4 the labels of two groups of 5 are shuffled; it uses the t statistic and one direction, but in class the difference is enough, counted in both. In §9.3.7, what a p-value does not mean. In §9.4, what happens when many tests are run. Careful: it talks about a million, but its 500 false findings correspond to 10,000 tests. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html"
+    },
+    "ims-dos-proporciones": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 17: Inference for comparing two proportions",
+      "por_que": "Class 15. In §17.2 each group is resampled separately to build the interval for the difference. Its first example is a 90% interval; for a 95% one, leave out 2.5% at each end."
+    },
+    "poldrack-efecto": {
+      "titulo": "Statistical Thinking for the 21st Century, chapter 10: Quantifying effects and designing studies (Spanish edition)",
+      "por_que": "Classes 13 and 15. §10.1.4 builds an interval by resampling. §10.2 separates a difference being noticeable from it mattering. §10.3 says what determines whether a study finds it. The code and formulas can be skipped. Link only. English edition: https://statsthinking21.github.io/statsthinking21-core-site/ci-effect-size-power.html"
+    },
+    "sdw-valor-p": {
+      "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
+      "por_que": "Class 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
+    },
+    "sdw-potencia": {
+      "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",
+      "por_que": "Class 15. With the coin tossed 10, 100 and 1,000 times you see why “we found no difference” does not mean “there is none”. Careful: do not copy the 20% for 10 tosses; the exact calculation gives about 5%."
+    },
+    "irizarry-causa": {
+      "titulo": "Introducción a la ciencia de datos, chapter 19: Correlation does not imply causation (in Spanish)",
+      "por_que": "Classes 16 and 17. In Spanish. §19.1 shows what happens when the best result is picked out of many. In §§19.3 and 19.4, tell reversed cause from a confounding factor. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/association-is-not-causation.html"
+    },
+    "simpson": {
+      "titulo": "Simpson's paradox (Spanish edition)",
+      "por_que": "Class 17. In the kidney stone table, compare the treatments by size and then overall. English edition: https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+    },
+    "regresion-media": {
+      "titulo": "Regression toward the mean (Spanish edition)",
+      "por_que": "Class 17. In the section on conceptual background, the exam answered at random shows why the best scores drop the second time, and the two-day test shows why the worst ones rise, without anyone doing anything. English edition: https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+    },
+    "pinguinos": {
+      "titulo": "palmerpenguins: Palmer Archipelago penguin data",
+      "por_que": "Class 9 and project rehearsal. It is a small, real table with no data about people. On the page, look for who took the measurements, where and under what license. Table for the spreadsheet: https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv. Missing values say NA and decimals use a point: if your spreadsheet uses a comma, choose English when importing."
+    }
+  }
+}

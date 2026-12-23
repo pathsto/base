@@ -1,0 +1,24 @@
+{
+  "original": "18daae15a24e",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A program always chooses the option seen most and, if there is a tie, the first in the row. After `bread`, its table has `stale` 2, `with` 4 and `tasty` 4. You run it a hundred times from `bread`. Which word comes out first?",
+      "opciones": [
+        "Sometimes `with` and sometimes `tasty`, because they are tied",
+        "`stale`, because it comes first in the row for `bread`",
+        "`with`, all hundred times, because it wins the tie"
+      ],
+      "explicacion": "`with`, all hundred times. `with` and `tasty` tie at 4, and between those two `with` comes first. The rule has nothing random in it, so repeating it adds no variety. Saying that they take turns is imagining a draw that is not there. Choosing `stale` is applying the tie-break to the whole row: the order only matters among those tied for the highest."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. With the most-likely rule and a limit of 6 words, which sentence comes out from `the`? Does it end on its own?\n\n| Current | Next and how many times |\n| --- | --- |\n| `the` | `dog` 2, `echo` 3 |\n| `echo` | `answers` 2, `<end>` 1 |\n| `answers` | `<end>` 2, `the` 2 |\n| `dog` | `<end>` 2 |\n\nWhat changes if the `answers` row is written `the` 2, `<end>` 2?",
+      "respuesta_modelo": "“the echo answers” comes out and it ends on its own: in `answers` there is a tie and `<end>` comes first. With the row the other way round `the` wins, the sentence goes round in circles and the limit cuts it: “the echo answers the echo answers”.",
+      "explicacion": "“the echo answers” comes out and it ends on its own: in `answers` there is a tie and `<end>` comes first. With the row the other way round `the` wins, the sentence goes round in circles and the limit cuts it: “the echo answers the echo answers”. The counts are the same in both tables. What changed was who wins the tie, and that is enough for one to end and the other not to. That is why the instructions have to say how ties are resolved. If you answered “the dog”, you chose the first in the row and not the highest."
+    },
+    "c1-3": {
+      "enunciado": "The sentence from the reading, starting from `the`, reached 8 words without ending. Someone suggests: “The limit is too short. With 100 words it will get to `<end>`”. Are they right? What does the limit ensure and what does it not?",
+      "respuesta_modelo": "No. `the` always gives `cat`; `cat`, `watches`; `watches`, `the`. With 100 words those three are repeated until the cut. The limit ensures that the program stops. It does not ensure that the sentence ends.",
+      "explicacion": "No. `the` always gives `cat`; `cat`, `watches`; `watches`, `the`. With 100 words those three are repeated until the cut. The limit ensures that the program stops. It does not ensure that the sentence ends. The most likely error is to think that `<end>` has to come out at some point because it is in the `watches` row, with 1 out of 4. With this rule, 1 out of 4 always loses to 3 out of 4. For it to end you have to change the table or the rule. A longer limit only shows more circles."
+    }
+  }
+}

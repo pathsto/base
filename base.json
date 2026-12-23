@@ -29,6 +29,11 @@
       "junto_con": "pensamiento-critico"
     },
     {
+      "id": "probabilidad",
+      "titulo": "Probabilidad y estadística",
+      "requiere": ["logica"]
+    },
+    {
       "id": "modelos-ia",
       "titulo": "Cómo funcionan los modelos de IA",
       "requiere": ["programacion", "logica"]

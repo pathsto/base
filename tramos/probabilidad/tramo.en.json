@@ -1,0 +1,118 @@
+{
+  "original": "f31c419b966e",
+  "titulo": "Probability and statistics",
+  "saber_antes": [
+    "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
+    "Turn a fraction into a percentage and compute a percentage of a quantity.",
+    "You do not need to know how to program. The first spreadsheet is built step by step in class 9."
+  ],
+  "entender": [
+    "Why an alert can be false most of the time even if the detector rarely makes mistakes.",
+    "How much a result can change by chance alone, and why collecting more data does not fix a badly chosen sample.",
+    "What a difference between two groups allows you to claim and which explanations are still standing."
+  ],
+  "construir": {
+    "que": "A report of up to two pages that answers a question with public data and says how much uncertainty remains, with the spreadsheet needed to repeat it.",
+    "comprobar": "Run your spreadsheet on a 10-row test table that you solved by hand, with values greater than zero and two empty cells: if it counts the empty cells as zeros, the average does not match. Then randomly reassign which row goes in each group, at least 1,000 times. The average of all those differences must be close to zero; if it is far from zero compared with how much they vary, review the calculation. They do not need to fall half on each side: with rare cases or groups of different sizes, many more can fall on one side."
+  },
+  "objetivo": "Compute how likely something is, estimate from a sample and decide with those numbers, always stating what the calculation assumes and how much uncertainty remains.",
+  "contenidos": [
+    "1–4 · Assign probabilities: where the number comes from, counting cases, conditional probability and independence, “at least one”.",
+    "5–8 · Decide under uncertainty: base rate, false positives and false negatives, Bayes' theorem, expected value and thresholds.",
+    "9–12 · Measure variation: median and quartiles, first spreadsheet, binomial distribution, standard deviation, sampling bias and variation between samples.",
+    "13–17 · Draw conclusions: confidence intervals, tests by random shuffling, size of the difference, multiple comparisons, association and cause.",
+    "18 · Integrative review, outside the challenges.",
+    "Each idea is practiced first with paper, dice or cards. From class 9 on, a free spreadsheet program such as LibreOffice Calc is used to repeat it many times. Python is optional.",
+    "The examples come from health, transport, surveys, sports, retail and alarms."
+  ],
+  "proyecto": "A report of up to two pages that answers a question with public data, for someone who has to decide something. Before computing, write the question, what difference would matter to you and which comparison you will make. The report says where the data come from and whom they represent, shows a chart, gives the difference you found with its interval, answers whether it could have been chance and proposes at least one alternative explanation. Use data that can be downloaded without an account and without information that identifies people. Publish the project in a repository with the spreadsheet or program and a verification report that details the evidence for each result and every comparison you tried, including those that showed nothing. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and the person who maintains the path.",
+  "evaluacion_sin_ia": "Written exam, without assistance and with a basic calculator: build the table for an alert from the base rate, choose a threshold and defend it, read an interval and point out in a new report a conclusion that the data do not support. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change (another base rate, another sample) and check it. The oral exam includes questions from two stages already taken; if you have taken fewer than two, for each missing stage there is a question on a different unit of Probability.",
+  "clases": {
+    "1": {
+      "titulo": "What a 30% means",
+      "practica": "Review §13.1.1 (relative frequency) of Irizarry's Introduction to Data Science. Say where the number comes from in three cases (a die, a record of late buses and a forecast), rewrite it as “so many out of a hundred” and name what is being repeated. Roll a die 20 times and compare with your prediction."
+    },
+    "2": {
+      "titulo": "Counting every case",
+      "practica": "Compare the list, the table and the tree in lesson 8 of Illustrative Mathematics, grade 7, unit 8. Count shifts and menus by hand, first when order matters and then when it does not. Find a case counted twice and another where the outcomes are not equally likely."
+    },
+    "3": {
+      "titulo": "When a fact changes the probability",
+      "practica": "Read §§13.3 to 13.5.2 of Irizarry's Introduction to Data Science and find where the courtroom example assumes independence. Build a two-way table with fictional data on rain and absences. Compute both conditional probabilities, A given B and B given A, and explain why they differ. Multiply to get the probability that both things happen and check it in the table."
+    },
+    "4": {
+      "titulo": "At least one",
+      "practica": "Follow the addition rule in Irizarry's Introduction to Data Science, §13.5.3, and the complement in Wikipedia's “Birthday problem”. Using the multiplication from class 3, compute the probability that at least one of three independent deliveries fails and check it with a tree that shows the probability of each branch. Mark on a set diagram what was counted twice and say what changes if the deliveries share a truck."
+    },
+    "5": {
+      "titulo": "From the base rate to the alarm",
+      "practica": "Redo with counted people, without a formula, the breathalyzer example in Wikipedia's “Base rate fallacy”. Repeat the table with a fictional smoke alarm: predict how many alerts are real, compute it and compute it again with a base rate ten times lower."
+    },
+    "6": {
+      "titulo": "A second test",
+      "practica": "Locate the prior and the posterior probability in Wikipedia's “Bayes' theorem”. Read in §11.3 of Poldrack's book how three alerts from the same machine change the probability, and mark where it takes them as independent. Update the table from class 5 with a second alert: first from a detector that fails for other reasons and then from the same detector repeated. Explain why multiplying is not allowed in the second case and redo the calculation with a lowest and a highest base rate."
+    },
+    "7": {
+      "titulo": "How much you expect to gain or lose",
+      "practica": "Read the dice game in Grinstead and Snell's Introduction to Probability, §6.1. Compute the expected value of a fictional extended warranty and simulate 30 purchases with dice or slips of paper. Compare the average with the worst loss and say who needs each figure."
+    },
+    "8": {
+      "titulo": "Where to set the threshold",
+      "practica": "See how the cutoff point trades one error for the other in “Graphical illustration”, in Wikipedia's “Sensitivity and specificity”. With 20 fictional messages already classified and a score for each one, count the errors at three thresholds. Assign a cost to each type of error, choose a threshold and show which cost or which base rate would change the choice."
+    },
+    "9": {
+      "titulo": "Look at the data before summarizing",
+      "practica": "Read §§12.1 to 12.4 of Irizarry's Introduction to Data Science. Plot 15 fictional waiting times by hand, compute the mean, median and interquartile range and replace a single value with a huge one. Choose which summary to use to promise a time and which to work out the total cost. Build the first spreadsheet step by step with those data: repeat the calculations, make a chart and see what changes with an empty cell and with a zero."
+    },
+    "10": {
+      "titulo": "How much a repeated result varies",
+      "practica": "Look at the binomial distribution in Grinstead and Snell's Introduction to Probability, §3.2. Compute by hand the probabilities of 0 to 4 successes in 4 trials, with their mean and standard deviation. In the spreadsheet from class 9, add a column of random numbers, repeat the experiment 200 times and compare with the calculation."
+    },
+    "11": {
+      "titulo": "Who the sample represents",
+      "practica": "Read the summary of lesson 14 of Illustrative Mathematics, grade 7, unit 8, and, to go deeper, §§2.1.1 to 2.1.4 of Introduction to Modern Statistics. In three fictional surveys (a club, an app and a neighborhood), point out who could not answer and which way that pushes the result. Draw 10 names at random from a list and compare them with the first 10."
+    },
+    "12": {
+      "titulo": "How much an estimate changes",
+      "practica": "Compare the means of samples of 5 and of 10 cookies in lesson 17 of Illustrative Mathematics, grade 7, unit 8. Draw by hand 10 samples of 5 slips from a known bag, putting each slip back before drawing the next, and plot their means. Predict how much the spread shrinks with four times as much data and check it in the spreadsheet with 1,000 samples of 5 and 1,000 of 20."
+    },
+    "13": {
+      "titulo": "An interval for a proportion",
+      "practica": "Follow §12.3 of Introduction to Modern Statistics and read how to word an interval in §15.6.2 of Irizarry's Introduction to Data Science. Build a 95% interval by resampling your own data and write what it claims and what it does not. Try the same method with 0 failures in 40 tests, see why it does not work there and use Wikipedia's “Rule of three”."
+    },
+    "14": {
+      "titulo": "Could it have been chance?",
+      "practica": "Follow §11.2 of Introduction to Modern Statistics, which shuffles cards. Compare two fictional posters with 24 cards: shuffle the groups 20 times by hand and 1,000 times in the spreadsheet, and count how often a difference at least as large appears, in favor of either poster. Write what that proportion, the p-value, means and what it does not."
+    },
+    "15": {
+      "titulo": "How big the difference is",
+      "practica": "Follow §17.2 of Introduction to Modern Statistics and read “Statistical power” in Statistics Done Wrong. Resample each group separately, build in the spreadsheet the 95% interval for a difference in proportions and repeat it with a difference in averages. Decide beforehand what difference would matter and judge in two fictional reports whether there are too few data or the difference is too small to matter."
+    },
+    "16": {
+      "titulo": "Many comparisons",
+      "practica": "Read “The p value and the base rate fallacy” in Statistics Done Wrong, including multiple comparisons. Predict how many of 20 comparisons between randomly drawn groups, with no real difference, will look like a finding; make them and count. Repeat the batch several times: if each comparison has a 5% chance of looking like a finding, in about one out of three batches none appears. Rewrite a fictional report that mentioned only the most striking comparison."
+    },
+    "17": {
+      "titulo": "They move together: does one cause the other?",
+      "practica": "Read §§19.3 and 19.4 of Irizarry's Introduction to Data Science and the kidney stone table in Wikipedia's “Simpson's paradox”. Redo a fictional comparison, splitting it by a third factor. In three fictional headlines, recognize which one is explained by a third factor, which by reversed cause and which by regression to the mean, and say what data or what random assignment would show it."
+    },
+    "18": {
+      "titulo": "Integrative review",
+      "practica": "Without help, work through a new report that mixes an alert, a survey and a comparison, without being told which method to use. Redo one calculation with a different base rate and another with a different sample, and predict the result before computing it. Interleave questions from all the units and rehearse the oral exam with another instance."
+    }
+  },
+  "desafios": {
+    "1": {
+      "titulo": "Compute the probability of an event and state what the calculation assumes"
+    },
+    "2": {
+      "titulo": "Choose a threshold from the base rate and the cost of each error"
+    },
+    "3": {
+      "titulo": "Describe data and say how much an estimate can vary"
+    },
+    "4": {
+      "titulo": "Decide whether a difference could be chance and what it does not allow you to conclude"
+    }
+  }
+}
