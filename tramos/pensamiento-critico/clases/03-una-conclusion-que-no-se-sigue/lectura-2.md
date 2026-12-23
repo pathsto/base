@@ -4,7 +4,7 @@ Caso ficticio. En una rotisería reclaman que un pedido llegó frío. El encarga
 
 > «O la cocina lo sacó tarde o el cadete se demoró. La cocina lo sacó a horario. Así que se demoró el cadete.»
 
-Hacé la prueba. Aceptá las dos razones y buscá un caso que rompa el argumento. La primera razón dice que hay solo dos posibilidades, así que **esta vez el problema está en una de las razones**: la lista. ¿Y si el cadete llegó a horario con la caja térmica mal cerrada? La lista estaba incompleta.
+Hacé la prueba. Si aceptás las dos razones, no hay caso que rompa el argumento: había dos opciones, se descartó una y queda la otra. La conclusión se sigue. Entonces volvé a la primera pregunta: ¿las razones son ciertas? **Acá falla una razón: la lista.** ¿Y si el cadete llegó a horario con la caja térmica mal cerrada? Había al menos una posibilidad más, y el argumento no se sostiene.
 
 Esto es un **falso dilema** (*false dilemma*): presentar dos opciones como si fueran las únicas, descartar una y quedarse con la otra. También pasa con tres o cuatro opciones, si falta alguna.
 
@@ -39,4 +39,4 @@ Escribí en papel: «No se sigue, porque pudo pasar que ______. Para que se siga
 
 Guardá tu respuesta para el chequeo.
 
-> **Fuente:** el falso dilema está adaptado de «False Choice», en [Fundamental Methods of Logic, §2.4](https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29/02%3A_Informal_Logical_Fallacies/2.04%3A_Fallacies_of_Illicit_Presumption), de Matthew Knachel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). La causa única y su parentesco con el falso dilema, de [Fallacy of the single cause](https://en.wikipedia.org/wiki/Fallacy_of_the_single_cause), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen, qué arreglaría cada una y casos propios.
+> **Fuente:** el falso dilema está adaptado de «False Choice», en [Fundamental Methods of Logic, §2.4](https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29/02%3A_Informal_Logical_Fallacies/2.04%3A_Fallacies_of_Illicit_Presumption), de Matthew Knachel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). La definición de causa única, de [Fallacy of the single cause](https://en.wikipedia.org/wiki/Fallacy_of_the_single_cause), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). El artículo también la emparenta con el falso dilema, sin citar una fuente. Cambios: traducción, resumen, qué arreglaría cada una y casos propios.

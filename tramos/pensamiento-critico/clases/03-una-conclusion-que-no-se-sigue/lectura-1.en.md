@@ -1,5 +1,5 @@
 ---
-original: a1706211fe22
+original: e9c4fa4dc3fe
 ---
 # True reasons that aren't enough (8 min)
 
@@ -12,7 +12,7 @@ Both facts are true: everyone was there. There's another question left. **If I a
 - Are the reasons true?
 - Does the conclusion **follow** from them?
 
-An argument can pass the first and fail the second.
+An argument **holds up** if it passes both. It can pass one and fail the other.
 
 ## A three-step test
 
@@ -32,7 +32,7 @@ Write “it doesn't follow,” not “it's false.” To say it's false you need 
 
 ## Now for the name
 
-An argument that tends to convince people even though its reasons aren't enough is called a **fallacy**. The murga's is very common when something breaks: **after this, therefore because of this**. In books you'll see it in Latin, *post hoc ergo propter hoc*, or just *post hoc*.
+An argument that tends to convince people even though its reasons aren't enough, or even though it takes for granted something nobody has shown, is called a **fallacy**. The murga's is very common when something breaks: **after this, therefore because of this**. In books you'll see it in Latin, *post hoc ergo propter hoc*, or just *post hoc*.
 
 Order is good for something. If the hum had started on Thursday, using the microphones on Friday couldn't have started it. Coming first keeps something among the possible causes. It isn't enough to pick it.
 

@@ -12,13 +12,13 @@ Se parece a la nota 1, que es correcta. La 1 dice hasta dónde llega el argument
 
 **Caso que la refuta:** el técnico confirma que el motor anda, y lo que pasó fue que la puerta quedó abierta. La lista sigue incompleta.
 
-Corregida: el segundo quedaría completo si se mostrara que solo podía ser la tormenta o el motor. También ayudaría evidencia directa sobre la tormenta.
+Corregida: el segundo se sostendría si se mostrara que solo podía ser la tormenta o el motor. También ayudaría evidencia directa sobre la tormenta.
 
 Se parece a la nota 6, que es correcta. Las dos proponen un dato nuevo. El de la 6 apunta a la tormenta, que es lo que hay que mostrar. El de la 4 vuelve sobre el motor.
 
 ## Nota 8: a veces la lista está completa
 
-**Caso que la refuta:** el freezer tiene dos puertas, una quedó abierta y la de arriba estaba cerrada. Entonces la abierta era la de abajo. Se descartó una y quedó la otra, y la conclusión se sigue.
+**Caso que la refuta:** el freezer tiene dos puertas, una quedó abierta y la de arriba estaba cerrada. Entonces la abierta era la de abajo. Se descartó una y quedó la otra. No falta ninguna opción, y el argumento se sostiene.
 
 Corregida: es un falso dilema cuando la lista dejó afuera alguna posibilidad.
 

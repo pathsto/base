@@ -1,11 +1,11 @@
 ---
-original: 61f172b0c5d4
+original: 987615b05579
 ---
 **Help allowed:** no help.
 
 # The snack bar freezer (20 min)
 
-The whole case is **fictional**. On Sunday at 8 a.m., the freezer in a club's snack bar was found defrosted. The freezer saves its temperature every ten minutes, and its clock and the one at the entrance are both right. Three arguments were posted in the group chat:
+The whole case is **fictional**. On Sunday at 8 a.m., the freezer in a club's snack bar was found defrosted. The freezer saves its temperature every ten minutes using a battery-powered gauge, which keeps working even if the power goes out. That clock and the one at the entrance are both right. Three arguments were posted in the group chat:
 
 > **First.** “On Saturday at 9 p.m. the storm started, and in the morning everything was defrosted. The storm defrosted it.”
 >
@@ -18,7 +18,7 @@ A member reviewed all three and wrote eight notes. **Three are wrong.**
 1. The first argument isn't enough: it only shows that the storm came first.
 2. Since the first argument isn't enough, the storm is ruled out as a cause.
 3. The second leaves out other possibilities, such as the door not being properly closed.
-4. The second would be complete if a technician confirmed that the motor works.
+4. The second argument would hold up if a technician confirmed that the motor works.
 5. The third also relies on the order of events and, unlike the first, it holds up.
 6. If the power company reported an outage at the club from 10 p.m. until the early hours, the storm would have more support than it does now.
 7. Even if that power outage were confirmed, the badly closed door could also have played a part.

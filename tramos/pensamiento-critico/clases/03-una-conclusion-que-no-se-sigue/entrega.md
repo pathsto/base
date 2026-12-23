@@ -12,7 +12,7 @@ Copiá tu respuesta a la pregunta previa. Al lado, escribí:
 
 - Tu tabla de las cinco explicaciones, con la evidencia que encontraste y dónde está.
 - La explicación que te parecía buena y no lo era, o al revés. Si acertaste las cinco, la que más dudaste.
-- Una de las tres que no se siguen, corregida: con la evidencia que faltaba o con la conclusión más baja.
+- Una de las tres que no se sostienen, corregida: con la evidencia que faltaba o con la conclusión más baja.
 
 ## La milonga
 
@@ -24,12 +24,12 @@ Elegí una respuesta que hayas cambiado en la clase. Contá **qué caso o qué d
 
 ## Con una explicación tuya
 
-Buscá algo que hayas explicado hace poco con un «fue por…»: algo que se rompió, se atrasó o salió mal. Escribilo como argumento, sin nombres ni datos de otras personas. ¿Se sigue? Si no, arreglalo.
+Buscá algo que hayas explicado hace poco con un «fue por…»: algo que se rompió, se atrasó o salió mal. Escribilo como argumento, sin nombres ni datos de otras personas. ¿Se sostiene? Si no, arreglalo.
 
 ## Informe de verificación
 
 - Qué hice sin ayuda:
 - Qué consulté y para qué:
-- Cómo comprobé cada «se sigue» y cada «no se sigue»:
+- Cómo comprobé cada «se sostiene» y cada «no se sostiene»:
 - Qué no demuestra mi revisión:
 - Si usé un asistente, qué le pedí, qué sugerencia descarté y por qué, y cómo comprobé lo que acepté:

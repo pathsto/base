@@ -1,9 +1,9 @@
 ---
-original: 23ee36702011
+original: c6641b441aac
 ---
 # A reference review
 
-Your cases may be different. What has to match is what follows, what doesn't and what's missing.
+Your cases may be different. What has to match is which ones hold up, which don't and what's missing.
 
 ## 1. The book
 
@@ -13,19 +13,21 @@ Your cases may be different. What has to match is what follows, what doesn't and
    - “I washed the car and in the afternoon it rained. It rained because I washed it.” What breaks it: the rain was already on its way.
    - “Either we go by car or we don't go. The car is broken. We're not going.” The train is missing.
 
-If your case changes one of the reasons, it doesn't work. “Maybe it didn't rain” doesn't break the first one: the rain is one of the reasons.
+In the first one, your case has to leave the reasons alone: “maybe it didn't rain” doesn't break it. The second works the other way around: the conclusion follows, and what you show is that the list, which is one of the reasons, is incomplete.
 
 ## 2. The five explanations
 
 Two hold up: 2 and 4.
 
-| No. | Does it follow? | Why | What's missing |
+| No. | Does it hold up? | Why | What's missing |
 |---|---|---|---|
-| 1 | No | Something else those data centers share could have failed at the same time. The outage would have started just the same. | Showing how the change produces the outage, or comparing with locations that didn't have that effect. |
+| 1 | No | With only that fact, another task could have been scheduled for the same time in those data centers, and the outage could have come from it. We're not saying that happened: the explanation doesn't rule it out. | Showing how the change produces the outage, or comparing with locations that didn't have that effect. |
 | 2 | Yes | What happened from 06:58 on can't have started something that began at 06:27. | Nothing, if the times are right. |
-| 3 | No | The list is incomplete: the review, the dry run or the plan for applying it in steps could have failed. | A reason to believe there are only two options, or direct evidence of carelessness. |
+| 3 | No | If you accepted the list, the conclusion would follow. But the list is incomplete: the review, the dry run or the plan for applying it in steps could have failed. | A reason to believe there are only two options, or direct evidence of carelessness. |
 | 4 | Yes | It explains step by step how the change makes those data centers unreachable, and it adds a comparison. | Nothing, if the report describes the rules correctly. |
 | 5 | No | The change being a cause doesn't stop the steps from having made the outage bigger. | Knowing whether the outage would have been just as big with different steps. |
+
+**In 3, if you wrote “it follows, but the first reason hasn't been shown,” that's right.** It's another way of saying that the argument doesn't hold up.
 
 **1 and 4 reach the same conclusion.** The difference is in the path. 1 has only the moment. If you wrote that such exact timing is a good sign, you're right: it supports the suspicion. It isn't enough to treat the cause as shown.
 
@@ -38,10 +40,10 @@ Two hold up: 2 and 4.
 | No. | Evidence | Lower conclusion | And the original? |
 |---|---|---|---|
 | 1 | It's in row D of the table. The report tells it in “Technical description.” | “The outage started when the change reached those data centers. It's a suspect.” | The report **supports it**. |
-| 3 | It isn't in the report. It does say the change had been reviewed: “peer reviewed by multiple engineers.” | “It wasn't an attack.” | **Not enough to know.** |
-| 5 | “Process” says that a gap in how those data centers were updated “ultimately caused a broader impact.” “Automation” says that improving the steps would have reduced the impact: “significantly lessened the overall impact.” | “The change caused the outage.” | The report **contradicts it**. |
+| 3 | It isn't in the report. It does say the change had been reviewed: “peer reviewed by multiple engineers.” | “It wasn't an attack. Carelessness is one of the possibilities left.” | **Not enough to know.** |
+| 5 | “Process” says that a gap in how those data centers were updated “ultimately caused a broader impact.” “Automation” says that improving the steps would have reduced the impact: “significantly lessened the overall impact.” | “The change caused the outage. This reason says nothing about the steps.” | The report **contradicts it**. |
 
-All three explanations fail, and three different things happen to their conclusions. That's why “it doesn't follow” and “it's false” are kept apart.
+All three explanations fail, and three different things happen to their conclusions. That's why “it doesn't hold up” and “it's false” are kept apart.
 
 **1 is true, according to the report, even though the argument is weak.** The report doesn't stop at the order: it shows the rules and explains why they stopped working. That's what explanation 4 does.
 

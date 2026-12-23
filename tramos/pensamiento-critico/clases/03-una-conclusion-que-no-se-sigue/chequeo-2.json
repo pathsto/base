@@ -22,14 +22,14 @@
     {
       "id": "c2-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. «Vimos a Eva guardar el sobre en el escritorio, que tiene solo dos cajones. Desde entonces no lo tocó nadie. En el de arriba no está. Así que está en el de abajo.» ¿Se sigue la conclusión?",
+      "enunciado": "Caso ficticio. «Vimos a Eva guardar el sobre en el escritorio, que tiene solo dos cajones. Desde entonces no lo tocó nadie. En el de arriba no está. Así que está en el de abajo.» ¿Se sostiene el argumento?",
       "opciones": [
         "Sí, porque no queda otro lugar posible",
         "No, porque es un falso dilema",
         "No, porque nadie abrió el de abajo"
       ],
       "correcta": 0,
-      "explicacion": "Tiene la forma del falso dilema, pero acá la lista está completa y el argumento dice por qué: son dos cajones y nadie tocó el sobre. Si aceptás las razones, no hay ningún caso que lo rompa. Abrir el de abajo sería una buena manera de revisar las razones, y no hace falta para que la conclusión se siga de ellas."
+      "explicacion": "Tiene la forma del falso dilema, pero acá la lista está completa y el argumento dice por qué: son dos cajones y nadie tocó el sobre. No hay ningún caso que lo rompa ni ninguna opción que falte. Abrir el de abajo sería una buena manera de confirmarlo, y no hace falta para que el argumento se sostenga."
     }
   ]
 }

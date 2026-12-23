@@ -1,5 +1,5 @@
 {
-  "original": "c5ff405b81c7",
+  "original": "b5e0deaba5ba",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to the fictional field trip: “It left late because the bus arrived twenty minutes after the agreed time. So taking attendance didn't delay anything.” What case breaks the argument, and what would you have to show for it to follow?",
@@ -16,13 +16,13 @@
       "explicacion": "It goes straight to the option that's left. Confirming the watering makes something already accepted firmer and leaves out pests, cold or worn-out soil. Another plant that went short of water says nothing about this one. When a list may be incomplete, ruling one option out more thoroughly doesn't prove the other."
     },
     "c2-3": {
-      "enunciado": "A fictional case. “We saw Eva put the envelope in the desk, which has only two drawers. Nobody has touched it since. It isn't in the top one. So it's in the bottom one.” Does the conclusion follow?",
+      "enunciado": "A fictional case. “We saw Eva put the envelope in the desk, which has only two drawers. Nobody has touched it since. It isn't in the top one. So it's in the bottom one.” Does the argument hold up?",
       "opciones": [
         "Yes, because there's no other possible place",
         "No, because it's a false dilemma",
         "No, because nobody opened the bottom one"
       ],
-      "explicacion": "It has the form of a false dilemma, but here the list is complete and the argument says why: there are two drawers and nobody touched the envelope. If you accept the reasons, no case breaks it. Opening the bottom one would be a good way to check the reasons, and it isn't needed for the conclusion to follow from them."
+      "explicacion": "It has the form of a false dilemma, but here the list is complete and the argument says why: there are two drawers and nobody touched the envelope. No case breaks it and no option is missing. Opening the bottom one would be a good way to confirm it, and it isn't needed for the argument to hold up."
     }
   }
 }

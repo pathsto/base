@@ -1,5 +1,5 @@
 ---
-original: 781f150b468a
+original: 04f4e398fca4
 ---
 # The errors are in notes 2, 4 and 8
 
@@ -15,13 +15,13 @@ It looks like note 1, which is correct. Note 1 says how far the argument reaches
 
 **Case that refutes it:** the technician confirms that the motor works, and what happened was that the door was left open. The list is still incomplete.
 
-Corrected: the second would be complete if someone showed that it could only be the storm or the motor. Direct evidence about the storm would also help.
+Corrected: the second would hold up if someone showed that it could only be the storm or the motor. Direct evidence about the storm would also help.
 
 It looks like note 6, which is correct. Both suggest a new fact. The one in 6 is aimed at the storm, which is what has to be shown. The one in 4 goes back to the motor.
 
 ## Note 8: sometimes the list is complete
 
-**Case that refutes it:** the freezer has two doors, one was left open, and the top one was closed. So the open one was the bottom one. One was ruled out and the other was left, and the conclusion follows.
+**Case that refutes it:** the freezer has two doors, one was left open, and the top one was closed. So the open one was the bottom one. One was ruled out and the other was left. No option is missing, and the argument holds up.
 
 Corrected: it's a false dilemma when the list left out some possibility.
 

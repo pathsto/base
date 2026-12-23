@@ -1,5 +1,5 @@
 {
-  "original": "ac644fd84778",
+  "original": "4797d062f88a",
   "titulo": "A conclusion that does not follow",
   "saber_antes": [
     "From class 2, separating premises from the conclusion and finding what an argument takes for granted.",
@@ -11,26 +11,26 @@
   ],
   "construir": {
     "que": "A review of five explanations of a real outage and of a new case, with the evidence each one is missing.",
-    "comprobar": "For each “doesn't follow,” write a case in which the reasons are true and the conclusion is false. Try it on the milonga case: a review that only looks at the form rejects the first conclusion, which is well supported."
+    "comprobar": "For each one that doesn't hold up, write a case in which the reasons are true and the conclusion is false, or the option missing from the list. Try it on the milonga case: a review that only looks at the form rejects the first conclusion, which is well supported."
   },
   "objetivos": [
-    "Decide whether a conclusion follows by looking for a possible case in which the reasons are true and the conclusion is false.",
-    "State what evidence is missing for the conclusion to follow, or how far it can go with what there is.",
+    "Decide whether an argument holds up by looking for a possible case that breaks it or an option missing from its list.",
+    "State what evidence is missing for the argument to hold up, or how far it can go with what there is.",
     "Recognize three fallacies that are common when explaining a failure: after this, therefore because of this; false dilemma; and single cause.",
     "Tell a weak argument from a good one that has the same form."
   ],
   "bibliografia": {
     "metodos-logica": {
-      "para_que": "In English. “After this, therefore because of this” comes from §2.3 and the false dilemma from §2.4. The practice says which paragraphs to read."
+      "para_que": "In English. “After this, therefore because of this” comes from §2.3 and the false dilemma from §2.4. §2.2 and §2.3 have three other fallacies the class names. The practice says which paragraphs to read."
     },
     "causa-unica": {
-      "para_que": "In English. The definition of the fallacy of the single cause, and its kinship with the false dilemma, come from here."
+      "para_que": "In English. The definition of the fallacy of the single cause comes from here."
     },
     "incidente": {
       "para_que": "In English, link only. It's the real report used in the practice. That's where you look for the evidence the explanations are missing."
     },
     "falacias-sep": {
-      "para_que": "In English, link only. Section 1 goes through the most cited fallacies and shows that the people who study them don't always agree on how to define them."
+      "para_que": "In English, link only. Section 1 goes through the most cited fallacies and shows that the people who study them don't always agree on how to define them. Section 2.1 names “affirming the consequent.”"
     }
   },
   "pasos": {
@@ -43,7 +43,7 @@
     "chequeo-1": { "titulo": "Find the case that breaks it · 6 min" },
     "lectura-2": { "titulo": "What was left off the list · 9 min" },
     "chequeo-2": { "titulo": "Is the list complete? · 6 min" },
-    "lectura-3": { "titulo": "When it is enough · 8 min" },
+    "lectura-3": { "titulo": "When it is enough · 9 min" },
     "chequeo-3": { "titulo": "Same form, different answer · 7 min" },
     "practica": { "titulo": "Five explanations of a real outage · 130 min" },
     "error": {

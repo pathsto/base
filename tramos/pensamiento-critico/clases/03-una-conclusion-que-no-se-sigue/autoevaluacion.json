@@ -15,9 +15,9 @@
     {
       "id": "final-2",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. «Según la cámara del pasillo, el cuadro se cayó a las 9:15. Según la misma cámara, el camión de la mudanza llegó a las 9:40. Así que la llegada del camión no tiró el cuadro.» ¿Se sigue? Si no, escribí un caso que lo rompa. Si sí, decí por qué y qué no dice.",
-      "respuesta_modelo": "Se sigue. La llegada fue 25 minutos después de la caída, y algo que pasa después no causa lo que ya pasó. Las dos horas salen del mismo reloj. No dice qué tiró el cuadro.",
-      "explicacion": "Usa el orden, y por eso puede parecer «después de esto, entonces por esto». Va al revés: usa el orden para descartar. Si escribiste «quizá el camión llegó antes», cambiaste una razón. Es una buena pregunta para revisar la cámara, pero no muestra que la conclusión no se siga."
+      "enunciado": "Caso ficticio. «Según la cámara del pasillo, el cuadro se cayó a las 9:15. Según la misma cámara, el camión de la mudanza llegó a las 9:40. Así que la llegada del camión no tiró el cuadro.» ¿Se sostiene? Si no, escribí un caso que lo rompa. Si sí, decí por qué y qué no dice.",
+      "respuesta_modelo": "Se sostiene. La llegada fue 25 minutos después de la caída, y algo que pasa después no causa lo que ya pasó. Las dos horas salen del mismo reloj. No dice qué tiró el cuadro.",
+      "explicacion": "Usa el orden, y por eso puede parecer «después de esto, entonces por esto». Va al revés: usa el orden para descartar. Si escribiste «quizá el camión llegó antes», cambiaste una razón. Es una buena pregunta para revisar la cámara, pero no rompe el argumento."
     },
     {
       "id": "final-3",
@@ -34,9 +34,9 @@
     {
       "id": "final-4",
       "tipo": "abierta",
-      "enunciado": "Comunicado ficticio de un club de ajedrez: «El domingo nuestra página no abrió, una vergüenza. O nos atacaron o la empresa que la aloja falló. Revisamos y no hubo ningún ataque. Por lo tanto, falló la empresa. Cambiemos de empresa.» Escribí la conclusión final y la intermedia, marcá la valoración y decí qué falta para que la intermedia se siga.",
+      "enunciado": "Comunicado ficticio de un club de ajedrez: «El domingo nuestra página no abrió, una vergüenza. O nos atacaron o la empresa que la aloja falló. Revisamos y no hubo ningún ataque. Por lo tanto, falló la empresa. Cambiemos de empresa.» Escribí la conclusión final y la intermedia, marcá la valoración y decí qué falta para poder aceptar la intermedia.",
       "respuesta_modelo": "Final: conviene cambiar de empresa. Intermedia: falló la empresa. Valoración: «una vergüenza». Falta mostrar que no había otra posibilidad, por ejemplo que el club no hubiera pagado la dirección de la página o hubiera borrado algo. También serviría evidencia directa, como el registro de fallas de la empresa de ese domingo.",
-      "explicacion": "Se mezclan tres clases y nadie te avisa cuál toca. «Por lo tanto» marca la intermedia. La valoración no sostiene nada: podés sacarla y el argumento queda igual. Si pediste revisar mejor el ataque, reforzaste lo ya descartado. Y si concluiste que la empresa no falló, fuiste más lejos de lo que muestran los datos."
+      "explicacion": "Se mezclan tres clases y nadie te avisa cuál toca. «Por lo tanto» marca la intermedia. La valoración no sostiene nada: podés sacarla y el argumento queda igual. Si aceptás la lista «ataque o empresa», la intermedia se sigue: por eso lo que hay que revisar es la lista. Si pediste revisar mejor el ataque, reforzaste lo ya descartado. Y si concluiste que la empresa no falló, fuiste más lejos de lo que muestran los datos."
     },
     {
       "id": "final-5",
@@ -53,9 +53,9 @@
     {
       "id": "final-6",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Hay que elegir globos para una fiesta. A: «Inflé 3 de los 40 globos de la bolsa. A la hora, los 3 seguían inflados. Así que los 40 aguantan una hora». B: «Inflé los 40. A la hora, los 40 seguían inflados. Así que los 40 aguantaron una hora». ¿Cuál se sigue? Para la otra, escribí un caso que la rompa y bajá la conclusión.",
-      "respuesta_modelo": "Se sigue B: los miró a todos y no dice más que lo que vio. A no: el cuarto globo podría estar pinchado, y los tres que probó seguirían inflados. Conclusión más baja: «los 3 que probé aguantaron una hora; de los otros 37 no sé».",
-      "explicacion": "A no tiene ninguna de las tres falacias de la clase, y la prueba funciona igual. Tres globos buenos son una razón a favor; no alcanzan para hablar de cada uno de los 40. No hace falta saber el nombre para decir qué falta: inflar los demás, o aceptar que alguno puede fallar y llevar de repuesto."
+      "enunciado": "Caso ficticio. Hay que elegir globos para una fiesta. A: «Inflé 3 de los 40 globos de la bolsa. A la hora, los 3 seguían inflados. Así que los 40 aguantan una hora». B: «Inflé los 40. A la hora, los 40 seguían inflados. Así que los 40 aguantaron una hora». ¿Cuál se sostiene? Para la otra, escribí un caso que la rompa y bajá la conclusión.",
+      "respuesta_modelo": "Se sostiene B: los miró a todos y no dice más que lo que vio. A no: el cuarto globo podría estar pinchado, y los tres que probó seguirían inflados. Conclusión más baja: «los 3 que probé aguantaron una hora; de los otros 37 no sé».",
+      "explicacion": "A generaliza desde pocos casos. Tres globos buenos son una razón a favor; no alcanzan para hablar de cada uno de los 40. No hace falta saber el nombre para decir qué falta: inflar los demás, o aceptar que alguno puede fallar y llevar de repuesto."
     }
   ]
 }

@@ -1,9 +1,9 @@
 ---
-original: 2b1f8a9ebb0b
+original: fcb2b76f2dcd
 ---
 # Five explanations of a real outage (130 min)
 
-**Help allowed: no help for deciding and writing.** For vocabulary you can use the word tables, a dictionary or a translator. Work on paper. You can take a break between one part and the next.
+**Help allowed: no help for deciding and writing.** For vocabulary you can use the word tables, a dictionary or a translator. Work on paper. You can take a break between one part and the next. If you do the class in two sessions, stop after part 2.
 
 ## 1. Two fallacies in their book (25 min)
 
@@ -60,12 +60,12 @@ The five explanations below are **fictional**: we wrote them for this class, and
 
 **Before you start**, write down how many of the five you think hold up.
 
-Accept the reasons and complete the table. Judge each explanation **only by the reasons it gives**, even if you know something more from the table above or from class 1. Don't open the report yet.
+Complete the table. First accept the reasons and see whether the conclusion follows. If a reason says “either this or that,” also check whether the list is complete: with an incomplete list, the conclusion may follow and the argument still doesn't hold up.
 
-| No. | Does it follow? | The case that breaks it, or why there isn't one | What evidence is missing |
+Judge each explanation **only by the reasons it gives**, even if you know something more from the table above or from class 1. Don't open the report yet.
+
+| No. | Does it hold up? | If not, what fails: the case that breaks it or the missing option | What evidence is missing |
 |---|---|---|---|
-
-If a reason says “either this or that,” also check whether the list is complete.
 
 At the end, if you like, add the name of the fallacy. If you're torn between two, write both and move on.
 
@@ -85,10 +85,10 @@ Now open the [report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2
 
 Read only this: the paragraph in “Technical description of the error and how it happened” that mentions the *Change Request ticket*, and the “Process” and “Automation” points in “Remediation and follow-up steps.”
 
-For each explanation you marked “doesn't follow”:
+For each explanation you marked “doesn't hold up”:
 
 1. **Look for the evidence that was missing.** It may be in the table above, in what you've just read, or nowhere. Write down where it is and copy ten words or fewer. If it isn't there, write “I didn't find it in these parts.”
-2. **Lower the conclusion** to where its reasons reach.
+2. **Lower the conclusion** to where the reasons still standing reach.
 3. **Decide what happens to the original conclusion**: the report supports it, contradicts it, or isn't enough to know.
 
 **To pick up again:** save the corrected conclusions.
@@ -97,12 +97,12 @@ For each explanation you marked “doesn't follow”:
 
 A **fictional** case. The organizer of a milonga, a tango dance night, sends this message to the club's committee:
 
-> “The music cut out in the middle of the milonga the last two Saturdays. On the Thursday before the first cut they had installed the big fan, and before that it had never cut out. Yesterday we ran a test. With the fan off, the music played all afternoon. We turned it on and it cut out within a minute. We repeated it three times, without touching anything else, and the same thing always happened. In other words, the music cuts out because the fan is turned on. The technician checked the sound system and it's fine. Either the sound system was failing, or they installed the fan badly. So they installed it badly. And since the fan is to blame, the hall's electrical wiring has nothing to do with it. Let's not pay the installer.”
+> “The music cut out in the middle of the milonga the last two Saturdays. On the Thursday before the first cut they had installed the big fan, and before that it had never cut out. Yesterday we ran a test. With the fan off, the music played all afternoon. We turned it on and it cut out within a minute. We did it three times in all, without touching anything else, and the same thing always happened. In other words, the music cuts out because the fan is turned on. The technician checked the sound system and it's fine. Either the sound system was failing, or they installed the fan badly. So they installed it badly. And since the fan is to blame, the hall's electrical wiring has nothing to do with it. Let's not pay the installer.”
 
 There's another milonga on Saturday. Write to the committee, in 120 words at most, saying what to do on Saturday and what to do about the payment. Below it, justify which parts of the message you accepted and which you didn't.
 
 ## 5. Compare (10 min)
 
-On the site, paste or summarize your two arguments, the table, the corrected conclusions and the message to the committee. Before opening the solution, mark the answer you're least sure of and write why. Then compare. Where they don't match, check whether your case leaves the reasons alone.
+On the site, paste or summarize your two arguments, the table, the corrected conclusions and the message to the committee. Before opening the solution, mark the answer you're least sure of and write why. Then compare. Where they don't match, check whether your case leaves the reasons alone or shows that an option is missing from the list.
 
 > **Source:** the two excerpts are from [*Fundamental Methods of Logic*](https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29), by Matthew Knachel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [report](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) is by Tom Strickx and Jeremy Hartman, Cloudflare, with no open license: it's linked and told in our own words. The five explanations, the milonga case and the instructions are our own.

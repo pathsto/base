@@ -1,6 +1,6 @@
 # Cinco explicaciones de un corte real (130 min)
 
-**Ayuda permitida: sin ayuda para decidir y escribir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Trabajá en papel. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para decidir y escribir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Trabajá en papel. Podés cortar entre una parte y otra. Si hacés la clase en dos sesiones, cortá al terminar la parte 2.
 
 ## 1. Dos falacias en su libro (25 min)
 
@@ -57,12 +57,12 @@ Las cinco explicaciones que siguen son **ficticias**: las escribimos para esta c
 
 **Antes de empezar**, anotá cuántas de las cinco creés que se sostienen.
 
-Aceptá las razones y completá la tabla. Juzgá cada explicación **solo por las razones que da**, aunque sepas algo más por la tabla de arriba o por la clase 1. Todavía no abras el informe.
+Completá la tabla. Primero aceptá las razones y fijate si la conclusión se sigue. Si una razón dice «o esto o aquello», revisá además si la lista está completa: con una lista incompleta la conclusión puede seguirse y el argumento igual no se sostiene.
 
-| N.º | ¿Se sigue? | El caso que la rompe, o por qué no hay | Qué evidencia falta |
+Juzgá cada explicación **solo por las razones que da**, aunque sepas algo más por la tabla de arriba o por la clase 1. Todavía no abras el informe.
+
+| N.º | ¿Se sostiene? | Si no, qué falla: el caso que la rompe o la opción que falta | Qué evidencia falta |
 |---|---|---|---|
-
-Si una razón dice «o esto o aquello», revisá también si la lista está completa.
 
 Al final, si querés, poné el nombre de la falacia. Si dudás entre dos, anotá los dos y seguí.
 
@@ -82,10 +82,10 @@ Ahora sí, abrí el [informe](https://blog.cloudflare.com/cloudflare-outage-on-j
 
 Leé solo esto: el párrafo de «Technical description of the error and how it happened» que nombra el *Change Request ticket*, y los puntos «Process» y «Automation» de «Remediation and follow-up steps».
 
-Para cada explicación que marcaste «no se sigue»:
+Para cada explicación que marcaste «no se sostiene»:
 
 1. **Buscá la evidencia que faltaba.** Puede estar en la tabla de arriba, en lo que acabás de leer o en ningún lado. Anotá dónde está y copiá diez palabras o menos. Si no está, escribí «no lo encontré en estas partes».
-2. **Bajá la conclusión** hasta donde llegan sus razones.
+2. **Bajá la conclusión** hasta donde llegan las razones que quedan en pie.
 3. **Decidí qué pasa con la conclusión original**: el informe la apoya, la contradice o no alcanza para saberlo.
 
 **Para retomar:** guardá las conclusiones corregidas.
@@ -94,12 +94,12 @@ Para cada explicación que marcaste «no se sigue»:
 
 Caso **ficticio**. La encargada de una milonga manda este mensaje a la comisión del club:
 
-> «La música se cortó en plena milonga los dos últimos sábados. El jueves anterior al primer corte habían instalado el ventilador grande, y antes no se había cortado nunca. Ayer probamos. Con el ventilador apagado, la música anduvo toda la tarde. Lo prendimos y se cortó al minuto. Repetimos tres veces, sin tocar nada más, y pasó siempre lo mismo. O sea que la música se corta por prender el ventilador. El técnico revisó el equipo de música y está sano. O fallaba el equipo, o instalaron mal el ventilador. Así que lo instalaron mal. Y como la culpa es del ventilador, la instalación eléctrica del salón no tiene nada que ver. No le paguemos al instalador.»
+> «La música se cortó en plena milonga los dos últimos sábados. El jueves anterior al primer corte habían instalado el ventilador grande, y antes no se había cortado nunca. Ayer probamos. Con el ventilador apagado, la música anduvo toda la tarde. Lo prendimos y se cortó al minuto. Lo hicimos tres veces en total, sin tocar nada más, y pasó siempre lo mismo. O sea que la música se corta por prender el ventilador. El técnico revisó el equipo de música y está sano. O fallaba el equipo, o instalaron mal el ventilador. Así que lo instalaron mal. Y como la culpa es del ventilador, la instalación eléctrica del salón no tiene nada que ver. No le paguemos al instalador.»
 
 El sábado hay milonga otra vez. Escribile a la comisión, en 120 palabras como máximo, qué hacer el sábado y qué hacer con el pago. Debajo, justificá qué partes del mensaje aceptaste y cuáles no.
 
 ## 5. Contrastar (10 min)
 
-En el sitio, pegá o resumí tus dos argumentos, la tabla, las conclusiones corregidas y el mensaje a la comisión. Antes de abrir la resolución, marcá la respuesta de la que estás menos seguro o segura y escribí por qué. Después compará. Donde no coincidan, fijate si tu caso deja quietas las razones.
+En el sitio, pegá o resumí tus dos argumentos, la tabla, las conclusiones corregidas y el mensaje a la comisión. Antes de abrir la resolución, marcá la respuesta de la que estás menos seguro o segura y escribí por qué. Después compará. Donde no coincidan, fijate si tu caso deja quietas las razones o si muestra que falta una opción en la lista.
 
 > **Fuente:** los dos fragmentos son de [*Fundamental Methods of Logic*](https://human.libretexts.org/Bookshelves/Philosophy/Logic_and_Reasoning/Fundamental_Methods_of_Logic_%28Knachel%29), de Matthew Knachel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). El [informe](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) es de Tom Strickx y Jeremy Hartman, Cloudflare, sin licencia abierta: se enlaza y se cuenta con palabras propias. Las cinco explicaciones, el caso de la milonga y las consignas son propios.

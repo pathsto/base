@@ -13,26 +13,26 @@
   ],
   "construir": {
     "que": "Una revisión de cinco explicaciones de un corte real y de un caso nuevo, con la evidencia que le falta a cada una.",
-    "comprobar": "Para cada «no se sigue», escribí un caso en el que las razones sean ciertas y la conclusión, falsa. Probá con el caso de la milonga: una revisión que solo mire la forma rechaza la primera conclusión, que está bien apoyada."
+    "comprobar": "Para cada una que no se sostiene, escribí un caso en el que las razones sean ciertas y la conclusión, falsa, o la opción que falta en la lista. Probá con el caso de la milonga: una revisión que solo mire la forma rechaza la primera conclusión, que está bien apoyada."
   },
   "objetivos": [
-    "Decidir si una conclusión se sigue, buscando un caso posible en el que las razones sean ciertas y la conclusión, falsa.",
-    "Indicar qué evidencia falta para que la conclusión se siga, o hasta dónde llega con lo que hay.",
+    "Decidir si un argumento se sostiene, buscando un caso posible que lo rompa o una opción que falte en su lista.",
+    "Indicar qué evidencia falta para que el argumento se sostenga, o hasta dónde llega con lo que hay.",
     "Reconocer tres falacias frecuentes al explicar una falla: después de esto, entonces por esto; falso dilema; y causa única.",
     "Distinguir un argumento flojo de uno bueno que tiene la misma forma."
   ],
   "requiere": ["pensamiento-critico/02"],
-  "minutos": 258,
+  "minutos": 259,
   "bibliografia": [
     {
       "ref": "metodos-logica",
       "grupo": "base",
-      "para_que": "En inglés. De §2.3 sale «después de esto, entonces por esto» y de §2.4, el falso dilema. La práctica dice qué párrafos leer."
+      "para_que": "En inglés. De §2.3 sale «después de esto, entonces por esto» y de §2.4, el falso dilema. §2.2 y §2.3 traen otras tres falacias que la clase nombra. La práctica dice qué párrafos leer."
     },
     {
       "ref": "causa-unica",
       "grupo": "base",
-      "para_que": "En inglés. De acá sale la definición de la falacia de la causa única y su parentesco con el falso dilema."
+      "para_que": "En inglés. De acá sale la definición de la falacia de la causa única."
     },
     {
       "ref": "incidente",
@@ -41,8 +41,8 @@
     },
     {
       "ref": "falacias-sep",
-      "grupo": "profundizar",
-      "para_que": "En inglés, solo enlace. La sección 1 recorre las falacias más citadas y muestra que quienes las estudian no siempre coinciden en cómo definirlas."
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La sección 1 recorre las falacias más citadas y muestra que quienes las estudian no siempre coinciden en cómo definirlas. La 2.1 nombra «afirmar el consecuente»."
     }
   ],
   "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
@@ -90,7 +90,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Cuando sí alcanza · 8 min",
+      "titulo": "Cuando sí alcanza · 9 min",
       "archivo": "lectura-3.md"
     },
     {

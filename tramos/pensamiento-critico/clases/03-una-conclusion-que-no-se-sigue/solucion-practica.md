@@ -1,6 +1,6 @@
 # Una revisión de referencia
 
-Tus casos pueden ser otros. Lo que tiene que coincidir es qué se sigue, qué no y qué falta.
+Tus casos pueden ser otros. Lo que tiene que coincidir es cuáles se sostienen, cuáles no y qué falta.
 
 ## 1. El libro
 
@@ -10,19 +10,21 @@ Tus casos pueden ser otros. Lo que tiene que coincidir es qué se sigue, qué no
    - «Lavé el auto y a la tarde llovió. Llovió porque lo lavé.» Lo rompe que la lluvia ya venía en camino.
    - «O vamos en auto o no vamos. El auto está roto. No vamos.» Falta el tren.
 
-Si tu caso cambia una de las razones, no sirve. «Quizá no llovió» no rompe el primero: la lluvia es una de las razones.
+En el primero, tu caso tiene que dejar quietas las razones: «quizá no llovió» no lo rompe. En el segundo es al revés: la conclusión se sigue, y lo que mostrás es que la lista, que es una razón, está incompleta.
 
 ## 2. Las cinco explicaciones
 
 Se sostienen dos: la 2 y la 4.
 
-| N.º | ¿Se sigue? | Por qué | Qué falta |
+| N.º | ¿Se sostiene? | Por qué | Qué falta |
 |---|---|---|---|
-| 1 | No | A la misma hora pudo fallar otra cosa que comparten esos data centers. El corte habría empezado igual. | Mostrar cómo el cambio produce el corte, o comparar con lugares sin ese efecto. |
+| 1 | No | Con solo ese dato, pudo haber otra tarea programada para la misma hora en esos data centers, y el corte venir de ahí. No decimos que haya pasado: la explicación no lo descarta. | Mostrar cómo el cambio produce el corte, o comparar con lugares sin ese efecto. |
 | 2 | Sí | Lo que pasó desde las 06:58 no puede haber iniciado algo que empezó a las 06:27. | Nada, si las horas están bien. |
-| 3 | No | La lista está incompleta: pudo fallar la revisión, el ensayo previo o el plan por etapas. | Una razón para creer que hay solo dos opciones, o evidencia directa de un descuido. |
+| 3 | No | Si aceptaras la lista, la conclusión se seguiría. Pero la lista está incompleta: pudo fallar la revisión, el ensayo previo o el plan por etapas. | Una razón para creer que hay solo dos opciones, o evidencia directa de un descuido. |
 | 4 | Sí | Explica paso a paso cómo el cambio deja inaccesibles a esos data centers, y suma una comparación. | Nada, si el informe describe bien las reglas. |
 | 5 | No | Que el cambio sea una causa no impide que las etapas hayan agrandado el corte. | Saber si con otras etapas el corte habría sido igual de grande. |
+
+**En la 3, si escribiste «se sigue, pero la primera razón no está mostrada», está bien.** Es otra manera de decir que el argumento no se sostiene.
 
 **La 1 y la 4 llegan a la misma conclusión.** La diferencia está en el camino. La 1 tiene solo el momento. Si escribiste que ese momento tan justo es una buena señal, tenés razón: apoya la sospecha. No alcanza para dar la causa por mostrada.
 
@@ -35,14 +37,14 @@ Se sostienen dos: la 2 y la 4.
 | N.º | Evidencia | Conclusión más baja | ¿Y la original? |
 |---|---|---|---|
 | 1 | Está en la fila D de la tabla. El informe la cuenta en «Technical description». | «El corte empezó cuando el cambio llegó a esos data centers. Es un sospechoso.» | El informe **la apoya**. |
-| 3 | No está en el informe. Sí dice que lo habían revisado: «peer reviewed by multiple engineers». | «No fue un ataque.» | **No alcanza para saberlo.** |
-| 5 | «Process» dice que un hueco en la forma de actualizar esos data centers «ultimately caused a broader impact». «Automation» dice que mejorar las etapas habría reducido el impacto: «significantly lessened the overall impact». | «El cambio causó el corte.» | El informe **la contradice**. |
+| 3 | No está en el informe. Sí dice que lo habían revisado: «peer reviewed by multiple engineers». | «No fue un ataque. El descuido es una de las posibilidades que quedan.» | **No alcanza para saberlo.** |
+| 5 | «Process» dice que un hueco en la forma de actualizar esos data centers «ultimately caused a broader impact». «Automation» dice que mejorar las etapas habría reducido el impacto: «significantly lessened the overall impact». | «El cambio causó el corte. De las etapas, esta razón no dice nada.» | El informe **la contradice**. |
 
-Las tres explicaciones fallan y a sus conclusiones les pasan tres cosas distintas. Por eso «no se sigue» y «es falso» van separados.
+Las tres explicaciones fallan y a sus conclusiones les pasan tres cosas distintas. Por eso «no se sostiene» y «es falso» van separados.
 
 **La 1 es cierta, según el informe, aunque el argumento sea flojo.** El informe no se queda en el orden: muestra las reglas y explica por qué dejaron de funcionar. Es lo que hace la explicación 4.
 
-**En la 3, cuidado con ir al otro extremo.** Que varias personas lo revisaran no prueba que nadie se haya descuidado. El informe habla de un error propio de la empresa y no señala a una persona. También vale bajar a «fue un error de la empresa»: ya no sale de las dos razones, sino de otra parte del informe, y hay que decirlo.
+**En la 3, cuidado con ir al otro extremo.** Que varias personas lo revisaran no prueba que nadie se haya descuidado. El informe habla de un error propio de la empresa y no señala a una persona. También vale bajar a «fue un error de la empresa»: eso ya no sale de las dos razones, sino de otra parte del informe, y hay que decirlo.
 
 **La 5 no se arregla sumando evidencia.** La que hay va en contra. También vale el párrafo del *Change Request ticket*: dice que las etapas no eran lo bastante chicas para encontrar el error antes. Lo que corresponde es cambiar la conclusión.
 

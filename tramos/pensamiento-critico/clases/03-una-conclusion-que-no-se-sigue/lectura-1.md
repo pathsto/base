@@ -9,7 +9,7 @@ Los dos datos son ciertos: todos estuvieron ahí. Falta otra pregunta. **Si acep
 - ¿Las razones son ciertas?
 - ¿La conclusión **se sigue** (*follows*) de ellas?
 
-Un argumento puede pasar la primera y no la segunda.
+Un argumento **se sostiene** (*holds up*) si pasa las dos. Puede pasar una y fallar en la otra.
 
 ## Una prueba en tres pasos
 
@@ -29,7 +29,7 @@ Escribí «no se sigue», no «es falso». Para decir que es falso hace falta ot
 
 ## Ahora sí, el nombre
 
-Un argumento que suele convencer aunque sus razones no alcancen se llama **falacia** (*fallacy*). La de la murga es muy común cuando algo se rompe: **después de esto, entonces por esto**. En los libros la vas a ver en latín, *post hoc ergo propter hoc*, o solo *post hoc*.
+Un argumento que suele convencer aunque sus razones no alcancen, o aunque dé por cierto algo que nadie mostró, se llama **falacia** (*fallacy*). La de la murga es muy común cuando algo se rompe: **después de esto, entonces por esto**. En los libros la vas a ver en latín, *post hoc ergo propter hoc*, o solo *post hoc*.
 
 El orden sirve de algo. Si el zumbido hubiera empezado el jueves, el estreno del viernes no podía haberlo iniciado. Que una cosa venga antes la deja entre las posibles causas. No alcanza para elegirla.
 

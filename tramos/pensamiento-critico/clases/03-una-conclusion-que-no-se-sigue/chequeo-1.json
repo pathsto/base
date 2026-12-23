@@ -6,11 +6,11 @@
       "enunciado": "Caso ficticio. «Pusimos una goma en los escalones y desde entonces nadie se resbaló. La goma evitó resbalones.» ¿En qué situación las dos primeras cosas son ciertas y la conclusión es falsa?",
       "opciones": [
         "Ayer alguien se resbaló en un escalón con goma",
-        "Antes de poner la goma tampoco se resbalaba nadie",
+        "Desde que pusieron la goma, nadie usó esa escalera",
         "Varias personas pisaron mal y la goma las frenó"
       ],
       "correcta": 1,
-      "explicacion": "Si nadie se resbalaba antes ni se iba a resbalar ahora, la goma no evitó nada, y los dos datos siguen en pie. En la primera opción alguien se resbaló: eso cambia una de las razones en vez de aceptarla. En la tercera, la conclusión es cierta. Para armar un caso que rompa el argumento, dejá quietas las razones y mové solo la conclusión."
+      "explicacion": "Si nadie pasó por ahí, nadie se resbaló y la goma no evitó nada: los dos datos siguen en pie. En la primera opción alguien se resbaló: eso cambia una de las razones en vez de aceptarla. En la tercera, la conclusión es cierta. Para armar un caso que rompa el argumento, dejá quietas las razones y mové solo la conclusión."
     },
     {
       "id": "c1-2",
@@ -28,7 +28,7 @@
       "id": "c1-3",
       "tipo": "abierta",
       "enunciado": "Caso ficticio. A la mañana, Teo dice: «Soñé que perdía el colectivo, así que hoy lo voy a perder». Y lo pierde. ¿Se seguía la conclusión? ¿Era falsa? ¿Qué razón la habría apoyado mejor?",
-      "respuesta_modelo": "No se seguía: muchas veces se sueña algo y no pasa. Tampoco era falsa, porque lo perdió. La habría apoyado mejor saber que salió de su casa cuando el colectivo ya estaba en la parada.",
+      "respuesta_modelo": "No se seguía: muchas veces se sueña algo y no pasa. Tampoco era falsa, porque lo perdió. La habría apoyado mejor saber que el colectivo pasaba en dos minutos y que la parada le queda a diez.",
       "explicacion": "Son dos preguntas separadas. Se puede llegar a algo cierto con una razón que no sirve. El error más común es mirar cómo terminó la historia para juzgar el argumento: que haya perdido el colectivo no convierte al sueño en una buena razón."
     }
   ]
