@@ -1,0 +1,28 @@
+{
+  "original": "8a2c469064a7",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A gym draws 25 members at random, calculates the mean age and repeats that 500 times. Compare the 500 means with the members' ages. What do you expect?",
+      "opciones": [
+        "The means are more spread out, because there are 500",
+        "The means are closer together than the ages",
+        "Both are equally spread out, because they're the same members"
+      ],
+      "explicacion": "A single age can be 18 or 75. For the mean of 25 to be 75, all 25 drawn would have to be close to that age. Having 500 means doesn't push them apart: it shows their shape better. And coming from the same members gives them the same centre, not the same spread."
+    },
+    "c1-2": {
+      "enunciado": "A bag has two slips of paper: 0 and 20. You draw one, put it back and draw another. Write the four possible samples with their means. In how many is the mean equal to the bag's?",
+      "respuesta_modelo": "0 and 0: mean 0. 0 and 20: mean 10. 20 and 0: mean 10. 20 and 20: mean 20. In two of the four the mean is 10, the same as the bag's.",
+      "explicacion": "You have to count 0 and 20 on one side and 20 and 0 on the other: they're two different ways of drawing. If you counted three samples, you took them as equally likely and they aren't. The data are always 10 away from the bag's mean; the means, half of the time."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. In a screw factory, two people each draw 5 screws at random from the same crate, put them back and calculate the mean length. One gets 40.2 millimetres and the other, 40.9. What can be said from that alone?",
+      "opciones": [
+        "That both means can be correct and different",
+        "That one of the two measured the screws wrong",
+        "That the mean length in the crate is 40.55 millimetres"
+      ],
+      "explicacion": "Two random samples from the same crate almost never give the same mean. The difference isn't enough to accuse anyone, nor to rule out a mistake: you'd have to know how much the means of 5 screws tend to change. The average of the two is a better estimate than either one, but it doesn't have to be the mean length in the crate."
+    }
+  }
+}

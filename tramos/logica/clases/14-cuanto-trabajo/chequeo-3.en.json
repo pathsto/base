@@ -1,5 +1,5 @@
 {
-  "original": "758e15266445",
+  "original": "b4bba54bad68",
   "preguntas": {
     "c3-1": {
       "enunciado": "In the MIT OpenCourseWare video, the lecturer puts a loop over all the vertices, with a search inside, and says one could imagine a cost of “vertices times some other number.” In the test domain, how many calls does the full sweep make?",

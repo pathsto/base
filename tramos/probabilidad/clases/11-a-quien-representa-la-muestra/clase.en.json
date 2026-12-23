@@ -1,0 +1,75 @@
+{
+  "original": "401ab48a6f19",
+  "titulo": "Who the sample represents",
+  "saber_antes": [
+    "Going from a count of people to a percentage, and from a percentage to people.",
+    "Negating a condition with “and”, and counting who is left outside a group, as in Logic.",
+    "You don't need to have used a spreadsheet: it's optional and the steps are in the practice."
+  ],
+  "entender": [
+    "Why it matters who couldn't answer, and why sometimes you can't tell which way that shifts the result.",
+    "Why collecting more answers in the same way doesn't correct a badly chosen sample.",
+    "Why a draw can turn out odd and still be a good method."
+  ],
+  "construir": {
+    "que": "A card for each of three surveys, with who is missing and which way that pushes the result, and two draws of 10 names compared with the first 10 on the list.",
+    "comprobar": "On each card, look for the best reason for the opposite side: if it's as good as yours, the answer is “you can't tell”. In the draw there have to be 10 different numbers. The draw doesn't have to come out half by bus: about 94 out of every 100 draws give between 3 and 7, and one outside that range is valid too."
+  },
+  "objetivos": [
+    "Identify who couldn't answer a survey or didn't answer it.",
+    "Explain which way that absence pushes the result, or why you can't tell.",
+    "Explain why more answers collected in the same way don't correct the bias.",
+    "Draw 10 names from a list and compare the draw with taking the first 10."
+  ],
+  "bibliografia": {
+    "im-muestreo": {
+      "para_que": "The summary compares pulling names out of a bag with taking the first to arrive. It's used in part 1 of the practice, which links the English edition."
+    },
+    "ims-diseno": {
+      "para_que": "Population, sample, draw and non-response come from §§2.1.1 and 2.1.4. To go on, §2.1.5 shows other ways of drawing a sample."
+    },
+    "eleccion-1936": {
+      "para_que": "In Spanish; reading 3 links an English article with the same case: more than two million answers and a wrong forecast. Read the paragraph about the Literary Digest survey."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The bakery's sign · 6 min",
+      "texto": "Fictional case. A bakery puts a sign on the counter with the question “Do our opening hours suit you?” 50 people answer and 45 say yes: 90%. The owner wants to know what the whole neighborhood thinks. Without looking anything up, write what you'd tell the owner about that 90% and whether anything would change by collecting 500 answers with the same sign. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Who was left out · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "When you can't tell which way · 8 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "More answers or better chosen ones · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "Three surveys and a draw · 120 min"
+    },
+    "error": {
+      "titulo": "The library's report · 18 min",
+      "pista": "For each sentence, look at who it talks about and who was able to answer."
+    },
+    "final": {
+      "titulo": "New cases without help · 23 min"
+    },
+    "entrega": {
+      "titulo": "Whose voice is missing · 20 min"
+    }
+  }
+}

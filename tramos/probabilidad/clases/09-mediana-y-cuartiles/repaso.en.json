@@ -1,0 +1,20 @@
+{
+  "original": "8ed9c6561e34",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A sensor gives a warning if someone enters a warehouse at night. With setting A, in one month it missed 1 entry and gave 6 warnings when nobody was there. With setting B, it missed 3 and gave 1 unnecessary warning. A missed entry costs 10 minutes of work and an unnecessary warning, 2. Which setting is better for that month? And if a missed entry cost 4?",
+      "respuesta_modelo": "With 10, A: 1 × 10 + 6 × 2 = 22 minutes, against 3 × 10 + 1 × 2 = 32. With 4, B: 3 × 4 + 1 × 2 = 14, against 1 × 4 + 6 × 2 = 16.",
+      "explicacion": "The most likely mistake is choosing B both times because it's wrong less often: 4 errors against 7. Counting errors assumes they all cost the same. The data didn't change between one question and the other; what changed is the cost of each error, and with it the decision."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Out of every 20 electric bicycles of one model, 1 fails per year, and repairing it costs 400 pesos. Insurance that pays for the repair costs 30. How much more does someone who buys it pay on average? Who might still find it useful?",
+      "respuesta_modelo": "They pay 10 pesos more on average: the expected spending on repairs is 400 ÷ 20 = 20 and the insurance costs 30. It may be useful to someone who couldn't pay 400 all at once.",
+      "explicacion": "The average shares the 400 among the 20 bicycles, even though 19 spent nothing. It's useful for calculating the spending on many. Someone with only one doesn't spend 20: they spend 0 or 400."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. Over 8 trips, a truck used 25 liters on average. On the next trip it used 70. How many liters did it use in total over the 9 trips? What is the new average?",
+      "respuesta_modelo": "270 liters: 8 × 25 = 200, plus 70. The new average is 270 ÷ 9 = 30.",
+      "explicacion": "An average multiplied by the number of cases gives back the total, and with the total you can redo the calculation. If you got 47.5, you averaged 25 and 70 as if they had the same weight, but the 25 stands for eight trips and the 70, for one."
+    }
+  }
+}

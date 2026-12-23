@@ -1,0 +1,20 @@
+{
+  "original": "2d1a662a6f8c",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A café offers a dessert to anyone who orders coffee or tea. Then it changes the rule: a dessert to anyone who orders one of the two, but not both. Lucía orders coffee and tea. Does Lucía get dessert with the first rule? And with the second? With which other orders do the two rules differ?",
+      "respuesta_modelo": "With the first one, yes: in logic, “or” includes the case with both. With the second one, no. No other order tells them apart: with just one, both rules give dessert, and with none, neither does.",
+      "explicacion": "With the first one, yes: in logic, “or” includes the case with both. With the second one, no. No other order tells them apart: with just one, both rules give dessert, and with none, neither does. The most likely mistake is reading “or” as “one and not the other”, which is another table. To see where two rules differ, go through the four rows. Today you will build both tables with numbers."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This program adds up the cost of an order.\n\n```python\nquantities = [2, 0, 1]\nprices = [5, 9, 4]\ntotal = 0\nfor i in range(len(prices)):\n    total = total + quantities[i] * prices[i]\nprint(total)\n```\n\nWhat does it print? If the 9 becomes 90, what does it print?",
+      "respuesta_modelo": "It prints 14 both times: 2 × 5 + 0 × 9 + 1 × 4. The second price is multiplied by 0, so changing it does not move the total.",
+      "explicacion": "It prints 14 both times: 2 × 5 + 0 × 9 + 1 × 4. The second price is multiplied by 0, so changing it does not move the total. The most likely mistake is adding the prices without looking at the quantities. `i` goes through positions 0, 1 and 2, and each time around the two numbers in that position are multiplied. A number multiplied by 0 has no influence, however large it is."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A model is adjusted with nudges: it tries a number a little higher and a little lower, measures the average error and keeps whatever lowers it. For one number, the three measurements are the same: 0.80, 0.80 and 0.80. What does the program do? Does it mean that this number has no influence on anything?",
+      "respuesta_modelo": "It leaves it as it is, because neither test lowers the error. It does not mean that it has no influence: with a larger nudge, the error could change.",
+      "explicacion": "It leaves it as it is, because neither test lowers the error. It does not mean that it has no influence: with a larger nudge, the error could change. The most likely mistake is concluding that the number is not needed. Only very close values were tried. To find out more, you try a larger step. Today you will see a piece in which a small change often does not move anything."
+    }
+  }
+}

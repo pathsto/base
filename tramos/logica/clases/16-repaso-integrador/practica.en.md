@@ -1,5 +1,5 @@
 ---
-original: 2b5284efb251
+original: 7615ca015a41
 ---
 **Allowed help: None.** Paper, pencil and clock. Only in A, open the assigned section after your attempt. All cases are fictional. Cover later sections. In each case save a time-stamped prediction first. Then check it another way, record the difference and something the evidence leaves open. If stuck, keep your attempt and continue. The solution opens after you save everything.
 

@@ -1,0 +1,31 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Con las dos tablas que completaste: ¿qué da la unidad B?, ¿qué puntaje y qué potencia tiene `primero`?, ¿qué probabilidad tiene `té`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "B da 0, porque −3.5 + 2 − 1 = −2.5 y no pasa el umbral. El puntaje de `primero` es −4 y su potencia, 1/16 = 0.0625. El total es 18.0625 y la probabilidad de `té`, 16 / 18.0625 = 0.886.",
+      "explicacion": "B da 0, porque −3.5 + 2 − 1 = −2.5 y no pasa el umbral. El puntaje de `primero` es −4 y su potencia, 1/16 = 0.0625. El total es 18.0625 y la probabilidad de `té`, 16 / 18.0625 = 0.886. El error más probable es dejar B en −2.5: una unidad que no pasa el umbral da 0. Con −2.5, `pan` tendría puntaje −2.5 en lugar de 0. Si `primero` te dio probabilidad 0, revisá la potencia: es chica, pero no es cero."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Otro modelo tiene dos unidades y llega a ellas con (0.5, 1). La primera tiene pesos 1 y 2 y umbral 3. La segunda, pesos −1 y 2 y umbral 1. ¿Qué dan?",
+      "tipo": "opcion",
+      "opciones": [
+        "La primera da 0 y la segunda, 0.5",
+        "La primera da 2.5 y la segunda, 1.5",
+        "La primera da −0.5 y la segunda, 0.5",
+        "La primera da 0 y la segunda, 1"
+      ],
+      "correcta": 0,
+      "explicacion": "La primera da 0 y la segunda, 0.5. En la primera, 0.5 + 2 = 2.5 no llega a 3. En la segunda, −0.5 + 2 = 1.5 pasa el umbral por 0.5. Dar 2.5 y 1.5 es olvidarse de los umbrales. Dar −0.5 es restar el umbral y no cortar en 0. Dar 1 es usar la versión que solo dice si se encendió. Acá importa cuánto se pasó."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Después de seguir `té pan primero`, alguien dice: «la unidad B dio 0, así que no hace nada. Si la sacamos, el modelo queda igual y más chico». ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con esa frase da lo mismo sacarla, porque dio 0. Con otra que se incline hacia `pan` puede encenderse, y sin ella el modelo perdería eso.",
+      "explicacion": "No. Con esa frase da lo mismo sacarla, porque dio 0. Con otra que se incline hacia `pan` puede encenderse, y sin ella el modelo perdería eso. El error es pasar de un texto a todos. Lo que da una unidad se calcula cada vez. Para decir que sobra haría falta ver qué da con muchos textos. La tabla de salida también da una pista: es la única unidad que le sube el puntaje a `pan`."
+    }
+  ]
+}

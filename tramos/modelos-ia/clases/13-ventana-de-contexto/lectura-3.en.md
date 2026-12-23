@@ -1,9 +1,9 @@
 ---
-original: 4245b848bac0
+original: 7565c9a120b4
 ---
 # How many pairs are compared
 
-For each token, **attention** works out how much weight to give each of the tokens it can look at. In models that write from left to right, a token is compared with the earlier ones and with itself. The ones that come later are covered up: that is called a mask.
+For each token, **attention** works out how much weight to give each of the tokens it can look at. In models that write from left to right, a token is compared with the earlier ones and with itself. The ones that come later are covered up: that is called a causal mask.
 
 With four tokens:
 

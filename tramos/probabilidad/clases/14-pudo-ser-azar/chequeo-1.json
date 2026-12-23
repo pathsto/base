@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una panadería sorteó a 16 clientes entre dos folletos y 9 volvieron esa semana. Para ver qué diferencias da el azar, hace 16 tarjetas y las mezcla. ¿Qué cambia de una mezcla a otra?",
+      "opciones": [
+        "Cuántos clientes volvieron en total",
+        "Qué tarjetas quedan en cada grupo",
+        "Cuántas tarjetas recibe cada grupo"
+      ],
+      "correcta": 1,
+      "explicacion": "Las respuestas ya pasaron: hay 9 tarjetas con «volvió» en todas las mezclas, y los grupos conservan su tamaño. Lo único que se repite es el sorteo. Si en cada mezcla cambiara cuántos volvieron, estarías inventando clientes nuevos."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Se sortearon dos afiches entre 40 personas, 20 y 20. Con el primero llamaron 14 y con el segundo, 8. Un programa mezcló 200 veces y anotó la diferencia, primero menos segundo: −8 salió 4 veces; −6, 7; −4, 16; −2, 44; 0, 51; 2, 48; 4, 22; 6, 5; 8, 2; y 10, 1 vez. Nadie había dicho antes qué afiche iba a ganar. ¿Cuántas mezclas cuentan para el valor p?",
+      "opciones": [
+        "8",
+        "7",
+        "19"
+      ],
+      "correcta": 2,
+      "explicacion": "La diferencia observada es 14 − 8 = 6. A favor del primero hay 5 + 2 + 1 = 8 y a favor del segundo, 7 + 4 = 11: son 19 de 200, cerca de 10 de cada 100. Da 8 si mirás un solo lado. Da 7 si dejás afuera las que dieron justo 6 o −6: «igual o más grande» las incluye."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una persona prueba dos carteles, ve que ganó el rojo y recién ahí dice: «Entonces cuento solo las mezclas donde gana el rojo». El valor p le queda en la mitad. ¿Qué le contestás?",
+      "respuesta_modelo": "Que eligió el lado después de ver el resultado. Si hubiera ganado el otro cartel, habría contado ese lado. Una ventaja igual para cualquiera de los dos le habría llamado la atención, así que tiene que contar los dos.",
+      "explicacion": "Mirar un solo lado puede tener sentido si se decidió antes y si una ventaja del otro cartel no cambiaría nada de lo que se va a hacer. Decidirlo después achica el número sin que haya más prueba: los datos son los mismos."
+    }
+  ]
+}

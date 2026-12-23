@@ -1,0 +1,28 @@
+{
+  "original": "fe3769371e6c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. 100 shops are drawn at random from a complete list and asked how much they sold that month. 35 answer. Among the missing there may be shops with a lot of work and no time, and others that did badly and would rather not say. There are no more data. What do you say about the average of the 35?",
+      "opciones": [
+        "It's shifted up, because those who did badly find it hard to say so",
+        "It may be shifted toward either side",
+        "It's fine, because the two reasons cancel out"
+      ],
+      "explicacion": "There's a reason for each side and no fact that says which weighs more. Choosing “up” takes only one of the two. They might cancel out, but that would be a coincidence and nobody has checked it. In the reading's gym there is a direction: it's mostly people who didn't come who are missing, and they'd give a lower number, so the average comes out high."
+    },
+    "c2-2": {
+      "enunciado": "The same fictional case: 35 of the 100 shops drawn answered. What gives a clue about whether the other 65 sold differently?",
+      "opciones": [
+        "Writing to 500 new shops with the same message and adding what they answer",
+        "Comparing the average of half of the 35 with that of the other half",
+        "Drawing 20 of the 65, visiting them and comparing their sales with those of the 35"
+      ],
+      "explicacion": "The clue has to come from those who are missing. With new shops and the same message, you'd expect the same kind of shop to be missing. Comparing two halves of the 35 only tells you about the 35. The visit doesn't settle it either: some of the 20 may again not answer."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Of 100 people drawn at random, 30 answered and 18 said yes: 60%. Someone says: “Few people answered, so the 60% is wrong.” Is that certain? Use the 70 who are missing to explain it.",
+      "respuesta_modelo": "It isn't certain. If 42 of the 70 also said yes, that would be 60 out of 100 and the 60% would be right. If 14 said yes, it would be 32 out of 100. It depends on what the missing people would answer, and that isn't known.",
+      "explicacion": "Many people missing is a reason for doubt. Bias appears if the missing people would answer differently. Any pair of examples showing that the total may stay the same or change is fine."
+    }
+  }
+}

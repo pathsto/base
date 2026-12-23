@@ -1,0 +1,24 @@
+{
+  "original": "19366acfd6d7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. In a table of pairs, the `today` row has `rain` 2 and `wind` 2. Another 6 examples of questions and answers are added, and `today` does not appear in any of them. What proportion does `rain` have now after `today`?",
+      "opciones": [
+        "Half, the same as before",
+        "Two out of ten, because there are six more examples",
+        "None, because the new examples replace the row"
+      ],
+      "explicacion": "Half: 2 out of 4. Each proportion is worked out with the total of its row, and the `today` row got nothing. Choosing two out of ten is dividing by something that is not in that row. Choosing none is thinking that training further erases the table: here it is added to what was there. In a large model there are no separate rows, so moving its numbers can also change things the examples did not bring."
+    },
+    "c3-2": {
+      "enunciado": "Compare with what you completed in the reading. In the five examples from the library, the answer was “upstairs” three times, for the map, and “downstairs” twice, for the book. With the most likely rule, what does the table answer to each question? Why? Does it get fixed with more examples like those?",
+      "respuesta_modelo": "The `<assistant>` row has `upstairs` 3 and `downstairs` 2. It answers “upstairs” to both, and for the book it is wrong. More examples do not fix it: the table looks only at `<assistant>`, not at what the question was about.",
+      "explicacion": "The `<assistant>` row has `upstairs` 3 and `downstairs` 2. It answers “upstairs” to both, and for the book it is wrong. More examples do not fix it: the table looks only at `<assistant>`, not at what the question was about. If you add more examples about the book, “downstairs” wins and the one for the map becomes wrong. The most likely mistake is to think that the table saw “book” and takes it into account. For that you need a model that looks at more than the last token."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A model was trained only to continue texts from the internet. It gets “How do I get to the museum?” and writes “How much is the ticket? Is it open on Mondays?”. Where can that come from? What would you change? After the change it answers “Take the train to the last station”. What still has to be checked?",
+      "respuesta_modelo": "In its texts there are lists of questions, so after one another can come. I would train it further with examples of a question and an answer. It still has to be checked whether that train goes to the museum.",
+      "explicacion": "In its texts there are lists of questions, so after one another can come. I would train it further with examples of a question and an answer. It still has to be checked whether that train goes to the museum. The new answer shows that it took the form we wanted. The most likely mistake is to consider the problem solved because it now answers. Whether it is true is looked up on a map or on the museum's website."
+    }
+  }
+}

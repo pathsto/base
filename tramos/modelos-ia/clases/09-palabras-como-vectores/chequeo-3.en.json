@@ -1,0 +1,24 @@
+{
+  "original": "220816fee0ba",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "A program counts which words surround each word in thousands of notes. It finds two that are almost always surrounded by the same ones. What can you state from that alone?",
+      "opciones": [
+        "That they are used in similar places in those notes",
+        "That they mean something similar in those notes",
+        "That they usually appear together in those notes"
+      ],
+      "explicacion": "That they are used in similar places. It is the only thing the program measured. That they mean something similar is possible, and it often happens, but `arrives` and `leaves` also share neighbors and are opposites. Appearing together is another measurement: `cat` and `dog` had 0.87 without sharing a single note."
+    },
+    "c3-2": {
+      "enunciado": "Go back to the bank. `deactivate` has 0.95 with `activate` and 210 appearances; `enable`, 0.71 and 40. Would you let the program replace `activate` with the closest one? Does raising the minimum to 0.90 help? What check would you add?",
+      "respuesta_modelo": "No. The closest one is the opposite, and the answer would be the reverse of what was asked. Raising the minimum to 0.90 makes it worse: it keeps `deactivate` and drops `enable`. I would add pairs reviewed by a person, or ask before replacing the word.",
+      "explicacion": "No. The closest one is the opposite, and the answer would be the reverse of what was asked. Raising the minimum to 0.90 makes it worse: it keeps `deactivate` and drops `enable`. I would add pairs reviewed by a person, or ask before replacing the word. The 210 appearances do not help either: they say the use is well measured, and use is exactly what opposites share. Another valid way out is not to replace the word and to reply that there is no answer. What is not enough is adjusting a number that measures something else."
+    },
+    "c3-3": {
+      "enunciado": "Two words have these counts in the columns `the`, `ship` and `oven`: `[5, 1, 0]` and `[6, 0, 1]`. The similarity is 0.97. Which column makes it up? What does it give without it? What would you say about the 0.97?",
+      "respuesta_modelo": "`the` makes it up: 5 × 6 = 30, and the others contribute 0. Without `the`, `[1, 0]` and `[0, 1]` are left: similarity 0. The 0.97 says that both go near `the`, and little else.",
+      "explicacion": "`the` makes it up: 5 × 6 = 30, and the others contribute 0. Without `the`, `[1, 0]` and `[0, 1]` are left: similarity 0. The 0.97 says that both go near `the`, and little else. The calculation of 0.97 is correct. The problem is reading it as if it were about ships and ovens. Taking out `the` does not give the truth either: two counts are left in total, too few to decide. It is useful for seeing what the number was resting on."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un club sorteó 120 socios para saber cuántos quieren cerrar más tarde. El intervalo del 95 % dio de 36 % a 54 %. ¿A qué se refiere el 95 %?",
+      "opciones": [
+        "A la probabilidad de que el valor real esté entre 36 % y 54 %",
+        "A cuántas veces acierta el método, si se repite el sorteo muchas veces",
+        "A cuántos socios de cada 100 opinan algo entre esos dos números"
+      ],
+      "correcta": 1,
+      "explicacion": "El porcentaje de socios que quiere cerrar más tarde es un número fijo: está entre 36 y 54 o no está. Lo que cambia con cada sorteo es el intervalo, y cerca de 95 de cada 100 lo contienen. La primera opción es la confusión más común, porque usa casi las mismas palabras. La tercera toma el intervalo como si hablara de cada socio."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una empresa de correo prometió que no llegaría con golpes más del 25 % de los paquetes. Sorteó 200 y 46 tenían golpes: 23 %, con un intervalo del 95 % de 17,5 % a 29 %. ¿Qué muestra ese dato sobre la promesa?",
+      "opciones": [
+        "Que la cumplió, porque 23 % es menos que 25 %",
+        "Que no la cumplió, porque el intervalo llega a 29 %",
+        "Que esta muestra no alcanza para saber si la cumplió"
+      ],
+      "correcta": 2,
+      "explicacion": "En el intervalo hay valores que cumplen la promesa, como 20 %, y valores que no, como 28 %. La primera opción toma el 23 % de la muestra como si fuera el de todos los paquetes. La segunda mira solo un extremo. Con más paquetes sorteados el intervalo sería más angosto y quizás quedaría de un solo lado."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un municipio quiere saber cuántos hogares separan la basura. Preguntó en 500 hogares, todos de edificios del centro, y armó bien la cuenta del bootstrap: 58 % a 66 %. ¿Qué le objetás y qué le pedirías?",
+      "respuesta_modelo": "El intervalo habla de los edificios del centro, no de todo el municipio. Le pediría sortear entre todos los hogares.",
+      "explicacion": "Las remuestras salen de esos 500 hogares, así que ninguna puede mostrar cómo es el resto. Que sean muchos hace angosto el intervalo y da una falsa tranquilidad. Pedir más hogares del centro tampoco alcanza: cambia la cantidad y no de dónde salen."
+    }
+  ]
+}

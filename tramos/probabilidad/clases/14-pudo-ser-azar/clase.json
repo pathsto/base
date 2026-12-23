@@ -1,0 +1,133 @@
+{
+  "id": "probabilidad/14",
+  "titulo": "¿Pudo ser azar?",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «9 de 12» a un porcentaje, y restar con números negativos.",
+    "Decidir si un dato cumple una condición con «o», como «5 o más, o −5 o menos».",
+    "No hace falta saber programar ni haber usado una hoja de cálculo: los pasos están acá y hay una salida en papel."
+  ],
+  "entender": [
+    "Por qué mezclar los grupos muestra qué diferencias da el azar cuando el cartel no cambia nada.",
+    "Por qué el valor p no es la probabilidad de que haya sido azar, y por qué un valor alto no prueba que no haya diferencia."
+  ],
+  "construir": {
+    "que": "Una comparación de dos carteles con 20 mezclas a mano y 1000 en una hoja de cálculo, y un párrafo que diga qué permite afirmar.",
+    "comprobar": "En cada mezcla, los «sí» de los dos grupos suman 13, así que la diferencia siempre es impar. En la hoja, el promedio de las 1000 diferencias queda cerca de 0. Si queda cerca de 5, no estás mezclando. Si tu cuenta da cerca de 50 de cada 1000 y no de 100, revisá si contaste un solo lado."
+  },
+  "objetivos": [
+    "Simular con tarjetas qué diferencias aparecen entre dos grupos cuando el cartel no cambia nada.",
+    "Calcular un valor p aproximado contando las diferencias iguales o más grandes a favor de cualquiera de los dos.",
+    "Escribir qué dice un valor p y corregir las lecturas que dicen de más.",
+    "Explicar qué cambia al pasar de 20 a 1000 mezclas y qué no cambia."
+  ],
+  "requiere": [],
+  "minutos": 272,
+  "bibliografia": [
+    {
+      "ref": "poldrack-azar",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se usa §9.3.5.4, que revuelve las etiquetas de dos grupos. Leé también §9.3.7: cuatro cosas que un valor p no dice."
+    },
+    {
+      "ref": "ims-azar",
+      "grupo": "base",
+      "para_que": "En inglés. §11.2 mezcla 150 tarjetas en dos pilas y repite 1000 veces. Podés usarlo en la práctica en lugar del otro. En §11.3 está la definición de valor p."
+    },
+    {
+      "ref": "sdw-valor-p",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Muestra con cien remedios imaginarios por qué un valor p chico no dice qué tan probable es que el remedio funcione."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Siete contra cuatro · 7 min",
+      "texto": "Caso ficticio. Un club quiere que más gente avise cuando no va a ir a la clase de natación. Sortea a 20 personas en dos grupos de 10 y le manda un mensaje distinto a cada grupo. Con el primero avisaron 7 y con el segundo, 4. Sin buscar nada, escribí qué mensaje usarías desde ahora y por qué. Después imaginá que los dos mensajes dieran lo mismo y que el sorteo se repitiera 100 veces: ¿en cuántas habría una diferencia de 3 personas o más, a favor de cualquiera de los dos? Anotá un número aunque no estés seguro o segura. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Repetir el sorteo · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué dice el valor p y qué no · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Más mezclas no son más personas · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Dos carteles, veinticuatro tarjetas · 145 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El anuncio de la escalera · 18 min",
+      "archivo": "error.md",
+      "pista": "Rehacé cada cuenta con la tabla. En las frases sin números, fijate qué se da por supuesto y qué se está contando.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Lo que tu comparación permite decir · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

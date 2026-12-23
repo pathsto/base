@@ -1,5 +1,5 @@
 {
-  "original": "7f38d8d85188",
+  "original": "b585074c8c93",
   "preguntas": {
     "con-1": {
       "enunciado": "Check your item 3 of the third block. With the rows of nodos.csv in reverse order, what changes in the output of python3 costo.py --todo?",

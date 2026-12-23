@@ -1,0 +1,24 @@
+{
+  "original": "f7e913d92b40",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your decision from the reading. In the original network, P does “at least one” (weights 1 and 1, threshold 0), Q does “both” (1 and 1, threshold 1) and the output does “P and not Q” (1 and −1, threshold 0). The weight of B in P goes from 1 to 0. Which rows change in P and which ones in the output?",
+      "respuesta_modelo": "In both places only row 0, 1 changes. P adds up to 0 and switches off; the output receives 0 and 0, and switches off too. The network now does “A and not B”.",
+      "explicacion": "In both places only row 0, 1 changes. P adds up to 0 and switches off; the output receives 0 and 0, and switches off too. The network now does “A and not B”. In the rows where B is 0, its weight is multiplied by 0. In 1, 1, the sum of P goes down from 2 to 1, but it still passes the threshold. The most likely mistake is marking that row as well: the sum changes, and the output of P does not."
+    },
+    "c3-2": {
+      "enunciado": "A network has three units in the middle that receive A and B. They pass on their sum as it is, without comparing it with a threshold. Only the output compares. Can it do “one or the other, but not both”?",
+      "opciones": [
+        "Yes, because the output no longer receives A and B, but other inputs",
+        "No, but it could if another layer that works like the middle one is added",
+        "No, because the total is still so many times A plus so many times B"
+      ],
+      "explicacion": "No, because the total is still so many times A plus so many times B. For example, if the middle passes 2A + B, A − B and 3B, and the output adds the first two and subtracts the third, you get 3A − 3B. That is a single unit with weights 3 and −3, and no single unit produces that table. It is true that the output receives other numbers, but they say nothing that a direct sum could not say. Another layer that also passes on sums changes how many times each signal enters, not the shape of the calculation."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Two networks receive A and B. In rows 0, 0; 0, 1; 1, 0 and 1, 1, both give 0, 1, 1 and 0 in the output. But their middle units switch on in different rows. Someone says: “one of the two is wrong”. What would you answer? What would happen if you changed the same weight in both?",
+      "respuesta_modelo": "Both do what was requested: there is more than one way to share the work between the layers. With the same change they may stop matching, because that weight does a different job in each one. Each table has to be redone.",
+      "explicacion": "Both do what was requested: there is more than one way to share the work between the layers. With the same change they may stop matching, because that weight does a different job in each one. Each table has to be redone. What was requested is the output in the four rows. The middle was not in the request, so there is nothing to say it is wrong against. The opposite mistake is believing that, because they match in the output, they are the same network: they match with these weights and in these rows."
+    }
+  }
+}

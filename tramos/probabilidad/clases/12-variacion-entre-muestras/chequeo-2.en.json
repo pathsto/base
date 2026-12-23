@@ -1,0 +1,28 @@
+{
+  "original": "5a6b2daf4033",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A shop draws 30 purchases at random and calculates the mean spending. If it repeated the draw many times, the means would be about 8 pesos from the mean of all purchases. How far would they be, more or less, with 120 purchases drawn?",
+      "opciones": [
+        "About 2 pesos",
+        "About 8 pesos",
+        "About 4 pesos"
+      ],
+      "explicacion": "That's four times as many purchases, and the root of four is two: 8 ÷ 2 = 4. Giving 2 is the most common mistake: it assumes that with four times as much data the distance drops to a quarter. Staying at 8 would be true of the single purchases, which don't get closer together because you draw more."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. The time a cashier takes per customer has a standard deviation of 24 seconds. Calculate the standard error of the mean with 9 customers at random and with 36. How many would it take for it to be 2 seconds?",
+      "respuesta_modelo": "With 9: 24 ÷ 3 = 8 seconds. With 36: 24 ÷ 6 = 4 seconds. For 2 it takes 144 customers.",
+      "explicacion": "For the last step you can go through the calculation (24 ÷ 2 = 12, and 12 × 12 = 144) or take the shortcut: from 4 to 2 is half, so it takes four times 36. It was the same with the toll booth in the reading: from 5 to 2.5 seconds, 64 × 4 = 256 cars. If you answered 72, you doubled the customers."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. With 50 homes drawn at random, mean water use is estimated with a standard error of 30 litres. Paying twice as much, 100 are drawn. What does that money buy?",
+      "opciones": [
+        "A standard error of about 21 litres",
+        "A standard error of about 15 litres",
+        "A standard error of about 30 litres"
+      ],
+      "explicacion": "Twice as much data divides by √2, which is close to 1.41: 30 ÷ 1.41 ≈ 21. Reaching 15 would take 200 homes. It's an improvement, and whether it's worth the cost depends on what the number is for."
+    }
+  }
+}

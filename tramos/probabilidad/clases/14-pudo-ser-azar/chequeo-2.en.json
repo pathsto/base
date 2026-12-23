@@ -1,0 +1,28 @@
+{
+  "original": "64d3241d7b45",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. An animal shelter tests two photos of the same dog and draws lots to decide who sees each one. The second photo gets more calls. Someone does the calculation: if the two photos attracted the same interest, a difference at least this large would come up in 3 out of every 100 draws. What can you say with that 3?",
+      "opciones": [
+        "That it's very unlikely, 3 out of every 100, that the two photos attract the same interest",
+        "That with two photos that attract the same interest it would be rare to see a difference like this",
+        "That in 97 out of every 100 draws the second photo would get more calls"
+      ],
+      "explicacion": "The 3 was calculated by assuming that the photos attract the same interest, and it says how rare the result is in that case. The first option reverses the condition: it talks about how likely the assumption is. The third uses the 97 to predict other draws, and the calculation isn't about that. The result does give a reason to doubt that they attract the same interest; what it doesn't give is that percentage."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A hardware store tests two posters with 14 people and gets a p-value of 59 out of every 100. The person at the counter says: “So it's proven that they work equally well”. What are they failing to take into account?",
+      "opciones": [
+        "That with 14 people a real difference can go unnoticed",
+        "That such a high 59 indicates that the cards were badly shuffled",
+        "That 59 out of every 100 means that one of the posters works"
+      ],
+      "explicacion": "A high value says that this result is common when the posters work equally well. It can also be common when one is somewhat better and there are few people. The test doesn't separate the two situations. A 59 isn't a sign of a mistake: it's what comes out when the difference is small for the number of people. And it doesn't measure whether one of them works, either."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Two shops tested the same poster change, each with 50 people. One got a p-value of 4.8 out of every 100 and wrote “it works”. The other got 5.3 and wrote “it doesn't work”. Do the results contradict each other? What would you put instead of those words?",
+      "respuesta_modelo": "They don't contradict each other: 4.8 and 5.3 are almost the same. What separates them is a cutoff chosen by convention. I'd put the difference each one saw, its p-value and that there were 50 people, and I'd say there isn't enough information to claim that it works or that it doesn't.",
+      "explicacion": "A cutoff can be useful for deciding something set in advance, but it doesn't make one result true or its neighbor false. Besides, “it doesn't work” claims something that a higher p-value doesn't show. Answering that it's best to bring in more people is also valid."
+    }
+  }
+}

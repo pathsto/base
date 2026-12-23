@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un refugio de animales prueba dos fotos de la misma perra y sortea quién ve cada una. La segunda foto recibe más llamados. Alguien hace la cuenta: si las dos fotos atrajeran lo mismo, una diferencia así o más grande saldría en 3 de cada 100 sorteos. ¿Qué se puede decir con ese 3?",
+      "opciones": [
+        "Que es muy poco probable, 3 de cada 100, que las dos fotos atraigan lo mismo",
+        "Que con dos fotos que atraen lo mismo sería raro ver una diferencia así",
+        "Que en 97 de cada 100 sorteos la segunda foto recibiría más llamados"
+      ],
+      "correcta": 1,
+      "explicacion": "El 3 se calculó suponiendo que las fotos atraen lo mismo y dice qué tan raro es el resultado en ese caso. La primera opción da vuelta la condición: habla de qué tan probable es la suposición. La tercera usa el 97 para predecir otros sorteos, y la cuenta no habla de eso. El resultado sí da un motivo para dudar de que atraigan lo mismo; lo que no da es ese porcentaje."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una ferretería prueba dos carteles con 14 personas y obtiene un valor p de 59 de cada 100. Quien atiende dice: «Entonces está probado que dan lo mismo». ¿Qué le falta tener en cuenta?",
+      "opciones": [
+        "Que con 14 personas se puede escapar una diferencia real",
+        "Que un 59 tan alto indica que las tarjetas se mezclaron mal",
+        "Que 59 de cada 100 quiere decir que uno de los carteles funciona"
+      ],
+      "correcta": 0,
+      "explicacion": "Un valor alto dice que ese resultado es común cuando los carteles dan lo mismo. También puede ser común cuando uno es algo mejor y hay pocas personas. La prueba no separa las dos situaciones. Un 59 no es señal de error: es lo que sale cuando la diferencia es chica para la cantidad de gente. Y tampoco mide si uno funciona."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos comercios probaron el mismo cambio de cartel, cada uno con 50 personas. A uno le dio un valor p de 4,8 de cada 100 y escribió «funciona». Al otro le dio 5,3 y escribió «no funciona». ¿Los resultados se contradicen? ¿Qué pondrías en lugar de esas palabras?",
+      "respuesta_modelo": "No se contradicen: 4,8 y 5,3 son casi iguales. Los separa un umbral elegido por costumbre. Pondría la diferencia que vio cada uno, su valor p y que fueron 50 personas, y diría que falta información para afirmar que funciona o que no.",
+      "explicacion": "Un umbral puede servir para decidir algo que se fijó de antemano, pero no convierte un resultado en verdadero ni al vecino en falso. Además, «no funciona» afirma algo que un valor p más alto no muestra. También vale contestar que conviene juntar más personas."
+    }
+  ]
+}

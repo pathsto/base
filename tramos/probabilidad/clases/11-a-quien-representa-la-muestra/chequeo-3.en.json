@@ -1,0 +1,28 @@
+{
+  "original": "e3a3c66264c7",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A newspaper asks on its website whether the city center should be closed to cars. 500 people answer and 70% say no. The aim is to know what the whole city thinks. What helps most?",
+      "opciones": [
+        "Leaving the question open on the website until there are 50,000 answers",
+        "Drawing 500 people from everyone in the city and following up so that they answer",
+        "Repeating the question on the website next month and seeing if the result is similar"
+      ],
+      "explicacion": "On the website, the people who answer read that newspaper and feel like giving an opinion. With 50,000 answers or another round, that same group is still answering: the number may be steadier without getting closer to the city. The draw changes who gets the chance to answer. Following up matters, because those who don't answer are missing too. It's the same with the households that sort their waste: the draw with visits is the better choice, and the doubt left is about those who don't open any of the three times."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. In a club with 200 members, 120 play soccer. For a survey about the pitches, 20 names are drawn with well-mixed slips of paper, and 8 who play soccer come up. What's the best thing to do?",
+      "opciones": [
+        "Go ahead with those 20 and report how many play soccer",
+        "Draw again until about 12 come up",
+        "Swap 4 of those drawn for soccer players you know"
+      ],
+      "explicacion": "The most expected number is 12, and 8 or fewer comes up about 5 out of every 100 times: it's uncommon and can happen with a draw done properly. Repeating until you like it, or swapping people by hand, puts someone back in charge of choosing. If having a fixed number of soccer players matters, that's decided beforehand and the draw is made within each group."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A company asks for volunteers to try out a chair. 40 people sign up and a coin decides who uses the new chair and who uses the usual one. What was drawn at random? Do the results represent the whole staff?",
+      "respuesta_modelo": "What was drawn is which chair each person uses. Who to include wasn't drawn: they signed up themselves. It works for comparing the two chairs among those 40, and it doesn't guarantee that they represent the whole staff.",
+      "explicacion": "There are two possible draws and each is useful for something different. The one that chooses who to ask helps you talk about the population. The one that splits people into groups helps you compare them. Maybe it was mostly people with back pain who signed up, and the coin doesn't change that."
+    }
+  }
+}

@@ -27,7 +27,7 @@ Para buscar desde u se llama `buscar(u)`, con nada marcado. Durante la búsqueda
 
 **Afirmación.** En un grafo dirigido con n nodos y m aristas, `buscar(u)` termina, después de a lo sumo n llamadas a `buscar` y a lo sumo m aristas miradas.
 
-**Paso 1. Cada llamada marca un nodo que no estaba marcado.** `buscar` se llama en dos lugares. Uno es el principio, `buscar(u)`, cuando no hay nada marcado. El otro está dentro del lazo, justo después de comprobar que w no está marcado. Entre esa comprobación y la primera línea de `buscar(w)`, que marca w, solo se anota el padre: nada puede marcar w en el medio.
+**Paso 1. Cada llamada marca un nodo que no estaba marcado.** `buscar` se llama en dos lugares. Uno es el principio, `buscar(u)`, cuando no hay nada marcado. El otro está dentro del bucle, justo después de comprobar que w no está marcado. Entre esa comprobación y la primera línea de `buscar(w)`, que marca w, solo se anota el padre: nada puede marcar w en el medio.
 
 **Paso 2. Ningún nodo recibe dos llamadas.** Después de marcar w, la marca no se borra, así que la pregunta «¿w no está marcado?» da falso de ahí en adelante. Por el paso 1, cada llamada se lleva un nodo distinto. Como hay n nodos, hay **a lo sumo n llamadas**.
 

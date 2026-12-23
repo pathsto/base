@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Cinco esperas, en minutos: 4, 30, 5, 6 y 5. ¿Cuánto dan el promedio y la mediana? ¿Cuál usarías para contar cómo es una espera común?",
+      "respuesta_modelo": "El promedio es 10 y la mediana, 5. Para una espera común, la mediana: cuatro de las cinco duraron 6 minutos o menos.",
+      "explicacion": "La mediana es el valor que queda en el medio al ordenar los datos: 4, 5, 5, 6, 30. El 30 sube el promedio y casi no mueve la mediana. Si contestaste 10, fijate que ninguna espera estuvo cerca de ese número. Para calcular el tiempo total sí sirve el promedio."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un ascensor está fuera de servicio 1 de cada 10 días. El del edificio de enfrente, también 1 de cada 10. Alguien calcula que los dos fallan juntos 1 de cada 100 días. ¿Qué está suponiendo? Contá una situación en la que la cuenta quede corta.",
+      "respuesta_modelo": "Supone que son independientes: que uno falle no cambia la probabilidad de que falle el otro. Queda corta si comparten algo, por ejemplo la electricidad de la cuadra: con un corte fallan los dos.",
+      "explicacion": "0,1 × 0,1 = 0,01 usa el mismo 0,1 para el segundo aunque ya sepas que el primero falló. Si fallan por la misma causa, la probabilidad del segundo dado que falló el primero es mayor. Para saber cuánto, hace falta un registro de los dos por día."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un puesto calculó que cada venta deja 15 pesos en promedio. En las primeras 10 ventas del día el promedio fue 2. ¿Está mal el 15? ¿Qué mirarías?",
+      "respuesta_modelo": "Con eso solo no se sabe. Diez ventas son pocas y el promedio puede quedar lejos. Miraría qué resultados son posibles, cuánto se apartan del 15, y juntaría más ventas.",
+      "explicacion": "Si cada venta deja entre 14 y 16, un promedio de 2 es imposible y hay un error. Si algunas dejan 100 y otras pierden 50, un 2 en diez ventas puede ser azar. Para decidir falta un dato: cuánto varía una venta."
+    }
+  ]
+}

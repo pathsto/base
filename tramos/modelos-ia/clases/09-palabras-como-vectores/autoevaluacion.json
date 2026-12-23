@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Las cuentas de `violín` son `[2, 1, 0]`. Las de `viola`, `[3, 1, 0]`. Las de `piano`, `[6, 6, 3]`. Las de `fagot`, `[0, 0, 0]`. Ordená las otras tres según su parecido con `violín`. ¿Qué orden daría el producto solo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "`viola`: 7 / (2,2361 × 3,1623) = 0,99. `piano`: 18 / (2,2361 × 9) = 0,89. `fagot` no entra en el orden: no tiene cuentas en esas columnas. El producto solo daría `piano` 18, `viola` 7 y `fagot` 0: pone primero a `piano`, y a `fagot` le da un lugar que no tiene.",
+      "explicacion": "`viola`: 7 / (2,2361 × 3,1623) = 0,99. `piano`: 18 / (2,2361 × 9) = 0,89. `fagot` no entra en el orden: no tiene cuentas en esas columnas. El producto solo daría `piano` 18, `viola` 7 y `fagot` 0: pone primero a `piano`, y a `fagot` le da un lugar que no tiene. El largo de `piano` es la raíz de 81, 9. Sus cuentas son más altas en todas las columnas, y por eso gana en el producto. Al dividir, queda detrás de `viola`. Poner a `fagot` último con 0 es tratar un dato que falta como una medida."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En una oficina de objetos perdidos, `perdió` y `encontró` tienen un parecido de 0,96, con 300 apariciones cada una. Hay dos propuestas. La primera: que el programa borre por repetido un aviso si solo cambia una de esas palabras por la otra. La segunda: que muestre esos avisos juntos a quien atiende. ¿Para cuál alcanza el 0,96?",
+      "tipo": "opcion",
+      "opciones": [
+        "Para las dos: hay muchas apariciones de cada palabra",
+        "Para ninguna: las dos palabras significan lo contrario",
+        "Para la segunda: ahí el programa solo junta los avisos"
+      ],
+      "correcta": 2,
+      "explicacion": "Para la segunda. Compartir vecinas, como bufandas y paraguas, es justo lo que hace falta para proponer que un aviso se compare con otro. Para borrar uno haría falta que dijeran lo mismo, y dicen lo contrario. Las 300 apariciones hacen más firme la medida del uso, y no la convierten en una medida del significado. Que sean contrarias tampoco vuelve inútil el número: depende de qué se hace con él y de quién controla."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Una sola nota: `la ola sube y la ola baja`. Con ventana 3, armá la fila de `ola` con las columnas `la`, `ola`, `sube`, `y` y `baja`. ¿Qué número cambia con ventana 4 y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con ventana 3: `[3, 0, 2, 2, 1]`, que suma 8. Con ventana 4 cambia solo la columna `ola`, de 0 a 2: las dos `ola` están a cuatro lugares y cada una ve a la otra.",
+      "explicacion": "Con ventana 3: `[3, 0, 2, 2, 1]`, que suma 8. Con ventana 4 cambia solo la columna `ola`, de 0 a 2: las dos `ola` están a cuatro lugares y cada una ve a la otra. La primera `ola` tiene a `la` a la izquierda y a `sube`, `y` y `la` a la derecha: 4. La segunda tiene a `sube`, `y` y `la` a la izquierda y a `baja` a la derecha: 4. Si pusiste 2 en `ola` desde el principio, contaste el propio lugar. Si lo dejaste en 0 con ventana 4, aplicaste de más la regla: se saltea el lugar, no la palabra."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Para `muy` hay dos tablas del mismo texto. La de pares, que cuenta qué palabra vino justo después: `bien` 6, `mal` 2. La de vecinas, con ventana 2: `canta` 5, `bien` 6, `mal` 2, `hoy` 3. Querés la probabilidad de que `bien` sea la próxima después de `muy`. ¿Qué tabla usás, cuánto da y por qué no sirve la otra?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La de pares: 6 / 8 = 0,75. La de vecinas mezcla lo que está antes y después, a uno o dos lugares; dividir 6 por 16 da 0,38 y no responde qué sigue.",
+      "explicacion": "La de pares: 6 / 8 = 0,75. La de vecinas mezcla lo que está antes y después, a uno o dos lugares; dividir 6 por 16 da 0,38 y no responde qué sigue. Las dos tablas salen de contar el mismo texto y contestan preguntas distintas. La de pares guarda el orden: qué vino después. La de vecinas lo pierde, y a cambio sirve para comparar palabras entre sí. El 6 coincide en las dos porque acá `bien` nunca estuvo cerca de `muy` en otro lugar, y eso no pasa siempre."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un equipo tiene 20 pares de palabras que una persona marcó como «se usan igual» o «no». Prueba 12 ventanas, se queda con la que coincide en 19 de los 20 e informa: «Acierta el 95 % con palabras nuevas». ¿Qué está mal y qué harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los 20 pares se usaron para elegir la ventana, así que 19 de 20 puede ser optimista. Mediría la ventana elegida en otros pares, marcados y apartados antes, que no hayan servido para elegir.",
+      "explicacion": "Los 20 pares se usaron para elegir la ventana, así que 19 de 20 puede ser optimista. Mediría la ventana elegida en otros pares, marcados y apartados antes, que no hayan servido para elegir. Entre 12 intentos, alguno puede coincidir por suerte con justo esos 20 pares. Los 20 sirven para comparar ventanas. Para informar qué esperar hacen falta otros, y más de 20 si se puede: con tan pocos, un solo par mueve el resultado 5 puntos. Es el mismo problema que elegir un modelo con las notas con las que después se lo presenta."
+    }
+  ]
+}

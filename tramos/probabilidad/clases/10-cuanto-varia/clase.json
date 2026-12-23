@@ -1,0 +1,143 @@
+{
+  "id": "probabilidad/10",
+  "titulo": "Cuánto varía lo que se repite",
+  "version": "0.1.1",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «7 de cada 10» a 0,7 y multiplicar decimales con una calculadora que tenga raíz cuadrada.",
+    "Calcular un promedio cuando unos resultados se repiten más que otros.",
+    "No hace falta haber usado una hoja de cálculo: se arma paso a paso, y hay una vía en papel."
+  ],
+  "entender": [
+    "Por qué el resultado más frecuente no siempre es el del camino más probable.",
+    "Qué dice un desvío estándar sobre lo habitual, y por qué no es un límite ni un 68 % para todo.",
+    "Por qué una simulación no coincide justo con la cuenta y cuándo la diferencia pide revisar los supuestos."
+  ],
+  "construir": {
+    "que": "Una tabla con las probabilidades de 0 a 4 aciertos en cuatro intentos, su promedio y su desvío, y una hoja que repite el experimento 200 veces.",
+    "comprobar": "Las cinco probabilidades suman 1; si suman menos, te faltan caminos. En la hoja, con probabilidad 1 todas las tandas tienen que dar 4, y con 0, dar 0. Con 0,6 tienen que aparecer también 1, 2 y 3: si solo salen 0 y 4, los cuatro intentos usan el mismo número al azar."
+  },
+  "objetivos": [
+    "Calcular la probabilidad de cada cantidad de aciertos en cuatro intentos contando los caminos de un árbol.",
+    "Decir qué supone esa cuenta y reconocer un caso donde un supuesto no se cumple.",
+    "Calcular un desvío estándar paso a paso y explicarlo con la unidad de los datos.",
+    "Repetir un experimento 200 veces y decidir si la diferencia con lo calculado es común o pide revisar."
+  ],
+  "minutos": 278,
+  "bibliografia": [
+    {
+      "ref": "grinstead-snell",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En §3.2, el árbol de tres intentos (páginas 96 y 97) y la figura 3.5, que se usa en la práctica. La fórmula con combinaciones se puede saltear."
+    },
+    {
+      "ref": "desviacion-tipica",
+      "grupo": "base",
+      "para_que": "Los pasos del desvío estándar con ocho notas, y para qué datos vale la regla del 68 %. Las otras fórmulas se pueden saltear."
+    },
+    {
+      "ref": "tiros-libres",
+      "grupo": "base",
+      "para_que": "En inglés. La tabla 2 compara el primer y el segundo tiro libre en cinco temporadas: el caso real donde la probabilidad no es la misma."
+    },
+    {
+      "ref": "calc-funciones",
+      "grupo": "base",
+      "para_que": "La ayuda oficial de ALEATORIO, SUMA y las demás funciones matemáticas, y cómo dejar fijos los números al azar."
+    },
+    {
+      "ref": "irizarry-variables",
+      "grupo": "profundizar",
+      "para_que": "Solo enlace, con edición en inglés. En §14.6, el atajo para saber cuánto varía una suma de muchos intentos. El código se puede saltear."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cien tandas de tiros libres · 8 min",
+      "texto": "Caso ficticio. Una jugadora emboca 7 de cada 10 tiros libres y tira 100 tandas de cuatro. Sin calcular ni buscar nada, escribí en cuántas de las 100 creés que emboca 0, 1, 2, 3 y 4. Tienen que sumar 100. Después pensá en la fila de 4 aciertos: ¿qué cantidad de tandas te haría sospechar que ya no emboca 7 de cada 10? Guardalo: lo vas a comparar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 7 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Contar los caminos · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cuánto se aparta lo habitual · 10 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Doscientas tandas no calcan la cuenta · 11 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Con tu respuesta en papel · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cuatro llamadas, doscientas veces · 145 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe del vivero · 20 min",
+      "archivo": "error.md",
+      "pista": "Armá la tabla de 0 a 4 brotes antes de leer las frases y fijate que sume 1.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu tabla y lo que varía · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

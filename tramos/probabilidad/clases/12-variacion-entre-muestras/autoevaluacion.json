@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Se quiere estimar cuántos kilómetros por semana recorren las bicicletas públicas de dos ciudades. Una tiene 3.000 bicicletas y la otra, 60.000. El desvío estándar es el mismo y en cada ciudad se sortean 80. ¿En cuál cambia más la media de una muestra a otra?",
+      "opciones": [
+        "En la de 60.000, porque 80 es una parte más chica",
+        "En la de 3.000, porque tiene menos bicicletas",
+        "Cambia casi lo mismo en las dos"
+      ],
+      "correcta": 2,
+      "explicacion": "En la cuenta entran el desvío de los datos y la raíz del tamaño de la muestra, y los dos son iguales. Que 80 sea una parte más chica de 60.000 casi no importa, porque en las dos ciudades es una parte mínima. Importaría si la muestra se llevara buena parte de las bicicletas."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Con 40 lámparas sorteadas, la duración media se estima con un error estándar de 6 horas. ¿Cuántas lámparas en total harían falta para que sea de 2 horas?",
+      "opciones": [
+        "120",
+        "360",
+        "160"
+      ],
+      "correcta": 1,
+      "explicacion": "De 6 a 2 es la tercera parte. Como se divide por la raíz, hace falta una muestra 9 veces más grande, porque √9 = 3: 40 × 9 = 360. Con 120, tres veces más, bajaría a unas 3,5 horas. Con 160, cuatro veces más, a 3."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un club de 4.000 socios tiene dos sorteos sobre minutos de entrenamiento por semana: 400 elegidos entre quienes usan un reloj deportivo y 60 elegidos de la lista completa. Contestaron todos. El club quiere la media de sus socios. La marca del reloj quiere la media de quienes lo usan en el club. ¿Qué muestra le sirve a cada uno?",
+      "opciones": [
+        "Al club, los 60; a la marca, los 400",
+        "A los dos, los 400, porque su media varía menos",
+        "A los dos, los 60, porque salen de la lista completa"
+      ],
+      "correcta": 0,
+      "explicacion": "Una muestra no es buena o mala por sí sola: depende de a quién se quiere conocer. Quienes usan reloj pueden entrenar más que el resto, así que los 400 dan una media firme de otro grupo cuando pregunta el club. Para la marca, ese grupo es justo el que busca. Entre los 60 de la lista hay socios sin reloj, que a la marca no le interesan."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En una carrera se sortean 100 corredores. Su tiempo medio es de 52 minutos y el desvío estándar, de 8. De los 100, 30 tardaron más de 56. Alguien escribe: «El error estándar es 0,8. O sea que casi todos los corredores tardaron entre 50,4 y 53,6 minutos». ¿Qué parte está bien, qué parte está mal y qué dato lo muestra?",
+      "respuesta_modelo": "El error estándar está bien: 8 ÷ √100 = 0,8. Está mal aplicarlo a los corredores: ese número habla de la media. Los tiempos tienen un desvío de 8, y 30 de los 100 tardaron más de 56, así que no pueden estar casi todos entre 50,4 y 53,6.",
+      "explicacion": "La frase calcula bien y después le pone a los corredores la dispersión de la media. Lo que suele alejarse un corredor de la media es 8 minutos, no 0,8, y los 30 que pasaron los 56 lo confirman. Entre 50,4 y 53,6 hay dos errores estándar para cada lado: es un rango razonable para pensar en la **media** de todos los que corrieron, no en cada corredor."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una empresa alquila impresoras. En un año fallan 2 de cada 100, y cada arreglo le cuesta 600 pesos. El gasto por impresora tiene un desvío estándar de 84 pesos. Calculá el gasto esperado por impresora y el error estándar del gasto medio con 100 impresoras y con 400. Después decí qué cambia si las 400 llevan una pieza del mismo lote y nadie sabe si ese lote salió bueno o malo.",
+      "respuesta_modelo": "Gasto esperado: 0,02 × 600 = 12 pesos. Error estándar: 84 ÷ 10 = 8,4 con 100 y 84 ÷ 20 = 4,2 con 400. Con la pieza del mismo lote las fallas no son independientes: si el lote salió malo, fallan muchas juntas. La división por la raíz no vale y el gasto medio puede quedar mucho más lejos de 12. También es correcto decir que, si el lote es malo, el 2 de cada 100 ya no sirve y hay que calcular otro gasto esperado.",
+      "explicacion": "El valor esperado no depende de cuántas impresoras haya. Lo que cambia es qué tan cerca puede quedar el promedio de un año. Eso vale mientras una falla no diga nada de las otras. Si comparten un lote malo pueden romperse muchas juntas: 400 impresoras dejan de protegerte como 400 casos separados y el 4,2 da una tranquilidad falsa."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una fábrica dice en la caja que sus velas duran **en promedio** 40 horas o más. Sortea 36: duran 47 de media, con un desvío estándar de 9, y 8 de las 36 duraron menos de 40. Alguien propone probar 108 velas más. ¿Hace falta para decidir si se deja esa frase? ¿Y si la caja dijera «cada vela dura 40 horas o más»? Justificá con números.",
+      "respuesta_modelo": "Para el promedio no hace falta: el error estándar es 9 ÷ 6 = 1,5 y la media está 7 horas arriba de 40, más de cuatro veces esa distancia. «Cada vela» ya es falsa: 8 de las 36 duraron menos de 40, y con una alcanzaba. Probar más velas no cambia eso.",
+      "explicacion": "Más datos sirven si pueden cambiar la decisión. Con 144 velas el error estándar bajaría a 0,75, y el promedio ya está muy lejos de 40. La segunda frase habla de cada vela. Ahí no sirven la media ni el error estándar: hay que mirar las velas una por una. El desvío de 9 avisa que no duran todas lo mismo, pero solo no prueba que alguna dure menos de 40. Si dudaste de cómo se sortearon las 36, es una buena pregunta: la cuenta del promedio supone que fue al azar."
+    }
+  ]
+}

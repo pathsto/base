@@ -1,0 +1,43 @@
+{
+  "original": "73fba6b76c0b",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A pottery workshop draws lots to split 6 pieces between two glazes, 3 and 3. With the first, all 3 crack; with the second, none. There are 20 ways of splitting the 6 pieces into two groups of 3, counting which group gets each glaze. What is the p-value, if no side was chosen beforehand? What do you say to someone who wants to throw away the first glaze?",
+      "respuesta_modelo": "2 out of 20, 10%: one split puts the 3 cracked pieces with the first glaze and another puts them with the second. It's the largest difference possible and even so it comes up in 1 out of every 10 draws if the glaze changes nothing. I'd say there's a reason to be suspicious, and to test more pieces before claiming it.",
+      "explicacion": "With 6 pieces, 3 and 3, no result can give less than 10%. It isn't a fault in the glaze or in the calculation: there are very few possible splits. If you got 1 out of 20, you counted only one side. Not using it any more just in case can also be defended, if you say it's a precaution and not because it's proven."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. In a test with 20 people per poster, the red one beat the blue one by 7. Someone sets up a spreadsheet with 1,000 shuffles, and almost all the differences end up between 1 and 13 in favor of the red one, around 7. What do you conclude?",
+      "opciones": [
+        "The red one works, because it wins in almost every shuffle",
+        "The spreadsheet isn't shuffling the two groups together",
+        "It needs more shuffles: with more, the average would get closer to 0"
+      ],
+      "explicacion": "Shuffling erases the relationship between poster and answer, so the differences have to fall on both sides of 0. If they hover around 7, each answer is still with its poster. That happens, for example, if the spreadsheet draws within each group and puts each card back. That's useful for another question, how much the difference can vary, and not for seeing what chance gives when the poster changes nothing. More rounds would repeat the same mistake. And the red one “winning” there adds nothing: it's the original result again."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. An online store draws lots to split 20,000 visits between two button colors, 10,000 and 10,000. With green, 5,100 buy; with gray, 4,900. The p-value is less than 1 out of every 100. Changing all the buttons is expensive. Which report is correct?",
+      "opciones": [
+        "The difference is hard to explain by the draw alone, and it's 2 purchases out of every 100 visits",
+        "The difference is large: a p-value that small only appears with important changes",
+        "The difference doesn't count: 51% and 49% are almost the same, so it has to be chance"
+      ],
+      "explicacion": "They're two separate questions: whether chance alone explains it easily and whether it's large. With many visits, a small difference can give a very low p-value. Its being small doesn't make it chance, either. Whether 2 more purchases out of every 100 visits pay for the change is decided by the cost calculation."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. An app that helps people stop being late offers an optional reminder. Of 50 people who turned it on, 35 arrived on time; of 50 who didn't, 22. The p-value is 1.5 out of every 100. The company says: “The reminder works”. What other explanation still stands? How would you test it?",
+      "respuesta_modelo": "Those who turned it on chose to: they may be people who already made more of an effort to arrive on time. I'd test it by drawing lots for who is offered the reminder or has it turned on, and comparing the two groups.",
+      "explicacion": "The p-value says that a random deal rarely gives a difference like this. But nobody dealt at random here: each person chose. The number doesn't distinguish between a reminder that helps and two groups that were already different before turning it on. Both things can be true at once."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An agency tested 1,000 poster changes, each with a draw. In reality, 100 changed something and 900 changed nothing. Of the 100, 60 gave a p-value of 5% or less. Of the 900, so did 45. The agency presents only the ones that gave 5% or less. In what share of those does the poster change nothing? Why isn't it 5%?",
+      "respuesta_modelo": "It presents 60 + 45 = 105, and in 45 the poster changes nothing: 45 out of 105, about 43%. The 5% is counted among the 900 that change nothing; the 43%, among the 105 presented.",
+      "explicacion": "It's the same calculation as for an alarm with many false alerts: what matters is how many cases of each type there are before testing. P(5% or less | changes nothing) is 45 out of 900. P(changes nothing | 5% or less) is 45 out of 105. That's why a small p-value isn't the probability that it was chance. The 43% depends on the numbers in the case: with a different number of useful posters it would be another."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A veterinary clinic drew lots to split 16 clients between two appointment reminders, 8 and 8. With the first, 6 came; with the second, 3. The p-value, in both directions, is 31 out of every 100. Write three or four sentences for the owner, who doesn't know statistics: what happened, what the 31 means, what can't be claimed and what you'd do.",
+      "respuesta_modelo": "With the first reminder 6 out of 8 came and with the second, 3 out of 8. If both worked equally well, the draw alone would give a difference at least this large about 31 out of every 100 times. With 16 clients we can't say that the first is better, or that they work equally well. I'd use the first for now and keep drawing lots for the next appointments.",
+      "explicacion": "Check four things: that the numbers from the test are there, that the 31 appears with its condition, that you don't say either “it works” or “they're the same” and that the decision has a reason. Using either one while testing is also valid. If you wrote “31% that it's a coincidence”, the condition is missing: the calculation assumes that they work equally well."
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una colecta recibió siete aportes, en pesos: 20, 10, 600, 15, 25, 10, 20. Quien la organiza quiere (a) poner en el próximo pedido cuánto da una persona del medio del grupo y (b) estimar cuánto entraría con 50 aportes parecidos. ¿Qué resumen usás en cada caso y cuánto da? ¿Qué aclararías en (b)?",
+      "respuesta_modelo": "(a) La mediana: 10, 10, 15, 20, 20, 25, 600, y el cuarto es 20 pesos. (b) La media: 700 ÷ 7 = 100, y 50 × 100 = 5.000 pesos. Aclararía que casi todo sale de un solo aporte de 600: si no se repite en esa proporción, el total sería mucho menor.",
+      "explicacion": "Sin el de 600, los otros seis suman 100 y su media es de unos 17 pesos: 50 aportes así darían unos 830. La media es el resumen que corresponde para un total, pero con siete datos depende muchísimo de uno. Usar la mediana en (b) daría 1.000 y no arregla el problema: también supone algo sobre los aportes grandes, y sin decirlo."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una columna tiene las notas de 10 estudiantes. Una celda está vacía, porque esa persona faltó y va a rendir otro día. La hoja da una media de 7. Alguien escribe un 0 en esa celda. ¿Qué media aparece?",
+      "opciones": [
+        "3,5",
+        "6,3",
+        "7"
+      ],
+      "correcta": 1,
+      "explicacion": "El 7 salía de 9 notas, que suman 63. Con el 0 son 10 notas: 63 ÷ 10 = 6,3. Da 7 si pensás que el 0 no cuenta, y 3,5 si promediás 7 y 0 como si pesaran lo mismo. Además, el 0 dice algo falso: esa persona no sacó un cero, todavía no rindió."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una ferretería resume 40 envíos: Q1 de 2 días, mediana de 3, Q3 de 6 y media de 5. Quiere escribir: «cerca de la mitad de los pedidos llega en ___ días o menos». ¿Qué número va?",
+      "opciones": [
+        "3",
+        "4",
+        "5"
+      ],
+      "correcta": 0,
+      "explicacion": "Es lo que dice la mediana. El 5 es la media: está más arriba porque algunos envíos tardaron mucho, y no dice cuántos llegaron antes. El 4 es el rango intercuartil, 6 − 2, que mide cuánto varían los del medio. Con «cerca de tres de cada cuatro», el número sería 6."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos líneas de colectivo hacen el mismo recorrido. En 60 viajes de cada una, calculados con la misma regla: la línea A tuvo mediana de 20 minutos y cuartiles de 18 y 22; la línea B, mediana de 17 y cuartiles de 10 y 35. Tenés 25 minutos para llegar a una entrevista. ¿Cuál tomás y por qué? ¿Para quién podría ser mejor la otra?",
+      "respuesta_modelo": "La A: unos tres de cada cuatro viajes tardaron 22 minutos o menos. En la B, cerca de uno de cada cuatro tardó 35 o más. La B puede ser mejor para alguien que no tiene horario y prefiere que la mitad de sus viajes dure 17 o menos.",
+      "explicacion": "Mirar solo la mediana lleva a la B. Lo que decide es cuánto varía: el rango intercuartil de la A es 4 y el de la B, 25. Con la A tampoco hay garantía, porque el cuarto más lento puede pasar los 25 minutos y estos números no dicen cuánto. Tampoco dicen cuál tarda menos en promedio."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 100 hogares, 90 no gastaron nada en arreglar la caldera este año y 10 gastaron 300 pesos cada uno. Un informe dice: «El gasto del medio es 0, así que cualquier seguro es tirar la plata». El seguro paga todo el arreglo y cuesta 24. ¿Qué le contestás?",
+      "respuesta_modelo": "La mediana es 0 y está bien calculada, pero no ve los arreglos poco frecuentes. El gasto promedio es 10 × 300 ÷ 100 = 30 pesos por hogar, más que los 24 del seguro. Si el año próximo se parece a este, comprarlo cuesta menos en promedio y además evita un gasto de 300.",
+      "explicacion": "Es un valor esperado: 0,10 × 300 = 30. La mediana sería 0 aunque el arreglo costara 30.000, así que no sirve para decidir sobre algo caro y poco común. Quien puede pagar 300 sin problemas y cree que su caldera falla menos puede no comprarlo; lo que no se sostiene es la razón del informe."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En 15 lecturas del consumo diario de agua de una casa, una es diez veces mayor que las otras. Antes de elegir un resumen, ¿qué hacés con ese valor?",
+      "opciones": [
+        "Lo borro: con un valor así, la media no describe ningún día",
+        "Lo dejo sin mencionarlo: la mediana casi no va a cambiar",
+        "Averiguo qué pasó ese día y digo qué hice con el dato"
+      ],
+      "correcta": 2,
+      "explicacion": "Puede ser un error de lectura o una pérdida de agua de verdad, y en ese caso es el dato más importante de los 15. Borrarlo sin averiguar puede esconderla. Usar la mediana y callarlo, también: el resumen queda prolijo y quien lo lee no se entera. Si no se puede averiguar, conviene mostrar el resultado con ese valor y sin él."
+    }
+  ]
+}

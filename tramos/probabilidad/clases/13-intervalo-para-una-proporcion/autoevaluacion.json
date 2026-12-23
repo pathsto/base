@@ -1,0 +1,61 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En 2024, un hospital de juguetes revisó todos sus arreglos y el 25 % volvió a romperse. En 2025 cambió el pegamento, sorteó 400 arreglos y se rompieron de nuevo 72: 18 %, con un intervalo del 95 % de 14 % a 22 %. ¿Qué conclusión se sostiene?",
+      "opciones": [
+        "El pegamento nuevo bajó las roturas",
+        "Los datos apuntan a una baja, sin decir por qué",
+        "No se puede comparar una muestra con un año entero"
+      ],
+      "correcta": 1,
+      "explicacion": "El 25 % queda fuera del intervalo, así que cuesta sostener que en 2025 siguió igual, aunque cerca de 5 de cada 100 intervalos no contienen el valor real. El intervalo no dice la causa: también pudieron llegar juguetes más simples o cambiar quien arregla. La comparación es válida porque los 400 salieron por sorteo y el intervalo ya tiene en cuenta que son una muestra."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un proveedor promete que falla menos de 1 de cada 100 baterías. Comprás miles, sorteás 150, las probás y no falla ninguna. ¿Con eso queda mostrada la promesa? ¿Cuántas habría que probar, sin ninguna falla, para que el tope bajara a 1 de cada 100?",
+      "respuesta_modelo": "No: con 150 sin fallas, el tope es 3 ÷ 150 = 2 %. Harían falta 300, porque 3 ÷ 300 = 1 %.",
+      "explicacion": "El resultado es compatible con la promesa y también con que falle, por ejemplo, el 1,5 %. No la desmiente. Para la segunda parte se da vuelta la regla: 3 dividido por qué número da 0,01. Si en esas 300 aparece una falla, la regla del tres ya no se puede usar."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos encuestas preguntan si la gente de una ciudad quiere más ciclovías. La primera sorteó 90 personas y contestaron todas: 21 % a 40 %. La segunda la publicó un grupo de ciclistas en su página y contestaron 2000: 68 % a 72 %. Los dos son intervalos del 95 % por bootstrap. ¿Cuál usarías para hablar de la ciudad?",
+      "opciones": [
+        "La primera, aunque su intervalo sea ancho",
+        "La segunda, porque tiene muchos más datos",
+        "El promedio de las dos, para compensar"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda habla con mucha precisión de quienes entraron a esa página y quisieron contestar. Su intervalo angosto no avisa que falta el resto de la ciudad. La primera dice menos, pero habla de lo que se pregunta. Promediar mezcla una respuesta sobre la ciudad con otra sobre ciclistas, y el resultado no es de nadie."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 60 turnos sorteados en una peluquería, 15 se cancelaron. Alguien hizo solo 200 remuestras y las ordenó. Las más bajas dieron 6, 7, 8, 8, 8, 8, 9 y 9 cancelados. Las más altas, de mayor a menor, 26, 25, 23, 23, 22, 22, 22, 22 y 21. ¿Cuántas sacás de cada punta y qué intervalo del 95 % queda?",
+      "respuesta_modelo": "5 de cada punta. Queda de 8 a 22 cancelados en 60: del 13 % al 37 %.",
+      "explicacion": "El 2,5 % de 200 es 5, no 25. Abajo salen 6, 7, 8, 8 y 8, y la primera que queda da 8. Arriba salen 26, 25, 23, 23 y 22, y la última que queda da 22. 8 ÷ 60 = 13,3 % y 22 ÷ 60 = 36,7 %. Si contestaste «de 8 a 22 %», te faltó dividir por los 60 turnos."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un local empieza a alquilar carpas. En los primeros 100 alquileres no se arruinó ninguna. Reponer una cuesta 200 pesos y espera 1000 alquileres el año que viene. ¿Alcanza con apartar 0 pesos? ¿Qué monto pondrías si querés ser prudente, y qué supone?",
+      "respuesta_modelo": "No alcanza. El tope es 3 ÷ 100 = 3 %: hasta unas 30 carpas de 1000, que son 6000 pesos. Supone alquileres independientes y parecidos a los 100 primeros.",
+      "explicacion": "Si se arruinara el 3 %, el gasto esperado sería 0,03 × 200 = 6 pesos por alquiler, 6000 en 1000. No es lo que se va a gastar: es el gasto promedio con el porcentaje más alto que los datos dejan en pie, y un año puede traer algunas más. Si los 100 primeros alquileres fueron todos en verano, en invierno puede cambiar, y la cuenta no lo ve. Por eso también vale apartar algo más que 6000, si decís que es un margen y no el resultado de la cuenta."
+    },
+    {
+      "id": "final-6",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Durante cinco años, una fábrica sortea piezas todos los meses y publica un intervalo del 95 % del porcentaje de piezas falladas de ese mes. Son 60 intervalos, hechos con muestras grandes y sin errores de cuenta. ¿Qué esperás?",
+      "opciones": [
+        "Que los 60 contengan el valor de su mes, porque están bien hechos",
+        "Que unos 3 no lo contengan, y que sean los más anchos",
+        "Que unos 3 no lo contengan, sin poder decir cuáles"
+      ],
+      "correcta": 2,
+      "explicacion": "El 5 % de 60 es 3. Puede haber alguno más o alguno menos. Fallan porque el sorteo trajo una muestra poco parecida al mes, no por un error, y mirando el intervalo no se nota. Ser ancho tampoco lo delata. Para saber cuáles fallaron habría que revisar todas las piezas de cada mes."
+    }
+  ]
+}

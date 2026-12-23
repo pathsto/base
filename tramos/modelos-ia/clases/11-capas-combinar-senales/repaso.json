@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un bar ofrece un postre a quien pide café o té. Después cambia la regla: un postre a quien pide uno de los dos, pero no los dos. Lucía pide café y té. ¿Le toca postre con la primera regla? ¿Y con la segunda? ¿Con qué otros pedidos dan distinto las dos reglas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con la primera sí: en lógica, «o» incluye el caso de los dos. Con la segunda no. No hay otro pedido que las distinga: con uno solo dan postre las dos, y con ninguno, ninguna.",
+      "explicacion": "Con la primera sí: en lógica, «o» incluye el caso de los dos. Con la segunda no. No hay otro pedido que las distinga: con uno solo dan postre las dos, y con ninguno, ninguna. El error más probable es leer «o» como «uno y no el otro», que es otra tabla. Para ver en qué se separan dos reglas, recorré las cuatro filas. Hoy vas a armar las dos tablas con números."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Este programa suma lo que cuesta un pedido.\n\n```python\ncantidades = [2, 0, 1]\nprecios = [5, 9, 4]\ntotal = 0\nfor i in range(len(precios)):\n    total = total + cantidades[i] * precios[i]\nprint(total)\n```\n\n¿Qué sale? Si el 9 pasa a ser 90, ¿qué sale?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale 14 las dos veces: 2 × 5 + 0 × 9 + 1 × 4. El segundo precio se multiplica por 0, así que cambiarlo no mueve el total.",
+      "explicacion": "Sale 14 las dos veces: 2 × 5 + 0 × 9 + 1 × 4. El segundo precio se multiplica por 0, así que cambiarlo no mueve el total. El error más probable es sumar los precios sin mirar las cantidades. `i` recorre las posiciones 0, 1 y 2, y en cada vuelta se multiplican los dos números que están en esa posición. Un número multiplicado por 0 no influye, por grande que sea."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un modelo se ajusta con empujones: prueba un número un poco más alto y un poco más bajo, mide el error promedio y se queda con lo que lo baja. Con un número, las tres medidas dan igual: 0.80, 0.80 y 0.80. ¿Qué hace el programa? ¿Quiere decir que ese número no influye en nada?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo deja como está, porque ninguna prueba baja el error. No quiere decir que no influya: con un empujón más grande, el error podría cambiar.",
+      "explicacion": "Lo deja como está, porque ninguna prueba baja el error. No quiere decir que no influya: con un empujón más grande, el error podría cambiar. El error más probable es concluir que el número sobra. Solo se probó muy cerca. Para saber más, se prueba con un paso más grande. Hoy vas a ver una pieza en la que un cambio chico muchas veces no mueve nada."
+    }
+  ]
+}

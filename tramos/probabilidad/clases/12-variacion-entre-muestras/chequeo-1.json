@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un gimnasio sortea 25 socios, calcula la edad media y lo repite 500 veces. Compará las 500 medias con las edades de los socios. ¿Qué esperás?",
+      "opciones": [
+        "Las medias están más dispersas, porque hay 500",
+        "Las medias están más juntas que las edades",
+        "Las dos se dispersan igual, porque son los mismos socios"
+      ],
+      "correcta": 1,
+      "explicacion": "Una edad suelta puede ser 18 o 75. Para que la media de 25 dé 75, los 25 sorteados tendrían que tener cerca de esa edad. Que haya 500 medias no las separa: muestra mejor la forma que tienen. Y que salgan de los mismos socios les da el mismo centro, no la misma dispersión."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Una bolsa tiene dos papelitos: 0 y 20. Sacás uno, lo devolvés y sacás otro. Escribí las cuatro muestras posibles con sus medias. ¿En cuántas la media es igual a la de la bolsa?",
+      "respuesta_modelo": "0 y 0: media 0. 0 y 20: media 10. 20 y 0: media 10. 20 y 20: media 20. En dos de las cuatro la media es 10, igual que la de la bolsa.",
+      "explicacion": "Hay que contar 0 y 20 por un lado y 20 y 0 por otro: son dos maneras distintas de sacar. Si contaste tres muestras, las tomaste como igual de probables y no lo son. Los datos están siempre a 10 de la media de la bolsa; las medias, la mitad de las veces."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En una fábrica de tornillos, dos personas sortean 5 tornillos cada una del mismo cajón, los devuelven y calculan el largo medio. A una le da 40,2 milímetros y a la otra, 40,9. ¿Qué se puede decir con eso solo?",
+      "opciones": [
+        "Que las dos medias pueden ser correctas y distintas",
+        "Que una de las dos midió mal los tornillos",
+        "Que el largo medio del cajón es 40,55 milímetros"
+      ],
+      "correcta": 0,
+      "explicacion": "Dos muestras al azar del mismo cajón casi nunca dan la misma media. La diferencia no alcanza para acusar a nadie, y tampoco para descartar un error: habría que saber cuánto suelen cambiar las medias de 5 tornillos. El promedio de las dos es una estimación mejor que cada una, pero no tiene por qué ser el largo medio del cajón."
+    }
+  ]
+}

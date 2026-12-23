@@ -1,5 +1,5 @@
 {
-  "original": "a96ea7616591",
+  "original": "1115da07a028",
   "preguntas": {
     "final-1": {
       "enunciado": "A fictional case. In the graph of a test lab, each arrow u → z means “from u a connection to z can be opened.” The rules are: login → api, api → db, api → cache, cache → api, db → backup and informes → db; the machine archivo has no rules. That's 7 nodes and 6 edges. With lists and with a matrix, how much does the search from login cost?",
