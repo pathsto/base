@@ -1,5 +1,5 @@
 ---
-original: dbcd024e9e14
+original: a23feb5098ec
 ---
 # What the limits decide
 
@@ -12,9 +12,9 @@ I would correct **B, E, F and I**. The network as described gives this, with the
 | 1 | 0 | 1 | 0 | −2 | 0 |
 | 1 | 1 | 1 | 1 | 0 | 1 |
 
-**A is correct.** In the two middle rows, P adds up to 2 and switches on. Q adds up to 1 or 2 and stays off.
+**A is correct.** In rows 0, 1 and 1, 0, P adds up to 2 and switches on. Q adds up to 1 or 2 and stays off.
 
-**B is false.** The sums of P are 0, 2, 2 and 4. With limit 2, the 2 no longer passes, and P switches on only with both. In the middle rows the output receives 0 and 0, and adds up to 0, which is greater than −1. **Smallest test:** row 0, 1. I would sign: “With limit 2 in P, the output switches on in all four rows”.
+**B is false.** The sums of P are 0, 2, 2 and 4. With limit 2, the 2 no longer passes, and P switches on only with both. In rows 0, 1 and 1, 0 the output receives 0 and 0, and adds up to 0, which is greater than −1. **Smallest test:** row 0, 1. I would sign: “With limit 2 in P, the output switches on in all four rows”.
 
 **C is correct.** With A alone, Q adds up to 3 and passes. The output receives 1 and 1: it adds up to 0 and switches on. With both, Q was already on. In the other rows A is 0.
 
@@ -32,6 +32,6 @@ I would correct **B, E, F and I**. The network as described gives this, with the
 
 ## What to look at
 
-B and I look at whether a number goes up, goes down or changes sign, and do not redo the sum against the limit. F assumes that every limit is 0 or more. E reaches something true with a reason that is not enough. G also says that nothing changes, but there the calculations back it.
+B and I are found by redoing the sum against the limit: seeing that a number goes up or down, or looking at its sign, is not enough. F assumes that every limit is 0 or more. E reaches something true with a reason that is not enough. G also says that nothing changes, and gives a reason, but there the calculations back it.
 
 The network and the notes are our own.

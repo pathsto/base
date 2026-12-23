@@ -1,11 +1,11 @@
 ---
-original: d16ae0965d75
+original: bb3aec799626
 ---
 # From one unit to two layers
 
 **Help allowed: documentation.** The three readings and the [Python documentation](https://docs.python.org/3.14/). Predictions are done without help. The cases are fictional.
 
-**What you need.** Paper and Python 3 on your machine, with no libraries to install. You will use a single file, `layers.py`. Run it from the terminal, in that folder: `python3 layers.py`, or `py layers.py` on Windows. **If you cannot use Python,** still do parts 1, 2, 4 and 5 on paper. In part 3, write the predictions and compare them with the output in the solution. Note that you did not run it.
+**What you need.** Paper and Python 3 on your machine, with no libraries to install. You will use a single file, `layers.py`. Run it from the terminal, in that folder: `python3 layers.py`, or `py layers.py` on Windows. **If you cannot use Python,** still do parts 1, 2, 4 and 5 on paper. In part 3, write the predictions and, after saving the practice, compare them with the output in the solution. Note that you did not run it.
 
 **The rule does not change:** a unit switches on if the sum is **greater** than the limit. Use whole numbers.
 
@@ -91,7 +91,7 @@ Write the predictions before running it.
 3. Change `-3, 3` to `0, 3` in the last line. Which table now gives 0? Does that mean a unit cannot do it?
 4. Two tables give 0 in both runs. What do you know from the program and what do you know from the conditions?
 
-**If you get `NameError: name '____' is not defined`,** one part is still missing. **With `-3, 3`, “A and B” has to give 10.** If it gives another number, check that the first part calls `unit` with `case`, `weights` and `limit`. **If it does not work after ten minutes,** open the two complete lines in the solution, mark which one you were missing and carry on.
+**If you get `NameError: name '____' is not defined`,** one part is still missing. **If you get `NameError: name 'weights' is not defined`,** look at the second part: inside `count` the weights are called `a` and `b`, and `table` expects them together in a list. If Python suggests another name, do not use it. **With `-3, 3`, “A and B” has to give 10.** If it gives another number, check that the first part calls `unit` with `case`, `weights` and `limit`. **If it does not work after ten minutes,** note which blank you were missing, delete from `layers.py` what you added in this part and go on to part 4. When you save the practice, compare with the two lines in the solution.
 
 **To pick up again:** save both outputs. **This is a good place to stop.**
 
@@ -117,7 +117,7 @@ for case in cases:
 3. The weight of B in P goes from 1 to −1.
 4. The weight of B in Q goes from 1 to 2.
 
-In which one did the middle change in more rows than the output? Why did not all of it get through?
+In which one did the middle change in more rows than the output? Why didn’t the whole change get through?
 
 **Another solution (15 min).** Build another two-layer network that does “one or the other, but not both”. At least one unit in the middle has to produce a table different from “at least one” and from “both”. Do the table by hand and check it with the program.
 

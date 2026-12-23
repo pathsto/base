@@ -1,19 +1,19 @@
 {
-  "original": "e606d4c4ac50",
+  "original": "3b9fb9e94df0",
   "preguntas": {
     "c2-1": {
-      "enunciado": "Fictional case. A device controls a light with two switches. Each switch has a fixed number. The device adds up the numbers of the switches that are up and turns the light on if the total is greater than a limit. The request is for the light to be on when a single switch is up, whichever it is, and off when both are up or both are down. Can the numbers and the limit be chosen?",
+      "enunciado": "Fictional case. A device controls a light with two switches. Each switch has a fixed number. The device adds up the numbers of the switches that are up and turns the light on if the total is greater than a limit. If none is up, the total is 0. The request is for the light to be on when both switches are down, and off in the other three cases. Can the numbers and the limit be chosen?",
       "opciones": [
-        "Yes, if one of the two switches has a negative number",
-        "No, not with any numbers or any limit",
-        "Yes, if the limit falls between the number of one switch and the sum of both"
+        "Yes, with a negative number on each switch and a negative limit",
+        "No, because with both down the total is 0 and that is not enough to turn it on",
+        "Yes, with a positive number on each switch and a negative limit"
       ],
-      "explicacion": "No, not with any numbers or any limit. With both down the total is 0 and the light is off, so the limit is 0 or more. Each switch alone has to pass it, so both numbers are positive. Together they add up to more than each one, and they pass it too. If one switch has a negative number, that switch alone does not turn the light on. A limit between the number of one and the sum of both meets another request: turning on only with both up."
+      "explicacion": "Yes, with a negative number on each switch and a negative limit. With both down the total is 0 and the light has to turn on, so the limit is less than 0. Each switch alone has to stay at the limit or below it, so their numbers are negative too. For example, −1 and −1, with limit −1: the totals are 0, −1, −1 and −2, and only 0 is greater than −1. The most likely mistake is believing that a total of 0 cannot turn anything on: it depends on the limit. With positive numbers and a negative limit, the light is always on."
     },
     "c2-2": {
       "enunciado": "Go back to the blanks in the reading. “One or the other, but not both” needs 0 ≤ L, b > L, a > L and a + b ≤ L. Write the complete reason why the four cannot hold together. At which step do you use the fact that row 0, 0 gives 0?",
-      "respuesta_modelo": "a is greater than L and L is 0 or more, so a is positive. Then a + b is greater than b. Since b was already greater than L, a + b is greater than L too. The fourth asks for it to be less than or equal. Row 0, 0 is used at the beginning: it gives 0 ≤ L, and that is why a is positive.",
-      "explicacion": "a is greater than L and L is 0 or more, so a is positive. Then a + b is greater than b. Since b was already greater than L, a + b is greater than L too. The fourth asks for it to be less than or equal. Row 0, 0 is used at the beginning: it gives 0 ≤ L, and that is why a is positive. The most likely mistake is showing that 1 and 1 fail, or a few more numbers. That rules out those numbers. The reason does not choose any, and so it rules them all out. Without row 0, 0 there is no contradiction: with a = −1, b = −1 and L = −2, the other three hold."
+      "respuesta_modelo": "a is greater than L and L is 0 or more, so a is positive. Then a + b is greater than b. Since b was already greater than L, a + b is greater than L too. The fourth asks for it to be less than or equal. Row 0, 0 is used at the beginning: it gives 0 ≤ L, and that is why a is positive. It is also valid to add conditions: the second and the third give a + b > 2L, and the first and the fourth, a + b ≤ 2L. There, row 0, 0 is used in the second sum.",
+      "explicacion": "a is greater than L and L is 0 or more, so a is positive. Then a + b is greater than b. Since b was already greater than L, a + b is greater than L too. The fourth asks for it to be less than or equal. Row 0, 0 is used at the beginning: it gives 0 ≤ L, and that is why a is positive. It is also valid to add conditions: the second and the third give a + b > 2L, and the first and the fourth, a + b ≤ 2L. There, row 0, 0 is used in the second sum. The most likely mistake is showing that 1 and 1 fail, or a few more numbers. That rules out those numbers. The reason does not choose any, and so it rules them all out. Without row 0, 0 there is no contradiction: with a = −1, b = −1 and L = −2, the other three hold."
     },
     "c2-3": {
       "enunciado": "The weights are already chosen: a = 2 and b = 5. Which whole-number limits do “A or B”? And which ones do “A and B”? Write the conditions first.",

@@ -1,5 +1,5 @@
 ---
-original: 024c1e56e7a4
+original: 8ea4b7bdc1f6
 ---
 # Two layers
 
@@ -21,7 +21,7 @@ A **layer** is a group of units that receive the same inputs. Here there are two
 | 1 | 0 | 1 | 0 | 1 − 0 = 1 | 1 |
 | 1 | 1 | 1 | 1 | 1 − 1 = 0 | 0 |
 
-The output unit follows the same rule as the others. What changed is what it receives: the two rows in the middle reach it looking the same, as 1 and 0. For this unit the request is “P and not Q”, which a single unit can do.
+The output unit follows the same rule as the others. What changed is what it receives: rows 0, 1 and 1, 0 reach it looking the same, as 1 and 0. For this unit the request is “P and not Q”, which a single unit can do.
 
 There are other ways to share the work between the two layers. In the practice you will build one.
 
@@ -47,7 +47,7 @@ Go back to the original network. The weight of B in P goes from 1 to 0. Which ro
 
 In this class you choose the weights. In a model they are adjusted during training, with small nudges that lower the error. With a limit, a small nudge often does not move the output, and you cannot tell whether it helped. That is why the units in models use a curve, or a cut that turns negatives into 0, instead of a limit: that way they can be adjusted little by little.
 
-They do not receive signals with names either, such as “*not* appears”. They receive lists of numbers, and nobody assigns them in advance a task such as “at least one”.
+The units in a language model do not usually receive signals with names either, such as “*not* appears”. They receive lists of numbers, and nobody assigns them in advance a task such as “at least one”.
 
 ## Takeaways
 
@@ -56,4 +56,4 @@ They do not receive signals with names either, such as “*not* appears”. They
 - No single unit does “one or the other, but not both” with those two inputs: its four conditions contradict each other.
 - Two layers with a limit in the middle can do it, and in more than one way.
 
-> **Source:** the two-layer network, the role of what goes between the layers and the curves adapt [Dive into Deep Learning, §4.1.2 and §4.1.4](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, units with a limit instead of a cut, and our own examples. The link between the curve and the adjustment also relies on [Speech and Language Processing, §6.1](https://web.stanford.edu/~jurafsky/slp3/). Link only.
+> **Source:** the two-layer network, the role of what goes between the layers and the curves adapt [Dive into Deep Learning, §4.1.2 and §4.1.4](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, units with a limit instead of a cut, and our own examples. The link between the curve and the adjustment, and the fact that weights are learned, also rely on [Speech and Language Processing, introduction to chapter 6, §6.1 and §6.2](https://web.stanford.edu/~jurafsky/slp3/). Link only.

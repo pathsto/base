@@ -2,7 +2,7 @@
 
 **Ayuda permitida: documentación.** Las tres lecturas y la [documentación de Python](https://docs.python.org/es/3.14/). Las predicciones van sin ayuda. Los casos son ficticios.
 
-**Qué necesitás.** Papel y Python 3 en tu máquina, sin instalar bibliotecas. Vas a usar un solo archivo, `capas.py`. Correlo desde la terminal, parado en esa carpeta: `python3 capas.py`, o `py capas.py` en Windows. **Si no podés usar Python,** hacé igual las partes 1, 2, 4 y 5 en papel. En la 3, escribí las predicciones y compará con las salidas de la solución. Anotá que no lo corriste.
+**Qué necesitás.** Papel y Python 3 en tu máquina, sin instalar bibliotecas. Vas a usar un solo archivo, `capas.py`. Correlo desde la terminal, parado en esa carpeta: `python3 capas.py`, o `py capas.py` en Windows. **Si no podés usar Python,** hacé igual las partes 1, 2, 4 y 5 en papel. En la 3, escribí las predicciones y, después de guardar la práctica, compará con las salidas de la solución. Anotá que no lo corriste.
 
 **La regla no cambia:** una unidad se enciende si la suma es **mayor** que el límite. Usá números enteros.
 
@@ -88,7 +88,7 @@ Escribí las predicciones antes de correr.
 3. Cambiá `-3, 3` por `0, 3` en la última línea. ¿Qué tabla pasa a dar 0? ¿Quiere decir que una unidad no puede hacerla?
 4. Dos tablas dan 0 en las dos corridas. ¿Qué sabés por el programa y qué sabés por las condiciones?
 
-**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Con `-3, 3`, «A y B» tiene que dar 10.** Si da otro número, revisá que la primera parte llame a `unidad` con `caso`, `pesos` y `limite`. **Si a los diez minutos no te sale,** abrí las dos líneas completas en la solución, marcá cuál te faltaba y seguí.
+**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si sale `NameError: name 'pesos' is not defined`,** mirá la segunda parte: adentro de `contar` los pesos se llaman `a` y `b`, y `tabla` los espera juntos en una lista. Si Python te sugiere otro nombre, no lo uses. **Con `-3, 3`, «A y B» tiene que dar 10.** Si da otro número, revisá que la primera parte llame a `unidad` con `caso`, `pesos` y `limite`. **Si a los diez minutos no te sale,** anotá qué hueco te faltó, borrá de `capas.py` lo que agregaste en esta parte y seguí con la 4. Cuando guardes la práctica, compará con las dos líneas de la solución.
 
 **Para retomar:** guardá las dos salidas. **Este es un buen lugar para cortar.**
 

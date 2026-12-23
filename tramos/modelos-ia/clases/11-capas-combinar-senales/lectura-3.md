@@ -18,7 +18,7 @@ Una **capa** (*layer*) es un grupo de unidades que reciben las mismas entradas. 
 | 1 | 0 | 1 | 0 | 1 − 0 = 1 | 1 |
 | 1 | 1 | 1 | 1 | 1 − 1 = 0 | 0 |
 
-La unidad de salida sigue la misma regla que las otras. Cambió lo que recibe: las dos filas del medio le llegan iguales, como 1 y 0. Para ella el pedido es «P y no Q», que una unidad sí puede hacer.
+La unidad de salida sigue la misma regla que las otras. Cambió lo que recibe: las filas 0, 1 y 1, 0 le llegan iguales, como 1 y 0. Para ella el pedido es «P y no Q», que una unidad sí puede hacer.
 
 Hay otras maneras de repartir el trabajo entre las dos capas. En la práctica vas a armar una.
 
@@ -44,7 +44,7 @@ Volvé a la red original. El peso de B en P pasa de 1 a 0. ¿Qué filas cambian 
 
 En esta clase los pesos los elegís vos. En un modelo se ajustan al entrenar, de a empujones chicos que bajan el error. Con un límite, un empujón chico suele no mover la salida, y no se sabe si ayudó. Por eso las unidades de los modelos usan una curva, o un recorte que deja en 0 lo negativo, en lugar de un límite: así se pueden ajustar de a poco.
 
-Tampoco reciben señales con nombre, como «aparece *no*». Reciben listas de números, y nadie les asigna de antemano una tarea como «al menos una».
+Las unidades de un modelo de lenguaje tampoco suelen recibir señales con nombre, como «aparece *no*». Reciben listas de números, y nadie les asigna de antemano una tarea como «al menos una».
 
 ## Para llevarte
 
@@ -53,4 +53,4 @@ Tampoco reciben señales con nombre, como «aparece *no*». Reciben listas de n�
 - Ninguna unidad sola hace «una o la otra, pero no las dos» con esas dos entradas: sus cuatro condiciones se contradicen.
 - Dos capas con límite en el medio sí pueden, y de más de una manera.
 
-> **Fuente:** la red de dos capas, el papel de lo que va entre las capas y las curvas adaptan [Dive into Deep Learning, §4.1.2 y §4.1.4](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, unidades con límite en lugar de recorte, y ejemplos propios. La relación entre la curva y el ajuste también se apoya en [Speech and Language Processing, §6.1](https://web.stanford.edu/~jurafsky/slp3/), en inglés. Solo enlace.
+> **Fuente:** la red de dos capas, el papel de lo que va entre las capas y las curvas adaptan [Dive into Deep Learning, §4.1.2 y §4.1.4](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, unidades con límite en lugar de recorte, y ejemplos propios. La relación entre la curva y el ajuste, y que los pesos se aprenden, también se apoyan en [Speech and Language Processing, introducción del capítulo 6, §6.1 y §6.2](https://web.stanford.edu/~jurafsky/slp3/), en inglés. Solo enlace.

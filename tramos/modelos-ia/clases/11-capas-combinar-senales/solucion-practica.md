@@ -86,7 +86,7 @@ La red original da:
 | 4. B en Q, 2 | 0, 1: Q se enciende | 0, 1: se apaga |
 
 1. Solo importa la fila donde Q vale 1. Ahí la suma pasa de 0 a −1, y ninguna de las dos es mayor que 0.
-2. En la fila 1, 1 la suma es 2 − 1 = 1. Queda «A o B». En las filas del medio la suma pasa de 1 a 2 y sigue encendida.
+2. En la fila 1, 1 la suma es 2 − 1 = 1. Queda «A o B». En las filas 0, 1 y 1, 0 la suma pasa de 1 a 2 y sigue encendida.
 3. Las sumas de P son 0, −1, 1 y 0. En la fila 1, 1 a la salida le llega 0 y 1, y suma −1. Antes sumaba 0. **Cambió el medio en dos filas y la salida en una**: en la 1, 1 ya estaba apagada y siguió apagada.
 4. Las sumas de Q son 0, 2, 1 y 3. Q pasa a encenderse con B. En la fila 0, 1 la salida suma 1 − 1 = 0.
 

@@ -1,5 +1,5 @@
 ---
-original: 4fa5236c82d4
+original: eda1993375a3
 ---
 # What each unit does and what it cannot do
 
@@ -89,7 +89,7 @@ The original network gives:
 | 4. B in Q, 2 | 0, 1: Q switches on | 0, 1: switches off |
 
 1. Only the row where Q is 1 matters. There the sum goes from 0 to −1, and neither is greater than 0.
-2. In row 1, 1 the sum is 2 − 1 = 1. The result is “A or B”. In the two middle rows the sum goes from 1 to 2 and the output stays on.
+2. In row 1, 1 the sum is 2 − 1 = 1. The result is “A or B”. In rows 0, 1 and 1, 0 the sum goes from 1 to 2 and the output stays on.
 3. The sums of P are 0, −1, 1 and 0. In row 1, 1 the output receives 0 and 1, and adds up to −1. Before, it added up to 0. **The middle changed in two rows and the output in one**: in 1, 1 it was already off and stayed off.
 4. The sums of Q are 0, 2, 1 and 3. Q now switches on with B. In row 0, 1 the output adds up to 1 − 1 = 0.
 
