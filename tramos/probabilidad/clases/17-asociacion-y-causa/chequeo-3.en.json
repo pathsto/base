@@ -1,0 +1,28 @@
+{
+  "original": "5fc2183621a4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A very precise machine measures the length of 100 boards that don't change. The 10 shortest are set aside and measured again the next day with the same machine. What do we expect?",
+      "opciones": [
+        "That they come out longer than on the first day, closer to the average of the 100",
+        "That they come out shorter than on the first day, because they're the worst",
+        "That they come out almost the same as on the first day"
+      ],
+      "explicacion": "Regression to the mean needs some luck in the first result. Here the measurement has almost none: the boards came out short because they are short. If you measured by eye, you would expect the 10 shortest to come out a little longer the second time. Choosing extremes isn't enough for them to move closer to the average."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A club draws lots to split 8 swimming beginners into two groups of 4 to test some fins. Then it finds out that 3 of the 4 in the group with fins had already swum as children and none in the other group had. Someone says: “The draw went wrong, next time we choose”. What would you answer?",
+      "respuesta_modelo": "That the draw didn't go wrong: with 8 people, a split like that can come up. A draw leaves the groups similar on average, not in every case. I'd suggest drawing among more people, or first separating those who had already swum and drawing within each group. Choosing by hand brings the problem back.",
+      "explicacion": "Whoever chooses may, without noticing, put the better swimmers in one group. Separating first and drawing afterwards works because having swum as a child was there before the fins. Answering that the imbalance has to be mentioned when reporting the result is also valid."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A gym gives a juice to the 20 people with the worst times in March. In April they improve. It wants to repeat the test in May with a comparison group. Which one is most useful?",
+      "opciones": [
+        "Half of the 20 people with the worst times in May, drawn at random, without juice",
+        "The 20 people with the best times in May, who train just the same, without juice",
+        "The people with the worst times in May who prefer to go on without juice"
+      ],
+      "explicacion": "If you draw lots among the worst, both groups start from the same place and both can be expected to move closer to the average. What matters is how much more one of them improves. The best ones can be expected to go down, so they'd make any juice look good. And those who prefer not to take it may differ in something else, for example in how much they want to train."
+    }
+  }
+}

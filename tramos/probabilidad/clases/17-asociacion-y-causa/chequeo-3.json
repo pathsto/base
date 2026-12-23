@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una máquina muy precisa mide el largo de 100 tablas que no cambian. Se apartan las 10 más cortas y se las vuelve a medir al día siguiente con la misma máquina. ¿Qué se espera?",
+      "opciones": [
+        "Que den más largas que el primer día, más cerca del promedio de las 100",
+        "Que den más cortas que el primer día, porque son las peores",
+        "Que den casi lo mismo que el primer día"
+      ],
+      "correcta": 2,
+      "explicacion": "La regresión a la media necesita que en el primer resultado haya algo de suerte. Acá la medición casi no tiene: las tablas salieron cortas porque son cortas. Si midieras a ojo, sí esperarías que las 10 más cortas dieran un poco más largas la segunda vez. Elegir extremos no alcanza para que se acerquen al promedio."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un club sortea a 8 principiantes de natación en dos grupos de 4 para probar unas aletas. Después se entera de que 3 de los 4 del grupo con aletas ya habían nadado de chicos y del otro grupo, ninguno. Alguien dice: «El sorteo salió mal, la próxima elegimos nosotros». ¿Qué le contestarías?",
+      "respuesta_modelo": "Que el sorteo no salió mal: con 8 personas, un reparto así puede tocar. El sorteo deja los grupos parecidos en promedio, no en cada caso. Le propondría sortear a más gente, o separar primero a quienes ya nadaron y sortear dentro de cada grupo. Elegir a mano trae de vuelta el problema.",
+      "explicacion": "Quien elige puede poner, sin darse cuenta, a quienes nadan mejor en un grupo. Separar primero y sortear después sirve porque haber nadado de chico ya estaba antes de las aletas. También vale contestar que hay que contar ese desequilibrio al informar el resultado."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. A las 20 personas con peor marca de marzo, un gimnasio les da un jugo. En abril mejoran. Quieren repetir la prueba en mayo con un grupo de comparación. ¿Cuál sirve más?",
+      "opciones": [
+        "La mitad de las 20 personas con peor marca de mayo, sorteada, sin jugo",
+        "Las 20 personas con mejor marca de mayo, que entrenan igual, sin jugo",
+        "Las personas con peor marca de mayo que prefieran seguir sin jugo"
+      ],
+      "correcta": 0,
+      "explicacion": "Si se sortea entre las peores, los dos grupos parten del mismo lugar y a los dos les toca acercarse al promedio. Lo que importa es cuánto mejora uno de más. A las mejores les toca bajar, así que harían parecer bueno a cualquier jugo. Y quienes prefieren no tomarlo pueden ser distintas en otra cosa, por ejemplo en las ganas de entrenar."
+    }
+  ]
+}
