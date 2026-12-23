@@ -12,11 +12,11 @@
   "entender": [
     "Cómo un conteo de pares se convierte en un número para cada continuación posible, y por qué se divide por el total de la fila y no por el del texto.",
     "Por qué el final del texto lleva un token propio y por qué su fila, sin cuentas, no puede sumar 1.",
-    "Qué diferencia hay entre «0 de 3», «0 de 0» y una palabra que no está, y por qué que las filas sumen 1 no prueba que los pares estén bien contados."
+    "Qué diferencia hay entre «0 de 3», «0 de 0» y una palabra que no está, y por qué que las filas sumen 1 no prueba que la tabla esté bien."
   ],
   "construir": {
     "que": "Un programa corto de Python que lee un texto desde un archivo, cuenta qué token sigue a cada uno, pasa las cuentas a proporciones y controla cada fila.",
-    "comprobar": "Con «el gato come y el gato duerme y el perro come solo» tiene que dar la misma tabla que hiciste a mano: después de «el», 0,67 para «gato» y 0,33 para «perro», 12 cuentas en total y la fila de `<fin>` vacía. Una versión que guarda lo que viene antes, en lugar de lo que sigue, también da filas que suman 1 y 12 cuentas: se descubre porque la fila de `<fin>` tiene cuentas y porque la fila de «el» no coincide con la tuya."
+    "comprobar": "Con «el gato come y el gato duerme y el perro come solo» tiene que dar la misma tabla que hiciste a mano: después de «el», 0,67 para «gato» y 0,33 para «perro», 12 cuentas en total y la fila de `<fin>` vacía. Una versión que reparte en partes iguales entre las continuaciones distintas también da filas que suman 1 y 12 cuentas: se descubre porque después de «el» da 0,5 y 0,5."
   },
   "objetivos": [
     "Construir a mano la tabla de pares de un texto de doce palabras y pasar cada fila a proporciones.",
@@ -26,7 +26,7 @@
     "Decidir si una tabla sirve para predecir qué sigue, con una prueba que vaya más allá de que las filas sumen 1."
   ],
   "requiere": [],
-  "minutos": 270,
+  "minutos": 267,
   "bibliografia": [
     {
       "ref": "slp3",
@@ -46,7 +46,22 @@
     {
       "ref": "python-decimales",
       "grupo": "base",
-      "para_que": "Leé hasta el ejemplo que suma tres veces 0.1. ¿Por qué redondear cada sumando antes de sumar no arregla la comparación?"
+      "para_que": "Leé hasta el ejemplo que usa `round` antes de sumar tres veces 0.1. ¿Por qué no arregla la comparación?"
+    },
+    {
+      "ref": "python-diccionarios",
+      "grupo": "base",
+      "para_que": "Leé el comienzo de la sección 5.5. ¿Qué pasa al pedir una clave que no está?"
+    },
+    {
+      "ref": "python-numeros",
+      "grupo": "base",
+      "para_que": "Buscá qué devuelve siempre `/`."
+    },
+    {
+      "ref": "python-tipos",
+      "grupo": "base",
+      "para_que": "Buscá `str.split`. ¿Qué cambia cuando no se le indica un separador?"
     },
     {
       "ref": "google-lenguaje",
@@ -89,7 +104,7 @@
     {
       "id": "lectura-2",
       "tipo": "lectura",
-      "titulo": "Leer el texto desde un archivo (7 min)",
+      "titulo": "Leer el texto desde un archivo (6 min)",
       "archivo": "lectura-2.md"
     },
     {
@@ -102,7 +117,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Una fila por token (8 min)",
+      "titulo": "Una fila por token (7 min)",
       "archivo": "lectura-3.md"
     },
     {
@@ -115,7 +130,7 @@
     {
       "id": "lectura-4",
       "tipo": "lectura",
-      "titulo": "Dividir y controlar la suma (10 min)",
+      "titulo": "Dividir y controlar la suma (9 min)",
       "archivo": "lectura-4.md"
     },
     {

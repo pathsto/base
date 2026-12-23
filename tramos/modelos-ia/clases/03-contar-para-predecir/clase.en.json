@@ -1,5 +1,5 @@
 {
-  "original": "0fd1205ee170",
+  "original": "fe1542ed8567",
   "titulo": "Counting to predict",
   "saber_antes": [
     "From programming class 12, count with a dictionary how many times each word appears and say what happens with a key that is not there.",
@@ -10,11 +10,11 @@
   "entender": [
     "How a count of pairs becomes a number for each possible continuation, and why you divide by the total of the row and not by the total of the text.",
     "Why the end of the text has a token of its own and why its row, without counts, cannot add up to 1.",
-    "What difference there is between “0 out of 3”, “0 out of 0” and a word that is not there, and why the rows adding up to 1 does not prove that the pairs are counted correctly."
+    "What difference there is between “0 out of 3”, “0 out of 0” and a word that is not there, and why the rows adding up to 1 does not prove that the table is right."
   ],
   "construir": {
     "que": "A short Python program that reads a text from a file, counts which token follows each one, turns the counts into proportions and checks each row.",
-    "comprobar": "With “the cat eats and the cat sleeps and the dog eats alone” it has to give the same table you made by hand: after “the”, 0.67 for “cat” and 0.33 for “dog”, 12 counts in total and the row for `<end>` empty. A version that stores what comes before, instead of what comes next, also gives rows that add up to 1 and 12 counts: you find out because the row for `<end>` has counts and because the row for “the” does not match yours."
+    "comprobar": "With “the cat eats and the cat sleeps and the dog eats alone” it has to give the same table you made by hand: after “the”, 0.67 for “cat” and 0.33 for “dog”, 12 counts in total and the row for `<end>` empty. A version that shares out equally among the different continuations also gives rows that add up to 1 and 12 counts: you find out because after “the” it gives 0.5 and 0.5."
   },
   "objetivos": [
     "Build by hand the table of pairs of a text of twelve words and turn each row into proportions.",
@@ -34,7 +34,16 @@
       "para_que": "Read the beginning of section 7.2. Which encoding does `open` use if you do not state it? What does `with` do at the end?"
     },
     "python-decimales": {
-      "para_que": "Read up to the example that adds 0.1 three times. Why does rounding each number before adding not fix the comparison?"
+      "para_que": "Read up to the example that uses `round` before adding 0.1 three times. Why does it not fix the comparison?"
+    },
+    "python-diccionarios": {
+      "para_que": "Read the beginning of section 5.5. What happens when you ask for a key that is not there?"
+    },
+    "python-numeros": {
+      "para_que": "Find out what `/` always returns."
+    },
+    "python-tipos": {
+      "para_que": "Look up `str.split`. What changes when you do not give it a separator?"
     },
     "google-lenguaje": {
       "para_que": "Read from “N-gram language models” to the end of “Context”. What do you gain and what do you lose by looking back at more than one word?"
@@ -55,19 +64,19 @@
       "titulo": "What you divide by (6 min)"
     },
     "lectura-2": {
-      "titulo": "Reading the text from a file (7 min)"
+      "titulo": "Reading the text from a file (6 min)"
     },
     "chequeo-2": {
       "titulo": "Which tokens the program receives (5 min)"
     },
     "lectura-3": {
-      "titulo": "One row per token (8 min)"
+      "titulo": "One row per token (7 min)"
     },
     "chequeo-3": {
       "titulo": "Which one goes first (6 min)"
     },
     "lectura-4": {
-      "titulo": "Dividing and checking the sum (10 min)"
+      "titulo": "Dividing and checking the sum (9 min)"
     },
     "chequeo-4": {
       "titulo": "A zero and two errors (7 min)"

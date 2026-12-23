@@ -1,5 +1,5 @@
 ---
-original: 93e2891f2b53
+original: 938ad655b1c8
 ---
 # Reading the text from a file
 
@@ -29,8 +29,6 @@ You run it from that folder with `python3 read.py` and this comes out:
 - **`text.split()`** cuts that string at the spaces and at the line breaks, and returns the list of pieces. Several spaces in a row count as a single cut.
 - **`append`** you already know: it adds the end token to the list.
 
-Reading the file does not change it. `<end>` stays in the list, not in `text.txt`.
-
 ## What encoding="utf-8" is for
 
 A file stores numbers, not letters. The **encoding** is the rule that says which letter each number is. UTF-8 is the most widely used today, and it is the one to choose when saving.
@@ -42,8 +40,6 @@ If you do not state it, in Python 3.14 the rule depends on the computer. The sam
 ```
 
 There was no warning. For the program, `cafÃ©` is a token like any other, and it will count with it.
-
-At other times there is a warning. If the file was saved with another rule and you read it as UTF-8, Python may stop with a `UnicodeDecodeError`. You fix it by saving the file again, in UTF-8. If the name is wrong or the file is in another folder, the error is `FileNotFoundError`.
 
 ## A token is what was left between two spaces
 
@@ -61,4 +57,4 @@ Copy this on your sheet and complete it before going on:
 
 Keep your answers. The practice puts them to the test.
 
-> **Sources.** The Python rules are explained in our own words from [The Python Tutorial, section 7.2](https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files), and [Built-in Types, `str.split`](https://docs.python.org/3.14/library/stdtypes.html#str.split), by the Python Software Foundation. Link only. The programs and the examples are our own.
+> **Sources.** The Python rules are explained in our own words from [The Python Tutorial, section 7.2](https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files), and [Built-in Types, `str.split`](https://docs.python.org/3.14/builtins/stdtypes.html#str.split), by the Python Software Foundation. Link only. The programs and the examples are our own.

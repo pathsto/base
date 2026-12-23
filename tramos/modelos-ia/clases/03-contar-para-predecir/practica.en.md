@@ -1,5 +1,5 @@
 ---
-original: e21db4b5cf85
+original: cff7bbb8da62
 ---
 # From your table to your program
 
@@ -87,7 +87,7 @@ for token in counts:
 
 - Predict the eight lines with your table from part 1. Run it and compare **line by line**.
 - Add a check at the end: it should add up all the counts of all the rows and show the total. How much does it have to be?
-- Run `current = following` with four more spaces, so that it is inside `if current != "":`. Predict what comes out and why. Go back to the original.
+- Add four spaces to the left of the line `current = following`, so that it is inside `if current != "":`. Predict what comes out and why, and run the program. Then go back to the original.
 
 **To pick up again:** keep the complete `pairs.py`, with the check of the total.
 
@@ -96,12 +96,12 @@ for token in counts:
 Go on in `pairs.py`. Write a function `proportions(row)` that returns a new dictionary, and another one, `sum_of(row)`, that returns the sum of the values of a row.
 
 - For each token with counts, show its row of proportions with `round` to two decimals. For the one that has none, show `no counts`. Compare with your table made by hand.
-- Show whether each row with counts adds up to 1, first with `total == 1` and then with the tolerance from the reading. Are there differences with this text?
+- Show whether each row with counts adds up to 1, first with `share_sum == 1` and then with the tolerance from the reading. Are there differences with this text?
 - Save this text in `moon.txt` and run everything with it. Before that, predict by hand only the row for `the`, the total of counts and the row that is left without proportions:
 
 > the girl opens the door and the girl sees the snow and the moon guards the door
 
-- Which row fails with `==` and passes with the tolerance? Write the sum the program shows and how far it is from 1. How far would it be if a count were missing in that row?
+- Which row fails with `==` and passes with the tolerance? Write the sum the program shows and how far it is from 1. How far would it be if a count were skipped when dividing and the total were still 6? And if it had been lost when counting?
 - Ask the program for `counts["<end>"]` and calculate a proportion with it, really dividing by the total. How does it end?
 - **With a text of yours.** Write between 15 and 25 words, in lowercase and without punctuation, with a word that appears at least three times and not always with the same one after it. Before running, count by hand the row for that word and the total of counts. Do not use anyone's personal data.
 

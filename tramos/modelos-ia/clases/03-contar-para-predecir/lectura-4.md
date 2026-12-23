@@ -1,6 +1,6 @@
 # Dividir y controlar la suma
 
-Lo tercero nuevo es la división. En Python se escribe con una barra, y el resultado siempre lleva punto decimal:
+Lo tercero nuevo es la división. En Python se escribe con una barra. El resultado es siempre un número con decimales, aunque la cuenta dé justa:
 
 ```python
 print(3 / 4)
@@ -72,7 +72,7 @@ print(suma == 1)
 False
 ```
 
-La fila está bien contada: 1/6 + 4/6 + 1/6 = 6/6. Pero la computadora guarda cada número con una cantidad limitada de cifras, y 1/6 no entra justo. Cada división puede quedar corrida en una parte muy chica, y al sumar a veces se nota. No es una falla de tu programa ni de Python: otros lenguajes que guardan los decimales igual hacen lo mismo.
+La fila está bien contada: 1/6 + 4/6 + 1/6 = 6/6. Pero la computadora guarda cada número con una cantidad limitada de cifras, y 1/6 no entra justo. Cada división puede quedar corrida en una parte muy chica, y al sumar a veces se nota.
 
 Por eso, con decimales no se pregunta si son iguales. Se pregunta si están **bastante cerca**. Esa distancia permitida se llama **tolerancia** (*tolerance*):
 
@@ -80,19 +80,24 @@ Por eso, con decimales no se pregunta si son iguales. Se pregunta si están **ba
 print(0.999999 < suma and suma < 1.000001)
 ```
 
-Sale `True`. La tolerancia de una millonésima no se eligió por comodidad. Es mucho más grande que lo que se corre una suma como esta. Y es más chica que lo que faltaría si se perdiera una cuenta: en una fila de 6, un sexto. Alcanza mientras ninguna fila llegue al millón de cuentas.
+Sale `True`. La tolerancia de una millonésima no se eligió por comodidad. Es mucho más grande que lo que se corre una suma como esta. Y es más chica que lo que faltaría si, al dividir, se salteara una cuenta y el total quedara igual: en una fila de 6, un sexto. Alcanza mientras ninguna fila llegue al millón de cuentas.
 
-Redondear cada proporción antes de sumar no sirve de control: 0,17 + 0,67 + 0,17 da 1,01 con las cuentas bien hechas.
+Si la cuenta se perdió antes, al contar, el total también baja y la suma sigue dando 1: este control no lo ve.
 
 ## Qué prueba esa suma
 
-Si una fila con cuentas suma 1, la división está bien hecha para **esas** cuentas. No dice si son las cuentas correctas. Un programa que guarde mal los pares y divida bien va a dar filas que suman 1. Para eso hay que comparar con pares contados a mano.
+Si una fila con cuentas no suma 1, ni siquiera con la tolerancia, algo falló al dividir. Si suma 1, pasó ese control y nada más.
+
+- Repartir en partes iguales, 1/2 y 1/2 en una fila con 3 y 1, también suma 1, y está mal.
+- Un programa que guarde mal los pares y divida bien también va a dar filas que suman 1.
+
+Por eso hay que comparar una fila con la contada y dividida a mano.
 
 ## Para llevarte
 
 - La proporción de un par es sus veces dividido por el total **de su fila**. Usada para lo que todavía no se vio, es una probabilidad.
 - `<fin>` guarda dónde termina el texto. Su fila no tiene cuentas, y «0 de 0» no es 0.
 - Con decimales se compara con una tolerancia, no con `==`.
-- Que cada fila sume 1 controla la división. Contar a mano unos pares controla las cuentas.
+- Que una fila no sume 1 avisa que algo falló al dividir. Que sume 1 no prueba que la división ni las cuentas estén bien: para eso se compara una fila hecha a mano.
 
 > **Fuentes.** Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 3.1.1](https://docs.python.org/es/3.14/tutorial/introduction.html#numbers) y [capítulo 15](https://docs.python.org/es/3.14/tutorial/floatingpoint.html), de la Python Software Foundation. Solo enlace. Los programas, la tabla y los ejemplos son propios.

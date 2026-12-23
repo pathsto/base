@@ -89,6 +89,39 @@
       "revisado": null
     },
     {
+      "id": "python-diccionarios",
+      "titulo": "El tutorial de Python (3.14) · Diccionarios",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 5.5 muestra cómo se guarda y se busca un valor por su clave. Edición en inglés: https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-numeros",
+      "titulo": "El tutorial de Python (3.14) · Números",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/introduction.html#numbers",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 3.1.1 muestra las cuentas básicas y qué devuelve la división. Edición en inglés: https://docs.python.org/3.14/tutorial/introduction.html#numbers",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-tipos",
+      "titulo": "Biblioteca estándar de Python (3.14) · Tipos integrados",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/builtins/stdtypes.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. Describe `str.split` y los diccionarios (`dict`). Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/builtins/stdtypes.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python-random",
       "titulo": "random: números pseudoaleatorios en Python",
       "autor": "Python Software Foundation",

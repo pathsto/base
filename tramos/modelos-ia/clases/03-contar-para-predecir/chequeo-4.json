@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c4-1",
-      "enunciado": "Caso ficticio. Una fila tiene 6 cuentas, contadas dos veces a mano. El programa muestra que sus proporciones suman `0.9999999999999999` y que `suma == 1` es `False`. ¿Qué hacés?",
+      "enunciado": "Caso ficticio. En una fila hay seis continuaciones distintas, con 1 cuenta cada una, y las contaste dos veces a mano. El programa muestra que sus proporciones suman `0.9999999999999999` y que `suma == 1` es `False`. ¿Qué hacés?",
       "tipo": "opcion",
       "opciones": [
         "Busco la cuenta que falta, porque una fila completa suma 1",
@@ -10,11 +10,11 @@
         "Comparo la suma con 1 usando una tolerancia muy chica"
       ],
       "correcta": 2,
-      "explicacion": "Comparo con una tolerancia. Si faltara una de las 6 cuentas, la suma se alejaría de 1 en un sexto, cerca de 0,17. Acá se aleja en la decimosexta cifra: eso es lo que pierde la computadora al guardar cada división. Redondear antes agranda la diferencia: seis veces 0,17 da 1,02. Buscar una cuenta perdida es razonable cuando la diferencia es del tamaño de una cuenta."
+      "explicacion": "Comparo con una tolerancia. La suma se aleja de 1 en la decimosexta cifra: eso es lo que pierde la computadora al guardar cada división. Si al dividir se hubiera salteado una de las 6 cuentas, se alejaría en un sexto, cerca de 0,17. Redondear antes acá empeora la suma: seis veces 0,17 da 1,02. En otras filas puede dar justo 1 por casualidad, así que no sirve como control. Buscar una cuenta perdida no se justifica con esta diferencia, y además las contaste dos veces."
     },
     {
       "id": "c4-2",
-      "enunciado": "Caso ficticio.\n\n```python\ncuentas = {\"té\": {\"verde\": 3, \"negro\": 1}, \"verde\": {\"<fin>\": 3}, \"negro\": {\"té\": 1}, \"<fin>\": {}}\n\ndef proporcion(actual, siguiente):\n    fila = cuentas[actual]\n    total = 0\n    for token in fila:\n        total = total + fila[token]\n    if siguiente in fila:\n        return fila[siguiente] / total\n    return 0 / total\n```\n\n¿Qué pasa con `proporcion(\"té\", \"<fin>\")`, con `proporcion(\"<fin>\", \"té\")` y con `proporcion(\"mate\", \"té\")`? ¿Qué dice cada resultado sobre el texto?",
+      "enunciado": "Caso ficticio.\n\n```python\ncuentas = {\"té\": {\"verde\": 3, \"negro\": 1}, \"verde\": {\"té\": 3}, \"negro\": {\"<fin>\": 1}, \"<fin>\": {}}\n\ndef proporcion(actual, siguiente):\n    fila = cuentas[actual]\n    total = 0\n    for token in fila:\n        total = total + fila[token]\n    if siguiente in fila:\n        return fila[siguiente] / total\n    return 0 / total\n```\n\n¿Qué pasa con `proporcion(\"té\", \"<fin>\")`, con `proporcion(\"<fin>\", \"té\")` y con `proporcion(\"mate\", \"té\")`? ¿Qué dice cada resultado sobre el texto?",
       "tipo": "abierta",
       "respuesta_modelo": "La primera devuelve `0.0`: «té» tuvo 4 continuaciones y ninguna fue `<fin>`. La segunda se detiene con `ZeroDivisionError`: no hubo nada después de `<fin>`. La tercera se detiene con `KeyError: 'mate'`: «mate» no está en el texto.",
       "explicacion": "La primera devuelve `0.0`: «té» tuvo 4 continuaciones y ninguna fue `<fin>`. La segunda se detiene con `ZeroDivisionError`: no hubo nada después de `<fin>`. La tercera se detiene con `KeyError: 'mate'`: «mate» no está en el texto. Las tres parecen decir «no apareció», y solo la primera tiene una proporción. El error más probable es esperar 0 en las tres. El `KeyError` sale en la primera línea de la función, antes de llegar a dividir."

@@ -63,8 +63,8 @@ Faltan tres renglones. Escribilos en tu hoja antes de seguir. Mirá la tabla par
 
 ## Lo que no está
 
-`cuentas["hoy"]["hoy"]` detiene el programa con `KeyError: 'hoy'`: la fila existe, pero ese par no apareció. Solo se guardan los pares que aparecieron. En una tabla dibujada en papel habría una casilla con 0.
+Solo se guardan los pares que aparecieron. `cuentas["hoy"]["hoy"]` da `KeyError`; en una tabla de papel habría una casilla con 0.
 
 Guardá tus tres renglones para el chequeo.
 
-> **Fuentes.** Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 5.5](https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries), y [Tipos integrados, `dict`](https://docs.python.org/es/3.14/library/stdtypes.html#mapping-types-dict), de la Python Software Foundation. Solo enlace. El programa, la tabla y los ejemplos son propios.
+> **Fuentes.** Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 5.5](https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries), y [Tipos integrados, `dict`](https://docs.python.org/es/3.14/builtins/stdtypes.html#mapping-types-dict), de la Python Software Foundation. Solo enlace. El programa, la tabla y los ejemplos son propios.

@@ -1,5 +1,5 @@
 ---
-original: 2a88a599e799
+original: c6e4bbe9f490
 ---
 # One row per token
 
@@ -66,8 +66,8 @@ Three lines are missing. Write them on your sheet before going on. Look at the t
 
 ## What is not there
 
-`counts["it"]["it"]` stops the program with `KeyError: 'it'`: the row exists, but that pair did not appear. Only the pairs that appeared are stored. In a table drawn on paper there would be a cell with 0.
+Only the pairs that appeared are stored. `counts["it"]["it"]` gives a `KeyError`; in a table on paper there would be a cell with 0.
 
 Keep your three lines for the check.
 
-> **Sources.** The Python rules are explained in our own words from [The Python Tutorial, section 5.5](https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries), and [Built-in Types, `dict`](https://docs.python.org/3.14/library/stdtypes.html#mapping-types-dict), by the Python Software Foundation. Link only. The program, the table and the examples are our own.
+> **Sources.** The Python rules are explained in our own words from [The Python Tutorial, section 5.5](https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries), and [Built-in Types, `dict`](https://docs.python.org/3.14/builtins/stdtypes.html#mapping-types-dict), by the Python Software Foundation. Link only. The program, the table and the examples are our own.

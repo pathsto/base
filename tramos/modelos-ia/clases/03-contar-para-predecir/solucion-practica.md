@@ -133,7 +133,9 @@ la {'nena': 0.33, 'puerta': 0.33, 'nieve': 0.17, 'luna': 0.17}
    suma 0.9999999999999999 False True
 ```
 
-Se aleja de 1 en la decimosexta cifra. Si faltara una cuenta de las 6 y se siguiera dividiendo por 6, se alejaría en 1/6, cerca de 0,17. La tolerancia de una millonésima separa bien los dos casos. Si sumaste en otro orden o con otra función de Python, puede salir `1.0`: por eso el control no puede depender de `==`.
+Se aleja de 1 en la decimosexta cifra. Si se salteara una cuenta al dividir y el total siguiera siendo 6, se alejaría en 1/6, cerca de 0,17. La tolerancia de una millonésima separa bien ese caso del redondeo. Si la cuenta se perdió al contar, el total pasa a ser 5 y la suma vuelve a dar 1, salvo el redondeo: eso se descubre con el total de cuentas, que tiene que ser 17, o con la fila hecha a mano.
+
+Si redondeaste antes de sumar, acá te dio 1: 0,33 + 0,33 + 0,17 + 0,17. Es casualidad: con 1, 4 y 1 da 1,01. Si sumaste en otro orden o con otra función de Python, puede salir `1.0`: por eso el control no puede depender de `==`.
 
 **La división por cero.** Por ejemplo, con `print(1 / suma_de(cuentas["<fin>"]))`, termina con `ZeroDivisionError: division by zero`. `proporciones(cuentas["<fin>"])` no sirve para verlo: devuelve `{}`, porque no llega a dividir. Tampoco `cuentas["<fin>"]["la"]`, que se detiene antes, con un `KeyError`.
 
@@ -165,7 +167,9 @@ baja {'río': 1}
 
 La fila de `el` dice que después vino `llueve` una vez e `y` dos. En el texto, después de `el` vino `río` dos veces y `puente` una. La tabla guarda lo que vino **antes** de cada token. En la función, la fila se elige con `siguiente` y adentro se suma `actual`: están cambiados.
 
-Lo que dice el informe es cierto. Hay 13 cuentas, las filas con cuentas suman 1 y hay una sola fila vacía. Pero al dar vuelta los pares no cambia cuántos son, y cualquier fila de cuentas dividida por su total suma 1. La fila vacía también estaba a la vista: es la de `cuando`, la primera palabra, y la que tiene que estar vacía es la de `<fin>`.
+Los números del informe son ciertos. Hay 13 cuentas, las filas con cuentas suman 1 y hay una sola fila vacía. Lo falso es lo que concluye: que la fila vacía es la que tenía que ser y que la tabla está lista.
+
+Los controles no lo descubren. Al dar vuelta los pares no cambia cuántos son, y cualquier fila de cuentas dividida por su total suma 1. La fila vacía, en cambio, estaba a la vista: es la de `cuando`, la primera palabra, y la que tiene que estar vacía es la de `<fin>`.
 
 Se puede firmar cualquiera de estas, u otra que diga lo mismo:
 

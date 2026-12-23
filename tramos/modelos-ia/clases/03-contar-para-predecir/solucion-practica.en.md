@@ -1,5 +1,5 @@
 ---
-original: fc13fbf6ef66
+original: 2b3e5df5430f
 ---
 # What each row counts
 
@@ -95,10 +95,10 @@ def sum_of(row):
     return total
 
 def proportions(row):
-    row_total = sum_of(row)
+    total = sum_of(row)
     result = {}
     for following in row:
-        result[following] = row[following] / row_total
+        result[following] = row[following] / total
     return result
 
 for token in counts:
@@ -109,9 +109,9 @@ for token in counts:
         shown = {}
         for following in shares:
             shown[following] = round(shares[following], 2)
-        total = sum_of(shares)
+        share_sum = sum_of(shares)
         print(token, shown)
-        print("   total", total, total == 1, 0.999999 < total and total < 1.000001)
+        print("   share_sum", share_sum, share_sum == 1, 0.999999 < share_sum and share_sum < 1.000001)
 ```
 
 Comparing with `== 0` is fine for the counts, because they are whole numbers and are stored exactly. For the proportions you use the tolerance.
@@ -133,10 +133,12 @@ Comparing with `== 0` is fine for the counts, because they are whole numbers and
 
 ```text
 the {'girl': 0.33, 'door': 0.33, 'snow': 0.17, 'moon': 0.17}
-   total 0.9999999999999999 False True
+   share_sum 0.9999999999999999 False True
 ```
 
-It is away from 1 in the sixteenth digit. If one of the 6 counts were missing and you still divided by 6, it would be away by 1/6, about 0.17. The tolerance of one millionth separates the two cases well. If you added in another order or with another Python function, `1.0` may come out: that is why the check cannot depend on `==`.
+It is away from 1 in the sixteenth digit. If a count were skipped when dividing and the total were still 6, it would be away by 1/6, about 0.17. The tolerance of one millionth separates that case well from rounding. If the count was lost when counting, the total becomes 5 and the sum is 1 again, apart from rounding: you uncover that with the total of counts, which has to be 17, or with the row made by hand.
+
+If you rounded before adding, you got 1 here: 0.33 + 0.33 + 0.17 + 0.17. It is a coincidence: with 1, 4 and 1 it gives 1.01. If you added in another order or with another Python function, `1.0` may come out: that is why the check cannot depend on `==`.
 
 **The division by zero.** For example, with `print(1 / sum_of(counts["<end>"]))`, it ends with `ZeroDivisionError: division by zero`. `proportions(counts["<end>"])` does not let you see it: it returns `{}`, because it never gets to divide. Neither does `counts["<end>"]["the"]`, which stops earlier, with a `KeyError`.
 
@@ -168,7 +170,9 @@ falls {'river': 1}
 
 The row for `the` says that `raining` came after it once and `and` twice. In the text, after `the` came `river` twice and `bridge` once. The table stores what came **before** each token. In the function, the row is chosen with `following` and `current` is added inside it: they are swapped.
 
-What the report says is true. There are 13 counts, the rows with counts add up to 1 and there is a single empty row. But turning the pairs around does not change how many there are, and any row of counts divided by its total adds up to 1. The empty row was in plain sight too: it is the one for `when`, the first word, and the one that has to be empty is the one for `<end>`.
+The numbers in the report are true. There are 13 counts, the rows with counts add up to 1 and there is a single empty row. What is false is what it concludes: that the empty row is the right one and that the table is ready.
+
+The checks do not uncover it. Turning the pairs around does not change how many there are, and any row of counts divided by its total adds up to 1. The empty row, on the other hand, was in plain sight: it is the one for `when`, the first word, and the one that has to be empty is the one for `<end>`.
 
 You can sign any of these, or another one that says the same:
 

@@ -1,5 +1,5 @@
 ---
-original: e26432164658
+original: c137b9e2a0fa
 ---
 # What the table of soup and bread says
 
@@ -19,7 +19,7 @@ Fictional case. I would correct **K, N, O and R**. The outputs are from Python 3
 
 **K is false.** `want` came out 3 times and in one of them `bread` followed: the proportion is 1/3, about 0.33. The 11 is the total of the whole table. With 11, the row for `want` would add up to 3/11. I would sign: “After `want`, the proportion of `bread` is 1 out of 3”.
 
-**L is correct.** There are six different words, plus `<end>`. The only one without counts is the one for `<end>`.
+**L is correct.** The table has six different words plus `<end>`: seven rows. With `We` one more is added, and that row has one count. L and Q talk about the same change and both hold.
 
 **M is correct.** Without `<end>`, the last `soup` has nothing after it. `and` 1 is left, and the proportion of `and` goes from 0.5 to 1. The row adds up to 1 in both cases, and so the fact that the text once stopped there is lost without any check giving a warning.
 
@@ -31,7 +31,7 @@ Fictional case. I would correct **K, N, O and R**. The outputs are from Python 3
 
 **Q is correct.** `We` and `we` are two different strings. Each one is left with one count, `want`, and 1/1 = 1.
 
-**R is false.** The sum checks the division, not the counting. If someone stores by mistake what comes before instead of what comes next, each row divided by its total also adds up to 1. That case is enough to refute it. I would sign: “The rows add up to 1, so the division is right. I checked the pairs by counting the row for `want` by hand”.
+**R is false.** The sum can uncover a fault in the division, but it does not say whether the pairs are counted correctly. In this table they are, and that does not come from the sum: if someone stores by mistake what comes before instead of what comes next, each row divided by its total also adds up to 1. That case is enough to refute the “so”. I would sign: “The rows add up to 1, so they pass that check. I checked the pairs and the proportions by working out the row for `want` by hand”.
 
 ## What to look at
 

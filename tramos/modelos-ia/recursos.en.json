@@ -1,5 +1,5 @@
 {
-  "original": "a45a60f2d0f7",
+  "original": "9452a3ab4441",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -32,6 +32,18 @@
     "python-decimales": {
       "titulo": "The Python Tutorial (3.14) · Floating-Point Arithmetic",
       "por_que": "For class 3. Chapter 15 shows why a sum of decimals may not give the exact result and how to compare values that are close. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/floatingpoint.html"
+    },
+    "python-diccionarios": {
+      "titulo": "The Python Tutorial (3.14) · Dictionaries",
+      "por_que": "For class 3. Section 5.5 shows how a value is stored and looked up by its key. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries"
+    },
+    "python-numeros": {
+      "titulo": "The Python Tutorial (3.14) · Numbers",
+      "por_que": "For class 3. Section 3.1.1 shows the basic calculations and what division returns. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/tutorial/introduction.html#numbers"
+    },
+    "python-tipos": {
+      "titulo": "The Python Standard Library (3.14) · Built-in Types",
+      "por_que": "For class 3. It describes `str.split` and dictionaries (`dict`). The link opens the Spanish edition. English edition: https://docs.python.org/3.14/builtins/stdtypes.html"
     },
     "python-random": {
       "titulo": "random: pseudo-random numbers in Python",

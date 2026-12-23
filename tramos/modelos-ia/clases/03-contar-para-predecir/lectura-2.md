@@ -26,8 +26,6 @@ Se corre desde esa carpeta con `python3 leer.py` y sale:
 - **`texto.split()`** corta ese string en los espacios y en los saltos de línea, y devuelve la lista de pedazos. Varios espacios seguidos cuentan como un solo corte.
 - **`append`** ya lo conocés: agrega el token de final a la lista.
 
-Leer el archivo no lo cambia. `<fin>` queda en la lista, no en `texto.txt`.
-
 ## Para qué va encoding="utf-8"
 
 Un archivo guarda números, no letras. La **codificación** (*encoding*) es la regla que dice qué letra es cada número. UTF-8 es la más usada hoy, y es la que conviene elegir al guardar.
@@ -39,8 +37,6 @@ Si no la indicás, en Python 3.14 la regla depende de la computadora. El mismo p
 ```
 
 No hubo ningún aviso. Para el programa, `soplÃ³` es un token como cualquier otro, y va a contar con él.
-
-Otras veces sí hay un aviso. Si el archivo se guardó con otra regla y lo leés como UTF-8, Python puede detenerse con un `UnicodeDecodeError`. Se arregla guardando el archivo otra vez, en UTF-8. Si el nombre está mal o el archivo está en otra carpeta, el error es `FileNotFoundError`.
 
 ## Un token es lo que quedó entre dos espacios
 
@@ -58,4 +54,4 @@ Copiá en tu hoja y completá antes de seguir:
 
 Guardá tus respuestas. La práctica las pone a prueba.
 
-> **Fuentes.** Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 7.2](https://docs.python.org/es/3.14/tutorial/inputoutput.html#reading-and-writing-files), y [Tipos integrados, `str.split`](https://docs.python.org/es/3.14/library/stdtypes.html#str.split), de la Python Software Foundation. Solo enlace. Los programas y los ejemplos son propios.
+> **Fuentes.** Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 7.2](https://docs.python.org/es/3.14/tutorial/inputoutput.html#reading-and-writing-files), y [Tipos integrados, `str.split`](https://docs.python.org/es/3.14/builtins/stdtypes.html#str.split), de la Python Software Foundation. Solo enlace. Los programas y los ejemplos son propios.

@@ -84,7 +84,7 @@ for token in cuentas:
 
 - Predecí los ocho renglones con tu tabla de la parte 1. Corré y compará **renglón por renglón**.
 - Agregá al final un control: que sume todas las cuentas de todas las filas y muestre el total. ¿Cuánto tiene que dar?
-- Corré `actual = siguiente` con cuatro espacios más, para que quede adentro del `if actual != "":`. Predecí qué sale y por qué. Volvé al original.
+- Agregale cuatro espacios a la izquierda a la línea `actual = siguiente`, para que quede adentro del `if actual != "":`. Predecí qué sale y por qué, y ejecutá el programa. Después volvé al original.
 
 **Para retomar:** guardá `pares.py` completo, con el control del total.
 
@@ -98,7 +98,7 @@ Seguí en `pares.py`. Escribí una función `proporciones(fila)` que devuelva un
 
 > la nena abre la puerta y la nena ve la nieve y la luna cuida la puerta
 
-- ¿Qué fila falla con `==` y pasa con la tolerancia? Escribí la suma que muestra el programa y con cuánto se aleja de 1. ¿Cuánto se alejaría si faltara una cuenta en esa fila?
+- ¿Qué fila falla con `==` y pasa con la tolerancia? Escribí la suma que muestra el programa y con cuánto se aleja de 1. ¿Cuánto se alejaría si se salteara una cuenta al dividir y el total siguiera siendo 6? ¿Y si se hubiera perdido al contar?
 - Pedile al programa `cuentas["<fin>"]` y calculá una proporción con ella, dividiendo de verdad por el total. ¿Cómo termina?
 - **Con un texto tuyo.** Escribí entre 15 y 25 palabras, en minúsculas y sin signos, con una palabra que aparezca por lo menos tres veces y no siempre con la misma detrás. Antes de correr, contá a mano la fila de esa palabra y el total de cuentas. No uses datos personales de nadie.
 

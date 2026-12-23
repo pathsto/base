@@ -1,5 +1,5 @@
 {
-  "original": "7f6c98420063",
+  "original": "0c8529ba035a",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. In the models used today, a token can be a part of a word. A text was split like this: `[\"cat\", \"s\", \"dog\", \"s\", \"cup\", \"s\", \"<end>\"]`. Write the row for `s` with its counts and its proportions. Someone adds up the three rounded proportions, gets 0.99 and says that a pair was lost. Are they right? Do you have to change the program from the class to count these tokens?",
@@ -9,7 +9,7 @@
     "final-2": {
       "enunciado": "Fictional case. A file has two messages that have nothing to do with each other, one per line: `fresh bread` and `soup ready`. The program from the class reads the whole file and adds a single `<end>`. What proportion does it give to `soup` after `bread`? What would you say to someone who concludes “soup always comes after bread”? What would you change?",
       "respuesta_modelo": "It gives 1, for 1 count out of 1. That pair is not in any message: it appeared because `split` cuts at a line break just as at a space, and the two lines were stuck together. I would count each message separately, with its own `<end>`, and add everything up in the same table. Then `bread` is followed by `<end>`.",
-      "explicacion": "It gives 1, for 1 count out of 1. That pair is not in any message: it appeared because `split` cuts at a line break just as at a space, and the two lines were stuck together. I would count each message separately, with its own `<end>`, and add everything up in the same table. Then `bread` is followed by `<end>`. The row for `bread` adds up to 1 and the division is right, so no check of the sum shows it. Besides, even if the pair were real, a single time does not let you say “always”. The most likely mistake is to add an `<end>` between the messages and count everything in one go: it fixes `bread`, but it creates the pair `<end>` → `soup`, which is not in any message either."
+      "explicacion": "It gives 1, for 1 count out of 1. That pair is not in any message: it appeared because `split` cuts at a line break just as at a space, and the two lines were stuck together. I would count each message separately, with its own `<end>`, and add everything up in the same table. Then `bread` is followed by `<end>`. The row for `bread` adds up to 1, so that check does not show it. Besides, even if the pair were real, a single time does not let you say “always”. The most likely mistake is to add an `<end>` between the messages and count everything in one go: it fixes `bread`, but it creates the pair `<end>` → `soup`, which is not in any message either. It also works if you then discard the counts in the row for `<end>` and say so."
     },
     "final-3": {
       "enunciado": "Fictional case. In a table made with a long text, `rain` follows `fine` with proportion 1, for 1 count out of 1. And `morning` follows `good` with proportion 0.9, for 90 out of 100. What can you say about those two numbers?",
