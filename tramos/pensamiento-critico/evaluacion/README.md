@@ -33,13 +33,13 @@ El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez
 
 - **Los cinco criterios en «logrado» o «destacado»**, con evidencia copiada en la lista, **en un caso nuevo y en su variante**, resueltos en días distintos.
 - **El examen de verdadero o falso aprobado** (16 puntos o más de 20), por separado.
-- **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. Este tramo no tiene.
+- **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. El plan de este tramo prevé tres desafíos y hoy no hay ninguno publicado, así que por ahora esta condición no te pide nada.
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
-El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
+El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen.
 
-Para aprobar el tramo en el camino faltan además el dossier, revisado por dos pares que ya lo aprobaron, y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza.
+**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y pide otras tres cosas: el dossier, revisado por dos pares que ya aprobaron el tramo; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, nadie puede aprobar todavía el tramo en el camino.
 
 ## El examen de verdadero o falso
 

@@ -1,7 +1,7 @@
 {
   "id": "pensamiento-critico/16",
   "titulo": "Repaso integrador",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "estado": "borrador",
   "saber_antes": [
     "Separar la conclusión de las premisas y buscar un caso en que las premisas sean ciertas y la conclusión, falsa.",
