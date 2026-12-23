@@ -61,7 +61,7 @@ Las dos primeras preguntas del ejercicio 20 son los problemas 3.5 y 3.6 de [Sets
 
 ## Un dictamen sobre los códigos de descarga (45 min)
 
-Caso ficticio. Un servidor de descargas de prueba guarda 250 archivos. Para cada uno, un programa calcula a partir de su contenido un código de verificación de dos cifras, de 00 a 99. La responsable tiene esta muestra de seis archivos.
+Caso ficticio. Un servidor de descargas de prueba guarda 250 archivos. Para cada uno, un programa calcula a partir de su contenido un checksum (código de verificación) de dos cifras, de 00 a 99. La responsable tiene esta muestra de seis archivos.
 
 | archivo | código |
 |---|---|

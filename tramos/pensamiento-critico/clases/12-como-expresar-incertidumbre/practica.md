@@ -35,7 +35,7 @@ Estos son los datos, resumidos del [informe de la empresa](https://blog.cloudfla
 
 | | Qué dice el informe |
 |---|---|
-| A | A las 06:27 UTC, un cambio en las reglas de la red llegó a 19 centros de datos y los dejó fuera de línea. |
+| A | A las 06:27 UTC, un cambio en las reglas de la red llegó a 19 data centers (centros de datos) y los dejó fuera de línea. |
 | B | A las 06:32 declararon un incidente interno. No dice quién o qué lo notó. |
 | C | La causa fue ese cambio: unas reglas quedaron en otro orden y la red dejó de avisar cómo llegar a algunas direcciones. Publica los renglones del cambio. |
 | D | A las 07:42 ya funcionaban todos los centros. |

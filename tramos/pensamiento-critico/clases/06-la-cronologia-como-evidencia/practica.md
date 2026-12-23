@@ -5,11 +5,11 @@
 | En los textos | Qué quiere decir |
 |---|---|
 | *deploy*, *rollout* | Poner un cambio en funcionamiento, de a un lugar por vez. |
-| *spines* | Equipos de red que unen las partes de un centro de datos. |
+| *spines* | Equipos de red que unen las partes de un data center (un lugar con computadoras que atienden pedidos). |
 | *router* | Un equipo que decide por dónde va el tráfico. |
 | *root cause* | La causa de fondo. |
 | *revert*, *rollback* | Deshacer un cambio y volver a lo anterior. |
-| MCP | El nombre interno de los 19 centros de datos con el diseño nuevo. |
+| MCP | El nombre interno de los 19 data centers con el diseño nuevo. |
 
 ## Leer y juntar las horas (35 min)
 

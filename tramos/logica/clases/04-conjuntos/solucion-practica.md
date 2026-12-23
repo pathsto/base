@@ -53,7 +53,7 @@ Con los conjuntos del bloque anterior se ve la 2: A ∩ B = {2, 7} está incluid
 ## Un dictamen sobre las listas de la red
 
 - **(i)** Es E ⊆ I. Es falsa: dev responde desde internet y no figura en el inventario. Para sostener que falla, hay que mostrar que E \ I = {dev} no es vacío.
-- **(ii)** E ∩ S = {vpn, wiki} y (E ∩ S) \ C = {vpn}. Es verdadera: wiki tiene copia y vpn no.
+- **(ii)** E ∩ S = {vpn, wiki} y (E ∩ S) \ C = {vpn}. Es verdadera: wiki tiene un backup y vpn no.
 - **(iii)** En el cuadro, E ∪ S = {web, vpn, wiki, dev, db, backup} y (E ∪ S) \ M = {dev, backup}. Además, E \ M = {dev} y S \ M = {backup}, así que la unión de las dos da {dev, backup}. Vale siempre: (x ∈ E ∨ x ∈ S) ∧ x ∉ M equivale a (x ∈ E ∧ x ∉ M) ∨ (x ∈ S ∧ x ∉ M), por la distributiva.
 - **(iv)** Es falsa en el cuadro y, por lo tanto, no vale siempre. S ∩ C = {wiki, db, backup}, así que E \ (S ∩ C) = {web, vpn, dev}. En cambio, E \ S = {web, dev} y E \ C = {vpn, dev}, y su intersección es {dev}. web y vpn la refutan. Sacar un elemento de S ∩ C pide ¬(x ∈ S ∧ x ∈ C), que por De Morgan es x ∉ S ∨ x ∉ C. Lo correcto es E \ (S ∩ C) = (E \ S) ∪ (E \ C).
 
@@ -66,7 +66,7 @@ Con los conjuntos del bloque anterior se ve la 2: A ∩ B = {2, 7} está incluid
 
 (Los otros cuatro equipos no están en E y dan F en todas las columnas de diferencias.)
 
-**Sobre la propuesta.** Sin dev, E = {web, vpn, wiki}, y E ⊆ I y E ⊆ M pasan a ser verdaderas. Pero S ⊆ C sigue siendo falsa por vpn, que no tiene copia, y sacar dev no toca S ni C. La propuesta arregla las inclusiones de los expuestos achicando E, no agregando inventario ni monitoreo. Para la copia de vpn, la única salida es sumar vpn a C o sacarlo de S.
+**Sobre la propuesta.** Sin dev, E = {web, vpn, wiki}, y E ⊆ I y E ⊆ M pasan a ser verdaderas. Pero S ⊆ C sigue siendo falsa por vpn, que no tiene un backup, y sacar dev no toca S ni C. La propuesta arregla las inclusiones de los expuestos achicando E, no agregando inventario ni monitoreo. Para el backup que le falta a vpn, la única salida es sumar vpn a C o sacarlo de S.
 
 Para que (i) pase a ser verdadera alcanza con una celda: anotar dev en el inventario. También sirve que dev deje de responder desde internet. En ese caso cambian E ∪ S y (E ∪ S) \ M, que pasan a no tener a dev, y E ⊆ M se vuelve verdadera.
 

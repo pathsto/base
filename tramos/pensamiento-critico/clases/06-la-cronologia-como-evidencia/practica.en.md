@@ -1,5 +1,5 @@
 ---
-original: 78ca9ec0b7cf
+original: 2318b76d9742
 ---
 # The timeline of a real outage (155 min)
 

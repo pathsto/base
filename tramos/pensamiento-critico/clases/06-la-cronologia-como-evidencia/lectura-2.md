@@ -4,7 +4,7 @@ Con las horas en una tabla podés contestar algunas preguntas. Otras, no. Caso *
 
 | Hora | Hecho | De dónde sale |
 |---|---|---|
-| 18:00 | Cambian el programa que maneja el portón de una cochera. | Registro del programa |
+| 18:00 | Cambian el programa que maneja el portón de una cochera. | Log (registro) del programa |
 | 18:25 | El portón queda trabado. | Registro del motor |
 | 18:40 | Un vecino llama a la encargada. | Registro del teléfono |
 | 19:10 | «El portón ya funciona.» | Mensaje de la encargada |

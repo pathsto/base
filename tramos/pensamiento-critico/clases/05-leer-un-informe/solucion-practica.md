@@ -9,12 +9,12 @@ Tus palabras pueden ser otras. Lo que tiene que coincidir es qué pregunta respo
 | Impacto | Se perdieron unos 1210 millones de búsquedas. | «Impact» | Lo estima, y no explica cómo. |
 | Impacto | No afectó los ingresos. | «Impact» | Lo afirma. |
 | Impacto | Duró 66 minutos. | «Summary» | Lo afirma, y se puede revisar con «Timeline». |
-| Causa | Se juntaron una carga excepcional y un *resource leak* que aparecía al buscar una palabra que no estaba en las obras. | «Root Causes» | Lo afirma. A las 15:18, «Timeline» cuenta que lo encontraron en los registros y lo confirmaron en el código. |
+| Causa | Se juntaron una carga excepcional y un *resource leak* que aparecía al buscar una palabra que no estaba en las obras. | «Root Causes» | Lo afirma. A las 15:18, «Timeline» cuenta que lo encontraron en los logs (los registros de los programas) y lo confirmaron en el código. |
 | Detección | El sistema de monitoreo notó muchas respuestas de error y avisó a la guardia. | «Detection». La hora, 14:55, está en «Timeline». | Lo afirma. No muestra el aviso. |
 
 **Trigger:** un aumento repentino del tráfico activó un defecto que ya estaba. Va aparte, porque dice qué puso en marcha la falla ese día.
 
-Si en la causa anotaste «muestra de dónde sale» por la línea de las 15:18, también está bien. Nombra dos cosas que se podrían pedir: los registros y el código.
+Si en la causa anotaste «muestra de dónde sale» por la línea de las 15:18, también está bien. Nombra dos cosas que se podrían pedir: los logs y el código.
 
 **Las cuatro horas:**
 

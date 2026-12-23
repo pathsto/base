@@ -2,7 +2,7 @@
 
 Volvé a la red de prueba ficticia del bloque anterior, con E = {web, vpn, wiki, dev} y S = {vpn, wiki, db, backup}. Sumamos una lista más.
 
-- C: los equipos que tienen copia de seguridad. C = {web, wiki, db, backup, nas}.
+- C: los equipos que tienen un backup, es decir, una copia de seguridad. No hablamos del equipo llamado backup, que es uno de los ocho. C = {web, wiki, db, backup, nas}.
 
 A es **subconjunto** de B (*subset*), y se escribe A ⊆ B, si todo elemento de A es también elemento de B. Es un universal con flecha, como en la clase 03.
 
@@ -12,7 +12,7 @@ $$
 
 ## Un caso resuelto
 
-La política de la oficina dice «Todo equipo con datos sensibles tiene copia de seguridad». En conjuntos es S ⊆ C. Calculá la flecha para cada equipo del universo.
+La política de la oficina dice «Todo equipo con datos sensibles tiene un backup». En conjuntos es S ⊆ C. Calculá la flecha para cada equipo del universo.
 
 | Equipo | x ∈ S | x ∈ C | x ∈ S → x ∈ C |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Dicho con una operación, S ⊈ C justo cuando S \ C no es vacío. Acá S \ C = 
 
 Los equipos fuera de S no ponen a prueba la política: web, dev, print y nas dan V con antecedente falso. Por eso **el conjunto vacío está incluido en cualquier conjunto**. Con A = ∅ no hay ningún elemento que pueda ser contraejemplo.
 
-Ojo con la recíproca. C ⊆ S es otra afirmación, y es falsa por web, que tiene copia y no guarda datos sensibles. Si valen las dos inclusiones, A ⊆ B y B ⊆ A, los conjuntos tienen los mismos elementos: A = B.
+Ojo con la recíproca. C ⊆ S es otra afirmación, y es falsa por web, que tiene un backup y no guarda datos sensibles. Si valen las dos inclusiones, A ⊆ B y B ⊆ A, los conjuntos tienen los mismos elementos: A = B.
 
 Tampoco confundas ∈ con ⊆. vpn ∈ S dice que el equipo vpn es un elemento. {vpn} ⊆ S dice que todo elemento del conjunto {vpn} está en S. En cambio, {vpn} ∈ S es falso: los elementos de S son equipos, no conjuntos.
 

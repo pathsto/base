@@ -27,9 +27,9 @@
     {
       "id": "final-3",
       "tipo": "abierta",
-      "enunciado": "Laboratorio ficticio. La política dice «Todo servidor tiene respaldo». J es el conjunto de servidores y K, el de equipos con respaldo. Escribí la política como inclusión y con un cuantificador. ¿Qué conjunto calcularías para listar los servidores que la violan? ¿Qué tiene que dar para que la política se cumpla?",
+      "enunciado": "Laboratorio ficticio. La política dice «Todo servidor tiene un backup». J es el conjunto de servidores y K, el de equipos con un backup. Escribí la política como inclusión y con un cuantificador. ¿Qué conjunto calcularías para listar los servidores que la violan? ¿Qué tiene que dar para que la política se cumpla?",
       "respuesta_modelo": "J ⊆ K, que es ∀x (x ∈ J → x ∈ K). Los que la violan forman J \\ K. La política se cumple si J \\ K = ∅.",
-      "explicacion": "La negación de la política es ∃x (x ∈ J ∧ x ∉ K): algún servidor sin respaldo. Esa condición es justo la de pertenencia a J \\ K, así que la política falla si y solo si J \\ K tiene algún elemento. K \\ J no sirve: lista los equipos con respaldo que no son servidores, que no violan nada.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2 y §1.4, y de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+      "explicacion": "La negación de la política es ∃x (x ∈ J ∧ x ∉ K): algún servidor sin un backup. Esa condición es justo la de pertenencia a J \\ K, así que la política falla si y solo si J \\ K tiene algún elemento. K \\ J no sirve: lista los equipos con un backup que no son servidores, que no violan nada.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2 y §1.4, y de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     },
     {
       "id": "final-4",
