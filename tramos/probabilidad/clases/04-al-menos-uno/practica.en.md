@@ -1,11 +1,11 @@
 ---
-original: 2e7607f65932
+original: 31b2c9def94a
 ---
 **Help allowed:** no help on your first attempt at each part, with paper and a basic calculator. Afterwards, documentation: the two pages indicated. You don't need to create any account.
 
 # Two ways to the same result
 
-All the cases are **fictional**. Before each calculation, write down what number you expect. Don't erase what went wrong: cross it out and write next to it what changed. Round percentages to one decimal place. A difference in the last decimal is fine.
+All the cases are **fictional**. Before each calculation, write down what number you expect. Don't erase what went wrong: cross it out and write next to it what changed. Round percentages to one decimal place. A difference in the last decimal is fine. You can stop at the end of any part and continue another day with what you kept under “To pick it up again.”
 
 ## Part one: the members of a club (25 min)
 

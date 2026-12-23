@@ -2,7 +2,7 @@
 
 # Dos caminos para la misma cuenta
 
-Todos los casos son **ficticios**. Antes de cada cuenta, anotá qué número esperás. No borres lo que te dio mal: tachalo y escribí al lado qué cambió. Redondeá los porcentajes a un decimal. Una diferencia en el último decimal está bien.
+Todos los casos son **ficticios**. Antes de cada cuenta, anotá qué número esperás. No borres lo que te dio mal: tachalo y escribí al lado qué cambió. Redondeá los porcentajes a un decimal. Una diferencia en el último decimal está bien. Podés cortar al terminar cualquier parte y seguir otro día con lo que guardaste en «Para retomar».
 
 ## Primera parte: los socios de un club (25 min)
 
