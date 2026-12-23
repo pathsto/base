@@ -1,0 +1,24 @@
+{
+  "original": "1f999eba0ec3",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case.\n\n```python\ndef greet(name):\n    print(\"Hello\", name)\nprint(\"One\")\ngreet(\"Ana\")\nprint(\"Two\")\n```\n\nIn what order do the lines come out?",
+      "opciones": [
+        "`Hello Ana`, `One`, `Two`",
+        "`One`, `Two`, `Hello Ana`",
+        "`One`, `Hello Ana`, `Two`"
+      ],
+      "explicacion": "`One`, `Hello Ana`, `Two`. Lines 1 and 2 define the function and show nothing. Line 4 calls it: that is when the body is carried out, and only when it finishes does line 5 follow. Putting `Hello Ana` first is reading the program from top to bottom as if defining were already calling. Putting it last assumes that the program goes on without waiting for the function."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case.\n\n```python\ndef area(side):\n    answer = side * side\n    return answer\nside = 3\nprint(area(5))\nprint(side)\nprint(answer)\n```\n\nWhat comes out and where does it stop? Which is the parameter and which is the argument on line 5?",
+      "respuesta_modelo": "`25` and `3` come out, and it stops on line 7 with a `NameError`. The parameter is `side`, the one on line 1, and the argument is 5.",
+      "explicacion": "`25` and `3` come out, and it stops on line 7 with a `NameError`. The parameter is `side`, the one on line 1, and the argument is 5. Inside the call, `side` refers to 5. The `side` on line 4 is another name and is still 3. Answering `9` for the first output is using the one outside even though a 5 was passed. `answer` was created inside and does not exist outside, even though the function has already finished properly. What came back was the value 25, not the name."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case.\n\n```python\ndef add_on(total):\n    total = total + 50\n    return total\ntotal = 100\nadd_on(total)\nprint(total)\n```\n\nSomeone expected 150. What comes out? Did the function do the calculation wrong? Change a single line so that 150 comes out.",
+      "respuesta_modelo": "`100` comes out. The function did the calculation right and returned 150, but line 5 does not keep that value and it is lost. It is fixed with `total = add_on(total)` on line 5.",
+      "explicacion": "`100` comes out. The function did the calculation right and returned 150, but line 5 does not keep that value and it is lost. It is fixed with `total = add_on(total)` on line 5. The `total` inside and the one outside are two names. Line 2 moves the one inside. For the result to get outside you have to use what the call returns. `print(add_on(total))` on line 6 also works: it shows 150, although the `total` outside is still 100.\n\nSources for this block · The Python rules are explained in our own words from [The Python Tutorial, section 4.8](https://docs.python.org/3.14/tutorial/controlflow.html#defining-functions), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

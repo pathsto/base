@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá lo que elegiste sobre Toto. Supongamos que Darío pidió la grabación y preguntó qué noches durmió afuera. La cámara muestra a Toto rompiendo bolsas las dos noches. Las tres noches que durmió en otra casa no hubo bolsas rotas. ¿Por qué servían esas dos búsquedas y qué escribe Darío ahora?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las dos podían salir en contra: la cámara podía mostrar a otro animal, y podía haber bolsas rotas sin Toto cerca. Las fotos de su teléfono y la opinión de la cuadra podían darle la razón aunque se equivocara. Escribe: «Mantengo mi explicación. Dos noches se lo ve en la grabación y las tres noches que no estuvo no hubo bolsas rotas. No miré las otras noches».",
+      "explicacion": "La primera explicación era buena y ahora tiene con qué sostenerse. Si pusiste que igual hay que dudar porque era la idea preferida de Darío, revisá qué dato la contradice: no hay. Si pusiste que Toto rompió todas las bolsas del mes, falta el límite: la cámara muestra dos noches. ¿Elegiste otra búsqueda? Vale si podés decir qué verías si Darío se equivoca."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Pensá en el experimento con psiquiatras y estudiantes. ¿Qué frase cuenta algo que encontraron?",
+      "tipo": "opcion",
+      "opciones": [
+        "La mayoría pidió más informes a favor de su primera idea que en contra",
+        "Quienes conocían el sesgo pidieron la misma cantidad de cada lado",
+        "Quienes pidieron más informes a favor se equivocaron más seguido al final"
+      ],
+      "correcta": 2,
+      "explicacion": "Entre los psiquiatras, 70 % contra 47 % y 27 %. El error más probable es la primera: el título «sesgo de confirmación» hace esperar que le pase a casi todo el mundo, y fueron el 13 % y el 25 %. La segunda no se midió. Tampoco se puede decir que buscar a favor haya sido la única razón de los errores, porque cada persona eligió cómo buscar y los informes en contra traían pruebas más fuertes."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Creés que la humedad de una pared viene de un caño del baño. Decidiste buscar en tres lugares donde se notaría que no es eso. Buscaste en los tres y no apareció nada en contra. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "La mantengo, y anoto dónde busqué y qué no miré",
+        "Queda demostrada, porque ya busqué en contra",
+        "La dejo en suspenso, porque era mi idea preferida"
+      ],
+      "correcta": 0,
+      "explicacion": "La explicación pasó tres pruebas que podía perder. Vale más que antes y puede haber un cuarto lugar. El error más probable es la segunda: buscar en contra no convierte una idea en segura. La tercera parece humilde y no se apoya en ningún dato. Que una idea te guste es una razón para revisarla, y ya la revisaste."
+    }
+  ]
+}

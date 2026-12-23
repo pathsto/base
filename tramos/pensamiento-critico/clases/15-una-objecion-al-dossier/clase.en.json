@@ -1,0 +1,84 @@
+{
+  "original": "42d30b4ef7cc",
+  "titulo": "An objection to the dossier",
+  "saber_antes": [
+    "From class 2, separating the conclusion from the premises.",
+    "From class 13, asking whether a result rules out a sentence or decides nothing.",
+    "From class 14, your three cards with their verdict. If you don't have them, the practice includes three complete ones and can be done all the same.",
+    "You don't need to be used to technical reports. The practice has the words you need and a summary of the timeline."
+  ],
+  "entender": [
+    "Why acknowledging that an objection is right is as complete an answer as showing a fact.",
+    "How a true answer can leave the objection unanswered."
+  ],
+  "construir": {
+    "que": "An objection to your dossier in its strongest version, your answer with the fact that backs it up, and the finding you're going to tell in Writing.",
+    "comprobar": "Suppose your answer is true: if the objection is just as strong, you answered something else. Try it with “the outage ended at 08:00” and look in the timeline for what happened at 07:42."
+  },
+  "objetivos": [
+    "Write an objection in its strongest version and place what it's aimed at: the premise, the evidence or the step to the conclusion.",
+    "Answer an objection by showing a fact, narrowing the conclusion or acknowledging that it's right, depending on what there is.",
+    "Recognize an answer that answers something else and one that gives in more than it had to.",
+    "Choose a supported finding that matters to someone who has to decide, and write its limit in one sentence."
+  ],
+  "bibliografia": {
+    "incidente": {
+      "para_que": "In English, link only. You're going to look in its timeline for the facts to answer with."
+    },
+    "medicion-kentik": {
+      "para_que": "In English, link only. Another company's measurement, used by two of the prepared cards and their solution."
+    },
+    "objecion": {
+      "para_que": "In English. The difference between objecting to a premise and objecting to the step to the conclusion comes from here. It's short."
+    },
+    "contraargumento": {
+      "para_que": "In English. The “Responding” section tells that answering can be acknowledging a part."
+    },
+    "hombre-de-paja": {
+      "para_que": "In English. It explains the flaw of answering something nobody said. The idea of looking for the strongest version is in “Steelmanning.”"
+    },
+    "argumentacion-sep": {
+      "para_que": "In English, link only. To go on with argumentation as something several people do, and not only as premises and conclusion."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The music in the small hours · 8 min",
+      "texto": "Fictional case. You wrote in the building's group chat: “The music in the small hours comes from apartment 2B. I heard it three nights this week.” A neighbor answers: “You can hear everything in the hallway. How do you know it's from there?” Write what you answer her. Then note which part of your message you'd keep, which part you'd change and why. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "What is the objection aimed at? · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "Three ways to answer · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Which finding is worth telling · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Answer an objection and choose your finding · 130 min"
+    },
+    "error": {
+      "titulo": "The community clothing bank's answers · 20 min",
+      "pista": "In each note, read the objection on its own and ask yourself which part of the summary falls if it's true."
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "An answered objection and a chosen finding · 20 min"
+    }
+  }
+}

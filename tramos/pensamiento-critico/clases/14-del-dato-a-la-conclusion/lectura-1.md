@@ -6,11 +6,15 @@ Ya sabés qué prueba buscás. Ahora la encontrás, la leés y decís qué pasa 
 - **Se descarta.** Encontraste un pasaje que no puede ser cierto si la afirmación también lo es.
 - **No se pudo decidir.** Ningún pasaje alcanza para una cosa ni para la otra. Va siempre con el porqué.
 
+En la clase 3, «se sostiene» se decía de un **argumento**, con razones ciertas y una conclusión que se sigue de ellas; acá se dice de una **afirmación**, y quiere decir que un pasaje la muestra.
+
 ## La fuente más cercana al hecho
 
 Una **fuente primaria** da la información de primera mano: la produjo quien midió, registró, vio o hizo aquello que querés saber. Una **secundaria** lo cuenta a partir de otra. Por ejemplo, para saber cuántas personas subieron a un tren, los boletos cortados son primarios y la nota que los menciona es secundaria.
 
 Depende de la pregunta. Si querés saber qué publicó el diario, la nota es la primaria.
+
+Puede haber más de una para la misma pregunta, y unas son más directas que otras. Lo que un aparato guardó en el momento suele estar más cerca que lo que alguien cuenta después, aunque los dos sean de primera mano.
 
 Que sea primaria no quiere decir que sea exacta. Un testigo se puede equivocar y un reloj puede andar mal. Es el mejor lugar para mirar, y también se revisa.
 

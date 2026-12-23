@@ -1,5 +1,5 @@
 ---
-original: 847b238a8603
+original: 7c324d13fd15
 ---
 # To review your verdicts
 
@@ -16,15 +16,17 @@ You chose your claims, so your cards will be different. Review them first with t
 | Why | It connects the passage with what you'd noted in “Would support it” or “Would rule it out.” | It repeats the verdict in other words. |
 | How far it goes | It says which part wasn't shown. If it wasn't decided, it says what's missing, who would have it and where you looked. | It's empty, or you put “it isn't public” without anyone having said so. “I didn't find it” is enough. |
 
-**One more check.** If you put “supported” and your only passages are from the report or the status page, review it. With those passages you know what the company says. The verdict is “couldn't be decided; according to the company…,” unless your claim is about something in plain view in the report itself, like the lines of the change that it publishes.
+**One more check.** If you put “supported” and your only passages are from the report or the status page, review it. With those passages you know what the company says. That they come from a primary source doesn't change this: “primary” says where the fact comes from, not whether it's true. The verdict is “couldn't be decided; according to the company…,” unless your claim is about something in plain view in the report itself, like the lines of the change that it publishes.
 
 **If all three were left undecided,** that's fine. It often happens with a report about something that took place behind closed doors. Your dossier shows how far it can be checked, and that's a finding.
 
 ## The Ohio State reading
 
-1. That they aren't necessarily accurate: they have to be evaluated, like any source.
-2. The article that tells the research, because it's the closest thing to the data that exists for the reader.
-3. For “what did the company say,” the report is the primary source. For “what happened that morning,” the primary ones would be the records. The report is the closest thing the company published, and it was written afterwards. If you answered that it's also primary for the second one, because it's written by those who were there, that's fine: note that it's one party telling its own story.
+1. The article that tells the research, because it's the closest thing to the data that exists for the reader.
+2. **It's a primary source for both questions.** For “what did the company say,” because those are its words. For “what did the company do that morning,” because it's told by whoever did it. Note that it's one party telling its own story, and that it was written afterwards. It's also valid if you said it's primary because it's the closest thing that can be read.
+
+   The records from that moment are primary too, and they would be more direct. If you answered that, it's right. If you answered that they're the only primary source, it's valid if you said what you relied on: the page says that some disciplines call only the data primary. With the definition from the class, the report is primary too, because having something more direct doesn't make it secondary. On your cards, use that one.
+3. It depends on your card. For “at 06:32 UTC they declared an internal incident,” it would be the incident record: it would let you see the time that was saved when it was declared. If you don't find it, “Source” gets the closest thing you were able to read, and next to it which record you looked for. For now that's the report, which is a primary source. In part 3 another one may turn up, like a notice written at the time. If all you have is the company's word, the verdict carries “according to the company.” If your claim is about something the report shows, or about something that didn't end up happening, it's valid to answer that there's no more direct record and say why.
 
 ## Depending on what you chose
 
@@ -64,7 +66,7 @@ If you put “supported, with a two-minute difference,” that's valid if you'd 
 | Line | What goes in it |
 |---|---|
 | Claim | The outage affected 50% of the requests Cloudflare handles. |
-| Source | The count of requests would be the primary one. I didn't find it. The closest: the company's report and Kentik's measurement. |
+| Source | The company's report, from June 21, 2022. It's a primary source: the company handles those requests and gives its own figure. The count of requests would be more direct. I didn't find it. Separately, the measurement by Kentik, which is another company. |
 | Passage | Report: “impacted 50% of total requests.” Kentik: “52% drop in traffic volume.” |
 | Verdict | Couldn't be decided. According to the company, it was 50%. |
 | Why | Kentik measures traffic volume in the networks it observes. The claim is about requests, across all of Cloudflare. Downloading a huge file can be a single request and an enormous amount of traffic. |
@@ -77,7 +79,7 @@ The 50 and the 52 invite you to write “confirmed.” Look at what each one cou
 | Line | What goes in it |
 |---|---|
 | Claim | The stepped plan left the data centers with the new design for the last step. |
-| Source | The plan for the change would be the primary one. I didn't find it. The closest thing is the company's report. |
+| Source | The company's report, from June 21, 2022. It's a primary source: the company tells what it did. The plan for the change would be more direct. I didn't find it. |
 | Passage | “not include an MCP data center until the final step” |
 | Verdict | Couldn't be decided. According to the company, that's how it was. |
 | Why | The report's timeline says that those data centers were the last to receive the change. It's from the same company, and it shows the order that was followed, not the written plan. |
