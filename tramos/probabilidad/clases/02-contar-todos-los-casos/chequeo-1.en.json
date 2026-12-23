@@ -1,0 +1,28 @@
+{
+  "original": "cce50328ee5b",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A fictional doctor's office has two branches, North and South, and four time slots. The North branch isn't open in the last slot. An appointment is a branch and a slot. How many different appointments can be requested?",
+      "opciones": [
+        "8",
+        "7",
+        "6"
+      ],
+      "explicacion": "North has 3 slots and South has 4: 3 + 4 = 7. If you answered 8, you multiplied 2 × 4 without noticing that one branch of the tree is shorter. If you answered 6, you removed the last slot from both, and the condition applies only to North."
+    },
+    "c1-2": {
+      "enunciado": "A fictional shop sells T-shirts in red, blue and green, and in sizes S, M and L. Someone wrote down: red S, red M, blue M, blue L, green S, red L, green M, blue S, red M. That's 9, and 3 × 3 = 9. Is the list right? Show how you checked.",
+      "respuesta_modelo": "No. Sorted by color: red S, M, L and M again; blue S, M, L; green S, M. Red M is repeated and green L is missing.",
+      "explicacion": "The total matches because a repeated case hid a missing one. That's why comparing the number isn't enough: you have to sort the list or move it to a 3 by 3 table. There, green L is empty and red M has two marks."
+    },
+    "c1-3": {
+      "enunciado": "To send a parcel, a fictional postal service asks you to choose a size (small or large), a destination (north, center or south) and whether it goes with or without insurance. Every combination is allowed. How many different shipments are there?",
+      "opciones": [
+        "12",
+        "7",
+        "6"
+      ],
+      "explicacion": "In the tree, 3 destinations come out of each size and 2 insurance options out of each destination: 2 × 3 × 2 = 12. Here you do multiply, because every branch splits into the same number. If you answered 7, you added 2 + 3 + 2, which counts separate options and not complete shipments. If you answered 6, you stopped at the destination: each branch still had to split into “with insurance” and “without insurance.”"
+    }
+  }
+}

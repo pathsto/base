@@ -1,0 +1,72 @@
+{
+  "original": "1eb4328d512a",
+  "titulo": "Counting every case",
+  "objetivos": [
+    "Write every case in a situation with an ordered list, a table or a tree, without leaving any out or repeating any.",
+    "Decide, before counting, whether there can be repeats and whether order matters, and count accordingly.",
+    "Find the case that was counted twice in a count and correct the total.",
+    "Decide whether the cases are equally likely before dividing favorable by total, and write down what is assumed."
+  ],
+  "saber_antes": [
+    "Count the elements of a union without repeating the ones in both sets, and negate a sentence with “and,” as in the Logic and discrete mathematics stage.",
+    "Turn a fraction into “so many out of 100,” for example 1/4 into 25 out of 100."
+  ],
+  "entender": [
+    "Why, when you choose more than once from the same group, you need to know whether there can be repeats and whether order matters, and why without those facts the question has more than one answer.",
+    "Why dividing favorable cases by total cases goes wrong when the cases aren't equally likely, like the sums of two dice."
+  ],
+  "construir": {
+    "que": "A sheet of counts done by hand, with the cases written out, and a short note that corrects someone else's probability calculation and says what it assumes.",
+    "comprobar": "Count each case with two methods, for example a list and a table: they have to give the same cases, not just the same total. Try it with the sums of two dice: the cells for the 11 sums have to add up to 36. If you give each sum 1 in 11, you're treating cases as equal when they aren't."
+  },
+  "bibliografia": {
+    "im-casos": {
+      "para_que": "In Spanish; there's an English edition. The comparison of the list, the table and the tree in reading 1 comes from activity 8.2, and the first part of the practice uses activities 8.2 and 8.3."
+    },
+    "espacio-muestral": {
+      "para_que": "In Spanish. Look at the example with two coins, the section “Espacio probabilístico discreto equiprobable” (equally likely outcomes) and, under “Ejemplos,” the two possible sample spaces for the sum of two dice. The English edition, “Sample space,” adds that the 36 pairs are equally likely and computes the probability of some sums: reading 3 is based on it."
+    },
+    "im-varios-pasos": {
+      "para_que": "In Spanish; there's an English edition. After the class, solve 9.4: drawing two cards out of five without putting the first one back. The page doesn't include the answers: check your list with a 5 by 5 table without the diagonal."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The fair's sign · 10 min",
+      "texto": "A fictional case. At a fair, a game consists of rolling two dice and adding them up. The sign says: “You win with 2, 3, 4, 10, 11 or 12. That's 6 of the 11 possible sums: more than half!” Do you believe it? Without rolling any dice, write how you'd find out how often people win and what number seems right to you. Also write down which part of your answer you can't justify yet. Save what you wrote."
+    },
+    "repaso": {
+      "titulo": "Counting, negating and percentages · 5 min"
+    },
+    "lectura": {
+      "titulo": "List, table and tree · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "Repeats? Does order matter? · 8 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "When you can divide · 9 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Count by hand and check · 145 min"
+    },
+    "error": {
+      "titulo": "Review the club's sheet · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 30 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and the case that changed it · 25 min"
+    }
+  }
+}

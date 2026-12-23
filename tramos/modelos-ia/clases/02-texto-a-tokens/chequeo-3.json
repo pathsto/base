@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Una frase en español y su traducción al inglés tienen la misma cantidad de letras y espacios. Un programa parte la española en 14 pedazos y la inglesa en 9. Antes, ese programa armó sus pedazos uniendo las letras vecinas que más se repetían en unos textos de muestra que no viste. ¿Qué podés afirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que el español necesita más pedazos que el inglés",
+        "Que las uniones aprovecharon mejor la frase en inglés",
+        "Que los textos de muestra estaban todos en inglés"
+      ],
+      "correcta": 1,
+      "explicacion": "Que las uniones aprovecharon mejor la frase en inglés. Es lo que se ve: con el mismo largo, quedaron menos pedazos. Decir que el español necesita más es hablar de cualquier programa, y con otra muestra el resultado podría darse vuelta. Que la muestra estuviera toda en inglés es una causa posible y no está probada: también pudo haber textos en los dos idiomas, con frases más parecidas a la inglesa. Para decidirlo hay que ver la muestra."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un modelo recibe la palabra `error` como un solo token, el 412, y contesta que tiene dos `r`. Una persona dice: «Está roto». Repite la pregunta, sale «tres» y dice: «Ahora sí las contó». ¿Qué le contestarías sobre cada frase? ¿Qué prueba harías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que falle no muestra que esté roto: recibió el número 412, y ese número no dice qué letras hay adentro. Que después acierte no muestra que haya contado: pudo salir de sus ejemplos o ser casualidad. Probaría con varias palabras inventadas, contadas antes a mano, y anotaría cuántas acierta.",
+      "explicacion": "Que falle no muestra que esté roto: recibió el número 412, y ese número no dice qué letras hay adentro. Que después acierte no muestra que haya contado: pudo salir de sus ejemplos o ser casualidad. Probaría con varias palabras inventadas, contadas antes a mano, y anotaría cuántas acierta. Con una palabra inventada es más difícil que la respuesta ya estuviera en los ejemplos. Una sola prueba no alcanza, porque con números tan chicos se acierta seguido por casualidad. Y aunque acierte muchas, eso muestra que responde bien en esos casos. No muestra cómo lo hace: una palabra inventada puede llegar partida en pedazos más chicos que `error`."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Con `error terror horror` se aprendieron estas uniones, en orden: `o`+`r`, `r`+`or`, `e`+`r`, `er`+`ror`. Llega el texto `Terror!`. ¿En qué tokens queda? ¿Hay que contar los pares de `Terror!`? ¿Qué pasa con la `T` y el signo, que no estaban?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Queda en tres: `T`, `error` y `!`. No se cuenta nada en el texto nuevo: se aplican las uniones en orden. La `T` y el `!` quedan sueltos y vuelven igual al pegar.",
+      "explicacion": "Queda en tres: `T`, `error` y `!`. No se cuenta nada en el texto nuevo: se aplican las uniones en orden. La `T` y el `!` quedan sueltos y vuelven igual al pegar. Paso a paso: `T e r r or !`, `T e r ror !`, `T er ror !`, `T error !`. Si contaras en `Terror!`, ningún par se repite y quedaría en siete pedazos. El error más probable es buscar `terror` entero: nunca fue un token, y además `T` y `t` son caracteres distintos.\n\nFuentes del bloque · Aplicar las uniones aprendidas a un texto nuevo adapta la sección 3.2 de [Sennrich, Haddow y Birch](https://aclanthology.org/P16-1162/), en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen y casos propios. Los números de la primera pregunta y el 412 son inventados."
+    }
+  ]
+}

@@ -7,7 +7,7 @@
       "url": "https://web.stanford.edu/~jurafsky/slp3/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para las clases 1 a 5 y 9 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "por_que": "Para las clases 1 a 5 y 8 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -56,6 +56,28 @@
       "revisado": null
     },
     {
+      "id": "python-tutorial",
+      "titulo": "El tutorial de Python (3.14)",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 2. Las secciones 3.1.2 y 3.1.3 muestran cómo pedir un elemento por su posición y qué cuenta `len`. La 5.5 presenta los diccionarios. Edición en inglés: https://docs.python.org/3.14/tutorial/",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-dict",
+      "titulo": "Biblioteca estándar de Python (3.14) · Tipos integrados, dict",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/stdtypes.html#mapping-types-dict",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 2. Dice que recorrer un diccionario da sus claves, en el orden en que se agregaron. Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/library/stdtypes.html#mapping-types-dict",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "n-grama",
       "titulo": "N-grama",
       "autor": "Colaboradores de Wikipedia",
@@ -67,13 +89,68 @@
       "revisado": null
     },
     {
+      "id": "python-archivos",
+      "titulo": "El tutorial de Python (3.14) · Leyendo y escribiendo archivos",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 7.2 explica cómo abrir y leer un archivo de texto y por qué conviene indicar `encoding=\"utf-8\"`. Edición en inglés: https://docs.python.org/3.14/tutorial/inputoutput.html#reading-and-writing-files",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-decimales",
+      "titulo": "El tutorial de Python (3.14) · Aritmética de punto flotante",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/floatingpoint.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. El capítulo 15 muestra por qué una suma de decimales puede no dar el resultado justo y cómo comparar valores cercanos. Edición en inglés: https://docs.python.org/3.14/tutorial/floatingpoint.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-diccionarios",
+      "titulo": "El tutorial de Python (3.14) · Diccionarios",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 5.5 muestra cómo se guarda y se busca un valor por su clave. Edición en inglés: https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-numeros",
+      "titulo": "El tutorial de Python (3.14) · Números",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/introduction.html#numbers",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. La sección 3.1.1 muestra las cuentas básicas y qué devuelve la división. Edición en inglés: https://docs.python.org/3.14/tutorial/introduction.html#numbers",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-tipos",
+      "titulo": "Biblioteca estándar de Python (3.14) · Tipos integrados",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/builtins/stdtypes.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 3. Describe `str.split` y los diccionarios (`dict`). Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/builtins/stdtypes.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "python-random",
       "titulo": "random: números pseudoaleatorios en Python",
       "autor": "Python Software Foundation",
       "url": "https://docs.python.org/es/3.14/library/random.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "Para las clases 4 y 16. Consultá `random.choices`, que sortea con pesos, y `random.seed`, que permite repetir el mismo sorteo. En la 16, `random.choices` sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
+      "por_que": "Para la clase 4, mirá `random()`, `Random` y las notas sobre la reproducibilidad. Para la 16, `random.choices`, que sirve para volver a sortear los casos. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/random.html",
       "tipo": "documento",
       "revisado": null
     },
@@ -85,6 +162,28 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "por_que": "Para las clases 4 y 7. Mirá el ejemplo con números y la parte de temperatura. El artículo usa potencias de otro número (e, cerca de 2,718) en lugar de 2; el procedimiento es el mismo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "d2l-sorpresa",
+      "titulo": "Dive into Deep Learning · Information Theory",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 5. En §25.1.1.1, en inglés, está la sorpresa con un ejemplo de cartas; en §25.1.2.1, qué pasa cuando un modelo declara imposible algo que ocurre; en §25.1.2.3, el promedio con el nombre de cross-entropy. Usa fórmulas y código con bibliotecas externas: podés saltearlos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "perplejidad",
+      "titulo": "Perplejidad",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Perplejidad",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 5. Muestra en español otra forma de escribir la sorpresa promedio, que se usa para comparar modelos de lenguaje. Tiene fórmulas: alcanza con la introducción y con «Perplejidad por palabra».",
       "tipo": "articulo",
       "revisado": null
     },
@@ -111,6 +210,17 @@
       "revisado": null
     },
     {
+      "id": "python-math",
+      "titulo": "math: funciones matemáticas en Python",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/math.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 6. Consultá `math.log2`, el logaritmo en base 2 con el que se calcula la sorpresa. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/library/math.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "d2l-softmax",
       "titulo": "Dive into Deep Learning · Softmax Regression",
       "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
@@ -118,6 +228,17 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
       "por_que": "Para la clase 7. La sección 3.1, en inglés, explica cómo pasar puntajes a probabilidades y cómo medir el error. Usa matrices y derivadas; alcanza con seguir la idea. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-potencia",
+      "titulo": "La referencia de Python · El operador de potencia",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/expressions.html#the-power-operator",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 7. La sección 6.5 define `**` y muestra qué pasa con un exponente negativo. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/reference/expressions.html#the-power-operator",
       "tipo": "documento",
       "revisado": null
     },
@@ -151,6 +272,17 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
       "por_que": "Para las clases 8 y 16. Los ejemplos del comienzo de la sección 3.6, en inglés, muestran modelos que medían bien y fallaron cuando cambiaron los datos. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "quijote",
+      "titulo": "Don Quijote",
+      "autor": "Miguel de Cervantes Saavedra",
+      "url": "https://www.gutenberg.org/ebooks/2000",
+      "licencia": "dominio-publico",
+      "idioma": "es",
+      "por_que": "Para la clase 8. Es el texto con el que se mide un modelo que cuenta palabras: diez capítulos para entrenar y dos que no ve. Edición en inglés, en la traducción de John Ormsby: https://www.gutenberg.org/ebooks/996",
       "tipo": "documento",
       "revisado": null
     },

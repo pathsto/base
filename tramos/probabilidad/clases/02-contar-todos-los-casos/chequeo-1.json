@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Un consultorio ficticio tiene dos sedes, Norte y Sur, y cuatro franjas horarias. La sede Norte no abre en la última franja. Un turno es una sede con una franja. ¿Cuántos turnos distintos se pueden pedir?",
+      "opciones": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correcta": 1,
+      "explicacion": "Norte tiene 3 franjas y Sur tiene 4: 3 + 4 = 7. Si contestaste 8, multiplicaste 2 × 4 sin ver que una rama es más corta. Si contestaste 6, sacaste la última franja de las dos sedes, y la condición es solo para Norte."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Una tienda ficticia vende remeras en rojo, azul y verde, y en talles S, M y L. Alguien anotó: rojo S, rojo M, azul M, azul L, verde S, rojo L, verde M, azul S, rojo M. Son 9 y 3 × 3 = 9. ¿La lista está bien? Mostrá cómo lo comprobaste.",
+      "respuesta_modelo": "No. Ordenada por color: rojo S, M, L y otra vez M; azul S, M, L; verde S, M. Está repetido rojo M y falta verde L.",
+      "explicacion": "El total coincide porque un caso repetido tapó a uno que falta. Por eso no alcanza con comparar el número: hay que ordenar la lista o pasarla a una tabla de 3 por 3. Ahí verde L queda vacío y rojo M queda con dos marcas."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Para mandar un paquete, un correo ficticio pide elegir un tamaño (chico o grande), un destino (norte, centro o sur) y si va con seguro o sin seguro. Todas las combinaciones están permitidas. ¿Cuántos envíos distintos hay?",
+      "opciones": [
+        "12",
+        "7",
+        "6"
+      ],
+      "correcta": 0,
+      "explicacion": "En el árbol, de cada tamaño salen 3 destinos y de cada destino, 2 opciones de seguro: 2 × 3 × 2 = 12. Acá sí se multiplica, porque de todas las ramas sale la misma cantidad. Si contestaste 7, sumaste 2 + 3 + 2, que cuenta opciones sueltas y no envíos completos. Si contestaste 6, te quedaste en el destino: faltó abrir cada rama en «con seguro» y «sin seguro»."
+    }
+  ]
+}

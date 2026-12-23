@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Depósito ficticio. De 2.000 cajas, 100 tienen algo roto adentro. Un escáner marca 90 de las rotas y 190 de las sanas. Sale una caja marcada. ¿Cuál es la probabilidad a posteriori de que tenga algo roto?",
+      "opciones": [
+        "90 de 100, un 90 %",
+        "90 de 280, un 32,1 %",
+        "100 de 2.000, un 5 %"
+      ],
+      "correcta": 1,
+      "explicacion": "A posteriori quiere decir después del dato. El dato es que está marcada, así que mirás las 90 + 190 = 280 cajas marcadas. El 5 % es la probabilidad a priori, lo que sabías antes. El 90 % es el error más probable: dice cuántas rotas marca el escáner, no cuántas marcadas están rotas."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Con las mismas cajas, A es «tiene algo roto» y B es «quedó marcada». En P(A | B) = P(B | A) × P(A) ÷ P(B), ¿cuánto vale cada parte de la derecha y qué cuenta P(B)?",
+      "respuesta_modelo": "P(B | A) = 90 %, P(A) = 5 % y P(B) = 14 %. P(B) cuenta todas las cajas marcadas, rotas y sanas: 280 de 2.000.",
+      "explicacion": "0,90 × 0,05 ÷ 0,14 = 0,321, el mismo 32,1 % de la tabla. Lo que más se olvida es que P(B) junta los avisos ciertos y los falsos. Si pusiste 4,5 %, contaste solo las 90 rotas marcadas.\n\nDefinición de la fórmula adaptada de [Teorema de Bayes](https://es.wikipedia.org/w/index.php?title=Teorema_de_Bayes&oldid=175677607), de colaboradores de Wikipedia, versión del 5 de octubre de 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Se aplicó a un caso ficticio propio."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Con las mismas cajas, el escáner no marca una. ¿Qué pasa con la probabilidad de que tenga algo roto?",
+      "opciones": [
+        "Baja a 0,6 %, porque hay 10 rotas entre las 1.720 sin marcar",
+        "Baja a 0 %, porque el escáner la revisó y no encontró nada",
+        "Sigue en 5 %, porque el escáner no dio ningún aviso"
+      ],
+      "correcta": 0,
+      "explicacion": "Que no avise también es un dato. Quedaron sin marcar 10 rotas y 1.710 sanas: 10 ÷ 1.720 = 0,6 %. Sigue en 5 % solo la caja que nadie escaneó. Y no llega a 0 %, porque al escáner se le escapan 10 de cada 100 rotas."
+    }
+  ]
+}

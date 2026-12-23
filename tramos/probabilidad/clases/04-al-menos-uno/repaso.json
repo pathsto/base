@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Club de lectura ficticio. 18 personas leyeron la novela y 15, los cuentos. Entre todas son 26 personas distintas. ¿Cuántas leyeron las dos cosas? ¿Cómo lo sabés?",
+      "respuesta_modelo": "7. Al sumar 18 + 15 da 33, que son 7 más que las 26 personas que hay. Esas 7 se contaron dos veces.",
+      "explicacion": "18 + 15 = 33, y solo hay 26 personas. Las 7 que sobran son las que entraron en las dos listas. Es la cuenta de la unión de Lógica: |A ∪ B| = |A| + |B| − |A ∩ B|. Si pusiste 3, restaste 18 − 15, y esa resta no dice cuántas se repiten."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Vivero ficticio. Alguien dice: «Todas las macetas tienen etiqueta». Es falso. ¿Qué es seguro que pasa?",
+      "opciones": [
+        "Ninguna maceta tiene etiqueta",
+        "Al menos una maceta no tiene etiqueta",
+        "Exactamente una maceta no tiene etiqueta"
+      ],
+      "correcta": 1,
+      "explicacion": "Para que «todas tienen» sea falsa alcanza con una sola maceta sin etiqueta. Puede haber una, varias o ninguna con etiqueta: las tres situaciones la hacen falsa. «Ninguna tiene etiqueta» es una de esas situaciones, no la única. «Exactamente una» también dice más de lo que sabés."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Depósito ficticio de 800 cajas. El 20 % sale a la mañana. De las que salen a la mañana, el 25 % es frágil. ¿Qué porcentaje de las 800 sale a la mañana y es frágil? Mostrá las cantidades.",
+      "respuesta_modelo": "El 5 %. El 20 % de 800 son 160 cajas, y el 25 % de 160 son 40. 40 de 800 es el 5 %.",
+      "explicacion": "El 25 % se toma sobre las 160 que salen a la mañana, no sobre las 800. Con números de 0 a 1 es 0,20 × 0,25 = 0,05. Si pusiste 45 %, sumaste dos porcentajes que se calculan sobre totales distintos. Si pusiste 25 %, te olvidaste de que habla solo de una parte."
+    }
+  ]
+}

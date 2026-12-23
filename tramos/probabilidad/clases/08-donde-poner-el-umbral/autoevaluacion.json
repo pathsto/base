@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un programa avisaba si el puntaje era mayor o igual a 60. Lo actualizan y ahora avisa si es mayor que 60. El umbral y los casos son los mismos. ¿Qué puede cambiar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Nada, porque el umbral sigue siendo 60",
+        "Los casos con 60 justo dejan de tener aviso",
+        "Los casos con 60 justo empiezan a tener aviso"
+      ],
+      "correcta": 1,
+      "explicacion": "Los casos en el empate pasan de tener aviso a no tenerlo. Si alguno tenía el problema, aparece un falso negativo; si no, desaparece un falso positivo. El error más probable es mirar solo el número 60. Si no hay ningún caso con 60, el cambio no se nota en esa prueba, pero puede notarse en la siguiente."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Una encuesta de transporte busca respuestas inventadas. Un filtro se probó con 10 inventadas y 10 verdaderas. Umbral A: 1 falso negativo y 4 falsos positivos. Umbral B: 4 falsos negativos y 1 falso positivo. Un falso negativo cuesta 6 minutos y un falso positivo, 2. En la encuesta real son inventadas 10 de cada 100. ¿Qué umbral conviene en la prueba y cuál en la encuesta real?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En la prueba conviene el A: 1 × 6 + 4 × 2 = 14 contra 4 × 6 + 1 × 2 = 26. En la encuesta real conviene el B. Cada 100 respuestas, cada inventada de la prueba representa a 1 y cada verdadera, a 9. El A cuesta 6 + 4 × 9 × 2 = 78 y el B, 24 + 9 × 2 = 42.",
+      "explicacion": "En la prueba la mitad eran inventadas; en la realidad son pocas, y los falsos positivos pesan nueve veces más. Si contestaste A para las dos, usaste los errores de la prueba como si fueran los de la realidad. Si multiplicaste todo por 9, repesaste también las inventadas, que valen 1. La cuenta supone que los puntajes se reparten en la encuesta real como en la prueba."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. De 1000 compras en una tienda, 10 se hacen con tarjeta robada. El programa X nunca avisa y acierta en 990. El programa Y avisa en 108: acierta en 8 y se equivoca en 100. Se le escapan 2, así que acierta en 898 en total. Una compra robada sin aviso cuesta 200 y un aviso falso, 1. Mirando solo el costo de los errores, ¿cuál conviene?",
+      "tipo": "opcion",
+      "opciones": [
+        "El X, porque acierta en 990 compras y el Y en 898",
+        "El X, porque el Y se equivoca en 100 de sus 108 avisos",
+        "El Y, porque sus errores cuestan 500 y los del X, 2000"
+      ],
+      "correcta": 2,
+      "explicacion": "El X deja pasar las 10: 10 × 200 = 2000. El Y deja pasar 2 y avisa de más en 100: 400 + 100 = 500. La primera opción cuenta aciertos sin costo: cuando algo es raro, no avisar nunca acierta casi siempre. La segunda es cierta y muestra que revisar los avisos va a cansar, pero ese trabajo ya está en la cuenta, a 1 por aviso falso."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. En una fábrica, 10 de cada 1000 paquetes tienen un trocito de metal. El detector avisa en 9 de esos 10 y también en 99 de los 990 que están bien. Alguien dice: «Casi todos los avisos son falsos, hay que subir el umbral». ¿De cada 100 avisos, cuántos son ciertos? ¿Alcanza para subir el umbral?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Hay 9 + 99 = 108 avisos y 9 son ciertos: cerca de 8 de cada 100. No alcanza. Falta comparar lo que cuesta abrir un paquete que estaba bien con lo que cuesta que salga uno con metal, y saber cuántos se escaparían con el umbral más alto.",
+      "explicacion": "La primera parte es verdad: casi todos los avisos son falsos, porque los paquetes con metal son muy pocos. Pero de ahí no sale que el umbral esté mal. Si abrir un paquete lleva un minuto y dejar salir uno con metal es grave, puede convenir abrir 99 de más. Si contestaste 90 de cada 100, tomaste los paquetes con metal que tienen aviso, que es otra pregunta: P(aviso | metal), y no P(metal | aviso)."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Un informe dice: «Probamos todos los umbrales con 20 correos y el 62 fue el más barato: 35 minutos. En los próximos 20 correos, el 62 también va a ser el más barato». ¿Qué le falta?",
+      "tipo": "opcion",
+      "opciones": [
+        "Comparar el 62 con otros umbrales en correos nuevos",
+        "Volver a hacer la cuenta con los mismos 20 correos",
+        "Probar también algunos umbrales entre el 62 y el 63"
+      ],
+      "correcta": 0,
+      "explicacion": "El 62 se eligió porque salía barato justo con esos 20. Con otros 20, los puntajes caen en otros lugares y puede ganar otro umbral. Aunque vuelva a ganar, eso no garantiza que gane siempre. Repetir la cuenta con los mismos correos solo muestra que no hubo un error al sumar. La tercera no agrega nada: el informe dice que ya probó todos los umbrales."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. Un taller usa el umbral que menos cuesta. Las fallas pasan a ser la mitad de frecuentes. El detector, los costos y el modo en que se reparten los puntajes en cada grupo no cambian. ¿Qué puede pasar con el umbral que conviene?",
+      "tipo": "opcion",
+      "opciones": [
+        "Baja, porque hay que esforzarse más para encontrar fallas raras",
+        "Sube o queda igual, porque los avisos falsos pesan más",
+        "Queda igual, porque ni el detector ni los costos cambiaron"
+      ],
+      "correcta": 1,
+      "explicacion": "Con menos fallas hay más casos sin falla por cada uno con falla. Los falsos positivos pesan más en el total y el umbral que conviene sube, o queda donde estaba si el cambio no alcanza. La tercera olvida que el costo total depende también de cuántos casos hay en cada grupo. La primera mezcla dos cosas: que algo sea raro no lo vuelve más caro. Si encontrarlo importa mucho, eso va en el costo del falso negativo."
+    }
+  ]
+}

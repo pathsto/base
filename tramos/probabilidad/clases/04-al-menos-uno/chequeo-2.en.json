@@ -1,0 +1,29 @@
+{
+  "original": "4b2a7c92881f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "You're traveling with four suitcases. What's the complement of “at least one gets lost”?",
+      "opciones": [
+        "At least one arrives",
+        "All four get lost",
+        "All of them arrive"
+      ],
+      "explicacion": "“At least one” covers one, two, three or all four getting lost. The only thing left out is that none gets lost, that is, that all of them arrive. “At least one arrives” doesn't work: if one gets lost and three arrive, both things happen at once, and a complement never happens together with what it negates. “All four get lost” is a part of “at least one gets lost.”"
+    },
+    "c2-2": {
+      "enunciado": "A fictional trip uses two trains from different companies. The first leaves late on 30% of the days and the second, on 50%. Assume they're independent. What's the probability that at least one leaves late?",
+      "opciones": [
+        "65%",
+        "80%",
+        "50%",
+        "15%"
+      ],
+      "explicacion": "Neither leaves late on 0.7 × 0.5 = 0.35 of the days, so at least one leaves late on 65%. The 80% is the sum and counts twice the days when both are late. The 50% is “exactly one”: 0.3 × 0.5 + 0.7 × 0.5. The 15% is that both are late: 0.3 × 0.5. The same thing happens with the two 30% deliveries in the reading: the difference of 9 between 60 and 51 is the mornings when both fail."
+    },
+    "c2-3": {
+      "enunciado": "A fictional building wrote down how many times the alarm went off each night, for 500 nights: on 400 nights it didn't go off, on 80 it went off once, on 15 twice and on 5 three times. A neighbor says that it goes off at least once on 16% of the nights. What did they compute? What is it really? Do it in two ways.",
+      "respuesta_modelo": "They computed the nights when it went off exactly once. It's really 20%: 80 + 15 + 5 = 100 nights out of 500, and also 1 − 400 ÷ 500 = 0.20.",
+      "explicacion": "80 ÷ 500 = 16% is “exactly once.” “At least once” also includes the nights with two and with three. There was no need to assume here that the nights are independent: they're counted, and subtracting from the total holds just the same."
+    }
+  }
+}
