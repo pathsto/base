@@ -1,7 +1,7 @@
 ---
-original: 8757e7ae57dd
+original: 86d30f137462
 ---
-# The toolboxes (143 min)
+# The toolboxes (163 min)
 
 **Help allowed: no help.** Paper, a pencil and a basic calculator. You can go back to the readings in this class, not to the earlier ones: what you're missing from those is exactly what we want to see. The whole case is **fictional**. Good places to take a break: after part 2 and after part 3.
 
@@ -43,7 +43,7 @@ Opening a complete box wastes 5 minutes. Lending an incomplete one without notic
 2. “The scale got 504 out of 600 returns right. If it alerts with a box, there's an 84 out of 100 chance that it's incomplete”.
 3. “80% of the members prefer seven days. That's firmer than the draw, because 240 people answered and not 80”.
 4. “According to the draw, and with 95% confidence, between 25% and 45% of the members prefer seven days: less than half”.
-5. “With those costs, it's best to leave the threshold at 50 grams. Opening only the boxes with an alert costs less than opening them all and than opening none”.
+5. “With those costs, of the three thresholds measured, 50 grams is the best one. Opening only the boxes with an alert costs less than opening them all and than opening none”.
 6. “If the outline were no use, this difference would come up in 6 out of every 1,000 draws. There's a 994 out of 1,000 chance that it works”.
 7. “The outline avoids incomplete boxes: with 95% confidence, between 2 and 10 out of every 100. It may not reach the 4 we set as a minimum”.
 8. “Boxes that come back late are incomplete more than twice as often as the others. A fine for lateness would bring the incomplete ones down”.
@@ -59,7 +59,7 @@ Copy the numbers 1 to 9 onto a sheet. Next to each one write, **without doing an
 
 Don't change it later. You're going to compare it.
 
-## 2. The nine, one by one (60 min)
+## 2. The nine, one by one (75 min)
 
 For each conclusion write three things:
 
@@ -69,14 +69,14 @@ For each conclusion write three things:
 
 The order is up to you. If you go over eight minutes on one, note how far you got and move on to another.
 
-**To pick up later:** keep the nine cards. This is a good place to take a break.
+**To pick up later:** keep the nine cards. This is a good place to take a break. If you need to stop earlier, do it when you finish a card, for example the fifth.
 
 ## 3. The data change (34 min)
 
 **First, the boxes (20 min).** The club draws the outline on all of them. Suppose that now **4 out of every 100** come back incomplete and that the scale, at each threshold, alerts in the same proportions as before.
 
 1. **Predict** what part of the alerts will be true with the threshold at 50 grams: which way it moves, roughly how much and why.
-2. **Predict** whether that threshold will still be the best one.
+2. **Predict** whether that threshold will still be the best of the three.
 3. Calculate both with 1,000 returns.
 4. Compare with what you wrote. What had to stay still?
 
@@ -95,7 +95,7 @@ The order is up to you. If you go over eight minutes on one, note how far you go
 
 ## 4. The note for Irene (18 min)
 
-Tell her in no more than 150 words what you'd do with the scale, with the loan days and with the outline. For each decision, **one** number with its total and what isn't known yet. End with the fact you'd ask for first if you could ask for only one.
+Tell her in no more than 150 words what you'd do with the scale, with the loan days and with the outline. For each decision, the number that weighs most, with its total, and what isn't known yet. If you need another number, add it. End with the fact you'd ask for first if you could ask for only one.
 
 ## 5. A message from the treasurer (14 min)
 
@@ -103,9 +103,9 @@ Tell her in no more than 150 words what you'd do with the scale, with the loan d
 
 Answer the message.
 
-## 6. Compare (5 min)
+## 6. Compare (10 min)
 
-On the site, paste your nine verdicts with their calculation, the predictions from part 3 with the result, your note and your answer to the treasurer. Mark which one you're least sure about. Then open the solution.
+On the site, paste your nine verdicts with their calculation, the predictions from part 3 with the result, your note and your answer to the treasurer. Mark which one you're least sure about. Then open the solution. It's best to leave the oral rehearsal for another day.
 
 ## If you want to repeat it in a spreadsheet (optional)
 

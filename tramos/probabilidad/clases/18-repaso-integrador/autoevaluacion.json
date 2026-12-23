@@ -29,28 +29,28 @@
     {
       "id": "final-4",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Una compañía de títeres actúa al aire libre. Alquilar un toldo cuesta 100 pesos. Si llueve y no hay toldo, pierde 800. Si hay toldo, la función se hace igual. ¿Desde qué probabilidad de lluvia conviene alquilarlo, mirando el promedio? Para mañana anuncian 10 % y la compañía tiene 300 pesos en la caja. ¿Qué harías?",
-      "respuesta_modelo": "Sin toldo, la pérdida esperada es la probabilidad × 800. Iguala a 100 cuando la probabilidad es 100 ÷ 800 = 12,5 %. Con 10 % la pérdida esperada es 80, así que en promedio conviene no alquilar. Pero si llueve pierde 800 y no los tiene: con 300 en la caja, alquilar por 20 pesos más en promedio es razonable.",
+      "enunciado": "Caso ficticio. Una compañía de títeres actúa al aire libre. Alquilar un toldo cuesta 100 pesos. Si llueve y no hay toldo, pierde 800. Si hay toldo, la función se hace igual. ¿Desde qué probabilidad de lluvia conviene alquilarlo, mirando el promedio? Para mañana anuncian 10 % y la compañía tiene ahorrados 450 pesos para toda la temporada. ¿Qué harías?",
+      "respuesta_modelo": "Sin toldo, la pérdida esperada es la probabilidad × 800. Iguala a 100 cuando la probabilidad es 100 ÷ 800 = 12,5 %. Con 10 % la pérdida esperada es 80, así que en promedio conviene no alquilar. Pero si llueve pierde 800 y no los tiene: con 450 ahorrados, alquilar por 20 pesos más en promedio es razonable.",
       "explicacion": "El 12,5 % es un umbral que sale de los dos costos, sin adivinar. Si actuara todas las semanas y tuviera ahorros, miraría el promedio. Vale no alquilar, si decís cómo cubriría los 800. La cuenta supone que el 10 % está bien puesto y que con lluvia se pierde todo."
     },
     {
       "id": "final-5",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Un municipio sorteó 1.000 vecinos de la lista completa y los llamó un martes a la mañana. Atendieron 200, y 130 quieren más árboles en las veredas. Hay presupuesto para una sola cosa. ¿Cuál reduce más la duda principal?",
+      "enunciado": "Caso ficticio. Un municipio sorteó 1000 vecinos de la lista completa y los llamó un martes a la mañana. Atendieron 200, y 130 quieren más árboles en las veredas. Hay presupuesto para una sola cosa. ¿Cuál reduce más la duda principal?",
       "opciones": [
-        "Sortear otros 1.000 y llamarlos un martes a la mañana",
+        "Sortear otros 1000 y llamarlos un martes a la mañana",
         "Volver a llamar a los 800, a otras horas y otros días",
         "Hacer 10.000 remuestras de las 200 respuestas"
       ],
       "correcta": 1,
-      "explicacion": "La duda principal es quiénes son los 800 que no atendieron. Un martes a la mañana falta sobre todo la gente que trabaja o estudia, y puede opinar distinto. Llamar igual a otros 1.000 da más respuestas del mismo tipo. Las remuestras dejan más estables los cortes del intervalo y no traen a nadie nuevo. Insistir tampoco asegura que contesten todos."
+      "explicacion": "La duda principal es quiénes son los 800 que no atendieron. Un martes a la mañana falta sobre todo la gente que trabaja o estudia, y puede opinar distinto. Llamar igual a otros 1000 da más respuestas del mismo tipo. Las remuestras dejan más estables los cortes del intervalo y no traen a nadie nuevo. Insistir tampoco asegura que contesten todos."
     },
     {
       "id": "final-6",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Un pódcast publica: «Los episodios con música al principio se escuchan hasta el final el 62 % de las veces, contra el 48 % de los otros. Son 4.000 escuchas y el valor p es menor que 1 de cada 1000. La música retiene al público». Los episodios con música son los cortos, de diez minutos. Escribí qué parte firmás, qué parte no y qué prueba harías. ¿Ayudaría juntar 40.000 escuchas?",
+      "enunciado": "Caso ficticio. Un pódcast publica: «Los episodios con música al principio se escuchan hasta el final el 62 % de las veces, contra el 48 % de los otros. Son 4000 escuchas y el valor p es menor que 1 de cada 1000. La música retiene al público». Los episodios con música son los cortos, de diez minutos. Escribí qué parte firmás, qué parte no y qué prueba harías. ¿Ayudaría juntar 40.000 escuchas?",
       "respuesta_modelo": "Firmo que hubo 14 puntos de diferencia y que sería muy rara en un reparto al azar. No firmo que sea por la música: los episodios con música son más cortos, y uno corto se termina más seguido. Sortearía la música entre episodios del mismo largo, o en el mismo episodio, qué oyentes la reciben. Con 40.000 escuchas iguales la duda sigue.",
-      "explicacion": "Más datos achican lo que se debe a la suerte, y acá eso ya es chico. El problema es que música y duración van juntas. También cuenta quién escucha: 4.000 escuchas no son 4.000 personas, y si unas pocas oyen todo, el valor p engaña. Lo más común es rechazar la frase entera. Los dos porcentajes son útiles tal como están."
+      "explicacion": "Más datos achican lo que se debe a la suerte, y acá eso ya es chico. El problema es que música y duración van juntas. También cuenta quién escucha: 4000 escuchas no son 4000 personas, y si unas pocas oyen todo, el valor p engaña. Lo más común es rechazar la frase entera. Los dos porcentajes son útiles tal como están."
     }
   ]
 }

@@ -9,7 +9,7 @@ Es un ensayo: muestra dónde te trabás y no cuenta como el oral del tramo, tamp
 Escribí A, B y C en tres papelitos. Elegí cómo lo vas a hacer:
 
 - **Con otra persona.** No hace falta que sepa del tema. Mira el reloj, te lee cada punto y anota una frase tuya por punto. En el punto 4, no te deja calcular hasta que digas tu predicción.
-- **Sin otra persona.** Hablá igual en voz alta, como si le explicaras a alguien. Podés grabarte para volver a escucharte; no hace falta compartirlo.
+- **Sin otra persona.** Hablá igual en voz alta, como si le explicaras a alguien. Podés grabarte para volver a escucharte; no hace falta compartirlo. En el punto 4, escribí o grabá tu predicción antes de tocar la calculadora. Al terminar, preguntate en voz alta por el supuesto que nombraste en el punto 2: «¿Y si fuera falso?», y contestalo en un minuto.
 - **Si no hablás o ahora no podés hacerlo en voz alta.** Usá tu forma de comunicarte: señas, una aplicación que lea lo que escribís o escribir de corrido, sin volver atrás a corregir. Si te lleva más tiempo, tomalo y anotá cuánto usaste. Donde dice «decí», seguí por tu vía.
 
 | Minutos | Qué hacés |
@@ -33,7 +33,7 @@ La empresa sorteó además 120 máquinas entre un resorte nuevo y el de siempre,
 1. Armá la tabla con las 500 máquinas. Decí qué parte de los avisos es cierta.
 2. La gerencia dice: «Casi todos los avisos son falsos, apaguemos el sensor». Decí qué contestás, con una cuenta y con el supuesto que más pesa.
 3. Decí qué se puede afirmar del resorte nuevo, qué no, y qué harías.
-4. Llevan el mismo sensor a otra ciudad, donde se traban 2 de cada 100. Decí primero qué va a pasar con la parte de avisos ciertos: para qué lado, cuánto y por qué. **Después** calculalo con 1.000 máquinas.
+4. Llevan el mismo sensor a otra ciudad, donde se traban 2 de cada 100. Decí primero qué va a pasar con la parte de avisos ciertos: para qué lado, cuánto y por qué. **Después** calculalo con 1000 máquinas.
 5. Sacá dos papelitos y contestá esas dos preguntas. Si ya cursaste otros tramos, podés cambiar una o las dos por esta: «Contá una decisión que defendiste en la última práctica de ese tramo y qué dato te habría hecho cambiarla».
    - **A.** «Tres máquinas están en la misma estación. Si cada una se traba 8 de cada 100 días, ¿cada cuánto se traba al menos una?».
    - **B.** «Una máquina vende 90 pesos por día en promedio y la mediana es 60. ¿Con cuál estimás lo que venden las 500?».

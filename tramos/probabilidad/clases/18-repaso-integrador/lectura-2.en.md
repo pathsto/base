@@ -1,5 +1,5 @@
 ---
-original: 13bdcb37a7c1
+original: a327d50e6089
 ---
 # Say it before you calculate (9 min)
 
@@ -27,7 +27,7 @@ The prediction got the direction and the reason right. If it had said “it goes
 |---|---|---|
 | How common the thing you're looking for is | What part of the alerts is true and how much the errors cost in total | How much the detector recognizes and how often it's wrong, if the cases are similar |
 | How many cases are drawn | The width of the interval: with four times as many, about half | Who the method leaves out |
-| How much an error costs | The threshold that's best, or the decision | How many errors there were |
+| How much an error costs | The threshold that's best, or the decision | How many errors each threshold gives |
 | How many comparisons you look at | How many false findings to expect | The difference you see in each one |
 
 The last column works as a check. If something that had to stay still moved in your calculation, look for the error there. But it's an assumption too: if the new skates are from another brand, the check may no longer recognize 90 out of every 100.

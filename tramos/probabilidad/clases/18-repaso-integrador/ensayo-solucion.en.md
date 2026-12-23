@@ -1,5 +1,5 @@
 ---
-original: b1e4930d470e
+original: c5ac31471f1a
 ---
 # One answer for the rehearsal
 
@@ -15,7 +15,7 @@ You don't have to have used these words. Check whether you said the idea.
 
 36 out of 105 alerts are true: **34%**.
 
-**2. The sensor.** “It's true that most are false, 69 out of 105. But going to all the ones that alert costs 69 × 30 + 4 × 300 = 3,270 pesos a day. Without the sensor, the 40 jammed ones cost 12,000. I'd leave it on. I assume that the 300 pesos are well measured: if a jammed one cost 30, the same as an unnecessary visit, it would be 2,190 against 1,200 and it would be best to turn it off”. Another assumption is fine if you say how it would change the decision.
+**2. The sensor.** “It's true that most are false, 69 out of 105. But going to all the ones that alert costs 69 × 30 + 4 × 300 = 3,270 pesos a day. Without the sensor, the 40 jammed ones cost 12,000. I'd leave it on. I assume that the 300 pesos are well measured: if a jammed one cost 30, the same as an unnecessary visit, it would be 2,190 against 1,200 and it would be best to turn it off”. If you counted 30 pesos for each of the 105 visits, you get 4,350. That's fine too: the decision doesn't change. Another assumption is fine if you say how it would change the decision.
 
 **3. The spring.** “10% jammed with the new one and 25% with the usual one: 15 points less. Since there was a random draw, I can put it down to the spring. With 95% confidence, it avoids between 2 and 30 jammed machines out of every 100. I can't say that it reaches the 10 that mattered. I'd change it in more machines, by a random draw, and keep counting”. You can also defend changing them all, if you say that they're cheap, or waiting, if they're expensive. “It's proven that it avoids 15” doesn't hold up.
 
@@ -46,9 +46,9 @@ An empty row tells you what to rehearse. A prediction that failed counts all the
 
 ## Another instance, for a few days from now
 
-Cover what comes after “Results” and repeat points 1 to 4 with these numbers: 400 machines, 20 out of every 100 jammed. The sensor alerts with 75 out of every 100 jammed ones and with 5 out of every 100 that work. The costs are the same. In another draw, of 90 and 90, 15 jammed with the new spring and 27 with the usual one. The interval goes from 1 to 26 points and what matters is still 10. For the change, use 4 out of every 100.
+Copy these numbers onto a sheet today, without reading the results, and solve points 1 to 4 in a few days: 400 machines, 20 out of every 100 jammed. The sensor alerts with 75 out of every 100 jammed ones and with 5 out of every 100 that work. The costs are the same. In another draw, of 90 and 90, 9 jammed with the new spring and 36 with the usual one. The interval goes from 18 to 42 points and what matters is still 10. For the change, use 4 out of every 100.
 
-**Results.** 60 true alerts out of 76: 79%. With the sensor, 16 × 30 + 20 × 300 = 6,480 pesos; without the sensor, 24,000. Jammed, 17% against 30%: 13 points, with the 10 inside the interval. With 4 out of every 100 and 1,000 machines, 30 out of 78: it goes down to 38%.
+**Results.** 60 true alerts out of 76: 79%. With the sensor, 16 × 30 + 20 × 300 = 6,480 pesos; without the sensor, 24,000. Jammed, 10% against 40%: 30 points. The whole interval is above 10: with 95% confidence, the improvement reaches what mattered. With 4 out of every 100 and 1,000 machines, 30 out of 78: it goes down to 38%.
 
 If you can, afterwards ask someone to change the numbers without showing you. A complete list doesn't replace the oral: nobody asked you a follow-up question about what you didn't think of.
 

@@ -1,4 +1,4 @@
-# Las cajas de herramientas (143 min)
+# Las cajas de herramientas (163 min)
 
 **Ayuda permitida: sin ayuda.** Papel, lápiz y calculadora común. Podés volver a las lecturas de esta clase, no a las anteriores: qué te falta de ellas es justo lo que queremos ver. Todo el caso es **ficticio**. Buenos lugares para cortar: después de la parte 2 y después de la 3.
 
@@ -18,7 +18,7 @@ Abrir una caja completa hace perder 5 minutos. Prestar una incompleta sin darse 
 
 **Atrasos.** De esas 600 cajas, 100 volvieron tarde y 500 a tiempo. Había 18 incompletas entre las primeras y 42 entre las segundas. En 13 de las 18 fichas, la persona había avisado **antes del vencimiento** que estaba buscando una pieza.
 
-**Días de préstamo.** El club tiene 6.000 socios y presta por tres días. Preguntó: «¿Preferirías siete?».
+**Días de préstamo.** El club tiene 6000 socios y presta por tres días. Preguntó: «¿Preferirías siete?».
 
 - En el mensaje que reciben quienes devuelven tarde: contestaron 240 y 192 dijeron que sí.
 - En un sorteo de 80 socios de la lista completa: contestaron los 80 y 28 dijeron que sí. Un programa hizo 1000 remuestras de esas 80 respuestas:
@@ -40,7 +40,7 @@ Abrir una caja completa hace perder 5 minutos. Prestar una incompleta sin darse 
 2. «La balanza acertó en 504 de 600 devoluciones. Si avisa con una caja, hay 84 de cada 100 de que esté incompleta».
 3. «El 80 % de los socios prefiere siete días. Es más firme que lo del sorteo, porque contestaron 240 personas y no 80».
 4. «Según el sorteo, y con un 95 % de confianza, prefiere siete días entre el 25 % y el 45 % de los socios: menos de la mitad».
-5. «Con esos costos, conviene dejar el umbral en 50 gramos. Abrir solo las cajas con aviso cuesta menos que abrirlas todas y que no abrir ninguna».
+5. «Con esos costos, de los tres umbrales medidos conviene el de 50 gramos. Abrir solo las cajas con aviso cuesta menos que abrirlas todas y que no abrir ninguna».
 6. «Si el contorno no sirviera, esta diferencia saldría en 6 de cada 1000 sorteos. Hay 994 de cada 1000 de que sirva».
 7. «El contorno evita cajas incompletas: con un 95 % de confianza, entre 2 y 10 de cada 100. Puede no llegar a las 4 que pusimos como mínimo».
 8. «Las cajas que vuelven tarde están incompletas más del doble de veces que las otras. Una multa por atraso bajaría las incompletas».
@@ -56,7 +56,7 @@ Copiá los números del 1 al 9 en una hoja. Al lado de cada uno escribí, **sin 
 
 No lo cambies después. Lo vas a comparar.
 
-## 2. Las nueve, una por una (60 min)
+## 2. Las nueve, una por una (75 min)
 
 Para cada conclusión escribí tres cosas:
 
@@ -66,15 +66,15 @@ Para cada conclusión escribí tres cosas:
 
 El orden es tuyo. Si con una te pasás de ocho minutos, anotá hasta dónde llegaste y seguí con otra.
 
-**Para retomar:** guardá las nueve fichas. Este es un buen lugar para cortar.
+**Para retomar:** guardá las nueve fichas. Este es un buen lugar para cortar. Si necesitás hacerlo antes, cortá al terminar una ficha, por ejemplo la quinta.
 
 ## 3. Cambian los datos (34 min)
 
 **Primero, las cajas (20 min).** El club dibuja el contorno en todas. Suponé que ahora vuelven incompletas **4 de cada 100** y que la balanza, con cada umbral, avisa en las mismas proporciones que antes.
 
 1. **Predecí** qué parte de los avisos va a ser cierta con el umbral de 50 gramos: para qué lado se mueve, más o menos cuánto y por qué.
-2. **Predecí** si va a seguir conviniendo ese umbral.
-3. Calculá las dos cosas con 1.000 devoluciones.
+2. **Predecí** si, de los tres, va a seguir conviniendo ese umbral.
+3. Calculá las dos cosas con 1000 devoluciones.
 4. Compará con lo que escribiste. ¿Qué tenía que quedar quieto?
 
 **Después, el sorteo (14 min).** Irene sortea otra muestra: **320** socios de la lista. Contestan todos y 112 prefieren siete días.
@@ -92,7 +92,7 @@ El orden es tuyo. Si con una te pasás de ocho minutos, anotá hasta dónde lleg
 
 ## 4. La nota para Irene (18 min)
 
-Escribile en no más de 150 palabras qué harías con la balanza, con los días de préstamo y con el contorno. Para cada decisión, **un** número con su total y lo que todavía no se sabe. Cerrá con el dato que pedirías primero si solo pudieras pedir uno.
+Escribile en no más de 150 palabras qué harías con la balanza, con los días de préstamo y con el contorno. Para cada decisión, el número que más pesa, con su total, y lo que todavía no se sabe. Si necesitás otro número, sumalo. Cerrá con el dato que pedirías primero si solo pudieras pedir uno.
 
 ## 5. Un mensaje de la tesorería (14 min)
 
@@ -100,9 +100,9 @@ Escribile en no más de 150 palabras qué harías con la balanza, con los días 
 
 Contestá el mensaje.
 
-## 6. Contrastar (5 min)
+## 6. Contrastar (10 min)
 
-En el sitio, pegá tus nueve veredictos con su cuenta, las predicciones de la parte 3 con el resultado, tu nota y tu respuesta a la tesorería. Marcá de cuál estás menos seguro o segura. Después abrí la resolución.
+En el sitio, pegá tus nueve veredictos con su cuenta, las predicciones de la parte 3 con el resultado, tu nota y tu respuesta a la tesorería. Marcá de cuál estás menos seguro o segura. Después abrí la resolución. El ensayo del oral conviene dejarlo para otro día.
 
 ## Si querés repetirlo en una hoja (optativo)
 

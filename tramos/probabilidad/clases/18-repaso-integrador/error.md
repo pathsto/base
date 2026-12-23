@@ -17,7 +17,7 @@ Con eso, una persona escribió un informe de nueve frases. **Tres tienen un erro
 3. El lector dejó pasar 7 manchados: el 12,5 % de los disfraces sin marca estaba manchado.
 4. Los atrasos suman unos 240 días, aunque por lo menos la mitad haya sido de un solo día.
 5. El intervalo de la etiqueta contiene el 0: con este sorteo se puede descartar una mejora de 8 puntos.
-6. Con un 95 % de confianza, en el año se rompió el cierre de 3 o 4 disfraces de cada 100 como mucho.
+6. Con un 95 % de confianza, en el año se rompió el cierre, como mucho, de cerca de 3 disfraces de cada 100.
 7. Volvió manchado el 21 % de los que llegaron tarde y el 5 % de los que llegaron a tiempo.
 8. Si se hubieran revisado 180 cierres y ninguno estuviera roto, el tope para los rotos sería la mitad.
 9. Repetir el sorteo de la etiqueta con 100 disfraces en cada grupo daría un intervalo de la mitad de ancho.

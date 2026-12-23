@@ -1,5 +1,5 @@
 {
-  "original": "1bd961360b0c",
+  "original": "0364cb1c6cc8",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A choir draws two different people for a duet from three sopranos and two tenors. The slips are identical and mixed. What is the probability that two sopranos come out?",
@@ -21,8 +21,8 @@
       "explicacion": "The calculation assumes that the trips are independent. If 10 were in the same stormy week, they count as fewer. “It doesn't surprise me” or “it makes me doubt” are both fine, if you show the size of the distance. “They were off by 12.5 points, 62.5% against 75%, so they lied” isn't: without the standard deviation you don't know whether 12.5 points is a lot."
     },
     "final-4": {
-      "enunciado": "Fictional case. A puppet company performs outdoors. Renting a canopy costs 100 pesos. If it rains and there's no canopy, it loses 800. If there is one, the show goes on all the same. From what probability of rain is it worth renting, looking at the average? For tomorrow the forecast is 10% and the company has 300 pesos in the cash box. What would you do?",
-      "respuesta_modelo": "Without a canopy, the expected loss is the probability × 800. It equals 100 when the probability is 100 ÷ 800 = 12.5%. With 10% the expected loss is 80, so on average it's best not to rent. But if it rains it loses 800 and doesn't have them: with 300 in the cash box, renting for 20 pesos more on average is reasonable.",
+      "enunciado": "Fictional case. A puppet company performs outdoors. Renting a canopy costs 100 pesos. If it rains and there's no canopy, it loses 800. If there is one, the show goes on all the same. From what probability of rain is it worth renting, looking at the average? For tomorrow the forecast is 10% and the company has 450 pesos saved for the whole season. What would you do?",
+      "respuesta_modelo": "Without a canopy, the expected loss is the probability × 800. It equals 100 when the probability is 100 ÷ 800 = 12.5%. With 10% the expected loss is 80, so on average it's best not to rent. But if it rains it loses 800 and doesn't have them: with 450 saved, renting for 20 pesos more on average is reasonable.",
       "explicacion": "The 12.5% is a threshold that comes from the two costs, without guessing. If it performed every week and had savings, I'd look at the average. Not renting is fine too, if you say how you'd cover the 800. The calculation assumes that the 10% is right and that everything is lost if it rains."
     },
     "final-5": {

@@ -1,12 +1,12 @@
-# El cierre del tramo (18 min)
+# El cierre del tramo (20 min)
 
-## Antes y después (5 min)
+## Antes y después (6 min)
 
 - Volvé a lo que escribiste sobre la lámpara de escritorio. Escribí qué preguntarías ahora primero en cada frase, y qué parte de cada una firmarías.
 - Elegí **una decisión que cambies ahora**, en ese caso o en el de las cajas. Escribí: antes puse… Ahora pongo… La cuenta o el dato que me hizo cambiarla fue…
 - Si no cambiás ninguna, elegí la que más te costó y contá qué otra respuesta descartaste, y con qué.
 
-## Tu evidencia (4 min)
+## Tu evidencia (5 min)
 
 - Copiá una conclusión que firmaste y otra que no, con su cuenta.
 - Copiá tus dos predicciones de la parte 3 y lo que dio cada cuenta. Si una falló, escribí qué habías dejado afuera.
@@ -19,9 +19,12 @@ Anotá **hasta tres** clases para volver, empezando por lo que fallaste con más
 
 | Si te falló… | Repasá la clase… |
 |---|---|
-| Disfraces, frase 3 | 5 |
+| Disfraces, frase 1 | 4 |
+| Disfraces, frases 2 o 3 | 5 |
+| Disfraces, frase 4 | 9 |
 | Disfraces, frase 5 | 15 |
 | Disfraces, frases 6 u 8 | 13 |
+| Disfraces, frase 7 | 3 |
 | Disfraces, frase 9 | 12 |
 | El coro | 2 |
 | La app de pájaros | 6 |

@@ -1,15 +1,15 @@
 ---
-original: f0475fd2483c
+original: 948009032dde
 ---
-# Closing the stage (18 min)
+# Closing the stage (20 min)
 
-## Before and after (5 min)
+## Before and after (6 min)
 
 - Go back to what you wrote about the desk lamp. Write what you'd ask first now about each sentence, and which part of each one you'd sign.
 - Choose **one decision you'd change now**, in that case or in the one about the boxes. Write: before, I put… Now I put… The calculation or the fact that made me change it was…
 - If you don't change any, choose the one that was hardest for you and say which other answer you ruled out, and with what.
 
-## Your evidence (4 min)
+## Your evidence (5 min)
 
 - Copy one conclusion you signed and one you didn't, with its calculation.
 - Copy your two predictions from part 3 and what each calculation gave. If one failed, write what you had left out.
@@ -22,9 +22,12 @@ Note **up to three** classes to go back to, starting with what you got wrong wit
 
 | If you got this wrong… | Review class… |
 |---|---|
-| Costumes, sentence 3 | 5 |
+| Costumes, sentence 1 | 4 |
+| Costumes, sentences 2 or 3 | 5 |
+| Costumes, sentence 4 | 9 |
 | Costumes, sentence 5 | 15 |
 | Costumes, sentences 6 or 8 | 13 |
+| Costumes, sentence 7 | 3 |
 | Costumes, sentence 9 | 12 |
 | The choir | 2 |
 | The bird app | 6 |

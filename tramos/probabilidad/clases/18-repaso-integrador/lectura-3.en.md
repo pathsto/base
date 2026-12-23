@@ -1,5 +1,5 @@
 ---
-original: 91d2ced017dd
+original: 8b81e7c1b8b0
 ---
 # The oral, the project and what's left (10 min)
 
@@ -14,8 +14,8 @@ Today's practice is like the written exam. The rehearsal is like the oral.
 
 ## How to answer out loud
 
-- **First the answer, then the calculation.** “I don't believe it much: out of 105 alerts, 36 are true”.
-- **Say the total.** “34%” can't be understood. “34% of the alerts” can.
+- **First the answer, then the calculation.** “I don't believe it much: out of 235 flags, 45 are true”.
+- **Say the total.** “19%” can't be understood. “19% of the flags” can.
 - **Name the assumption that weighs most.** Just one, the one that would change the decision.
 - **Say which part holds up.** If the sentence is half true, save the true half.
 - **If you get stuck, say where.** “I have the true alerts, I'm missing the false ones” shows more than silence.

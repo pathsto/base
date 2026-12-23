@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "saber_antes": [
+    "De las clases 4, 9 y 10, calcular «al menos uno», elegir entre media y mediana y usar el desvío de un conteo.",
     "De las clases 5 a 8, armar la tabla de un aviso y comparar umbrales con el costo de cada error.",
     "De las clases 11 a 13, decir a quién deja afuera una muestra y leer un intervalo.",
     "De las clases 14 a 17, leer un valor p, una diferencia con su intervalo y buscar otra explicación.",
@@ -26,7 +27,7 @@
     "Señalar a qué clases volver según lo que falló."
   ],
   "requiere": [],
-  "minutos": 300,
+  "minutos": 322,
   "bibliografia": [
     {
       "ref": "ims-diseno",
@@ -110,7 +111,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Las cajas de herramientas · 143 min",
+      "titulo": "Las cajas de herramientas · 163 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -141,7 +142,7 @@
     {
       "id": "entrega",
       "tipo": "entrega",
-      "titulo": "El cierre del tramo · 18 min",
+      "titulo": "El cierre del tramo · 20 min",
       "plantilla": "entrega.md",
       "va_a": "progreso"
     }

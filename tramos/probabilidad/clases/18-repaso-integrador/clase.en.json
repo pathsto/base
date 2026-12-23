@@ -1,7 +1,8 @@
 {
-  "original": "56fe47d49157",
+  "original": "81fde7232bd3",
   "titulo": "Integrative review",
   "saber_antes": [
+    "From classes 4, 9 and 10, calculating “at least one”, choosing between the mean and the median, and using the standard deviation of a count.",
     "From classes 5 to 8, building the table for an alert and comparing thresholds with the cost of each error.",
     "From classes 11 to 13, saying who a sample leaves out and reading an interval.",
     "From classes 14 to 17, reading a p-value, a difference with its interval and looking for another explanation.",
@@ -64,7 +65,7 @@
       "titulo": "Without going back to the text · 6 min"
     },
     "practica": {
-      "titulo": "The toolboxes · 143 min"
+      "titulo": "The toolboxes · 163 min"
     },
     "error": {
       "titulo": "The costume report · 18 min",
@@ -77,7 +78,7 @@
       "titulo": "New cases without help · 22 min"
     },
     "entrega": {
-      "titulo": "Closing the stage · 18 min"
+      "titulo": "Closing the stage · 20 min"
     }
   }
 }

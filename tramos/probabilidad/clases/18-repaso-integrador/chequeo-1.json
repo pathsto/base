@@ -22,14 +22,14 @@
     {
       "id": "c1-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Un club sorteó dos horarios de riego entre 600 macetas. El intervalo del 95 % de la diferencia va de 4 a 19 macetas florecidas de cada 100, a favor del riego temprano. Antes habían anotado que les importaban 10. ¿Qué frase aguantan los datos?",
+      "enunciado": "Caso ficticio. Un club sorteó dos horarios de riego entre 600 macetas. El intervalo del 95 % de la diferencia va de 12 a 27 macetas florecidas de cada 100, a favor del riego temprano. Antes habían anotado que les importaban 10. ¿Qué frase aguantan los datos?",
       "opciones": [
-        "El riego temprano sirve, y logra más de las 10 que importaban",
-        "No se puede decir nada, porque el 10 quedó adentro del intervalo",
-        "El riego temprano sirve, y no se sabe si llega a las 10 que importaban"
+        "El riego temprano sirve, y no se sabe si llega a las 10 que importaban",
+        "El riego temprano parece servir, y para decirlo hay que repetir el sorteo",
+        "El riego temprano sirve, y la mejora llega a las 10 que importaban"
       ],
       "correcta": 2,
-      "explicacion": "El 0 quedó afuera y hubo sorteo: se puede decir que el riego temprano ayuda. El 10 quedó adentro: puede que llegue y puede que no. La primera frase promete de más. La segunda tira una conclusión que se sostiene, y ese también es un error."
+      "explicacion": "Hubo sorteo y todo el intervalo queda por encima de 10, así que también queda afuera el 0. Con un 95 % de confianza, ayuda y llega a lo que importaba. La primera frase sería la correcta si el 10 estuviera adentro, como pasó con los cordones. La segunda pide más datos para algo que estos ya contestan: tirar una conclusión que se sostiene también es un error."
     }
   ]
 }

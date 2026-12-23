@@ -1,5 +1,5 @@
 ---
-original: b1a76e79e19c
+original: 76a02631582e
 ---
 # To compare your cards
 
@@ -29,13 +29,15 @@ Percentages are rounded to the whole number, except where there's a decimal. A d
 
 Most of the alerts are false and it's still worth looking at them. It doesn't contradict what corrects number 2: how far to believe an alert and what to do with it are two questions. It only compares these three thresholds; another one could cost less.
 
+If you also counted 5 minutes for opening the incomplete ones, you got 1,755, 1,230 and 1,695. That's fine: the same one wins.
+
 **6. No.** It reverses the condition. The 6 out of every 1,000 was calculated by **assuming** that the outline changes nothing. It can't then say how likely it is that it works. *I'd sign* the first sentence on its own, which is right: it's a good reason to doubt that it makes no difference.
 
 **7. It holds up.** 30 out of 300 is 10%, 12 out of 300 is 4%, and the difference is 6 points. The 0 was left out and the 4, inside. It can say “avoids” because the outline was assigned by a random draw. It talks about boxes lent like these.
 
 **8. No.** The first sentence is true: 18 out of 100 is 18% and 42 out of 500 is 8.4%. But in 13 of the 18 records the person was already looking for the piece before the due date. In those cases, the lost piece seems to have caused the delay, and not the other way around. There may be a third factor too, like a long job. *I'd sign:* “Boxes that come back late are incomplete more often, and in many cases the piece was already missing before”. To test the fine you'd have to draw lots to decide who gets charged. It could even backfire: someone may return on time and keep quiet about a missing piece.
 
-**9. No.** They chose plumbing after looking at nine types. With a rule of 5 out of every 100 and no effect at all, you'd expect up to 9 × 0.05 = 0.45 false findings. At least one appears in up to 37 out of every 100 batches, because 0.95 multiplied 9 times gives 0.63. It's a ceiling: with so few cases, the rule lets fewer through. Besides, a smaller p-value doesn't mean that it works **better** there. *I'd sign:* “In plumbing the difference stood out among nine types. It's a lead to test with new loans”. Conclusion 7, which puts all the boxes together, doesn't depend on that.
+**9. No.** A smaller p-value doesn't mean that it works **better** there: nobody compared plumbing with the other eight types. Besides, they chose it after looking at nine. With a rule of 5 out of every 100 and no effect at all, you'd expect **at most** 9 × 0.05 = 0.45 false findings. If the nine types are independent, at least one appears in at most 37 out of every 100 batches, because 0.95 multiplied 9 times gives 0.63. With so few incomplete boxes per type, the real number is quite a bit lower. *I'd sign:* “In plumbing the difference stood out among nine types. It's a lead to test with new loans”. Conclusion 7, which puts all the boxes together, doesn't depend on that.
 
 **If you rejected any of the four that hold up,** look at what made you doubt. It's usually having read “we don't know everything” as “we don't know anything”.
 
@@ -51,7 +53,7 @@ Most of the alerts are false and it's still worth looking at them. It doesn't co
 
 It goes down from 36% to 17%, less than half. There are fewer incomplete ones to find and almost the same number of complete ones to confuse with them. What had to stay still: it alerts with 75 out of every 100 incomplete boxes and with 15 out of every 100 complete ones.
 
-The 50 is still the best, by a little. Opening them all would cost 4,800 and opening none, 1,600. If 2 out of every 100 came back incomplete, the 150 one would cost 725 and the 50 one, 935: then it's best to change. If you predicted that the threshold would change, your reason was good and the size was missing.
+Of the three, the 50 is still the best, by a little. If you also counted 5 minutes for opening the incomplete ones, you got 2,670, 1,270 and 1,280: the same one wins. Opening them all would cost 4,800 and opening none, 1,600. If 2 out of every 100 came back incomplete, the 150 one would cost 725 and the 50 one, 935: then it's best to change. If you predicted that the threshold would change, your reason was good and the size was missing.
 
 The 4 out of every 100 comes from the draw, so it's an estimate too.
 
@@ -72,7 +74,7 @@ One possible answer. Yours can decide something else if it gives the number and 
 
 ## 5. The treasurer
 
-> The 10.5 is the middle one and describes an ordinary repair well. To set money aside you need the average, because the 105 one gets paid too: the ten add up to 200, that is, 20 each. For 50 I'd set aside about **1,000**, not 525. It depends a lot on how often one like the 105 comes up, and with ten we don't know: I'd find out what happened. About Saturday: adding 10 + 10 + 10 counts the days when two fail more than once. If the failures are independent, none fails in 0.9 × 0.9 × 0.9 = 0.729, and at least one fails in **27 out of every 100**. If all three have the same spare part, that calculation isn't valid. What's certain is that it's between 10 and 30.
+> The 10.5 is the middle one and describes an ordinary repair well. To set money aside you need the average, because the 105 one gets paid too: the ten add up to 200, that is, 20 each. For 50 I'd set aside about **1,000**, not 525. It depends a lot on how often one like the 105 comes up, and with ten we don't know: I'd find out what happened. If it turns out that it can't happen again, setting aside about 530 can be defended too. Without that fact, it can't. About Saturday: adding 10 + 10 + 10 counts the days when two fail more than once. If the failures are independent, none fails in 0.9 × 0.9 × 0.9 = 0.729, and at least one fails in **27 out of every 100**. If all three have the same spare part, that calculation isn't valid. What's certain is that it's between 10 and 30.
 
 Here the median, which resists odd values, was the misleading one. And the 30 isn't nonsense: it's the highest possible, if two never fail together.
 

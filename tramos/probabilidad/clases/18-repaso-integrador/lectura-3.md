@@ -11,8 +11,8 @@ La práctica de hoy se parece al escrito. El ensayo, al oral.
 
 ## Cómo contestar en voz alta
 
-- **Primero la respuesta, después la cuenta.** «Le creo poco: de 105 avisos son ciertos 36».
-- **Decí el total.** «El 34 %» no se entiende. «El 34 % de los avisos», sí.
+- **Primero la respuesta, después la cuenta.** «Le creo poco: de 235 marcas son ciertas 45».
+- **Decí el total.** «El 19 %» no se entiende. «El 19 % de las marcas», sí.
 - **Nombrá el supuesto que más pesa.** Uno solo, el que cambiaría la decisión.
 - **Decí qué parte se sostiene.** Si la frase es media verdad, salvá la mitad cierta.
 - **Si te trabás, decí dónde.** «Tengo los avisos ciertos, me faltan los falsos» muestra más que un silencio.

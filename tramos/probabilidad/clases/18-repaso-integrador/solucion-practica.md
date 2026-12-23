@@ -26,19 +26,21 @@ Se sostienen la **1**, la **4**, la **5** y la **7**. No se sostienen la **2**, 
 
 La mayoría de los avisos es falsa y aun así conviene mirarlos. No contradice lo que corrige la 2: cuánto creerle a un aviso y qué hacer con él son dos preguntas. Solo compara estos tres umbrales; otro podría costar menos.
 
+Si también contaste 5 minutos por abrir las incompletas, te dio 1755, 1230 y 1695. Vale: gana el mismo.
+
 **6. No.** Da vuelta la condición. El 6 de cada 1000 se calculó **suponiendo** que el contorno no cambia nada. No puede decir después qué tan probable es que sirva. *Firmaría* la primera oración sola, que está bien: es un buen motivo para dudar de que dé lo mismo.
 
 **7. Se sostiene.** 30 de 300 es 10 %, 12 de 300 es 4 %, y la diferencia es de 6 puntos. El 0 quedó afuera y el 4, adentro. Puede decir «evita» porque el contorno se sorteó. Habla de cajas prestadas como estas.
 
 **8. No.** La primera oración es cierta: 18 de 100 es 18 % y 42 de 500 es 8,4 %. Pero en 13 de las 18 fichas la persona ya buscaba la pieza antes del vencimiento. En esos casos, la pieza perdida parece haber causado el atraso, y no al revés. También puede haber un tercer factor, como un trabajo largo. *Firmaría:* «Las cajas que vuelven tarde están incompletas más seguido, y muchas veces la pieza ya faltaba antes». Para probar la multa habría que sortear a quiénes se les cobra. Hasta podría salir mal: alguien puede devolver a tiempo y callarse que falta algo.
 
-**9. No.** Eligieron plomería después de mirar nueve tipos. Con una regla de 5 de cada 100 y sin ningún efecto, se esperan hasta 9 × 0,05 = 0,45 hallazgos falsos. Aparece al menos uno en hasta 37 de cada 100 tandas, porque 0,95 multiplicado 9 veces da 0,63. Es un techo: con tan pocos casos, la regla deja pasar menos. Además, un valor p más chico no quiere decir que ahí sirva **más**. *Firmaría:* «En plomería la diferencia llamó la atención entre nueve tipos. Es una pista para probar con préstamos nuevos». La conclusión 7, que junta todas las cajas, no depende de eso.
+**9. No.** Un valor p más chico no quiere decir que ahí sirva **más**: nadie comparó plomería con los otros ocho tipos. Además, la eligieron después de mirar nueve. Con una regla de 5 de cada 100 y sin ningún efecto, se esperan **como mucho** 9 × 0,05 = 0,45 hallazgos falsos. Si los nueve tipos son independientes, aparece al menos uno en 37 de cada 100 tandas como mucho, porque 0,95 multiplicado 9 veces da 0,63. Con tan pocas cajas incompletas por tipo, el número real es bastante menor. *Firmaría:* «En plomería la diferencia llamó la atención entre nueve tipos. Es una pista para probar con préstamos nuevos». La conclusión 7, que junta todas las cajas, no depende de eso.
 
 **Si rechazaste alguna de las cuatro que se sostienen,** fijate qué te hizo dudar. Suele ser haber leído «no sabemos todo» como «no sabemos nada».
 
 ## 3. Cambian los datos
 
-**Las cajas.** De 1.000, 40 están incompletas y 960, completas.
+**Las cajas.** De 1000, 40 están incompletas y 960, completas.
 
 | Umbral | Avisos ciertos | Avisos falsos | De los avisos, son ciertos | Costo en minutos |
 |---|---|---|---|---|
@@ -48,7 +50,7 @@ La mayoría de los avisos es falsa y aun así conviene mirarlos. No contradice l
 
 Baja de 36 % a 17 %, menos de la mitad. Hay menos incompletas para encontrar y casi las mismas completas para confundir. Lo que tenía que quedar quieto: avisa con 75 de cada 100 incompletas y con 15 de cada 100 completas.
 
-Sigue conviniendo el de 50, por poco. Abrir todas costaría 4800 y no abrir ninguna, 1600. Si volvieran incompletas 2 de cada 100, el de 150 costaría 725 y el de 50, 935: ahí conviene cambiar. Si predijiste que el umbral cambiaba, tu motivo era bueno y faltaba el tamaño.
+De los tres, sigue conviniendo el de 50, por poco. Si contaste también 5 minutos por abrir las incompletas, te dio 2670, 1270 y 1280: gana el mismo. Abrir todas costaría 4800 y no abrir ninguna, 1600. Si volvieran incompletas 2 de cada 100, el de 150 costaría 725 y el de 50, 935: ahí conviene cambiar. Si predijiste que el umbral cambiaba, tu motivo era bueno y faltaba el tamaño.
 
 El 4 de cada 100 sale del sorteo, así que también es una estimación.
 
@@ -69,7 +71,7 @@ Una respuesta posible. La tuya puede decidir otra cosa si da el número y dice q
 
 ## 5. La tesorería
 
-> El 10,5 es la del medio y describe bien una reparación común. Para separar plata hace falta el promedio, porque la de 105 también se paga: las diez suman 200, o sea 20 cada una. Para 50 separaría cerca de **1000**, no 525. Depende mucho de cada cuánto aparezca una como la de 105, y con diez no lo sabemos: averiguaría qué pasó. Lo del sábado: sumar 10 + 10 + 10 cuenta más de una vez los días en que fallan dos. Si las fallas son independientes, no falla ninguna en 0,9 × 0,9 × 0,9 = 0,729, y falla al menos una en **27 de cada 100**. Si las tres llevan el mismo repuesto, esa cuenta no vale. Lo seguro es que está entre 10 y 30.
+> El 10,5 es la del medio y describe bien una reparación común. Para separar plata hace falta el promedio, porque la de 105 también se paga: las diez suman 200, o sea 20 cada una. Para 50 separaría cerca de **1000**, no 525. Depende mucho de cada cuánto aparezca una como la de 105, y con diez no lo sabemos: averiguaría qué pasó. Si resulta que no puede repetirse, separar unos 530 también se defiende. Sin ese dato, no. Lo del sábado: sumar 10 + 10 + 10 cuenta más de una vez los días en que fallan dos. Si las fallas son independientes, no falla ninguna en 0,9 × 0,9 × 0,9 = 0,729, y falla al menos una en **27 de cada 100**. Si las tres llevan el mismo repuesto, esa cuenta no vale. Lo seguro es que está entre 10 y 30.
 
 Acá la mediana, que resiste los valores raros, era la que engañaba. Y el 30 no es un disparate: es el máximo posible, si nunca fallan dos juntas.
 

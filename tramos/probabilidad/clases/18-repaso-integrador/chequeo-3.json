@@ -4,7 +4,7 @@
       "id": "c3-1",
       "tipo": "abierta",
       "enunciado": "Recuperá lo que escribiste sobre Bruno. ¿Qué le falta a «Va a cambiar bastante»? ¿Cómo dirías vos esa predicción?",
-      "respuesta_modelo": "Le faltan el lado, un tamaño y el motivo, y la confirmó después de ver el 20 %. Diría: «Va a bajar, quizá a menos de la mitad, porque hay menos casos para encontrar y más para confundir». Después haría la cuenta.",
+      "respuesta_modelo": "Le faltan el lado, un tamaño y el motivo, y la confirmó después de ver el 20 %. Diría: «Va a bajar, quizá a la cuarta parte, porque hay menos casos para encontrar y más para confundir». Después haría la cuenta.",
       "explicacion": "«Bastante» se cumple si sube y también si baja, así que no pone a prueba nada. Tu tamaño puede ser otro: depende de cuánto más raro sea lo que se busca. Lo que importa es que un resultado posible te pueda contradecir. Acertar tampoco prueba que el motivo sea el correcto, y por eso se dice."
     },
     {
@@ -12,24 +12,24 @@
       "tipo": "opcion",
       "enunciado": "Caso ficticio. Para su proyecto, Lena comparó el uso de bicicletas entre dos barrios. Probó seis comparaciones y una dio una diferencia grande. ¿Qué va en el informe de verificación?",
       "opciones": [
-        "Las seis, con lo que dio cada una y cuál eligió después de mirar",
         "La que dio una diferencia grande, con su cuenta completa",
-        "Las que se pueden publicar en dos páginas, para respetar el largo"
+        "Las que se pueden publicar en dos páginas, para respetar el largo",
+        "Las seis, con lo que dio cada una y cuál eligió después de mirar"
       ],
-      "correcta": 0,
-      "explicacion": "Quien lee necesita saber entre cuántas se eligió: con seis, que una se destaque sorprende menos. La segunda opción muestra una cuenta correcta y esconde ese dato. El límite de dos páginas es del informe para quien decide. El detalle va en el informe de verificación, en el repositorio."
+      "correcta": 2,
+      "explicacion": "Quien lee necesita saber entre cuántas se eligió: con seis, que una se destaque sorprende menos. La primera opción muestra una cuenta correcta y esconde ese dato. El límite de dos páginas es del informe para quien decide. El detalle va en el informe de verificación, en el repositorio."
     },
     {
       "id": "c3-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. En un ensayo, Rocío defiende la alarma de una biblioteca. Sin alarma se van 10 libros por semana. Con alarma se van 2 y hay 100 falsos avisos. Puso 200 pesos por libro y 5 por falso aviso: 2.000 contra 900. ¿Qué supuesto conviene que nombre?",
+      "enunciado": "Caso ficticio. En un ensayo, Rocío defiende la alarma de una biblioteca. Sin alarma se van 10 libros por semana. Con alarma se van 2 y hay 100 falsos avisos. Puso 200 pesos por libro y 5 por falso aviso: 2000 contra 900. ¿Qué supuesto conviene que nombre?",
       "opciones": [
         "Que calculó por semana, y podría haber calculado por mes o por año",
         "Que 200 pesos es lo que cuesta de verdad reponer un libro perdido",
-        "Que 2.000 y 900 son números redondos, y los reales tienen decimales"
+        "Que 2000 y 900 son números redondos, y los reales tienen decimales"
       ],
       "correcta": 1,
-      "explicacion": "Si reponer un libro costara 50, serían 500 pesos sin alarma y 600 con alarma: la decisión se da vuelta. Por eso es el que más pesa. Pasar de semanas a meses multiplica los dos costos por lo mismo y no cambia cuál es menor. Unos decimales tampoco alcanzan para dar vuelta 2.000 contra 900."
+      "explicacion": "Si reponer un libro costara 50, serían 500 pesos sin alarma y 600 con alarma: la decisión se da vuelta. Por eso es el que más pesa. Pasar de semanas a meses multiplica los dos costos por lo mismo y no cambia cuál es menor. Unos decimales tampoco alcanzan para dar vuelta 2000 contra 900."
     }
   ]
 }

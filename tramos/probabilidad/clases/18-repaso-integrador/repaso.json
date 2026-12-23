@@ -3,9 +3,9 @@
     {
       "id": "rep-1",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Una app sortea dos avisos entre 2.000 personas, 1.000 y 1.000. Con el primero compraron 120; con el segundo, 90. Alguien propone comparar solo a quienes **abrieron** el aviso. ¿Conviene, si se quiere saber qué aviso vende más?",
+      "enunciado": "Caso ficticio. Una app sortea dos avisos entre 2000 personas, 1000 y 1000. Con el primero compraron 120; con el segundo, 90. Alguien propone comparar solo a quienes **abrieron** el aviso. ¿Conviene, si se quiere saber qué aviso vende más?",
       "respuesta_modelo": "No. Abrirlo pasó después de recibirlo y depende del aviso: uno puede tener un título que se abre más. Se comparan los totales del sorteo, 12 % contra 9 %.",
-      "explicacion": "El sorteo hizo comparables a las 1.000 personas de cada lado. Entre las que abrieron ya no hay ninguna garantía: un aviso pudo atraer también a curiosas que no compran. Conviene separar por algo que ya estaba antes, como si la persona era clienta. Si la pregunta fuera qué hacen quienes abren, esa otra cuenta serviría para describirlo."
+      "explicacion": "El sorteo hizo comparables a las 1000 personas de cada lado. Entre las que abrieron ya no hay ninguna garantía: un aviso pudo atraer también a curiosas que no compran. Conviene separar por algo que ya estaba antes, como si la persona era clienta. Si la pregunta fuera qué hacen quienes abren, esa otra cuenta serviría para describirlo."
     },
     {
       "id": "rep-2",

@@ -1,5 +1,5 @@
 ---
-original: 76ff063fd380
+original: ccdacd6fd8d5
 ---
 # The costume report (18 min)
 
@@ -20,7 +20,7 @@ With that, someone wrote a report with nine sentences. **Three have an error.**
 3. The reader missed 7 stained ones: 12.5% of the costumes without a flag were stained.
 4. The delays add up to about 240 days, even though at least half of them were of a single day.
 5. The interval for the label contains the 0: with this draw, an improvement of 8 points can be ruled out.
-6. With 95% confidence, during the year the zipper broke on 3 or 4 costumes out of every 100 at most.
+6. With 95% confidence, during the year the zipper broke on about 3 costumes out of every 100 at most.
 7. 21% of the ones that arrived late came back stained, and 5% of the ones that arrived on time.
 8. If 180 zippers had been checked and none were broken, the upper limit for the broken ones would be half.
 9. Repeating the draw for the label with 100 costumes in each group would give an interval half as wide.

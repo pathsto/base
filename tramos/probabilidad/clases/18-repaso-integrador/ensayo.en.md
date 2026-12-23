@@ -1,5 +1,5 @@
 ---
-original: e05e928550b5
+original: 5e6e9786ad2e
 ---
 # The oral rehearsal (35 min)
 
@@ -12,7 +12,7 @@ It's a rehearsal: it shows you where you get stuck and it doesn't count as the s
 Write A, B and C on three slips of paper. Choose how you'll do it:
 
 - **With another person.** They don't need to know the subject. They watch the clock, read you each point and note one sentence of yours per point. In point 4, they don't let you calculate until you've said your prediction.
-- **Without another person.** Talk out loud all the same, as if you were explaining it to someone. You can record yourself to listen to it again; you don't have to share it.
+- **Without another person.** Talk out loud all the same, as if you were explaining it to someone. You can record yourself to listen to it again; you don't have to share it. In point 4, write or record your prediction before touching the calculator. When you finish, ask yourself out loud about the assumption you named in point 2: “What if it were false?”, and answer it in one minute.
 - **If you don't speak or can't do it out loud right now.** Use your own way of communicating: signs, an app that reads out what you type, or writing without stopping, without going back to correct. If it takes you longer, take that time and note how much you used. Where it says “say”, go on in your own way.
 
 | Minutes | What you do |
