@@ -59,12 +59,14 @@
     {
       "numero": 3,
       "titulo": "Una conclusión que no se sigue",
-      "practica": "Leer en inglés el §5.5 de Introduction to Philosophy. Detectar una falacia en una explicación del incidente e indicar qué evidencia falta."
+      "carpeta": "03-una-conclusion-que-no-se-sigue",
+      "practica": "Leer en inglés «Post hoc ergo propter hoc» (§2.3) y «False Choice» (§2.4) de Fundamental Methods of Logic. Detectar una falacia en una explicación del incidente e indicar qué evidencia falta."
     },
     {
       "numero": 4,
       "titulo": "Quién observó el incidente",
-      "practica": "Comparar las definiciones de fuente primaria y secundaria del §12.1 de Writing Guide with Handbook en inglés. Clasificar el informe y una noticia según la pregunta de investigación."
+      "carpeta": "04-quien-observo-el-incidente",
+      "practica": "Comparar en inglés las definiciones de fuente primaria y secundaria de Choosing & Using Sources, de Ohio State, y de Wikipedia. Clasificar el informe y una noticia según la pregunta que se quiere responder."
     },
     {
       "numero": 5,

@@ -1,9 +1,9 @@
 ---
-original: 705006ced057
+original: 35e0781a7a33
 ---
 # A cause nobody saw and four games too many
 
-**Number 4 has an error.** The report says the pieces are counted on return and that nobody opens the box when lending. A game that came back incomplete may have gone out incomplete. The fact you’d need is the count at the moment of lending, and it doesn’t exist.
+**Number 4 has an error.** The report says the pieces are counted on return and that nobody opens the box when lending. A game that came back incomplete may have gone out incomplete. The fact you’d need is the count at the moment of lending, and it doesn’t exist. Also, J03 and J08 came back incomplete more than once and nobody completed them: after the first time, they were already going out incomplete.
 
 Correction: “We don’t know whether the pieces were lost during the loans or were already missing, because we don’t count when lending.”
 

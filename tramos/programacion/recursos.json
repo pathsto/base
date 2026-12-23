@@ -483,6 +483,61 @@
       "por_que": "Separa la repetición que no termina por error de la que se escribe así a propósito. Edición en inglés: https://en.wikipedia.org/wiki/Infinite_loop",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "python-if",
+      "titulo": "Referencia del lenguaje Python (3.14) · Sentencias compuestas",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/compound_stmts.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "La sección 8.1 dice qué rama se cumple y qué pasa con las condiciones que siguen. Edición en inglés: https://docs.python.org/3.14/reference/compound_stmts.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-expresiones",
+      "titulo": "Referencia del lenguaje Python (3.14) · Expresiones",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/expressions.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Define las comparaciones, `and`, `or` y `not`, y cómo se agrupan cuando no hay paréntesis. Edición en inglés: https://docs.python.org/3.14/reference/expressions.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-tipos",
+      "titulo": "Biblioteca estándar de Python (3.14) · Tipos integrados",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/stdtypes.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Describe el tipo `bool` y sus dos valores. Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/library/stdtypes.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "de-morgan",
+      "titulo": "Leyes de De Morgan",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Leyes_de_De_Morgan",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Escribe las dos leyes en palabras y con símbolos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "de-morgan-en",
+      "titulo": "De Morgan's laws",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Morgan%27s_laws",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Escribe las dos leyes en inglés y aclara que el «o» incluye el caso en que valen las dos.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

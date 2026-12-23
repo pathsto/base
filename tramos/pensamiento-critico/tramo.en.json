@@ -1,5 +1,5 @@
 {
-  "original": "82939436e83d",
+  "original": "b5d4b859607c",
   "titulo": "Critical thinking and argumentation",
   "saber_antes": [
     "You can start here. Try reading a news story and saying what happened in your own words."
@@ -45,11 +45,11 @@
     },
     "3": {
       "titulo": "A conclusion that does not follow",
-      "practica": "Read §5.5 of Introduction to Philosophy, in English. Detect a fallacy in an explanation of the incident and state what evidence is missing."
+      "practica": "Read «Post hoc ergo propter hoc» (§2.3) and «False Choice» (§2.4) in Fundamental Methods of Logic, in English. Detect a fallacy in an explanation of the incident and state what evidence is missing."
     },
     "4": {
       "titulo": "Who observed the incident",
-      "practica": "Compare the definitions of primary and secondary source in §12.1 of Writing Guide with Handbook, in English. Classify the report and a news story according to the research question."
+      "practica": "Compare, in English, the definitions of primary and secondary source in Choosing & Using Sources, from Ohio State, and in Wikipedia. Classify the report and a news story according to the question you want to answer."
     },
     "5": {
       "titulo": "How to read a technical report",

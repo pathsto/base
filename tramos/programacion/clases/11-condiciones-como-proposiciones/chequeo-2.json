@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio.\n\n```python\nsellos = 30\nif sellos >= 10:\n    premio = \"café\"\nelif sellos >= 20:\n    premio = \"torta\"\nelif sellos >= 30:\n    premio = \"almuerzo\"\nelse:\n    premio = \"nada\"\nprint(premio)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`almuerzo`",
+        "`torta`",
+        "`café`"
+      ],
+      "correcta": 2,
+      "explicacion": "`café`. `30 >= 10` da `True`, se cumple esa rama y las otras condiciones no se miran. Elegir `almuerzo` es buscar la condición que mejor describe el 30, como haría una persona. Python no busca la mejor: se queda con la primera que se cumple. Para que 30 dé `almuerzo`, las condiciones van de la más exigente a la menos exigente: 30, 20, 10."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve el estacionamiento con dos `if`.\n\n```python\nhoras = int(input(\"Horas: \"))\nif horas <= 1:\n    precio = 500\nif horas <= 4:\n    precio = 1500\nelse:\n    precio = 3000\nprint(\"Precio:\", precio)\n```\n\n¿Qué sale con 1, con 3 y con 5? ¿Con qué horas cambia el precio respecto del programa con `elif`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Precio: 1500` con 1 y con 3, y `Precio: 3000` con 5. Cambia hasta 1 hora: la línea 3 pone 500, pero la segunda pregunta también se cumple y lo pisa con 1500.",
+      "explicacion": "Sale `Precio: 1500` con 1 y con 3, y `Precio: 3000` con 5. Cambia hasta 1 hora: la línea 3 pone 500, pero la segunda pregunta también se cumple y lo pisa con 1500. Contestar 500 para 1 hora supone que después de una rama Python salta el resto. Eso pasa con `elif`. Un `if` nuevo empieza otra pregunta. De 2 horas en adelante la primera condición es falsa y los dos programas hacen lo mismo. Por eso una prueba con 3 y otra con 5 no lo descubren."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio.\n\n```python\nnivel = 2\nif nivel < 5:\n    nivel = nivel + 4\nif nivel > 5:\n    nivel = 0\nprint(nivel)\n```\n\n¿Qué sale? ¿Y si la línea 4 dijera `elif nivel > 5:`? Un compañero dice: «Las dos condiciones no pueden ser verdaderas a la vez, así que da igual». ¿Qué le contestarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `0`. Con `elif` sale `6`. Las condiciones no pueden ser verdaderas para un mismo número, pero entre una y otra `nivel` cambió de 2 a 6.",
+      "explicacion": "Sale `0`. Con `elif` sale `6`. Las condiciones no pueden ser verdaderas para un mismo número, pero entre una y otra `nivel` cambió de 2 a 6. El compañero tiene razón en una parte: ningún número es menor que 5 y mayor que 5. Le falta mirar cuándo se calcula cada una. La primera usa el 2 y la segunda, el 6 que dejó la rama. Este programa no tiene `else`. En un caso así, dos cosas alcanzan para asegurar que `if` y `elif` dan igual: que las condiciones no se cumplan juntas y que la primera rama no cambie lo que mira la segunda. Si el segundo `if` tiene un `else`, no alcanzan: ese `else` se cumple también después de la primera rama.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.1](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements), y [Sentencias compuestas, sección 8.1](https://docs.python.org/es/3.14/reference/compound_stmts.html#the-if-statement), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

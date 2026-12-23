@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. «Cerremos la ventana. El perro está temblando, así que tiene frío.» Escribí la conclusión final, la intermedia y una premisa que el mensaje da por supuesta.",
+      "respuesta_modelo": "Final: conviene cerrar la ventana. Intermedia: el perro tiene frío. Implícita: tiembla por frío y no por otra cosa.",
+      "explicacion": "«Así que» marca la intermedia, y es fácil tomarla por la final. La final es aquello de lo que te quieren convencer, y acá está primero. Probá la implícita: si el perro tiembla porque oye truenos, el temblor sigue siendo cierto y deja de apoyar que tenga frío. También vale otra implícita, como que cerrar la ventana le va a sacar el frío."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «El colectivo viene lleno porque hay partido.» Todos ven que viene lleno, pero alguien duda. ¿Qué afirmación necesita razones?",
+      "opciones": [
+        "Que hoy el colectivo viene lleno",
+        "Que lo llenó la gente del partido",
+        "Que el partido de hoy es importante"
+      ],
+      "correcta": 1,
+      "explicacion": "Que viene lleno ya se acepta. Lo que está en duda es la causa. Ayudaría saber cómo viene a esa hora un día sin partido. El error más probable es ponerse a probar que viene lleno, que nadie discute. La importancia del partido es una valoración, y el mensaje no la nombra."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un vecino dice: «La plaza tiene 9 faroles». Los contás y son 7. ¿Qué es la frase del vecino?",
+      "opciones": [
+        "Una opinión, porque el dato está mal",
+        "Una frase que ya no se puede comprobar",
+        "Una afirmación comprobable, y es falsa"
+      ],
+      "correcta": 2,
+      "explicacion": "La pudiste comparar con algo que no depende de quién mire: por eso descubriste que es falsa. Comprobable no quiere decir verdadera. El error más común es llamar «opinión» a un dato equivocado. Hoy vas a separar otras dos cosas que suelen mezclarse: que las razones sean ciertas y que alcancen."
+    }
+  ]
+}

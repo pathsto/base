@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Para un acto hacen falta 30 micrófonos y hay 35. Probaste 20 y los 20 funcionan. Quien organiza el acto va a leer una sola frase tuya. ¿Cuál le mandás?",
+      "tipo": "opcion",
+      "opciones": [
+        "«Los micrófonos funcionan y alcanzan para el acto»",
+        "«Funcionan los 20 que probé; faltan probar 15»",
+        "«Hay riesgo de que falten micrófonos en el acto»"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 20 probados no se llega a 30: lo que falta probar puede cambiar lo que conviene hacer hoy. La primera frase tranquiliza de más, porque cuenta como buenos 15 que nadie probó. La tercera preocupa y no dice por qué ni qué falta hacer. La segunda da el resultado y su límite, y deja claro el paso siguiente."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. La versión técnica dice: «Los cuatro parlantes a batería sonaron bien. La prueba duró cinco minutos». La ejecutiva dice: «Los cuatro parlantes funcionan». Mañana se usan tres horas seguidas en una plaza sin enchufes. ¿Qué límite tiene que estar también en la ejecutiva?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que no se sabe si la batería dura tres horas",
+        "Que no se anotó cuál se encendió primero",
+        "Que no se sabe quién compró los parlantes"
+      ],
+      "correcta": 0,
+      "explicacion": "La frase de la ejecutiva es cierta, y alcanza para que alguien cuente con los parlantes tres horas. Nadie probó más de cinco minutos. Si la batería durara media hora, convendría otra cosa. Los otros dos huecos también existen, y con cualquier respuesta se decide lo mismo. El error más común es revisar solo si la frase es verdadera, sin mirar qué va a hacer con ella quien la lee."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Recordá el caso de las bicicletas. Sin mirar, escribí una diferencia entre la versión técnica y el borrador que estaba bien y una que había que corregir. Explicá qué las distingue.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Estaba bien decir «tres bicicletas» sin los códigos ni cómo se revisó el freno: es menos detalle del mismo hecho. Había que corregir «El resto está bien»: se revisaron 18 de las 24, y de las otras seis no se sabía nada. La primera no cambia lo que haría Delfina. Con la segunda prestaría seis bicicletas sin revisar.",
+      "explicacion": "No importa si no recordaste los códigos. También vale contar los dos límites: no saber cómo están las seis va en las dos versiones, y no saber desde cuándo están así las tres puede quedar en la técnica. Lo que los separa es si, con otra respuesta, convendría decidir otra cosa."
+    }
+  ]
+}

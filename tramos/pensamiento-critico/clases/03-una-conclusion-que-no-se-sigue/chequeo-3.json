@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "abierta",
+      "enunciado": "Los dos gallineros ficticios. A: «Desde que pusimos la lámpara hay más huevos». B: «Con dos gallineros iguales, los huevos aumentaron solo donde estaba la lámpara, y al pasarla se dio vuelta». Los dos concluyen «es por la lámpara». ¿Cuál se sostiene y por qué? Arreglá el otro de dos maneras.",
+      "respuesta_modelo": "Se sostiene B: los gallineros pasaron los mismos días, así que el clima o la comida habrían cambiado los dos, y el aumento siguió a la lámpara. A no alcanza: en esos días también pudo cambiar la comida. Sumar evidencia: sacar la lámpara, dejar todo lo demás igual y ver si bajan los huevos. Bajar la conclusión: «hay más huevos desde que está la lámpara; todavía no sabemos si es por ella».",
+      "explicacion": "Los dos dicen «después de la lámpara». B agrega una comparación y A no. Si marcaste B como falacia, te quedaste con la forma. Tampoco escribas que en A la lámpara no sirve: puede ser la causa, y eso es lo que falta mostrar."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «No hay ratones en el depósito: nadie vio ninguno.» ¿Qué dato apoyaría mejor la conclusión?",
+      "opciones": [
+        "En los otros depósitos de la cuadra tampoco vieron ratones",
+        "Varias cámaras cubrieron todo el piso una semana y no pasó ninguno",
+        "La persona que lo maneja trabaja en ese lugar hace unos diez años"
+      ],
+      "correcta": 1,
+      "explicacion": "Preguntá si los habríamos visto en caso de haberlos. Con cámaras en todo el piso durante una semana, es probable que sí. Los otros depósitos son otro lugar, y no se sabe cómo buscaron. Trabajar ahí hace años no aclara si alguien mira de noche. No es una garantía: podría haber uno que no salió. Pero ahora no ver ninguno dice algo."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. «El lunes fui por la avenida y tardé 40 minutos. El martes fui por la costanera y tardé 30. La costanera es más rápida.» Con esos dos viajes y nada más, ¿qué conclusión queda sostenida?",
+      "opciones": [
+        "La costanera suele tardar unos 10 minutos menos",
+        "La costanera y la avenida suelen tardar lo mismo",
+        "El martes, por la costanera, tardé menos que el lunes"
+      ],
+      "correcta": 2,
+      "explicacion": "Se queda en los dos viajes que hubo. El lunes pudo haber un choque en la avenida, y eso no dice nada de un día común. «Suele» suena prudente y «10 minutos», preciso, pero la frase habla de días que nadie midió. Que no alcance para elegir la costanera tampoco muestra que sean iguales."
+    }
+  ]
+}

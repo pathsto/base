@@ -19,7 +19,7 @@ Esta base reúne cuatro tramos de [Paths To](https://pathsto.org). Cada camino d
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
 
-Los cuatro tramos vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Programación tiene diez clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
+Los cuatro tramos vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Programación tiene once clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 ## Cómo sumar un tramo a un camino
 
