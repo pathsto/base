@@ -120,7 +120,8 @@
     {
       "numero": 16,
       "titulo": "Repaso integrador: un problema nuevo",
-      "practica": "Sin ayuda, planear un caso inédito, trazar su programa, detectar un error con pruebas y defender la corrección. Retomar inducción y complejidad (Lógica), evidencia e incertidumbre (Pensamiento crítico). Predecir el efecto de un cambio antes de comprobarlo. Intercalar preguntas de las cuatro unidades y ensayar el oral con otra instancia."
+      "practica": "Sin ayuda, planear un caso inédito, trazar su programa, detectar un error con pruebas y defender la corrección. Retomar inducción y complejidad (Lógica), evidencia e incertidumbre (Pensamiento crítico). Predecir el efecto de un cambio antes de comprobarlo. Intercalar preguntas de las cuatro unidades y ensayar el oral con otra instancia.",
+      "carpeta": "16-repaso-integrador"
     }
   ],
   "desafios": [

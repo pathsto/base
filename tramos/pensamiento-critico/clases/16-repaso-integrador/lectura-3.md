@@ -6,7 +6,7 @@ Escribir te deja borrar. En un oral pensás delante de alguien, con el reloj cor
 
 Dura 20 minutos y es sin asistencia. Te dan un argumento que no viste. Tenés que desarmarlo, encontrar sus premisas y explicar si justifican la conclusión. También tenés que explicar una decisión, predecir qué pasa si algo cambia y comprobarlo.
 
-Pide además resolver parte de un desafío del tramo. Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá. Si ya aprobaste al menos dos tramos, el oral suma preguntas de dos de ellos.
+Pide además resolver parte de un desafío del tramo (un problema sin pasos ni pistas, que muestra si dominás una unidad). Hoy no hay ninguno publicado, así que esa parte no se puede ensayar acá. Si ya aprobaste al menos dos tramos, el oral suma preguntas de dos de ellos.
 
 ## Un reparto para los 20 minutos
 
@@ -43,6 +43,9 @@ Acertar no demuestra tu explicación, porque otra puede predecir lo mismo. Falla
 |---|---|---|
 | El dossier | Lo cerrás, con su informe de verificación | Publicarlo en un repositorio, y que lo revisen **dos pares que ya aprobaron el tramo** |
 | El oral | Lo ensayás con un argumento nuevo | Que **otra persona** te lo tome, con un caso que no viste |
+| Los desafíos | Nada: esta clase no los incluye | Aprobar **los tres** que prevé el plan |
+
+Hacen falta las tres cosas. Como los desafíos no están publicados, **hoy nadie puede aprobar todavía el tramo**, aunque tenga el dossier publicado y el oral ensayado.
 
 Si no tenés pares ni a nadie que te tome el oral, podés hacer la clase completa: hablás en voz alta, con reloj, y te comparás con una lista. Si no hablás o ahora no podés, la práctica trae otras vías. Sirve para encontrar dónde te trabás. **No reemplaza a los dos pares ni al oral.** Quien se compara solo no ve lo que no sabe buscar, y nadie le repregunta.
 
@@ -60,5 +63,6 @@ En papel, escribí qué hizo bien, qué le falta mostrar y cómo lo dirías vos 
 - Antes de resolver, preguntá qué está en duda. El tema no te lo dice.
 - En voz alta: primero la respuesta, después la razón, siempre con datos del caso.
 - Ensayar sin otra persona muestra dónde te trabás. No reemplaza a los pares ni al oral.
+- Para aprobar el tramo también hacen falta sus tres desafíos, y hoy no hay ninguno publicado.
 
-> **Fuente:** lo que pide el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/tramo.json). El reparto de los minutos, las costumbres y el caso son propios.
+> **Fuente:** lo que pide el oral y el proyecto sale del [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/tramo.json), igual que la cantidad de desafíos. Que también haya que aprobarlos está en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1. El reparto de los minutos, las costumbres y el caso son propios.
