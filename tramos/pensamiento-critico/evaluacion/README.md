@@ -37,9 +37,9 @@ El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
-El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
+El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen.
 
-Para aprobar el tramo en el camino faltan además tres cosas: el dossier, revisado por dos pares que ya lo aprobaron; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, el tramo todavía no se puede aprobar completo en el camino.
+**«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y pide otras tres cosas: el dossier, revisado por dos pares que ya aprobaron el tramo; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, nadie puede aprobar todavía el tramo en el camino.
 
 ## El examen de verdadero o falso
 

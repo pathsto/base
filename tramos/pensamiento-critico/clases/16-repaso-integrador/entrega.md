@@ -33,7 +33,7 @@ Copiá la tabla y completala. «Todavía no» es una respuesta.
 
 Esta clase no completa los cuatro últimos renglones, aunque la hayas hecho entera. Si ensayaste con otra persona, fue una práctica y no el oral del tramo. Si todavía no tenés con quién, dejalos en «todavía no».
 
-Los dos renglones de los desafíos hoy quedan en «todavía no» para cualquiera. Por eso el tramo todavía no se puede aprobar completo, aunque tengas todo lo demás.
+Los dos renglones de los desafíos hoy quedan en «todavía no» para cualquiera. Por eso nadie puede aprobar todavía el tramo, aunque tenga el dossier publicado.
 
 Para seguir está la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/pensamiento-critico/evaluacion/README.md). Tiene preguntas de verdadero o falso y casos con su variante. Dejá los casos para cuando los vayas a resolver en serio: leídos antes, ya no son nuevos. La lista te dice qué clases repasar según lo que te haya costado.
 
