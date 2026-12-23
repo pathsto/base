@@ -78,6 +78,39 @@
       "por_que": "Clases 7 y 10. En §6.1, el juego del dado compara el promedio simulado con el valor esperado. En §3.2, mirá cómo cambia la forma de la binomial con n y p. Es más avanzado que el tramo. Solo enlace."
     },
     {
+      "id": "desviacion-tipica",
+      "titulo": "Desviación típica",
+      "url": "https://es.wikipedia.org/wiki/Desviaci%C3%B3n_t%C3%ADpica",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 10. El ejemplo de las ocho notas muestra los pasos: distancias, cuadrados, promedio y raíz. La regla del 68 % aparece con su condición: datos con forma de campana. Las demás fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Standard_deviation"
+    },
+    {
+      "id": "tiros-libres",
+      "titulo": "The Hot (Invisible?) Hand: Can Time Sequence Patterns of Success/Failure in Sports Be Modeled as Repeated Random Independent Trials?",
+      "url": "https://doi.org/10.1371/journal.pone.0024532",
+      "tipo": "documento",
+      "autor": "Gur Yaari y Shmuel Eisenmann",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 10. En la tabla 2, compará el primer y el segundo tiro libre de cada serie: el segundo entra más en las cinco temporadas. El resto del estudio, sobre las rachas, es más avanzado que el tramo."
+    },
+    {
+      "id": "calc-funciones",
+      "titulo": "Ayuda de LibreOffice Calc: Funciones matemáticas",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html",
+      "tipo": "documento",
+      "autor": "Colaboradores de LibreOffice",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 10. En ALEATORIO, buscá cuándo cambia el número y cómo dejarlo fijo. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
+    },
+    {
       "id": "irizarry-variables",
       "titulo": "Introducción a la ciencia de datos, capítulo 14: Variables aleatorias",
       "url": "https://rafalab.dfci.harvard.edu/dslibro/variables-aleatorias.html",

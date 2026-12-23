@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En una biblioteca, de cada 20 préstamos, 12 vuelven en 1 semana, 6 en 2 semanas y 2 en 6 semanas. ¿Cuánto tarda en volver un libro, en promedio?",
+      "respuesta_modelo": "1,8 semanas: (12 × 1 + 6 × 2 + 2 × 6) ÷ 20 = 36 ÷ 20.",
+      "explicacion": "Cada resultado pesa según cuántas veces pasa. Si promediás 1, 2 y 6 te da 3, porque tratás a los dos libros que tardan seis semanas como si fueran tantos como los que tardan una. Fijate que ningún libro tarda 1,8 semanas."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un ascensor está fuera de servicio 1 de cada 10 días. El del edificio de enfrente, también 1 de cada 10. Alguien calcula que los dos fallan juntos 1 de cada 100 días. ¿Qué está suponiendo? Contá una situación en la que la cuenta quede corta.",
+      "respuesta_modelo": "Supone que son independientes: que uno falle no cambia la probabilidad de que falle el otro. Queda corta si comparten algo, por ejemplo la electricidad de la cuadra: con un corte fallan los dos.",
+      "explicacion": "0,1 × 0,1 = 0,01 usa el mismo 0,1 para el segundo aunque ya sepas que el primero falló. Si fallan por la misma causa, la probabilidad del segundo dado que falló el primero es mayor. Para saber cuánto, hace falta un registro de los dos por día."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un puesto calculó que cada venta deja 15 pesos en promedio. En las primeras 10 ventas del día el promedio fue 2. ¿Está mal el 15? ¿Qué mirarías?",
+      "respuesta_modelo": "Con eso solo no se sabe. Diez ventas son pocas y el promedio puede quedar lejos. Miraría qué resultados son posibles, cuánto se apartan del 15, y juntaría más ventas.",
+      "explicacion": "Si cada venta deja entre 14 y 16, un promedio de 2 es imposible y hay un error. Si algunas dejan 100 y otras pierden 50, un 2 en diez ventas puede ser azar. Para decidir falta un dato: cuánto varía una venta."
+    }
+  ]
+}

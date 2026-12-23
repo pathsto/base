@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un lector de tarjetas rechaza 1 de cada 5 pagos. En una mañana hay tres pagos. Calculá la probabilidad de que rechace exactamente uno. ¿Qué suponés? ¿Qué cambiaría si los tres pagos fueran con la misma tarjeta?",
+      "respuesta_modelo": "Tres caminos: el rechazo puede ser el primero, el segundo o el tercero. Cada uno vale 0,2 × 0,8 × 0,8 = 0,128. En total, 0,384. Supone la misma probabilidad e independencia. Con la misma tarjeta, si está dañada los tres pagos pueden fallar juntos y la cuenta no vale.",
+      "explicacion": "Con tres intentos el árbol tiene 8 caminos y a «exactamente uno» llegan 3, no 4. Si te dio 0,128, contaste un solo camino. Si te dio 0,512, usaste cuatro. El 1 de cada 5 puede valer para el conjunto de los clientes y no para una tarjeta en particular."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una farmacia anotó sus entregas de 10 días: en 8 hubo 4 pedidos y en 2 hubo 9. El promedio es 5. ¿Cuál es el desvío estándar?",
+      "opciones": [
+        "2,5 pedidos",
+        "4 pedidos",
+        "2 pedidos"
+      ],
+      "correcta": 2,
+      "explicacion": "Las distancias son 1 y 4; al cuadrado, 1 y 16. (8 × 1 + 2 × 16) ÷ 10 = 4, y la raíz es 2. Si contestaste 4, te faltó la raíz. Si contestaste 2,5, promediaste 1 y 4 como si hubiera tantos días de un tipo como del otro."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un depósito tiene tres detectores de humo. Cada uno avisa en 8 de cada 10 incendios. ¿En cuántos incendios avisa por lo menos uno, si son independientes? Después te enterás de que los tres se conectan al mismo enchufe. ¿Qué parte de tu respuesta sigue valiendo?",
+      "respuesta_modelo": "No avisa ninguno en 0,2 × 0,2 × 0,2 = 0,008, así que avisa alguno en 0,992: unos 99 de cada 100. Con el mismo enchufe ya no se puede multiplicar. Solo se puede asegurar que avisa alguno en al menos 80 de cada 100.",
+      "explicacion": "«Por lo menos uno» junta uno, dos y tres avisos. Conviene calcular «ninguno» y restar, en vez de sumar caminos. Restar de 1 vale siempre; multiplicar pide independencia. Si un corte de luz apaga los tres juntos, el resultado puede bajar hasta el 80 % de un solo detector."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una hoja sortea 200 tandas. Un resultado raro tiene probabilidad 0,0123, así que se esperan 2,5 tandas. Salieron 5. ¿Qué concluís?",
+      "opciones": [
+        "La fórmula está mal, porque salió el doble de lo esperado",
+        "Es compatible: se apartó menos de dos desvíos del conteo",
+        "El resultado raro es en realidad el doble de probable"
+      ],
+      "correcta": 1,
+      "explicacion": "√(200 × 0,0123 × 0,9877) = 1,56. La diferencia, 2,5, son 1,6 desvíos. Cinco o más sale en unas 10 de cada 100 hojas. «El doble» suena a mucho, pero con números tan chicos dos o tres tandas de más alcanzan. Esta hoja tampoco permite cambiar la probabilidad: hacen falta más tandas."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos proveedores tardan 5 días en promedio. El desvío del primero es de medio día y el del segundo, de 3 días. El segundo es más barato. ¿Qué dato mirarías para elegir si comprás la comida de una fiesta? ¿Y si reponés cajas de un depósito que siempre tiene de sobra? ¿El desvío alcanza para decir en qué porcentaje de las entregas el segundo pasa de 8 días?",
+      "respuesta_modelo": "Para la fiesta, el desvío: conviene el primero, porque no se puede llegar tarde. Para el depósito alcanza el promedio, y el segundo se puede defender por precio. El desvío no alcanza para ese porcentaje: hay que contar las entregas de más de 8 días en el registro.",
+      "explicacion": "El promedio es el mismo, así que lo que los separa es cuánto se apartan y cuánto cuesta una demora. Para el depósito, elegir el primero también vale si se dice qué se gana con la regularidad. Ocho días es un desvío por encima de 5, y tienta decir que «16 de cada 100» quedan más allá. Eso sale de la regla de la campana, y nadie dijo que estas entregas tengan esa forma."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una alarma da un aviso falso en 1 de cada 10 noches. En las últimas cuatro noches dio tres. Calculá la probabilidad de tres o más avisos falsos en cuatro noches y decidí qué harías. ¿Cambia algo saber que la empresa tiene 1.000 alarmas iguales y te muestra esta porque llamó la atención?",
+      "respuesta_modelo": "Exactamente tres: 4 × 0,1 × 0,1 × 0,1 × 0,9 = 0,0036. Cuatro: 0,0001. En total, 0,0037: 37 de cada 10.000. Con una sola alarma es raro: revisaría si algo cambió, por ejemplo una tormenta de varios días. Entre 1.000 alarmas se esperan unas 4 así por azar, así que ver una no sorprende.",
+      "explicacion": "Hay que sumar tres y cuatro, y contar cuatro caminos para tres. El 0,0037 supone noches independientes. Una tormenta o una batería gastada las une, y es lo primero para mirar. La segunda parte cambia la lectura, no la cuenta: si alguien elige la más llamativa entre 1.000, encontrar algo raro es lo esperable. Revisarla igual es razonable; lo que no se puede es dar por probado que está rota."
+    }
+  ]
+}

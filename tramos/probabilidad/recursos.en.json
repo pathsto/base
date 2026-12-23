@@ -1,5 +1,5 @@
 {
-  "original": "a07bde029a33",
+  "original": "8199ac51c3cf",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -28,6 +28,18 @@
     "grinstead-snell": {
       "titulo": "Introduction to Probability (version of July 4, 2006)",
       "por_que": "Classes 7 and 10. In §6.1, the dice game compares the simulated average with the expected value. In §3.2, see how the shape of the binomial changes with n and p. It is more advanced than this stage. Link only."
+    },
+    "desviacion-tipica": {
+      "titulo": "Standard deviation (Spanish edition)",
+      "por_que": "Class 10. The example with eight marks shows the steps: distances, squares, average and root. The 68% rule appears with its condition: bell-shaped data. The other formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Standard_deviation"
+    },
+    "tiros-libres": {
+      "titulo": "The Hot (Invisible?) Hand: Can Time Sequence Patterns of Success/Failure in Sports Be Modeled as Repeated Random Independent Trials?",
+      "por_que": "Class 10. In table 2, compare the first and second free throw of each pair: the second goes in more often in all five seasons. The rest of the study, about streaks, is more advanced than this stage."
+    },
+    "calc-funciones": {
+      "titulo": "LibreOffice Calc Help: Mathematical Functions (Spanish edition)",
+      "por_que": "Class 10. Under RAND (ALEATORIO in Spanish), find when the number changes and how to keep it fixed. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html"
     },
     "irizarry-variables": {
       "titulo": "Introducción a la ciencia de datos, chapter 14: Random variables (in Spanish)",

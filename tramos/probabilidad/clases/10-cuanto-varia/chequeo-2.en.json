@@ -1,0 +1,28 @@
+{
+  "original": "94a0482d7f9c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Two buses take 30 minutes on average. Bus A takes 28 on half of the trips and 32 on the other half. Bus B takes 20 on half and 40 on the other. You have to arrive within 35 minutes. Which one do you take?",
+      "opciones": [
+        "A, because it stays close to 30",
+        "Either, because the average is the same",
+        "B, because half of the time it takes 20"
+      ],
+      "explicacion": "The standard deviation for A is 2 minutes and for B, 10. A never goes past 32; B is late half of the time. The average alone doesn't tell them apart. B may suit someone with no schedule, but here there's a limit of 35."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. For the waiting times at a nursery school, the average of the squared distances came out at 16. The waits are in minutes. What can be said?",
+      "opciones": [
+        "A wait is usually about 16 minutes away from the average",
+        "A wait is usually about 4 minutes away from the average",
+        "No wait is more than 4 minutes away from the average"
+      ],
+      "explicacion": "The root is missing: √16 = 4 minutes. The 16 is in squared minutes. And the standard deviation is a typical size, not a maximum: there can be waits that are 10 minutes off."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. In 100 days, a shop had 0 complaints on 90 and 10 complaints on the other 10. The average is 1. Calculate the standard deviation. Someone says that on 68 of the 100 days the complaints were within one standard deviation of the average. Is that so?",
+      "respuesta_modelo": "Squares: 90 × 1 + 10 × 81 = 900; divided by 100 that's 9; the root is 3 complaints. It isn't so: the 90 days with 0 complaints are 1 away from the average, less than one standard deviation. That's 90 out of 100, not 68.",
+      "explicacion": "The 68% is for bell-shaped data, and these have a lot of zeros and a few bad days. No rule is needed: you count which days fall between −2 and 4 complaints. Something similar happens with the workshop in the reading: the standard deviation is √6, about 2.4 people, and only the six classes of 10 are within one standard deviation."
+    }
+  }
+}

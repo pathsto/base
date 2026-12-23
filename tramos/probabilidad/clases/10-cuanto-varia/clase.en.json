@@ -1,0 +1,81 @@
+{
+  "original": "d72857970874",
+  "titulo": "How much a repeated result varies",
+  "saber_antes": [
+    "Turning “7 out of every 10” into 0.7 and multiplying decimals with a calculator that has a square root.",
+    "Calculating an average when some results are repeated more than others.",
+    "You don't need to have used a spreadsheet: it's built step by step, and there's a route on paper."
+  ],
+  "entender": [
+    "Why the most frequent result isn't always the one with the most likely path.",
+    "What a standard deviation says about what's usual, and why it isn't a limit or a 68% for everything.",
+    "Why a simulation doesn't match the calculation exactly and when the difference calls for reviewing the assumptions."
+  ],
+  "construir": {
+    "que": "A table with the probabilities of 0 to 4 hits in four attempts, their average and their standard deviation, and a sheet that repeats the experiment 200 times.",
+    "comprobar": "The five probabilities add up to 1; if they add up to less, you're missing paths. In the sheet, with probability 1 every set has to give 4, and with 0, give 0. With 0.6, 1, 2 and 3 have to appear too: if only 0 and 4 come out, the four attempts are using the same random number."
+  },
+  "objetivos": [
+    "Calculate the probability of each number of hits in four attempts by counting the paths of a tree.",
+    "Say what that calculation assumes and recognize a case where an assumption doesn't hold.",
+    "Calculate a standard deviation step by step and explain it with the unit of the data.",
+    "Repeat an experiment 200 times and decide whether the difference from the calculation is common or calls for a review."
+  ],
+  "bibliografia": {
+    "grinstead-snell": {
+      "para_que": "Link only. In §3.2, the tree of three attempts (pages 96 and 97) and figure 3.5, which is used in the practice. The formula with combinations can be skipped."
+    },
+    "desviacion-tipica": {
+      "para_que": "In Spanish; the English edition is linked in reading 2. The steps of the standard deviation with eight marks, and which data the 68% rule is for. The other formulas can be skipped."
+    },
+    "tiros-libres": {
+      "para_que": "Table 2 compares the first and second free throw over five seasons: the real case where the probability isn't the same."
+    },
+    "calc-funciones": {
+      "para_que": "In Spanish; the English edition is linked in the practice. The official help for RAND, SUM and the other mathematical functions, and how to fix random numbers."
+    },
+    "irizarry-variables": {
+      "para_que": "Link only, in Spanish; the English edition is linked in reading 3. In §14.6, the shortcut for how much a sum of many attempts varies. The code can be skipped."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A hundred sets of free throws · 8 min",
+      "texto": "Fictional case. A player makes 7 out of every 10 free throws and takes 100 sets of four. Without calculating or looking anything up, write in how many of the 100 you think she makes 0, 1, 2, 3 and 4. They have to add up to 100. Then think about the row for 4 hits: what number of sets would make you suspect that she no longer makes 7 out of every 10? Keep it: you'll compare it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 7 min"
+    },
+    "lectura": {
+      "titulo": "Counting the paths · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "How far off is usual · 10 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Two hundred sets don't copy the calculation · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "With your answer on paper · 7 min"
+    },
+    "practica": {
+      "titulo": "Four calls, two hundred times · 145 min"
+    },
+    "error": {
+      "titulo": "The nursery's report · 20 min",
+      "pista": "Build the table from 0 to 4 sprouts before reading the sentences, and check that it adds up to 1."
+    },
+    "final": {
+      "titulo": "New cases without help · 28 min"
+    },
+    "entrega": {
+      "titulo": "Your table and what varies · 20 min"
+    }
+  }
+}

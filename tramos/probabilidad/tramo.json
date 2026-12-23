@@ -79,6 +79,7 @@
     {
       "numero": 10,
       "titulo": "Cuánto varía lo que se repite",
+      "carpeta": "10-cuanto-varia",
       "practica": "Mirar la distribución binomial en Introduction to Probability, de Grinstead y Snell, en inglés, §3.2. Calcular a mano las probabilidades de 0 a 4 aciertos en 4 intentos, con su media y su desvío estándar. En la hoja de la clase 9, sumar una columna de números al azar, repetir el experimento 200 veces y comparar con lo calculado."
     },
     {

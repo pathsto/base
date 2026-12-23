@@ -1,0 +1,20 @@
+{
+  "original": "cd9fa6b8a71b",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In a library, out of every 20 loans, 12 come back in 1 week, 6 in 2 weeks and 2 in 6 weeks. How long does a book take to come back, on average?",
+      "respuesta_modelo": "1.8 weeks: (12 × 1 + 6 × 2 + 2 × 6) ÷ 20 = 36 ÷ 20.",
+      "explicacion": "Each result weighs according to how often it happens. If you average 1, 2 and 6 you get 3, because you treat the two books that take six weeks as if there were as many of them as of those that take one. Notice that no book takes 1.8 weeks."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A lift is out of order 1 day in every 10. The one in the building across the street, also 1 in every 10. Someone calculates that both fail together 1 day in every 100. What are they assuming? Describe a situation in which the calculation falls short.",
+      "respuesta_modelo": "It assumes they're independent: that one failing doesn't change the probability of the other failing. It falls short if they share something, for example the electricity on the block: in a power cut both fail.",
+      "explicacion": "0.1 × 0.1 = 0.01 uses the same 0.1 for the second even though you already know the first failed. If they fail for the same cause, the probability of the second given that the first failed is higher. To know by how much, you need a record of both, day by day."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A stall calculated that each sale leaves 15 pesos on average. In the first 10 sales of the day the average was 2. Is the 15 wrong? What would you look at?",
+      "respuesta_modelo": "From that alone you can't know. Ten sales are few and the average can be far off. I'd look at which results are possible and how far they are from 15, and collect more sales.",
+      "explicacion": "If each sale leaves between 14 and 16, an average of 2 is impossible and there's a mistake. If some leave 100 and others lose 50, a 2 in ten sales may be chance. One fact is missing to decide: how much a sale varies."
+    }
+  }
+}
