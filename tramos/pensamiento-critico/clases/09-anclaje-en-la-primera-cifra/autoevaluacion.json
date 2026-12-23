@@ -36,12 +36,12 @@
       "enunciado": "Experimento ficticio, con grupos por sorteo. A uno le preguntan si un mástil mide más o menos de 5 metros. Al otro, si mide más o menos de 50. Las medianas son 14 y 15 metros. ¿Qué dice ese resultado?",
       "tipo": "opcion",
       "opciones": [
-        "Que en esta prueba casi no se ve un efecto de la primera cifra",
         "Que las personas de los dos grupos son inmunes al anclaje",
+        "Que en esta prueba casi no se ve un efecto de la primera cifra",
         "Que el mástil mide entre 14 y 15 metros, porque coinciden"
       ],
-      "correcta": 0,
-      "explicacion": "El anclaje se busca en la diferencia entre los grupos, y acá es de un metro. La segunda pasa de una prueba a una propiedad de las personas: con otra pregunta podría verse. La tercera confunde coincidir con acertar: los dos grupos pueden equivocarse parecido, y nadie midió el mástil."
+      "correcta": 1,
+      "explicacion": "El anclaje se busca en la diferencia entre los grupos, y acá es de un metro. La primera pasa de una prueba a una propiedad de las personas: con otra pregunta podría verse. La tercera confunde coincidir con acertar: los dos grupos pueden equivocarse parecido, y nadie midió el mástil."
     },
     {
       "id": "final-5",

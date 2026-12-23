@@ -3,7 +3,7 @@ original: 52acd3bd5508
 ---
 # Review a first figure (130 min)
 
-**Allowed help: none for estimating and deciding.** To understand the English you can use the word tables, a dictionary or a translator. You can use a calculator. Work on paper or in a file of your own. You can take a break between one part and the next.
+**Allowed help: none for estimating and deciding.** To understand the English you can use the word tables, a dictionary or a translator. You can use a calculator. Work on paper or in a file of your own. You can take a break between one part and the next. If you do the class in two sessions, stop after part 2.
 
 ## 1. A chapter and a replication (30 min)
 
@@ -89,6 +89,6 @@ On the site, paste or summarize what you did in the four parts. Before opening t
 ## If a page doesn't open
 
 - **The chapter.** It asks whether Everest is taller or shorter than 150 feet, about 46 meters, and then asks for its height. It says most people would fall short, and that with 300,000 feet the opposite would probably happen. To estimate how long Mercury takes to go around the Sun, it says someone will likely start on their own from Earth's 365 days. For the wheel it gives the answers of 25% and 45%. For the restaurant it says that, in one study, people were willing to spend about 32 dollars if it was called Studio 97 and about 24 if it was called Studio 17. It calls that kind of number an *incidental anchor*.
-- **The article by Shanks and colleagues.** They did three studies. They found no evidence that the number in the name changed the price people estimated. In the same studies, the ordinary anchoring questions, where a figure is first given for comparison, did show a strong effect.
+- **The article by Shanks and colleagues.** They did three studies. They found no evidence that the number in the name changed the price people estimated. In two of those studies they added ordinary anchoring questions, where a figure is given for comparison or inside the question, and there a strong effect did appear.
 
 > **Source:** the chapter is [Anchoring](https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09%3A_Decision_Making/9.03%3A_Anchoring), by Mehgan Andrade and Neil Walker, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The article is [Do Incidental Environmental Anchors Bias Consumers' Price Estimations?](https://doi.org/10.1525/collabra.310), by David R. Shanks and others (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes to both: translation and summary. The report is by Tom Strickx and Jeremy Hartman, Cloudflare, with no open license: it's linked and told in our own words. The notes about the outage, the warehouse and the instructions are our own.

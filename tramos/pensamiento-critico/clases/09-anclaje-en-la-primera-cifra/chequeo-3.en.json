@@ -12,7 +12,7 @@
     },
     "c3-2": {
       "enunciado": "Go back to the dinner. Mirta estimated 200 servings because 190 people came last year. 198 tickets were sold and no more are being sold. A colleague suggests 300 so as not to get anchored. How many do you make and what do you answer?",
-      "explicacion": "198 plus a margin also works, if you say what for: people who have seconds or a pot that burns. The most likely mistake is to move away from the first figure on purpose. That's also letting it decide, just in the other direction. Cover the 200 and look at the tickets.",
+      "explicacion": "Exactly 198 also works, or 198 plus a margin, if you say what for: people who have seconds or a pot that burns. The most likely mistake is to move away from the first figure on purpose. That's also letting it decide, just in the other direction. Cover the 200 and look at the tickets.",
       "respuesta_modelo": "About 200. The 198 tickets give that number even if Mirta hadn't said anything. I'd say that her figure was good, because it came from the previous dinner, and that 300 doesn't come from any fact."
     },
     "c3-3": {

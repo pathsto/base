@@ -27,11 +27,11 @@
     "final-4": {
       "enunciado": "Fictional experiment, with groups drawn by lot. One is asked whether a mast is taller or shorter than 5 meters. The other, whether it's taller or shorter than 50. The medians are 14 and 15 meters. What does that result say?",
       "opciones": [
-        "That in this test there's almost no visible effect of the first figure",
         "That the people in both groups are immune to anchoring",
+        "That in this test there's almost no visible effect of the first figure",
         "That the mast is between 14 and 15 meters tall, because they match"
       ],
-      "explicacion": "Anchoring is looked for in the difference between the groups, and here it's one meter. The second one goes from one test to a property of the people: with another question it might be seen. The third confuses matching with being right: both groups can be wrong in a similar way, and nobody measured the mast."
+      "explicacion": "Anchoring is looked for in the difference between the groups, and here it's one meter. The first one goes from one test to a property of the people: with another question it might be seen. The third confuses matching with being right: both groups can be wrong in a similar way, and nobody measured the mast."
     },
     "final-5": {
       "enunciado": "Fictional case. Your group is meeting tomorrow to estimate how much food to take on a trip. The first person who speaks usually throws out a number and the others say something similar. Suggest how to start the meeting and write what your suggestion doesn't guarantee.",

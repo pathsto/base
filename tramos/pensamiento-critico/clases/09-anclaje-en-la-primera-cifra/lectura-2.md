@@ -21,7 +21,7 @@ Repetir un experimento para ver si da lo mismo se llama **replicarlo**. Con el a
 
 | Estudio | Qué hicieron | Qué pasó |
 |---|---|---|
-| Klein y otros, 2014 | En 36 grupos de participantes, preguntaron por cuatro cantidades, como la altura del Everest. Antes daban un número demasiado alto o demasiado bajo. | El efecto apareció en los 36 grupos, con las cuatro preguntas. |
+| Klein y otros, 2014 | En 36 grupos, con 6.344 participantes en total, preguntaron por cuatro cantidades, como la altura del Everest. Antes daban un número demasiado alto o demasiado bajo. | El efecto apareció en los 36 grupos, con las cuatro preguntas. |
 | Ioannidis y otros, 2020 | 316 personas tiraron un dado dos veces para formar un precio. Les preguntaron si venderían una botella de vino a ese precio y después, cuál era el mínimo que aceptarían. | No se vio un efecto claro. El mínimo promedio fue 5,79 euros en el grupo de precios bajos y 6,07 en el de precios altos. |
 
 No se contradicen, porque no hicieron lo mismo. El primero no usó una ruleta: los números los eligieron quienes investigaban, y pedía estimar un dato. El segundo usó un número que cada persona sabía que venía del dado, y pedía un precio propio.
@@ -38,8 +38,8 @@ El equipo del dado juntó además otros estudios sobre precios. Encontró efecto
 
 Experimento **ficticio**. Un frasco tiene 110 caramelos. A un grupo le preguntan: «¿Hay más o menos de 20?». A otro: «¿Hay más o menos de 200?». Después cada persona estima. La mediana del primer grupo es 45. La del segundo, 120. Los grupos se armaron por sorteo.
 
-Escribí en papel: «Hay una señal de anclaje porque ______. Que el segundo grupo haya quedado cerca de 110 no la borra, porque ______. De Olga, que vio el 20 y contestó 40, no puedo decir ______».
+Escribí en papel: «Se ve un efecto de anclaje entre los grupos porque ______. Que el segundo grupo haya quedado cerca de 110 no lo borra, porque ______. De Olga, que vio el 20 y contestó 40, no puedo decir ______».
 
 Guardá tu respuesta para el chequeo.
 
-> **Fuente:** la ruleta es de [Judgment under Uncertainty: Heuristics and Biases](https://doi.org/10.1126/science.185.4157.1124), de Tversky y Kahneman (1974), sin licencia abierta. Las 36 muestras son de [Investigating variation in replicability](https://eprints.lse.ac.uk/65158/), de Richard A. Klein y otros (2014). Los dos se enlazan y se cuentan con palabras propias. El estudio del vino está adaptado de [On the effect of anchoring on valuations when the anchor is transparently uninformative](https://doi.org/10.1007/s40881-020-00094-1), de Konstantinos Ioannidis, Theo Offerman y Randolph Sloof (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción y resumen. El frasco es propio.
+> **Fuente:** la ruleta es de [Judgment under Uncertainty: Heuristics and Biases](https://doi.org/10.1126/science.185.4157.1124), de Tversky y Kahneman (1974), sin licencia abierta. Las 36 muestras son de [Investigating variation in replicability](https://eprints.lse.ac.uk/65158/), de Richard A. Klein y otros (2014), tratado acá como sin licencia abierta. Los dos se enlazan y se cuentan con palabras propias. El estudio del vino está adaptado de [On the effect of anchoring on valuations when the anchor is transparently uninformative](https://doi.org/10.1007/s40881-020-00094-1), de Konstantinos Ioannidis, Theo Offerman y Randolph Sloof (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción y resumen. El frasco es propio.

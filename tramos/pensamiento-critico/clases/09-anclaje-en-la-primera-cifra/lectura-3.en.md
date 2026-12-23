@@ -13,7 +13,7 @@ In a group, each person writes theirs before anyone says a number out loud.
 
 ## How far it helps
 
-- **There's evidence for it, with another task.** Christina Rader and colleagues asked people to work out someone's age from a photo. Those who wrote their figure before receiving advice were more accurate than those who received the advice first. We don't know if the same happens when estimating the impact of an outage.
+- **There's evidence for it, with another task.** Christina Rader and colleagues asked people to work out someone's age from a photo. Those who wrote their figure before receiving advice were more accurate than those who received the advice first. After writing it, they saw the advice and could correct it. Getting advice, before or after, was better than getting none: estimating first doesn't replace listening to someone else. We don't know if the same happens when estimating the impact of an outage.
 - **Your figure can be an anchor too.** If your fact is bad, you start badly. That's why the fact is written next to it.
 - **Knowing that anchoring exists isn't enough.** In a study with programmers, a workshop on biases shrank the effect and didn't erase it. One group was asked whether they had written fewer than 200 lines of code per hour on their last project, and another, whether they had written more than 1. Then each person estimated how many. Without the workshop, the medians were 100 and 10. With it, 30 and 10. Also, who went to the workshop wasn't drawn by lot, so another difference between the groups may have had an influence.
 

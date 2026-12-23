@@ -38,6 +38,8 @@ To review a figure, ask three questions:
 
 Then compare. If the new figure comes from the fact, it's a **revision**. If only the first figure explains it, it's a **sign of anchoring**.
 
+The sign is about where the figure comes from, not about how wrong it is. There can be one even if nobody knows the correct figure: if they go from 500 to 480 and no fact explains it, the 480 comes from the 500.
+
 We say “sign” because we can't see inside Ana's head. Maybe she multiplied wrong. Either way, the fix is the same: go back to the fact and do the calculation.
 
 > **Source:** the description of anchoring is told in our own words from [Judgment under Uncertainty: Heuristics and Biases](https://doi.org/10.1126/science.185.4157.1124), by Amos Tversky and Daniel Kahneman (*Science*, 1974), with no open license. The case and the three questions are our own.

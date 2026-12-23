@@ -1,8 +1,8 @@
 # Dos frases para corregir
 
-**La 3 deja la cifra al lado de la primera.** Un martes sin falla tiene unos 300 viajes y este tuvo 60. La diferencia es 240, no 80. El informe trae los dos números y no hace la resta: sube los 50 del principio y se queda ahí. Corrección: «Este martes se hicieron 60, así que se perdieron unos 240 viajes, comparado con los tres martes anteriores». El «unos» va, porque los martes no son todos iguales.
+**La 3 deja la cifra al lado de la primera.** Un martes sin falla tiene unos 300 viajes y este tuvo 60. La diferencia es 240, no 80. El informe trae los dos números y no hace la resta: sube los 50 del principio y se queda ahí. Corrección: «Este martes se hicieron 60, así que se perdieron unos 240 viajes, comparado con los tres martes anteriores». El «unos» va, porque los martes no son todos iguales. También vale escribir «se hicieron unos 240 menos»: alguien pudo viajar después de las 10.
 
-**La 6 llama anclaje a una revisión.** La cifra pasó de 9.000 a 4.100 porque apareció un dato: había cuentas repetidas. Anclaje habría sido dejar 8.000 después de saberlo. El tamaño del cambio no decide nada. Corrección: «La cifra de usuarios bajó de 9.000 a 4.100 porque se quitaron las cuentas repetidas».
+**La 6 llama anclaje a una revisión.** La cifra pasó de 9.000 a 4.100 porque apareció un dato: había cuentas repetidas. Una señal de anclaje habría sido dejar 8.000 después de saberlo. El tamaño del cambio no decide nada. Corrección: «La cifra de usuarios bajó de 9.000 a 4.100 porque se quitaron las cuentas repetidas».
 
 En la 3 la cifra se movió poco y en la 6 se movió mucho. Las dos se resuelven con la misma pregunta: ¿de dónde sale la cifra nueva?
 

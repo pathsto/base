@@ -35,6 +35,8 @@ Para revisar una cifra, hacé tres preguntas:
 
 Después compará. Si la cifra nueva sale del dato, es una **revisión**. Si solo se explica por la primera, es una **señal de anclaje**.
 
+La señal habla de dónde sale la cifra, no de cuánto se equivoca. Puede haberla aunque nadie sepa cuál es la correcta: si pasan de 500 a 480 y ningún dato lo explica, el 480 sale del 500.
+
 Decimos «señal» porque no vemos la cabeza de Ana. Tal vez multiplicó mal. En los dos casos, el arreglo es el mismo: volver al dato y hacer la cuenta.
 
 > **Fuente:** la descripción del anclaje está contada con palabras propias a partir de [Judgment under Uncertainty: Heuristics and Biases](https://doi.org/10.1126/science.185.4157.1124), de Amos Tversky y Daniel Kahneman (*Science*, 1974), sin licencia abierta. El caso y las tres preguntas son propios.

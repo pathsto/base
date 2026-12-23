@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c2-1",
-      "enunciado": "Volvé al frasco de 110 caramelos. Al grupo del 20 le dio una mediana de 45 y al del 200, 120. ¿Por qué hay una señal de anclaje? ¿Por qué no la borra que el segundo grupo haya quedado cerca de 110? ¿Qué no podés decir de Olga, que vio el 20 y contestó 40?",
+      "enunciado": "Volvé al frasco de 110 caramelos. Al grupo del 20 le dio una mediana de 45 y al del 200, 120. ¿Por qué se ve un efecto de anclaje entre los grupos? ¿Por qué no lo borra que el segundo grupo haya quedado cerca de 110? ¿Qué no podés decir de Olga, que vio el 20 y contestó 40?",
       "tipo": "abierta",
       "respuesta_modelo": "Los grupos se armaron por sorteo, vieron números distintos y sus respuestas se corrieron hacia el número que vio cada uno. Que uno haya quedado cerca de la verdad no cambia esa diferencia. De Olga no puedo decir que se haya anclado: no sé qué habría contestado sin el 20.",
       "explicacion": "El anclaje se ve en la diferencia entre los grupos, no en quién acertó. Un número alto puede acercarte a la respuesta correcta si la gente suele quedarse corta. El error más probable es decir que el segundo grupo no se ancló porque acertó. Con Olga pasa lo mismo al revés: contestó cerca del 20 y eso solo no lo prueba."

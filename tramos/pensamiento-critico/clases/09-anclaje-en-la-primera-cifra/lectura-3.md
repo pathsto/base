@@ -10,7 +10,7 @@ En un grupo, cada persona escribe la suya antes de que alguien diga un número e
 
 ## Hasta dónde ayuda
 
-- **Hay pruebas a favor, con otra tarea.** Christina Rader y su equipo pidieron calcular la edad de alguien en una foto. Quienes escribieron su cifra antes de recibir un consejo acertaron más que quienes recibieron primero el consejo. No sabemos si pasa lo mismo al estimar el impacto de un corte.
+- **Hay pruebas a favor, con otra tarea.** Christina Rader y su equipo pidieron calcular la edad de alguien en una foto. Quienes escribieron su cifra antes de recibir un consejo acertaron más que quienes recibieron primero el consejo. Después de escribirla, vieron el consejo y pudieron corregirla. Recibir consejo, antes o después, fue mejor que no recibirlo: estimar primero no reemplaza escuchar a otra persona. No sabemos si pasa lo mismo al estimar el impacto de un corte.
 - **Tu cifra también puede ser un ancla.** Si tu dato es malo, partís mal. Por eso se escribe el dato al lado.
 - **Saber que existe el anclaje no alcanza.** En un estudio con programadores, un taller sobre sesgos achicó el efecto y no lo borró. A un grupo le preguntaban si había escrito menos de 200 renglones de código por hora en su último proyecto, y a otro, si había escrito más de 1. Después cada persona calculaba cuántos. Sin taller, las medianas fueron 100 y 10. Con taller, 30 y 10. Además, no se sorteó quién iba al taller, así que otra diferencia entre los grupos pudo influir.
 

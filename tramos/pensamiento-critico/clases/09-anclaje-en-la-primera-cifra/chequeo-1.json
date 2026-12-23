@@ -14,10 +14,10 @@
     },
     {
       "id": "c1-2",
-      "enunciado": "Caso ficticio. Para pintar una pared alguien calcula a ojo 5 litros. Después la miden: 60 metros cuadrados. La lata dice que un litro rinde 10 metros cuadrados por mano, y van a dar dos manos. Escriben: «Compremos 6 litros». ¿De dónde sale el 6? ¿Qué cifra da el dato?",
+      "enunciado": "Caso ficticio. Para pintar una pared alguien calcula a ojo 5 litros. Después la miden: 80 metros cuadrados. La lata dice que un litro rinde 10 metros cuadrados por mano, y van a dar dos manos. Escriben: «Compremos 6 litros». ¿De dónde parece salir el 6? ¿Qué cifra da el dato?",
       "tipo": "abierta",
-      "respuesta_modelo": "El 6 sale del 5, con un poco más. El dato da 12 litros: 60 metros por dos manos son 120, y 120 dividido 10 es 12.",
-      "explicacion": "Con el 5 tapado, nadie llega a 6 si suma las dos manos. Si te dio 6, revisá eso: alcanza para una mano sola. En ese caso el número de la cuenta coincide con el de ellos por casualidad, y la cuenta sigue incompleta. Si agregaste un litro de margen, también está bien, porque parte de los 12."
+      "respuesta_modelo": "El 6 parece salir del 5, con un poco más: ninguna cuenta con la medida lleva a ese número. El dato da 16 litros: 80 metros por dos manos son 160, y 160 dividido 10 es 16.",
+      "explicacion": "Con el 5 tapado, la medida no lleva a 6: una sola mano ya pide 8 litros. Por eso es una señal de anclaje, aunque no sepamos qué pensaron. Si te dio 8, te faltó la segunda mano. Si agregaste un litro de margen, también está bien, porque parte de los 16."
     },
     {
       "id": "c1-3",
@@ -25,11 +25,11 @@
       "tipo": "opcion",
       "opciones": [
         "Hubo anclaje: la cifra cambió demasiado en solo dos días",
-        "Hubo revisión: la cifra nueva sale de la lista de inscriptos",
-        "Hubo anclaje: el 90 quedó muy cerca del 95 de la lista"
+        "Hubo anclaje: el 90 quedó muy cerca del 95 de la lista",
+        "Hubo revisión: la cifra nueva sale de la lista de inscriptos"
       ],
-      "correcta": 1,
-      "explicacion": "Llegó un dato y la cifra se movió con él. Eso es una revisión, aunque el cambio sea grande. La tercera tienta porque 90 está al lado de 95. Pero 95 es un dato sobre esa charla: quedarse cerca de él tiene una razón. Bajar a 90 supone que algunas personas faltan, y eso convendría escribirlo."
+      "correcta": 2,
+      "explicacion": "Llegó un dato y la cifra se movió con él. Eso es una revisión, aunque el cambio sea grande. La segunda tienta porque 90 está al lado de 95. Pero 95 es un dato sobre esa charla: quedarse cerca de él tiene una razón. Bajar a 90 supone que algunas personas faltan, y eso convendría escribirlo."
     }
   ]
 }

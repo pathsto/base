@@ -17,7 +17,7 @@ El informe final tiene siete frases. **Dos tienen un error.**
 1. La app estuvo sin servicio dos horas, de 8 a 10, lo mismo que había calculado el primer mensaje.
 2. En un martes sin falla se hacen unos 300 viajes entre las 8 y las 10, según los tres anteriores.
 3. Este martes se hicieron 60, así que se perdieron unos 80 viajes, más que los 50 del principio.
-4. El arreglo costó casi lo mismo que el presupuesto, y eso no es señal de anclaje: la técnica había revisado el equipo.
+4. El arreglo costó casi lo mismo que el presupuesto, y esa cercanía sola no es señal de anclaje: los 410.000 son los de la factura.
 5. Los 50 viajes del primer mensaje no salían de ningún dato de la app.
 6. La cifra de usuarios bajó a menos de la mitad, y un cambio tan grande muestra que hubo anclaje.
 7. No sabemos a cuántas personas afectó la falla, porque pudo haber gente que no llamó.

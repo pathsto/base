@@ -1,6 +1,6 @@
 # Revisá una primera cifra (130 min)
 
-**Ayuda permitida: sin ayuda para estimar y decidir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Podés usar calculadora. Trabajá en papel o en un archivo tuyo. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para estimar y decidir.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Podés usar calculadora. Trabajá en papel o en un archivo tuyo. Podés cortar entre una parte y otra. Si hacés la clase en dos sesiones, cortá al terminar la parte 2.
 
 ## 1. Un capítulo y una réplica (30 min)
 
@@ -86,6 +86,6 @@ En el sitio, pegá o resumí lo que hiciste en las cuatro partes. Antes de abrir
 ## Si una página no abre
 
 - **El capítulo.** Pregunta si el Everest mide más o menos de 150 pies, unos 46 metros, y después pide la altura. Dice que la mayoría se quedaría corta, y que con 300.000 pies probablemente pasaría lo contrario. Para calcular cuánto tarda Mercurio en dar la vuelta al Sol, dice que es probable que alguien parta sola de los 365 días de la Tierra. De la ruleta cuenta las respuestas de 25 % y 45 %. Del restaurante cuenta que, en un estudio, la gente estaba dispuesta a gastar unos 32 dólares si se llamaba Studio 97 y unos 24 si se llamaba Studio 17. A ese tipo de número lo llama *incidental anchor*.
-- **El artículo de Shanks y su equipo.** Hicieron tres estudios. No encontraron pruebas de que el número en el nombre cambiara el precio que la gente calculaba. En los mismos estudios, las preguntas de anclaje comunes, en las que primero se da una cifra para comparar, sí mostraron un efecto fuerte.
+- **El artículo de Shanks y su equipo.** Hicieron tres estudios. No encontraron pruebas de que el número en el nombre cambiara el precio que la gente calculaba. En dos de esos estudios sumaron preguntas de anclaje comunes, en las que se da una cifra para comparar o dentro de la pregunta, y ahí sí apareció un efecto fuerte.
 
 > **Fuente:** el capítulo es [Anchoring](https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09%3A_Decision_Making/9.03%3A_Anchoring), de Mehgan Andrade y Neil Walker, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). El artículo es [Do Incidental Environmental Anchors Bias Consumers' Price Estimations?](https://doi.org/10.1525/collabra.310), de David R. Shanks y otros (2020), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios en los dos: traducción y resumen. El informe es de Tom Strickx y Jeremy Hartman, Cloudflare, sin licencia abierta: se enlaza y se cuenta con palabras propias. Las notas sobre el corte, el depósito y las consignas son propios.

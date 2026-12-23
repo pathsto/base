@@ -3,9 +3,9 @@ original: b18e918321b8
 ---
 # Two sentences to correct
 
-**Sentence 3 leaves the figure next to the first one.** A Tuesday without a failure has about 300 trips and this one had 60. The difference is 240, not 80. The report has both numbers and doesn't subtract: it raises the 50 from the start and stays there. Correction: “This Tuesday there were 60, so about 240 trips were lost, compared with the three previous Tuesdays.” The “about” belongs there, because Tuesdays aren't all the same.
+**Sentence 3 leaves the figure next to the first one.** A Tuesday without a failure has about 300 trips and this one had 60. The difference is 240, not 80. The report has both numbers and doesn't subtract: it raises the 50 from the start and stays there. Correction: “This Tuesday there were 60, so about 240 trips were lost, compared with the three previous Tuesdays.” The “about” belongs there, because Tuesdays aren't all the same. It's also fine to write “there were about 240 fewer”: someone may have ridden after 10:00.
 
-**Sentence 6 calls a revision anchoring.** The figure went from 9,000 to 4,100 because a fact appeared: there were duplicate accounts. Anchoring would have been leaving 8,000 after knowing that. The size of the change decides nothing. Correction: “The user figure dropped from 9,000 to 4,100 because the duplicate accounts were removed.”
+**Sentence 6 calls a revision anchoring.** The figure went from 9,000 to 4,100 because a fact appeared: there were duplicate accounts. A sign of anchoring would have been leaving 8,000 after knowing that. The size of the change decides nothing. Correction: “The user figure dropped from 9,000 to 4,100 because the duplicate accounts were removed.”
 
 In 3 the figure moved little and in 6 it moved a lot. Both are settled with the same question: where does the new figure come from?
 

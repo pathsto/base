@@ -17,7 +17,7 @@
       "enunciado": "Volvé a la cena. Mirta calculó 200 porciones porque el año pasado fueron 190 personas. Se vendieron 198 entradas y no se venden más. Un compañero propone 300 para no quedar anclados. ¿Cuántas hacés y qué le contestás?",
       "tipo": "abierta",
       "respuesta_modelo": "Unas 200. Las 198 entradas dan ese número aunque Mirta no hubiera dicho nada. Le diría que la cifra de ella era buena, porque salía de la cena anterior, y que 300 no sale de ningún dato.",
-      "explicacion": "También vale 198 más un margen, si decís para qué: gente que repite o una olla que se quema. El error más probable es alejarse de la primera cifra a propósito. Eso también es dejar que ella decida, solo que para el otro lado. Tapá el 200 y mirá las entradas."
+      "explicacion": "También valen 198 justas, o 198 más un margen, si decís para qué: gente que repite o una olla que se quema. El error más probable es alejarse de la primera cifra a propósito. Eso también es dejar que ella decida, solo que para el otro lado. Tapá el 200 y mirá las entradas."
     },
     {
       "id": "c3-3",
