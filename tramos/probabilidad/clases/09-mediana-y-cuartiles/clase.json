@@ -24,6 +24,7 @@
     "Armar una hoja de cálculo que repita esas cuentas y comprobarla contra el papel.",
     "Predecir qué cambia con una celda vacía y qué cambia con un cero."
   ],
+  "requiere": [],
   "minutos": 255,
   "bibliografia": [
     {
