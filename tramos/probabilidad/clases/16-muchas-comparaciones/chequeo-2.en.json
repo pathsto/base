@@ -1,0 +1,28 @@
+{
+  "original": "6d32fa7dd330",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A restaurant reports: “The menu with a red background made people order more desserts. We drew lots to give the menus to the tables and the p-value was 4 out of every 100”. You can ask only one question to find out how surprising that 4 is. Which one do you choose?",
+      "opciones": [
+        "Did the program shuffle the data 1,000 times or 100,000?",
+        "What other things did you compare and what did they give?",
+        "Did anyone want the red menu to win?"
+      ],
+      "explicacion": "If red was one of twelve backgrounds, or desserts one of twelve things measured, a 4 often appears by chance. With more shuffles the 4 would hardly change. Asking what someone wanted doesn't tell you how many chances there were, and the rest can be left out with no bad intention at all."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A town council drew lots to decide which blocks get a sign about taking the trash out on time. Looking at the table of 14 neighborhoods, someone notices that in one the difference is huge. They calculate the p-value for that neighborhood only and get 3 out of every 100. How should it be read?",
+      "opciones": [
+        "As one chosen among fourteen, even though one calculation was made",
+        "As a single one, because the other thirteen calculations weren't made",
+        "As a single one, because the difference was huge before calculating"
+      ],
+      "explicacion": "The neighborhood was chosen because it stood out. If another had stood out, the calculation would have been made for that one. There were fourteen chances for something to look striking. The difference looking large is exactly what got it chosen, not separate evidence. To treat it as a single one you need new data from that neighborhood."
+    },
+    "c2-3": {
+      "enunciado": "Go back to the fictional radio station: two time slots, 8 cities, the rule of 5 out of every 100 and one city that gave 2. Which fact is missing to complete the report? Write it with what you have.",
+      "respuesta_modelo": "What's missing is when the rule was set and what the other seven cities gave. “We compared two time slots in 8 cities. The rule was a p-value of 5 out of every 100 or less, and it remains to be confirmed whether it was set before measuring. One city gave 2; the result for the other seven is missing. If the time slot changed nothing, we'd expect up to 0.4 findings on average.”",
+      "explicacion": "8 × 0.05 = 0.4. If the draws are independent, at least one appears in up to 34 out of every 100 batches (0.95 multiplied 8 times is 0.663). You don't need to make up what you don't know: writing “missing” is informative too. If you wrote that the result is false, you said too much."
+    }
+  }
+}

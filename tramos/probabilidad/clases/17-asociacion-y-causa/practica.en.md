@@ -73,16 +73,16 @@ The 6 with the most calls are 1, 7, 8, 10, 16 and 18. The 6 with the fewest are 
 
 Now there are two buildings with 200 elevators each. In the **even** one, the calls are two new dice each month. In the **uneven** one, each elevator has one die that stays fixed, because some really are worse, and another rolled again each month.
 
-**Before you start.** A cell is named by its column and its row: B6 is column B, row 6. `B6:B205` is every cell from B6 to B205. A formula starts with `=`. Here the inputs of a function are separated with semicolons, as in spreadsheets set to use a decimal comma. If yours uses a decimal point and shows an error, try commas: `RANDBETWEEN(1,6)`.
+**Before you start.** A cell is named by its column and its row: B6 is column B, row 6. `B6:B205` is every cell from B6 to B205. A formula starts with `=`. In the English formulas, the inputs of a function are separated with commas. If your spreadsheet uses a decimal comma and shows an error, try semicolons: `RANDBETWEEN(1;6)`.
 
 1. In row 5 write the headings: `Fixed` in A5, `Uneven 1` in B5, `Uneven 2` in C5, `Even 1` in D5 and `Even 2` in E5.
 2. Write these formulas in row 6:
 
 | Cell | In Spanish | With the English names | What it does |
 |---|---|---|---|
-| A6 | `=ALEATORIO.ENTRE(1;6)` | `=RANDBETWEEN(1;6)` | The die that stays fixed |
-| B6 and C6 | `=$A6+ALEATORIO.ENTRE(1;6)` | `=$A6+RANDBETWEEN(1;6)` | The fixed one plus a new one |
-| D6 and E6 | `=ALEATORIO.ENTRE(1;6)+ALEATORIO.ENTRE(1;6)` | `=RANDBETWEEN(1;6)+RANDBETWEEN(1;6)` | Two new dice |
+| A6 | `=ALEATORIO.ENTRE(1;6)` | `=RANDBETWEEN(1,6)` | The die that stays fixed |
+| B6 and C6 | `=$A6+ALEATORIO.ENTRE(1;6)` | `=$A6+RANDBETWEEN(1,6)` | The fixed one plus a new one |
+| D6 and E6 | `=ALEATORIO.ENTRE(1;6)+ALEATORIO.ENTRE(1;6)` | `=RANDBETWEEN(1,6)+RANDBETWEEN(1,6)` | Two new dice |
 
 The `$` sign makes B6 and C6 always look at column A.
 
@@ -93,9 +93,9 @@ Check row 6 before copying it. A6 has to be a whole number from 1 to 6; B6 and C
 
 | Cell | In Spanish | With the English names | What it does |
 |---|---|---|---|
-| B1 | `=CONTAR.SI(B6:B205;">=10")` | `=COUNTIF(B6:B205;">=10")` | How many there are |
-| B2 | `=PROMEDIO.SI(B6:B205;">=10";B6:B205)` | `=AVERAGEIF(B6:B205;">=10";B6:B205)` | Their month 1 average |
-| B3 | `=PROMEDIO.SI(B6:B205;">=10";C6:C205)` | `=AVERAGEIF(B6:B205;">=10";C6:C205)` | The average of **those same ones** in month 2 |
+| B1 | `=CONTAR.SI(B6:B205;">=10")` | `=COUNTIF(B6:B205,">=10")` | How many there are |
+| B2 | `=PROMEDIO.SI(B6:B205;">=10";B6:B205)` | `=AVERAGEIF(B6:B205,">=10",B6:B205)` | Their month 1 average |
+| B3 | `=PROMEDIO.SI(B6:B205;">=10";C6:C205)` | `=AVERAGEIF(B6:B205,">=10",C6:C205)` | The average of **those same ones** in month 2 |
 
 In D1, D2 and D3 put the same for the even building: change B to D and C to E.
 

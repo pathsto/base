@@ -3,9 +3,9 @@
     {
       "id": "rep-1",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Un correo entregó a horario 9 de 10 paquetes livianos y 20 de 40 pesados. ¿Qué porcentaje entregó a horario en total? ¿Por qué no es el promedio de los dos porcentajes?",
-      "respuesta_modelo": "29 de 50: el 58 %. Los porcentajes son 90 % y 50 %, y su promedio es 70 %. No coincide porque hubo cuatro veces más paquetes pesados que livianos, y el total se parece más al grupo más grande.",
-      "explicacion": "Para el total se suman los casos y después se divide. Promediar porcentajes da lo mismo solo si los grupos tienen el mismo tamaño o el mismo porcentaje. Si contestaste 70 %, le diste a los 10 livianos el mismo peso que a los 40 pesados."
+      "enunciado": "Caso ficticio. Un supermercado prueba un cartel en 10 góndolas, cada una con un sorteo aparte. Su regla deja pasar 5 de cada 100 carteles que no cambian nada. Una sola góndola cumple la regla, y el informe dice: «El cartel funciona en la góndola 7». Si el cartel no cambiara nada en ninguna, ¿cuántas góndolas la cumplirían en promedio? ¿En cuántas de cada 100 tandas de 10 aparecería al menos una? ¿Qué le falta al informe?",
+      "respuesta_modelo": "En promedio, 10 × 0,05 = 0,5 góndolas. No aparece ninguna en 0,95 multiplicado 10 veces, cerca de 0,60; al menos una, en unas 40 de cada 100 tandas. Al informe le falta decir que se probaron 10 góndolas y que la 7 se eligió por ser la única que cumplió la regla.",
+      "explicacion": "La regla del 5 % vale para una comparación elegida de antemano. Con diez, que alguna se destaque es bastante común aunque el cartel no haga nada. Tampoco se sigue que en la 7 no funcione: es una pista, y se prueba de nuevo ahí con datos nuevos. Multiplicar supone que las pruebas son independientes; el promedio de 0,5 vale igual si no lo son. Si contestaste 50 de cada 100, sumaste los 5 y contaste más de una vez las tandas con dos o más."
     },
     {
       "id": "rep-2",

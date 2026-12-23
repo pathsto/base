@@ -1,0 +1,72 @@
+{
+  "original": "b3b82eea58e5",
+  "titulo": "Many comparisons",
+  "saber_antes": [
+    "Turning “5 out of every 100” into 5% and 0.05, and multiplying a number by itself several times with an ordinary calculator.",
+    "Counting cases in a table and working out an average.",
+    "What a p-value is and what it means for two things to be independent. The class recalls each idea in one or two sentences."
+  ],
+  "entender": [
+    "Why, when you make many comparisons, it's common for one to look like a finding even if there's nothing to find.",
+    "Why choosing the comparison after seeing the data brings the same problem, even if you do a single calculation."
+  ],
+  "construir": {
+    "que": "A simulation of 1,000 batches of 20 comparisons with no real difference, and a rewritten report that says how many comparisons were made.",
+    "comprobar": "In the spreadsheet, with 1 in B1 the average per batch is close to 1 and about 360 of the 1,000 batches end up at zero. With 0 in B1 every batch gives 0 and with 20 they all give 20. If with 1 almost no batch ends up at zero, check how many columns you're adding up."
+  },
+  "objetivos": [
+    "Calculate how many false findings are expected in a batch of comparisons and in what share of batches none appears.",
+    "Say which part of that calculation needs independent comparisons and which part doesn't.",
+    "Rewrite a report that tells only the most striking comparison.",
+    "Apply a simple correction and explain what is lost by using it.",
+    "Recognize when a single calculation hides many comparisons."
+  ],
+  "bibliografia": {
+    "poldrack-azar": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. §9.4 runs many tests with no effect at all and applies a correction. The figure and the text don't use the same number of tests: you look for the difference in the practice."
+    },
+    "sdw-valor-p": {
+      "para_que": "In English. The part “If at first you don't succeed, try, try again” does the calculation with 20 and with 45 comparisons, and says what is lost by correcting. You can use it in the practice instead of the other one."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Twenty cafés, one report · 7 min",
+      "texto": "Fictional case. A chain has 20 cafés. In each one it draws lots to decide on which days calm music plays and on which days the usual music does. Then this report arrives: “At the station café, calm music made sales go up. If the music changed nothing, a difference like this would come up in 5 out of every 100 draws”. Without looking anything up, write what you'd do with the music in the 20 cafés and what you'd ask the person who wrote the report. Then imagine that the music changes nothing in any café. In how many of the 20 do you expect to see, on average, a result like the one at the station? If 100 chains like this one did the same, in how many would it not appear in any café? Note both numbers and keep them: you'll review them at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Twenty paintings and no effect · 10 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "The report that tells only one · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "Asking for more, and what is lost · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "practica": {
+      "titulo": "A thousand batches with nothing to find · 155 min"
+    },
+    "error": {
+      "titulo": "Ten settings for an alarm · 18 min",
+      "pista": "Redo the calculations and, for each sentence, ask yourself what needs the tests to be independent and when each thing was chosen."
+    },
+    "final": {
+      "titulo": "New cases without help · 30 min"
+    },
+    "entrega": {
+      "titulo": "Your report with all the comparisons · 20 min"
+    }
+  }
+}

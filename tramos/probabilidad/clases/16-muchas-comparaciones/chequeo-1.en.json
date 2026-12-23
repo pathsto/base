@@ -1,0 +1,28 @@
+{
+  "original": "27fea5aa7c0a",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. An online shop tests 20 button colors, each one against the usual color and with a separate draw. Green gives a result that, if the color changes nothing, comes up in 5 out of every 100 tests. The other 19 aren't striking. What do you think of green?",
+      "opciones": [
+        "It's very striking: there are only 5 chances in 100 that it's luck",
+        "It's not very striking: with 20 useless colors, seeing one like this is common",
+        "It's not striking: with 20 useless colors, one like this always appears"
+      ],
+      "explicacion": "Each color had its chance to stand out by luck. If none does anything and the tests are independent, at least one appears in about 64 out of every 100 batches. It's common, but it doesn't always happen: in the other 36 none appears. The 5 holds for a color chosen before testing, and it isn't the probability that it was luck either."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A magazine tests 30 headlines against the usual one, with separate draws and a rule that lets through 5 out of every 100 useless headlines. No finding appears. Someone says the program isn't working, because one or two had to come up by chance. What do you answer?",
+      "opciones": [
+        "That they're right: with 30 tests at least one has to come up",
+        "That the program works: it's proven that all 30 are useless",
+        "That a batch with none is possible and on its own doesn't show a fault"
+      ],
+      "explicacion": "30 × 0.05 = 1.5 are expected on average if all are useless. Even so, none appears in 0.95 multiplied 30 times: 21 out of every 100 batches. It isn't odd. It doesn't prove that the headlines are useless either: with few readers, a good one can go unnoticed."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A club draws lots to split 40 members into two groups, sends one group a new newsletter and then asks everyone the same 20 questions. It compares the groups on each question, with a rule that lets through 5 out of every 100 comparisons with no real difference. If the newsletter changes nothing, can you say that 1 false finding is expected on average? And that in 36 out of every 100 clubs none appears?",
+      "respuesta_modelo": "The first, yes: 20 × 0.05 = 1. The second, no. They're the same people and a single draw, so the answers can go together and you can't multiply 0.95 twenty times.",
+      "explicacion": "The average comes from adding, and that doesn't need independence. The 36% comes from multiplying, and that does. If the answers go together, the false findings tend to pile up in some clubs and more clubs end up at zero. Without knowing how much they go together, you can't give the number."
+    }
+  }
+}

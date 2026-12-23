@@ -1,0 +1,43 @@
+{
+  "original": "87e2df38e30c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A train line tests 6 new announcements against the usual one, each at a different station and with its own draw. The rule lets through 10 out of every 100 announcements that change nothing. If none changes anything, how many false findings are expected and in how many batches out of every 100 does at least one appear? Which part of your answer would fall if the stations shared passengers?",
+      "respuesta_modelo": "6 × 0.10 = 0.6 are expected. None appears in 0.9 multiplied 6 times, 0.531, so at least one appears in about 47 out of every 100. If they shared passengers, the 0.6 would still hold and you couldn't be sure of the 47.",
+      "explicacion": "The rule in this case is 10, not 5: the number comes from what someone chose, not from a convention. If you got 26, you used 0.95. If you answered 60 out of every 100, you confused the average number of findings with the chance of seeing at least one: some batches have two or more."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A newsstand draws lots to split its customers between two posters. Every night it adds the day's data and calculates the p-value again, planning to stop when it's 5 out of every 100 or less. On the ninth night it's 4 and it stops. It reports: “One test, p-value of 4”. What has to be corrected?",
+      "opciones": [
+        "Nothing: it's one test, with one pair of posters and one final calculation",
+        "It has to say it looked nine times, and any could have been the last",
+        "The 5 has to be divided by the number of customers who took part"
+      ],
+      "explicacion": "Each night was another opportunity for chance to bring the p-value down, and it stopped just when that happened. There are two posters, but there were nine occasions to find something. They aren't independent, because each night includes the earlier data: multiplying 0.95 nine times isn't valid. Saying there were nine doesn't fix the 4: it only lets people read it properly. It's avoided by setting beforehand how many customers will take part. The number of customers isn't the number of comparisons."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A publisher tests 40 changes to its covers, with separate draws and a rule that lets through 5 out of every 100 useless changes. 6 findings appear. What can be said?",
+      "opciones": [
+        "That all 6 changes work, because each one met the rule",
+        "That all 6 are false, because with 40 tests one always comes up",
+        "That it's more than chance usually gives, but not which ones work"
+      ],
+      "explicacion": "If all 40 were useless, 2 would be expected, and 6 or more would come up in about 1 out of every 100 batches. There's reason to think that some of them work. But some false finding is also to be expected among the 6, and the calculation doesn't say which. Those 6 can be tested again, or you can see which ones pass a cutoff of 5 ÷ 40 = 0.125 out of every 100."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A gym offered a free trial class and let each new member decide whether to take it. It had set a single comparison beforehand: how many are still there after a month. Of 80 who took it, 56 are still there; of 80 who didn't, 36. The p-value is less than 1 out of every 100. The report says: “We made a single comparison, so the trial class makes people stay”. What's the problem? Does the Bonferroni correction fix it?",
+      "respuesta_modelo": "Lots weren't drawn. Those who took the class chose it, and they may be people who already wanted to stay more. Bonferroni doesn't fix that: with a single comparison it divides by 1 and changes nothing. You'd need to draw lots to decide who is offered the class.",
+      "explicacion": "Here there aren't many comparisons: the only one was set beforehand and the p-value is very small. The report is right to say so, but that doesn't turn the difference into an effect of the class. Before correcting for quantity, look at how the groups were formed. They're two different problems, and a report can have one, the other, both or neither."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A hotel tested 5 changes at reception, each one with a separate draw, and set out to use 5% in total. The p-values were 0.4, 3, 20, 41 and 77 out of every 100. Which ones pass the correction? The manager says: “So the first one works with 98% certainty, and the second one is no use”. Correct both parts.",
+      "respuesta_modelo": "The cutoff is 5 ÷ 5 = 1 out of every 100: only the 0.4 passes. You can't say “98% certainty”: the p-value, corrected or not, is calculated assuming that the change does nothing. You can't say that the second one is no use: it didn't pass the rule, and with the lower cutoff more changes that do work slip through.",
+      "explicacion": "The 98 comes from multiplying 0.4 by 5, which gives 2, and subtracting it from 100. The multiplication is valid; subtracting reverses the condition. About the first one you can say that a result like this is hard to explain by chance, even counting all five comparisons. You still have to see whether the difference is large. The second one stays as a lead."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A fair drew lots to split 300 visitors between two maps and looked at 9 things: how long they took, whether they got lost, how much they spent and six others. It hadn't chosen any of them beforehand. Only spending gave a low p-value, 2 out of every 100. Write four or five sentences for the organizer, who doesn't know statistics: what happened, why the 2 says less than it seems to, what can't be claimed and what you'd do.",
+      "respuesta_modelo": "We compared two maps on 9 things and only saw a striking difference in spending. If the maps worked equally well, a difference like this in spending would come up in 2 out of every 100 draws. But we looked at nine things without choosing one beforehand, and with nine chances it's easier for one to stand out by luck. We can't claim that the map makes people spend more, or that it doesn't. I'd repeat the draw at the next fair, looking only at spending.",
+      "explicacion": "Check that you have the 9, that none had been chosen beforehand, the 2 with its condition and a proposal. With 5% in total, the corrected cutoff would be 5 ÷ 9 = 0.56 out of every 100, and 2 doesn't reach it. If you wrote that a false finding comes up in 37 out of every 100 fairs, a warning is missing: that calculation needs independence, and the nine things come from the same visitors. It's also valid to use the map with more spending right away if both cost the same, if you say it's a lead."
+    }
+  }
+}
