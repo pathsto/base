@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Un asistente contestó una pregunta, declaró 95 % de seguridad y se equivocó. ¿Qué muestra ese caso sobre sus porcentajes?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que declara más seguridad de la que corresponde a sus aciertos",
+        "Que falló en esa; para juzgar el 95 hay que ver muchas como esa",
+        "Que el porcentaje no tiene ninguna relación con los aciertos"
+      ],
+      "correcta": 1,
+      "explicacion": "Que falló en esa; para juzgar el 95 hay que ver muchas como esa. De 100 respuestas con un 95 bien puesto, se esperan unas 5 mal, y esta puede ser una. Elegir la primera es sacar una regla de un caso. Elegir la tercera es ir todavía más lejos con la misma evidencia. Con 100 respuestas que declararon 95 y 70 aciertos, la primera sí tendría respaldo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Volvé a tu decisión sobre el asistente de 100 respuestas: en 40 declaró 90 y acertó 34; en 60 declaró 80 y acertó 36. Un error descuenta 3. ¿Qué grupo dejarías contestar? ¿En cada grupo declaró de más o de menos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Solo el de 90. Acertó 85 %: 34 − 3 × 6 = 16. El otro acertó 60 %: 36 − 3 × 24 = −36. Declaró de más en los dos: 90 contra 85 y 80 contra 60.",
+      "explicacion": "Solo el de 90. Acertó 85 %: 34 − 3 × 6 = 16. El otro acertó 60 %: 36 − 3 × 24 = −36. Declaró de más en los dos: 90 contra 85 y 80 contra 60. Con descuento 3 hace falta acertar más del 75 %. El error más probable es dejar contestar a los dos porque 80 y 90 pasan de 75. Lo que se compara con 75 son los aciertos medidos, no el número declarado."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un modelo entrenado con textos de un barrio escribe «la plaza cierra a las seis». Cierra a las ocho. Una persona dice: «Mezcló dos frases ciertas». Otra dice: «El texto traía el dato mal». ¿Qué mirarías para distinguirlas? ¿Qué verías en cada caso?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Buscaría la frase en el texto de entrenamiento. Si dice que la plaza cierra a las seis, el dato venía mal. Si no está, y aparecen «la plaza cierra a las ocho» y otra cosa que cierra a las seis, la mezcla es una causa posible.",
+      "explicacion": "Buscaría la frase en el texto de entrenamiento. Si dice que la plaza cierra a las seis, el dato venía mal. Si no está, y aparecen «la plaza cierra a las ocho» y otra cosa que cierra a las seis, la mezcla es una causa posible. El error más probable es elegir la explicación de esta clase porque es la que acabás de ver. La frase falsa es igual en los dos casos: lo que cambia es el texto del que salió. Tampoco son las únicas dos causas."
+    }
+  ]
+}

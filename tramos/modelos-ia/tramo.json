@@ -114,6 +114,7 @@
     {
       "numero": 15,
       "titulo": "Por qué inventa",
+      "carpeta": "15-por-que-inventa",
       "practica": "Entrenar el modelo de pares solo con frases ciertas, listar todas las que puede generar con hasta ocho palabras y marcar las falsas. Calcular a mano cuándo conviene adivinar en un examen que no descuenta errores y en uno que sí. Comparar, en respuestas guardadas con modelo y fecha, la seguridad que declara un modelo con las veces que acierta."
     },
     {

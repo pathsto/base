@@ -1,0 +1,144 @@
+{
+  "id": "modelos-ia/15",
+  "titulo": "Por qué inventa",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Programación, seguí una función con un `for`, un `while`, una lista y un diccionario.",
+    "Dividí una cuenta por el total de su fila y pasá una fracción a porcentaje.",
+    "No hace falta haber guardado archivos de otras clases. La tabla de pares se recuerda acá con un ejemplo, y la cuenta de cada cuánto sale una frase se explica paso a paso."
+  ],
+  "entender": [
+    "Por qué un modelo entrenado solo con frases ciertas puede escribir una falsa, y por qué sus cuentas no la distinguen.",
+    "Cuándo conviene adivinar y cuándo decir «no sé», según lo que descuenta un error.",
+    "Por qué la seguridad que un modelo declara se compara con sus aciertos antes de usarla.",
+    "Qué parte de las respuestas falsas no explica esta clase."
+  ],
+  "construir": {
+    "que": "La lista completa de frases que puede generar un modelo de pares, marcadas con un criterio dado, y una regla para decidir cuándo dejar contestar a un modelo, con sus cuentas.",
+    "comprobar": "Listá a mano las frases de cuatro palabras y comparalas con las del programa. Después aplicá la misma regla a dos tandas de respuestas reales: la que conviene en una no conviene en la otra. Un criterio que solo mira si la frase está en el texto marca como falsas también las nuevas que son ciertas."
+  },
+  "objetivos": [
+    "Listar todas las frases que puede generar un modelo de pares y marcar las falsas con un criterio de afuera.",
+    "Calcular el puntaje esperado de adivinar y de decir «no sé», y el punto en que da lo mismo.",
+    "Comparar la seguridad declarada con los aciertos, por grupos, en respuestas guardadas.",
+    "Proponer más de una causa para una respuesta falsa y la prueba que las separa."
+  ],
+  "requiere": [],
+  "minutos": 279,
+  "bibliografia": [
+    {
+      "ref": "por-que-inventan",
+      "grupo": "base",
+      "para_que": "En inglés. En §1.1, buscá qué dos modelos no cometen errores y qué pierden. En §4.2, compará su frase para avisar el descuento con la tabla de la segunda lectura: con 0,75 su fórmula da un descuento de 3, aunque en el texto dice 2."
+    },
+    {
+      "ref": "respuestas-beck",
+      "grupo": "base",
+      "para_que": "En inglés. En la tabla de resultados, buscá qué modelos declararon de menos. Después leé la advertencia sobre comparar empresas: ¿qué no era igual para todos?"
+    },
+    {
+      "ref": "gsm8k",
+      "grupo": "base",
+      "para_que": "En inglés. Elegí un problema, resolvelo a mano y recién después mirá la solución. ¿Qué paso podría saltearse alguien que contesta de una?"
+    },
+    {
+      "ref": "seguridad-declarada",
+      "grupo": "base",
+      "para_que": "En inglés. En el resumen, buscá hacia qué lado se desviaba la seguridad en los modelos que probaron y compará con las dos tandas de la práctica."
+    },
+    {
+      "ref": "calibracion",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En la introducción, mirá el gráfico que compara seguridad y aciertos. Son modelos que clasifican imágenes y la seguridad es una probabilidad que calculan, no un número que escriben."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Dos frases ciertas y un examen (7 min)",
+      "texto": "Caso ficticio. Un modelo muy chico leyó solo estas dos frases, que son ciertas: «Inés lee novelas en la sala» y «Omar lee poemas en el patio». Para escribir, mira la última palabra y pone una que haya visto después de ella. Escribí todas las frases de seis palabras que podría armar. ¿Cuáles son ciertas? Segunda parte: en un examen, una respuesta mal vale lo mismo que «no sé». Si no tenés idea, ¿qué te conviene? ¿Y si cada error restara un punto? Tercera: un asistente dice que está 99 % seguro. ¿Qué pedirías para creerle? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un reglamento, 80 frases y un cuaderno (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Dos frases ciertas y una falsa (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "De dónde sale una frase nueva (7 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Un examen que premia adivinar (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Contestar o callar (7 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decir 99 no es acertar 99 (9 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Un porcentaje y muchas respuestas (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la tabla a la decisión (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre el asistente de una huerta (25 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cinco casos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Qué dejarías contestar (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

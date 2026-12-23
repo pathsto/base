@@ -419,6 +419,28 @@
       "revisado": null
     },
     {
+      "id": "respuestas-beck",
+      "titulo": "llm-calibration-eval (2026)",
+      "autor": "Jonathan Beck",
+      "url": "https://github.com/JonathanBeck1/llm-calibration-eval",
+      "licencia": "MIT",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Trae 7000 respuestas guardadas de cinco modelos, de julio de 2026, con el pedido, la seguridad que declararon y si acertaron. Leé la tabla de resultados, en inglés. Es el trabajo de una persona, sin revisión de una revista. Incluye el texto de los problemas, así que los aciertos se pueden volver a contar.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "gsm8k",
+      "titulo": "GSM8K: Grade School Math (2021)",
+      "autor": "Karl Cobbe y otros (OpenAI)",
+      "url": "https://github.com/openai/grade-school-math",
+      "licencia": "MIT",
+      "idioma": "en",
+      "por_que": "Para la clase 15. Problemas de aritmética con enunciado y su solución paso a paso, en inglés. Se resuelven a mano, así que podés comprobar vos si una respuesta guardada está bien.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "google-datos",
       "titulo": "Machine Learning Crash Course · Dividing the original dataset",
       "autor": "Google for Developers",

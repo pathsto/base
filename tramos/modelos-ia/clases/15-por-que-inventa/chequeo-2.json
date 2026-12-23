@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "En un examen, cada acierto suma 1, cada error descuenta 1/2 y «no sé» suma 0. En un tema acertás 30 de cada 100. ¿Qué conviene en ese tema?",
+      "tipo": "opcion",
+      "opciones": [
+        "Contestar",
+        "Decir «no sé»",
+        "Da lo mismo"
+      ],
+      "correcta": 1,
+      "explicacion": "Decir «no sé». En 100 preguntas: 30 − 70/2 = 30 − 35 = −5, menos que 0. Da lo mismo cuando acertás 1/2 dividido por 1 y 1/2, o sea 1 de cada 3. Con 30 de cada 100 quedás apenas por debajo. El error más probable es contestar porque el descuento parece chico: medio punto por error pesa cuando hay más del doble de errores que de aciertos."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Volvé a lo que completaste: un error descuenta 4, «no sé» suma 0 y el asistente acierta 75 de cada 100. ¿Desde qué porcentaje de aciertos conviene contestar? ¿Qué puntaje saca en 100 preguntas si contesta todas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Conviene si acierta más de 80 de cada 100: 4 / (4 + 1). Contestando todas saca 75 − 4 × 25 = −25. Le conviene «no sé».",
+      "explicacion": "Conviene si acierta más de 80 de cada 100: 4 / (4 + 1). Contestando todas saca 75 − 4 × 25 = −25. Le conviene «no sé». También se puede ver así: un error se lleva cuatro aciertos, así que para quedar en 0 hacen falta 4 aciertos de cada 5. El error más probable es quedarse con «75 % es mucho». Si es mucho o poco depende de lo que cuesta equivocarse."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un sitio ordena asistentes por cantidad de aciertos en 100 preguntas. El primero contestó todas: 50 bien y 50 mal. El segundo tuvo 40 bien y 10 mal, y en 50 dijo que no sabía. Vas a usar uno para contestar consultas que nadie revisa. ¿Qué dato mirarías además del puesto? ¿Cuál elegirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque avisa cuando no sabe. Si un error no costara nada, el primero da más respuestas correctas.",
+      "explicacion": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque avisa cuando no sabe. Si un error no costara nada, el primero da más respuestas correctas. El puesto premia los 10 aciertos de más y esconde los 40 errores de más. Con un descuento mayor que 10/40, o sea 1/4, el orden se da vuelta. El error más probable es decir que uno es mejor sin decir para qué: primero hay que ponerle precio al error."
+    }
+  ]
+}

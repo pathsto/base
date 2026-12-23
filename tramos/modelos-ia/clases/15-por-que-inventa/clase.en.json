@@ -1,0 +1,81 @@
+{
+  "original": "0efcf47b5dd4",
+  "titulo": "Why it makes things up",
+  "saber_antes": [
+    "From the Programming stage, follow a function with a `for`, a `while`, a list and a dictionary.",
+    "Divide a count by the total of its row and turn a fraction into a percentage.",
+    "You do not need to have saved files from other classes. The table of pairs is recalled here with an example, and the calculation of how often a sentence comes out is explained step by step."
+  ],
+  "entender": [
+    "Why a model trained only with true sentences can write a false one, and why its counts do not tell it apart.",
+    "When it is better to guess and when to say “I don't know”, depending on how much a mistake takes away.",
+    "Why the confidence a model states is compared with its right answers before using it.",
+    "Which part of false answers this class does not explain."
+  ],
+  "construir": {
+    "que": "The complete list of sentences a model of pairs can generate, marked with a given criterion, and a rule for deciding when to let a model answer, with its calculations.",
+    "comprobar": "List the four-word sentences by hand and compare them with the ones from the program. Then apply the same rule to two batches of real answers: the one that is better in one is not better in the other. A criterion that only looks at whether the sentence is in the text also marks as false the new ones that are true."
+  },
+  "objetivos": [
+    "List every sentence a model of pairs can generate and mark the false ones with a criterion from outside.",
+    "Calculate the expected score of guessing and of saying “I don't know”, and the point where it makes no difference.",
+    "Compare stated confidence with right answers, by groups, in saved answers.",
+    "Propose more than one cause for a false answer and the test that separates them."
+  ],
+  "bibliografia": {
+    "por-que-inventan": {
+      "para_que": "In §1.1, look for which two models make no errors and what they lose. In §4.2, compare their sentence for stating the penalty with the table in the second reading: with 0.75 their formula gives a penalty of 3, although the text says 2."
+    },
+    "respuestas-beck": {
+      "para_que": "In the table of results, look for which models stated too little. Then read the warning about comparing companies: what was not the same for all of them?"
+    },
+    "gsm8k": {
+      "para_que": "Choose a problem, solve it by hand and only then look at the solution. Which step could someone who answers straight away skip?"
+    },
+    "seguridad-declarada": {
+      "para_que": "In the abstract, look for which way the confidence was off in the models they tested and compare it with the two batches in the practice."
+    },
+    "calibracion": {
+      "para_que": "In the introduction, look at the chart that compares confidence and right answers. They are models that classify images, and the confidence is a probability they calculate, not a number they write."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Two true sentences and an exam (7 min)",
+      "texto": "Fictional case. A very small model read only these two sentences, which are true: “Inés reads novels in the hall” and “Omar reads poems in the yard”. To write, it looks at the last word and puts one it has seen after it. Write all the six-word sentences it could put together. Which ones are true? Second part: in an exam, a wrong answer is worth the same as “I don't know”. If you have no idea, what is your better choice? And if each mistake took away a point? Third: an assistant says it is 99% sure. What would you ask for to believe it? Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Some rules, 80 sentences and a notebook (6 min)"
+    },
+    "lectura": {
+      "titulo": "Two true sentences and a false one (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Where a new sentence comes from (7 min)"
+    },
+    "lectura-2": {
+      "titulo": "An exam that rewards guessing (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "To answer or not to answer (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "Saying 99 is not getting 99 right (9 min)"
+    },
+    "chequeo-3": {
+      "titulo": "One percentage and many answers (7 min)"
+    },
+    "practica": {
+      "titulo": "From the table to the decision (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on a community garden's assistant (25 min)"
+    },
+    "final": {
+      "titulo": "Five new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "What you would let it answer (20 min)"
+    }
+  }
+}

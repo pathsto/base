@@ -1,0 +1,24 @@
+{
+  "original": "759c39660197",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A language model is trained only with true sentences, checked one by one. What can you say about a new sentence it writes, one that was not in that text?",
+      "opciones": [
+        "It is true, because it got no false fact it could copy from",
+        "It is false, because if it were true it would be in the checked text",
+        "It can be true or false, and it has to be compared with another source"
+      ],
+      "explicacion": "It can be true or false, and it has to be compared with another source. A new sentence can put together pieces of several true ones, and the result may not be true. Choosing the first is assuming that false things are only copied. Choosing the second is assuming that the text has everything that is true. If you answered it before reading and changed your answer, that is fine: write down what made you change."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A model of pairs was trained with three sentences: “Mía sweeps the yard”, “Mía sweeps the hall” and “Teo sweeps the yard”. Teo sweeps only the yard. Which false sentence can come out? If it draws according to the proportions, how often does it come out?",
+      "respuesta_modelo": "“Teo sweeps the hall”. It begins with Teo 1 out of 3 times, and after “the” comes “hall” 1 out of 3. It comes out 1/3 × 1/3 = 1 out of every 9 times.",
+      "explicacion": "“Teo sweeps the hall”. It begins with Teo 1 out of 3 times, and after “the” comes “hall” 1 out of 3. It comes out 1/3 × 1/3 = 1 out of every 9 times. The most likely mistake is to answer 1 out of 4, because there are four possible sentences. They do not come out evenly: “Mía” and “yard” appear twice, and the sentences that use them come out more."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. That same model of pairs is asked to continue the sentence “Teo sweeps the”. Nobody told it what Teo is sweeping today. Can it answer “I don't know”? Why?",
+      "respuesta_modelo": "No. The “the” row only has “yard” and “hall”, and between them they add up to 1. “I don't know” never appeared in the text, so it has no place in the table.",
+      "explicacion": "No. The “the” row only has “yard” and “hall”, and between them they add up to 1. “I don't know” never appeared in the text, so it has no place in the table. The most likely mistake is to think that, if it lacks the fact, it will stop. The model does not check whether the fact is there: it shares out the total among what it saw. A model trained with texts that say “I don't know” can write it. That does not ensure either that it writes it when it should."
+    }
+  }
+}

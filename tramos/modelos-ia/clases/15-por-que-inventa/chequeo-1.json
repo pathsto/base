@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Un modelo de lenguaje se entrena solo con frases ciertas, revisadas una por una. ¿Qué podés decir de una frase nueva que escriba, una que no estaba en ese texto?",
+      "tipo": "opcion",
+      "opciones": [
+        "Es cierta, porque no recibió ningún dato falso del que copiarse",
+        "Es falsa, porque si fuera cierta estaría en el texto revisado",
+        "Puede ser cierta o falsa, y hay que compararla con otra fuente"
+      ],
+      "correcta": 2,
+      "explicacion": "Puede ser cierta o falsa, y hay que compararla con otra fuente. Una frase nueva puede juntar pedazos de varias ciertas, y el resultado puede no serlo. Elegir la primera es suponer que lo falso solo se copia. Elegir la segunda es suponer que el texto tiene todo lo cierto. Si la contestaste antes de leer y cambiaste de respuesta, está bien: anotá qué te hizo cambiar."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un modelo de pares se entrenó con tres frases: «Mía barre el patio», «Mía barre el salón» y «Teo barre el patio». Teo barre solo el patio. ¿Qué frase falsa puede salir? Si se sortea según las proporciones, ¿cada cuánto sale?",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Teo barre el salón». Empieza con Teo 1 de cada 3 veces, y después de «el» viene «salón» 1 de cada 3. Sale 1/3 × 1/3 = 1 de cada 9 veces.",
+      "explicacion": "«Teo barre el salón». Empieza con Teo 1 de cada 3 veces, y después de «el» viene «salón» 1 de cada 3. Sale 1/3 × 1/3 = 1 de cada 9 veces. El error más probable es contestar 1 de cada 4, porque hay cuatro frases posibles. No salen parejo: «Mía» y «patio» aparecen dos veces, y las frases que los usan salen más."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Le piden a ese mismo modelo de pares que siga la frase «Teo barre el». Nadie le dijo qué barre Teo hoy. ¿Puede contestar «no sé»? ¿Por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. En la fila «el» están solo «patio» y «salón», y entre las dos suman 1. «No sé» nunca apareció en el texto, así que no tiene lugar en la tabla.",
+      "explicacion": "No. En la fila «el» están solo «patio» y «salón», y entre las dos suman 1. «No sé» nunca apareció en el texto, así que no tiene lugar en la tabla. El error más probable es pensar que, si le falta el dato, se va a detener. El modelo no revisa si el dato está: reparte el total entre lo que vio. Un modelo entrenado con textos que dicen «no sé» sí puede escribirlo. Eso tampoco asegura que lo escriba cuando corresponde."
+    }
+  ]
+}

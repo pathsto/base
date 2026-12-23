@@ -1,0 +1,20 @@
+{
+  "original": "3d0c2540e093",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An assistant answers: “The park has a bike rack, it is next to the entrance”. The park rules talk about opening hours, dogs and barbecues. Do the rules back the answer, contradict it or say nothing? What would you do before publishing it?",
+      "respuesta_modelo": "They say nothing. I would look for another source that talks about the bike rack, such as a map or someone who is at the park. Until then, I would not publish it as true.",
+      "explicacion": "They say nothing. I would look for another source that talks about the bike rack, such as a map or someone who is at the park. Until then, I would not publish it as true. The most likely mistake is to answer that they contradict it because they do not mention it. To contradict it, the rules would have to say something that cannot be true at the same time. That the answer sounds precise, with a location and all, adds no backing."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A model draws word by word. Half of the time it begins with “Today”. After “Today”, one out of four times “it” comes next. If it writes 80 sentences, how many do you expect to begin with “Today it”? Will it be exactly that many?",
+      "respuesta_modelo": "About 10: half of 80 is 40, and a quarter of 40 is 10. It is 1/2 × 1/4 = 1/8 of the sentences. Since it is a draw, it can be a few more or fewer.",
+      "explicacion": "About 10: half of 80 is 40, and a quarter of 40 is 10. It is 1/2 × 1/4 = 1/8 of the sentences. Since it is a draw, it can be a few more or fewer. The most likely mistake is to add 1/2 and 1/4. The second proportion is taken over the ones that already began with “Today”, so it is a part of a part: you multiply. In this class you will do that calculation with whole sentences."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. This is known about a notebook: if a sentence is in the notebook, it is true. Someone concludes: “Then, if a sentence is not in the notebook, it is false”. Does it follow? If not, give a case that shows it.",
+      "respuesta_modelo": "It does not follow. The notebook may not have all the true ones. For example, it says “it rained on Monday” and says nothing about Tuesday, and it also rained on Tuesday.",
+      "explicacion": "It does not follow. The notebook may not have all the true ones. For example, it says “it rained on Monday” and says nothing about Tuesday, and it also rained on Tuesday. The rule talks only about the sentences that are there. It says nothing about the others: they can be true or false. The most likely mistake is to turn it around without noticing. You could conclude something like that if you also knew that the notebook is complete."
+    }
+  }
+}

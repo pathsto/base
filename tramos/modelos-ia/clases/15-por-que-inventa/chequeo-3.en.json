@@ -1,0 +1,24 @@
+{
+  "original": "3c05dd3b4732",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. An assistant answered a question, stated 95% confidence and was wrong. What does that case show about its percentages?",
+      "opciones": [
+        "That it states more confidence than its right answers support",
+        "That it failed on this one; to judge the 95 you need many like it",
+        "That the percentage has no relation at all to the right answers"
+      ],
+      "explicacion": "That it failed on this one; to judge the 95 you need many like it. Out of 100 answers with a well-placed 95, about 5 are expected to be wrong, and this may be one of them. Choosing the first is drawing a rule from one case. Choosing the third is going even further with the same evidence. With 100 answers that stated 95 and 70 right, the first one would have backing."
+    },
+    "c3-2": {
+      "enunciado": "Go back to your decision about the assistant with 100 answers: in 40 it stated 90 and got 34 right; in 60 it stated 80 and got 36 right. A mistake takes away 3. Which group would you let it answer? In each group, did it state too much or too little?",
+      "respuesta_modelo": "Only the one with 90. It got 85% right: 34 − 3 × 6 = 16. The other one got 60% right: 36 − 3 × 24 = −36. It stated too much in both: 90 against 85 and 80 against 60.",
+      "explicacion": "Only the one with 90. It got 85% right: 34 − 3 × 6 = 16. The other one got 60% right: 36 − 3 × 24 = −36. It stated too much in both: 90 against 85 and 80 against 60. With penalty 3 it has to get more than 75% right. The most likely mistake is to let both answer because 80 and 90 are over 75. What is compared with 75 is the measured right answers, not the stated number."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A model trained with texts about a neighbourhood writes “the square closes at six”. It closes at eight. One person says: “It mixed two true sentences”. Another says: “The text had the fact wrong”. What would you look at to tell them apart? What would you see in each case?",
+      "respuesta_modelo": "I would look for the sentence in the training text. If it says that the square closes at six, the fact was wrong there. If it is not there, and “the square closes at eight” and something else that closes at six appear, mixing is a possible cause.",
+      "explicacion": "I would look for the sentence in the training text. If it says that the square closes at six, the fact was wrong there. If it is not there, and “the square closes at eight” and something else that closes at six appear, mixing is a possible cause. The most likely mistake is to choose this class's explanation because it is the one you have just seen. The false sentence is the same in both cases: what changes is the text it came from. These are not the only two causes either."
+    }
+  }
+}
