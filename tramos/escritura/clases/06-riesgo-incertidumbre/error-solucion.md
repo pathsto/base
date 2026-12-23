@@ -6,7 +6,7 @@ Corrección: «El depósito se usa unas 30 veces por día. No sabemos cuántas q
 
 **La 8 tiene un error.** En la prueba, la puerta cerró las 40 veces que Joaquín la empujó. Eso no asegura que cierre siempre, porque no se sabe por qué falla. Tampoco muestra que todas las personas vayan a hacerle caso al cartel. La frase tranquiliza de más.
 
-Corrección: «Un cartel que diga "Empujar" puede ayudar: al empujarla cerró las 40 veces que probamos. No sabemos si todas las personas lo van a hacer».
+Corrección: «Un cartel que diga "Empujar" puede ayudar: al empujarla cerró las 40 veces que probamos. No sabemos por qué falla ni si todas las personas la van a empujar».
 
 **Las demás se sostienen.**
 

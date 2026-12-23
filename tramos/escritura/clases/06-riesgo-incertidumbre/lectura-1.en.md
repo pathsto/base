@@ -1,5 +1,5 @@
 ---
-original: ff2a20cadac9
+original: 5dd6d3efeff8
 ---
 # Two versions, the same facts (9 min)
 
@@ -9,7 +9,7 @@ The executive version always has less detail. That’s fine. The problem comes w
 
 ## A worked case
 
-Fictional case. An association lends bicycles. There’s an outing on Saturday, May 9, 2026, and Delfina decides which ones are lent. Rubén checked the brakes and wrote:
+Fictional case. An association lends bicycles. There’s an outing on Saturday, May 9, 2026, and Delfina decides, before Friday the 8th, which ones are lent. Rubén checked the brakes and wrote:
 
 > **What is being verified.** On how many bicycles does the brake lever touch the handlebar?
 >
@@ -38,7 +38,7 @@ Deleting “The rest are fine” wasn’t enough: Delfina still wouldn’t find 
 
 The corrected version:
 
-> Delfina, I need you to decide before Friday the 8th whether on Saturday we lend only the bicycles that passed the check or add the ones still to be checked. We looked at the brakes on 18 of the 24: fifteen passed and three didn’t. The other six were out on loan and we don’t know what state they’re in. If we lend one without looking at it, whoever uses it may run into the same brake problem. In the meantime, the three are set aside and each of the six is checked when it comes back, before it’s lent again.
+> Delfina, I need you to decide before Friday the 8th whether on Saturday we lend only the bicycles that passed the check or add the ones still to be checked. We looked at the brakes on 18 of the 24: fifteen passed and three didn’t. The other six were out on loan and we don’t know what state they’re in. If we lend one without looking at it, whoever uses it may run into the same brake problem. In the meantime, the three are set aside until they’re adjusted. Each of the six is checked when it comes back, and it’s lent only if it passes.
 
 ## Which limit has to be in both
 

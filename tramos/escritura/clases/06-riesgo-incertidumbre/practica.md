@@ -21,7 +21,7 @@ Antes de leer, anotá qué esperás que diga sobre lo que todavía no se sabe: �
 3. En el apagón, ¿qué anunció cada condado (*county*) y qué provocó la diferencia? Escribí una frase que cualquiera de los dos podría haber agregado para que se entendiera.
 4. Elegí una recomendación de esas páginas que no usarías tal cual en un hallazgo chico. Explicá por qué.
 
-Si la página no abre, usá la tabla de la tercera lectura para el punto 4 y anotá que los otros quedaron pendientes. El resto de la práctica no los necesita.
+Si la página no abre, anotá igual tu predicción, hacé el punto 4 con la tabla de la tercera lectura y anotá que los puntos 1 a 3 quedaron pendientes. El resto de la práctica no los necesita.
 
 **Para retomar**, guardá las dos frases copiadas.
 

@@ -1,5 +1,5 @@
 ---
-original: 91c86caeb601
+original: 5bb11f5bd172
 ---
 # One version against the other
 
@@ -24,7 +24,7 @@ Before you read, write down what you expect it to say about what isn’t known y
 3. In the blackout, what did each county announce, and what did the difference cause? Write a sentence that either of the two could have added to make it understandable.
 4. Choose a recommendation from those pages that you wouldn’t use as it is for a small finding. Explain why.
 
-If the page doesn’t open, use the table in the third reading for point 4 and note that the others are pending. The rest of the practice doesn’t need them.
+If the page doesn’t open, still write down your prediction, do point 4 with the table in the third reading and note that points 1 to 3 are pending. The rest of the practice doesn’t need them.
 
 **To pick this up again**, keep the two sentences you copied.
 

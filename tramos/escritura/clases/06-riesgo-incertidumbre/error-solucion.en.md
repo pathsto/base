@@ -1,5 +1,5 @@
 ---
-original: 0ca52e237739
+original: 6dcc267bc7e5
 ---
 # A number nobody measured and a sign that promises
 
@@ -9,7 +9,7 @@ Correction: “The storeroom is used about 30 times a day. We don’t know how m
 
 **Sentence 8 has an error.** In the test, the door closed all 40 times Joaquín pushed it. That doesn’t guarantee it always closes, because it isn’t known why it fails. Nor does it show that everyone will do what the sign says. The sentence reassures too much.
 
-Correction: “A sign that says ‘Push’ may help: when pushed, it closed all 40 times we tried. We don’t know whether everyone will do it.”
+Correction: “A sign that says ‘Push’ may help: when pushed, it closed all 40 times we tried. We don’t know why it fails or whether everyone will push it.”
 
 **The rest hold up.**
 

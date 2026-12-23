@@ -1,5 +1,5 @@
 ---
-original: 38b19f32b7bd
+original: f9c3684f9af5
 ---
 # What to do in the meantime (9 min)
 
@@ -8,7 +8,7 @@ Whoever decides often can’t wait until everything is known. That’s why a ris
 A good interim measure does three things:
 
 - **It protects whoever may be harmed.** With the visible email addresses, telling the 40.
-- **Its cost fits what’s known, and it can be undone.** Closing the library for a month isn’t justified.
+- **Its cost fits what’s known and, if possible, it can be undone.** Closing the library for a month isn’t justified. A notice can’t be undone: that’s why it says only what was checked and what’s still unknown.
 - **It says until when.** “Until the other box is checked” can be carried out. “Until further notice” leaves the measure with no end.
 
 The measure lowers a risk. It doesn’t erase it. If you write “this solves it,” you’re back to reassuring too much.
@@ -19,13 +19,15 @@ If the decision isn’t yours, present it as a recommendation, with another opti
 
 The CDC, the public health agency of the United States, publishes a manual for communicating in emergencies. It’s meant for outbreaks, hurricanes and other situations where lives are at stake. A small finding is similar in some ways and not in others.
 
+The first column summarizes the manual. The second is ours: the manual doesn’t talk about small findings.
+
 | What it recommends | Does it work for a small finding? |
 |---|---|
 | Keep the facts the same, even if the way of telling them to each audience changes | Yes. It’s what you compare between your two versions |
 | Say what’s known, what isn’t known and what’s being done to find out, without speculating | Yes |
 | Give options so each person can make an informed decision | Yes. Whoever reads your executive version has to choose |
 | If the facts change, update the information quickly | Yes. Both versions are corrected and you say what changed |
-| Publish what can save lives as soon as it’s confirmed, even if details are missing | Only if someone may get hurt in the meantime. If not, there’s almost always time to finish checking |
+| Publish what can save lives as soon as it’s confirmed, even if details are missing | Only if waiting may harm someone: they could get hurt, or their data could stay visible. If not, there’s almost always time to finish checking |
 | Give very few instructions and repeat them a lot, because fear makes it hard to remember | Not needed. Whoever decides can calmly read a doubt with its reason |
 
 Watch the tone too. A notice about two repeated tokens written as if it were a hurricane exaggerates, even if every fact is correct.

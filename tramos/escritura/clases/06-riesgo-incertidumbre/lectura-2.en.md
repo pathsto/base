@@ -1,5 +1,5 @@
 ---
-original: ac1193fd3602
+original: e4e1831a76ee
 ---
 # No bigger and no smaller (9 min)
 
@@ -20,12 +20,16 @@ Fictional case. On Tuesday, May 12, 2026, a library sent a reminder to 40 of its
 | “It was a minor mistake. Nobody complained, so it had no consequences” | **It reassures too much.** That nobody complains doesn’t show that nobody used the list |
 | “Forty readers could see each other’s addresses. They may get email they didn’t ask for. We don’t know whether anyone copied the list. Today we’re telling all 40, and the next reminder goes out as separate messages” | It answers the four questions |
 
+The first two don’t match what’s known: one makes it bigger and the other makes it smaller. A missing limit can also reassure too much, even if every sentence is true.
+
 The second one fails just as much as the first. Whoever reads it tells nobody, and the 40 never find out.
 
 Two signs that help you find these sentences:
 
-- Sentences **exaggerate** when they go from a part to the whole (“all,” “always”) and when they tell something that can only happen as if it had happened.
-- They **reassure too much** when they turn “we didn’t see it” into “it didn’t happen,” and when they put “only,” “barely” or “minor” where a fact belonged.
+- Sentences **exaggerate** when they tell something that can only happen as if it had happened, and when they take a problem from a part to the whole: “everyone’s data was leaked.”
+- They **reassure too much** when they turn “we didn’t see it” into “it didn’t happen,” when they take something good from a part to the whole (“the rest are fine,” “it never fails”), and when they put “only,” “barely” or “minor” where a fact belonged.
+
+“All” and “always” show up in both groups. Look at what is being made bigger: the problem or the calm.
 
 A sentence can be worrying and correct. Don’t soften it for that reason: check whether it comes from somewhere.
 
@@ -46,7 +50,7 @@ It can also be made smaller: “barely 5%” of 2,000 people is 100 people.
 
 ## When there’s no number
 
-If nobody counted how many times something happens, don’t make it up. Writing “medium risk,” or coloring a box yellow in a risk matrix, sorts opinions. It doesn’t measure anything. Say what was tested and what’s missing. To choose between “probably” and “possibly,” and to avoid turning them into a percentage, go back to [How to express uncertainty](../../pensamiento-critico/12/), class 12 of Critical thinking.
+If nobody counted how many times something happens, don’t make it up. Writing “medium risk,” or coloring a box yellow in a risk matrix, sorts opinions. It doesn’t measure anything. Say what was tested and what’s missing. To choose between “probably” and “possibly,” and to avoid turning them into a percentage, go back to class 12 of Critical thinking, “How to express uncertainty.”
 
 ## A case to complete
 
@@ -58,4 +62,4 @@ Copy and complete on paper:
 
 Then write two wrong versions: one that exaggerates and one that reassures too much. Keep everything for the check.
 
-> **Source:** why a relative number isn’t enough comes from *Communicating Risks and Benefits: An Evidence-Based User’s Guide* (2011), published by the U.S. Food and Drug Administration: [chapters 6, by Baruch Fischhoff, and 7, by Angie Fagerlin and Ellen Peters](https://www.fda.gov/media/81597/download), [public domain in the U.S.](https://www.fda.gov/about-fda/reports/communicating-risks-and-benefits-evidence-based-users-guide). Changes: translation, summary and our own examples, outside medicine. The four questions, the signs and the cases are our own.
+> **Source:** why a relative number isn’t enough comes from *Communicating Risks and Benefits: An Evidence-Based User’s Guide* (2011), published by the U.S. Food and Drug Administration: [chapters 6, by Baruch Fischhoff, and 7, by Angie Fagerlin and Ellen Peters](https://www.fda.gov/media/81597/download). The PDF states that it’s a U.S. government work and has no copyright. Changes: translation, summary and our own examples, outside medicine. The four questions, the signs and the cases are our own.

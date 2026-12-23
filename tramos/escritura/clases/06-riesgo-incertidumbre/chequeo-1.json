@@ -17,11 +17,11 @@
       "enunciado": "Caso ficticio. La versión técnica dice: «Los cuatro parlantes a batería sonaron bien. La prueba duró cinco minutos». La ejecutiva dice: «Los cuatro parlantes funcionan». Mañana se usan tres horas seguidas en una plaza sin enchufes. ¿Qué límite tiene que estar también en la ejecutiva?",
       "tipo": "opcion",
       "opciones": [
-        "Que no se anotó cuál se encendió primero",
         "Que no se sabe si la batería dura tres horas",
+        "Que no se anotó cuál se encendió primero",
         "Que no se sabe quién compró los parlantes"
       ],
-      "correcta": 1,
+      "correcta": 0,
       "explicacion": "La frase de la ejecutiva es cierta, y alcanza para que alguien cuente con los parlantes tres horas. Nadie probó más de cinco minutos. Si la batería durara media hora, convendría otra cosa. Los otros dos huecos también existen, y con cualquier respuesta se decide lo mismo. El error más común es revisar solo si la frase es verdadera, sin mirar qué va a hacer con ella quien la lee."
     },
     {

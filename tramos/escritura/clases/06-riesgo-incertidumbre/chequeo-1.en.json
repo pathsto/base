@@ -1,5 +1,5 @@
 {
-  "original": "5d24149e86d2",
+  "original": "f3497526c263",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. An event needs 30 microphones and there are 35. You tried 20 and all 20 work. Whoever organizes the event will read a single sentence from you. Which one do you send?",
@@ -13,8 +13,8 @@
     "c1-2": {
       "enunciado": "Fictional case. The technical version says: “All four battery-powered speakers sounded fine. The test lasted five minutes.” The executive version says: “All four speakers work.” Tomorrow they’ll be used for three hours straight in a square with no power outlets. Which limit has to be in the executive version too?",
       "opciones": [
-        "That nobody noted which one was turned on first",
         "That it isn’t known if the battery lasts three hours",
+        "That nobody noted which one was turned on first",
         "That it isn’t known who bought the speakers"
       ],
       "explicacion": "The sentence in the executive version is true, and it’s enough for someone to count on the speakers for three hours. Nobody tried them for more than five minutes. If the battery lasted half an hour, something else would make sense. The other two gaps also exist, and with any answer the decision is the same. The most common mistake is checking only whether the sentence is true, without looking at what the reader is going to do with it."

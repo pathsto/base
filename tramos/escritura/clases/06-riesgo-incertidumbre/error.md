@@ -21,6 +21,7 @@ Datos del lugar:
 
 - El depósito se usa unas 30 veces por día. Nadie anotó cómo cierra la puerta cada persona.
 - También se puede cerrar con llave. La llave la tiene Omar, y hay que ir a pedírsela.
+- Hoy es jueves 10. Marisa tiene que decidir hoy cómo se usa el depósito hasta el lunes.
 - El cerrajero viene el lunes 14.
 - El depósito es interno: no es una salida del edificio.
 
@@ -34,6 +35,6 @@ Joaquín escribió esta versión ejecutiva para Marisa, que decide cómo se usa 
 6. Cuando la puerta queda sin cerrar, alguien sin permiso puede llegar a los nueve proyectores.
 7. No sabemos si eso ya pasó, porque ahí no hay cámara.
 8. Con un cartel que diga «Empujar», la puerta va a quedar bien cerrada siempre.
-9. Recomiendo cerrarla con llave hasta que el lunes la revise el cerrajero, aunque haya que ir a pedírsela a Omar.
+9. Recomiendo cerrarla con llave hasta que el cerrajero la arregle y la probemos, aunque haya que ir a pedírsela a Omar.
 
 Marcá primero las dos frases que revisarías antes y por qué. Después buscá de dónde sale cada una. Para cada error, copiá **el dato que lo refuta o el que falta para sostenerlo**, decí si exagera o tranquiliza de más y escribí la corrección. Para las demás, anotá qué las respalda.

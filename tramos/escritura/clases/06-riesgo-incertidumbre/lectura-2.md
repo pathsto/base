@@ -17,12 +17,16 @@ Caso ficticio. El martes 12 de mayo de 2026, una biblioteca mandó un recordator
 | «Fue un error menor. Nadie se quejó, así que no tuvo consecuencias» | **Tranquiliza de más.** Que nadie se queje no muestra que nadie haya usado la lista |
 | «Cuarenta lectores pudieron ver las direcciones de los demás. Puede que les llegue correo que no pidieron. No sabemos si alguien copió la lista. Hoy les avisamos a los 40, y el próximo recordatorio sale en mensajes separados» | Contesta las cuatro preguntas |
 
+Las dos primeras no coinciden con lo que se sabe: una lo agranda y la otra lo achica. Un límite que falta también puede tranquilizar de más, aunque cada frase sea cierta.
+
 La segunda falla igual que la primera. Quien la lee no avisa a nadie, y los 40 no se enteran.
 
 Dos señales para encontrar estas frases:
 
-- **Exageran** las que pasan de una parte al total («todos», «siempre») y las que cuentan como ocurrido lo que solo puede pasar.
-- **Tranquilizan de más** las que convierten «no lo vimos» en «no pasó», y las que ponen «solo», «apenas» o «menor» donde iba un dato.
+- **Exageran** las que cuentan como ocurrido lo que solo puede pasar, y las que pasan un problema de una parte al total: «se filtraron los datos de todos».
+- **Tranquilizan de más** las que convierten «no lo vimos» en «no pasó», las que pasan algo bueno de una parte al total («el resto está bien», «nunca falla»), y las que ponen «solo», «apenas» o «menor» donde iba un dato.
+
+«Todos» y «siempre» aparecen en los dos grupos. Mirá qué se agranda: el problema o la calma.
 
 Una frase puede preocupar y ser correcta. No la suavices por eso: fijate si tiene de dónde salir.
 
@@ -43,7 +47,7 @@ También se puede achicar: «apenas un 5 %» de 2.000 personas son 100 personas.
 
 ## Cuando no hay un número
 
-Si nadie contó cuántas veces pasa algo, no lo inventes. Escribir «riesgo medio», o pintar de amarillo una casilla en una tabla de colores (*risk matrix*), ordena opiniones. No mide nada. Decí qué se probó y qué falta. Para elegir entre «es probable» y «es posible», y para no convertirlas en un porcentaje, volvé a [Cómo expresar incertidumbre](../../pensamiento-critico/12/), la clase 12 de Pensamiento crítico.
+Si nadie contó cuántas veces pasa algo, no lo inventes. Escribir «riesgo medio», o pintar de amarillo una casilla en una tabla de colores (*risk matrix*), ordena opiniones. No mide nada. Decí qué se probó y qué falta. Para elegir entre «es probable» y «es posible», y para no convertirlas en un porcentaje, volvé a la clase 12 de Pensamiento crítico, «Cómo expresar incertidumbre».
 
 ## Un caso para completar
 
@@ -55,4 +59,4 @@ Copiá y completá en papel:
 
 Después escribí dos versiones equivocadas: una que exagere y otra que tranquilice de más. Guardá todo para el chequeo.
 
-> **Fuente:** por qué un número relativo no alcanza sale de *Communicating Risks and Benefits: An Evidence-Based User's Guide* (2011), publicado por la Food and Drug Administration de Estados Unidos: [capítulos 6, de Baruch Fischhoff, y 7, de Angie Fagerlin y Ellen Peters](https://www.fda.gov/media/81597/download), [dominio público en EE. UU.](https://www.fda.gov/about-fda/reports/communicating-risks-and-benefits-evidence-based-users-guide). Cambios: traducción, resumen y ejemplos propios, fuera de la medicina. Las cuatro preguntas, las señales y los casos son propios.
+> **Fuente:** por qué un número relativo no alcanza sale de *Communicating Risks and Benefits: An Evidence-Based User's Guide* (2011), publicado por la Food and Drug Administration de Estados Unidos: [capítulos 6, de Baruch Fischhoff, y 7, de Angie Fagerlin y Ellen Peters](https://www.fda.gov/media/81597/download). El PDF declara que es obra del gobierno de Estados Unidos y que no tiene copyright. Cambios: traducción, resumen y ejemplos propios, fuera de la medicina. Las cuatro preguntas, las señales y los casos son propios.

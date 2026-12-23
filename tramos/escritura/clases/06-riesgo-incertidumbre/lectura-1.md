@@ -6,7 +6,7 @@ La ejecutiva siempre lleva menos detalle. Eso está bien. El problema aparece cu
 
 ## Un caso resuelto
 
-Caso ficticio. Una asociación presta bicicletas. El sábado 9 de mayo de 2026 hay una salida y Delfina decide cuáles se prestan. Rubén revisó los frenos y escribió:
+Caso ficticio. Una asociación presta bicicletas. El sábado 9 de mayo de 2026 hay una salida y Delfina decide, antes del viernes 8, cuáles se prestan. Rubén revisó los frenos y escribió:
 
 > **Qué se verifica.** ¿En cuántas bicicletas la palanca del freno llega a tocar el manubrio?
 >
@@ -35,7 +35,7 @@ Con borrar «El resto está bien» no alcanzaba: Delfina seguiría sin enterarse
 
 La versión corregida:
 
-> Delfina, necesito que decidas antes del viernes 8 si el sábado prestamos solo las bicicletas que pasaron la revisión o sumamos las que falta revisar. Miramos los frenos de 18 de las 24: quince pasaron y tres no. Las otras seis estaban prestadas y no sabemos cómo están. Si prestamos una sin mirarla, quien la use puede encontrarse con el mismo problema en el freno. Mientras tanto, las tres quedan apartadas y cada una de las seis se revisa cuando vuelve, antes de prestarla de nuevo.
+> Delfina, necesito que decidas antes del viernes 8 si el sábado prestamos solo las bicicletas que pasaron la revisión o sumamos las que falta revisar. Miramos los frenos de 18 de las 24: quince pasaron y tres no. Las otras seis estaban prestadas y no sabemos cómo están. Si prestamos una sin mirarla, quien la use puede encontrarse con el mismo problema en el freno. Mientras tanto, las tres quedan apartadas hasta ajustarlas. Cada una de las seis se revisa cuando vuelve, y se presta solo si pasa.
 
 ## Qué límite tiene que estar en las dos
 

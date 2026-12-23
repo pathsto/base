@@ -1,5 +1,5 @@
 ---
-original: a09bc249abda
+original: 4b46ebac9aeb
 ---
 # The door that sometimes doesn’t close (20 min)
 
@@ -24,6 +24,7 @@ Facts about the place:
 
 - The storeroom is used about 30 times a day. Nobody wrote down how each person closes the door.
 - It can also be locked with a key. Omar has the key, and you have to go and ask for it.
+- Today is Thursday the 10th. Marisa has to decide today how the storeroom is used until Monday.
 - The locksmith is coming on Monday the 14th.
 - The storeroom is internal: it isn’t an exit from the building.
 
@@ -37,6 +38,6 @@ Joaquín wrote this executive version for Marisa, who decides how the storeroom 
 6. When the door is left not closed, someone without permission can get to the nine projectors.
 7. We don’t know whether that has already happened, because there’s no camera there.
 8. With a sign that says “Push,” the door will always be properly closed.
-9. I recommend keeping it locked until the locksmith looks at it on Monday, even if you have to go and ask Omar for the key.
+9. I recommend keeping it locked until the locksmith repairs it and we test it, even if you have to go and ask Omar for the key.
 
 First mark the two sentences you’d check before the others, and why. Then find where each one comes from. For each error, copy **the fact that refutes it or the one that’s missing to support it**, say whether it exaggerates or reassures too much, and write the correction. For the rest, note what supports them.

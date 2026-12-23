@@ -1,5 +1,5 @@
 {
-  "original": "cda08c730c54",
+  "original": "063859fcfdb5",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. In May, 4 of 200 deliveries were lost. In June, with more orders, 8 of 400. Which sentence is useful to whoever decides whether the service got worse?",
@@ -11,22 +11,22 @@
       "explicacion": "Four of 200 and eight of 400 are the same: one in every 50. “Twice as many” is true and suggests that the service got worse. What doubled is the number of deliveries. The third also uses a correct fact and adds an improvement the numbers don’t show. When you write the amounts, also check whether the total they’re counted from changed."
     },
     "final-2": {
-      "enunciado": "Fictional case. The technical version says: “At 15:00, 5 of the 6 rooms on the ground floor were above 28 degrees. The floor above wasn’t measured.” Which sentence in the executive version has to be corrected?",
+      "enunciado": "Fictional case. The technical version says: “On Tuesday at 15:00, 5 of the 6 rooms on the ground floor were above 28 degrees. The floor above wasn’t measured.” Which sentence in the executive version has to be corrected?",
       "opciones": [
-        "“Almost all the ground-floor rooms are above 28 degrees at 15:00”",
-        "“Five rooms on the ground floor are above 28 degrees at 15:00”",
-        "“Almost all the rooms in the building are above 28 degrees at 15:00”"
+        "“Almost all the ground-floor rooms were above 28 degrees on Tuesday at 15:00”",
+        "“Five rooms on the ground floor were above 28 degrees on Tuesday at 15:00”",
+        "“Almost all the rooms in the building were above 28 degrees on Tuesday at 15:00”"
       ],
       "explicacion": "“Almost all” is less precise than “5 of 6” and tells the same fact, as long as it says which rooms it’s about. The last one goes from the ground floor to the building, and the floor above wasn’t measured. The word to look at is “building.” It’s common to suspect “almost all,” because it sounds vague."
     },
     "final-3": {
       "enunciado": "Fictional case. A spreadsheet with 30 students’ grades was open for two days to anyone who had the link. Nobody complained. There’s no record of who opened it. Which sentence goes in the executive version?",
       "opciones": [
-        "“Nobody from outside saw the grades: in two days there were no complaints”",
         "“We don’t know if anyone from outside saw them: there’s no record”",
+        "“Nobody from outside saw the grades: in two days there were no complaints”",
         "“Someone from outside saw the grades, even though nobody complained”"
       ],
-      "explicacion": "The lack of complaints doesn’t show that nobody looked: whoever saw them may have said nothing, and the students may not know they were open. The first turns that silence into evidence. The third does the same in the other direction and tells something nobody checked as if it had happened. The second says what isn’t known and why."
+      "explicacion": "The lack of complaints doesn’t show that nobody looked: whoever saw them may have said nothing, and the students may not know they were open. The second turns that silence into evidence. The third does the same in the other direction and tells something nobody checked as if it had happened. The first says what isn’t known and why."
     },
     "final-4": {
       "enunciado": "Fictional case. Yesterday you sent the two versions of a finding: 3 of a club’s 25 backpacks are missing their lock. Today you counted again and it’s 6. Whoever decides is going to buy the locks this afternoon. What do you do?",
@@ -44,8 +44,8 @@
     },
     "final-6": {
       "enunciado": "Fictional case. A building is going to replace the lock at the entrance with a card reader. Lucio tested the reader:\n\n“What is being verified: how many of the cards tested open the door? Material: 30 cards, 24 blue and 6 green, tested on Tuesday, November 10, 2026. Result, on another sheet: 24 of 30. All the blue ones opened it and none of the green ones did. What it doesn’t show: why the green ones fail. Nor what happens with the white ones, which weren’t tested.”\n\nFacts about the place: 210 people come in. 120 have a blue card, 50 a green one and 40 a white one. On Monday the 16th at 7:00 the old lock is removed. The door can also be opened from inside. Testing a card takes a few seconds. The cards have the building’s logo on them. Héctor decides, by Friday the 13th at the latest, whether the change is made on Monday.\n\nSomeone wrote to Héctor: “The reader works well: it opens with 80% of the cards. We can change the lock on Monday.”\n\nWrite what’s wrong with that text and a new executive version, of up to eight sentences, with the risk and an interim measure.",
-      "respuesta_modelo": "The 80% is correct for the 30 cards tested, and it reassures too much: no green card opened the door and the white ones weren’t tested. New version: “Héctor, I need you to decide by Friday the 13th at the latest whether we remove the old lock on Monday the 16th or wait. On Tuesday we tested 30 cards: the 24 blue ones opened the door and none of the 6 green ones did. If the other green ones fail in the same way, up to 50 people may be stuck outside on Monday at 7:00. Another 40 have a white card and we don’t know what will happen to them, because we didn’t test any. We don’t know why the green ones fail, either. I recommend leaving the old lock until the green ones open the door and we’ve tested the white ones. If you’d rather make the change on Monday, we’d need someone to open from inside. The details are in Lucio’s report.”",
-      "explicacion": "What can’t be missing is that all the green cards tested failed, that the white ones weren’t tested, how many people each thing may affect and what to do in the meantime. It can’t state that 50 people are going to be stuck outside, that the white ones open the door or that they fail, or that the reader is broken. The 80% can stay if the color is beside it. “The reader is useless” exaggerates: it opened with the 24 blue ones. Making the change on Monday with someone at the door can also be defended."
+      "respuesta_modelo": "The 80% is correct for the 30 cards tested, and it reassures too much: no green card opened the door and the white ones weren’t tested. New version: “Héctor, I need you to decide by Friday the 13th at the latest whether we remove the old lock on Monday the 16th or wait. On Tuesday we tested 30 of the 210 cards: the 24 blue ones, out of 120, opened the door and none of the 6 green ones did. If the other green ones fail in the same way, up to 50 people may be stuck outside on Monday at 7:00. Another 40 have a white card and we don’t know what will happen to them, because we didn’t test any. We don’t know why the green ones fail, either. I recommend leaving the old lock until the green ones open the door and we’ve checked that the white ones do too. If you’d rather make the change on Monday, we’d need someone to open from inside. The details are in Lucio’s report.”",
+      "explicacion": "What can’t be missing is that all the green cards tested failed, that the white ones weren’t tested, how many people each thing may affect and what to do in the meantime. It can’t state that 50 people are going to be stuck outside, that the white ones open the door or that they fail, or that the reader is broken. It’s also valid to point out that 96 blue ones are still untested. The 80% can stay if the color is beside it. “The reader is useless” exaggerates: it opened with the 24 blue ones. Making the change on Monday with someone at the door can also be defended."
     }
   }
 }

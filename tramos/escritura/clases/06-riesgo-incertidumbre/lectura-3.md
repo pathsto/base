@@ -5,7 +5,7 @@ Quien decide muchas veces no puede esperar a que se sepa todo. Por eso el riesgo
 Una buena medida provisoria cumple tres cosas:
 
 - **Protege a quien puede salir perjudicado.** En el correo con las direcciones a la vista, avisar a los 40.
-- **Cuesta de acuerdo con lo que se sabe, y se puede deshacer.** Cerrar la biblioteca un mes no corresponde.
+- **Cuesta de acuerdo con lo que se sabe y, si es posible, se puede deshacer.** Cerrar la biblioteca un mes no corresponde. Un aviso no se deshace: por eso dice solo lo comprobado y lo que falta saber.
 - **Dice hasta cuándo.** «Hasta revisar la otra caja» se puede cumplir. «Hasta nuevo aviso» deja la medida sin final.
 
 La medida baja un riesgo. No lo borra. Si escribís «con esto queda resuelto», volvés a tranquilizar de más.
@@ -16,13 +16,15 @@ Si la decisión no es tuya, presentala como recomendación, con otra opción al 
 
 Los CDC, la agencia de salud pública de Estados Unidos, publican un manual para comunicar en emergencias. Está pensado para brotes, huracanes y otras situaciones en las que hay vidas en juego. Un hallazgo chico se parece en algunas cosas y en otras no.
 
+La primera columna resume el manual. La segunda es nuestra: el manual no habla de hallazgos chicos.
+
 | Qué recomienda | ¿Sirve para un hallazgo chico? |
 |---|---|
 | Mantener los mismos hechos, aunque cambie cómo se cuentan a cada público | Sí. Es lo que comparás entre tus dos versiones |
 | Decir qué se sabe, qué no se sabe y qué se está haciendo para averiguarlo, sin especular | Sí |
 | Dar opciones para que cada persona decida informada | Sí. Quien lee tu versión ejecutiva tiene que elegir |
 | Si los datos cambian, actualizar enseguida la información | Sí. Se corrigen las dos versiones y se avisa qué cambió |
-| Publicar en cuanto se confirma lo que puede salvar vidas, aunque falten detalles | Solo si alguien puede salir lastimado mientras tanto. Si no, casi siempre hay tiempo para terminar de comprobar |
+| Publicar en cuanto se confirma lo que puede salvar vidas, aunque falten detalles | Solo si esperar puede perjudicar a alguien: que se lastime o que sus datos sigan a la vista. Si no, casi siempre hay tiempo para terminar de comprobar |
 | Dar muy pocas indicaciones y repetirlas mucho, porque con miedo cuesta recordar | No hace falta. Quien decide puede leer con calma una duda con su razón |
 
 También hay que cuidar el tono. Un aviso sobre dos fichas repetidas escrito como si fuera un huracán exagera, aunque cada dato sea correcto.
