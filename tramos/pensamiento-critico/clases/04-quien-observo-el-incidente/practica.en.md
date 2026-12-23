@@ -1,15 +1,15 @@
 ---
-original: a36e08dd8e09
+original: ab29ecf4066b
 ---
 # A report, a news story and six questions (115 min)
 
-**Allowed help: none for classifying.** To understand the English you can use the word tables, a dictionary or a translator. Pencil and paper are enough. You can take a break between one part and the next.
+**Allowed help: none for classifying.** To understand the English you can use the word tables, a dictionary or a translator. Pencil and paper are enough. You can take a break between one part and the next. If you do the class in two sessions, stop after part 2.
 
 ## 1. Two definitions (30 min)
 
 You're going to compare how two texts written for different readers define “primary” and “secondary.” The first is a guide for students. The second is Wikipedia's rules for the people who write there.
 
-- **Guide:** [Primary, Secondary and Tertiary Sources](https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources), by Cheryl Lowry. Read “Primary Sources,” “Secondary Source” and “The Details Are Tricky,” up to the example of the movie reviews.
+- **Guide:** [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), by Ohio State University Libraries. Read “Primary Sources,” “Secondary Source” and “The Details Are Tricky,” up to the example of the movie reviews.
 - **Wikipedia:** [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), section “Primary, secondary and tertiary sources.” Read the first two paragraphs and the beginning of “Primary sources” and of “Secondary sources.” Skip the rules marked *Policy*.
 
 If a page doesn't open, use the summary at the end of the practice and note that you didn't see the original.
@@ -36,7 +36,7 @@ Copy and complete in your own words:
 Then answer:
 
 1. What do they agree on?
-2. A news story comes out in the middle of an outage and only repeats what the company said. Which label would each text give it? Why isn't it the same one?
+2. A news story comes out in the middle of an outage and only repeats what the company said. Which label would Wikipedia give it? In the guide, look at the list of examples under “Primary Sources” and at the definition under “Secondary Source”: do they lead to the same label?
 3. The guide says that primary information arrives without a filter. What filter can there be anyway?
 
 **To pick up later:** keep the table and the three answers. From here on, use the definitions in this class.
@@ -101,9 +101,9 @@ On the site, paste or summarize your tables and answers. Before opening the solu
 
 ## If a page doesn't open
 
-- **Guide.** Primary information is firsthand, in its original form, and arrives from whoever created it without going through a filter. It gives as examples eyewitness accounts, records of organizations and letters. Secondary sources restate, analyze or interpret original information: it goes through at least one filter. Something that is usually secondary can be primary depending on the research: movie reviews, if you're studying how they influence ticket sales. Eyewitness accounts aren't accurate just because they're primary.
+- **Guide.** There's a [copy from December 16, 2024](https://web.archive.org/web/20241216075847/https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/). If that doesn't open either: primary information is firsthand, in its original form, and arrives from whoever created it without going through a filter. It gives as common examples eyewitness accounts, breaking news, records of organizations and letters, and warns that nothing is primary just because it's on that list. Secondary sources restate, analyze or interpret original information: it goes through at least one filter. Something that is usually secondary can be primary depending on the research: movie reviews, if you're studying how they influence ticket sales. Eyewitness accounts aren't accurate just because they're primary.
 - **Wikipedia.** Primary sources are close to the event and are often written by someone who took part. They give a view from the inside and may or may not be independent. For its own rules, it also counts as primary the news stories published while something is happening. Secondary sources reflect on and analyze primary ones, at least one step away from the event. A source can be primary for one statement and secondary for another.
 - **News story.** It says that hundreds of websites failed in the morning and names Discord, Medium, Coinbase, NordVPN and Feedly. It doesn't say how it knew. It quotes a notice from the status page and mentions messages from the company on Twitter. From the report it quotes the 19 data centers, that a change caused it, that it was the company's own error and not an attack, the apologies and the planned improvements. It doesn't tell in what order the change was applied or explain what BGP is.
 - **Report.** There's a [copy from June 22, 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). If that doesn't open either: it says it was the company's own error and not an attack. It explains in a few lines that networks use BGP to announce which addresses can be reached. The change reached a first location at 03:56 UTC, the busiest ones with the older design at 06:17 and the 19 with the new design at 06:27, and that's when the outage started. It doesn't name affected websites or tell what could be seen on the screen.
 
-> **Source:** the guide is by Cheryl Lowry, Ohio State University Libraries, [CC BY](https://creativecommons.org/licenses/by/4.0/). The rules are by the Wikipedia community, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Both were translated and summarized. The news story and the report have no open license: they're linked and told in our own words. The instructions and the boat case are our own.
+> **Source:** the guide is *Choosing & Using Sources* (2015), by Teaching & Learning, Ohio State University Libraries, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The rules are by the Wikipedia community, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Both were translated and summarized. The news story and the report have no open license: they're linked and told in our own words. The instructions and the boat case are our own.

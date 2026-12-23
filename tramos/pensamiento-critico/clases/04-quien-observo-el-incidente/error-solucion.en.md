@@ -1,5 +1,5 @@
 ---
-original: db53387ee9c8
+original: 2f9796514b20
 ---
 # Two notes to correct
 
@@ -12,7 +12,7 @@ original: db53387ee9c8
 - **Number 1** says the same as the first part of number 5, and stops there.
 - **Number 3** uses the same statement as number 2. The question changed: the decision belongs to the committee, and it's announced there. The minutes of the meeting would be closer still, and that doesn't make the statement secondary.
 - **Number 4** doesn't say the newspaper is wrong. Copying correctly is a virtue and doesn't turn whoever copies into whoever decided.
-- **Number 6** uses the photo for what it shows. It's primary for “what state were those two stalls in?” For the total, you'd have to see the rest. If you thought “doesn't answer,” the reason is similar: what matters is not answering “two.”
+- **Number 6** uses the photo for what it shows. It's primary for “what state were those two stalls in?” The total isn't in the photo, because the rest can't be seen. If you thought “not enough to tell,” the reason is similar: what matters is not answering “two.”
 - **Number 7** asks about the newspaper. The log doesn't talk about it.
 - **Number 8** isn't carried away by the quotation marks. The note says “may have seen it” because the baker doesn't make clear whether she was there at that moment or found the stall already down.
 

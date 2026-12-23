@@ -1,5 +1,5 @@
 {
-  "original": "0255318f5887",
+  "original": "0278c395a311",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. You find a cookbook for families, printed in 1950. For which of these questions is it a primary source?",
@@ -20,9 +20,9 @@
       "explicacion": "The referee saw the sending-off and didn't see the injury. About the dressing room he repeats the player, and says so. The most likely mistake is to put a single label on the whole report. “Not enough to tell” doesn't fit, because we do know who told it. We still don't know whether it's true, and that's another question."
     },
     "final-3": {
-      "enunciado": "Fictional case. A bus company publishes: “96% of our trips arrived on time, according to the GPS on each bus.” A passengers' association asks for that same data and publishes: “The company counts trips up to 20 minutes late as ‘on time.’ With a limit of 5 minutes, it's 61%.” Question: how many trips arrived on time? Classify the two texts, say what each one adds and which information you'd ask for that doesn't depend on the company.",
+      "enunciado": "Fictional case. A bus company publishes: “96% of our trips arrived on time, according to the GPS on each bus.” A passengers' association asks for that same data and publishes: “The company counts trips up to 20 minutes late as ‘on time.’ With a limit of 5 minutes, it's 61%.” Question: what share of the trips arrived on time? Classify the two texts, say what each one adds and which information you'd ask for that doesn't depend on the company.",
       "respuesta_modelo": "The company is primary: it measured with its buses. The association is secondary: it analyzes data it took from the company. The company adds the measurement; the association shows what it calls “on time” and does the count with another limit. Both figures can be true, because they use different limits. I'd ask for arrival times written down by other people at some stops.",
-      "explicacion": "The most likely mistake is to keep the 96% because it comes from the primary source, or the 61% because the company has an interest. Look at how each one was reached. It's also easy to think there are two measurements: there's only one, the GPS. If a GPS fails, both figures fail."
+      "explicacion": "The most likely mistake is to keep the 96% because it comes from the primary source, or the 61% because the company has an interest. Look at how each one was reached. It's also easy to think there are two measurements: there's only one, the GPS. If a GPS fails, both figures fail. If you marked the association as primary for its own calculation, that works if you made clear that the data is the company's."
     },
     "final-4": {
       "enunciado": "Fictional case. You get a video with no author or date, with this text: “This is the old bridge today.” It shows a bridge covered with water. Question: what's the bridge like today? What do you note about the video?",

@@ -1,5 +1,5 @@
 ---
-original: de970aab6cfb
+original: 8eeae074d9ec
 ---
 # The storm at the club fair (20 min)
 
@@ -17,7 +17,7 @@ Someone classified the texts in eight notes. **Two contain an error.**
 3. For “what did the committee decide about the tickets?”, the statement is primary: that's where the committee announces its own decision.
 4. For “what did the committee decide about the tickets?”, the newspaper story is secondary, even if it copied the statement correctly.
 5. Since the log is primary for the time, 18:30 is confirmed.
-6. For “how many stalls fell over in total?”, the photo isn't enough to tell: it shows two on the ground, and there may have been others outside the frame.
+6. For “how many stalls fell over in total?”, the photo doesn't answer: it shows two on the ground, and there may have been others outside the frame.
 7. For “what did the newspaper publish about the fair?”, the story is primary, and the log doesn't answer.
 8. For “what happened to the cake stall?”, the story is secondary: the reporter repeats what the baker told, and the baker may indeed have seen it.
 

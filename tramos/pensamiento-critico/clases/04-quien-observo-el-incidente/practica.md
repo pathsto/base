@@ -1,12 +1,12 @@
 # Un informe, una noticia y seis preguntas (115 min)
 
-**Ayuda permitida: sin ayuda para clasificar.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Alcanza con papel y lápiz. Podés cortar entre una parte y otra.
+**Ayuda permitida: sin ayuda para clasificar.** Para entender el inglés podés usar las tablas de palabras, un diccionario o un traductor. Alcanza con papel y lápiz. Podés cortar entre una parte y otra. Si hacés la clase en dos sesiones, cortá al terminar la parte 2.
 
 ## 1. Dos definiciones (30 min)
 
 Vas a comparar cómo definen «primaria» y «secundaria» dos textos escritos para públicos distintos. El primero es una guía para estudiantes. El segundo son las reglas de Wikipedia para quienes escriben ahí.
 
-- **Guía:** [Primary, Secondary and Tertiary Sources](https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources), de Cheryl Lowry. Leé «Primary Sources», «Secondary Source» y «The Details Are Tricky», hasta el ejemplo de las reseñas de películas.
+- **Guía:** [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de Ohio State University Libraries. Leé «Primary Sources», «Secondary Source» y «The Details Are Tricky», hasta el ejemplo de las reseñas de películas.
 - **Wikipedia:** [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), sección «Primary, secondary and tertiary sources». Leé los dos primeros párrafos y el comienzo de «Primary sources» y de «Secondary sources». Salteá las reglas marcadas como *Policy*.
 
 Si alguna página no abre, usá el resumen del final de la práctica y anotá que no viste el original.
@@ -33,7 +33,7 @@ Copiá y completá con tus palabras:
 Después contestá:
 
 1. ¿En qué coinciden?
-2. Una noticia sale en pleno corte y solo repite lo que dijo la empresa. ¿Qué etiqueta le pondría cada texto? ¿Por qué no es la misma?
+2. Una noticia sale en pleno corte y solo repite lo que dijo la empresa. ¿Qué etiqueta le pondría Wikipedia? En la guía, mirá la lista de ejemplos de «Primary Sources» y la definición de «Secondary Source»: ¿llevan a la misma etiqueta?
 3. La guía dice que lo primario llega sin filtro. ¿Qué filtro puede haber igual?
 
 **Para retomar:** guardá la tabla y las tres respuestas. En lo que sigue usá las definiciones de la clase.
@@ -98,9 +98,9 @@ En el sitio, pegá o resumí tus tablas y respuestas. Antes de abrir la resoluci
 
 ## Si una página no abre
 
-- **Guía.** Lo primario es información de primera mano, en su forma original, que llega de quien la creó sin pasar por un filtro. Da como ejemplos relatos de testigos, registros de organizaciones y cartas. Lo secundario dice de otra manera, analiza o interpreta información original: pasa por un filtro, al menos. Algo que suele ser secundario puede ser primario según la investigación: las reseñas de películas, si estudiás cómo influyen en la venta de entradas. Los relatos de testigos no son exactos solo por ser primarios.
+- **Guía.** Hay una [copia del 16 de diciembre de 2024](https://web.archive.org/web/20241216075847/https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/). Si tampoco abre: lo primario es información de primera mano, en su forma original, que llega de quien la creó sin pasar por un filtro. Da como ejemplos frecuentes relatos de testigos, noticias del momento (*breaking news*), registros de organizaciones y cartas, y avisa que nada es primario solo por estar en esa lista. Lo secundario dice de otra manera, analiza o interpreta información original: pasa por un filtro, al menos. Algo que suele ser secundario puede ser primario según la investigación: las reseñas de películas, si estudiás cómo influyen en la venta de entradas. Los relatos de testigos no son exactos solo por ser primarios.
 - **Wikipedia.** Lo primario está cerca del hecho y muchas veces lo escribe alguien que participó. Da una mirada de adentro y puede ser independiente o no. Para sus propias reglas, cuenta también como primarias las noticias publicadas mientras algo pasa. Lo secundario piensa y analiza a partir de fuentes primarias, a un paso del hecho por lo menos. Una fuente puede ser primaria para una afirmación y secundaria para otra.
 - **Noticia.** Dice que cientos de sitios fallaron a la mañana y nombra a Discord, Medium, Coinbase, NordVPN y Feedly. No dice cómo lo supo. Cita un aviso de la página de estado y menciona mensajes de la empresa en Twitter. Cita del informe los 19 *data centers*, que lo causó un cambio, que fue un error propio y no un ataque, las disculpas y las mejoras previstas. No cuenta en qué orden se aplicó el cambio ni explica qué es BGP.
 - **Informe.** Hay una [copia del 22 de junio de 2022](https://web.archive.org/web/20220622152400/https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/). Si tampoco abre: dice que fue un error propio y no un ataque. Explica en pocas líneas que las redes usan BGP para avisar qué direcciones se alcanzan. El cambio llegó a un primer lugar a las 03:56 UTC, a los de más actividad con el diseño anterior a las 06:17 y a los 19 del diseño nuevo a las 06:27, y ahí empezó el corte. No nombra sitios afectados ni cuenta qué se veía en la pantalla.
 
-> **Fuente:** la guía es de Cheryl Lowry, Ohio State University Libraries, [CC BY](https://creativecommons.org/licenses/by/4.0/deed.es). Las reglas son de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). De las dos se tradujo y resumió. La noticia y el informe no tienen licencia abierta: se enlazan y se cuentan con palabras propias. Las consignas y el caso de la lancha son propios.
+> **Fuente:** la guía es *Choosing & Using Sources* (2015), de Teaching & Learning, Ohio State University Libraries, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Las reglas son de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). De las dos se tradujo y resumió. La noticia y el informe no tienen licencia abierta: se enlazan y se cuentan con palabras propias. Las consignas y el caso de la lancha son propios.

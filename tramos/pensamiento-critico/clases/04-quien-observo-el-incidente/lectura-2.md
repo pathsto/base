@@ -15,10 +15,10 @@ Caso **ficticio**. La directora de una escuela escribe en el boletín:
 
 ## Los cuatro resultados
 
-- **Primaria:** el dato viene de quien lo observó, o el documento es lo que estudiás.
-- **Secundaria:** el dato viene de otro, y el texto lo muestra.
+- **Primaria:** el dato lo da quien lo observó, lo hizo o lo midió, o el documento es lo que estudiás.
+- **Secundaria:** el dato viene de otro. Lo muestra el texto, o podés señalar la fuente de donde salió.
 - **No responde:** el texto no trae ese dato.
-- **No alcanza:** el texto trae el dato y no permite saber quién lo observó.
+- **No alcanza:** el texto trae el dato, y ni el texto ni otra fuente que puedas señalar permiten saber quién lo observó.
 
 «No alcanza» es un resultado válido. No lo reemplaces por lo que te parece más probable. Anotá qué te falta saber.
 

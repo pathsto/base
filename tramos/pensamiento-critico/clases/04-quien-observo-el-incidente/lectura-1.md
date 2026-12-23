@@ -38,9 +38,11 @@ La nota pasó de secundaria a primaria y no cambió ni una letra. **Cambió la p
 
 ## Las definiciones que usamos
 
-- **Fuente primaria** (*primary source*) para una pregunta: trae la información de quien la observó, la hizo o la midió. También lo es el documento que es, él mismo, lo que estás estudiando.
+- **Fuente primaria** (*primary source*) para una pregunta: la información la da quien la observó, la hizo o la midió, sin otro en el medio. También lo es el documento que es, él mismo, lo que estás estudiando.
 - **Fuente secundaria** (*secondary source*) para una pregunta: toma esa información de otra fuente y la repite, la resume o la interpreta.
+
+En la práctica vas a ver también **fuente terciaria** (*tertiary source*): reúne o resume lo que ya contaron otros, como una enciclopedia. También depende de la pregunta: para saber qué dice esa enciclopedia, es primaria. En esta clase no la separamos de la secundaria.
 
 Por eso «esta nota es secundaria» es una frase incompleta. Le falta «para saber…». Escribí siempre la pregunta antes de poner la etiqueta.
 
-> **Fuente:** las definiciones y la idea de que dependen de la pregunta están adaptadas de [Primary, Secondary and Tertiary Sources](https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources), de Cheryl Lowry, Ohio State University Libraries, [CC BY](https://creativecommons.org/licenses/by/4.0/deed.es), y de [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen, los tres papeles (observó, contó, repitió) y el caso del globo.
+> **Fuente:** las definiciones y la idea de que dependen de la pregunta están adaptadas de [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de Teaching & Learning, Ohio State University Libraries, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), y de [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen, los tres papeles (observó, contó, repitió) y el caso del globo.

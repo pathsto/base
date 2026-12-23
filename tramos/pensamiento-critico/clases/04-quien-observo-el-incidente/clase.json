@@ -25,7 +25,7 @@
   "minutos": 236,
   "bibliografia": [
     {
-      "ref": "tipos-de-fuentes",
+      "ref": "fuentes-osu",
       "grupo": "base",
       "para_que": "En inglés. Una de las dos definiciones que se comparan en la práctica. De acá sale también que una fuente primaria puede no ser exacta."
     },
@@ -47,7 +47,12 @@
     {
       "ref": "bgp-rfc",
       "grupo": "profundizar",
-      "para_que": "En inglés, solo enlace. Es muy técnico. Mirá solo el resumen (Abstract) para ver cómo es una fuente primaria sobre BGP."
+      "para_que": "En inglés, solo enlace. Es muy técnico. Mirá solo el resumen (Abstract) para ver cómo es una fuente primaria para la pregunta «¿qué especifica BGP-4?»."
+    },
+    {
+      "ref": "estado-cloudflare",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Un aviso publicado durante el corte. Abrilo después de resolver la práctica: la solución lo usa en la pregunta 6."
     }
   ],
   "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },

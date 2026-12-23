@@ -2,9 +2,11 @@
 
 «Primaria» y «secundaria» dicen **por dónde llegó un dato**. No dicen si es cierto ni si quien lo cuenta es imparcial.
 
-**Una fuente primaria puede fallar.** Quien estuvo pudo ver mal, recordar mal o contar solo una parte. También puede tener algo que perder. Una empresa que cuenta su propia falla es primaria sobre lo que hizo: nadie de afuera vio lo mismo. Y es la misma empresa que elige qué contar. Las dos cosas son ciertas a la vez.
+**Una fuente primaria puede fallar.** Quien estuvo pudo ver mal, recordar mal o contar solo una parte. También puede tener algo que perder. Una empresa que cuenta su propia falla es primaria sobre lo que hizo: desde afuera no se ve cada paso. Y es la misma empresa que elige qué contar. Las dos cosas son ciertas a la vez.
 
 **Una fuente secundaria puede ser mejor.** Quien no estuvo puede juntar varios testimonios, compararlos y encontrar un error. También puede copiar mal. Depende de cómo trabajó.
+
+**Repetir no suma.** Si tres textos toman el dato de la misma persona, hay una sola observación contada tres veces.
 
 Por eso, después de la etiqueta vienen otras tres preguntas:
 
@@ -42,4 +44,4 @@ Guardá tus respuestas para el chequeo.
 - Si no podés saber quién lo observó, poné «no alcanza» y anotá qué falta.
 - «Primaria» no quiere decir cierta ni imparcial. «Secundaria» no quiere decir peor.
 
-> **Fuente:** que una fuente primaria puede no ser exacta está adaptado de [Primary, Secondary and Tertiary Sources](https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources), de Cheryl Lowry, Ohio State University Libraries, [CC BY](https://creativecommons.org/licenses/by/4.0/deed.es). Que puede no ser independiente, de [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen, las tres preguntas y el caso del teatro.
+> **Fuente:** que una fuente primaria puede no ser exacta está adaptado de [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), de Teaching & Learning, Ohio State University Libraries, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Que puede no ser independiente, de [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), de la comunidad de Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen, las tres preguntas y el caso del teatro.

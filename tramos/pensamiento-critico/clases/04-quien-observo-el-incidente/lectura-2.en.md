@@ -1,5 +1,5 @@
 ---
-original: d13dd6a5873b
+original: d49ec07f0d99
 ---
 # Following a fact back to whoever saw it (8 min)
 
@@ -18,10 +18,10 @@ The same text can mix what someone saw with what they were told. That's why it's
 
 ## The four results
 
-- **Primary:** the fact comes from whoever observed it, or the document is what you're studying.
-- **Secondary:** the fact comes from someone else, and the text shows it.
+- **Primary:** the fact is given by whoever observed it, did it or measured it, or the document is what you're studying.
+- **Secondary:** the fact comes from someone else. The text shows it, or you can point to the source it came from.
 - **Doesn't answer:** the text doesn't have that fact.
-- **Not enough to tell:** the text has the fact and doesn't let you know who observed it.
+- **Not enough to tell:** the text has the fact, and neither the text nor another source you can point to lets you know who observed it.
 
 “Not enough to tell” is a valid result. Don't replace it with what seems most likely to you. Write down what you still need to know.
 

@@ -1,10 +1,10 @@
 {
-  "original": "8e64138ca5f8",
+  "original": "ec418eaaa925",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to your answers about the theater. The manager, who was at the door and stopped the performance, published that she did it because a light broke and that nobody complained. The magazine wasn't there: it copied three complaints from the theater's book. What is each text for “why did she stop the performance?” and for “were there complaints that night?” Which one do you believe more on the second, and which document is closer?",
       "respuesta_modelo": "Why she stopped it: the manager's text is primary, because the decision was hers; the magazine doesn't answer. Whether there were complaints: the manager's text is primary, because she was at the door; the magazine is secondary, because it takes the complaints from the book. I believe the magazine more: it copies the complaints with a name and a time. The book is closer.",
-      "explicacion": "Here the secondary source is better supported than the primary one. If you marked the manager as secondary because she got it wrong, you mixed where the fact comes from with whether it's true. We don't know that she lied either: maybe the complaints were written after she'd left. The times in the book would help to see it."
+      "explicacion": "Here the secondary source is better supported than the primary one. If you marked the manager as secondary because she got it wrong, you mixed where the fact comes from with whether it's true. If you put “not enough to tell” because she doesn't say how she knew that nobody complained, that works too with that reason. We don't know that she lied either: maybe the complaints were written after she'd left. The times in the book would help to see it."
     },
     "c3-2": {
       "enunciado": "Fictional case. A factory publishes a text about a spill at its plant. It was the only one that could go in. Question: what did the factory do after the spill? What do you note about that text?",

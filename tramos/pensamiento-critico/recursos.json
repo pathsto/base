@@ -100,13 +100,13 @@
       "revisado": null
     },
     {
-      "id": "tipos-de-fuentes",
-      "titulo": "Choosing and Using Sources, §2.5, Primary, Secondary and Tertiary Sources (LibreTexts, 2020)",
-      "autor": "Cheryl Lowry, Ohio State University Libraries",
-      "url": "https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources",
+      "id": "fuentes-osu",
+      "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, versión 4.0)",
+      "autor": "Teaching & Learning, Ohio State University Libraries",
+      "url": "https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "Mirá cómo define fuente primaria y secundaria y por qué una reseña de cine puede ser cualquiera de las dos según la investigación.",
+      "por_que": "Leé «The Details Are Tricky»: por qué una fuente es primaria según la pregunta, por qué puede equivocarse y qué usar cuando los datos no se pueden ver.",
       "tipo": "documento",
       "revisado": null
     },
@@ -150,7 +150,7 @@
       "url": "https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Leé el informe técnico como fuente primaria. En «Incident timeline and impact», buscá la hora y el alcance que respaldan cada afirmación.",
+      "por_que": "Leé el informe técnico: es la fuente primaria para saber qué dice la empresa que hizo. En «Incident timeline and impact», buscá la hora y el alcance que respaldan cada afirmación.",
       "tipo": "articulo",
       "revisado": null
     },

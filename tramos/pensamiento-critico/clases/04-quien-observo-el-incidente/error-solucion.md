@@ -9,7 +9,7 @@
 - **La 1** dice lo mismo que la primera parte de la 5, y se queda ahí.
 - **La 3** usa el mismo comunicado que la 2. Cambió la pregunta: la decisión es de la comisión, y la anuncia ahí. Un acta de la reunión estaría más cerca todavía, y eso no vuelve secundario al comunicado.
 - **La 4** no dice que el diario esté mal. Copiar bien es una virtud y no convierte a quien copia en quien decidió.
-- **La 6** usa la foto para lo que muestra. Es primaria para «¿cómo estaban esos dos puestos?». Para el total falta ver el resto. Si pensaste «no responde», la razón es parecida: lo importante es no contestar «dos».
+- **La 6** usa la foto para lo que muestra. Es primaria para «¿cómo estaban esos dos puestos?». El total no está en la foto, porque falta ver el resto. Si pensaste «no alcanza», la razón es parecida: lo importante es no contestar «dos».
 - **La 7** pregunta por el diario. La planilla no habla de él.
 - **La 8** no se deja llevar por las comillas. La nota dice «puede haberlo visto» porque la pastelera no aclara si estaba ahí en ese momento o encontró el puesto caído.
 

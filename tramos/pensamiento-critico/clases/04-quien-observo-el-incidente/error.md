@@ -14,7 +14,7 @@ Una persona clasificó los textos en ocho notas. **Dos tienen un error.**
 3. Para «¿qué decidió la comisión sobre las entradas?», el comunicado es primario: ahí la comisión anuncia su propia decisión.
 4. Para «¿qué decidió la comisión sobre las entradas?», la nota del diario es secundaria, aunque haya copiado bien el comunicado.
 5. Como la planilla es primaria para la hora, las 18:30 quedan comprobadas.
-6. Para «¿cuántos puestos se cayeron en total?», la foto no alcanza: muestra dos en el piso, y pudo haber otros fuera del cuadro.
+6. Para «¿cuántos puestos se cayeron en total?», la foto no responde: muestra dos en el piso, y pudo haber otros fuera del cuadro.
 7. Para «¿qué publicó el diario sobre la kermés?», la nota es primaria, y la planilla no responde.
 8. Para «¿qué le pasó al puesto de tortas?», la nota es secundaria: la periodista repite lo que contó la pastelera, que sí puede haberlo visto.
 

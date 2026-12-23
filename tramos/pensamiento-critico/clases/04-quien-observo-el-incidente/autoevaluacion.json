@@ -26,10 +26,10 @@
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. Una empresa de ómnibus publica: «El 96 % de nuestros viajes llegó en hora, según el GPS de cada coche». Una asociación de pasajeros pide esos mismos datos y publica: «La empresa cuenta como “en hora” los viajes con hasta 20 minutos de atraso. Con un límite de 5 minutos, son el 61 %». Pregunta: ¿cuántos viajes llegaron en hora? Clasificá los dos textos, decí qué aporta cada uno y qué dato pedirías que no dependa de la empresa.",
+      "enunciado": "Caso ficticio. Una empresa de ómnibus publica: «El 96 % de nuestros viajes llegó en hora, según el GPS de cada coche». Una asociación de pasajeros pide esos mismos datos y publica: «La empresa cuenta como “en hora” los viajes con hasta 20 minutos de atraso. Con un límite de 5 minutos, son el 61 %». Pregunta: ¿qué parte de los viajes llegó en hora? Clasificá los dos textos, decí qué aporta cada uno y qué dato pedirías que no dependa de la empresa.",
       "tipo": "abierta",
       "respuesta_modelo": "La empresa es primaria: midió con sus coches. La asociación es secundaria: analiza datos que tomó de la empresa. La empresa aporta la medición; la asociación muestra qué llama «en hora» y hace la cuenta con otro límite. Las dos cifras pueden ser ciertas, porque usan límites distintos. Pediría horas de llegada anotadas por otras personas en algunas paradas.",
-      "explicacion": "El error más probable es quedarse con el 96 % porque viene de la fuente primaria, o con el 61 % porque la empresa tiene un interés. Mirá cómo llegó cada una. También es fácil pensar que son dos mediciones: hay una sola, la del GPS. Si un GPS falla, fallan las dos cifras."
+      "explicacion": "El error más probable es quedarse con el 96 % porque viene de la fuente primaria, o con el 61 % porque la empresa tiene un interés. Mirá cómo llegó cada una. También es fácil pensar que son dos mediciones: hay una sola, la del GPS. Si un GPS falla, fallan las dos cifras. Si pusiste a la asociación como primaria para su propia cuenta, vale si aclaraste que los datos son de la empresa."
     },
     {
       "id": "final-4",

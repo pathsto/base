@@ -1,5 +1,5 @@
 {
-  "original": "05b70d73e15b",
+  "original": "93cbc38a2df3",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -37,9 +37,9 @@
       "titulo": "Writing Guide with Handbook (2021)",
       "por_que": "Use §12.1 to decide when a report is a primary source and when it is secondary, depending on the question you want to answer."
     },
-    "tipos-de-fuentes": {
-      "titulo": "Choosing and Using Sources, §2.5, Primary, Secondary and Tertiary Sources (LibreTexts, 2020)",
-      "por_que": "See how it defines primary and secondary source and why a movie review can be either one depending on the research."
+    "fuentes-osu": {
+      "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, version 4.0)",
+      "por_que": "Read «The Details Are Tricky»: why a source is primary depending on the question, why it can be mistaken and what to use when the data can't be seen."
     },
     "fuentes-wikipedia": {
       "titulo": "Wikipedia:No original research (version of December 14, 2026)",
@@ -55,7 +55,7 @@
     },
     "incidente": {
       "titulo": "Cloudflare outage on June 21, 2022 (original report)",
-      "por_que": "Read the technical report as a primary source. In «Incident timeline and impact», look for the time and the scope that support each claim."
+      "por_que": "Read the technical report: it's the primary source for what the company says it did. In «Incident timeline and impact», look for the time and the scope that support each claim."
     },
     "estado-cloudflare": {
       "titulo": "Cloudflare Service Issues, June 21, 2022 (notices during the outage)",

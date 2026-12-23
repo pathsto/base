@@ -5,7 +5,7 @@
       "enunciado": "Recuperá tus respuestas sobre el teatro. La encargada, que atendió la puerta y cortó la función, publicó que lo hizo porque se rompió una luz y que nadie se quejó. La revista no estuvo: copió tres quejas del libro del teatro. ¿Qué es cada texto para «¿por qué cortó la función?» y para «¿hubo quejas esa noche?»? ¿A cuál le creés más en la segunda, y qué documento está más cerca?",
       "tipo": "abierta",
       "respuesta_modelo": "Por qué cortó: el texto de la encargada es primario, porque la decisión fue suya; la revista no responde. Si hubo quejas: el texto de la encargada es primario, porque estuvo en la puerta; la revista es secundaria, porque toma las quejas del libro. Le creo más a la revista: copia las quejas con nombre y hora. Más cerca está el libro.",
-      "explicacion": "Acá la secundaria tiene mejor respaldo que la primaria. Si pusiste a la encargada como secundaria porque se equivocó, mezclaste de dónde viene el dato con si es cierto. Tampoco sabemos si mintió: quizá las quejas se escribieron cuando ella ya se había ido. Las horas del libro ayudarían a verlo."
+      "explicacion": "Acá la secundaria tiene mejor respaldo que la primaria. Si pusiste a la encargada como secundaria porque se equivocó, mezclaste de dónde viene el dato con si es cierto. Si pusiste «no alcanza» porque ella no dice cómo supo que nadie se quejó, también vale con esa razón. Tampoco sabemos si mintió: quizá las quejas se escribieron cuando ella ya se había ido. Las horas del libro ayudarían a verlo."
     },
     {
       "id": "c3-2",

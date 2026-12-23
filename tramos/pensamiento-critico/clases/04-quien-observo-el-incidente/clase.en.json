@@ -1,5 +1,5 @@
 {
-  "original": "bc6da18e961c",
+  "original": "af2d0f48c036",
   "titulo": "Who observed the incident",
   "saber_antes": [
     "From class 1, telling what can be checked from an opinion, and what a text says from what you checked.",
@@ -20,7 +20,7 @@
     "Explain why a primary source can be wrong and a secondary one can be better supported."
   ],
   "bibliografia": {
-    "tipos-de-fuentes": {
+    "fuentes-osu": {
       "para_que": "In English. One of the two definitions compared in the practice. The point that a primary source may not be accurate also comes from here."
     },
     "fuentes-wikipedia": {
@@ -33,7 +33,10 @@
       "para_que": "In English, link only. The news story used in the practice. It's short and quotes the report several times."
     },
     "bgp-rfc": {
-      "para_que": "In English, link only. It's very technical. Look only at the Abstract to see what a primary source on BGP is like."
+      "para_que": "In English, link only. It's very technical. Look only at the Abstract to see what a primary source is like for the question “what does BGP-4 specify?”"
+    },
+    "estado-cloudflare": {
+      "para_que": "In English, link only. A notice published during the outage. Open it after you finish the practice: the solution uses it in question 6."
     }
   },
   "pasos": {

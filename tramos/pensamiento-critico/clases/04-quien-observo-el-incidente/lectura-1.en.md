@@ -1,5 +1,5 @@
 ---
-original: dc4b06f08a5b
+original: 5b4049ca13fa
 ---
 # The question comes first (9 min)
 
@@ -41,9 +41,11 @@ The story went from secondary to primary without changing a single letter. **The
 
 ## The definitions we use
 
-- A **primary source** for a question carries the information from whoever observed it, did it or measured it. A document that is itself what you're studying is also one.
-- A **secondary source** for a question takes that information from another source and repeats it, summarizes it or interprets it.
+- A **primary source** for a question: the information is given by whoever observed it, did it or measured it, with nobody in between. A document that is itself what you're studying is also one.
+- A **secondary source** for a question: it takes that information from another source and repeats it, summarizes it or interprets it.
+
+In the practice you'll also see **tertiary source**: it gathers or summarizes what others have already told, like an encyclopedia. It depends on the question too: to know what that encyclopedia says, it's primary. In this class we don't separate it from secondary.
 
 That's why “this story is secondary” is an incomplete sentence. It's missing “for finding out…” Always write the question before you put the label.
 
-> **Source:** the definitions and the idea that they depend on the question are adapted from [Primary, Secondary and Tertiary Sources](https://human.libretexts.org/Bookshelves/Research_and_Information_Literacy/Choosing_and_Using_Sources%3A_A_Guide_to_Academic_Research/02%3A_Types_of_Sources/2.05%3A_Primary_Secondary_and_Tertiary_Sources), by Cheryl Lowry, Ohio State University Libraries, [CC BY](https://creativecommons.org/licenses/by/4.0/), and from [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), by the Wikipedia community, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, the three roles (observed, told, repeated) and the balloon case.
+> **Source:** the definitions and the idea that they depend on the question are adapted from [Primary, Secondary & Tertiary Sources](https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/), by Teaching & Learning, Ohio State University Libraries, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and from [Wikipedia:No original research](https://en.wikipedia.org/w/index.php?title=Wikipedia:No_original_research&oldid=1391515261#Primary,_secondary_and_tertiary_sources), by the Wikipedia community, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: translation, summary, the three roles (observed, told, repeated) and the balloon case.
