@@ -8,15 +8,15 @@ Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa d
 **Cómo se marca.**
 
 1. Antes de comparar, anotá tu confianza de 1 (muy poca) a 5 (mucha) en cada criterio.
-2. Marcá una casilla solo si podés copiar, al lado y en tu hoja, **la frase o la cuenta tuya que la prueba**. Una casilla sin frase no cuenta. Lo que se dijo en general, sin usar el caso, tampoco.
-3. Copiá lo que escribiste antes de leer «Para comparar». Si lo corregiste después, no cuenta para este intento.
+2. Marcá una casilla solo si podés copiar, al lado y en tu hoja, **la frase o la cuenta tuya que la prueba**. Una casilla sin frase no cuenta. Lo que se dijo en general, sin usar el caso, tampoco. Una casilla con un hecho equivocado no se marca, aunque la frase esté. Una predicción que no se cumplió no es un hecho equivocado.
+3. Copiá lo que escribiste antes de leer «Para comparar». Si lo corregiste después, no cuenta para este intento. La única excepción es lo que escribís con el dato nuevo: vale si lo escribiste antes de leer el resto.
 4. Después de marcar, compará con tu confianza: ¿dónde creías saber más de lo que mostraste?
 
 No se suma por estilo, largo ni fluidez. Un texto con errores de ortografía o frases torpes puede tener todas las casillas, y uno muy prolijo, ninguna.
 
 **Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**.
 
-**Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con la prueba del tramo, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
+**Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
 
 ## 1. Leer la fuente con sus condiciones · esencial
 
@@ -24,7 +24,7 @@ Logrado:
 
 - [ ] Copié de la documentación la frase que decide cómo se lee el caso y la expliqué con mis palabras, con su condición.
 - [ ] Dije a qué filas, páginas o elementos del caso se aplica esa frase, y a cuáles no o cuáles hay que leer con cuidado.
-- [ ] Nombré algo que la documentación no dice, y no lo completé con una suposición.
+- [ ] Nombré algo que la documentación no dice y que haría falta para contar o para decidir, y no lo completé con una suposición.
 
 Destacado:
 
@@ -36,7 +36,7 @@ Logrado:
 
 - [ ] Escribí qué se verifica como una pregunta que se contesta contando, y con qué material, con su fecha.
 - [ ] Escribí en los pasos la regla que decide qué se cuenta, incluido el caso dudoso (un valor que falta, viejo, repetido o imposible, o uno justo en el límite).
-- [ ] Di el resultado con la cantidad, el total y los códigos o números de lo que conté.
+- [ ] Di el resultado con la cantidad, el total y los códigos o números de lo que conté, y coincide con lo que da la evidencia al aplicar bien la fuente. Si usé otra regla, la fuente la permite, está escrita y la cuenta sale de ella.
 - [ ] Dije aparte qué no demuestra ese resultado.
 
 Destacado:

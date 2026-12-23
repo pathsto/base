@@ -1,5 +1,5 @@
 ---
-original: f48bfd5c4bcf
+original: a8639a82e656
 ---
 
 # Checklist for Writing and technical communication
@@ -12,15 +12,15 @@ It's the stage's rubric, written as boxes you can observe. Use it after answerin
 **How to tick.**
 
 1. Before comparing, write down your confidence from 1 (very little) to 5 (a lot) for each criterion.
-2. Tick a box only if you can copy, next to it and on your sheet, **your own sentence or count that proves it**. A box without a sentence doesn't count. Neither does something said in general, without using the case.
-3. Copy what you wrote before reading “To compare”. If you fixed it afterwards, it doesn't count for this attempt.
+2. Tick a box only if you can copy, next to it and on your sheet, **your own sentence or count that proves it**. A box without a sentence doesn't count. Neither does something said in general, without using the case. Don't tick a box if the fact in it is wrong, even if the sentence is there. A prediction that didn't come true isn't a wrong fact.
+3. Copy what you wrote before reading “To compare”. If you fixed it afterwards, it doesn't count for this attempt. The only exception is what you write with the new data: it counts if you wrote it before reading the rest.
 4. After ticking, compare with your confidence: where did you think you knew more than you showed?
 
 Style, length and fluency don't add anything. A text with spelling mistakes or clumsy sentences can have every box, and a very polished one, none.
 
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” one is ticked too, done without being asked. If any “Achieved” box is missing, it's **not yet**.
 
-**All five criteria are essential.** To count the stage as passed for you, all five have to be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the stage's quiz, is in the [assessment rule](README.en.md). There's no grade and no average: a “not yet” in one criterion isn't made up for by another that's outstanding.
+**All five criteria are essential.** To count the stage as passed for you, all five have to be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There's no grade and no average: a “not yet” in one criterion isn't made up for by another that's outstanding.
 
 ## 1. Read the source with its conditions · essential
 
@@ -28,7 +28,7 @@ Achieved:
 
 - [ ] I copied from the documentation the sentence that decides how to read the case and explained it in my own words, with its condition.
 - [ ] I said which rows, pages or items in the case that sentence applies to, and which it doesn't or which need careful reading.
-- [ ] I named something the documentation doesn't say, and didn't fill it in with an assumption.
+- [ ] I named something the documentation doesn't say that would be needed to count or to decide, and didn't fill it in with an assumption.
 
 Outstanding:
 
@@ -40,7 +40,7 @@ Achieved:
 
 - [ ] I wrote what is being verified as a question answered by counting, and with what material, with its date.
 - [ ] I wrote in the steps the rule that decides what counts, including the doubtful case (a missing, old, repeated or impossible value, or one right on the limit).
-- [ ] I gave the result with the number, the total and the codes or numbers of what I counted.
+- [ ] I gave the result with the number, the total and the codes or numbers of what I counted, and it matches what the evidence gives when the source is applied correctly. If I used another rule, the source allows it, it's written down and the count follows from it.
 - [ ] I said separately what that result doesn't show.
 
 Outstanding:

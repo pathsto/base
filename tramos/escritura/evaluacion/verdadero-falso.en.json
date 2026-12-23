@@ -1,14 +1,14 @@
 {
-  "original": "8842360552e3",
+  "original": "49444acc902f",
   "preguntas": {
     "vf-lec-01": {
-      "enunciado": "The manual for an automatic door says: “The door stays locked unless the timer is running”. With the timer stopped, the door stays locked.",
+      "enunciado": "The manual for a heater says: “The fan stays off until the water is hot”. While the water is still cold, the fan is off.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "*Unless* sets the only exception: the timer running. With it stopped, the rule holds. Class 1."
+      "explicacion": "*Until* marks the moment things change: the fan waits for the water to heat up. Class 1."
     },
     "vf-lec-02": {
       "enunciado": "A program's help page says: “Files over 20 MB are not attached; a link is sent instead”. Someone who is sent a 25 MB file has no way to see it.",
@@ -47,31 +47,31 @@
       "explicacion": "A document's silence isn't an answer. The right note is “it doesn't say”, and where you looked. Class 1."
     },
     "vf-lec-06": {
-      "enunciado": "The heading of an advisory says “Impact: high”. One of its three entries says “Impact: low”. Writing down *high* for all three loses a fact from the advisory.",
+      "enunciado": "A manual says: “The alarm sounds only if both doors are open”. With just one door open, it's normal for the alarm not to sound.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Each entry has its own level. The one in the heading doesn't replace the ones below. Class 1."
+      "explicacion": "*Only if* and *both* ask for the two doors at once. One isn't enough, and the silence isn't a fault. Class 1."
     },
     "vf-lec-07": {
-      "enunciado": "The sentence “The printer pauses when the tray fills up” can be turned into “The printer has stopped working” without changing the fact.",
+      "enunciado": "A printer's help page says: “Empty the tray to resume printing”. The note “If you want it to go on printing, clear the tray” loses a fact from that sentence.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It loses the condition, the full tray, and something that happens at times becomes something that has already happened. Class 3."
+      "explicacion": "It says what to do and what for, just like the original. Putting a sentence in other words doesn't take facts away. Class 3."
     },
     "vf-lec-08": {
-      "enunciado": "A notice asks people to install version 5.2.1. In the note for the person installing it, “get the latest version” removes the fact used to check that it's done.",
+      "enunciado": "A notice says: “Restart the device after installing the update”. The note “Install the update” leaves out a step from the notice.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The latest version may be a different one in a month. The number lets you compare each machine. Class 3."
+      "explicacion": "Restarting is missing. When you shorten a note, keep everything that has to be done. Class 3."
     },
     "vf-lec-09": {
       "enunciado": "A notice says “Fixed in: 3.4” and a phone has version 3.4 of the same program. According to that notice, the phone already has the fix.",
@@ -92,13 +92,13 @@
       "explicacion": "*Only* leaves out everyone who isn't an administrator, and the sentence makes no exception for whoever created the folder. Class 1."
     },
     "vf-rep-01": {
-      "enunciado": "Two people look for undated invoices in the same folder. Each finds 5, and two of those five are different. The finding has been reproduced.",
+      "enunciado": "Two people measure the length of the same room. One writes down 3 meters and the other, 300 centimeters. The measurement hasn't been reproduced.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The total matches and the items don't. The ones that appear on only one of the lists need checking. Class 2."
+      "explicacion": "It's the same length in two units. Before saying that two results differ, put them in the same one. Class 2."
     },
     "vf-rep-02": {
       "enunciado": "The step “Count the very windy days” is missing a rule: with the same table of wind speeds, two people can count different days.",
@@ -110,22 +110,22 @@
       "explicacion": "One may set the cutoff at 30 km/h and the other at 50. Both follow the step and get a different number. Class 2."
     },
     "vf-rep-03": {
-      "enunciado": "A step says “Add up the kilos of the nine bags”. For someone else to get the same total, there's no need to say in what order.",
+      "enunciado": "A step says “Measure the yard with the tape or by counting paces”. For someone else to get the same number, only one way should be left.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Something needs clarifying when two readings give different results. Here the total is the same in any order. Class 2."
+      "explicacion": "Both follow the step and give different numbers. Class 2."
     },
     "vf-rep-04": {
-      "enunciado": "The material is a web page that changes every day. With its address written down, someone else can repeat the count next week.",
+      "enunciado": "A report counts what a web page said and comes with a saved copy, with its date. Since the page has changed, someone else can't repeat the count.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Next week the page will show something else. You need the date and a copy of what was counted. Class 2."
+      "explicacion": "The count is repeated on the copy, which is the report's material. The date says which day the result is about. Class 2."
     },
     "vf-rep-05": {
       "enunciado": "A report asks how many receipts have no signature. The check “You should be left with 6 unsigned” helps whoever repeats the count without influencing it.",
@@ -155,13 +155,13 @@
       "explicacion": "Whoever installed the program may have filled in from memory what the text leaves out. Someone more like the neighbor still has to try it. Class 4."
     },
     "vf-rep-08": {
-      "enunciado": "Two records of the same verification match in steps 1 and 2, and differ in 3, 4 and 5. The first thing to check is step 3.",
+      "enunciado": "Someone else repeats your count in a different spreadsheet program, with the same rule and the same file. They get the same codes. They have reproduced the finding.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "From step 3 on they work with different data. Steps 4 and 5 can turn out differently even if they're well written. Class 4."
+      "explicacion": "The material, the rule and the items match. The program isn't part of the result, unless it changes it. Class 2."
     },
     "vf-rep-09": {
       "enunciado": "Repeating a count on the same spreadsheet and getting the same number leaves unchecked whether what the spreadsheet says is true.",
@@ -173,40 +173,40 @@
       "explicacion": "If someone wrote down a wrong value, both counts carry it along. The count was checked, not the spreadsheet. Classes 2 and 8."
     },
     "vf-rep-10": {
-      "enunciado": "A repository had a list of phone numbers in its first commit, and the second one deleted it. When it's published with its history, the phone numbers stay out.",
+      "enunciado": "A report to be published comes with a spreadsheet that has a column of names. You hid it, and it's still in the file. It can now be published.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The first commit is still in the history, with the list. Deleting a file in a new commit doesn't remove it from earlier ones. Class 8."
+      "explicacion": "Anyone who downloads the file can show the column again. Take it out or replace the names with codes. Class 8."
     },
     "vf-res-01": {
-      "enunciado": "The sentence “The report studies 90 orders and describes their delays” tells whoever decides what was found.",
+      "enunciado": "The sentence “The prices at three paint stores were compared using the same method” tells whoever is buying what was found.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It announces what the report is about. Having a number isn't enough: 90 is how many were looked at. Class 5."
+      "explicacion": "It says what was done. The price at each one is missing. Class 5."
     },
     "vf-res-02": {
-      "enunciado": "Out of 15 tents, 4 have a broken zipper. The camp needs 11. The sentence “There are just enough, with none to spare” describes an impact.",
+      "enunciado": "A school's elevator is out of order, and there's no ramp. The sentence “Anyone who uses a wheelchair can't get to the classroom on the third floor” describes an impact.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It joins the finding with a fact about the place: 15 minus 4 is 11, the number needed. It says what changes for the camp. Class 5."
+      "explicacion": "It says what changes and for whom. “The elevator is out of order” on its own gives the finding. Class 5."
     },
     "vf-res-03": {
-      "enunciado": "In an executive summary, the steps for repeating the count go before the pending decision, because they justify it.",
+      "enunciado": "An executive summary says that the steps of the count are in the technical report and doesn't copy them. It's missing a part.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Whoever decides isn't going to repeat the count. What has to be decided goes first; the steps stay in the technical report. Class 5."
+      "explicacion": "Whoever decides isn't going to repeat the count. Telling them where the steps are is enough. Class 5."
     },
     "vf-res-04": {
       "enunciado": "Today someone is booking a boat with room for 40, and it isn't known whether 35 or 45 people are going. That doubt has to be in the summary for whoever books it.",
@@ -227,40 +227,40 @@
       "explicacion": "With 900 or with 950, the 300 kilos fit, and the decision is the same. That detail stays in the report. Class 5."
     },
     "vf-res-06": {
-      "enunciado": "One error printed 200 valid tickets in the wrong color. Another left 3 people without a ticket for today. With those facts, the one affecting the 3 should be fixed first.",
+      "enunciado": "A fault only reaches version 2 of a program. A club checked all its machines: they have version 3. The summary can say that today it doesn't reach them.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The first reaches many people and changes nothing for them: their ticket works. The other keeps 3 people out today. Class 8."
+      "explicacion": "The scope says who it reaches and under what condition. Every machine was checked, and none meets it. Class 8."
     },
     "vf-res-07": {
-      "enunciado": "While summarizing you added “the supplier delivers on time”. It isn't in the report and nobody checked it. Since it's reasonable, it can stay in the text.",
+      "enunciado": "The report says 8 chairs are missing. The summary adds “The Tuesday group took them”, and nobody looked into it. That sentence tells part of the finding.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Whoever decides can't tell it apart from the checked sentences. If it doesn't come from the report, a fact about the place or your recommendation, take it out or check it. Class 5."
+      "explicacion": "It's an assumption. The finding is that 8 are missing. Check it or take it out. Class 5."
     },
     "vf-res-08": {
-      "enunciado": "The note for the person doing the repair names the broken part. The one for whoever decides says which room is closed and doesn't name the part. The two notes are compatible.",
+      "enunciado": "A summary doesn't say which program was used for the count. Any other gives the same result, and the decision doesn't change. That can stay out.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Each has what that person needs to do their part. It would be a problem if one denied what the other says. Class 3."
+      "explicacion": "The summary has the facts that can change the decision. The program is noted in the technical report. Class 5."
     },
     "vf-res-09": {
-      "enunciado": "In a summary, all that is said about the decision is “This has to be sorted out soon”. The options to choose from and the deadline are missing.",
+      "enunciado": "A summary asks someone to choose between two halls and ends with “Let me know when you can”. Both holds expire on Monday. A fact needed to decide in time is missing.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "“Soon” isn't a date and “sorted out” doesn't say what the choice is. The reader has to ask before being able to answer. Class 5."
+      "explicacion": "The deadline is missing. “When you can” suggests that Tuesday would do too. Class 5."
     },
     "vf-res-10": {
       "enunciado": "The scope of a problem says what happens to the person affected. The impact says how many people it happens to.",
@@ -272,49 +272,49 @@
       "explicacion": "It's the other way around: the scope says who it reaches and under what condition; the impact, what happens to them. Class 8."
     },
     "vf-rie-01": {
-      "enunciado": "A server went from 1 crash to 3 in 900 hours of use. “Crashes have tripled”, without the numbers, makes what happened look bigger.",
+      "enunciado": "On one staircase there were 2 falls in a year, out of about 90,000 climbs. “Dangerous staircase: people have fallen” doesn't tell how often it happens.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The sentence is true, and the reader doesn't know it's two more crashes in 900 hours. Give both numbers and out of how many. Class 6."
+      "explicacion": "Both numbers are missing. With them, readers can judge the size; “dangerous” decides it for them. Class 6."
     },
     "vf-rie-02": {
-      "enunciado": "Nobody has reported money missing from the cash box, and it hasn't been counted yet. “No money is missing from the cash box” says the same in fewer words.",
+      "enunciado": "A boiler was checked yesterday and had no faults. The sentence “The boiler won't fail this week” tells what the check showed.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It turns “nobody reported it” into “none is missing”. Until it's counted, nobody knows. Class 6."
+      "explicacion": "The check is about yesterday. What happens during the week isn't known. Class 6."
     },
     "vf-rie-03": {
-      "enunciado": "Out of 25 life jackets at a lake, 10 were checked, and all 10 are in good shape. “The life jackets at the lake are in good shape” sums up what was checked.",
+      "enunciado": "A report says: “10 of the 25 life jackets were checked and are in good shape. We don't know about the other 15”. The last sentence alarms for no reason and is better taken out.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It carries something good from a part over to the whole. Nothing is known about the other 15. Class 6."
+      "explicacion": "It's a limitation: it says how far the check went. Without it, people may think all 25 are in good shape. Class 6."
     },
     "vf-rie-04": {
-      "enunciado": "A list of addresses was visible for two days, with no record of visits. The sentence “We don't know whether anyone copied it” is worrying and correct.",
+      "enunciado": "An alarm clock went off late in 3 of 12 tests. The sentence “It went off late in 3 of 12 tests” makes the problem look bigger, because it doesn't say that 9 were on time.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It says what is known and what isn't. Being worrying isn't a reason to take it out: it's backed by the facts. Class 6."
+      "explicacion": "It gives the number and the total: the 9 can be worked out. Being worrying doesn't make it exaggerated. Class 6."
     },
     "vf-rie-05": {
-      "enunciado": "A coffee machine didn't heat up 2 out of 30 times and gets repaired on Monday. “Close the dining room until further notice” meets what is asked of a provisional measure.",
+      "enunciado": "A wooden bridge has a loose board. “Use the other bridge until this board is replaced and tested” meets what is asked of a provisional measure.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It costs far more than the facts justify and doesn't say when it ends. Not using the machine until it's repaired and tested would do. Class 6."
+      "explicacion": "It protects whoever crosses, costs little and says when it ends. Class 6."
     },
     "vf-rie-06": {
       "enunciado": "A sign asks people to close a faulty gate properly. Adding “with the sign up, the gate is no longer a problem” promises more than is known.",
@@ -344,7 +344,7 @@
       "explicacion": "If only one is corrected, the versions contradict each other. Without the notice, whoever decides keeps using the 9. Class 6."
     },
     "vf-rie-09": {
-      "enunciado": "The technical version says nothing was tested at night. The executive one leaves that out, and the place will be used at night. Since its sentences are true, it doesn't falsely reassure.",
+      "enunciado": "The technical version says nothing was tested at night. The executive one leaves that out, and the place will be used at night. Its sentences are true, and that's enough for it not to falsely reassure.",
       "opciones": [
         "True",
         "False",
@@ -353,40 +353,40 @@
       "explicacion": "It's missing a limitation that could change the decision. A text made of true sentences can also falsely reassure by what it leaves out. Class 6."
     },
     "vf-rie-10": {
-      "enunciado": "Out of 4,000 letters, 80 were lost. The sentence “98% arrived safely”, with nothing else, plays down the problem even though the figure is right.",
+      "enunciado": "Today all 40 seats in a movie theater were checked, and all 40 are firm. The sentence “Today the 40 seats are firm” reassures and stays within what is known.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The reader never finds out that 80 letters are lost. Give both parts, with their numbers. Class 6."
+      "explicacion": "Every seat was checked, and the sentence is about today. Good news can be told in full too. Class 6."
     },
     "vf-exp-01": {
-      "enunciado": "Two bars show 51 and 54, and the axis starts at 50. With the numbers written on top, the length of the bars compares the two amounts well.",
+      "enunciado": "Two bars show 96 and 98, with the axis starting at 0, and they look almost the same. The chart is misleading: to show it properly, the axis should start at 95.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "One bar is 1 long and the other 4, so it looks four times as long. The numbers help and don't fix the drawing. Class 7."
+      "explicacion": "They look almost the same because they are. Starting at 95, one bar would be three times as long as the other. Class 7."
     },
     "vf-exp-02": {
-      "enunciado": "A line shows the price of bread over a year, from 1,800 to 2,400 pesos. The axis can start at 1,500 if it's marked and you say so when presenting.",
+      "enunciado": "A chart puts together one kiosk's sales per day and another's per week. To compare the two bars, first they have to be put in the same period.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "On a line you look at how the value changes, and not at the length. Marking it and saying it keeps the rise from looking bigger. Class 7."
+      "explicacion": "A week adds up seven days: the longer bar may belong to the one that sells less. Class 7."
     },
     "vf-exp-03": {
-      "enunciado": "“50% chose the afternoon workshop” tells you the same whether 4 people answered or 400.",
+      "enunciado": "At a fair, stall A sold 90% of what it brought and stall B, 60%. Those two facts show that A sold more things.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It's 2 of 4 or 200 of 400. Whoever is listening needs the number to know how much weight the fact carries. Class 7."
+      "explicacion": "It depends on how much each one brought: 9 of 10 is fewer than 60 of 100. Class 7."
     },
     "vf-exp-04": {
       "enunciado": "Three lines on a chart are told apart by color. Writing the name next to each one lets people read it printed in gray too.",
@@ -398,22 +398,22 @@
       "explicacion": "That way the fact doesn't depend on color. It also helps people who can't tell some colors apart. Class 7."
     },
     "vf-exp-05": {
-      "enunciado": "You're asked about something you didn't measure. “I don't know; I'll measure it on Thursday and tell you” is a complete answer.",
+      "enunciado": "Someone asks whether your count includes the holidays. Saying “Yes, they're rows 12 and 13” answers without presenting everything again.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It admits the limitation and says how and when you'll find out. Making up a number to look good leads to bad decisions. Class 7."
+      "explicacion": "It points to the fact that answers, and whoever asked can look at it. Class 7."
     },
     "vf-exp-06": {
-      "enunciado": "“Two blue bars, one taller than the other” gives someone who can't see the chart what they need to understand it.",
+      "enunciado": "A chart shows the books lent each month. The description “Twelve bars with their title and months” tells someone who can't see it what to notice.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It describes the drawing and not the fact. It's missing what is compared, what each bar gives and what to notice. Class 7."
+      "explicacion": "It says how it's made. How many were lent and in which months it changed is missing. Class 7."
     },
     "vf-exp-07": {
       "enunciado": "“With the new hours, something will change in sales” is a prediction that can be put to the test in the oral.",
@@ -434,22 +434,22 @@
       "explicacion": "What counts is the reasoning. A wrong prediction that's well explained lets people see it; a right one with no reason doesn't. Class 8."
     },
     "vf-exp-09": {
-      "enunciado": "You compared two ways of teaching a topic. An objection shows that one of the groups already knew it. Since you counted correctly, “this way teaches more” still stands.",
+      "enunciado": "You counted correctly: 18 of 30 seeds sprouted. Someone shows that one tray got no water. Your 18 becomes false and has to come out.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The numbers are still true. What falls is the step to the conclusion: the difference may come from what that group already knew. Class 7."
+      "explicacion": "18 sprouted, and that's still true. What changes is the conclusion: some may not have sprouted for lack of water. Class 7."
     },
     "vf-exp-10": {
-      "enunciado": "You report that 30 of 40 people prefer to meet in the morning. Someone says: “I prefer the afternoon”. Your data backs up the same thing as before.",
+      "enunciado": "Someone objects that your chart has no date, and they're right. Saying it on the spot and adding it later answers the objection, and your count doesn't change.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Another 10 people didn't choose the morning either, and the data already said so. One more preference doesn't contradict it. Class 7."
+      "explicacion": "The objection is about a fact that wasn't written down, not about the count or the conclusion. Class 7."
     }
   }
 }

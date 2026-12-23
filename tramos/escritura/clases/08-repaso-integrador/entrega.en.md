@@ -1,5 +1,5 @@
 ---
-original: 9b50df745654
+original: f112b80b2950
 ---
 # Your closed report, and what’s left
 
@@ -32,14 +32,16 @@ It doesn’t have to be published for you to submit this class.
 
 ## Write down what’s still left
 
-This class doesn’t pass the stage for you. It takes the two challenges, the project and the oral. Mark what you have and what you don’t:
+This class doesn’t pass the stage for you. It takes the project, the oral and the two challenges in the plan. Mark what you have and what you don’t:
 
 - The published project, with its two versions and the verification report: …
-- The review by two peers who have already passed the stage: …
+- The review by two peers, who need to have passed the stage first: …
 - The live report and the oral, in front of someone else: …
-- The two challenges in the plan: **none has been published yet.** Leave them as “missing”.
+- The two challenges in the plan: **none have been published yet.** Leave them as “missing”.
 
-That’s why the stage can’t be passed in full for now, even if you have everything else.
+That’s why nobody can pass the stage yet, even with everything else done.
+
+To find out whether you’re ready to move on, use the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.en.md). It doesn’t replace anything on this list.
 
 ## Verification report
 

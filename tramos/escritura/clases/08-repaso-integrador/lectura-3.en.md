@@ -1,5 +1,5 @@
 ---
-original: 8b55e02f0144
+original: 8a4e9efc8f98
 ---
 # With the evidence in your hands (12 min)
 
@@ -42,9 +42,9 @@ Keep the paper for the check.
 
 ## What you can rehearse alone and what you can’t
 
-You can do this whole class without anyone else. You’ll find mistakes of your own and you’ll get there with more confidence. **That doesn’t replace the two peers who review the project, or the oral.** They can see what you no longer see and ask you what you didn’t expect.
+You can do this whole class without anyone else. You’ll find mistakes of your own and you’ll get there with more confidence. **That doesn’t replace the review by two peers, or the oral.** Someone else can see what you no longer see and ask you what you didn’t expect.
 
-Passing the stage takes the two challenges in the plan, the project and the oral. **No challenge has been published yet, so for now the stage can’t be passed in full.** You can still move forward with the project and rehearse the oral.
+Passing the stage takes the project, the oral and the two challenges in the plan. A challenge is a problem with no steps or hints, which shows whether you’ve mastered a unit. Since none have been published yet, **nobody can pass the stage yet**. You can still move forward with the project and rehearse the oral.
 
 ## Takeaways
 
@@ -54,4 +54,4 @@ Passing the stage takes the two challenges in the plan, the project and the oral
 - The result and its limit first. The rest, if there’s time left.
 - A prediction is said before checking.
 
-> **Source:** the order for writing, the advice for each move and the case are our own. The four moves come from this stage’s assessment.
+> **Source:** the order for writing, the advice for each move and the case are our own. The four moves come from this stage’s assessment. The number of challenges is in the [stage plan](https://github.com/pathsto/base/blob/main/tramos/escritura/tramo.en.json), and that you have to pass them is in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1.

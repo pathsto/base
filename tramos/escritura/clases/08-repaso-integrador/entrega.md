@@ -29,14 +29,16 @@ No hace falta que esté publicado para entregar esta clase.
 
 ## Anotá lo que todavía falta
 
-Esta clase no aprueba el tramo. Hacen falta los dos desafíos, el proyecto y el oral. Marcá qué tenés y qué no:
+Esta clase no aprueba el tramo. Hacen falta el proyecto, el oral y los dos desafíos del plan. Marcá qué tenés y qué no:
 
 - El proyecto publicado, con sus dos versiones y el informe de verificación: …
-- La revisión de dos pares que ya aprobaron el tramo: …
+- La revisión de dos pares, que tienen que haber aprobado el tramo: …
 - El informe en vivo y el oral, ante otra persona: …
 - Los dos desafíos del plan: **hoy no hay ninguno publicado.** Dejalos como «falta».
 
-Por eso el tramo todavía no se puede aprobar completo, aunque tengas todo lo demás.
+Por eso hoy nadie puede aprobar todavía el tramo, aunque tenga todo lo demás.
+
+Para saber si estás listo para seguir, usá la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/evaluacion/README.md). No reemplaza nada de esta lista.
 
 ## Informe de verificación
 

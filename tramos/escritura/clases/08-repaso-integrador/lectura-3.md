@@ -39,9 +39,9 @@ Guardá el papel para el chequeo.
 
 ## Qué se puede ensayar a solas y qué no
 
-Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza a los dos pares que revisan el proyecto ni al oral.** Ellos pueden ver lo que vos ya no ves y preguntarte lo que no esperabas.
+Podés hacer toda esta clase sin otra persona. Vas a encontrar errores tuyos y vas a llegar más seguro. **Eso no reemplaza la revisión de dos pares ni el oral.** Otra persona puede ver lo que vos ya no ves y preguntarte lo que no esperabas.
 
-Para aprobar el tramo hacen falta los dos desafíos que prevé el plan, el proyecto y el oral. **Hoy no hay ningún desafío publicado, así que el tramo todavía no se puede aprobar completo.** Sí podés avanzar con el proyecto y ensayar el oral.
+Para aprobar el tramo hacen falta el proyecto, el oral y los dos desafíos que prevé el plan. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. Como no hay ninguno publicado, **hoy nadie puede aprobar todavía el tramo**. Sí podés avanzar con el proyecto y ensayar el oral.
 
 ## Para llevarte
 
@@ -51,4 +51,4 @@ Para aprobar el tramo hacen falta los dos desafíos que prevé el plan, el proye
 - Primero el resultado y su límite. Lo demás, si queda tiempo.
 - Una predicción se dice antes de comprobar.
 
-> **Fuente:** el orden para escribir, los consejos para cada movimiento y el caso son propios. Los cuatro movimientos salen de la evaluación de este tramo.
+> **Fuente:** el orden para escribir, los consejos para cada movimiento y el caso son propios. Los cuatro movimientos salen de la evaluación de este tramo. La cantidad de desafíos está en el [plan del tramo](https://github.com/pathsto/base/blob/main/tramos/escritura/tramo.json), y que haya que aprobarlos, en la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1.
