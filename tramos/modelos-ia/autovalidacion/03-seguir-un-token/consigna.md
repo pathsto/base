@@ -31,6 +31,8 @@ Hoy llegaron tres mensajes, en este orden: `granizo helada`, `viento` y `seco gr
 | --- | --- | --- | --- | --- |
 | Posición | (0, 2) | (0, 2) | (0, −1) | (0, 0) |
 
+El modelo tiene más lugares. Acá van solo los que hacen falta.
+
 | | Query | Key | Value |
 | --- | --- | --- | --- |
 | Fila 1 | (0, 1) | (1, 0) | (2, 0) |
@@ -98,9 +100,9 @@ Un solo texto con cuatro partes, una por paso. Redondeá a 3 decimales recién a
 
 Usá [`comparar.md`](comparar.md). Trae el recorrido y el resultado de **todos** los cambios posibles. Alcanza para cerrar el desafío. Contiene la solución, así que abrilo cuando tengas tu trabajo terminado.
 
-### Dos preguntas más, si querés
+### Tres preguntas más, si querés
 
-[`autoevaluacion.json`](autoevaluacion.json) trae dos preguntas de opción múltiple sobre este mismo modelo. Una vuelve a la clase 9, que en el recorrido no aparece. Son optativas. Por ahora el sitio no las muestra: en el archivo, `correcta` es la posición de la respuesta, contando desde 0, y `explicacion` dice qué pasa con cada opción. Dejalas para después de resolver.
+[`autoevaluacion.json`](autoevaluacion.json) trae tres preguntas de opción múltiple sobre este mismo modelo. Una vuelve a la clase 9, que en el recorrido no aparece. Son optativas. Por ahora el sitio no las muestra: en el archivo, `correcta` es la posición de la respuesta, contando desde 0, y `explicacion` dice qué pasa con cada opción. Dejalas para después de resolver.
 
 ## Cuándo está cumplido
 

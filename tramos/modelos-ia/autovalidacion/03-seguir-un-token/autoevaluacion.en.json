@@ -1,5 +1,5 @@
 {
-  "original": "78256cd4612f",
+  "original": "75daf9a5def6",
   "preguntas": {
     "d3-1": {
       "enunciado": "In the challenge model, the vectors of `frost`, (2, 0), and `hail`, (1, 0), have cosine 1. They go in place 1 of `frost dry hail now` and of `hail dry hail now`. Do they weigh the same there?",
@@ -20,6 +20,16 @@
         "None: if the probabilities do not change with one text, they do not change with others."
       ],
       "explicacion": "**With `wind frost hail now`.** The first number of the sum is 2.870, unit A gets past its threshold and what it gives goes up from 1.870 to 3.304: the probabilities change. **With `dry dry hail now`** the sum is −1.2 and A stays at 0, even with the other weight. **With `wind dry frost now`** there is a `frost`, but in place 3 it weighs little: the sum is 0.444, and 1.5 × 0.444 + 1 − 2 is still negative. **A single text is not enough** to say that a parameter does nothing: it may have been hidden by the threshold."
+    },
+    "d3-3": {
+      "enunciado": "Go back to the messages in the challenge: `hail frost`, `wind` and `dry hail`, with `now` at the end, the window of 7 and the reserve of 3. Which of these changes alters the probabilities?",
+      "opciones": [
+        "The last message comes in as `hail dry`.",
+        "The first message comes in as `frost frost`.",
+        "Another message, `wind`, comes in before all of them.",
+        "The last message comes in split in two: `dry` and then `hail`."
+      ],
+      "explicacion": "**`hail dry`** alters what gets in: `wind hail dry now`. They are the same words in other places, they get another position and the sum goes from −0.25 to 1.097. The answer becomes `cover`, with 0.349. **`frost frost`** is left out, just like the message it replaces. **An older message** is left out too. In both cases the model receives the same text, and with the same text it gives the same probabilities. **Splitting the last one in two** changes neither the tokens nor the order: `hail frost` is taken out and the same four get in."
     }
   }
 }

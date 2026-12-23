@@ -1,5 +1,5 @@
 ---
-original: af5065c40e4e
+original: 8536c647ed54
 ---
 
 # Challenge 3 · Follow a token through attention, layers and the context window
@@ -34,6 +34,8 @@ Three messages came in today, in this order: `hail frost`, `wind` and `dry hail`
 | Place | 1 | 2 | 3 | 4 |
 | --- | --- | --- | --- | --- |
 | Position | (0, 2) | (0, 2) | (0, −1) | (0, 0) |
+
+The model has more places. Only the ones you need are shown here.
 
 | | Query | Key | Value |
 | --- | --- | --- | --- |
@@ -102,9 +104,9 @@ A single text with four parts, one per step. Round to 3 decimals only at the end
 
 Use [`comparar.en.md`](comparar.en.md). It has the path and the result of **all** the possible changes. It is enough to complete the challenge. It contains the solution, so open it once your work is finished.
 
-### Two more questions, if you like
+### Three more questions, if you like
 
-[`autoevaluacion.en.json`](autoevaluacion.en.json) has two multiple choice questions about this same model. One goes back to class 9, which does not appear in the path. They are optional. The site does not show them yet: the file has the options and an `explicacion` (explanation) that says what happens with each one. Leave them for after you have solved the challenge.
+[`autoevaluacion.en.json`](autoevaluacion.en.json) has three multiple choice questions about this same model. One goes back to class 9, which does not appear in the path. They are optional. The site does not show them yet: the file has the options and an `explicacion` (explanation) that says what happens with each one. Leave them for after you have solved the challenge.
 
 ## When it is complete
 

@@ -25,6 +25,19 @@
       ],
       "correcta": 2,
       "explicacion": "**Con `viento helada granizo ahora`.** El primer número de la suma es 2,870, la unidad A pasa su umbral y lo que da sube de 1,870 a 3,304: cambian las probabilidades. **Con `seco seco granizo ahora`** la suma es −1,2 y A sigue en 0, aunque el peso sea otro. **Con `viento seco helada ahora`** está `helada`, pero en el lugar 3 pesa poco: la suma es 0,444, y 1,5 × 0,444 + 1 − 2 todavía es negativo. **Un solo texto no alcanza** para decir que un parámetro no hace nada: puede haber quedado tapado por el umbral."
+    },
+    {
+      "id": "d3-3",
+      "tipo": "opcion",
+      "enunciado": "Volvé a los mensajes del desafío: `granizo helada`, `viento` y `seco granizo`, con `ahora` al final, la ventana de 7 y la reserva de 3. ¿Cuál de estos cambios modifica las probabilidades?",
+      "opciones": [
+        "El último mensaje llega como `granizo seco`.",
+        "El primer mensaje llega como `helada helada`.",
+        "Antes de todos llega otro mensaje, `viento`.",
+        "El último mensaje llega partido en dos: `seco` y después `granizo`."
+      ],
+      "correcta": 0,
+      "explicacion": "**`granizo seco`** modifica lo que entra: `viento granizo seco ahora`. Son las mismas palabras en otros lugares, reciben otra posición y la suma pasa de −0,25 a 1,097. La respuesta pasa a ser `tapar`, con 0,349. **`helada helada`** queda afuera, igual que el mensaje al que reemplaza. **Un mensaje más viejo** también queda afuera. En los dos casos al modelo le llega el mismo texto, y con el mismo texto da las mismas probabilidades. **Partir el último en dos** no cambia los tokens ni el orden: se saca `granizo helada` y entran los mismos cuatro."
     }
   ]
 }
