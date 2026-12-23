@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "repo": "pathsto/base",
   "idiomas": ["es", "en"],
-  "descripcion": "Cuatro tramos comunes a varios caminos de Paths To. Cada camino los ordena en su plan. Lo que avanzás en un tramo cuenta en todos los caminos que lo incluyen.",
+  "descripcion": "Cinco tramos comunes a varios caminos de Paths To. Cada camino los ordena en su plan. Lo que avanzás en un tramo cuenta en todos los caminos que lo incluyen.",
   "tramos": [
     {
       "id": "pensamiento-critico",
@@ -27,6 +27,11 @@
       "titulo": "Escritura y comunicación técnica",
       "requiere": ["pensamiento-critico"],
       "junto_con": "pensamiento-critico"
+    },
+    {
+      "id": "probabilidad",
+      "titulo": "Probabilidad y estadística",
+      "requiere": ["logica"]
     }
   ]
 }

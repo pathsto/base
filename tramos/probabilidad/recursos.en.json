@@ -1,0 +1,89 @@
+{
+  "original": "5300848f0dc9",
+  "recursos": {
+    "irizarry-probabilidad": {
+      "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
+      "por_que": "Classes 1, 3 and 4. In Spanish. Read relative frequency in §13.1.1, independence and conditional probabilities in §§13.3 to 13.5.2 and the addition rule in §13.5.3. The code is in R and can be skipped. Link only."
+    },
+    "im-casos": {
+      "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",
+      "por_que": "Class 2. In activity 8.2, compare the list, the table and the tree: all three must give the same cases."
+    },
+    "cumpleanos": {
+      "titulo": "Birthday problem (Spanish edition)",
+      "por_que": "Class 3. The section on estimating the probability first computes that nobody matches and then subtracts from one. English edition: https://en.wikipedia.org/wiki/Birthday_problem"
+    },
+    "frecuencia-base": {
+      "titulo": "Base rate fallacy (Spanish edition)",
+      "por_que": "Class 5. The breathalyzer example reaches the result by counting drivers and then with the formula. English edition: https://en.wikipedia.org/wiki/Base_rate_fallacy"
+    },
+    "bayes": {
+      "titulo": "Bayes' theorem (Spanish edition)",
+      "por_que": "Class 6. In the section on the theorem, find what was known before the data and what is known after. The history is optional. English edition: https://en.wikipedia.org/wiki/Bayes%27_theorem"
+    },
+    "grinstead-snell": {
+      "titulo": "Introduction to Probability (version of July 4, 2006)",
+      "por_que": "Classes 7 and 9. In §6.1, the dice game compares the simulated average with the expected value. In §3.2, see how the shape of the binomial changes with n and p. It is more advanced than this stage. Link only."
+    },
+    "irizarry-variables": {
+      "titulo": "Introducción a la ciencia de datos, chapter 14: Random variables (in Spanish)",
+      "por_que": "Classes 7, 9 and 12. In Spanish. The roulette example separates how much is expected (§14.6) from how much it can vary. Read up to §14.7. Link only."
+    },
+    "sensibilidad": {
+      "titulo": "Sensitivity and specificity (Spanish edition)",
+      "por_que": "Class 8. The section on the cutoff point shows when one type of error is preferable to the other. Careful: the 80% it calls good does not fit every case; it depends on the base rate and the cost. English edition: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    "irizarry-robustos": {
+      "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",
+      "por_que": "Class 10. In Spanish. In §§11.1 to 11.4, a single wrong entry changes the mean and not the median. Link only."
+    },
+    "anscombe": {
+      "titulo": "Anscombe's quartet (Spanish edition)",
+      "por_que": "Class 10. Four datasets with the same summaries and very different charts. English edition: https://en.wikipedia.org/wiki/Anscombe%27s_quartet"
+    },
+    "ims-diseno": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 2: Study design",
+      "por_que": "Classes 11 and 16. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
+    },
+    "im-muestras": {
+      "titulo": "Grade 7, unit 8, lesson 17: more about sampling variability (in Spanish)",
+      "por_que": "Class 12. In the summary, compare the means of 20 samples of 5 cookies with those of 20 samples of 10."
+    },
+    "ims-intervalos": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 12: Confidence intervals with bootstrapping",
+      "por_que": "Class 13. In §12.1, follow how a bag with your own data is resampled and why the interval is not enough to prove the consultant right. §12.3 sums up the method."
+    },
+    "regla-del-tres": {
+      "titulo": "Rule of three (statistics)",
+      "por_que": "Class 13. The introduction says what can be claimed when something did not happen even once in n trials, and from what n the approximation is good."
+    },
+    "ims-azar": {
+      "titulo": "Introduction to Modern Statistics (2nd edition), chapter 11: Hypothesis testing with randomization",
+      "por_que": "Class 14. In §11.2 cards are shuffled to see what differences chance produces. In §11.3, copy the definition of p-value and mark its condition."
+    },
+    "sdw-valor-p": {
+      "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
+      "por_que": "Classes 5 and 15. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
+    },
+    "sdw-potencia": {
+      "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",
+      "por_que": "Class 15. With the coin tossed 10, 100 and 1,000 times you see why “we found no difference” does not mean “there is none”."
+    },
+    "irizarry-causa": {
+      "titulo": "Introducción a la ciencia de datos, chapter 19: Correlation does not imply causation (in Spanish)",
+      "por_que": "Classes 15 and 16. In Spanish. §19.1 shows what happens when the best result is picked out of many. In §§19.3 and 19.4, tell reversed cause from a confounding factor. Link only."
+    },
+    "simpson": {
+      "titulo": "Simpson's paradox (Spanish edition)",
+      "por_que": "Class 16. In the kidney stone table, compare the treatments by size and then overall. English edition: https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+    },
+    "regresion-media": {
+      "titulo": "Regression toward the mean (Spanish edition)",
+      "por_que": "Class 16. In the section on conceptual background, the exam answered at random shows why the worst scores improve without anyone doing anything. English edition: https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+    },
+    "pinguinos": {
+      "titulo": "palmerpenguins: Palmer Archipelago penguin data",
+      "por_que": "Class 10 and project rehearsal. It is a small, real table with no data about people. On the page, look for who took the measurements, where and under what license."
+    }
+  }
+}

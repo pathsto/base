@@ -1,7 +1,7 @@
 {
-  "original": "ed50b55aa0ab",
+  "original": "b8827c3f3d8b",
   "titulo": "Shared Paths To stages",
-  "descripcion": "Four stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
+  "descripcion": "Five stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
   "tramos": {
     "pensamiento-critico": {
       "titulo": "Critical thinking and argumentation"
@@ -14,6 +14,9 @@
     },
     "escritura": {
       "titulo": "Writing and technical communication"
+    },
+    "probabilidad": {
+      "titulo": "Probability and statistics"
     }
   }
 }
