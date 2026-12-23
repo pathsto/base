@@ -1,0 +1,28 @@
+{
+  "original": "c6a9f0576dd1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "A fictional case. “Let's close the window. The dog is shivering, so it's cold.” Write the final conclusion, the intermediate one and a premise the message takes for granted.",
+      "respuesta_modelo": "Final: the window should be closed. Intermediate: the dog is cold. Implicit: it's shivering from cold and not from something else.",
+      "explicacion": "“So” marks the intermediate conclusion, and it's easy to take it for the final one. The final one is what they want to convince you of, and here it comes first. Test the implicit premise: if the dog is shivering because it hears thunder, the shivering is still true and no longer supports the dog being cold. Another implicit premise also works, such as that closing the window will warm it up."
+    },
+    "rep-2": {
+      "enunciado": "A fictional case. “The bus is full because there's a match.” Everyone can see it's full, but someone has doubts. Which claim needs reasons?",
+      "opciones": [
+        "That today the bus is full",
+        "That people going to the match filled it",
+        "That today's match is important"
+      ],
+      "explicacion": "Everyone already accepts that it's full. What's in doubt is the cause. It would help to know how full it is at that time on a day with no match. The most likely mistake is setting out to prove that the bus is full, which nobody disputes. The importance of the match is a value judgment, and the message doesn't mention it."
+    },
+    "rep-3": {
+      "enunciado": "A fictional case. A neighbor says, “The square has 9 lampposts.” You count them and there are 7. What is the neighbor's sentence?",
+      "opciones": [
+        "An opinion, because the number is wrong",
+        "A sentence that can't be checked anymore",
+        "A claim that can be checked, and it's false"
+      ],
+      "explicacion": "You could compare it with something that doesn't depend on who's looking: that's how you found out it's false. Checkable doesn't mean true. The most common mistake is calling a wrong fact an “opinion.” Today you'll separate two other things that often get mixed up: the reasons being true and the reasons being enough."
+    }
+  }
+}

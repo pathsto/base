@@ -1,9 +1,9 @@
 {
-  "original": "7bc5d0da557a",
+  "original": "391937479eab",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
-      "por_que": "Compare confirmation and anchoring biases in §2.2. Use §5.5 to detect fallacies in an argument about the cause of the incident."
+      "por_que": "Compare confirmation and anchoring biases in §2.2."
     },
     "investigacion": {
       "titulo": "The Craft of Research (5th edition)",
@@ -19,7 +19,15 @@
     },
     "metodos-logica": {
       "titulo": "Fundamental Methods of Logic (2017)",
-      "por_que": "Use §1.3 to find premises the text doesn't state and to tell an argument from an explanation. In §1.5, follow with arrows what supports what."
+      "por_que": "Use §1.3 to find premises the text doesn't state and to tell an argument from an explanation. In §1.5, follow with arrows what supports what. In chapter 2, look for the fallacies named in class 3."
+    },
+    "causa-unica": {
+      "titulo": "Fallacy of the single cause",
+      "por_que": "Read the definition. It's a short article, it may change, and parts of it cite no source."
+    },
+    "falacias-sep": {
+      "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
+      "por_que": "In section 1, go through the most cited fallacies and notice which ones people debate are really fallacies. Link only."
     },
     "argumentacion-sep": {
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
