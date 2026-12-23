@@ -1,0 +1,59 @@
+{
+  "original": "bc6da18e961c",
+  "titulo": "Who observed the incident",
+  "saber_antes": [
+    "From class 1, telling what can be checked from an opinion, and what a text says from what you checked.",
+    "From class 2, finding the premise an argument uses without stating it."
+  ],
+  "entender": [
+    "Why the same document can be a primary source for one question and a secondary source for another.",
+    "What the word “primary” says and doesn't say: where a fact comes from, not whether it's true."
+  ],
+  "construir": {
+    "que": "A table that classifies a real report and a news story against six questions, with the reason for each result.",
+    "comprobar": "For each box, look in the text for who observed the fact. Try the question “Which parts of the report did the magazine choose to quote?”: if you marked the news story as secondary, you classified the document and not the question."
+  },
+  "objetivos": [
+    "Classify a document as a primary or secondary source for a written question, and justify it by who observed the fact.",
+    "Distinguish, within a text, who observed, who told and who repeated.",
+    "Point out when a document doesn't answer the question and when there isn't enough information to classify it.",
+    "Explain why a primary source can be wrong and a secondary one can be better supported."
+  ],
+  "bibliografia": {
+    "tipos-de-fuentes": {
+      "para_que": "In English. One of the two definitions compared in the practice. The point that a primary source may not be accurate also comes from here."
+    },
+    "fuentes-wikipedia": {
+      "para_que": "In English. The other definition in the practice. Look at what it says about breaking news."
+    },
+    "incidente": {
+      "para_que": "In English, link only. The report used in the practice. The instructions say which parts to read."
+    },
+    "noticia-infosecurity": {
+      "para_que": "In English, link only. The news story used in the practice. It's short and quotes the report several times."
+    },
+    "bgp-rfc": {
+      "para_que": "In English, link only. It's very technical. Look only at the Abstract to see what a primary source on BGP is like."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three texts about a branch · 8 min",
+      "texto": "Fictional case. In a square, a branch fell on a flower stall. You have three texts: a message the florist sent to her sister, a story in the neighborhood newspaper and a statement from the company that prunes the trees. You want to know two things: what state the stall was left in, and what the company says about the pruning. Without looking anything up, write which one you'd start with for each, why, and what could be wrong in that text. Keep it: you'll review it at the end."
+    },
+    "repaso": { "titulo": "Getting started · 8 min" },
+    "lectura": { "titulo": "The question comes first · 9 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-2": { "titulo": "Following a fact back to whoever saw it · 8 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 5 min" },
+    "lectura-3": { "titulo": "Primary doesn't mean true · 8 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 5 min" },
+    "practica": { "titulo": "A report, a news story and six questions · 115 min" },
+    "error": {
+      "titulo": "The storm at the club fair · 20 min",
+      "pista": "For each note, read the question first. Then ask who observed that fact and whether the note says anything more than that."
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "A label you changed · 20 min" }
+  }
+}

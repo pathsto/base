@@ -1,0 +1,51 @@
+{
+  "original": "0255318f5887",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. You find a cookbook for families, printed in 1950. For which of these questions is it a primary source?",
+      "opciones": [
+        "Which dishes that cookbook recommended",
+        "What most families had for dinner in 1950",
+        "How people cooked at home in 1850"
+      ],
+      "explicacion": "The recommendations are in the cookbook: they're what you're studying. The second one is tempting because the year matches. But recommending a dish doesn't show that people cooked it. For that you'd look for letters, shopping lists or surveys from the time. About 1850, the cookbook could only tell what it took from others."
+    },
+    "final-2": {
+      "enunciado": "A fictional referee's report: “In minute 30 I sent off number 4. Number 7 told me he had been injured in the dressing room, before coming on.” Question: where was number 7 injured? What is the report?",
+      "opciones": [
+        "Primary: the referee was there for the whole match",
+        "Secondary: the referee repeats what he was told",
+        "Not enough to tell: it doesn't say where the fact comes from"
+      ],
+      "explicacion": "The referee saw the sending-off and didn't see the injury. About the dressing room he repeats the player, and says so. The most likely mistake is to put a single label on the whole report. “Not enough to tell” doesn't fit, because we do know who told it. We still don't know whether it's true, and that's another question."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A bus company publishes: “96% of our trips arrived on time, according to the GPS on each bus.” A passengers' association asks for that same data and publishes: “The company counts trips up to 20 minutes late as ‘on time.’ With a limit of 5 minutes, it's 61%.” Question: how many trips arrived on time? Classify the two texts, say what each one adds and which information you'd ask for that doesn't depend on the company.",
+      "respuesta_modelo": "The company is primary: it measured with its buses. The association is secondary: it analyzes data it took from the company. The company adds the measurement; the association shows what it calls “on time” and does the count with another limit. Both figures can be true, because they use different limits. I'd ask for arrival times written down by other people at some stops.",
+      "explicacion": "The most likely mistake is to keep the 96% because it comes from the primary source, or the 61% because the company has an interest. Look at how each one was reached. It's also easy to think there are two measurements: there's only one, the GPS. If a GPS fails, both figures fail."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. You get a video with no author or date, with this text: “This is the old bridge today.” It shows a bridge covered with water. Question: what's the bridge like today? What do you note about the video?",
+      "opciones": [
+        "Primary: a camera recorded the bridge covered with water",
+        "Secondary: the video was forwarded by other people",
+        "Not enough to tell: who filmed it and on what day is missing"
+      ],
+      "explicacion": "A camera recorded something, and we don't know whether it was today or whether it's that bridge. It may be from another flood. The first option is the most tempting, because it feels as if you were seeing it yourself. With the author and the date it could be primary. The fact that it was forwarded to you doesn't change what the camera filmed, so it doesn't make it secondary either."
+    },
+    "final-5": {
+      "enunciado": "A fictional comment: “That book about the flood was written by someone who wasn't there. Therefore, it's no use for knowing what happened.” Write the premise and the conclusion, and the unstated premise. Then tell a case in which the unstated premise is false.",
+      "respuesta_modelo": "P1. The book was written by someone who wasn't there. P2 [unstated]. Someone who wasn't there can't write anything useful for knowing what happened. C. The book is no use for knowing what happened. Case: the author compared thirty accounts with the records of the river's height and corrected times that several people remembered wrongly.",
+      "explicacion": "P1 shows that the book is secondary for that question, and nothing more. Your case has to leave P1 standing: if you answered “maybe they were there,” you changed the stated premise. It doesn't show that the book is good either. It shows that you have to look at how the author worked."
+    },
+    "final-6": {
+      "enunciado": "A fictional statement signed by the manager of a hotel: “Our response to the blackout was excellent.” For which of these questions is it a primary source?",
+      "opciones": [
+        "How many minutes did the hotel take to respond?",
+        "How did the manager rate the hotel's response?",
+        "How did the guests rate that response?"
+      ],
+      "explicacion": "“Excellent” is a judgement, and the statement shows that the manager made it. It gives no minutes, so it doesn't answer the first one. The third is for the guests to answer. The most likely mistake is to think that a text with an opinion is no use as a source. It's useful for knowing what the person who signs it thought."
+    }
+  }
+}

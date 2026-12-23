@@ -1,0 +1,88 @@
+{
+  "id": "pensamiento-critico/04",
+  "titulo": "Quién observó el incidente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1, distinguir lo que se puede comprobar de una opinión, y lo que dice un texto de lo que comprobaste.",
+    "De la clase 2, encontrar la premisa que un argumento usa sin decirla."
+  ],
+  "entender": [
+    "Por qué el mismo documento puede ser una fuente primaria para una pregunta y secundaria para otra.",
+    "Qué dice y qué no dice la palabra «primaria»: de dónde viene un dato, y no si es cierto."
+  ],
+  "construir": {
+    "que": "Una tabla que clasifica un informe real y una noticia según seis preguntas, con la razón de cada resultado.",
+    "comprobar": "Para cada casillero, buscá en el texto quién observó el dato. Probá con la pregunta «¿Qué partes del informe eligió citar la revista?»: si la noticia te quedó como secundaria, clasificaste el documento y no la pregunta."
+  },
+  "objetivos": [
+    "Clasificar un documento como fuente primaria o secundaria para una pregunta escrita, y justificarlo con quién observó el dato.",
+    "Distinguir en un texto a quién observó, a quién contó y a quién repitió.",
+    "Señalar cuándo un documento no responde la pregunta y cuándo los datos no alcanzan para clasificarlo.",
+    "Explicar por qué una fuente primaria puede estar equivocada y una secundaria puede tener mejor respaldo."
+  ],
+  "requiere": ["pensamiento-critico/02"],
+  "minutos": 236,
+  "bibliografia": [
+    {
+      "ref": "tipos-de-fuentes",
+      "grupo": "base",
+      "para_que": "En inglés. Una de las dos definiciones que se comparan en la práctica. De acá sale también que una fuente primaria puede no ser exacta."
+    },
+    {
+      "ref": "fuentes-wikipedia",
+      "grupo": "base",
+      "para_que": "En inglés. La otra definición de la práctica. Mirá qué dice de las noticias del momento."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El informe de la práctica. La consigna dice qué partes leer."
+    },
+    {
+      "ref": "noticia-infosecurity",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La noticia de la práctica. Es corta y cita el informe varias veces."
+    },
+    {
+      "ref": "bgp-rfc",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Es muy técnico. Mirá solo el resumen (Abstract) para ver cómo es una fuente primaria sobre BGP."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres papeles sobre una rama · 8 min",
+      "texto": "Caso ficticio. En una plaza se cayó una rama sobre un puesto de flores. Tenés tres textos: un mensaje que la florista le mandó a su hermana, una nota del diario del barrio y un comunicado de la empresa que poda los árboles. Querés saber dos cosas: cómo quedó el puesto y qué dice la empresa sobre la poda. Sin buscar nada, escribí con cuál empezarías para cada una, por qué, y qué podría fallar en ese texto. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    { "id": "repaso", "tipo": "autoevaluacion", "titulo": "Para entrar en tema · 8 min", "archivo": "repaso.json", "sin_ia": true },
+    { "id": "lectura", "tipo": "lectura", "titulo": "Primero la pregunta · 9 min", "archivo": "lectura-1.md" },
+    { "id": "chequeo-1", "tipo": "autoevaluacion", "titulo": "Sin volver al texto · 5 min", "archivo": "chequeo-1.json", "sin_ia": true },
+    { "id": "lectura-2", "tipo": "lectura", "titulo": "Seguir el dato hasta quien lo vio · 8 min", "archivo": "lectura-2.md" },
+    { "id": "chequeo-2", "tipo": "autoevaluacion", "titulo": "Sin volver al texto · 5 min", "archivo": "chequeo-2.json", "sin_ia": true },
+    { "id": "lectura-3", "tipo": "lectura", "titulo": "Primaria no quiere decir cierta · 8 min", "archivo": "lectura-3.md" },
+    { "id": "chequeo-3", "tipo": "autoevaluacion", "titulo": "Sin volver al texto · 5 min", "archivo": "chequeo-3.json", "sin_ia": true },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Un informe, una noticia y seis preguntas · 115 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "La tormenta de la kermés · 20 min",
+      "archivo": "error.md",
+      "pista": "Para cada nota, leé primero la pregunta. Después preguntá quién observó ese dato y si la nota dice algo más que eso.",
+      "solucion": "error-solucion.md"
+    },
+    { "id": "final", "tipo": "autoevaluacion", "titulo": "Casos nuevos sin ayuda · 25 min", "archivo": "autoevaluacion.json", "sin_ia": true },
+    { "id": "entrega", "tipo": "entrega", "titulo": "Una etiqueta que cambiaste · 20 min", "plantilla": "entrega.md", "va_a": "progreso" }
+  ]
+}

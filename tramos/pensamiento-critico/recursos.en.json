@@ -1,5 +1,5 @@
 {
-  "original": "391937479eab",
+  "original": "05b70d73e15b",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -36,6 +36,22 @@
     "fuentes": {
       "titulo": "Writing Guide with Handbook (2021)",
       "por_que": "Use §12.1 to decide when a report is a primary source and when it is secondary, depending on the question you want to answer."
+    },
+    "tipos-de-fuentes": {
+      "titulo": "Choosing and Using Sources, §2.5, Primary, Secondary and Tertiary Sources (LibreTexts, 2020)",
+      "por_que": "See how it defines primary and secondary source and why a movie review can be either one depending on the research."
+    },
+    "fuentes-wikipedia": {
+      "titulo": "Wikipedia:No original research (version of December 14, 2026)",
+      "por_que": "In “Primary, secondary and tertiary sources,” compare another way of defining them. These are rules for people who write on Wikipedia."
+    },
+    "noticia-infosecurity": {
+      "titulo": "Cloudflare Outage Knocks Hundreds of Websites Offline (June 21, 2022)",
+      "por_que": "Read a short news story from the same day and separate what it takes from the company from what it states without saying how it knew."
+    },
+    "bgp-rfc": {
+      "titulo": "A Border Gateway Protocol 4 (BGP-4) (RFC 4271, 2006)",
+      "por_que": "Look at the abstract to see how the document that specifies BGP introduces itself. The rest is very technical."
     },
     "incidente": {
       "titulo": "Cloudflare outage on June 21, 2022 (original report)",

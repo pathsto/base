@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tus respuestas sobre el teatro. La encargada, que atendió la puerta y cortó la función, publicó que lo hizo porque se rompió una luz y que nadie se quejó. La revista no estuvo: copió tres quejas del libro del teatro. ¿Qué es cada texto para «¿por qué cortó la función?» y para «¿hubo quejas esa noche?»? ¿A cuál le creés más en la segunda, y qué documento está más cerca?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Por qué cortó: el texto de la encargada es primario, porque la decisión fue suya; la revista no responde. Si hubo quejas: el texto de la encargada es primario, porque estuvo en la puerta; la revista es secundaria, porque toma las quejas del libro. Le creo más a la revista: copia las quejas con nombre y hora. Más cerca está el libro.",
+      "explicacion": "Acá la secundaria tiene mejor respaldo que la primaria. Si pusiste a la encargada como secundaria porque se equivocó, mezclaste de dónde viene el dato con si es cierto. Tampoco sabemos si mintió: quizá las quejas se escribieron cuando ella ya se había ido. Las horas del libro ayudarían a verlo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una fábrica publica un texto sobre un derrame en su planta. Fue la única que pudo entrar. Pregunta: ¿qué hizo la fábrica después del derrame? ¿Qué anotás sobre ese texto?",
+      "tipo": "opcion",
+      "opciones": [
+        "Primario, y cierto en lo que solo ella pudo ver",
+        "Primario, y con motivos para elegir qué cuenta",
+        "Secundario, porque la fábrica es parte interesada"
+      ],
+      "correcta": 1,
+      "explicacion": "La fábrica cuenta lo que hizo, así que es primaria. También decide qué deja afuera, y conviene pedirle registros. La primera opción es la que más tienta: como nadie más entró, parece que hay que creerle. Que no se pueda comparar es una razón para anotar «lo dice la fábrica», no para darlo por cierto. Tener un interés no la vuelve secundaria."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. ¿Cuánta gente fue a un festival? Un organizador que estuvo escribe: «Éramos cinco mil, a ojo». Un año después, una investigadora que no estuvo cuenta personas en fotos aéreas de esa tarde, explica cómo lo hizo y llega a unas 1800. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Uso la cifra del organizador, que estuvo ahí",
+        "Descarto las dos cifras, porque no coinciden",
+        "Miro cómo llegó cada uno a su cifra"
+      ],
+      "correcta": 2,
+      "explicacion": "Estar en un festival no permite contar a cinco mil personas de un vistazo. La investigadora trabajó con fotos de otros y mostró el método, así que se puede revisar: por ejemplo, a qué hora se tomaron y qué partes no se ven. El error más probable es darle la razón al organizador porque es la fuente primaria. Que las cifras no coincidan es un motivo para comparar, no para quedarse sin nada."
+    }
+  ]
+}

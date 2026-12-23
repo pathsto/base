@@ -1,0 +1,28 @@
+{
+  "original": "8e64138ca5f8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your answers about the theater. The manager, who was at the door and stopped the performance, published that she did it because a light broke and that nobody complained. The magazine wasn't there: it copied three complaints from the theater's book. What is each text for “why did she stop the performance?” and for “were there complaints that night?” Which one do you believe more on the second, and which document is closer?",
+      "respuesta_modelo": "Why she stopped it: the manager's text is primary, because the decision was hers; the magazine doesn't answer. Whether there were complaints: the manager's text is primary, because she was at the door; the magazine is secondary, because it takes the complaints from the book. I believe the magazine more: it copies the complaints with a name and a time. The book is closer.",
+      "explicacion": "Here the secondary source is better supported than the primary one. If you marked the manager as secondary because she got it wrong, you mixed where the fact comes from with whether it's true. We don't know that she lied either: maybe the complaints were written after she'd left. The times in the book would help to see it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A factory publishes a text about a spill at its plant. It was the only one that could go in. Question: what did the factory do after the spill? What do you note about that text?",
+      "opciones": [
+        "Primary, and true about what only it could see",
+        "Primary, and with reasons to choose what it tells",
+        "Secondary, because the factory has an interest"
+      ],
+      "explicacion": "The factory tells what it did, so it's primary. It also decides what to leave out, and it's worth asking it for records. The first option is the most tempting: since nobody else went in, it seems you have to believe it. Not being able to compare is a reason to write “the factory says so,” not to take it as true. Having an interest doesn't make it secondary."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. How many people went to a festival? An organizer who was there writes: “There were five thousand of us, at a glance.” A year later, a researcher who wasn't there counts people in aerial photos from that afternoon, explains how she did it and gets about 1,800. What do you do?",
+      "opciones": [
+        "I use the figure from the organizer, who was there",
+        "I discard both figures, because they don't match",
+        "I look at how each one arrived at their figure"
+      ],
+      "explicacion": "Being at a festival doesn't let you count five thousand people at a glance. The researcher worked with other people's photos and showed her method, so it can be reviewed: for example, what time they were taken and which parts can't be seen. The most likely mistake is to side with the organizer because that's the primary source. Figures that don't match are a reason to compare, not to end up with nothing."
+    }
+  }
+}
