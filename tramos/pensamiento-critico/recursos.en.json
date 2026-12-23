@@ -1,5 +1,5 @@
 {
-  "original": "7bc5d0da557a",
+  "original": "dff0642bc3fa",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -28,6 +28,10 @@
     "fuentes": {
       "titulo": "Writing Guide with Handbook (2021)",
       "por_que": "Use §12.1 to decide when a report is a primary source and when it is secondary, depending on the question you want to answer."
+    },
+    "fuentes-osu": {
+      "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, version 4.0)",
+      "por_que": "Read «The Details Are Tricky»: why a source is primary depending on the question, why it can be mistaken and what to use when the data can't be seen."
     },
     "incidente": {
       "titulo": "Cloudflare outage on June 21, 2022 (original report)",
@@ -68,6 +72,14 @@
     "medicion-kentik": {
       "titulo": "Cloudflare suffers 30 minute outage (2022)",
       "por_que": "Read how long the outage lasted according to a company that measured traffic from outside, and compare what it takes as the start and the end."
+    },
+    "noticia-computerweekly": {
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (June 21, 2022)",
+      "por_que": "Look at where it gets the starting time from and what's missing to compare it with the report's."
+    },
+    "noticia-itnews": {
+      "titulo": "Cloudflare black-holed its own traffic for an hour (June 22, 2022)",
+      "por_que": "Look for any fact in it that doesn't come from the company's report."
     },
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",

@@ -1,0 +1,162 @@
+{
+  "id": "pensamiento-critico/14",
+  "titulo": "Del dato a la conclusión",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 13, tus tres afirmaciones, con qué sostendría y qué descartaría a cada una. Si no las guardaste, la práctica te da tres para empezar.",
+    "De la clase 11, copiar el pasaje que corresponde a una frase.",
+    "De la clase 7, pasar dos horas al mismo huso antes de compararlas.",
+    "No hace falta leer inglés con soltura. La práctica trae las palabras que necesitás y un resumen de cada página."
+  ],
+  "entender": [
+    "Por qué el veredicto tiene que salir del pasaje y no de la impresión que te deja la fuente.",
+    "Por qué «no se pudo decidir» y «según la empresa» son resultados completos."
+  ],
+  "construir": {
+    "que": "Tres fichas para tu dossier, una por afirmación, con la fuente más cercana al hecho, el pasaje, el veredicto y hasta dónde llega.",
+    "comprobar": "Tapá el veredicto y dale a otra persona la afirmación y el pasaje: tiene que poder llegar al mismo. Probá con el 50 % del informe y el 52 % de Kentik: si pusiste «se sostiene», revisá qué cuenta cada uno."
+  },
+  "objetivos": [
+    "Decidir si una afirmación se sostiene, se descarta o no se pudo decidir, a partir de un pasaje.",
+    "Identificar la fuente más cercana al hecho para la pregunta que se hace.",
+    "Seguir un dato hasta su origen y contar como una sola fuente a los textos que repiten el mismo comunicado.",
+    "Distinguir una fuente que muestra el mismo hecho de una que mide otra cosa.",
+    "Escribir por qué no se pudo decidir, según quién se afirma y quién tendría la prueba."
+  ],
+  "requiere": [
+    "pensamiento-critico/13"
+  ],
+  "minutos": 256,
+  "bibliografia": [
+    {
+      "ref": "fuentes-osu",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale la diferencia entre fuente primaria y secundaria. Lo que más vas a usar está en «The Details Are Tricky»."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Tus tres afirmaciones salen de acá. Muestra qué dice la empresa."
+    },
+    {
+      "ref": "estado-cloudflare",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Son avisos de la misma empresa, escritos mientras pasaba."
+    },
+    {
+      "ref": "medicion-kentik",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La medición de otra empresa: cuándo cayó el tráfico hacia Cloudflare y cuánto."
+    },
+    {
+      "ref": "noticia-corte",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Para ver de dónde saca una noticia la hora de los avisos de usuarios."
+    },
+    {
+      "ref": "noticia-computerweekly",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Da otra hora de comienzo y no dice el huso. Sirve para practicar qué hacer con un dato en contra."
+    },
+    {
+      "ref": "noticia-itnews",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Un ejemplo de noticia que cuenta el informe y no suma otra fuente."
+    },
+    {
+      "ref": "fever",
+      "grupo": "profundizar",
+      "para_que": "En inglés. La sección 3.2 cuenta cómo un grupo de personas puso veredictos parecidos a miles de afirmaciones."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Los 500 helados del domingo · 8 min",
+      "texto": "Caso ficticio. Una heladería puso un cartel: «El domingo vendimos 500 helados». Te muestran tres cosas: una nota del diario del barrio que dice «500 helados, según la heladería»; la foto de una fila larguísima, sacada ese domingo; y la caja, que guarda cada venta y ese día registró 430. ¿Qué decís del cartel? Escribí en qué te apoyás, qué hacés con cada una de las tres cosas y qué más pedirías. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "El veredicto sale del pasaje · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Seguir el dato hasta su origen · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "«No se pudo decidir» también es un resultado · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Buscá las pruebas y escribí los veredictos · 130 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Los veredictos de la maratón de lectura · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota que pone un veredicto, preguntate qué registra exactamente la fuente que usa.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tres fichas para tu dossier · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

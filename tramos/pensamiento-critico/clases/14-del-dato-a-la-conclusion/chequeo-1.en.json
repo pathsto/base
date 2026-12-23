@@ -1,0 +1,28 @@
+{
+  "original": "a517f1862e26",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A club says: “On Monday, the skating rink was closed to the public all day.” You get the complete entrance record. It says that on that Monday the public came in from 18:00 to 18:20. What happens to the sentence?",
+      "opciones": [
+        "Supported: it was closed for almost all of Monday",
+        "Ruled out: the public was inside on that same Monday",
+        "It can't be decided: twenty minutes is very little"
+      ],
+      "explicacion": "The sentence says “all day,” and with the public inside at 18:10 it can't be true. The most likely mistake is forgiving the difference because it's small. “Almost all of Monday” would be another sentence, and that one would have support. That it was twenty minutes matters: it's noted next to the verdict."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. “In August, the mill ground more than 50 bags of wheat.” The mill's notebook, where they write down each bag when it's finished, says: “August: 63 bags, 41 of wheat and 22 of corn.” Write the verdict, why and how far it goes.",
+      "respuesta_modelo": "Ruled out. The notebook says there were 41 of wheat, and the sentence says more than 50. It doesn't say why there were fewer or what happened in other months. The notebook belongs to the mill itself.",
+      "explicacion": "If you put that it's supported, you probably looked at the 63. That's the total, and the sentence is about wheat. Read the whole passage before comparing the number. If you added that whoever wrote the sentence may have counted all the bags, that's fine as an idea: the notebook doesn't show it."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. You want to know what a critic thought of a play on opening night. Which is the primary source for that question?",
+      "opciones": [
+        "The play's original script, signed by its author",
+        "A book about fifty years of theater criticism",
+        "The review that critic published the next day"
+      ],
+      "explicacion": "You're asking about the critic's opinion, and in the review the critic gives it directly. The most likely mistake is choosing the script, because it's the most original. It would be the one for finding out what a character said. The book tells the opinion based on the review. That same review would be secondary if you wanted to know how the play ends."
+    }
+  }
+}

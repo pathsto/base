@@ -1,0 +1,28 @@
+{
+  "original": "88c301e805ea",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to your answer about the aquarium: “On Tuesday more than 800 people visited us.” Why doesn't the radio station add anything? Why don't the 610 bus passengers decide? What verdict does the turnstile give, with 874, and what do you note?",
+      "respuesta_modelo": "The radio station repeats what the aquarium said: it's the same source. The 610 got off at the stop; we don't know how many went in, and other people may have come some other way. With the turnstile it's supported, because 874 is more than 800. I note that the turnstile belongs to the aquarium.",
+      "explicacion": "The most likely mistake is using the 610 to rule out the sentence, because it's a number from outside and it's lower. It counts those who got off a bus. Someone may have gone by car or on foot. If you doubted the turnstile because it belongs to the aquarium, it's fine to note it. It's a record made at the time, and nothing you have contradicts it."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A site says that there are 78 decibels of noise on a corner, and links to a news story. The story says the university measured it, and links to the report. What do you put on the card?",
+      "opciones": [
+        "The report, after finding the 78 there and how they measured it",
+        "The three texts, because three supports weigh more than just one",
+        "The story, because it explains the fact better than a technical report"
+      ],
+      "explicacion": "The report is from whoever measured. It may say 78 at six in the evening, or on another corner, and that gets lost when it's copied. The most likely mistake is adding up the three: they come from a single measurement. The story helped you get there, and it doesn't need to be put as evidence."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A town publishes: “On Tuesday 30 centimeters of snow fell in the square.” A skier published their own measurement for that Tuesday: 30 centimeters at the top of the mountain. What do you do with that fact?",
+      "opciones": [
+        "Supported: two separate measurements give the same number",
+        "Ruled out: less always falls in the square than at the top",
+        "It doesn't decide: the top and the square are two different places"
+      ],
+      "explicacion": "The measurement is independent and from the same day. It isn't from the same place: 10, 30 or 40 may have fallen in the square. The most likely mistake is settling for the numbers matching. The second uses something that usually happens instead of a fact from that Tuesday. It would take someone who had measured in the square."
+    }
+  }
+}

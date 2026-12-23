@@ -1,0 +1,51 @@
+{
+  "original": "fd34cb17239e",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. “In April, the fountain in the square worked every day.” The control panel notes each day whether it ran. You get the sheets from April 1 to 20: it ran on all those days. The other sheets got wet and can't be read. Which verdict do you put?",
+      "opciones": [
+        "Supported: twenty days in a row without a single failure",
+        "Ruled out: if sheets are missing, the sentence isn't reliable",
+        "Couldn't be decided: from the 21st to the 30th there's nothing to read"
+      ],
+      "explicacion": "The sentence is about every day and the passage goes up to the 20th. The most likely mistake is the first one: twenty good days make you believe that the rest were good too. You can write a smaller sentence, “from the 1st to the 20th it worked every day,” and that one is supported. Some wet sheets say nothing against it."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. “The biggest kite at the festival measured 9 meters.” The festival's page says so, and a newspaper (“9 meters, according to the organizers”), and a land surveyor who measured it with their own tape that afternoon: 9.02 meters. How many different sources do you have?",
+      "opciones": [
+        "Three: the page, the newspaper and the surveyor",
+        "Two: the organizers and the surveyor",
+        "One: all three give the same measurement"
+      ],
+      "explicacion": "The newspaper took the number from the organizers. The surveyor measured it separately, and with that the sentence is supported. The most likely mistake is counting texts. The third confuses matching with copying: two measurements made separately that match are exactly what you'd like to find."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A town council says: “On Monday, the mobile library stopped at four schools.” The vehicle's GPS saves each stop with its address, and it works well. Monday's: School 3, School 11, gas station, School 8. The planned route, published on Friday, names four schools. Write the verdict card.",
+      "respuesta_modelo": "Source: the vehicle's GPS, Monday; it belongs to the council. Passage: School 3, School 11, gas station, School 8. Verdict: ruled out. Why: there are four stops and three schools. How far it goes: it doesn't say why one was missed.",
+      "explicacion": "There are two traps. The GPS has four stops, and if you count without reading it looks like a match. And the planned route says four schools, but it was written before: it tells the plan. If you put “couldn't be decided” because the GPS belongs to the council, think about which record would be closer to the event."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A club says: “In May, half of the members used the court.” A neighbor noted from their window that the court lights came on on half of the nights in May. What do you do with that note?",
+      "opciones": [
+        "It doesn't decide: the neighbor counted nights, not members",
+        "Supported: a neighbor, separately, also came up with half",
+        "Ruled out: on the other half of the nights the court was empty"
+      ],
+      "explicacion": "The same ten people may have played on all those nights, or every member may have come by. The neighbor is independent, and that isn't enough if they count something else. The most likely mistake is settling for the word “half,” which appears on both sides. You'd need the list of who went in."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A piano factory says: “Every piano we sold this year was tuned by two people before leaving.” You asked and they answered: “The tuning sheets are internal.” A magazine tells the same and quotes the factory. A customer says theirs arrived sounding perfect. Write the verdict, the reason and what you do with the magazine and with the customer.",
+      "respuesta_modelo": "Couldn't be decided. According to the factory, two people tuned each piano. The sheets would show it, the factory has them and they aren't public. The magazine repeats the factory: it doesn't add anything. The customer talks about how one sounded, and it may have sounded good with just one person.",
+      "explicacion": "It's complete if it has who says so, what's missing, why and who has it. If you put that it's supported, look for which passage shows two people. If you put that it's ruled out, look for which passage shows a piano that went through only one. There's neither."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. “The theater's blackout started around 21:00.” The emergency generator starts by itself, the instant the power goes out, and saves the time. That night it saved 21:02, with the clock right. Which verdict do you put?",
+      "opciones": [
+        "Ruled out: at exactly 21:00 there was still power",
+        "Supported: “around” leaves room for two minutes",
+        "Couldn't be decided: the generator doesn't measure blackouts"
+      ],
+      "explicacion": "You have to read how much detail the sentence gives. It didn't promise an exact time. The most likely mistake is the first one, which demands a minute that it never gave. The third asks something good, what the device records, and here it has an answer: it starts just when the power goes out, so its time is useful."
+    }
+  }
+}

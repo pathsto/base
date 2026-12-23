@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. «El jueves no llegó ningún paquete a la portería.» En el cuaderno de paquetes, donde se anota cuando alguien se acuerda, no hay nada del jueves. ¿Qué muestra eso sobre la frase? Escribí un resultado que sí la descartaría.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No decide. El cuaderno podría estar igual de vacío si hubiera llegado un paquete que nadie anotó. La descartaría el comprobante de un correo con una entrega en esa portería, ese jueves.",
+      "explicacion": "El error más probable es leer el renglón vacío como un cero. Pesaría si cada paquete se anotara siempre. Tu resultado puede ser otro: una foto, un mensaje de quien lo recibió. Tiene que ser de ese jueves y de esa portería."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. «Nuestro abono hace crecer cualquier planta, salvo que la tierra no esté lista para recibirlo.» ¿Qué hacés con esa frase si la querés poner a prueba?",
+      "tipo": "opcion",
+      "opciones": [
+        "La uso así: la descarta la primera planta que no crezca",
+        "La reescribo con un grupo de plantas, una medida y un plazo",
+        "La dejo de lado como falsa, porque trae una excusa puesta"
+      ],
+      "correcta": 1,
+      "explicacion": "Por ejemplo: «De 20 plantas con abono, 15 crecieron más de 5 centímetros en un mes» (medida mía). El error más probable es la primera. A la planta que no crezca le van a contestar que la tierra no estaba lista. Que tenga una excusa tampoco la vuelve falsa: así como está, no se puede saber."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un diario dice que el desfile terminó a las 18. El parte de tránsito dice que a las 18 volvieron a abrir las calles. Los dos relojes están en hora. ¿Qué podés decir del final del desfile?",
+      "tipo": "opcion",
+      "opciones": [
+        "El parte no lo muestra: abrir las calles es otro hecho",
+        "El parte lo confirma: las dos fuentes dan las 18 en punto",
+        "El diario se equivoca: las calles se abren mucho después"
+      ],
+      "correcta": 0,
+      "explicacion": "La hora es la misma y los hechos son dos. El desfile pudo terminar a las 17:30 y las calles, abrirse a las 18. El error más probable es ver dos números iguales y dar el dato por confirmado. La tercera cambia lo que dice el parte por lo que suele pasar."
+    }
+  ]
+}

@@ -78,6 +78,17 @@
       "revisado": null
     },
     {
+      "id": "fuentes-osu",
+      "titulo": "Choosing & Using Sources: A Guide to Academic Research, «Primary, Secondary & Tertiary Sources» (2015, versión 4.0)",
+      "autor": "Teaching & Learning, Ohio State University Libraries",
+      "url": "https://ohiostate.pressbooks.pub/choosingsources/chapter/primary-secondary-tertiary-sources/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé «The Details Are Tricky»: por qué una fuente es primaria según la pregunta, por qué puede equivocarse y qué usar cuando los datos no se pueden ver.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "incidente",
       "titulo": "Cloudflare outage on June 21, 2022 (informe original)",
       "autor": "Tom Strickx y Jeremy Hartman, Cloudflare",
@@ -184,6 +195,28 @@
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "por_que": "Leé cuánto duró el corte según una empresa que midió el tráfico desde afuera, y compará qué toma como comienzo y como final.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "noticia-computerweekly",
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (21 de junio de 2022)",
+      "autor": "Caroline Donnelly, Computer Weekly",
+      "url": "https://www.computerweekly.com/news/252521789/Cloudflare-outage-temporarily-takes-down-hundreds-of-websites",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Fijate de dónde saca la hora de comienzo y qué falta para compararla con la del informe.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "noticia-itnews",
+      "titulo": "Cloudflare black-holed its own traffic for an hour (22 de junio de 2022)",
+      "autor": "Richard Chirgwin, iTnews",
+      "url": "https://www.itnews.com.au/news/cloudflare-black-holed-its-own-traffic-for-an-hour-581660",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Buscá si trae algún dato que no venga del informe de la empresa.",
       "tipo": "articulo",
       "revisado": null
     },
