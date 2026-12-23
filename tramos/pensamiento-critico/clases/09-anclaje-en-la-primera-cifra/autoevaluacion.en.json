@@ -1,0 +1,51 @@
+{
+  "original": "60fd974be8ff",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. At 9:00 they estimate that the storm brought down 30 trees in a park. At 14:00 the count, section by section, is finished: 34. The report says 34. What happened?",
+      "opciones": [
+        "There's a sign of anchoring: 34 stayed very close to the initial 30",
+        "The 34 can't be used until there's another, independent count",
+        "The first figure was good, and the report's comes from the count"
+      ],
+      "explicacion": "Cover the 30: the count gives 34 all the same. Staying close to the first figure isn't a mistake if a fact leaves you there. The first option looks only at the distance. The second asks for more than is needed to write the figure: another count can improve the fact, and in the meantime the report says how it was counted."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. At a station the turnstile failed and people went through without paying for two hours. The first figure was “about 100 people.” Then they looked at the camera for the first quarter of an hour and counted 45. The report says: “We adjusted the figure to 130.” Correct it and write what yours depends on.",
+      "explicacion": "The calculation from the 45 and its condition can't be missing. The 130 comes from the 100. It isn't impossible, because few people may have come through later, but no fact leads to that number. It's also fine to write “at least 45” and ask for the rest of the recording, if you explain that it's a minimum. If you averaged 100 and 360, you mixed a calculation with a figure of no known origin.",
+      "respuesta_modelo": "“About 360 people went through without paying. In the first quarter of an hour the camera shows 45, and the failure lasted two hours, which is eight quarters. It depends on the rest having been similar; the full recording still has to be checked.”"
+    },
+    "final-3": {
+      "enunciado": "Fictional case. On Monday, a shelter's page said “we have 60 dogs.” On Friday it says “we have 45.” A neighbor comments: “They counted wrong on Monday.” What do you answer?",
+      "opciones": [
+        "That it's not known: there may have been adoptions between Monday and Friday",
+        "That yes: if there are 45 on Friday, Monday's 60 was a mistake",
+        "That they counted wrong on Friday, because they got stuck on the 60"
+      ],
+      "explicacion": "The two figures are about different days and both can be true. There's no estimate being corrected here: what's being counted may have changed. The most likely mistake is treating every difference as a correction. The third one sees anchoring without any fact. To find out, I'd ask how many dogs left that week."
+    },
+    "final-4": {
+      "enunciado": "Fictional experiment, with groups drawn by lot. One is asked whether a mast is taller or shorter than 5 meters. The other, whether it's taller or shorter than 50. The medians are 14 and 15 meters. What does that result say?",
+      "opciones": [
+        "That the people in both groups are immune to anchoring",
+        "That in this test there's almost no visible effect of the first figure",
+        "That the mast is between 14 and 15 meters tall, because they match"
+      ],
+      "explicacion": "Anchoring is looked for in the difference between the groups, and here it's one meter. The first one goes from one test to a property of the people: with another question it might be seen. The third confuses matching with being right: both groups can be wrong in a similar way, and nobody measured the mast."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Your group is meeting tomorrow to estimate how much food to take on a trip. The first person who speaks usually throws out a number and the others say something similar. Suggest how to start the meeting and write what your suggestion doesn't guarantee.",
+      "explicacion": "Writing before hearing a number can't be missing, and neither can a real limit. Other suggestions work: sending the figures separately to one person or starting from what was eaten last time. If you suggested “telling people to be careful with anchoring,” it can help, but it lets the first number be said anyway. If you suggested averaging, where each figure comes from still has to be looked at.",
+      "respuesta_modelo": "Before talking, each person writes their figure and the fact it comes from. Then they're all shown together and the facts behind the ones furthest apart are discussed. It doesn't guarantee that the final figure is correct: everyone may start from the same bad fact."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. You write to an AI assistant: “I was told that fixing this leak costs 90,000. Is that right?” It answers: “Yes, about 95,000 is reasonable.” It adds nothing else. What do you know about the price?",
+      "opciones": [
+        "That 90,000 is right: two different sources say so now",
+        "That it's false: the assistant repeats any number it's given",
+        "Nothing new yet: you gave it the figure and it showed no other fact"
+      ],
+      "explicacion": "The answer looks like your question and doesn't say where it comes from. It may be correct, but it doesn't give you a second source. The first option counts the same figure twice. The second goes too far: not showing a fact doesn't make the price false. You could ask again without giving the number and, above all, ask for a quote from someone who sees the leak."
+    }
+  }
+}

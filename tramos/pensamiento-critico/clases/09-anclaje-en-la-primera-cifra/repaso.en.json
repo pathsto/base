@@ -1,0 +1,24 @@
+{
+  "original": "43e6a3fc50f8",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A newspaper says an exhibition had 300 visits, according to the museum. The museum's page says 340 today. What do you note?",
+      "opciones": [
+        "The newspaper copied the number wrong, because the source says 340",
+        "It's not known if it copied wrong: what the page said that day is missing",
+        "The museum inflated the figure after the story came out"
+      ],
+      "explicacion": "The page may have said 300 when the story came out and changed later, because people kept going or because it was corrected. The newspaper may also have got it wrong. The most likely mistake is siding with the page because it's the source: it is the source, but today you're reading another version. The third one assumes an intention that no fact shows."
+    },
+    "rep-2": {
+      "enunciado": "Fictional report from a parking lot: “About 200 cars came in. We counted one hour's cars and multiplied by eight.” You've only read the report. How does it know the number? What would have to happen for the calculation to fail?",
+      "explicacion": "It's a well-explained estimate: you can review the calculation and see what it assumes. If you wrote “they counted it,” they counted a single hour. If you wrote that it's no use, you went too far. A figure with its calculation next to it can be corrected; a figure on its own can't.",
+      "respuesta_modelo": "It estimates it, and shows how: it counted one hour and extended it to eight. It fails if that hour isn't like the others, for example if they counted just as people were leaving work."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “Last year the party cost 80,000 pesos, so this year 85,000 is enough.” Write the premise that isn't said and a fact that would cast doubt on it.",
+      "explicacion": "The 80,000 is a fact. What isn't said is why this year should cost about the same. A shorter premise also works, such as “prices have gone up very little.” The most likely mistake is repeating the conclusion in other words: “that 85,000 is enough.”",
+      "respuesta_modelo": "That prices and the number of people will be almost the same as last year's. It would be put in doubt, for example, by a new quote for the food or a list with twice as many guests."
+    }
+  }
+}
