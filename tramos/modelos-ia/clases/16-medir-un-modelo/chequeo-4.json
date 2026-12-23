@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c4-1",
+      "enunciado": "Caso ficticio. Una ficha dice: «Nuestro modelo resume contratos con gran precisión». Más abajo trae una tabla con resultados en tres pruebas de matemática. ¿Qué anotás en «con qué prueba» para esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las tres pruebas de matemática, que están en la misma ficha",
+        "Que la afirmación es falsa, porque la tabla no la respalda",
+        "«No trae»: la tabla mide otra cosa"
+      ],
+      "correcta": 2,
+      "explicacion": "La tabla está en la ficha y habla de otra tarea, así que no respalda la frase sobre contratos. Eso no la vuelve falsa: puede haber una prueba en otro documento, o ninguna. «No trae» dice justo lo que viste. Usar los números de matemática es el error más probable, porque un cuadro cerca de una frase parece su prueba."
+    },
+    {
+      "id": "c4-2",
+      "enunciado": "Caso ficticio. Una ficha compara dos versiones de un modelo en una prueba de 40 preguntas: 82,5 y 85,0. ¿Cuántas preguntas de diferencia son? ¿Qué pedirías para saber si alcanza para preferir una?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Es una sola pregunta: 33 contra 34 de 40. Pediría las respuestas de las dos versiones, caso por caso, para sortearlos con repetición, y de ser posible una prueba con más preguntas.",
+      "explicacion": "Es una sola pregunta: 33 contra 34 de 40. Pediría las respuestas de las dos versiones, caso por caso, para sortearlos con repetición, y de ser posible una prueba con más preguntas. Cada pregunta vale 2,5 puntos: 100 dividido 40. Con los dos porcentajes no alcanza para sortear, porque no dicen en cuántas preguntas acertó una sola de las dos. El error más probable es leer 2,5 puntos como si fuera una distancia grande sin preguntar sobre cuántos casos se midió."
+    },
+    {
+      "id": "c4-3",
+      "enunciado": "Caso ficticio. En marzo anotaste de una ficha «88 en una prueba de lectura». En junio, una compañera abre el mismo enlace y lee «91». ¿Qué hacés con los dos números?",
+      "tipo": "opcion",
+      "opciones": [
+        "Me quedo con 91: es el más nuevo y reemplaza al otro",
+        "Anoto los dos con su fecha y busco qué versión del modelo y de la prueba dice cada uno",
+        "Anoto que el modelo mejoró 3 puntos entre marzo y junio"
+      ],
+      "correcta": 1,
+      "explicacion": "La página cambió, y todavía no sabés qué cambió: puede ser otro modelo, otra forma de medir o una corrección. «Mejoró 3 puntos» elige una de esas explicaciones sin prueba. Quedarse con 91 tampoco alcanza si vos usás la versión de marzo. Por eso se anota la fecha de lectura y, si se puede, el enlace a la versión."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "b4e4b72f630f",
+  "preguntas": {
+    "c4-1": {
+      "enunciado": "Fictional case. A card says: “Our model summarizes contracts with great accuracy”. Further down it has a table with results on three math tests. What do you write under “with what evidence” for that sentence?",
+      "opciones": [
+        "The three math tests, which are in the same card",
+        "That the claim is false, because the table does not support it",
+        "“Not given”: the table measures something else"
+      ],
+      "explicacion": "The table is in the card and is about another task, so it does not support the sentence about contracts. That does not make it false: there may be evidence in another document, or none. “Not given” says exactly what you saw. Using the math numbers is the most likely mistake, because a table near a sentence looks like its evidence."
+    },
+    "c4-2": {
+      "enunciado": "Fictional case. A card compares two versions of a model on a test of 40 questions: 82.5 and 85.0. How many questions apart are they? What would you ask for to know whether it is enough to prefer one?",
+      "respuesta_modelo": "It is a single question: 33 against 34 out of 40. I would ask for the answers of both versions, case by case, to draw them with repetition, and if possible a test with more questions.",
+      "explicacion": "It is a single question: 33 against 34 out of 40. I would ask for the answers of both versions, case by case, to draw them with repetition, and if possible a test with more questions. Each question is worth 2.5 points: 100 divided by 40. The two percentages are not enough to make the draws, because they do not say on how many questions only one of the two was right. The most likely mistake is reading 2.5 points as a big gap without asking how many cases were measured."
+    },
+    "c4-3": {
+      "enunciado": "Fictional case. In March you wrote down from a card “88 on a reading test”. In June, a colleague opens the same link and reads “91”. What do you do with the two numbers?",
+      "opciones": [
+        "I keep 91: it is the newest and replaces the other one",
+        "I write down both with their dates and look for which version of the model and of the test each one is about",
+        "I write down that the model improved by 3 points between March and June"
+      ],
+      "explicacion": "The page changed, and you do not yet know what changed: it may be another model, another way of measuring or a correction. “Improved by 3 points” picks one of those explanations without evidence. Keeping 91 is not enough either if you use the March version. That is why you write down the date you read it and, if possible, the link to the version."
+    }
+  }
+}

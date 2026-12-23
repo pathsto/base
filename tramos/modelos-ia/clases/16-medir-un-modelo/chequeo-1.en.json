@@ -1,0 +1,28 @@
+{
+  "original": "079a708238ea",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A club received 100 emails: 90 were not urgent and 10 were. A model read each one, said “urgent” or “not urgent” and got 88 out of 100 right. What would you sign with that data?",
+      "opciones": [
+        "It works: it is wrong on just 12 out of every 100 emails",
+        "It has not yet shown that it adds anything: always saying “not urgent” gets more right",
+        "It spots the non-urgent ones well: its 12 mistakes are urgent emails"
+      ],
+      "explicacion": "Always saying “not urgent”, without reading anything, gets 90 right. The model got 88. That does not prove it is useless: it might have found several urgent ones in exchange for getting others wrong, and to know that you have to count by group. But with this data it has not shown that it adds anything. “Wrong on just 12” sounds good because the comparison is missing. And the 12 mistakes cannot all be urgent: there are only 10 urgent ones."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A model says which neighborhood each order is from. In the training data, the most repeated neighborhood is North. In the 50 test orders there are 12 from North, 20 from South and 18 from other neighborhoods. What is the baseline’s fixed answer and how many does it get right? Why not use the one that gets 20?",
+      "respuesta_modelo": "The fixed answer is North and it gets 12 out of 50 right. South gets 20, but to know that you have to look at the correct answers of the test.",
+      "explicacion": "The fixed answer is North and it gets 12 out of 50 right. South gets 20, but to know that you have to look at the correct answers of the test. It has to be possible to build the baseline before the test, just like the model. If you choose it afterwards, you give it an advantage it would not have with new orders. That there are more from South in the test is useful for another reason: it may be a sign that the orders have changed since training."
+    },
+    "c1-3": {
+      "enunciado": "In GSM8K the marking compares only the final number with the correct answer. A model writes a solution with one step done wrong and, by chance, reaches the right number. What happens with that case?",
+      "opciones": [
+        "It counts as wrong: one step is wrong",
+        "It is taken out of the count: it cannot be marked",
+        "It counts as right: this marking does not look at the steps"
+      ],
+      "explicacion": "It counts as right. That is the price of quick marking, which can be applied in the same way to 1319 cases. That is why it is better to write “it got the final result right in…” and not “it solved… correctly”. If the steps matter to you, some of the solutions have to be read separately. What you should not do is take cases out because they are awkward: that changes the test."
+    }
+  }
+}

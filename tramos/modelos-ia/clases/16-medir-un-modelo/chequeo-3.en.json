@@ -1,0 +1,28 @@
+{
+  "original": "851cce777856",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to P and Q: on 200 questions about opening hours, P beats Q and stops winning in 9 out of 1000 draws. They want to use it to answer complaints. What can you claim and what still has to be measured?",
+      "respuesta_modelo": "With the rule of 25, P is preferable to Q for questions about opening hours like those. About complaints nothing is known: complaints with their correct answers have to be collected and both measured there.",
+      "explicacion": "With the rule of 25, P is preferable to Q for questions about opening hours like those. About complaints nothing is known: complaints with their correct answers have to be collected and both measured there. The 9 is about how much the advantage depends on which of those 200 questions came up. There was no complaint in the bag, so no draw took one into account. The most likely mistake is reading “9 out of 1000” as a general guarantee. A baseline is missing too: P can beat Q and still get few right."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. On 90 questions, one model gets 52 right and another, 46. The first one stops winning in 191 out of 1000 draws. The rule asks for 25 or fewer. What do you do to be able to decide?",
+      "opciones": [
+        "Make 100,000 draws with the same 90, so that the result is firmer",
+        "Collect more questions of the same kind and measure both again",
+        "Raise the rule to 200, because the advantage of 6 right answers is clear"
+      ],
+      "explicacion": "What is missing is questions, not draws. With 100,000 draws of these same 90, the first one stops winning in about 176 out of every 1000: the number gets finer and the doubt remains. Changing the rule after seeing the 191 is choosing the answer and adjusting the test to fit. With more questions the advantage may be confirmed or disappear; before collecting them there is no way to know."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. On 8 questions, one model gets 5 right and another, 2. The first one also got the second one’s 2 right. In 1000 draws, the second one wins none. Why?",
+      "opciones": [
+        "Because among the 8 there is none that only the second one got right",
+        "Because 1000 draws are enough to show that it is worse",
+        "Because 5 is more than double 2"
+      ],
+      "explicacion": "The draw only repeats what is in the bag. Without a case that only the second one gets right, the best that can happen to it is a tie. With 8 questions, that gap may be chance: another 8 could include one. That 5 is more than double 2 is not enough to explain it: with 2 different right answers, ones the first had got wrong, the second would win in some draws."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Volvé al caso de M y N. M acertó 30 de 40 y N, 28. En el entrenamiento de M estaban 10 de las 40: ahí M acertó las 10 y N, 6. El entrenamiento de N no se pudo revisar. ¿Cómo queda la cuenta sin las 10? ¿Qué escribirías sobre N?",
+      "tipo": "abierta",
+      "respuesta_modelo": "M acierta 20 de 30 y N, 22 de 30: ahora va adelante N. Sobre N escribiría que no se pudo comprobar si había visto alguna de las 40.",
+      "explicacion": "M acierta 20 de 30 y N, 22 de 30: ahora va adelante N. Sobre N escribiría que no se pudo comprobar si había visto alguna de las 40. Las 10 se sacan para los dos, así que N también pierde los 6 que había acertado ahí. Si dejaste a N en 28, le contaste aciertos de preguntas que M ya no rinde. Y decir que N no vio ninguna sería inventar un dato: nadie pudo mirar. Tampoco está dicho que con 22 a 20 alcance para preferirlo; eso viene en la lectura que sigue."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Alguien busca, letra por letra, las 200 preguntas de una prueba en el texto de entrenamiento, que está completo. No aparece ninguna. ¿Qué puede afirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "No hay copias exactas; falta buscar las que cambian signos, números o palabras",
+        "Las 200 preguntas son nuevas para el modelo",
+        "No sirve de nada: hay que descartar la prueba y escribir otra"
+      ],
+      "correcta": 0,
+      "explicacion": "La búsqueda descarta copias exactas en ese texto, y eso ya es útil. Una mayúscula, un punto o un número cambiado alcanzan para que una pregunta se escape. En GSM8K pasó algo parecido: ninguna igual y tres con una racha larga de palabras en común. «Son nuevas» afirma más de lo que se buscó. Descartar la prueba también se apura: primero se busca mejor."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. En el entrenamiento está «la biblioteca abre a las nueve». La regla, escrita antes: después de limpiar, cinco o más palabras seguidas iguales ya es casi copia. ¿Cuál es la racha más larga de cada frase de prueba y qué hacés con ella?\n\n- a. «La biblioteca abre a las nueve.»\n- b. «la biblioteca abre a las diez»\n- c. «a las nueve la biblioteca ya está abierta»",
+      "tipo": "abierta",
+      "respuesta_modelo": "a: 6, es una copia y sale. b: 5, es casi copia y sale. c: 3, «a las nueve», y se queda.",
+      "explicacion": "a: 6, es una copia y sale. b: 5, es casi copia y sale. c: 3, «a las nueve», y se queda. La c dice casi lo mismo que la frase del entrenamiento y pasa igual: la búsqueda compara palabras en orden, no lo que la frase dice. Si a la a le contaste menos de 6, no la limpiaste. Y si querés sacar la c, no la saques sola y en silencio: anotá otra regla y aplicala a todas las frases."
+    }
+  ]
+}

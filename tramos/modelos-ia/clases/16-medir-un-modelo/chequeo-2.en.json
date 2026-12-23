@@ -1,0 +1,24 @@
+{
+  "original": "c0604c25f387",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Go back to the case of M and N. M got 30 out of 40 right and N, 28. 10 of the 40 were in M’s training text: there M got all 10 right and N, 6. N’s training text could not be checked. How does the count look without the 10? What would you write about N?",
+      "respuesta_modelo": "M gets 20 out of 30 right and N, 22 out of 30: now N is ahead. About N I would write that it could not be checked whether it had seen any of the 40.",
+      "explicacion": "M gets 20 out of 30 right and N, 22 out of 30: now N is ahead. About N I would write that it could not be checked whether it had seen any of the 40. The 10 are taken out for both, so N also loses the 6 it had got right there. If you left N at 28, you counted right answers to questions that M no longer takes. And saying that N saw none would be making up a fact: nobody could look. Nor has it been shown that 22 to 20 is enough to prefer it; that comes in the next reading."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Someone searches, letter by letter, for the 200 questions of a test in the training text, which is complete. None shows up. What can they claim?",
+      "opciones": [
+        "There are no exact copies; copies with different punctuation, numbers or words still have to be looked for",
+        "The 200 questions are new to the model",
+        "It is worthless: the test has to be thrown away and another one written"
+      ],
+      "explicacion": "The search rules out exact copies in that text, and that is already useful. A capital letter, a full stop or a changed number is enough for a question to slip through. Something similar happened in GSM8K: none identical and three with a long run of words in common. “They are new” claims more than was searched for. Throwing the test away is also hasty: first search better."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. The training text has “the town library opens at nine”. The rule, written beforehand: after cleaning, five or more identical words in a row already make a near copy. What is the longest run of each test sentence and what do you do with it?\n\n- a. “The town library opens at nine.”\n- b. “the town library opens at ten”\n- c. “at nine the town library is already open”",
+      "respuesta_modelo": "a: 6, it is a copy and goes out. b: 5, it is a near copy and goes out. c: 3, “the town library”, and it stays.",
+      "explicacion": "a: 6, it is a copy and goes out. b: 5, it is a near copy and goes out. c: 3, “the town library”, and it stays. Sentence c says almost the same as the training sentence and still gets through: the search compares words in order, not what the sentence says. If you counted fewer than 6 for a, you did not clean it. And if you want to take c out, do not take it out alone and in silence: write down another rule and apply it to all the sentences."
+    }
+  }
+}

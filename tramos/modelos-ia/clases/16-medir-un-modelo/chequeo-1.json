@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un club recibió 100 correos: 90 no eran urgentes y 10 sí. Un modelo leyó cada uno, dijo «urgente» o «no urgente» y acertó 88 de 100. ¿Qué firmarías con esos datos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sirve: falla apenas 12 de cada 100 correos",
+        "Todavía no mostró que aporte: decir siempre «no urgente» acierta más",
+        "Detecta bien los que no son urgentes: sus 12 fallas son correos urgentes"
+      ],
+      "correcta": 1,
+      "explicacion": "Decir siempre «no urgente», sin leer nada, acierta 90. El modelo acertó 88. Eso no prueba que sea inútil: podría haber encontrado varios urgentes a cambio de equivocarse en otros, y para saberlo hay que contar por grupo. Pero con estos datos no mostró que aporte. «Falla apenas 12» suena bien porque falta la comparación. Y las 12 fallas no pueden ser todas urgentes: urgentes hay 10."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Un modelo contesta de qué barrio es cada pedido. En el entrenamiento, el barrio más repetido es Norte. En los 50 pedidos de prueba hay 12 de Norte, 20 de Sur y 18 de otros barrios. ¿Cuál es la respuesta fija de la referencia y cuántos acierta? ¿Por qué no usás la que acierta 20?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La respuesta fija es Norte y acierta 12 de 50. Sur acierta 20, pero para saberlo hay que mirar las respuestas correctas de la prueba.",
+      "explicacion": "La respuesta fija es Norte y acierta 12 de 50. Sur acierta 20, pero para saberlo hay que mirar las respuestas correctas de la prueba. La referencia tiene que poder armarse antes de la prueba, igual que el modelo. Si la elegís después, le das una ventaja que con pedidos nuevos no tendría. Que en la prueba haya más de Sur es un dato útil por otra razón: puede avisar que los pedidos cambiaron desde el entrenamiento."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "En GSM8K la corrección compara solo el número final con la respuesta correcta. Un modelo escribe una solución con un paso mal hecho y, por casualidad, llega al número justo. ¿Qué pasa con ese caso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Cuenta como error: un paso está mal",
+        "Se saca de la cuenta: no se puede corregir",
+        "Cuenta como acierto: esta corrección no mira los pasos"
+      ],
+      "correcta": 2,
+      "explicacion": "Cuenta como acierto. Es el precio de una corrección rápida, que se puede aplicar igual a 1319 casos. Por eso conviene escribir «acertó el resultado final en…» y no «resolvió bien…». Si te importan los pasos, hay que leer aparte una parte de las soluciones. Lo que no va es sacar casos porque son incómodos: cambia la prueba."
+    }
+  ]
+}

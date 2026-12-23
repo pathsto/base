@@ -1,0 +1,97 @@
+{
+  "original": "a49862f5a86e",
+  "titulo": "Measuring a model",
+  "saber_antes": [
+    "From the programming stage, follow a short program with functions, a `for`, a list of lists and a dictionary.",
+    "Work out a percentage from a count and its total.",
+    "From logic classes 11 to 14, run with `python3` a program saved in a folder.",
+    "You do not need to have saved files from other classes or to know statistics: drawing with repetition is explained here, first by hand."
+  ],
+  "entender": [
+    "Why a percentage of right answers says nothing without a baseline, the number of cases and the groups.",
+    "How to look for the cases that were already in the training text and which copies each search misses.",
+    "What drawing the same cases with repetition shows and why it says nothing about cases of another kind."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that marks saved answers from two models, counts by group and draws the cases; and a model’s card summarized in four columns.",
+    "comprobar": "Mark the first ten problems by hand and compare with the first line of the program: 4, 2 and 0. Then change the cases for ten where neither model is the only one to be right, five that both get right and five that neither does: the 1000 draws have to give a tie. A program that draws each model’s right answers separately does not always give a tie and fails."
+  },
+  "objetivos": [
+    "Mark saved answers and compare them with a baseline chosen before seeing the test, overall and by group.",
+    "Find test cases that were already in the training text and redo the count without them for all the models.",
+    "Count in how many draws with repetition the winning model stops winning, and decide with a rule written beforehand.",
+    "Say about which cases nothing can be concluded from a measurement.",
+    "Write down what a model’s card claims, with what evidence and from what date."
+  ],
+  "bibliografia": {
+    "gsm8k": {
+      "para_que": "The problems and the saved answers come from here. Read “View Model Solutions”: what does it warn about the answers and how many does it affect?"
+    },
+    "contaminacion": {
+      "para_que": "Section 5.1 has how to look for a test in a public training text. What changes in 5.2, when that text cannot be seen?"
+    },
+    "ims-sorteos": {
+      "para_que": "In section 12.1, follow the figure of the bag of marbles: why does each one go back in the bag?"
+    },
+    "fichas": {
+      "para_que": "In the introduction, find why they ask for results to be shown by group and not only overall."
+    },
+    "ficha-granite": {
+      "para_que": "The card in part 6 of the practice. If you open it, see whether it has changed since the version we took the extract from."
+    },
+    "google-datos": {
+      "para_que": "Read what a good test set has to meet and why it cannot have cases from the training data."
+    },
+    "d2l-cambio": {
+      "para_que": "Read the start of section 3.6, up to the case of the bank and the shoes: why did what worked with the old records stop working?"
+    },
+    "python-random": {
+      "para_que": "Look for `random.choices`: it draws with repetition in a single line. Which part of your `draw` function does it replace?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Twenty to eighteen (5 min)",
+      "texto": "Two models answered the same 60 math problems. One got 20 right and the other, 18. You are asked to choose one to use every day. What do you answer? Write down what other data you would ask for before deciding and what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Copying, answering and drawing (8 min)"
+    },
+    "lectura": {
+      "titulo": "Marking and comparing with something simple (7 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What a percentage says (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Cases the model had already seen (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Redoing the count (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "What if other cases had come up? (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What a draw shows (7 min)"
+    },
+    "lectura-4": {
+      "titulo": "Reading a model’s card (7 min)"
+    },
+    "chequeo-4": {
+      "titulo": "What the card has (6 min)"
+    },
+    "practica": {
+      "titulo": "Is it enough to prefer one? (160 min)"
+    },
+    "error": {
+      "titulo": "The report on the sixty queries (20 min)"
+    },
+    "final": {
+      "titulo": "Five new measurements (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision, with its limit (20 min)"
+    }
+  }
+}
