@@ -13,7 +13,7 @@ Copy your earlier answer without touching it. Compare it with the end of this pa
 
 ## Present your work (9 min)
 
-- The record of the 20 words with its tally, and one row with a lot of doubt and another with almost none. In each one, which words of the context carried weight.
+- The record of the covered words with its tally, and one row with a lot of doubt and another with almost none. In each one, which words of the context carried weight.
 - The workshop table with the two columns, from the examples and from the rule, and the complete program.
 - The test from part 4: which example you added, what you expected, what moved and what stayed fixed.
 - Your verdict on the café’s program.

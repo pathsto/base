@@ -26,21 +26,21 @@ Tally: 1, four times; 2, twice; 3, none; +3, four; seen, none. It adds up to 10.
 
 **Check your table:**
 
-- The five amounts add up to 20.
+- The five amounts add up to the words you played: 20, or between 15 and 19 if you stopped at 30 minutes.
 - In each row with 1, 2 or 3, the word under “It said” is in exactly that column.
 - No row repeats a candidate.
 - The candidates were written before uncovering. If you do not remember, put “seen”.
 
-A record with many +3 is well done if it meets this. It **does not prove** that you play badly or that the text is strange: it is 20 words from a single text.
+A record with many +3 is well done if it meets this. It **does not prove** that you play badly or that the text is strange: it is a few words from a single text.
 
-## 2. Word 21
+## 2. The next word
 
-In the example, word 11 comes after “Nobody”: moved 8, answered 6, said 5, looked 3, sat 3, the 0. It said “moved”.
+In the example, word 11 comes after “let her through”: The 6, She 6, Everyone 4, Nobody 4, People 3, through 0. It said “Nobody”.
 
 - **If yours had a high score,** the table was not proved. **If it had a low one,** it was not refuted either. One case is not enough for either of the two.
 - **If it was not there,** your table gave it no score at all. A program with a fixed list of options has the same problem.
 - **A lot of doubt:** row 2. After “with a” almost any object, or a word that describes it, can come. **Almost none:** row 10. After “let her”, in someone who wants to get past, “through” is highly expected, although “pass” or “in” could also come.
-- **Where they come from:** they are scores written by a person. There is no calculation that can be repeated with other examples, even if you were guided by everything you have read in your life.
+- **Where they come from:** they are scores decided by a person. There is no calculation that can be repeated with other examples, even if you were guided by everything you have read in your life.
 
 ## 3. The workshop, by hand
 
@@ -60,7 +60,7 @@ They add up to 12. Thursday and Friday tie at 4, and it suggests **Thursday**, w
 
 **Whose is each thing.** Examples: a and c. Person: b, d, e and f. The two zeros are different: no message says “Monday”; one says “Sunday”, and the rule takes it to 0. In e, the score comes from the calculation, but someone decided that each message is worth 1.
 
-**Today is Saturday.** Tomorrow is Sunday. Thursday loses the 2 and is left with 2. Sunday adds 1 + 2 = 3 and then becomes 0. It suggests **Friday**, on its own, with 4.
+**Today is Saturday.** Tomorrow is Sunday. Thursday loses the 2 and is left with 2. Sunday adds 1 + 2 = 3 and then becomes 0. It suggests **Friday**, on its own, with 4. If you said that only Thursday’s score changes, that is right: Sunday’s stays at 0. What changes in that row is the rule column.
 
 **Two “Friday” for two “Wednesday”, Wednesday again.** What moves is Friday, from 4 to 2, and Wednesday, from 0 to 2. The other examples do not change. The +2 for Thursday and the 0 for Sunday stay fixed, because they are rules. It suggests **Thursday**, now without a tie: 4 against 3 for Tuesday.
 
@@ -115,7 +115,7 @@ Suggests: Thursday
 
 - **The tie.** With `>=` it suggests `Friday`. The seven scores are the same. What changed is the way of breaking the tie, which a person wrote. The suggestion did not come only from the examples.
 - **The order of the rules.** With `tomorrow = "Sunday"`, the original gives `Sunday 0`. With the `if`s the other way round it gives `Sunday 2`: first it becomes 0 and then it adds 2. The original does what was asked. Both versions suggest `Friday`, so by looking only at the last line you do not notice the fault.
-- **The test.** “Thursday” goes from 4 to 5. The examples go from 2 to 3 and the +2 stays fixed. Now it suggests `Thursday` without a tie.
+- **The test.** “Thursday” goes from 4 to 5. The examples go from 2 to 3 and the +2 stays fixed: the added line goes from `2 4` to `3 5`. Now it suggests `Thursday` without a tie.
 
 It **does not prove** that the bike will be ready on Thursday. The program knows nothing about the bike: it counts messages and applies rules.
 
@@ -129,10 +129,10 @@ Out come `table 4`, `slice 5` and `chair 3`.
 | slice | 2 | 3 | 5 |
 | chair | 1 | 2 | 3 |
 
-The names are confusing: `rule` counts examples and `learned` has written numbers.
+The names are confusing: `rule` counts examples and `learned` has fixed numbers.
 
-**A possible verdict.** I would not sign it. One part of the score comes from the orders, but “slice” is not first because of them: in the orders “table” wins, 3 against 2. It is first because of the 3 written in `learned`. Test: I add two orders of “chair”. I predict that it goes from 3 to 5 and that its 2 from `learned` does not move. I ran it and it gives `chair 5`, tied with “slice”. From reading this program I do not know where that dictionary came from. Someone may have made it up or copied it from another count. What I do know is that a new order does not change it.
+**A possible verdict.** I would not sign it. One part of the score comes from the orders, but “slice” is not first because of them: in the orders “table” wins, 3 against 2. It is first because of the 3 written in `learned`. Test: I empty the list, `orders = []`. If “slice” were first because of the orders, it would stop being first. I predict `table 1`, `slice 3` and `chair 2`. I ran it and that is what comes out: it is still first without a single order. From reading this program I do not know where that dictionary came from. Someone may have made it up or copied it from another count. What I do know is that the orders do not change it.
 
-Another change in the data is also valid if you predicted a number and separated the two parts. It is not enough to say “it is a rule because it is written down”: the list of orders is written down too.
+Another change in the data is also valid if you predicted a number, separated the two parts and said which result would make you sign the sentence. Adding two “chair”, for example, shows that the orders count, but it does not explain why “slice” is first. It is not enough to say “it is a rule because it is written down”: the list of orders is written down too.
 
 > **Source:** the record, the cases and the programs are our own.

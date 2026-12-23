@@ -26,7 +26,7 @@ El 0 de «budín» no lo escribió nadie: es lo que da la cuenta, porque no apar
 
 ## La prueba
 
-¿Cómo sabés de dónde viene un número si no te lo cuentan? **Agregá ejemplos de esa opción y repetí la misma cuenta.** Lo que se mueve venía de los ejemplos. Lo que queda fijo lo escribió alguien.
+¿Cómo sabés si un número depende de los ejemplos, si no te lo cuentan? **Agregá ejemplos de esa opción y repetí la misma cuenta.** Lo que se mueve sale de esos ejemplos. Lo que queda fijo no sale de ellos: puede ser una regla, o un número copiado de una cuenta anterior que nadie volvió a hacer. Para saber cuál de las dos cosas es, hay que preguntar o mirar de dónde se copió.
 
 Llegan dos pedidos más de «tarta». La columna de los ejemplos pasa de 2 a 4. El +4 de la regla sigue siendo +4. El puntaje pasa de 6 a 8.
 
@@ -34,7 +34,7 @@ Los ejemplos nuevos tienen que ser **de la opción que estás probando**. Si agr
 
 ## Dos confusiones
 
-- **«Lo escribió una persona, entonces es una regla».** Si contaste los pedidos a mano, el 5 de «pizza» lo escribiste vos, pero sale de los ejemplos: otra persona repite la cuenta y le da 5. Mis números de la heladera, en cambio, son a ojo. Nadie puede repetir esa cuenta con otras frases, así que valen como escritos por una persona.
+- **«Lo escribió una persona, entonces es una regla».** Si contaste los pedidos a mano, el 5 de «pizza» lo escribiste vos, pero sale de los ejemplos: otra persona repite la cuenta y le da 5. Mis números de la heladera, en cambio, son a ojo: no conté nada. Aunque antes hubiera leído mil frases, no hay una cuenta que otra persona pueda repetir. En esta clase, un número puesto a ojo cuenta como decidido por una persona, haya leído ejemplos o no.
 - **«Sale de ejemplos, entonces nadie decidió nada».** Alguien eligió qué pedidos juntar y decidió que cada uno sume 1. El número sale de la cuenta; la cuenta la eligió una persona.
 
 En un modelo de lenguaje grande nadie escribe a mano el puntaje de cada frase. Los números con los que hace la cuenta se ajustan con una cantidad enorme de texto. Igual hay decisiones de personas: por ejemplo, qué textos se usan.

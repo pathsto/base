@@ -10,7 +10,7 @@ Copiá tu respuesta previa sin tocarla. Compará con el final de esta página.
 
 ## Presentá tu trabajo (9 min)
 
-- El registro de las 20 palabras con su recuento, y una fila con mucha duda y otra con casi ninguna. En cada una, qué palabras del contexto pesaron.
+- El registro de las palabras tapadas con su recuento, y una fila con mucha duda y otra con casi ninguna. En cada una, qué palabras del contexto pesaron.
 - La tabla del taller con las dos columnas, de los ejemplos y de la regla, y el programa completo.
 - La prueba de la parte 4: qué ejemplo agregaste, qué esperabas, qué se movió y qué quedó fijo.
 - Tu dictamen sobre el programa del bar.

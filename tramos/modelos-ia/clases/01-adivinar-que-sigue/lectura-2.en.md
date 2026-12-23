@@ -29,7 +29,7 @@ Nobody wrote the 0 for “bread”: it is what the calculation gives, because it
 
 ## The test
 
-How do you know where a number comes from if nobody tells you? **Add examples of that option and repeat the same calculation.** What moves came from the examples. What stays fixed was written by someone.
+How do you know whether a number depends on the examples if nobody tells you? **Add examples of that option and repeat the same calculation.** What moves comes from those examples. What stays fixed does not come from them: it may be a rule, or a number copied from an earlier calculation that nobody has done again. To know which of the two it is, you have to ask or look at where it was copied from.
 
 Two more orders for “pie” arrive. The examples column goes from 2 to 4. The +4 from the rule is still +4. The score goes from 6 to 8.
 
@@ -37,7 +37,7 @@ The new examples have to be **of the option you are testing**. If you add two of
 
 ## Two confusions
 
-- **“A person wrote it, so it is a rule”.** If you counted the orders by hand, you wrote the 5 for “pizza”, but it comes from the examples: another person repeats the count and gets 5. My fridge numbers, on the other hand, are by feel. Nobody can repeat that calculation with other sentences, so they count as written by a person.
+- **“A person wrote it, so it is a rule”.** If you counted the orders by hand, you wrote the 5 for “pizza”, but it comes from the examples: another person repeats the count and gets 5. My fridge numbers, on the other hand, are by feel: I did not count anything. Even if I had read a thousand sentences first, there is no calculation another person can repeat. In this class, a number put down by feel counts as decided by a person, whether or not they read examples.
 - **“It comes from examples, so nobody decided anything”.** Someone chose which orders to gather and decided that each one adds 1. The number comes from the calculation; a person chose the calculation.
 
 In a large language model nobody writes the score of each sentence by hand. The numbers it calculates with are adjusted using a huge amount of text. There are still decisions made by people: for example, which texts are used.

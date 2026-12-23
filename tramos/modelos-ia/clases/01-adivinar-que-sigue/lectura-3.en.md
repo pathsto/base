@@ -69,7 +69,7 @@ Go back to the six examples from the beginning. Yesterday was “back”. On you
 
 - Write the four lines that come out.
 - You will find two scores at 0. Do they have the same cause?
-- Someone wants to delete the rule: “With more examples the program will figure out by itself not to repeat”. What data is missing from the list for that to happen with this calculation?
+- Someone wants to delete the rule: “With more examples the program will figure out by itself not to repeat”. Will that happen with this calculation? What data is not in the list?
 
 Keep your answers for the check.
 
@@ -78,6 +78,6 @@ Keep your answers for the check.
 - A language model gives a score to each possible continuation. Choosing one is another step.
 - The shape of the table says how much doubt there is: several close together, or only one at the top.
 - A score can come from a rule someone wrote, from a calculation over examples or from both.
-- To find out, add examples of that option, repeat the calculation and look at what moves.
+- To find out whether it depends on the examples, add examples of that option, repeat the calculation and look at what moves. If it stays fixed, you still have to find out whether it is a rule or a copied number.
 
 Program, cases and tables are our own. The outputs are from Python 3.14.3.

@@ -12,7 +12,7 @@
 
 **Cómo taparlo sin leerlo (5 min).** Necesitás dos papeles que no se transparenten: una hoja y una tarjeta más ancha que el renglón. Una hoja doblada sirve de tarjeta.
 
-1. Abrí en cualquier página mirando el margen, no el texto. Apoyá la hoja enseguida, de modo que tape todo menos los dos primeros renglones. Si hay otra página al lado, tapala también. En una pantalla, apoyá la hoja antes de abrir la nota.
+1. Abrí en cualquier página mirando el margen, no el texto. Apoyá la hoja enseguida, de modo que tape todo menos los dos primeros renglones. Si hay otra página al lado, tapala también. En una pantalla, tapala entera antes de abrir la nota. Bajá la hoja de a poco hasta ver los dos primeros renglones del texto; el título no cuenta. Si tenés que desplazar la página, hacelo con todo tapado menos el borde de arriba.
 2. Leé esos dos renglones. Son tu contexto para empezar.
 3. Poné la tarjeta sobre el tercer renglón y recién entonces bajá la hoja un renglón. La tarjeta tapa ese renglón y la hoja, todo lo de abajo.
 4. Para destapar una palabra, corré la tarjeta hacia la derecha. Al terminar el renglón, repetí el paso 3 con el siguiente.
@@ -38,9 +38,9 @@ Usá siempre estas reglas:
 - Si se corta al final del renglón, destapala entera.
 - Si la viste antes de escribir tus candidatas, poné **vista** en «Intentos» y seguí.
 
-Leé también lo que ya destapaste: el contexto crece con cada palabra. Si en dos minutos no te sale ninguna candidata, poné tres rayas y destapá.
+Leé también lo que ya destapaste: el contexto crece con cada palabra. Si en dos minutos no te sale ninguna candidata, poné tres rayas y destapá. Si llegás a los 30 minutos con 15 palabras o más, podés cerrar ahí.
 
-**El recuento (5 min).** Contá cuántas filas tienen 1, 2, 3, +3 y vista. Los cinco números tienen que sumar 20.
+**El recuento (5 min).** Contá cuántas filas tienen 1, 2, 3, +3 y vista. Los cinco números tienen que sumar 20, o las palabras que hiciste si cerraste antes.
 
 No hay una cantidad buena de aciertos: depende del texto. Sirve que cada fila esté completa y escrita en orden.
 
@@ -48,12 +48,12 @@ No hay una cantidad buena de aciertos: depende del texto. Sirve que cada fila es
 
 ## 2. Del orden a los puntajes (20 min)
 
-1. **Antes de destapar la palabra 21 (7 min),** armá su tabla: por lo menos seis continuaciones con un puntaje de 0 a 10. Incluí una que creas casi imposible. Puede haber empates y no tienen que sumar nada en especial.
+1. **Antes de destapar la palabra siguiente (7 min),** armá su tabla: por lo menos seis continuaciones con un puntaje de 0 a 10. Incluí una que creas casi imposible. Puede haber empates y no tienen que sumar nada en especial.
 2. **Destapala (3 min).** ¿Qué puntaje tenía? Si no estaba en tu tabla, agregala al final con la nota «no la tenía». ¿Qué podés decir de tu tabla con este solo caso?
 3. **Mucha duda y casi ninguna (7 min).** Buscá en tu registro una fila donde varias palabras eran razonables y otra donde casi no había duda. Para cada una, señalá qué palabras del contexto abrían o cerraban las posibilidades. Si no tenés una sin duda, usá el comienzo de un refrán o un saludo.
-4. **De dónde salen (3 min).** Los puntajes de tu tabla, ¿son una regla o una cuenta sobre ejemplos? Justificalo con la prueba de la segunda lectura.
+4. **De dónde salen (3 min).** Los puntajes de tu tabla, ¿los decidió una persona o salen de una cuenta sobre ejemplos? Justificalo con la segunda lectura.
 
-**Para retomar:** guardá la tabla de la palabra 21 con la marca de qué escribiste antes de destapar. **Este es un buen lugar para cortar.**
+**Para retomar:** guardá la tabla de esa palabra con la marca de qué escribiste antes de destapar. **Este es un buen lugar para cortar.**
 
 ## 3. Regla y ejemplos, a mano (28 min)
 
@@ -136,12 +136,12 @@ print("Sugiere:", mejor)
 
 **Dónde se corre.** En [Python Tutor](https://pythontutor.com/visualize.html), gratis y sin cuenta, en inglés: pegá el programa, apretá *Visualize Execution* y después *Last*. Si no abre, usá la consola de [python.org/shell](https://www.python.org/shell/) y pegá de a un bloque, con un renglón vacío después de cada uno. Lo que escribas se envía a esos sitios: no pongas datos personales. Si ninguno anda, seguí el programa a mano y anotá que no lo corriste.
 
-**Si da un error,** leé la línea que nombra. Un `KeyError` o un puntaje en 0 donde no esperabas suele ser un día escrito distinto en las dos listas, por ejemplo sin tilde.
+**Si da un error,** leé la línea que nombra. Un `KeyError: 'lunes'` quiere decir que «lunes» no está escrito igual en `semana` y en `mejor`. Un puntaje más bajo de lo que esperabas suele ser un día escrito distinto en `ejemplos` y en `semana`, por ejemplo sin tilde.
 
 1. **Compará (8 min).** Escribí las ocho líneas que esperás y corré. Si una fila no coincide con tu tabla, buscá primero cuál de las dos está mal.
 2. **El empate (4 min).** Cambiá `>` por `>=` y predecí qué sugiere. ¿Cambió algún puntaje? ¿Quién decidió el resultado? Volvé a poner `>`.
 3. **El orden de las reglas (6 min).** Poné `siguiente = "domingo"` y corré. Después poné el `if` del domingo **antes** que el otro, predecí el puntaje del domingo y corré. ¿Cuál de las dos versiones cumple el pedido? Volvé al original.
-4. **La prueba (4 min).** Con `siguiente = "jueves"`, agregá un «jueves» a los ejemplos. Predecí cuánto se mueve su puntaje y qué parte queda fija. Corré.
+4. **La prueba (4 min).** Con `siguiente = "jueves"`, agregá un «jueves» a los ejemplos. Para ver las dos partes, sumá al final `print(contar(ejemplos, "jueves"), tabla["jueves"])`. Predecí cuánto se mueve su puntaje y qué parte queda fija. Corré antes y después de agregarlo.
 
 **Para retomar:** guardá el programa completo y lo que esperabas de cada corrida.
 

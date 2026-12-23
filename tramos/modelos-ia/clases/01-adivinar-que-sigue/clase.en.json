@@ -13,13 +13,13 @@
   ],
   "construir": {
     "que": "A table of scores for completing a sentence, made by hand and with a short program, that separates which part of each number is a rule and which part comes from examples.",
-    "comprobar": "Compare the program’s seven rows with yours. Then add an example of one option: the examples part goes up by 1 and the rule part stays the same. Also try it with Saturday as today: Sunday has to give 0. A version that applies the rules in the other order gives 2."
+    "comprobar": "Compare the program’s seven rows with yours. Then add an example of one option and show the count and the score separately: both go up by 1, because the rule part stays the same. Also try it with Saturday as today: Sunday has to give 0. A version that applies the rules in the other order gives 2."
   },
   "objetivos": [
     "Record without help which continuations you expect in a covered text and in which place the one that followed was.",
     "Build a table with a score for each continuation and say whether it shows a lot of doubt or almost none.",
-    "Separate in a score the part that a person wrote and the part that comes from counting examples.",
-    "Design a test that tells a rule apart from a calculation over examples and predict its result."
+    "Separate in a score the part that a person decided and the part that comes from counting examples.",
+    "Design a test that shows whether a number depends on the examples and predict its result."
   ],
   "bibliografia": {
     "slp3": {

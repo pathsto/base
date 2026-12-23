@@ -15,7 +15,7 @@ original: 638498db4c75
 
 **How to cover it without reading it (5 min).** You need two pieces of paper you cannot see through: a sheet and a card wider than the line. A folded sheet works as a card.
 
-1. Open at any page looking at the margin, not at the text. Put the sheet down straight away, so that it covers everything except the first two lines. If there is another page next to it, cover that too. On a screen, hold the sheet in place before opening the article.
+1. Open at any page looking at the margin, not at the text. Put the sheet down straight away, so that it covers everything except the first two lines. If there is another page next to it, cover that too. On a screen, cover all of it before opening the article. Move the sheet down little by little until you see the first two lines of the text; the title does not count. If you have to scroll, do it with everything covered except the top edge.
 2. Read those two lines. They are your context to start with.
 3. Put the card over the third line and only then move the sheet down one line. The card covers that line and the sheet, everything below it.
 4. To uncover a word, slide the card to the right. When you finish the line, repeat step 3 with the next one.
@@ -41,9 +41,9 @@ Always use these rules:
 - If it is split at the end of the line, uncover all of it.
 - If you saw it before writing your candidates, put **seen** under “Tries” and go on.
 
-Also read what you have already uncovered: the context grows with every word. If no candidate comes to you in two minutes, put three dashes and uncover.
+Also read what you have already uncovered: the context grows with every word. If no candidate comes to you in two minutes, put three dashes and uncover. If you reach 30 minutes with 15 words or more, you can stop there.
 
-**The tally (5 min).** Count how many rows have 1, 2, 3, +3 and seen. The five numbers have to add up to 20.
+**The tally (5 min).** Count how many rows have 1, 2, 3, +3 and seen. The five numbers have to add up to 20, or to the words you did if you stopped earlier.
 
 There is no good number of hits: it depends on the text. What helps is that each row is complete and written in order.
 
@@ -51,12 +51,12 @@ There is no good number of hits: it depends on the text. What helps is that each
 
 ## 2. From the order to the scores (20 min)
 
-1. **Before uncovering word 21 (7 min),** build its table: at least six continuations with a score from 0 to 10. Include one you think is almost impossible. There can be ties and they do not have to add up to anything in particular.
+1. **Before uncovering the next word (7 min),** build its table: at least six continuations with a score from 0 to 10. Include one you think is almost impossible. There can be ties and they do not have to add up to anything in particular.
 2. **Uncover it (3 min).** What score did it have? If it was not in your table, add it at the end with the note “I did not have it”. What can you say about your table with this one case?
 3. **A lot of doubt and almost none (7 min).** Look in your record for a row where several words were reasonable and another where there was almost no doubt. For each one, point out which words of the context opened or closed the possibilities. If you do not have one with no doubt, use the beginning of a proverb or a greeting.
-4. **Where they come from (3 min).** Are the scores in your table a rule or a calculation over examples? Justify it with the test from the second reading.
+4. **Where they come from (3 min).** Were the scores in your table decided by a person or do they come from a calculation over examples? Justify it with the second reading.
 
-**To pick up again:** keep the table for word 21, marking what you wrote before uncovering. **This is a good place to stop.**
+**To pick up again:** keep the table for that word, marking what you wrote before uncovering. **This is a good place to stop.**
 
 ## 3. Rule and examples, by hand (28 min)
 
@@ -139,12 +139,12 @@ The last loop keeps the highest score.
 
 **Where to run it.** In [Python Tutor](https://pythontutor.com/visualize.html), free and with no account: paste the program, press *Visualize Execution* and then *Last*. If it does not open, use the console at [python.org/shell](https://www.python.org/shell/) and paste one block at a time, with an empty line after each one. What you write is sent to those sites: do not enter personal data. If neither works, follow the program by hand and note that you did not run it.
 
-**If it gives an error,** read the line it names. A `KeyError`, or a score of 0 where you did not expect it, is often a day written differently in the two lists, for example without the capital letter.
+**If it gives an error,** read the line it names. A `KeyError: 'Monday'` means that “Monday” is not written the same way in `week` and in `best`. A score lower than you expected is often a day written differently in `examples` and in `week`, for example without the capital letter.
 
 1. **Compare (8 min).** Write the eight lines you expect and run it. If a row does not match your table, first find out which of the two is wrong.
 2. **The tie (4 min).** Change `>` to `>=` and predict what it suggests. Did any score change? Who decided the result? Put `>` back.
 3. **The order of the rules (6 min).** Set `tomorrow = "Sunday"` and run it. Then put the `if` for Sunday **before** the other one, predict the score for Sunday and run it. Which of the two versions does what was asked? Go back to the original.
-4. **The test (4 min).** With `tomorrow = "Thursday"`, add one “Thursday” to the examples. Predict how much its score moves and which part stays fixed. Run it.
+4. **The test (4 min).** With `tomorrow = "Thursday"`, add one “Thursday” to the examples. To see the two parts, add `print(count(examples, "Thursday"), table["Thursday"])` at the end. Predict how much its score moves and which part stays fixed. Run it before and after adding it.
 
 **To pick up again:** keep the complete program and what you expected from each run.
 

@@ -2,15 +2,15 @@
   "preguntas": [
     {
       "id": "c2-1",
-      "enunciado": "Caso ficticio. Un negocio usa un programa que sugiere cómo terminar sus mensajes. Nunca sugiere «domingo». Una persona dice que alguien lo prohibió. Otra dice que el programa cuenta mensajes anteriores y que ninguno decía «domingo». ¿Qué prueba ayuda a distinguir las dos explicaciones?",
+      "enunciado": "Caso ficticio. Un negocio usa un programa que sugiere cómo terminar sus mensajes. Nunca sugiere «domingo», que hoy tiene puntaje 0. Una persona dice que alguien escribió una regla que lo lleva siempre a 0. Otra dice que el programa solo cuenta mensajes anteriores y que ninguno decía «domingo». ¿Qué prueba ayuda a distinguir las dos explicaciones?",
       "tipo": "opcion",
       "opciones": [
-        "Mirar qué puntaje tiene hoy «domingo» y ver si es un 0",
+        "Volver a mirar el puntaje de «domingo» y confirmar que es 0",
         "Pedirle sugerencias muchas veces más, sin cambiarle nada",
         "Agregarle mensajes que digan «domingo» y que vuelva a contar"
       ],
       "correcta": 2,
-      "explicacion": "Agregarle mensajes que digan «domingo» y que vuelva a contar. Si solo cuenta, el puntaje sube. Si alguien lo prohibió, sigue en 0. Las otras dos pruebas dan lo mismo con las dos explicaciones: hoy el puntaje es 0 en los dos casos, y pedirle más sugerencias con los mismos mensajes no cambia la cuenta. Una prueba sirve cuando cada explicación predice un resultado distinto. Si sigue en 0, antes de culpar a la regla comprobá que haya leído los mensajes nuevos."
+      "explicacion": "Agregarle mensajes que digan «domingo» y que vuelva a contar. Si solo cuenta, el puntaje sube. Si hay una regla que lo lleva a 0, sigue en 0. Las otras dos pruebas dan lo mismo con las dos explicaciones: hoy el puntaje es 0 en los dos casos, y pedirle más sugerencias con los mismos mensajes no cambia la cuenta. Una prueba sirve cuando cada explicación predice un resultado distinto. Si sigue en 0, antes de culpar a la regla comprobá que haya leído los mensajes nuevos."
     },
     {
       "id": "c2-2",
@@ -29,7 +29,7 @@
         "Ninguno, porque a los dos los escribió una persona"
       ],
       "correcta": 0,
-      "explicacion": "Solo el de Sol: contó mensajes que terminan con «gracias», y cualquiera puede repetirlo con los nuevos. Ivo se basó en lo que leyó, pero no hay una cuenta para repetir. Para esta clase, su 8 vale como un número escrito por una persona. Que Sol lo haya anotado a mano no cambia nada: importa de dónde sale el número, no quién sostiene el lápiz."
+      "explicacion": "Solo el de Sol: contó mensajes que terminan con «gracias», y cualquiera puede repetirlo con los nuevos. Ivo se basó en lo que leyó, pero no hay una cuenta para repetir. Para esta clase, su 8 cuenta como decidido por una persona. Que Sol lo haya anotado a mano no cambia nada: importa de dónde sale el número, no quién sostiene el lápiz."
     }
   ]
 }

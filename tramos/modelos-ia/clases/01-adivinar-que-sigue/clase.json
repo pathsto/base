@@ -15,13 +15,13 @@
   ],
   "construir": {
     "que": "Una tabla de puntajes para completar una frase, hecha a mano y con un programa corto, que separa qué parte de cada número es regla y qué parte sale de ejemplos.",
-    "comprobar": "Compará las siete filas del programa con las tuyas. Después agregá un ejemplo de una opción: la parte de los ejemplos sube 1 y la de la regla queda igual. Probá también con el sábado como hoy: el domingo tiene que dar 0. Una versión que aplica las reglas en el otro orden da 2."
+    "comprobar": "Compará las siete filas del programa con las tuyas. Después agregá un ejemplo de una opción y mostrá la cuenta y el puntaje por separado: los dos suben 1, porque la parte de la regla queda igual. Probá también con el sábado como hoy: el domingo tiene que dar 0. Una versión que aplica las reglas en el otro orden da 2."
   },
   "objetivos": [
     "Registrar sin ayuda qué continuaciones esperás en un texto tapado y en qué lugar estaba la que siguió.",
     "Armar una tabla con un puntaje para cada continuación y decir si muestra mucha duda o casi ninguna.",
-    "Separar en un puntaje la parte que escribió una persona y la que sale de contar ejemplos.",
-    "Diseñar una prueba que distinga una regla de una cuenta sobre ejemplos y predecir su resultado."
+    "Separar en un puntaje la parte que decidió una persona y la que sale de contar ejemplos.",
+    "Diseñar una prueba que muestre si un número depende de los ejemplos y predecir su resultado."
   ],
   "requiere": [],
   "minutos": 256,

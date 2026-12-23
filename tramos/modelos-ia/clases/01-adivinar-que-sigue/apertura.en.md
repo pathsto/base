@@ -19,6 +19,6 @@ Then answer:
 - Can you be certain how either of them goes on?
 - Look at the first word of each list. What information is lost if someone sees only those two words and not the lists?
 
-Keep the sheet. The next reading turns those two lists into numbers.
+Keep the sheet. In the next reading you will see those two sentences with a number for each word.
 
 Our own activity.

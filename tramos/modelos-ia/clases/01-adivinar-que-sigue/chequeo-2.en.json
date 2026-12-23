@@ -2,13 +2,13 @@
   "original": "19efa0c9e744",
   "preguntas": {
     "c2-1": {
-      "enunciado": "Fictional case. A shop uses a program that suggests how to finish its messages. It never suggests “Sunday”. One person says somebody banned it. Another says that the program counts earlier messages and that none of them said “Sunday”. Which test helps tell the two explanations apart?",
+      "enunciado": "Fictional case. A shop uses a program that suggests how to finish its messages. It never suggests “Sunday”, which has a score of 0 today. One person says somebody wrote a rule that always takes it to 0. Another says that the program only counts earlier messages and that none of them said “Sunday”. Which test helps tell the two explanations apart?",
       "opciones": [
-        "Looking at what score “Sunday” has today and seeing if it is a 0",
+        "Looking at the score of “Sunday” again and confirming it is 0",
         "Asking it for suggestions many more times, without changing anything",
         "Adding messages that say “Sunday” and having it count again"
       ],
-      "explicacion": "Adding messages that say “Sunday” and having it count again. If it only counts, the score goes up. If somebody banned it, it stays at 0. The other two tests give the same result under both explanations: today the score is 0 either way, and asking it for more suggestions with the same messages does not change the count. A test is useful when each explanation predicts a different result. If it stays at 0, before blaming the rule check that it has read the new messages."
+      "explicacion": "Adding messages that say “Sunday” and having it count again. If it only counts, the score goes up. If there is a rule that takes it to 0, it stays at 0. The other two tests give the same result under both explanations: today the score is 0 either way, and asking it for more suggestions with the same messages does not change the count. A test is useful when each explanation predicts a different result. If it stays at 0, before blaming the rule check that it has read the new messages."
     },
     "c2-2": {
       "enunciado": "Go back to the “We close at ___” signs. Where does the 0 for “ten” come from, and where does the one for “eleven”? What score does each one have if I add one sign for “ten” and one for “eleven”?",
@@ -22,7 +22,7 @@
         "Both, because Ivo and Sol read the same hundred",
         "Neither, because a person wrote both of them"
       ],
-      "explicacion": "Only Sol’s: Sol counted messages that end with “thanks”, and anyone can repeat it with the new ones. Ivo relied on what they read, but there is no calculation to repeat. For this class, that 8 counts as a number written by a person. The fact that Sol wrote it down by hand changes nothing: what matters is where the number comes from, not who holds the pencil."
+      "explicacion": "Only Sol’s: Sol counted messages that end with “thanks”, and anyone can repeat it with the new ones. Ivo relied on what they read, but there is no calculation to repeat. For this class, that 8 counts as decided by a person. The fact that Sol wrote it down by hand changes nothing: what matters is where the number comes from, not who holds the pencil."
     }
   }
 }

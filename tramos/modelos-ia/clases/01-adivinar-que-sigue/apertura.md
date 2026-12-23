@@ -16,6 +16,6 @@ Después contestá:
 - ¿Podés asegurar cómo sigue alguna de las dos?
 - Mirá la primera palabra de cada lista. ¿Qué información se pierde si alguien ve solo esas dos palabras y no las listas?
 
-Guardá la hoja. La lectura que sigue convierte esas dos listas en números.
+Guardá la hoja. En la lectura que sigue vas a ver esas dos frases con un número para cada palabra.
 
 Actividad propia.

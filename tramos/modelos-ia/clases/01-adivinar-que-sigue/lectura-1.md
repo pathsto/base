@@ -1,6 +1,6 @@
 # Un número para cada continuación
 
-Lo que ya está escrito es el **contexto** (*context*). Cada palabra que podría ir después es una **continuación** (*continuation*). En la apertura ordenaste continuaciones. Ahora vas a ponerles un número.
+Lo que ya está escrito es el **contexto** (*context*). Cada palabra que podría ir después es una **continuación** (*continuation*). En la apertura ordenaste continuaciones. Ahora vas a ver cómo se les pone un número.
 
 Un **modelo de lenguaje** (*language model*) hace eso: recibe un contexto y le da un puntaje a cada continuación posible. No lee la frase como vos. Hace una cuenta y devuelve una tabla.
 
@@ -31,7 +31,7 @@ Estos puntajes los puse yo, a ojo, de 0 a 10. Más alto quiere decir «la espero
 
 Las leo en tres pasos:
 
-1. **Miro la forma, no solo la primera fila.** En A hay cuatro continuaciones separadas por un punto. En B hay una sola arriba y el resto queda lejos.
+1. **Miro la forma, no solo la primera fila.** En A hay cuatro continuaciones casi iguales: entre la primera y la cuarta hay un solo punto. En B hay una sola arriba y el resto queda lejos.
 2. **Digo cuánta duda hay.** En A, varias son razonables. En B casi no hay duda.
 3. **Digo qué no asegura.** Si la frase A sigue con «un», la tabla no falló: le daba 5, casi lo mismo que a la primera. Y en B alguien puede escribir «comieron pizza» en un chiste. Un puntaje alto no es una promesa.
 

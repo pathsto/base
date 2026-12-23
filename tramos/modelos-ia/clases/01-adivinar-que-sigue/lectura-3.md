@@ -66,7 +66,7 @@ Volvé a los seis ejemplos del principio. Ayer fue «espalda». En tu hoja, sin 
 
 - Escribí las cuatro líneas que salen.
 - Vas a encontrar dos puntajes en 0. ¿Tienen la misma causa?
-- Alguien quiere borrar la regla: «Con más ejemplos el programa se va a dar cuenta solo de no repetir». ¿Qué dato le falta a la lista para que eso pase con esta cuenta?
+- Alguien quiere borrar la regla: «Con más ejemplos el programa se va a dar cuenta solo de no repetir». ¿Va a pasar con esta cuenta? ¿Qué dato no está en la lista?
 
 Guardá las respuestas para el chequeo.
 
@@ -75,6 +75,6 @@ Guardá las respuestas para el chequeo.
 - Un modelo de lenguaje le da un puntaje a cada continuación posible. Elegir una es otro paso.
 - La forma de la tabla dice cuánta duda hay: varias cerca, o una sola arriba.
 - Un puntaje puede venir de una regla escrita por alguien, de una cuenta sobre ejemplos o de las dos cosas.
-- Para saberlo, agregá ejemplos de esa opción, repetí la cuenta y mirá qué se mueve.
+- Para saber si depende de los ejemplos, agregá ejemplos de esa opción, repetí la cuenta y mirá qué se mueve. Si queda fijo, falta averiguar si es una regla o un número copiado.
 
 Programa, casos y tablas propios. Las salidas son de Python 3.14.3.

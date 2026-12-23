@@ -3,7 +3,7 @@ original: 0a235d6fd88e
 ---
 # A number for each continuation
 
-What is already written is the **context**. Each word that could come next is a **continuation**. In the opening you put continuations in order. Now you are going to give them a number.
+What is already written is the **context**. Each word that could come next is a **continuation**. In the opening you put continuations in order. Now you are going to see how they get a number.
 
 A **language model** does just that: it receives a context and gives a score to each possible continuation. It does not read the sentence the way you do. It does a calculation and returns a table.
 
@@ -34,7 +34,7 @@ I made up these scores by feel, from 0 to 10. Higher means “I expect it more�
 
 I read them in three steps:
 
-1. **I look at the shape, not just the first row.** In A there are four continuations one point apart. In B there is only one at the top and the rest are far behind.
+1. **I look at the shape, not just the first row.** In A there are four continuations that are almost level: there is only one point between the first and the fourth. In B there is only one at the top and the rest are far behind.
 2. **I say how much doubt there is.** In A, several are reasonable. In B there is almost no doubt.
 3. **I say what it does not guarantee.** If sentence A goes on with “my”, the table did not fail: it gave it 5, almost the same as the first one. And in B someone can write “happily ever since” as a joke. A high score is not a promise.
 
