@@ -1,5 +1,5 @@
 {
-  "original": "5a4d0e49b46c",
+  "original": "29dc0c9ac87d",
   "titulo": "Confirmation bias",
   "saber_antes": [
     "From class 6, following the timeline in Cloudflare's report and remembering that the order of two events doesn't show that one caused the other.",
@@ -51,8 +51,8 @@
     "chequeo-3": { "titulo": "Without going back to the text · 6 min" },
     "practica": { "titulo": "Look for facts against the first explanation · 125 min" },
     "error": {
-      "titulo": "The cracked pieces in the workshop · 20 min",
-      "pista": "For each note, ask yourself whether Renata would say the same about a fact pointing the other way."
+      "titulo": "The letters that peel off · 20 min",
+      "pista": "For each note, ask yourself whether Delia would say the same about a fact pointing the other way."
     },
     "final": { "titulo": "New cases without help · 25 min" },
     "entrega": { "titulo": "What could have gone against it · 20 min" }

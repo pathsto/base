@@ -117,9 +117,9 @@
     {
       "id": "error",
       "tipo": "error_plantado",
-      "titulo": "Las piezas rajadas del taller · 20 min",
+      "titulo": "Las letras que se despegan · 20 min",
       "archivo": "error.md",
-      "pista": "En cada nota, preguntate si Renata diría lo mismo de un dato que fuera para el otro lado.",
+      "pista": "En cada nota, preguntate si Delia diría lo mismo de un dato que fuera para el otro lado.",
       "solucion": "error-solucion.md"
     },
     {
