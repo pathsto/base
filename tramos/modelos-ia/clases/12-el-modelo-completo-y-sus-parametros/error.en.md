@@ -1,5 +1,5 @@
 ---
-original: eb0e9626e180
+original: c22420169cb5
 ---
 # Notes on a model of colors
 
@@ -12,7 +12,7 @@ query = [[0, 1], [1, 1]]
 key = [[0, 1], [1, 0]]
 value = [[3, 0], [0, 0]]
 units = [[1, 1], [-1, 1], [0, 1]]
-limits = [0, 0, 0.5]
+thresholds = [0, 0, 0.5]
 output = {"red": [1, 0, 0], "blue": [0, 1, 0], "green": [1, 0, -1], "gray": [0, 0, 1], "color": [-1, -1, 0], "<end>": [0, 0, 0]}
 ```
 

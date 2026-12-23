@@ -1,5 +1,5 @@
 ---
-original: 0af578920cb8
+original: 3e2fbe9ef1fa
 ---
 # One token, forty parameters
 
@@ -110,7 +110,7 @@ It does not show: that a real model treats those words this way.
 | Query | 2 × 2 | 4 |
 | Key | 2 × 2 | 4 |
 | Value | 2 × 2 | 4 |
-| Units | 2 × 2 weights + 2 limits | 6 |
+| Units | 2 × 2 weights + 2 thresholds | 6 |
 | Output | 4 × 2 | 8 |
 | **Total** | | **40** |
 
@@ -121,14 +121,14 @@ query 4
 key 4
 value 4
 units 4
-limits 2
+thresholds 2
 output 8
 total 40
 ```
 
 The row `<end>` is counted: it is 2 stored numbers that can be adjusted, even if these sentences do not use them. The same goes for the zeros.
 
-| Table | Vectors of 8 | Vectors of 16 | Multiplied by |
+| Table | With 8 numbers | With 16 numbers | Multiplied by |
 | --- | --- | --- | --- |
 | Vectors | 1000 × 8 = 8000 | 16,000 | 2 |
 | Positions | 50 × 8 = 400 | 800 | 2 |
@@ -137,7 +137,7 @@ The row `<end>` is counted: it is 2 stored numbers that can be adjusted, even if
 | Output | 1000 × 16 = 16,000 | 16,000 | 1 |
 | **Total** | **24,736** | **33,840** | about 1.37 |
 
-Query, key and value grow in rows and in columns. The 16 limits do not change. The output table depends on the vocabulary and on the units, not on the length of the vector. Here the total does not get to double because that table is the largest. With other sizes it can be different.
+Query, key and value grow in rows and in columns. The 16 thresholds do not change. The output table depends on the vocabulary and on the units, not on the length of the vector. Here the total does not get to double because that table is the largest. With other sizes it can be different.
 
 It does not show: that the larger model predicts better. Counting says how much is stored, not how often it is right.
 

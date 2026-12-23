@@ -2,11 +2,11 @@
 
 Quedaron los pesos de `té pan primero`: 2/3, 1/6 y 1/6. Faltan tres pasos.
 
-## Juntar los valores
+## Juntar los values
 
-Cada token entrega su valor, que sale de pasar su suma por la tabla de valores. Se multiplica por su peso y se suma todo.
+Cada token entrega su value, que sale de pasar su suma por la tabla de values. Se multiplica por su peso y se suma todo.
 
-| Token | Valor | Peso | Aporte |
+| Token | Value | Peso | Aporte |
 | --- | --- | --- | --- |
 | `té` | (6, 0) | 2/3 | (4, 0) |
 | `pan` | (−3, 0) | 1/6 | (−0.5, 0) |
@@ -16,11 +16,11 @@ La atención da (3.5, 0). A eso se le suma el vector con el que entró `primero`
 
 ## La capa de unidades
 
-Una **unidad** (*unit*) multiplica cada entrada por un peso, suma y compara con su límite. En la versión más simple da 1 o 0: se enciende o no. Acá da **cuánto se pasó del límite**, y 0 si no lo pasó. Así, un cambio chico en la entrada también se nota en la salida.
+Una **unidad** (*unit*) multiplica cada entrada por un peso, suma y compara con su umbral (*threshold*), el número que tiene que superar. En la versión más simple da 1 o 0: se enciende o no. Acá da **cuánto se pasó del umbral**, y 0 si no lo pasó. El umbral sigue estando: se resta, y lo que queda negativo pasa a 0. Así, cuando la unidad pasa el umbral, un cambio chico en la entrada también se nota en la salida.
 
 Este modelo tiene una capa de dos unidades:
 
-| Unidad | Pesos | Límite | Con (3.5, 1) | Da |
+| Unidad | Pesos | Umbral | Con (3.5, 1) | Da |
 | --- | --- | --- | --- | --- |
 | A | 1 y 2 | 1.5 | 3.5 + 2 − 1.5 = 4 | 4 |
 | B | −1 y 2 | 1 | ____ | ____ |
@@ -44,7 +44,7 @@ La **tabla de salida** tiene una fila por token del vocabulario y una columna po
 
 ## Qué salió de todo esto
 
-El modelo no guarda en ningún lado la frase `té pan primero` ni una regla que diga «repetí la primera comida». Hay tablas de números, y el resultado sale de multiplicar, sumar, comparar con un límite y dividir. Con esas probabilidades, una regla aparte elige el próximo token.
+El modelo no guarda en ningún lado la frase `té pan primero` ni una regla que diga «repetí la primera comida». Hay tablas de números, y el resultado sale de multiplicar, sumar, comparar con un umbral y dividir. Con esas probabilidades, una regla aparte elige el próximo token.
 
 ## Decidí antes de seguir
 

@@ -1,5 +1,5 @@
 ---
-original: 79e6215620e5
+original: 7abf0af09fa7
 ---
 # The token you followed
 
@@ -15,7 +15,7 @@ Copy your first answer before touching it. The program had to say which of two i
 
 Attach your calculation by hand of `bread tea first`, the output of `follow.py` and the count. If you did not run it, use the output in the solution and say so.
 
-- Explain with a single word from your sentence what its key and its value did, and why one of them was not enough.
+- Explain with a single word from your sentence what its key and its value did, and what would change in this model if you used the key as the value too.
 - Show two texts that give the same without position and something different with position. Point to the first number where they part ways.
 - Show two texts that give the same even with position, and why.
 - Write the table-by-table count, and a number that you used a lot and is not a parameter.

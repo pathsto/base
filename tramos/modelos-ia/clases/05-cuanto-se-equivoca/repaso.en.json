@@ -1,0 +1,20 @@
+{
+  "original": "330ccccb9d9f",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A row has two options, in this order: “sun” 0.6 and “cloud” 0.4. The draw follows the rule from class 4. What comes out with the number 0.60? And with 0.59? What probability did the row give to what came out in each case?",
+      "respuesta_modelo": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6.",
+      "explicacion": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6. The proportions are accumulated: “sun” reaches up to 0.6 and “cloud”, up to 1. The first option whose running total is greater than the number comes out, and 0.6 is not greater than 0.60. The most likely mistake is to give the edge to “sun”. The less likely option coming out does not change the row: “cloud” still has 0.4. Today you will use that probability for something else."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. This program counts which token followed “the”. A token is a piece of text; here, a word.\n\n```python\nrow = {\"cat\": 3, \"dog\": 1}\ndef count(token):\n    if token in row:\n        return row[token]\nprint(count(\"cat\"))\nprint(count(\"train\"))\n```\n\nWhat comes out? If “train” never followed, what should the function return and how do you fix it?",
+      "respuesta_modelo": "`3` and `None` come out. It should return `0`, because it followed zero times. You add `return 0` as the last line of the function.",
+      "explicacion": "`3` and `None` come out. It should return `0`, because it followed zero times. You add `return 0` as the last line of the function. With “train” the condition gives `False`, the function ends without a `return` and returns `None`. They are not the same: `0` is a number you can calculate with and `None` tells you there is no value. Today the difference will matter the other way round: there will be a measure for which no number exists, and there writing down 0 would be the mistake."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a text, after “the”, “cat” followed 3 times and “dog” once, and no other word. A model that only counts uses the proportion: the times each word followed, divided by the total. What proportion does it give to each one? And to “train”? What would you check before going on?",
+      "respuesta_modelo": "Cat, 3/4. Dog, 1/4. Train, 0/4 = 0. I would check that the row adds up to 1: 3/4 + 1/4 + 0 = 1.",
+      "explicacion": "Cat, 3/4. Dog, 1/4. Train, 0/4 = 0. I would check that the row adds up to 1: 3/4 + 1/4 + 0 = 1. You divide by 4, the total of the row, and not by the two different words that appeared. “Train” having 0 means that it did not follow in that text. It does not say that it cannot follow in another."
+    }
+  }
+}

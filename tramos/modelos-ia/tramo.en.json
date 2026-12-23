@@ -1,5 +1,5 @@
 {
-  "original": "cb3f39d1d769",
+  "original": "b4e69a35e034",
   "titulo": "How AI models work",
   "saber_antes": [
     "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
@@ -52,7 +52,7 @@
     },
     "6": {
       "titulo": "Adjusting a number using the error",
-      "practica": "Adjust a single probability with small nudges: try a bit more and a bit less, and keep whatever lowers the average surprise. Do five steps by hand with the surprise table from class 5, continue with a program, for which you learn to calculate the surprise with the base-2 logarithm that comes with Python, and compare a large step, which stops far away, with a small one, which takes longer. Check the end result against the counted proportion."
+      "practica": "Adjust a single probability with small nudges: try a bit more and a bit less, and keep whatever lowers the average surprise. Do five steps by hand with the surprise table from class 5, continue with a program, for which you learn to calculate the surprise with the base-2 logarithm that comes with Python, and compare a large step, which stops far away, with a small one, which takes longer. Then try a step that is halved each time the adjustment stops. Check the end result against the counted proportion."
     },
     "7": {
       "titulo": "Training the table of pairs",

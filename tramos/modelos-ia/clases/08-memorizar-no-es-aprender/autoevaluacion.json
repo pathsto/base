@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio, con números inventados. Un modelo no cuenta: ajusta sus puntajes en pasadas sucesivas sobre el mismo entrenamiento. Mira siempre una palabra de contexto y usa siempre el mismo vocabulario.\n\n| Pasadas | Entrenamiento | No visto |\n| --- | --- | --- |\n| 10 | 4,1 | 4,3 |\n| 100 | 2,8 | 3,4 |\n| 1000 | 1,9 | 4,0 |\n\nPara notas nuevas del mismo tipo, ¿qué versión usarías? ¿Qué pasó entre 100 y 1000? ¿Podés publicar 3,4 como lo que se espera con notas nuevas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Usaría la de 100 pasadas: tiene la menor sorpresa en lo no visto. Entre 100 y 1000 siguió bajando en entrenamiento y subió en lo no visto: empezó a copiar. No publicaría 3,4 como número final, porque esas notas se usaron para elegir; mediría en otras.",
+      "explicacion": "Usaría la de 100 pasadas: tiene la menor sorpresa en lo no visto. Entre 100 y 1000 siguió bajando en entrenamiento y subió en lo no visto: empezó a copiar. No publicaría 3,4 como número final, porque esas notas se usaron para elegir; mediría en otras. Acá el contexto no cambia. Lo que cambia es cuánto se ajustó el modelo, y la señal es la misma: una columna baja y la otra sube. Elegir 1000 por el 1,9 premia la copia. Elegir 10 porque sus dos columnas están cerca deja un modelo que todavía predice mal. El corte cayó en algún punto entre 10 y 1000: con tres medidas no se sabe si 200 pasadas serían mejores que 100."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio, con números inventados. Un modelo tiene 32 tokens posibles. Su sorpresa es 4,9 en entrenamiento y 4,9 en lo no visto, con 0 desconocidas. ¿Qué describe mejor lo que pasa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Aprendió poco: está cerca de repartir parejo entre los 32 tokens",
+        "Generaliza bien: predice lo nuevo igual que lo que ya había visto",
+        "Memorizó: por eso la sorpresa del entrenamiento no baja de 4,9"
+      ],
+      "correcta": 0,
+      "explicacion": "Aprendió poco. Repartir parejo entre 32 da 1/32, y hay que partir 1 al medio cinco veces para llegar: sorpresa 5. El modelo mejora eso en apenas 0,1. Que las dos columnas coincidan muestra que no copia, y eso hace tentadora la segunda opción. Pero predecir igual de mal en las dos partes no es servir para lo nuevo. Si hubiera memorizado, la sorpresa en entrenamiento sería mucho más baja que en lo no visto."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. En el entrenamiento, después de `muy cerca` vino `del` 2 veces y nada más. Después de `cerca` vino `del` 5 veces y `de` 3. El vocabulario tiene 8 tokens y el extra es 0,5. En lo no visto aparece `muy cerca de`. Calculá la probabilidad de `de` con una palabra de contexto y con dos. Comprobá que la fila de dos palabras suma 1. ¿Qué muestra este caso y qué no prueba?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con una: (3 + 0,5) / (8 + 4) = 3,5/12, cerca de 0,29. Con dos: 0,5 / (2 + 4) = 0,5/6, cerca de 0,08. La fila de dos: `del` recibe 2,5/6 y las otras siete 0,5/6 cada una; 2,5 + 3,5 = 6, y 6/6 = 1. Muestra que el contexto largo se quedó con dos casos y perdió lo que se había visto después de `cerca`. No prueba que una palabra sea mejor en todo el texto: es una sola predicción.",
+      "explicacion": "Con una: (3 + 0,5) / (8 + 4) = 3,5/12, cerca de 0,29. Con dos: 0,5 / (2 + 4) = 0,5/6, cerca de 0,08. La fila de dos: `del` recibe 2,5/6 y las otras siete 0,5/6 cada una; 2,5 + 3,5 = 6, y 6/6 = 1. Muestra que el contexto largo se quedó con dos casos y perdió lo que se había visto después de `cerca`. No prueba que una palabra sea mejor en todo el texto: es una sola predicción. El 4 sale de 0,5 × 8: el extra se suma una vez por token, no una vez por palabra que ya apareció. Si usaste 0,5 × 2 en la fila de una palabra, tus ocho probabilidades suman más de 1. Para elegir el contexto hace falta el promedio en todo lo no visto. Puede haber otras frases donde `muy cerca` ayude."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un modelo con dos palabras de contexto escribe eligiendo por sorteo. Con cada fila arma tramos: en `la puerta`, `verde` va de 0 a 0,6, `vieja` de 0,6 a 0,9 y `roja` de 0,9 a 1. Salen los números 0,72 y 0,95 para dos frases distintas. ¿Qué palabra sigue en cada una? Las dos frases completas resultan iguales a frases del entrenamiento. Alguien dice: «Escribe bien, así que aprendió». ¿Qué medirías para saberlo y qué resultado lo contradiría?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `vieja` con 0,72 y `roja` con 0,95. Mediría la sorpresa en frases que no contó, apartadas antes, y la compararía con la del entrenamiento y con un contexto de una palabra. Lo contradiría que en lo no visto sea mucho más alta que en el entrenamiento y peor que con una palabra.",
+      "explicacion": "Sale `vieja` con 0,72 y `roja` con 0,95. Mediría la sorpresa en frases que no contó, apartadas antes, y la compararía con la del entrenamiento y con un contexto de una palabra. Lo contradiría que en lo no visto sea mucho más alta que en el entrenamiento y peor que con una palabra. El sorteo no siempre toma la más probable: `verde` tiene 0,6 y no salió. Que una frase suene bien no distingue predecir de copiar, y acá las dos ya estaban en el entrenamiento. Eso es una pista de copia, no una prueba: también una tabla que predice bien puede repetir una frase corta. Lo que ayuda a distinguirlo es comparar visto contra no visto."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. En una rifa se reparten 70 números entre tres personas según su puntaje. La regla es una sola: cada punto de diferencia duplica la cantidad de números. El lunes los puntajes son 1, 2 y 3. El martes son 101, 102 y 103. ¿Qué día recibe más números la tercera persona?",
+      "tipo": "opcion",
+      "opciones": [
+        "El martes, porque sus puntajes son mucho más altos",
+        "Los dos días recibe la misma cantidad",
+        "El lunes, porque 3 es el triple de 1 y 103 apenas supera a 101"
+      ],
+      "correcta": 1,
+      "explicacion": "Los dos días recibe la misma cantidad: 40. El reparto es 10, 20 y 40, porque entre una persona y la siguiente siempre hay un punto. Elegir el martes es mirar el tamaño de los puntajes, y la regla solo usa las diferencias. Elegir el lunes es dividir puntajes entre sí: 3 es el triple de 1, pero con dos puntos de diferencia corresponde cuatro veces más, los dos días. Con potencias de 2 pasa lo mismo: sumar 100 a toda la fila multiplica cada potencia y el total por el mismo número."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Una fila tiene los puntajes 1, 0 y −1. Calculá las tres probabilidades. Alguien dice que la tercera opción no se puede elegir, porque su puntaje es negativo. ¿Tiene razón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las potencias son 2, 1 y 0.5, y el total, 3.5. Quedan 0.571, 0.286 y 0.143. No tiene razón: la tercera sale, en promedio, 1 de cada 7 veces.",
+      "explicacion": "Las potencias son 2, 1 y 0.5, y el total, 3.5. Quedan 0.571, 0.286 y 0.143. No tiene razón: la tercera sale, en promedio, 1 de cada 7 veces. Un puntaje negativo da una potencia menor que 1, pero mayor que 0. Si te dio una probabilidad negativa, dividiste los puntajes en lugar de las potencias. Las diferencias son las mismas que en la lectura, y por eso vuelven 4/7, 2/7 y 1/7."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Alguien dice que `2 ** 0.5` es 1, porque es la mitad de 2. Mostrale con una multiplicación que no puede ser. ¿Entre qué dos números enteros está?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Dos subidas de medio punto tienen que dar lo mismo que una de un punto: el resultado, multiplicado por sí mismo, tiene que dar 2. Y 1 × 1 es 1. Está entre 1 y 2, cerca de 1.414.",
+      "explicacion": "Dos subidas de medio punto tienen que dar lo mismo que una de un punto: el resultado, multiplicado por sí mismo, tiene que dar 2. Y 1 × 1 es 1. Está entre 1 y 2, cerca de 1.414. El error es leer `**` como si fuera una multiplicación: 2 por 0.5 sí es 1. También se ve en la tabla de la lectura: `2 ** 0` es 1 y `2 ** 1` es 2, así que medio punto cae en el medio de esos dos."
+    }
+  ]
+}

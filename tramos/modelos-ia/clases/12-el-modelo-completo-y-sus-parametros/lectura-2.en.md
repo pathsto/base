@@ -1,5 +1,5 @@
 ---
-original: c7596e1a82cf
+original: a0d6d230baea
 ---
 # From the average to the probabilities
 
@@ -19,11 +19,11 @@ Attention gives (3.5, 0). To that you add the vector `first` came in with, (0, 1
 
 ## The layer of units
 
-A **unit** multiplies each input by a weight, adds and compares with its limit. In the simplest version it gives 1 or 0: it turns on or it does not. Here it gives **how far it went over the limit**, and 0 if it did not go over. That way, a small change in the input also shows in the output.
+A **unit** multiplies each input by a weight, adds and compares with its threshold, the number it has to go over. In the simplest version it gives 1 or 0: it switches on or it does not. Here it gives **how far it went over the threshold**, and 0 if it did not go over. The threshold is still there: it is subtracted, and anything left negative becomes 0. That way, when the unit goes over the threshold, a small change in the input also shows in the output.
 
 This model has one layer of two units:
 
-| Unit | Weights | Limit | With (3.5, 1) | Gives |
+| Unit | Weights | Threshold | With (3.5, 1) | Gives |
 | --- | --- | --- | --- | --- |
 | A | 1 and 2 | 1.5 | 3.5 + 2 − 1.5 = 4 | 4 |
 | B | −1 and 2 | 1 | ____ | ____ |
@@ -47,7 +47,7 @@ The **output table** has one row per token in the vocabulary and one column per 
 
 ## What came out of all this
 
-The model does not store the sentence `tea bread first` anywhere, nor a rule that says “repeat the first item”. There are tables of numbers, and the result comes from multiplying, adding, comparing with a limit and dividing. With those probabilities, a separate rule chooses the next token.
+The model does not store the sentence `tea bread first` anywhere, nor a rule that says “repeat the first item”. There are tables of numbers, and the result comes from multiplying, adding, comparing with a threshold and dividing. With those probabilities, a separate rule chooses the next token.
 
 ## Decide before going on
 

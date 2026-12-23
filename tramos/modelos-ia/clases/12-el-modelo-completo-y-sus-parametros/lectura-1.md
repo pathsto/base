@@ -26,24 +26,24 @@ El primer número quedó para distinguir la comida. En el segundo entra el lugar
 
 De cada suma se sacan otros vectores con una tabla de dos filas. **Multiplicá la primera fila por el primer número, la segunda por el segundo, y sumalas.**
 
-| | Consulta | Clave | Valor |
+Hay tres tablas, y cada una da un papel distinto:
+
+- **Query** (consulta): qué busca el token que se está siguiendo. Se compara con las keys.
+- **Key** (clave): con qué comparan a cada token del texto.
+- **Value** (valor): qué aporta cada token al promedio, una vez que tiene su peso.
+
+| | Query | Key | Value |
 | --- | --- | --- | --- |
 | Fila 1 | (0, 1) | (0, 1) | (3, 0) |
 | Fila 2 | (−1, 0) | (1, 0) | (0, 0) |
 
-La clave de `té`, que entra como (2, −1), es 2 × (0, 1) + (−1) × (1, 0) = **(−1, 2)**.
-
-Cada tabla da un papel distinto:
-
-- **Consulta** (*query*): qué busca el token que se está siguiendo. Se compara con las claves.
-- **Clave** (*key*): con qué comparan a cada token del texto.
-- **Valor** (*value*): qué aporta cada token al promedio, una vez que tiene su peso.
+La key de `té`, que entra como (2, −1), es 2 × (0, 1) + (−1) × (1, 0) = **(−1, 2)**.
 
 ## De las comparaciones a los pesos
 
-La consulta de `primero` es 0 × (0, 1) + 1 × (−1, 0) = (−1, 0).
+La query de `primero` es 0 × (0, 1) + 1 × (−1, 0) = (−1, 0).
 
-| Token | Clave | Comparación | Potencia de 2 | Peso |
+| Token | Key | Comparación | Potencia de 2 | Peso |
 | --- | --- | --- | --- | --- |
 | `té` | (−1, 2) | (−1) × (−1) + 0 × 2 = 1 | 2 | 2/3 = 0.667 |
 | `pan` | (1, −1) | −1 | 0.5 | 1/6 = 0.167 |
@@ -51,10 +51,12 @@ La consulta de `primero` es 0 × (0, 1) + 1 × (−1, 0) = (−1, 0).
 
 Para tener pesos positivos que sumen 1, se eleva 2 a cada comparación y se divide por el total, 3. Elevar 2 a −1 es partir 1 al medio: 0.5. En esta clase se redondea a 3 decimales, y una diferencia de 1 en el último vale.
 
-`té` pesa más porque está en el lugar 1. En el primer número de su clave quedó el −1 de la posición, y eso es lo que mira esta consulta.
+`té` pesa más porque está en el lugar 1. En el primer número de su key quedó el −1 de la posición, y eso es lo que mira esta query.
 
-## Por qué clave y valor van separados
+## Por qué key y value van separados
 
-La clave de `té` empieza con −1, que salió del **lugar**. Su valor es 2 × (3, 0) + (−1) × (0, 0) = (6, 0), que salió de la **comida**. Lo que sirve para elegirlo no es lo que hace falta llevarse. Con una sola tabla, el promedio juntaría lugares en vez de comidas.
+La key de `té` empieza con −1, que salió del **lugar**. Su value es 2 × (3, 0) + (−1) × (0, 0) = (6, 0), que salió de la **comida**. Lo que sirve para elegirlo no es lo que hace falta llevarse. Si acá usaras la key también como value, el lugar quedaría en el primer número del promedio y la comida, en el segundo. Las unidades de este modelo esperan la comida en el primero, y con `té pan primero` ganaría `pan`.
 
-> **Fuentes:** consulta, clave y valor como una búsqueda que devuelve un promedio con pesos adaptan [Dive into Deep Learning, §10.1](https://d2l.ai/chapter_attention/queries-keys-values.html), y la posición que se suma al vector, [§10.4.2](https://d2l.ai/chapter_attention/positional-information.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, base 2, tablas y ejemplo propios. Los tres papeles se contrastaron con [Speech and Language Processing, §7.1.1](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace.
+Con otras unidades se podría arreglar, así que tener dos tablas no es la única salida. Lo que permite es elegir por una cosa y llevarse otra, y ajustar cada tabla sin tocar la otra.
+
+> **Fuentes:** query, key y value como una búsqueda que devuelve un promedio con pesos adaptan [Dive into Deep Learning, §10.1](https://d2l.ai/chapter_attention/queries-keys-values.html), y la posición que se suma al vector, [§10.4.2](https://d2l.ai/chapter_attention/positional-information.html), de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, base 2, tablas y ejemplo propios. Los tres papeles se contrastaron con [Speech and Language Processing, §7.1.1](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace.

@@ -4,13 +4,13 @@ Las salidas son de Python 3.14.3. Con 3.13.12, 3.12.8, 3.11.11 y 3.9.6 salió lo
 
 ## 1. Al revés, con posición
 
-| Lugar | Token | Suma | Clave | Valor | Comparación | Potencia | Peso |
+| Lugar | Token | Suma | Key | Value | Comparación | Potencia | Peso |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `pan` | (−1, −1) | (−1, −1) | (−3, 0) | 1 | 2 | 2/3 |
 | 2 | `té` | (2, 1) | (1, 2) | (6, 0) | −1 | 0.5 | 1/6 |
 | 3 | `primero` | (0, 1) | (1, 0) | (0, 0) | −1 | 0.5 | 1/6 |
 
-La consulta de `primero` es (−1, 0), igual que en la lectura. Los pesos quedan pegados al **lugar**, no a la palabra: 2/3 es para quien esté primero.
+La query de `primero` es (−1, 0), igual que en la lectura. Los pesos quedan pegados al **lugar**, no a la palabra: 2/3 es para quien esté primero.
 
 - Atención: 2/3 × (−3) + 1/6 × 6 + 0 = −1. Con el vector de `primero`, queda (−1, 1).
 - Unidad A: −1 + 2 − 1.5 = −0.5, así que da 0. Unidad B: 1 + 2 − 1 = 2.
@@ -23,13 +23,13 @@ No demuestra: que el modelo acierte con otras frases. Es una sola.
 
 Los vectores entran solos: `té` (2, 0), `pan` (−1, 0) y `primero` (0, 1).
 
-| Token | Clave | Valor | Comparación | Potencia | Peso |
+| Token | Key | Value | Comparación | Potencia | Peso |
 | --- | --- | --- | --- | --- | --- |
 | `té` | (0, 2) | (6, 0) | 0 | 1 | 0.4 |
 | `pan` | (0, −1) | (−3, 0) | 0 | 1 | 0.4 |
 | `primero` | (1, 0) | (0, 0) | −1 | 0.5 | 0.2 |
 
-La tabla sirve para las dos frases. Cada token lleva la misma clave, el mismo valor y el mismo peso adonde vaya, y una suma no cambia si se cambia el orden. **Ahí se ve que van a terminar igual**, antes de llegar a las unidades.
+La tabla sirve para las dos frases. Cada token lleva la misma key, el mismo value y el mismo peso adonde vaya, y una suma no cambia si se cambia el orden. **Ahí se ve que van a terminar igual**, antes de llegar a las unidades.
 
 - Atención: 0.4 × 6 + 0.4 × (−3) = 1.2. Queda (1.2, 1).
 - Unidad A: 1.2 + 2 − 1.5 = 1.7. Unidad B: −1.2 + 2 − 1 = −0.2, así que da 0.
@@ -44,7 +44,7 @@ No demuestra: que pase con cualquier tabla. Eso sale de la razón, que la suma n
 
 ## 3. Con el programa
 
-**Las tres partes:** `posiciones[lugar][1]`, `consulta` y `valor`.
+**Las tres partes:** `posiciones[lugar][1]`, `query` y `value`.
 
 ```text
 té pan primero | con posición: True
@@ -92,7 +92,7 @@ primero té pan | con posición: True
     <fin> 0.2
 ```
 
-`pan` entra como (−1, 0), y su consulta es −1 × (0, 1) + 0 × (−1, 0) = (0, −1). Multiplica por 0 el primer número de cada clave, que es donde quedó el lugar. Solo mira el segundo, que depende de la palabra. Los pesos van con la palabra, y el orden vuelve a no contar.
+`pan` entra como (−1, 0), y su query es −1 × (0, 1) + 0 × (−1, 0) = (0, −1). Multiplica por 0 el primer número de cada key, que es donde quedó el lugar. Solo mira el segundo, que depende de la palabra. Los pesos van con la palabra, y el orden vuelve a no contar.
 
 La posición le da al modelo un dato. Que lo use depende de las tablas, y estas las armé para que lo usara `primero`.
 
@@ -104,37 +104,37 @@ No demuestra: que un modelo real trate así a esas palabras.
 | --- | --- | --- |
 | Vectores | 4 × 2 | 8 |
 | Posiciones | 3 × 2 | 6 |
-| Consulta | 2 × 2 | 4 |
-| Clave | 2 × 2 | 4 |
-| Valor | 2 × 2 | 4 |
-| Unidades | 2 × 2 pesos + 2 límites | 6 |
+| Query | 2 × 2 | 4 |
+| Key | 2 × 2 | 4 |
+| Value | 2 × 2 | 4 |
+| Unidades | 2 × 2 pesos + 2 umbrales | 6 |
 | Salida | 4 × 2 | 8 |
 | **Total** | | **40** |
 
 ```text
 vectores 8
 posiciones 6
-consulta 4
-clave 4
-valor 4
+query 4
+key 4
+value 4
 unidades 4
-límites 2
+umbrales 2
 salida 8
 total 40
 ```
 
 La fila `<fin>` se cuenta: son 2 números guardados que se pueden ajustar, aunque estas frases no los usen. Lo mismo vale para los ceros.
 
-| Tabla | Vectores de 8 | Vectores de 16 | Se multiplica por |
+| Tabla | Con 8 números | Con 16 números | Se multiplica por |
 | --- | --- | --- | --- |
 | Vectores | 1000 × 8 = 8000 | 16 000 | 2 |
 | Posiciones | 50 × 8 = 400 | 800 | 2 |
-| Consulta, clave y valor | 3 × 8 × 8 = 192 | 768 | 4 |
+| Query, key y value | 3 × 8 × 8 = 192 | 768 | 4 |
 | Unidades | 16 × 8 + 16 = 144 | 272 | un poco menos de 2 |
 | Salida | 1000 × 16 = 16 000 | 16 000 | 1 |
 | **Total** | **24 736** | **33 840** | cerca de 1.37 |
 
-Consulta, clave y valor crecen por filas y por columnas. Los 16 límites no cambian. La tabla de salida depende del vocabulario y de las unidades, no del largo del vector. Acá el total no llega a duplicarse porque esa tabla es la más grande. Con otros tamaños puede ser distinto.
+Query, key y value crecen por filas y por columnas. Los 16 umbrales no cambian. La tabla de salida depende del vocabulario y de las unidades, no del largo del vector. Acá el total no llega a duplicarse porque esa tabla es la más grande. Con otros tamaños puede ser distinto.
 
 No demuestra: que el modelo más grande prediga mejor. Contar dice cuánto se guarda, no cuánto acierta.
 
@@ -160,16 +160,16 @@ No demuestra: que el modelo quede mejor para textos que no están en los ejemplo
 
 **La prueba que lo muestra** repite la comida: en `té té primero`, la última es `té`. Con el 3 cambiado por −3 gana `pan`, con 0.969, y `pan` ni siquiera está en la frase. También sirve `pan pan primero`, donde gana `té` con 0.790.
 
-**Un cambio de un número que sí sirve:** el −1 de la segunda fila de la consulta por 1. La consulta de `primero` pasa a ser (1, 0) y los pesos, 0.111, 0.444 y 0.444: el segundo lugar pesa más que el primero.
+**Un cambio de un número que sí sirve:** el −1 de la segunda fila de la query por 1. La query de `primero` pasa a ser (1, 0) y los pesos, 0.111, 0.444 y 0.444: el segundo lugar pesa más que el primero.
 
-| Frase | Con valor −3 | Con consulta 1 |
+| Frase | Con value −3 | Con query 1 |
 | --- | --- | --- |
 | `té pan primero` | `pan` 0.917 | `pan` 0.578 |
 | `pan té primero` | `té` 0.546 | `té` 0.769 |
 | `té té primero` | `pan` 0.969, mal | `té` 0.873 |
 | `pan pan primero` | `té` 0.790, mal | `pan` 0.746 |
 
-Valen otros: cambiar por −1 el 1 de la segunda fila de la clave, o por 3 el −1 del lugar 1. Dan estos mismos resultados. Cualquier otro vale si pasa las cuatro frases.
+Valen otros: cambiar por −1 el 1 de la segunda fila de la key, o por 3 el −1 del lugar 1. Dan estos mismos resultados. Cualquier otro vale si pasa las cuatro frases.
 
 **Queda sin comprobar** qué hace con textos de otro largo o donde `primero` no está al final. También que nadie más use el modelo para pedir la primera.
 

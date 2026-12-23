@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. En una prueba de diez tokens, el modelo A les daba probabilidad 0 a cuatro de los que siguieron. El modelo B, a uno solo, que también era uno de esos cuatro. ¿Con qué forma de medir se nota esa diferencia?",
+      "tipo": "opcion",
+      "opciones": [
+        "Promediar, en cada modelo, los tokens a los que no les daba 0",
+        "Promediar, en los dos, solo los seis tokens a los que ninguno les daba 0",
+        "Sumar 1 a todas las cuentas de los dos y promediar los diez tokens"
+      ],
+      "correcta": 2,
+      "explicacion": "Sumar 1 a todas las cuentas de los dos y promediar los diez. Así cada token que un modelo daba por imposible entra en el promedio con su sorpresa: cuatro en A y uno en B. La primera forma mide a A con seis tokens y a B con nueve, y a A le borra sus cuatro peores fallas. La segunda parece justa, porque usa los mismos tokens, pero esos seis son justo aquellos donde ninguno falló así: la diferencia que se busca quedó afuera."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una lista tiene 6 tokens. La fila de «luna» tiene estas cuentas: llena 5, nueva 5, y 0 en los otros cuatro. En la prueba siguió «roja», que está en la lista. Sumá 1 a cada cuenta. ¿Qué probabilidad tienen ahora «roja» y «llena»? ¿Cuál es la sorpresa de «roja»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El total pasa de 10 a 16. «Roja» tiene 1/16 y «llena», 6/16 = 0,375. La sorpresa de «roja» es de 4 bits.",
+      "explicacion": "El total pasa de 10 a 16. «Roja» tiene 1/16 y «llena», 6/16 = 0,375. La sorpresa de «roja» es de 4 bits. Control: 6 + 6 + 4 × 1 = 16, la fila suma 1. Si te dio 1/11, sumaste 1 solo a «roja» y le regalaste algo por saber que era la que seguía. Si te dio 1/12, sumaste 2 al total en lugar de 6: también hay que contar las opciones con 0. «Llena» bajó de 0,5 a 0,375."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Un informe dice: «Al modelo A le sumamos 1 en cada cuenta, porque tenía ceros. A B no, porque no le hacía falta. A promedió 2,4 bits y B, 1,9, sobre los mismos veinte tokens». ¿Aceptás la comparación? ¿Qué pedirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Sumar 1 le quita probabilidad a los pares conocidos, y ese costo lo pagó solo A. Pediría sumar 1 en los dos, con la misma lista de tokens, y volver a medir.",
+      "explicacion": "No. Sumar 1 le quita probabilidad a los pares conocidos, y ese costo lo pagó solo A. Pediría sumar 1 en los dos, con la misma lista de tokens, y volver a medir. Puede que B siga ganando: lo que falla es la prueba, no necesariamente la conclusión. Los veinte tokens son los mismos, así que esa parte está bien. Usar la misma regla en los dos es parte de medir en igualdad, igual que usar el mismo texto."
+    }
+  ]
+}

@@ -9,10 +9,10 @@
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. Una unidad recibe dos entradas, las multiplica por los pesos 2 y −1, suma y se enciende si pasa el límite 3. Decí si se enciende con (2, 1), con (3, 1) y con (3, 4).",
+      "enunciado": "Caso ficticio. Una unidad recibe dos entradas, las multiplica por los pesos 2 y −1, suma y se enciende si pasa el umbral 3. Decí si se enciende con (2, 1), con (3, 1) y con (3, 4).",
       "tipo": "abierta",
-      "respuesta_modelo": "Con (2, 1) no: 4 − 1 = 3, que no pasa el límite. Con (3, 1) sí: 6 − 1 = 5. Con (3, 4) no: 6 − 4 = 2.",
-      "explicacion": "Con (2, 1) no: 4 − 1 = 3, que no pasa el límite. Con (3, 1) sí: 6 − 1 = 5. Con (3, 4) no: 6 − 4 = 2. El error más probable es encenderla con (2, 1): llegar justo al límite no es pasarlo. El otro es sumar las entradas sin los pesos, que con (3, 4) daría 7. Un peso negativo resta, así que una entrada más grande puede apagar la unidad."
+      "respuesta_modelo": "Con (2, 1) no: 4 − 1 = 3, que no pasa el umbral. Con (3, 1) sí: 6 − 1 = 5. Con (3, 4) no: 6 − 4 = 2.",
+      "explicacion": "Con (2, 1) no: 4 − 1 = 3, que no pasa el umbral. Con (3, 1) sí: 6 − 1 = 5. Con (3, 4) no: 6 − 4 = 2. El error más probable es encenderla con (2, 1): llegar justo al umbral no es pasarlo. El otro es sumar las entradas sin los pesos, que con (3, 4) daría 7. Un peso negativo resta, así que una entrada más grande puede apagar la unidad."
     },
     {
       "id": "rep-3",

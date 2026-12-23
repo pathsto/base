@@ -1,0 +1,139 @@
+{
+  "id": "modelos-ia/07",
+  "titulo": "Entrenar la tabla de pares",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Programación, seguí una función con un `for`, un `if` y un diccionario, y reconocé cuándo dos nombres se refieren al mismo diccionario.",
+    "Del tramo de Lógica, compará cómo crece el trabajo cuando se duplican los datos.",
+    "No hace falta haber guardado archivos de otras clases: la tabla de pares, la temperatura y la sorpresa se recuerdan acá con un ejemplo."
+  ],
+  "entender": [
+    "Cómo se convierte cualquier fila de puntajes en probabilidades con potencias de 2, y por qué solo importan las diferencias.",
+    "Por qué dividir los puntajes por la temperatura da lo mismo que elevar las proporciones y volver a dividir.",
+    "Cómo se llega a una tabla parecida a la contada con empujones que bajan la sorpresa, y qué pasa con lo que el texto no muestra."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que entrena todos los puntajes de una tabla de pares y muestra sus probabilidades.",
+    "comprobar": "Contá a mano los pares del texto de la práctica y compará las seis filas que tienen cuentas: con paso 0.1 y 100 pasadas, ninguna probabilidad se aparta más de 0.003 de la contada. La de `<fin>` no tiene con qué compararse: queda como empezó. La sorpresa promedio baja de 2.807 a 0.774. Después empezá con todos los puntajes en 5: las probabilidades tienen que ser las mismas, aunque los puntajes no. Una versión que compara puntajes en lugar de probabilidades dice que son dos modelos distintos."
+  },
+  "objetivos": [
+    "Calcular a mano las probabilidades de una fila de puntajes, también con puntajes negativos o con decimales.",
+    "Comprobar por dos caminos el efecto de una temperatura sobre una fila.",
+    "Hacer a mano dos pasadas de entrenamiento sobre una fila y decidir por qué frenó.",
+    "Completar un programa que entrena la tabla de pares y comparar su resultado con la tabla contada.",
+    "Distinguir qué aprendió una fila del texto y qué quedó como empezó."
+  ],
+  "requiere": [],
+  "minutos": 248,
+  "bibliografia": [
+    {
+      "ref": "d2l-softmax",
+      "grupo": "base",
+      "para_que": "En inglés. Leé §3.1.1.3 y buscá qué pasa al sumar lo mismo a todos los puntajes. Usa la base e y el ejemplo de tres animales; comparalo con tu fila. En §3.1.3.2, qué hace la temperatura. Podés saltear las derivadas y el código."
+    },
+    {
+      "ref": "softmax",
+      "grupo": "base",
+      "para_que": "En español. Mirá el ejemplo con siete números y comprobá que el resultado suma 1, salvo el redondeo. Al final está la temperatura, escrita como una división."
+    },
+    {
+      "ref": "python-potencia",
+      "grupo": "base",
+      "para_que": "Leé la sección 6.5. ¿De qué tipo es el resultado cuando el exponente es negativo? Parte del texto en español está en inglés."
+    },
+    {
+      "ref": "slp3",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlazado. En §7.6.3, la figura 7.21 muestra la misma fila de cuatro palabras con cinco temperaturas. Elegí una columna y rehacela con potencias de e en una calculadora."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres puntajes para una palabra (5 min)",
+      "texto": "Caso ficticio. Un programa tiene que elegir por sorteo la palabra que sigue a «quiero». Para cada opción guarda un puntaje: 2 para pan, 0 para leche y −1 para té. Cuanto más alto, más seguido tendría que salir. Para sortear hacen falta tres probabilidades: ninguna puede ser negativa y tienen que sumar 1. Alguien propone dividir cada puntaje por la suma de los tres. ¿Qué da y qué problema tiene? Inventá otra regla que sirva con cualquier terna de puntajes. ¿Tu regla daría lo mismo si los tres tuvieran 10 puntos más? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un empujón, una tabla y dos nombres (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "De puntajes a probabilidades (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo que importa es la diferencia (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La temperatura divide los puntajes (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Más parejo o más concentrado (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Entrenar la tabla sin contar (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo que el texto no muestra (6 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De tres puntajes a una tabla entrenada (130 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre una tabla de té (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro filas nuevas (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La tabla que entrenaste (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

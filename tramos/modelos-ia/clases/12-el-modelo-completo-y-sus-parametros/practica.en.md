@@ -1,5 +1,5 @@
 ---
-original: 4ff074baac41
+original: 838b0e6d1d1b
 ---
 # One token from start to finish
 
@@ -31,7 +31,7 @@ The model is the one from the readings:
 | Row 1 | (0, 1) | (0, 1) | (3, 0) |
 | Row 2 | (−1, 0) | (1, 0) | (0, 0) |
 
-| Unit | Weights | Limit |
+| Unit | Weights | Threshold |
 | --- | --- | --- |
 | A | 1 and 2 | 1.5 |
 | B | −1 and 2 | 1 |
@@ -53,7 +53,7 @@ Follow `first` in `bread tea first`.
 
 Now each token comes in with its vector alone, with nothing added.
 
-1. Predict whether `tea bread first` and `bread tea first` will give the same, and whether in that case `tea` and `bread` will end up tied.
+1. Look up what you decided in the second reading for `tea bread first` and `bread tea first` without position. Now predict whether `tea` and `bread` will end up tied.
 2. Do both calculations up to the units. At which step can you see that they will end the same?
 3. Calculate the probabilities. Use that 2 raised to 1.7 is 3.249 and to −1.7, 0.308.
 4. Which of the two sentences gets the wrong answer? Why that one?
@@ -79,7 +79,7 @@ query = [[0, 1], [-1, 0]]
 key = [[0, 1], [1, 0]]
 value = [[3, 0], [0, 0]]
 units = [[1, 2], [-1, 2]]
-limits = [1.5, 1]
+thresholds = [1.5, 1]
 output = {"tea": [1, 0], "bread": [0, 1], "first": [-1, -1], "<end>": [0, 0]}
 
 def pass_through(vector, table):
@@ -124,7 +124,7 @@ def follow(text, with_position):
     # 4. Layer of units
     results = []
     for number in range(len(units)):
-        result = compare(total_sum, units[number]) - limits[number]
+        result = compare(total_sum, units[number]) - thresholds[number]
         if result < 0:
             result = 0
         results.append(result)
@@ -180,8 +180,8 @@ show("first tea bread", True)
 
 ## 4. Table by table (25 min)
 
-1. Count the parameters of the model by hand: one line per table, with rows times columns, and the total. In the layer of units, do not forget the limits.
-2. Add this at the end of `follow.py` and check. `vectors.values()` gives the rows of the dictionary without the names, and `[limits]` makes a table with a single row.
+1. Count the parameters of the model by hand: one line per table, with rows times columns, and the total. In the layer of units, do not forget the thresholds.
+2. Add this at the end of `follow.py` and check. `vectors.values()` gives the rows of the dictionary without the names, and `[thresholds]` makes a table with a single row.
 
 ```python
 def count(table):
@@ -191,7 +191,7 @@ def count(table):
     return total
 
 tables = [["vectors", vectors.values()], ["positions", positions], ["query", query],
-          ["key", key], ["value", value], ["units", units], ["limits", [limits]],
+          ["key", key], ["value", value], ["units", units], ["thresholds", [thresholds]],
           ["output", output.values()]]
 everything = 0
 for name, table in tables:
@@ -202,7 +202,7 @@ print("total", everything)
 
 3. The parameters of the row `<end>` in the table of vectors were not used in any run. Did you count them? Should you?
 4. Another model has the same shape and another size: 1000 tokens, 50 places, vectors of 8 numbers and 16 units. Queries, keys and values also have 8 numbers. Count its parameters.
-5. Someone changes the vectors from 8 to 16 numbers and leaves the rest as it is. Predict by how much each table is multiplied and whether the total doubles. Then count.
+5. Someone changes the vectors, queries, keys and values from 8 to 16 numbers. The tokens, the places and the units stay the same. Predict by how much each table is multiplied and whether the total doubles. Then count.
 
 **If your count does not match the program,** compare line by line, not the total: two mistakes can cancel out.
 

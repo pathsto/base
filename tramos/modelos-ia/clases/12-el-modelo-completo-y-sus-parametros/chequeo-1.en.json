@@ -1,5 +1,5 @@
 {
-  "original": "39df96657d8a",
+  "original": "5ee0e7e60956",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A program stores a list of numbers for each word, always the same one. To read a sentence, it adds the lists of all its words and answers by looking only at that total. With “Ana calls Juan” and “Juan calls Ana” it answers the same. What change can make it tell them apart?",

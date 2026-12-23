@@ -10,37 +10,37 @@
   ],
   "entender": [
     "Qué cuentas llevan de un texto a las probabilidades del próximo token en un modelo con vectores, posición, atención y una capa de unidades.",
-    "Para qué sirven por separado la consulta, la clave y el valor de un token.",
+    "Para qué sirven por separado la query (consulta), la key (clave) y el value (valor) de un token.",
     "Qué números son parámetros, cuáles se calculan con cada texto y cuándo el orden de las palabras puede cambiar el resultado."
   ],
   "construir": {
     "que": "Un programa de Python, sin bibliotecas para instalar, que sigue el último token de un texto por un modelo de 40 parámetros y los cuenta tabla por tabla.",
-    "comprobar": "Rehacé a mano `pan té primero`: `pan` tiene que dar 0.640. Sin posición, esa frase y `té pan primero` dan lo mismo en todos los decimales que se muestran, con `té` en 0.585 en las dos. El conteo a mano y el del programa dan 40. Una versión que cuenta los pesos de la atención da 43, y una que se olvida de los límites, 38. Una que responde bien las dos frases puede estar mal: probala también con la misma comida repetida."
+    "comprobar": "Rehacé a mano `pan té primero`: `pan` tiene que dar 0.640. Sin posición, esa frase y `té pan primero` dan lo mismo en todos los decimales que se muestran, con `té` en 0.585 en las dos. El conteo a mano y el del programa dan 40. Una versión que cuenta los pesos de la atención da 43, y una que se olvida de los umbrales, 38. Una que responde bien las dos frases puede estar mal: probala también con la misma comida repetida."
   },
   "objetivos": [
     "Calcular a mano el recorrido de un token, desde su vector hasta las probabilidades del siguiente.",
-    "Distinguir qué hacen la consulta, la clave y el valor en una frase.",
+    "Distinguir qué hacen la query, la key y el value en una frase.",
     "Predecir y comprobar si cambia el resultado al intercambiar dos palabras anteriores, con posición y sin ella.",
     "Contar los parámetros de un modelo tabla por tabla y separarlos de lo que se calcula con cada texto.",
     "Elegir una prueba que descubra un cambio que solo parece correcto."
   ],
   "requiere": [],
-  "minutos": 272,
+  "minutos": 273,
   "bibliografia": [
     {
       "ref": "d2l-atencion",
       "grupo": "base",
-      "para_que": "En inglés. Leé el comienzo de §10.1 y la figura 10.1.1: una consulta, tres claves y tres valores. Rehacé el promedio final con los pesos de la figura. El código se puede saltear."
+      "para_que": "En inglés. Leé el comienzo de §10.1 y la figura 10.1.1: una query, tres keys y tres values. Rehacé el promedio final con los pesos de la figura. Ahí la comparación se hace con distancias, no multiplicando y sumando: tomá los pesos como dato. El código se puede saltear."
     },
     {
       "ref": "d2l-posicion",
       "grupo": "base",
-      "para_que": "En inglés. En §10.4.1, buscá el ejemplo de las dos frases con las mismas tres palabras. En §10.4.2.1, qué pasa con los lugares que no aparecieron al entrenar. Podés saltear las demostraciones y el código."
+      "para_que": "En inglés. En el comienzo de §10.4, antes de §10.4.1, buscá el ejemplo de las dos frases con las mismas tres palabras. En §10.4.2.1, qué pasa con los lugares que no aparecieron al entrenar. Podés saltear las demostraciones y el código."
     },
     {
       "ref": "d2l-capas",
       "grupo": "base",
-      "para_que": "En inglés. En §4.1, mirá la función que deja pasar un número cuando es positivo y da 0 si no: es la cuenta de las unidades de esta clase, con el límite ya restado."
+      "para_que": "En inglés. En §4.1, mirá la función que deja pasar un número cuando es positivo y da 0 si no: es la cuenta de las unidades de esta clase, con el umbral ya restado."
     },
     {
       "ref": "d2l-parametros",
@@ -68,7 +68,7 @@
     {
       "id": "repaso",
       "tipo": "autoevaluacion",
-      "titulo": "Partes, límites y tablas que crecen (6 min)",
+      "titulo": "Partes, umbrales y tablas que crecen (6 min)",
       "archivo": "repaso.json",
       "sin_ia": true
     },
@@ -101,7 +101,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Qué números se ajustan (9 min)",
+      "titulo": "Qué números se ajustan (10 min)",
       "archivo": "lectura-3.md"
     },
     {

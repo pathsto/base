@@ -12,7 +12,7 @@ Copiá tu respuesta previa antes de tocarla. El programa tenía que decir cuál 
 
 Adjuntá tu cuenta a mano de `pan té primero`, la salida de `seguir.py` y el conteo. Si no lo corriste, usá la salida de la solución y decilo.
 
-- Explicá con una sola palabra de tu frase qué hicieron su clave y su valor, y por qué no alcanzaba con uno.
+- Explicá con una sola palabra de tu frase qué hicieron su key y su value, y qué cambiaría en este modelo si usaras la key también como value.
 - Mostrá dos textos que den lo mismo sin posición y distinto con posición. Señalá el primer número en el que se separan.
 - Mostrá dos textos que den lo mismo aun con posición, y por qué.
 - Escribí el conteo tabla por tabla, y un número que usaste mucho y no es un parámetro.

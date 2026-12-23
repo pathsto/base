@@ -23,12 +23,12 @@ El modelo es el de las lecturas:
 | --- | --- | --- | --- |
 | Vector del lugar | (0, −1) | (0, 1) | (0, 0) |
 
-| | Consulta | Clave | Valor |
+| | Query | Key | Value |
 | --- | --- | --- | --- |
 | Fila 1 | (0, 1) | (0, 1) | (3, 0) |
 | Fila 2 | (−1, 0) | (1, 0) | (0, 0) |
 
-| Unidad | Pesos | Límite |
+| Unidad | Pesos | Umbral |
 | --- | --- | --- |
 | A | 1 y 2 | 1.5 |
 | B | −1 y 2 | 1 |
@@ -38,8 +38,8 @@ El modelo es el de las lecturas:
 Seguí a `primero` en `pan té primero`.
 
 1. Predecí: ¿qué comida va a quedar más probable? ¿Los pesos 2/3, 1/6 y 1/6 cambian de lugar?
-2. Sumá a cada token su posición. Calculá la clave y el valor de los tres, y la consulta de `primero`.
-3. Hacé las comparaciones y los pesos. Juntá los valores y sumá el vector de `primero`.
+2. Sumá a cada token su posición. Calculá la key y el value de los tres, y la query de `primero`.
+3. Hacé las comparaciones y los pesos. Juntá los values y sumá el vector de `primero`.
 4. Calculá qué da cada unidad, los cuatro puntajes y las cuatro probabilidades.
 
 **Si algo no cierra,** controlá en este orden: que los pesos sumen 1, que el segundo número de la suma final sea 1 y que las probabilidades sumen 1, salvo el redondeo.
@@ -50,12 +50,12 @@ Seguí a `primero` en `pan té primero`.
 
 Ahora cada token entra con su vector solo, sin sumarle nada.
 
-1. Predecí si `té pan primero` y `pan té primero` van a dar lo mismo, y si en ese caso `té` y `pan` van a quedar empatados.
+1. Buscá lo que decidiste en la segunda lectura para `té pan primero` y `pan té primero` sin posición. Ahora predecí si `té` y `pan` van a quedar empatados.
 2. Hacé las dos cuentas hasta las unidades. ¿En qué paso se ve que van a terminar igual?
 3. Calculá las probabilidades. Usá que 2 elevado a 1.7 es 3.249 y a −1.7, 0.308.
 4. ¿Cuál de las dos frases queda mal respondida? ¿Por qué justo esa?
 
-**Si las dos cuentas te dan distinto,** fijate que `primero` conserve la misma consulta en las dos y que cada token lleve su valor adonde vaya.
+**Si las dos cuentas te dan distinto,** fijate que `primero` conserve la misma query en las dos y que cada token lleve su value adonde vaya.
 
 **Para retomar:** guardá las dos cuentas. **Este es un buen lugar para cortar.**
 
@@ -72,11 +72,11 @@ Guardá este programa como `seguir.py`. Faltan tres partes, marcadas con `____`.
 ```python
 vectores = {"té": [2, 0], "pan": [-1, 0], "primero": [0, 1], "<fin>": [0, -1]}
 posiciones = [[0, -1], [0, 1], [0, 0]]
-consulta = [[0, 1], [-1, 0]]
-clave = [[0, 1], [1, 0]]
-valor = [[3, 0], [0, 0]]
+query = [[0, 1], [-1, 0]]
+key = [[0, 1], [1, 0]]
+value = [[3, 0], [0, 0]]
 unidades = [[1, 2], [-1, 2]]
-limites = [1.5, 1]
+umbrales = [1.5, 1]
 salida = {"té": [1, 0], "pan": [0, 1], "primero": [-1, -1], "<fin>": [0, 0]}
 
 def pasar(vector, tabla):
@@ -107,13 +107,13 @@ def seguir(texto, con_posicion):
         entradas.append(entrada)
         lugar = lugar + 1
     ultimo = entradas[lugar - 1]
-    # 2. Atención: solo el último token hace su consulta
+    # 2. Atención: solo el último token hace su query
     pregunta = pasar(ultimo, ____)
     comparaciones = []
     for entrada in entradas:
-        comparaciones.append(comparar(pregunta, pasar(entrada, clave)))
+        comparaciones.append(comparar(pregunta, pasar(entrada, key)))
     pesos = repartir(comparaciones)
-    # 3. Suma: su propio vector más los valores, cada uno con su peso
+    # 3. Suma: su propio vector más los values, cada uno con su peso
     suma = ultimo
     for lugar in range(len(entradas)):
         aporte = pasar(entradas[lugar], ____)
@@ -121,7 +121,7 @@ def seguir(texto, con_posicion):
     # 4. Capa de unidades
     resultados = []
     for numero in range(len(unidades)):
-        resultado = comparar(suma, unidades[numero]) - limites[numero]
+        resultado = comparar(suma, unidades[numero]) - umbrales[numero]
         if resultado < 0:
             resultado = 0
         resultados.append(resultado)
@@ -169,7 +169,7 @@ mostrar("té primero pan", True)
 mostrar("primero té pan", True)
 ```
 
-5. En esas dos, la posición está puesta. Calculá la consulta de `pan` y explicá lo que ves.
+5. En esas dos, la posición está puesta. Calculá la query de `pan` y explicá lo que ves.
 
 **Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si sale `IndexError`,** el texto tiene más de tres palabras y no hay posición para la cuarta. **Si sale `KeyError`,** usaste una palabra que no está en el vocabulario; fijate también en la tilde de `té`. **Si a los diez minutos no te sale,** abrí las tres líneas en la solución, marcá cuál te faltaba y seguí con las predicciones.
 
@@ -177,8 +177,8 @@ mostrar("primero té pan", True)
 
 ## 4. Tabla por tabla (25 min)
 
-1. Contá a mano los parámetros del modelo: una línea por tabla, con filas por columnas, y el total. En la capa de unidades no te olvides de los límites.
-2. Agregá esto al final de `seguir.py` y comprobá. `vectores.values()` da las filas del diccionario sin los nombres, y `[limites]` arma una tabla de una sola fila.
+1. Contá a mano los parámetros del modelo: una línea por tabla, con filas por columnas, y el total. En la capa de unidades no te olvides de los umbrales.
+2. Agregá esto al final de `seguir.py` y comprobá. `vectores.values()` da las filas del diccionario sin los nombres, y `[umbrales]` arma una tabla de una sola fila.
 
 ```python
 def contar(tabla):
@@ -187,8 +187,8 @@ def contar(tabla):
         total = total + len(fila)
     return total
 
-tablas = [["vectores", vectores.values()], ["posiciones", posiciones], ["consulta", consulta],
-          ["clave", clave], ["valor", valor], ["unidades", unidades], ["límites", [limites]],
+tablas = [["vectores", vectores.values()], ["posiciones", posiciones], ["query", query],
+          ["key", key], ["value", value], ["unidades", unidades], ["umbrales", [umbrales]],
           ["salida", salida.values()]]
 todas = 0
 for nombre, tabla in tablas:
@@ -198,8 +198,8 @@ print("total", todas)
 ```
 
 3. Los parámetros de la fila `<fin>` en la tabla de vectores no se usaron en ninguna corrida. ¿Los contaste? ¿Corresponde?
-4. Otro modelo tiene la misma forma y otro tamaño: 1000 tokens, 50 lugares, vectores de 8 números y 16 unidades. Consultas, claves y valores también tienen 8 números. Contá sus parámetros.
-5. Alguien pasa los vectores de 8 a 16 números y deja lo demás como está. Predecí por cuánto se multiplica cada tabla y si el total se duplica. Después contá.
+4. Otro modelo tiene la misma forma y otro tamaño: 1000 tokens, 50 lugares, vectores de 8 números y 16 unidades. Queries, keys y values también tienen 8 números. Contá sus parámetros.
+5. Alguien pasa los vectores, las queries, las keys y los values de 8 a 16 números. Los tokens, los lugares y las unidades siguen siendo los mismos. Predecí por cuánto se multiplica cada tabla y si el total se duplica. Después contá.
 
 **Si tu cuenta no coincide con el programa,** compará línea por línea, no el total: dos errores se pueden compensar.
 
@@ -246,7 +246,7 @@ probar("<fin>", -0.1)
 
 El equipo quiere que el modelo responda la **última** de las dos comidas, en vez de la primera. La palabra `primero` queda como está: solo cambia lo que se espera de ella.
 
-Una persona cambia un solo parámetro, el 3 de la tabla de valores, por −3. Corre dos pruebas. Con `té pan primero` gana `pan`, y con `pan té primero` gana `té`. Propone darlo por terminado.
+Una persona cambia un solo parámetro, el 3 de la tabla de values, por −3. Corre dos pruebas. Con `té pan primero` gana `pan`, y con `pan té primero` gana `té`. Propone darlo por terminado.
 
 ¿Lo firmarías? Entregá tu dictamen con la prueba que lo sostiene. Si no lo firmás, proponé otro cambio de **un solo número** y mostrá que resuelve lo que este no. Decí qué queda sin comprobar.
 

@@ -1,5 +1,5 @@
 {
-  "original": "6ba90e7c6109",
+  "original": "c4e3ebfa8026",
   "preguntas": {
     "c3-1": {
       "enunciado": "Which of these numbers in the `tea` and `bread` model is a parameter?",
@@ -12,8 +12,8 @@
     },
     "c3-2": {
       "enunciado": "Fictional case. A model with the same shape has 10 tokens, 5 places, vectors of 3 numbers and 4 units. Queries, keys and values have 3 numbers. How many parameters does it have?",
-      "respuesta_modelo": "128. Vectors: 10 × 3 = 30. Positions: 5 × 3 = 15. Query, key and value: 3 × (3 × 3) = 27. Units: 4 × 3 weights + 4 limits = 16. Output: 10 × 4 = 40.",
-      "explicacion": "128. Vectors: 10 × 3 = 30. Positions: 5 × 3 = 15. Query, key and value: 3 × (3 × 3) = 27. Units: 4 × 3 weights + 4 limits = 16. Output: 10 × 4 = 40. If you got 124, you left out the limits. If you got 110, you counted only one of the three attention tables. If you wrote 10 × 3 for the output, you counted it by the length of the vector: it has one column per unit."
+      "respuesta_modelo": "128. Vectors: 10 × 3 = 30. Positions: 5 × 3 = 15. Query, key and value: 3 × (3 × 3) = 27. Units: 4 × 3 weights + 4 thresholds = 16. Output: 10 × 4 = 40.",
+      "explicacion": "128. Vectors: 10 × 3 = 30. Positions: 5 × 3 = 15. Query, key and value: 3 × (3 × 3) = 27. Units: 4 × 3 weights + 4 thresholds = 16. Output: 10 × 4 = 40. If you got 124, you left out the thresholds. If you got 110, you counted only one of the three attention tables. If you wrote 10 × 3 for the output, you counted it by the length of the vector: it has one column per unit."
     },
     "c3-3": {
       "enunciado": "Fictional case. Someone builds the `tea` and `bread` model with the positions in place, but leaves the four numbers of the query table at 0. What weights does attention give? Does it tell `tea bread first` from `bread tea first`?",

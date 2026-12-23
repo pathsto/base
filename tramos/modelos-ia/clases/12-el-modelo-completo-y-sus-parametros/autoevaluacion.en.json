@@ -1,5 +1,5 @@
 {
-  "original": "0b4d15496984",
+  "original": "6e728ffe8e29",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A model has a single attention block and does not use positions. You do not know what numbers it has. You give it three texts and look at the probabilities of what follows:\n\n- P: `north south turn`\n- Q: `south north turn`\n- R: `north turn south`\n\nWhat can you be sure of without seeing the tables?",

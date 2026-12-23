@@ -1,5 +1,5 @@
 ---
-original: 184a412a6cf7
+original: ee040bb424d6
 ---
 # What is stored and what is calculated
 
@@ -9,7 +9,7 @@ I would correct **B, C, F and H**. The outputs are from Python 3.14.3.
 
 **B is false.** The result is the same, but not for that reason. In the first sentence, `red` gets 0.444 and `blue`, 0.111. **Smallest test:** read the third row of the table. I would sign: “Without position, each word takes its weight and its value wherever it goes, and the sum does not depend on the order”.
 
-**C is false.** The 3 weights are calculated for each text and are not stored. **Smallest test:** compare the weights in two rows of the table. They change without anyone having touched the model. I would sign: “The model has 59 parameters”. The count is 12 + 8 + 12 + 9 + 18: vectors, positions, the three attention tables, units and output.
+**C is false.** The 3 weights are calculated for each text and are not stored. **Smallest test:** compare the weights in the first two rows of the table. Only the text changed, and the weights changed. I would sign: “The model has 59 parameters”. The count is 12 + 8 + 12 + 9 + 18: vectors, positions, the three attention tables, units and output.
 
 **D is correct.** A shorter text uses fewer rows of the table of positions, but the rows are still there. C and D talk about the same thing: only D separates the model from the text.
 
