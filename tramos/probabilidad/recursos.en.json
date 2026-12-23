@@ -1,5 +1,5 @@
 {
-  "original": "6f3a19a9cfea",
+  "original": "ff412888bc64",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -188,6 +188,14 @@
     "simpson": {
       "titulo": "Simpson's paradox (Spanish edition)",
       "por_que": "Class 17. In the kidney stone table, compare the treatments by size and then overall. English edition: https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+    },
+    "julious-simpson": {
+      "titulo": "Confounding and Simpson's paradox",
+      "por_que": "Class 17. Two scanned pages from 1994 that explain the kidney stone example: which years each treatment comes from and why a random draw is needed. Watch out: it prints 83% next to 234/270, which comes to 87%. Link only."
+    },
+    "charig-calculos": {
+      "titulo": "Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy",
+      "por_que": "Class 17. The 1986 study that the kidney stone numbers come from, in scanned pages. Table II has the results by size. It's useful for reading the table, not for choosing a treatment. Link only."
     },
     "regresion-media": {
       "titulo": "Regression toward the mean (Spanish edition)",

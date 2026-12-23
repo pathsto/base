@@ -1,0 +1,20 @@
+{
+  "original": "d57eaba8d830",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A supermarket tests a sign on 10 shelves, each with its own draw. Its rule lets through 5 out of every 100 signs that change nothing. Only one shelf meets the rule, and the report says: “The sign works on shelf 7”. If the sign changed nothing on any of them, how many shelves would meet it on average? In how many out of every 100 batches of 10 would at least one appear? What is the report missing?",
+      "respuesta_modelo": "On average, 10 × 0.05 = 0.5 shelves. None appears in 0.95 multiplied 10 times, about 0.60; at least one, in about 40 out of every 100 batches. The report is missing that 10 shelves were tested and that number 7 was chosen for being the only one that met the rule.",
+      "explicacion": "The 5% rule holds for a comparison chosen beforehand. With ten, it's fairly common for one to stand out even if the sign does nothing. It doesn't follow that it doesn't work on shelf 7, either: it's a lead, and you test it there again with new data. Multiplying assumes that the tests are independent; the average of 0.5 holds even if they aren't. If you answered 50 out of every 100, you added up the 5s and counted the batches with two or more more than once."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A pizzeria drew lots to split its customers between two flyers. It reports: “The p-value is 2 out of every 100, so there's a 98 out of 100 chance that the new flyer works”. What's wrong?",
+      "respuesta_modelo": "It reverses the condition. The 2 was calculated by assuming that the two flyers work equally well: in that case, a difference at least this large would come up in 2 out of every 100 draws. It doesn't say how likely it is that the new flyer works.",
+      "explicacion": "The p-value says how rare the result would be if there were no real difference. It's a reason to doubt that they come to the same, not a probability that the flyer works. It doesn't say whether the difference is large, either."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A theater leaves a form on its website and 4,000 people answer it: 80% want earlier shows. Another theater draws 200 people at random from everyone who bought a ticket during the year, and almost all of them answer. Which of the two results describes its audience better?",
+      "respuesta_modelo": "The one from the 200 drawn at random. The 4,000 chose to answer, and they may be precisely the ones who have a problem with the schedule.",
+      "explicacion": "Having many people doesn't fix how they got there. In the draw, each person who bought a ticket had the same chance of being asked. With 200 there's still a margin of chance, but it can be calculated; which way the form pushes can't be known just by looking at it."
+    }
+  }
+}

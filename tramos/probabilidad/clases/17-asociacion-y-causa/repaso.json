@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un supermercado prueba un cartel en 10 góndolas, cada una con un sorteo aparte. Su regla deja pasar 5 de cada 100 carteles que no cambian nada. Una sola góndola cumple la regla, y el informe dice: «El cartel funciona en la góndola 7». Si el cartel no cambiara nada en ninguna, ¿cuántas góndolas la cumplirían en promedio? ¿En cuántas de cada 100 tandas de 10 aparecería al menos una? ¿Qué le falta al informe?",
+      "respuesta_modelo": "En promedio, 10 × 0,05 = 0,5 góndolas. No aparece ninguna en 0,95 multiplicado 10 veces, cerca de 0,60; al menos una, en unas 40 de cada 100 tandas. Al informe le falta decir que se probaron 10 góndolas y que la 7 se eligió por ser la única que cumplió la regla.",
+      "explicacion": "La regla del 5 % vale para una comparación elegida de antemano. Con diez, que alguna se destaque es bastante común aunque el cartel no haga nada. Tampoco se sigue que en la 7 no funcione: es una pista, y se prueba de nuevo ahí con datos nuevos. Multiplicar supone que las pruebas son independientes; el promedio de 0,5 vale igual si no lo son. Si contestaste 50 de cada 100, sumaste los 5 y contaste más de una vez las tandas con dos o más."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una pizzería sorteó dos volantes entre sus clientes. Informa: «El valor p es 2 de cada 100, así que hay 98 de cada 100 de que el volante nuevo funcione». ¿Qué está mal?",
+      "respuesta_modelo": "Da vuelta la condición. El 2 se calculó suponiendo que los dos volantes funcionan igual: en ese caso, una diferencia así o más grande saldría en 2 de cada 100 sorteos. No dice qué tan probable es que el volante nuevo funcione.",
+      "explicacion": "El valor p dice qué tan raro sería el resultado si no hubiera diferencia real. Es un motivo para dudar de que den lo mismo, no una probabilidad de que el volante sirva. Tampoco dice si la diferencia es grande."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un teatro deja un formulario en su página y lo contestan 4000 personas: el 80 % quiere funciones más temprano. Otro teatro sortea 200 personas entre todas las que compraron entrada en el año, y contestan casi todas. ¿Cuál de los dos datos describe mejor a su público?",
+      "respuesta_modelo": "El de las 200 sorteadas. Las 4000 eligieron contestar, y pueden ser justo las que tienen un problema con el horario.",
+      "explicacion": "Que sean muchas no corrige cómo llegaron. En el sorteo, cada persona que compró entrada tuvo la misma chance de ser consultada. Con 200 queda un margen de azar, pero se puede calcular; hacia dónde empuja el formulario no se sabe con solo mirarlo."
+    }
+  ]
+}

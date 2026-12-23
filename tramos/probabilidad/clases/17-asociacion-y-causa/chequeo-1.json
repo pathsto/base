@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos empresas de micros, una roja y una gris, hacen los mismos dos viajes: uno corto y uno de montaña. En el corto, la empresa roja llega a horario más seguido que la gris. En el de montaña, también. ¿Puede la gris llegar a horario más seguido en el total?",
+      "opciones": [
+        "No: si la empresa roja gana en los dos viajes, tiene que ganar en el total",
+        "Sí, si la gris hace sobre todo el viaje que es más fácil para las dos",
+        "Sí, pero solo si una de las dos hizo muy pocos viajes"
+      ],
+      "correcta": 1,
+      "explicacion": "El total de cada empresa depende también de cuántos viajes hizo de cada tipo. Si la gris hace casi todos los cortos y la empresa roja casi todos los de montaña, el total de la roja baja aunque gane en los dos. No hace falta que los viajes sean pocos: puede pasar con miles. El error más común es pensar que el total es un promedio simple de las filas."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Dos líneas de lanchas anotan sus salidas a horario. Azul: 45 de 50 en días calmos y 90 de 150 en días de viento. Verde: 120 de 150 en días calmos y 25 de 50 en días de viento. Calculá los totales y después compará con la misma mezcla: 100 salidas en días calmos y 100 en días de viento.",
+      "respuesta_modelo": "Totales: Azul, 135 de 200 (67,5 %); Verde, 145 de 200 (72,5 %). Con la misma mezcla: Azul, 90 + 60 = 150 de 200 (75 %); Verde, 80 + 50 = 130 de 200 (65 %).",
+      "explicacion": "Primero se saca el porcentaje de cada casilla y después se aplica a la misma cantidad de casos. En el total ganaba Verde porque le tocaron muchos más días calmos. La cuenta supone que cada línea mantendría su porcentaje con más salidas de cada tipo. Si dividiste 150 por 100, sumaste los casos y te faltó sumar las salidas."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un informe compara dos métodos para sacar manchas. Separa las telas en claras y oscuras, y el método 1 gana en las dos. Las telas no se sortearon. ¿Qué falta para decir que el método 1 es mejor?",
+      "opciones": [
+        "Nada: al separar los colores, los grupos quedaron iguales en todo lo demás",
+        "Saber si las manchas de un método eran más viejas que las del otro",
+        "Que el método 1 también gane en el total de telas claras y oscuras"
+      ],
+      "correcta": 1,
+      "explicacion": "Separar por color saca del medio el color. Si a un método le tocaron manchas más viejas, esa diferencia sigue adentro de cada fila. La última opción pide algo que no hace falta: el total puede ir para el otro lado solo por la mezcla de colores."
+    }
+  ]
+}
