@@ -6,13 +6,13 @@
 
 **Redondeo.** Los porcentajes van sin decimales. Una diferencia de 1 vale.
 
-**Podés hacerla en varias sesiones.** Los mejores cortes son al terminar la parte 2 y al terminar la parte 4.
+**Podés hacerla en varias sesiones.** Conviene empezar la práctica en otra sesión que las lecturas. Los mejores cortes son al terminar la parte 2 y al terminar la parte 4. Si necesitás uno más, cortá después de la parte 3: usa un archivo aparte.
 
 **La regla, escrita antes de medir.** Copiala en tu hoja y no la cambies después: «Prefiero al que gana solo si deja de ganar en 25 o menos de 1000 sorteos».
 
 ## 1. Diez respuestas a mano (15 min)
 
-Son los primeros diez problemas de prueba de GSM8K, con el número final que dio cada modelo en 2021. **A** es el de 6 mil millones de parámetros con verificador. **B** es el de 175 mil millones sin verificador. «Pasos» es la cantidad de renglones de la solución publicada: contamos un paso por renglón. `nada` quiere decir que no llegó a dar un resultado.
+Son los primeros diez problemas de prueba de GSM8K, con el número final que dio cada modelo en 2021. **A** es el de 6 mil millones de parámetros con verificador. **B** es el de 175 mil millones sin verificador. «Pasos» es la cantidad de renglones de la solución publicada: contamos un paso por renglón. Es una forma simple de contar: un renglón puede traer más de una operación. Contando operaciones, algunos problemas cambian de grupo y la conclusión de la parte 5 es la misma. `nada` quiere decir que no llegó a dar un resultado.
 
 | Caso | Correcta | A | B | Pasos |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,9 @@ Son los primeros diez problemas de prueba de GSM8K, con el número final que dio
 
 ## 2. Sesenta con un programa (25 min)
 
-Estos son los primeros 60, en el orden del archivo original. Guardá el programa como `medir.py` y completá los dos `____`.
+Estos son los primeros 60, en el orden del archivo original. El 60 lo elegimos nosotros después de probar otros cortes, para tener un caso que dé para discutir. Por eso no sirve como prueba de cuál es mejor: para eso está la parte 5, con todos.
+
+Guardá el programa como `medir.py` y completá los dos `____`.
 
 | Pieza | Qué da |
 | --- | --- |
@@ -104,6 +106,7 @@ Antes de correrlo, predecí qué va a dar la primera línea. Después corré y c
 - **`NameError` con `____`**: queda un espacio sin completar.
 - **`IndentationError`**: revisá que las líneas conserven sus espacios.
 - **La primera línea no coincide con tus cuentas**: revisá qué posición de la lista usaste en cada espacio.
+- **«siempre 4» da 0 en todas las líneas**: puede estar bien. Para comprobarlo, cambiá un momento ese `4` por `8`, sin tocar lo demás: en los 60 tiene que dar 3. Después volvé a poner el 4.
 
 Anotá, para los 60: aciertos y porcentaje de A y de B, y los mismos números por grupo.
 
@@ -114,7 +117,7 @@ Anotá, para los 60: aciertos y porcentaje de A y de B, y los mismos números po
 
 ## 3. Lo que ya estaba en el entrenamiento (40 min)
 
-En los 60 de la parte 2 no hay ningún problema repetido ni casi repetido: lo buscamos como cuenta la lectura 2. Para ver un caso donde sí hay, cambiamos de modelos. Estos dos son chicos, los entrenás vos en un segundo y su texto está completo a la vista. Las frases están escritas para esta clase.
+En los 60 de la parte 2 no hay ningún problema repetido ni casi repetido: lo buscamos como cuenta la lectura 2. Para ver un caso donde sí hay, cambiamos de modelos. Estos dos son chicos, los entrenás vos en un segundo y su texto está completo a la vista. Las frases están escritas para esta clase, con copias puestas a propósito.
 
 Los dos completan la última palabra de una frase, contando:
 
@@ -133,6 +136,8 @@ Antes del programa, mirá las dos listas del código. Sin correr nada, buscá do
 | `tokens[-1]` | el último elemento |
 | `tokens[-4:-1]` | los tres anteriores al último |
 | `frase in PRUEBA` | `True` si esa frase, igual letra por letra, está en la lista |
+| `" ".join(["ana", "lee"])` | el texto `"ana lee"` |
+| `fila.get("mate", 0)` | la cuenta de `mate`, o 0 si no está |
 | `max(3, 5)` | `5`, el mayor |
 
 Guardá esto como `repetidos.py`. La función `seguidas` devuelve la racha más larga de palabras seguidas que comparten dos frases. Completá los dos `____`: qué signo hay que sacar y desde qué racha una frase cuenta como casi copia. Las frases tienen 7 palabras; la regla, fijada de antemano, es que 6 o más seguidas ya es casi copia.
@@ -277,9 +282,10 @@ La salida muestra, para cada frase, la racha más larga y lo que contestó cada 
 4. «En el club, Ana le pone agua a las plantas» dice casi lo mismo que una frase del entrenamiento. ¿La encontraría este programa?
 
 - **«sin copias» da 15 casos en lugar de 12**: `limpiar` no está sacando el punto. Revisá el primer espacio.
+- **La última línea da 12 casos, o da 0**: revisá el segundo espacio. Tienen que quedar afuera las frases con racha de 6 o más.
 - **`SyntaxError`**: revisá que el signo vaya entre comillas.
 
-## 4. Sortear los mismos casos (30 min)
+## 4. Sortear los mismos casos (40 min)
 
 Volvé a los diez casos de la parte 1. En vez de una bolsa, usá estas dos tiras de diez dígitos: cada dígito es el caso que salió.
 
@@ -321,16 +327,33 @@ def armar_pares(casos):
         pares.append([acierta(caso, 1), acierta(caso, 2)])
     return pares
 
+control = [[1, 1]] * 19 + [[0, 1]]
+sortear(control, 1000, 16)
 sortear(armar_pares(CASOS[:10]), 1000, 16)
 sortear(armar_pares(CASOS), 1000, 16)
 sortear(armar_pares(CASOS), 1000, 17)
 ```
 
-Los tres sorteos son de los diez casos, de los 60, y de los 60 con otra semilla. Antes de correrlo, predecí en cuál va a ser más alto «A no gana»: en los diez o en los 60.
+La primera línea es un **control**: una lista de 20 casos inventados de la que ya sabemos el resultado. `[[1, 1]] * 19` repite 19 veces el par `[1, 1]`, un caso que acertaron los dos. El último, `[0, 1]`, lo acertó solo B. Las otras tres líneas son de los diez casos, de los 60, y de los 60 con otra semilla. Antes de correrlo, predecí en cuál va a ser más alto «A no gana»: en los diez o en los 60.
+
+**No uses ningún número hasta que la primera línea dé exactamente esto:**
+
+```text
+gana A: 0 | empate: 342 | gana B: 658 | A no gana: 1000
+```
+
+- **Da 1000 empates**: revisá el primer espacio. El caso que acertó solo B está último y tu sorteo no llega hasta él. El puesto tiene que poder ser cualquiera de la lista que recibe `sortear`, y no siempre son diez.
+- **Gana A alguna vez**: revisá el segundo espacio. En el control no hay ningún caso que haya acertado solo A. La resta está al revés o le falta una parte.
+- **`IndexError`**: revisá el primer espacio. El sorteo pide un puesto que la lista no tiene.
+- **`NameError` con `____`**: queda un espacio sin completar.
+
+Después mirá la segunda línea, la de los diez: «gana B» tiene que coincidir con lo que contestaste en la pregunta 2.
+
+Con el control bien, contestá:
 
 - ¿Por qué `sortear` recibe pares y no dos listas de aciertos separadas?
 - Aplicá tu regla a los 60. ¿Alcanza para preferir A?
-- Con diez casos, A deja de ganar menos veces que con 60. ¿Quiere decir que diez casos son mejor prueba? Usá tu respuesta sobre B y volvé a la seguridad que anotaste en la parte 1.
+- Compará «A no gana» en los diez y en los 60 con tu predicción. ¿El número más bajo quiere decir que esa es la mejor prueba? Usá tu respuesta sobre B y volvé a la seguridad que anotaste en la parte 1.
 - Cambió la semilla y cambiaron los números. ¿Cambia tu decisión?
 
 **Para retomar:** guardá las salidas y tu decisión con 60 casos.
@@ -356,7 +379,7 @@ sortear(desde_cuentas(242, 139, 79, 237), 1000, 16)
 sortear(desde_cuentas(64, 70, 73, 415), 1000, 16)
 ```
 
-`[[1, 0]] * 3` da una lista con tres pares `[1, 0]`. Las tres líneas nuevas van en el orden de la tabla.
+`desde_cuentas` arma la lista repitiendo pares, como la del control. Las tres líneas nuevas van en el orden de la tabla. En cada fila, fijate primero quién acertó más: la regla se aplica a ese. Si es B, sumá «gana A» y «empate».
 
 Escribí tu decisión en tres frases: qué preferís y para qué problemas, con qué números, y sobre qué casos no podés decir nada. Nombrá al menos dos tipos de casos que esta prueba no trae.
 
@@ -379,13 +402,16 @@ Este es un recorte de la ficha de **Granite-4.2-8B**, un modelo que IBM publica 
 > | AIME25 | 78,33 | 86,67 | 89,17 |
 > | GPQA | 54,80 | 64,14 | 66,41 |
 > | MMLU-Pro | 67,84 | 74,04 | 77,60 |
+> | MMLU-ProX lite (IBM) | 27,78 | 61,06 | 66,64 |
 > | IFBench (prompt) | 74,33 | 79,33 | 77,17 |
 > | RULER 64K | 67,52 | 80,99 | 89,96 |
 > | RULER 128K | 55,30 | 71,41 | 81,38 |
 >
 > Las evaluaciones se corrieron con un programa basado en NeMo Evaluator SDK.
 >
-> **Límites:** se ajustó sobre todo con pares de instrucción y respuesta en inglés, y también con datos en otros idiomas. Aunque maneja diálogos en varios idiomas, su rendimiento puede variar respecto del inglés. Aunque se ajustó para que sea seguro, a veces puede dar respuestas inexactas, sesgadas o inseguras.
+> **Límites:** se ajustó sobre todo con pares de instrucción y respuesta en inglés, y también con datos en otros idiomas, que cubren los de la lista de arriba. Aunque maneja diálogos en varios idiomas, su rendimiento puede variar respecto del inglés. Aunque se ajustó para que sea seguro, a veces puede dar respuestas inexactas, sesgadas o inseguras.
+
+Nota nuestra, no de la ficha: MMLU-ProX es una prueba en [varios idiomas](https://arxiv.org/abs/2503.10497). La ficha da un solo número y no dice qué idiomas entran en la versión «lite».
 
 Armá la tabla de cuatro columnas de la lectura 4 con **cuatro** afirmaciones: la del razonamiento, la de los idiomas, la del contexto y una fila de resultados que elijas. En «con qué prueba» poné solo lo que está en el recorte, o «no trae». Después contestá:
 

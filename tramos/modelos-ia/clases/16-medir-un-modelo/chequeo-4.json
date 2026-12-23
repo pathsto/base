@@ -25,7 +25,7 @@
       "tipo": "opcion",
       "opciones": [
         "Me quedo con 91: es el más nuevo y reemplaza al otro",
-        "Anoto los dos con su fecha y busco qué versión del modelo y de la prueba dice cada uno",
+        "Anoto los dos con su fecha y busco qué cambió",
         "Anoto que el modelo mejoró 3 puntos entre marzo y junio"
       ],
       "correcta": 1,

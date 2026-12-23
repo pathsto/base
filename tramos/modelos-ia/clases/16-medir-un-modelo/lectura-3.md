@@ -31,6 +31,8 @@ Ahora la misma proporción con diez veces más casos: 120 preguntas, 80 aciertos
 
 En esta clase usamos esta: **preferimos al que gana solo si deja de ganar en 25 sorteos o menos de cada 1000.** El 25 es una convención, no una ley. Otra persona puede pedir más o menos, si lo escribe antes de sortear.
 
+25 de 1000 es 1 de cada 40: pedimos que la ventaja se pierda muy pocas veces. Ese número cuenta sorteos hechos con estos casos. **No es la probabilidad de que el otro modelo sea mejor.**
+
 Si no se cumple, la conclusión es «con estos casos no alcanza para preferir uno». No es «son iguales»: podría haber una diferencia que tan pocos casos no dejan ver.
 
 ## Lo que el sorteo no puede saber
@@ -44,4 +46,4 @@ La bolsa tiene solo los casos que pusiste. Eso trae dos límites:
 
 Caso ficticio, con otros dos modelos y números inventados. En 200 preguntas de horarios, P le gana a Q y deja de ganar en 9 de 1000 sorteos. Lo quieren usar para contestar reclamos. ¿Qué podés afirmar y qué falta medir? Guardá tu respuesta para el chequeo.
 
-> **Fuente:** volver a sortear los propios datos, con repetición, está adaptado de [Introduction to Modern Statistics, sección 12.1](https://openintro-ims.netlify.app/foundations-bootstrapping), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: resumen, comparación de dos modelos y casos propios. Las tablas salen de un programa propio.
+> **Fuente:** volver a sortear los propios datos, con repetición, está adaptado de [Introduction to Modern Statistics, sección 12.1](https://openintro-ims.netlify.app/foundations-bootstrapping), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: resumen, comparación de dos modelos y casos propios. Los sorteos salen de un programa propio, con la semilla 16 y los casos en el orden de la tabla.

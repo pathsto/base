@@ -12,7 +12,7 @@
       "enunciado": "Caso ficticio. Alguien busca, letra por letra, las 200 preguntas de una prueba en el texto de entrenamiento, que está completo. No aparece ninguna. ¿Qué puede afirmar?",
       "tipo": "opcion",
       "opciones": [
-        "No hay copias exactas; falta buscar las que cambian signos, números o palabras",
+        "No hay copias exactas; falta buscar las casi iguales",
         "Las 200 preguntas son nuevas para el modelo",
         "No sirve de nada: hay que descartar la prueba y escribir otra"
       ],

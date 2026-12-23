@@ -1,6 +1,6 @@
 # El informe de las sesenta consultas
 
-Caso ficticio. Una biblioteca quiere un modelo que conteste consultas de sí o no. Probó dos con las mismas 60 y guardó las respuestas. Los datos son inventados; los sorteos salen de correr el programa de la práctica. El informe tiene **cuatro afirmaciones equivocadas**.
+Caso ficticio. Una biblioteca quiere un modelo que conteste consultas de sí o no. Probó dos con las mismas 60 y guardó las respuestas. Los datos son inventados; los sorteos salen de correr el programa de la práctica con la semilla 16 y los casos en el orden de la tabla. El informe tiene **cuatro afirmaciones equivocadas**.
 
 En 38 de las 60 consultas, la respuesta correcta es «sí».
 
@@ -23,13 +23,13 @@ En 38 de las 60 consultas, la respuesta correcta es «sí».
 El informe dice:
 
 - **J.** En las 60, el modelo 1 acierta 44 y el modelo 2, 41. Los dos superan a contestar siempre «sí».
-- **K.** Al modelo 2 las 15 repetidas también lo favorecen: ahí acierta una proporción más alta que en las 45 nuevas.
-- **L.** Sin las 15 repetidas, el modelo 1 pasa de 44 a 29 aciertos y queda detrás del modelo 2, que acierta 32.
-- **M.** En las 60, el modelo 1 deja de ganar en 293 de 1000 sorteos: con la regla fijada, no alcanza para preferirlo.
-- **N.** Con 10.000 sorteos el modelo 1 gana 7105 veces y no 707: hacer más sorteos reforzó la evidencia a su favor.
+- **K.** Sin las 15 repetidas, el modelo 1 pasa de 44 a 29 aciertos y queda detrás del modelo 2, que acierta 32.
+- **L.** Al modelo 2 las 15 repetidas también lo favorecen: ahí acierta una proporción más alta que en las 45 nuevas.
+- **M.** Con 10.000 sorteos el modelo 1 gana 7105 veces y no 707: hacer más sorteos reforzó la evidencia a su favor.
+- **N.** En las 60, el modelo 1 deja de ganar en 293 de 1000 sorteos: con la regla fijada, no alcanza para preferirlo.
 - **O.** El modelo 1 acertó las 15 repetidas. En las 45 nuevas acierta 29, cerca del 64 %.
-- **P.** Con las 60 consultas no hace falta mostrar los grupos por separado: en horarios y en préstamos va adelante el mismo modelo.
-- **Q.** En las 45 nuevas gana el modelo 2, pero deja de ganar en 236 de 1000 sorteos: tampoco alcanza para preferirlo.
+- **P.** En las 45 nuevas gana el modelo 2, pero deja de ganar en 236 de 1000 sorteos: tampoco alcanza para preferirlo.
+- **Q.** Con las 60 consultas no hace falta mostrar los grupos por separado: en horarios y en préstamos va adelante el mismo modelo.
 - **R.** Las 45 nuevas son consultas que ninguno de los dos modelos había visto, así que ahí la comparación es pareja.
 
 Anotá tu veredicto para cada afirmación antes de volver a las lecturas. Para cada error, mostrá la cuenta o el dato que lo refuta y escribí una frase que sí firmarías. Para cada acierto, señalá qué lo respalda. Guardá tu dictamen antes de abrir la solución.

@@ -1,5 +1,5 @@
 ---
-original: e1d388f29da5
+original: 21afcf6d546c
 ---
 # Marking and comparing with something simple
 
@@ -24,7 +24,7 @@ This is the second problem in the test:
 | --- | --- | --- |
 | 3 | 3 | 250 |
 
-A gets it right. B made up that each bolt was 100 meters long and added meters. The **marking** compares only the final number with the correct answer. That makes it possible to mark 1319 cases without discussing each one, and it leaves something out: a right result can come from wrong reasoning.
+A gets it right. B made up that a blue bolt was 100 meters long and a white one, 50, and added meters. The **marking** compares only the final number with the correct answer. That makes it possible to mark 1319 cases without discussing each one, and it leaves something out: a right result can come from wrong reasoning.
 
 ## Is that a lot or a little?
 

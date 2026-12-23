@@ -1,11 +1,11 @@
 {
-  "original": "079a708238ea",
+  "original": "081cb1e60b9c",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A club received 100 emails: 90 were not urgent and 10 were. A model read each one, said “urgent” or “not urgent” and got 88 out of 100 right. What would you sign with that data?",
       "opciones": [
         "It works: it is wrong on just 12 out of every 100 emails",
-        "It has not yet shown that it adds anything: always saying “not urgent” gets more right",
+        "It has not shown it adds anything yet: always saying “not urgent” does better",
         "It spots the non-urgent ones well: its 12 mistakes are urgent emails"
       ],
       "explicacion": "Always saying “not urgent”, without reading anything, gets 90 right. The model got 88. That does not prove it is useless: it might have found several urgent ones in exchange for getting others wrong, and to know that you have to count by group. But with this data it has not shown that it adds anything. “Wrong on just 12” sounds good because the comparison is missing. And the 12 mistakes cannot all be urgent: there are only 10 urgent ones."
@@ -20,7 +20,7 @@
       "opciones": [
         "It counts as wrong: one step is wrong",
         "It is taken out of the count: it cannot be marked",
-        "It counts as right: this marking does not look at the steps"
+        "It counts as right: the steps are not looked at"
       ],
       "explicacion": "It counts as right. That is the price of quick marking, which can be applied in the same way to 1319 cases. That is why it is better to write “it got the final result right in…” and not “it solved… correctly”. If the steps matter to you, some of the solutions have to be read separately. What you should not do is take cases out because they are awkward: that changes the test."
     }

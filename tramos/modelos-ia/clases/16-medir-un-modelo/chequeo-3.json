@@ -17,7 +17,7 @@
         "Subir la regla a 200, porque la ventaja de 6 aciertos es clara"
       ],
       "correcta": 1,
-      "explicacion": "Faltan preguntas, no sorteos. Con 100.000 sorteos de estas mismas 90, el primero deja de ganar en cerca de 176 de cada 1000: el número se afina y la duda queda. Cambiar la regla después de ver el 191 es elegir la respuesta y acomodar la prueba. Con más preguntas la ventaja puede confirmarse o desaparecer; antes de juntarlas no se sabe."
+      "explicacion": "Faltan preguntas, no sorteos. Con 100.000 sorteos de estas mismas 90, la proporción quedaría cerca de la que ya viste: el número se afina y la duda queda. Cambiar la regla después de ver el 191 es elegir la respuesta y acomodar la prueba. Con más preguntas la ventaja puede confirmarse o desaparecer; antes de juntarlas no se sabe."
     },
     {
       "id": "c3-3",

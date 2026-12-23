@@ -1,5 +1,5 @@
 {
-  "original": "b4e4b72f630f",
+  "original": "17a39491130f",
   "preguntas": {
     "c4-1": {
       "enunciado": "Fictional case. A card says: “Our model summarizes contracts with great accuracy”. Further down it has a table with results on three math tests. What do you write under “with what evidence” for that sentence?",
@@ -19,7 +19,7 @@
       "enunciado": "Fictional case. In March you wrote down from a card “88 on a reading test”. In June, a colleague opens the same link and reads “91”. What do you do with the two numbers?",
       "opciones": [
         "I keep 91: it is the newest and replaces the other one",
-        "I write down both with their dates and look for which version of the model and of the test each one is about",
+        "I write down both with their dates and look for what changed",
         "I write down that the model improved by 3 points between March and June"
       ],
       "explicacion": "The page changed, and you do not yet know what changed: it may be another model, another way of measuring or a correction. “Improved by 3 points” picks one of those explanations without evidence. Keeping 91 is not enough either if you use the March version. That is why you write down the date you read it and, if possible, the link to the version."

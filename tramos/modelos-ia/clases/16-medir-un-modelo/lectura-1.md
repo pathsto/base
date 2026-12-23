@@ -21,7 +21,7 @@ Este es el segundo problema de la prueba, traducido:
 | --- | --- | --- |
 | 3 | 3 | 250 |
 
-A acierta. B inventó que cada rollo medía 100 metros y sumó metros. La **corrección** compara solo el número final con la respuesta correcta. Eso permite corregir 1319 casos sin discutir cada uno, y deja algo afuera: un resultado justo puede salir de un razonamiento equivocado.
+A acierta. B inventó que un rollo azul medía 100 metros y uno blanco, 50, y sumó metros. La **corrección** compara solo el número final con la respuesta correcta. Eso permite corregir 1319 casos sin discutir cada uno, y deja algo afuera: un resultado justo puede salir de un razonamiento equivocado.
 
 ## ¿Acierta mucho o poco?
 

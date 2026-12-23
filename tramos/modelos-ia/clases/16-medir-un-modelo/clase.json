@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "saber_antes": [
-    "Del tramo de Programación, seguí un programa corto con funciones, un `for`, una lista de listas y un diccionario.",
+    "Del tramo de Programación, seguí un programa corto con funciones, un `for`, un `while`, una lista de listas y un diccionario.",
     "Calculá un porcentaje a partir de una cuenta y su total.",
     "De las clases 11 a 14 de Lógica, corré con `python3` un programa guardado en una carpeta.",
     "No hace falta haber guardado archivos de otras clases ni saber estadística: el sorteo con repetición se explica acá, primero a mano."
@@ -16,7 +16,7 @@
   ],
   "construir": {
     "que": "Un programa de Python, sin bibliotecas para instalar, que corrige respuestas guardadas de dos modelos, cuenta por grupo y sortea los casos; y la ficha de un modelo resumida en cuatro columnas.",
-    "comprobar": "Corregí a mano los diez primeros problemas y compará con la primera línea del programa: 4, 2 y 0. Después cambiá los casos por diez donde ningún modelo acierte solo, cinco que acierten los dos y cinco que no acierte ninguno: los 1000 sorteos tienen que dar empate. Un programa que sortea por separado los aciertos de cada modelo no da siempre empate y falla."
+    "comprobar": "Corregí a mano los diez primeros problemas y compará con la primera línea del programa: 4, 2 y 0. Después cambiá los casos por diez donde ningún modelo acierte solo, cinco que acierten los dos y cinco que no acierte ninguno: los 1000 sorteos tienen que dar empate. Un programa que sortea por separado los aciertos de cada modelo no da siempre empate y falla. Por último, sorteá con la semilla 16 una lista de 19 casos que acertaron los dos y, al final, uno que acertó solo B: tienen que salir 0, 342 y 658. Un programa que solo mira los diez primeros da siempre empate y falla."
   },
   "objetivos": [
     "Corregir respuestas guardadas y compararlas con una referencia elegida antes de ver la prueba, en total y por grupo.",
@@ -26,7 +26,7 @@
     "Anotar qué afirma la ficha de un modelo, con qué prueba y de qué fecha."
   ],
   "requiere": [],
-  "minutos": 295,
+  "minutos": 305,
   "bibliografia": [
     {
       "ref": "gsm8k",
@@ -143,7 +143,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "¿Alcanza para preferir uno? (160 min)",
+      "titulo": "¿Alcanza para preferir uno? (170 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

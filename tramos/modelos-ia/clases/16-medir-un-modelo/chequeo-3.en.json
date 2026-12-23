@@ -1,5 +1,5 @@
 {
-  "original": "851cce777856",
+  "original": "2e69718759e1",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to P and Q: on 200 questions about opening hours, P beats Q and stops winning in 9 out of 1000 draws. They want to use it to answer complaints. What can you claim and what still has to be measured?",
@@ -13,7 +13,7 @@
         "Collect more questions of the same kind and measure both again",
         "Raise the rule to 200, because the advantage of 6 right answers is clear"
       ],
-      "explicacion": "What is missing is questions, not draws. With 100,000 draws of these same 90, the first one stops winning in about 176 out of every 1000: the number gets finer and the doubt remains. Changing the rule after seeing the 191 is choosing the answer and adjusting the test to fit. With more questions the advantage may be confirmed or disappear; before collecting them there is no way to know."
+      "explicacion": "What is missing is questions, not draws. With 100,000 draws of these same 90, the proportion would stay close to the one you already saw: the number gets finer and the doubt remains. Changing the rule after seeing the 191 is choosing the answer and adjusting the test to fit. With more questions the advantage may be confirmed or disappear; before collecting them there is no way to know."
     },
     "c3-3": {
       "enunciado": "Fictional case. On 8 questions, one model gets 5 right and another, 2. The first one also got the second one’s 2 right. In 1000 draws, the second one wins none. Why?",

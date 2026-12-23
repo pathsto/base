@@ -1,5 +1,5 @@
 ---
-original: 5713f4cfbd24
+original: df8fdfde87a9
 ---
 # Is it enough to prefer one?
 
@@ -9,13 +9,13 @@ original: 5713f4cfbd24
 
 **Rounding.** Percentages go without decimals. A difference of 1 is fine.
 
-**You can do it in several sessions.** The best breaks are at the end of part 2 and at the end of part 4.
+**You can do it in several sessions.** It is best to start the practice in a different session from the readings. The best breaks are at the end of part 2 and at the end of part 4. If you need one more, stop after part 3: it uses a separate file.
 
 **The rule, written before measuring.** Copy it on your sheet and do not change it afterwards: “I prefer the winner only if it stops winning in 25 or fewer out of 1000 draws”.
 
 ## 1. Ten answers by hand (15 min)
 
-These are the first ten test problems in GSM8K, with the final number each model gave in 2021. **A** is the one with 6 billion parameters and a verifier. **B** is the one with 175 billion and no verifier. “Steps” is the number of lines in the published solution: we count one step per line. `none` means that it did not get to a result.
+These are the first ten test problems in GSM8K, with the final number each model gave in 2021. **A** is the one with 6 billion parameters and a verifier. **B** is the one with 175 billion and no verifier. “Steps” is the number of lines in the published solution: we count one step per line. It is a simple way of counting: a line can have more than one operation. Counting operations, some problems change group and the conclusion of part 5 is the same. `none` means that it did not get to a result.
 
 | Case | Correct | A | B | Steps |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,9 @@ These are the first ten test problems in GSM8K, with the final number each model
 
 ## 2. Sixty with a program (25 min)
 
-These are the first 60, in the order of the original file. Save the program as `measure.py` and complete the two `____`.
+These are the first 60, in the order of the original file. We chose 60 after trying other cut-offs, to have a case worth discussing. That is why it does not work as evidence of which one is better: part 5, with all of them, is for that.
+
+Save the program as `measure.py` and complete the two `____`.
 
 | Piece | What it gives |
 | --- | --- |
@@ -107,6 +109,7 @@ Before running it, predict what the first line will give. Then run it and compar
 - **`NameError` with `____`**: there is a gap left to fill.
 - **`IndentationError`**: check that the lines keep their spaces.
 - **The first line does not match your counts**: check which position in the list you used in each gap.
+- **“always 4” gives 0 on every line**: that may be right. To check it, change that `4` to `8` for a moment, without touching anything else: with the 60 it has to give 3. Then put the 4 back.
 
 Write down, for the 60: right answers and percentage for A and B, and the same numbers by group.
 
@@ -117,7 +120,7 @@ Write down, for the 60: right answers and percentage for A and B, and the same n
 
 ## 3. What was already in the training text (40 min)
 
-In the 60 from part 2 there is no repeated or nearly repeated problem: we looked for them as reading 2 explains. To see a case where there are some, we change models. These two are small, you train them yourself in a second and their text is all in plain sight. The sentences were written for this class.
+In the 60 from part 2 there is no repeated or nearly repeated problem: we looked for them as reading 2 explains. To see a case where there are some, we change models. These two are small, you train them yourself in a second and their text is all in plain sight. The sentences were written for this class, with copies put in on purpose.
 
 Both complete the last word of a sentence, by counting:
 
@@ -136,6 +139,8 @@ Before the program, look at the two lists in the code. Without running anything,
 | `tokens[-1]` | the last item |
 | `tokens[-4:-1]` | the three before the last one |
 | `sentence in TEST` | `True` if that sentence, identical letter by letter, is in the list |
+| `" ".join(["ana", "reads"])` | the text `"ana reads"` |
+| `row.get("mate", 0)` | the count for `mate`, or 0 if it is not there |
 | `max(3, 5)` | `5`, the larger one |
 
 Save this as `repeated.py`. The function `run_length` returns the longest run of consecutive words two sentences share. Complete the two `____`: which punctuation mark has to be removed and from what run a sentence counts as a near copy. The sentences have 7 words; the rule, set beforehand, is that 6 or more in a row is already a near copy.
@@ -280,9 +285,10 @@ The output shows, for each sentence, the longest run and what each model answere
 4. “At the club, Ana gives the plants some water” says almost the same as a sentence in the training text. Would this program find it?
 
 - **“without copies” gives 15 cases instead of 12**: `clean` is not removing the full stop. Check the first gap.
+- **The last line gives 12 cases, or gives 0**: check the second gap. The sentences with a run of 6 or more have to be left out.
 - **`SyntaxError`**: check that the punctuation mark is in quotes.
 
-## 4. Drawing the same cases (30 min)
+## 4. Drawing the same cases (40 min)
 
 Go back to the ten cases from part 1. Instead of a bag, use these two strips of ten digits: each digit is the case that came up.
 
@@ -324,16 +330,33 @@ def build_pairs(cases):
         pairs.append([is_right(case, 1), is_right(case, 2)])
     return pairs
 
+control = [[1, 1]] * 19 + [[0, 1]]
+draw(control, 1000, 16)
 draw(build_pairs(CASES[:10]), 1000, 16)
 draw(build_pairs(CASES), 1000, 16)
 draw(build_pairs(CASES), 1000, 17)
 ```
 
-The three draws are of the ten cases, of the 60, and of the 60 with another seed. Before running it, predict where “A does not win” will be higher: with the ten or with the 60.
+The first line is a **control**: a list of 20 made-up cases whose result we already know. `[[1, 1]] * 19` repeats 19 times the pair `[1, 1]`, a case both got right. The last one, `[0, 1]`, only B got right. The other three lines are of the ten cases, of the 60, and of the 60 with another seed. Before running it, predict where “A does not win” will be higher: with the ten or with the 60.
+
+**Do not use any number until the first line gives exactly this:**
+
+```text
+A wins: 0 | tie: 342 | B wins: 658 | A does not win: 1000
+```
+
+- **It gives 1000 ties**: check the first gap. The case only B got right is the last one and your draw does not reach it. The position has to be able to be any one in the list `draw` receives, and that is not always ten.
+- **A wins at least once**: check the second gap. In the control there is no case that only A got right. The subtraction is the wrong way round or part of it is missing.
+- **`IndexError`**: check the first gap. The draw is asking for a position the list does not have.
+- **`NameError` with `____`**: there is a gap left to fill.
+
+Then look at the second line, the one for the ten: “B wins” has to match your answer to question 2.
+
+Once the control is right, answer:
 
 - Why does `draw` receive pairs and not two separate lists of right answers?
 - Apply your rule to the 60. Is it enough to prefer A?
-- With ten cases, A stops winning fewer times than with 60. Does that mean that ten cases are a better test? Use your answer about B and go back to how sure you said you were in part 1.
+- Compare “A does not win” for the ten and for the 60 with your prediction. Does the lower number mean that one is the better test? Use your answer about B and go back to how sure you said you were in part 1.
 - The seed changed and the numbers changed. Does your decision change?
 
 **To pick up again:** save the outputs and your decision with 60 cases.
@@ -359,7 +382,7 @@ draw(from_counts(242, 139, 79, 237), 1000, 16)
 draw(from_counts(64, 70, 73, 415), 1000, 16)
 ```
 
-`[[1, 0]] * 3` gives a list with three pairs `[1, 0]`. The three new lines go in the order of the table.
+`from_counts` builds the list by repeating pairs, like the one in the control. The three new lines go in the order of the table. In each row, look first at who got more right: the rule applies to that one. If it is B, add “A wins” and “tie”.
 
 Write your decision in three sentences: which one you prefer and for which problems, with what numbers, and about which cases you cannot say anything. Name at least two kinds of cases this test does not have.
 
@@ -382,13 +405,16 @@ This is an extract from the card of **Granite-4.2-8B**, a model IBM publishes fo
 > | AIME25 | 78.33 | 86.67 | 89.17 |
 > | GPQA | 54.80 | 64.14 | 66.41 |
 > | MMLU-Pro | 67.84 | 74.04 | 77.60 |
+> | MMLU-ProX lite (IBM) | 27.78 | 61.06 | 66.64 |
 > | IFBench (prompt) | 74.33 | 79.33 | 77.17 |
 > | RULER 64K | 67.52 | 80.99 | 89.96 |
 > | RULER 128K | 55.30 | 71.41 | 81.38 |
 >
 > Evaluations are run with an evaluation framework based on NeMo Evaluator SDK.
 >
-> **Limitations:** primarily finetuned using instruction-response pairs mostly in English, but also multilingual data. Although this model handles multilingual dialog, its performance may vary compared to English. While aligned for safety, the model may occasionally produce inaccurate, biased, or unsafe responses.
+> **Limitations:** primarily finetuned using instruction-response pairs mostly in English, but also multilingual data covering the supported languages listed above. Although this model handles multilingual dialog, its performance may vary compared to English. While aligned for safety, the model may occasionally produce inaccurate, biased, or unsafe responses.
+
+Our note, not the card’s: MMLU-ProX is a test in [several languages](https://arxiv.org/abs/2503.10497). The card gives a single number and does not say which languages are in the “lite” version.
 
 Build the four-column table from reading 4 with **four** claims: the one about reasoning, the one about languages, the one about context and a row of results of your choice. Under “with what evidence” put only what is in the extract, or “not given”. Then answer:
 

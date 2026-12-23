@@ -1,5 +1,5 @@
 ---
-original: 7d385961c28a
+original: 6773976d1a0e
 ---
 # What is enough and what is not
 
@@ -33,7 +33,7 @@ A gets 20 out of 60 right (33%) and B, 18 out of 60 (30%). Up to 3 steps: 18 out
 
 **“Always 8” will not do.** It was chosen by looking at the test answers. The fixed answer comes from the training data. In these 60 the count for “always 4” is 0 and it is fine to report it like that: in the 1319 it gets 35 right.
 
-If you wrote `4` without quotes, the program runs and also gives 0, but for another reason: a text is never equal to a number. Here you cannot tell.
+If you wrote `4` without quotes, the program runs and also gives 0, but for another reason: a text is never equal to a number. That is why the test with 8 helps: with `"8"` it gives 3 for the 60, and with `8` without quotes it stays at 0.
 
 ## 3. What was already in the training text
 
@@ -100,14 +100,16 @@ Saying “Three wins by one, 11 to 10” is a correct count on a badly built tes
             difference = difference + pair[0] - pair[1]
 ```
 
-`difference + (pair[0] - pair[1])` is also valid.
+`difference + (pair[0] - pair[1])` is also valid. The first gap takes the length of the list, not `10`: with `10` only the first ten cases come up. The numbers for the 60 would give “A does not win: 0” and the rule would tell you to choose A, the opposite of what is right.
 
 ```text
+A wins: 0 | tie: 342 | B wins: 658 | A does not win: 1000
 A wins: 889 | tie: 111 | B wins: 0 | A does not win: 111
 A wins: 664 | tie: 99 | B wins: 237 | A does not win: 336
 A wins: 639 | tie: 75 | B wins: 286 | A does not win: 361
 ```
 
+- **The control** gives 0, 342 and 658. A cannot win, because no case was right only for A. There is a tie when B’s case does not come up in the 20 picks.
 - **They go in pairs** because both answered the same case. If you drew each one’s right answers separately, you would compare A on some problems with B on others.
 - **With 60 it is not enough.** A stops winning in 336 out of 1000, and the rule asked for 25 or fewer. The conclusion is “with these 60 there is not enough to prefer one”, not “they are the same”.
 - **Ten are not a better test.** A stops winning 111 times and not 336 because the ten lack one type of case: the ones only B gets right. In the 60 there are 7. The draw cannot show what is not in the bag. Even so, 111 does not meet the rule either.
@@ -142,7 +144,7 @@ One possible table. The date is the same in all of them: model from August 25, 2
 | What it claims | With what evidence | What it does not say |
 | --- | --- | --- |
 | Built-in reasoning significantly improves math and coding | Not given: the table does not compare the same model with and without reasoning | How much it improves and on which test |
-| It was tested in twelve languages, Spanish among them | No results by language in the extract | How much it changes from one language to another. It warns that it may vary |
+| It was tested in twelve languages, Spanish among them | One overall number on a test in several languages, MMLU-ProX lite: 61.06. No results by language are given | How much it changes from one language to another. It warns that it may vary |
 | 128K context, with an extension to 512K | RULER with 64K and with 128K: 80.99 and 71.41 | A result with more than 128K |
 | 86.67 on AIME25 | The row in the table and the framework it was run with | How many questions, how many times it was run and how many a baseline gets right |
 

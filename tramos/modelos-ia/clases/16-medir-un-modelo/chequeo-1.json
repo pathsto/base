@@ -26,7 +26,7 @@
       "opciones": [
         "Cuenta como error: un paso está mal",
         "Se saca de la cuenta: no se puede corregir",
-        "Cuenta como acierto: esta corrección no mira los pasos"
+        "Cuenta como acierto: no se miran los pasos"
       ],
       "correcta": 2,
       "explicacion": "Cuenta como acierto. Es el precio de una corrección rápida, que se puede aplicar igual a 1319 casos. Por eso conviene escribir «acertó el resultado final en…» y no «resolvió bien…». Si te importan los pasos, hay que leer aparte una parte de las soluciones. Lo que no va es sacar casos porque son incómodos: cambia la prueba."

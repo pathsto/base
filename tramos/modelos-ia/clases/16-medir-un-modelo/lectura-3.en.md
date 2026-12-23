@@ -1,5 +1,5 @@
 ---
-original: d45a06252457
+original: dce4e4365750
 ---
 # What if other cases had come up?
 
@@ -34,6 +34,8 @@ Now the same proportion with ten times as many cases: 120 questions, 80 right ag
 
 In this class we use this one: **we prefer the winner only if it stops winning in 25 draws or fewer out of every 1000.** The 25 is a convention, not a law. Someone else can ask for more or less, if they write it down before drawing.
 
+25 out of 1000 is 1 in 40: we ask for the advantage to be lost very few times. That number counts draws made with these cases. **It is not the probability that the other model is better.**
+
 If it is not met, the conclusion is “with these cases there is not enough to prefer one”. It is not “they are the same”: there could be a difference that so few cases do not show.
 
 ## What the draw cannot know
@@ -47,4 +49,4 @@ The bag has only the cases you put in it. That brings two limits:
 
 Fictional case, with two other models and invented numbers. On 200 questions about opening hours, P beats Q and stops winning in 9 out of 1000 draws. They want to use it to answer complaints. What can you claim and what still has to be measured? Keep your answer for the check.
 
-> **Source:** drawing your own data again, with repetition, is adapted from [Introduction to Modern Statistics, section 12.1](https://openintro-ims.netlify.app/foundations-bootstrapping), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: summary, comparison of two models and our own cases. The tables come from our own program.
+> **Source:** drawing your own data again, with repetition, is adapted from [Introduction to Modern Statistics, section 12.1](https://openintro-ims.netlify.app/foundations-bootstrapping), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: summary, comparison of two models and our own cases. The draws come from our own program, with seed 16 and the cases in the order of the table.

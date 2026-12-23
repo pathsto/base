@@ -30,7 +30,7 @@ A acierta 20 de 60 (33 %) y B, 18 de 60 (30 %). Hasta 3 pasos: 18 de 36 (50 %) c
 
 **«Siempre 8» no va.** Se eligió mirando las respuestas de la prueba. La respuesta fija sale del entrenamiento. En estos 60 la de «siempre 4» da 0 y está bien informarlo así: en los 1319 acierta 35.
 
-Si escribiste `4` sin comillas, el programa corre y también da 0, pero por otra razón: un texto nunca es igual a un número. Acá no se nota.
+Si escribiste `4` sin comillas, el programa corre y también da 0, pero por otra razón: un texto nunca es igual a un número. Por eso conviene la prueba con 8: con `"8"` da 3 en los 60, y con `8` sin comillas sigue en 0.
 
 ## 3. Lo que ya estaba en el entrenamiento
 
@@ -97,14 +97,16 @@ Decir «Tres gana por uno, 11 a 10» es una cuenta bien hecha sobre una prueba m
             diferencia = diferencia + par[0] - par[1]
 ```
 
-También vale `diferencia + (par[0] - par[1])`.
+También vale `diferencia + (par[0] - par[1])`. En el primer espacio va el largo de la lista, no `10`: con `10` solo salen los diez primeros casos. Los números de los 60 darían «A no gana: 0» y la regla mandaría elegir A, al revés de lo que corresponde.
 
 ```text
+gana A: 0 | empate: 342 | gana B: 658 | A no gana: 1000
 gana A: 889 | empate: 111 | gana B: 0 | A no gana: 111
 gana A: 664 | empate: 99 | gana B: 237 | A no gana: 336
 gana A: 639 | empate: 75 | gana B: 286 | A no gana: 361
 ```
 
+- **El control** da 0, 342 y 658. A no puede ganar, porque ningún caso lo acertó solo A. Hay empate cuando el caso de B no sale en los 20 sorteos.
 - **Van de a pares** porque los dos contestaron el mismo caso. Si sortearas los aciertos de cada uno por separado, compararías a A con unos problemas y a B con otros.
 - **Con 60 no alcanza.** A deja de ganar en 336 de 1000, y la regla pedía 25 o menos. La conclusión es «con estos 60 no alcanza para preferir uno», no «son iguales».
 - **Diez no son mejor prueba.** A deja de ganar 111 veces y no 336 porque a los diez les falta un tipo de caso: los que acierta solo B. En los 60 hay 7. El sorteo no puede mostrar lo que no está en la bolsa. Igual, 111 tampoco cumple la regla.
@@ -139,7 +141,7 @@ Una tabla posible. La fecha es la misma en todas: modelo del 25 de agosto de 202
 | Qué afirma | Con qué prueba | Qué no dice |
 | --- | --- | --- |
 | El razonamiento incorporado mejora de manera significativa la matemática y la programación | No trae: la tabla no compara el mismo modelo con y sin razonamiento | Cuánto mejora y en qué prueba |
-| Se probó en doce idiomas, entre ellos el español | No trae resultados por idioma en el recorte | Cuánto cambia de un idioma a otro. Avisa que puede variar |
+| Se probó en doce idiomas, entre ellos el español | Un número global en una prueba en varios idiomas, MMLU-ProX lite: 61,06. No trae resultados por idioma | Cuánto cambia de un idioma a otro. Avisa que puede variar |
 | Contexto de 128K, con extensión a 512K | RULER con 64K y con 128K: 80,99 y 71,41 | Un resultado con más de 128K |
 | 86,67 en AIME25 | La fila de la tabla y el programa con que se corrió | Cuántas preguntas, cuántas veces se corrió y cuánto acierta una referencia simple |
 
