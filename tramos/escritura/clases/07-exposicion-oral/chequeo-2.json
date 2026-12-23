@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Vas a mostrar dos barras: el colectivo A llegó a horario 92 de 100 veces y el B, 96 de 100. El eje va de 90 a 100 y cada barra tiene su número arriba. ¿Qué hacés antes de mostrarlo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo dejo así: los números están escritos y son correctos",
+        "Lo dibujo de nuevo con el eje desde cero",
+        "Borro el eje, así nadie se fija en dónde empieza"
+      ],
+      "correcta": 1,
+      "explicacion": "Entre 90 y 100, la barra del B mide el triple que la del A: 6 contra 2. La diferencia real es de 4 viajes en 100. Los números escritos son correctos, y quien mira unos segundos se lleva la forma. Borrar el eje deja el mismo dibujo engañoso y además lo esconde. Desde cero, las barras quedan casi iguales. Si esos 4 viajes importan, se dice con palabras."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Una línea muestra la altura de un río durante seis horas: sube de 3,1 a 4,2 metros y a los 4 metros se avisa a los vecinos. El eje va de 3 a 5 y tiene los números a la vista. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo paso a barras y dejo el eje de 3 a 5",
+        "Le saco los números al eje, para que se vea solo la subida",
+        "Lo muestro así y digo que el eje empieza en 3"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que importa es cuándo la línea cruza los 4 metros, y así se ve. Los números ya están a la vista, y decir dónde empieza el eje evita que alguien crea que el río se multiplicó. Pasarlo a barras sin cambiar el eje trae el problema de los largos. Sin números no se sabe cuánto subió ni dónde está el aviso. «Todo eje empieza en cero» es una regla para las barras. En una línea puede hacerse, si el cruce se sigue viendo."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Volvé al caso de los cargadores y los paraguas. Escribí tu descripción, lo que dirías en voz alta y por qué puede hacer falta comprar más paraguas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Descripción: el gráfico compara qué parte de lo prestado volvió rota en noviembre. De los cargadores, el 60 %, 3 de 5. De los paraguas, el 20 %, 10 de 50. El eje empieza en cero. En voz alta: «Cada barra es un tipo de objeto y la altura muestra qué parte volvió rota. Miren las cantidades: 3 de 5 cargadores y 10 de 50 paraguas. Eso respalda que los cargadores volvieron rotos más seguido. No muestra por qué se rompen». Para reponer lo que se rompió hacen falta 10 paraguas y 3 cargadores.",
+      "explicacion": "Los dos números sirven para preguntas distintas. El porcentaje dice qué vuelve roto más seguido. La cantidad dice cuántos hay que reponer. Con cinco préstamos, uno más o uno menos cambia mucho el 60 %, así que conviene no prometer que en diciembre pasará lo mismo. También vale decir que no muestra cuándo se rompieron. Si tu descripción nombra los colores y no las cantidades, falta el dato."
+    }
+  ]
+}

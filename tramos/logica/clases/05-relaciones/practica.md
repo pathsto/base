@@ -67,7 +67,7 @@ Un compañero preparó estas afirmaciones para la responsable de seguridad.
 - (iii) «Desde web, un intruso llega solo a vpn, que es el único servidor para el que web tiene clave.»
 - (iv) «Para que quien controle web no llegue a db, alcanza con borrar la clave (wiki, db).»
 
-La responsable propone borrar la clave (web, vpn). Pero web necesita seguir entrando a vpn para sus copias.
+La responsable propone borrar la clave (web, vpn). Pero web necesita seguir entrando a vpn para hacer sus backups (copias de seguridad; no hablamos del servidor llamado backup).
 
 Redactá un dictamen. Para cada afirmación, decidí si la conclusión es verdadera y si la razón que da la sostiene. Justificalo con pares y caminos de la tabla. Listá todos los servidores a los que llega quien controla web. Incluí tu opinión sobre la propuesta y la menor cantidad de claves que borrarías para que web no llegue a db sin perder su entrada a vpn. Otra persona tiene que poder reproducir cada camino que des con la tabla. Cerrá con lo que la tabla de claves no demuestra: qué haría falta revisar fuera de ella para afirmar que web no llega a db.
 

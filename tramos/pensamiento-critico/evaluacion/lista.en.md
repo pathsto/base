@@ -1,5 +1,5 @@
 ---
-original: 0b6a76965e00
+original: 3e83203d58b1
 ---
 
 # Checklist for Critical Thinking
@@ -88,7 +88,7 @@ Outstanding:
 |---|---|
 | 1. Reconstruct | 2 · Premises and conclusion |
 | 2. Judge the justification | 3 · A conclusion that does not follow |
-| 3. Evidence and sources | 1 · What the report claims; 4 · Who observed the incident; 5 · How to read a technical report; 6 · The timeline as evidence; 12 · How to express uncertainty; 14 · From the data to the conclusion |
+| 3. Evidence and sources | 1 · What the report claims; 4 · Who observed the incident; 5 · How to read a technical report; 6 · The timeline as evidence; 12 · How to express uncertainty; 13 · The three claims in the dossier; 14 · From the data to the conclusion |
 | 4. Biases and plausible answers | 8 · Confirmation bias; 9 · Anchoring on the first figure; 10 · A convincing answer; 11 · What the source actually says |
 | 5. Decide, predict and check | 7 · What changed between two versions; 13 · The three claims in the dossier; 15 · An objection to the dossier |
 

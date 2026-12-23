@@ -1,5 +1,5 @@
 {
-  "original": "e63a49deaff0",
+  "original": "b2e9c0453de0",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -28,6 +28,18 @@
     "falacias-sep": {
       "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
       "por_que": "In section 1, go through the most cited fallacies and notice which ones people debate are really fallacies. Link only."
+    },
+    "objecion": {
+      "titulo": "Objection (argument)",
+      "por_que": "Read “Inference objection”: how a conclusion is objected to without disputing any of its premises."
+    },
+    "contraargumento": {
+      "titulo": "Counterargument",
+      "por_que": "See in “Responding” what can be done with an objection besides rebutting it."
+    },
+    "hombre-de-paja": {
+      "titulo": "Straw man",
+      "por_que": "Read the beginning and “Steelmanning”: answering something nobody said, and its opposite, looking for the strongest version of what you're told."
     },
     "argumentacion-sep": {
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
@@ -93,6 +105,14 @@
       "titulo": "Cloudflare suffers 30 minute outage (2022)",
       "por_que": "Read how long the outage lasted according to a company that measured traffic from outside, and compare what it takes as the start and the end."
     },
+    "noticia-computerweekly": {
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (June 21, 2022)",
+      "por_que": "Look at where it gets the starting time from and what's missing to compare it with the report's."
+    },
+    "noticia-itnews": {
+      "titulo": "Cloudflare black-holed its own traffic for an hour (June 22, 2022)",
+      "por_que": "Look for any fact in it that doesn't come from the company's report."
+    },
     "postmortem": {
       "titulo": "Site Reliability Engineering (2017 web version)",
       "por_que": "Separate impact, cause and timeline when reading a technical report. Appendix D is a fictional example, not a source about the real incident."
@@ -124,6 +144,34 @@
     "mendel-busqueda": {
       "titulo": "Confirmation bias: why psychiatrists stick to wrong preliminary diagnoses (2011)",
       "por_que": "Compare in the abstract how many people looked more in favor of their first idea and how many were wrong depending on how they looked. Link only."
+    },
+    "anclaje-manual": {
+      "titulo": "Cognitive Psychology, 9.3, Anchoring",
+      "por_que": "Read the anchoring examples and separate those that ask for a comparison with a figure from those that only leave it in view."
+    },
+    "tversky-kahneman": {
+      "titulo": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+      "por_que": "In «Adjustment and Anchoring», look at what each group was asked in the wheel test and what was measured. Link only."
+    },
+    "muchos-laboratorios": {
+      "titulo": "Investigating variation in replicability: A “Many Labs” replication project (2014)",
+      "por_que": "See in how many of the 36 samples anchoring was repeated and with which questions. Link only."
+    },
+    "anclaje-dado": {
+      "titulo": "On the effect of anchoring on valuations when the anchor is transparently uninformative (2020)",
+      "por_que": "Read what happened when each person knew the number came from a die, and what sets apart the studies that did find an effect."
+    },
+    "anclaje-incidental": {
+      "titulo": "Do Incidental Environmental Anchors Bias Consumers' Price Estimations? (Collabra: Psychology, 2020)",
+      "por_que": "Read the abstract: it compares a number that's only in view with one the person has to take into account."
+    },
+    "consejo-antes": {
+      "titulo": "Pushing away from representative advice: Advice taking, anchoring, and adjustment (2015)",
+      "por_que": "Read in the abstract what changes if a person estimates before or after receiving advice. Link only."
+    },
+    "taller-sesgos": {
+      "titulo": "An Experimental Evaluation of a De-biasing Intervention for Professional Software Developers (2018)",
+      "por_que": "See how much a workshop on biases shrank the effect and what stayed the same. Link only."
     },
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",

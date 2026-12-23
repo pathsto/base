@@ -1,0 +1,29 @@
+{
+  "original": "fe7e14e045e6",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case.\n\n```python\nnorth = [1, 2]\nsouth = north\nsouth = [1, 2]\nsouth.append(3)\nprint(north, south)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`[1, 2] [1, 2]`",
+        "`[1, 2, 3] [1, 2, 3]`",
+        "`[1, 2] [1, 2, 3]`"
+      ],
+      "explicacion": "`[1, 2] [1, 2, 3]`. After line 2 there is a single list with two names. Line 3 creates another one, with the same numbers, and moves `south` to it. From then on, what is done through `south` does not touch the list of `north`. Choosing `[1, 2, 3] [1, 2, 3]` is remembering that the names shared the list and overlooking line 3. Choosing `[1, 2] [1, 2]` is assuming that `append` changes nothing."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. This program looks for the highest temperature of a week.\n\n```python\ntemperatures = [3, 8, 5]\nhighest = 0\nfor degrees in temperatures:\n    if degrees > highest:\n        highest = degrees\nprint(\"Highest:\", highest)\n```\n\nSomeone tested it with `[3, 8, 5]`, with `[7]` and with `[2, 2]`, and it was right all three times. They write: “It works for any list with at least one temperature”. Would you sign it? If not, show a list that contradicts it and say for which ones it does work.",
+      "respuesta_modelo": "No. With `[-5, -2]`, `Highest: 0` comes out, and none of them was 0 degrees. It works for lists that have at least one temperature of 0 or more.",
+      "explicacion": "No. With `[-5, -2]`, `Highest: 0` comes out, and none of them was 0 degrees. It works for lists that have at least one temperature of 0 or more. The sentence you would need is “`highest` is the highest temperature among those already visited”. After the first round it already fails: −5 was visited and `highest` is 0. A counter starts at 0 because among none there are 0. The highest of none is not 0, so here that start is an invented number. The three tests had only positive numbers, and a positive number always beats 0. A single list is enough to reject the sentence. To say for which ones it works, you need the reason."
+    },
+    "final-3": {
+      "enunciado": "Fictional case.\n\n```python\nrolls = [1, 2, 1]\ncount = {}\nfor roll in rolls:\n    if roll in count:\n        count[roll] = count[roll] + 1\n    else:\n        count[roll] = 1\nprint(count)\nnumber = input(\"Which number do you want to see? \")\nprint(count[number])\n```\n\nSomeone types 1. `{1: 2, 2: 1}` comes out and then `KeyError: '1'`. A classmate says: “The 1 was not counted, the loop is failing”. Are they right? What would you change?",
+      "respuesta_modelo": "No. The loop counted correctly: the key 1 is there and is worth 2. `input` returned the string `\"1\"`, and that key does not exist. Line 9 has to be `number = int(input(\"Which number do you want to see? \"))`. Then `2` comes out.",
+      "explicacion": "No. The loop counted correctly: the key 1 is there and is worth 2. `input` returned the string `\"1\"`, and that key does not exist. Line 9 has to be `number = int(input(\"Which number do you want to see? \"))`. Then `2` comes out. The quotes in the message are the clue: `'1'` is a string, and in the dictionary the 1 is shown without quotes. A number and a string are never the same key. The classmate looked at the line where it stopped and searched for the cause in the loop, but the dictionary had already been shown complete. Adding an `if number in count:` avoids the error and still does not find the 1. If someone types 5, even with `int`, there is another `KeyError`, and that one is about a key that is missing."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A kiosk counts the days without sales in two weeks, separately.\n\n```python\nfirst = [5, 0, 3, 0]\nsecond = [0, 2, 4, 1]\nzeros = 0\nfor sales in first:\n    if sales == 0:\n        zeros = zeros + 1\nprint(\"First:\", zeros)\nfor sales in second:\n    if sales == 0:\n        zeros = zeros + 1\nprint(\"Second:\", zeros)\n```\n\nWhat comes out and what should come out? Someone proposes adding `zeros = 0` as the first line of the body of the second loop. Would you accept it? Say where you would put it.",
+      "respuesta_modelo": "`First: 2` and `Second: 3` come out, and the second one should be 1. The proposal does not work: with that list `Second: 0` comes out. The line goes at the margin, after the first `print` and before the second `for`.",
+      "explicacion": "`First: 2` and `Second: 3` come out, and the second one should be 1. The proposal does not work: with that list `Second: 0` comes out. The line goes at the margin, after the first `print` and before the second `for`. The counter started at 0 before the first loop, but the second one starts with the 2 that was left. At the start, the sentence “`zeros` is the number of days without sales among those already visited in the second week” is false: none has been visited and it is worth 2. The proposal puts the 0 in every round and shows only what the last day was like. Each count needs its start just once, before **its** loop. If you put the line before the first `print`, the 2 from the first week would be lost. Using another variable for the second one also works. If the first week had no days at 0, the fault would not show."
+    }
+  }
+}

@@ -8,7 +8,7 @@ En **Qué tengo**, todas las filas llevan «lo dice el informe»: hasta acá sol
 
 | N.º | Parte, contada con palabras propias | Marca | Qué miraría | Qué vería si fuera falsa |
 |---|---|---|---|---|
-| 1 | Hubo un corte el 21 de junio de 2022 que afectó el tráfico en 19 centros de datos. | Comprobable | El tráfico de ese día en cada centro. | Tráfico normal en alguno de los 19, o un corte en otro más. |
+| 1 | Hubo un corte el 21 de junio de 2022 que afectó el tráfico en 19 data centers. | Comprobable | El tráfico de ese día en cada centro. | Tráfico normal en alguno de los 19, o un corte en otro más. |
 | 2 | Es una pena que hayan sido esos. | Opinión (una valoración) | — | — |
 | 2 | Esos 19 manejan una parte **importante** del tráfico mundial de Cloudflare. | Comprobable cuando tenga medida | Qué porcentaje del tráfico pasa por ellos. | Un porcentaje menor que el que fijemos. |
 | 3 | El corte lo causó un cambio. | Comprobable | La hora del cambio, la del corte y qué hizo el cambio en la red. | El corte había empezado antes del cambio. |
@@ -21,7 +21,7 @@ En **Qué tengo**, todas las filas llevan «lo dice el informe»: hasta acá sol
 | 7 | En otros lugares, el servicio siguió **normal**. | Comprobable; «normal» pide medida | Los errores en los demás centros, comparados con otro día. | Más errores que de costumbre. |
 | 8 | Piden disculpas. | Otra cosa | — | — |
 | 9 | Fue un error de la propia empresa. | Comprobable quién hizo el cambio; «error» agrega un juicio | Quién hizo el cambio. | Lo hizo alguien de afuera. |
-| 9 | No fue un ataque ni algo malintencionado. | Comprobable | Los registros de acceso, y quién hizo el cambio y para qué. | El cambio lo hizo un intruso, o alguien que buscaba causar daño. |
+| 9 | No fue un ataque ni algo malintencionado. | Comprobable | Los logs de acceso (los registros de quién entró y cuándo), y quién hizo el cambio y para qué. | El cambio lo hizo un intruso, o alguien que buscaba causar daño. |
 
 **La cuenta.** Hay una valoración clara, en la oración 2. La 8 y la 9 son discutibles, como se explica abajo. Si contaste una, dos o tres, está bien si explicaste por qué. Si habías predicho muchas más, quizá esperabas que una empresa se defendiera con opiniones. Acá casi todo se puede comprobar, y todavía no comprobamos nada: tenemos la palabra de Cloudflare.
 
@@ -30,7 +30,7 @@ En **Qué tengo**, todas las filas llevan «lo dice el informe»: hasta acá sol
 - **La 8.** Que el informe incluye una disculpa se ve leyéndolo. Cuánto lo lamentan no se puede medir. La disculpa no cuenta cómo fue el corte, por eso va en «otra cosa». Si pusiste «opinión» porque expresa un sentimiento, la razón es buena.
 - **La 9, «error».** Quién hizo el cambio se comprueba. Llamarlo «error» también dice que se tendría que haber evitado, y eso ya es un juicio. Lo importante es haber separado las dos cosas.
 
-Es fácil marcar como opinión que no hubo un ataque, porque desde afuera no podemos ver los registros. Eso cambia lo que tenemos, no el tipo de frase.
+Es fácil marcar como opinión que no hubo un ataque, porque desde afuera no podemos ver los logs. Eso cambia lo que tenemos, no el tipo de frase.
 
 ## Las medidas
 

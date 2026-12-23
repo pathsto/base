@@ -78,6 +78,39 @@
       "revisado": null
     },
     {
+      "id": "objecion",
+      "titulo": "Objection (argument)",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Objection_%28argument%29",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé «Inference objection»: cómo se objeta una conclusión sin discutir ninguna de sus premisas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "contraargumento",
+      "titulo": "Counterargument",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Counterargument",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Mirá en «Responding» qué se puede hacer con una objeción además de rebatirla.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "hombre-de-paja",
+      "titulo": "Straw man",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Straw_man",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Leé el comienzo y «Steelmanning»: contestar algo que nadie dijo, y su contrario, buscar la versión más fuerte de lo que te dicen.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "argumentacion-sep",
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",
       "autor": "Catarina Dutilh Novaes",
@@ -254,6 +287,28 @@
       "revisado": null
     },
     {
+      "id": "noticia-computerweekly",
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (21 de junio de 2022)",
+      "autor": "Caroline Donnelly, Computer Weekly",
+      "url": "https://www.computerweekly.com/news/252521789/Cloudflare-outage-temporarily-takes-down-hundreds-of-websites",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Fijate de dónde saca la hora de comienzo y qué falta para compararla con la del informe.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "noticia-itnews",
+      "titulo": "Cloudflare black-holed its own traffic for an hour (22 de junio de 2022)",
+      "autor": "Richard Chirgwin, iTnews",
+      "url": "https://www.itnews.com.au/news/cloudflare-black-holed-its-own-traffic-for-an-hour-581660",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Buscá si trae algún dato que no venga del informe de la empresa.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "postmortem",
       "titulo": "Site Reliability Engineering (versión web de 2017)",
       "autor": "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)",
@@ -338,6 +393,83 @@
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "por_que": "Compará en el resumen cuántas personas buscaron más a favor de su primera idea y cuántas se equivocaron según cómo buscaron. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-manual",
+      "titulo": "Cognitive Psychology, 9.3, Anchoring",
+      "autor": "Mehgan Andrade y Neil Walker, College of the Canyons; edición de LibreTexts",
+      "url": "https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/09%3A_Decision_Making/9.03%3A_Anchoring",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé los ejemplos de anclaje y separá los que piden comparar con una cifra de los que solo la dejan a la vista.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "tversky-kahneman",
+      "titulo": "Judgment under Uncertainty: Heuristics and Biases (Science, 1974)",
+      "autor": "Amos Tversky y Daniel Kahneman",
+      "url": "https://doi.org/10.1126/science.185.4157.1124",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "En «Adjustment and Anchoring», mirá qué le preguntaban a cada grupo en la prueba de la ruleta y qué midieron. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "muchos-laboratorios",
+      "titulo": "Investigating variation in replicability: A “Many Labs” replication project (2014)",
+      "autor": "Richard A. Klein y otros",
+      "url": "https://eprints.lse.ac.uk/65158/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá en cuántas de las 36 muestras se repitió el anclaje y con qué preguntas. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-dado",
+      "titulo": "On the effect of anchoring on valuations when the anchor is transparently uninformative (2020)",
+      "autor": "Konstantinos Ioannidis, Theo Offerman y Randolph Sloof",
+      "url": "https://doi.org/10.1007/s40881-020-00094-1",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé qué pasó cuando cada persona sabía que el número salía de un dado, y en qué se distinguen los estudios que sí encontraron un efecto.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "anclaje-incidental",
+      "titulo": "Do Incidental Environmental Anchors Bias Consumers' Price Estimations? (Collabra: Psychology, 2020)",
+      "autor": "David R. Shanks, Pietro Barbieri-Hermitte y Miguel A. Vadillo",
+      "url": "https://doi.org/10.1525/collabra.310",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Leé el resumen: compara un número que solo está a la vista con uno que la persona tiene que tomar en cuenta.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "consejo-antes",
+      "titulo": "Pushing away from representative advice: Advice taking, anchoring, and adjustment (2015)",
+      "autor": "Christina A. Rader, Jack B. Soll y Richard P. Larrick",
+      "url": "https://ideas.repec.org/a/eee/jobhdp/v130y2015icp26-43.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé en el resumen qué cambia si una persona estima antes o después de recibir un consejo. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "taller-sesgos",
+      "titulo": "An Experimental Evaluation of a De-biasing Intervention for Professional Software Developers (2018)",
+      "autor": "Martin Shepperd, Carolyn Mair y Magne Jørgensen",
+      "url": "https://arxiv.org/abs/1804.03919",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá cuánto achicó el efecto un taller sobre sesgos y qué quedó sin cambiar. Solo enlace.",
       "tipo": "articulo",
       "revisado": null
     },

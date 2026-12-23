@@ -45,7 +45,7 @@ Caso ficticio. Un club alquila canchas por su página. Cada reserva tiene un com
 >
 > **Resultado** (en otra hoja)**.** De 2026, 10 de 10. De 2025, 0 de 10.
 >
-> **Qué no demuestra.** Qué pasa con los comprobantes que no se probaron. Tampoco si alguien ajeno al club abrió alguno: nadie revisó el registro de visitas.
+> **Qué no demuestra.** Qué pasa con los comprobantes que no se probaron. Tampoco si alguien ajeno al club abrió alguno: nadie revisó el log de visitas (el registro de cada visita a la página).
 
 Datos del lugar:
 
@@ -54,7 +54,7 @@ Datos del lugar:
 - Las direcciones terminan en un número que sube de a uno. Quien tiene una puede probar la siguiente.
 - Lía puede sacar los comprobantes de la página en unos minutos y volver a ponerlos cuando quiera. Mientras tanto se piden en la recepción.
 - El arreglo estaría listo el jueves 8.
-- El registro de visitas guarda los últimos 30 días. Revisarlo lleva una mañana.
+- El log de visitas guarda los últimos 30 días. Revisarlo lleva una mañana.
 - Consultas en la recepción sobre comprobantes: 2 en la semana del 21 de septiembre y 4 en la del 28. Hubo 85 y 88 reservas. Las seis eran de personas que no encontraban el suyo.
 - La página tiene fondo verde.
 

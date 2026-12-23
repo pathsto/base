@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. «En abril, la fuente de la plaza funcionó todos los días.» El tablero anota cada día si anduvo. Conseguís las hojas del 1 al 20 de abril: anduvo todos esos días. Las otras hojas se mojaron y no se leen. ¿Qué veredicto ponés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Se sostiene: veinte días seguidos sin una sola falla",
+        "Se descarta: si faltan hojas, la frase no es confiable",
+        "No se pudo decidir: del 21 al 30 no hay nada que leer"
+      ],
+      "correcta": 2,
+      "explicacion": "La frase habla de todos los días y el pasaje llega hasta el 20. El error más probable es la primera: veinte días buenos hacen creer que los demás también lo fueron. Podés escribir una frase más chica, «del 1 al 20 funcionó todos los días», y esa sí se sostiene. Unas hojas mojadas no dicen nada en contra."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. «El barrilete más grande del festival medía 9 metros.» Lo dicen la página del festival, un diario («9 metros, según la organización») y una agrimensora que lo midió con su cinta esa tarde: 9,02 metros. ¿Cuántas fuentes distintas tenés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tres: la página, el diario y la agrimensora",
+        "Dos: la organización y la agrimensora",
+        "Una: las tres dan la misma medida"
+      ],
+      "correcta": 1,
+      "explicacion": "El diario tomó el número de la organización. La agrimensora lo midió por su lado, y con ella la frase se sostiene. El error más probable es contar textos. La tercera confunde coincidir con copiarse: dos mediciones hechas por separado que coinciden son justo lo que conviene encontrar."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Un municipio dice: «El lunes, la biblioteca móvil paró en cuatro escuelas». El GPS del vehículo, que es del municipio, guarda cada parada con su dirección, y anda bien. Las del lunes: Escuela 3, Escuela 11, estación de servicio, Escuela 8. El recorrido previsto, publicado el viernes, nombra cuatro escuelas. Escribí la ficha de veredicto.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Fuente: el GPS del vehículo, lunes; es del municipio. Pasaje: Escuela 3, Escuela 11, estación de servicio, Escuela 8. Veredicto: se descarta. Por qué: son cuatro paradas y tres escuelas. Hasta dónde llega: no dice por qué faltó una.",
+      "explicacion": "Hay dos trampas. El GPS tiene cuatro paradas, y si contás sin leer parece que coincide. Y el recorrido previsto dice cuatro escuelas, pero se escribió antes: cuenta el plan. Si pusiste «no se pudo decidir» porque el GPS es del municipio, pensá qué registro estaría más cerca del hecho."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un club dice: «En mayo, la mitad de los socios usó la cancha». Un vecino anotó desde su ventana que las luces de la cancha se encendieron la mitad de las noches de mayo. ¿Qué hacés con esa anotación?",
+      "tipo": "opcion",
+      "opciones": [
+        "No decide: el vecino contó noches y la frase habla de socios",
+        "Se sostiene: un vecino, por su lado, también llegó a la mitad",
+        "Se descarta: la otra mitad de las noches la cancha quedó vacía"
+      ],
+      "correcta": 0,
+      "explicacion": "Las mismas diez personas pudieron jugar todas esas noches, o pudieron pasar todos los socios. El vecino es independiente, y eso no alcanza si cuenta otra cosa. El error más probable es quedarse con la palabra «mitad», que aparece en los dos lados. Haría falta la lista de quienes entraron."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una fábrica de pianos dice: «A cada piano que vendimos este año lo afinaron dos personas antes de salir». Preguntaste y te contestaron: «Las planillas de afinación son internas». Una revista cuenta lo mismo y cita a la fábrica. Un cliente dice que el suyo llegó sonando perfecto. Escribí el veredicto, el porqué y qué hacés con la revista y con el cliente.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se pudo decidir. Según la fábrica, a cada piano lo afinaron dos personas. Las planillas lo mostrarían, las tiene la fábrica y no son públicas. La revista repite a la fábrica: no suma. El cliente habla de cómo sonaba uno, y pudo sonar bien con una sola persona.",
+      "explicacion": "Está completo si tiene quién lo dice, qué falta, por qué y quién lo tiene. Si pusiste que se sostiene, buscá qué pasaje muestra a dos personas. Si pusiste que se descarta, buscá qué pasaje muestra un piano que haya pasado por una sola. No hay ninguno de los dos."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. «El apagón del teatro empezó cerca de las 21.» El generador de emergencia arranca solo, en el instante en que se corta la luz, y guarda la hora. Esa noche guardó las 21:02, con el reloj en hora. ¿Qué veredicto ponés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Se descarta: a las 21 en punto todavía había luz",
+        "Se sostiene: «cerca de» deja lugar para dos minutos",
+        "No se pudo decidir: el generador no mide apagones"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay que leer con cuánto detalle habla la frase. No prometió una hora exacta. El error más probable es la primera, que le exige un minuto que nunca dio. La tercera pregunta algo bueno, qué registra el aparato, y acá tiene respuesta: arranca justo cuando se corta la luz, así que su hora sirve."
+    }
+  ]
+}

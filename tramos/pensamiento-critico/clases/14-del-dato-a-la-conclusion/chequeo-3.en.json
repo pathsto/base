@@ -1,0 +1,28 @@
+{
+  "original": "2447cf901ee4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to your verdicts about the observatory: (A) “In July we opened to the public on 20 nights,” with 17 nights in the door book; (B) “Before July we cleaned the telescope,” with a sheet for internal use and a visitor who saw sharply; (C) “On July 12 a bus came with more than 40 people,” with 46 passengers on the bus company's sheet. What did you put and why?",
+      "respuesta_modelo": "A is ruled out: the book is filled in every night they open and it has 17. It doesn't say why there were fewer. B couldn't be decided: according to the observatory, they cleaned it; they have the sheet and it isn't public. C is supported: 46 got off the same bus that day. It doesn't say how many went in.",
+      "explicacion": "B is the one that most invites an impression. Someone having seen sharply fits with a clean telescope and also with one that didn't need cleaning. In A, the book carries weight because a night can't be missing. If it were filled in when someone remembers, the 17 wouldn't be enough to rule it out."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. “In 1998 the choir sang at the opening of the port.” You looked on the choir's page and in the local newspaper's archive for that month. Nothing turned up. You didn't ask anyone. What do you write?",
+      "opciones": [
+        "“Couldn't be decided. The evidence isn't public: the choir has it put away”",
+        "“Couldn't be decided. I didn't find it on the choir's page or in the newspaper”",
+        "“Ruled out. An opening like that would have to have been in the newspaper”"
+      ],
+      "explicacion": "It tells what you did, and someone else can go on from there: asking the choir or the port. The most likely mistake is the first one. Nobody told you that there's evidence put away. The third assumes that the newspaper named everyone who performed, and you don't know that."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. “The mural was painted in June and 30 neighbors worked on it.” There are two photos with a verified date: on June 1 the wall is blank and on June 30 the mural is finished. There's nothing else. What do you do?",
+      "opciones": [
+        "I put that it's supported, because the photos show that the work existed",
+        "I put that nothing could be decided, because part of the evidence is missing",
+        "I split it: June is supported and the 30 neighbors couldn't be decided"
+      ],
+      "explicacion": "They're two claims, and each one gets its own verdict. The most likely mistake is the first one: the part that was checked lends its strength to the other. The second throws away a result you had. For the 30 you'd need a list, or photos of the workdays in which people can be counted."
+    }
+  }
+}

@@ -24,7 +24,7 @@
     "Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esos tramos."
   ],
   "horas": 80,
-  "proyecto": "Sin ayuda, elegí un problema de la lista común de pathsto/base (comun/problemas.md): obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron el tramo. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, registrar una versión y revisar la diferencia).",
+  "proyecto": "Sin ayuda, elegí un problema de la lista común de pathsto/base (comun/problemas.md): obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron el tramo. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, hacer un commit, que registra una versión, y revisar el diff, que muestra lo que cambió).",
   "evaluacion_sin_ia": "Sin asistencia, explicá el plan, trazá a mano código ajeno línea por línea y escribí una variante. En el oral sin asistencia, resolvé parte de un desafío al azar con una instancia nueva, justificá una decisión y predecí el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, el oral incluye preguntas de dos de ellos.",
   "clases": [
     {
@@ -96,7 +96,8 @@
     {
       "numero": 12,
       "titulo": "Bucles y contadores",
-      "practica": "Seguir un conteo ajeno en una lista, reordenar sus líneas y modificarlo para contar por categoría con un diccionario. Recuperar el invariante y la terminación de las cartas."
+      "practica": "Seguir un conteo ajeno en una lista, reordenar sus líneas y modificarlo para contar por categoría con un diccionario. Recuperar el invariante y la terminación de las cartas.",
+      "carpeta": "12-bucles-y-contadores"
     },
     {
       "numero": 13,

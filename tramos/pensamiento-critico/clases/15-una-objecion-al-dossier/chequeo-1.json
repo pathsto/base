@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Una peluquería canina dice: «Cada baño nos lleva unos 40 minutos. Medimos diez con el reloj de la pared». Alguien objeta: «Ese reloj se para a cada rato». ¿A qué apunta?",
+      "tipo": "opcion",
+      "opciones": [
+        "A la prueba: medido así, no se sabe cuánto tardaron",
+        "A la premisa: muestra que esos baños tardaron menos",
+        "Al paso: diez baños no alcanzan para hablar de todos"
+      ],
+      "correcta": 0,
+      "explicacion": "Si el reloj se para, los 40 minutos quedan sin mostrar. Todavía pueden ser ciertos. El error más probable es la segunda: la objeción no trae otra medida, así que no dice que el dato sea falso. La tercera es una buena objeción, y es otra. Quien habló del reloj no dijo nada sobre cuántos baños midieron."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Escribiste: «Los domingos conviene ir temprano a la feria de discos. Este domingo, a las 10 había 5 personas y a las 12 había 60». Te contestan: «Qué sabrás vos, si fuiste una sola vez». Escribí la objeción en su versión más fuerte y decí a qué apunta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Un solo domingo no muestra cómo son los demás: ese día pudo haber algo especial al mediodía.» Apunta al paso. Acepta las 5 y las 60 personas, y dice que de ahí no sale lo que pasa todos los domingos.",
+      "explicacion": "Se va «qué sabrás vos», que habla de tu persona, y queda la razón. El error más probable es contestar el tono o poner que apunta a la prueba. Nadie dudó de tu cuenta. Si tu versión agregó un ejemplo de qué pudo pasar, anotá que lo pusiste vos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. «El viernes vendimos 30 jugos y el jueves, 12, según la caja. Los viernes se venden más jugos.» ¿Cuál de estas objeciones apunta al paso?",
+      "tipo": "opcion",
+      "opciones": [
+        "«El viernes fueron 28: dos ventas se anularon después»",
+        "«La caja anota como jugo también el agua y el café»",
+        "«Ese viernes hizo mucho calor. Otros pueden ser distintos»"
+      ],
+      "correcta": 2,
+      "explicacion": "Acepta el 30 y el 12, y dice que de un viernes no se pasa a «los viernes». La primera apunta a la premisa: trae otro número. La segunda, a la prueba: la caja mezcla cosas y no muestra cuántos jugos fueron. El error más probable es elegir la primera porque corrige algo. Con 28, la conclusión tiene el mismo apoyo que antes."
+    }
+  ]
+}

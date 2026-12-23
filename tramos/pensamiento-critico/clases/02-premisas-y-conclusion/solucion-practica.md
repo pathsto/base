@@ -50,7 +50,7 @@ Que sea débil no la vuelve falsa. Dice qué habría que comprobar.
 
 | Renglón | Línea | Qué no demuestra |
 |---|---|---|
-| P1, el leak | 15:18. Encuentran en los logs que se agotó un recurso y confirman en el código que el leak existe si se busca una palabra que no está. | Que el leak solo alcance para tirar el servicio. |
+| P1, el leak | 15:18. Encuentran en los logs (los registros de los programas) que se agotó un recurso y confirman en el código que el leak existe si se busca una palabra que no está. | Que el leak solo alcance para tirar el servicio. |
 | P4, la carga | 14:53. El tráfico aumenta 88 veces. | Que el servicio hubiera aguantado sin el leak. |
 | Implícita, el soneto no estaba cargado | 14:53. La misma línea aclara que todavía no lo tenían. A las 15:10 lo suman y empiezan a armar el índice nuevo. | Que todas las búsquedas fueran de esa palabra. |
 | Implícita, sin el leak habría aguantado | No consta. A las 15:36 ya está el índice nuevo en todos lados, pero en esos minutos también cambian el reparto del tráfico y la cantidad de instancias. | Cuál de los cambios ayudó, ni cuánto. |

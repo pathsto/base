@@ -37,7 +37,7 @@
       "criterios": [
         { "prefijo": "vf-rec", "nombre": "Reconstruir un argumento", "clases": [2] },
         { "prefijo": "vf-jus", "nombre": "Evaluar si las premisas justifican la conclusión", "clases": [3] },
-        { "prefijo": "vf-evi", "nombre": "Pesar la evidencia y las fuentes", "clases": [1, 4, 5, 6, 12, 14] },
+        { "prefijo": "vf-evi", "nombre": "Pesar la evidencia y las fuentes", "clases": [1, 4, 5, 6, 12, 13, 14] },
         { "prefijo": "vf-ses", "nombre": "Detectar sesgos y respuestas plausibles pero falsas", "clases": [8, 9, 10, 11] },
         { "prefijo": "vf-dec", "nombre": "Decidir, predecir y comprobar", "clases": [7, 13, 15] }
       ]
@@ -95,7 +95,8 @@
     {
       "numero": 9,
       "titulo": "El anclaje en la primera cifra",
-      "practica": "Identificar el anclaje en «Anchoring Bias» de Introduction to Philosophy en inglés. Revisar la estimación inicial de impacto con el informe final."
+      "carpeta": "09-anclaje-en-la-primera-cifra",
+      "practica": "Leer «Anchoring» (§9.3) de Cognitive Psychology, de Andrade y Walker, en inglés, y contrastar uno de sus ejemplos con una réplica posterior. Revisar una primera estimación de impacto, ficticia, con el informe final de Cloudflare."
     },
     {
       "numero": 10,
@@ -124,17 +125,19 @@
     {
       "numero": 14,
       "titulo": "Del dato a la conclusión",
-      "practica": "Volver a «Primary Research Sources» de Writing Guide with Handbook en inglés. Armar una ficha por afirmación con su fuente primaria, el pasaje y el veredicto."
+      "carpeta": "14-del-dato-a-la-conclusion",
+      "practica": "Leer «The Details Are Tricky» en Choosing & Using Sources, de Ohio State, en inglés. Buscar pruebas públicas del corte y armar una ficha por afirmación con su fuente primaria, el pasaje y el veredicto."
     },
     {
       "numero": 15,
       "titulo": "Una objeción al dossier",
+      "carpeta": "15-una-objecion-al-dossier",
       "practica": "Responder una objeción al dossier con datos de la cronología de Cloudflare en inglés y elegir el hallazgo que se comunicará en Escritura."
     },
     {
       "numero": 16,
       "titulo": "Repaso integrador",
-      "practica": "Distinguir causa y desencadenante en el apéndice D de Site Reliability Engineering en inglés. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
+      "practica": "Distinguir causa y trigger (lo que puso en marcha la falla) en el apéndice D de Site Reliability Engineering en inglés. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }
   ],
   "desafios": [

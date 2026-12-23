@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Contás a mano cuántas fichas rojas hay en una caja, mirando de a una. Te interrumpen cuando vas por 3. ¿Qué te hace falta saber, además del 3, para seguir más tarde sin empezar de nuevo?",
+      "tipo": "opcion",
+      "opciones": [
+        "De qué color era la última ficha que miraste",
+        "Cuántas fichas hay en total adentro de la caja",
+        "Cuáles son las fichas que ya habías mirado"
+      ],
+      "correcta": 2,
+      "explicacion": "Cuáles son las fichas que ya habías mirado. El 3 solo no dice nada. Significa «hay 3 rojas **entre las que ya miré**», y sin saber cuáles son podés contar una dos veces o saltearte otra. El total de la caja no te dice por dónde ibas. El color de la última ya está incluido en el 3. Esa frase, con su «entre las que ya miré», es el invariante del conteo. En un `for`, Python lleva la cuenta de cuáles van."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio.\n\n```python\npesos = []\nlivianos = 0\nfor peso in pesos:\n    if peso < 5:\n        livianos = livianos + 1\nprint(\"Livianos:\", livianos)\nprint(\"Último:\", peso)\n```\n\n¿Qué sale y cómo termina? ¿Está mal el primer renglón?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Livianos: 0` y el programa se detiene en la línea 7 con un `NameError`, porque `peso` no existe. El primer renglón está bien: entre ninguno, los livianos son 0.",
+      "explicacion": "Sale `Livianos: 0` y el programa se detiene en la línea 7 con un `NameError`, porque `peso` no existe. El primer renglón está bien: entre ninguno, los livianos son 0. Con la lista vacía, el cuerpo no se cumple nunca y nadie le asigna algo a `peso`. Si la línea 2 estuviera adentro del bucle, tampoco existiría `livianos`, y el programa se detendría antes, en la línea 6. Con una lista que tenga elementos, después del bucle `peso` sigue refiriéndose al último, y el programa llega al final. Por eso la falla aparece solo con la vacía. El error más probable es creer que `peso` queda en 0. El 0 de `livianos` está porque la línea 2 lo puso, y esa línea se cumple siempre."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio.\n\n```python\nlitros = 10\nwhile litros > 0:\n    print(litros)\nlitros = litros - 4\nprint(\"Listo\")\n```\n\n¿Qué hace este programa? ¿Qué cambiarías y qué saldría? ¿Por qué no puede pasar lo mismo en un `for` que recorre una lista sin cambiarla?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Muestra 10 una y otra vez y no termina: la línea que resta está fuera del bucle. Con cuatro espacios adelante salen `10`, `6`, `2` y `Listo`. En el `for`, Python toma el elemento siguiente en cada vuelta y sale cuando no quedan.",
+      "explicacion": "Muestra 10 una y otra vez y no termina: la línea que resta está fuera del bucle. Con cuatro espacios adelante salen `10`, `6`, `2` y `Listo`. En el `for`, Python toma el elemento siguiente en cada vuelta y sale cuando no quedan. `litros` empieza en 10 y nada lo cambia adentro del cuerpo, así que la condición es siempre verdadera. La línea 4 parece hacer su trabajo, pero no se llega a ella. Con la corrección, después del 2 `litros` pasa a −2 y la condición es falsa. En el `for` hay algo que baja sin que lo escribas: los elementos que quedan. Alcanza con que la lista no cambie y con que cada vuelta termine.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [Sentencias compuestas, secciones 8.2 y 8.3](https://docs.python.org/es/3.14/reference/compound_stmts.html#the-while-statement), de la Python Software Foundation. Solo enlace. La definición de invariante adapta [Loop invariant](https://en.wikipedia.org/w/index.php?title=Loop_invariant&oldid=1374771716), de colaboradores de Wikipedia, en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambios: traducción, resumen y casos propios."
+    }
+  ]
+}

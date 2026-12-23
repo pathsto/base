@@ -25,27 +25,27 @@ Si una frase no sale de ninguno de los tres, sacala o comprobala antes.
 
 ## Un caso para decidir
 
-Caso ficticio. Una asociación guarda cada lunes una copia del archivo de sus socios. El viernes 7 de agosto de 2026 se va a borrar la computadora donde está el original, para donarla. Hugo puede confirmar esa fecha o pasarla para más adelante. Iris probó las copias el lunes 3 a la mañana, antes de que se hiciera la de ese día:
+Caso ficticio. Una asociación guarda cada lunes un backup (una copia de seguridad) del archivo de sus socios. El viernes 7 de agosto de 2026 se va a borrar la computadora donde está el original, para donarla. Hugo puede confirmar esa fecha o pasarla para más adelante. Iris probó los backups el lunes 3 a la mañana, antes de que se hiciera el de ese día:
 
-> **Qué se verifica.** ¿Cuáles de las seis últimas copias se abren?
+> **Qué se verifica.** ¿Cuáles de los seis últimos backups se abren?
 >
-> **Material.** Las copias del 22 y el 29 de junio y del 6, 13, 20 y 27 de julio de 2026, en el disco de la oficina.
+> **Material.** Los backups del 22 y el 29 de junio y del 6, 13, 20 y 27 de julio de 2026, en el disco de la oficina.
 >
-> **Resultado** (en otra hoja)**.** 4 de 6. No se abren las del 20 y el 27 de julio.
+> **Resultado** (en otra hoja)**.** 4 de 6. No se abren los del 20 y el 27 de julio.
 >
-> **Qué no demuestra.** Por qué fallan esas dos. Tampoco que las otras cuatro estén completas: se abrieron, y nadie las comparó con el original.
+> **Qué no demuestra.** Por qué fallan esos dos. Tampoco que los otros cuatro estén completos: se abrieron, y nadie los comparó con el original.
 
 Iris anotó además:
 
 - Desde el 14 de julio se cargaron 37 socios nuevos.
-- El programa de copias muestra el mensaje «archivo dañado».
-- Cada copia se llama `socios-` y la fecha.
-- Hacer una copia nueva y compararla con el original lleva una mañana.
-- Probar las seis copias le llevó cuarenta minutos.
+- El programa de backups muestra el mensaje «archivo dañado».
+- Cada backup se llama `socios-` y la fecha.
+- Hacer un backup nuevo y compararlo con el original lleva una mañana.
+- Probar los seis backups le llevó cuarenta minutos.
 
 Alguien escribió este borrador:
 
-> El informe analiza el estado de las copias de seguridad. La mayoría se abre bien. Los datos de los socios están a salvo. Las dos copias que fallan se dañaron por un corte de luz.
+> El informe analiza el estado de los backups. La mayoría se abre bien. Los datos de los socios están a salvo. Los dos backups que fallan se dañaron por un corte de luz.
 
 Escribí, antes de seguir:
 

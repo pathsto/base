@@ -1,0 +1,73 @@
+{
+  "original": "8865da3ca115",
+  "titulo": "The oral presentation",
+  "saber_antes": [
+    "From class 4 of this stage: writing a technical report with its material, steps, result and what it doesn’t show.",
+    "From class 5: choosing the fact that can change a decision and checking where each sentence comes from.",
+    "From class 6: stating a limit without exaggerating or reassuring too much, and proposing a measure that says how long it lasts."
+  ],
+  "entender": [
+    "Why a correct chart can lead to a wrong conclusion.",
+    "Why admitting a limit, saying “I don’t know” or changing the conclusion are good answers too."
+  ],
+  "construir": {
+    "que": "A presentation of a finding, up to three minutes long, with a single chart or diagram and the answer to an objection.",
+    "comprobar": "Cover the chart’s title and see whether the fact that supports the conclusion still shows. Then find that conclusion in what you said and name the fact behind it. Try an objection that would change it, such as “the two groups weren’t measured the same way”: if you give the same answer as to any other, you haven’t heard it yet."
+  },
+  "objetivos": [
+    "Prepare a chart or diagram that shows the evidence for a finding, with amounts, an axis that doesn’t mislead and a text description.",
+    "Explain out loud what the chart shows, where to look and which fact supports the conclusion.",
+    "Answer an objection with a fact, with a limit or by saying what isn’t known and how to find out.",
+    "Recognize an objection that changes the conclusion and correct what you claimed."
+  ],
+  "bibliografia": {
+    "escritura": {
+      "para_que": "In the practice you read §8.3, “Using Visual Aids”: it’s the source of the idea that every chart gets explained out loud. §8.2, “Developing Presentation Skills,” is the source for practicing with a clock and for being able to say you don’t know."
+    },
+    "graficos": {
+      "para_que": "The source for when an axis has to start at zero, why color isn’t enough and how to describe a chart in text."
+    },
+    "riesgo-numeros": {
+      "para_que": "Chapter 7 shows with medical examples why it’s better to give the amounts and not only a relative number. Read it to understand the number, not to decide about a treatment."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. At a community kitchen you weighed the food that was thrown away: 20 kilos in a week with large plates and 14 the following week, with small ones. Olga decides whether the small ones stay and gives you two minutes to explain it. Describe, or draw on paper, the chart you’d show and write the first sentence you’d say. Then write down an objection someone could raise and what you’d answer."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "A chart and what you say about it · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Keep the drawing from saying something else · 12 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "lectura-3": {
+      "titulo": "When someone disagrees · 12 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 6 min"
+    },
+    "practica": {
+      "titulo": "A finding out loud · 175 min"
+    },
+    "error": {
+      "titulo": "The club’s electricity · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "One chart, one presentation and one objection · 20 min"
+    }
+  }
+}
