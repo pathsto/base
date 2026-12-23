@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "repo": "pathsto/base",
   "idiomas": ["es", "en"],
-  "descripcion": "Seis tramos comunes a varios caminos de Paths To. Cada camino los ordena en su plan. Lo que avanzás en un tramo cuenta en todos los caminos que lo incluyen.",
+  "descripcion": "Tramos comunes a varios caminos de Paths To. Cada camino los ordena en su plan. Lo que avanzás en un tramo cuenta en todos los caminos que lo incluyen.",
   "tramos": [
     {
       "id": "pensamiento-critico",

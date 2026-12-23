@@ -1,7 +1,7 @@
 {
-  "original": "9ca3d3b6e428",
+  "original": "b14f48870b25",
   "titulo": "Shared Paths To stages",
-  "descripcion": "Six stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
+  "descripcion": "Stages shared by several Paths To paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
   "tramos": {
     "pensamiento-critico": {
       "titulo": "Critical thinking and argumentation"

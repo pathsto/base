@@ -4,7 +4,7 @@
 
 Para sumarte, mirá [CONTRIBUTING.md](CONTRIBUTING.md). Cómo validarlo en tu máquina: [abajo](#cómo-contribuir).
 
-Esta base reúne seis tramos comunes de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
+Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
 
 ## Qué hay
 
