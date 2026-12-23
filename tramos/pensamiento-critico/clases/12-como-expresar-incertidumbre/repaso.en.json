@@ -1,0 +1,24 @@
+{
+  "original": "1966003c40d4",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An AI assistant says of a room: “There are 12 chairs and the projector works.” Yesterday you counted the chairs and there were 12. Nobody has tested the projector. What do you note?",
+      "opciones": [
+        "Both things have support: the assistant got the chairs right",
+        "The chairs have support; the projector needs proof",
+        "Both need proof: an assistant says them"
+      ],
+      "explicacion": "Each fact gets its own support. You counted the chairs yourself. For the projector you only have the answer. The most likely mistake is to stretch the correct answer about the chairs to the projector. The third option forgets that you have a fact of your own: it doesn't matter that the assistant says it too."
+    },
+    "rep-2": {
+      "enunciado": "A fictional report from a cinema: “About 150 people came. We worked it out from the rows that were filled.” You've only read the report. How does it know the number, and what would you say about that “about”?",
+      "respuesta_modelo": "It estimates it, and says how: from the filled rows. The “about” is well placed, because they didn't count the people one by one.",
+      "explicacion": "An estimate is useful if it's presented as an estimate. If you wrote “they counted it,” look at what they counted: rows, not people. If you put that the figure is useless, you went too far. That “about” already holds an idea from this class: the word tells you how far the fact reaches."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “More people came to the workshop because we moved it to Thursdays.” The attendance list shows 18 people in March and 26 in April, when the day changed. Which part does the list support and which part doesn't it? What other reason could there be?",
+      "respuesta_modelo": "The list supports that more people came: 26 against 18. It doesn't support that it was because of the change of day. There could have been another reason, such as a new notice or many people being away in March.",
+      "explicacion": "The sentence joins a fact and an explanation, and they're checked with different things. The most likely mistake is to accept it all because the first part is properly counted. The second having no support yet doesn't make it false."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un asistente de IA dice de una sala: «Hay 12 sillas y el proyector anda». Ayer contaste las sillas y eran 12. El proyector no lo probó nadie. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las dos cosas tienen apoyo: el asistente acertó con las sillas",
+        "Las sillas tienen apoyo; del proyector falta prueba",
+        "A las dos les falta prueba: las dice un asistente"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada dato se apoya por separado. Las sillas las contaste vos. Del proyector solo tenés la respuesta. El error más probable es extender el acierto de las sillas al proyector. La tercera opción olvida que tenés un dato propio: no importa que también lo diga el asistente."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Informe ficticio de un cine: «Vinieron cerca de 150 personas. Lo calculamos por las filas ocupadas». Solo leíste el informe. ¿Cómo sabe el número y qué dirías de ese «cerca de»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Lo estima, y cuenta cómo: por las filas ocupadas. El «cerca de» está bien puesto, porque no contaron a las personas una por una.",
+      "explicacion": "Una estimación sirve si se presenta como estimación. Si escribiste «lo contaron», mirá qué contaron: filas, no personas. Si pusiste que el dato no sirve, fuiste demasiado lejos. En ese «cerca de» ya hay una idea de esta clase: la palabra avisa hasta dónde llega el dato."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. «Vino más gente al taller porque lo pasamos a los jueves.» La lista de asistencia muestra 18 personas en marzo y 26 en abril, cuando cambió el día. ¿Qué parte sostiene la lista y qué parte no? ¿Qué otra razón podría haber?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La lista sostiene que hubo más gente: 26 contra 18. No sostiene que haya sido por el cambio de día. Pudo haber otra razón, como un aviso nuevo o que en marzo muchos estaban de viaje.",
+      "explicacion": "La frase junta un hecho y una explicación, y se comprueban con cosas distintas. El error más probable es aceptar todo porque la primera parte está bien contada. Que la segunda no tenga apoyo todavía no la vuelve falsa."
+    }
+  ]
+}

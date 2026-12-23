@@ -1,5 +1,5 @@
 {
-  "original": "a13a4d93b100",
+  "original": "c5d69e734d26",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -92,6 +92,18 @@
     "cautela": {
       "titulo": "Academic Phrasebank: Being cautious (no edition stated)",
       "por_que": "Consult «Being cautious when explaining results», free of charge, to express uncertainty when distinguishing a possible explanation from a proven cause."
+    },
+    "phia-probabilidad": {
+      "titulo": "Explaining Uncertainty in UK Intelligence Assessment (2025)",
+      "por_que": "Look at the «Probability Yardstick»: what range they give each word and why they don't write an exact number. It holds for their own reports."
+    },
+    "ipcc-incertidumbre": {
+      "titulo": "Guidance Note for Lead Authors of the IPCC Fifth Assessment Report on Consistent Treatment of Uncertainties (2010)",
+      "por_que": "Compare table 1 with another scale: the same word, likely, has a different range. Link only."
+    },
+    "condicional-rumor": {
+      "titulo": "Condicional de rumor (in Spanish)",
+      "por_que": "Read why the Spanish «habría ocurrido» can present a rumor as news and which forms can replace it."
     },
     "hecho-opinion": {
       "titulo": "Fact-opinion differentiation (2024)",
