@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Texto: `pan panal`. Partís de los caracteres sueltos y hacés **una** unión, con las reglas de la clase. ¿Cómo queda? El espacio se escribe `_`.",
+      "tipo": "opcion",
+      "opciones": [
+        "`p an _ p an a l`",
+        "`pan _ pan a l`",
+        "`pa n _ pa n a l`"
+      ],
+      "correcta": 2,
+      "explicacion": "`pa n _ pa n a l`. Empatan `p`+`a` y `a`+`n`, con 2 cada uno, y gana `p`+`a` porque aparece primero en el texto. Elegir `p an _ p an a l` es resolver el empate al revés. Elegir `pan _ pan a l` es hacer dos uniones: `pan` recién se forma en la segunda, cuando `pa`+`n` tiene 2. Después de cada unión se vuelve a contar."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Texto: `aaaaaa`, seis letras iguales. ¿Cuántas veces se cuenta el par `a`+`a`? ¿Cuántos pedazos quedan después de unirlo? Alguien dice: «Cada unión saca tantos pedazos como marcaba la cuenta». ¿Vale acá?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se cuenta 5 veces y quedan 3 pedazos: `aa aa aa`. La frase no vale acá: la cuenta era 5 y se fueron 3.",
+      "explicacion": "Se cuenta 5 veces y quedan 3 pedazos: `aa aa aa`. La frase no vale acá: la cuenta era 5 y se fueron 3. Con seis pedazos hay cinco pares de vecinos, y todos son `a`+`a`. Pero cada letra se puede usar en una sola unión, así que se forman tres. La frase vale cuando las apariciones del par no comparten ningún pedazo, como en `banana bandana`: `a`+`n` tenía 4 y se pasó de 14 pedazos a 10. El error más probable es contar 3 pares, los que se van a unir. La regla pide contar todos los vecinos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Alguien mira los pedazos `ban`, `ana` y `d` y dice: «El programa encontró las sílabas». Con `actor doctor`, la segunda unión forma `cto`. ¿Le darías la razón? ¿Qué mira el procedimiento y qué cambiaría los pedazos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. El procedimiento solo cuenta qué vecinos se repiten. A veces el resultado coincide con una sílaba o una palabra, y a veces no. Los pedazos cambian si cambia el texto con que se cuentan los pares, y también con otra cantidad de uniones u otra regla de empate.",
+      "explicacion": "No. El procedimiento solo cuenta qué vecinos se repiten. A veces el resultado coincide con una sílaba o una palabra, y a veces no. Los pedazos cambian si cambia el texto con que se cuentan los pares, y también con otra cantidad de uniones u otra regla de empate. `cto` no es una sílaba de `actor`, que se separa ac-tor, y `ana` tampoco lo es de `banana`. Salen porque esas letras aparecen juntas dos veces. Con algunos pedazos la coincidencia existe, y por eso la explicación parece buena. Para ponerla a prueba hace falta un caso donde las dos ideas den algo distinto, y `cto` es uno.\n\nFuentes del bloque · El procedimiento adapta la sección 3.2 de [Neural Machine Translation of Rare Words with Subword Units](https://aclanthology.org/P16-1162/), de Rico Sennrich, Barry Haddow y Alexandra Birch, en inglés, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: resumen, regla de empate y casos propios."
+    }
+  ]
+}

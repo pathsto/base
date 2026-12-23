@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo de juguete guarda dos tablas de números que se ajustan al entrenar. La primera da 5 números a cada una de 40 palabras. La segunda tiene 5 filas y 5 columnas. ¿Cuántos parámetros tiene en total? Si le das una frase de 3 palabras y después una de 30, ¿cambia ese total?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tiene 40 × 5 = 200 en la primera y 5 × 5 = 25 en la segunda: 225 parámetros. Con la frase de 30 palabras sigue teniendo 225.",
+      "explicacion": "Tiene 40 × 5 = 200 en la primera y 5 × 5 = 25 en la segunda: 225 parámetros. Con la frase de 30 palabras sigue teniendo 225. Los parámetros son los números guardados en las tablas, no las palabras que llegan. Una frase más larga usa las mismas filas más veces. Si multiplicaste por 3 o por 30, contaste cuentas hechas y no números guardados. Hoy vas a calcular cuánta memoria ocupan."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. En una frase de cuatro palabras, la atención calcula cuánto pesa cada palabra para la tercera. Solo puede mirar las anteriores y a sí misma. Los puntajes son 2 para la primera, 0 para la segunda y 1 para la tercera. Para pasarlos a pesos, eleva 2 a cada puntaje y divide por la suma. ¿Qué pesos quedan? ¿Qué pasa con la cuarta palabra?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las potencias son 4, 1 y 2, y suman 7. Los pesos son 4/7, 1/7 y 2/7. La cuarta no entra en la cuenta: viene después.",
+      "explicacion": "Las potencias son 4, 1 y 2, y suman 7. Los pesos son 4/7, 1/7 y 2/7. La cuarta no entra en la cuenta: viene después. Cerca de 0,57, 0,14 y 0,29, que suman 1. Si le diste un peso a la cuarta, dejaste que la tercera mire una palabra que todavía no se escribió. Si a la segunda le diste 0, salteaste la potencia: 2 elevado a 0 es 1. Hoy vas a contar cuántas de estas comparaciones hacen falta para un texto entero."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. En una pila de cajas, la fila de arriba tiene 1 caja, la siguiente 2, la siguiente 3, y así hasta una fila de 20. ¿Cuántas cajas hay? Encontrá la respuesta sin sumar las veinte filas de a una y decí por qué tu atajo funciona.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Hay 210. Se juntan la primera fila con la última, la segunda con la anteúltima, y así: 10 parejas de 21 cajas. 20 × 21 / 2 = 210.",
+      "explicacion": "Hay 210. Se juntan la primera fila con la última, la segunda con la anteúltima, y así: 10 parejas de 21 cajas. 20 × 21 / 2 = 210. Cada pareja suma 21 porque una fila sube en 1 lo que la otra baja. Si te dio 400, contaste un cuadrado de 20 por 20. Si te dio 200, multiplicaste 20 × 20 / 2 y perdiste media caja por fila. Esta suma vuelve hoy en otro problema."
+    }
+  ]
+}

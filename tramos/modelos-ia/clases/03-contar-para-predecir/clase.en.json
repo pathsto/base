@@ -1,0 +1,97 @@
+{
+  "original": "fe1542ed8567",
+  "titulo": "Counting to predict",
+  "saber_antes": [
+    "From programming class 12, count with a dictionary how many times each word appears and say what happens with a key that is not there.",
+    "From programming class 12, say when two names refer to the same dictionary.",
+    "From programming class 13, follow a call to a function and say what it returns.",
+    "From logic classes 11 to 14, run with `python3` a program saved in a folder. If you cannot use Python, the practice can also be done on paper."
+  ],
+  "entender": [
+    "How a count of pairs becomes a number for each possible continuation, and why you divide by the total of the row and not by the total of the text.",
+    "Why the end of the text has a token of its own and why its row, without counts, cannot add up to 1.",
+    "What difference there is between “0 out of 3”, “0 out of 0” and a word that is not there, and why the rows adding up to 1 does not prove that the table is right."
+  ],
+  "construir": {
+    "que": "A short Python program that reads a text from a file, counts which token follows each one, turns the counts into proportions and checks each row.",
+    "comprobar": "With “the cat eats and the cat sleeps and the dog eats alone” it has to give the same table you made by hand: after “the”, 0.67 for “cat” and 0.33 for “dog”, 12 counts in total and the row for `<end>` empty. A version that shares out equally among the different continuations also gives rows that add up to 1 and 12 counts: you find out because after “the” it gives 0.5 and 0.5."
+  },
+  "objetivos": [
+    "Build by hand the table of pairs of a text of twelve words and turn each row into proportions.",
+    "Read a text from a file with `encoding=\"utf-8\"` and say which tokens come out before running the program.",
+    "Complete a program that stores one row of counts per token and compare its output with the table made by hand.",
+    "Check that each row with counts adds up to 1, with a tolerance, and explain why a row without counts cannot do so.",
+    "Decide whether a table can be used to predict what comes next, with a test that goes beyond the rows adding up to 1."
+  ],
+  "bibliografia": {
+    "slp3": {
+      "para_que": "§3.1.2 has the calculation from this class and the note on the end symbol. Compare the example of the three sentences with your table: there is also a start symbol there. You can skip the formulas before it."
+    },
+    "n-grama": {
+      "para_que": "Read the introduction and “Modelo de n-grama”. What name does a pair of consecutive words get? The article is in Spanish."
+    },
+    "python-archivos": {
+      "para_que": "Read the beginning of section 7.2. Which encoding does `open` use if you do not state it? What does `with` do at the end?"
+    },
+    "python-decimales": {
+      "para_que": "Read up to the example that uses `round` before adding 0.1 three times. Why does it not fix the comparison?"
+    },
+    "python-diccionarios": {
+      "para_que": "Read the beginning of section 5.5. What happens when you ask for a key that is not there?"
+    },
+    "python-numeros": {
+      "para_que": "Find out what `/` always returns."
+    },
+    "python-tipos": {
+      "para_que": "Look up `str.split`. What changes when you do not give it a separator?"
+    },
+    "google-lenguaje": {
+      "para_que": "Read from “N-gram language models” to the end of “Context”. What do you gain and what do you lose by looking back at more than one word?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A number for each continuation (5 min)",
+      "texto": "Fictional case. You do not need to write any program. A notebook says only this: “more rain and more sun and more rain”. You want to predict which word comes next in another similar text, with two conditions: you can only use what the notebook says and you can only look at the last word written. Which number would you give to each word that can come after “more”? And after “rain”, which once has another word after it and once is the end? And after “wind”, which is not in the notebook? Write down the numbers, how you got to them and what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A dictionary, a function and a table (6 min)"
+    },
+    "lectura": {
+      "titulo": "From counts to proportions (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What you divide by (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "Reading the text from a file (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Which tokens the program receives (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "One row per token (7 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Which one goes first (6 min)"
+    },
+    "lectura-4": {
+      "titulo": "Dividing and checking the sum (9 min)"
+    },
+    "chequeo-4": {
+      "titulo": "A zero and two errors (7 min)"
+    },
+    "practica": {
+      "titulo": "From your table to your program (140 min)"
+    },
+    "error": {
+      "titulo": "Notes on a table of soup and bread (20 min)"
+    },
+    "final": {
+      "titulo": "Four new tables (22 min)"
+    },
+    "entrega": {
+      "titulo": "The row you defend (20 min)"
+    }
+  }
+}

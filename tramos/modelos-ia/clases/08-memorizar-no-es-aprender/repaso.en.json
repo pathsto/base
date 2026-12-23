@@ -1,0 +1,20 @@
+{
+  "original": "31313da7ce39",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A program counted what followed `at` in some notes: `night` 6 times, `noon` 2. A new note arrives and `dawn` comes after `at`. What probability did the program give each of the three? If surprise is how many times you have to halve 1 to reach that probability, what is the surprise of `noon` and what happens with `dawn`?",
+      "respuesta_modelo": "`night` 6/8 = 0.75, `noon` 2/8 = 0.25 and `dawn` 0. The surprise of `noon` is 2: from 1 to 1/2 and to 1/4. The surprise of `dawn` has no value: however many times you halve, you never reach 0.",
+      "explicacion": "`night` 6/8 = 0.75, `noon` 2/8 = 0.25 and `dawn` 0. The surprise of `noon` is 2: from 1 to 1/2 and to 1/4. The surprise of `dawn` has no value: however many times you halve, you never reach 0. If you divided by 2, you counted the different words and not the appearances: the row total is 8. Giving `dawn` a surprise of 0 confuses probability 0 with being right: 0 bits is the cost of something that was given 1. Today you will work out what to do with that 0."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Two models predict the same two words. To what actually followed, model A gave 1/2 and 1/16. Model B gave 1/4 and 1/4. Which one predicted those two words better? Show the calculation.",
+      "respuesta_modelo": "Model B. The surprises of A are 1 and 4, with an average of 2.5. Those of B are 2 and 2, with an average of 2. Less surprise is better.",
+      "explicacion": "Model B. The surprises of A are 1 and 4, with an average of 2.5. Those of B are 2 and 2, with an average of 2. Less surprise is better. Averaging the probabilities leads to choosing A: 0.28 against 0.25. That calculation hardly notices the 1/16, where A bet very little on what happened. The average surprise does charge for it. They are two words: enough to compare this measurement, not to say which model is always better."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A model keeps a score for each word: `sun` 3, `moon` 1 and `cloud` 1. To turn them into probabilities, it raises 2 to each score and divides by the sum. What probability does each one get? How do you check that everything has been shared out?",
+      "respuesta_modelo": "The powers are 8, 2 and 2, and they add up to 12. `sun` gets 8/12, about 0.67, and the others 2/12 each, about 0.17. You check it by adding: 8/12 + 2/12 + 2/12 = 1.",
+      "explicacion": "The powers are 8, 2 and 2, and they add up to 12. `sun` gets 8/12, about 0.67, and the others 2/12 each, about 0.17. You check it by adding: 8/12 + 2/12 + 2/12 = 1. Dividing the scores by 5 gives 0.6, 0.2 and 0.2. That also adds up to 1, but it skips the power: it is not this model’s rule. Adding up to 1 is necessary and is not enough to know that the calculation is the right one. Today you will do the same check with rows that were never counted."
+    }
+  }
+}

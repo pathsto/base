@@ -1,0 +1,24 @@
+{
+  "original": "7b5f0caa4b26",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. `note.txt` says `Bread, cheese and bread.` and the program does this:\n\n```python\nwith open(\"note.txt\", encoding=\"utf-8\") as file:\n    tokens = file.read().split()\ntokens.append(\"<end>\")\n```\n\nHow many tokens are there in the list and how many times is exactly `bread` there?",
+      "opciones": [
+        "5 tokens, and `bread` is not there at all",
+        "5 tokens, and `bread` is there twice",
+        "7 tokens, and `bread` is there once"
+      ],
+      "explicacion": "They are `Bread,`, `cheese`, `and`, `bread.` and `<end>`: five tokens, and none is exactly `bread`. `split` cuts at the spaces and leaves the comma, the period and the capital letter attached. Choosing twice is reading the way a person reads. Choosing seven is assuming that punctuation separates by itself: then you would have `Bread`, `,`, `cheese`, `and`, `bread`, `.` and `<end>`. That would have to be programmed."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A colleague deletes `encoding=\"utf-8\"`, runs the program on their computer and the same tokens come out. They write: “It was not needed”. What did their test show and what did it not show? What would you do?",
+      "respuesta_modelo": "It showed that on their computer, with that file, the same comes out. It did not show what happens on another one, because without `encoding` the rule depends on the computer. I would leave `encoding=\"utf-8\"`.",
+      "explicacion": "It showed that on their computer, with that file, the same comes out. It did not show what happens on another one, because without `encoding` the rule depends on the computer. I would leave `encoding=\"utf-8\"`. It may also be that the file has no accented letters: those are the ones that usually change, and without them the difference is not seen. The most likely mistake is to take “it gave no error” as proof that it was read correctly. A file read with another rule can give strange tokens without any warning."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A file has three lines with four words each, separated by two spaces. You read it with `read` and `split`, and add `<end>` only once. How many elements does the list have? Which token comes right after the last word of the first line?",
+      "respuesta_modelo": "It has 13 elements: 12 words and `<end>`. After the last word of the first line comes the first one of the second, and that pair is counted like any other.",
+      "explicacion": "It has 13 elements: 12 words and `<end>`. After the last word of the first line comes the first one of the second, and that pair is counted like any other. For `split`, two spaces in a row or a line break are a single cut. The most likely mistake is to expect one `<end>` per line: there is only one, because the program treats the whole file as a single text. If the lines were separate texts, that pair would be a problem."
+    }
+  }
+}

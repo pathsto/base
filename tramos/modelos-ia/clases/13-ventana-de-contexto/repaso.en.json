@@ -1,0 +1,20 @@
+{
+  "original": "f80a984402ee",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A toy model stores two tables of numbers that are adjusted in training. The first gives 5 numbers to each of 40 words. The second has 5 rows and 5 columns. How many parameters does it have in total? If you give it a sentence of 3 words and then one of 30, does that total change?",
+      "respuesta_modelo": "It has 40 × 5 = 200 in the first and 5 × 5 = 25 in the second: 225 parameters. With the sentence of 30 words it still has 225.",
+      "explicacion": "It has 40 × 5 = 200 in the first and 5 × 5 = 25 in the second: 225 parameters. With the sentence of 30 words it still has 225. The parameters are the numbers stored in the tables, not the words that arrive. A longer sentence uses the same rows more times. If you multiplied by 3 or by 30, you counted calculations done and not numbers stored. Today you will work out how much memory they take up."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. In a four-word sentence, attention works out how much weight each word has for the third one. It can only look at the earlier ones and at itself. The scores are 2 for the first, 0 for the second and 1 for the third. To turn them into weights, it raises 2 to each score and divides by the sum. What weights come out? What happens with the fourth word?",
+      "respuesta_modelo": "The powers are 4, 1 and 2, and they add up to 7. The weights are 4/7, 1/7 and 2/7. The fourth is not part of the calculation: it comes later.",
+      "explicacion": "The powers are 4, 1 and 2, and they add up to 7. The weights are 4/7, 1/7 and 2/7. The fourth is not part of the calculation: it comes later. About 0.57, 0.14 and 0.29, which add up to 1. If you gave the fourth a weight, you let the third look at a word that has not been written yet. If you gave the second 0, you skipped the power: 2 to the power of 0 is 1. Today you will count how many of these comparisons a whole text needs."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. In a stack of boxes, the top row has 1 box, the next 2, the next 3, and so on up to a row of 20. How many boxes are there? Find the answer without adding the twenty rows one by one and say why your shortcut works.",
+      "respuesta_modelo": "There are 210. You pair the first row with the last, the second with the second to last, and so on: 10 pairs of 21 boxes. 20 × 21 / 2 = 210.",
+      "explicacion": "There are 210. You pair the first row with the last, the second with the second to last, and so on: 10 pairs of 21 boxes. 20 × 21 / 2 = 210. Each pair adds up to 21 because one row goes up by 1 as the other goes down. If you got 400, you counted a square of 20 by 20. If you got 200, you multiplied 20 × 20 / 2 and lost half a box per row. This sum comes back today in another problem."
+    }
+  }
+}
