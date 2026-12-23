@@ -7,7 +7,7 @@
     },
     "probabilidad-condicional": {
       "titulo": "Conditional probability (Spanish edition)",
-      "por_que": "Class 3. In the example with two dice, follow how the total drops from 36 cases to 10 once the sum is known. The formal definitions can be skipped. English edition: https://en.wikipedia.org/wiki/Conditional_probability"
+      "por_que": "Class 3. In the example with two dice, follow how the total drops from 36 cases to 10 once you know the sum is no greater than 5. The formal definitions can be skipped. English edition: https://en.wikipedia.org/wiki/Conditional_probability"
     },
     "independencia-probabilidad": {
       "titulo": "Independence, in probability (Spanish edition)",
@@ -15,7 +15,7 @@
     },
     "sentencia-1968": {
       "titulo": "Opinion of the California Supreme Court, March 11, 1968 (68 Cal.2d 319)",
-      "por_que": "Class 3. A real trial where probabilities were multiplied without data and without showing independence. Look for “product rule” and notes 10, 14 and 15. It names the people in the case and describes their appearance in the language of the time. Link only."
+      "por_que": "Class 3. A real trial where probabilities were multiplied without data and without showing independence. Look for “product rule” and notes 14 and 15. It names the people in the case and describes their appearance in the language of the time. Link only."
     },
     "im-casos": {
       "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",

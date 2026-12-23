@@ -37,7 +37,7 @@ Si te dio 8 en total y 4 con lluvia, contaste «más de 3» y dejaste afuera los
 | P(B dado A) | 6/15 | 40 % | De los 15 días con 3 o más ausencias, llovió en 6. |
 | P(A y B) | 6/40 | 15 % | De los 40 días, en 6 pasaron las dos cosas. |
 
-**Por qué difieren.** Los 6 días son los mismos. P(A | B) divide por los 10 días de lluvia, y P(B | A), por los 15 días con muchas ausencias. Hubo menos días de lluvia que días con ausencias, así que dividir por la lluvia da un número más grande.
+**Por qué difieren.** Los 6 días son los mismos. P(A | B) divide por los 10 días de lluvia, y P(B | A), por los 15 días con muchas ausencias. Hubo menos días de lluvia (10) que días con 3 o más ausencias (15), así que dividir por la lluvia da un número más grande.
 
 **Los dos caminos.** 10/40 × 6/10 = 0,25 × 0,60 = 0,15. 15/40 × 6/15 = 0,375 × 0,40 = 0,15. Los dos llegan a 6 de 40.
 
@@ -82,7 +82,7 @@ Da 2/9 ≈ 22,2 % para P(segundo R | primero R), y 2/11 ≈ 18,2 % para P(segund
 | **Total** | 60 | 440 | 500 |
 
 - **(i)** Unos 27 cada 100. El total son los pedidos para regalo: 27/100. Usar el 12 % general dejaría la preparación corta.
-- **(ii)** En 27 de los 60 cambios, el 45 %: casi la mitad de las veces. El total son los cambios, porque la persona ya está en el mostrador.
+- **(ii)** En 27 de los 60 cambios, el 45 %: casi la mitad de las veces. El total son los cambios, porque la persona ya está en el mostrador. También suponés que los cambios de regalos llegan al mostrador igual que los demás y que todos piden comprobante. Si lo anotaste, está bien: los datos no lo dicen.
 - **(iii)** No. Multiplicar 20 % × 12 % supone que el regalo no cambia la chance de un cambio, y la tabla muestra que sí: 27 % contra 12 % en general. Fueron 27 de 500, el 5,4 %, y no 12. Sale también con 100/500 × 27/100.
 - **(iv)** No. En estos datos, 18 de los 150 exprés terminaron en un cambio: 12 %, igual que en el total (60/500). Saber que fue exprés no agrega nada sobre los cambios.
 

@@ -30,7 +30,7 @@ $$
 \frac{60}{200} \times \frac{36}{60} = \frac{36}{200}
 $$
 
-El resultado es la probabilidad de que pasen las dos cosas: 0,30 × 0,60 = 0,18. También podés entrar por la columna: 40 de 200 van en bici y, de esas, 36 de 40 viven cerca. Da 0,20 × 0,90 = 0,18. Es la **regla de la multiplicación**:
+El resultado es la probabilidad de que pasen las dos cosas: 0,30 × 0,60 = 0,18. También podés entrar por la columna: 40 de 200 van en bici y, de esas, 36 de 40 viven cerca. Da 0,20 × 0,90 = 0,18. Es la **regla de la multiplicación** (*multiplication rule*):
 
 $$
 P(A \text{ y } B) = P(B) \times P(A \mid B) = P(A) \times P(B \mid A)

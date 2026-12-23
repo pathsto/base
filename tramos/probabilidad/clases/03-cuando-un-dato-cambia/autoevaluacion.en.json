@@ -40,13 +40,13 @@
       "explicacion": "The totals on the outside aren’t enough to fill in the cells on the inside. In the second table, any number from 0 to 50 other than 25 works, as long as the rows and columns add up to 50. The calculation 50% × 50% picks just one of all those tables, the independent one. It also works to ask how many people with a dog have a yard, or how many have both. Asking again how many have a dog doesn’t help: you already know that."
     },
     "final-6": {
-      "enunciado": "In the first reading’s fictional office, 36 of the 60 people who live nearby bike to work. Another office, in another city, wants to know how many of its 90 people who live nearby bike to work. What do you tell them?",
+      "enunciado": "In a fictional school, 36 of the 60 people who live nearby walk there. Overall, 20% of the school walks. Another school, in another city, wants to know how many of its 90 people who live nearby walk. What do you tell them?",
       "opciones": [
-        "To count them: the table describes other people and another city",
+        "To count them: those numbers describe other people and another city",
         "That it’s 54, because the 60% holds even if the total changes",
         "That it’s 18, because the overall 20% is safer than the 60%"
       ],
-      "explicacion": "The 60% came from counting 60 people in one place. To use it somewhere else you need a reason to believe they’re alike, and here there is none: distances, streets or weather may differ. 54 is the right arithmetic (0.60 × 90) on an assumption nobody showed; you can say “if it were the same as there, it would be 54,” with the “if” up front. 18 adds another problem: it uses the percentage for the whole staff for a group that lives nearby."
+      "explicacion": "The 60% came from counting 60 people in one place. To use it somewhere else you need a reason to believe they’re alike, and here there is none: distances, streets or weather may differ. 54 is the right arithmetic (0.60 × 90) on an assumption nobody showed; you can say “if it were the same as there, it would be 54,” with the “if” up front. 18 adds another problem: it uses the percentage for the whole school for a group that lives nearby."
     }
   }
 }

@@ -29,7 +29,7 @@
       "tipo": "abierta",
       "enunciado": "En la oficina de la lectura, P(va en bici) es 20 % y P(va en bici | vive cerca) es 60 %. Alguien dice que una de las dos tiene que estar mal, porque es la misma oficina. ¿Qué le contestás?",
       "respuesta_modelo": "Las dos están bien. La primera mira a las 200 personas: 40 van en bici. La segunda mira solo a las 60 que viven cerca: 36 van en bici. Cambió el grupo, no la oficina.",
-      "explicacion": "La respuesta está completa si nombra los dos totales. Decir «porque ahora sabemos más» va por buen camino, y le falta mostrar qué hace ese dato: descarta a las 140 personas que viven lejos. Una probabilidad siempre es respecto de un grupo, y por eso puede haber más de una para la misma persona según lo que se sepa."
+      "explicacion": "La respuesta está completa si nombra los dos totales. Decir «porque ahora sabemos más» va por buen camino, y le falta mostrar qué hace ese dato: descarta a las 140 personas que viven lejos. Cuando se cuenta con casos, una probabilidad es respecto de un grupo, y por eso puede haber más de una para la misma persona según lo que se sepa."
     }
   ]
 }

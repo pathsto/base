@@ -16,14 +16,14 @@
     {
       "id": "c3-2",
       "tipo": "opcion",
-      "enunciado": "En una rifa ficticia, los números terminados en 0 ganan una planta y los terminados en 5, un libro. Ningún número gana las dos cosas. Elegís un número al azar. ¿«Ganó planta» y «ganó libro» son independientes?",
+      "enunciado": "En una rifa ficticia con 100 números, del 00 al 99, los terminados en 0 ganan una planta y los terminados en 5, un libro. Ningún número gana las dos cosas. Elegís un número al azar. ¿«Ganó planta» y «ganó libro» son independientes?",
       "opciones": [
         "Sí, porque ningún número está en los dos grupos",
         "No, porque si ganó planta seguro que no ganó libro",
         "Sí, porque los dos premios tienen la misma probabilidad"
       ],
       "correcta": 1,
-      "explicacion": "Sin saber nada, 1 de cada 10 números gana un libro. Si sabés que ganó la planta, esa probabilidad baja a cero. El dato cambia la respuesta, así que no son independientes. La primera opción confunde «no tienen nada en común» con «no se afectan»: cuando dos cosas nunca pasan juntas, saber de una dice todo sobre la otra. Que dos probabilidades sean iguales tampoco dice nada sobre si una cambia a la otra."
+      "explicacion": "Sin saber nada, 1 de cada 10 números gana un libro. Si sabés que ganó la planta, esa probabilidad baja a cero. El dato cambia la respuesta, así que no son independientes. La primera opción confunde «no tienen nada en común» con «no se afectan»: cuando dos cosas nunca pasan juntas, saber que pasó una te asegura que la otra no pasó. Que dos probabilidades sean iguales tampoco dice nada sobre si una cambia a la otra."
     },
     {
       "id": "c3-3",

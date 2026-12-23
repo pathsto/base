@@ -20,7 +20,7 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 3. En «Ejemplo», con dos dados, seguí cómo el total baja de 36 casos a 10 cuando se conoce la suma. Las definiciones formales se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Conditional_probability"
+      "por_que": "Clase 3. En «Ejemplo», con dos dados, seguí cómo el total baja de 36 casos a 10 cuando se sabe que la suma no pasa de 5. Las definiciones formales se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Conditional_probability"
     },
     {
       "id": "independencia-probabilidad",
@@ -42,7 +42,7 @@
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "revisado": null,
-      "por_que": "Clase 3. Un juicio real donde se multiplicaron probabilidades sin datos y sin mostrar independencia. Buscá «product rule» y las notas 10, 14 y 15. Nombra a las personas del caso y describe su aspecto con el lenguaje de la época. Solo enlace."
+      "por_que": "Clase 3. Un juicio real donde se multiplicaron probabilidades sin datos y sin mostrar independencia. Buscá «product rule» y las notas 14 y 15. Nombra a las personas del caso y describe su aspecto con el lenguaje de la época. Solo enlace."
     },
     {
       "id": "im-casos",

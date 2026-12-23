@@ -6,7 +6,7 @@ Esta clase trata de qué pasa con ese total cuando te enterás de algo.
 
 ## Un caso resuelto
 
-Caso **ficticio**. En una oficina trabajan 200 personas. Contestaron dos preguntas: si viven cerca y si van en bici. Esta es una **tabla de dos entradas**: cada persona está en una sola de las cuatro celdas del centro.
+Caso **ficticio**. En una oficina trabajan 200 personas. Contestaron dos preguntas: si viven cerca y si van en bici. Esta es una **tabla de dos entradas** (*two-way table*): cada persona está en una sola de las cuatro celdas del centro.
 
 | | Va en bici | No va en bici | Total |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Son 40 de 200, es decir, 20 de cada 100. Si llamamos A a «va en bici», se escr
 
 Ahora alguien te cuenta que la persona elegida vive cerca. Las 140 que viven lejos quedan descartadas. Ya no estás eligiendo entre 200, sino entre 60. De esas 60, van en bici 36.
 
-Son 36 de 60, es decir, 60 de cada 100. Si llamamos B a «vive cerca», se escribe **P(A | B) = 36/60 = 0,60** y se lee «probabilidad de A dado B». Es una [probabilidad condicional](https://es.wikipedia.org/wiki/Probabilidad_condicionada): la probabilidad de A cuando se sabe que B se cumple.
+Son 36 de 60, es decir, 60 de cada 100. Si llamamos B a «vive cerca», se escribe **P(A | B) = 36/60 = 0,60** y se lee «probabilidad de A dado B». Es una [probabilidad condicional](https://es.wikipedia.org/wiki/Probabilidad_condicionada) (*conditional probability*): la probabilidad de A cuando se sabe que B se cumple.
 
 La barra separa dos papeles:
 

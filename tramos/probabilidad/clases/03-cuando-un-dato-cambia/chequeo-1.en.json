@@ -22,7 +22,7 @@
     "c1-3": {
       "enunciado": "In the reading’s office, P(bikes to work) is 20% and P(bikes to work | lives nearby) is 60%. Someone says one of the two must be wrong, because it’s the same office. What do you answer?",
       "respuesta_modelo": "Both are right. The first looks at all 200 people: 40 bike to work. The second looks only at the 60 who live nearby: 36 bike to work. The group changed, not the office.",
-      "explicacion": "The answer is complete if it names both totals. Saying “because now we know more” is on the right track, but it doesn’t yet show what that fact does: it rules out the 140 people who live far away. A probability is always relative to a group, so there can be more than one for the same person, depending on what is known."
+      "explicacion": "The answer is complete if it names both totals. Saying “because now we know more” is on the right track, but it doesn’t yet show what that fact does: it rules out the 140 people who live far away. When you count cases, a probability is relative to a group, so there can be more than one for the same person, depending on what is known."
     }
   }
 }

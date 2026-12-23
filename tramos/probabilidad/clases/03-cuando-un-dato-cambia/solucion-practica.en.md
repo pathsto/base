@@ -40,7 +40,7 @@ If you got 8 in total and 4 with rain, you counted "more than 3" and left out th
 | P(B given A) | 6/15 | 40% | Of the 15 days with 3 or more absences, it rained on 6. |
 | P(A and B) | 6/40 | 15% | Of the 40 days, both things happened on 6. |
 
-**Why they differ.** The 6 days are the same. P(A | B) divides by the 10 rainy days, and P(B | A) by the 15 days with many absences. There were fewer rainy days than days with absences, so dividing by the rain gives a larger number.
+**Why they differ.** The 6 days are the same. P(A | B) divides by the 10 rainy days, and P(B | A) by the 15 days with many absences. There were fewer rainy days (10) than days with 3 or more absences (15), so dividing by the rain gives a larger number.
 
 **The two routes.** 10/40 × 6/10 = 0.25 × 0.60 = 0.15. 15/40 × 6/15 = 0.375 × 0.40 = 0.15. Both reach 6 out of 40.
 
@@ -85,7 +85,7 @@ It gives 2/9 ≈ 22.2% for P(second R | first R), and 2/11 ≈ 18.2% for P(secon
 | **Total** | 60 | 440 | 500 |
 
 - **(i)** About 27 out of every 100. The total is the gift orders: 27/100. Using the overall 12% would leave them underprepared.
-- **(ii)** In 27 of the 60 exchanges, 45%: almost half the time. The total is the exchanges, because the person is already at the counter.
+- **(ii)** In 27 of the 60 exchanges, 45%: almost half the time. The total is the exchanges, because the person is already at the counter. You're also assuming that gift exchanges come to the counter as often as the others and that they all need the receipt. If you noted that, good: the data don't say.
 - **(iii)** No. Multiplying 20% × 12% assumes that being a gift doesn't change the chance of an exchange, and the table shows that it does: 27% against 12% overall. There were 27 out of 500, 5.4%, not 12. You also get it with 100/500 × 27/100.
 - **(iv)** No. In these data, 18 of the 150 express orders ended in an exchange: 12%, the same as in the total (60/500). Knowing it was express adds nothing about exchanges.
 

@@ -54,14 +54,14 @@
     {
       "id": "final-6",
       "tipo": "opcion",
-      "enunciado": "En la oficina ficticia de la primera lectura, 36 de las 60 personas que viven cerca van en bici. Otra oficina, en otra ciudad, quiere saber cuántas de sus 90 personas que viven cerca van en bici. ¿Qué le decís?",
+      "enunciado": "En una escuela ficticia, 36 de las 60 personas que viven cerca van caminando. En total, camina el 20 % de la escuela. Otra escuela, en otra ciudad, quiere saber cuántas de sus 90 personas que viven cerca van caminando. ¿Qué le decís?",
       "opciones": [
-        "Que lo cuente: la tabla describe a otra gente y otra ciudad",
+        "Que lo cuente: esos números describen a otra gente y otra ciudad",
         "Que son 54, porque el 60 % se mantiene aunque cambie el total",
         "Que son 18, porque el 20 % general es más seguro que el 60 %"
       ],
       "correcta": 0,
-      "explicacion": "El 60 % salió de contar a 60 personas de un lugar. Para usarlo en otro hace falta una razón para creer que se parecen, y acá no hay ninguna: pueden cambiar las distancias, las calles o el clima. 54 es la cuenta bien hecha (0,60 × 90) sobre un supuesto que nadie mostró; se puede decir «si fuera igual que allá, serían 54», con el «si» adelante. 18 suma otro problema: usa el porcentaje de todo el personal para un grupo que vive cerca."
+      "explicacion": "El 60 % salió de contar a 60 personas de un lugar. Para usarlo en otro hace falta una razón para creer que se parecen, y acá no hay ninguna: pueden cambiar las distancias, las calles o el clima. 54 es la cuenta bien hecha (0,60 × 90) sobre un supuesto que nadie mostró; se puede decir «si fuera igual que allá, serían 54», con el «si» adelante. 18 suma otro problema: usa el porcentaje de toda la escuela para un grupo que vive cerca."
     }
   ]
 }
