@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. El pedido dice: «Recibís el monto de cada venta. Decime cuántas ventas hubo». Sospechás que el programa suma los montos en lugar de contar las ventas. Alguien lo prueba con `[1, 1, 1]`: espera 3 y sale 3. ¿Qué te dice esa prueba sobre tu sospecha? Escribí una lista que sirva para decidir y qué saldría en cada caso.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No dice nada: contar y sumar dan 3 con esa lista. Sirve `[4]`. Si cuenta, sale 1. Si suma, sale 4.",
+      "explicacion": "No dice nada: contar y sumar dan 3 con esa lista. Sirve `[4]`. Si cuenta, sale 1. Si suma, sale 4. También sirve cualquier otra lista en la que la cantidad y la suma sean distintas. Escribir «está bien, dio lo esperado» es la respuesta más común: es cierto para esa lista y no descarta la sospecha. Agregar más ventas de 1 tampoco ayuda. Antes de elegir una prueba, calculá qué saldría si el programa estuviera mal."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. \n\n```python\ndef quedan(total, usados):\n    return total - usados\nprint(quedan(quedan(20, 5), 4))\n```\n\nSeguí las dos llamadas en orden. ¿Qué sale?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `11`. Primero se resuelve la llamada de adentro: `quedan(20, 5)` devuelve 15. Después `quedan(15, 4)` devuelve 11.",
+      "explicacion": "Sale `11`. Primero se resuelve la llamada de adentro: `quedan(20, 5)` devuelve 15. Después `quedan(15, 4)` devuelve 11. Contestar 19 es calcular 20 − (5 − 4), como si el 4 se restara del 5. Lo que devuelve la llamada de adentro ocupa el lugar de `total` en la de afuera. Escribí ese 15 en la hoja y la segunda llamada se lee sola."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. \n\n```python\nn = 3\nwhile n < 20:\n    n = n * 2\nprint(n)\n```\n\n¿Qué sale? Después cambiá la primera línea: ¿con qué números enteros termina este bucle y con cuáles no?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `24`: `n` pasa por 3, 6, 12 y 24. Termina con los enteros de 1 en adelante. Con 0 no termina, porque el doble de 0 es 0. Con los negativos tampoco: cada vez son más bajos y siguen siendo menores que 20.",
+      "explicacion": "Sale `24`: `n` pasa por 3, 6, 12 y 24. Termina con los enteros de 1 en adelante. Con 0 no termina, porque el doble de 0 es 0. Con los negativos tampoco: cada vez son más bajos y siguen siendo menores que 20. Contestar 12 es parar en el último valor menor que 20: el bucle mira la condición al empezar la vuelta y con 12 da una vuelta más. Para decir que termina no alcanza con que `n` cambie. Tiene que acercarse a 20."
+    }
+  ]
+}
