@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 1.000 casas, 10 tienen una pérdida de agua. Un detector avisa en 9 de esas 10 y también, por error, en 99 de las 990 que no tienen pérdida. Si avisa en una de esas casas, ¿es más probable que haya pérdida o que no?",
+      "respuesta_modelo": "Que no. Hay 9 + 99 = 108 avisos y solo 9 son ciertos: 1 de cada 12.",
+      "explicacion": "El detector encuentra 9 de cada 10 pérdidas, pero esa cuenta mira las casas con pérdida. Acá hay que mirar las casas con aviso. Como hay muchas más casas sin pérdida, sus errores suman más avisos que los aciertos, aunque sean pocos en proporción."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De cada 100 colectivos de una línea, 4 llegan con más de diez minutos de atraso. La línea hace 250 viajes por semana. Si la semana próxima se parece a las anteriores, ¿cuántos atrasos así esperás? ¿Podés asegurar que va a haber justo esa cantidad?",
+      "respuesta_modelo": "10, el 4 % de 250. No se puede asegurar: es lo que se espera, y una semana puede traer algunos más o algunos menos.",
+      "explicacion": "4 de cada 100 es lo mismo que 0,04, y 0,04 × 250 = 10. La cuenta usa la proporción de semanas pasadas y supone que se mantiene. Contestar «10, seguro» confunde lo que se espera con lo que va a pasar."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un club de 50 personas, 40 no pagaron multas este año y 10 pagaron 30 pesos cada una. ¿Cuánto pagó en promedio cada persona del club?",
+      "respuesta_modelo": "6 pesos: 10 × 30 = 300 en total, repartidos entre las 50.",
+      "explicacion": "Promediar 0 y 30 da 15, pero trata a los dos grupos como si tuvieran la misma cantidad de gente. Hay que sumar lo que pagaron todos y dividir por todos, también por quienes pagaron 0. Fijate que nadie pagó 6."
+    }
+  ]
+}
