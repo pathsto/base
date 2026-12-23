@@ -19,7 +19,7 @@ Todas usan los mismos cinco criterios. Los criterios 1, 2 y 5 salen de la evalua
 
 ## En qué orden
 
-1. **Recuperar.** Hacé el examen de verdadero o falso hasta aprobarlo. Si un criterio sale marcado para repasar, repasá esas clases antes de seguir.
+1. **Recuperar.** Hacé el examen de verdadero o falso hasta aprobarlo. Si un criterio sale marcado para repasar, ese intento no aprueba: repasá esas clases y hacé otro.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Leé «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con la frase tuya copiada al lado. Después compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
@@ -32,12 +32,12 @@ El examinador sirve para practicar más y para que alguien te repregunte, pero n
 El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez:
 
 - **Los cinco criterios en «logrado» o «destacado»**, con evidencia copiada en la lista, **en un caso nuevo y en su variante**, resueltos en días distintos.
-- **El examen de verdadero o falso aprobado** (16 puntos o más de 20), por separado.
+- **El examen de verdadero o falso aprobado**, por separado: 16 puntos o más de 20 y al menos 2 puntos en cada criterio.
 - **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. El plan de este tramo prevé tres desafíos y hoy no hay ninguno publicado, así que por ahora esta condición no te pide nada.
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
-El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen.
+Los 16 puntos de 20 y el mínimo de 2 por criterio son decisiones de diseño de Paths To, no umbrales que la investigación haya fijado. Se van a ajustar cuando haya datos de quienes cursen.
 
 **«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y pide otras tres cosas: el dossier, revisado por dos pares que ya aprobaron el tramo; los tres desafíos que prevé [`tramo.json`](../tramo.json), todos aprobados; y el oral de 20 minutos que te toma otra persona. Este kit no los reemplaza. Como hoy no hay ningún desafío publicado, nadie puede aprobar todavía el tramo en el camino.
 
@@ -50,22 +50,28 @@ El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral q
 - Se sortean 20 afirmaciones del banco: 4 de cada criterio, en orden mezclado. El criterio sale del id (`vf-rec-…`, `vf-jus-…`, `vf-evi-…`, `vf-ses-…`, `vf-dec-…`).
 - Cada afirmación tiene tres respuestas: **Verdadero**, **Falso** y **No sé**.
 - Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
-- Se aprueba con **16 puntos o más de 20**.
-- Al cerrar el intento se muestran el puntaje por criterio y cada afirmación con su respuesta y su explicación. Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, aunque el total apruebe.
+- Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
+- Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
 - Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo.
 
-**Por qué no se aprueba adivinando.** Con +1 y −1, adivinar en una afirmación de verdadero o falso suma 0 en promedio, y «No sé» suma 0 siempre. Contestar al azar no ayuda, y decir «No sé» no castiga. Probabilidad de aprobar el puntaje total (16 o más) según cuántas afirmaciones de las 20 sabés de verdad, si adivinás el resto o si decís «No sé»:
+**Por qué adivinar todo no alcanza.** Con +1 y −1, adivinar en una afirmación de verdadero o falso suma 0 en promedio, y «No sé» suma 0 siempre. La tabla da la probabilidad de aprobar con la regla completa (16 o más en total y 2 o más en cada criterio), según cuántas de las 20 afirmaciones sabés de verdad y si adivinás todo el resto o decís «No sé».
 
-| Sabés | Adivinando el resto | Con «No sé» en el resto |
-|---|---|---|
-| 0 | 2 en 10.000 | 0 |
-| 10 | 5,5 % | 0 |
-| 12 | 14,5 % | 0 |
-| 14 | 34,4 % | 0 |
-| 16 | 68,8 % | 100 % |
-| 18 | 100 % | 100 % |
+La probabilidad depende también de un supuesto: cómo se reparten entre los criterios las afirmaciones que sabés. Por eso hay dos columnas para cada caso. En «parejo», lo que no sabés está repartido entre los cinco criterios lo más parejo posible. En «junto», está en la menor cantidad posible de criterios: si sabés 16, las 4 que no sabés son del mismo.
 
-Los números salen de la distribución binomial con probabilidad 1/2 por afirmación adivinada. A quien sabe 16 o más le conviene decir «No sé» en lo que no sabe; a quien sabe menos, adivinar casi nunca le alcanza.
+| Sabés | Adivinando, parejo | Adivinando, junto | «No sé», parejo | «No sé», junto |
+|---|---|---|---|---|
+| 0 | 1,7 en 10.000 | 1,7 en 10.000 | 0 | 0 |
+| 10 | 5,0 % | 4,2 % | 0 | 0 |
+| 12 | 13,3 % | 9,8 % | 0 | 0 |
+| 14 | 32,8 % | 23,4 % | 0 | 0 |
+| 16 | 68,8 % | 31,3 % | 100 % | 0 |
+| 17 | 87,5 % | 50 % | 100 % | 0 |
+| 18 | 100 % | 75 % | 100 % | 100 % |
+
+Son cuentas exactas, con probabilidad 1/2 por afirmación adivinada y sin errores en las que sabés. Cualquier otro reparto da un valor entre el de «parejo» y el de «junto».
+
+- **Si sabés 16 o más y al menos 2 de cada criterio, te conviene decir «No sé» en el resto:** aprobás seguro. Adivinar puede hacerte perder: con 18, si las 2 que faltan son del mismo criterio y errás las dos, sumás 16 pero ese criterio queda en 0.
+- **Si te falta alguna de las dos cosas, con «No sé» no aprobás.** Adivinando podés aprobar por suerte, como mucho la mitad de las veces. Ese resultado no dice que sepas el tema. «No sé» te muestra qué repasar antes de otro intento.
 
 **Cómo está escrito el banco.**
 
