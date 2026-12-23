@@ -12,7 +12,7 @@
       "enunciado": "Caso ficticio.\n\n```python\ndef sumar(cuentas, palabra):\n    if palabra not in cuentas:\n        cuentas[palabra] = 0\n    cuentas[palabra] = cuentas[palabra] + 1\n\nlunes = {}\nsumar(lunes, \"sol\")\nmartes = lunes\nsumar(martes, \"sol\")\nprint(lunes)\n```\n\n¿Qué sale? Si querés conservar las cuentas del lunes, ¿qué cambiarías?",
       "tipo": "abierta",
       "respuesta_modelo": "Sale `{'sol': 2}`. Hay que armar otro diccionario para el martes, por ejemplo con `martes = {}` y volviendo a sumar lo del lunes.",
-      "explicacion": "Sale `{'sol': 2}`. Hay que armar otro diccionario para el martes, por ejemplo con `martes = {}` y volviendo a sumar lo del lunes. `martes = lunes` no copia: son dos nombres para el mismo diccionario, y `sumar` lo cambia por dentro. El error más probable es contestar `{'sol': 1}`. En la práctica vas a comparar una tabla de antes con una de después. Por eso se arman por separado."
+      "explicacion": "Sale `{'sol': 2}`. Hay que armar otro diccionario para el martes, por ejemplo con `martes = {}` y volviendo a sumar lo del lunes. `martes = lunes` no copia: son dos nombres para el mismo diccionario, y `sumar` lo cambia por dentro. El error más probable es contestar `{'sol': 1}`. En la práctica vas a comparar una tabla de antes con una de después. Por eso se arman por separado. Para guardar una copia, también vale `martes = lunes.copy()`."
     },
     {
       "id": "rep-3",

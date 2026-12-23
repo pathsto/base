@@ -1,5 +1,5 @@
 ---
-original: 5140a755bb78
+original: 462bac4c6aa1
 ---
 # A document that carries an order
 
@@ -20,7 +20,7 @@ Both of these are possible continuations:
 
 The model was trained on many texts in which a request was followed by something that fulfilled it. The request in the notice is in the same text as the person's. Whether one weighs more than the other depends on the learned numbers, not on who was allowed to ask.
 
-When someone else's text changes what an application does in this way, it is called **prompt injection**. The text the model gets is called the *prompt*.
+The text the model gets is called the *prompt*. When someone else's text changes what an application does in this way, it is called **prompt injection**.
 
 ## A mark is not a barrier
 
@@ -40,7 +40,7 @@ The defences that do not depend on what the model writes are **outside** the mod
 | If the model follows the outside order | It only reads the notice | It can also send emails |
 | --- | --- | --- |
 | The worst that happens | a summary with something extra | an email nobody wanted to send |
-| How it gets fixed | by reading the summary | sometimes it does not: it already went out |
+| How it gets fixed | by comparing the summary with the notice | sometimes it does not: it already went out |
 
 Neither of them makes the summary good. They limit the harm when it is not. That is why the summary is also compared with the notice.
 

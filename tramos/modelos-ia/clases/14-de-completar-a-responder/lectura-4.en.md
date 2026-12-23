@@ -1,5 +1,5 @@
 ---
-original: 7de46a4fbc4e
+original: 62692e32a5a5
 ---
 # Choosing the one people like best
 
@@ -20,9 +20,9 @@ The first one wins, and it is false. Nobody cheated: they were asked which one t
 
 A vote brings several things together: whether the answer is clear, kind, short, whether it says what you expected and, sometimes, whether it is true. The last one counts only if the voter can tell.
 
-That does not make votes useless. Often the true answer is also the one people like. In 2022, a team at OpenAI adjusted a model with examples and preferences, and in their tests it made things up **less** often than the model they started from. They also reported that it still made simple mistakes, such as making things up.
+That does not make votes useless. Often the true answer is also the one people like. In 2022, a team at OpenAI adjusted a model with examples and preferences. In tasks where everything had to come from a given text, such as summarizing it, it added information that was not there **less** often than the model they started from: 21% versus 41%. They also reported that it still made simple mistakes, such as making things up.
 
-In 2023, a team at Anthropic studied what happens when an answer agrees with someone who is wrong. People tended to prefer the one that corrected the mistake, but not always: sometimes they chose the pleasing one. That problem is called *sycophancy*. These are results from those models and those tests.
+In 2023, a team at Anthropic studied what happens when an answer agrees with someone who is wrong. People tended to prefer the one that corrected the mistake, but not always: sometimes they chose the pleasing one. Agreeing with someone or telling them what they want to hear, even if it is not true, is called *sycophancy*. These are results from those models and those tests.
 
 ## What can be added
 

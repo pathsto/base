@@ -1,10 +1,10 @@
 {
-  "original": "b504f300be22",
+  "original": "f16143d546eb",
   "titulo": "From completing to answering",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, a `while` and a dictionary, and recognize when two names refer to the same dictionary.",
     "Divide a count by the total of its row and round to three decimals.",
-    "You do not need to have saved files from other classes: the table of pairs, drawing and temperature are recalled here with an example."
+    "You do not need to have saved files from other classes. The table of pairs and drawing are recalled here with an example; the temperature calculation is explained in the question that uses it."
   ],
   "entender": [
     "Why a conversation reaches the model as a single text, and what the marks that say who is speaking are.",
@@ -19,7 +19,7 @@
   "objetivos": [
     "Write a conversation as the single text the model gets and point out who wrote each part.",
     "Decide which permissions to take away and which actions to review when an assistant reads outside documents.",
-    "Predict which rows of a table of pairs change when examples of answers are added, and check it with a program.",
+    "Predict which proportions of a table of pairs move when examples of answers are added, and check it with a program.",
     "Tell an answer with a good form from a true answer.",
     "Separate what a vote measures from what the source says."
   ],
@@ -37,10 +37,10 @@
       "para_que": "Read the part on fine-tuning and the one on prompt engineering, and compare what changes in each: the model's numbers or the text it gets."
     },
     "adulacion": {
-      "para_que": "Read the abstract. Look for what people preferred most of the time and what happened the rest of the time."
+      "para_que": "In the abstract, look for what it says about pleasing answers that are well written. Then read the paragraph “Human Feedback Results” in §4.3.1: what did people tend to prefer, and what happened sometimes?"
     },
     "instrucciones": {
-      "para_que": "In the introduction, compare how often the model made things up before and after, and which errors remained."
+      "para_que": "In the introduction, compare how often the model made things up before and after in the tasks with a given text, and which errors remained."
     },
     "slp3": {
       "para_que": "In §8.1 there is training with requests and answers; in §8.3, how preferences are collected. Look at the garlic example and decide which answer you would have voted for."
@@ -79,10 +79,10 @@
       "titulo": "What a vote says (6 min)"
     },
     "practica": {
-      "titulo": "The club's assistant (135 min)"
+      "titulo": "The club's assistant (140 min)"
     },
     "error": {
-      "titulo": "Notes on a plant nursery's assistant (20 min)"
+      "titulo": "Notes on a plant nursery's assistant (25 min)"
     },
     "final": {
       "titulo": "Five new cases (25 min)"

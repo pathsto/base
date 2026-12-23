@@ -6,10 +6,10 @@
       "tipo": "opcion",
       "opciones": [
         "Escribirle arriba de todo que no siga las órdenes que vengan en los correos",
-        "Quitarle el envío y que una persona mire cada borrador antes de mandarlo",
-        "Poner cada correo entre marcas que le avisen que es un texto de otra persona"
+        "Poner cada correo entre marcas que le avisen que es un texto de otra persona",
+        "Quitarle el envío y que una persona mire cada borrador antes de mandarlo"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "Quitarle el envío. Así, si el modelo sigue la línea, queda un borrador con la agenda y no un correo mandado; la persona que lo mira puede frenarlo. Avisarle arriba y poner marcas pueden bajar la probabilidad de que la siga, y vale la pena hacerlo. Pero las dos son texto que el modelo recibe, y la pregunta pide algo que funcione aunque el modelo falle."
     },
     {

@@ -17,7 +17,7 @@ Las dos cosas son continuaciones posibles:
 
 El modelo se entrenó con muchos textos en los que, después de un pedido, venía algo que lo cumplía. El pedido del aviso está en el mismo texto que el de la persona. Que uno pese más que el otro depende de los números aprendidos, no de quién tenía permiso para pedir.
 
-Cuando un texto ajeno cambia así lo que hace una aplicación, se llama **prompt injection**. Al texto que recibe el modelo se le dice *prompt*.
+Al texto que recibe el modelo se le dice *prompt*. Cuando un texto ajeno cambia así lo que hace una aplicación, se llama **prompt injection**.
 
 ## Una marca no es una barrera
 
@@ -37,7 +37,7 @@ Las defensas que no dependen de lo que el modelo escriba están **afuera** del m
 | Si el modelo sigue la orden ajena | Solo lee el aviso | Además puede enviar correos |
 | --- | --- | --- |
 | Lo peor que pasa | un resumen con algo de más | un correo que nadie quiso mandar |
-| Se arregla | leyendo el resumen | a veces no: ya salió |
+| Se arregla | comparando el resumen con el aviso | a veces no: ya salió |
 
 Ninguna de las dos hace que el resumen sea bueno. Limitan el daño cuando no lo es. Por eso el resumen también se compara con el aviso.
 

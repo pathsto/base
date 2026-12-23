@@ -1,5 +1,5 @@
 ---
-original: fe542da61070
+original: 355f980603d8
 ---
 # Training further with answers
 
@@ -39,8 +39,8 @@ With 2 and with 3 examples the table has already changed, but the output has not
 
 ## What changes and what does not
 
-- **The rows** of the tokens that are in the examples **change**.
-- **The rows** of the tokens the examples do not bring **do not change**.
+- **Counts are added** to the rows of the tokens that have something after them in the examples. Their proportions can move or stay the same.
+- **The other rows do not change.**
 - **How it works does not change:** the model still looks at the last token and completes.
 
 What was learned is that after `?` comes the form of an answer. Whether the answer matches the question is another matter.

@@ -5,11 +5,11 @@
       "enunciado": "Caso ficticio. A 200 personas les muestran dos explicaciones de por qué hay estaciones. La primera dice que en verano la Tierra está más cerca del Sol; la segunda, que su eje está inclinado. Gana la primera, 120 a 80, y es falsa. ¿Qué permite afirmar la votación?",
       "tipo": "opcion",
       "opciones": [
-        "Que hace falta votar otra vez, porque con más personas gana la cierta",
         "Que a la mayoría de esas personas le gustó más la primera explicación",
+        "Que hace falta votar otra vez, porque con más personas gana la cierta",
         "Que votar no sirve, porque la mayoría de la gente prefiere lo falso"
       ],
-      "correcta": 1,
+      "correcta": 0,
       "explicacion": "Que a la mayoría de ese grupo le gustó más la primera. La cercanía suena razonable, y quien no conoce el tema no tiene cómo notar el error. Votar otra vez con gente parecida mide mejor lo mismo: el gusto. Y un caso no permite decir que la gente prefiera lo falso en general; muchas veces coinciden lo cierto y lo que gusta."
     },
     {

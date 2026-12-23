@@ -36,8 +36,8 @@ Con 2 y con 3 ejemplos la tabla ya cambió, pero la salida no. Con 5, la proporc
 
 ## Qué cambia y qué no
 
-- **Cambian** las filas de los tokens que están en los ejemplos.
-- **No cambian** las filas de los tokens que los ejemplos no traen.
+- **Suman cuentas** las filas de los tokens que tienen algo detrás en los ejemplos. Sus proporciones pueden moverse o quedar igual.
+- **No cambian** las demás filas.
 - **No cambia cómo funciona:** el modelo sigue mirando el último token y completando.
 
 Lo que se aprendió es que después de `?` viene la forma de una respuesta. Si la respuesta corresponde a la pregunta es otra cosa.

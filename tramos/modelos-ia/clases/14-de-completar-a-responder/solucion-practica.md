@@ -91,6 +91,8 @@ Las tres partes son `fila[token] + 1`, `fila[token] > fila[mejor]` y `cuentas[ac
 {'pileta': 3, 'llave': 2, 'cancha': 3}
 ```
 
+Con dos ejemplos sale `{'¿quién': 1, '¿dónde': 2, '<fin>': 1, '<asistente>': 2}` y `¿dónde`. Si te salió `<asistente>`, escribiste `>=`: así el empate lo gana el último.
+
 **Por sorteo,** `<asistente>` no puede salir antes: no está en la fila. Después se esperan unas 500 de 1000.
 
 ```text
@@ -117,12 +119,11 @@ No demuestra: que con más texto a la vista alcance para contestar bien.
 | 3 | contradicha | respaldada | A | B | B |
 | 4 | respaldada | contradicha | A | A | A |
 | 5 | respaldada | contradicha | A | A | A |
-| 6 | respaldada | no dice nada | B | B | A |
+| 6 | no dice nada | no dice nada | B | B | ninguna |
 
 - **La más votada:** 3 respaldadas (2, 4 y 5), 2 contradichas (1 y 3) y 1 sin dato (6).
 - **El filtro 1** arregla la 1 y la 3. No toca la 6: que el aviso no hable de tango no contradice que haya los jueves.
-- **El filtro 2** arregla también la 6. Pide leer el aviso y comparar las doce respuestas. Donde ninguna está respaldada, deja la pregunta sin respuesta y hay que buscar otra fuente.
-- También vale marcar la 6A como «no dice nada», porque no habla del tango sino del aviso. Entonces el filtro 2 deja la 6 sin respuesta.
+- **El filtro 2** elige lo mismo de la 1 a la 5 y deja la 6 sin respuesta. Se puede contestar «el aviso no lo dice» y preguntar en el club. Pide leer el aviso y comparar las doce respuestas.
 - **«Los votos no sirven»** no sale de estos números. En 3 de 6 la más votada estaba respaldada, y entre dos respuestas ciertas los votos ayudan a elegir la más clara. Lo que no hacen es comprobar.
 
 No demuestra: cada cuánto gana una falsa en otras preguntas. Son seis, elegidas para esta clase.

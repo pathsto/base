@@ -1,11 +1,11 @@
 {
-  "original": "fddd8214348c",
+  "original": "6ac70f4ca6d8",
   "preguntas": {
     "c4-1": {
       "enunciado": "Fictional case. 200 people are shown two explanations of why there are seasons. The first says that in summer the Earth is closer to the Sun; the second, that its axis is tilted. The first wins, 120 to 80, and it is false. What does the vote allow you to claim?",
       "opciones": [
-        "That another vote is needed, because with more people the true one wins",
         "That most of those people liked the first explanation better",
+        "That another vote is needed, because with more people the true one wins",
         "That voting is useless, because most people prefer what is false"
       ],
       "explicacion": "That most of that group liked the first one better. Being closer sounds reasonable, and someone who does not know the topic has no way to notice the mistake. Voting again with similar people measures the same thing better: what they like. And one case does not let you say that people prefer what is false in general; often what is true and what people like are the same."

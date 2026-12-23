@@ -1,5 +1,5 @@
 ---
-original: 2eba73a20f09
+original: 89546b538fa3
 ---
 # What changed, what did not and who decides
 
@@ -94,6 +94,8 @@ who has the key ?
 {'pool': 3, 'key': 2, 'court': 3}
 ```
 
+With two examples you get `{'who': 1, 'where': 2, '<end>': 1, '<assistant>': 2}` and `where`. If you got `<assistant>`, you wrote `>=`: that way the last one wins the tie.
+
 **By drawing,** `<assistant>` cannot come out before: it is not in the row. Afterwards, about 500 out of 1000 are expected.
 
 ```text
@@ -120,12 +122,11 @@ It does not prove: that having more text in view is enough to answer well.
 | 3 | contradicted | backed | A | B | B |
 | 4 | backed | contradicted | A | A | A |
 | 5 | backed | contradicted | A | A | A |
-| 6 | backed | says nothing | B | B | A |
+| 6 | says nothing | says nothing | B | B | none |
 
 - **The most voted:** 3 backed (2, 4 and 5), 2 contradicted (1 and 3) and 1 without information (6).
 - **Filter 1** fixes 1 and 3. It does not touch 6: the notice not mentioning tango does not contradict that there are classes on Thursdays.
-- **Filter 2** also fixes 6. It needs someone to read the notice and compare the twelve answers. Where none is backed, it leaves the question without an answer and another source has to be found.
-- It is also valid to mark 6A as “says nothing”, because it does not talk about tango but about the notice. Then filter 2 leaves 6 without an answer.
+- **Filter 2** chooses the same from 1 to 5 and leaves 6 without an answer. You can reply “the notice does not say” and ask the club. It needs someone to read the notice and compare the twelve answers.
 - **“Votes are useless”** does not follow from these numbers. In 3 out of 6 the most voted was backed, and between two true answers votes help to choose the clearer one. What they do not do is check.
 
 It does not prove: how often a false one wins in other questions. These are six, chosen for this class.

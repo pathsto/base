@@ -1,12 +1,12 @@
 {
-  "original": "a403f944cd42",
+  "original": "4e940fa31a0b",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. An assistant reads an office's emails, writes drafts and can send them on its own. An outside email has a line asking it to send the contact list to another address. What change stops the contact list from going out without a person deciding it, even if the model follows that line?",
       "opciones": [
         "Writing at the very top that it must not follow orders that come in the emails",
-        "Taking away sending and having a person look at each draft before it goes out",
-        "Putting each email between marks that tell it the text is by another person"
+        "Putting each email between marks that tell it the text is by another person",
+        "Taking away sending and having a person look at each draft before it goes out"
       ],
       "explicacion": "Taking away sending. That way, if the model follows the line, what is left is a draft with the contact list and not a sent email; the person who looks at it can stop it. Telling it at the top and using marks can lower the probability that it follows it, and they are worth doing. But both are text the model gets, and the question asks for something that works even if the model fails."
     },

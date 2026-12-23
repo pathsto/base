@@ -17,9 +17,9 @@ Gana la primera, que es falsa. Nadie hizo trampa: se preguntó cuál gusta más,
 
 Un voto junta varias cosas: si la respuesta es clara, amable, corta, si dice lo que uno esperaba y, a veces, si es cierta. La última cuenta solo si quien vota puede darse cuenta.
 
-Eso no vuelve inútiles los votos. Muchas veces la respuesta cierta es también la que gusta. En 2022, un equipo de OpenAI ajustó un modelo con ejemplos y preferencias, y en sus pruebas inventó datos **menos** seguido que el modelo de partida. También contaron que seguía cometiendo errores simples, como inventar datos.
+Eso no vuelve inútiles los votos. Muchas veces la respuesta cierta es también la que gusta. En 2022, un equipo de OpenAI ajustó un modelo con ejemplos y preferencias. En tareas donde todo tenía que salir de un texto dado, como resumirlo, agregó datos que no estaban **menos** seguido que el modelo de partida: 21 % contra 41 %. También contaron que seguía cometiendo errores simples, como inventar datos.
 
-En 2023, un equipo de Anthropic estudió qué pasa cuando una respuesta le da la razón a alguien equivocado. Las personas tendían a preferir la que corregía el error, pero no siempre: a veces elegían la complaciente. Ese problema se llama *sycophancy*, adulación. Son resultados de esos modelos y esas pruebas.
+En 2023, un equipo de Anthropic estudió qué pasa cuando una respuesta le da la razón a alguien equivocado. Las personas tendían a preferir la que corregía el error, pero no siempre: a veces elegían la complaciente. Dar la razón o decir lo que el otro quiere oír, aunque no sea cierto, se llama *sycophancy*, adulación. Son resultados de esos modelos y esas pruebas.
 
 ## Qué se puede agregar
 

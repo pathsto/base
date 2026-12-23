@@ -6,7 +6,7 @@
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `while` y un diccionario, y reconocé cuándo dos nombres se refieren al mismo diccionario.",
     "Dividí una cuenta por el total de su fila y redondeá a tres decimales.",
-    "No hace falta haber guardado archivos de otras clases: la tabla de pares, el sorteo y la temperatura se recuerdan acá con un ejemplo."
+    "No hace falta haber guardado archivos de otras clases. La tabla de pares y el sorteo se recuerdan acá con un ejemplo; la cuenta de la temperatura se explica en la pregunta que la usa."
   ],
   "entender": [
     "Por qué una conversación le llega al modelo como un solo texto, y qué son las marcas que dicen quién habla.",
@@ -21,12 +21,12 @@
   "objetivos": [
     "Escribir una conversación como el único texto que recibe el modelo y señalar quién escribió cada parte.",
     "Decidir qué permisos sacar y qué acciones revisar cuando un asistente lee documentos ajenos.",
-    "Predecir qué filas de una tabla de pares cambian al sumar ejemplos de respuesta, y comprobarlo con un programa.",
+    "Predecir qué proporciones de una tabla de pares se mueven al sumar ejemplos de respuesta, y comprobarlo con un programa.",
     "Distinguir una respuesta con buena forma de una respuesta cierta.",
     "Separar qué mide un voto de qué dice la fuente."
   ],
   "requiere": [],
-  "minutos": 265,
+  "minutos": 275,
   "bibliografia": [
     {
       "ref": "plantillas-chat",
@@ -51,12 +51,12 @@
     {
       "ref": "adulacion",
       "grupo": "base",
-      "para_que": "En inglés. Leé el resumen. Buscá qué preferían las personas la mayoría de las veces y qué pasaba en las demás."
+      "para_que": "En inglés. En el resumen, buscá qué dice de las respuestas complacientes que están bien escritas. Después leé, en §4.3.1, el párrafo «Human Feedback Results»: ¿qué preferían las personas en general y qué pasaba a veces?"
     },
     {
       "ref": "instrucciones",
       "grupo": "base",
-      "para_que": "En inglés. En la introducción, compará cuántas veces inventaba datos el modelo antes y después, y qué errores siguieron."
+      "para_que": "En inglés. En la introducción, compará cuántas veces inventaba datos el modelo antes y después en las tareas con un texto dado, y qué errores siguieron."
     },
     {
       "ref": "slp3",
@@ -138,7 +138,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "El asistente del club (135 min)",
+      "titulo": "El asistente del club (140 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -146,7 +146,7 @@
     {
       "id": "error",
       "tipo": "error_plantado",
-      "titulo": "Notas sobre el asistente de un vivero (20 min)",
+      "titulo": "Notas sobre el asistente de un vivero (25 min)",
       "archivo": "error.md",
       "solucion": "error-solucion.md"
     },
