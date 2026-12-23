@@ -1,5 +1,5 @@
 {
-  "original": "8c6af8fbd92f",
+  "original": "722180ee06a5",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -107,11 +107,11 @@
     },
     "ims-diseno": {
       "titulo": "Introduction to Modern Statistics (2nd edition), chapter 2: Study design",
-      "por_que": "Classes 11 and 17. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
+      "por_que": "Classes 11, 12 and 17. In §2.1, look for how bias slips in even when nobody intends it. In §§2.2 and 2.3, compare what an experiment and an observational study allow you to conclude."
     },
     "im-muestreo": {
       "titulo": "Grade 7, unit 8, lesson 14: sampling fairly (in Spanish)",
-      "por_que": "Class 11. The summary compares drawing 5 names from a bag with taking the first 5 people who walk in, and says who is left out by the second method. English edition: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
+      "por_que": "Classes 11 and 12. The summary compares drawing 5 names from a bag with taking the first 5 people who walk in, and says who is left out by the second method. English edition: https://im.kendallhunt.com/MS/students/2/8/14/index.html"
     },
     "eleccion-1936": {
       "titulo": "1936 United States presidential election (in Spanish)",

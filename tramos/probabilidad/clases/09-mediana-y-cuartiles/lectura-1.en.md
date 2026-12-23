@@ -1,5 +1,5 @@
 ---
-original: d6a14079cc3c
+original: e05241853714
 ---
 # Draw first, summarize later (8 min)
 
@@ -43,7 +43,7 @@ The mean went up by 10 minutes, because the 150 extra minutes are shared among t
 
 The median didn't move, because the 30 is still in eighth place. The data point that changed was already in the upper half and stayed there.
 
-What if the shortest delivery had changed, from 22 to 188? That data point goes from one end to the other, and the 31 takes eighth place. The median moves up one place in the list. With an odd number of data points, changing a single one, however huge, moves it **at most to the value next to it**. If that value is close, the jump is small; if it's far away, it isn't.
+What if the shortest delivery had changed, from 22 to 188? That data point goes from one end to the other, and the 31 takes eighth place. The median moves up one place in the list. With an odd number of data points, changing a single one, however huge, moves it **at most to the value next to it**. If that value is close, the jump is small; if it's far away, it can be large.
 
 ## Why the two numbers aren't enough
 

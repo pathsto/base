@@ -40,7 +40,7 @@ La media subió 10 minutos, porque los 150 minutos de más se reparten entre las
 
 La mediana no se movió, porque el octavo lugar lo sigue ocupando el 30. El dato que cambió ya estaba en la mitad de arriba y ahí se quedó.
 
-¿Y si hubiera cambiado la entrega más corta, de 22 a 188? Ese dato pasa de una punta a la otra, y el octavo lugar lo ocupa el 31. La mediana sube un lugar en la lista. Con una cantidad impar, cambiar un solo dato, por enorme que sea, la lleva **como mucho al valor de al lado**. Si ese valor está cerca, el salto es chico; si está lejos, no.
+¿Y si hubiera cambiado la entrega más corta, de 22 a 188? Ese dato pasa de una punta a la otra, y el octavo lugar lo ocupa el 31. La mediana sube un lugar en la lista. Con una cantidad impar, cambiar un solo dato, por enorme que sea, la lleva **como mucho al valor de al lado**. Si ese valor está cerca, el salto es chico; si está lejos, puede ser grande.
 
 ## Por qué no alcanza con los dos números
 
