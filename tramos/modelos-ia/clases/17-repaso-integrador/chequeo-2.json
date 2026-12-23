@@ -9,15 +9,15 @@
     },
     {
       "id": "c2-2",
-      "enunciado": "Caso ficticio. Un asistente se olvida del nombre que la persona escribió al empezar una charla larga. Causa 1: ese mensaje quedó fuera de la ventana. Causa 2: el mensaje entra, pero el modelo le da poco peso. ¿Qué prueba las separa?",
+      "enunciado": "Caso ficticio. Un modelo completa «marea alta a las» y escribe `seis`; era a las nueve. Se sortea. Causa 1: en su fila lo más probable es `nueve` y salió otra opción. Causa 2: en su fila lo más probable es `seis`. ¿Qué prueba las separa?",
       "tipo": "opcion",
       "opciones": [
-        "Hacer la misma pregunta otra vez en la misma charla y ver si ahora lo dice",
-        "Mirar el texto exacto que recibió el modelo y buscar si el nombre está ahí",
-        "Escribir el nombre de nuevo al final de la charla y ver si ahora lo usa"
+        "Sortear una vez más con el mismo texto y ver si vuelve a salir `seis`",
+        "Mirar las probabilidades de esa fila y ver cuál opción tiene la más alta",
+        "Buscar en la tabla de mareas del puerto a qué hora fue la marea alta"
       ],
       "correcta": 1,
-      "explicacion": "Con la causa 1, el nombre no está en el texto que recibió; con la 2, sí. Escribirlo de nuevo al final puede arreglar el problema con las dos causas: vuelve a entrar y además queda cerca. Sirve como arreglo, no para saber cuál era. Repetir la pregunta puede fallar con las dos."
+      "explicacion": "Con la causa 1 la más alta es `nueve`; con la 2, `seis`. Un sorteo más puede dar cualquiera de las dos cosas con las dos causas. La tabla del puerto dice si la respuesta es cierta, y eso ya se sabía: no dice de dónde salió el error."
     },
     {
       "id": "c2-3",

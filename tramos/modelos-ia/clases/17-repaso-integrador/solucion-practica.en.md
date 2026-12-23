@@ -1,5 +1,5 @@
 ---
-original: e1779b52ca3a
+original: 4b9fa21fd46b
 ---
 # The calculation, the causes and the cases
 
@@ -88,6 +88,8 @@ seal afternoon menu -> fish
 
 With the window cause no animal is left, and `afternoon` leans towards `crab`. With the draw cause, `crab` has 0.074: it comes out about 7 times in 100. Changing the temperature does not bring `seal` back, and a larger window does not prevent an unlikely draw. That is why it matters which one it is.
 
+If (a) gives `crab`, the draw is left weaker, but the window is not proven. With the wrong value for `seal`, (4, 0), and all 5 tokens inside, `crab` also comes out (0.786). To separate those two, (b) is useful: with the window `fish` comes out and with the wrong value, `crab` (0.928). Whether a test is useful depends on which causes it compares.
+
 ### Error 2
 
 ```text
@@ -113,7 +115,9 @@ plim today menu -> fish
 
 With **unknown word**, `otter` and `plim` give the same numbers, because both go in as `<unknown>`. With **old data** they do not: `fish` goes from 0.914 to 0.482.
 
-If you could only see the food, it is not enough: `fish` comes out all four times. You have to look at the probabilities. Repeating `otter today menu` does not separate them either. Looking up whether `otter` is in the table is valid too, if you have it.
+That shows that `otter` is in the vocabulary. It does not show that the data is old: it may have been entered wrongly. To find out you have to look at the training boards.
+
+If you could only see the food, **this test** is not enough: `fish` comes out all four times. You can look at the probabilities or change the text. With `octopus otter menu`, if it is unknown `crab` comes out (0.816), because the octopus decides; with old data `fish` comes out (0.8). Repeating `otter today menu` does not separate them either. Looking up whether `otter` is in the table is valid too, if you have it.
 
 ### Error 3
 
@@ -137,19 +141,21 @@ seal octopus menu -> fish
   scores [0.0, 3.0, 0.0] probabilities [0.1, 0.8, 0.1]
 ```
 
-With **no place**, both animals have the same weight and the foods tie. `crab` comes out because it is first in the table. When you swap the note, no number changes. **Reversed**, the model does use the order, but it prefers the first animal: when you swap the note it goes to `fish`.
+With **no place**, both animals have the same weight and the foods tie. `crab` comes out because it is first in the table. When you swap the note, no number changes. **Reversed**, the model does use the order, but it gives more weight to the first animal: when you swap the note it goes to `fish`.
 
-Another cause that is valid: the value of `seal` is wrong and points to `crab`, (4, 0). With that one, swapping the note does not change the food either, so that test does not separate it from “no place” if you only look at what comes out. `seal today menu` does: no place gives `fish`, and with the wrong value, `crab`. An unlucky draw does not explain this error, because the most likely one was chosen.
+Another cause that is valid: the value of `seal` is wrong and points to `crab`, (4, 0). With that one, swapping the note does not change the food either, so that test does not separate it from “no place” if you only look at what comes out. `seal today menu` does: no place gives `fish`, and with the wrong value, `crab`. One more: the foods are swapped, `octopus` with (0, 4) and `seal` with (4, 0). It gives the same numbers as `reversed_places` in both notes. A note with a single animal separates them: with `octopus menu`, reversed gives `crab` and swapped, `fish`.
+
+An unlucky draw does not explain this error, because the most likely one was chosen.
 
 ## 4. Five loose cases
 
-**A. North.** I want to know how wrong it is: average surprise. North: 2 bits in each place, average 2. South: (1 + 1 + 1 + 6) / 4 = 2.25. Place 4 decides it: without it, South is ahead, 1 against 2. They are only four places, so it is not enough to prefer one in general.
+**A. Pencil.** I want to know how wrong it is: average surprise. Pencil: (3 + 2 + 1 + 2) / 4 = 2. Ink: (1 + 1 + 5 + 2) / 4 = 2.25. Place 3 decides it: without it, Ink is ahead, 1.333 against 2.333. Averaging the probabilities leads to the wrong choice: it gives 0.281 for Pencil and 0.320 for Ink. They are only four places, so it is not enough to prefer one in general.
 
-**B.** The table of places goes from 20 × 6 = 120 to 240 numbers: double. The table of vectors stays at 500 × 6 = 3000. The comparisons go from 20 × 21 / 2 = 210 to 40 × 41 / 2 = 820, almost four times. The most common mistake is doubling everything.
+**B.** The table of places goes from 12 × 5 = 60 to 120 numbers: double. The table of vectors stays at 800 × 5 = 4000. The comparisons go from 12 × 13 / 2 = 78 to 24 × 25 / 2 = 300, almost four times. The most common mistake is doubling everything.
 
-**C.** It gets 28 out of 40 right, 70%. The 90% it states does not go into the calculation. If a mistake takes away 3, it makes no difference at 75%: it is better not to, 28 − 3 × 12 = −8. If it takes away 2, it makes no difference at 67%: let it answer, 28 − 2 × 12 = 4. With 40 answers, both results are close to the balance point: another 40 could change it.
+**C.** It gets 40 out of 50 right, 80%. The 95% it states does not go into the calculation. If a mistake takes away 5, it makes no difference at 83%: it is better not to, 40 − 5 × 10 = −10. If it takes away 2, it makes no difference at 67%: let it answer, 40 − 2 × 10 = 20. With 5, the 80% is close to the balance point: another 50 answers could change it.
 
-**D.** It is not enough. That sentence and the email both reach the model as text, and nothing guarantees which one will weigh more. I would change what it can do: not let it send on its own, or have a person approve each message seeing the recipient and the content. Taking away its access to the list is valid too. The sentence can stay as a help, not as a control.
+**D.** It is not enough. They took away a permission, but not the one this request uses: it can still delete. The comment reaches the model as text and nothing guarantees that it will not follow it. I would change what it can do: let it only propose the deletion and have a person approve it seeing the photo. Taking away deletion is valid too. Keeping a copy helps to recover it, but does not stop it from being deleted.
 
 **E.** `buzz` comes out eight times and the limit cuts it: 5 beats 3 at each step. Drawing, “buzz buzz” and `<end>` is 5/8 × 3/8 = 15/64, about 23 in 100. The most common mistake is adding the two parts.
 

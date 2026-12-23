@@ -29,7 +29,7 @@
         "El cronograma de ensayos: la probabilidad no dice si es cierto"
       ],
       "correcta": 2,
-      "explicacion": "Si el ensayo es el jueves lo dice el cronograma. La fila cuenta cuánta probabilidad le dio el modelo a cada token, y la sorpresa promedio, cómo le fue con otros textos. Las dos sirven para otras preguntas y ninguna sabe cuándo es este ensayo."
+      "explicacion": "Si el ensayo es el jueves lo dice el cronograma. La fila cuenta cuánta probabilidad le dio el modelo a cada token, y la sorpresa promedio, cómo le fue con otros textos. Las dos sirven para otras preguntas y ninguna dice cuándo es este ensayo."
     }
   ]
 }

@@ -19,7 +19,7 @@ Caso ficticio. Un coro entrena un modelo chico para contestar mensajes: horarios
 | Modelo | 12 | 18 |
 | Referencia | 8 | 14 |
 
-**Uso.** La ventana es de 600 tokens y se reservan 150 para la respuesta. Las instrucciones ocupan 120 y la conversación, 380. Ante una pregunta, el primer token de la respuesta tiene esta fila: `sí` 0.5, `no` 0.3, `quizás` 0.2.
+**Uso.** La ventana es de 600 tokens y se reservan 150 para la respuesta. Las instrucciones ocupan 120 y la conversación, 380. Ante una pregunta, el primer token de la respuesta tiene esta fila: `sí` 0.5, `no` 0.4, `quizás` 0.1. Al sortear sale la primera opción cuya suma acumulada es mayor que el número.
 
 **Respuestas falsas.** En la semana hubo tres. Se buscó en el entrenamiento y no apareció ninguna frase falsa.
 
@@ -33,7 +33,7 @@ El informe afirma:
 - **P.** Al sacar los repetidos, el modelo baja de 75 % a 64 % y la referencia se queda en 55 %.
 - **Q.** En los mensajes nuevos, el modelo sigue por encima de la referencia, ahora por 4 aciertos.
 - **R.** Como el entrenamiento no tiene frases falsas, las tres respuestas falsas salieron del sorteo.
-- **S.** Con temperatura 1/2, `quizás` pasa de 0.2 a cerca de 0.11.
+- **S.** Con temperatura 1/2, `quizás` pasa de 0.1 a cerca de 0.02.
 
 Hay **cuatro** afirmaciones que no se sostienen con las notas. Encontralas, escribí la cuenta o el motivo y corregí cada una. De las otras cinco, anotá en una línea por qué se sostienen.
 

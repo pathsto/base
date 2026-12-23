@@ -1,5 +1,5 @@
 ---
-original: 31a283ab5361
+original: 5f892699d560
 ---
 # Which calculation do you need?
 
@@ -9,7 +9,7 @@ It helps to start from the question and not from the tool:
 
 | What you want to know | What to look at | Classes |
 | --- | --- | --- |
-| What the model received | The tokens, the ones it does not know and what was left in the window | 2, 8, 13 and 14 |
+| What the model received | The tokens, the ones that are not in its vocabulary and what was left in the window | 2, 8, 13 and 14 |
 | Where each probability came from | The table of pairs, or the attention weights, the places and the scores | 1, 3, 7 and 9 to 12 |
 | How it chose | The most likely one or a draw, and with what temperature | 4 and 7 |
 | How wrong it is | The surprise, in training and in what it did not see | 5, 6 and 8 |
@@ -32,7 +32,7 @@ I chose the numbers by hand, as if the model were already trained. Each word is 
 
 A number is added to the key according to the **place** in the note: 0 in the first, 1 in the second and 2 in the third.
 
-It is shorter than the model in class 12. The query of `menu`, which always goes last, is 1, so the comparison is the key with its place. It has no layer of units either, and it only calculates scores for three outputs.
+It is shorter than the model in class 12. The query of `menu`, which always goes last, is 1, so the comparison is the key with its place. It does not add `menu`’s own vector and has no layer of units either, and it only calculates scores for three outputs.
 
 ## A complete prediction
 

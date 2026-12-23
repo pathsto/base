@@ -2,43 +2,43 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Caso ficticio. El asistente de un jardín botánico recibe toda la charla en cada pedido y da un horario de invierno que ya cambió. El horario nuevo se escribió al empezar la charla. Proponé dos causas, una prueba que cambie solo el texto y qué esperás con cada una.",
+      "enunciado": "Caso ficticio. Un modelo de un lavadero lee una nota y escribe el programa para la **última** prenda anotada: la lana lleva `suave` y la toalla, `fuerte`. Con `lana toalla lavar`, eligiendo siempre la más probable, sale `suave`. Proponé dos causas, una prueba que cambie solo el texto y qué esperás con cada una.",
       "tipo": "abierta",
-      "respuesta_modelo": "Causa 1: el horario nuevo quedó fuera de la ventana. Causa 2: entra, pero pesa más el horario viejo que aprendió al entrenar. Prueba: abrir una charla nueva solo con el horario nuevo y la pregunta. Con la 1, contesta bien. Con la 2, puede seguir dando el viejo.",
-      "explicacion": "Causa 1: el horario nuevo quedó fuera de la ventana. Causa 2: entra, pero pesa más el horario viejo que aprendió al entrenar. Prueba: abrir una charla nueva solo con el horario nuevo y la pregunta. Con la 1, contesta bien. Con la 2, puede seguir dando el viejo. Si contesta mal también en la charla corta, la ventana no alcanza para explicarlo. Otras causas valen si tu prueba da algo distinto con cada una. El error más probable es repetir el horario al final de la charla larga: puede arreglar el problema con las dos. Si no te salió, volvé a las clases 13 y 15."
+      "respuesta_modelo": "Causa 1: `toalla` no está en el vocabulario, entra como `<desconocido>` y decide la lana. Causa 2: están las dos, pero la primera prenda recibe más peso. Prueba: `toalla lana lavar`, también con la más probable. Con la 1 sigue saliendo `suave`; con la 2 pasa a `fuerte`.",
+      "explicacion": "Causa 1: `toalla` no está en el vocabulario, entra como `<desconocido>` y decide la lana. Causa 2: están las dos, pero la primera prenda recibe más peso. Prueba: `toalla lana lavar`, también con la más probable. Con la 1 sigue saliendo `suave`; con la 2 pasa a `fuerte`. Si sale `fuerte`, la palabra desconocida no alcanza para explicarlo. Otras causas valen si tu prueba da algo distinto con cada una. El error más probable es repetir la misma nota: con las dos sale `suave`."
     },
     {
       "id": "final-2",
-      "enunciado": "Una fila da `rojizo` 0.6, `gris` 0.3 y `pardo` 0.1, en ese orden. Toca 0.70. ¿Qué sale con temperatura 1? ¿Y con 1/2? ¿Le cambió algo a los parámetros del modelo?",
+      "enunciado": "Una fila da `rojizo` 0.55, `gris` 0.35 y `pardo` 0.1, en ese orden. Toca 0.62. ¿Qué sale con temperatura 1? ¿Y con 1/2? ¿Le cambió algo a los parámetros del modelo?",
       "tipo": "abierta",
-      "respuesta_modelo": "Con 1 sale `gris`: las sumas son 0.6, 0.9 y 1. Con 1/2, los cuadrados son 0.36, 0.09 y 0.01, que suman 0.46; `rojizo` queda en 0.783 y sale `rojizo`. Los parámetros no cambian.",
-      "explicacion": "Con 1 sale `gris`: las sumas son 0.6, 0.9 y 1. Con 1/2, los cuadrados son 0.36, 0.09 y 0.01, que suman 0.46; `rojizo` queda en 0.783 y sale `rojizo`. Los parámetros no cambian. El error más probable es olvidarse de volver a dividir después de elevar al cuadrado: con 0.36, 0.45 y 0.46 el 0.70 no le toca a nadie. Si no te salió, volvé a la clase 4."
+      "respuesta_modelo": "Con 1 sale `gris`: las sumas son 0.55, 0.9 y 1. Con 1/2, los cuadrados son 0.3025, 0.1225 y 0.01, que suman 0.435; `rojizo` queda en 0.695 y sale `rojizo`. Los parámetros no cambian.",
+      "explicacion": "Con 1 sale `gris`: las sumas son 0.55, 0.9 y 1. Con 1/2, los cuadrados son 0.3025, 0.1225 y 0.01, que suman 0.435; `rojizo` queda en 0.695 y sale `rojizo`. Los parámetros no cambian. El error más probable es olvidarse de volver a dividir después de elevar al cuadrado: la última suma sería 0.435 y el 0.62 no le tocaría a ninguna."
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. En 50 mensajes nuevos, el modelo Este acierta 26 y el Oeste, 23. Al sortear esos 50 con repetición, Este deja de ganar en 255 de 1000. La regla escrita antes era preferir a uno solo si deja de ganar en 25 o menos. ¿Qué firmás?",
+      "enunciado": "Caso ficticio. En 50 mensajes nuevos, el modelo Este acierta 29 y el Oeste, 21. Al sortear esos 50 con repetición, Este deja de ganar en 32 de 1000. La regla escrita antes era preferir a uno solo si deja de ganar en 25 o menos. ¿Qué firmás?",
       "tipo": "opcion",
       "opciones": [
-        "No alcanza para preferir a ninguno; con más mensajes la cuenta podría cambiar",
-        "Prefiero a Este: gana en 745 de 1000 sorteos, casi tres de cada cuatro",
-        "Son igual de buenos: la diferencia de 3 aciertos no se sostuvo en los sorteos"
+        "Prefiero a Este: 32 está casi en 25 y además le saca 8 aciertos",
+        "Con la regla escrita no alcanza; mido más mensajes sin cambiarla",
+        "Son igual de buenos: con la regla escrita no se pudo preferir a uno"
       ],
-      "correcta": 0,
-      "explicacion": "255 es mucho más que 25, así que la regla dice que no alcanza. Bajar la vara después de ver los números deja de lado la regla. Y no alcanzar para preferir a uno no muestra que sean iguales: puede haber una diferencia que 50 mensajes no dejan ver. Si no te salió, volvé a la clase 16."
+      "correcta": 1,
+      "explicacion": "32 es más que 25, así que la regla dice que no alcanza, aunque esté cerca. Si se corre la vara después de ver el número, deja de ser una regla. Y no poder preferir a uno no muestra que sean iguales: 50 mensajes pueden ser pocos para verlo. Este va adelante; falta medir más."
     },
     {
       "id": "final-4",
-      "enunciado": "Dos modelos dan estas probabilidades al token que de verdad seguía en dos lugares. Uno: 1/2 y 1/8. Dos: 1/4 y 1/4. ¿Cuál tiene menos sorpresa promedio? ¿Alcanza para saber cuál acierta más si se elige siempre la más probable?",
+      "enunciado": "Dos modelos dan estas probabilidades al token que de verdad seguía en tres lugares. Uno: 1/2, 1/2 y 1/16. Dos: 1/8, 1/4 y 1/2. ¿Cuál tiene menos sorpresa promedio? ¿Alcanza para saber cuál acierta más si se elige siempre la más probable?",
       "tipo": "abierta",
-      "respuesta_modelo": "Empatan en 2 bits: (1 + 3) / 2 y (2 + 2) / 2. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no.",
-      "explicacion": "Empatan en 2 bits: (1 + 3) / 2 y (2 + 2) / 2. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no. El error más probable es promediar las probabilidades, 0.3125 y 0.25, y concluir que gana Uno. Si no te salió, volvé a la clase 5."
+      "respuesta_modelo": "Empatan en 2 bits: (1 + 1 + 4) / 3 y (3 + 2 + 1) / 3. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no.",
+      "explicacion": "Empatan en 2 bits: (1 + 1 + 4) / 3 y (3 + 2 + 1) / 3. No alcanza: para saber si acierta hay que ver las demás opciones de cada fila. Con 1/4 se puede ser la más probable o no. El error más probable es promediar las probabilidades, 0.354 y 0.292, y concluir que gana Uno."
     },
     {
       "id": "final-5",
       "enunciado": "Una unidad recibe tres señales con pesos 1, 1 y −2, y su umbral es 0.5. Cada señal vale 1 si está y 0 si no. Da lo que se pasó del umbral, o 0. ¿Qué da con las dos primeras? ¿Y con las tres? Contalo sin decir que la unidad «se da cuenta» de algo.",
       "tipo": "abierta",
       "respuesta_modelo": "Con las dos primeras, 1 + 1 = 2 y se pasa por 1.5. Con las tres, 1 + 1 − 2 = 0, no llega al umbral y da 0. La tercera resta lo que suman las otras dos.",
-      "explicacion": "Con las dos primeras, 1 + 1 = 2 y se pasa por 1.5. Con las tres, 1 + 1 − 2 = 0, no llega al umbral y da 0. La tercera resta lo que suman las otras dos. El error más probable es contestar que da 2 en el primer caso: falta restar el umbral. Si no te salió, volvé a las clases 11 y 12."
+      "explicacion": "Con las dos primeras, 1 + 1 = 2 y se pasa por 1.5. Con las tres, 1 + 1 − 2 = 0, no llega al umbral y da 0. La tercera resta lo que suman las otras dos. El error más probable es contestar que da 2 en el primer caso: falta restar el umbral."
     }
   ]
 }

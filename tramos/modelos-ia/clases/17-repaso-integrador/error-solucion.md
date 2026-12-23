@@ -10,7 +10,7 @@ Corregiría **M, O, P y R**.
 
 **N se sostiene.** De 1.6 a 0.9 en su texto; de 2.2 a 2.9 en lo que no vio. Las dos cosas pasan a la vez.
 
-**O es falsa.** Sale la primera opción cuya suma acumulada es **mayor** que el número. La de `sí` es 0.5, que no es mayor que 0.50. La de `no` es 0.8. Firmaría: «Con 0.50 empieza con `no`».
+**O es falsa.** Sale la primera opción cuya suma acumulada es **mayor** que el número. La de `sí` es 0.5, que no es mayor que 0.50. La de `no` es 0.9. Firmaría: «Con 0.50 empieza con `no`».
 
 **P es falsa.** El modelo pasa de 30 de 40, 75 %, a 18 de 28, 64 %: eso está bien. La referencia pasa de 22 de 40, 55 %, a 14 de 28, **50 %**. Los repetidos se sacan para los dos. Firmaría: «El modelo baja a 64 % y la referencia, a 50 %».
 
@@ -18,7 +18,7 @@ Corregiría **M, O, P y R**.
 
 **R es falsa.** Un modelo puede armar una frase falsa mezclando partes de frases ciertas, o faltarle un dato que quedó fuera de la ventana. Puede haber sido el sorteo, pero la búsqueda no lo muestra. Firmaría: «No vienen de una frase falsa copiada del entrenamiento; falta probar las otras causas». Una prueba: repetir los tres pedidos eligiendo siempre la más probable. Si la respuesta falsa sigue saliendo, no hace falta el sorteo para explicarla.
 
-**S se sostiene.** Los cuadrados son 0.25, 0.09 y 0.04, y suman 0.38. 0.04 / 0.38 = 0.105.
+**S se sostiene.** Los cuadrados son 0.25, 0.16 y 0.01, y suman 0.42. 0.01 / 0.42 = 0.024.
 
 ## Qué mirar
 

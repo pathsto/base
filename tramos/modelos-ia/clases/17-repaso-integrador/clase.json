@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Una predicción seguida a mano, desde un texto nuevo hasta la elección, y una tabla con tres errores, dos causas para cada uno y la prueba que las separa.",
-    "comprobar": "Compará tu hoja con el programa, número por número. Para cada prueba, corré las dos causas: la salida tiene que ser distinta. Si sale igual con las dos, la prueba no separa. Pasa con `foca tarde menú` en el primer error: sale `pescado` entren 4 tokens o 5."
+    "comprobar": "Compará tu hoja con el programa, número por número. Para cada prueba, corré las dos causas: la salida tiene que ser distinta. Si sale igual con las dos, la prueba no separa. En la práctica hay una prueba así: tenés que encontrarla."
   },
   "objetivos": [
     "Seguir una predicción desde los tokens hasta la elección, a mano, y comprobarla con un programa.",
@@ -25,7 +25,7 @@
     "Nombrar qué clase repasar a partir de lo que falló."
   ],
   "requiere": [],
-  "minutos": 290,
+  "minutos": 320,
   "bibliografia": [
     {
       "ref": "slp3",
@@ -109,7 +109,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "De la pizarra a la causa (130 min)",
+      "titulo": "De la pizarra a la causa (155 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -124,7 +124,7 @@
     {
       "id": "ensayo",
       "tipo": "practica",
-      "titulo": "El ensayo del oral (35 min)",
+      "titulo": "El ensayo del oral (40 min)",
       "archivo": "ensayo.md",
       "entrega": true,
       "solucion": "ensayo-solucion.md"

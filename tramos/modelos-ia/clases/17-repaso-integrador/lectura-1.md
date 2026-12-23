@@ -6,7 +6,7 @@ Conviene empezar por la pregunta y no por la herramienta:
 
 | Lo que querés saber | Qué mirar | Clases |
 | --- | --- | --- |
-| Qué recibió el modelo | Los tokens, los que no conoce y lo que quedó en la ventana | 2, 8, 13 y 14 |
+| Qué recibió el modelo | Los tokens, los que no están en su vocabulario y lo que quedó en la ventana | 2, 8, 13 y 14 |
 | De dónde salió cada probabilidad | La tabla de pares, o los pesos de atención, los lugares y los puntajes | 1, 3, 7 y 9 a 12 |
 | Cómo eligió | La más probable o un sorteo, y con qué temperatura | 4 y 7 |
 | Cuánto se equivoca | La sorpresa, en el entrenamiento y en lo que no vio | 5, 6 y 8 |
@@ -29,7 +29,7 @@ Los números los elegí a mano, como si el modelo ya estuviera entrenado. Cada p
 
 A la key se le suma un número según el **lugar** en el aviso: 0 en el primero, 1 en el segundo y 2 en el tercero.
 
-Es más corto que el modelo de la clase 12. La query de `menú`, que siempre va al final, es 1, así que la comparación es la key con su lugar. Tampoco tiene capa de unidades, y solo calcula puntajes para tres salidas.
+Es más corto que el modelo de la clase 12. La query de `menú`, que siempre va al final, es 1, así que la comparación es la key con su lugar. Tampoco suma el vector propio de `menú` ni tiene capa de unidades, y solo calcula puntajes para tres salidas.
 
 ## Una predicción completa
 

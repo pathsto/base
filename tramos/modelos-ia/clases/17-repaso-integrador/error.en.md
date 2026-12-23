@@ -1,5 +1,5 @@
 ---
-original: 4f3419a9785e
+original: d6250a291254
 ---
 # The report on the choir’s assistant
 
@@ -22,7 +22,7 @@ Fictional case. A choir trains a small model to answer messages: rehearsal times
 | Model | 12 | 18 |
 | Baseline | 8 | 14 |
 
-**Use.** The window is 600 tokens and 150 are reserved for the answer. The instructions take 120 and the conversation, 380. Faced with a question, the first token of the answer has this row: `yes` 0.5, `no` 0.3, `maybe` 0.2.
+**Use.** The window is 600 tokens and 150 are reserved for the answer. The instructions take 120 and the conversation, 380. Faced with a question, the first token of the answer has this row: `yes` 0.5, `no` 0.4, `maybe` 0.1. In a draw, the first option whose running total is greater than the number comes out.
 
 **False answers.** There were three in the week. The training data was searched and no false sentence turned up.
 
@@ -36,7 +36,7 @@ The report claims:
 - **P.** When the repeated ones are taken out, the model goes down from 75% to 64% and the baseline stays at 55%.
 - **Q.** On the new messages, the model is still above the baseline, now by 4 right answers.
 - **R.** Since the training data has no false sentences, the three false answers came from the draw.
-- **S.** With temperature 1/2, `maybe` goes from 0.2 to about 0.11.
+- **S.** With temperature 1/2, `maybe` goes from 0.1 to about 0.02.
 
 There are **four** claims that do not hold up with the notes. Find them, write the calculation or the reason and correct each one. For the other five, write in one line why they hold up.
 

@@ -1,11 +1,11 @@
 ---
-original: a1c3db655ca0
+original: 8b6f405ebfeb
 ---
 # The oral rehearsal
 
 **Allowed help: no help.** You can use paper, a calculator and the surprise table from class 5. Do not read “The case” until you have the clock ready. It is fictional.
 
-It is a rehearsal. It shows you where you get stuck and it does not count as the stage’s oral, not even if you do it with another person.
+It is a rehearsal. It shows you where you get stuck and it does not count as the stage’s oral, not even if you do it with another person. It does not include the challenges or the questions from two other stages either. For those, on another day, choose one question from the final self-assessment of two stages you have already taken and answer it out loud.
 
 ## Get ready (5 min)
 
@@ -48,11 +48,11 @@ If there is a tie, the option that comes first wins. It stops at 8 words, counti
 4. Another line is added to the training text: `purl purl <end>`. Predict what happens to the probability of `<end>` after `purl`, whether the `knit` row changes and whether point 2 gets better or worse. Only then look at the result, at the end of the page.
 5. Tell a decision from your project and what would make you change it. If you have not started it, say which text you would use and which part you would not show it.
 
-**Follow-up questions, to choose one:** “Does a lower surprise mean that the knitting is right?”. “Why can a table of pairs not count to two?”. “You got the prediction right. What does that prove?”.
+**Follow-up questions, to choose one.** If you are on your own, choose with a die: 1 or 2, the first; 3 or 4, the second; 5 or 6, the third. “Does a lower surprise mean that the knitting is right?”. “Why can a table of pairs not count to two?”. “You got the prediction right. What does that prove?”.
 
 If you are stuck for more than a minute, write down where and go on to the next one. At 20 minutes, stop, unless your way takes longer. What was left out is a result too.
 
-## Write down and compare (10 min)
+## Write down and compare (15 min)
 
 1. Without correcting anything, write in one line what you said on each point and where you got stuck. Next to it, your confidence from 1 to 5.
 2. Paste those lines on the site and only then open the solution. Next to each line of its list, copy the sentence you said. If there is no sentence, that point is missing.

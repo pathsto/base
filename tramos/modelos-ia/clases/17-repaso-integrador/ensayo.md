@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Podés usar papel, calculadora y la tabla de sorpresas de la clase 5. No leas «El caso» hasta tener el reloj listo. Es ficticio.
 
-Es un ensayo. Te muestra dónde te trabás y no vale como oral del tramo, aunque lo hagas con otra persona.
+Es un ensayo. Te muestra dónde te trabás y no vale como oral del tramo, aunque lo hagas con otra persona. Tampoco incluye los desafíos ni las preguntas de otros dos tramos. Para esas, otro día, elegí una pregunta de la autoevaluación final de dos tramos que ya cursaste y contestala en voz alta.
 
 ## Preparar (5 min)
 
@@ -45,11 +45,11 @@ Si hay empate, gana la opción que está primero. Se corta a las 8 palabras, con
 4. Se agrega al entrenamiento otra línea: `revés revés <fin>`. Predecí qué le pasa a la probabilidad de `<fin>` después de `revés`, si cambia la fila de `derecho` y si el punto 2 mejora o empeora. Recién ahí mirá el resultado, al final de la página.
 5. Contá una decisión de tu proyecto y qué te haría cambiarla. Si no lo empezaste, decí qué texto usarías y qué parte dejarías sin mostrarle.
 
-**Repreguntas, para elegir una:** «¿Una sorpresa más baja quiere decir que el tejido está bien?». «¿Por qué una tabla de pares no puede contar hasta dos?». «Acertaste la predicción. ¿Qué prueba eso?».
+**Repreguntas, para elegir una.** Si estás sin otra persona, elegí con un dado: 1 o 2, la primera; 3 o 4, la segunda; 5 o 6, la tercera. «¿Una sorpresa más baja quiere decir que el tejido está bien?». «¿Por qué una tabla de pares no puede contar hasta dos?». «Acertaste la predicción. ¿Qué prueba eso?».
 
 Si te trabás más de un minuto, anotá dónde y pasá al siguiente. A los 20 minutos pará, salvo que tu forma lleve más tiempo. Lo que quedó sin hacer también es un resultado.
 
-## Anotar y comparar (10 min)
+## Anotar y comparar (15 min)
 
 1. Sin corregir nada, escribí en una línea qué dijiste en cada punto y dónde te trabaste. Al lado, tu seguridad de 1 a 5.
 2. Pegá esas líneas en el sitio y recién después abrí la solución. Al lado de cada renglón de su lista, copiá la frase que dijiste. Si no hay frase, ese punto falta.

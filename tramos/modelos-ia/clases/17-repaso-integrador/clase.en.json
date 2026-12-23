@@ -1,5 +1,5 @@
 {
-  "original": "c851d5c1344a",
+  "original": "839dc3edb032",
   "titulo": "Integrative review",
   "saber_antes": [
     "You have done classes 1 to 16 of this stage. If one of them is still shaky, the last part of the practice tells you which one to go back to.",
@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "A prediction followed by hand, from a new text to the choice, and a table with three errors, two causes for each one and the test that separates them.",
-    "comprobar": "Compare your sheet with the program, number by number. For each test, run both causes: the output has to be different. If it is the same with both, the test does not separate them. That happens with `seal afternoon menu` in the first error: `fish` comes out whether 4 tokens fit or 5."
+    "comprobar": "Compare your sheet with the program, number by number. For each test, run both causes: the output has to be different. If it is the same with both, the test does not separate them. There is one like that in the practice: you have to find it."
   },
   "objetivos": [
     "Follow a prediction from the tokens to the choice, by hand, and check it with a program.",
@@ -63,13 +63,13 @@
       "titulo": "Explaining and predicting (7 min)"
     },
     "practica": {
-      "titulo": "From the board to the cause (130 min)"
+      "titulo": "From the board to the cause (155 min)"
     },
     "error": {
       "titulo": "The report on the choir’s assistant (20 min)"
     },
     "ensayo": {
-      "titulo": "The oral rehearsal (35 min)"
+      "titulo": "The oral rehearsal (40 min)"
     },
     "final": {
       "titulo": "Five mixed cases (28 min)"

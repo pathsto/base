@@ -1,5 +1,5 @@
 ---
-original: a9752fda42dc
+original: 6fdc295c7743
 ---
 # Your diagnosis and what is missing
 
@@ -22,7 +22,7 @@ Mark each claim as **backed**, **contradicted** or **not enough evidence**.
 
 ## What you are missing (4 min)
 
-- From the review: the class I am going back to is… The exercise I will redo is… I know it came out if…
+- From the review table, with the final already done: the class I am going back to is… The exercise I will redo is… I know it came out if…
 - From the rehearsal: my clearest sentence was… The weakest was… Now I would say it like this…
 - From the project, write “ready”, “missing” or “not yet”: the text with its license; the part it did not see; the measurement next to a baseline; the three errors with their test; what it is not good for; the report.
 

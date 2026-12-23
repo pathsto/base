@@ -85,6 +85,8 @@ La (b) tienta porque arregla la respuesta. Pero con tres tokens no se recorta na
 
 Con la causa ventana no queda ningún animal, y `tarde` inclina hacia `cangrejo`. Con la causa sorteo, `cangrejo` tiene 0.074: sale unas 7 veces de cada 100. Cambiar la temperatura no devuelve a `foca`, y agrandar la ventana no evita un sorteo poco probable. Por eso importa cuál es.
 
+Si la (a) da `cangrejo`, el sorteo queda más débil, pero la ventana no queda probada. Con el value de `foca` equivocado, (4, 0), y los 5 tokens adentro, también sale `cangrejo` (0.786). Para separar esas dos sí sirve la (b): con la ventana sale `pescado` y con el value mal, `cangrejo` (0.928). Una prueba sirve o no según qué causas compara.
+
 ### Error 2
 
 ```text
@@ -110,7 +112,9 @@ plim hoy menú -> pescado
 
 Con **palabra desconocida**, `nutria` y `plim` dan los mismos números, porque las dos entran como `<desconocido>`. Con **dato viejo** no: `pescado` pasa de 0.914 a 0.482.
 
-Si solo vieras la comida, no alcanza: sale `pescado` las cuatro veces. Hay que mirar las probabilidades. Repetir `nutria hoy menú` tampoco separa. También vale mirar si `nutria` está en la tabla, si la tenés.
+Eso muestra que `nutria` está en el vocabulario. No muestra que el dato sea viejo: pudo cargarse mal. Para saberlo hay que mirar las pizarras del entrenamiento.
+
+Si solo vieras la comida, **esta prueba** no alcanza: sale `pescado` las cuatro veces. Podés mirar las probabilidades o cambiar de texto. Con `pulpo nutria menú`, si es desconocida sale `cangrejo` (0.816), porque decide el pulpo; con el dato viejo sale `pescado` (0.8). Repetir `nutria hoy menú` tampoco separa. También vale mirar si `nutria` está en la tabla, si la tenés.
 
 ### Error 3
 
@@ -134,19 +138,21 @@ foca pulpo menú -> pescado
   puntajes [0.0, 3.0, 0.0] probabilidades [0.1, 0.8, 0.1]
 ```
 
-**Sin lugar**, los dos animales tienen el mismo peso y las comidas empatan. Sale `cangrejo` porque está primero en la tabla. Al dar vuelta el aviso no cambia ningún número. **Al revés**, el modelo sí usa el orden, pero prefiere el primer animal: al dar vuelta el aviso pasa a `pescado`.
+**Sin lugar**, los dos animales tienen el mismo peso y las comidas empatan. Sale `cangrejo` porque está primero en la tabla. Al dar vuelta el aviso no cambia ningún número. **Al revés**, el modelo sí usa el orden, pero le da más peso al primer animal: al dar vuelta el aviso pasa a `pescado`.
 
-Otra causa que vale: el value de `foca` está mal y apunta a `cangrejo`, (4, 0). Con esa, dar vuelta el aviso tampoco cambia la comida, así que esa prueba no la separa de «sin lugar» si solo mirás qué sale. `foca hoy menú` sí: sin lugar da `pescado`, y con el value mal, `cangrejo`. Un sorteo desafortunado no explica este error, porque se eligió la más probable.
+Otra causa que vale: el value de `foca` está mal y apunta a `cangrejo`, (4, 0). Con esa, dar vuelta el aviso tampoco cambia la comida, así que esa prueba no la separa de «sin lugar» si solo mirás qué sale. `foca hoy menú` sí: sin lugar da `pescado`, y con el value mal, `cangrejo`. Otra más: las comidas están cruzadas, `pulpo` con (0, 4) y `foca` con (4, 0). Da los mismos números que `al_reves` en los dos avisos. Las separa un aviso con un solo animal: con `pulpo menú`, al revés da `cangrejo` y cruzadas, `pescado`.
+
+Un sorteo desafortunado no explica este error, porque se eligió la más probable.
 
 ## 4. Cinco casos sueltos
 
-**A. Norte.** Quiero saber cuánto se equivoca: sorpresa promedio. Norte: 2 bits en cada lugar, promedio 2. Sur: (1 + 1 + 1 + 6) / 4 = 2.25. Decide el lugar 4: sin él, Sur va adelante, 1 contra 2. Son solo cuatro lugares, así que no alcanza para preferir uno en general.
+**A. Lápiz.** Quiero saber cuánto se equivoca: sorpresa promedio. Lápiz: (3 + 2 + 1 + 2) / 4 = 2. Tinta: (1 + 1 + 5 + 2) / 4 = 2.25. Decide el lugar 3: sin él, Tinta va adelante, 1.333 contra 2.333. Promediar las probabilidades lleva a elegir mal: da 0.281 para Lápiz y 0.320 para Tinta. Son solo cuatro lugares, así que no alcanza para preferir uno en general.
 
-**B.** La tabla de lugares pasa de 20 × 6 = 120 a 240 números: el doble. La de vectores sigue en 500 × 6 = 3000. Las comparaciones pasan de 20 × 21 / 2 = 210 a 40 × 41 / 2 = 820, casi cuatro veces. El error más común es duplicar todo.
+**B.** La tabla de lugares pasa de 12 × 5 = 60 a 120 números: el doble. La de vectores sigue en 800 × 5 = 4000. Las comparaciones pasan de 12 × 13 / 2 = 78 a 24 × 25 / 2 = 300, casi cuatro veces. El error más común es duplicar todo.
 
-**C.** Acierta 28 de 40, el 70 %. El 90 % que declara no entra en la cuenta. Si un error resta 3, da lo mismo con 75 %: no conviene, 28 − 3 × 12 = −8. Si resta 2, da lo mismo con 67 %: conviene, 28 − 2 × 12 = 4. Con 40 respuestas, los dos resultados están cerca del punto justo: con otras 40 podría cambiar.
+**C.** Acierta 40 de 50, el 80 %. El 95 % que declara no entra en la cuenta. Si un error resta 5, da lo mismo con 83 %: no conviene, 40 − 5 × 10 = −10. Si resta 2, da lo mismo con 67 %: conviene, 40 − 2 × 10 = 20. Con 5, el 80 % está cerca del punto justo: con otras 50 respuestas podría cambiar.
 
-**D.** No alcanza. Esa frase y el correo llegan al modelo como texto, y nada asegura cuál va a pesar más. Cambiaría lo que puede hacer: que no envíe solo, o que una persona apruebe cada envío viendo el destinatario y el contenido. También vale quitarle el acceso a la lista. La frase puede quedar como ayuda, no como control.
+**D.** No alcanza. Quitaron un permiso, pero no el que usa este pedido: todavía puede borrar. El comentario llega al modelo como texto y nada asegura que no lo siga. Cambiaría lo que puede hacer: que solo proponga el borrado y una persona lo apruebe viendo la foto. También vale quitarle el borrado. Guardar una copia ayuda a recuperarla, pero no impide que la borre.
 
 **E.** Sale `zumba` ocho veces y corta el límite: 5 le gana a 3 en cada paso. Sorteando, «zumba zumba» y `<fin>` es 5/8 × 3/8 = 15/64, unas 23 de cada 100. El error más común es sumar las dos partes.
 

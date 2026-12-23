@@ -1,5 +1,5 @@
 {
-  "original": "b082c2c25a7f",
+  "original": "ed9599fa1b1d",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. A bakery’s assistant confirms “cake with nuts” and the order said “no nuts”. The person checking it sends the same order again, unchanged, and “with nuts” comes out again. What can you say now?",
@@ -22,7 +22,7 @@
         "The average surprise on texts it did not see: if it is low, the fact is good",
         "The rehearsal schedule: the probability does not say whether it is true"
       ],
-      "explicacion": "Whether the rehearsal is on Thursday is in the schedule. The row tells you how much probability the model gave each token, and the average surprise, how it did with other texts. Both are useful for other questions and neither knows when this rehearsal is."
+      "explicacion": "Whether the rehearsal is on Thursday is in the schedule. The row tells you how much probability the model gave each token, and the average surprise, how it did with other texts. Both are useful for other questions and neither says when this rehearsal is."
     }
   }
 }

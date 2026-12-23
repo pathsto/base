@@ -16,10 +16,10 @@
     },
     {
       "id": "rep-3",
-      "enunciado": "Caso ficticio. Un modelo marca si una foto de un club de canotaje es apta para el folleto. Acierta 41 de 50. De esas 50, 43 no eran aptas. ¿Qué referencia simple usarías y qué decís con estos datos?",
+      "enunciado": "Caso ficticio. Un modelo marca si una foto de un club de canotaje es apta para el folleto. En 50 fotos acierta 44. De esas 50, 43 no eran aptas y 7 sí. ¿Le gana a decir siempre «no apta»? ¿Cuántas de las 7 aptas pudo marcar bien, como mínimo y como máximo?",
       "tipo": "abierta",
-      "respuesta_modelo": "Decir siempre «no apta»: acierta 43 de 50. El modelo acierta 41, así que con estos datos no mostró que aporte.",
-      "explicacion": "Decir siempre «no apta»: acierta 43 de 50. El modelo acierta 41, así que con estos datos no mostró que aporte. Faltaría ver cuántas de las 7 aptas encontró. El error más probable es quedarse con que 41 de 50 es 82 % y suena alto."
+      "respuesta_modelo": "Le gana por una: decir siempre «no apta» acierta 43. De las 7 aptas pudo marcar bien entre 1 y 7. Si acertó las 43 no aptas, le queda 1; si acertó las 7, le quedan 37 entre las otras.",
+      "explicacion": "Le gana por una: decir siempre «no apta» acierta 43. De las 7 aptas pudo marcar bien entre 1 y 7. Si acertó las 43 no aptas, le queda 1; si acertó las 7, le quedan 37 entre las otras. El error más probable es contestar que marcó bien una sola, porque la diferencia es 1. Con el total no alcanza: para saber si encuentra las aptas hay que pedir los aciertos de cada grupo."
     }
   ]
 }
