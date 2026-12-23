@@ -1,5 +1,5 @@
 {
-  "original": "2d55ca249fef",
+  "original": "106967a05a7a",
   "titulo": "Probability and statistics",
   "saber_antes": [
     "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
@@ -27,6 +27,17 @@
   ],
   "proyecto": "A report of up to two pages that answers a question with public data, for someone who has to decide something. Before computing, write the question, what difference would matter to you and which comparison you will make. The report says where the data come from and whom they represent, shows a chart, gives the difference you found with its interval, answers whether it could have been chance and proposes at least one alternative explanation. Use data that can be downloaded without an account and without information that identifies people. Publish the project in a repository with the spreadsheet or program and a verification report that details the evidence for each result and every comparison you tried, including those that showed nothing. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage and the person who maintains the path.",
   "evaluacion_sin_ia": "Written exam, without assistance and with a basic calculator: build the table for an alert from the base rate, choose a threshold and defend it, read an interval and point out in a new report a conclusion that the data do not support. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change (another base rate, another sample) and check it. The oral exam includes questions from two stages already taken; if you have taken fewer than two, for each missing stage there is a question on a different unit of Probability.",
+  "evaluacion": {
+    "verdadero_falso": {
+      "criterios": {
+        "vf-cal": { "nombre": "Compute a probability and say what it assumes" },
+        "vf-umb": { "nombre": "Choose a threshold and defend it" },
+        "vf-int": { "nombre": "Read an interval" },
+        "vf-inf": { "nombre": "Separate what a report supports from what it doesn't" },
+        "vf-cam": { "nombre": "Predict a change and check it" }
+      }
+    }
+  },
   "clases": {
     "1": {
       "titulo": "What a 30% means",

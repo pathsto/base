@@ -1,0 +1,108 @@
+---
+original: b6428c4500f4
+---
+
+# Probability and statistics assessment
+
+Four pieces to check what you learned in the stage, without a teacher, plus this page, which says how they fit together. The cases are done on paper, with an ordinary calculator, and none of the pieces requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
+
+| Piece | What it is | Who grades |
+|---|---|---|
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognize an idea, not whether you can use it. | The site, on its own |
+| [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each one brings an alert, a random draw and a report, with five questions, one per criterion. At the end there is new data to check your prediction. | You, with the checklist |
+| [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You or someone else |
+| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get a calculation wrong. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+
+All of them use the same five criteria. They come from the objectives and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
+
+1. Compute a probability and say what it assumes (classes 1 to 6).
+2. Choose a threshold and defend it (classes 7 and 8).
+3. Read an interval (classes 12, 13 and 15).
+4. Separate what a report supports from what it doesn't (classes 11, 14, 16 and 17).
+5. Predict a change and check it (classes 5, 9, 10 and 12).
+
+Class 18 reviews all five.
+
+## In what order
+
+1. **Recall.** Take the true-or-false exam until you pass it. If you don't make it, review the classes the result names and let at least one day go by before another attempt.
+2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper and a calculator, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
+3. **Check against evidence.** First look only at the new data and write down whether it fits your prediction. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. At the end, compare what you ticked with the confidence you had written down.
+4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case you already compared is good practice but doesn't count. If you've used all four, you need someone else to write a case and a variant for you.
+
+The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
+
+## When the stage counts as passed for you
+
+The stage counts as passed for you when both things are true:
+
+- **All five criteria at “achieved” or “outstanding”**, with evidence copied into the checklist, **in a new case and in its variant**, solved on different days.
+- **The true-or-false exam passed**, separately: 16 points or more out of 20 and at least 2 points in each criterion.
+
+There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
+
+The 16 points, the minimum of 2 per criterion, the one-day wait and one case plus its variant being enough are design decisions by Paths To, not research results. They will be reviewed when there is data from the people who take the stage.
+
+**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it says whether you are ready to move on, and you can meet it today. The second also requires the challenges, the project and the oral exam. Since no challenges have been published, nobody can pass the stage yet.
+
+## What it covers and what it doesn't replace
+
+It covers what you can show on your own with paper and a calculator: build an alert table, choose a threshold, read an interval, find which part of a report is supported and predict a change.
+
+It doesn't replace anything you need to pass the stage in the path, according to [`tramo.json`](../tramo.json) and the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 1:
+
+- **The four challenges** in the plan. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet. When there are some, their automated tests will count towards “passed for you” too.
+- **The project:** a report of up to two pages that answers a question with public data. It has to be reviewed by two peers who have passed the stage and by the person who maintains the path. There are no peers who have passed it yet, and who reviews the first projects is still to be decided.
+- **The written exam without assistance.** The cases ask for the same things and help you prepare for it, but here you grade yourself.
+- **The oral exam without assistance**, with another person: solve part of a challenge chosen at random, explain a decision, predict the effect of a change and check it. It adds questions from other stages or from other units of this one.
+
+The cases don't touch every class either. Counting cases, “at least one”, the second test, the median and the p-value appear mostly in the exam. Building an interval and using the spreadsheet are hardly checked here: the project shows them, since it asks for the difference with its interval and for the spreadsheet or program. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+
+## The true-or-false exam
+
+**What it measures.** Whether you recognize which group to divide by, which threshold costs less, what an interval lets you say or what a conclusion is missing when you see them in a short case. It does not measure whether you can build the calculation from scratch or defend a decision: that is what the cases and the checklist are for. So it is not enough on its own to pass.
+
+**What an attempt looks like.**
+
+- 20 statements are drawn from the bank: 4 per criterion, in shuffled order. The criterion comes from the id (`vf-cal-…`, `vf-umb-…`, `vf-int-…`, `vf-inf-…`, `vf-cam-…`).
+- Each statement has three answers: **True**, **False** and **I don't know**.
+- Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
+- You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
+- When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
+- If you do not pass, review and try again with a new draw. The bank has 10 statements per criterion: if you try again straight away, several are repeated and the result says less.
+
+**Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
+
+- **If you know 16 or more and at least 2 in each criterion, it pays to say “I don't know” for the rest:** you are sure to pass. Guessing can make you fail: with 18, if the 2 you are missing belong to the same criterion and you get both wrong, you score 16 but that criterion is left at 0.
+- **If you are short of either of the two, you do not pass with “I don't know”.** By guessing you can pass by luck, at most half of the time. That result does not say you know the topic. “I don't know” shows you what to review before another attempt.
+
+This is the probability of passing if you guess every statement you do not know:
+
+| You know | Probability of passing by guessing the rest |
+|---|---|
+| 0 | 2 in 10,000 |
+| 10 | between 4% and 5% |
+| 12 | between 10% and 13% |
+| 14 | between 23% and 33% |
+| 16 | between 31% and 69% |
+| 17 | between 50% and 88% |
+| 18 | between 75% and 100% |
+
+The lower number applies when the statements you do not know fall in as few criteria as possible. The higher one, when they are spread as evenly as possible across the five. The figures assume that each guess is right half of the time and that you make no mistakes in the ones you know. Values are rounded.
+
+**How the bank is written.**
+
+- 25 true and 25 false statements, 5 and 5 per criterion. On average, both kinds are of similar length.
+- Each one gives the data needed to decide it and has a single defensible answer. You may use paper and a calculator.
+- The explanations say why, with the calculation or the reason, and which class to review.
+
+## Sources
+
+- Negative marking in true-or-false tests: Burton (2004), [Multiple choice and true/false tests: reliability measures and some implications of negative marking](https://doi.org/10.1080/02602930410001689153); Burton (2005), [Multiple-choice and true/false tests: myths and misapprehensions](https://doi.org/10.1080/0260293042003243904). There is no agreement on using it: Frary (1988), [Formula Scoring of Multiple-Choice Tests (Correction for Guessing)](https://doi.org/10.1111/j.1745-3992.1988.tb00434.x), explains the method and warns that it is usually seen as unsuitable for most classroom tests, and that people who know something and don't answer tend to score lower. Here it is used so that “I don't know” is an honest answer in a test that can be repeated.
+- Recalling from memory and spacing the attempts (that is why the variant is done on another day): Carpenter, Pan and Butler (2022), [The science of effective learning with spacing and retrieval practice](https://www.nature.com/articles/s44159-022-00089-1). It is a basis for practicing this way, not proof that one day is the right wait.
+- Checking with someone else: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), found a positive effect on average compared with no assessment, and no significant difference compared with self-assessment.
+- Moving forward by mastery and trying again: Kulik, Kulik and Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). It brings together 108 evaluations in college and school courses, and warns that self-paced programs often reduce completion rates in college classes. It does not prove this threshold or studying alone.
+- A general assistant can improve practice and make later work without help worse; one with limits reduced that effect in the study: Bastani and colleagues (2025), [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). That is why the examiner is optional and does not decide.
+
+The cases, the data and the statements are our own and fictional.
