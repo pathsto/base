@@ -1,0 +1,28 @@
+{
+  "original": "ae6af3aa2c74",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "The two fictional henhouses. A: “Since we put the lamp in, there are more eggs.” B: “With two identical henhouses, eggs went up only where the lamp was, and when we moved it, it switched around.” Both conclude “it's because of the lamp.” Which one holds up, and why? Fix the other one in two ways.",
+      "respuesta_modelo": "B holds up: the henhouses went through the same days, so the weather or the food would have changed both, and the increase followed the lamp. A isn't enough: the food could also have changed in those days. Adding evidence: take the lamp out, leave everything else the same and see whether the eggs go down. Lowering the conclusion: “there are more eggs since the lamp has been there; we don't know yet whether it's because of it.”",
+      "explicacion": "Both say “after the lamp.” B adds a comparison and A doesn't. If you marked B as a fallacy, you stopped at the form. Don't write that in A the lamp doesn't work either: it may be the cause, and that's what still has to be shown."
+    },
+    "c3-2": {
+      "enunciado": "A fictional case. “There are no mice in the storeroom: nobody has seen any.” Which fact would support the conclusion best?",
+      "opciones": [
+        "Nobody has seen mice in the other storerooms on the block either",
+        "Several cameras covered the whole floor for a week and none went by",
+        "The person in charge of it has worked there for about ten years"
+      ],
+      "explicacion": "Ask whether we would have seen them if there were any. With cameras on the whole floor for a week, we probably would. The other storerooms are a different place, and we don't know how people looked. Having worked there for years doesn't tell us whether anyone looks at night. It isn't a guarantee: there could be one that didn't come out. But now not seeing any does say something."
+    },
+    "c3-3": {
+      "enunciado": "A fictional case. “On Monday I took the avenue and it took me 40 minutes. On Tuesday I took the river road and it took me 30. The river road is faster.” With those two trips and nothing else, which conclusion is supported?",
+      "opciones": [
+        "The river road usually takes about 10 minutes less",
+        "The river road and the avenue usually take the same",
+        "On Tuesday, by the river road, I took less than Monday"
+      ],
+      "explicacion": "It stays with the two trips that happened. There may have been a crash on the avenue on Monday, and that says nothing about an ordinary day. “Usually” sounds cautious and “10 minutes” sounds precise, but the sentence is about days nobody measured. Not having enough to choose the river road doesn't show that they're the same either."
+    }
+  }
+}

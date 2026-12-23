@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un juego pide «al menos 10 puntos» para pasar de nivel. El programa dice `if puntos > 10:`. ¿Con qué puntaje hace algo distinto de lo pedido?",
+      "tipo": "opcion",
+      "opciones": [
+        "9",
+        "10",
+        "11"
+      ],
+      "correcta": 1,
+      "explicacion": "10. «Al menos 10» incluye el 10, pero `10 > 10` da `False`. La condición tiene que ser `puntos >= 10`. Con 9 las dos condiciones dan `False` y con 11, las dos `True`: ahí no se nota nada. El único valor que separa `>` de `>=` es el borde. Buscá en el pedido si lo incluye y después probá justo ese."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio.\n\n```python\nstock = 4\nif stock < 5:\n    print(\"Pedir\")\n    stock = stock + 10\nelse:\n    print(\"Alcanza\")\nprint(stock)\n```\n\nAlguien dice: «Después de la línea 4, `stock` ya no es menor que 5. Entonces también sale `Alcanza`». ¿Qué sale? ¿Qué le contestarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `Pedir` y `14`. La condición se calculó una sola vez, en la línea 2, y dio `True`. El `else` es de esa pregunta y no se vuelve a hacer.",
+      "explicacion": "Salen `Pedir` y `14`. La condición se calculó una sola vez, en la línea 2, y dio `True`. El `else` es de esa pregunta y no se vuelve a hacer. Es verdad que `stock` pasó a 14. El error es creer que el `else` mira otra vez. Una condición es verdadera o falsa cuando se calcula, y con ese resultado se elige la rama. La línea 7 no está corrida, así que se cumple siempre y muestra el valor nuevo."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Alguien escribe 18.\n\n```python\nedad = input(\"Edad: \")\nif edad == 18:\n    print(\"Justo\")\nelse:\n    print(\"Otra\")\n```\n\n¿Qué sale? ¿Qué pasaría si la línea 2 dijera `edad >= 18`? ¿Cómo lo arreglarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Otra`. `edad` se refiere al string `\"18\"`, que no es igual al número 18. Con `>=` el programa se detiene en la línea 2 con un `TypeError`. Se arregla convirtiendo en la línea 1: `edad = int(input(\"Edad: \"))`.",
+      "explicacion": "Sale `Otra`. `edad` se refiere al string `\"18\"`, que no es igual al número 18. Con `>=` el programa se detiene en la línea 2 con un `TypeError`. Se arregla convirtiendo en la línea 1: `edad = int(input(\"Edad: \"))`. El primer caso es el más peligroso, porque no hay ningún error a la vista: `==` contesta `False` y el programa sigue por la rama equivocada. Con `>=`, Python se detiene porque no puede ordenar un string y un número. Que un programa llegue al final no quiere decir que haya comparado lo que querías.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 4.1](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements), y [Expresiones, sección 6.10](https://docs.python.org/es/3.14/reference/expressions.html#comparisons), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "original": "000341fa4ce0",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A light turns on if the door is open and the engine is running. In any other case it stays off. Which sentence states **all** the cases in which it stays off, and no others?",
+      "opciones": [
+        "The door is closed or the engine is stopped, or both things",
+        "The door is closed and the engine is stopped, both things",
+        "The door is closed or the engine is stopped, but not both"
+      ],
+      "explicacion": "Door closed or engine stopped, or both things. The light needs both conditions, so it is enough for one to be missing for it to stay off. There are three cases: only the door closed, only the engine stopped, and both things. The sentence with “and” names just one of the three. The one that says “but not both” forgets precisely that one. If you chose the one with “and” before reading, it is the most common mistake: each part is negated and the “and” is left as it was. When you negate an “and”, you get an “or”."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A shop opens on days 6 and 7.\n\n```python\nday = 2\nif day == 6 or 7:\n    print(\"Open\")\nelse:\n    print(\"Closed\")\n```\n\nWhat comes out? With which days would `Closed` come out? How would you fix it?",
+      "respuesta_modelo": "`Open` comes out. `Closed` does not come out with any day. The 7 on its own, on the right of the `or`, always counts as true. It is fixed with `if day == 6 or day == 7:`.",
+      "explicacion": "`Open` comes out. `Closed` does not come out with any day. The 7 on its own, on the right of the `or`, always counts as true. It is fixed with `if day == 6 or day == 7:`. Read in everyday language, “the day is 6 or 7” sounds fine. Python reads two parts: `day == 6`, which is false, and `7`, which compares nothing. Where a condition goes, any number other than 0 is taken as true. Adding parentheses, `day == (6 or 7)`, does not work either: with 7, `Closed` comes out. A shop that never closes is found by testing a day when it should be closed."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. The greenhouse window stays closed from 18 to 25 degrees, both included. In any other case it opens. To open it, someone wrote `temp < 18 and temp > 25`. With which temperatures does it open? What is the correct condition and what does it give with 18 and with 25?",
+      "respuesta_modelo": "It never opens: no number is less than 18 and greater than 25. The correct one is `temp < 18 or temp > 25`. With 18 and with 25 it gives `False`, so it stays closed.",
+      "explicacion": "It never opens: no number is less than 18 and greater than 25. The correct one is `temp < 18 or temp > 25`. With 18 and with 25 it gives `False`, so it stays closed. Closed is `temp >= 18 and temp <= 25`. When you negate it both comparisons are flipped and the `and` becomes `or`. Whoever wrote the other one flipped the comparisons and forgot the connective. The boundaries also change sides: `>=` becomes `<`, without the equals sign. If `temp <= 18` were left, the window would open with 18 and the request says it should not. With 17 and with 26 it opens.\n\nSources for this block · The Python rules are explained in our own words from [Expressions, sections 6.11 and 6.17](https://docs.python.org/3.14/reference/expressions.html#boolean-operations), by the Python Software Foundation. Link only. The laws are adapted from Wikipedia contributors, [Leyes de De Morgan](https://es.wikipedia.org/w/index.php?title=Leyes_de_De_Morgan&oldid=171562783), in Spanish, and [De Morgan's laws](https://en.wikipedia.org/w/index.php?title=De_Morgan%27s_laws&oldid=1389812199). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: our own summary and cases."
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "id": "programacion/11",
+  "titulo": "Condiciones como proposiciones",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 10 de Programación, seguí un programa de Python línea por línea y convertí con `int` un dato que entra.",
+    "De la clase 9 de Programación, decí si un salto se toma cuando el acumulador es negativo, 0 o positivo.",
+    "De la clase 6 de Programación, seguí una hoja con «Si» y «Si no» y señalá qué renglones se cumplen."
+  ],
+  "entender": [
+    "Cómo una condición que da `True` o `False` elige qué líneas se cumplen y qué pasa con el valor justo del borde.",
+    "Por qué con `if` y `elif` gana la primera condición que se cumple y con dos `if` se miran las dos.",
+    "Por qué negar «a y b» no es negar las dos partes, y cómo comprobarlo con los cuatro casos."
+  ],
+  "construir": {
+    "que": "Un programa de Python que recibe el viento y si llueve, y muestra un solo aviso entre tres.",
+    "comprobar": "Correlo con 39, 40, 59 y 60 de viento, sin lluvia: muestra Abierto, Con cuidado, Con cuidado y Cerrado. Con 39 y lluvia tiene que mostrar Con cuidado; con 60 y lluvia, Cerrado. Una versión que pregunta primero por Con cuidado, sin excluir el viento de 60 o más, muestra ese aviso y falla."
+  },
+  "objetivos": [
+    "Predecir qué rama se cumple en un programa ajeno, incluido el valor justo del borde.",
+    "Ordenar un `if` ajeno y justificar qué líneas se pueden mover.",
+    "Distinguir una cadena con `elif` de dos `if` seguidos y mostrar una entrada que los separe.",
+    "Negar una condición compuesta con las leyes de De Morgan y contrastarla con una tabla de verdad.",
+    "Escribir un programa que decida entre tres salidas y elegir pruebas para sus ramas y sus bordes."
+  ],
+  "requiere": [
+    "programacion/10"
+  ],
+  "minutos": 282,
+  "bibliografia": [
+    {
+      "ref": "python",
+      "grupo": "base",
+      "para_que": "Después de la final, leé la sección 4.1. ¿Cuántos `elif` puede haber? ¿El `else` es obligatorio?"
+    },
+    {
+      "ref": "python-if",
+      "grupo": "base",
+      "para_que": "Leé la sección 8.1, que es muy corta. Buscá la frase que dice qué pasa con las condiciones que siguen a la primera verdadera."
+    },
+    {
+      "ref": "python-expresiones",
+      "grupo": "base",
+      "para_que": "Buscá en la sección 6.11 qué valores cuentan como falsos y explicá con eso `mes == 1 or 2`. En la 6.17, mirá cuál de los tres, `or`, `and` o `not`, se agrupa primero."
+    },
+    {
+      "ref": "python-tipos",
+      "grupo": "base",
+      "para_que": "Buscá el tipo `bool`. ¿Cuántos valores tiene? Parte de la página está en inglés."
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré los programas de la práctica paso a paso, recién cuando tengas las predicciones escritas. Mirá a qué rama salta la flecha roja."
+    },
+    {
+      "ref": "de-morgan",
+      "grupo": "base",
+      "para_que": "Leé la introducción y reconocé las dos leyes escritas con «y», «o» y «no»."
+    },
+    {
+      "ref": "de-morgan-en",
+      "grupo": "base",
+      "para_que": "En inglés. Compará sus dos reglas con las columnas de la tabla de la última lectura."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tres reglas para una nota (5 min)",
+      "texto": "Caso ficticio. Un programa pone una palabra a cada nota, de 0 a 10. Tiene tres reglas, escritas en este orden. Regla 1: si la nota es 4 o más, pone «Aprobado». Regla 2: si no, y la nota es 9 o más, pone «Sobresaliente». Regla 3: si no, pone «A recuperar». ¿Qué palabra pone con 9, con 4 y con 3? ¿Le cambiarías algo? Anotá qué reglas mirás para cada nota y qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Un dato, un borde y dos preguntas (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Dos maneras de repartir fichas (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una condición, dos caminos (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "El valor justo (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La primera que se cumple (7 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Una cadena o dos preguntas (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Unir condiciones y negarlas (14 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo contrario, completo (7 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la condición ajena a la tuya (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres decisiones (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro decisiones nuevas (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La decisión que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

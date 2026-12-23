@@ -1,0 +1,47 @@
+{
+  "original": "5585897e4922",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "A fictional case. “The bookstore lost power because a fuse blew. So the number of devices plugged in had nothing to do with it.” Which situation breaks the argument?",
+      "opciones": [
+        "The fuse was fine and what failed was a cable in the street",
+        "The fuse blew because of the number of devices plugged in",
+        "The fuse was already worn out and only one device was plugged in"
+      ],
+      "explicacion": "It leaves the blown fuse standing and shows that the number of devices also counted. If the fuse was fine, you changed the reason. With a single device and a worn-out fuse, the conclusion would be true. Finding the fuse answers one question and opens another: why it blew."
+    },
+    "final-2": {
+      "enunciado": "A fictional case. “According to the hallway camera, the painting fell at 9:15. According to the same camera, the moving truck arrived at 9:40. So the truck's arrival didn't knock the painting down.” Does it hold up? If not, write a case that breaks it. If so, say why and what it doesn't tell you.",
+      "respuesta_modelo": "It holds up. The arrival was 25 minutes after the fall, and something that happens later doesn't cause what has already happened. Both times come from the same clock. It doesn't say what knocked the painting down.",
+      "explicacion": "It uses order, so it may look like “after this, therefore because of this.” It goes the other way: it uses order to rule something out. If you wrote “maybe the truck arrived earlier,” you changed a reason. It's a good question for checking the camera, but it doesn't break the argument."
+    },
+    "final-3": {
+      "enunciado": "A fictional case. “In May a gym opened on the block, and in June the greengrocer sold more fruit than in April. They sold more thanks to the gym.” Which fact weakens that conclusion most?",
+      "opciones": [
+        "The gym only opened at the end of May, a few days before the start of June",
+        "In June, the greengrocer also sold more vegetables than in earlier months",
+        "Greengrocers in areas without a gym had the same increase that June"
+      ],
+      "explicacion": "If the increase was the same where there's no gym, something more general explains it, such as the season. The opening date is still before June. Selling more vegetables fits both explanations: the gym's customers may buy them too. Always look at what happened where the supposed cause wasn't present. Even so, the gym may have brought in a customer or two."
+    },
+    "final-4": {
+      "enunciado": "A fictional statement from a chess club: “On Sunday our website didn't open, a disgrace. Either we were attacked or the company that hosts it failed. We checked and there was no attack. Therefore, the company failed. Let's change companies.” Write the final conclusion and the intermediate one, mark the value judgment and say what's missing before you can accept the intermediate one.",
+      "respuesta_modelo": "Final: the club should change companies. Intermediate: the company failed. Value judgment: “a disgrace.” What's missing is showing that there was no other possibility, for example that the club hadn't paid for its web address or had deleted something. Direct evidence would also work, such as the company's failure log for that Sunday.",
+      "explicacion": "Three classes are mixed here and nobody tells you which one applies. “Therefore” marks the intermediate one. The value judgment supports nothing: you can take it out and the argument stays the same. If you accept the list “attack or company,” the intermediate one follows: that's why the list is what needs checking. If you asked for a better check of the attack, you reinforced what was already ruled out. And if you concluded that the company didn't fail, you went further than the facts show."
+    },
+    "final-5": {
+      "enunciado": "A fictional case. “The upstairs neighbor changed their shower last month and now my ceiling has a damp patch. It's because of their shower.” Someone shows that the argument isn't enough. What can be said now?",
+      "opciones": [
+        "The shower is still one of the possible causes",
+        "The shower has been ruled out as a cause",
+        "The damp patch has more than one cause"
+      ],
+      "explicacion": "Showing that the reasons aren't enough takes you back to not knowing. Ruling out the shower would take another fact, for example that the patch was there before the change. Saying there's more than one cause is also a new conclusion, and nobody gave reasons for it. The next step is to look: turn off the water to that shower for a few days and see whether the patch grows."
+    },
+    "final-6": {
+      "enunciado": "A fictional case. You have to choose balloons for a party. A: “I inflated 3 of the 40 balloons in the bag. After an hour, all 3 were still inflated. So all 40 last an hour.” B: “I inflated all 40. After an hour, all 40 were still inflated. So all 40 lasted an hour.” Which one holds up? For the other, write a case that breaks it and lower the conclusion.",
+      "respuesta_modelo": "B holds up: they looked at all of them and say no more than what they saw. A doesn't: the fourth balloon could have a hole in it, and the three they tried would still be inflated. Lower conclusion: “the 3 I tried lasted an hour; I don't know about the other 37.”",
+      "explicacion": "A generalizes from too few cases. Three good balloons are a reason in favor; they aren't enough to speak for each of the 40. You don't need the name to say what's missing: inflate the rest, or accept that one may fail and bring spares."
+    }
+  }
+}
