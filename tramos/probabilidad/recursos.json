@@ -122,6 +122,17 @@
       "por_que": "Clases 7, 10 y 12. El ejemplo de la ruleta separa cuánto se espera ganar (§14.6) de cuánto puede variar. Para la clase 12, en §14.8 buscá por qué el promedio varía menos con más datos. §14.7 se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/random-variables.html"
     },
     {
+      "id": "aversion-riesgo",
+      "titulo": "Aversión al riesgo",
+      "url": "https://es.wikipedia.org/wiki/Aversi%C3%B3n_al_riesgo",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 7. La introducción dice por qué alguien puede preferir un resultado más previsible aunque el promedio sea peor. Las fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Risk_aversion"
+    },
+    {
       "id": "sensibilidad",
       "titulo": "Sensibilidad y especificidad",
       "url": "https://es.wikipedia.org/wiki/Sensibilidad_y_especificidad",

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. De cada 100 notebooks de un modelo, 4 se rompen en el segundo año. El arreglo cuesta 500 pesos y la garantía, 35. Nora tiene una sola, trabaja con ella y no podría pagar el arreglo. Omar podría pagarlo sin problemas. Nora compra la garantía y Omar no. ¿Qué decís?",
+      "opciones": [
+        "Nora se equivoca: la garantía cuesta más que lo que se gasta en arreglos en promedio",
+        "Omar se equivoca: 500 pesos es mucho más que 35, así que conviene cubrirse",
+        "Las dos decisiones se sostienen: los números son iguales, pero la rotura no les pesa igual"
+      ],
+      "correcta": 2,
+      "explicacion": "En promedio se gastan 0,04 × 500 = 20 pesos en arreglos, y la garantía cuesta 35. A Omar le alcanza con mirar eso. Nora paga 15 de más en promedio y evita un gasto que no puede cubrir. Comparar solo 500 con 35 olvida que 96 de cada 100 no se rompen."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una empresa dio garantía a 5.000 bombas de agua instaladas en lugares distintos. Falla 1 de cada 100 y cada arreglo cuesta 300 pesos. Tiene que decidir cuánta plata separar para los arreglos del año. ¿Con qué número le conviene empezar?",
+      "opciones": [
+        "15.000 pesos, porque espera unas 50 fallas",
+        "300 pesos, porque es lo peor que puede pasar con una bomba",
+        "1.500.000 pesos, porque podrían fallar todas"
+      ],
+      "correcta": 0,
+      "explicacion": "0,01 × 5.000 = 50 fallas, y 50 × 300 = 15.000. Con tantos casos separados, el total suele quedar cerca de ese número, y conviene agregar un margen porque puede haber más de 50. El peor caso de una sola bomba no dice nada del conjunto. Que fallen las 5.000 sería un riesgo a mirar si algo las uniera, como una misma pieza defectuosa."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Arreglar la pantalla de un teléfono cuesta 200 pesos y se rompe en 6 de cada 100 por año. ¿Con qué precio de un seguro que paga todo daría lo mismo, en promedio, comprarlo o no? ¿Qué dirías de uno que cuesta 20?",
+      "respuesta_modelo": "Daría lo mismo a 12 pesos, porque 0,06 × 200 = 12. El de 20 cuesta 8 pesos más en promedio. Le puede servir a quien no podría pagar 200 de una vez.",
+      "explicacion": "El precio de equilibrio es el gasto promedio que evita el seguro. En la heladera de la lectura era de 30 pesos por la misma razón. Pasar de ahí no lo vuelve una mala compra para todo el mundo: dice cuánto se paga, en promedio, por no quedar expuesto a los 200."
+    }
+  ]
+}

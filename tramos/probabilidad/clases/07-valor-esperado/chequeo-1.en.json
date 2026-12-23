@@ -1,0 +1,28 @@
+{
+  "original": "379e3c9bb256",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. The expected value of what a day of taxi driving earns is 120 pesos. What does it mean?",
+      "opciones": [
+        "That most days leave about 120 pesos",
+        "That many days, averaged, give about 120 pesos",
+        "That a normal day leaves 120 pesos or more"
+      ],
+      "explicacion": "The expected value is an average of many repetitions. It may be that hardly any day leaves 120: for example, if most leave 200 and a few lose a lot because of a breakdown. It isn't a minimum either."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A greengrocer buys a crate of strawberries. Out of every 10 crates, 7 leave a gain of 40 pesos and 3 spoil and give a loss of 60. What is the expected value per crate?",
+      "opciones": [
+        "46 pesos",
+        "−10 pesos",
+        "10 pesos"
+      ],
+      "explicacion": "With 10 crates: 7 × 40 = 280 gained and 3 × 60 = 180 lost. That leaves 100, or 10 per crate. You get 46 if you add the loss as if it were a gain. You get −10 if you average 40 and −60 as if they happened equally often."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A hairdresser's writes: “Out of every 100 days, 50 leave 80 pesos and 30 leave 20 pesos. The expected value is 46 pesos per day.” What is missing from the calculation?",
+      "respuesta_modelo": "20 out of every 100 days are missing. The probabilities add up to 0.80 and not 1, so the expected value isn't known until you know what those days leave.",
+      "explicacion": "The calculation 0.50 × 80 + 0.30 × 20 = 46 treats the 20 missing days as if they left 0. It may be so, but nobody said it. If those days lose 50 pesos, for example, the expected value drops to 36. Before multiplying, add up the probabilities."
+    }
+  }
+}
