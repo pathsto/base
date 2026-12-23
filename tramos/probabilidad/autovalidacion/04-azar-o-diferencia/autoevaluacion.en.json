@@ -1,0 +1,35 @@
+{
+  "original": "053b4385e4eb",
+  "preguntas": {
+    "d4-1": {
+      "enunciado": "Fictional case. To try a reading method, lots are drawn between two schools: one gets the new method and the other the usual one. 300 students from each take part. The difference is large. Someone shuffles the 600 answers, one by one, and gets a very small p-value. What are they failing to take into account?",
+      "opciones": [
+        "Nothing: there was a draw and there are 600 data points.",
+        "One school per group was drawn. What already set the two schools apart may explain the difference.",
+        "More shuffles are needed for the p-value to be firm.",
+        "A threshold lower than 5 in 100 has to be used."
+      ],
+      "explicacion": "**The draw assigned two schools, not 600 students.** People at the same school share teachers, neighborhood and timetables. With a single school on each side, there is no way to separate the method from the school. Shuffling student by student imitates a draw that was not made. **Having 600 data points** gives a lot of certainty about those two schools and very little about the method. **More shuffles** sharpen the same wrong number. **A lower threshold** does not change what was drawn either. Several schools per group would be needed."
+    },
+    "d4-2": {
+      "enunciado": "Fictional case. An app tried 10 screens, each with its own draw. It kept the best one, which showed an improvement of 30 points. Then it tried that one alone, with new people and a much larger group: 12 points, with a 95% interval from 8 to 16. How do you read the two numbers?",
+      "opciones": [
+        "The screen got worse between one trial and the other.",
+        "They have to be averaged: the improvement is 21 points.",
+        "The first trial was the right one, because it compared more screens.",
+        "The first was the highest of ten and tends to be inflated. The second is a better estimate of the improvement."
+      ],
+      "explicacion": "**The first was chosen for being the highest.** The winner among ten usually combines some improvement with some luck, and the luck does not repeat: it is regression to the mean. The second was not chosen for its result and had more people. **Getting worse** is not needed to explain the drop. **Averaging** brings the inflated number back in. **Comparing more screens** is useful for finding candidates; it is exactly what inflates the winner."
+    },
+    "d4-3": {
+      "enunciado": "Fictional case. Two trials with a draw measure whether a reminder makes more people answer. Both had a p-value of 3 in 100. One had 40 people and the other 40,000, always in two equal groups. In which one was the difference between the groups larger?",
+      "opciones": [
+        "In the one with 40 people.",
+        "In the one with 40,000 people.",
+        "It was the same, because the p-value is the same.",
+        "In the one with 40,000, because it is more reliable."
+      ],
+      "explicacion": "**In the one with 40.** With few people, chance alone gives large differences. For one to be this rare, it has to be very large. With 40,000, chance hardly moves the percentages, and a small difference is already rare. **The same p-value** does not mean the same difference: it mixes the size of the difference with the number of people. **That the large one is more reliable** is true in a sense, because its interval is narrower, but that does not make the difference larger. That is why both things have to be reported."
+    }
+  }
+}

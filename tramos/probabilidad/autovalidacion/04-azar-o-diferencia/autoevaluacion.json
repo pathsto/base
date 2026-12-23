@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d4-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Para probar un método de lectura se sortean dos escuelas: a una le toca el método nuevo y a la otra, el de siempre. Participan 300 estudiantes de cada una. La diferencia es grande. Alguien mezcla las 600 respuestas, una por una, y obtiene un valor p muy chico. ¿Qué le falta tener en cuenta?",
+      "opciones": [
+        "Nada: hubo sorteo y son 600 datos.",
+        "Se sorteó una escuela por grupo. Lo que ya distinguía a las dos escuelas puede explicar la diferencia.",
+        "Hay que hacer más mezclas para que el valor p sea firme.",
+        "Hay que usar un umbral más bajo que 5 de cada 100."
+      ],
+      "correcta": 1,
+      "explicacion": "**El sorteo repartió dos escuelas, no 600 estudiantes.** Quienes van a la misma escuela comparten docentes, barrio y horarios. Con una sola escuela por lado, no hay forma de separar el método de la escuela. Mezclar estudiante por estudiante imita un sorteo que no se hizo. **Que haya 600 datos** da mucha seguridad sobre esas dos escuelas y muy poca sobre el método. **Más mezclas** afinan el mismo número equivocado. **Un umbral más bajo** tampoco cambia qué se sorteó. Harían falta varias escuelas por grupo."
+    },
+    {
+      "id": "d4-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una app probó 10 pantallas, cada una con su sorteo. Se quedó con la mejor, que dio 30 puntos de mejora. Después la probó sola, con personas nuevas y un grupo mucho más grande: 12 puntos, con un intervalo del 95 % de 8 a 16. ¿Cómo se leen los dos números?",
+      "opciones": [
+        "La pantalla empeoró entre una prueba y la otra.",
+        "Hay que promediarlos: la mejora es de 21 puntos.",
+        "La primera prueba fue la correcta, porque comparó más pantallas.",
+        "La primera era la más alta de diez y suele quedar inflada. La segunda estima mejor la mejora."
+      ],
+      "correcta": 3,
+      "explicacion": "**La primera se eligió por ser la más alta.** La que gana entre diez suele combinar algo de mejora con algo de suerte, y la suerte no se repite: es regresión a la media. La segunda no se eligió por su resultado y tuvo más personas. **Que haya empeorado** no hace falta para explicar la baja. **Promediar** vuelve a meter el número inflado. **Comparar más pantallas** sirve para encontrar candidatas; es justo lo que infla a la ganadora."
+    },
+    {
+      "id": "d4-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos pruebas con sorteo miden si un aviso hace que más gente conteste. Las dos dieron un valor p de 3 de cada 100. Una tuvo 40 personas y la otra, 40.000, siempre en dos grupos iguales. ¿En cuál fue mayor la diferencia entre los grupos?",
+      "opciones": [
+        "En la de 40 personas.",
+        "En la de 40.000 personas.",
+        "Fue igual, porque el valor p es el mismo.",
+        "En la de 40.000, porque es más confiable."
+      ],
+      "correcta": 0,
+      "explicacion": "**En la de 40.** Con pocas personas, el azar solo da diferencias grandes. Para que una sea así de rara, tiene que ser muy grande. Con 40.000, el azar casi no mueve los porcentajes, y una diferencia chica ya es rara. **El mismo valor p** no quiere decir la misma diferencia: mezcla el tamaño de la diferencia con la cantidad de personas. **Que la grande sea más confiable** es cierto en un sentido, porque su intervalo es más angosto, pero eso no hace mayor la diferencia. Por eso hay que informar las dos cosas."
+    }
+  ]
+}

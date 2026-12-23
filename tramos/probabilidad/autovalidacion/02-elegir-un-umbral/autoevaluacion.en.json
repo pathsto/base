@@ -1,0 +1,35 @@
+{
+  "original": "29e84e30ab6c",
+  "preguntas": {
+    "d2-1": {
+      "enunciado": "Fictional case. A factory uses the threshold that costs the least. A year later, a false alert costs three times as much and a fault without an alert also costs three times as much. The base rate and the detector are the same. What happens?",
+      "opciones": [
+        "A higher threshold is best, because false alerts are more expensive.",
+        "A lower threshold is best, because faults without an alert are more expensive.",
+        "The same threshold is best, and the total cost is three times as much.",
+        "The same threshold is best, and the total cost does not change."
+      ],
+      "explicacion": "**The same threshold, at three times the cost.** The cost of each threshold is the sum of two parts and both are multiplied by 3. Every threshold now costs three times as much, so the cheapest one is still the cheapest. It would be **higher** if only the cost of the false alert went up, and **lower** if only the cost of the fault without an alert did. What moves the choice is how much one error is worth compared with the other. **That the cost does not change** is false: the same errors are made and each one costs more."
+    },
+    "d2-2": {
+      "enunciado": "Fictional case. A crack detector was tried with 5 cracked parts and 200 sound ones. With threshold 7 it gave an alert for all 5. The report says: “With 7, no crack gets away”. Suppose it actually misses 1 in 5. How often would a trial with 5 cracked parts come out this well?",
+      "opciones": [
+        "Never: it should have missed one of the five.",
+        "In about 33 of every 100 trials.",
+        "In about 80 of every 100 trials.",
+        "Almost never, because there were 205 parts in total."
+      ],
+      "explicacion": "**In about 33 of every 100.** It recognizes each crack with probability 0.8. If they are independent, it recognizes all five in 0.8 × 0.8 × 0.8 × 0.8 × 0.8 = 0.33. So the trial is not enough to say “none”. **Never** mistakes the average for what happens each time: one is expected and there can be none. **80 of every 100** is for a single part. **The 205 parts** do not help: the 200 sound ones tell you how many false alerts there are and nothing about the cracks that get away."
+    },
+    "d2-3": {
+      "enunciado": "Fictional case. An alarm gives an alert if the score is greater than or equal to 7. You tried four cases: 5 without a fault, 7 with a fault, 7 without a fault and 9 with a fault. You wrote 1 false positive and 0 false negatives. An agent says: “Not yet: there are 0 false positives and 1 false negative”. What do you do first?",
+      "opciones": [
+        "I apply the rule to each case and look at what happens with the two 7s.",
+        "I change my numbers, because the agent explained the mistake.",
+        "I write 1 and 1, to meet in the middle.",
+        "I try another threshold until we agree."
+      ],
+      "explicacion": "**Applying the rule case by case** shows where the difference comes from. With “greater than or equal to”, both 7s give an alert: one had a fault and the other did not. There is 1 false positive and 0 false negatives, as you wrote. The agent counted as if the rule were “greater than 7”. **Changing your numbers** believes an explanation without checking it. **Meeting in the middle** gives a pair of numbers that comes from no rule at all. **Changing the threshold** answers another question."
+    }
+  }
+}

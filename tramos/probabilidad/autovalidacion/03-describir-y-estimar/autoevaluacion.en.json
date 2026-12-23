@@ -1,0 +1,35 @@
+{
+  "original": "2b4d73b05df8",
+  "preguntas": {
+    "d3-1": {
+      "enunciado": "Fictional case. In a workshop, 10 people in the morning took 20 minutes on average and 30 people in the afternoon took 40 minutes on average. In each shift, the median was equal to the mean. What can you say about the 40 people together?",
+      "opciones": [
+        "The mean is 30 and so is the median.",
+        "The mean is 35. The median cannot be known from these data.",
+        "The mean and the median are 35.",
+        "Neither of the two can be known."
+      ],
+      "explicacion": "**The mean is 35 and the median is not known.** The mean takes you back to the total: 10 × 20 + 30 × 40 = 1400 minutes, and 1400 ÷ 40 = 35. The median depends on how the 40 times end up when you put them in order, and those times are not here. **30** averages the two shifts as if they had the same number of people. **That the median is 35** does not follow: the data only say where the middle of each shift is. **Neither of the two** goes too far: the totals are enough for the mean."
+    },
+    "d3-2": {
+      "enunciado": "Fictional case. You weighed 25 crates chosen by a draw. Then you find out that the scale showed 40 grams too much each time. What do you correct?",
+      "opciones": [
+        "You take 40 grams off the mean. The standard deviation and the standard error stay the same.",
+        "You take 40 grams off the mean, the standard deviation and the standard error.",
+        "Nothing: with 25 crates the errors cancel out.",
+        "Everything has to be weighed again, because the standard error no longer holds."
+      ],
+      "explicacion": "**Only the mean changes.** If each weight goes down by 40, so does the mean. The distances between each weight and the mean stay the same, so the standard deviation does not change. Neither does the standard error, which comes from it. **Taking 40 off the standard deviation** treats a distance as if it were a weight. **Cancelling out** works for errors that sometimes go one way and sometimes the other; this one always goes the same way. **Weighing again** is not needed if the error is always 40 grams."
+    },
+    "d3-3": {
+      "enunciado": "Fictional case. Two lists of five waiting times, in minutes. List A: 10, 10, 10, 10, 60. List B: 0, 20, 20, 20, 40. Both have a mean of 20. Which has the larger standard deviation?",
+      "opciones": [
+        "B, because it has more different values.",
+        "They are equal, because the mean is the same.",
+        "A, because one very distant value weighs a lot once it is squared.",
+        "B, because in A almost all the values are the same."
+      ],
+      "explicacion": "**A.** Its distances to the mean are 10, 10, 10, 10 and 40. Squared, they add up to 400 + 1600 = 2000. Divided by 5 that is 400, and the square root is 20 minutes. In B, the distances are 20, 0, 0, 0 and 20: they add up to 800, and the standard deviation is √160, about 12.6. **Having more different values** is not the same as being further from the mean. **The same mean** says nothing about how far they are from it. **That almost all are the same** is true of A, but none of them is at 20, and the 60 is 40 away."
+    }
+  }
+}
