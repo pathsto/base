@@ -1,0 +1,24 @@
+{
+  "original": "66c03e8748a9",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Dani tells you: “Yesterday I ran the function with `[5, 1]` and it gave 3”. The request expects 2. Today you run it with `[5, 1]` and it gives 2. You did not see what Dani did. What do you write down?",
+      "opciones": [
+        "Dani was wrong: I ran it with the same list and it returns what was asked",
+        "The function fails sometimes: yesterday it returned 3 and today, with the same, 2",
+        "Today it gives 2 with that list. I have yet to see which function and list Dani used"
+      ],
+      "explicacion": "The third one. You saw that today it gives 2. You know that yesterday it gave 3 through Dani. Several explanations fit: Dani may have misread it, may have typed another list, or yesterday the function may have been different and someone corrected it. That is why “was wrong” says too much, even though it may be true. “It fails sometimes” takes yesterday’s result as if you had seen it and supposes that the function was the same. What is left to find out is also written down."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Lautaro rehearses the oral. They are asked what happens if one line is changed. They run the changed program, see a 3 and say: “It gives 3. That is what I thought, so I understood the program”. What is missing from their answer? How would you repeat it with another change?",
+      "respuesta_modelo": "The prediction came after looking, so nobody knows whether they thought it. With another change, I would first say a number and the reason, for example by following the round that changes. Only then would I run it and compare.",
+      "explicacion": "The prediction came after looking, so nobody knows whether they thought it. With another change, I would first say a number and the reason, for example by following the round that changes. Only then would I run it and compare. Repeating the same change is no use: they already know the result. They also rush the second part. Even with the prediction done well, being right once supports their explanation and does not prove it: they may have got the number right for another reason. That is why the reason weighs more than the number."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Vera wants to close the project. She has the plan on paper, the program, the look back and five tests that match. She wrote the expected result of each test by copying what the program showed. Two friends who have not taken the stage read everything and understood it. She rehearsed the oral in front of the mirror. What is missing and what can she do now?",
+      "respuesta_modelo": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. She can choose another problem from the common list and start on paper.",
+      "explicacion": "The predictions made before the code, the review by two peers who have passed the stage and the oral with another person are missing. The predictions for that problem can no longer be made beforehand. She can choose another problem from the common list and start on paper. The five tests cannot show a mistake, because the expected results came from the program. Giving them an earlier date would be inventing evidence. Her friends’ reading is useful to know whether it can be understood, and the mirror, to find where she gets stuck. Neither is what the plan asks for."
+    }
+  }
+}

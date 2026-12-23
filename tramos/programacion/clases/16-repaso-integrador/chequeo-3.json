@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Dani te dice: «Ayer corrí la función con `[5, 1]` y dio 3». El pedido espera 2. Hoy la corrés con `[5, 1]` y da 2. No viste lo que hizo Dani. ¿Qué anotás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dani se equivocó: la corrí con la misma lista y devuelve lo pedido",
+        "La función falla a veces: ayer devolvió 3 y hoy, con lo mismo, 2",
+        "Hoy da 2 con esa lista. Falta ver qué función y qué lista usó Dani"
+      ],
+      "correcta": 2,
+      "explicacion": "La tercera. Que hoy da 2 lo viste. Que ayer dio 3 lo sabés por Dani. Varias explicaciones encajan: que haya leído mal, que haya escrito otra lista o que ayer la función fuera otra y alguien la haya corregido. Por eso «se equivocó» dice de más, aunque pueda ser cierto. «Falla a veces» toma lo de ayer como si lo hubieras visto y supone que la función era la misma. Lo que falta averiguar también se anota."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Lautaro ensaya el oral. Le preguntan qué pasa si se cambia una línea. Corre el programa cambiado, ve un 3 y dice: «Da 3. Era lo que pensaba, así que entendí el programa». ¿Qué le falta a su respuesta? ¿Cómo la repetirías con otro cambio?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La predicción llegó después de mirar, así que no se sabe si lo pensaba. Con otro cambio, primero diría un número y la razón, por ejemplo siguiendo la vuelta que cambia. Recién después lo correría y compararía.",
+      "explicacion": "La predicción llegó después de mirar, así que no se sabe si lo pensaba. Con otro cambio, primero diría un número y la razón, por ejemplo siguiendo la vuelta que cambia. Recién después lo correría y compararía. Repetir el mismo cambio no sirve: ya conoce el resultado. También se apura en la segunda parte. Aun con la predicción bien hecha, acertar una vez apoya su explicación y no la demuestra: pudo acertar el número por otra razón. Por eso pesa más la razón que el número."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Vera quiere cerrar el proyecto. Tiene el plan en papel, el programa, la mirada atrás y cinco pruebas que coinciden. Lo esperado de cada prueba lo escribió copiando lo que mostraba el programa. Dos amigas que no hicieron el tramo leyeron todo y lo entendieron. Ensayó el oral frente al espejo. ¿Qué le falta y qué puede hacer ahora?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Le faltan las predicciones anteriores al código, la revisión de dos pares que hayan aprobado el tramo y el oral con otra persona. Las predicciones de ese problema ya no se pueden hacer antes. Puede elegir otro problema de la lista común y empezar por el papel.",
+      "explicacion": "Le faltan las predicciones anteriores al código, la revisión de dos pares que hayan aprobado el tramo y el oral con otra persona. Las predicciones de ese problema ya no se pueden hacer antes. Puede elegir otro problema de la lista común y empezar por el papel. Las cinco pruebas no pueden mostrar un error, porque lo esperado salió del programa. Ponerles una fecha anterior sería inventar evidencia. La lectura de sus amigas sirve para saber si se entiende, y el espejo, para encontrar dónde se traba. Ninguna de las dos cosas es lo que pide el plan."
+    }
+  ]
+}

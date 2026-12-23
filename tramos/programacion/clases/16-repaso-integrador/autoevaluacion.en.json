@@ -1,0 +1,52 @@
+{
+  "original": "71fe2496cc7e",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. There are 10 loose ribbons on a table. A person repeats this **while there is more than one**: they take two, tie them end to end and put the resulting ribbon back on the table. How many times do they do it?",
+      "opciones": [
+        "5, because each round uses two of the ten",
+        "9, because each round leaves one fewer",
+        "10, because each ribbon goes through their hands once"
+      ],
+      "explicacion": "9. They take two and put one back, so there is one fewer on the table: 10, 9, 8 and so on down to 1. From 10 to 1 there are 9 steps. Dividing by two would be right if the tied ribbons did not go back to the table. And they do not go through their hands only once: the one that goes back can be taken again. The number that always goes down also shows that it ends."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A school has four courses, one hour each. There are people enrolled in A and B, in A and C, in B and C, and in C and D. Two courses with people in common cannot be at the same time. How many different time slots are needed, at least? Draw it, propose a timetable and show **both** halves of your answer.",
+      "respuesta_modelo": "Three. It is enough: A in the first hour, B in the second, C in the third and D in the first again, because D only clashes with C. Two are not enough: A, B and C all clash with one another, so each one needs its own hour.",
+      "explicacion": "Three. It is enough: A in the first hour, B in the second, C in the third and D in the first again, because D only clashes with C. Two are not enough: A, B and C all clash with one another, so each one needs its own hour. D can also go with B. What is usually missing is the second half. “I tried with two and could not do it” shows an attempt, not that it is impossible. The reason looks at three courses that all clash with one another. Answering four is giving each course its own slot: it is enough and it is not the minimum."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. There are two ways to sort cards. Way A takes 100 steps to prepare the table and then 1 per card. Way B prepares nothing, and takes 1 step with the first card, 2 with the second, 3 with the third, and so on. With 10 cards, B takes 55 steps and A, 110. Which one takes fewer steps with 20 cards?",
+      "opciones": [
+        "B: with double the cards it takes 110 steps, and A takes 220",
+        "B: with double the cards it takes 110 steps, and A takes 120",
+        "A: it takes 120 steps, and B takes 210 with those 20 cards"
+      ],
+      "explicacion": "A. It prepares the table only once: 100 + 20 = 120. B adds up 1 + 2 + … + 20 = 210. Doubling B’s steps forgets that each new card costs more than the earlier ones. Doubling A’s counts the preparation twice. With 10 cards B won and with 20 A wins: knowing which one is better with few is not enough to decide with many."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A tournament asks for this: **“You receive the scores. There are at least two, all different and greater than 0. Return the second highest”**.\n\n```python\ndef second(scores):\n    first = 0\n    second = 0\n    for p in scores:\n        if p > first:\n            second = first\n            first = p\n    return second\n```\n\nWith `[3, 7]` and with `[2, 5, 8]` it comes out right. Say which lists it fails with, show one with two scores and correct it. Before checking, predict what the corrected function will return with `[4, 9, 6]`.",
+      "respuesta_modelo": "With `[9, 5]` the expected result is 5 and it returns 0. It fails when the second highest appears after the highest: in that round the `if` gives `False` and nobody saves it. It is corrected with two lines after the `if`: `elif p > second:` and, inside, `second = p`. With `[4, 9, 6]` I predict 6: the 9 leaves `second` at 4 and the 6 replaces it.",
+      "explicacion": "With `[9, 5]` the expected result is 5 and it returns 0. It fails when the second highest appears after the highest: in that round the `if` gives `False` and nobody saves it. It is corrected with two lines after the `if`: `elif p > second:` and, inside, `second = p`. With `[4, 9, 6]` I predict 6: the 9 leaves `second` at 4 and the 6 replaces it. The original function returns 4 with that list. The two tests that passed went from lowest to highest, and that way every score enters the `if`. Writing `if p > second:` instead of `elif` breaks what worked: with `[3, 7]`, the 7 becomes `first` and also `second`. The sentence that defends the correction is: at the end of each round, `first` and `second` are the two highest of those covered, with 0 where one is still missing."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. An office has 200 spreadsheets from the year, filled in by several people. Someone reviews the first 10. They are all from January and were filled in by the same person. They find no mistakes and write: “The spreadsheets are fine”. What can they write with what they saw? With time to review another 10, which ones would you choose?",
+      "respuesta_modelo": "They can write: “I reviewed 10 spreadsheets from January, filled in by the same person, and found no mistakes. I did not review the other 190”. I would choose 10 from other months and other people, without looking at them before choosing.",
+      "explicacion": "They can write: “I reviewed 10 spreadsheets from January, filled in by the same person, and found no mistakes. I did not review the other 190”. I would choose 10 from other months and other people, without looking at them before choosing. The 10 are similar to one another, so they say little about the rest: another person or another month may bring mistakes that do not appear there. The next ones will not show that all 200 are fine either, unless all of them are reviewed. They are useful for looking where nobody has looked yet. “I found no mistakes” is also more honest than “there are none”: whoever reviews can miss one."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. The light in a courtyard turns on only when this condition gives `True`:\n\n```python\ndark and (movement or doorbell)\n```\n\nThe light works properly. Someone moves in the courtyard and it does not turn on. What can you be sure of?",
+      "opciones": [
+        "That it is not dark",
+        "That nobody rang the doorbell",
+        "Nothing, neither about the dark nor about the doorbell"
+      ],
+      "explicacion": "It is not dark. With someone moving, `movement or doorbell` gives `True`, whether the doorbell was rung or not. If it were dark, the `and` would also give `True` and the light would turn on. Nothing is known about the doorbell: the brackets already gave `True` without it. The brackets are worked out first."
+    },
+    "final-7": {
+      "enunciado": "Fictional case. To separate a rope into 6 pieces, without folding it, you need 5 cuts. Someone reasons: “With a ring of rope too, because each cut adds a piece”. How many cuts does the ring need? Which part of the reasoning holds and which does not? Use “it starts” and “it goes on”.",
+      "respuesta_modelo": "The ring needs 6. “It goes on” holds once the ring is open: each cut adds a piece. What changes is “it starts”. The first cut of the ring opens it and leaves only 1 piece, and the rope already starts with 1 piece without any cut. In the ring there are as many pieces as cuts.",
+      "explicacion": "The ring needs 6. “It goes on” holds once the ring is open: each cut adds a piece. What changes is “it starts”. The first cut of the ring opens it and leaves only 1 piece, and the rope already starts with 1 piece without any cut. In the ring there are as many pieces as cuts. With two cuts the ring is in 2 pieces and the rope, in 3. The most common mistake is to check only the “it goes on” step, which here is almost the same for both, and to copy the result. Checking the first case with a drawing takes ten seconds and shows it."
+    }
+  }
+}

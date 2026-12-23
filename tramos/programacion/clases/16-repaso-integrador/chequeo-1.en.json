@@ -1,0 +1,24 @@
+{
+  "original": "54d306e47ce8",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Nora stores 20 glasses in boxes that hold 6. She used 5 boxes, they all fitted, and she wrote: “The minimum is 5 boxes”. What is missing to know whether that is true?",
+      "opciones": [
+        "Nothing: the 20 glasses fitted, and that already shows that 5 boxes are enough",
+        "Seeing whether they fit in 4 boxes: if they do, the minimum is not 5",
+        "Seeing whether they fit in 6 boxes: if they do, it is confirmed that 5 is the minimum"
+      ],
+      "explicacion": "Testing with one box less is missing. 4 boxes hold 24 glasses, so the 20 fit and the minimum is not 5. 3 boxes hold 18 and 2 glasses are left over: the minimum is 4. The first option says something true, that 5 boxes are enough, and it is only half of what is needed. They also fit in 6 boxes, whatever the minimum is, so that test decides nothing."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The cars with 5 seats are back. Someone writes the condition with `<=`:\n\n```python\ndef cars(people):\n    seats = 0\n    how_many = 0\n    while seats <= people:\n        seats = seats + 5\n        how_many = how_many + 1\n    return how_many\n```\n\nWhat does it return with 17, with 5 and with 0? Which half of the minimum fails: “this is enough” or “one less is not enough”?",
+      "respuesta_modelo": "It returns 4, 2 and 1. With 17 it is right. With 5 the expected result is 1 and with 0 it is 0. The second half fails: one car less was also enough.",
+      "explicacion": "It returns 4, 2 and 1. With 17 it is right. With 5 the expected result is 1 and with 0 it is 0. The second half fails: one car less was also enough. The first half still stands: when the loop ends there are always seats to spare. That is why nobody is left behind and the mistake is hard to see. With 17 it goes unnoticed, because 17 is not a multiple of 5. The condition has to ask whether seats are **missing**, and with exactly enough seats none is missing."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A function receives the number of a day of the week, from 1 to 7, and says whether the library opens. Someone wrote the expected results for the seven days from the request, ran it with all seven and they matched. Can they write “it always meets the request”? And what if the function received any whole number and they had tested the same seven?",
+      "respuesta_modelo": "In the first case, yes: the request only allows seven inputs and they tested them all. In the second, no: there are numbers left untested. They can write that it meets the request with those seven, or look for a reason that holds for all of them.",
+      "explicacion": "In the first case, yes: the request only allows seven inputs and they tested them all. In the second, no: there are numbers left untested. They can write that it meets the request with those seven, or look for a reason that holds for all of them. Answering that tests are never enough is taking a good rule too far. They are not enough when some inputs are left out. With few inputs, testing them all is a complete way to show it. It does hold only for that function and that request. If someone changes a line, all seven have to be tested again."
+    }
+  }
+}

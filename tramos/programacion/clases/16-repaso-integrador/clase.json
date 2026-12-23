@@ -1,0 +1,165 @@
+{
+  "id": "programacion/16",
+  "titulo": "Repaso integrador: un problema nuevo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 14 de Programación, escribí lo esperado a partir del pedido y encontrá un contraejemplo.",
+    "De la clase 13 de Programación, seguí una llamada a una función y decí qué devuelve.",
+    "De la clase 12 de Programación, trazá un bucle sobre una lista y decí qué frase vale al terminar cada vuelta."
+  ],
+  "entender": [
+    "Por qué decir «es el mínimo» pide dos pruebas distintas: que alcanza y que con uno menos no alcanza.",
+    "Cómo una razón que empieza y sigue habla de los casos que nadie probó, y cómo crece el trabajo cuando hay más datos.",
+    "Qué separa lo que viste de lo que concluís, y qué falta para aprobar el tramo después de esta clase."
+  ],
+  "construir": {
+    "que": "El plan, las pruebas, la corrección y la defensa de una función que dice con cuántos cascos tiene que abrir un club, y un ensayo del oral con otro caso.",
+    "comprobar": "Con `[-3, 2, -4, 5, -2]` se espera 5, con `[-1, -1]` se espera 2 y con la lista vacía, 0. La función que recibís devuelve 11, 3 y 0. Tu defensa tiene que mostrar que con lo que devuelve la corregida alcanza y que con uno menos no."
+  },
+  "objetivos": [
+    "Planear sin ayuda un caso nuevo y mostrar por qué un resultado es el mínimo.",
+    "Trazar código ajeno, encontrarle un contraejemplo corto y decir con qué listas falla.",
+    "Predecir el efecto de un cambio antes de comprobarlo y defender una corrección para cualquier lista.",
+    "Comparar el trabajo de dos maneras de resolver lo mismo cuando crecen los datos.",
+    "Ensayar el oral y decir qué falta para cerrar el proyecto."
+  ],
+  "requiere": [
+    "programacion/14"
+  ],
+  "minutos": 293,
+  "bibliografia": [
+    {
+      "ref": "pasos",
+      "grupo": "base",
+      "para_que": "En inglés. Leé los cuatro pasos de Pólya, al principio. ¿En cuál de ellos buscaste el contraejemplo de los cascos?"
+    },
+    {
+      "ref": "induccion-es",
+      "grupo": "base",
+      "para_que": "Leé la introducción y mirá la foto de las fichas de dominó. Marcá qué parte es «empieza» y cuál es «sigue»."
+    },
+    {
+      "ref": "invariante-bucle",
+      "grupo": "base",
+      "para_que": "En inglés. Leé la introducción y el ejemplo del máximo. Compará su invariante con la frase de tu defensa."
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré las pruebas de la práctica recién cuando tengas escrito lo esperado y tu predicción."
+    },
+    {
+      "ref": "python-expresiones",
+      "grupo": "profundizar",
+      "para_que": "Leé solo la sección 6.11, «Operaciones booleanas». ¿Cuándo no se calcula la segunda parte de un `and`? Usalo en las notas del taller."
+    },
+    {
+      "ref": "mit-testing",
+      "grupo": "profundizar",
+      "para_que": "En inglés, con ejemplos en otro lenguaje, TypeScript. Leé «Why software testing is hard». ¿Qué dice de probar todos los casos?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Nunca faltaron bolsas (7 min)",
+      "texto": "Caso ficticio. Una cooperativa junta botellas en bolsas. Ruth te manda un programa que dice cuántas bolsas hay que comprar por semana y escribe: «Calcula el mínimo. Lo usamos todo el mes y nunca nos faltaron bolsas. ¿Lo dejamos fijo?». Todavía no viste el programa. Escribí qué muestra ese mes y qué no muestra. ¿Qué le pedirías para creer que es el mínimo? Anotá también cuánto confiás en tu respuesta, de 1 a 5.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una prueba, dos llamadas y un bucle (8 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Doblar una tira (6 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué tendrías que mostrar (10 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Las dos mitades del mínimo (8 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una razón para todos los casos (10 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Dónde se corta la cadena (8 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuánto sabés y cómo lo decís (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Lo que viste y lo que te contaron (6 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Los cascos del club (115 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las notas del taller (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "ensayo",
+      "tipo": "practica",
+      "titulo": "El ensayo del oral (35 min)",
+      "archivo": "ensayo.md",
+      "entrega": true,
+      "solucion": "ensayo-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Siete casos mezclados (30 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "El cierre del tramo (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

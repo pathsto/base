@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Nora guarda 20 vasos en cajas donde entran 6. Usó 5 cajas, entraron todos y anotó: «El mínimo es 5 cajas». ¿Qué falta para saber si es cierto?",
+      "tipo": "opcion",
+      "opciones": [
+        "Nada: entraron los 20 vasos, y eso ya muestra que 5 cajas alcanzan",
+        "Ver si entran en 4 cajas: si entran, el mínimo no es 5",
+        "Ver si entran en 6 cajas: si entran, queda confirmado que 5 es el mínimo"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta probar con una caja menos. En 4 cajas entran 24 vasos, así que los 20 caben y el mínimo no es 5. En 3 entran 18 y sobran 2 vasos: el mínimo es 4. La primera opción dice algo cierto, que 5 cajas alcanzan, y es solo la mitad de lo que hace falta. Con 6 cajas también entran, sea cual sea el mínimo, así que esa prueba no decide nada."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Vuelven los autos de 5 lugares. Alguien escribe la condición con `<=`:\n\n```python\ndef autos(personas):\n    lugares = 0\n    cuantos = 0\n    while lugares <= personas:\n        lugares = lugares + 5\n        cuantos = cuantos + 1\n    return cuantos\n```\n\n¿Qué devuelve con 17, con 5 y con 0? ¿Cuál de las dos mitades del mínimo falla: «con esto alcanza» o «con uno menos no alcanza»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Devuelve 4, 2 y 1. Con 17 está bien. Con 5 se espera 1 y con 0 se espera 0. Falla la segunda mitad: con un auto menos también alcanzaba.",
+      "explicacion": "Devuelve 4, 2 y 1. Con 17 está bien. Con 5 se espera 1 y con 0 se espera 0. Falla la segunda mitad: con un auto menos también alcanzaba. La primera mitad sigue en pie: al salir del bucle siempre hay lugares de sobra. Por eso nadie se queda sin viajar y el error cuesta verlo. Con 17 no se nota, porque 17 no es múltiplo de 5. La condición tiene que preguntar si **faltan** lugares, y con los lugares justos no falta ninguno."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Una función recibe el número de un día de la semana, del 1 al 7, y dice si la biblioteca abre. Alguien escribió lo esperado para los siete días a partir del pedido, la corrió con los siete y coincidieron. ¿Puede escribir «cumple siempre»? ¿Y si la función recibiera cualquier número entero y hubiera probado los mismos siete?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En el primer caso, sí: el pedido solo admite siete entradas y las probó todas. En el segundo, no: quedan números sin probar. Puede escribir que cumple con esos siete o buscar una razón que valga para todos.",
+      "explicacion": "En el primer caso, sí: el pedido solo admite siete entradas y las probó todas. En el segundo, no: quedan números sin probar. Puede escribir que cumple con esos siete o buscar una razón que valga para todos. Contestar que las pruebas nunca alcanzan es llevar una regla buena demasiado lejos. No alcanzan cuando quedan entradas afuera. Con pocas entradas, probarlas todas es una manera completa de mostrarlo. Eso sí: vale para esa función y ese pedido. Si alguien cambia una línea, hay que volver a probar las siete."
+    }
+  ]
+}
