@@ -1,0 +1,28 @@
+{
+  "original": "6ad9d9aab1f2",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. “This time was written down by someone who was there. Therefore, the time is right.” Which premise does that argument use without stating it?",
+      "opciones": [
+        "People who are at a place write times down correctly",
+        "People who aren't at a place write times down wrongly",
+        "Someone who was there wrote this time down"
+      ],
+      "explicacion": "Without that premise, having been there doesn't lead to the time being right. Said out loud, you can see it may fail: someone can look at a slow clock. The second one is about people who weren't there, and the argument doesn't need them. The third is already stated in the first sentence."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A newspaper writes: “‘The new square is ugly,’ said a neighbor.” What can be checked?",
+      "opciones": [
+        "That the square is ugly, with photos of the work",
+        "Nothing, because the sentence is an opinion",
+        "That the neighbor said it, with the recording"
+      ],
+      "explicacion": "There are two things in the sentence. Whether the square is ugly depends on who's looking, and photos don't settle it. The neighbor either said it or didn't, and a recording shows which. The most likely mistake is to throw everything out on seeing an opinion."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. “There's no need to call the electrician. The power came back by itself and the meter reads normal.” Write the premises, the conclusion and one unstated premise. Imagine a case in which the unstated one is false.",
+      "respuesta_modelo": "P1. The power came back by itself. P2. The meter reads normal. P3 [unstated]. If the power came back and the meter reads normal, there's nothing left to check. C. There's no need to call the electrician. Case: a loose wire that makes contact on and off.",
+      "explicacion": "The conclusion comes first. In the case of the wire, P1 and P2 are still true and the conclusion is left without support. The most likely mistake is to argue about whether the power came back, which nobody doubts."
+    }
+  }
+}

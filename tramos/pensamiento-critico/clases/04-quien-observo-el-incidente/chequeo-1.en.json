@@ -1,0 +1,28 @@
+{
+  "original": "dbf55b947209",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A reporter didn't see a car crash. They write a story with what a witness told them. For which of these questions is that story the most direct source?",
+      "opciones": [
+        "What the crash on the corner was like",
+        "What the newspaper published about the crash",
+        "What the witness saw from the sidewalk"
+      ],
+      "explicacion": "To know what the newspaper published, the story is exactly what you have to look at. To know what the crash was like, the witness is closer, because they saw it. The third is the most tempting, because the story talks about the witness. But what they saw is better told by the witness: the reporter chose which parts to include."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A thermometer in a school yard stores the temperature every hour. The radio says: “Last night it was 2 degrees, according to the school's thermometer.” Question: what was the temperature in that yard last night? How do you classify the thermometer's record and the radio?",
+      "opciones": [
+        "The record is primary; the radio, secondary",
+        "Both are primary, because they give the same number",
+        "The radio is primary; the record is just data"
+      ],
+      "explicacion": "The thermometer measured and the radio repeated. The most likely mistake is to look at whether the numbers match. A match shows that the radio copied correctly, not that it measured. A record is also a source, even if it has no author and no sentences."
+    },
+    "c1-3": {
+      "enunciado": "Write from memory what someone who observes does, someone who tells and someone who repeats. Then think of a film review. Write a question for which that review is a primary source.",
+      "respuesta_modelo": "Whoever observes was there, did it or measured it. Whoever tells puts into words what they observed. Whoever repeats takes from someone else what they didn't observe. Question: what did the person who wrote the review think of the film?",
+      "explicacion": "“How did reviews talk that year?” works too. Check your question: the review has to be what you're studying, or tell something its writer observed. “How does the film end?” leads to the film itself; the review tells it secondhand."
+    }
+  }
+}
