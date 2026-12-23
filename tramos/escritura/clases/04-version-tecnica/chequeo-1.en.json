@@ -1,0 +1,28 @@
+{
+  "original": "db87009e6950",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. You’re writing up how to check a payment in the club’s system. Olga, an accountant for twenty years who has never opened that system, will repeat it. What does the report have to include so that Olga doesn’t need to ask you?",
+      "opciones": [
+        "What a pending payment is and how to work it out",
+        "Which screen of the system shows each payment",
+        "Nothing else: an accountant will find it alone"
+      ],
+      "explicacion": "Olga knows about payments and doesn’t know that screen. Explaining what a pending payment is means making Olga read something they know better than you do. Trusting their experience forces them to search or guess. A person’s job tells you which concepts they know. To see what’s missing, look at how close they are to this system."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Rita set up the club’s photo folder four years ago and hasn’t opened it since. Other people kept using it. Now Rita is going to repeat a verification with those photos. What do you assume when you write the step that looks for them?",
+      "opciones": [
+        "That Rita knows the folder, having set it up",
+        "That Rita doesn’t know how to open a folder",
+        "That Rita may not know where each photo is"
+      ],
+      "explicacion": "Setting it up brought Rita close to the topic, and two things have happened since: time went by and other people made changes. That’s why it’s worth writing down the location. Assuming that Rita can’t open a folder goes too far: nothing suggests that was forgotten. The most common mistake is to write “knows it” without asking since when."
+    },
+    "c1-3": {
+      "enunciado": "Recall the meter case. Which fact did Inés need that Tomás didn’t? Which one were they both missing? Which one didn’t belong in the steps? Explain each answer with the subtraction.",
+      "respuesta_modelo": "Inés needed to know that the red digits are liters: the calculation requires it and Inés had never read a meter. Both were missing which photo came first, because neither of them took the photos. The suspected leak didn’t belong in the steps: you don’t need it to subtract.",
+      "explicacion": "It’s also fine to say that “how to subtract” didn’t belong, because both already know it. Those are two different reasons for leaving something out: the task doesn’t need it, or the task needs it and the person already knows it. If you put the suspicion in the steps, think about what Inés would do differently after reading it."
+    }
+  }
+}

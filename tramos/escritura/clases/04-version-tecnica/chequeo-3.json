@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Volvé al caso de Fermín y Zoe. ¿En qué paso se separaron? ¿El texto lo permitía? Escribí la corrección, qué hacés con el paso 3 y desde dónde volvés a probar.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se separaron en el paso 2: a Fermín le quedaron 9 entradas y a Zoe, 11. El texto lo permitía, porque en junio hay cuatro sábados y no dice cuál. Corrección: «Dejá solo las entradas del sábado 13 de junio. En la columna Día tiene que decir 13 en todas». También corrijo la pregunta del principio. El paso 3 lo dejo: Zoe dudó y lo leyó bien, porque las 22:00 justas no son después de las 22:00. Vuelvo a probar desde el paso 2.",
+      "explicacion": "El 5 de 11 llama la atención y aparece recién en el paso 4. Es la consecuencia de haber elegido otro sábado, y no contradice el 3 de 9. Agregar al paso 3 «las 22:00 justas no se marcan» no hace daño, siempre que no reemplace la corrección del 2. Si pusiste «tienen que quedar 9 entradas» como control, también sirve: es el total que hay que revisar y no dice cuántas son después de las 22:00."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Un paso dice: «Contá las filas que dicen Vencido en la columna Estado». En la captura hay 6. Quien lo siguió contó 5 y, al repasar, encontró una que se había salteado. ¿Qué hacés con el paso?",
+      "tipo": "opcion",
+      "opciones": [
+        "Lo reescribo: si alguien se equivocó, no se entiende",
+        "Lo dejo: ya decía qué contar y en qué columna",
+        "Lo completo: tiene que avisar que son 6 filas"
+      ],
+      "correcta": 1,
+      "explicacion": "El texto no permitía dejar afuera una fila que dice «Vencido», y la propia persona encontró el descuido. Reescribirlo no lo habría evitado. Avisar que son 6 lo habría evitado, al precio de contar el resultado antes de la verificación. Si a varias personas les pasara lo mismo, ahí sí convendría revisar cómo se presenta la captura."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Bruno se trabó en el paso 3 de tu informe. Le explicaste en voz alta qué querías decir, siguió y llegó a tu mismo resultado. No cambiaste el texto. ¿Qué sabés ahora del paso 3?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que se entiende: Bruno llegó al mismo resultado",
+        "Que está de más: Bruno lo resolvió sin leerlo",
+        "Que el texto solo no le alcanzó a Bruno"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que funcionó fue tu explicación, y la próxima persona no la va a escuchar. El resultado de Bruno respalda la cuenta, no la redacción. El paso tampoco está de más, porque hizo falta para seguir. Pasá al texto lo que le dijiste y dáselo a alguien que no lo haya oído."
+    }
+  ]
+}

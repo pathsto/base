@@ -1,0 +1,71 @@
+{
+  "original": "1de777770a86",
+  "titulo": "The technical version",
+  "saber_antes": [
+    "From class 2 of this stage: writing a finding with its material, steps and result, and recognizing a step that can be read two ways.",
+    "From class 3: choosing the facts according to what the reader has to do."
+  ],
+  "entender": [
+    "Why the same step is enough for one person and leaves another stuck.",
+    "Why you first correct the step where the difference began, not the one that caused the most annoyance."
+  ],
+  "construir": {
+    "que": "A technical report for a specific person, the record of an attempt to follow it and the first ambiguous step, corrected.",
+    "comprobar": "Give someone else the report without the result, or follow it yourself and write down everything you do that the text doesn’t say. Compare, step by step, what was left in each case. Test it with a doubtful entry, such as a component called “Graphics: Text”: if two people treat it differently, a rule is missing."
+  },
+  "objetivos": [
+    "Decide what to explain in a technical report according to what the task takes and what the person doing it already knows.",
+    "Write steps with a place, an action and a check that doesn’t give away the result.",
+    "Find the first ambiguous step in the record of an attempt, correct it and say what still has to be tested again."
+  ],
+  "bibliografia": {
+    "audiencia": {
+      "para_que": "“Audience” is the source of the subtraction between what’s needed and what’s already known, and of the questions about the reader. “Lists and tables” recommends starting each step with a verb."
+    },
+    "avisos": {
+      "para_que": "The source of the advisory in the practice, MFSA 2026-75."
+    },
+    "bugzilla": {
+      "para_que": "In “Writing precise steps to reproduce,” compare the precise example with the imprecise one and look for the place and the action in each step."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Before you read, on your own · 7 min",
+      "texto": "Fictional situation. You’re the only person who knows how to restart the club’s internet equipment. Tomorrow Alma will do it. Alma has never been in that room, and you won’t be able to answer the phone. Write the steps for Alma, making up any details you need. Then mark where you think Alma will get stuck and write down what you know that Alma doesn’t."
+    },
+    "repaso": {
+      "titulo": "Review of earlier classes · 8 min"
+    },
+    "lectura": {
+      "titulo": "What’s needed minus what they already know · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Where, what to do and what you should see · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "The step where they part ways · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "practica": {
+      "titulo": "A report, an attempt and a correction · 175 min"
+    },
+    "error": {
+      "titulo": "The bookings without a deposit · 20 min"
+    },
+    "final": {
+      "titulo": "New cases to solve on your own · 25 min"
+    },
+    "entrega": {
+      "titulo": "The first step you corrected · 20 min"
+    }
+  }
+}
