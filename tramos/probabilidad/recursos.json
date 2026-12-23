@@ -12,6 +12,83 @@
       "por_que": "Clases 1, 3 y 4. Leé la frecuencia relativa en §13.1.1, la independencia y las condicionales en §§13.3 a 13.5.2 y la regla de la adición en §13.5.3. El código está en R y se puede saltear. Solo enlace. Edición en inglés: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
     },
     {
+      "id": "im-repetir",
+      "titulo": "Grado 7, unidad 8, lección 4: Estimemos probabilidades a través de experimentos repetidos",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 1. En la actividad 4.2 se tira un dado 20 veces y se anota la frecuencia después de cada tirada. El resumen dice por qué una racha no cambia la tirada siguiente. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/4/index.html"
+    },
+    {
+      "id": "nws-lluvia",
+      "titulo": "Precipitation Probability",
+      "url": "https://www.weather.gov/media/pah/WeatherEducation/pop.pdf",
+      "tipo": "documento",
+      "autor": "National Weather Service (Estados Unidos)",
+      "licencia": "dominio-publico",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 1. Una página que dice qué cantidad cuenta como lluvia, en qué lugar y en qué período, y por qué un 40 % no habla de la superficie ni de la duración."
+    },
+    {
+      "id": "aemet-lluvia",
+      "titulo": "Predicción por municipios: ayuda",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/ayuda",
+      "tipo": "documento",
+      "autor": "Agencia Estatal de Meteorología (España)",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 1. Buscá «Probabilidad de precipitación»: cuenta cualquier cantidad, a diferencia del servicio de Estados Unidos. Solo enlace."
+    },
+    {
+      "id": "puntuacion-brier",
+      "titulo": "Puntuación de Brier",
+      "url": "https://es.wikipedia.org/wiki/Puntuaci%C3%B3n_de_Brier",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 1, para profundizar. «Descomposición de Murphy» agrupa los pronósticos con el mismo porcentaje y los compara con lo que pasó. Las fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Brier_score"
+    },
+    {
+      "id": "probabilidad-condicional",
+      "titulo": "Probabilidad condicionada",
+      "url": "https://es.wikipedia.org/wiki/Probabilidad_condicionada",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 3. En «Ejemplo», con dos dados, seguí cómo el total baja de 36 casos a 10 cuando se sabe que la suma no pasa de 5. Las definiciones formales se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Conditional_probability"
+    },
+    {
+      "id": "independencia-probabilidad",
+      "titulo": "Independencia (probabilidad)",
+      "url": "https://es.wikipedia.org/wiki/Independencia_(probabilidad)",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 3. En «Motivación de la definición», mirá por qué un dato que no cambia la probabilidad permite multiplicar directamente. Las propiedades se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Independence_(probability_theory)"
+    },
+    {
+      "id": "sentencia-1968",
+      "titulo": "Sentencia de la Corte Suprema de California, 11 de marzo de 1968 (68 Cal.2d 319)",
+      "url": "https://scocal.stanford.edu/opinion/people-v-collins-22583",
+      "tipo": "documento",
+      "autor": "Corte Suprema de California",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Clase 3. Un juicio real donde se multiplicaron probabilidades sin datos y sin mostrar independencia. Buscá «product rule» y las notas 14 y 15. Nombra a las personas del caso y describe su aspecto con el lenguaje de la época. Solo enlace."
+    },
+    {
       "id": "im-casos",
       "titulo": "Grado 7, unidad 8, lección 8: ¿Cómo podemos llevar un registro de todos los resultados posibles?",
       "url": "https://im.kendallhunt.com/MS_ES/students/2/8/8/index.html",
@@ -21,6 +98,28 @@
       "idioma": "es",
       "revisado": null,
       "por_que": "Clase 2. En la actividad 8.2, compará la lista, la tabla y el árbol: los tres tienen que dar los mismos casos. En la 8.3, contá los pares de vegetales: lechuga y tomate es el mismo par que tomate y lechuga. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/8/index.html"
+    },
+    {
+      "id": "espacio-muestral",
+      "titulo": "Espacio muestral",
+      "url": "https://es.wikipedia.org/wiki/Espacio_muestral",
+      "tipo": "documento",
+      "autor": "Colaboradores de Wikipedia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 2. El ejemplo de las dos monedas muestra que cara y cruz, y cruz y cara, son dos casos. La edición en inglés suma dos dados con 36 pares igual de probables: https://en.wikipedia.org/wiki/Sample_space"
+    },
+    {
+      "id": "im-varios-pasos",
+      "titulo": "Grado 7, unidad 8, lección 9: Experimentos de varios pasos",
+      "url": "https://im.kendallhunt.com/MS_ES/students/2/8/9/index.html",
+      "tipo": "documento",
+      "autor": "Illustrative Mathematics y Open Up Resources",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 2. En la 9.4 se sacan dos tarjetas sin devolver la primera. El resumen dice cuándo vale dividir casos favorables por totales. Edición en inglés: https://im.kendallhunt.com/MS/students/2/8/9/index.html"
     },
     {
       "id": "cumpleanos",
@@ -109,6 +208,17 @@
       "idioma": "es",
       "revisado": null,
       "por_que": "Clase 8. «Punto de corte» muestra cuándo conviene preferir un tipo de error al otro. Ojo: el 80 % que da como bueno no sirve para todo; depende de la tasa base y del costo. No cuenta errores con varios umbrales: esa cuenta es desarrollo propio, a partir de la clase 7. Edición en inglés: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+    },
+    {
+      "id": "google-umbral",
+      "titulo": "Umbrales y matriz de confusión",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=es-419",
+      "tipo": "documento",
+      "autor": "Google for Developers",
+      "licencia": "CC-BY-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 8. Un filtro de correo no deseado y un control para mover el umbral y ver cómo cambian los errores. Dice por qué 0,5 no sirve si un error cuesta más que el otro o si un grupo es mucho más grande, pero no hace la cuenta. Avisa solo si el puntaje supera el umbral; la clase avisa también en el empate. Edición en inglés: https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=en"
     },
     {
       "id": "irizarry-robustos",

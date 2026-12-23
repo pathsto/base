@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un programa elige siempre la opción más vista y, si hay empate, la primera de la fila. Después de `pan`, su tabla tiene `duro` 2, `con` 4 y `rico` 4. Lo corrés cien veces desde `pan`. ¿Qué palabra sale primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "Unas veces `con` y otras `rico`, porque están empatadas",
+        "`duro`, porque está primera en la fila de `pan`",
+        "`con`, las cien veces, porque gana el empate"
+      ],
+      "correcta": 2,
+      "explicacion": "`con`, las cien veces. `con` y `rico` empatan en 4, y entre esas dos `con` está antes. La regla no tiene nada al azar, así que repetirla no agrega variedad. Decir que se alternan es imaginar un sorteo que acá no hay. Elegir `duro` es aplicar el desempate a toda la fila: el orden se mira solo entre las que empatan en lo más alto."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Con la regla de la más probable y un límite de 6 palabras, ¿qué frase sale desde `el`? ¿Termina sola?\n\n| Actual | Siguiente y cuántas veces |\n| --- | --- |\n| `el` | `perro` 2, `eco` 3 |\n| `eco` | `responde` 2, `<fin>` 1 |\n| `responde` | `<fin>` 2, `el` 2 |\n| `perro` | `<fin>` 2 |\n\n¿Qué cambia si la fila `responde` se escribe `el` 2, `<fin>` 2?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale «el eco responde» y termina sola: en `responde` hay empate y `<fin>` está primero. Con la fila al revés gana `el`, la frase da vueltas y la corta el límite: «el eco responde el eco responde».",
+      "explicacion": "Sale «el eco responde» y termina sola: en `responde` hay empate y `<fin>` está primero. Con la fila al revés gana `el`, la frase da vueltas y la corta el límite: «el eco responde el eco responde». Las cuentas son las mismas en las dos tablas. Cambió quién gana el empate, y con eso alcanza para que una termine y la otra no. Por eso la consigna tiene que decir cómo se resuelven los empates. Si contestaste «el perro», elegiste la primera de la fila y no la más alta."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "La frase de la lectura, desde `la`, llegó a 8 palabras sin terminar. Alguien propone: «El límite es muy corto. Con 100 palabras va a llegar a `<fin>`». ¿Tiene razón? ¿Qué asegura el límite y qué no?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. De `la` sale siempre `gata`; de `gata`, `mira`; de `mira`, `la`. Con 100 palabras se repiten esas tres hasta el corte. El límite asegura que el programa pare. No asegura que la frase termine.",
+      "explicacion": "No. De `la` sale siempre `gata`; de `gata`, `mira`; de `mira`, `la`. Con 100 palabras se repiten esas tres hasta el corte. El límite asegura que el programa pare. No asegura que la frase termine. El error más probable es pensar que `<fin>` tiene que salir alguna vez porque está en la fila `mira`, con 1 de 4. Con esta regla, 1 de 4 pierde siempre contra 3 de 4. Para que termine hay que cambiar la tabla o la regla. Alargar el límite solo muestra más vueltas."
+    }
+  ]
+}

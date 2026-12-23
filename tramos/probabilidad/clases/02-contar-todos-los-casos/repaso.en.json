@@ -1,0 +1,28 @@
+{
+  "original": "1bdae0e50a16",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "In a fictional office, 14 people travel by bus and 11 by train. Between the two lists there are 20 different people. How many use both?",
+      "opciones": [
+        "25",
+        "3",
+        "5"
+      ],
+      "explicacion": "14 + 11 = 25 counts everyone on both lists twice. Since there are 20 different people, there are 25 − 20 = 5 too many, and those are the ones repeated. It's the calculation for a union of sets: add and subtract the intersection. If you answered 3, you subtracted 14 − 11, which only compares the sizes of the lists."
+    },
+    "rep-2": {
+      "enunciado": "What is the negation of “both flips came up heads”?",
+      "opciones": [
+        "At least one of the flips didn't come up heads",
+        "Neither of the flips came up heads",
+        "Just one of the flips came up heads"
+      ],
+      "explicacion": "For “both” to fail, it's enough for one to fail. That includes exactly one failing and both failing. “Neither” leaves out the cases with heads once, and “just one” leaves out the case with no heads at all. Negating an “and” gives an “or”: the first wasn't heads or the second wasn't heads."
+    },
+    "rep-3": {
+      "enunciado": "A fictional record says that 9 of the last 36 deliveries arrived late. How many is that out of 100, in the same proportion? What would have to stay the same for you to use that number next month?",
+      "respuesta_modelo": "9 ÷ 36 = 0.25, or 25 out of 100. It works for next month if the deliveries are like the ones in the record: the same route, the same transport, similar times.",
+      "explicacion": "Divide the part by the total and multiply by 100. You can also simplify: 9 out of 36 is 1 out of 4. If you got 400, you divided the other way around, 36 ÷ 9. The number comes from what already happened. If the route or the transport changes, the record is about a different situation. In this class the numbers will come from somewhere else: from counting the possible cases."
+    }
+  }
+}

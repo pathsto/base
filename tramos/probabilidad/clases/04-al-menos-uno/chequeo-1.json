@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Encuesta ficticia a 200 personas: 90 tienen bicicleta, 70 tienen auto y 30 tienen las dos cosas. ¿Qué porcentaje tiene al menos una?",
+      "opciones": [
+        "80 %",
+        "50 %",
+        "65 %"
+      ],
+      "correcta": 2,
+      "explicacion": "90 + 70 − 30 = 130, y 130 de 200 es el 65 %. El 80 % sale de sumar sin restar: cuenta dos veces a las 30 personas con bicicleta y auto. El 50 % son 60 que solo tienen bicicleta y 40 que solo tienen auto: es «exactamente una», y deja afuera a las 30 que tienen las dos."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Tres entregas ficticias salen cada mañana. Cada una falla en 100 de cada 1000 mañanas, y saber qué pasó con una o con dos no cambia la probabilidad de las demás. ¿En cuántas de 1000 mañanas esperás que falle al menos una?",
+      "opciones": [
+        "Menos de 300, porque algunas mañanas fallan dos o más",
+        "Justo 300, porque son 100 mañanas por cada entrega",
+        "Más de 300, porque hay tres ocasiones de que algo falle"
+      ],
+      "correcta": 0,
+      "explicacion": "Menos de 300. Al sumar 100 + 100 + 100, una mañana con dos fallas entra dos veces y una con tres, tres veces. Y tiene que haber coincidencias: de las 100 mañanas en que falla la primera, la segunda falla también en unas 10, porque su probabilidad no cambia. La cuenta exacta da 271, y la próxima lectura muestra cómo llegar. 300 sería correcto si dos fallas nunca pudieran caer en la misma mañana. Más de 300 no puede dar: aunque no coincidan nunca, hay 300 fallas para repartir."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Un equipo ficticio jugó 50 partidos: ganó 28 y empató 12. Elegís un partido al azar. ¿Cuál es la probabilidad de que haya ganado o empatado? ¿Qué restás?",
+      "respuesta_modelo": "(28 + 12) ÷ 50 = 40 ÷ 50 = 80 %. No resto nada, porque ningún partido se gana y se empata a la vez.",
+      "explicacion": "Restar tiene sentido solo si hay casos en las dos listas. Un mismo partido no se puede ganar y empatar, así que esa zona vale cero y alcanza con sumar. La regla es la misma: 28 + 12 − 0. Si restaste algo, preguntate qué partido estarías contando dos veces."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "1445accd592f",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The ice cream cup has two scoops from four possible flavors. They can be the same flavor and it doesn't matter which is on top. How many different cups are there?",
+      "opciones": [
+        "8",
+        "6",
+        "10"
+      ],
+      "explicacion": "There are 4 cups with two scoops of the same flavor (AA, BB, CC and DD) and 6 with different flavors (AB, AC, AD, BC, BD and CD): 4 + 6 = 10. If you answered 8, you divided 16 by 2, but the diagonal appears only once in the table and shouldn't be halved. If you answered 6, you removed the single-flavor cups, and here repeats are allowed."
+    },
+    "c2-2": {
+      "enunciado": "Two different people are chosen from a group of five. In which of these situations does order NOT matter?",
+      "opciones": [
+        "Both receive the same grant, for the same amount and on the same date",
+        "One is interviewed at 9 and the other at 10 on the same day",
+        "One writes the minutes of the meeting and the other reviews them before they're sent"
+      ],
+      "explicacion": "Run the test: swap them. With two identical grants, nothing changes. In the interviews, who goes at 9 changes, and with the minutes, who writes and who reviews changes. What decides isn't the word “order,” which appears in none of them, but whether the two people end up in different positions."
+    },
+    "c2-3": {
+      "enunciado": "In a fictional tournament with six teams, each pair of teams plays a single match. How many matches are there? Say how you'd check that you didn't count any twice.",
+      "respuesta_modelo": "15. With 1, 2, 3, 4, 5 and 6: team 1 plays 5; team 2 adds 4 new ones; team 3 adds 3; team 4, 2; team 5, 1. In total, 5 + 4 + 3 + 2 + 1 = 15. To check, I write each match with the smaller number first: that way 2-1 can't appear if 1-2 is already there.",
+      "explicacion": "A team doesn't play against itself, and 1 against 2 is the same match as 2 against 1. The other calculation is 6 × 5 = 30 and 30 ÷ 2 = 15. If you answered 30, you counted each match once per team. Always writing the smaller number first gives each match exactly one place."
+    }
+  }
+}
