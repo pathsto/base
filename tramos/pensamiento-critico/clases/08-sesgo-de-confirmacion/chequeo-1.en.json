@@ -1,0 +1,28 @@
+{
+  "original": "edd9844bd4cb",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "A game. Someone has thought of a rule about how three numbers relate to one another, no matter whether they're large or small. They tell you 2, 4, 6 follows it. You think the rule is “they go up by two.” You tried 8, 10, 12 and 20, 22, 24, and both times they said yes. You have one test left before answering. Which one do you do?",
+      "opciones": [
+        "50, 52, 54",
+        "2, 4, 7",
+        "100, 102, 104"
+      ],
+      "explicacion": "2, 4, 7 doesn't go up by two. If they say yes, your rule is wrong. If they say no, your rule is in better shape than before. The other two repeat what you already tried with larger numbers, and size doesn't matter: you expect another “yes” and learn almost nothing. The most likely mistake is to choose one of those because it's nice to be told yes. A single test isn't enough to be sure of the rule either."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Sofía leaves her bike in the building's courtyard and in the morning finds one tire flat. She thinks someone lets the air out at night. Which search would best show her if she's wrong?",
+      "opciones": [
+        "Count how many mornings this month she found it flat",
+        "Ask in the building whether anyone saw people in the courtyard at night",
+        "Pump it up, keep it in her home one night and check it in the morning"
+      ],
+      "explicacion": "Inside her home nobody touches it. If it's flat in the morning, that night it happened without anyone doing it, and she'd have to look for a puncture. Counting mornings measures how many times it happened, and not why. Asking about people in the courtyard is the most tempting: it's likely that someone saw someone, and that fits her idea even if the tire is punctured. If it's still full in the morning at home, Sofía's idea gains support and isn't proven: another night may be different."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. A café owner thinks people like the new coffee. The owner asked 12 everyday customers: “Isn't it better?” All 12 said yes. Why could that search hardly go against the idea? Suggest another one that could.",
+      "respuesta_modelo": "The question has the answer inside it, and it's hard to say no to the owner. Also, the people asked are the ones who still come: anyone who stopped coming because of the coffee wasn't there. I'd try serving both coffees without saying which is which and ask people to choose one.",
+      "explicacion": "Your suggestion can be another one, such as checking whether coffee orders dropped or how many cups come back half full. There has to be a result that would tell the owner people didn't like it. If you suggested asking more customers with the same sentence, it gathers more answers of the same kind. A weak search doesn't show that the coffee is bad."
+    }
+  }
+}

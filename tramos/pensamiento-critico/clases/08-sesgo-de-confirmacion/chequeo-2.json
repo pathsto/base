@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Nico cree que los colectivos llegan más tarde desde que cambió la empresa. Su tía esperó 40 minutos ayer. Una tabla del municipio dice que las demoras de este mes son iguales a las de antes. Nico dice: «Esa tabla la hace cualquiera». ¿Qué le conviene hacer?",
+      "tipo": "opcion",
+      "opciones": [
+        "Preguntar de la tabla y de lo de la tía cómo se midió y cuántos viajes cuenta",
+        "Dejar la tabla afuera hasta saber quién la hizo y seguir con lo de la tía",
+        "Aceptar la tabla sin revisarla, justamente porque va en contra de lo que cree"
+      ],
+      "correcta": 0,
+      "explicacion": "Las mismas preguntas para los dos datos. Lo de la tía es cierto y cuenta un viaje. La tabla puede contar miles, y también puede estar mal hecha: se averigua. El error más probable es la segunda, porque suena prudente: le pide pruebas solo a la tabla. La tercera se pasa para el otro lado. Que un dato te contradiga no lo hace confiable."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Recuperá lo que escribiste sobre Vera. Cree que la presión baja a las 21 porque el vecino de arriba riega. (a) El martes bajó y vio luz en la terraza: «Estaba regando». (b) El jueves bajó y a esa hora el vecino mandó una foto desde un recital: «Una foto se puede mandar más tarde». ¿Qué trato distinto les dio? ¿Cómo revisaría su objeción?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A la foto le buscó una falla. A la luz no le preguntó nada: una luz prendida no muestra que alguien riegue. Si la foto mostrara al vecino regando, quizá no habría dudado de la hora. Para revisar la objeción, puede preguntarle al vecino a qué hora la sacó o a qué hora fue el recital.",
+      "explicacion": "La objeción de Vera es posible y se puede averiguar. Si escribiste que es ridícula, la descartaste sin mirar. Si resulta que el vecino estaba en el recital a las 21, esa noche la presión bajó sin que él regara. Todavía podría haber regado otra persona de su casa: es otra idea y también se puede preguntar. El martes sigue abierto."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Marta cree que su kiosco vende menos cuando llueve. Mira los últimos diez días de lluvia: en seis vendió lo mismo o más que un día seco. Dice: «Esos seis días la lluvia fue suave». ¿Qué hacés con esa frase?",
+      "tipo": "opcion",
+      "opciones": [
+        "La acepto: explica justo los seis días que no encajaban",
+        "La trato como una idea nueva y miro cuánto llovió esos diez días",
+        "La rechazo: es una excusa para no cambiar de idea"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede que solo la lluvia fuerte espante clientes. Es otra explicación, más estrecha que la primera, y nadie miró todavía si esos seis días llovió poco y los otros cuatro, mucho. El error más probable es aceptarla porque hace encajar todo: la armó para eso. Rechazarla por el momento en que apareció tampoco sirve, porque una idea que llega tarde puede ser cierta. La primera, tal como estaba dicha, ya no se sostiene con estos diez días."
+    }
+  ]
+}

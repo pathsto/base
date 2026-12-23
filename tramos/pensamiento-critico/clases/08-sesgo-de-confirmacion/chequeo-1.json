@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Un juego. Alguien pensó una regla sobre cómo se relacionan tres números entre sí, sin importar si son grandes o chicos. Te dice que 2, 4, 6 la cumple. Creés que la regla es «suben de dos en dos». Probaste 8, 10, 12 y 20, 22, 24, y las dos veces te dijo que sí. Te queda una sola prueba antes de contestar. ¿Cuál hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "50, 52, 54",
+        "2, 4, 7",
+        "100, 102, 104"
+      ],
+      "correcta": 1,
+      "explicacion": "2, 4, 7 no sube de dos en dos. Si te dicen que sí, tu regla está mal. Si te dicen que no, tu regla queda mejor parada que antes. Las otras dos repiten lo que ya probaste con números más grandes, y el tamaño no importa: esperás otro «sí» y no aprendés casi nada. El error más probable es elegir una de esas porque da gusto que contesten que sí. Una sola prueba tampoco alcanza para estar seguro de la regla."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Sofía deja la bici en el patio del edificio y a la mañana la encuentra con una rueda desinflada. Cree que alguien la desinfla de noche. ¿Qué búsqueda le mostraría mejor si se equivoca?",
+      "tipo": "opcion",
+      "opciones": [
+        "Contar cuántas mañanas de este mes la encontró desinflada",
+        "Preguntar en el edificio si alguien vio gente en el patio de noche",
+        "Inflarla, guardarla una noche en su casa y mirarla a la mañana"
+      ],
+      "correcta": 2,
+      "explicacion": "Adentro de su casa nadie la toca. Si amanece desinflada, esa noche pasó sin que nadie lo hiciera, y habría que buscar una pinchadura. Contar mañanas mide cuántas veces pasó, y no por qué. Preguntar por gente en el patio es lo más tentador: es fácil que alguien haya visto a alguien, y eso encaja con su idea aunque la rueda esté pinchada. Si en su casa amanece inflada, la idea de Sofía gana apoyo y no queda probada: otra noche puede ser distinta."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. El dueño de un bar cree que su café nuevo gusta. Les preguntó a 12 clientes de todos los días: «¿No es cierto que está más rico?». Los 12 dijeron que sí. ¿Por qué esa búsqueda casi no podía salir en contra? Proponé otra que sí pueda.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La pregunta trae la respuesta adentro y cuesta decirle que no al dueño. Además, les preguntó a quienes siguen yendo: quien dejó de ir por el café no estaba. Probaría servir los dos cafés sin decir cuál es cuál y pedir que elijan uno.",
+      "explicacion": "Tu propuesta puede ser otra, como mirar si bajaron los pedidos de café o cuántas tazas vuelven a medio tomar. Tiene que haber un resultado que le diga que no gustó. Si propusiste preguntarles a más clientes con la misma frase, junta más respuestas del mismo tipo. Que la búsqueda sea floja no muestra que el café sea malo."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "pensamiento-critico/08",
+  "titulo": "Sesgo de confirmación",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 6, seguir la cronología del informe de Cloudflare y recordar que el orden de dos hechos no muestra que uno causó el otro.",
+    "De la clase 7, escribir más de una explicación posible y decir qué dato apoyaría o debilitaría cada una.",
+    "No hace falta saber de psicología ni leer inglés con soltura. La práctica trae las palabras que necesitás."
+  ],
+  "entender": [
+    "Por qué juntar datos a favor puede darte más seguridad sin mostrarte si te equivocaste.",
+    "Por qué buscar en contra no te obliga a abandonar tu explicación: a veces sale de la búsqueda igual que entró."
+  ],
+  "construir": {
+    "que": "Una revisión de tres explicaciones sobre un corte real y de una tuya, con lo que buscaste en contra de cada una y lo que decidiste.",
+    "comprobar": "Mirá cada búsqueda y preguntá si podía salir en contra. Probá con «pusieron el cambio en toda la red de una sola vez»: el informe trae frases que encajan con ella y una cronología que la contradice."
+  },
+  "objetivos": [
+    "Buscar primero donde se notaría que tu explicación está equivocada.",
+    "Revisar con las mismas preguntas un dato que te da la razón y uno que te la quita.",
+    "Decidir si mantenés, corregís o dejás una explicación, y anotar dónde buscaste aunque no aparezca nada en contra.",
+    "Contar qué midieron dos experimentos sobre este sesgo y qué no muestran."
+  ],
+  "requiere": ["pensamiento-critico/07"],
+  "minutos": 250,
+  "bibliografia": [
+    {
+      "ref": "confirmacion-wikipedia",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale la definición. En la práctica se leen dos párrafos de «Biased search for information»."
+    },
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es el informe donde vas a buscar datos en contra de tres explicaciones."
+    },
+    {
+      "ref": "wason-246",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Es el experimento original de los tres números. El texto completo puede pedir pago y no hace falta para la clase."
+    },
+    {
+      "ref": "klayman-ha",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. Explica por qué probar casos a favor no siempre es un error. El texto completo puede pedir pago y no hace falta para la clase."
+    },
+    {
+      "ref": "mendel-busqueda",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. El resumen es gratis y trae las cifras de la tercera lectura."
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-1" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El wifi del centro cultural · 8 min",
+      "texto": "Caso ficticio. Desde el lunes, el wifi de un centro cultural anda lento a la tarde. Ese mismo lunes estrenaron un microondas, que quedó al lado del aparato del wifi. Escribí tu primera explicación y cuánta seguridad le tenés. Después anotá las tres primeras cosas que mirarías o preguntarías, en orden, y qué esperás encontrar en cada una. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿Qué salís a buscar? · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La misma vara · 8 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Buscaste en contra y no apareció · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Buscá en contra de la primera explicación · 125 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las piezas rajadas del taller · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota, preguntate si Renata diría lo mismo de un dato que fuera para el otro lado.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Lo que podía salir en contra · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

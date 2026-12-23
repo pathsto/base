@@ -232,6 +232,50 @@
       "revisado": null
     },
     {
+      "id": "confirmacion-wikipedia",
+      "titulo": "Confirmation bias (versión del 21 de diciembre de 2026)",
+      "autor": "Comunidad de Wikipedia",
+      "url": "https://en.wikipedia.org/w/index.php?title=Confirmation_bias&oldid=1392627802",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "En «Biased search for information», leé cómo buscamos lo que esperamos encontrar y por qué preferir esas preguntas no es, por sí solo, un sesgo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "wason-246",
+      "titulo": "On the failure to eliminate hypotheses in a conceptual task (1960)",
+      "autor": "P. C. Wason, Quarterly Journal of Experimental Psychology",
+      "url": "https://doi.org/10.1080/17470216008416717",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Mirá en el resumen cuántas de las 29 personas descubrieron la regla de los tres números sin anunciar antes una equivocada. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "klayman-ha",
+      "titulo": "Confirmation, Disconfirmation, and Information in Hypothesis Testing (1987)",
+      "autor": "Joshua Klayman y Young-Won Ha, Psychological Review",
+      "url": "https://doi.org/10.1037/0033-295X.94.2.211",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Leé en el resumen por qué probar casos donde se espera un «sí» puede ser una buena estrategia y cuándo falla. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "mendel-busqueda",
+      "titulo": "Confirmation bias: why psychiatrists stick to wrong preliminary diagnoses (2011)",
+      "autor": "Rosmarie Mendel y otros, Psychological Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21733217/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Compará en el resumen cuántas personas buscaron más a favor de su primera idea y cuántas se equivocaron según cómo buscaron. Solo enlace.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "truthfulqa",
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",
       "autor": "Stephanie Lin, Jacob Hilton y Owain Evans",

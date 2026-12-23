@@ -1,0 +1,28 @@
+{
+  "original": "daf59197f5c1",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to what you chose about Toto. Suppose Darío asked for the recording and asked which nights he slept elsewhere. The camera shows Toto tearing bags on both nights. On the three nights he slept in another house there were no torn bags. Why were those two searches useful, and what does Darío write now?",
+      "respuesta_modelo": "Both could have gone against him: the camera could have shown another animal, and there could have been torn bags without Toto around. The photos on his phone and the block's opinion could have proved him right even if he was wrong. He writes: “I keep my explanation. On two nights he can be seen in the recording, and on the three nights he wasn't there, there were no torn bags. I didn't check the other nights.”",
+      "explicacion": "The first explanation was good and now has something to stand on. If you put that he should doubt it anyway because it was Darío's preferred idea, check which fact contradicts it: there isn't one. If you put that Toto tore all the month's bags, the limit is missing: the camera shows two nights. Did you choose another search? It's valid if you can say what you'd see if Darío is wrong."
+    },
+    "c3-2": {
+      "enunciado": "Think about the experiment with psychiatrists and students. Which sentence tells something they found?",
+      "opciones": [
+        "Most of them asked for more reports in favor of their first idea than against it",
+        "Those who knew about the bias asked for the same number from each side",
+        "Those who asked for more reports in favor were wrong more often at the end"
+      ],
+      "explicacion": "Among the psychiatrists, 70% against 47% and 27%. The most likely mistake is the first one: the name “confirmation bias” makes you expect it to happen to almost everyone, and it was 13% and 25%. The second wasn't measured. Nor can it be said that looking in favor was the only reason for the errors, because each person chose how to look."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You think the damp on a wall comes from a bathroom pipe. You decided to look in three places where it would show that it isn't that. You looked in all three and nothing against it turned up. What do you write?",
+      "opciones": [
+        "I keep it, and I note where I looked and what I didn't check",
+        "It's proven, because I've already looked for facts against it",
+        "I leave it on hold, because it was my preferred idea"
+      ],
+      "explicacion": "The explanation passed three tests it could have failed. It's worth more than before, and there may be a fourth place. The most likely mistake is the second one: looking for facts against an idea doesn't make it certain. The third sounds humble and doesn't rest on any fact. Liking an idea is a reason to check it, and you already have."
+    }
+  }
+}

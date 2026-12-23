@@ -1,0 +1,60 @@
+{
+  "original": "85c9576c48e8",
+  "titulo": "Confirmation bias",
+  "saber_antes": [
+    "From class 6, following the timeline in Cloudflare's report and remembering that the order of two events doesn't show that one caused the other.",
+    "From class 7, writing more than one possible explanation and saying which fact would support or weaken each one.",
+    "You don't need to know about psychology. The practice includes the words you need."
+  ],
+  "entender": [
+    "Why gathering facts in favor can make you surer without showing you whether you were wrong.",
+    "Why looking for facts against it doesn't force you to abandon your explanation: sometimes it comes out of the search just as it went in."
+  ],
+  "construir": {
+    "que": "A review of three explanations about a real outage and one of your own, with what you looked for against each one and what you decided.",
+    "comprobar": "Look at each search and ask whether it could have gone against the explanation. Try it with “they put the change on the whole network all at once”: the report has sentences that fit it and a timeline that contradicts it."
+  },
+  "objetivos": [
+    "Look first where it would show that your explanation is wrong.",
+    "Check with the same questions a fact that proves you right and one that proves you wrong.",
+    "Decide whether you keep, correct or drop an explanation, and note where you looked even if nothing against it turns up.",
+    "Say what two experiments on this bias measured and what they don't show."
+  ],
+  "bibliografia": {
+    "confirmacion-wikipedia": {
+      "para_que": "In English. The definition comes from here. In the practice you read two paragraphs of “Biased search for information.”"
+    },
+    "incidente": {
+      "para_que": "In English, link only. It's the report where you'll look for facts against three explanations."
+    },
+    "wason-246": {
+      "para_que": "In English, link only. It's the original experiment with the three numbers. The full text may require payment and isn't needed for the class."
+    },
+    "klayman-ha": {
+      "para_que": "In English, link only. It explains why testing cases in favor isn't always a mistake. The full text may require payment and isn't needed for the class."
+    },
+    "mendel-busqueda": {
+      "para_que": "In English, link only. The abstract is free and has the figures in the third reading."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The community arts center's wifi · 8 min",
+      "texto": "Fictional case. Since Monday, the wifi at a community arts center has been slow in the afternoon. That same Monday they started using a microwave, which was put next to the wifi box. Write your first explanation and how sure you are of it. Then note the first three things you'd check or ask, in order, and what you expect to find in each one. Keep it: you'll review it at the end."
+    },
+    "repaso": { "titulo": "Getting started · 8 min" },
+    "lectura": { "titulo": "What do you go looking for? · 9 min" },
+    "chequeo-1": { "titulo": "Without going back to the text · 6 min" },
+    "lectura-2": { "titulo": "The same yardstick · 8 min" },
+    "chequeo-2": { "titulo": "Without going back to the text · 6 min" },
+    "lectura-3": { "titulo": "You looked against it and nothing turned up · 9 min" },
+    "chequeo-3": { "titulo": "Without going back to the text · 6 min" },
+    "practica": { "titulo": "Look for facts against the first explanation · 125 min" },
+    "error": {
+      "titulo": "The cracked pieces in the workshop · 20 min",
+      "pista": "For each note, ask yourself whether Renata would say the same about a fact pointing the other way."
+    },
+    "final": { "titulo": "New cases without help · 25 min" },
+    "entrega": { "titulo": "What could have gone against it · 20 min" }
+  }
+}

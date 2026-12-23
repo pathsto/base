@@ -1,5 +1,5 @@
 {
-  "original": "7bc5d0da557a",
+  "original": "3b02e925c236",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -84,6 +84,22 @@
     "postmortem-cultura": {
       "titulo": "Site Reliability Engineering, ch. 15, Postmortem Culture (2017 web version)",
       "por_que": "Read what a postmortem is written for and what gets reviewed before it is considered finished. Link only."
+    },
+    "confirmacion-wikipedia": {
+      "titulo": "Confirmation bias (version of December 21, 2026)",
+      "por_que": "In “Biased search for information,” read how we look for what we expect to find and why preferring those questions isn't, on its own, a bias."
+    },
+    "wason-246": {
+      "titulo": "On the failure to eliminate hypotheses in a conceptual task (1960)",
+      "por_que": "See in the abstract how many of the 29 people discovered the three-number rule without announcing a wrong one first. Link only."
+    },
+    "klayman-ha": {
+      "titulo": "Confirmation, Disconfirmation, and Information in Hypothesis Testing (1987)",
+      "por_que": "Read in the abstract why testing cases where you expect a “yes” can be a good strategy and when it fails. Link only."
+    },
+    "mendel-busqueda": {
+      "titulo": "Confirmation bias: why psychiatrists stick to wrong preliminary diagnoses (2011)",
+      "por_que": "Compare in the abstract how many people looked more in favor of their first idea and how many were wrong depending on how they looked. Link only."
     },
     "truthfulqa": {
       "titulo": "TruthfulQA: Measuring How Models Mimic Human Falsehoods (ACL 2022)",
