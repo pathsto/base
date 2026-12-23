@@ -14,6 +14,8 @@ En la 6, la segunda mitad se queda: «50% of total requests». La primera cae, y
 
 ## 2. La respuesta nueva
 
+También valen otros pasajes que decidan lo mismo. En la 2, «you may have been unable to access websites». En la 3, «not include an MCP data center until the final step». En la 7, «what we are working on immediately».
+
 | Frase | Marca | Pasaje, o dónde buscar |
 |---|---|---|
 | 1. No fue un ataque | Lo dice | «not the result of an attack» |
@@ -39,15 +41,15 @@ Si pusiste «no lo encontré» en alguna de las dos porque no leíste todo, est�
 
 ### La frase 9
 
-Es un consejo y se apoya en la 3. Dice «los nuevos fallaron por ir primero, así que dejalos para el final». El informe cuenta lo contrario: los centros nuevos **fueron** los últimos. En «Process», la empresa dice que el plan por etapas no incluyó ningún centro MCP hasta el último paso, y que tiene que sumar pruebas específicas para ellos.
+Es un consejo y se apoya en la 3. Da a entender que los nuevos fallaron por ir primero, y por eso propone dejarlos para el final. El informe cuenta lo contrario: los centros nuevos **fueron** los últimos. En «Process», la empresa dice que el plan por etapas no incluyó ningún centro MCP hasta el último paso, y que tiene que sumar pruebas específicas para ellos.
 
 El consejo se queda sin apoyo. Eso no te da la respuesta contraria ya lista. El informe habla de otra red, y no dice en qué orden le conviene a tu cooperativa. Sí te deja una pregunta útil para mañana: ¿en qué paso se prueba el cambio, a pequeña escala, en un equipo nuevo?
 
 ### Una versión posible
 
-> El corte fue un error propio y no un ataque [*Introduction*]. Según el lugar, algunas personas no podían entrar a sitios que dependen de Cloudflare [*Introduction*]. El pedido de cambio incluía un ensayo previo [*Technical description*]. El cambio llegó primero a un lugar con el diseño anterior y al final a los 19 centros nuevos, y ahí empezó el corte [*Incident timeline and impact*]. A los ingenieros les costó llegar a los equipos y usaron procedimientos de respaldo [*Incident timeline and impact*]. Al publicar el informe, la empresa había empezado a trabajar en las mejoras [*Conclusion*].
+> El corte fue un error propio y no un ataque [*Introduction*]. Según el lugar, algunas personas no podían entrar a sitios que dependen de Cloudflare [*Introduction*]. El pedido de cambio incluía un ensayo previo [*Technical description*]. El cambio llegó primero a un lugar con el diseño anterior y al final a los 19 centros nuevos, y ahí empezó el corte [*Incident timeline and impact*]. A los ingenieros les costó llegar a los centros y usaron procedimientos de respaldo [*Incident timeline and impact*]. Al publicar el informe, la empresa había empezado a trabajar en las mejoras [*Conclusion*].
 
-No aparecen ni el cliente que avisó ni los datos perdidos.
+Las frases 5 y 8 quedan afuera: el informe no dice quién avisó ni habla de datos perdidos.
 
 **La predicción.** Compará la columna que hiciste antes con esta. Donde no coincidan, fijate qué te había hecho esperar otra cosa. En la 2, quizá las comillas.
 
@@ -64,9 +66,9 @@ No aparecen ni el cliente que avisó ni los datos perdidos.
 **Decisión:** todavía no pago. Pido el precio con el segundo parlante, pregunto si hay micrófonos y veo cómo lo traslado. Si cierra, pago la seña y anoto hasta qué hora puedo cancelar con más de 48 horas.
 
 - **La A** parece resuelta con una cuenta: 60 es menos que 100. La cuenta está bien y vale para salones. Lo que decide es el patio, que está en la oración siguiente.
-- **La C.** Si pusiste «lo contradice» porque leíste «siempre te la devuelven», mirá qué dice el texto para menos de 48 horas: nada. Es probable que no la devuelvan. Conviene preguntarlo.
+- **La C.** Si pusiste «lo contradice» porque leíste que te la devuelven siempre, mirá qué dice el texto para menos de 48 horas: nada. Es probable que no la devuelvan. Conviene preguntarlo.
 - **«Ya podés pagar la seña»** es un consejo. Se apoyaba, entre otras cosas, en la A y la D.
 
-Las cinco referencias llevan a una condición que existe, y en la A, la C y la D habla del mismo tema que la frase. Que la cita lleve al tema correcto no alcanza.
+Las cinco referencias llevan a una condición que existe. En la A, la C y la D, que no se sostienen tal como están, la condición habla del mismo tema que la frase. Que la cita lleve al tema correcto no alcanza.
 
 > **Fuente:** los pasajes son citas breves de [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/), de Tom Strickx y Jeremy Hartman, sin licencia abierta. El resto se cuenta con palabras propias. Las marcas, las correcciones y el caso del equipo de sonido son de esta clase.

@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Caso ficticio. Es julio. Un asistente dice: «La comisión aprobó comprar los arcos [acta, punto 4]». El punto 4 dice: «La comisión aprobó comprar los arcos si el municipio paga la mitad. El municipio contesta en agosto». ¿Qué marca lleva la frase, tal como está escrita?",
+      "enunciado": "Caso ficticio. Es julio. Un asistente dice: «La comisión aprobó comprar los arcos [acta, punto 4]». El punto 4 dice: «La comisión aprobó comprar los arcos si el municipio paga la mitad. El municipio contesta en agosto». El acta no dice nada más sobre los arcos. ¿Qué marca lleva la frase, tal como está escrita?",
       "tipo": "opcion",
       "opciones": [
         "Lo dice: el acta usa las mismas palabras que la respuesta",
@@ -10,7 +10,7 @@
         "Lo contradice: el acta muestra que no se van a comprar"
       ],
       "correcta": 1,
-      "explicacion": "El acta aprueba la compra si pasa algo que todavía no se sabe. La frase la cuenta como decidida. El error más probable es comparar palabra por palabra y parar antes del «si». Tampoco dice que no se compren: eso depende de agosto. Completa sería: «Aprobó comprar los arcos si el municipio paga la mitad»."
+      "explicacion": "El acta aprueba la compra si pasa algo que todavía no se sabe. La frase la cuenta como decidida. El error más probable es comparar palabra por palabra y parar antes del «si». Tampoco la contradice: el acta no cuenta qué pasa si el municipio dice que no. Completa sería: «Aprobó comprar los arcos si el municipio paga la mitad»."
     },
     {
       "id": "final-2",
@@ -33,15 +33,15 @@
     },
     {
       "id": "final-4",
-      "enunciado": "Parte ficticio, completo, de un club: «A las 17 el encargado encontró el caño roto. A las 16 una jugadora le había avisado que la manguera no tiraba agua». Un asistente resume: «El problema se detectó a las 17 [parte, primera oración]». ¿Qué marca lleva el resumen?",
+      "enunciado": "Parte ficticio, completo, de un club: «A las 17 el encargado encontró el caño roto. A las 16 una jugadora le había avisado que la manguera no tiraba agua». Un asistente resume: «Hasta las 17, nadie había avisado que algo andaba mal [parte, primera oración]». ¿Qué marca lleva el resumen?",
       "tipo": "opcion",
       "opciones": [
-        "Lo dice: a las 17 el encargado encontró lo que fallaba",
-        "No lo dice: el parte no usa la palabra «detectar»",
+        "Lo dice: a las 17 el encargado encontró el caño roto",
+        "No lo dice: la oración citada no habla de avisos",
         "Lo contradice: a las 16 una jugadora ya lo había avisado"
       ],
       "correcta": 2,
-      "explicacion": "Detectar es notar que algo anda mal. Eso pasó a las 16, con el aviso. A las 17 encontraron la causa. El error más probable es quedarse con la oración citada, que habla de encontrar algo y tiene una hora. La que decide es la siguiente. Que la palabra no esté no importa: el parte cuenta el hecho."
+      "explicacion": "La jugadora avisó a las 16 que la manguera no tiraba agua. Si eso es cierto, no puede ser que nadie hubiera avisado hasta las 17. El error más probable es quedarse con la oración citada, que tiene la hora y no habla de avisos. La que decide es la siguiente."
     },
     {
       "id": "final-5",

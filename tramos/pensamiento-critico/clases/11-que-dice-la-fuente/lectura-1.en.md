@@ -1,5 +1,5 @@
 ---
-original: 898b1da78ba6
+original: e2b270e9dd72
 ---
 # A citation isn't the passage (8 min)
 
@@ -34,7 +34,7 @@ These are the **complete** rules:
 - **Contradicts it.** A passage can't be true if the sentence is true too.
 - **Doesn't say it.** The source neither supports it nor contradicts it.
 
-For the first two you copy the passage. For the third there's no passage to copy, so you note which parts you read.
+For the first two you copy the passage. For the third you note which parts you read. If a passage is about the topic and says less than the sentence, copy it too.
 
 In 2018 a group of researchers used a similar division to check more than 185,000 claims against Wikipedia: supported, refuted or not enough information. For the first two they also kept the sentences that showed it.
 

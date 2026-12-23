@@ -1,5 +1,5 @@
 ---
-original: b8b62183b30f
+original: 41aa63d4ab01
 ---
 # The guitar loan (20 min)
 
@@ -15,7 +15,7 @@ A girl is starting first year at a music school and wants to take a guitar home 
 
 Her family asked an AI assistant, which answered:
 
-> (a) They lend guitars [rule 1]. (b) The loan can be renewed once [rule 2]. (c) The family pays for worn strings [rule 3]. (d) It can be picked up on a Tuesday at 18 [rule 4]. (e) When summer starts, the guitar has to be returned [rule 5]. (f) The guitar comes with a case [rule 1]. (g) The loan is free [rule 3]. (h) The loan lasts three months [rule 4].
+> (a) They lend guitars to people in first year [rule 1]. (b) The loan can be renewed once [rule 2]. (c) The family pays for worn strings [rule 3]. (d) It can be picked up on a Tuesday at 18 [rule 4]. (e) When summer starts, the guitar has to be returned [rule 5]. (f) The guitar comes with a case [rule 1]. (g) The loan is free [rule 3]. (h) The loan lasts three months [rule 4].
 
 Her uncle checked the answer against the rules and left eight notes. **Two have a mistake.**
 

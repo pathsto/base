@@ -12,7 +12,7 @@ Una chica empieza primer año en una escuela de música y quiere llevarse una gu
 
 Su familia le preguntó a un asistente de IA, que contestó:
 
-> (a) Prestan guitarras [regla 1]. (b) El préstamo se puede renovar una vez [regla 2]. (c) Las cuerdas gastadas las paga la familia [regla 3]. (d) Se puede retirar un martes a las 18 [regla 4]. (e) Cuando empieza el verano hay que devolver la guitarra [regla 5]. (f) La guitarra viene con funda [regla 1]. (g) El préstamo es gratis [regla 3]. (h) El préstamo dura tres meses [regla 4].
+> (a) Prestan guitarras a quienes están en primer año [regla 1]. (b) El préstamo se puede renovar una vez [regla 2]. (c) Las cuerdas gastadas las paga la familia [regla 3]. (d) Se puede retirar un martes a las 18 [regla 4]. (e) Cuando empieza el verano hay que devolver la guitarra [regla 5]. (f) La guitarra viene con funda [regla 1]. (g) El préstamo es gratis [regla 3]. (h) El préstamo dura tres meses [regla 4].
 
 El tío cotejó la respuesta con las reglas y dejó ocho notas. **Dos tienen un error.**
 

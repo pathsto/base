@@ -32,7 +32,7 @@ Un asistente te contesta:
 
 Un aviso dice: «Devolvemos el pasaje si cancelás un día antes». Una respuesta lo resume: «Devuelven el pasaje». Sin la condición, promete algo que el aviso no promete.
 
-Marcá la frase **tal como está escrita**. Así, sola, el aviso no la dice. Tampoco la contradice, porque hay casos en que lo devuelven. La marca es «no lo dice», y se arregla agregando la condición. Si ya sabés que tu caso queda afuera, fijate si el texto dice qué pasa entonces, como en la (a).
+Marcá la frase **tal como está escrita**. Así, sola, dice más que el aviso. Tampoco choca con él, porque el aviso no cuenta qué pasa si cancelás más tarde. La marca es «no lo dice». Copiá el pasaje con la condición y agregásela a la frase. Si ya sabés que tu caso queda afuera, fijate si el texto dice qué pasa entonces, como en la (a).
 
 Hay palabras chicas que conviene mirar dos veces: *si*, *salvo*, *solo*, *hasta*, *otros*, *puede*.
 

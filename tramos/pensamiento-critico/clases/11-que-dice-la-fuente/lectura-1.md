@@ -31,7 +31,7 @@ Este es el reglamento **completo**:
 - **Lo contradice.** Un pasaje no puede ser cierto si la frase también lo es.
 - **No lo dice.** La fuente no la sostiene ni la contradice.
 
-En las dos primeras copiás el pasaje. En la tercera no hay pasaje para copiar, así que anotás qué partes leíste.
+En las dos primeras copiás el pasaje. En la tercera anotás qué partes leíste. Si un pasaje habla del tema y dice menos que la frase, copialo también.
 
 Un grupo de investigadores usó una división parecida en 2018 para comprobar más de 185.000 afirmaciones con Wikipedia: sostenida, refutada o sin información suficiente. En las dos primeras también guardaban las oraciones que lo mostraban.
 

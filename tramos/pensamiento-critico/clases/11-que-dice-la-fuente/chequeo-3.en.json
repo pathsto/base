@@ -1,9 +1,9 @@
 {
-  "original": "c8a8f08ba802",
+  "original": "cf564dcb0e2a",
   "preguntas": {
     "c3-1": {
       "enunciado": "Go back to your marks for the pitch: (A) if it rains, they give you your money back; (B) the club lends the bibs; (C) there are changing rooms with showers; (D) you can stay another half hour without paying. What did you put for each one and with which passage?",
-      "respuesta_modelo": "A: contradicts it, “Money is not refunded.” B: says it, “The club lends the bibs,” but it's in rule 3 and not in rule 2. C: doesn't say it; I read all four rules. D: doesn't say it like that; the condition is missing. In full it would be: “If nobody has booked the next slot, you can stay another half hour without paying.”",
+      "respuesta_modelo": "A: contradicts it, “Money is not refunded.” B: says it, “The club lends the bibs,” but it's in rule 3 and not in rule 2. C: doesn't say it; I read all four rules. D: doesn't say it; the condition is missing, “If nobody has booked the next one,” and the rule doesn't tell you what happens if someone has. In full it would be: “If nobody has booked the next slot, you can stay another half hour without paying.”",
       "explicacion": "D is the most misleading, because all its words are in rule 1. If you put “says it,” go back to the sentence and look at how it starts. If C seemed false to you, look for the rule that clashes with it: none does. And if you ruled out B because of the reference, you lost a fact that was useful."
     },
     "c3-2": {

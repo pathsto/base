@@ -1,14 +1,14 @@
 {
-  "original": "86bd53ed836d",
+  "original": "f98dbf1f1988",
   "preguntas": {
     "final-1": {
-      "enunciado": "Fictional case. It's July. An assistant says: “The committee approved buying the goalposts [minutes, item 4].” Item 4 says: “The committee approved buying the goalposts if the city pays half. The city will answer in August.” Which mark does the sentence get, as it's written?",
+      "enunciado": "Fictional case. It's July. An assistant says: “The committee approved buying the goalposts [minutes, item 4].” Item 4 says: “The committee approved buying the goalposts if the city pays half. The city will answer in August.” The minutes say nothing else about the goalposts. Which mark does the sentence get, as it's written?",
       "opciones": [
         "Says it: the minutes use the same words as the answer",
         "Doesn't say it: the minutes set a condition the sentence leaves out",
         "Contradicts it: the minutes show that they won't be bought"
       ],
-      "explicacion": "The minutes approve the purchase if something happens that isn't known yet. The sentence tells it as decided. The most likely mistake is to compare word by word and stop before the “if.” They don't say the goalposts won't be bought either: that depends on August. In full it would be: “It approved buying the goalposts if the city pays half.”"
+      "explicacion": "The minutes approve the purchase if something happens that isn't known yet. The sentence tells it as decided. The most likely mistake is to compare word by word and stop before the “if.” They don't contradict it either: the minutes don't tell you what happens if the city says no. In full it would be: “It approved buying the goalposts if the city pays half.”"
     },
     "final-2": {
       "enunciado": "Fictional case. An assistant says: “There's a discount on Thursdays [cinema sign].” The sign says: “Discounts only on Mondays and Wednesdays.” Which mark does the sentence get?",
@@ -25,13 +25,13 @@
       "explicacion": "The passage that overturns the advice isn't cited anywhere in the answer. If you only checked rules 1 and 3, you may not have seen it. The most likely mistake is to accept the advice because (b), which is true, seems to support it. It also needs a premise nobody stated: that the vase fits."
     },
     "final-4": {
-      "enunciado": "A club's complete fictional report: “At 17 the manager found the broken pipe. At 16 a player had told them that no water was coming out of the hose.” An assistant sums it up: “The problem was detected at 17 [report, first sentence].” Which mark does the summary get?",
+      "enunciado": "A club's complete fictional report: “At 17 the manager found the broken pipe. At 16 a player had told them that no water was coming out of the hose.” An assistant sums it up: “Until 17, nobody had reported that anything was wrong [report, first sentence].” Which mark does the summary get?",
       "opciones": [
-        "Says it: at 17 the manager found what was failing",
-        "Doesn't say it: the report doesn't use the word “detect”",
+        "Says it: at 17 the manager found the broken pipe",
+        "Doesn't say it: the sentence cited isn't about reports",
         "Contradicts it: at 16 a player had already reported it"
       ],
-      "explicacion": "Detecting is noticing that something is wrong. That happened at 16, with the player's report. At 17 they found the cause. The most likely mistake is to stay with the sentence cited, which is about finding something and has a time. The one that decides is the next. It doesn't matter that the word isn't there: the report tells the event."
+      "explicacion": "The player reported at 16 that no water was coming out of the hose. If that's true, it can't be that nobody had reported anything until 17. The most likely mistake is to stay with the sentence cited, which has the time and isn't about reports. The one that decides is the next."
     },
     "final-5": {
       "enunciado": "Fictional case. An assistant says: “The museum closes on Mondays [leaflet, page 1].” You get hold of the leaflet, printed six years ago. Page 1 says: “Mondays, closed.” What do you have?",

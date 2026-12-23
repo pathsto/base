@@ -1,5 +1,5 @@
 ---
-original: ade3622eebc6
+original: b56ac1ff7e6f
 ---
 # Read the whole sentence (8 min)
 
@@ -35,7 +35,7 @@ An assistant answers:
 
 A notice says: “We refund the ticket if you cancel a day ahead.” An answer sums it up: “They refund the ticket.” Without the condition, it promises something the notice doesn't promise.
 
-Mark the sentence **as it's written**. On its own like that, the notice doesn't say it. It doesn't contradict it either, because there are cases where they do refund it. The mark is “doesn't say it,” and it's fixed by adding the condition. If you already know your case is left out, see whether the text says what happens then, as in (a).
+Mark the sentence **as it's written**. On its own like that, it says more than the notice. It doesn't clash with it either, because the notice doesn't tell you what happens if you cancel later. The mark is “doesn't say it.” Copy the passage with the condition and add it to the sentence. If you already know your case is left out, see whether the text says what happens then, as in (a).
 
 Some small words are worth a second look: *if*, *except*, *only*, *until*, *other*, *can*.
 

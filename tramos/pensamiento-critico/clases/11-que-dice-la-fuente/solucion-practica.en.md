@@ -1,5 +1,5 @@
 ---
-original: 42b69a07e8aa
+original: 99d5c409cdfc
 ---
 # To compare your passages
 
@@ -16,6 +16,8 @@ Your passage may start or end at another word. It has to include what decides.
 In 6, the second half stays: “50% of total requests.” The first falls, and so does the “that's why.” The report explains that those data centers carry a large share of the traffic, even though they're few.
 
 ## 2. The new answer
+
+Other passages that decide the same thing are also valid. In 2, “you may have been unable to access websites.” In 3, “not include an MCP data center until the final step.” In 7, “what we are working on immediately.”
 
 | Sentence | Mark | Passage, or where to look |
 |---|---|---|
@@ -42,15 +44,15 @@ If you put “I didn't find it” for either of them because you didn't read eve
 
 ### Sentence 9
 
-It's advice and it rests on sentence 3. It says “the new ones failed because they went first, so leave them for last.” The report tells the opposite: the new data centers **were** the last ones. In “Process,” the company says that the staged plan didn't include any MCP data center until the final step, and that it has to add tests specific to them.
+It's advice and it rests on sentence 3. It implies that the new ones failed because they went first, and that's why it suggests leaving them for last. The report tells the opposite: the new data centers **were** the last ones. In “Process,” the company says that the staged plan didn't include any MCP data center until the final step, and that it has to add tests specific to them.
 
 The advice is left without support. That doesn't hand you the opposite answer ready-made. The report is about another network, and it doesn't say which order suits your cooperative. It does leave you a useful question for tomorrow: at which step is the change tested, on a small scale, on a new device?
 
 ### A possible version
 
-> The outage was the company's own error and not an attack [*Introduction*]. Depending on the place, some people couldn't get into sites that rely on Cloudflare [*Introduction*]. The change request included a trial beforehand [*Technical description*]. The change first reached a place with the earlier design and, last, the 19 new data centers, and that's where the outage started [*Incident timeline and impact*]. The engineers found it hard to reach the devices and used backup procedures [*Incident timeline and impact*]. When it published the report, the company had started working on the improvements [*Conclusion*].
+> The outage was the company's own error and not an attack [*Introduction*]. Depending on the place, some people couldn't get into sites that rely on Cloudflare [*Introduction*]. The change request included a trial beforehand [*Technical description*]. The change first reached a place with the earlier design and, last, the 19 new data centers, and that's where the outage started [*Incident timeline and impact*]. The engineers found it hard to reach the data centers and used backup procedures [*Incident timeline and impact*]. When it published the report, the company had started working on the improvements [*Conclusion*].
 
-Neither the customer who reported it nor the lost data appears.
+Sentences 5 and 8 are left out: the report doesn't say who reported it or talk about lost data.
 
 **The prediction.** Compare the column you made earlier with this one. Where they don't match, look at what had made you expect something else. In sentence 2, perhaps the quotation marks.
 
@@ -67,9 +69,9 @@ Neither the customer who reported it nor the lost data appears.
 **Decision:** I don't pay yet. I ask for the price with the second speaker, ask whether there are microphones and see how I'll transport it. If it works out, I pay the deposit and note until what time I can cancel more than 48 hours ahead.
 
 - **Sentence A** looks settled by a calculation: 60 is less than 100. The calculation is right and applies to halls. What decides is the patio, which is in the next sentence.
-- **Sentence C.** If you put “contradicts it” because you read “they always return it,” look at what the text says for less than 48 hours: nothing. They probably don't return it. It's worth asking.
+- **Sentence C.** If you put “contradicts it” because you read that they always return it, look at what the text says for less than 48 hours: nothing. They probably don't return it. It's worth asking.
 - **“You can pay the deposit now”** is advice. It rested, among other things, on A and D.
 
-All five references lead to a condition that exists, and in A, C and D it's about the same topic as the sentence. A citation leading to the right topic isn't enough.
+All five references lead to a condition that exists. In A, C and D, which don't hold up as written, the condition is about the same topic as the sentence. A citation leading to the right topic isn't enough.
 
 > **Source:** the passages are short quotes from [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/), by Tom Strickx and Jeremy Hartman, with no open license. The rest is told in our own words. The marks, the corrections and the sound system case belong to this class.

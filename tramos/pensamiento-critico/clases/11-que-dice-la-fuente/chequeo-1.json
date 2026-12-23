@@ -28,7 +28,7 @@
       "id": "c1-3",
       "enunciado": "Escribí de memoria las tres marcas y qué anotás al lado de cada una. Después explicá con un ejemplo tuyo por qué «no lo dice» no es lo mismo que «es falso».",
       "tipo": "abierta",
-      "respuesta_modelo": "Lo dice: copio el pasaje que la sostiene. Lo contradice: copio el pasaje que no puede ser cierto si la frase lo es. No lo dice: anoto qué partes leí. Ejemplo: el menú de un bar no dice si hay wifi. Puede haber igual.",
+      "respuesta_modelo": "Lo dice: copio el pasaje que la sostiene. Lo contradice: copio el pasaje que no puede ser cierto si la frase lo es. No lo dice: anoto qué partes leí y, si un pasaje dice menos que la frase, también lo copio. Ejemplo: el menú de un bar no dice si hay wifi. Puede haber igual.",
       "explicacion": "Revisá tu ejemplo: la fuente tiene que quedarse callada sobre el dato. Si tu ejemplo tiene una frase que choca con el dato, es una contradicción. Lo que más se olvida es anotar dónde buscaste. Sin eso, otra persona no puede saber si faltaba o si no llegaste a leerlo."
     }
   ]

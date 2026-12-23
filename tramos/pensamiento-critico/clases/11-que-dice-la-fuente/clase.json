@@ -47,7 +47,7 @@
       "id": "previa",
       "tipo": "pregunta_previa",
       "titulo": "Las bases del torneo · 8 min",
-      "texto": "Caso ficticio. Querés anotarte en un torneo de ajedrez. Un asistente de IA te contesta con la base de donde sale cada cosa: «(1) Podés anotarte el mismo día del torneo [base 3]. (2) Tenés que llevar tu reloj [base 5]. (3) Hay un premio para menores de 12 [base 7]». Abrís las bases y las leés completas. La 3 dice: «La inscripción cierra el viernes anterior. Si quedan lugares, se puede anotar gente el mismo día». La 5 dice: «La organización pone los tableros y los relojes». La 7 habla de qué pasa si llueve. Ninguna habla de premios. Escribí qué hacés con cada una de las tres frases y con qué palabras de las bases lo justificás. Guardá tu respuesta: la vas a revisar al final.",
+      "texto": "Caso ficticio. Querés anotarte en un torneo de ajedrez. Un asistente de IA te contesta con la base de donde sale cada cosa: «(1) Podés anotarte el mismo día del torneo [base 3]. (2) Tenés que llevar tu reloj [base 5]. (3) Hay un premio para menores de 12 [base 7]». Abrís las bases y las leés completas. La 3 dice: «Si quedan lugares, se puede anotar gente el mismo día». La 5 dice: «La organización pone los tableros y los relojes». La 7 habla de qué pasa si llueve. Ninguna habla de premios. Escribí qué hacés con cada una de las tres frases y con qué palabras de las bases lo justificás. Guardá tu respuesta: la vas a revisar al final.",
       "sin_ia": true
     },
     {

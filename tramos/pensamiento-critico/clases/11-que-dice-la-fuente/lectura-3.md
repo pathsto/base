@@ -1,6 +1,6 @@
 # Buscar antes de decir que no está (7 min)
 
-«Lo dice» y «lo contradice» se muestran con un pasaje. «No lo dice» es más difícil de mostrar, porque depende de cuánto buscaste.
+«Lo dice» y «lo contradice» se muestran con un pasaje. Cuando no encontrás nada sobre el tema, «no lo dice» es más difícil de mostrar, porque depende de cuánto buscaste.
 
 ## Tres búsquedas
 
@@ -44,6 +44,6 @@ En papel, poné la marca de cada frase y el pasaje. Si la referencia está mal, 
 - La cita te dice dónde mirar. Lo que sostiene o refuta la frase es el pasaje.
 - Leé la oración entera y las de al lado. Buscá la condición, la excepción y las palabras recortadas.
 - Que la fuente no lo diga no lo vuelve falso.
-- Para poner «no lo dice», anotá dónde buscaste.
+- Para poner «no lo dice», anotá dónde buscaste. Si un pasaje dice menos que la frase, copialo.
 
 > **Fuente:** las cifras sobre citas están adaptadas de [Evaluating Verifiability in Generative Search Engines](https://aclanthology.org/2023.findings-emnlp.467/), de Nelson F. Liu, Tianyi Zhang y Percy Liang (Findings de EMNLP 2023), resumen y secciones 2.4 y 3.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Cambios: traducción, resumen, redondeo del 74,5 % y aclaración de los límites. Los casos son propios.

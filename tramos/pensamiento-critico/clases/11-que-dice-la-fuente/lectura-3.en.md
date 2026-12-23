@@ -1,9 +1,9 @@
 ---
-original: efb67f4b077c
+original: aa297ea35dbe
 ---
 # Search before saying it isn't there (7 min)
 
-“Says it” and “contradicts it” are shown with a passage. “Doesn't say it” is harder to show, because it depends on how much you searched.
+“Says it” and “contradicts it” are shown with a passage. When you find nothing about the topic, “doesn't say it” is harder to show, because it depends on how much you searched.
 
 ## Three searches
 
@@ -47,6 +47,6 @@ On paper, give each sentence its mark and the passage. If the reference is wrong
 - The citation tells you where to look. What supports or refutes the sentence is the passage.
 - Read the whole sentence and the ones next to it. Look for the condition, the exception and the trimmed words.
 - The source not saying it doesn't make it false.
-- To put “doesn't say it,” note where you searched.
+- To put “doesn't say it,” note where you searched. If a passage says less than the sentence, copy it.
 
 > **Source:** the figures on citations are adapted from [Evaluating Verifiability in Generative Search Engines](https://aclanthology.org/2023.findings-emnlp.467/), by Nelson F. Liu, Tianyi Zhang and Percy Liang (Findings of EMNLP 2023), abstract and sections 2.4 and 3.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: translation, summary, rounding of the 74.5% and a note on the limits. The cases are our own.

@@ -1,5 +1,5 @@
 {
-  "original": "e595fd4770bd",
+  "original": "95f58f1ce2a1",
   "titulo": "What the source really says",
   "saber_antes": [
     "From class 10, cutting an answer into parts and separating the facts that need proof from the advice.",
@@ -34,7 +34,7 @@
   "pasos": {
     "previa": {
       "titulo": "The tournament rules · 8 min",
-      "texto": "Fictional case. You want to enter a chess tournament. An AI assistant answers with the rule each thing comes from: “(1) You can sign up on the day of the tournament [rule 3]. (2) You have to bring your own clock [rule 5]. (3) There's a prize for under-12s [rule 7].” You open the rules and read them in full. Rule 3 says: “Registration closes the Friday before. If there are places left, people can sign up on the day.” Rule 5 says: “The organizers provide the boards and the clocks.” Rule 7 is about what happens if it rains. None of them mentions prizes. Write what you do with each of the three sentences and which words in the rules justify it. Keep your answer: you'll review it at the end."
+      "texto": "Fictional case. You want to enter a chess tournament. An AI assistant answers with the rule each thing comes from: “(1) You can sign up on the day of the tournament [rule 3]. (2) You have to bring your own clock [rule 5]. (3) There's a prize for under-12s [rule 7].” You open the rules and read them in full. Rule 3 says: “If there are places left, people can sign up on the day.” Rule 5 says: “The organizers provide the boards and the clocks.” Rule 7 is about what happens if it rains. None of them mentions prizes. Write what you do with each of the three sentences and which words in the rules justify it. Keep your answer: you'll review it at the end."
     },
     "repaso": { "titulo": "Getting started · 8 min" },
     "lectura": { "titulo": "A citation isn't the passage · 8 min" },

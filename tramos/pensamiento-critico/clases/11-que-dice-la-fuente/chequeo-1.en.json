@@ -1,5 +1,5 @@
 {
-  "original": "aa8876cc73a1",
+  "original": "2dddbfd8e442",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. An assistant says: “The museum has a cloakroom [leaflet, page 2].” You read the whole leaflet. Page 2 is about the opening hours and the cloakroom doesn't appear anywhere. What do you note?",
@@ -21,7 +21,7 @@
     },
     "c1-3": {
       "enunciado": "Write from memory the three marks and what you note next to each one. Then explain with an example of your own why “doesn't say it” isn't the same as “it's false.”",
-      "respuesta_modelo": "Says it: I copy the passage that supports it. Contradicts it: I copy the passage that can't be true if the sentence is. Doesn't say it: I note which parts I read. Example: a café's menu doesn't say whether there's wifi. There may be some anyway.",
+      "respuesta_modelo": "Says it: I copy the passage that supports it. Contradicts it: I copy the passage that can't be true if the sentence is. Doesn't say it: I note which parts I read and, if a passage says less than the sentence, I copy that too. Example: a café's menu doesn't say whether there's wifi. There may be some anyway.",
       "explicacion": "Check your example: the source has to stay silent about the fact. If your example has a sentence that clashes with the fact, it's a contradiction. What people forget most is to note where they looked. Without that, another person can't tell whether it was missing or you didn't get to read it."
     }
   }

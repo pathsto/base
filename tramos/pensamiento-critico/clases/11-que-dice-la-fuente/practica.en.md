@@ -1,5 +1,5 @@
 ---
-original: 9247a1206201
+original: 2610d275a33e
 ---
 # Check the answer against the report (115 min)
 
@@ -13,6 +13,8 @@ The source is the report [Cloudflare outage on June 21, 2022](https://blog.cloud
 | *data center*, *location* | A place with computers that handle requests. |
 | *online*, *offline* | Working and connected, or not connected. |
 | *deploy*, *rollout* | To put a change into operation, one place at a time. |
+| *older architecture* | The earlier design. |
+| *busiest locations* | The places with the most activity. |
 | MCP | The internal name of the 19 data centers with the new design. |
 | *spines* | Devices that connect everything inside those data centers. |
 | *revert* | To undo a change. |
@@ -48,7 +50,7 @@ Your cooperative is going to change the configuration of all its network devices
 
 The answer is **fictional**. We wrote it for this class and **put mistakes in some of its sentences**. Don't use it as a source about the outage.
 
-> “(1) The outage wasn't an attack [*Introduction*]. (2) The service kept working all over the world: the report says that ‘Cloudflare continued to operate normally’ [*Introduction*]. (3) The change reached the 19 data centers with the new design first and the rest afterwards [*Incident timeline and impact*]. (4) The engineers found it hard to reach the affected devices, and used backup procedures [*Incident timeline and impact*]. (5) The first to report the problem was a customer [*Incident timeline and impact*]. (6) The change request included a trial beforehand [*Background*]. (7) By the time it published the report, the company had already finished the improvements to keep it from happening again [*Remediation and follow-up steps*]. (8) No customer lost data [*Introduction*]. (9) That's why your cooperative should leave the new devices for last.”
+> “(1) The outage wasn't an attack [*Introduction*]. (2) The service kept working all over the world: the report says that ‘Cloudflare continued to operate normally’ [*Introduction*]. (3) The change reached the 19 data centers with the new design first and the rest afterwards [*Incident timeline and impact*]. (4) The engineers found it hard to reach the affected data centers, and used backup procedures [*Incident timeline and impact*]. (5) The first to report the problem was a customer [*Incident timeline and impact*]. (6) The change request included a trial beforehand [*Background*]. (7) By the time it published the report, the company had already finished the improvements to keep it from happening again [*Remediation and follow-up steps*]. (8) No customer lost data [*Introduction*]. (9) That's why your cooperative should leave the new devices for last.”
 
 **Before opening the report**, note for each sentence from 1 to 8 which mark you expect: says it, contradicts it or doesn't say it.
 

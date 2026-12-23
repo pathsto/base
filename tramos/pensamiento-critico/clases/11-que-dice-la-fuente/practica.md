@@ -10,6 +10,8 @@ La fuente es el informe [Cloudflare outage on June 21, 2022](https://blog.cloudf
 | *data center*, *location* | Un lugar con computadoras que atienden pedidos. |
 | *online*, *offline* | Funcionando y conectado, o fuera de línea. |
 | *deploy*, *rollout* | Poner un cambio en funcionamiento, de a un lugar por vez. |
+| *older architecture* | El diseño anterior. |
+| *busiest locations* | Los lugares con más actividad. |
 | MCP | El nombre interno de los 19 centros de datos con el diseño nuevo. |
 | *spines* | Equipos que conectan todo adentro de esos centros. |
 | *revert* | Deshacer un cambio. |
@@ -45,7 +47,7 @@ Tu cooperativa va a cambiar la configuración de todos sus equipos de red. Tiene
 
 La respuesta es **ficticia**. La escribimos para esta clase y **pusimos errores en algunas frases**. No la uses como fuente sobre el corte.
 
-> «(1) El corte no fue un ataque [*Introduction*]. (2) El servicio siguió funcionando en todo el mundo: el informe dice que “Cloudflare continued to operate normally” [*Introduction*]. (3) El cambio llegó primero a los 19 centros con el diseño nuevo y después al resto [*Incident timeline and impact*]. (4) A los ingenieros les costó llegar a los equipos afectados, y usaron procedimientos de respaldo [*Incident timeline and impact*]. (5) El primero en avisar del problema fue un cliente [*Incident timeline and impact*]. (6) El pedido de cambio incluía un ensayo previo [*Background*]. (7) Cuando publicó el informe, la empresa ya había terminado las mejoras para que no se repita [*Remediation and follow-up steps*]. (8) Ningún cliente perdió datos [*Introduction*]. (9) Por eso, conviene que tu cooperativa deje los equipos nuevos para el final.»
+> «(1) El corte no fue un ataque [*Introduction*]. (2) El servicio siguió funcionando en todo el mundo: el informe dice que “Cloudflare continued to operate normally” [*Introduction*]. (3) El cambio llegó primero a los 19 centros con el diseño nuevo y después al resto [*Incident timeline and impact*]. (4) A los ingenieros les costó llegar a los centros afectados, y usaron procedimientos de respaldo [*Incident timeline and impact*]. (5) El primero en avisar del problema fue un cliente [*Incident timeline and impact*]. (6) El pedido de cambio incluía un ensayo previo [*Background*]. (7) Cuando publicó el informe, la empresa ya había terminado las mejoras para que no se repita [*Remediation and follow-up steps*]. (8) Ningún cliente perdió datos [*Introduction*]. (9) Por eso, conviene que tu cooperativa deje los equipos nuevos para el final.»
 
 **Antes de abrir el informe**, anotá para cada frase del 1 al 8 qué marca esperás: lo dice, lo contradice o no lo dice.
 
