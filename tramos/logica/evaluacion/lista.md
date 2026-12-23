@@ -9,14 +9,14 @@ Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa d
 
 1. Antes de comparar, anotá tu confianza de 1 (muy poca) a 5 (mucha) en cada criterio.
 2. Marcá una casilla solo si podés copiar, al lado y en tu hoja, **el renglón o la cuenta tuya que la prueba**. Una casilla sin renglón no cuenta. Lo que se dijo en general, sin usar el caso, tampoco.
-3. Si tu demostración es distinta de la de «Para comparar», buscá en la tuya el paso marcado con **No puede faltar**. Si está, con otras palabras o con otra cuenta, y ningún renglón supone lo que querías demostrar, vale.
+3. Si tu demostración es distinta de la de «Para comparar», buscá en la tuya el paso marcado con **No puede faltar**, o el argumento completo que lo reemplaza. Vale si llega a todo lo que se pedía, cada renglón se sigue de los anteriores, de una definición o de los datos del caso, y ninguno supone lo que querías demostrar.
 4. Después de marcar, compará con tu confianza: ¿dónde creías saber más de lo que mostraste?
 
 No se suma por estilo, largo ni cantidad de símbolos.
 
-**Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**.
+**Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado». En los criterios 1 a 4 tiene que salir de vos, sin que te lo pidan; en el 5, el caso lo pregunta y cuenta la respuesta. Si falta alguna casilla de «Logrado», queda en **todavía no**.
 
-**Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con la prueba del tramo, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
+**Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
 
 ## 1. Probar o refutar una regla · esencial
 
@@ -95,4 +95,4 @@ La clase 16 · Repaso integrador mezcla los cinco: sirve para volver a practicar
 - Los criterios 1 y 3 salen del primer objetivo de «entender» de [el programa del tramo](../tramo.json) (refutar una implicación con un contraejemplo y qué hace falta para demostrar por inducción). El 4 sale del segundo (justificar que una secuencia de nodos forma un camino). El 5 sale de lo que se construye en el tramo y de la evaluación sin ayuda (explicar una decisión, predecir el efecto de un cambio y comprobarlo). El 2 sale de los contenidos: conjuntos, relaciones y funciones.
 - Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([la guía de desafíos de Paths To](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 5).
 - Pedir el renglón que prueba cada casilla y anotar la confianza antes de comparar responde a un riesgo: una lista propia sin evidencia puede dar falsa seguridad. Es la regla del kit de validación de esa misma guía, sección 10.
-- Decir qué faltó y qué repasar, en lugar de dar solo una nota, sigue a Hattie y Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
+- Decir qué faltó y qué repasar es una decisión de diseño. Hattie y Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487), muestran que el efecto de una devolución depende de su tipo y de cómo se da.

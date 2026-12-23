@@ -1,5 +1,5 @@
 ---
-original: 907612b7d249
+original: d1762a616a44
 ---
 
 # Checklist for Logic and discrete mathematics
@@ -13,14 +13,14 @@ It is the stage's rubric, written as boxes you can observe. Use it after answeri
 
 1. Before comparing, write down your confidence from 1 (very little) to 5 (a lot) for each criterion.
 2. Tick a box only if you can copy, next to it on your sheet, **the line or calculation of yours that proves it**. A box without a line does not count. Things said in general, without using the case, do not count either.
-3. If your proof is different from the one in “To compare”, look in yours for the step marked **Must be there**. If it is there, in other words or with another calculation, and no line assumes what you wanted to prove, it is valid.
+3. If your proof is different from the one in “To compare”, look in yours for the step marked **Must be there**, or for the complete argument that replaces it. It is valid if it reaches everything that was asked, each line follows from the previous ones, from a definition or from the data in the case, and none assumes what you wanted to prove.
 4. After ticking, compare with your confidence: where did you think you knew more than you showed?
 
 Nothing is added for style, length or number of symbols.
 
-**Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well, done without being asked. If any “Achieved” box is missing, it is **not yet**.
+**Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well. In criteria 1 to 4 it has to come from you, without being asked; in criterion 5 the case asks for it and your answer counts. If any “Achieved” box is missing, it is **not yet**.
 
-**All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the stage quiz, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+**All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
 
 ## 1. Prove or disprove a rule · essential
 
@@ -99,4 +99,4 @@ Class 16 · Integrative review mixes all five: use it to practise again before a
 - Criteria 1 and 3 come from the first “understand” objective in [the stage plan](../tramo.json) (disproving an implication with a counterexample and what a proof by induction requires). Criterion 4 comes from the second (justifying that a sequence of nodes forms a path). Criterion 5 comes from what is built in the stage and from the assessment without help (explain a decision, predict the effect of a change and check it). Criterion 2 comes from the contents: sets, relations and functions.
 - The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5).
 - Asking for the line that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in that same guide, section 10.
-- Saying what was missing and what to review, instead of giving only a mark, follows Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
+- Saying what was missing and what to review is a design decision. Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487), show that the effect of feedback depends on its type and on how it is given.

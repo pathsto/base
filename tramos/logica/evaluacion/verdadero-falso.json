@@ -118,7 +118,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Las dos fallan justo cuando hay alguien sin casco o sin guantes. Con ∀ y ∧ se puede repartir; con ∀ y ∨, no. Clase 3."
+      "explicacion": "Las dos fallan justo cuando hay alguien sin casco o sin guantes. Si nadie está en ese caso, las dos son verdaderas. Clase 3."
     },
     {
       "id": "vf-rel-01",
@@ -231,14 +231,14 @@
     {
       "id": "vf-rel-10",
       "tipo": "opcion",
-      "enunciado": "En un grupo en el que cada persona habla al menos un idioma, «x e y tienen un idioma en común» es de equivalencia.",
+      "enunciado": "En un conjunto de 3 elementos, toda relación de equivalencia tiene 3 pares o 9.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Es reflexiva y simétrica, pero puede no ser transitiva: Ana habla español; Beto, español e inglés; Caro, inglés. Ana y Caro no tienen un idioma en común. Clase 5."
+      "explicacion": "También puede tener 5: en {1, 2, 3}, los tres lazos, (1, 2) y (2, 1). Clase 5."
     },
     {
       "id": "vf-ind-01",
@@ -267,14 +267,14 @@
     {
       "id": "vf-ind-03",
       "tipo": "opcion",
-      "enunciado": "El paso para P(k + 1) usa P(k) y P(k − 1), y se quiere P(n) para todo n ≥ 4. Hace falta comprobar aparte P(4) y P(5).",
+      "enunciado": "El paso demuestra P(k + 1) a partir de P(k) y P(k − 1) para todo k ≥ 5, y se quiere P(n) para todo n ≥ 4. Hace falta comprobar aparte P(4) y P(5).",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El primer valor que el paso puede demostrar es 6, que usa P(5) y P(4). Para 5 usaría P(3), que no se afirma. Clase 8."
+      "explicacion": "El primer valor que da el paso es 6, con k = 5, y usa P(5) y P(4). El paso no llega a ninguno de esos dos. Clase 8."
     },
     {
       "id": "vf-ind-04",
@@ -303,14 +303,14 @@
     {
       "id": "vf-ind-06",
       "tipo": "opcion",
-      "enunciado": "El resto de dividir −17 por 5 es 3.",
+      "enunciado": "Si n deja resto 4 al dividirlo por 6, entonces −n deja resto 2.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "−17 = 5 · (−4) + 3, y 3 está entre 0 y 4. El resto no puede ser −2. Clase 9."
+      "explicacion": "Si n = 6q + 4, entonces −n = −6q − 4 = 6(−q − 1) + 2, y 2 está entre 0 y 5. Clase 9."
     },
     {
       "id": "vf-ind-07",
@@ -423,14 +423,14 @@
     {
       "id": "vf-gra-06",
       "tipo": "opcion",
-      "enunciado": "En un grafo de 8 nodos, ningún camino tiene más de 7 aristas.",
+      "enunciado": "La distancia de u a w es 5 y hay una arista u → v. Entonces ningún recorrido de v a w tiene largo 3.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Un camino no repite nodos, así que pasa a lo sumo por 8, y entre 8 nodos seguidos hay 7 aristas. Un recorrido sí puede ser más largo. Clase 12."
+      "explicacion": "Si hubiera uno, la arista u → v seguida de ese recorrido iría de u a w con largo 4, menos que la distancia. Clase 12."
     },
     {
       "id": "vf-gra-07",
@@ -483,26 +483,26 @@
     {
       "id": "vf-bus-01",
       "tipo": "opcion",
-      "enunciado": "Una búsqueda con marcas alcanza 6 nodos, y de ellos salen 9 aristas en total. La búsqueda hace 6 llamadas.",
+      "enunciado": "Un programa da O(n) pasos. Correrlo n veces seguidas con la misma entrada da O(n²) pasos en total.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Cada nodo alcanzado recibe una sola llamada. Las 9 aristas se miran, pero las que llegan a un nodo marcado no hacen otra llamada. Clase 14."
+      "explicacion": "Desde algún n₀, cada corrida da a lo sumo c · n pasos. Las n corridas dan a lo sumo n · c · n = c · n². Clase 14."
     },
     {
       "id": "vf-bus-02",
       "tipo": "opcion",
-      "enunciado": "La búsqueda desde u terminó sin marcar z. Entonces la búsqueda desde z tampoco va a marcar u.",
+      "enunciado": "La búsqueda desde u y la búsqueda desde z marcan los mismos nodos. Entonces hay una arista u → z.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Con la única arista z → u, desde u no se llega a z y desde z sí se llega a u. Los sentidos importan. Clase 13."
+      "explicacion": "Con u → a, a → z y z → u, las dos marcan los tres nodos y no hay ninguna arista u → z. Clase 13."
     },
     {
       "id": "vf-bus-03",
@@ -519,38 +519,38 @@
     {
       "id": "vf-bus-04",
       "tipo": "opcion",
-      "enunciado": "Un grafo de 20 nodos está en una matriz y la búsqueda alcanza 4. Para encontrar las aristas mira 16 casillas.",
+      "enunciado": "Una búsqueda lee las aristas de una matriz y otra las lee de listas. Desde el mismo nodo, la de la matriz hace más llamadas.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Por cada nodo alcanzado hay que mirar su fila entera, que tiene 20 casillas: 4 · 20 = 80. Clase 14."
+      "explicacion": "Mira filas enteras para encontrar las aristas, pero encuentra las mismas. Marca los mismos nodos, con las mismas llamadas. Clase 14."
     },
     {
       "id": "vf-bus-05",
       "tipo": "opcion",
-      "enunciado": "3n + 50 no es O(n), porque con n = 1 da 53, que es más que 3.",
+      "enunciado": "Si una cantidad de pasos es O(n²), entonces no es O(n).",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "La definición deja elegir la constante y desde qué n se compara. Con c = 4 y n₀ = 50, 3n + 50 ≤ 4n para todo n ≥ 50. Clase 14."
+      "explicacion": "3n es las dos cosas: 3n ≤ 3n y 3n ≤ 3n² para todo n ≥ 1. O(n²) da un tope, no dice que se llegue a él. Clase 14."
     },
     {
       "id": "vf-bus-06",
       "tipo": "opcion",
-      "enunciado": "La búsqueda desde un nodo sin aristas de salida termina después de una sola llamada, aunque el resto del grafo tenga ciclos.",
+      "enunciado": "La búsqueda desde un nodo sin aristas de salida termina después de una sola llamada, porque no tiene ninguna arista para mirar, aunque el resto del grafo tenga ciclos.",
       "opciones": [
         "Verdadero",
         "Falso",
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Marca el nodo, no encuentra aristas para mirar y termina. Los ciclos que no se alcanzan no intervienen. Clase 15."
+      "explicacion": "Marca el nodo, recorre una lista vacía y termina. Los ciclos que no se alcanzan no intervienen. Clase 15."
     },
     {
       "id": "vf-bus-07",

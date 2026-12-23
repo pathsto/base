@@ -43,7 +43,7 @@ Tarjetas. Cada tren omite al menos una parada, por ejemplo tren A solo en x y tr
 
 ## Rúbrica del ensayo
 
-Puntuá cada fila con 2 si está completa, 1 si solo hiciste la primera parte y 0 si falta la primera o la evidencia la contradice. Anotá la frase o cuenta que sostiene cada nota. Repetí cada fila menor que 2 en unos días sorteando entre los otros dos casos. Una predicción equivocada puede recibir el puntaje completo si la justificaste antes de calcular y después la cotejaste correctamente. La suma sobre 10 orienta el repaso y no certifica aprobación. Para aprobar el tramo hacen falta todos sus desafíos, el proyecto y el oral. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. El plan prevé tres y no hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo.
+Puntuá cada fila con 2 si está completa, 1 si solo hiciste la primera parte y 0 si falta la primera o la evidencia la contradice. Anotá la frase o cuenta que sostiene cada nota. Repetí cada fila menor que 2 en unos días sorteando entre los otros dos casos. Una predicción equivocada puede recibir el puntaje completo si la justificaste antes de calcular y después la cotejaste correctamente. La suma sobre 10 orienta el repaso y no certifica aprobación. Para aprobar el tramo hacen falta todos sus desafíos, el proyecto, el examen escrito de demostraciones y el oral. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. El plan prevé tres y no hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo.
 
 - Resultado inicial correcto y justificación que cubre todos los casos pedidos.
 - Decisión explícita y respuesta a una objeción con evidencia.

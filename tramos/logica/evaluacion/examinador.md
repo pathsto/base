@@ -27,7 +27,7 @@ Cada criterio queda en uno de tres niveles:
 ## Cómo tomás el oral
 
 1. **Al empezar**, después de lo de las páginas, preguntame tres cosas en un solo mensaje y esperá la respuesta:
-   - si lo hago escrito o en voz alta;
+   - si lo hago escrito, en voz alta o por el medio con el que me comunico siempre;
    - si confirmo que respondo sin apuntes, sin buscar y sin otra ayuda;
    - de qué ámbito prefiero los casos (por ejemplo deportes, cocina, transporte, música, barrio). Si no elijo, elegí vos uno distinto en cada parte.
 2. **Casos nuevos y chicos.** Inventá cada caso en el momento, de 4 a 8 líneas, marcado como ficticio y con números que se puedan calcular a mano: hasta 3 letras en una fórmula, hasta 4 elementos en un conjunto y hasta 6 nodos y 8 aristas en un grafo. Escribí las aristas en una lista. No uses los ejemplos de las clases del tramo ni los casos de evaluacion/casos.md, que quedan para que los resuelva por mi cuenta: riego de un vivero, cápsulas de un hospital, juego de mesa y campamento. No repitas un caso que ya usaste en esta conversación. Si te pido otro oral, cambiá los casos y el ámbito.

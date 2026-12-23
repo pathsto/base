@@ -4,7 +4,7 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale del 
 
 ## Cómo se usan
 
-1. **Respondé.** Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar y sin ayuda**, en papel o en un archivo. Las demostraciones se escriben enteras: si las decís en voz alta, grabate y copiá después los renglones que importan. Guardá lo que respondiste.
+1. **Respondé.** Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar y sin ayuda**, en papel o en un archivo. Las demostraciones se escriben enteras: si las decís en voz alta, grabate y copiá después los renglones que importan. Guardá lo que respondiste. En cada respuesta escribí qué pide la definición que usás, marcá el renglón donde usás cada hipótesis y, en los grafos, nombrá las aristas que revisaste.
 2. **Anotá tu confianza.** Antes de comparar, poné de 1 (muy poca) a 5 (mucha) en cada pregunta.
 3. **Compará y marcá.** Leé «Para comparar», que trae también el dato nuevo de la pregunta 5, y marcá la [lista](lista.md) con tu renglón o tu cuenta al lado de cada casilla.
 4. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3. Mide lo mismo con otra situación: no esperes la misma respuesta.
@@ -13,7 +13,7 @@ Cada caso trae cinco preguntas, una por criterio. En cada una hay una afirmació
 
 Reservá entre 60 y 90 minutos por caso. Es una estimación que todavía nadie probó: si tardás más, seguí, porque no se evalúa el tiempo.
 
-**Tu demostración puede ser distinta de la que está escrita.** «Para comparar» muestra una o dos maneras. La tuya vale si cada renglón se sigue de los anteriores, de una definición o de los datos del caso, y si no falta el paso marcado con **No puede faltar**. Ese paso se puede escribir con otras palabras o con otra cuenta.
+**Tu demostración puede ser distinta de la que está escrita.** «Para comparar» muestra una o dos maneras. La tuya vale si cubre todo lo que afirma la pregunta y cada renglón se sigue de los anteriores, de una definición o de los datos del caso. **No puede faltar** marca el paso donde más se corta un argumento: buscalo en el tuyo, con otras palabras o con otra cuenta. Si tu argumento va por otro camino y es completo, ese paso puede no aparecer. Que aparezca tampoco alcanza si otro renglón no se sigue.
 
 Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con casos nuevos y no decide si aprobaste.
 
@@ -71,17 +71,18 @@ Un vivero cambia su sistema de riego. La persona que lo instala dejó un cuadern
   - Caso base: x₀ = 20 > 12.
   - Paso: sea k ≥ 0 y supongamos xₖ > 12. Entonces xₖ/2 > 6 y xₖ₊₁ = xₖ/2 + 6 > 12.
   - Otra manera: demostrar por inducción xₙ = 12 + 8/2ⁿ y observar que 8/2ⁿ > 0.
+  - Otra manera: si fallara, habría un primer día n con xₙ ≤ 12. No es el 0, así que xₙ₋₁ = 2(xₙ − 6) ≤ 12 y habría fallado antes. Contradicción.
   - Los primeros niveles son 20, 16, 14, 13 y 12,5. Que se acerquen a 12 no refuta nada: ninguno llega.
-  - **No puede faltar:** el paso para un k cualquiera, con la hipótesis xₖ > 12 usada en un renglón, o la fórmula demostrada, y no solo comprobada en algunos días.
+  - **No puede faltar:** un argumento que cubra todos los días: el paso para un k cualquiera con la hipótesis xₖ > 12 usada en un renglón, la fórmula demostrada o la contradicción a partir del primer día que falla. Comprobar algunos días, o decir que baja cada vez menos, no alcanza.
   - **Para destacado:** el 6 importa. Si entraran 5 cm, el nivel sería 20, 15, 12,5 y 11,25, y la afirmación fallaría el día 3.
 - **La cañería.** Un camino es tanque → filtro → rosales → frutales, de largo 3. También sirve tanque → bomba → filtro → rosales → frutales, de largo 4. La afirmación vale.
-  - Sea R = {tanque, bomba, desagüe}. Las aristas que salen de R son tanque → bomba, bomba → filtro, bomba → desagüe y tanque → filtro. Las que no quedan en R llegan a filtro. Un recorrido de tanque a frutales empieza en R y termina fuera, así que en algún momento sale de R por primera vez, y ese paso llega a filtro.
+  - Sea R = {tanque, bomba, desagüe}. Las aristas que empiezan en un nodo de R son tanque → bomba, bomba → filtro, bomba → desagüe y tanque → filtro. Las que no terminan en R terminan en filtro. Un recorrido de tanque a frutales empieza en R y termina fuera, así que en algún momento sale de R por primera vez, y ese paso llega a filtro.
   - Otra manera: ir hacia atrás. A frutales solo llega una arista desde rosales. A rosales llegan desde filtro y desde cactus. A cactus no llega ninguna, así que un recorrido que empieza en tanque no pasa por cactus y tiene que haber entrado a rosales desde filtro.
   - **No puede faltar:** un argumento sobre cualquier recorrido, apoyado en las aristas que revisaste. Listar los dos caminos no alcanza: hay infinitos recorridos.
   - **Para destacado:** una arista nueva cambiaría el dictamen, por ejemplo desagüe → rosales, bomba → rosales o tanque → cactus.
 - **La búsqueda.** No sirve para eso. Traza: `buscar(tanque, 0)`, `buscar(bomba, 1)`, `buscar(filtro, 2)`, `buscar(rosales, 3)`, que ya no mira aristas; vuelve a bomba, `buscar(desagüe, 2)`, que no tiene aristas; vuelve a tanque y saltea filtro, que está marcado. Marca tanque, bomba, filtro, rosales y desagüe. Falta frutales, al que se llega con 3 aristas por filtro. Filtro quedó marcado al final de un recorrido de 2 aristas, y desde ahí ya no alcanzaba para llegar a frutales.
   - Con el renglón cambiado, filtro se visita con 1 arista usada, rosales con 2 y frutales con 3. Después bomba, y desagüe. Marca los seis nodos que están a 3 aristas o menos.
-  - **No puede faltar:** que frutales está a 3 aristas o menos y queda sin marcar, con la traza o el motivo; y tu predicción escrita antes del dato, aunque no haya acertado.
+  - **No puede faltar:** un nodo que está a 3 aristas o menos y queda sin marcar (acá, frutales, o uno de otro sistema que des completo), con la traza o el motivo; y tu predicción escrita antes del dato, aunque no haya acertado.
   - **Para destacado:** que esta vez dé bien no arregla el programa. El resultado depende del orden de los renglones, y basta otro orden para que falle. Lo que sí vale siempre es que ningún nodo marcado está a más de 3 aristas.
 
 ---
@@ -131,7 +132,7 @@ Un hospital manda muestras y remedios en cápsulas que viajan por tubos neumáti
 
 - **La regla.** Es (∀x (U(x) → ¬D(x)) ∧ ∃x U(x)) → ¬∀x D(x). Falla si ninguna urgente es delicada, hay una urgente y todas son delicadas. Vale en todos los envíos. Sea c una cápsula urgente, que existe por la segunda parte. Por la primera, c no es delicada. Entonces no todas son delicadas.
   - Otra manera: si todas fueran delicadas, la urgente que existe sería urgente y delicada, contra la primera parte.
-  - **No puede faltar:** tomar una cápsula urgente que existe por hipótesis y aplicarle la primera parte a esa misma cápsula.
+  - **No puede faltar:** la cápsula urgente que existe por hipótesis, y la primera parte aplicada a esa misma cápsula, de forma directa o para llegar a una contradicción.
   - **Para destacado:** sin «hay al menos una urgente» deja de valer. En un envío con una sola cápsula, delicada y no urgente, la primera parte vale por antecedente falso y todas son delicadas.
 - **Las prioridades.** Con «o», no siempre es transitiva. Tres cápsulas alcanzan:
 
@@ -142,18 +143,19 @@ Un hospital manda muestras y remedios en cápsulas que viajan por tubos neumáti
     | c | 1 | 2 |
 
   - a tiene prioridad sobre b porque llegó antes, y b sobre c porque pesa menos. Pero a no tiene prioridad sobre c: llegó después y pesa más.
+  - Otra manera, con dos cápsulas: a llegó antes que b y b pesa menos que a. a tiene prioridad sobre b y b sobre a, pero a no la tiene sobre sí misma.
   - Con «y», siempre es transitiva. Si a llegó antes que b y pesa menos, y b llegó antes que c y pesa menos, entonces a llegó antes que c, por la transitividad de la primera, y pesa menos que c, por la de la segunda.
-  - **No puede faltar:** en la primera, tres cápsulas con las dos prioridades que valen y las dos razones por las que falta la tercera; en la segunda, elementos cualesquiera y cada transitividad usada por separado.
+  - **No puede faltar:** en la primera, dos prioridades seguidas que valen y las dos razones por las que falta la que pide la transitividad; en la segunda, elementos cualesquiera y cada transitividad usada por separado.
   - **Para destacado:** con «y» hacen falta las dos transitividades. Si a, b y c llegaron en ese orden y la segunda relación fuera solo {(a, b), (b, c)}, la prioridad sería {(a, b), (b, c)}: le falta (a, c).
 - **La presión.** Vale. Sea p₁ = 10, p₂ = 16 y pₙ = (pₙ₋₁ + pₙ₋₂)/2 para n ≥ 3.
   - Casos base: 10 y 16 están entre 10 y 16.
   - Paso: sea k ≥ 2 y supongamos que p₁, …, pₖ están entre 10 y 16. La suma pₖ + pₖ₋₁ está entre 20 y 32, así que pₖ₊₁, que es la mitad, está entre 10 y 16.
   - Otra manera: demostrar la fórmula pₙ = 14 − 4 · (−1/2)ⁿ⁻¹. La parte que cambia va de −4 a 2, así que pₙ está entre 10 y 16.
   - Las primeras son 10, 16, 13, 14,5 y 13,75.
-  - **No puede faltar:** los dos casos base y una hipótesis que cubra las **dos** mediciones anteriores. Con la hipótesis solo sobre pₖ, no se sabe nada de pₖ₋₁.
+  - **No puede faltar:** los dos casos base y una hipótesis que cubra las **dos** mediciones anteriores, o la fórmula demostrada y por qué deja todo entre 10 y 16. Con la hipótesis solo sobre pₖ, no se sabe nada de pₖ₋₁.
   - **Para destacado:** el 10 y el 16 podrían ser otros números. El mismo paso demuestra que todas quedan entre la menor y la mayor de las dos primeras.
 - **La red.** Un camino es guardia → laboratorio → central → archivo, de largo 3. La primera oración es verdadera y la segunda, falsa.
-  - Sea C = {guardia, laboratorio, central, quirófano, archivo}. Las aristas que salen de C son guardia → laboratorio, laboratorio → central, central → quirófano, central → archivo y quirófano → laboratorio. Todas llegan a C. Un recorrido que empieza en guardia no sale nunca de C, y farmacia no está en C.
+  - Sea C = {guardia, laboratorio, central, quirófano, archivo}. Las aristas que empiezan en un nodo de C son guardia → laboratorio, laboratorio → central, central → quirófano, central → archivo y quirófano → laboratorio. Todas terminan en C, así que de C no sale ninguna. Un recorrido que empieza en guardia no sale nunca de C, y farmacia no está en C.
   - Como no hay ningún recorrido de guardia a farmacia, «todo recorrido de guardia a farmacia pasa por central» no tiene contraejemplo: es verdadera sin que exista ninguno. Por eso no permite concluir que se llega.
   - **No puede faltar:** un conjunto con guardia y sin farmacia del que no sale ninguna arista, o la búsqueda completa desde guardia con todas sus aristas miradas; y que la primera oración no afirma que haya un recorrido. Que la única arista a farmacia sale de depósito también sirve, si seguís hacia atrás hasta mostrar que a depósito solo llega cocina y a cocina, nadie.
   - **Para destacado:** una arista nueva cambiaría el dictamen, por ejemplo central → farmacia o archivo → depósito.
@@ -161,7 +163,7 @@ Un hospital manda muestras y remedios en cápsulas que viajan por tubos neumáti
   - Todo lo marcado es alcanzable desde alguno de los dos: cada llamada nueva sale de un origen o sigue una arista desde un nodo marcado.
   - Todo lo alcanzable queda marcado. Los dos orígenes quedan marcados. Supongamos que hay un recorrido desde uno de ellos hasta una estación sin marcar, y sea w la primera sin marcar del recorrido. No es el origen, así que tiene una anterior, v, marcada. La llamada `buscar(v)`, sea de la primera búsqueda o de la segunda, miró la arista v → w. Si w no estaba marcada, la marcó en ese momento. Contradicción.
   - Desde guardia hay 5 llamadas y 5 aristas miradas; depósito agrega 2 llamadas (depósito y farmacia) y 3 aristas. En el otro orden, depósito hace 6 llamadas y mira 7 aristas, y guardia agrega 1 y 1. Los totales son 7 y 8 porque cada estación marcada recibe una sola llamada y su lista se mira una sola vez.
-  - **No puede faltar:** el argumento de que la segunda búsqueda no pierde nada al saltear lo ya marcado, porque la lista de cada nodo marcado se mira entera; y tu predicción escrita antes del dato.
+  - **No puede faltar:** que todo lo marcado es alcanzable desde alguno de los dos orígenes; que la segunda búsqueda no pierde nada al saltear lo ya marcado, porque la lista de cada nodo marcado se mira entera; y tu predicción escrita antes del dato.
   - **Para destacado:** el dato es de una red y dos órdenes, así que no demuestra que valga en cualquiera: eso lo hace el argumento. Además, las marcas no dicen desde cuál de los dos orígenes se llega.
 
 ---
@@ -214,24 +216,24 @@ Un grupo prueba un juego de mesa y su aplicación. Quien escribió la aplicació
   - **No puede faltar:** una fila en la que dan distinto, con el valor de las dos fórmulas calculado.
   - **Para destacado:** hay exactamente dos filas así, VFF y FVF, y en las dos falla el reglamento y no la aplicación. Si se cumple el reglamento, se cumple la aplicación; al revés, no. Una regla equivalente al reglamento es (R → N) ∧ (A → N).
 - **Las cartas.** (i) vale y (ii) no.
-  - (i) Supongamos que Q es transitiva, que x le gana de rebote a y y que y le gana de rebote a z. Hay cartas u y v con x Q u, u Q y, y Q v y v Q z. Como Q es transitiva, x Q y e y Q z. Entonces x le gana de rebote a z, con y en el medio.
+  - (i) Supongamos que Q es transitiva, que x le gana de rebote a y y que y le gana de rebote a z. Hay cartas u y v con x Q u, u Q y, y Q v y v Q z. Como Q es transitiva, x Q y e y Q z. Entonces x le gana de rebote a z, con y en el medio. Otra manera: Q transitiva es Q ∘ Q ⊆ Q, y entonces (Q ∘ Q) ∘ (Q ∘ Q) ⊆ Q ∘ Q.
   - (ii) Con tres cartas, Q = {(a, b), (b, c)}. El único par de rebote es (a, c). Esa relación es transitiva, porque no tiene dos pares seguidos. Q no lo es: tiene (a, b) y (b, c), y le falta (a, c).
-  - **No puede faltar:** en (i), las cartas del medio de cada rebote y el uso de que Q es transitiva; en (ii), los pares de Q, los de rebote y el par que falta.
+  - **No puede faltar:** en (i), las cartas del medio de cada rebote, el uso de que Q es transitiva para llegar a x Q y e y Q z, y que y queda en el medio entre x y z (con x Q z solo no alcanza), o la cuenta con conjuntos completa; en (ii), los pares de Q, los de rebote y el par que falta.
   - **Para destacado:** en (i) no se puede sacar la hipótesis. Con Q = {(a, b), (b, c), (c, d), (d, e)}, los pares de rebote son (a, c), (b, d) y (c, e), y falta (a, e).
 - **El tablero redondo.** Vale, pero los 20 turnos solos no lo demuestran. Después del turno n, la ficha está en el resto de 1 + 2 + ⋯ + n al dividir por 7.
   - Los siguientes siete turnos suman (n + 1) + (n + 2) + ⋯ + (n + 7) = 7n + 28 = 7(n + 4), un múltiplo de 7. Entonces la posición después del turno n + 7 es la misma que después del turno n.
   - Las posiciones después de los turnos 1 a 7 son 1, 3, 6, 3, 1, 0 y 0. Ninguna es 2, 4 ni 5. Por inducción fuerte con esos siete casos base, ninguna posición lo es.
   - Otra manera: recorrer las siete clases de n módulo 7. Módulo 7, 4 · 2 ≡ 1, así que la posición es ≡ 4 · n(n + 1). Para n ≡ 0, 1, 2, 3, 4, 5 y 6 da 0, 1, 3, 6, 3, 1 y 0.
-  - **No puede faltar:** un motivo para que las posiciones se repitan, o las siete clases, además de las cuentas. «Se ve que se repite» en 20 turnos no alcanza.
+  - **No puede faltar:** un motivo para que las posiciones se repitan, las siete clases u otro argumento que cubra todos los n, además de las cuentas. «Se ve que se repite» en 20 turnos no alcanza.
   - **Para destacado:** depende del 7. En un tablero de 8 casillas, las posiciones después de los turnos 0 a 7 son 0, 1, 3, 6, 2, 7, 5 y 4: aparecen todas.
 - **El mapa.** Un camino es muelle → bosque → faro → cueva → mina, de largo 4. La afirmación vale.
   - Desde cada lugar se llega a faro: muelle → bosque → faro y cueva → mina → puente → faro pasan por todos los demás. Y desde faro se llega a cada uno: faro → muelle → bosque y faro → cueva → mina → puente. Para ir de un lugar x a otro y, se va de x a faro y de faro a y.
   - Otra manera: el recorrido faro → muelle → bosque → faro → cueva → mina → puente → faro pasa por todos y vuelve al principio. Dándole dos vueltas, después de cualquier lugar aparece cualquier otro.
-  - **No puede faltar:** algo que cubra todos los pares, como pasar por faro, un recorrido cerrado que los incluya a todos o las seis búsquedas. Mostrar algunos pares no alcanza.
+  - **No puede faltar:** algo que cubra todos los pares: pasar por faro, con la llegada desde todos y la salida hacia todos; un recorrido cerrado que los incluya a todos; o las seis búsquedas. Mostrar algunos pares, o solo que desde faro se llega a todos, no alcanza.
   - **Para destacado:** si se cierra cualquiera de los siete pasajes, deja de valer. Por ejemplo, sin mina → puente no se sale de {cueva, mina} ni se llega a puente.
 - **La búsqueda.** No termina siempre. En el mapa de la pregunta 4: faro, muelle, bosque, faro. En esa segunda llamada a faro se viene de bosque, y muelle es distinto de bosque, así que vuelve a llamar a muelle desde faro, igual que al principio, y sigue dando la misma vuelta. No volver al lugar anterior evita ir y venir por un pasaje, pero no evita un ciclo de tres.
   - En el mapa de ida y vuelta: `buscar(faro, ninguno)` llama a muelle; desde muelle se saltea faro y se llama a bosque y a cueva; en cada uno, el único pasaje vuelve a muelle y se saltea. Son 4 llamadas y termina.
-  - **No puede faltar:** la vuelta que se repite, con los lugares nombrados, o el argumento de que se llega a una llamada igual a otra que todavía no terminó; y tu predicción escrita antes del dato.
+  - **No puede faltar:** una vuelta que se repite, con los lugares nombrados y sin ningún paso que vuelva al anterior, en este mapa o en otro que des completo, o el argumento de que se llega a una llamada igual a otra que todavía no terminó; y tu predicción escrita antes del dato. Decir que no hay marcas no alcanza: en el mapa nuevo tampoco hay y termina.
   - **Para destacado:** que termine en este mapa no arregla el programa: el otro sigue siendo un contraejemplo. Con las marcas de la clase 13, termina en cualquier mapa finito.
 
 ---
@@ -277,28 +279,30 @@ En un campamento hay reglas, juegos y senderos. Quienes lo coordinan discuten va
 
 - **La regla.** Son equivalentes. El reglamento falla solo cuando llueve, suena el aviso y no vamos a la carpa: L = V, A = V, G = F. La nueva es una disyunción: falla solo si fallan L → G y A → G a la vez, y eso pide L = V, A = V y G = F. Fallan en la misma fila, así que en las otras siete las dos dan V.
   - Otra manera: la tabla de ocho filas, con las dos columnas iguales. También con equivalencias: las dos son ¬L ∨ ¬A ∨ G.
-  - **No puede faltar:** las ocho filas cubiertas, con la tabla o con el argumento de cuándo falla cada una. Una fila en la que coinciden no demuestra la equivalencia.
+  - **No puede faltar:** las ocho filas cubiertas, con la tabla, con el argumento de cuándo falla cada una o con equivalencias paso a paso. Una fila en la que coinciden no demuestra la equivalencia.
   - **Para destacado:** si el reglamento dijera (L ∨ A) → G, la nueva no sería equivalente. Con L = V, A = F y G = F, esa regla da F y la nueva da V.
 - **Los regalos.** «Recibe exactamente un regalo» pide que f sea biyectiva. (i) vale y (ii) no.
-  - (i) Inyectiva: si f(x) = f(y), aplicando f a los dos lados queda f(f(x)) = f(f(y)), es decir, x = y. Nadie recibe dos. Sobreyectiva: dada una persona y, la persona f(y) le regala a f(f(y)) = y. Nadie queda sin regalo.
+  - (i) Inyectiva: si f(x) = f(y), aplicando f a los dos lados queda f(f(x)) = f(f(y)), es decir, x = y. Nadie recibe dos. Sobreyectiva: dada una persona y, la persona f(y) le regala a f(f(y)) = y. Nadie queda sin regalo. Otra manera: si (x, y) ∈ f, entonces (y, x) ∈ f. Así, f⁻¹ = f, que es una función, y una función cuya inversa es función es biyectiva.
   - (ii) Tres personas en ronda: f(a) = b, f(b) = c y f(c) = a. Cada una recibe exactamente un regalo, pero f(f(a)) = c, distinta de a.
-  - **No puede faltar:** en (i), las dos mitades (a lo sumo uno y al menos uno), cada una con el uso de f(f(x)) = x; en (ii), una f completa, que cada persona recibe uno y una x con f(f(x)) ≠ x. En un grupo finito, demostrar una mitad alcanza si decís por qué: con tantos regalos como personas, una mitad da la otra.
+  - **No puede faltar:** en (i), que nadie recibe dos y que nadie queda sin regalo, con el uso de f(f(x)) = x, o que f es su propia inversa y por eso es biyectiva; en (ii), una f completa, que cada persona recibe uno y una x con f(f(x)) ≠ x. En un grupo finito, demostrar una mitad de (i) alcanza si decís por qué: con tantos regalos como personas, una mitad da la otra.
   - **Para destacado:** sin la regla, (i) no se puede asegurar. Con f(a) = b, f(b) = a y f(c) = a, a recibe dos regalos y c, ninguno: falla f(f(c)) = c.
 - **Las fichas.** Vale. Después de n rondas, el rojo tiene 5ⁿ y el azul, 4n + 1. Hay que ver que 5ⁿ − 4n − 1 es múltiplo de 16.
   - Caso base: con n = 0, 1 − 0 − 1 = 0 = 16 · 0.
   - Paso: sea k ≥ 0 y supongamos 5ᵏ − 4k − 1 = 16j, con j entero. Entonces 5ᵏ = 16j + 4k + 1 y 5ᵏ⁺¹ − 4(k + 1) − 1 = 5(16j + 4k + 1) − 4k − 5 = 80j + 16k = 16(5j + k).
   - Otra manera: 5ᵏ⁺¹ − 5ᵏ = 4 · 5ᵏ, así que la diferencia crece 4 · 5ᵏ − 4 = 4(5ᵏ − 1). Como 5 ≡ 1 (mod 4), 5ᵏ − 1 es múltiplo de 4 y lo que crece es múltiplo de 16.
+  - Otra manera: módulo 16, 5⁴ = 625 ≡ 1, así que las potencias de 5 se repiten cada cuatro: 1, 5, 9 y 13. Y 4n + 1 da 1, 5, 9 y 13 y también se repite cada cuatro, porque 4(n + 4) ≡ 4n.
   - Las primeras diferencias son 0, 0, 16, 112 y 608.
-  - **No puede faltar:** el paso para un k cualquiera, con el renglón en que se usa la hipótesis y el 16 a la vista como factor. Cinco rondas calculadas no son una demostración.
+  - **No puede faltar:** el paso para un k cualquiera, con el renglón en que se usa la hipótesis y el 16 a la vista como factor; o las cuatro clases de n módulo 4 y por qué alcanzan; u otro argumento que cubra todos los n. Cinco rondas calculadas no son una demostración.
   - **Para destacado:** el argumento usa que el azul suma 4. Si sumara 3, después de una ronda la diferencia sería 5 − 4 = 1, que no es múltiplo de 16.
 - **Los senderos.** Un camino es arco → río → fogón → cabaña → mirador, de largo 4; por loma también da 4. El motivo vale y la conclusión no.
   - El motivo: arco, río, loma, fogón, cabaña y mirador aparecen todos a la izquierda y a la derecha de alguna arista.
-  - La conclusión falla: sea C = {fogón, cabaña, mirador}. Las aristas que salen de C son fogón → cabaña, cabaña → mirador y mirador → fogón, y todas llegan a C. Desde fogón no se llega, por ejemplo, a arco.
-  - **No puede faltar:** dos puestos nombrados y el conjunto del que no sale ninguna arista, o la búsqueda completa desde el primero. «No encontré cómo» no alcanza.
+  - La conclusión falla: sea C = {fogón, cabaña, mirador}. Las aristas que empiezan en un nodo de C son fogón → cabaña, cabaña → mirador y mirador → fogón. Todas terminan en C, así que de C no sale ninguna. Desde fogón no se llega, por ejemplo, a arco.
+  - Otra manera, hacia atrás: a arco solo llega una arista desde loma, y a loma, solo una desde arco. Ningún otro puesto llega a esos dos.
+  - **No puede faltar:** la decisión sobre el motivo, con los seis puestos revisados; dos puestos nombrados y el conjunto del que no sale ninguna arista, la búsqueda completa desde el primero o el argumento hacia atrás hasta que no aparezcan puestos nuevos. «No encontré cómo» no alcanza.
   - **Para destacado:** una arista nueva haría verdadera la conclusión, por ejemplo mirador → loma o fogón → arco. ¿Por qué mirador → río no alcanza?
 - **La búsqueda.** (i) es falsa y (ii) vale.
   - (i) Alcanza una red sin ciclos con dos caminos que se juntan: arco → río, arco → loma, río → fogón y loma → fogón. Al mirar loma → fogón, fogón ya está marcado y suena. El dato muestra lo mismo: sonó una vez y ya no queda ningún ciclo.
-  - (ii) Demostración: supongamos que un puesto alcanzable desde arco está en un ciclo. Entonces todos los del ciclo son alcanzables, y la búsqueda los marca a todos. Sea v el primero del ciclo que se marca y sea u el anterior a v en el ciclo, el que tiene la arista u → v. Cuando `buscar(u)` mira esa arista, v ya está marcado, y la alarma suena. Entonces, si no suena, no hay ciclo.
+  - (ii) Demostración: supongamos que un puesto alcanzable desde arco está en un ciclo. Entonces todos los del ciclo son alcanzables, y la búsqueda los marca a todos. Sea v el primero del ciclo que se marca y sea u el anterior a v en el ciclo, el que tiene la arista u → v. Cuando `buscar(u)` mira esa arista, v ya está marcado, y la alarma suena. Entonces, si no suena, no hay ciclo. Otra manera: si no suena, cada arista mirada llega a un puesto que se marca después. En un ciclo de puestos alcanzables, cada uno se marcaría después que el anterior y el primero, después que sí mismo.
   - Sin los senderos cerrados, sonaba tres veces: en mirador → fogón, en loma → fogón y en loma → arco.
-  - **No puede faltar:** en (i), una red sin ciclos y la arista que hace sonar la alarma; en (ii), por qué una arista del ciclo llega a un puesto ya marcado; y tu predicción escrita antes del dato.
+  - **No puede faltar:** en (i), una red sin ciclos y la arista que hace sonar la alarma; en (ii), por qué una arista del ciclo llega a un puesto ya marcado, o por qué sin alarma el orden en que se marcan impide que haya un ciclo; y tu predicción escrita antes del dato.
   - **Para destacado:** el dato refuta (i), pero no demuestra (ii): es una sola red, y ahí la alarma sonó.

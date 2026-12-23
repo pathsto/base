@@ -1,5 +1,5 @@
 ---
-original: d779021ca6fe
+original: c842c0f61e4d
 ---
 # My signature
 
@@ -15,6 +15,7 @@ This submission closes the class, not the stage. Copy the table and fill it in. 
 |---|---|
 | The three challenges in the stage plan | |
 | The project, reviewed by two peers who have already passed the stage | |
+| The written exam of proofs, without assistance | |
 | The oral exam without assistance, with another person | |
 
-You need all three. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so nobody can pass the stage yet. In the meantime you can move forward with the project and check what you know with the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/logica/evaluacion/README.en.md), which doesn't replace any of the three.
+You need all of them. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so nobody can pass the stage yet. In the meantime you can move forward with the project and check what you know with the [stage assessment](https://github.com/pathsto/base/blob/main/tramos/logica/evaluacion/README.en.md), which doesn't replace anything in this table.

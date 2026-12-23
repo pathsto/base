@@ -1,5 +1,5 @@
 {
-  "original": "2201f1b2665d",
+  "original": "18dcc056ba33",
   "preguntas": {
     "vf-reg-01": {
       "enunciado": "The negation of P → Q has the same truth table as P → ¬Q.",
@@ -89,7 +89,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Both fail exactly when someone has no helmet or no gloves. With ∀ and ∧ you can distribute; with ∀ and ∨ you can't. Class 3."
+      "explicacion": "Both fail exactly when someone has no helmet or no gloves. If nobody is in that situation, both are true. Class 3."
     },
     "vf-rel-01": {
       "enunciado": "If A \\ B = ∅, then A ⊆ B.",
@@ -173,13 +173,13 @@
       "explicacion": "If x were in both, f(x) would be y and also z. A function gives x a single image. Class 6."
     },
     "vf-rel-10": {
-      "enunciado": "In a group where each person speaks at least one language, “x and y have a language in common” is an equivalence relation.",
+      "enunciado": "On a set with 3 elements, every equivalence relation has either 3 pairs or 9.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It is reflexive and symmetric, but it may not be transitive: Ana speaks Spanish; Beto, Spanish and English; Caro, English. Ana and Caro have no language in common. Class 5."
+      "explicacion": "It can also have 5: on {1, 2, 3}, the three loops, (1, 2) and (2, 1). Class 5."
     },
     "vf-ind-01": {
       "enunciado": "P(1) was proved, and also that P(k) → P(k + 1) for every k ≥ 5. That proves P(n) for every n ≥ 5.",
@@ -200,13 +200,13 @@
       "explicacion": "P(0) gives P(3), P(6), P(9) and P(12), in four steps. It says nothing about P(1) or P(2), but they aren't needed here. Class 8."
     },
     "vf-ind-03": {
-      "enunciado": "The step for P(k + 1) uses P(k) and P(k − 1), and P(n) is wanted for every n ≥ 4. P(4) and P(5) have to be checked separately.",
+      "enunciado": "The step proves P(k + 1) from P(k) and P(k − 1) for every k ≥ 5, and P(n) is wanted for every n ≥ 4. P(4) and P(5) have to be checked separately.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The first value the step can prove is 6, which uses P(5) and P(4). For 5 it would use P(3), which isn't claimed. Class 8."
+      "explicacion": "The first value the step gives is 6, with k = 5, and it uses P(5) and P(4). The step reaches neither of those two. Class 8."
     },
     "vf-ind-04": {
       "enunciado": "For 2 + 4 + ⋯ + 2n = n² + n + 1, assuming the equality for k lets you reach the one for k + 1. That proves it for every n ≥ 1.",
@@ -227,13 +227,13 @@
       "explicacion": "3 · 4 = 12 ≡ 0 (mod 12), and neither 3 nor 4 is a multiple of 12. Class 10."
     },
     "vf-ind-06": {
-      "enunciado": "The remainder of −17 divided by 5 is 3.",
+      "enunciado": "If n leaves remainder 4 when divided by 6, then −n leaves remainder 2.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "−17 = 5 · (−4) + 3, and 3 is between 0 and 4. The remainder can't be −2. Class 9."
+      "explicacion": "If n = 6q + 4, then −n = −6q − 4 = 6(−q − 1) + 2, and 2 is between 0 and 5. Class 9."
     },
     "vf-ind-07": {
       "enunciado": "If a ≡ 3 (mod 4) and b ≡ 2 (mod 4), then a · b ≡ 1 (mod 4).",
@@ -317,13 +317,13 @@
       "explicacion": "Each edge adds 1 to the out-degrees and 1 to the in-degrees, so both sums give the number of edges. An isolated node adds 0 to both. Class 11."
     },
     "vf-gra-06": {
-      "enunciado": "In a graph with 8 nodes, no path has more than 7 edges.",
+      "enunciado": "The distance from u to w is 5 and there is an edge u → v. Then no walk from v to w has length 3.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "A path doesn't repeat nodes, so it goes through at most 8, and between 8 nodes in a row there are 7 edges. A walk can be longer. Class 12."
+      "explicacion": "If there were one, the edge u → v followed by that walk would go from u to w with length 4, less than the distance. Class 12."
     },
     "vf-gra-07": {
       "enunciado": "A graph has the edges a → b, b → c, c → a and c → d. The distance from a to d is 4.",
@@ -362,22 +362,22 @@
       "explicacion": "Whoever controls the account sol can get into pc-9, so you move from sol to pc-9. Having pc-9 doesn't by itself give you the account sol. Class 11."
     },
     "vf-bus-01": {
-      "enunciado": "A search with marks reaches 6 nodes, and 9 edges in total leave them. The search makes 6 calls.",
+      "enunciado": "A program takes O(n) steps. Running it n times in a row with the same input takes O(n²) steps in total.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "Each node that is reached gets a single call. The 9 edges are looked at, but the ones that go to a marked node don't make another call. Class 14."
+      "explicacion": "From some n₀ on, each run takes at most c · n steps. The n runs take at most n · c · n = c · n². Class 14."
     },
     "vf-bus-02": {
-      "enunciado": "The search from u finished without marking z. Then the search from z won't mark u either.",
+      "enunciado": "The search from u and the search from z mark the same nodes. Then there is an edge u → z.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "With z → u as the only edge, z can't be reached from u, but u can be reached from z. Directions matter. Class 13."
+      "explicacion": "With u → a, a → z and z → u, both mark all three nodes and there is no edge u → z. Class 13."
     },
     "vf-bus-03": {
       "enunciado": "Changing the order of the rows can change the parents the search records, but not the nodes it marks.",
@@ -389,31 +389,31 @@
       "explicacion": "The marked nodes are the reachable ones, which don't depend on the order. A node's parent is where it was seen from first, and that can change. Class 13."
     },
     "vf-bus-04": {
-      "enunciado": "A graph with 20 nodes is stored in a matrix and the search reaches 4. To find the edges it looks at 16 cells.",
+      "enunciado": "One search reads the edges from a matrix and another reads them from lists. From the same node, the one with the matrix makes more calls.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "For each node reached, its whole row has to be looked at, and it has 20 cells: 4 · 20 = 80. Class 14."
+      "explicacion": "It looks at whole rows to find the edges, but it finds the same ones. It marks the same nodes, with the same calls. Class 14."
     },
     "vf-bus-05": {
-      "enunciado": "3n + 50 isn't O(n), because with n = 1 it gives 53, which is more than 3.",
+      "enunciado": "If a number of steps is O(n²), then it isn't O(n).",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "The definition lets you choose the constant and from which n you compare. With c = 4 and n₀ = 50, 3n + 50 ≤ 4n for every n ≥ 50. Class 14."
+      "explicacion": "3n is both: 3n ≤ 3n and 3n ≤ 3n² for every n ≥ 1. O(n²) gives an upper bound; it doesn't say that the bound is reached. Class 14."
     },
     "vf-bus-06": {
-      "enunciado": "The search from a node with no outgoing edges finishes after a single call, even if the rest of the graph has cycles.",
+      "enunciado": "The search from a node with no outgoing edges finishes after a single call, because it has no edge to look at, even if the rest of the graph has cycles.",
       "opciones": [
         "True",
         "False",
         "I don't know"
       ],
-      "explicacion": "It marks the node, finds no edges to look at and finishes. The cycles that aren't reached play no part. Class 15."
+      "explicacion": "It marks the node, goes through an empty list and finishes. The cycles that aren't reached play no part. Class 15."
     },
     "vf-bus-07": {
       "enunciado": "To prove that the search with marks terminates, the graph must have no cycles.",

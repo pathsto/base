@@ -12,6 +12,7 @@ Esta entrega cierra la clase, no el tramo. Copiá la tabla y completala. «Todav
 |---|---|
 | Los tres desafíos que prevé el plan del tramo | |
 | El proyecto, revisado por dos pares que ya aprobaron el tramo | |
+| El examen escrito de demostraciones, sin asistencia | |
 | El oral sin asistencia, con otra persona | |
 
-Hacen falta las tres cosas. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. No hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo. Mientras tanto podés avanzar con el proyecto y comprobar lo que sabés con la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/logica/evaluacion/README.md), que no reemplaza a ninguna de las tres.
+Hace falta todo. Un desafío es un problema sin pasos ni pistas, que muestra si dominás una unidad. No hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo. Mientras tanto podés avanzar con el proyecto y comprobar lo que sabés con la [evaluación del tramo](https://github.com/pathsto/base/blob/main/tramos/logica/evaluacion/README.md), que no reemplaza nada de esta tabla.
