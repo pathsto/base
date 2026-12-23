@@ -1,0 +1,83 @@
+{
+  "original": "56fe47d49157",
+  "titulo": "Integrative review",
+  "saber_antes": [
+    "From classes 5 to 8, building the table for an alert and comparing thresholds with the cost of each error.",
+    "From classes 11 to 13, saying who a sample leaves out and reading an interval.",
+    "From classes 14 to 17, reading a p-value, a difference with its interval and looking for another explanation.",
+    "If you can't do one of these, take the class all the same: at the end it tells you which one to go back to. You don't need the spreadsheet."
+  ],
+  "entender": [
+    "Why a calculation done well can answer another question, and in what order it's best to look at a report.",
+    "What moves and what stays still when the base rate, the sample or a cost changes.",
+    "What's left before you can pass the stage after this class."
+  ],
+  "construir": {
+    "que": "A verdict on nine conclusions from a fictional report, with the calculation and the sentence you'd sign for each one, a note for the person who decides and a rehearsal of the oral.",
+    "comprobar": "With the threshold at 50 grams, the true alerts and the incomplete boxes without an alert have to add up to 60, and all the boxes, to 600. If you got that 75% of the alerts are true, you divided by the incomplete ones and not by the alerts. If you didn't sign any of the nine, check again: some of them hold up."
+  },
+  "objetivos": [
+    "Choose, without anyone telling you, which calculation answers each conclusion in a new report.",
+    "Separate the part of a conclusion that the data support from the part they don't, and write the sentence that can be signed.",
+    "Predict the effect of another base rate and of another sample, and check it.",
+    "Defend a decision out loud, with its assumption and in the face of a change.",
+    "Point out which classes to go back to according to what went wrong."
+  ],
+  "bibliografia": {
+    "ims-diseno": {
+      "para_que": "In the summary, §2.4.1, a grid crosses how the cases were chosen with how the groups were formed. Find where the survey and the draw about the boxes go."
+    },
+    "frecuencia-base": {
+      "para_que": "In Spanish, with an English edition. If the alerts went wrong for you, redo the breathalyzer example by counting drivers, without looking at the calculation."
+    },
+    "ims-dos-proporciones": {
+      "para_que": "In §17.2, follow how the interval for a difference is built. Its first example is a 90% one."
+    },
+    "sdw-valor-p": {
+      "para_que": "The example of the hundred drugs brings together the base rate and the p-value, two topics that appear separately here."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Two sentences from a leaflet · 6 min",
+      "texto": "Fictional case. A leaflet sells a desk lamp: “9 out of every 10 people who wrote to us recommend it. People who use it read 40 minutes more a day than everyone else”. Without calculating or looking anything up, write what you'd ask first about each sentence and which answer would make you suspicious. Then note which part of each one you'd sign, if any. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Four questions, in order · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 8 min"
+    },
+    "lectura-2": {
+      "titulo": "Say it before you calculate · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 8 min"
+    },
+    "lectura-3": {
+      "titulo": "The oral, the project and what's left · 10 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "The toolboxes · 143 min"
+    },
+    "error": {
+      "titulo": "The costume report · 18 min",
+      "pista": "For each percentage, first write who or what it's counted among. For each interval, mark all the numbers in the case that fall inside it."
+    },
+    "ensayo": {
+      "titulo": "The oral rehearsal · 35 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 22 min"
+    },
+    "entrega": {
+      "titulo": "Closing the stage · 18 min"
+    }
+  }
+}

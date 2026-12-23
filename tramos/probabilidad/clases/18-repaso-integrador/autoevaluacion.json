@@ -1,0 +1,56 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un coro sortea a dos personas distintas para un dúo entre tres sopranos y dos tenores. Los papelitos son iguales y están mezclados. ¿Qué probabilidad hay de que salgan dos sopranos?",
+      "opciones": [
+        "3 de 10",
+        "1 de 3",
+        "9 de 25"
+      ],
+      "correcta": 0,
+      "explicacion": "Con cinco personas hay 10 parejas igual de probables, y 3 son de dos sopranos. También sale en dos pasos: 3/5 × 2/4 = 3/10. «1 de 3» cuenta tres resultados, dos sopranos, dos tenores o una de cada, como si pesaran lo mismo: hay 3, 1 y 6 parejas. «9 de 25» deja que la misma persona salga dos veces."
+    },
+    {
+      "id": "final-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un sábado, en un bosque, una app escucha un canto y dice «zorzal». Pasás la **misma grabación** otra vez y vuelve a decir «zorzal». Una amiga dice: «Dos avisos: ahora es casi seguro». ¿Qué agrega el segundo? ¿Qué segunda prueba serviría más?",
+      "respuesta_modelo": "Casi nada: es la misma app con la misma grabación, así que si se confundió por un ruido o por un canto parecido, se vuelve a confundir. Serviría algo que se equivoque por otros motivos, como ver el pájaro.",
+      "explicacion": "Para multiplicar los dos avisos hay que suponer que fallan por motivos distintos, y acá es casi seguro que no. Grabar otro canto del mismo pájaro ayuda un poco: cambia el ruido y sigue la misma app. Si contestaste que no agrega nada porque la app es mala, fijate que el problema no es cuánto acierta. Una app muy buena también repite su error."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una lancha anuncia: «75 % de probabilidad de ver delfines en cada salida». Un martes no aparecen y alguien dice: «Mentían». Después se juntan 48 salidas con ese mismo anuncio: hubo delfines en 30. ¿Qué contestás sobre el martes? ¿Y sobre las 48?",
+      "respuesta_modelo": "El martes solo no dice casi nada: 25 de cada 100 salidas terminan sin delfines. En 48 se esperaban 36, con un desvío de √(48 × 0,75 × 0,25) = 3. Hubo 30: dos desvíos menos. Es para sospechar que el 75 % es alto y no alcanza para afirmarlo. Miraría más salidas.",
+      "explicacion": "La cuenta supone que las salidas son independientes. Si 10 fueron en la misma semana de tormenta, cuentan como menos. Vale decir «no me sorprende» o «me hace dudar», si mostrás el tamaño de la distancia. No vale «se equivocaron por 12,5 puntos, 62,5 % contra 75 %, así que mintieron»: sin el desvío no se sabe si 12,5 puntos es mucho."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una compañía de títeres actúa al aire libre. Alquilar un toldo cuesta 100 pesos. Si llueve y no hay toldo, pierde 800. Si hay toldo, la función se hace igual. ¿Desde qué probabilidad de lluvia conviene alquilarlo, mirando el promedio? Para mañana anuncian 10 % y la compañía tiene 300 pesos en la caja. ¿Qué harías?",
+      "respuesta_modelo": "Sin toldo, la pérdida esperada es la probabilidad × 800. Iguala a 100 cuando la probabilidad es 100 ÷ 800 = 12,5 %. Con 10 % la pérdida esperada es 80, así que en promedio conviene no alquilar. Pero si llueve pierde 800 y no los tiene: con 300 en la caja, alquilar por 20 pesos más en promedio es razonable.",
+      "explicacion": "El 12,5 % es un umbral que sale de los dos costos, sin adivinar. Si actuara todas las semanas y tuviera ahorros, miraría el promedio. Vale no alquilar, si decís cómo cubriría los 800. La cuenta supone que el 10 % está bien puesto y que con lluvia se pierde todo."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un municipio sorteó 1.000 vecinos de la lista completa y los llamó un martes a la mañana. Atendieron 200, y 130 quieren más árboles en las veredas. Hay presupuesto para una sola cosa. ¿Cuál reduce más la duda principal?",
+      "opciones": [
+        "Sortear otros 1.000 y llamarlos un martes a la mañana",
+        "Volver a llamar a los 800, a otras horas y otros días",
+        "Hacer 10.000 remuestras de las 200 respuestas"
+      ],
+      "correcta": 1,
+      "explicacion": "La duda principal es quiénes son los 800 que no atendieron. Un martes a la mañana falta sobre todo la gente que trabaja o estudia, y puede opinar distinto. Llamar igual a otros 1.000 da más respuestas del mismo tipo. Las remuestras dejan más estables los cortes del intervalo y no traen a nadie nuevo. Insistir tampoco asegura que contesten todos."
+    },
+    {
+      "id": "final-6",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un pódcast publica: «Los episodios con música al principio se escuchan hasta el final el 62 % de las veces, contra el 48 % de los otros. Son 4.000 escuchas y el valor p es menor que 1 de cada 1000. La música retiene al público». Los episodios con música son los cortos, de diez minutos. Escribí qué parte firmás, qué parte no y qué prueba harías. ¿Ayudaría juntar 40.000 escuchas?",
+      "respuesta_modelo": "Firmo que hubo 14 puntos de diferencia y que sería muy rara en un reparto al azar. No firmo que sea por la música: los episodios con música son más cortos, y uno corto se termina más seguido. Sortearía la música entre episodios del mismo largo, o en el mismo episodio, qué oyentes la reciben. Con 40.000 escuchas iguales la duda sigue.",
+      "explicacion": "Más datos achican lo que se debe a la suerte, y acá eso ya es chico. El problema es que música y duración van juntas. También cuenta quién escucha: 4.000 escuchas no son 4.000 personas, y si unas pocas oyen todo, el valor p engaña. Lo más común es rechazar la frase entera. Los dos porcentajes son útiles tal como están."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "original": "43553d0ccf68",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Go back to what you wrote about Bruno. What is “It will change quite a bit” missing? How would you say that prediction?",
+      "respuesta_modelo": "It's missing the direction, a size and the reason, and he confirmed it after seeing the 20%. I'd say: “It will go down, maybe to less than half, because there are fewer cases to find and more to confuse with them”. Then I'd do the calculation.",
+      "explicacion": "“Quite a bit” comes true if it goes up and also if it goes down, so it doesn't put anything to the test. Your size may be different: it depends on how much rarer the thing you're looking for is. What matters is that some possible result can contradict you. Getting it right doesn't prove that the reason is the correct one either, and that's why you say it."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. For her project, Lena compared bicycle use between two neighborhoods. She tried six comparisons and one gave a large difference. What goes in the verification report?",
+      "opciones": [
+        "All six, with what each one gave and which one she chose after looking",
+        "The one that gave a large difference, with its complete calculation",
+        "The ones that can be published in two pages, to respect the length"
+      ],
+      "explicacion": "Whoever reads it needs to know how many it was chosen from: with six, it's less surprising that one stands out. The second option shows a correct calculation and hides that fact. The two-page limit is for the report for the person who decides. The detail goes in the verification report, in the repository."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. In a rehearsal, Rocío defends a library's alarm. Without the alarm, 10 books a week go missing. With it, 2 go missing and there are 100 false alerts. She put 200 pesos per book and 5 per false alert: 2,000 against 900. Which assumption should she name?",
+      "opciones": [
+        "That she calculated per week, and could have done it per month or per year",
+        "That 200 pesos is what it really costs to replace a missing book",
+        "That 2,000 and 900 are round numbers, and the real ones have decimals"
+      ],
+      "explicacion": "If replacing a book cost 50, it would be 500 pesos without the alarm and 600 with it: the decision is reversed. That's why it's the one that weighs most. Going from weeks to months multiplies both costs by the same amount and doesn't change which one is lower. A few decimals aren't enough to reverse 2,000 against 900 either."
+    }
+  }
+}

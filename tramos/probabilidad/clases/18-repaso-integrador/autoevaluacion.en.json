@@ -1,0 +1,43 @@
+{
+  "original": "1bd961360b0c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A choir draws two different people for a duet from three sopranos and two tenors. The slips are identical and mixed. What is the probability that two sopranos come out?",
+      "opciones": [
+        "3 out of 10",
+        "1 out of 3",
+        "9 out of 25"
+      ],
+      "explicacion": "With five people there are 10 equally likely pairs, and 3 are two sopranos. You can also get it in two steps: 3/5 × 2/4 = 3/10. “1 out of 3” counts three outcomes, two sopranos, two tenors or one of each, as if they weighed the same: there are 3, 1 and 6 pairs. “9 out of 25” lets the same person come out twice."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. One Saturday, in a forest, an app listens to a song and says “thrush”. You play it the **same recording** again and it says “thrush” again. A friend says: “Two alerts: now it's almost certain”. What does the second one add? Which second test would be more useful?",
+      "respuesta_modelo": "Almost nothing: it's the same app with the same recording, so if it got confused by a noise or by a similar song, it gets confused again. Something that makes mistakes for other reasons would be useful, such as seeing the bird.",
+      "explicacion": "To multiply the two alerts you have to assume that they fail for different reasons, and here it's almost certain that they don't. Recording another song from the same bird helps a little: the noise changes and the app is still the same. If you answered that it adds nothing because the app is bad, notice that the problem isn't how often it's right. A very good app repeats its mistake too."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A boat tour announces: “75% chance of seeing dolphins on each trip”. One Tuesday none appear and someone says: “They were lying”. Later, 48 trips with that same announcement are collected: there were dolphins on 30. What do you answer about the Tuesday? And about the 48?",
+      "respuesta_modelo": "The Tuesday on its own says almost nothing: 25 out of every 100 trips end without dolphins. In 48, 36 were expected, with a standard deviation of √(48 × 0.75 × 0.25) = 3. There were 30: two standard deviations below. That's a reason to suspect that the 75% is high and it isn't enough to claim it. I'd look at more trips.",
+      "explicacion": "The calculation assumes that the trips are independent. If 10 were in the same stormy week, they count as fewer. “It doesn't surprise me” or “it makes me doubt” are both fine, if you show the size of the distance. “They were off by 12.5 points, 62.5% against 75%, so they lied” isn't: without the standard deviation you don't know whether 12.5 points is a lot."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. A puppet company performs outdoors. Renting a canopy costs 100 pesos. If it rains and there's no canopy, it loses 800. If there is one, the show goes on all the same. From what probability of rain is it worth renting, looking at the average? For tomorrow the forecast is 10% and the company has 300 pesos in the cash box. What would you do?",
+      "respuesta_modelo": "Without a canopy, the expected loss is the probability × 800. It equals 100 when the probability is 100 ÷ 800 = 12.5%. With 10% the expected loss is 80, so on average it's best not to rent. But if it rains it loses 800 and doesn't have them: with 300 in the cash box, renting for 20 pesos more on average is reasonable.",
+      "explicacion": "The 12.5% is a threshold that comes from the two costs, without guessing. If it performed every week and had savings, I'd look at the average. Not renting is fine too, if you say how you'd cover the 800. The calculation assumes that the 10% is right and that everything is lost if it rains."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A town council drew 1,000 residents at random from the full list and called them on a Tuesday morning. 200 picked up, and 130 want more trees along the sidewalks. There's a budget for only one thing. Which one reduces the main doubt most?",
+      "opciones": [
+        "Drawing another 1,000 and calling them on a Tuesday morning",
+        "Calling the other 800 again, at other times and on other days",
+        "Making 10,000 resamples of the 200 answers collected"
+      ],
+      "explicacion": "The main doubt is who the 800 who didn't pick up are. On a Tuesday morning the people missing are mostly the ones who work or study, and they may think differently. Calling another 1,000 in the same way gives more answers of the same type. The resamples make the ends of the interval more stable and don't bring in anyone new. Insisting doesn't guarantee that everyone answers, either."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A podcast publishes: “Episodes with music at the start are listened to until the end 62% of the time, against 48% for the others. That's 4,000 listens and the p-value is less than 1 out of every 1,000. Music keeps the audience”. The episodes with music are the short ones, ten minutes long. Write which part you sign, which part you don't and which test you'd do. Would it help to collect 40,000 listens?",
+      "respuesta_modelo": "I sign that there was a difference of 14 points and that it would be very rare in a random split. I don't sign that it's because of the music: the episodes with music are shorter, and people finish a short one more often. I'd draw lots to assign the music among episodes of the same length or, within one episode, to decide which listeners get it. With 40,000 listens of the same kind, the doubt is still there.",
+      "explicacion": "More data shrink what is due to luck, and here that's already small. The problem is that music and length go together. Who listens matters too: 4,000 listens aren't 4,000 people, and if a few of them listen to everything, the p-value is misleading. The most common mistake is to reject the whole sentence. Both percentages are useful as they are."
+    }
+  }
+}

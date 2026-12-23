@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un control marca paquetes mal cerrados. Lo llevan de un depósito donde están mal cerrados 5 de cada 100 a otro donde son 25 de cada 100. Los paquetes son parecidos. ¿Qué cambia?",
+      "opciones": [
+        "Sube la parte de las marcas que es cierta",
+        "Sube la parte de los mal cerrados que el control marca",
+        "Bajan las dos, porque hay más paquetes para revisar"
+      ],
+      "correcta": 0,
+      "explicacion": "El control reconoce lo mismo: de cada 100 mal cerrados marca los de siempre. Lo que cambia es entre quiénes busca. Hay más mal cerrados para encontrar y menos bien cerrados para marcar por error, así que cada marca es más creíble. La segunda opción confunde las dos preguntas: una cuenta entre los mal cerrados y la otra, entre las marcas."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Recuperá lo que completaste sobre la pista. Con 100 personas sorteadas, el intervalo iba de 37 % a 58 %. ¿Qué esperabas con 400, si vuelve a dar 48 %? ¿Y si las 400 fueran de quienes ya estaban en la pista una noche?",
+      "respuesta_modelo": "Con 400 sorteadas, más o menos de 43 % a 53 %: hay cuatro veces más casos y el ancho queda cerca de la mitad. Con 400 que ya estaban de noche, el ancho sería parecido y no lo usaría para hablar de todos: a ellos ya les gusta ir de noche.",
+      "explicacion": "Un programa hizo 1000 remuestras y dio de 43 % a 53 %. Si pusiste un cuarto del ancho, dividiste por 4 y no por la raíz de 4. En la segunda parte, lo más común es ensanchar el intervalo para «cubrir» el problema. El ancho mide la suerte del sorteo; no se entera de quién quedó afuera."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un sensor de estacionamiento tiene dos umbrales. Con el bajo hay 40 falsos positivos y 2 falsos negativos por semana; con el alto, 10 y 8. Cada falso positivo cuesta 1 minuto y cada falso negativo, 4. Predecí cuál conviene y después calculá. ¿Qué pasa si el falso negativo pasa a costar 10?",
+      "respuesta_modelo": "Con 1 y 4: el bajo cuesta 40 + 8 = 48 minutos y el alto, 10 + 32 = 42. Conviene el alto. Con 10, el bajo cuesta 40 + 20 = 60 y el alto, 10 + 80 = 90. Conviene el bajo.",
+      "explicacion": "Si se encarece dejar pasar un caso, conviene avisar más seguido, o sea, bajar el umbral. Los errores son los mismos en las dos cuentas: solo cambió el precio. Si elegiste el alto porque suma 18 errores contra 42, supusiste que los dos cuestan lo mismo."
+    }
+  ]
+}

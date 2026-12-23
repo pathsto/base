@@ -1,0 +1,20 @@
+{
+  "original": "a68f54b5b1a2",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. An app draws lots to split two notices among 2,000 people, 1,000 and 1,000. With the first one, 120 bought; with the second, 90. Someone suggests comparing only the people who **opened** the notice. Is that a good idea, if you want to know which notice sells more?",
+      "respuesta_modelo": "No. Opening it happened after receiving it and depends on the notice: one may have a title that gets opened more. You compare the totals from the draw, 12% against 9%.",
+      "explicacion": "The draw made the 1,000 people on each side comparable. Among those who opened it there's no longer any guarantee: one notice may also have attracted curious people who don't buy. It makes sense to split by something that was already there before, such as whether the person was a customer. If the question were what people who open it do, that other calculation would be useful to describe it."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. Someone looks at the sales of ten days, sees that one Thursday stands out and calculates a single p-value, for that day: 4 out of every 100. They write: “I made only one comparison”. Is that so? What would it take to treat it as only one?",
+      "respuesta_modelo": "No. They chose that day after looking at all ten, so they had ten to choose from. To treat it as only one, they need new sales, from other Thursdays, with the question written beforehand.",
+      "explicacion": "Count how many you could choose from, not how many calculations you made. The day that stands out most is usually also the one that would give the smallest p-value. The data you've already seen are useful for choosing the question and the new ones, for answering it."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A gas station drew lots to decide on which days to put the candy next to the register. That change adds between 1 and 3 sales out of every 100 people who come in, with 95% confidence. The change pays for itself if it adds 5. Is it worth it? Are more data needed?",
+      "respuesta_modelo": "It isn't worth it for that reason, and no more data are needed to decide: the whole interval is below 5.",
+      "explicacion": "The 0 having been left out says that there is an improvement. It doesn't say that it's enough. If you answered that more data are needed, compare it with an interval from −4 to 18: that one does contain the 0 and the 5 too, and leaves both things unresolved."
+    }
+  }
+}
