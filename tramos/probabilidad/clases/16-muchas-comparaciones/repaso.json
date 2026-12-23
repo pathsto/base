@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un edificio tiene tres detectores de humo. Cada uno suena por error en 10 de cada 100 noches, y lo que hace uno no tiene que ver con los otros. ¿En cuántas noches de cada 1000 suena por error al menos uno?",
+      "respuesta_modelo": "En 271. No suena ninguno en 0,9 × 0,9 × 0,9 = 0,729, o sea 729 noches. Las otras 1000 − 729 = 271 tienen al menos uno.",
+      "explicacion": "«Al menos uno» se cuenta más fácil al revés: primero las noches en que no suena ninguno y después se resta. Sumar 100 + 100 + 100 = 300 cuenta más de una vez las noches en que suenan dos o tres. Multiplicar pide que los detectores sean independientes; con una misma causa, como el vapor de una ducha, no se podría."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un cine sorteó dos afiches entre 60 personas. El valor p de la diferencia es de 8 de cada 100. ¿Qué dice ese 8?",
+      "opciones": [
+        "En cuántos sorteos de cada 100 saldría una diferencia así o más grande si los afiches dieran lo mismo",
+        "En cuántos casos de cada 100 los afiches dan lo mismo cuando se ve una diferencia como esta",
+        "En cuántas personas de cada 100 el afiche cambió la decisión de comprar una entrada"
+      ],
+      "correcta": 0,
+      "explicacion": "El valor p se calcula suponiendo que los afiches dan lo mismo y cuenta qué tan seguido sale un resultado así. La segunda opción da vuelta la condición: para saberlo haría falta otro dato, qué tan seguido un afiche cambia algo. La tercera confunde qué tan rara es la diferencia con qué tan grande es."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. A un correo llegan 50 paquetes por día y, según el registro, 4 de cada 100 vienen sin remitente. ¿Cuántos sin remitente esperás por día, en promedio? ¿Un día con ninguno muestra que el registro está mal?",
+      "respuesta_modelo": "50 × 0,04 = 2 por día en promedio. Un día con ninguno no muestra nada raro: el promedio junta días con 0, con 1, con 2 y con más.",
+      "explicacion": "El promedio no es lo que pasa cada día. Si los paquetes fueran independientes, no habría ninguno sin remitente en 0,96 multiplicado 50 veces: unos 13 de cada 100 días. Para dudar del registro harían falta muchos días seguidos en cero, no uno."
+    }
+  ]
+}

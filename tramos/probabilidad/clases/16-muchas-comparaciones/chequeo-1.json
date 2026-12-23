@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una tienda en línea prueba 20 colores de botón, cada uno contra el de siempre y con un sorteo aparte. El verde da un resultado que, si el color no cambia nada, sale en 5 de cada 100 pruebas. Los otros 19 no llaman la atención. ¿Qué pensás del verde?",
+      "opciones": [
+        "Es muy llamativo: solo hay 5 de cada 100 de que sea casualidad",
+        "Es poco llamativo: con 20 colores inútiles, lo común es ver alguno así",
+        "No es llamativo: con 20 colores inútiles, siempre aparece uno así"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada color tuvo su oportunidad de llamar la atención por azar. Si ninguno sirve y las pruebas son independientes, aparece al menos uno en unas 64 de cada 100 tandas. Es lo común, pero no pasa siempre: en las otras 36 no aparece ninguno. El 5 vale para un color elegido antes de probar, y tampoco es la probabilidad de que haya sido casualidad."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una revista prueba 30 títulos contra el de siempre, con sorteos aparte y una regla que deja pasar 5 de cada 100 títulos inútiles. No aparece ningún hallazgo. Alguien dice que el programa anda mal, porque tenían que salir uno o dos por azar. ¿Qué contestás?",
+      "opciones": [
+        "Que tiene razón: con 30 pruebas tiene que salir al menos uno",
+        "Que el programa anda bien: quedó probado que los 30 son inútiles",
+        "Que una tanda sin ninguno es posible y sola no muestra una falla"
+      ],
+      "correcta": 2,
+      "explicacion": "Se esperan 30 × 0,05 = 1,5 en promedio si todos son inútiles. Aun así no aparece ninguno en 0,95 multiplicado 30 veces: 21 de cada 100 tandas. No es raro. Tampoco prueba que los títulos sean inútiles: con pocos lectores, uno bueno puede no notarse."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un club sortea a 40 socios en dos grupos, le manda a uno un boletín nuevo y después les hace a todos las mismas 20 preguntas. Compara los grupos en cada pregunta, con una regla que deja pasar 5 de cada 100 comparaciones sin diferencia real. Si el boletín no cambia nada, ¿se puede decir que se espera 1 hallazgo falso en promedio? ¿Y que en 36 de cada 100 clubes no aparece ninguno?",
+      "respuesta_modelo": "Lo primero, sí: 20 × 0,05 = 1. Lo segundo, no. Son las mismas personas y un solo sorteo, así que las respuestas pueden ir juntas y no se puede multiplicar 0,95 veinte veces.",
+      "explicacion": "El promedio se obtiene sumando, y eso no pide independencia. El 36 % sale de multiplicar, y eso sí la pide. Si las respuestas van juntas, los hallazgos falsos tienden a amontonarse en algunos clubes y más clubes quedan en cero. Sin saber cuánto van juntas, no se puede dar el número."
+    }
+  ]
+}

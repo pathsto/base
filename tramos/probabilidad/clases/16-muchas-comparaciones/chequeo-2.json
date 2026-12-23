@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un restaurante informa: «El menú con fondo rojo hizo pedir más postres. Sorteamos los menús entre las mesas y el valor p dio 4 de cada 100». Podés hacer una sola pregunta para saber cuánto sorprende ese 4. ¿Cuál elegís?",
+      "opciones": [
+        "¿El programa mezcló los datos 1000 veces o 100.000?",
+        "¿Qué otras cosas compararon y qué dieron?",
+        "¿Alguien quería que ganara el menú rojo?"
+      ],
+      "correcta": 1,
+      "explicacion": "Si el rojo fue uno de doce fondos, o los postres una de doce cosas medidas, un 4 aparece seguido por azar. Con más mezclas el 4 cambiaría apenas. Preguntar por las ganas de alguien no dice cuántas oportunidades hubo, y se puede dejar afuera el resto sin ninguna mala intención."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un municipio sorteó qué manzanas reciben un cartel para sacar la basura a horario. Al mirar la tabla de 14 barrios, una persona nota que en uno la diferencia es enorme. Calcula el valor p solo de ese barrio y le da 3 de cada 100. ¿Cómo hay que leerlo?",
+      "opciones": [
+        "Como uno elegido entre catorce, aunque se haya hecho una cuenta",
+        "Como uno solo, porque las otras trece cuentas no se hicieron",
+        "Como uno solo, porque la diferencia era enorme antes de calcular"
+      ],
+      "correcta": 0,
+      "explicacion": "El barrio se eligió porque se destacaba. Si se hubiera destacado otro, la cuenta se habría hecho en ese. Hubo catorce oportunidades de que algo llamara la atención. Que la diferencia se viera grande es justamente lo que la hizo elegir, no una prueba aparte. Para tratarlo como uno solo hacen falta datos nuevos de ese barrio."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Volvé a la radio ficticia: dos horarios, 8 ciudades, la regla de 5 de cada 100 y una ciudad que dio 2. ¿Qué dato falta para completar el informe? Escribilo con lo que tenés.",
+      "respuesta_modelo": "Falta cuándo se fijó la regla y qué dieron las otras siete ciudades. «Comparamos dos horarios en 8 ciudades. La regla era un valor p de 5 de cada 100 o menos, y falta confirmar si se fijó antes de medir. Una ciudad dio 2; falta el resultado de las otras siete. Si el horario no cambiara nada, esperaríamos hasta 0,4 hallazgos en promedio.»",
+      "explicacion": "8 × 0,05 = 0,4. Si los sorteos son independientes, aparece al menos uno en hasta 34 de cada 100 tandas (0,95 multiplicado 8 veces es 0,663). No hace falta inventar lo que no sabés: escribir «falta» también informa. Si pusiste que el resultado es falso, dijiste de más."
+    }
+  ]
+}

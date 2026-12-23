@@ -1,0 +1,24 @@
+{
+  "original": "4c991fc32e22",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A building has three smoke detectors. Each one goes off by mistake on 10 out of every 100 nights, and what one does has nothing to do with the others. On how many nights out of every 1,000 does at least one go off by mistake?",
+      "respuesta_modelo": "On 271. None goes off in 0.9 × 0.9 × 0.9 = 0.729, or 729 nights. The other 1,000 − 729 = 271 have at least one.",
+      "explicacion": "“At least one” is easier to count the other way around: first the nights when none goes off, and then you subtract. Adding 100 + 100 + 100 = 300 counts more than once the nights when two or three go off. Multiplying needs the detectors to be independent; with a shared cause, such as steam from a shower, you couldn't do it."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A cinema drew lots to split 60 people between two posters. The p-value of the difference is 8 out of every 100. What does that 8 say?",
+      "opciones": [
+        "In how many draws out of every 100 a difference at least this large would come up if the posters came to the same",
+        "In how many cases out of every 100 the posters come to the same when a difference like this one is seen",
+        "In how many people out of every 100 the poster changed the decision to buy a ticket"
+      ],
+      "explicacion": "The p-value is calculated assuming that the posters come to the same, and it counts how often a result like this comes up. The second option reverses the condition: to know that you'd need another fact, how often a poster changes anything. The third confuses how rare the difference is with how large it is."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A post office receives 50 parcels a day and, according to its records, 4 out of every 100 come without a sender. How many without a sender do you expect per day, on average? Does a day with none show that the records are wrong?",
+      "respuesta_modelo": "50 × 0.04 = 2 per day on average. A day with none doesn't show anything odd: the average puts together days with 0, with 1, with 2 and with more.",
+      "explicacion": "The average isn't what happens every day. If the parcels were independent, there'd be none without a sender in 0.96 multiplied 50 times: about 13 out of every 100 days. To doubt the records you'd need many days in a row at zero, not one."
+    }
+  }
+}

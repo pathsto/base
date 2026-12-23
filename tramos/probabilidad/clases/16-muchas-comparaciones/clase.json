@@ -1,0 +1,129 @@
+{
+  "id": "probabilidad/16",
+  "titulo": "Muchas comparaciones",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «5 de cada 100» a 5 % y a 0,05, y multiplicar un número por sí mismo varias veces con una calculadora común.",
+    "Contar casos en una tabla y sacar un promedio.",
+    "Qué es un valor p y qué quiere decir que dos cosas sean independientes. La clase recuerda cada idea en una o dos frases."
+  ],
+  "entender": [
+    "Por qué, al hacer muchas comparaciones, es común que alguna parezca un hallazgo aunque no haya nada que encontrar.",
+    "Por qué elegir la comparación después de ver los datos trae el mismo problema, aunque se haga una sola cuenta."
+  ],
+  "construir": {
+    "que": "Una simulación de 1000 tandas de 20 comparaciones sin diferencia real, y un informe reescrito que dice cuántas comparaciones se hicieron.",
+    "comprobar": "En la hoja, con 1 en B1 el promedio por tanda queda cerca de 1 y cerca de 360 de las 1000 tandas quedan en cero. Con 0 en B1 todas las tandas dan 0 y con 20 todas dan 20. Si con 1 casi ninguna tanda queda en cero, revisá cuántas columnas sumás."
+  },
+  "objetivos": [
+    "Calcular cuántos hallazgos falsos se esperan en una tanda de comparaciones y en qué parte de las tandas no aparece ninguno.",
+    "Decir qué parte de esa cuenta necesita comparaciones independientes y qué parte no.",
+    "Reescribir un informe que cuenta solo la comparación más llamativa.",
+    "Aplicar una corrección simple y explicar qué se pierde al usarla.",
+    "Reconocer cuándo una sola cuenta esconde muchas comparaciones."
+  ],
+  "requiere": [],
+  "minutos": 279,
+  "bibliografia": [
+    {
+      "ref": "poldrack-azar",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En §9.4 hace muchas pruebas sin ningún efecto y aplica una corrección. Hay un número que no cierra: en la práctica lo buscás."
+    },
+    {
+      "ref": "sdw-valor-p",
+      "grupo": "base",
+      "para_que": "En inglés. La parte «If at first you don't succeed, try, try again» hace la cuenta con 20 y con 45 comparaciones, y dice qué se pierde al corregir. Podés usarla en la práctica en lugar del otro."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Veinte locales, un informe · 7 min",
+      "texto": "Caso ficticio. Una cadena de cafeterías tiene 20 locales. En cada uno sortea en qué días suena música tranquila y en qué días, la de siempre. Después llega este informe: «En el local de la terminal, la música tranquila hizo vender más. Si la música no cambiara nada, una diferencia así saldría en 5 de cada 100 sorteos». Sin buscar nada, escribí qué harías con la música de los 20 locales y qué le preguntarías a quien escribió el informe. Después imaginá que la música no cambia nada en ningún local. ¿En cuántos de los 20 esperás ver, en promedio, un resultado como el de la terminal? Si 100 cadenas iguales hicieran lo mismo, ¿en cuántas no aparecería en ningún local? Anotá los dos números y guardalos: los vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Veinte cuadros y ningún efecto · 10 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "El informe que cuenta una sola · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Pedir más y qué se pierde · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Mil tandas sin nada que encontrar · 150 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Diez ajustes para una alarma · 18 min",
+      "archivo": "error.md",
+      "pista": "Rehacé las cuentas y, en cada frase, preguntate qué necesita que las pruebas sean independientes y cuándo se eligió cada cosa.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu informe con todas las comparaciones · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
