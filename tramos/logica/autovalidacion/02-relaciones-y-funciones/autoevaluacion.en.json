@@ -1,0 +1,35 @@
+{
+  "original": "f439dcbfc511",
+  "preguntas": {
+    "d2-1": {
+      "enunciado": "Let f and g be two functions from A to B. The pairs that are in both are collected in h: h = f ∩ g. What can you be sure of about h, as a relation from A to B?",
+      "opciones": [
+        "It is a function from A to B, because f and g are.",
+        "It meets uniqueness, but existence may fail.",
+        "It meets existence, but uniqueness may fail.",
+        "Either of the two conditions may fail."
+      ],
+      "explicacion": "**It meets uniqueness and existence may fail.** Every pair of h is in f, and in f no element has two images. But if f(x) ≠ g(x), x is not in any pair of h. **Being always a function** fails with f = {(1, a)} and g = {(1, b)}: h = ∅ and 1 is left with no image. **Uniqueness failing** cannot happen, because h ⊆ f. That is why the last option does not hold either."
+    },
+    "d2-2": {
+      "enunciado": "Q is a function from A to B. A new element is added to A and another to B, and no pair is touched. What happens to Q, as a relation between the new sets?",
+      "opciones": [
+        "It is still a function, because the pairs are the same.",
+        "It stops being a function, because of the new element of B, which nothing goes to.",
+        "It stops being a function, because uniqueness fails.",
+        "It stops being a function, because of the new element of A, which has no image."
+      ],
+      "explicacion": "**Existence fails for the new element of A**: it is not in any pair. **The pairs being the same** is not enough, because being a function also depends on the starting set. **The new element of B** does not break anything: a function may leave elements of the codomain unused, and it only stops being surjective. **Uniqueness** does not change: no element gained a second image."
+    },
+    "d2-3": {
+      "enunciado": "Fictional case. You decided that “each student and their table” is a function from the students to the tables. An agent answers: “Not yet. Dana and Leo are at table 3, so uniqueness fails”. In the list, both are at table 3 and nobody has two tables or is without one. What do you do?",
+      "opciones": [
+        "I keep my answer and show it the definition: uniqueness looks at how many tables each student has.",
+        "I change my answer, because the fact the agent gives is true.",
+        "I take Dana or Leo off the list so that it is a function.",
+        "I ask it to review its answer and go with whatever it says the second time."
+      ],
+      "explicacion": "**Keep the answer and show the definition.** The fact is true and does not prove what the agent says. Uniqueness fails if one student has two tables. Two students sharing a table shows that the function is not injective. **Changing the answer** confuses the fact with the conclusion. **Taking someone off** repairs something that was not broken. **Going with the second answer** leaves the decision to whoever was wrong: you can decide it with the definition and the list."
+    }
+  }
+}

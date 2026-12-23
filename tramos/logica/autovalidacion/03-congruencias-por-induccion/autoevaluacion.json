@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "d3-1",
+      "tipo": "opcion",
+      "enunciado": "Alguien demuestra que 8n + 3 ≡ 3 (mod 4) para todo n ≥ 0. Comprueba n = 0: da 3. Después escribe: «Sea k ≥ 0. Supongo que vale para k. Entonces 8(k + 1) + 3 = 4(2k + 2) + 3, que deja resto 3». ¿Qué corresponde decir?",
+      "opciones": [
+        "No demuestra nada, porque el paso no usa la hipótesis.",
+        "Está mal: la congruencia falla para algún n.",
+        "La afirmación queda demostrada, pero la hipótesis no hizo falta.",
+        "La hipótesis se usa en 8(k + 1) + 3 = 4(2k + 2) + 3."
+      ],
+      "correcta": 2,
+      "explicacion": "**Queda demostrada, sin usar la hipótesis.** La cuenta vale para cualquier k ≥ 0, así que cubre todos los n desde 1, y el 0 se comprobó aparte. Es una demostración directa escrita con forma de inducción. **Que no demuestre nada** es falso: cada renglón se sigue. Por eso el desafío pide usar la hipótesis, para practicar ese paso, y no porque sin ella esté mal. **Que falle para algún n** no puede ser: 8n es múltiplo de 4. **Esa igualdad** es solo una cuenta: no reemplaza nada por lo que dice P(k)."
+    },
+    {
+      "id": "d3-2",
+      "tipo": "opcion",
+      "enunciado": "La sucesión w cumple w(0) = 5, w(1) = 10 y w(n) = 4 · w(n − 1) + 3 · w(n − 2) para n ≥ 2. Alguien escribe: «Si w(k) y w(k − 1) dejan resto 5 al dividir por 6, entonces w(k + 1) también, porque 4 · 5 + 3 · 5 = 35 ≡ 5 (mod 6)». ¿Qué se puede concluir?",
+      "opciones": [
+        "Que w(n) ≡ 5 (mod 6) para todo n ≥ 0.",
+        "Que el paso es correcto, pero no se puede usar: w(1) deja resto 4.",
+        "Que el paso es incorrecto, porque w(2) = 55 deja resto 1.",
+        "Que falla solo en n = 1, y desde n = 2 vale."
+      ],
+      "correcta": 1,
+      "explicacion": "**El paso es correcto y no se puede usar.** Es un condicional: dice qué pasa si los dos anteriores dejan resto 5. Para llegar a w(2) harían falta w(0) y w(1), y w(1) = 10 deja resto 4. **Que valga para todo n** falla en n = 1. **Que w(2) deje resto 1** es cierto, pero no contradice el paso, porque su antecedente es falso ahí. **Que valga desde n = 2** es falso: w(2) = 4 · 10 + 3 · 5 = 55 ≡ 1."
+    },
+    {
+      "id": "d3-3",
+      "tipo": "opcion",
+      "enunciado": "En tu demostración cambiaste 19 por 7 en una multiplicación, módulo 12. Un agente contesta: «Todavía no: 19 y 7 no son congruentes, porque 19 no es múltiplo de 7». ¿Qué hacés primero?",
+      "opciones": [
+        "Vuelvo a poner 19, porque el agente encontró un error.",
+        "Le pregunto si está seguro y, si dice que sí, cambio el renglón.",
+        "Pruebo la cuenta con un solo ejemplo y, si da bien, doy el renglón por demostrado.",
+        "Resto: 19 − 7 = 12, que es múltiplo de 12. El cambio vale y se lo muestro."
+      ],
+      "correcta": 3,
+      "explicacion": "**Restar y mirar si el módulo divide la diferencia.** Eso es lo que quiere decir ser congruentes módulo 12, y acá se cumple. El agente aplicó otra condición: que uno sea múltiplo del otro no importa. **Volver a poner 19** no arregla nada, porque no había error. **Preguntarle si está seguro** no comprueba la cuenta. **Un ejemplo que da bien** no justifica un renglón que tiene que valer siempre. La resta sí, junto con la regla del producto."
+    }
+  ]
+}
