@@ -49,7 +49,7 @@ Una tienda en línea recibió 20.000 compras. Calcula que 2 de cada 100 se hicie
 3. Con la misma tabla, ¿qué probabilidad queda si A avisa y B no? ¿Quedó por encima o por debajo del 2 % inicial?
 4. En lugar de B, la tienda vuelve a pasar el control A sobre las mismas compras, con los mismos datos. Actualizá la tabla.
 5. Alguien hace el punto 4 multiplicando por 80 % y por 10 % otra vez. ¿Qué porcentaje le da? Explicá en dos frases por qué ese número no vale.
-6. La tasa de partida no se midió. Puede estar entre 1 % y 4 %. Rehacé las cuentas del punto 1 y del punto 2 en cada punta. Escribí los dos rangos, uno para cada punto, con la aclaración que le harías a la tienda.
+6. La tasa base no se midió. Puede estar entre 1 % y 4 %. Rehacé las cuentas del punto 1 y del punto 2 en cada punta. Escribí los dos rangos, uno para cada punto, con la aclaración que le harías a la tienda.
 
 Para revisar tus tablas, comprobá que cada fila sume lo que tenía antes del control nuevo. Si no suma, rehacé esa fila antes de seguir.
 

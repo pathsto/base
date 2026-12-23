@@ -4,7 +4,7 @@
       "id": "c3-1",
       "tipo": "abierta",
       "enunciado": "Correo ficticio. De 5.000 paquetes, entre 1 % y 5 % tienen la etiqueta equivocada. El lector marca 80 de cada 100 equivocadas y 10 de cada 100 correctas. Marca un paquete. ¿Qué rango informás?",
-      "respuesta_modelo": "Entre 7,5 % y 29,6 %, según la tasa de partida.",
+      "respuesta_modelo": "Entre 7,5 % y 29,6 %, según la tasa base.",
       "explicacion": "Con 1 %: 40 equivocadas y 495 correctas marcadas, 40 ÷ 535 = 7,5 %. Con 5 %: 200 y 475, 200 ÷ 675 = 29,6 %. En las dos puntas hay que rehacer también las etiquetas correctas: si dejaste 495 en la segunda, te dio 28,8 %. La frase tiene que nombrar la tasa, porque es lo que mueve el resultado."
     },
     {
@@ -29,7 +29,7 @@
         "Queda igual, porque marca otra vez los mismos paquetes"
       ],
       "correcta": 2,
-      "explicacion": "Si marca otra vez a los mismos, las dos filas quedan como estaban y el rango sigue de 7,5 % a 29,6 %. Subirían las dos puntas si el segundo control fallara por otros motivos. Para achicar el rango hay que saber más sobre la tasa de partida."
+      "explicacion": "Si marca otra vez a los mismos, las dos filas quedan como estaban y el rango sigue de 7,5 % a 29,6 %. Subirían las dos puntas si el segundo control fallara por otros motivos. Para achicar el rango hay que saber más sobre la tasa base."
     }
   ]
 }

@@ -1,5 +1,5 @@
 ---
-original: 0bd01b0a0d02
+original: 026bcc4a5d6a
 ---
 # The brake report (20 min)
 
@@ -17,7 +17,7 @@ The report has eight points. **Two are wrong.**
 3. If you use the gauge first and then the sensor, two alerts also give 82.1%.
 4. The 740 flagged bikes went over the cobbles again, with the same tires. The ones that set it off again have 83.8%.
 5. In another month there were also 740 flagged bikes. They were ridden again on smooth asphalt, and all of them were checked in the workshop. 240 worn and 141 sound ones set it off again: 63.0% in that group.
-6. If the starting rate is between 4% and 8%, the result after an alert from the sensor goes from 27.3% to 43.9%.
+6. If the base rate is between 4% and 8%, the result after an alert from the sensor goes from 27.3% to 43.9%.
 7. If the sensor gives an alert and the gauge doesn’t, one result cancels the other and the probability goes back to 6%.
 8. The 82.1% in point 2 doesn’t say how many worn ones are found. The two checks together flag 72 out of every 100 worn ones.
 

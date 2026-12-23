@@ -11,7 +11,7 @@
   "entender": [
     "Cómo cambia lo que sabías cuando llega un aviso, y por qué el resultado sirve de punto de partida para el aviso siguiente.",
     "Por qué un segundo aviso vale mucho si falla por otros motivos y puede no valer nada si repite el mismo error.",
-    "Por qué una tasa de partida dudosa da un rango de respuestas y no un promedio."
+    "Por qué una tasa base dudosa da un rango de respuestas y no un promedio."
   ],
   "construir": {
     "que": "Una tabla que se actualiza con un segundo aviso, en dos versiones, con su rango y una opinión escrita sobre dos sensores que suenan juntos.",
@@ -21,7 +21,7 @@
     "Distinguir la probabilidad a priori de la probabilidad a posteriori en una tabla de casos contados.",
     "Actualizar una tabla con un segundo aviso y decir qué supone la cuenta.",
     "Decidir si dos avisos se pueden multiplicar, según por qué falla cada detector o según los casos contados.",
-    "Informar un rango de respuestas cuando la tasa de partida solo se conoce entre un mínimo y un máximo."
+    "Informar un rango de respuestas cuando la tasa base solo se conoce entre un mínimo y un máximo."
   ],
   "requiere": [],
   "minutos": 248,

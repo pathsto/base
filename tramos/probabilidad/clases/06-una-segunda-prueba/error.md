@@ -14,7 +14,7 @@ El informe trae ocho puntos. **Dos están equivocados.**
 3. Si se usa primero el medidor y después el sensor, con los dos avisos también da 82,1 %.
 4. Las 740 bicicletas marcadas pasaron de nuevo por los adoquines, con las mismas ruedas. Las que suenan otra vez tienen 83,8 %.
 5. Otro mes hubo también 740 marcadas. Pasaron de nuevo por asfalto liso y en el taller se revisaron todas. Volvieron a sonar 240 gastadas y 141 sanas: 63,0 % en ese grupo.
-6. Si la tasa de partida está entre 4 % y 8 %, el resultado después de un aviso del sensor va de 27,3 % a 43,9 %.
+6. Si la tasa base está entre 4 % y 8 %, el resultado después de un aviso del sensor va de 27,3 % a 43,9 %.
 7. Si el sensor avisa y el medidor no, un resultado cancela al otro y la probabilidad vuelve a 6 %.
 8. El 82,1 % del punto 2 no dice cuántas gastadas se encuentran. Los dos controles juntos marcan 72 de cada 100 gastadas.
 

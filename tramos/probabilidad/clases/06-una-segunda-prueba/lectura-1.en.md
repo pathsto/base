@@ -1,5 +1,5 @@
 ---
-original: f98865fc60f2
+original: 69a48a1de8f2
 ---
 # What you knew before and what you know after
 
@@ -18,7 +18,7 @@ Split the 10,000 people into two rows and calculate each cell.
 | Without a flare | 980 | 8,820 | 9,800 |
 | Total | 1,160 | 8,840 | 10,000 |
 
-1. **Before the alert**, all you know about any one person is the starting rate: 200 out of 10,000, or 2%. This is the **prior probability**, what you knew before the data.
+1. **Before the alert**, all you know about any one person is the **base rate**, how many are carrying a flare in the whole group: 200 out of 10,000, or 2%. This is the **prior probability**, what you knew before the data.
 2. The gate beeps. You no longer care about the 10,000 people, only about the 1,160 who made it beep.
 3. **After the alert**, 180 of those 1,160 have a flare: 180 ÷ 1,160 = 15.5%. This is the **posterior probability**, what you know once you have the data.
 

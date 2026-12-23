@@ -1,9 +1,9 @@
 {
-  "original": "f216ddf8c928",
+  "original": "8fac296eb781",
   "preguntas": {
     "c3-1": {
       "enunciado": "A fictional mail service. Out of 5,000 packages, between 1% and 5% have the wrong label. The reader flags 80 out of every 100 wrong ones and 10 out of every 100 right ones. It flags a package. What range do you report?",
-      "respuesta_modelo": "Between 7.5% and 29.6%, depending on the starting rate.",
+      "respuesta_modelo": "Between 7.5% and 29.6%, depending on the base rate.",
       "explicacion": "With 1%: 40 wrong and 495 right ones flagged, 40 ÷ 535 = 7.5%. With 5%: 200 and 475, 200 ÷ 675 = 29.6%. At both ends you also have to redo the right labels: if you left 495 in the second one, you got 28.8%. The sentence has to mention the rate, because that’s what moves the result."
     },
     "c3-2": {
@@ -22,7 +22,7 @@
         "Both ends go up, because there’s a second alert",
         "It stays the same, because it flags the same packages again"
       ],
-      "explicacion": "If it flags the same ones again, the two rows stay as they were and the range is still 7.5% to 29.6%. Both ends would go up if the second check failed for other reasons. To narrow the range you need to know more about the starting rate."
+      "explicacion": "If it flags the same ones again, the two rows stay as they were and the range is still 7.5% to 29.6%. Both ends would go up if the second check failed for other reasons. To narrow the range you need to know more about the base rate."
     }
   }
 }

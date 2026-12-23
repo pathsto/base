@@ -1,5 +1,5 @@
 {
-  "original": "a6bc58b3b302",
+  "original": "c43030d5c512",
   "preguntas": {
     "final-1": {
       "enunciado": "A fictional bus. A camera gives an alert that there are too many passengers. Sometimes it counts a large backpack as a person, and this happens with cameras of every brand. The alert went off. Which second check adds the most?",
@@ -16,7 +16,7 @@
       "explicacion": "After the leaf test, 80 and 190 are left, or 29.6%. That’s the prior probability for the second test. Half of 80 is 40, and 10% of 190 is 19. If you got 20.8%, you started again from the 2,000 plants and used only the soil test. The sentence can use other words, as long as it says that the two fail separately."
     },
     "final-3": {
-      "enunciado": "A fictional workshop. With one alert, the probability of a fault in an engine comes to 6% if the starting rate is the lowest and 40% if it’s the highest. Nobody measured the rate. You’re asked what the probability is. What do you answer?",
+      "enunciado": "A fictional workshop. With one alert, the probability of a fault in an engine comes to 6% if the base rate is the lowest and 40% if it’s the highest. Nobody measured the rate. You’re asked what the probability is. What do you answer?",
       "opciones": [
         "23%, which is the midpoint between the two calculations",
         "40%, which is the more cautious of the two calculations",

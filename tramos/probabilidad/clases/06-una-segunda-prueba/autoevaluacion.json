@@ -22,7 +22,7 @@
     {
       "id": "final-3",
       "tipo": "opcion",
-      "enunciado": "Taller ficticio. Con un aviso, la probabilidad de falla en un motor da 6 % si la tasa de partida es la mínima y 40 % si es la máxima. Nadie midió la tasa. Te preguntan qué probabilidad hay. ¿Qué contestás?",
+      "enunciado": "Taller ficticio. Con un aviso, la probabilidad de falla en un motor da 6 % si la tasa base es la mínima y 40 % si es la máxima. Nadie midió la tasa. Te preguntan qué probabilidad hay. ¿Qué contestás?",
       "opciones": [
         "23 %, que es el punto medio entre las dos cuentas",
         "40 %, que es la cuenta más prudente de las dos",

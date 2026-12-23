@@ -1,5 +1,5 @@
 {
-  "original": "dbf646fbc7d2",
+  "original": "b22686d0ea1b",
   "titulo": "A second test",
   "saber_antes": [
     "Calculate a percentage of a quantity and turn a fraction into a percentage with an ordinary calculator.",
@@ -9,7 +9,7 @@
   "entender": [
     "How what you knew changes when an alert arrives, and why the result is the starting point for the next alert.",
     "Why a second alert is worth a lot if it fails for other reasons and can be worth nothing if it repeats the same mistake.",
-    "Why a doubtful starting rate gives a range of answers and not an average."
+    "Why a doubtful base rate gives a range of answers and not an average."
   ],
   "construir": {
     "que": "A table updated with a second alert, in two versions, with its range and a written opinion about two sensors that go off together.",
@@ -19,7 +19,7 @@
     "Distinguish the prior probability from the posterior probability in a table of counted cases.",
     "Update a table with a second alert and say what the calculation assumes.",
     "Decide whether two alerts can be multiplied, based on why each detector fails or on the counted cases.",
-    "Report a range of answers when the starting rate is only known to be between a minimum and a maximum."
+    "Report a range of answers when the base rate is only known to be between a minimum and a maximum."
   ],
   "bibliografia": {
     "bayes": {

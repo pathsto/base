@@ -1,5 +1,5 @@
 ---
-original: 3e7b4b7b383e
+original: 2d3ea2f25448
 ---
 **Allowed help:** none on your first attempt at each part, with paper and an ordinary calculator. In the first part, documentation: the two passages indicated.
 
@@ -52,7 +52,7 @@ An online store received 20,000 purchases. It estimates that 2 out of every 100 
 3. Using the same table, what probability do you get if A gives an alert and B doesn’t? Is it above or below the initial 2%?
 4. Instead of B, the store runs check A again on the same purchases, with the same data. Update the table.
 5. Someone does item 4 by multiplying by 80% and by 10% again. What percentage do they get? Explain in two sentences why that number isn’t valid.
-6. The starting rate wasn’t measured. It could be anywhere between 1% and 4%. Redo the calculations from item 1 and item 2 at each end. Write the two ranges, one for each item, with the clarification you’d give the store.
+6. The base rate wasn’t measured. It could be anywhere between 1% and 4%. Redo the calculations from item 1 and item 2 at each end. Write the two ranges, one for each item, with the clarification you’d give the store.
 
 To check your tables, make sure each row adds up to what it had before the new check. If it doesn’t, redo that row before moving on.
 

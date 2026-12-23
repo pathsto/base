@@ -15,7 +15,7 @@ Repartí a las 10.000 personas en dos filas y calculá cada casillero.
 | Sin bengala | 980 | 8.820 | 9.800 |
 | Total | 1.160 | 8.840 | 10.000 |
 
-1. **Antes del aviso**, de una persona cualquiera solo sabés la tasa de partida: 200 de 10.000, un 2 %. Es la **probabilidad a priori** (*prior probability*), lo que sabías antes del dato.
+1. **Antes del aviso**, de una persona cualquiera solo sabés la **tasa base** (*base rate*), cuántas llevan bengala en el total: 200 de 10.000, un 2 %. Es la **probabilidad a priori** (*prior probability*), lo que sabías antes del dato.
 2. El arco suena. Ya no te importan las 10.000 personas, sino las 1.160 que lo hicieron sonar.
 3. **Después del aviso**, entre esas 1.160 hay 180 con bengala: 180 ÷ 1.160 = 15,5 %. Es la **probabilidad a posteriori** (*posterior probability*), lo que sabés con el dato.
 
