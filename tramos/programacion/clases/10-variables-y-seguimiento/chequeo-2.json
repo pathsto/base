@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio.\n\n```python\nbase = 10\ndoble = base * 2\nbase = 7\ndoble = doble + base\nprint(doble)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "30",
+        "21",
+        "27"
+      ],
+      "correcta": 2,
+      "explicacion": "27. `doble` se refiere a 20 desde la línea 2. La línea 3 cambia solo `base`. La línea 4 suma 20 + 7. Elegir 21 supone que `doble` se recalcula y pasa a 14 cuando cambia `base`. Elegir 30 usa el 10, que `base` ya no tiene. En cada cuenta, buscá a qué se refiere cada nombre en ese momento, ni antes ni después."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Vuelve el programa de la lectura.\n\n```python\nturno = \"mañana\"\naviso = turno\nturno = \"noche\"\nprint(aviso)\nturno = 3\nprint(turno)\n```\n\n¿Qué sale? Y si tachás la línea 1, ¿qué línea detiene el programa y qué llega a salir?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `mañana` y `3`. Sin la línea 1, el programa se detiene en `aviso = turno` con un `NameError`, porque `turno` todavía no existe. No llega a salir nada.",
+      "explicacion": "Salen `mañana` y `3`. Sin la línea 1, el programa se detiene en `aviso = turno` con un `NameError`, porque `turno` todavía no existe. No llega a salir nada. Después de la línea 2, los dos nombres se refieren al mismo string, `\"mañana\"`. La línea 3 hace que `turno` se refiera a otro y deja `aviso` donde estaba. La línea 5 no da error porque un nombre puede referirse primero a un string y después a un número. Sin la línea 1, el error más probable es pensar que `aviso` queda vacío o en 0. Un casillero siempre está ahí; un nombre sin asignar, no. Que más abajo diga `turno = \"noche\"` no ayuda: esa línea no se cumplió."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio.\n\n```python\nfila = 12\notra = fila\nfila = fila + 1\nprint(otra)\n```\n\nAlguien dice: «Después de la línea 2 los dos nombres se refieren al mismo objeto. Entonces, cuando `fila` pasa a 13, `otra` también». ¿Qué parte es cierta y qué sale?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La primera oración es cierta. La segunda no: la línea 3 calcula un 13 y hace que `fila` se refiera a él. `otra` sigue en el 12. Sale `12`.",
+      "explicacion": "La primera oración es cierta. La segunda no: la línea 3 calcula un 13 y hace que `fila` se refiera a él. `otra` sigue en el 12. Sale `12`. Es el error de quien aprendió que hay un solo objeto y da un paso de más. El 12 no se transformó en 13: son dos objetos. Lo que se movió es una flecha, la del nombre de la izquierda. Que dos nombres se refieran a lo mismo no los ata.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [Modelo de datos, sección 3.1](https://docs.python.org/es/3.14/reference/datamodel.html), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

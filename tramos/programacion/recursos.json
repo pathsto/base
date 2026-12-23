@@ -276,6 +276,50 @@
       "revisado": null
     },
     {
+      "id": "python-objetos",
+      "titulo": "Referencia del lenguaje Python (3.14) · Modelo de datos",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/datamodel.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "La sección 3.1 distingue la identidad, el tipo y el valor de un objeto. El primer párrafo está en inglés. Edición en inglés: https://docs.python.org/3.14/reference/datamodel.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-funciones",
+      "titulo": "Biblioteca estándar de Python (3.14) · Funciones incorporadas",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/library/functions.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Dice qué devuelve cada función. Parte de la página está en inglés. Edición en inglés: https://docs.python.org/3.14/library/functions.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-errores",
+      "titulo": "El tutorial de Python (3.14) · Errores y excepciones",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/tutorial/errors.html",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Las secciones 8.1 y 8.2 separan el programa que no se puede leer del que falla al correr. Edición en inglés: https://docs.python.org/3.14/tutorial/errors.html",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "python-tutor",
+      "titulo": "Python Tutor",
+      "autor": "Philip Guo",
+      "url": "https://pythontutor.com/visualize.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Corre un programa corto línea por línea y dibuja a qué objeto se refiere cada nombre. Gratis y sin cuenta. Solo enlace.",
+      "tipo": "practica",
+      "revisado": null
+    },
+    {
       "id": "cs50x",
       "titulo": "CS50x · Week 0",
       "autor": "David J. Malan · Harvard University",

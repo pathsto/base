@@ -1,0 +1,24 @@
+{
+  "original": "ab3d723302f4",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case.\n\n```python\ncode = \"12\"\nnumber = int(code)\ncode = code + \"3\"\nprint(code, number + 3)\n```\n\nWhat comes out?",
+      "opciones": [
+        "`15 15`",
+        "`123 126`",
+        "`123 15`"
+      ],
+      "explicacion": "`123 15`. `code` is a string, so line 3 joins the 3 to it and `\"123\"` is left. `number` refers to the 12 that `int` made, and 12 + 3 is 15. Choosing `15 15` assumes that `int(code)` converted `code` too. It does not touch it: it makes a separate number. Choosing `123 126` assumes that `number` is updated when `code` changes. Ask two things separately: what type each value is and when it was worked out."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. Someone types 20.\n\n```python\nage = input(\"Age: \")\nprint(\"This year:\", age)\nprint(\"In a year:\", age + 1)\n```\n\nWhat comes out, where does it stop and what would you change?",
+      "respuesta_modelo": "`This year: 20` comes out. It stops on line 3 with a `TypeError`, because `age` is a string and a number is being added to it. I would change line 1 to `age = int(input(\"Age: \"))`. Then the last output is `In a year: 21`.",
+      "explicacion": "`This year: 20` comes out. It stops on line 3 with a `TypeError`, because `age` is a string and a number is being added to it. I would change line 1 to `age = int(input(\"Age: \"))`. Then the last output is `In a year: 21`. Line 2 shows 20 and does not warn that it is a string. The message is `TypeError: can only concatenate str (not \"int\") to str`: `str` means string. Writing `int(age) + 1` on line 3 also works. Changing the 1 to `\"1\"` does not: the error disappears, but `201` comes out. The fact that a program stops complaining does not mean that it does what was asked."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. Each program is run as a whole.\n\nProgram A:\n\n```python\nprint(\"Start\")\nprint(\"End\"\n```\n\nProgram B:\n\n```python\nprint(\"Start\")\nprint(int(\"End\"))\n```\n\nWhat does each one show before the error?",
+      "respuesta_modelo": "A shows nothing: it is missing a parenthesis, Python cannot read it and gives a `SyntaxError`. B shows `Start` and stops on line 2 with a `ValueError`, because `End` cannot be converted into a whole number.",
+      "explicacion": "A shows nothing: it is missing a parenthesis, Python cannot read it and gives a `SyntaxError`. B shows `Start` and stops on line 2 with a `ValueError`, because `End` cannot be converted into a whole number. Both fail on line 2, but at different moments. The most likely mistake is believing that A gets to show `Start` because line 1 is fine. Python reads the complete program before starting. In B, the program can be read and the problem only appears when that line is carried out. If you type the lines one at a time in a console, each one is read separately and A does show `Start`.\n\nSources for this block · The Python rules are explained in our own words from [Built-in Functions](https://docs.python.org/3.14/library/functions.html) and [The Python Tutorial, chapter 8](https://docs.python.org/3.14/tutorial/errors.html), by the Python Software Foundation. Link only. Our own programs and cases."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "original": "1f0d08669a75",
+  "titulo": "Tracing variables",
+  "saber_antes": [
+    "From programming class 9, follow a Little Man Computer program with one row per instruction and point to the first difference with the simulator.",
+    "From programming class 8, tell a mailbox apart from what it holds and say when a number is lost.",
+    "From programming class 4, tell several tests that went well apart from a reason that holds for every case."
+  ],
+  "entender": [
+    "What a Python assignment does, in which order, and what it leaves the same.",
+    "How a variable is like a mailbox in memory and where the comparison breaks down.",
+    "Why a value that comes in is a string and what Python says when it is mixed with a number."
+  ],
+  "construir": {
+    "que": "A short Python program that receives the points from two rounds and shows the accumulated total after each one, with its line-by-line table.",
+    "comprobar": "Run it in Python and compare line by line. With 12 and 7 it shows 12 and 19; with 0 and 5, 0 and 5. A version that overwrites the first round without having added it shows 7 at the end, and with 0 and 5 the fault does not show."
+  },
+  "objetivos": [
+    "Predict by hand the trace of someone else’s Python program with one row per line and compare it with the run.",
+    "Point to which name changes in each assignment and which ones stay the same.",
+    "Compare a variable with a mailbox and show with evidence where the comparison breaks down.",
+    "Put mixed lines in order and justify which lines can be swapped.",
+    "Modify an assignment and write a variant that receives values and converts them."
+  ],
+  "bibliografia": {
+    "python": {
+      "para_que": "After the final check, read “Numbers” and “Text” in chapter 3. Look for what happens if you use a variable without having assigned anything to it."
+    },
+    "python-objetos": {
+      "para_que": "After the final check, read the first paragraphs of section 3.1. In the Spanish edition, the first one is in English. Which three things does each object have? Which ones never change?"
+    },
+    "python-funciones": {
+      "para_que": "Look up `input`, `int` and `print`. In the Spanish edition, those three entries are in English. Which type does `input` convert what it reads into?"
+    },
+    "python-errores": {
+      "para_que": "After the final check, read sections 8.1 and 8.2. Compare the two types of error with the third case in the last check."
+    },
+    "python-tutor": {
+      "para_que": "Run the practice programs step by step, only when you have the table written."
+    },
+    "little-man": {
+      "para_que": "In Spanish; the English edition is “Little Man Computer”. Go back to the table in “Instructions” and compare it with what a single Python assignment does."
+    },
+    "little-man-en": {
+      "para_que": "Look for what STA does with what was in the mailbox and compare it with assigning a name again."
+    },
+    "primm": {
+      "para_que": "Read the abstract and recognize in the parts of the practice the five moments it names: predict, run, investigate, modify and make."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Four lines of Python (5 min)",
+      "texto": "Fictional case. You do not need to have seen Python. A program has four lines and they are carried out from top to bottom, once each. Line 1: price = 100. Line 2: total = price + 20. Line 3: price = 150. Line 4: print(total). The last one shows total on the screen. Which number does it show? Write down how much each name is worth after each line, what you think the = sign does and what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A row, a mailbox and two recipes (5 min)"
+    },
+    "apertura": {
+      "titulo": "Two mailboxes and two labels (5 min)"
+    },
+    "lectura": {
+      "titulo": "What each line leaves (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Which name changes (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "A name is not a box (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What each name refers to (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "What comes in is a string (8 min)"
+    },
+    "chequeo-3": {
+      "titulo": "String, number or error (5 min)"
+    },
+    "practica": {
+      "titulo": "From the prediction to your program (150 min)"
+    },
+    "error": {
+      "titulo": "Notes on three programs (20 min)"
+    },
+    "final": {
+      "titulo": "Four new programs (25 min)"
+    },
+    "entrega": {
+      "titulo": "The trace you defend (25 min)"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. En Little Man Computer, `BRP 09` salta a la línea 09 si el acumulador es 0 o positivo. En una tabla, después de la fila 05 `BRP 09` viene la fila 06. ¿Qué podés asegurar del acumulador en la fila 05?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Que era negativo. Con 0 o con un positivo, la fila siguiente sería la 09.",
+      "explicacion": "Que era negativo. Con 0 o con un positivo, la fila siguiente sería la 09. El error más probable es contestar «0 o negativo» y olvidar que `BRP` también salta con 0. La fila que sigue es la evidencia de lo que decidió el salto. En esta clase los programas no tienen saltos: después de cada línea viene siempre la de abajo."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio.\n\n```\n00  LDA 30\n01  STA 31\n02  ADD 31\n03  STA 30\n04  HLT\n30  DAT 6\n31  DAT 1\n```\n\n¿Qué guardan los casilleros 30 y 31 al terminar? ¿Qué número se perdió primero y en qué fila?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 30 guarda 12 y el 31, 6. El 1 se pierde en la fila 01, cuando `STA` lo pisa.",
+      "explicacion": "El 30 guarda 12 y el 31, 6. El 1 se pierde en la fila 01, cuando `STA` lo pisa. Contestar 7 en el 30 es usar el 1 que el casillero 31 tenía al principio. Cuando llega `ADD 31`, ahí ya hay un 6. Antes de usar un lugar, buscá la última fila que escribió en él. En esta clase vas a hacer la misma pregunta con nombres."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Una receta dice: «Sumale 3 al número y duplicá el resultado». Otra dice: «Duplicá el número y sumale 6». Alguien las probó con 1, 4 y 10, coincidieron las tres veces y escribe: «Tres pruebas iguales aseguran que coinciden con cualquier número entero». ¿Qué parte firmarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría que coinciden siempre, pero no la razón que da. Tres pruebas no cubren todos los números. Lo asegura la cuenta con letras: el doble de *n* + 3 es 2*n* + 6, que es lo que hace la otra receta.",
+      "explicacion": "Firmaría que coinciden siempre, pero no la razón que da. Tres pruebas no cubren todos los números. Lo asegura la cuenta con letras: el doble de *n* + 3 es 2*n* + 6, que es lo que hace la otra receta. Es fácil quedarse en uno de los dos extremos: aceptar todo porque la conclusión es cierta o rechazar todo porque la razón es mala. Son dos cosas para revisar por separado. En la práctica vas a volver a usar letras para decir con qué entradas vale un programa."
+    }
+  ]
+}

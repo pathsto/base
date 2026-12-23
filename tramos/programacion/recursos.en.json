@@ -1,5 +1,5 @@
 {
-  "original": "73a74a85b1e2",
+  "original": "188aeb992d0b",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -100,6 +100,22 @@
     "python": {
       "titulo": "The Python Tutorial (3.14)",
       "por_que": "Use chapters 3–5 to trace variables, conditions, loops, functions, lists and dictionaries."
+    },
+    "python-objetos": {
+      "titulo": "The Python Language Reference (3.14) · Data model (in Spanish)",
+      "por_que": "Section 3.1 tells apart the identity, the type and the value of an object. The first paragraph is in English. English edition: https://docs.python.org/3.14/reference/datamodel.html"
+    },
+    "python-funciones": {
+      "titulo": "The Python Standard Library (3.14) · Built-in Functions (in Spanish)",
+      "por_que": "It says what each function returns. English edition: https://docs.python.org/3.14/library/functions.html"
+    },
+    "python-errores": {
+      "titulo": "The Python Tutorial (3.14) · Errors and Exceptions (in Spanish)",
+      "por_que": "Sections 8.1 and 8.2 tell the program that cannot be read apart from the one that fails when it runs. English edition: https://docs.python.org/3.14/tutorial/errors.html"
+    },
+    "python-tutor": {
+      "titulo": "Python Tutor",
+      "por_que": "It runs a short program line by line and draws which object each name refers to. Free and with no account. Link only."
     },
     "cs50x": {
       "titulo": "CS50x · Week 0",

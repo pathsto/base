@@ -84,7 +84,8 @@
     {
       "numero": 10,
       "titulo": "Variables y seguimiento",
-      "practica": "Predecir una traza de Python ajeno y correrlo. Investigar qué valor cambia, ordenar líneas mezcladas (Parsons), modificar una asignación y crear una variante. Comparar con la memoria de la máquina."
+      "practica": "Predecir una traza de Python ajeno y correrlo. Investigar qué valor cambia, ordenar líneas mezcladas (Parsons), modificar una asignación y crear una variante. Comparar con la memoria de la máquina.",
+      "carpeta": "10-variables-y-seguimiento"
     },
     {
       "numero": 11,

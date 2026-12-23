@@ -1,0 +1,37 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio.\n\n```python\nprimera = 5\nsegunda = primera + 1\nprimera = segunda * 2\nsegunda = primera\nprint(primera, segunda)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`12 6`",
+        "`12 12`",
+        "`6 6`"
+      ],
+      "correcta": 1,
+      "explicacion": "`12 12`. Fila por fila: `primera` 5; `segunda` 6; `primera` 12; `segunda` 12. Elegir `12 6` deja afuera la línea 4 o supone que no cambia nada. Elegir `6 6` la lee al revés, como si le diera a `primera` lo que tiene `segunda`. Al terminar, los dos nombres se refieren al mismo 12."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Un salón tiene 12 sillas fijas y tiene que mostrar cuántas hay en total. Alguien escribe 3.\n\n```python\nfijas = 12\nextra = input(\"Sillas extra: \")\nprint(\"Lista\")\ntotal = fijas + extra\nprint(\"Total:\", total)\n```\n\nPython muestra `Lista` y se detiene en la línea 4: `TypeError: unsupported operand type(s) for +: 'int' and 'str'`. Un compañero propone escribir `fijas = \"12\"` y dice: «Lo probé y el error desapareció». ¿Lo aceptarías? ¿Dónde está la causa?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con dos strings, `+` los pega y sale `Total: 123`. La causa está en la línea 2: `input` devolvió el string `\"3\"`. La corrección es `extra = int(input(\"Sillas extra: \"))`, y sale `Total: 15`.",
+      "explicacion": "No. Con dos strings, `+` los pega y sale `Total: 123`. La causa está en la línea 2: `input` devolvió el string `\"3\"`. La corrección es `extra = int(input(\"Sillas extra: \"))`, y sale `Total: 15`. El mensaje dice que `+` recibió un número (`int`) y un string (`str`). La línea 4 es donde se notó. Para encontrar la causa hay que subir hasta la línea que creó cada valor. La propuesta logra que los dos sean del mismo tipo, pero del que no sirve para contar. Convertir en la línea 4, con `fijas + int(extra)`, también cumple. La prueba que falta es comparar la salida con las 15 sillas que esperabas, no con la ausencia de error."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Este programa de Little Man Computer mueve números entre casilleros:\n\n```\n00  LDA 20\n01  STA 21\n02  LDA 22\n03  STA 20\n04  HLT\n20  DAT 6\n21  DAT 1\n22  DAT 9\n```\n\nEste hace algo parecido en Python:\n\n```python\na = 6\nb = 1\nc = 9\nb = a\na = c\nprint(a, b, c)\n```\n\n¿Con qué termina cada uno? Decí qué número se pierde y una diferencia entre los dos finales que la salida no muestra.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los casilleros 20, 21 y 22 terminan con 9, 6 y 9. Python muestra `9 6 9`. En los dos se pierde el 1. La diferencia: en la máquina el 9 está escrito dos veces, en el 20 y en el 22. En Python, `a` y `c` se refieren al mismo 9.",
+      "explicacion": "Los casilleros 20, 21 y 22 terminan con 9, 6 y 9. Python muestra `9 6 9`. En los dos se pierde el 1. La diferencia: en la máquina el 9 está escrito dos veces, en el 20 y en el 22. En Python, `a` y `c` se refieren al mismo 9. Los números coinciden, y por eso la comparación con casilleros sirve para predecir esta salida. Lo que cambia es el dibujo. `STA 20` escribe otro 9. `a = c` no hace otro: mueve la flecha de `a`. El 1 se pierde porque la línea `b = a` deja a `b` en el 6 y ningún otro nombre se refería al 1. También vale otra diferencia que puedas mostrar: por ejemplo, que los tres casilleros existen antes de empezar y los tres nombres, no."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un correo calcula el costo de un envío.\n\n```python\nkilos = int(input(\"Kilos: \"))\nenvio = kilos * 100\nkilos = kilos + 1\ncaja = kilos * 50\nprint(envio + caja)\n```\n\nAlguien cambia la línea 3 por `kilos = kilos * 2`. Prueba los dos programas con 1, ve la misma salida y escribe: «Son equivalentes». ¿Lo firmarías? Decí qué valores cambian y con qué entradas coinciden.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Con 1 sale 200 en los dos, porque 1 + 1 y 1 × 2 dan 2. Con 2 el original da 350 y el otro, 400. Con letras, el original da 150*k* + 50 y el otro, 200*k*. Coinciden solo si *k* es 1.",
+      "explicacion": "No. Con 1 sale 200 en los dos, porque 1 + 1 y 1 × 2 dan 2. Con 2 el original da 350 y el otro, 400. Con letras, el original da 150*k* + 50 y el otro, 200*k*. Coinciden solo si *k* es 1. La línea 2 ya calculó `envio` con los kilos que entraron, así que el cambio no la toca. Afecta a `kilos` y a `caja`. Es fácil creer que también cambia `envio`, porque se calculó con `kilos`. La prueba con 1 es justo la que no distingue sumar 1 de duplicar. Una sola entrada diferente alcanza para rechazar «son equivalentes»; para saber cuándo coinciden hace falta la cuenta con letras."
+    }
+  ]
+}

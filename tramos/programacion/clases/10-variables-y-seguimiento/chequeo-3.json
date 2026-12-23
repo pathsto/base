@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio.\n\n```python\ncodigo = \"12\"\nnumero = int(codigo)\ncodigo = codigo + \"3\"\nprint(codigo, numero + 3)\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`15 15`",
+        "`123 126`",
+        "`123 15`"
+      ],
+      "correcta": 2,
+      "explicacion": "`123 15`. `codigo` es un string, así que la línea 3 pega el 3 y queda `\"123\"`. `numero` se refiere al 12 que hizo `int`, y 12 + 3 es 15. Elegir `15 15` supone que `int(codigo)` convirtió también a `codigo`. No lo toca: hace un número aparte. Elegir `123 126` supone que `numero` se actualiza cuando cambia `codigo`. Preguntá dos cosas por separado: de qué tipo es cada valor y cuándo se calculó."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Alguien escribe 20.\n\n```python\nedad = input(\"Edad: \")\nprint(\"Este año:\", edad)\nprint(\"En un año:\", edad + 1)\n```\n\n¿Qué sale, dónde se detiene y qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un string y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`.",
+      "explicacion": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un string y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`. La línea 2 muestra 20 y no avisa que es un string. El mensaje es `TypeError: can only concatenate str (not \"int\") to str`: `str` quiere decir string. También sirve escribir `int(edad) + 1` en la línea 3. No sirve cambiar el 1 por `\"1\"`: el error desaparece, pero sale `201`. Que un programa deje de quejarse no quiere decir que cumpla."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Cada programa se corre entero.\n\nPrograma A:\n\n```python\nprint(\"Inicio\")\nprint(\"Fin\"\n```\n\nPrograma B:\n\n```python\nprint(\"Inicio\")\nprint(int(\"Fin\"))\n```\n\n¿Qué muestra cada uno antes del error?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El A no muestra nada: le falta un paréntesis, Python no lo puede leer y da un `SyntaxError`. El B muestra `Inicio` y se detiene en la línea 2 con un `ValueError`, porque `Fin` no se puede convertir en un número entero.",
+      "explicacion": "El A no muestra nada: le falta un paréntesis, Python no lo puede leer y da un `SyntaxError`. El B muestra `Inicio` y se detiene en la línea 2 con un `ValueError`, porque `Fin` no se puede convertir en un número entero. Los dos fallan en la línea 2, pero en momentos distintos. El error más probable es creer que A llega a mostrar `Inicio` porque la línea 1 está bien. Python lee el programa completo antes de empezar. En B, el programa se puede leer y el problema aparece recién al cumplir esa línea. Si escribís las líneas de a una en una consola, cada una se lee por separado y A sí muestra `Inicio`.\n\nFuentes del bloque · Las reglas de Python se explican con palabras propias a partir de [Funciones incorporadas](https://docs.python.org/es/3.14/library/functions.html) y [El tutorial de Python, capítulo 8](https://docs.python.org/es/3.14/tutorial/errors.html), de la Python Software Foundation. Solo enlace. Programas y casos propios."
+    }
+  ]
+}

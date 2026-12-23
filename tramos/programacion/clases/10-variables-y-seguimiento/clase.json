@@ -1,0 +1,167 @@
+{
+  "id": "programacion/10",
+  "titulo": "Variables y seguimiento",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 9 de Programación, seguí un programa de Little Man Computer con una fila por instrucción y señalá la primera diferencia con el simulador.",
+    "De la clase 8 de Programación, distinguí un casillero de lo que guarda y decí cuándo se pierde un número.",
+    "De la clase 4 de Programación, distinguí varias pruebas que salieron bien de una razón que vale para todos los casos."
+  ],
+  "entender": [
+    "Qué hace una asignación de Python, en qué orden, y qué deja igual.",
+    "En qué se parece una variable a un casillero de la memoria y dónde se rompe la comparación.",
+    "Por qué un dato que entra es un string y qué dice Python cuando se mezcla con un número."
+  ],
+  "construir": {
+    "que": "Un programa corto de Python que recibe los puntos de dos rondas y muestra el acumulado después de cada una, con su tabla línea por línea.",
+    "comprobar": "Correlo en Python y compará línea por línea. Con 12 y 7 muestra 12 y 19; con 0 y 5, 0 y 5. Una versión que pisa la primera ronda sin haberla sumado muestra 7 al final, y con 0 y 5 no se nota la falla."
+  },
+  "objetivos": [
+    "Predecir a mano la traza de un programa ajeno de Python con una fila por línea y compararla con la ejecución.",
+    "Señalar qué nombre cambia en cada asignación y cuáles quedan igual.",
+    "Comparar una variable con un casillero y mostrar con evidencia dónde la comparación se rompe.",
+    "Ordenar líneas mezcladas y justificar qué líneas se pueden intercambiar.",
+    "Modificar una asignación y escribir una variante que reciba datos y los convierta."
+  ],
+  "requiere": [
+    "programacion/09"
+  ],
+  "minutos": 273,
+  "bibliografia": [
+    {
+      "ref": "python",
+      "grupo": "base",
+      "para_que": "Después de la final, leé «Números» y «Texto» en el capítulo 3. Buscá qué pasa si usás una variable sin haberle asignado nada."
+    },
+    {
+      "ref": "python-objetos",
+      "grupo": "base",
+      "para_que": "Después de la final, leé los primeros párrafos de la sección 3.1. El primero está en inglés. ¿Qué tres cosas tiene cada objeto? ¿Cuáles no cambian nunca?"
+    },
+    {
+      "ref": "python-funciones",
+      "grupo": "base",
+      "para_que": "Buscá `input`, `int` y `print`. En la edición en español, esas tres entradas están en inglés. ¿En qué tipo convierte `input` lo que lee?"
+    },
+    {
+      "ref": "python-errores",
+      "grupo": "base",
+      "para_que": "Después de la final, leé las secciones 8.1 y 8.2. Compará los dos tipos de error con el tercer caso del último chequeo."
+    },
+    {
+      "ref": "python-tutor",
+      "grupo": "base",
+      "para_que": "En inglés. Corré los programas de la práctica paso a paso, recién cuando tengas la tabla escrita."
+    },
+    {
+      "ref": "little-man",
+      "grupo": "base",
+      "para_que": "Volvé a la tabla de «Instrucciones» y comparala con lo que hace una sola asignación de Python."
+    },
+    {
+      "ref": "little-man-en",
+      "grupo": "base",
+      "para_que": "En inglés. Buscá qué hace STA con lo que había en el casillero y comparalo con asignar otra vez un nombre."
+    },
+    {
+      "ref": "primm",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Leé el resumen y reconocé en las partes de la práctica los cinco momentos que nombra: predecir, correr, investigar, modificar y crear."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cuatro líneas de Python (5 min)",
+      "texto": "Caso ficticio. No hace falta haber visto Python. Un programa tiene cuatro líneas y se cumplen de arriba hacia abajo, una vez cada una. Línea 1: precio = 100. Línea 2: total = precio + 20. Línea 3: precio = 150. Línea 4: print(total). La última muestra total en la pantalla. ¿Qué número muestra? Anotá cuánto vale cada nombre después de cada línea, qué creés que hace el signo = y qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una fila, un casillero y dos recetas (5 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Dos casilleros y dos etiquetas (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué deja cada línea (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Qué nombre cambia (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Un nombre no es una caja (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "A qué se refiere cada nombre (5 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Lo que entra es un string (8 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "String, número o error (5 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De la predicción a tu programa (150 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre tres programas (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro programas nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La traza que defendés (25 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
