@@ -1,5 +1,5 @@
 ---
-original: 17f7c4ba5887
+original: e7e390d301f7
 ---
 # The count you defend
 
@@ -15,7 +15,7 @@ Copy your first answer before touching it. Make the table of the program at the 
 
 Choose one program from the practice with a counter or a dictionary. Attach the table you made **before** running it, with one row per round.
 
-- Write its invariant and defend it at the start, in each round and on leaving.
+- Write its invariant and defend it at the start, in each round and on leaving. If it is a dictionary that starts empty, it has two parts: the value of each key is the number of those elements among the ones already visited, and a category that is not a key has not come up yet.
 - Say which quantity decreases and what makes it go down: the `for` or a line of the body.
 - Show what comes out with the empty list and why it is correct or not.
 - Point to a line that changes an object on the inside or one that moves a name. If your program has both, mark one of each.

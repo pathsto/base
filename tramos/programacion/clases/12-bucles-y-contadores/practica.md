@@ -153,7 +153,7 @@ Otras: 1
 ```
 
 - Escribí el plan en palabras, el programa y su tabla.
-- Probalo con esa lista, con la lista vacía y con una lista elegida por vos. Predecí antes de correr.
+- Probalo con esa lista, con la lista vacía y con una elegida por vos que tenga alguna L y dos talles distintos que no sean S, M ni L. Predecí antes de correr.
 - Escribí un invariante que relacione los tres valores, `otras` y las prendas ya recorridas.
 
 **Para retomar:** guardá tu programa y sus tres pruebas. Usá una hoja limpia para el último encargo.

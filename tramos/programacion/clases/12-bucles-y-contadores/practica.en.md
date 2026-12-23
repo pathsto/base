@@ -1,5 +1,5 @@
 ---
-original: d5f180c38652
+original: 0379861fdbd4
 ---
 # From someone else’s count to yours
 
@@ -156,7 +156,7 @@ Others: 1
 ```
 
 - Write the plan in words, the program and its table.
-- Test it with that list, with the empty list and with a list you choose. Predict before running.
+- Test it with that list, with the empty list and with one you choose that has at least one L and two different sizes other than S, M and L. Predict before running.
 - Write an invariant that relates the three values, `others` and the garments already visited.
 
 **To pick up later:** keep your program and its three tests. Use a clean sheet for the last job.

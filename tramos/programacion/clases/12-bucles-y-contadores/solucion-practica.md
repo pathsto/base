@@ -155,6 +155,8 @@ print(cuenta)
 | 4 | `"museo"` | no | `{'plaza': 2, 'río': 1, 'museo': 1}` |
 | 5 | `"plaza"` | sí | `{'plaza': 3, 'río': 1, 'museo': 1}` |
 
+**El invariante:** el valor de cada clave es la cantidad de votos de ese lugar entre los ya recorridos, y un lugar que no es clave todavía no tuvo votos. Al empezar no hay claves ni votos recorridos. En cada vuelta se suma 1 a la clave del voto o se la crea con 1. Al salir, los recorridos son todos.
+
 Con la lista vacía sale `{}`.
 
 **Con la línea del club,** sale primero el diccionario y después el programa se detiene con `KeyError: 'club'`. Nadie lo votó, así que la clave no existe.
@@ -188,11 +190,13 @@ print("Otras:", otras)
 | 5 | `"S"` | sí | `{'S': 2, 'M': 2, 'L': 0}` | 1 |
 | 6 | `"M"` | sí | `{'S': 2, 'M': 3, 'L': 0}` | 1 |
 
-Con la lista vacía salen `{'S': 0, 'M': 0, 'L': 0}` y `Otras: 0`. Con `["XL", "XL"]`, los tres en 0 y `Otras: 2`.
+Con la lista vacía salen `{'S': 0, 'M': 0, 'L': 0}` y `Otras: 0`.
+
+Con `["L", "XS", "XL", "L"]` salen `{'S': 0, 'M': 0, 'L': 2}` y `Otras: 2`. Esta lista descubre un programa que reconoce solo la XL como otro talle o que se olvida de la L. Con la lista de la consigna, los dos parecen correctos.
 
 No cumple dejar el `else` con `cuenta[talle] = 1`: aparece `'XL': 1` en el diccionario y no hay un número para las otras. Tampoco empezar con `{}`: falta `'L': 0`.
 
-**El invariante:** la suma de los tres valores más `otras` es la cantidad de prendas ya recorridas. En la fila 4, 1 + 2 + 0 + 1 = 4. Sirve para descubrir prendas perdidas. No dice si cada una fue a su talle: para eso hace falta la frase de cada clave.
+**El invariante:** la suma de los tres valores más `otras` es la cantidad de prendas ya recorridas. En la fila 4, 1 + 2 + 0 + 1 = 4. Sirve para descubrir prendas perdidas. No dice si cada una fue a su talle: para eso hace falta la otra frase, la del valor de cada clave.
 
 No demuestra: que los talles estén bien escritos. `"m"` va a parar a `otras`.
 

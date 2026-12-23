@@ -12,7 +12,7 @@ Copiá tu respuesta previa antes de tocarla. Hacé la tabla del programa que est
 
 Elegí un programa de la práctica con un contador o un diccionario. Adjuntá la tabla que hiciste **antes** de correrlo, con una fila por vuelta.
 
-- Escribí su invariante y defendelo al empezar, en cada vuelta y al salir.
+- Escribí su invariante y defendelo al empezar, en cada vuelta y al salir. Si es un diccionario que empieza vacío, tiene dos partes: el valor de cada clave es la cantidad de esos elementos entre los ya recorridos, y una categoría que no es clave todavía no salió.
 - Decí qué cantidad disminuye y quién la hace bajar: el `for` o una línea del cuerpo.
 - Mostrá qué sale con la lista vacía y por qué es correcto o no.
 - Señalá una línea que cambia un objeto por dentro o una que mueve un nombre. Si tu programa tiene las dos, marcá una de cada una.

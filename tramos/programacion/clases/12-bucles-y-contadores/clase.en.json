@@ -1,5 +1,5 @@
 {
-  "original": "861b7bdb6de1",
+  "original": "fa45cc99e64f",
   "titulo": "Loops and counters",
   "saber_antes": [
     "From programming class 11, say which branch of an `if` with `else` is carried out, also with the exact value of the edge.",
@@ -14,7 +14,7 @@
   ],
   "construir": {
     "que": "A Python program that counts garments by size, also shows the sizes with 0 and gathers those of other sizes in a single number.",
-    "comprobar": "Run it with M, S, XL, M, S, M: it shows 2 of S, 3 of M, 0 of L and 1 in others. With the empty list, everything at 0. A version that starts with the empty dictionary and creates each key fails: it does not show L and adds XL as one more category."
+    "comprobar": "Run it with M, S, XL, M, S, M: it shows 2 of S, 3 of M, 0 of L and 1 in others. With the empty list, everything at 0. With L, XS, XL, L: 2 of L and 2 in others. A version that starts with the empty dictionary and creates each key fails: it does not show L and adds XL as one more category."
   },
   "objetivos": [
     "Predict the trace of someone else’s Python loop with one row per round, also with the empty list.",
@@ -70,10 +70,10 @@
       "titulo": "What you have already looked at (5 min)"
     },
     "lectura-3": {
-      "titulo": "One counter per category (10 min)"
+      "titulo": "One counter per category (14 min)"
     },
     "chequeo-3": {
-      "titulo": "Keys and names (6 min)"
+      "titulo": "Keys and names (8 min)"
     },
     "practica": {
       "titulo": "From someone else’s count to yours (150 min)"

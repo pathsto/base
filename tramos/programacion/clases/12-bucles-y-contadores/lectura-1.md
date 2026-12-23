@@ -20,10 +20,10 @@ print("Menores:", menores)
 `for edad in edades:` quiere decir «por cada elemento de `edades`, llamalo `edad` y cumplí lo que está corrido abajo». Eso es un **bucle** (*loop*) y cada repetición es una **vuelta**.
 
 - Python toma los elementos en orden, uno por vuelta. En cada una, `edad` pasa a referirse al que sigue.
-- Las líneas corridas cuatro espacios son **el cuerpo** del bucle. Se cumplen en cada vuelta.
+- Las líneas corridas cuatro espacios o más son **el cuerpo** del bucle. Python pasa por ellas en cada vuelta.
 - La primera línea que vuelve al margen ya no se repite. Se cumple una vez, al terminar.
 
-Ese corrimiento se llama **sangría**. En Python decide qué se repite.
+Ese corrimiento se llama **sangría** (*indentation*). En Python decide qué se repite.
 
 ## Un if adentro del bucle
 
@@ -31,7 +31,7 @@ El `if` es el de la clase 11: calcula la condición y cumple su rama si da `True
 
 ## El contador
 
-`menores` es un **contador**: una variable que empieza en 0 y suma 1 cada vez que aparece lo que se busca. Una fila por vuelta:
+`menores` es un **contador** (*counter*): una variable que empieza en 0 y suma 1 cada vez que aparece lo que se busca. Una fila por vuelta:
 
 | Vuelta | `edad` | `edad < 18` | `menores` al terminar la vuelta |
 | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Después sale `Menores: 2`.
 
 Si en lugar de sumar 1 se suma el elemento, la variable junta un total: `suma = suma + edad`. También empieza en 0.
 
-## Dos líneas que no se pueden mover
+## Dos líneas que no van en cualquier lugar
 
 **La línea 2 va antes del bucle.** Si la ponés adentro, como primera línea de cada vuelta, el contador vuelve a 0 con cada edad y se pierde lo contado. Al final sale `Menores: 0`, porque 18 no es menor que 18. Python no avisa: el programa corre.
 

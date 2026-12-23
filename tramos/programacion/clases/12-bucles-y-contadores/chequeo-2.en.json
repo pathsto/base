@@ -1,5 +1,5 @@
 {
-  "original": "cba8e9e05be1",
+  "original": "1e0102fe8af4",
   "preguntas": {
     "c2-1": {
       "enunciado": "Fictional case. You are counting by hand how many red tokens there are in a box, looking at them one by one. You are interrupted when you are at 3. What do you need to know, besides the 3, to go on later without starting again?",
@@ -13,7 +13,7 @@
     "c2-2": {
       "enunciado": "Fictional case.\n\n```python\nweights = []\nlight = 0\nfor weight in weights:\n    if weight < 5:\n        light = light + 1\nprint(\"Light:\", light)\nprint(\"Last:\", weight)\n```\n\nWhat comes out and how does it finish? Is the first line of the output wrong?",
       "respuesta_modelo": "`Light: 0` comes out and the program stops at line 7 with a `NameError`, because `weight` does not exist. The first line of the output is right: among none, the light ones are 0.",
-      "explicacion": "`Light: 0` comes out and the program stops at line 7 with a `NameError`, because `weight` does not exist. The first line of the output is right: among none, the light ones are 0. With the empty list, the body is never carried out and nobody assigns anything to `weight`. With a list that has elements, after the loop `weight` still refers to the last one, and the program reaches the end. That is why the fault appears only with the empty one. The most likely mistake is thinking that `weight` is left at 0. The 0 in `light` is there because line 2 put it there, and that line is always carried out."
+      "explicacion": "`Light: 0` comes out and the program stops at line 7 with a `NameError`, because `weight` does not exist. The first line of the output is right: among none, the light ones are 0. With the empty list, the body is never carried out and nobody assigns anything to `weight`. If line 2 were inside the loop, `light` would not exist either, and the program would stop earlier, at line 6. With a list that has elements, after the loop `weight` still refers to the last one, and the program reaches the end. That is why the fault appears only with the empty one. The most likely mistake is thinking that `weight` is left at 0. The 0 in `light` is there because line 2 put it there, and that line is always carried out."
     },
     "c2-3": {
       "enunciado": "Fictional case.\n\n```python\nliters = 10\nwhile liters > 0:\n    print(liters)\nliters = liters - 4\nprint(\"Done\")\n```\n\nWhat does this program do? What would you change and what would come out? Why can the same thing not happen in a `for` that goes through a list without changing it?",

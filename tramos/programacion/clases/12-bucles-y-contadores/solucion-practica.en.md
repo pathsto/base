@@ -1,5 +1,5 @@
 ---
-original: 870fce9d88b3
+original: 7a9df6808736
 ---
 # What each round counted
 
@@ -158,6 +158,8 @@ print(count)
 | 4 | `"museum"` | no | `{'square': 2, 'river': 1, 'museum': 1}` |
 | 5 | `"square"` | yes | `{'square': 3, 'river': 1, 'museum': 1}` |
 
+**The invariant:** the value of each key is the number of votes for that place among those already visited, and a place that is not a key has had no votes yet. At the start there are no keys and no votes visited. In each round, 1 is added to the key of the vote, or the key is created with 1. On leaving, the ones visited are all of them.
+
 With the empty list `{}` comes out.
 
 **With the club line,** first the dictionary comes out and then the program stops with `KeyError: 'club'`. Nobody voted for it, so the key does not exist.
@@ -191,11 +193,13 @@ print("Others:", others)
 | 5 | `"S"` | yes | `{'S': 2, 'M': 2, 'L': 0}` | 1 |
 | 6 | `"M"` | yes | `{'S': 2, 'M': 3, 'L': 0}` | 1 |
 
-With the empty list `{'S': 0, 'M': 0, 'L': 0}` and `Others: 0` come out. With `["XL", "XL"]`, all three at 0 and `Others: 2`.
+With the empty list `{'S': 0, 'M': 0, 'L': 0}` and `Others: 0` come out.
+
+With `["L", "XS", "XL", "L"]`, `{'S': 0, 'M': 0, 'L': 2}` and `Others: 2` come out. This list exposes a program that recognizes only XL as another size, or one that forgets L. With the list in the instructions, both look right.
 
 Leaving the `else` with `count[size] = 1` does not meet the request: `'XL': 1` appears in the dictionary and there is no number for the others. Nor does starting with `{}`: `'L': 0` is missing.
 
-**The invariant:** the sum of the three values plus `others` is the number of garments already visited. In row 4, 1 + 2 + 0 + 1 = 4. It helps you discover lost garments. It does not say whether each one went to its size: for that you need the sentence for each key.
+**The invariant:** the sum of the three values plus `others` is the number of garments already visited. In row 4, 1 + 2 + 0 + 1 = 4. It helps you discover lost garments. It does not say whether each one went to its size: for that you need the other sentence, the one about the value of each key.
 
 It does not show: that the sizes are written correctly. `"m"` ends up in `others`.
 

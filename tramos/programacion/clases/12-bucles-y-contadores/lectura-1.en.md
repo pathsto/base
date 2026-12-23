@@ -1,5 +1,5 @@
 ---
-original: d9484e10eba2
+original: 231ce42892bf
 ---
 # One round per element
 
@@ -23,7 +23,7 @@ print("Minors:", minors)
 `for age in ages:` means “for each element of `ages`, call it `age` and carry out what is shifted below”. That is a **loop** and each repetition is a **round**.
 
 - Python takes the elements in order, one per round. In each one, `age` comes to refer to the next one.
-- The lines shifted four spaces are **the body** of the loop. They are carried out in every round.
+- The lines shifted four spaces or more are **the body** of the loop. Python goes through them in every round.
 - The first line that goes back to the margin is no longer repeated. It is carried out once, at the end.
 
 That shift is called **indentation**. In Python it decides what is repeated.
@@ -48,7 +48,7 @@ Then `Minors: 2` comes out.
 
 If you add the element instead of adding 1, the variable gathers a total: `total = total + age`. It also starts at 0.
 
-## Two lines that cannot be moved
+## Two lines that cannot go just anywhere
 
 **Line 2 goes before the loop.** If you put it inside, as the first line of each round, the counter goes back to 0 with each age and what was counted is lost. At the end `Minors: 0` comes out, because 18 is not less than 18. Python does not warn you: the program runs.
 

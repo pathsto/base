@@ -1,5 +1,5 @@
 ---
-original: 98bf2919f3ee
+original: 31bbeb882105
 ---
 # One counter per category
 
@@ -27,7 +27,9 @@ print(count)
 | 2 | `"blue"` | no | `{'red': 1, 'blue': 1}` |
 | 3 | `"red"` | yes | `{'red': 2, 'blue': 1}` |
 
-Python shows the strings in a dictionary or a list with single quotes. The keys come out in the order in which they were created. The invariant is the same as before, for each color: its value is the number of those tokens among those already visited.
+Python shows the strings in a dictionary or a list with single quotes. The keys come out in the order in which they were created.
+
+The invariant has two parts: the value of each key is the number of those tokens among the ones already visited, and a color that is not a key has not come up yet. It holds before starting, because there are no keys and no color has come up.
 
 ## The key that is not there
 
@@ -35,9 +37,23 @@ A key that is not there is not worth 0: it does not exist. `print(count["green"]
 
 If you know all the categories, you can start with `count = {"red": 0, "blue": 0, "green": 0}`. Then the ones that do not appear are shown with 0. Other ways to solve it are left out, and so are deleting keys and going through a dictionary.
 
+## Decide before testing
+
+Fictional case. In a vote, only `"yes"`, `"no"` and `"blank"` are valid.
+
+```python
+votes = ["yes", "no", "yes"]
+count = {"yes": 0, "no": 0, "blank": 0}
+for vote in votes:
+    count[vote] = count[vote] + 1
+print(count)
+```
+
+Write what comes out. Then decide what happens if someone writes `"spoiled"` in the list, and whether you prefer that or having the program create the key. Keep your decision for the check.
+
 ## Two names, one list
 
-Class 10 left a warning: some values can change on the inside, and there, thinking of boxes makes you predict wrongly. Lists and dictionaries are like that. `append` adds an element at the end of a list.
+Class 10 left a warning: some values can change on the inside, and there, thinking of boxes makes you predict wrongly. Lists and dictionaries are like that. `append` adds an element at the end of a list. It goes alone on its line, without `=`: it does not give a new list.
 
 ```python
 guests = ["Ana", "Luz"]
@@ -56,24 +72,9 @@ print(guests)
 
 `count[color] = 1` is like line 3: it changes the dictionary on the inside. `minors = minors + 1` is like line 5: the name moves to another number. Always ask yourself which of the two things the line does.
 
-## Decide before testing
-
-Fictional case. In a vote, only `"yes"`, `"no"` and `"blank"` are valid.
-
-```python
-votes = ["yes", "no", "yes"]
-count = {"yes": 0, "no": 0, "blank": 0}
-for vote in votes:
-    count[vote] = count[vote] + 1
-print(count)
-```
-
-Write what comes out. Then decide what happens if someone writes `"spoiled"` in the list, and whether you prefer that or having the program create the key. Keep your decision for the check.
-
 ## To take with you
 
-- The counter starts at 0 before its loop. The result is shown afterwards, at the margin.
-- The invariant says what the counter counts among the elements already visited. On leaving, they are all of them.
+- The counter starts at 0 before its loop and says how many there were among the elements already visited. On leaving, they are all of them.
 - A `for` over a list that does not change does one round per element and leaves. With the empty list it does none.
 - Before adding in a dictionary, the key has to exist.
 - Two names can refer to the same list. If it changes on the inside, it is seen through both.

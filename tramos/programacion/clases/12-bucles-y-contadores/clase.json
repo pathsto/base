@@ -16,7 +16,7 @@
   ],
   "construir": {
     "que": "Un programa de Python que cuenta prendas por talle, muestra también los talles con 0 y junta en un solo número las de otros talles.",
-    "comprobar": "Correlo con M, S, XL, M, S, M: muestra 2 de S, 3 de M, 0 de L y 1 en otras. Con la lista vacía, todo en 0. Una versión que empieza con el diccionario vacío y crea cada clave falla: no muestra la L y agrega XL como una categoría más."
+    "comprobar": "Correlo con M, S, XL, M, S, M: muestra 2 de S, 3 de M, 0 de L y 1 en otras. Con la lista vacía, todo en 0. Con L, XS, XL, L: 2 de L y 2 en otras. Una versión que empieza con el diccionario vacío y crea cada clave falla: no muestra la L y agrega XL como una categoría más."
   },
   "objetivos": [
     "Predecir la traza de un bucle ajeno de Python con una fila por vuelta, también con la lista vacía.",
@@ -28,7 +28,7 @@
   "requiere": [
     "programacion/11"
   ],
-  "minutos": 279,
+  "minutos": 285,
   "bibliografia": [
     {
       "ref": "python",
@@ -120,13 +120,13 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Un contador por categoría (10 min)",
+      "titulo": "Un contador por categoría (14 min)",
       "archivo": "lectura-3.md"
     },
     {
       "id": "chequeo-3",
       "tipo": "autoevaluacion",
-      "titulo": "Claves y nombres (6 min)",
+      "titulo": "Claves y nombres (8 min)",
       "archivo": "chequeo-3.json",
       "sin_ia": true
     },

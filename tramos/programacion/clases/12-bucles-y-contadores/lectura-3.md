@@ -1,6 +1,6 @@
 # Un contador por categoría
 
-Caso ficticio. En una bolsa hay fichas de colores y nadie sabe de antemano cuáles. Hace falta un contador por color. Un **diccionario** (`dict`) guarda pares: una **clave** y su **valor**. Acá la clave es el color y el valor, cuántas fichas van.
+Caso ficticio. En una bolsa hay fichas de colores y nadie sabe de antemano cuáles. Hace falta un contador por color. Un **diccionario** (*dictionary*, de tipo `dict`) guarda pares: una **clave** (*key*) y su **valor** (*value*). Acá la clave es el color y el valor, cuántas fichas van.
 
 ```python
 fichas = ["rojo", "azul", "rojo"]
@@ -24,7 +24,9 @@ print(cuenta)
 | 2 | `"azul"` | no | `{'rojo': 1, 'azul': 1}` |
 | 3 | `"rojo"` | sí | `{'rojo': 2, 'azul': 1}` |
 
-Python muestra los strings de un diccionario o de una lista con comillas simples. Las claves salen en el orden en que se crearon. El invariante es el de antes, para cada color: su valor es la cantidad de esas fichas entre las ya recorridas.
+Python muestra los strings de un diccionario o de una lista con comillas simples. Las claves salen en el orden en que se crearon.
+
+El invariante tiene dos partes: el valor de cada clave es la cantidad de esas fichas entre las ya recorridas, y un color que no es clave todavía no salió. Antes de empezar vale, porque no hay claves y no salió ninguno.
 
 ## La clave que no está
 
@@ -32,9 +34,23 @@ Una clave que no está no vale 0: no existe. `print(cuenta["verde"])` detiene el
 
 Si conocés todas las categorías, podés empezar con `cuenta = {"rojo": 0, "azul": 0, "verde": 0}`. Entonces las que no aparecen se muestran con 0. Quedan afuera otras maneras de resolverlo, y también borrar claves o recorrer un diccionario.
 
+## Decidí antes de probar
+
+Caso ficticio. En una votación solo valen `"sí"`, `"no"` y `"blanco"`.
+
+```python
+votos = ["sí", "no", "sí"]
+cuenta = {"sí": 0, "no": 0, "blanco": 0}
+for voto in votos:
+    cuenta[voto] = cuenta[voto] + 1
+print(cuenta)
+```
+
+Escribí qué sale. Después decidí qué pasa si alguien anota `"nulo"` en la lista, y si preferís eso o que el programa cree la clave. Guardá tu decisión para el chequeo.
+
 ## Dos nombres, una lista
 
-En la clase 10 quedó un aviso: hay valores que cambian por dentro, y ahí pensar en cajas hace predecir mal. Las listas y los diccionarios son así. `append` agrega un elemento al final de una lista.
+En la clase 10 quedó un aviso: hay valores que cambian por dentro, y ahí pensar en cajas hace predecir mal. Las listas y los diccionarios son así. `append` agrega un elemento al final de una lista. Va en un renglón propio, sin `=`: no da una lista nueva.
 
 ```python
 invitados = ["Ana", "Luz"]
@@ -53,24 +69,9 @@ Sale dos veces `['Ana', 'Luz', 'Teo']`.
 
 `cuenta[color] = 1` es como la línea 3: cambia el diccionario por dentro. `menores = menores + 1` es como la 5: el nombre pasa a otro número. Preguntate siempre cuál de las dos cosas hace la línea.
 
-## Decidí antes de probar
-
-Caso ficticio. En una votación solo valen `"sí"`, `"no"` y `"blanco"`.
-
-```python
-votos = ["sí", "no", "sí"]
-cuenta = {"sí": 0, "no": 0, "blanco": 0}
-for voto in votos:
-    cuenta[voto] = cuenta[voto] + 1
-print(cuenta)
-```
-
-Escribí qué sale. Después decidí qué pasa si alguien anota `"nulo"` en la lista, y si preferís eso o que el programa cree la clave. Guardá tu decisión para el chequeo.
-
 ## Para llevarte
 
-- El contador empieza en 0 antes de su bucle. El resultado se muestra después, al margen.
-- El invariante dice qué cuenta el contador entre los elementos ya recorridos. Al salir, son todos.
+- El contador empieza en 0 antes de su bucle y dice cuántos hubo entre los elementos ya recorridos. Al salir, son todos.
 - Un `for` sobre una lista que no cambia da una vuelta por elemento y sale. Con la lista vacía no da ninguna.
 - Antes de sumar en un diccionario, la clave tiene que existir.
 - Dos nombres pueden referirse a una misma lista. Si cambia por dentro, se ve por los dos.
