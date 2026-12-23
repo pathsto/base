@@ -1,0 +1,28 @@
+{
+  "original": "2e835285ecbb",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Nico thinks buses have been arriving later since the company changed. His aunt waited 40 minutes yesterday. A table from the city says this month's delays are the same as before. Nico says: “Anyone could have made that table.” What should he do?",
+      "opciones": [
+        "Ask of the table and of his aunt's wait how it was measured and how many trips it counts",
+        "Leave the table out until he knows who made it and go on with his aunt's wait",
+        "Accept the table without checking it, precisely because it goes against what he believes"
+      ],
+      "explicacion": "The same questions for both facts. His aunt's wait, even if it's true, counts one trip. The table may count thousands, and it may also be badly made: that can be found out. The most likely mistake is the second one, because it sounds careful: it asks for proof only from the table. The third goes too far the other way. A fact isn't reliable just because it contradicts you."
+    },
+    "c2-2": {
+      "enunciado": "Go back to what you wrote about Vera. She thinks the pressure drops at 21:00 because the upstairs neighbor is watering. (a) On Tuesday it dropped and she saw a light on the terrace: “He was watering.” (b) On Thursday it dropped and at that time the neighbor sent a photo from a concert: “A photo can be sent later.” How did she treat them differently? How would she check her objection?",
+      "respuesta_modelo": "She looked for a flaw in the photo. She asked nothing about the light: a light that's on doesn't show that someone is watering. If the photo showed the neighbor watering, she might not have doubted the time. To check the objection, she can ask the neighbor what time he took it or what time the concert was.",
+      "explicacion": "Vera's objection is possible and can be looked into. If you wrote that it's ridiculous, you dismissed it without looking. If it turns out the neighbor was at the concert at 21:00, that night the pressure dropped without him being there to water. Someone else in his home or an automatic sprinkler could still have been watering: those are other ideas, and they can be asked about too. Tuesday stays open."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Marta thinks her corner shop sells less when it rains. She looks at the last ten rainy days: on six she sold the same as on a dry day or more. She says: “On those six days the rain was light.” What do you do with that sentence?",
+      "opciones": [
+        "I accept it: it explains exactly the six days that didn't fit",
+        "I treat it as a new idea and check how much it rained on those ten days",
+        "I reject it: it's an excuse not to change her mind"
+      ],
+      "explicacion": "It may be that only heavy rain drives customers away. That's another explanation, narrower than the first, and nobody has checked yet whether it rained little on those six days and a lot on the other four. The most likely mistake is to accept it because it makes everything fit: she built it for that. Rejecting it because of when it appeared doesn't work either, because an idea that comes late can be true. The ten days show that she doesn't sell less every time it rains. To know whether she sells less on average, she has to compare how much she sold on those days and on dry days."
+    }
+  }
+}
