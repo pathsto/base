@@ -2,7 +2,7 @@
 
 La florería **ficticia** pone los tres ramos en un solo camión. Cada entrega sigue fallando en 200 de cada 1000 mañanas. ¿Sigue siendo 48,8 % la probabilidad de que falle al menos una?
 
-No se puede saber con esos datos. El 0,8 × 0,8 × 0,8 suponía que saber de una entrega no dice nada de las otras. Si comparten camión, puede decir mucho. Mirá dos casos extremos.
+No se puede saber con esos datos. El 0,8 × 0,8 × 0,8 suponía que saber qué pasó con unas no dice nada de las demás. Si comparten camión, puede decir mucho. Mirá dos casos extremos.
 
 ## Fallan siempre juntas
 
@@ -12,7 +12,7 @@ Falla al menos una en 200 mañanas: **20 %**. Es menos que 48,8 %, porque todas 
 
 ## No fallan nunca juntas
 
-Ahora el camión arranca siempre, pero en 600 de cada 1000 mañanas va lleno y deja un ramo afuera, uno solo. A cada dirección le toca quedarse sin ramo en 200 de esas mañanas.
+Ahora el camión arranca siempre, pero en 600 de cada 1000 mañanas va lleno y deja un ramo afuera, uno solo. A cada dirección le toca quedarse sin ramo en 200 de esas mañanas, siempre distintas: 200 + 200 + 200 = 600.
 
 Falla al menos una en 600 mañanas: **60 %**. Es más que 48,8 %, porque ninguna falla coincide con otra. En este caso la suma de la dueña es correcta.
 

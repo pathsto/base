@@ -21,7 +21,7 @@ Un club tiene 120 socios. 54 usan la pileta, 45 usan el gimnasio y 18 usan las d
 Leé «Estimación de la probabilidad» en [Paradoja del cumpleaños](https://es.wikipedia.org/w/index.php?title=Paradoja_del_cumplea%C3%B1os&oldid=176609898), hasta donde dice que para 23 personas da alrededor de 0,507. Podés saltear las fórmulas con el signo «!». Si la página no abre, seguí con el punto 2: trae lo que necesitás.
 
 1. Anotá qué calcula primero, qué resta después, qué casos deja afuera y qué supone sobre los 365 días.
-2. Ahora hacelo con meses. Hay cuatro personas y mirás en qué mes nació cada una. Suponé que los 12 meses son igual de probables y que el mes de una persona no depende del de otra. Antes de calcular, anotá: ¿creés que es más probable que al menos dos compartan mes, o que no?
+2. Ahora hacelo con meses. Hay cuatro personas y mirás en qué mes nació cada una. Suponé que los 12 meses son igual de probables y que el mes de una persona no depende de los meses de las demás. Antes de calcular, anotá: ¿creés que es más probable que al menos dos compartan mes, o que no?
 3. Calculá la probabilidad de que las cuatro hayan nacido en meses distintos. La primera puede ser de cualquier mes: 12 de 12. A la segunda le quedan 11 de 12. Seguí vos y multiplicá.
 4. Calculá la probabilidad de que al menos dos compartan mes.
 5. ¿Con cuántas personas pasa de la mitad?

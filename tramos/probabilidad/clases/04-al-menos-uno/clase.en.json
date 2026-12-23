@@ -24,10 +24,10 @@
   },
   "bibliografia": {
     "irizarry-probabilidad": {
-      "para_que": "The file links to the Spanish edition; the practice links to the English one. Link only. In the practice you read §13.5.3, the addition rule. It writes Pr where the class writes P. You can skip the R code."
+      "para_que": "This entry links to the Spanish edition; the practice links to the English one. Link only. In the practice you read §13.5.3, the addition rule. It writes Pr where the class writes P. You can skip the R code."
     },
     "cumpleanos": {
-      "para_que": "The file links to the Spanish edition; the practice links to the English one, “Birthday problem,” where you read “Calculating the probability”: it first computes that nobody matches and then subtracts from one."
+      "para_que": "This entry links to the Spanish edition; the practice links to the English one, “Birthday problem,” where you read “Calculating the probability”: it first computes that nobody matches and then subtracts from one."
     }
   },
   "pasos": {

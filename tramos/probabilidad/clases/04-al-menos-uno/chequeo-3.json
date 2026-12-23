@@ -11,7 +11,7 @@
         "Que está entre 55 % y 65 %"
       ],
       "correcta": 2,
-      "explicacion": "Si todas las mañanas que falla la segunda también falla la primera, da 40 %. Si nunca coinciden, da 40 + 25 = 65 %. Sin saber cuánto coinciden, solo se puede dar ese rango. El 55 % sale de 1 − 0,6 × 0,75 y es correcto **si** son independientes, pero nadie lo dijo y comparten camión. Entre 40 % y 55 % da por hecho que compartir camión siempre hace coincidir las fallas. Entre 55 % y 65 % da por hecho lo contrario. Los datos no dicen ninguna de las dos cosas. Esta es también la respuesta de «Decidí sin ayuda»."
+      "explicacion": "Si todas las mañanas que falla la segunda también falla la primera, da 40 %. Si nunca coinciden, da 40 + 25 = 65 %. Sin saber cuánto coinciden, solo se puede dar ese rango. El 55 % sale de 1 − 0,6 × 0,75 y es correcto **si** son independientes, pero nadie lo dijo y comparten camión. Entre 40 % y 55 % da por hecho que, por compartir camión, fallan juntas al menos tanto como si fueran independientes. Entre 55 % y 65 % da por hecho que fallan juntas eso o menos. Los datos no dicen ninguna de las dos cosas. Esta es también la respuesta de «Decidí sin ayuda»."
     },
     {
       "id": "c3-2",
@@ -23,7 +23,7 @@
         "El 57,8 %, porque hay que multiplicar por las tres entregas"
       ],
       "correcta": 1,
-      "explicacion": "400 − 300 = 100 mañanas con al menos una falla, el 25 %. Restar del total no pide independencia: cada mañana tuvo alguna falla o no tuvo ninguna. Compartir camión impide **multiplicar** para averiguar cuántas mañanas salen sin fallas, y acá ese número ya está contado. El 57,8 % sale de 1 − 0,75 × 0,75 × 0,75, que toma el 75 % como si fuera el de cada entrega y no el de las tres juntas."
+      "explicacion": "400 − 300 = 100 mañanas con al menos una falla, el 25 %. Restar del total no pide independencia: cada mañana tuvo alguna falla o no tuvo ninguna. La independencia haría falta para averiguar cuántas mañanas salen sin fallas **multiplicando**, y acá ese número ya está contado. El 57,8 % sale de 1 − 0,75 × 0,75 × 0,75, que toma el 75 % como si fuera el de cada entrega y no el de las tres juntas."
     },
     {
       "id": "c3-3",

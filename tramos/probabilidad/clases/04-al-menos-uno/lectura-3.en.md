@@ -1,11 +1,11 @@
 ---
-original: 9564d8fd69bc
+original: edd4d8946b86
 ---
 # If all three go in the same truck
 
 The **fictional** flower shop puts the three bouquets in a single truck. Each delivery still fails on 200 out of every 1,000 mornings. Is the probability that at least one fails still 48.8%?
 
-You can't tell from that information. The 0.8 × 0.8 × 0.8 assumed that knowing about one delivery says nothing about the others. If they share a truck, it may say a lot. Look at two extreme cases.
+You can't tell from that information. The 0.8 × 0.8 × 0.8 assumed that knowing what happened with some says nothing about the rest. If they share a truck, it may say a lot. Look at two extreme cases.
 
 ## They always fail together
 
@@ -15,7 +15,7 @@ At least one fails on 200 mornings: **20%**. It's less than 48.8%, because all t
 
 ## They never fail together
 
-Now the truck always starts, but on 600 out of every 1,000 mornings it's full and leaves one bouquet behind, only one. Each address goes without its bouquet on 200 of those mornings.
+Now the truck always starts, but on 600 out of every 1,000 mornings it's full and leaves one bouquet behind, only one. Each address goes without its bouquet on 200 of those mornings, always different ones: 200 + 200 + 200 = 600.
 
 At least one fails on 600 mornings: **60%**. It's more than 48.8%, because no failure coincides with another. In this case the owner's sum is correct.
 

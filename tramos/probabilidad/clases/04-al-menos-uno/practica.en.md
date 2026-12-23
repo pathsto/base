@@ -1,5 +1,5 @@
 ---
-original: b5256663c49a
+original: 2e7607f65932
 ---
 **Help allowed:** no help on your first attempt at each part, with paper and a basic calculator. Afterwards, documentation: the two pages indicated. You don't need to create any account.
 
@@ -21,10 +21,10 @@ A club has 120 members. 54 use the pool, 45 use the gym and 18 use both.
 
 ## Part two: nobody matches (30 min)
 
-Read “Calculating the probability” in [Birthday problem](https://en.wikipedia.org/w/index.php?title=Birthday_problem&oldid=1380017441), up to where it says that for 23 people it's about 0.507. You can skip the formulas with the “!” sign. If the page doesn't open, go on to item 2: it has what you need.
+In “Calculating the probability,” in [Birthday problem](https://en.wikipedia.org/w/index.php?title=Birthday_problem&oldid=1380017441), start at the paragraph that begins “Another way the birthday problem can be solved” and read up to where it says that for 23 people it's about 0.507. Skip the interactive demonstration and the first calculation, which uses permutations. You can also skip the formulas with the “!” sign. If the page doesn't open, go on to item 2: it has what you need.
 
 1. Write down what it computes first, what it subtracts afterwards, which cases it leaves out and what it assumes about the 365 days.
-2. Now do it with months. There are four people and you look at the month each one was born in. Assume that the 12 months are equally likely and that one person's month doesn't depend on another's. Before computing, write down: do you think it's more likely that at least two share a month, or that they don't?
+2. Now do it with months. There are four people and you look at the month each one was born in. Assume that the 12 months are equally likely and that one person's month doesn't depend on the other people's. Before computing, write down: do you think it's more likely that at least two share a month, or that they don't?
 3. Compute the probability that all four were born in different months. The first can be from any month: 12 out of 12. The second has 11 out of 12 left. Carry on yourself and multiply.
 4. Compute the probability that at least two share a month.
 5. With how many people does it go over one half?

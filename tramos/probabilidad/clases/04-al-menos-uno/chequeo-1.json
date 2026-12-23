@@ -15,14 +15,14 @@
     {
       "id": "c1-2",
       "tipo": "opcion",
-      "enunciado": "Tres entregas ficticias salen cada mañana. Cada una falla en 100 de cada 1000 mañanas, y que falle una no cambia la probabilidad de las otras. ¿En cuántas de 1000 mañanas esperás que falle al menos una?",
+      "enunciado": "Tres entregas ficticias salen cada mañana. Cada una falla en 100 de cada 1000 mañanas, y saber qué pasó con una o con dos no cambia la probabilidad de las demás. ¿En cuántas de 1000 mañanas esperás que falle al menos una?",
       "opciones": [
         "Menos de 300, porque algunas mañanas fallan dos o más",
         "Justo 300, porque son 100 mañanas por cada entrega",
         "Más de 300, porque hay tres ocasiones de que algo falle"
       ],
       "correcta": 0,
-      "explicacion": "Menos de 300. Al sumar 100 + 100 + 100, una mañana con dos fallas entra dos veces y una con tres, tres veces. Como las entregas no dependen entre sí, algunas coincidencias son de esperar. La cuenta exacta da 271, y la próxima lectura muestra cómo llegar. 300 sería correcto si dos fallas nunca pudieran caer en la misma mañana. Más de 300 no puede dar: aunque no coincidan nunca, hay 300 fallas para repartir."
+      "explicacion": "Menos de 300. Al sumar 100 + 100 + 100, una mañana con dos fallas entra dos veces y una con tres, tres veces. Y tiene que haber coincidencias: de las 100 mañanas en que falla la primera, la segunda falla también en unas 10, porque su probabilidad no cambia. La cuenta exacta da 271, y la próxima lectura muestra cómo llegar. 300 sería correcto si dos fallas nunca pudieran caer en la misma mañana. Más de 300 no puede dar: aunque no coincidan nunca, hay 300 fallas para repartir."
     },
     {
       "id": "c1-3",

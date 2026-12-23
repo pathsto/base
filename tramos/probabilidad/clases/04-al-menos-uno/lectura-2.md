@@ -2,11 +2,11 @@
 
 Sigue la florería **ficticia**. Ahora mira solo si cada entrega falla o no. Los sábados manda tres ramos, y cada entrega falla en 20 de cada 100 mañanas. ¿En cuántas mañanas falla **al menos una**?
 
-Sumar 20 + 20 + 20 cuenta de más, porque algunas mañanas fallan dos o tres. Para restar bien habría que seguir todas las coincidencias. Hay un camino más corto: contar las mañanas en que **no falla ninguna** y restarlas del total.
+Sumar 20 + 20 + 20 cuenta de más si algunas mañanas fallan dos o tres. Para restar bien habría que seguir todas las coincidencias. Hay un camino más corto: contar las mañanas en que **no falla ninguna** y restarlas del total.
 
 ## Para multiplicar, primero contá
 
-Suponé que las entregas son **independientes** (*independent*): saber que una falló no cambia la probabilidad de las otras. Por ahora es una suposición, no un dato.
+Suponé que las entregas son **independientes** (*independent*): saber qué pasó con una o con dos no cambia la probabilidad de las demás. Por ahora es una suposición, no un dato.
 
 Pensá en 1000 mañanas en las que todo sale justo como el promedio.
 

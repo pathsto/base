@@ -1,5 +1,5 @@
 ---
-original: 0463d6073155
+original: f250a00b9bb5
 ---
 # Compare your calculations
 
@@ -15,7 +15,7 @@ The calculations were redone with a program, using exact fractions. Percentages 
 
 ## Nobody matches
 
-1. It first computes the probability that nobody shares a birthday and then subtracts it from 1. It leaves out leap years and twins. It assumes that the 365 days are equally likely.
+1. It first computes the probability that nobody shares a birthday and then subtracts it from 1. It leaves out leap years and twins. The English page also leaves out selection bias and variations in birth rates. It assumes that the 365 days are equally likely.
 2. Any prediction is valid. It's there to see how far it is from the calculation.
 3. 12/12 × 11/12 × 10/12 × 9/12 = 0.5729: **57.3%**. Each fraction takes for granted that the previous people already took different months.
 4. 1 − 0.5729 = 0.4271: **42.7%**. With four people it's still more likely that they don't match.
@@ -55,9 +55,9 @@ When you add up to 600, the regions with 14, 24 and 54 go in twice, one time too
 
 1. Delivery 1: 2 + 2 + 4 + 12 = 20, 10%. Delivery 2: 6 + 2 + 20 + 12 = 40, 20%. Delivery 3: 24 + 4 + 20 + 12 = 60, 30%.
 2. 1 − 130 ÷ 200 = **35%**. Adding the other seven rows, 2 + 6 + 24 + 2 + 4 + 20 + 12 = 70, and 70 ÷ 200 = **35%**. Neither of them assumes independence: the mornings are counted.
-3. Before, it was 49.6%. Multiplying 0.9 × 0.8 × 0.7 doesn't describe these mornings: it predicts about 101 out of 200 without failures, and there were 130. Subtracting “none” from the total still holds.
-4. Between **30% and 60%**. The lowest: every morning that 1 or 2 fails, 3 fails too. The highest: at most one fails each morning. Other stories are valid if in them the failures coincide as much as possible or never coincide. Notice that 35% falls inside.
-5. It's true that there are fewer mornings with some failure: 35% against the 49.6% computed for independent vehicles. But all three fail on 12 out of 200, 6%, against 0.6%. Which is better depends on what costs the bakery more: several mornings with one problem or one morning without any delivery. Any answer that uses both numbers is valid.
+3. The calculation in part three gave 49.6%. Multiplying 0.9 × 0.8 × 0.7 doesn't describe these mornings: it predicts about 101 out of 200 without failures, and there were 130. Subtracting “none” from the total still holds.
+4. Between **30% and 60%**. The lowest: every morning that 1 or 2 fails, 3 fails too. The highest: at most one fails each morning, and 10 + 20 + 30 = 60. Other stories are valid if in them the failures coincide as much as possible or never coincide. Notice that 35% falls inside.
+5. In the new record, at least one fails on 35% of the mornings. The earlier 49.6% wasn't measured: it's what you'd get if the three vehicles were independent. If they were, there are now fewer mornings with some failure, but all three fail together on 12 out of 200, 6%, against 0.6%. If they weren't, there's no way to know: with 10%, 20% and 30%, it could have been anything between 30% and 60% before. To say that things improved you need the earlier record, morning by morning. And which is better depends on what costs the bakery more: several mornings with one problem or one morning without any delivery. Any answer that uses both numbers and says that the earlier ones are calculated is valid. It's also valid to answer that these data can't tell you whether things improved.
 6. For example, that the truck is the **cause** of their failing together: it could also have been the weather in those weeks. It doesn't prove either that the coming mornings will be the same, or that the deliveries were truly independent before: that was an assumption.
 
 ## A case with no guiding questions

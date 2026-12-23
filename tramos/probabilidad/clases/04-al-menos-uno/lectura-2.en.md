@@ -1,15 +1,15 @@
 ---
-original: 2333d85858e9
+original: 598c669d79c6
 ---
 # First count that it never happens
 
 Back to the **fictional** flower shop. Now it only looks at whether each delivery fails or not. On Saturdays it sends three bouquets, and each delivery fails on 20 out of every 100 mornings. On how many mornings does **at least one** fail?
 
-Adding 20 + 20 + 20 counts too many, because on some mornings two or three fail. To subtract properly you'd have to track every overlap. There's a shorter way: count the mornings when **none fails** and subtract them from the total.
+Adding 20 + 20 + 20 counts too many if on some mornings two or three fail. To subtract properly you'd have to track every overlap. There's a shorter way: count the mornings when **none fails** and subtract them from the total.
 
 ## Before multiplying, count
 
-Assume the deliveries are **independent**: knowing that one failed doesn't change the probability of the others. For now it's an assumption, not a fact.
+Assume the deliveries are **independent**: knowing what happened with one or two of them doesn't change the probability of the rest. For now it's an assumption, not a fact.
 
 Think of 1,000 mornings on which everything turns out exactly like the average.
 
