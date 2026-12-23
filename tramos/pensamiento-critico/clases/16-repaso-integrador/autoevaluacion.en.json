@@ -1,5 +1,5 @@
 {
-  "original": "0634d84e2d79",
+  "original": "359edabae3ab",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A party venue writes to you: “You can cancel for free, clause 7 says so.” The clause says: “Cancellation is free of charge up to ten days before. After that, the deposit is lost.” Your party is in 6 days. What do you do with the message?",
@@ -11,13 +11,13 @@
       "explicacion": "The citation is true and it's cut short. The next sentence changes the answer for your case. The most likely mistake is the first: the clause existing isn't enough. The third asks for another source when the one that decides is the contract, and you already have it in front of you."
     },
     "final-2": {
-      "enunciado": "Fictional case. Before a hike, Irene switches on the group's 12 flashlights one by one. They all light up. Irene says: “The group's 12 flashlights light up now.” Leo answers: “You're generalizing.” Who's right?",
+      "enunciado": "Fictional case. Before a tournament, Irene tries the 12 keys to a changing room's lockers one by one, each in its own locker. They all open. Irene says: “The 12 keys work today.” Leo answers: “You're generalizing.” Who's right?",
       "opciones": [
         "Irene: all of them were tested and nothing more was claimed",
         "Leo: 12 cases are too few to arrive at a general rule",
-        "Leo: the batteries may run out in the middle of the hike"
+        "Leo: one of the locks may jam during the tournament"
       ],
-      "explicacion": "There's no leap: it's about those 12, at that moment, and they were all tested. The most likely mistake is the third. It's a good warning for the hike and it answers something Irene didn't say. Looking for flaws where there aren't any is a mistake too."
+      "explicacion": "There's no leap: it's about those 12 keys, that day, and they were all tested. The most likely mistake is the third. It's a good warning for the tournament and it answers something Irene didn't say. Looking for flaws where there aren't any is a mistake too."
     },
     "final-3": {
       "enunciado": "Fictional case. Delia estimates by eye that there are 90 chairs in a hall. Then Delia counts 12 rows of 8, all of them full, and writes 96. Someone says: “You got stuck on your first number.” What do you answer?",
@@ -66,7 +66,7 @@
       "explicacion": "The most likely mistake is putting the announcement as the cause and accepting the suggestion. Another is writing “it affected 40”: those are the ones who reported it, and there may have been more. If you suggested announcing in batches while it gets fixed, that works, if you said that the limit is still there."
     },
     "final-9": {
-      "enunciado": "Fictional case. A choir has 200 members. 60 answered a survey, and 45 prefer to rehearse on Saturdays. You wrote: “Most members prefer Saturday.” Someone objects: “140 didn't answer.” What do you reply?",
+      "enunciado": "Fictional case. A swimming club has 200 members. 60 answered a survey, and 45 prefer to train on Saturdays. You wrote: “Most members prefer Saturday.” Someone objects: “140 didn't answer.” What do you reply?",
       "opciones": [
         "“Of those who answered, three out of four is a very clear majority”",
         "“That's true: with so few answers, the survey is no use to us at all”",
