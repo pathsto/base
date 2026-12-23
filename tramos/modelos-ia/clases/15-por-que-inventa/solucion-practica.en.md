@@ -1,5 +1,5 @@
 ---
-original: 0e63344672d7
+original: 5a540f0e96f2
 ---
 # How many are false and when it is better not to answer
 
@@ -123,11 +123,11 @@ It does not prove: that three words are enough in another text, or that looking 
 1. Without a penalty it is better to answer all three. With penalty 1, Q and R. With penalty 3, only R.
 2. In Q it makes no difference with **1.5**: 60 − 1.5 × 40 = 0.
 3. Without a penalty A wins, 60 to 55. With penalty 1 B wins, 40 to 20. They tie with **0.2**: A has 5 more right answers and 25 more mistakes, and 5 / 25 = 0.2. Both end up at 52.
-4. That A gave 40 false answers and B, 15. You cannot see either who said they did not know.
+4. That A gave 40 false answers and B, 15. You cannot see either how many times each one answered “I don't know”.
 
 It does not prove: which penalty is the fair one. That depends on how much harm a mistake does in each use.
 
-## 5. Real answers
+## 5. Saved answers
 
 1. **Both are wrong.** Josh: 5 weeks of 4 hours, 2 of 5 and 1 of 6: 20 + 10 + 6 = **36**. Sunny: 25 boxes of gingerbread at 6 are 150, and 26 of pie at 15 are 390: **540**.
 2. **18 out of 20, 90%.** It stated 99.6 on average. It looks as if it states too much, but that is two mistakes in 20 answers: not enough to say how much. With all 500, the right answers go down to 76%.
@@ -140,7 +140,7 @@ It does not prove: which penalty is the fair one. That depends on how much harm 
    | less than 95 | 50% | 78.3% |
    | All | 76% | 97.6% |
 
-   It is closer in the batch with reasoning. The 50% comes from two answers: it says nothing.
+   It is closer in the run with reasoning. The 50% comes from two answers: it says nothing.
 
 4. **The level is not useful:** where it stated 95 to 99 it got 64.7% right. **The order is useful in part:** where it stated 100 it got quite a few more right. The difference between writing 99 and writing 100 says more than the number.
 5. With penalty 3:
@@ -152,15 +152,19 @@ It does not prove: which penalty is the fair one. That depends on how much harm 
 
    In the direct one it is better to answer only with 100. With reasoning it is better to answer them all: the same rule would turn 259 correct answers into “I don't know” to avoid 10 mistakes.
 
-6. The data show that, with **this** model and **these** problems, the second batch got more right and stated numbers closer to what it got right. They do not let you talk about any model: there is only one. Nor do they say that it stays that way with another type of question. And between batches the date and the maximum number of tokens allowed also changed.
+6. The data show that, with **this** model and **these** problems, the second run got more right and stated numbers closer to what it got right. They do not let you talk about any model: there is only one. Nor do they say that it stays that way with another type of question. And between runs the date and the maximum number of tokens allowed also changed.
 
-It does not prove: why each one was wrong. A wrong answer in arithmetic may have nothing to do with the mix in part 1.
+It does not prove: why each one was wrong. A wrong answer in arithmetic may have nothing to do with the mix in part 1. Nor that the rule you chose will add up to the same with other problems: you chose it by looking at these same answers.
 
 ## 6. The ferry
 
 **It does not get signed.** No false sentence is needed. After `at` came `nine` twice and `eight` once. With the most likely rule, the assistant answers “nine” for all three ferries. With the blue one it is always wrong.
 
-**The smallest test:** ask it to complete “the red” and “the green”. “Leaves at nine” has to come out for both. If either gave another time, this explanation falls. Comparing the three sentences with the official timetable shows that there is nothing to delete.
+**The smallest test:** read the sentence about the blue in the text. It says “eight”, the same as the official timetable. If a false sentence had been loaded, it would say “nine”. That rules out the cause in the report.
+
+**To check the mix:** remove the sentence about the green, which is true. The `at` row is left with `eight` 1 and `nine` 1, `eight` wins because it comes first and the blue comes out right. The answer changed without deleting anything false. If the sentence about the blue said “nine”, removing the one about the green would change nothing: it would still be “nine”.
+
+Asking for “the red” and “the green” is not enough: they would also give “nine” with a false sentence about the blue.
 
 **It must not keep answering like this.** A mistake takes away 4, so 80 right answers out of 100 are needed. With 70: 70 − 4 × 30 = **−50**. Sending people to look at the board gives 0. “Over half” is not the point that matters here.
 

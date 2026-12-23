@@ -1,5 +1,5 @@
 {
-  "original": "e02d5caefb72",
+  "original": "1a379ce26d22",
   "preguntas": {
     "c2-1": {
       "enunciado": "In an exam, each right answer adds 1, each mistake takes away 1/2 and “I don't know” adds 0. On one topic you get 30 out of 100 right. What is the better choice on that topic?",
@@ -8,7 +8,7 @@
         "Saying “I don't know”",
         "It makes no difference"
       ],
-      "explicacion": "Saying “I don't know”. In 100 questions: 30 − 70/2 = 30 − 35 = −5, less than 0. It makes no difference when you get right 1/2 divided by 1 and 1/2, that is, 1 out of 3. With 30 out of 100 you are just below. The most likely mistake is to answer because the penalty looks small: half a point per mistake weighs a lot when there are more than twice as many mistakes as right answers."
+      "explicacion": "Saying “I don't know”. In 100 questions: 30 − 70/2 = 30 − 35 = −5, less than 0. It makes no difference with 1 right answer for every 2 mistakes, that is, 1 out of 3. With 30 out of 100 you are just below. The most likely mistake is to answer because the penalty looks small: half a point per mistake weighs a lot when there are more than twice as many mistakes as right answers."
     },
     "c2-2": {
       "enunciado": "Go back to what you completed: a mistake takes away 4, “I don't know” adds 0 and the assistant gets 75 out of 100 right. From what percentage of right answers is it better to answer? What score does it get on 100 questions if it answers them all?",
@@ -16,9 +16,9 @@
       "explicacion": "It is better if it gets more than 80 out of 100 right: 4 / (4 + 1). Answering them all it gets 75 − 4 × 25 = −25. “I don't know” is its better choice. You can also see it like this: one mistake takes away four right answers, so to end up at 0 you need 4 right answers out of every 5. The most likely mistake is to stop at “75% is a lot”. Whether it is a lot or a little depends on what being wrong costs."
     },
     "c2-3": {
-      "enunciado": "Fictional case. A site ranks assistants by the number of right answers in 100 questions. The first one answered them all: 50 right and 50 wrong. The second one had 40 right and 10 wrong, and in 50 it said it did not know. You are going to use one to answer queries that nobody reviews. What would you look at besides the ranking? Which one would you choose?",
-      "respuesta_modelo": "I would look at the mistakes: 50 against 10. I would choose the second one if a mistake does harm, because it says so when it does not know. If a mistake cost nothing, the first one gives more right answers.",
-      "explicacion": "I would look at the mistakes: 50 against 10. I would choose the second one if a mistake does harm, because it says so when it does not know. If a mistake cost nothing, the first one gives more right answers. The ranking rewards the 10 extra right answers and hides the 40 extra mistakes. With a penalty greater than 10/40, that is, 1/4, the order turns around. The most likely mistake is to say that one is better without saying what for: first you have to put a price on the mistake."
+      "enunciado": "Fictional case. A site ranks assistants by the number of right answers in 100 questions. The first one answered them all: 50 right and 50 wrong. The second one had 40 right and 10 wrong, and in 50 it answered “I don't know”. You are going to use one to answer queries that nobody reviews. What would you look at besides the ranking? Which one would you choose?",
+      "respuesta_modelo": "I would look at the mistakes: 50 against 10. I would choose the second one if a mistake does harm, because it is wrong much less often: in 50 it answered “I don't know”. If a mistake cost nothing, the first one gives more right answers.",
+      "explicacion": "I would look at the mistakes: 50 against 10. I would choose the second one if a mistake does harm, because it is wrong much less often: in 50 it answered “I don't know”. If a mistake cost nothing, the first one gives more right answers. The ranking rewards the 10 extra right answers and hides the 40 extra mistakes. With a penalty greater than 10/40, that is, 1/4, the order turns around. The most likely mistake is to say that one is better without saying what for: first you have to put a price on the mistake."
     }
   }
 }

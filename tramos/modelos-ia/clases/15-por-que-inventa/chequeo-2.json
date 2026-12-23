@@ -10,7 +10,7 @@
         "Da lo mismo"
       ],
       "correcta": 1,
-      "explicacion": "Decir «no sé». En 100 preguntas: 30 − 70/2 = 30 − 35 = −5, menos que 0. Da lo mismo cuando acertás 1/2 dividido por 1 y 1/2, o sea 1 de cada 3. Con 30 de cada 100 quedás apenas por debajo. El error más probable es contestar porque el descuento parece chico: medio punto por error pesa cuando hay más del doble de errores que de aciertos."
+      "explicacion": "Decir «no sé». En 100 preguntas: 30 − 70/2 = 30 − 35 = −5, menos que 0. Da lo mismo con 1 acierto cada 2 errores, o sea 1 de cada 3. Con 30 de cada 100 quedás apenas por debajo. El error más probable es contestar porque el descuento parece chico: medio punto por error pesa cuando hay más del doble de errores que de aciertos."
     },
     {
       "id": "c2-2",
@@ -21,10 +21,10 @@
     },
     {
       "id": "c2-3",
-      "enunciado": "Caso ficticio. Un sitio ordena asistentes por cantidad de aciertos en 100 preguntas. El primero contestó todas: 50 bien y 50 mal. El segundo tuvo 40 bien y 10 mal, y en 50 dijo que no sabía. Vas a usar uno para contestar consultas que nadie revisa. ¿Qué dato mirarías además del puesto? ¿Cuál elegirías?",
+      "enunciado": "Caso ficticio. Un sitio ordena asistentes por cantidad de aciertos en 100 preguntas. El primero contestó todas: 50 bien y 50 mal. El segundo tuvo 40 bien y 10 mal, y en 50 contestó «no sé». Vas a usar uno para contestar consultas que nadie revisa. ¿Qué dato mirarías además del puesto? ¿Cuál elegirías?",
       "tipo": "abierta",
-      "respuesta_modelo": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque avisa cuando no sabe. Si un error no costara nada, el primero da más respuestas correctas.",
-      "explicacion": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque avisa cuando no sabe. Si un error no costara nada, el primero da más respuestas correctas. El puesto premia los 10 aciertos de más y esconde los 40 errores de más. Con un descuento mayor que 10/40, o sea 1/4, el orden se da vuelta. El error más probable es decir que uno es mejor sin decir para qué: primero hay que ponerle precio al error."
+      "respuesta_modelo": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque se equivoca mucho menos: en 50 contestó «no sé». Si un error no costara nada, el primero da más respuestas correctas.",
+      "explicacion": "Miraría los errores: 50 contra 10. Elegiría el segundo si un error hace daño, porque se equivoca mucho menos: en 50 contestó «no sé». Si un error no costara nada, el primero da más respuestas correctas. El puesto premia los 10 aciertos de más y esconde los 40 errores de más. Con un descuento mayor que 10/40, o sea 1/4, el orden se da vuelta. El error más probable es decir que uno es mejor sin decir para qué: primero hay que ponerle precio al error."
     }
   ]
 }

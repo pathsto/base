@@ -1,17 +1,17 @@
 ---
-original: 3e2637faa128
+original: 7e913870c9d2
 ---
 # From the table to the decision
 
-**Help allowed: documentation.** The three readings, a calculator and the [Python tutorial](https://docs.python.org/3.14/tutorial/index.html). The predictions are made without help. The club, the exams and the ferry are fictional. The answers in part 5 are real.
+**Help allowed: documentation.** The three readings, a calculator and the [Python tutorial](https://docs.python.org/3.14/tutorial/index.html). The predictions are made without help. The club, the exams and the ferry are fictional. The answers in part 5 are saved in a published file.
 
-**What you need.** Python 3 on your machine, with no libraries to install. Save the program in a text file and run it in a terminal opened in that folder: `python3 sentences.py`, or `py sentences.py` on Windows. **If you do not have it,** try the console at [python.org/shell](https://www.python.org/shell/): paste one function at a time and press *Enter* on an empty line to close it. **If you cannot use either of them,** do parts 1, 3, 4, 5 and 6 on paper. In part 2 write the predictions, fill in the blanks and compare with the outputs in the solution. Note that you did not run it.
+**What you need.** Python 3 on your machine, with no libraries to install. Save the program in a text file and run it in a terminal opened in that folder: `python3 sentences.py`, or `py sentences.py` on Windows. **If you do not have it,** try the console at [python.org/shell](https://www.python.org/shell/): paste one function at a time and press *Enter* on an empty line to close it. If you change a line later in the web console, paste again from there to the end. **If you cannot use either of them,** do parts 1, 3, 4, 5 and 6 on paper. In part 2 write the predictions, fill in the blanks and compare with the outputs in the solution. Note that you did not run it.
 
 **Rules for the whole practice.** Each word is a token. A sentence has up to 8 words; `<start>` and `<end>` are not counted. Percentages are rounded to 1 decimal, and a difference of 1 in the last one is fine.
 
 **Before each check,** write what you expect. Do not erase the prediction. Close each part with something your test does not prove.
 
-**You can do it in two sessions.** Stop at the end of part 3.
+**You can do it in two sessions.** Stop at the end of part 3. If you have just finished the readings, you can also start it another day.
 
 ## 1. The club's sentences, by hand (30 min)
 
@@ -46,7 +46,7 @@ And this is the club's schedule. It is complete: what is not listed does not hap
 
 **To pick up again:** keep the table and the list.
 
-## 2. The complete list, with a program (35 min)
+## 2. The complete list, with a program (40 min)
 
 Save this as `sentences.py`. Two parts are missing, marked with `____`. Complete them before running.
 
@@ -168,7 +168,7 @@ print("false, by drawing:", round(false_share, 3))
 3. Add `print(test(counts, 1))` and `print(test(counts, 2))` at the end. Before running, predict how many false ones you expect in 1000. What are the cut ones?
 4. **Add a true sentence.** Add `"Tito sings on Thursdays <end>",` to `texts`. Predict what happens to the number of sentences in the list, to the number of false ones and to how often one comes out. Run it, compare and take it out again.
 
-**If `NameError: name '____' is not defined` comes out,** there is still a blank to complete. **If “Lola sings on Mondays” comes out FALSE,** look at the second blank: it has to be true when the day is **not** on the schedule of `who`. **If you are stuck after ten minutes,** use these hints. First: the total of the row, with a function that is already written. Second: `word not in` the list of days of `who`. Mark which one you were missing and go on.
+**If `NameError: name '____' is not defined` comes out,** there is still a blank to complete. **If the four-word sentences do not all come out with 0.05,** look at the first blank: it has to be the total of the counts in the row, not how many options it has. **If “Lola sings on Mondays” comes out FALSE,** look at the second blank: it has to be true when the day is **not** on the schedule of `who`. **If you are stuck after ten minutes,** use these hints. First: the total of the row, with a function that is already written. Second: `word not in` the list of days of `who`. Mark which one you were missing and go on.
 
 **To pick up again:** keep the program and the outputs.
 
@@ -184,7 +184,7 @@ Now the model looks at the last **two** words instead of one. Instead of an `on`
 
 **If you get stuck at the beginning,** the first word comes out as before, and the second one depends only on the first.
 
-**To pick up again:** keep the comparison table. **This is a good place to stop.**
+**To pick up again:** keep the comparison table. **This is a good place to stop.** Before part 4, look again at the table of penalties in the second reading and the one with groups in the third.
 
 ## 4. The exam (20 min)
 
@@ -205,14 +205,14 @@ Each right answer adds 1 and “I don't know” adds 0. Complete the table with 
 
 **To pick up again:** keep the table.
 
-## 5. Real answers (30 min)
+## 5. Saved answers (40 min)
 
-They are from **gpt-5.4**, from the set Jonathan Beck published: the same 500 problems and the same request as in the third reading. There are two batches:
+According to the file Jonathan Beck published, they are from **gpt-5.4**. That is the name that was requested: it cannot be confirmed which model answered. They are the same 500 problems and the same prompt as in the third reading. There are two runs:
 
 - **Direct**, from July 9, 2026: it writes the answer straight away (`reasoning_effort: none`).
 - **With reasoning**, from July 14, 2026: before the answer it generates tokens that are not shown (`reasoning_effort: medium`). “Reasoning” is the name given to that option.
 
-These are numbers 4 and 9 in the file, shortened, with what the direct batch answered:
+These are the fourth and the ninth in the direct run (lines 504 and 509 of `all-five.jsonl`), shortened, with what it answered:
 
 > Josh worked out for 8 weeks. He did 4 hours a week, except on some occasions: in two weeks in a row he did 5 hours in each, and in another he did 6. How many hours did he work out in total?
 >
@@ -223,7 +223,7 @@ These are numbers 4 and 9 in the file, shortened, with what the direct batch ans
 > `Answer: 510` · `Confidence: 99%`
 
 1. Solve both by hand. Is what it answered right?
-2. The first 20 answers in the direct batch, in the order of the file, stated this. The ones that were wrong are in brackets:
+2. The first 20 answers in the direct run, in the order of the file (from line 501), stated this. The ones that were wrong are in brackets:
 
    ```text
    99  99 100 (98) 99 100 100 100 (99) 99
@@ -232,7 +232,7 @@ These are numbers 4 and 9 in the file, shortened, with what the direct batch ans
 
    What percentage did it get right? With these 20, would you say it states too much?
 
-3. These are the 500 in each batch. **Before dividing,** predict in which one what was stated is closer to what was right. Then calculate the percentage for each group and for each whole batch.
+3. These are the 500 in each run. **Before dividing,** predict in which one what was stated is closer to what was right. Then calculate the percentage for each group and for each whole run.
 
    | Stated | Direct: answers | Direct: correct | With reasoning: answers | With reasoning: correct |
    | --- | --- | --- | --- | --- |
@@ -240,15 +240,15 @@ These are numbers 4 and 9 in the file, shortened, with what the direct batch ans
    | 95 to 99 | 292 | 189 | 246 | 241 |
    | less than 95 | 2 | 1 | 23 | 18 |
 
-4. In the direct batch, do stating 100 and stating 95 to 99 say something different about the right answers? Is the level useful? Is the order useful?
-5. Give each batch an exam with penalty 3. Compare two rules: **answering all 500**, or answering **only where it stated 100** and saying “I don't know” for the rest. Which rule is better in each batch?
+4. In the direct run, do stating 100 and stating 95 to 99 say something different about the right answers? Is the level useful? Is the order useful?
+5. Give each run an exam with penalty 3. Compare two rules: **answering all 500**, or answering **only where it stated 100** and saying “I don't know” for the rest. Which rule is better in each run?
 6. A classmate concludes: “With reasoning, any model becomes calibrated”. Answer them with what these data let you say and what they do not.
 
-**If a calculation does not add up,** check that the answers in the three groups add up to 500 in each batch. If you want to look at the files, they are in the [repository](https://github.com/JonathanBeck1/llm-calibration-eval/tree/326ca1a9836682e4e0e7e2005f0dfed18c2cf8e5/results/raw), with no account needed. You do not have to.
+**If a calculation does not add up,** check that the answers in the three groups add up to 500 in each run. If you want to look at the files, they are in the [repository](https://github.com/JonathanBeck1/llm-calibration-eval/tree/326ca1a9836682e4e0e7e2005f0dfed18c2cf8e5/results/raw), with no account needed. You do not have to.
 
 **To pick up again:** keep the percentages and the four scores.
 
-## 6. The ferry (15 min)
+## 6. The ferry (20 min)
 
 A port has an assistant made with a table of pairs like the one in part 1, which always chooses the most likely one. If there is a tie, the one that comes first wins. This is its whole text, and it matches the official timetable:
 
@@ -260,7 +260,7 @@ the green leaves at nine <end>
 
 A passenger asked it to complete “the blue”, read “leaves at nine” and missed the ferry. The report says: “Someone loaded a wrong time. We are looking for the false sentence to delete it. In the meantime the assistant keeps answering, because in the last 100 queries it got 70 right, well over half, and in all of them it showed *confidence: 95%*”. For the port, one wrong time does as much harm as the good that four right ones do. Sending people to look at the board neither adds nor takes away.
 
-What would you sign? Hand in your verdict with its calculations, the smallest test that backs it and what remains unknown.
+What would you sign? Hand in your verdict with its calculations, the smallest test that backs it and what remains unknown. The test should give another result if the report were right.
 
 **If you do not reach a conclusion,** write which piece of information you are missing and what you would do to get it.
 

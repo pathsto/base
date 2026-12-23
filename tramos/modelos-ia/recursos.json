@@ -524,7 +524,7 @@
       "url": "https://github.com/JonathanBeck1/llm-calibration-eval",
       "licencia": "MIT",
       "idioma": "en",
-      "por_que": "Para la clase 15. Trae 7000 respuestas guardadas de cinco modelos, de julio de 2026, con el pedido, la seguridad que declararon y si acertaron. Leé la tabla de resultados, en inglés. Es el trabajo de una persona, sin revisión de una revista. Incluye el texto de los problemas, así que los aciertos se pueden volver a contar.",
+      "por_que": "Para la clase 15. Trae 7000 respuestas guardadas de cinco modelos, de julio de 2026, con el prompt, la confidence que declararon y si acertaron. El nombre de cada modelo es el que se pidió: no se puede confirmar cuál respondió. Leé la tabla de resultados, en inglés. Es el trabajo de una persona, sin revisión de una revista. Incluye el texto de los problemas, así que los aciertos se pueden volver a contar.",
       "tipo": "documento",
       "revisado": null
     },

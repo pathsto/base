@@ -16,10 +16,10 @@
     },
     {
       "id": "rep-3",
-      "enunciado": "Caso ficticio. Sobre un cuaderno se sabe esto: si una frase está en el cuaderno, es cierta. Alguien concluye: «Entonces, si una frase no está en el cuaderno, es falsa». ¿Se sigue? Si no, da un caso que lo muestre.",
+      "enunciado": "Caso ficticio. A una tabla de pares que solo continuaba texto le suman ejemplos de pregunta y respuesta de un gimnasio. Ahora, a cualquier pregunta que termina en `?`, contesta «a las siete». ¿Qué aprendió y qué no? ¿Por qué contesta siempre lo mismo?",
       "tipo": "abierta",
-      "respuesta_modelo": "No se sigue. El cuaderno puede no tener todas las ciertas. Por ejemplo, dice «el lunes llovió» y no dice nada del martes, y el martes también llovió.",
-      "explicacion": "No se sigue. El cuaderno puede no tener todas las ciertas. Por ejemplo, dice «el lunes llovió» y no dice nada del martes, y el martes también llovió. La regla habla solo de las frases que están. De las demás no dice nada: pueden ser ciertas o falsas. El error más probable es darla vuelta sin notarlo. Se podría concluir algo así si además supieras que el cuaderno está completo."
+      "respuesta_modelo": "Aprendió que después de una pregunta viene la forma de una respuesta. No aprendió cuál va con cada una: mira solo el último token, que es el mismo en todas.",
+      "explicacion": "Aprendió que después de una pregunta viene la forma de una respuesta. No aprendió cuál va con cada una: mira solo el último token, que es el mismo en todas. El error más probable es decir que le faltan ejemplos. Con más ejemplos puede cambiar cuál contesta, pero sigue sin mirar qué se preguntó."
     }
   ]
 }

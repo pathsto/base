@@ -1,5 +1,5 @@
 ---
-original: 511186cae2a8
+original: 13efdd95125f
 ---
 # An exam that rewards guessing
 
@@ -38,7 +38,7 @@ With a penalty of 3, one mistake takes away what three right answers add. To end
 
 | Penalty per mistake | It makes no difference if you get right | As a percentage |
 | --- | --- | --- |
-| 0 | none | 0% |
+| 0 | 0 out of 100 | 0% |
 | 1/3 | 1 out of 4 | 25% |
 | 1 | 1 out of 2 | 50% |
 | 3 | 3 out of 4 | 75% |
@@ -50,7 +50,7 @@ In general, it is the penalty divided by the penalty plus 1. With 3: 3 / (3 + 1)
 
 In 2025, Kalai and others reviewed ten widely used evaluations. In nine of them, “I don't know” got no points at all. Their argument is that, if models are chosen and adjusted to climb those tables, the one that always answers is rewarded. They propose stating in each question how much a mistake takes away.
 
-It is an argument about what gets rewarded. It does not prove that each false answer comes from there. And changing the score, on its own, does not change any number in the model: you have to adjust it again or choose another one.
+It is an argument about what gets rewarded. It does not prove that each false answer comes from there. And changing the score, on its own, does not change any number in the model. If the penalty is stated in the question, the text it gets changes and the answer may change. Whether that helps has to be measured.
 
 ## Complete it
 

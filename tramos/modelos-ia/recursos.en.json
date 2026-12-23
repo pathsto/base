@@ -1,5 +1,5 @@
 {
-  "original": "e4226ea7d8a9",
+  "original": "c45e54116986",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -191,7 +191,7 @@
     },
     "respuestas-beck": {
       "titulo": "llm-calibration-eval (2026)",
-      "por_que": "For class 15. It has 7000 saved answers from five models, from July 2026, with the request, the confidence they stated and whether they were right. Read the table of results. It is one person's work, not reviewed by a journal. It includes the text of the problems, so the right answers can be counted again."
+      "por_que": "For class 15. It has 7000 saved answers from five models, from July 2026, with the prompt, the confidence they stated and whether they were right. The name of each model is the one that was requested: it cannot be confirmed which one answered. Read the table of results. It is one person's work, not reviewed by a journal. It includes the text of the problems, so the right answers can be counted again."
     },
     "gsm8k": {
       "titulo": "GSM8K: Grade School Math (2021)",

@@ -19,7 +19,7 @@ Attach the marked list, the output of `sentences.py` and your calculations for p
 - Choose a false sentence from the list. Show in which row it was put together and which criterion from outside marked it.
 - Show what is gained and what is lost when the model looks at more words.
 - Choose a penalty for a task of your own. How much harm does a mistake do compared with a right answer? From what percentage would you let it answer?
-- Say which rule you chose for each batch in part 5, with its scores.
+- Say which rule you chose for each run in part 5, with its scores.
 - Name another possible cause of a false answer and the test that would tell it apart from the mix.
 
 Mark each claim as **backed**, **contradicted** or **without enough proof**. Close with something that neither the table of pairs nor those 500 answers let you claim about another model.

@@ -120,11 +120,11 @@ No demuestra: que tres palabras alcancen en otro texto, ni que mirar más siempr
 1. Sin descuento conviene contestar los tres. Con descuento 1, Q y R. Con descuento 3, solo R.
 2. En Q da lo mismo con **1,5**: 60 − 1,5 × 40 = 0.
 3. Sin descuento gana A, 60 a 55. Con descuento 1 gana B, 40 a 20. Empatan con **0,2**: A tiene 5 aciertos y 25 errores de más, y 5 / 25 = 0,2. Los dos quedan en 52.
-4. Que A dio 40 respuestas falsas y B, 15. Tampoco se ve quién avisó que no sabía.
+4. Que A dio 40 respuestas falsas y B, 15. Tampoco se ve cuántas veces cada uno contestó «no sé».
 
 No demuestra: qué descuento es el justo. Eso depende de cuánto daño hace un error en cada uso.
 
-## 5. Respuestas reales
+## 5. Respuestas guardadas
 
 1. **Las dos están mal.** Josh: 5 semanas de 4 horas, 2 de 5 y 1 de 6: 20 + 10 + 6 = **36**. Sunny: 25 cajas de pan de jengibre por 6 son 150, y 26 de tarta por 15 son 390: **540**.
 2. **18 de 20, el 90 %.** Declaró 99,6 en promedio. Parece que declara de más, pero son dos errores en 20 respuestas: no alcanza para decir cuánto. Con las 500, los aciertos bajan a 76 %.
@@ -151,17 +151,21 @@ No demuestra: qué descuento es el justo. Eso depende de cuánto daño hace un e
 
 6. Los datos muestran que, con **este** modelo y **estos** problemas, la segunda tanda acertó más y declaró más cerca de lo que acertó. No permiten hablar de cualquier modelo: hay uno solo. Tampoco dicen que siga así con otro tipo de preguntas. Y entre tandas cambiaron también la fecha y el máximo de tokens permitidos.
 
-No demuestra: por qué falló cada una. Una respuesta mal en aritmética puede no tener nada que ver con la mezcla de la parte 1.
+No demuestra: por qué falló cada una. Una respuesta mal en aritmética puede no tener nada que ver con la mezcla de la parte 1. Tampoco que la regla elegida vaya a sumar lo mismo con otros problemas: la elegiste mirando estas mismas respuestas.
 
 ## 6. El ferry
 
 **No se firma.** No hace falta ninguna frase falsa. Después de `las` vino dos veces `nueve` y una `ocho`. Con la regla del más probable, el asistente contesta «nueve» para los tres ferris. Con el azul se equivoca siempre.
 
-**La prueba más chica:** pedirle que complete «el rojo» y «el verde». Tiene que salir «sale a las nueve» en los dos. Si alguno diera otra hora, esta explicación se cae. Comparar las tres frases con el horario oficial muestra que no hay nada que borrar.
+**La prueba más chica:** leer la frase del azul en el texto. Dice «ocho», igual que el horario oficial. Si hubiera una frase falsa cargada, diría «nueve». Eso descarta la causa del informe.
+
+**Para comprobar la mezcla:** quitá la frase del verde, que es cierta. En la fila `las` quedan `ocho` 1 y `nueve` 1, gana `ocho` por estar primero y el azul sale bien. Cambió la respuesta sin borrar nada falso. Si la frase del azul dijera «nueve», quitar la del verde no cambiaría nada: seguiría «nueve».
+
+Pedir «el rojo» y «el verde» no alcanza: darían «nueve» también con una frase falsa del azul.
 
 **No tiene que seguir contestando así.** Un error descuenta 4, entonces hacen falta 80 aciertos de cada 100. Con 70: 70 − 4 × 30 = **−50**. Mandar a mirar la cartelera da 0. «Más de la mitad» no es el punto que importa acá.
 
-**La seguridad** dice 95 siempre y acierta 70 %. Declara de más. Y como es siempre el mismo número, tampoco ayuda a elegir qué contestar.
+**La *confidence*** dice 95 siempre y acierta 70 %. Declara de más. Y como es siempre el mismo número, tampoco ayuda a elegir qué contestar.
 
 **Qué haría:** mostrar la cartelera en lugar de la respuesta. También vale contestar solo por el rojo y el verde, si se lo comprueba, y mandar a la cartelera por el azul. Agregar copias de la frase del azul no alcanza: cuando `ocho` gane, se van a equivocar los otros dos.
 

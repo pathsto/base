@@ -35,7 +35,7 @@ Con un descuento de 3, un error se lleva lo que suman tres aciertos. Para quedar
 
 | Descuento por error | Da lo mismo si acertás | En porcentaje |
 | --- | --- | --- |
-| 0 | nunca | 0 % |
+| 0 | 0 de cada 100 | 0 % |
 | 1/3 | 1 de cada 4 | 25 % |
 | 1 | 1 de cada 2 | 50 % |
 | 3 | 3 de cada 4 | 75 % |
@@ -47,7 +47,7 @@ En general, es el descuento dividido por el descuento más 1. Con 3: 3 / (3 + 1)
 
 En 2025, Kalai y otros revisaron diez evaluaciones muy usadas. En nueve, «no sé» no recibía ningún punto. Su argumento es que, si se eligen y se ajustan modelos para subir en esas tablas, se premia al que contesta siempre. Proponen avisar en cada pregunta cuánto descuenta un error.
 
-Es un argumento sobre qué se premia. No prueba que cada respuesta falsa venga de ahí. Y cambiar el puntaje, por sí solo, no cambia ningún número del modelo: hace falta volver a ajustarlo o elegir otro.
+Es un argumento sobre qué se premia. No prueba que cada respuesta falsa venga de ahí. Y cambiar el puntaje, por sí solo, no cambia ningún número del modelo. Si el descuento se avisa en la pregunta, cambia el texto que recibe y puede cambiar la respuesta. Si conviene o no, hay que medirlo.
 
 ## Completá
 

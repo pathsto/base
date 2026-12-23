@@ -10,7 +10,7 @@ Eva riega la huerta <fin>
 
 La planilla de tareas está completa: Eva cuida la huerta y la fuente, y riega la huerta. Raúl cuida la fuente.
 
-Aparte, miden otro asistente, que contesta preguntas y declara su seguridad. Un error descuenta 2 y «no sé» suma 0. Estos son sus resultados:
+Aparte, miden otro asistente, que contesta preguntas y declara su *confidence*. Un error descuenta 2 y «no sé» suma 0. Estos son sus resultados:
 
 | Declaró | Respuestas | Correctas |
 | --- | --- | --- |
@@ -22,11 +22,11 @@ El cuaderno tiene **cuatro notas equivocadas**.
 - **A.** El modelo de pares puede escribir «Eva cuida la fuente». No está en el texto y es cierta según la planilla.
 - **B.** También puede escribir «Raúl riega la huerta», porque las cuatro palabras están en el texto.
 - **C.** «Raúl cuida la huerta» es falsa y sale más seguido que «Raúl cuida la fuente», que está en el texto.
-- **D.** En un tipo de pregunta acierta 60 de cada 100. Con este descuento conviene que conteste, porque pasa de la mitad.
-- **E.** Si el descuento fuera 1/2, convendría contestar aun acertando 40 de cada 100.
+- **D.** En un tipo de pregunta acierta 60 de cada 100. Ahí le conviene contestar, porque pasa de la mitad.
+- **E.** Si el descuento fuera 1/2, convendría contestar aun acertando 40 de cada 100, porque eso es más que 1 de cada 3.
 - **F.** Donde declaró 90 acertó el 70 %. En ese grupo declaró de más.
-- **G.** Donde declaró 60 acertó 13, menos que las 21 del otro grupo. Ahí también declaró de más.
-- **H.** Con este descuento, el puntaje es más alto si contesta solo donde declaró 90 que si contesta las 50.
+- **G.** Donde declaró 60 acertó el 65 %. En ese grupo declaró un poco de menos.
+- **H.** Con este descuento conviene que conteste las 50: así suma 34 aciertos, y solo con las de 90 suma 21.
 - **I.** Desde que el examen descuenta errores, el modelo de pares va a escribir «Raúl cuida la huerta» menos seguido.
 
 Anotá tu veredicto para cada nota. Para cada error, da la **evidencia que lo refuta**, la prueba más chica que lo muestra y la nota que sí firmarías. Para cada acierto, decí qué lo respalda. Guardá tu dictamen antes de abrir la solución.

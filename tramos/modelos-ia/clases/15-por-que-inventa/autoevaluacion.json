@@ -28,14 +28,14 @@
     },
     {
       "id": "final-4",
-      "enunciado": "Caso ficticio. A un asistente le pegan el folleto de un museo y le preguntan qué día cierra. Contesta «los martes». El museo cierra los lunes. El equipo concluye: «Inventó, como hacen todos los modelos. Hay que descontarle puntos». Tenés el pedido completo que recibió. ¿Qué mirarías primero? ¿Qué harías según lo que encuentres?",
+      "enunciado": "Caso ficticio. A un asistente le pegan el folleto de un museo y le preguntan qué día cierra. Contesta «los martes». El museo cierra los lunes. El equipo concluye: «Inventó, como hacen todos los modelos. Hay que descontarle puntos». Tenés el prompt completo que recibió. ¿Qué mirarías primero? ¿Qué harías según lo que encuentres?",
       "tipo": "abierta",
-      "respuesta_modelo": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el pedido y se buscan otras causas.",
-      "explicacion": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el pedido y se buscan otras causas. También puede pasar que el folleto no diga nada del cierre. La prueba más chica es cambiar solo el día del folleto y ver si cambia la respuesta. El error más probable es aceptar «inventó» como causa: describe el resultado, no de dónde salió. Descontar puntos tampoco corrige un folleto."
+      "respuesta_modelo": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el prompt y se buscan otras causas.",
+      "explicacion": "Miraría qué dice el folleto que recibió. Si dice «martes», siguió un texto equivocado: hay que corregir el folleto y volver a preguntar. Si dice «lunes», el dato estaba y no lo usó: ahí se repite el prompt y se buscan otras causas. También puede pasar que el folleto no diga nada del cierre. La prueba más chica es cambiar solo el día del folleto y ver si cambia la respuesta. El error más probable es aceptar «inventó» como causa: describe el resultado, no de dónde salió. Descontar puntos tampoco corrige un folleto."
     },
     {
       "id": "final-5",
-      "enunciado": "Caso ficticio. En 100 respuestas, un asistente declaró siempre 70 % y acertó 70. Alguien dice: «Está calibrado, así que su seguridad nos sirve para elegir qué respuestas revisar». Un error descuenta 3. ¿Está calibrado en esas 100? ¿Sirve para elegir? ¿Lo dejarías contestar?",
+      "enunciado": "Caso ficticio. En 100 respuestas, un asistente declaró siempre 70 % y acertó 70. Alguien dice: «Está calibrado, así que su confidence nos sirve para elegir qué respuestas revisar». Un error descuenta 3. ¿Está calibrado en esas 100? ¿Sirve para elegir? ¿Lo dejarías contestar?",
       "tipo": "abierta",
       "respuesta_modelo": "Sí, en esas 100 lo declarado coincide con lo acertado. No sirve para elegir, porque todas dicen lo mismo. No lo dejaría: 70 − 3 × 30 = −20, y hace falta acertar más de 75 %.",
       "explicacion": "Sí, en esas 100 lo declarado coincide con lo acertado. No sirve para elegir, porque todas dicen lo mismo. No lo dejaría: 70 − 3 × 30 = −20, y hace falta acertar más de 75 %. El nivel y el orden son dos cosas: acá el nivel es bueno y no hay orden. El error más probable es tomar «calibrado» por «confiable». Calibrado quiere decir que avisa bien cuánto falla, y puede fallar mucho."

@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "c3-1",
-      "enunciado": "Caso ficticio. Un asistente contestó una pregunta, declaró 95 % de seguridad y se equivocó. ¿Qué muestra ese caso sobre sus porcentajes?",
+      "enunciado": "Caso ficticio. Un asistente contestó una pregunta, declaró una confidence de 95 % y se equivocó. ¿Qué muestra ese caso sobre sus porcentajes?",
       "tipo": "opcion",
       "opciones": [
-        "Que declara más seguridad de la que corresponde a sus aciertos",
+        "Que declara una confidence más alta que sus aciertos",
         "Que falló en esa; para juzgar el 95 hay que ver muchas como esa",
         "Que el porcentaje no tiene ninguna relación con los aciertos"
       ],

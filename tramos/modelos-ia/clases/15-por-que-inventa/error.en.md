@@ -1,5 +1,5 @@
 ---
-original: 8384e875a04a
+original: 209c8a9c9828
 ---
 # Notes on a community garden's assistant
 
@@ -25,11 +25,11 @@ The notebook has **four wrong notes**.
 - **A.** The model of pairs can write “Eva tends the fountain”. It is not in the text and it is true according to the list.
 - **B.** It can also write “Raúl waters the orchard”, because all four words are in the text.
 - **C.** “Raúl tends the orchard” is false and comes out more often than “Raúl tends the fountain”, which is in the text.
-- **D.** On one type of question it gets 60 out of 100 right. With this penalty it is better for it to answer, because that is over half.
-- **E.** If the penalty were 1/2, it would be better to answer even when getting 40 out of 100 right.
+- **D.** On one type of question it gets 60 out of 100 right. There it is better for it to answer, because that is over half.
+- **E.** If the penalty were 1/2, it would be better to answer even when getting 40 out of 100 right, because that is more than 1 out of 3.
 - **F.** Where it stated 90 it got 70% right. In that group it stated too much.
-- **G.** Where it stated 60 it got 13 right, fewer than the 21 in the other group. There too it stated too much.
-- **H.** With this penalty, the score is higher if it answers only where it stated 90 than if it answers all 50.
+- **G.** Where it stated 60 it got 65% right. In that group it stated a little too little.
+- **H.** With this penalty it is better for it to answer all 50: that adds up to 34 right answers, and with only the ones where it stated 90, 21.
 - **I.** Now that the exam has a penalty for mistakes, the model of pairs will write “Raúl tends the orchard” less often.
 
 Write your verdict for each note. For each error, give the **evidence that refutes it**, the smallest test that shows it and the note you would sign. For each correct one, say what backs it. Keep your verdict before opening the solution.

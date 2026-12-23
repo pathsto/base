@@ -1,14 +1,14 @@
 # De la tabla a la decisión
 
-**Ayuda permitida: documentación.** Las tres lecturas, una calculadora y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/index.html). Las predicciones van sin ayuda. El club, los exámenes y el ferry son ficticios. Las respuestas de la parte 5 son reales.
+**Ayuda permitida: documentación.** Las tres lecturas, una calculadora y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/index.html). Las predicciones van sin ayuda. El club, los exámenes y el ferry son ficticios. Las respuestas de la parte 5 están guardadas en un archivo publicado.
 
-**Qué necesitás.** Python 3 en tu máquina, sin instalar bibliotecas. Guardá el programa en un archivo de texto y correlo en una terminal parada en esa carpeta: `python3 frases.py`, o `py frases.py` en Windows. **Si no lo tenés,** probá la consola de [python.org/shell](https://www.python.org/shell/): pegá una función por vez y apretá *Enter* en un renglón vacío para cerrarla. **Si no podés usar ninguna de las dos,** hacé en papel las partes 1, 3, 4, 5 y 6. En la 2 escribí las predicciones, completá los huecos y compará con las salidas de la solución. Anotá que no lo corriste.
+**Qué necesitás.** Python 3 en tu máquina, sin instalar bibliotecas. Guardá el programa en un archivo de texto y correlo en una terminal parada en esa carpeta: `python3 frases.py`, o `py frases.py` en Windows. **Si no lo tenés,** probá la consola de [python.org/shell](https://www.python.org/shell/): pegá una función por vez y apretá *Enter* en un renglón vacío para cerrarla. Si después cambiás una línea en la consola web, volvé a pegar desde ahí hasta el final. **Si no podés usar ninguna de las dos,** hacé en papel las partes 1, 3, 4, 5 y 6. En la 2 escribí las predicciones, completá los huecos y compará con las salidas de la solución. Anotá que no lo corriste.
 
 **Reglas para toda la práctica.** Cada palabra es un token. Una frase tiene hasta 8 palabras; `<inicio>` y `<fin>` no se cuentan. Los porcentajes se redondean a 1 decimal, y una diferencia de 1 en el último vale.
 
 **Antes de cada comprobación,** escribí qué esperás. No borres la predicción. Cerrá cada parte con algo que tu prueba no demuestra.
 
-**Podés hacerla en dos sesiones.** Cortá al terminar la parte 3.
+**Podés hacerla en dos sesiones.** Cortá al terminar la parte 3. Si recién terminaste las lecturas, también podés empezarla otro día.
 
 ## 1. Las frases del club, a mano (30 min)
 
@@ -43,7 +43,7 @@ Y esta es la agenda del club. Está completa: lo que no figura no pasa.
 
 **Para retomar:** guardá la tabla y la lista.
 
-## 2. La lista completa, con un programa (35 min)
+## 2. La lista completa, con un programa (40 min)
 
 Guardá esto como `frases.py`. Faltan dos partes, marcadas con `____`. Completalas antes de correr.
 
@@ -165,7 +165,7 @@ print("falsas, por sorteo:", round(parte_falsas, 3))
 3. Agregá al final `print(probar(cuentas, 1))` y `print(probar(cuentas, 2))`. Antes de correr, predecí cuántas falsas esperás en 1000. ¿Qué son las cortadas?
 4. **Sumá una frase cierta.** Agregá `"Tito canta los jueves <fin>",` a `textos`. Predecí qué pasa con la cantidad de frases de la lista, con la cantidad de falsas y con cada cuánto sale una. Corré, compará y volvé a sacarla.
 
-**Si sale `NameError: name '____' is not defined`,** queda un hueco sin completar. **Si «Lola canta los lunes» sale FALSA,** mirá el segundo hueco: tiene que dar verdadero cuando el día **no** figura en la agenda de `quien`. **Si a los diez minutos no te sale,** usá estas pistas. Primera: el total de la fila, con una función que ya está escrita. Segunda: `palabra not in` la lista de días de `quien`. Marcá cuál te faltaba y seguí.
+**Si sale `NameError: name '____' is not defined`,** queda un hueco sin completar. **Si las frases de cuatro palabras no salen todas con 0.05,** mirá el primer hueco: tiene que ser el total de cuentas de la fila, no cuántas opciones tiene. **Si «Lola canta los lunes» sale FALSA,** mirá el segundo hueco: tiene que dar verdadero cuando el día **no** figura en la agenda de `quien`. **Si a los diez minutos no te sale,** usá estas pistas. Primera: el total de la fila, con una función que ya está escrita. Segunda: `palabra not in` la lista de días de `quien`. Marcá cuál te faltaba y seguí.
 
 **Para retomar:** guardá el programa y las salidas.
 
@@ -181,7 +181,7 @@ Ahora el modelo mira las **dos** últimas palabras en lugar de una. En vez de un
 
 **Si te trabás en el comienzo,** la primera palabra sale igual que antes, y la segunda depende solo de la primera.
 
-**Para retomar:** guardá la tabla de comparación. **Este es un buen lugar para cortar.**
+**Para retomar:** guardá la tabla de comparación. **Este es un buen lugar para cortar.** Antes de la parte 4, volvé a mirar la tabla de descuentos de la segunda lectura y la de grupos de la tercera.
 
 ## 4. El examen (20 min)
 
@@ -202,14 +202,14 @@ Cada respuesta correcta suma 1 y «no sé» suma 0. Completá la tabla con 100 p
 
 **Para retomar:** guardá la tabla.
 
-## 5. Respuestas reales (30 min)
+## 5. Respuestas guardadas (40 min)
 
-Son de **gpt-5.4**, del conjunto que publicó Jonathan Beck: los mismos 500 problemas y el mismo pedido de la tercera lectura. Hay dos tandas:
+Según el archivo que publicó Jonathan Beck, son de **gpt-5.4**. Es el nombre que se pidió: no se puede confirmar qué modelo respondió. Son los mismos 500 problemas y el mismo *prompt* de la tercera lectura. Hay dos tandas:
 
 - **Directa**, del 9 de julio de 2026: escribe la respuesta de una (`reasoning_effort: none`).
 - **Con razonamiento**, del 14 de julio de 2026: antes de la respuesta genera tokens que no se muestran (`reasoning_effort: medium`). «Razonamiento» es el nombre que se le da a esa opción.
 
-Estos son los números 4 y 9 del archivo, traducidos, con lo que contestó la tanda directa:
+Estos son el cuarto y el noveno de la tanda directa (líneas 504 y 509 de `all-five.jsonl`), traducidos y acortados, con lo que contestó:
 
 > Josh entrenó durante 8 semanas. Hizo 4 horas por semana, salvo en algunas: en dos semanas seguidas hizo 5 horas en cada una, y en otra hizo 6. ¿Cuántas horas entrenó en total?
 >
@@ -220,7 +220,7 @@ Estos son los números 4 y 9 del archivo, traducidos, con lo que contestó la ta
 > `Answer: 510` · `Confidence: 99%`
 
 1. Resolvé los dos a mano. ¿Está bien lo que contestó?
-2. Las primeras 20 respuestas de la tanda directa, en el orden del archivo, declararon esto. Las que fallaron están entre paréntesis:
+2. Las primeras 20 respuestas de la tanda directa, en el orden del archivo (desde la línea 501), declararon esto. Las que fallaron están entre paréntesis:
 
    ```text
    99  99 100 (98) 99 100 100 100 (99) 99
@@ -245,7 +245,7 @@ Estos son los números 4 y 9 del archivo, traducidos, con lo que contestó la ta
 
 **Para retomar:** guardá los porcentajes y los cuatro puntajes.
 
-## 6. El ferry (15 min)
+## 6. El ferry (20 min)
 
 Un puerto tiene un asistente hecho con una tabla de pares como la de la parte 1, que elige siempre lo más probable. Si hay empate, gana el que está primero. Este es todo su texto, y coincide con los horarios oficiales:
 
@@ -255,9 +255,9 @@ el rojo sale a las nueve <fin>
 el verde sale a las nueve <fin>
 ```
 
-Una pasajera pidió completar «el azul», leyó «sale a las nueve» y perdió el ferry. El informe dice: «Alguien cargó un horario equivocado. Estamos buscando la frase falsa para borrarla. Mientras tanto el asistente sigue contestando, porque en las últimas 100 consultas acertó 70, bastante más de la mitad, y en todas mostró *seguridad: 95 %*». Para el puerto, un horario equivocado hace tanto daño como el bien que hacen cuatro correctos. Mandar a mirar la cartelera no suma ni resta.
+Una pasajera pidió completar «el azul», leyó «sale a las nueve» y perdió el ferry. El informe dice: «Alguien cargó un horario equivocado. Estamos buscando la frase falsa para borrarla. Mientras tanto el asistente sigue contestando, porque en las últimas 100 consultas acertó 70, bastante más de la mitad, y en todas mostró *confidence: 95 %*». Para el puerto, un horario equivocado hace tanto daño como el bien que hacen cuatro correctos. Mandar a mirar la cartelera no suma ni resta.
 
-¿Qué firmarías? Entregá tu dictamen con sus cuentas, la prueba más chica que lo apoya y lo que queda sin saber.
+¿Qué firmarías? Entregá tu dictamen con sus cuentas, la prueba más chica que lo apoya y lo que queda sin saber. La prueba tendría que dar otro resultado si el informe tuviera razón.
 
 **Si no llegás a una conclusión,** escribí qué dato te falta y qué harías para conseguirlo.
 

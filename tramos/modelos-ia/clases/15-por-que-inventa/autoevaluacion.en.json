@@ -1,5 +1,5 @@
 {
-  "original": "d7fd7c3a98dc",
+  "original": "a1286b689c7a",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A model of pairs was trained with “Ana lives in Luna” and “Beto lives in Olmo”, which are two villages. Another true sentence is added: “Caro works in Luna”. Each person is in only one village. How many false sentences could it generate before and how many after? By drawing, do the false ones come out more often than before?",
@@ -21,9 +21,9 @@
       "explicacion": "Measuring the rule on answers that were not used to choose it and that are of the type of queries that will arrive. The 61 points are the winner's in the same data it was chosen with. Among ten rules, the one that comes first may owe something to the luck of those 200. It is the same problem as measuring a model with its training text. The most likely mistake is to review whether 61 is well calculated: it may be, and still not say how much it will add with new queries."
     },
     "final-4": {
-      "enunciado": "Fictional case. A museum leaflet is pasted into an assistant and it is asked which day the museum closes. It answers “on Tuesdays”. The museum closes on Mondays. The team concludes: “It made it up, as all models do. We have to take points off”. You have the complete request it got. What would you look at first? What would you do depending on what you find?",
-      "respuesta_modelo": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the request and look for other causes.",
-      "explicacion": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the request and look for other causes. It may also happen that the leaflet says nothing about closing. The smallest test is to change only the day in the leaflet and see whether the answer changes. The most likely mistake is to accept “it made it up” as a cause: it describes the result, not where it came from. Taking points off does not correct a leaflet either."
+      "enunciado": "Fictional case. A museum leaflet is pasted into an assistant and it is asked which day the museum closes. It answers “on Tuesdays”. The museum closes on Mondays. The team concludes: “It made it up, as all models do. We have to take points off”. You have the complete prompt it got. What would you look at first? What would you do depending on what you find?",
+      "respuesta_modelo": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the prompt and look for other causes.",
+      "explicacion": "I would look at what the leaflet it got says. If it says “Tuesdays”, it followed a wrong text: the leaflet has to be corrected and the question asked again. If it says “Mondays”, the fact was there and it did not use it: then you repeat the prompt and look for other causes. It may also happen that the leaflet says nothing about closing. The smallest test is to change only the day in the leaflet and see whether the answer changes. The most likely mistake is to accept “it made it up” as a cause: it describes the result, not where it came from. Taking points off does not correct a leaflet either."
     },
     "final-5": {
       "enunciado": "Fictional case. In 100 answers, an assistant always stated 70% and got 70 right. Someone says: “It is calibrated, so its confidence is useful for choosing which answers to review”. A mistake takes away 3. Is it calibrated in those 100? Is it useful for choosing? Would you let it answer?",
