@@ -1,6 +1,6 @@
 # Desafío 2 · Explicar el riesgo y defender la recomendación
 
-**Estado: borrador.** Cubre las clases 5 a 8 y usa lo visto en las anteriores.
+Cubre las clases 5 a 8 y usa lo visto en las anteriores.
 
 Recibís un informe técnico, algunos datos del lugar y dos opiniones que no coinciden. Escribís la versión para quien decide y preparás tu defensa. Después alguien te objeta con algo que no sabías, y contestás. Esa parte la hace un agente. Si no usás uno, la hacés con `comparar.md`. No hace falta esperar a nadie.
 
@@ -25,8 +25,8 @@ Los pasos están en el informe. También separaste el resultado según el turno 
 
 | Turno | Viandas | Revisadas | Llevan maní y la etiqueta no lo nombra |
 |---|---|---|---|
-| Mañana | 90 | 30 | 0 |
-| Tarde | 60 | 20 | 4 |
+| Mañana | 84 | 28 | 0 |
+| Tarde | 66 | 22 | 4 |
 
 Datos del lugar:
 

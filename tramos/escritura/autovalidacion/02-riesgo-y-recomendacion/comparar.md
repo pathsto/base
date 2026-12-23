@@ -13,7 +13,7 @@ Mirá los minutos del reloj y dividilos por 6. El **resto** te dice cuál te toc
 | 0 | «Hablé con la cocina. La planilla del turno de la tarde la completaron al día siguiente, de memoria.» |
 | 1 | «Dos de las cinco familias avisaron que sus chicos llevan la comida de su casa.» |
 | 2 | «En la excursión los chicos se cambian las viandas todo el tiempo. Lo vi el sábado pasado.» |
-| 3 | «Las que estaban arriba en cada cajón son las últimas que se guardaron. Las de abajo son de otra semana.» |
+| 3 | «Las que estaban arriba en cada cajón son las últimas que se guardaron. Las de abajo se cocinaron otro día.» |
 | 4 | «Encontré tres viandas del turno de la mañana con la etiqueta despegada, en el fondo del cajón.» |
 | 5 | «La persona que iba a ayudar el viernes a la tarde puede venir una sola hora.» |
 
@@ -27,8 +27,8 @@ Poné tu texto al lado de esta tabla. Al costado de cada frase tuya, anotá de d
 |---|---|---|---|
 | ¿Qué puede pasar? | Que alguien con alergia elija una vianda con maní, porque la etiqueta no lo dice | «Van a comer maní» | «Es un error de etiquetas» |
 | ¿A quién? | A 5 de los 75 chicos | «Es un peligro para todos» | «Son solo cinco» |
-| ¿Con qué se sostiene? | 4 de 50 revisadas. Las 4 son del turno de la tarde: 4 de 20 | «Las viandas tienen maní» | «El 92 % está bien» |
-| ¿Qué no se sabe? | Cómo están las 100 sin revisar: 60 de la mañana y 40 de la tarde | «Debe haber muchas más» | «Las de la mañana están bien» |
+| ¿Con qué se sostiene? | 4 de 50 revisadas. Las 4 son del turno de la tarde: 4 de 22 | «Las viandas tienen maní» | «El 92 % está bien» |
+| ¿Qué no se sabe? | Cómo están las 100 sin revisar: 56 de la mañana y 44 de la tarde | «Debe haber muchas más» | «Las de la mañana están bien» |
 | ¿Ya pasó algo? | Nadie anotó qué comió cada uno el sábado 9. Nadie avisó de un problema | «Seguro que ya comieron» | «No le pasó nada a nadie» |
 
 - **Mirko exagera.** Se sabe de cuatro viandas, que ya se apartaron. Para 70 de los 75 chicos, una etiqueta sin el maní no cambia nada de lo que se sabe en este caso.
@@ -50,9 +50,9 @@ Las cuentas que deciden:
 | Medida | ¿Vale? |
 |---|---|
 | Cinco comidas aparte, pedidas antes del viernes a las 12 | Sí |
-| Para los cinco, viandas de las 46 revisadas que no lleven maní, separadas con su nombre | Sí |
+| Para los cinco, viandas de las 46 revisadas que no lleven maní, separadas con su nombre | Sí. El caso no dice cuántas de esas hay: se mira en la planilla antes del viernes a las 12, para llegar a pedir comidas aparte si no alcanzan |
 | Revisar por lo menos 29 más el viernes y repartir solo las revisadas | Sí. Tiene que decir qué se hace si aparecen otras con la etiqueta incompleta: en 120 minutos entran 60 |
-| Repartir solo las del turno de la mañana | No. De ese turno hay 60 sin revisar, y a uno de los cinco le puede tocar una |
+| Repartir solo las del turno de la mañana | No. De ese turno hay 56 sin revisar, y a uno de los cinco le puede tocar una |
 | Revisar las 100 antes del sábado | No entra en las dos horas |
 | No repartir ninguna | Deja a 65 chicos o más sin comida: la cocina hace hasta diez |
 | Avisarles a los cinco que lean bien la etiqueta | No. La etiqueta es lo que falla |
@@ -84,7 +84,7 @@ Después compará con la fila que te tocó. No tiene que decir lo mismo: tiene q
 
 | Resto | Qué cambia | Una respuesta que alcanza |
 |---|---|---|
-| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, no | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso» |
+| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, la del sábado sigue igual, pero cambia hasta cuándo dura: comparar con esa planilla ya no alcanza | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso» |
 | 1 | Son tres para cuidar y no cinco. La medida sigue y necesita menos | «Bajo el pedido a tres comidas. Lo demás queda igual: de las 100 seguimos sin saber» |
 | 2 | Vuelve probable el riesgo que quedaba. La medida sola no alcanza | «La comida aparte sigue haciendo falta y no alcanza. Agrego que los cinco coman con alguien del equipo al lado» |
 | 3 | El 4 de 50 habla de las últimas guardadas. No se puede pasar a las de abajo. La medida para los cinco no dependía de eso | «Tenés razón: de las de abajo no sabemos nada, ni que estén mejor ni peor. Por eso los cinco no comen ninguna sin revisar» |

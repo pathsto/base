@@ -1,10 +1,10 @@
 ---
-original: 2e24b556765e
+original: ed91d40ef094
 ---
 
 # Challenge 2 · Explain the risk and defend the recommendation
 
-**Status: draft.** It covers classes 5 to 8 and uses what you have seen in the earlier ones.
+It covers classes 5 to 8 and uses what you have seen in the earlier ones.
 
 You get a technical report, some facts about the place and two opinions that do not agree. You write the version for the person who decides and you prepare your defense. Then someone objects with something you did not know, and you answer. An agent does that part. If you do not use one, you do it with `comparar.en.md`. You do not have to wait for anyone.
 
@@ -29,8 +29,8 @@ The steps are in the report. You also split the result by the shift that cooked 
 
 | Shift | Lunches | Checked | Contain peanuts and the label does not mention them |
 |---|---|---|---|
-| Morning | 90 | 30 | 0 |
-| Afternoon | 60 | 20 | 4 |
+| Morning | 84 | 28 | 0 |
+| Afternoon | 66 | 22 | 4 |
 
 Facts about the place:
 

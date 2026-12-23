@@ -1,6 +1,6 @@
 # Desafío 1 · Comunicar un hallazgo técnico que otra persona pueda reproducir
 
-**Estado: borrador.** Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
+Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
 Recibís un registro, un pedazo de manual en inglés y una frase que nadie comprobó. Escribís un informe que otra persona pueda seguir sin preguntarte nada y una nota corta para quien decide. Después validás tu trabajo con un agente, que hace de lector nuevo, o con los casos para comparar. No hace falta esperar a nadie.
 

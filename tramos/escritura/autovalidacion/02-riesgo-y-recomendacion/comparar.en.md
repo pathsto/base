@@ -1,5 +1,5 @@
 ---
-original: 13c6208c6b32
+original: 21b21556290d
 ---
 
 # For comparison · Explain the risk and defend the recommendation
@@ -17,7 +17,7 @@ Look at the minutes on the clock and divide them by 6. The **remainder** tells y
 | 0 | “I spoke to the kitchen. The afternoon shift filled in their sheet the next day, from memory.” |
 | 1 | “Two of the five families told us their children are bringing food from home.” |
 | 2 | “On the trip, the children swap lunches all the time. I saw it last Saturday.” |
-| 3 | “The ones at the top of each drawer are the last ones that were put in. The ones underneath are from another week.” |
+| 3 | “The ones at the top of each drawer are the last ones that were put in. The ones underneath were cooked on another day.” |
 | 4 | “I found three lunches from the morning shift with the label peeled off, at the bottom of the drawer.” |
 | 5 | “The person who was going to help on Friday afternoon can only come for one hour.” |
 
@@ -31,8 +31,8 @@ Put your text next to this table. Beside each sentence of yours, write down wher
 |---|---|---|---|
 | What can happen? | Someone with an allergy may choose a lunch with peanuts, because the label does not say so | “They are going to eat peanuts” | “It's a labeling mistake” |
 | To whom? | To 5 of the 75 children | “It's a danger to everyone” | “It's only five” |
-| What supports it? | 4 of 50 checked. All 4 are from the afternoon shift: 4 of 20 | “The lunches contain peanuts” | “92% are fine” |
-| What is not known? | What the 100 unchecked ones are like: 60 from the morning and 40 from the afternoon | “There must be many more” | “The morning ones are fine” |
+| What supports it? | 4 of 50 checked. All 4 are from the afternoon shift: 4 of 22 | “The lunches contain peanuts” | “92% are fine” |
+| What is not known? | What the 100 unchecked ones are like: 56 from the morning and 44 from the afternoon | “There must be many more” | “The morning ones are fine” |
 | Has anything happened already? | Nobody wrote down what each child ate on Saturday 9. Nobody reported a problem | “They have surely eaten some already” | “Nothing happened to anyone” |
 
 - **Mirko exaggerates.** Four lunches are known about, and they have already been set aside. For 70 of the 75 children, a label without the peanuts changes nothing that is known in this case.
@@ -54,9 +54,9 @@ The calculations that decide:
 | Measure | Valid? |
 |---|---|
 | Five separate meals, ordered before Friday at 12:00 | Yes |
-| For the five, lunches from the 46 checked ones that contain no peanuts, set aside with their names | Yes |
+| For the five, lunches from the 46 checked ones that contain no peanuts, set aside with their names | Yes. The case does not say how many of those there are: look at the sheet before Friday at 12:00, in time to order separate meals if there are not enough |
 | Check at least 29 more on Friday and give out only the checked ones | Yes. It has to say what is done if more incomplete labels turn up: 60 can be checked in 120 minutes |
-| Give out only the ones from the morning shift | No. 60 from that shift were not checked, and one of the five could get one |
+| Give out only the ones from the morning shift | No. 56 from that shift were not checked, and one of the five could get one |
 | Check all 100 before Saturday | It does not fit in the two hours |
 | Give out none | It leaves 65 children or more without food: the kitchen makes up to ten |
 | Tell the five to read the label carefully | No. The label is what fails |
@@ -88,7 +88,7 @@ Then compare with the row you got. Yours does not have to say the same: the fact
 
 | Remainder | What changes | An answer that is enough |
 |---|---|---|
-| 0 | The check relies on the sheet. An afternoon lunch that matches is no longer safe. If you were giving them checked lunches, that part changes. With separate meals, it does not | “Then I can't call the afternoon ones good, even if they were checked. For the five, a separate meal. I don't know how many more may be wrong: we have to ask each cook what they put in” |
+| 0 | The check relies on the sheet. An afternoon lunch that matches is no longer safe. If you were giving them checked lunches, that part changes. With separate meals, Saturday's measure stays the same, but how long it lasts changes: comparing with that sheet is no longer enough | “Then I can't call the afternoon ones good, even if they were checked. For the five, a separate meal. I don't know how many more may be wrong: we have to ask each cook what they put in” |
 | 1 | There are three to look after and not five. The measure stays and needs less | “I'm bringing the order down to three meals. The rest stays the same: we still don't know about the 100” |
 | 2 | It makes the risk that was left likely. The measure alone is not enough | “The separate meal is still needed and it is not enough. I'm adding that the five eat with someone from the team next to them” |
 | 3 | The 4 of 50 is about the last ones that were put in. It cannot be passed on to the ones underneath. The measure for the five did not depend on that | “You're right: we know nothing about the ones underneath, neither better nor worse. That is why the five don't eat any that hasn't been checked” |

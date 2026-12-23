@@ -1,10 +1,10 @@
 ---
-original: 381440ab31ee
+original: 233f4d288cda
 ---
 
 # Challenge 1 · Report a technical finding another person can reproduce
 
-**Status: draft.** It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
 
 You get a log, a piece of a manual and a sentence nobody has checked. You write a report that another person can follow without asking you anything, and a short note for the person who decides. Then you validate your work with an agent, which acts as a new reader, or with the cases for comparison. You do not have to wait for anyone.
 
