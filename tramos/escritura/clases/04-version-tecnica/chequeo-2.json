@@ -5,11 +5,11 @@
       "enunciado": "Recuperá el paso 2 que completaste para Selva. Escribilo entero. Después decí qué parte es el control y por qué no adelanta el resultado.",
       "tipo": "abierta",
       "respuesta_modelo": "«En la columna Teléfono, dejá solo las celdas vacías. Una celda con un guion no se deja, porque quiere decir que la persona avisó que no tiene teléfono. En los socios que queden, esa columna tiene que verse toda vacía». El control es la última frase. Dice cómo se ve el filtro bien hecho y no dice cuántos socios quedan.",
-      "explicacion": "Si escribiste «tienen que quedar 2 socios», eso es el resultado: Selva sabría qué número buscar. Si te faltó el guion, pensá qué sabe quien escribió y no sabe ella. Podría dejar a S4 con toda razón, porque «no tiene teléfono» también lo describe."
+      "explicacion": "Si escribiste «tienen que quedar 2 socios», eso es el resultado: es justo el número que Selva tiene que encontrar. Si te faltó el guion, pensá qué sabe quien escribió y no sabe ella. Podría dejar a S4 con toda razón, porque «no tiene teléfono» también lo describe."
     },
     {
       "id": "c2-2",
-      "enunciado": "Caso ficticio. Un informe pide contar las butacas rotas que se ven en una foto del teatro. Hay varias fotos parecidas. ¿Qué control agregás después de «Abrí la foto `sala-3.jpg`»?",
+      "enunciado": "Caso ficticio. Un informe pide contar las butacas rotas que se ven en una foto del teatro. Hay varias fotos parecidas, cada una de un sector distinto. ¿Qué control agregás después de «Abrí la foto `sala-3.jpg`»?",
       "tipo": "opcion",
       "opciones": [
         "«Se tienen que ver las filas A, B y C, y el pasillo»",

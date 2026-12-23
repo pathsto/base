@@ -1,5 +1,5 @@
 ---
-original: b7a22b07fefe
+original: e47d9992bdee
 ---
 # A report, an attempt and a correction
 
@@ -26,15 +26,15 @@ If the page doesn’t open, work from the first reading in this class, skip poin
 
 If you already have a finding in your Critical thinking dossier, use it and choose a real person who could repeat it. If not, use this case.
 
-The advisory is real: [MFSA 2026-75](https://www.mozilla.org/en-US/security/advisories/mfsa2026-75/), for Firefox ESR. Someone read it and said: “Almost everything they fixed is graphics.” The title of almost every entry names a **component**, which is the part of the program where the flaw is.
+The advisory is real: [MFSA 2026-75](https://www.mozilla.org/en-US/security/advisories/mfsa2026-75/), for Firefox ESR 115.39. Someone read it and said: “Almost everything they fixed is graphics.” The title of almost every entry names a **component**, which is the part of the program where the flaw is.
 
 The reader is fictional. Abel works at a school’s help desk. Abel uses a browser all day, reads English with a dictionary and has never opened a Mozilla advisory. Tomorrow Abel has to repeat your count without being able to ask you anything.
 
 1. Turn the sentence into a question that can be answered by counting. Write your rule and note which number you expect. Then count, and keep the result on another sheet, with the codes.
 2. Do the subtraction for Abel. Make a table with at least six things you need to know to repeat the count. Next to each one, put whether Abel knows it and whether it goes in the report. Include at least one that doesn’t.
 3. Write the report with these parts: who it’s for, what is being verified, material, steps, result and what it doesn’t show.
-4. In each step, underline where, what to do and what you should see. If you didn’t include a check, write in the margin why the mistake would show up by itself.
-5. Make sure no check gives away the result.
+4. In each step, underline where, what to do and what you should see. If you didn’t include a check, write in the margin why: the mistake would show up by itself, or the only possible check would give away the result.
+5. Review the checks: they can say how many entries have to be reviewed, not how many meet your rule.
 
 Under **Material**, write the date you opened the advisory and save a copy, for example as a PDF. If the page doesn’t open or no longer matches, use this copy of the titles, from December 22, 2026:
 

@@ -1,5 +1,5 @@
 ---
-original: 7ecbb1aef90e
+original: 19a625918187
 ---
 # Where, what to do and what you should see (9 min)
 
@@ -24,6 +24,8 @@ Not every step needs one. Ask yourself: **if this step goes wrong, can the next 
 
 “You should see 30 rows” helps to tell whether the right file is open. “You should be left with 4 rows without a signature” gives away the ending. Whoever reads it knows which number to look for and may stop looking on reaching 4.
 
+You can say how many rows have to be reviewed. Don’t say how many meet the condition: that’s the number the person has to find. If the only possible check gives away the result, leave the step without one. This often happens in the last step.
+
 That’s why the meter report started with a question and left the number on another sheet. The person writes down their result and only then compares it.
 
 ## A case to complete
@@ -47,6 +49,6 @@ Step 1 has all three pieces. In step 2, Selva may be left with two members or th
 
 > 2. In the ______ column, keep only the cells that are ______. A cell with a hyphen ______, because it means that ______. In the members left, that column should look ______.
 
-Make sure the last blank is a check and not the result. Keep your answer for the quiz.
+Make sure the last blank is a check and not the result. Keep your answer for the next step, “Recall without looking.”
 
 > **Source:** the recommendation to start each step with a verb that asks for an action is adapted from Google, [“Lists and tables”](https://developers.google.com/tech-writing/one/lists-and-tables), from *Technical Writing One*, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: summary. The three pieces, the test for the check and the case are original.

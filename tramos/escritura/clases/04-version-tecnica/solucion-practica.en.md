@@ -1,5 +1,5 @@
 ---
-original: 5f15cc49bd13
+original: 4127f96bc4db
 ---
 # Compare what the reader can do
 
@@ -39,20 +39,20 @@ One possible report:
 > 1. Open `mfsa2026-75.pdf`. At the top it should say “Mozilla Foundation Security Advisory 2026-75.”
 > 2. Find the entries. Each one starts with a title that has a CVE code. There should be 13.
 > 3. In each title, underline the component, which is the part of the program where the flaw is. It’s at the end, between “in the” and “component.” One entry doesn’t name any: leave it without underlining.
-> 4. Mark the entries whose component starts with the word *Graphics*, even if a colon and another name follow. For example, “Graphics: Text” is marked and “Layout: Text and Fonts” isn’t.
+> 4. Mark the entries whose component starts with the word *Graphics*, even if a colon and another name follow. For example, “Graphics: Text” is marked and “Layout: Text and Fonts” isn’t. In every marked entry, *Graphics* should come right after the words *in the*.
 > 5. Count the marked ones and write down their codes. Only then open the sheet with the result.
 >
 > **Result** (on another sheet)**.** 8 of 13: CVE-2026-74934, 74940, 74943, 74945, 74946, 74948, 74973 and 74974.
 >
-> **What it doesn’t show.** That the other five have nothing to do with graphics: the title names only one component, or none. It doesn’t say how serious they are either, or whether the same thing happens in other advisories.
+> **What it doesn’t show.** That the other five have nothing to do with graphics: the title names only one component, or none. It doesn’t say how serious they are either, or whether the same thing happens in other advisories. It doesn’t say what share of all the flaws fixed are graphics either: the last entry groups several and doesn’t say how many.
 
-“Almost everything” doesn’t hold up with this rule: it’s 8 of 13, a little over half.
+“Almost everything” doesn’t hold up with this rule: it’s 8 of 13 entries, a little over half.
 
-Step 5 has no check. One possibility would be “there should be 8,” and that’s the result. In step 2, on the other hand, the 13 says how many entries have to be reviewed. It doesn’t give away how many are graphics.
+Step 5 has no check, because the only possible one would be “there should be 8,” and that’s the number Abel has to find. In step 2, on the other hand, the 13 says how many entries have to be reviewed. It doesn’t give away how many are graphics.
 
 ## Test it and correct the first step
 
-Your record will be different. This is an example of what can happen if step 4 says “Mark the Graphics ones”:
+Your record will be different. This is an example of what can happen if step 4 says “Mark the ones about graphics”:
 
 | Reading | Total | Entries |
 |---|---|---|
@@ -85,12 +85,14 @@ One corrected report:
 > **Steps.** If at any step you don’t see what it says, don’t go on. Write down the number of the step and what you see.
 > 1. Open `alarma.csv`. You should see 12 rows.
 > 2. In the Event column, keep only the rows that say “Opening.” There shouldn’t be any closings or tests left.
-> 3. In the Time column, mark the ones before 8:00 or after 22:00.
+> 3. In the Time column, mark the ones before 8:00 or after 22:00. None of the marked ones should have a time from 8:00 to 22:00.
 > 4. Count the marked ones and the total you kept. Write down the row numbers.
+
+**The question.** I changed it too, because “activity” can include closings. I worked out from Mirta’s 8 rows that only openings were counted: it’s worth confirming that with Mirta. If you wrote “take out the closings and the test,” you get the same thing. If you decided to count closings too, your step can be clear and give 8 of 11, but it answers a different question from Mirta’s. Say so in the report.
 
 **The export step.** I took it out: you don’t need it to count, and Noemí was able to finish without doing it. If the monthly summary needs the file, that’s another task, and the format has to be named there. Keeping it with the format written out is fine too. What isn’t enough is fixing only that step: Noemí would count 8 of 11 again.
 
-**What stayed the same.** Step 1 worked for both. So did step 3: each of them marked the right rows among the ones they had. I added the column to make it quicker to read, and it wasn’t necessary. The hours don’t say what to do at exactly 8:00 or 22:00. This log has no such row, so it doesn’t change the result.
+**What already worked.** Step 1 worked for both. So did step 3: each of them marked the right rows among the ones they had. I added the column and a check, because a mistake there would go unnoticed. Neither addition explains the difference. The hours don’t say what to do at exactly 8:00 or 22:00. This log has no such row, so it doesn’t change the result.
 
 **Ciro’s attempt.** It shows that starting from the openings you get 5 of 8. It doesn’t show that the report is clear: Ciro prepares that summary with Mirta and already knew which events mattered. If only Ciro had tested it, the problem would still be hidden.
 

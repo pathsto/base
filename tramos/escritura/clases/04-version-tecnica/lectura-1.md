@@ -46,6 +46,8 @@ El informe queda así:
 >
 > **Qué no demuestra.** Que haya una pérdida. Las fotos muestran que pasó agua, no por dónde salió.
 
+En la clase 2, el hallazgo ya traía el número y el resultado iba en el mismo archivo. Ese archivo sigue sirviendo para guardar lo que encontraste. Para que otra persona lo verifique, cambiá el hallazgo por una pregunta y poné el resultado en otra hoja. Así no conoce el número antes de contar.
+
 Sin la explicación de las cifras rojas, Inés podría copiar solo las negras, que se ven más importantes, y restar 482 menos 482. Le daría cero.
 
 ## Para cuál de los dos

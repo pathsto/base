@@ -16,9 +16,9 @@ El resultado distinto se ve en los pasos 4 y 5. Empezó en el 3.
 
 - **1.** Los dos vieron 12 filas y dejaron R01 a R10.
 - **2.** Delia sacó dos filas de diez y Saúl, cinco. En los pasos anteriores tenían lo mismo.
-- **4.** El paso dice que una celda vacía también se marca. Se parece a la 5 porque habla del mismo paso, y esta lo revisa con las filas que Saúl tenía.
-- **6.** Las 12 filas son el total de la planilla. Ninguna parte del control dice cuántas tienen seña.
-- **7.** Lo que hay que volver a probar es el texto nuevo y lo que viene después.
+- **4.** El paso dice que una celda vacía también se marca. Se parece a la 5 porque habla del mismo paso, y esta mira una fila que Saúl todavía tenía.
+- **6.** Las 12 filas son el total de la planilla. Dice cuántas hay que revisar, no cuántas quedaron sin seña.
+- **7.** Hasta ahí tenían las mismas filas. Lo que hay que repetir es el paso donde se separaron, ya corregido, y lo que viene después.
 - **8.** Saúl habría llegado con la explicación de Delia. Quien lea el informe más adelante no la va a escuchar.
 
 **El paso 3 corregido:** «En la columna Estado, sacá las filas que dicen “Cancelada”. Las pendientes se quedan. No tiene que verse ninguna cancelada». El control permite revisar el filtro sin contar el resultado.

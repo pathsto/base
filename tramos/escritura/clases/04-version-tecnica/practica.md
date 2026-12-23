@@ -23,15 +23,15 @@ Si la página no abre, trabajá con la primera lectura de esta clase, salteá lo
 
 Si ya tenés un hallazgo en tu dossier de Pensamiento crítico, usalo y elegí a una persona real que pueda repetirlo. Si no, usá este caso.
 
-El aviso es real: [MFSA 2026-75](https://www.mozilla.org/en-US/security/advisories/mfsa2026-75/), de Firefox ESR. Alguien lo leyó y dijo: «Casi todo lo que arreglaron es de gráficos». El título de casi todas las entradas nombra un **componente** (*component*), que es la parte del programa donde está la falla.
+El aviso es real: [MFSA 2026-75](https://www.mozilla.org/en-US/security/advisories/mfsa2026-75/), de Firefox ESR 115.39. Alguien lo leyó y dijo: «Casi todo lo que arreglaron es de gráficos». El título de casi todas las entradas nombra un **componente** (*component*), que es la parte del programa donde está la falla.
 
 El lector es ficticio. Abel atiende la mesa de ayuda de una escuela. Usa el navegador todo el día, lee inglés con diccionario y nunca abrió un aviso de Mozilla. Mañana tiene que repetir tu cuenta sin poder preguntarte.
 
 1. Convertí la frase en una pregunta que se conteste contando. Escribí tu regla y anotá qué número esperás. Después contá y guardá el resultado en otra hoja, con los códigos.
 2. Hacé la resta para Abel. Armá una tabla con al menos seis cosas que hace falta saber para repetir la cuenta. Al lado de cada una, poné si Abel la sabe y si va en el informe. Incluí al menos una que no vaya.
 3. Escribí el informe con estas partes: para quién, qué se verifica, material, pasos, resultado y qué no demuestra.
-4. En cada paso, subrayá dónde, qué hacer y qué se tiene que ver. Si no pusiste control, escribí al margen por qué el error se notaría solo.
-5. Revisá que ningún control adelante el resultado.
+4. En cada paso, subrayá dónde, qué hacer y qué se tiene que ver. Si no pusiste control, escribí al margen por qué: el error se notaría solo, o el único control posible contaría el resultado.
+5. Revisá los controles: pueden decir cuántas entradas hay que revisar, no cuántas cumplen tu regla.
 
 En **Material**, anotá la fecha en que abriste el aviso y guardá una copia, por ejemplo en PDF. Si la página no abre o ya no coincide, usá esta copia de los títulos, del 22 de diciembre de 2026:
 

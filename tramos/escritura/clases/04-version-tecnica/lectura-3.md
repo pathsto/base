@@ -65,7 +65,7 @@ No mires más abajo hasta terminar. Después pasá al chequeo.
 
 - En el informe va lo que hace falta para la tarea y esa persona no sabe.
 - Un paso dice dónde, qué hacer y, si un error puede pasar sin que se note, qué se tiene que ver.
-- El control no adelanta el resultado.
+- Un control puede decir cuánto hay que revisar. No dice el número que se busca.
 - Corregí primero el paso donde empezó la diferencia y volvé a probar desde ahí.
 
 > **Fuente:** elaboración propia. El caso es ficticio.

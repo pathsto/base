@@ -36,20 +36,20 @@ Un informe posible:
 > 1. Abrí `mfsa2026-75.pdf`. Arriba tiene que decir «Mozilla Foundation Security Advisory 2026-75».
 > 2. Ubicá las entradas. Cada una empieza con un título que tiene un código CVE. Tienen que ser 13.
 > 3. En cada título, subrayá el componente, que es la parte del programa donde está la falla. Está al final, entre «in the» y «component». Una entrada no nombra ninguno: dejala sin subrayar.
-> 4. Marcá las entradas cuyo componente empieza con la palabra *Graphics*, aunque sigan dos puntos y otro nombre. Por ejemplo, «Graphics: Text» se marca y «Layout: Text and Fonts», no.
+> 4. Marcá las entradas cuyo componente empieza con la palabra *Graphics*, aunque sigan dos puntos y otro nombre. Por ejemplo, «Graphics: Text» se marca y «Layout: Text and Fonts», no. En todas las marcadas, *Graphics* tiene que estar justo después de las palabras *in the*.
 > 5. Contá las marcadas y anotá sus códigos. Recién después abrí la hoja del resultado.
 >
 > **Resultado** (en otra hoja)**.** 8 de 13: CVE-2026-74934, 74940, 74943, 74945, 74946, 74948, 74973 y 74974.
 >
-> **Qué no demuestra.** Que las otras cinco no tengan relación con los gráficos: el título solo nombra un componente, o ninguno. Tampoco dice qué tan graves son, ni si pasa lo mismo en otros avisos.
+> **Qué no demuestra.** Que las otras cinco no tengan relación con los gráficos: el título solo nombra un componente, o ninguno. Tampoco dice qué tan graves son, ni si pasa lo mismo en otros avisos. Tampoco dice qué parte de todas las fallas arregladas es de gráficos: la última entrada agrupa varias y no aclara cuántas.
 
-«Casi todo» no se sostiene con esta regla: son 8 de 13, un poco más de la mitad.
+«Casi todo» no se sostiene con esta regla: son 8 de 13 entradas, un poco más de la mitad.
 
-El paso 5 no tiene control. Uno posible sería «tienen que ser 8», y eso es el resultado. En el paso 2, en cambio, el 13 dice cuántas entradas hay que revisar. No adelanta cuántas son de gráficos.
+El paso 5 no tiene control, porque el único posible sería «tienen que ser 8», y ese es el número que Abel tiene que encontrar. En el paso 2, en cambio, el 13 dice cuántas entradas hay que revisar. No adelanta cuántas son de gráficos.
 
 ## Probar y corregir el primer paso
 
-Tu registro va a ser distinto. Este es un ejemplo de lo que puede pasar si el paso 4 dice «Marcá las de Graphics»:
+Tu registro va a ser distinto. Este es un ejemplo de lo que puede pasar si el paso 4 dice «Marcá las que son de gráficos»:
 
 | Lectura | Total | Entradas |
 |---|---|---|
@@ -82,12 +82,14 @@ Un informe corregido:
 > **Pasos.** Si en algún paso no ves lo que dice, no sigas. Anotá el número del paso y qué ves.
 > 1. Abrí `alarma.csv`. Tienen que verse 12 filas.
 > 2. En la columna Evento, dejá solo las filas que dicen «Apertura». No tiene que quedar ningún cierre ni ninguna prueba.
-> 3. En la columna Hora, marcá las que son antes de las 8:00 o después de las 22:00.
+> 3. En la columna Hora, marcá las que son antes de las 8:00 o después de las 22:00. Entre las marcadas no tiene que haber ninguna hora de 8:00 a 22:00.
 > 4. Contá las marcadas y el total que dejaste. Anotá los números de fila.
+
+**La pregunta.** También la cambié, porque «movimiento» puede incluir los cierres. Que Mirta contó solo aperturas lo deduje de sus 8 filas: conviene confirmárselo. Si escribiste «sacá los cierres y la prueba», llegás a lo mismo. Si decidiste contar también los cierres, tu paso puede ser claro y dar 8 de 11, pero contesta otra pregunta que la de Mirta. Decilo en el informe.
 
 **El paso de exportar.** Lo saqué: para contar no hace falta, y Noemí pudo terminar sin hacerlo. Si el resumen del mes necesita el archivo, es otra tarea y ahí hay que nombrar el formato. También vale conservarlo con el formato escrito. Lo que no alcanza es arreglar solo ese paso: Noemí volvería a contar 8 de 11.
 
-**Lo que quedó igual.** El paso 1 funcionó con los dos. El 3 también: cada uno marcó bien las filas que tenía. Agregué la columna para que se lea más rápido, y no era necesario. El horario no aclara qué hacer a las 8:00 o a las 22:00 justas. En este registro no hay ninguna fila así, por lo que no cambia el resultado.
+**Lo que ya funcionaba.** El paso 1 funcionó con los dos. El 3 también: cada uno marcó bien las filas que tenía. Le agregué la columna y un control, porque un error ahí pasaría sin que se note. Ninguno de los dos agregados explica la diferencia. El horario no aclara qué hacer a las 8:00 o a las 22:00 justas. En este registro no hay ninguna fila así, por lo que no cambia el resultado.
 
 **El intento de Ciro.** Muestra que con las aperturas se llega a 5 de 8. No muestra que el informe se entienda: Ciro arma ese resumen con Mirta y ya sabía qué eventos importaban. Si solo lo hubiera probado Ciro, el problema seguiría escondido.
 

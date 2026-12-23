@@ -1,13 +1,13 @@
 {
-  "original": "64176c06d9ff",
+  "original": "d395f657c08b",
   "preguntas": {
     "c2-1": {
       "enunciado": "Recall the step 2 you completed for Selva. Write it out in full. Then say which part is the check and why it doesn’t give away the result.",
       "respuesta_modelo": "“In the Phone column, keep only the cells that are empty. A cell with a hyphen isn’t kept, because it means that the person said they don’t have a phone. In the members left, that column should look completely empty.” The check is the last sentence. It says what the filter looks like when it’s done right and doesn’t say how many members are left.",
-      "explicacion": "If you wrote “you should be left with 2 members,” that’s the result: Selva would know which number to look for. If you missed the hyphen, think about what the writer knows and Selva doesn’t. Selva could quite reasonably keep S4, because “doesn’t have a phone” describes that member too."
+      "explicacion": "If you wrote “you should be left with 2 members,” that’s the result: it’s exactly the number Selva has to find. If you missed the hyphen, think about what the writer knows and Selva doesn’t. Selva could quite reasonably keep S4, because “doesn’t have a phone” describes that member too."
     },
     "c2-2": {
-      "enunciado": "Fictional case. A report asks for a count of the broken seats visible in a photo of the theater. There are several similar photos. Which check do you add after “Open the photo `sala-3.jpg`”?",
+      "enunciado": "Fictional case. A report asks for a count of the broken seats visible in a photo of the theater. There are several similar photos, each of a different section. Which check do you add after “Open the photo `sala-3.jpg`”?",
       "opciones": [
         "“You should see rows A, B and C, and the aisle”",
         "“You should see five broken seats in two rows”",

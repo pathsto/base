@@ -1,5 +1,5 @@
 ---
-original: 2eb5ba228892
+original: 5db63dc6f370
 ---
 # What’s needed minus what they already know (8 min)
 
@@ -48,6 +48,8 @@ This is the finished report:
 > **Result** (on another sheet)**.** 126 liters.
 >
 > **What it doesn’t show.** That there’s a leak. The photos show that water went through, not where it came out.
+
+In class 2, the finding already included the number, and the result was in the same file. That file is still useful for keeping what you found. When someone else is going to verify it, turn the finding into a question and put the result on another sheet. That way they don’t know the number before they count.
 
 Without the explanation of the red digits, Inés might copy only the black ones, which look more important, and subtract 482 from 482. The answer would be zero.
 

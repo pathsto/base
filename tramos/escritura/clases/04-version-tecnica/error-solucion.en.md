@@ -1,5 +1,5 @@
 ---
-original: 9b23a8adb351
+original: d9740bd95a7e
 ---
 # One step that didn’t say what to take out and another that was fine
 
@@ -19,9 +19,9 @@ The different result is visible at steps 4 and 5. It began at step 3.
 
 - **1.** Both saw 12 rows and kept R01 to R10.
 - **2.** Out of ten rows, Delia took out two and Saúl five. In the earlier steps they had the same thing.
-- **4.** The step says that an empty cell is marked too. It resembles note 5 because it talks about the same step, and this one reviews it with the rows Saúl had.
-- **6.** The 12 rows are the spreadsheet’s total. No part of the check says how many have a deposit.
-- **7.** What has to be tested again is the new text and what comes after it.
+- **4.** The step says that an empty cell is marked too. It resembles note 5 because it talks about the same step, and this one looks at a row Saúl still had.
+- **6.** The 12 rows are the spreadsheet’s total. It says how many there are to review, not how many were left without a deposit.
+- **7.** Up to there they had the same rows. What has to be repeated is the step where they parted ways, now corrected, and what comes after it.
 - **8.** Saúl would have got there with Delia’s explanation. Whoever reads the report later won’t hear it.
 
 **Step 3, corrected:** “In the Status column, take out the rows that say ‘Canceled.’ The pending ones stay. You shouldn’t see any canceled ones.” The check lets you review the filter without giving away the result.

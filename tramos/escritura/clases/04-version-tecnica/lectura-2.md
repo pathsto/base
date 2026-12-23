@@ -21,6 +21,8 @@ No todos los pasos lo necesitan. Preguntate: **si este paso sale mal, ¿se puede
 
 «Tienen que verse 30 filas» ayuda a saber si se abrió el archivo correcto. «Tienen que quedarte 4 filas sin firma» cuenta el final. Quien lo lee sabe qué número buscar y puede dejar de mirar cuando llega a 4.
 
+Podés decir cuántas filas hay que revisar. No digas cuántas cumplen lo que se busca: ese es el número que la persona tiene que encontrar. Si el único control posible cuenta el resultado, dejá el paso sin control. Suele pasar en el último.
+
 Por eso el informe del medidor empezaba con una pregunta y dejaba el número en otra hoja. La persona anota su resultado y recién después lo compara.
 
 ## Un caso para completar

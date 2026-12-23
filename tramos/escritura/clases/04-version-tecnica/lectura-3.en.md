@@ -1,5 +1,5 @@
 ---
-original: 7b5630b0c857
+original: 70a66cd139c3
 ---
 # The step where they part ways (8 min)
 
@@ -62,13 +62,13 @@ Before you go on, write:
 3. Whether you’d change step 3, and why.
 4. Where you’d start testing again.
 
-Don’t look further down until you’ve finished. Then move on to the quiz.
+Don’t look further down until you’ve finished. Then move on to the next step, “Recall without looking.”
 
 ## Takeaways
 
 - The report includes what the task requires and that person doesn’t know.
 - A step says where, what to do and, if a mistake can go unnoticed, what you should see.
-- The check doesn’t give away the result.
+- A check can say how much there is to review. It doesn’t say the number being looked for.
 - First correct the step where the difference began, and test again from there.
 
 > **Source:** original material. The case is fictional.

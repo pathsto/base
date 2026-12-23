@@ -1,13 +1,13 @@
 ---
-original: 3a19006810db
+original: 9767af715244
 ---
 # The first step you corrected
 
 ## Compare with your first answer
 
-Go back to the steps you wrote for Inés in the opening question.
+Go back to the steps you wrote for Alma in the opening question.
 
-- What I knew and Inés didn’t was… Was it in the text? …
+- What I knew and Alma didn’t was… Was it in the text? …
 - A step I’d write differently now: before…, now…
 - The evidence that made me change it (a different row, the words of whoever tried it, something I did that the step didn’t say): …
 - If I wouldn’t change any, which alternative I ruled out and with what evidence.
@@ -19,7 +19,7 @@ Use the one about the Mozilla advisory or one about a finding from your dossier.
 - **Who it’s for**: what they do, how close they are to the topic and how long since they last used it, if you know.
 - **What is being verified**, as a question.
 - **Material**, with its date and where the copy is.
-- **Steps**, with a check wherever a mistake can go unnoticed.
+- **Steps**, with a check wherever a mistake can go unnoticed, unless the check would give away the result.
 - **Result**, on another sheet, with the total and the items.
 - **What it doesn’t show**.
 

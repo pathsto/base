@@ -35,10 +35,10 @@ Alguien comparó los registros y escribió ocho notas. **Dos tienen un error.** 
 1. Hasta el paso 2, Delia y Saúl tenían las mismas filas.
 2. La primera diferencia aparece en el paso 3: a Delia le quedaron 8 filas y a Saúl, 5.
 3. El texto del paso 3 decía qué filas sacar, y Saúl no le prestó atención.
-4. Con las filas que tenía, Saúl hizo bien el paso 4: R05 está vacía y la marcó.
-5. El paso 4 también es ambiguo: por eso Saúl no marcó R04 ni R10.
+4. Saúl aplicó bien el paso 4 a la reserva R05: la celda de Seña está vacía y la marcó.
+5. El paso 4 es ambiguo: por eso Saúl no marcó R04 ni R10.
 6. El control del paso 1 sirve para saber si se abrió la planilla completa, y no adelanta cuántas reservas quedaron sin seña.
-7. Los pasos 1 y 2 coincidieron, así que la nueva prueba puede empezar en el paso 3, con el texto ya corregido.
-8. Si Delia le explica el paso 3 en voz alta y Saúl llega a 4 de 8, todavía no se sabe si el texto alcanza.
+7. Los pasos 1 y 2 coincidieron, así que la nueva prueba puede empezar en el paso 3.
+8. Si Delia le explica el informe en voz alta y Saúl llega a 4 de 8, ese resultado no prueba que el texto alcance.
 
-Marcá primero las dos notas que revisarías antes y por qué. Para cada error, copiá **el dato o hacé la prueba que lo refuta** y escribí la corrección. Para las demás, anotá qué las respalda. Al final, escribí cómo quedaría el paso 3.
+Marcá primero las dos notas que revisarías antes y por qué. Para cada error, copiá **el dato o hacé la prueba que lo refuta** y escribí la corrección. Para las demás, anotá qué las respalda. Al final, si algún paso necesita cambios, escribí cómo quedaría.

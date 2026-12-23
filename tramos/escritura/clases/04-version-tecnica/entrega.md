@@ -2,9 +2,9 @@
 
 ## Compará con tu primera respuesta
 
-Recuperá los pasos que le escribiste a Inés en la pregunta previa.
+Recuperá los pasos que le escribiste a Alma en la pregunta previa.
 
-- Lo que yo sabía e Inés no era… ¿Estaba en el texto? …
+- Lo que yo sabía y Alma no era… ¿Estaba en el texto? …
 - Un paso que ahora escribiría distinto: antes…, ahora…
 - La prueba que me hizo cambiar (una fila distinta, unas palabras de quien lo intentó, algo que hice y el paso no decía): …
 - Si no cambiaría ninguno, qué alternativa descarté y con qué prueba.
@@ -16,7 +16,7 @@ Usá el del aviso de Mozilla o el de un hallazgo de tu dossier. Incluí:
 - **Para quién**: a qué se dedica, qué tan cerca está del tema y hace cuánto no lo usa, si lo sabés.
 - **Qué se verifica**, como pregunta.
 - **Material**, con su fecha y dónde está la copia.
-- **Pasos**, con un control donde un error puede pasar sin que se note.
+- **Pasos**, con un control donde un error puede pasar sin que se note, salvo que el control cuente el resultado.
 - **Resultado**, en otra hoja, con el total y los elementos.
 - **Qué no demuestra**.
 

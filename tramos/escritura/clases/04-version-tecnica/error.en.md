@@ -1,5 +1,5 @@
 ---
-original: 0cb9e3a08cec
+original: 8c6d003c8d3c
 ---
 # The bookings without a deposit (20 min)
 
@@ -38,10 +38,10 @@ Someone compared the records and wrote eight notes. **Two contain an error.** A 
 1. Up to step 2, Delia and Saúl had the same rows.
 2. The first difference appears at step 3: Delia was left with 8 rows and Saúl with 5.
 3. The text of step 3 said which rows to take out, and Saúl didn’t pay attention to it.
-4. With the rows Saúl had, step 4 was done correctly: R05 is empty and was marked.
-5. Step 4 is ambiguous too: that’s why Saúl didn’t mark R04 or R10.
+4. Saúl applied step 4 correctly to booking R05: the Deposit cell is empty, and it was marked.
+5. Step 4 is ambiguous: that’s why Saúl didn’t mark R04 or R10.
 6. The check in step 1 helps to tell whether the whole spreadsheet is open, and doesn’t give away how many bookings were left without a deposit.
-7. Steps 1 and 2 matched, so the new test can start at step 3, with the text already corrected.
-8. If Delia explains step 3 out loud and Saúl gets to 4 of 8, we still don’t know whether the text is enough.
+7. Steps 1 and 2 matched, so the new test can start at step 3.
+8. If Delia explains the report out loud and Saúl gets to 4 of 8, that result doesn’t prove that the text is enough.
 
-First mark the two notes you’d check before the others, and say why. For each error, copy **the fact or do the test that refutes it** and write the correction. For the rest, write down what supports them. At the end, write how step 3 should read.
+First mark the two notes you’d check before the others, and say why. For each error, copy **the fact or do the test that refutes it** and write the correction. For the rest, write down what supports them. At the end, if any step needs changes, write how it should read.
