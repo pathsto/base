@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Un modelo se entrena con un texto donde `nieve` nunca sigue a `la`. Los puntajes empezaron en 0 y el paso es 0.1. Después de 100 pasadas, se lo entrena 100 más. Según las cuentas, sin redondear, ¿qué le pasa a la probabilidad de `nieve` después de `la`?",
+      "tipo": "opcion",
+      "opciones": [
+        "Llega a 0, porque el par no aparece en el texto",
+        "Baja y sigue siendo mayor que 0",
+        "Queda igual, porque el texto no tiene ejemplos de ese par"
+      ],
+      "correcta": 1,
+      "explicacion": "Baja y sigue siendo mayor que 0. Cada pasada le resta puntaje, porque eso les deja más lugar a las que sí aparecieron, y la sorpresa baja. Pero elevar 2 a un número muy negativo da un número muy chico, no 0. Decir que llega a 0 es confundir esta tabla con la contada, o leer un `0.0` redondeado. Decir que queda igual es pensar que solo se ajustan los pares vistos: los otros de la misma fila entran en el total por el que se divide."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Después de entrenar, una fila muestra 0.25 para cada uno de sus cuatro tokens. Alguien informa: «el modelo aprendió que después de esta palabra puede venir cualquiera». Da dos historias distintas que lleven a esos números. ¿Qué mirarías para distinguirlas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Una: a esa palabra nunca le siguió nada en el texto, y la fila quedó como empezó. Otra: le siguieron los cuatro tokens la misma cantidad de veces. Miraría en el texto si hay pares que empiecen con esa palabra.",
+      "explicacion": "Una: a esa palabra nunca le siguió nada en el texto, y la fila quedó como empezó. Otra: le siguieron los cuatro tokens la misma cantidad de veces. Miraría en el texto si hay pares que empiecen con esa palabra. Solo en la segunda historia los números salen de ejemplos. Las probabilidades son iguales en las dos, así que la salida no alcanza para decidir. También sirve empezar esa fila con puntajes distintos entre sí y volver a entrenar: si no hay pares, la fila queda como la pusiste."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Una fila tiene dos opciones, con puntajes 1 para `pan` y 0 para `ajo`. En el texto, cada una siguió una vez. El paso es 1. ¿El puntaje de `pan` sube, baja o queda? Usá estas sorpresas: 4/5 da 0.322; 2/3, 0.585; 1/2, 1; 1/3, 1.585; 1/5, 2.322.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Baja a 0. Como está, la sorpresa promedio es (0.585 + 1.585) / 2 = 1.085. Con un punto más es (0.322 + 2.322) / 2 = 1.322. Con uno menos es 1.",
+      "explicacion": "Baja a 0. Como está, la sorpresa promedio es (0.585 + 1.585) / 2 = 1.085. Con un punto más es (0.322 + 2.322) / 2 = 1.322. Con uno menos es 1. El error más probable es subirlo porque `pan` apareció en el texto. Aparecer no alcanza: `pan` tenía el doble de probabilidad que `ajo` y en el texto están empatados. Lo que decide es el promedio de toda la fila, no un solo par.\n\nFuentes del bloque · [Dive into Deep Learning, §3.1.2.3](https://d2l.ai/chapter_linear-classification/softmax-regression.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), para la sorpresa en bits. Método y casos propios."
+    }
+  ]
+}

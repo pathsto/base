@@ -1,0 +1,24 @@
+{
+  "original": "6ca5bfd8babb",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A model is trained on a text where `snow` never follows `the`. The scores started at 0 and the step is 0.1. After 100 passes, it is trained for 100 more. By the calculation, without rounding, what happens to the probability of `snow` after `the`?",
+      "opciones": [
+        "It reaches 0, because the pair does not appear in the text",
+        "It goes down and is still greater than 0",
+        "It stays the same, because the text has no examples of that pair"
+      ],
+      "explicacion": "It goes down and is still greater than 0. Each pass takes some score away from it, because that leaves more room for the ones that did appear, and the surprise goes down. But raising 2 to a very negative number gives a very small number, not 0. Saying it reaches 0 is mixing up this table with the counted one, or reading a rounded `0.0`. Saying it stays the same is thinking that only the seen pairs are adjusted: the others in the same row are part of the total you divide by."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. After training, a row shows 0.25 for each of its four tokens. Someone reports: “the model learned that anything can come after this word”. Give two different stories that lead to those numbers. What would you look at to tell them apart?",
+      "respuesta_modelo": "One: nothing ever followed that word in the text, and the row stayed as it started. Another: the four tokens followed it the same number of times. I would check whether the text has pairs that start with that word.",
+      "explicacion": "One: nothing ever followed that word in the text, and the row stayed as it started. Another: the four tokens followed it the same number of times. I would check whether the text has pairs that start with that word. Only in the second story do the numbers come from examples. The probabilities are the same in both, so the output is not enough to decide. It also works to start that row with scores that differ from each other and train again: if there are no pairs, the row stays the way you set it."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A row has two options, with scores 1 for `bread` and 0 for `garlic`. In the text, each one followed once. The step is 1. Does the score of `bread` go up, go down or stay? Use these surprises: 4/5 gives 0.322; 2/3, 0.585; 1/2, 1; 1/3, 1.585; 1/5, 2.322.",
+      "respuesta_modelo": "It goes down to 0. As it is, the average surprise is (0.585 + 1.585) / 2 = 1.085. With one point more it is (0.322 + 2.322) / 2 = 1.322. With one less it is 1.",
+      "explicacion": "It goes down to 0. As it is, the average surprise is (0.585 + 1.585) / 2 = 1.085. With one point more it is (0.322 + 2.322) / 2 = 1.322. With one less it is 1. The most likely mistake is raising it because `bread` appeared in the text. Appearing is not enough: `bread` was twice as likely as `garlic`, and in the text they are tied. What decides is the average over the whole row, not a single pair.\n\nSources for this block · [Dive into Deep Learning, §3.1.2.3](https://d2l.ai/chapter_linear-classification/softmax-regression.html), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), for surprise in bits. Our own method and cases."
+    }
+  }
+}

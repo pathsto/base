@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "bd2355c5f45f",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -44,6 +44,10 @@
     "d2l-softmax": {
       "titulo": "Dive into Deep Learning · Softmax Regression",
       "por_que": "For class 7. Section 3.1 explains how to turn scores into probabilities and how to measure the error. It uses matrices and derivatives; following the idea is enough. The code uses external libraries: you can skip it."
+    },
+    "python-potencia": {
+      "titulo": "The Python Language Reference · The power operator",
+      "por_que": "For class 7. Section 6.5 defines `**` and shows what happens with a negative exponent. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/reference/expressions.html#the-power-operator"
     },
     "google-sobreajuste": {
       "titulo": "Machine Learning Crash Course · Overfitting",

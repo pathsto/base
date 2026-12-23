@@ -122,6 +122,17 @@
       "revisado": null
     },
     {
+      "id": "python-potencia",
+      "titulo": "La referencia de Python · El operador de potencia",
+      "autor": "Python Software Foundation",
+      "url": "https://docs.python.org/es/3.14/reference/expressions.html#the-power-operator",
+      "licencia": "PSF-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 7. La sección 6.5 define `**` y muestra qué pasa con un exponente negativo. Algunos párrafos están en inglés. Edición en inglés: https://docs.python.org/3.14/reference/expressions.html#the-power-operator",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "google-sobreajuste",
       "titulo": "Machine Learning Crash Course · Overfitting",
       "autor": "Google for Developers",

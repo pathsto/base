@@ -65,7 +65,8 @@
     {
       "numero": 7,
       "titulo": "Entrenar la tabla de pares",
-      "practica": "Pasar puntajes cualesquiera a probabilidades con potencias de 2 (los puntajes 0, 1 y 2 dan 1, 2 y 4, que se dividen por 7). Volver a la temperatura de la clase 4 y comprobar que equivale a dividir los puntajes. Entrenar con un programa todos los puntajes de la tabla de pares, sin contar, para lo que se aprende a elevar 2 a un número con decimales, y comprobar que se acerca a la tabla contada de la clase 3."
+      "practica": "Pasar puntajes cualesquiera a probabilidades con potencias de 2 (los puntajes 0, 1 y 2 dan 1, 2 y 4, que se dividen por 7). Volver a la temperatura de la clase 4 y comprobar que equivale a dividir los puntajes. Entrenar con un programa todos los puntajes de la tabla de pares, sin contar, para lo que se aprende a elevar 2 a un número con decimales, y comprobar que se acerca a la tabla contada de la clase 3.",
+      "carpeta": "07-entrenar-la-tabla-de-pares"
     },
     {
       "numero": 8,

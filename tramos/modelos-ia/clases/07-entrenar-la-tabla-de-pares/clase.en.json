@@ -1,0 +1,78 @@
+{
+  "original": "d1b403d25731",
+  "titulo": "Training the table of pairs",
+  "saber_antes": [
+    "From the Programming stage, follow a function with a `for`, an `if` and a dictionary, and recognize when two names refer to the same dictionary.",
+    "From the Logic stage, compare how the work grows when the data doubles.",
+    "You do not need to have saved files from other classes: the table of pairs, temperature and surprise are recalled here with an example."
+  ],
+  "entender": [
+    "How any row of scores becomes probabilities with powers of 2, and why only the differences matter.",
+    "Why dividing the scores by the temperature gives the same as raising the proportions to a power and dividing again.",
+    "How nudges that lower the surprise lead to a table similar to the counted one, and what happens with what the text does not show."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that trains every score in a table of pairs and shows its probabilities.",
+    "comprobar": "Count by hand the pairs in the text from the practice and compare row by row: with step 0.1 and 100 passes, no probability is more than 0.003 away from the counted one. The average surprise goes down from 2.807 to 0.774. Then start with every score at 5: the probabilities have to be the same, even though the scores are not. A version that compares scores instead of probabilities says they are two different models."
+  },
+  "objetivos": [
+    "Calculate by hand the probabilities of a row of scores, also with negative scores or scores with decimals.",
+    "Check in two ways the effect of a temperature on a row.",
+    "Do two training passes by hand on one row and decide why it stopped.",
+    "Complete a program that trains the table of pairs and compare its result with the counted table.",
+    "Tell what a row learned from the text from what stayed as it started."
+  ],
+  "bibliografia": {
+    "d2l-softmax": {
+      "para_que": "Read §3.1.1.3 and look for what happens when you add the same amount to every score. It uses base e and an example with three animals; compare it with your row. In §3.1.3.2, what temperature does. You can skip the derivatives and the code."
+    },
+    "softmax": {
+      "para_que": "The article is in Spanish; in English, use §3.1.1.3 of Dive into Deep Learning. Look at the example with seven numbers and check that the result adds up to 1, apart from rounding. Temperature is at the end, written as a division."
+    },
+    "python-potencia": {
+      "para_que": "Read section 6.5. What type is the result when the exponent is negative?"
+    },
+    "slp3": {
+      "para_que": "Link only. In §7.6.3, figure 7.21 shows the same row of four words at five temperatures. Choose a column and redo it with powers of e on a calculator."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Three scores for one word (5 min)",
+      "texto": "Fictional case. A program has to choose by drawing the word that follows “want”. For each option it stores a score: 2 for bread, 0 for milk and −1 for tea. The higher the score, the more often it should come up. The draw needs three probabilities: none can be negative and they have to add up to 1. Someone proposes dividing each score by the sum of the three. What does that give and what is wrong with it? Invent another rule that works with any three scores. Would your rule give the same if all three had 10 more points? Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "A nudge, a table and two names (6 min)"
+    },
+    "lectura": {
+      "titulo": "From scores to probabilities (8 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What matters is the difference (5 min)"
+    },
+    "lectura-2": {
+      "titulo": "Temperature divides the scores (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "More even or more concentrated (5 min)"
+    },
+    "lectura-3": {
+      "titulo": "Training the table without counting (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What the text does not show (6 min)"
+    },
+    "practica": {
+      "titulo": "From three scores to a trained table (130 min)"
+    },
+    "error": {
+      "titulo": "Notes on a table about tea (20 min)"
+    },
+    "final": {
+      "titulo": "Four new rows (25 min)"
+    },
+    "entrega": {
+      "titulo": "The table you trained (20 min)"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "original": "3f12ce9aed11",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Three models store the scores of the same row for `red`, `blue` and `green`.\n\n| Model | red | blue | green |\n| --- | --- | --- | --- |\n| M | 6 | 5 | 5 |\n| N | 1 | 0 | 0 |\n| O | 3 | 2.5 | 2.5 |\n\nWith temperature 1, which ones give the same probabilities?",
+      "opciones": [
+        "M and O",
+        "M and N",
+        "N and O",
+        "All three"
+      ],
+      "explicacion": "M and N: both give 0.500, 0.250 and 0.250. N is M with 5 points less in each place, and the differences do not change. O has half the scores of M, so its differences are also half: it gives 0.414, 0.293 and 0.293, the same as M with temperature 2. Choosing M and O is thinking that multiplying or dividing the whole row changes nothing. That holds for proportions, where you divide by the total, but not for scores."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. Another program calculates the probabilities with powers of 4 instead of 2. It receives your scores, 0, 1 and 2, without changing them. Which probabilities does it give? Which temperature of your model is that equivalent to? Which scores would you have to give it so that it gives the same probabilities as yours with temperature 1?",
+      "respuesta_modelo": "It gives 1/21, 4/21 and 16/21, that is, 0.048, 0.190 and 0.762. It is equivalent to temperature 1/2. For it to give the same as yours, you have to pass it half: 0, 0.5 and 1.",
+      "explicacion": "It gives 1/21, 4/21 and 16/21, that is, 0.048, 0.190 and 0.762. It is equivalent to temperature 1/2. For it to give the same as yours, you have to pass it half: 0, 0.5 and 1. 4 is `2 ** 2`, so raising 4 to a score is raising 2 to twice that score. Doubling the scores is dividing them by 1/2. With 0, 0.5 and 1, the powers of 4 are 1, 2 and 4, and you get back 1/7, 2/7 and 4/7. Any row with those same differences also works, such as 1, 1.5 and 2. Changing the base changes the scale of the scores, not what the model can represent."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. In a text, `raining` was followed by `heavily` 3 times and by `lightly` 2 times. The program, with step 0.5, leaves `heavily` at 0.586 after 100 passes. With 200 passes it is still at 0.586. Someone proposes 1000 passes to reach 0.600. What would you do and why?",
+      "respuesta_modelo": "I would make the step smaller, for example 0.1. Between 100 and 200 passes it did not change: training has already stopped, and repeating it does not move it. With nudges of 0.5, the difference between the two scores ended at 0.5, and the neighboring ones, 0 and 1, give more surprise.",
+      "explicacion": "I would make the step smaller, for example 0.1. Between 100 and 200 passes it did not change: training has already stopped, and repeating it does not move it. With nudges of 0.5, the difference between the two scores ended at 0.5, and the neighboring ones, 0 and 1, give more surprise. The most likely mistake is thinking that more training always gets you closer. That holds while something is still moving. Two runs with different numbers of passes and the same result are the clue. With step 0.1 the difference can reach 0.6, and `heavily` ends at 0.602. It does not reach exactly 0.600 either, but it is closer. With more passes and the small step, only the pairs that never appeared keep going down."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Your program stores a table with one row and one column per distinct word. In each pass it tries every score, and for each try it goes through every pair in the text and, for each pair, a whole row. You move to a text with twice as many distinct words and twice as many pairs. By how much is the work of one pass multiplied? Someone says: “by 4, because two things double”.",
+      "respuesta_modelo": "By 16. There are 4 times as many scores to try, 2 times as many pairs in each try and rows 2 times as long: 4 × 2 × 2.",
+      "explicacion": "By 16. There are 4 times as many scores to try, 2 times as many pairs in each try and rows 2 times as long: 4 × 2 × 2. The number of words comes in three times: in the rows, in the columns and in the length of the row you go through for each pair. That is why doubling it multiplies by 8, and the pairs add another 2. The 4 counts each thing only once. It is the reason this practice uses such a short text. The seconds may not be exactly 16 times more, because the machine also does other things."
+    }
+  }
+}
