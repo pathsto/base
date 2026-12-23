@@ -1,5 +1,5 @@
 {
-  "original": "d43aec96b194",
+  "original": "bb0db234686c",
   "titulo": "Writing and technical communication",
   "saber_antes": [
     "In Critical thinking and argumentation, identify the source behind a finding in your dossier and what it leaves unresolved."
@@ -23,6 +23,17 @@
   ],
   "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the stage.",
   "evaluacion_sin_ia": "Write a report live and without assistance from evidence handed over on the spot. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. The oral exam includes questions from two previous stages.",
+  "evaluacion": {
+    "verdadero_falso": {
+      "criterios": {
+        "vf-lec": { "nombre": "Read the source with its conditions" },
+        "vf-rep": { "nombre": "Write a finding that can be reproduced" },
+        "vf-res": { "nombre": "Summarize for whoever decides" },
+        "vf-rie": { "nombre": "Describe the risk without exaggerating or falsely reassuring" },
+        "vf-exp": { "nombre": "Present, predict and check" }
+      }
+    }
+  },
   "clases": {
     "1": {
       "titulo": "How to read technical documentation",

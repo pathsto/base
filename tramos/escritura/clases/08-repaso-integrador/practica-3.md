@@ -2,7 +2,7 @@
 
 **Ayuda permitida: sin ayuda.** Papel, un reloj y un dado. Si no tenés dado, usá seis papelitos numerados.
 
-En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos nuevos. Los desafíos de Escritura figuran en el plan y **todavía no están disponibles**. Por eso acá ensayás los mismos movimientos con un caso preparado.
+En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos nuevos. Los dos desafíos de Escritura figuran en el plan y **hoy no hay ninguno publicado**. Por eso acá ensayás los mismos movimientos con un caso preparado.
 
 **Este ensayo no reemplaza al oral.** Te muestra qué te cuesta antes de darlo.
 
@@ -10,7 +10,7 @@ En el oral del tramo se resuelve parte de un desafío elegido al azar, con datos
 
 - **Con otra persona.** Ella tira el dado, lee las tarjetas y toma el tiempo. No tiene que saber del tema: después comparan juntas con la resolución.
 - **A solas, en voz alta.** Tapá las tarjetas y descubrí una por vez. Si querés, grabate para escucharte. La grabación es para vos: no se entrega ni se publica, y la podés borrar.
-- **Si no hablás o ahora no podés hacerlo en voz alta.** Contestá por escrito, con señas o con un lector de texto, con el mismo reloj y sin volver atrás a corregir.
+- **Si no hablás o ahora no podés hacerlo en voz alta.** Contestá por escrito o con señas, con el mismo reloj y sin volver atrás a corregir.
 
 Las tres vías hacen lo mismo y valen igual como ensayo. El oral también se puede dar por escrito en vivo o con otra modalidad equivalente y supervisada, si la necesitás. Avisá antes cuál.
 
