@@ -1,10 +1,10 @@
 # Tramos comunes de Paths To
 
-**Shared tracks of [Paths To](https://pathsto.org): critical thinking, programming, logic and writing, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica y escritura, que usan varios caminos, en español y en inglés.**
+**Shared stages of [Paths To](https://pathsto.org): critical thinking, programming, logic, writing and how AI models work, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica, escritura y cómo funcionan los modelos de IA, que usan varios caminos, en español y en inglés.**
 
 Para sumarte, mirá [CONTRIBUTING.md](CONTRIBUTING.md). Cómo validarlo en tu máquina: [abajo](#cómo-contribuir).
 
-Esta base reúne cuatro tramos de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
+Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
 
 ## Qué hay
 
@@ -18,8 +18,9 @@ Esta base reúne cuatro tramos de [Paths To](https://pathsto.org). Cada camino d
 | `programacion` · Resolución de problemas y programación | ninguna | |
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
+| `modelos-ia` · Cómo funcionan los modelos de IA | Programación y Lógica | |
 
-Los cuatro tramos vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Programación tiene dieciséis clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
+Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cómo funcionan los modelos de IA tiene el plan en borrador y todavía no tiene clases. Programación tiene dieciséis clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 ## Cómo sumar un tramo a un camino
 
