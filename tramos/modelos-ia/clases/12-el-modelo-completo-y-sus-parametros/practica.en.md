@@ -1,5 +1,5 @@
 ---
-original: 838b0e6d1d1b
+original: d0d72f670ddc
 ---
 # One token from start to finish
 
@@ -11,7 +11,7 @@ original: 838b0e6d1d1b
 
 **Before each check,** write what you expect and what would make you change your mind. Do not erase the prediction. Close each part with something your test does not show.
 
-**You can do the class in two sessions.** Stop when you finish part 2.
+**You can do the class in two or three sessions.** Stop when you finish part 2 and, if you need to, when you finish part 4.
 
 The model is the one from the readings:
 
@@ -162,17 +162,18 @@ show("tea bread first", False)
 show("bread tea first", False)
 ```
 
-1. Complete the three parts. In the first, the second number of the sum; in the other two, which table is used.
-2. Write what you expect from the four runs and run it. Compare with your calculations and with the reading.
-3. In the two runs without position, compare the numbers from start to finish. Is any of them different?
-4. Look up what you decided in the second reading for `tea first bread` and `first tea bread`. Add these two lines at the end and run it:
+1. Before completing it, find in `follow` where the weights 2/3, 1/6 and 1/6 from your calculation are worked out, where the vector of `first` is added to what attention gives and where a unit that does not go over the threshold is set to 0. Write down the comment number of each one.
+2. Complete the three parts. In the first, the second number of the sum; in the other two, which table is used.
+3. Write what you expect from the four runs and run it. Compare with your calculations and with the reading.
+4. In the two runs without position, compare the numbers from start to finish. Is any of them different?
+5. Look up what you decided in the second reading for `tea first bread` and `first tea bread`. Add these two lines at the end and run it:
 
 ```python
 show("tea first bread", True)
 show("first tea bread", True)
 ```
 
-5. In those two, the position is in place. Calculate the query of `bread` and explain what you see.
+6. In those two, the position is in place. Calculate the query of `bread` and explain what you see.
 
 **If you get `NameError: name '____' is not defined`,** one part is still blank. **If you get `IndexError`,** the text has more than three words and there is no position for the fourth. **If you get `KeyError`,** you used a word that is not in the vocabulary; check the spelling and the capital letters too. **If it does not work after ten minutes,** open the three lines in the solution, mark which one you were missing and go on with the predictions.
 
@@ -206,7 +207,7 @@ print("total", everything)
 
 **If your count does not match the program,** compare line by line, not the total: two mistakes can cancel out.
 
-**To pick up later:** keep both counting tables.
+**To pick up later:** keep both counting tables. **You can also stop here.**
 
 ## 5. Nudging a vector (15 min)
 
@@ -245,7 +246,7 @@ try_out("<end>", -0.1)
 
 **To pick up later:** keep the output.
 
-## 6. A change that passes the tests (15 min)
+## 6. A change that passes the tests (25 min)
 
 The team wants the model to answer the **last** of the two items instead of the first. The word `first` stays as it is: only what is expected of it changes.
 

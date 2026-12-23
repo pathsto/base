@@ -8,7 +8,7 @@
 
 **Antes de cada comprobación,** escribí qué esperás y qué te haría cambiar de idea. No borres la predicción. Cerrá cada parte con algo que tu prueba no demuestra.
 
-**Podés hacer la clase en dos sesiones.** Cortá al terminar la parte 2.
+**Podés hacer la clase en dos o tres sesiones.** Cortá al terminar la parte 2 y, si hace falta, al terminar la parte 4.
 
 El modelo es el de las lecturas:
 
@@ -159,17 +159,18 @@ mostrar("té pan primero", False)
 mostrar("pan té primero", False)
 ```
 
-1. Completá las tres partes. En la primera, el segundo número de la suma; en las otras dos, qué tabla se usa.
-2. Escribí qué esperás de las cuatro corridas y corré. Compará con tus cuentas y con la lectura.
-3. En las dos corridas sin posición, compará los números de punta a punta. ¿Hay alguno distinto?
-4. Buscá lo que decidiste en la segunda lectura para `té primero pan` y `primero té pan`. Agregá al final estas dos líneas y corré:
+1. Antes de completar, buscá en `seguir` dónde se calculan los pesos 2/3, 1/6 y 1/6 de tu cuenta, dónde se suma el vector de `primero` a lo que da la atención y dónde una unidad que no pasa el umbral queda en 0. Anotá el número de comentario de cada uno.
+2. Completá las tres partes. En la primera, el segundo número de la suma; en las otras dos, qué tabla se usa.
+3. Escribí qué esperás de las cuatro corridas y corré. Compará con tus cuentas y con la lectura.
+4. En las dos corridas sin posición, compará los números de punta a punta. ¿Hay alguno distinto?
+5. Buscá lo que decidiste en la segunda lectura para `té primero pan` y `primero té pan`. Agregá al final estas dos líneas y corré:
 
 ```python
 mostrar("té primero pan", True)
 mostrar("primero té pan", True)
 ```
 
-5. En esas dos, la posición está puesta. Calculá la query de `pan` y explicá lo que ves.
+6. En esas dos, la posición está puesta. Calculá la query de `pan` y explicá lo que ves.
 
 **Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si sale `IndexError`,** el texto tiene más de tres palabras y no hay posición para la cuarta. **Si sale `KeyError`,** usaste una palabra que no está en el vocabulario; fijate también en la tilde de `té`. **Si a los diez minutos no te sale,** abrí las tres líneas en la solución, marcá cuál te faltaba y seguí con las predicciones.
 
@@ -203,7 +204,7 @@ print("total", todas)
 
 **Si tu cuenta no coincide con el programa,** compará línea por línea, no el total: dos errores se pueden compensar.
 
-**Para retomar:** guardá las dos tablas de conteo.
+**Para retomar:** guardá las dos tablas de conteo. **También podés cortar acá.**
 
 ## 5. Empujar un vector (15 min)
 
@@ -242,7 +243,7 @@ probar("<fin>", -0.1)
 
 **Para retomar:** guardá la salida.
 
-## 6. Un cambio que pasa las pruebas (15 min)
+## 6. Un cambio que pasa las pruebas (25 min)
 
 El equipo quiere que el modelo responda la **última** de las dos comidas, en vez de la primera. La palabra `primero` queda como está: solo cambia lo que se espera de ella.
 

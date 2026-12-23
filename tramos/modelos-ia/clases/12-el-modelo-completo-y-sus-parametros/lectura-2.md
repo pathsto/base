@@ -16,7 +16,7 @@ La atención da (3.5, 0). A eso se le suma el vector con el que entró `primero`
 
 ## La capa de unidades
 
-Una **unidad** (*unit*) multiplica cada entrada por un peso, suma y compara con su umbral (*threshold*), el número que tiene que superar. En la versión más simple da 1 o 0: se enciende o no. Acá da **cuánto se pasó del umbral**, y 0 si no lo pasó. El umbral sigue estando: se resta, y lo que queda negativo pasa a 0. Así, cuando la unidad pasa el umbral, un cambio chico en la entrada también se nota en la salida.
+Una **unidad** (*unit*) multiplica cada entrada por un peso, suma y compara con su umbral (*threshold*), el número que tiene que superar. En la versión más simple da 1 o 0: se enciende o no. Acá da **cuánto se pasó del umbral**, y 0 si no lo pasó. El umbral sigue estando: se resta, y lo que queda negativo pasa a 0. Por ejemplo, con umbral 1.5: si la suma da 5.5, la unidad que solo se enciende da 1 y esta da 4. Si la suma sube a 5.6, la primera sigue en 1 y esta pasa a 4.1. Así, cuando la unidad pasa el umbral, un cambio chico en la entrada también se nota en la salida.
 
 Este modelo tiene una capa de dos unidades:
 

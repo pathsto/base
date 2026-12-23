@@ -6,10 +6,10 @@
       "tipo": "opcion",
       "opciones": [
         "El 0.667 que recibió `té` como peso de la atención",
-        "El 0 que está segundo en el vector de `pan`",
-        "El 4 que dio la unidad A con `té pan primero`"
+        "El 4 que dio la unidad A con `té pan primero`",
+        "El 0 que está segundo en el vector de `pan`"
       ],
-      "correcta": 1,
+      "correcta": 2,
       "explicacion": "El 0 que está segundo en el vector de `pan`. Está guardado en una tabla y se puede mover al entrenar. Que hoy valga 0 no lo saca de la cuenta. El 0.667 se llama peso, y por eso es la confusión más probable. Pero no está guardado: sale de comparar una query con las keys de un texto. El 4 también se calcula, y con otra frase da otra cosa."
     },
     {

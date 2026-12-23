@@ -1,6 +1,6 @@
 # Cuántos pares se comparan
 
-Para cada token, la **atención** (*attention*) calcula cuánto pesa cada uno de los tokens que puede mirar. En los modelos que escriben de izquierda a derecha, un token se compara con los anteriores y consigo mismo. Los que vienen después quedan tapados: a eso se le dice máscara (*mask*).
+Para cada token, la **atención** (*attention*) calcula cuánto pesa cada uno de los tokens que puede mirar. En los modelos que escriben de izquierda a derecha, un token se compara con los anteriores y consigo mismo. Los que vienen después quedan tapados: a eso se le dice máscara (*causal mask*).
 
 Con cuatro tokens:
 

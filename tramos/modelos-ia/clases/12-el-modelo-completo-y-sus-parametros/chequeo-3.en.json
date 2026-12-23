@@ -1,12 +1,12 @@
 {
-  "original": "c4e3ebfa8026",
+  "original": "f510f0e3872c",
   "preguntas": {
     "c3-1": {
       "enunciado": "Which of these numbers in the `tea` and `bread` model is a parameter?",
       "opciones": [
         "The 0.667 that `tea` got as its attention weight",
-        "The 0 that is second in the vector of `bread`",
-        "The 4 that unit A gave with `tea bread first`"
+        "The 4 that unit A gave with `tea bread first`",
+        "The 0 that is second in the vector of `bread`"
       ],
       "explicacion": "The 0 that is second in the vector of `bread`. It is stored in a table and training can move it. That it is 0 today does not take it out of the count. The 0.667 is called a weight, and that is why it is the most likely confusion. But it is not stored: it comes from comparing a query with the keys of a text. The 4 is also calculated, and with another sentence it gives something else."
     },

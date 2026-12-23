@@ -1,7 +1,7 @@
 {
   "id": "modelos-ia/13",
   "titulo": "La ventana de contexto y su costo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "estado": "borrador",
   "saber_antes": [
     "De la clase 12 de Programación, recorré una lista con un `for` y llevá una cuenta en una variable.",

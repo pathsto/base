@@ -1,5 +1,5 @@
 ---
-original: 877a64586e20
+original: 5e3276d9dac5
 ---
 # Which numbers are adjusted
 
@@ -34,7 +34,7 @@ The way of counting is the same: table by table, rows times columns. The sizes c
 
 **Steps that are missing here.** Real models do several attentions at once and stack many blocks of attention and units. They divide the comparisons by a fixed number, which depends on the length of the key, before turning them into weights. They add the input again after the units and adjust the scale of the vectors between steps. They usually take powers of *e*, a number close to 2.718, instead of 2, and many bring the position in another way.
 
-**Other names.** In other texts you will see *embedding* for the vector of a token, *logits* for the scores, *softmax* for turning them into parts that add up to 1 and *bias* for the threshold with its sign changed.
+**Other names.** In other texts you will see *embedding* for the vector of a token, *logits* for the scores, *softmax* for turning them into parts that add up to 1, *ReLU* for the cut that turns anything negative into 0 and *bias* for the threshold with its sign changed.
 
 ## When order counts
 
@@ -49,4 +49,4 @@ Suppose two words that come before the last one are swapped. **Without position,
 - Adding the position allows order to count. It does not guarantee that it always counts: that depends on the tables.
 - The numbers stored in the tables are parameters, including those that are 0. The attention weights are calculated for each text.
 
-> **Sources:** the table-by-table count adapts [Dive into Deep Learning, §5.1.5.2](https://d2l.ai/chapter_builders-guide/model-construction.html), and what happens without position, [§10.4.1](https://d2l.ai/chapter_attention/positional-information.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, our own sizes and examples. The sizes of GPT-2 XL, the missing data on commercial models and the pieces that are not here come from [Speech and Language Processing, §§7.1, 7.2, 7.4, 7.5 and 7.8](https://web.stanford.edu/~jurafsky/slp3/), by Dan Jurafsky and James H. Martin. Link only. The multiplication, 50,000 × 1600, is our own.
+> **Sources:** the table-by-table count adapts [Dive into Deep Learning, §5.1.5.2](https://d2l.ai/chapter_builders-guide/model-construction.html), and what happens without position, [§10.4.1](https://d2l.ai/chapter_attention/positional-information.html), by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, our own sizes and examples. The name *ReLU* is in [§4.1.2.2](https://d2l.ai/chapter_multilayer-perceptrons/mlp.html) of the same book. The sizes of GPT-2 XL, the missing data on commercial models and the pieces that are not here come from [Speech and Language Processing, §§7.1, 7.2, 7.4, 7.5 and 7.8](https://web.stanford.edu/~jurafsky/slp3/), by Dan Jurafsky and James H. Martin. Link only. The multiplication, 50,000 × 1600, is our own.

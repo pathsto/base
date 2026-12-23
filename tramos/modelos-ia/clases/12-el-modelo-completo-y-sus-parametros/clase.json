@@ -1,7 +1,7 @@
 {
   "id": "modelos-ia/12",
   "titulo": "El modelo completo y sus parámetros",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "estado": "borrador",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `if` y un diccionario. Leer una lista por lugar se presenta en la práctica.",
@@ -25,7 +25,7 @@
     "Elegir una prueba que descubra un cambio que solo parece correcto."
   ],
   "requiere": [],
-  "minutos": 273,
+  "minutos": 283,
   "bibliografia": [
     {
       "ref": "d2l-atencion",
@@ -114,7 +114,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Un token de punta a punta (145 min)",
+      "titulo": "Un token de punta a punta (155 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
