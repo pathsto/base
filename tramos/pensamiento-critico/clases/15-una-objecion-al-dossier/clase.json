@@ -1,0 +1,151 @@
+{
+  "id": "pensamiento-critico/15",
+  "titulo": "Una objeción al dossier",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De la clase 2, separar la conclusión de las premisas.",
+    "De la clase 13, preguntar si un resultado descarta una frase o no decide nada.",
+    "De la clase 14, tus tres fichas con su veredicto. Si no las tenés, la práctica trae tres completas y se puede hacer igual.",
+    "No hace falta leer inglés con soltura. La práctica trae las palabras que necesitás y un resumen de la cronología."
+  ],
+  "entender": [
+    "Por qué reconocer que una objeción tiene razón es una respuesta tan completa como mostrar un dato.",
+    "Cómo una respuesta cierta puede dejar la objeción sin contestar."
+  ],
+  "construir": {
+    "que": "Una objeción a tu dossier en su versión más fuerte, tu respuesta con el dato que la apoya, y el hallazgo que vas a contar en Escritura.",
+    "comprobar": "Suponé que tu respuesta es cierta: si la objeción sigue igual de fuerte, contestaste otra cosa. Probá con «el corte terminó a las 08:00» y buscá en la cronología qué pasó a las 07:42."
+  },
+  "objetivos": [
+    "Escribir una objeción en su versión más fuerte y ubicar a qué apunta: la premisa, la prueba o el paso a la conclusión.",
+    "Contestar una objeción mostrando un dato, acotando la conclusión o reconociendo que tiene razón, según lo que haya.",
+    "Reconocer una respuesta que contesta otra cosa y una que cede más de lo que hacía falta.",
+    "Elegir un hallazgo sostenido que le importe a alguien que tiene que decidir, y escribir su límite en una frase."
+  ],
+  "requiere": [
+    "pensamiento-critico/13"
+  ],
+  "minutos": 256,
+  "bibliografia": [
+    {
+      "ref": "incidente",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. En su cronología vas a buscar los datos para contestar."
+    },
+    {
+      "ref": "medicion-kentik",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlace. La medición de otra empresa, que usan dos de las fichas preparadas y su solución."
+    },
+    {
+      "ref": "objecion",
+      "grupo": "base",
+      "para_que": "En inglés. De acá sale la diferencia entre objetar una premisa y objetar el paso a la conclusión. Es corto."
+    },
+    {
+      "ref": "contraargumento",
+      "grupo": "base",
+      "para_que": "En inglés. La sección «Responding» cuenta que contestar puede ser reconocer una parte."
+    },
+    {
+      "ref": "hombre-de-paja",
+      "grupo": "base",
+      "para_que": "En inglés. Explica la falla de contestar algo que nadie dijo. En «Steelmanning» está la idea de buscar la versión más fuerte."
+    },
+    {
+      "ref": "argumentacion-sep",
+      "grupo": "profundizar",
+      "para_que": "En inglés, solo enlace. Para seguir con la argumentación como algo que hacen varias personas, y no solo como premisas y conclusión."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La música de la madrugada · 8 min",
+      "texto": "Caso ficticio. Escribiste en el grupo del edificio: «La música de la madrugada viene del 2.º B. La escuché tres noches esta semana». Una vecina contesta: «En el pasillo se escucha todo. ¿Cómo sabés que es de ahí?». Escribí qué le respondés. Después anotá qué parte de tu mensaje mantendrías, qué parte cambiarías y por qué. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "¿A qué le apunta la objeción? · 9 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Tres maneras de contestar · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Qué hallazgo vale la pena contar · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Contestá una objeción y elegí tu hallazgo · 130 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Las respuestas del ropero comunitario · 20 min",
+      "archivo": "error.md",
+      "pista": "En cada nota, leé la objeción sola y preguntate qué parte del resumen se cae si es cierta.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Una objeción contestada y un hallazgo elegido · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

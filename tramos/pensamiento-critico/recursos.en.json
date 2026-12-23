@@ -1,5 +1,5 @@
 {
-  "original": "93cbc38a2df3",
+  "original": "6580ac0250bd",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022)",
@@ -28,6 +28,18 @@
     "falacias-sep": {
       "titulo": "Fallacies (Stanford Encyclopedia of Philosophy)",
       "por_que": "In section 1, go through the most cited fallacies and notice which ones people debate are really fallacies. Link only."
+    },
+    "objecion": {
+      "titulo": "Objection (argument)",
+      "por_que": "Read “Inference objection”: how a conclusion is objected to without disputing any of its premises."
+    },
+    "contraargumento": {
+      "titulo": "Counterargument",
+      "por_que": "See in “Responding” what can be done with an objection besides rebutting it."
+    },
+    "hombre-de-paja": {
+      "titulo": "Straw man",
+      "por_que": "Read the beginning and “Steelmanning”: answering something nobody said, and its opposite, looking for the strongest version of what you're told."
     },
     "argumentacion-sep": {
       "titulo": "Argument and Argumentation (Stanford Encyclopedia of Philosophy)",

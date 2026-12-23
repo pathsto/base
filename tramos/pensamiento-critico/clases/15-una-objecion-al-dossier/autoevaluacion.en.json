@@ -1,0 +1,51 @@
+{
+  "original": "ac2353534eff",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A dance academy says: “With the new floor there are fewer falls: 9 in March, with the old one, and 2 in April.” Someone objects: “In April there were half as many classes.” Which answer answers that?",
+      "opciones": [
+        "“The same teacher wrote them down both months, with the same criterion”",
+        "“The floor was laid as the manufacturer says and was checked afterwards”",
+        "“They went down per class too: 9 in 30 classes and then 2 in 15”"
+      ],
+      "explicacion": "With half as many classes and the same falls per class, you'd expect 4 or 5 in April. There were 2. The most likely mistake is the first: it answers someone who doubts the notes, and nobody did. The third answers this objection and not all of them. That it was because of the floor can still be disputed."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A waiting room announces: “We put in a fish tank and people complain less about the wait: 9 complaints in May and 4 in June.” Someone answers: “The fish tank is nonsense. In June they also started giving appointments with a set time.” Write the strongest version, what it's aimed at, and your answer.",
+      "respuesta_modelo": "Strong version: “In June they changed two things, so nobody knows whether complaints went down because of the fish tank or because of the set times.” It's aimed at the step. Answer: “You're right. I'm taking out that it's because of the fish tank. In June there were 4 complaints and in May 9, and we don't know why.”",
+      "explicacion": "The numbers stay and the cause goes. The most likely mistake is answering that people like the fish tank. That may be true, and the set times are still another explanation. If you put that it's aimed at the premise, notice that nobody disputes the 9 or the 4."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. You wrote: “Nobody uses the club's ping-pong table. I went by on three nights and it was empty.” Someone tells you: “The younger kids use it in the afternoon.” You never went in the afternoon. What do you answer?",
+      "opciones": [
+        "“It was empty the three nights I went by. I don't know about the afternoon”",
+        "“I went on three different nights, and I never once saw anyone there”",
+        "“Then the table is used a lot, and what I saw was no use”"
+      ],
+      "explicacion": "What you saw stays, with its moment. The most likely mistake is the second: it's true and it repeats the evidence. The objection is about another time of day. The third accepts more than you were told, because nobody said “a lot,” and throws out three nights that are still a fact."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. “The knife sharpener came down the block on Tuesday at 10:00.” A neighbor objects: “I was at home and didn't hear it.” There's nothing else. What does that objection do to the sentence?",
+      "opciones": [
+        "It rules it out: if it had come by, it would have been heard from the house",
+        "It doesn't decide it: it may have come by without the neighbor hearing it",
+        "It supports it: nobody brought evidence that it didn't come by"
+      ],
+      "explicacion": "What the neighbor told can be true in both cases. What would rule out the sentence is something where it would have to be seen no matter what, like a camera that recorded the whole block at that time. The most likely mistake is the first, which takes for granted that it's always heard. The third forgets that the sentence didn't bring any evidence either."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A rehearsal room decides on Friday whether to buy another drum kit. There are three findings: (A) “Last week, the drum kit was in use for 45 of the 50 hours we were open,” according to the booking sheet, which is signed on the way in and on the way out. (B) “Bands play better when they don't share a drum kit,” according to a teacher. (C) “The drum kit has five pieces,” counted. Choose one, say who it matters to, write its limit in one sentence and answer this objection: “One week doesn't say anything.”",
+      "respuesta_modelo": "A. It matters to whoever decides on the purchase on Friday. Limit: “It's a single week.” Answer: “It's true that it doesn't show what the others are like. I'm leaving the sentence as it is, because it's only about last week, and I'm not saying it's always full. The earlier sheets can be looked at before Friday.”",
+      "explicacion": "The objection is right about the other weeks, and the sentence didn't mention them. The most likely mistake is taking out A, or defending it by saying that 45 hours is a lot. B would matter to the same person, and it's someone's opinion. C is true and doesn't change the purchase."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. You wrote: “There are 12 costumes in the closet. I counted them today.” Someone tells you: “Two of them are missing buttons.” You look at them and it's true. What do you do?",
+      "opciones": [
+        "I keep the 12 and note next to it that two are missing buttons",
+        "I correct the sentence: there are 10 costumes in the closet, not 12",
+        "I take out the sentence until I finish checking the others"
+      ],
+      "explicacion": "The fact is true and the count doesn't change: without buttons they're still costumes. The most likely mistake is the second, which gives in because the other person is right about something. Before correcting, ask which part of your sentence falls. If you'd written “12 ready to wear,” then it would have to be changed."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Decís que una soga mide 30 metros y que la mediste con tu cinta. Alguien te dice: «Esa cinta está estirada, marca mal». ¿Qué respuesta contesta eso?",
+      "tipo": "opcion",
+      "opciones": [
+        "«La medí tres veces, y las tres veces me dio 30 metros»",
+        "«Comparé la cinta con una regla nueva y marcan igual»",
+        "«La medí despacio, con otra persona sosteniendo la punta»"
+      ],
+      "correcta": 1,
+      "explicacion": "Habla de la cinta, que es lo que te objetaron. El error más probable es la primera: una cinta estirada te da lo mismo las tres veces. La tercera cuenta que mediste con cuidado, y nadie dijo lo contrario. Suponé que cada respuesta es cierta y fijate si la cinta puede estar estirada igual."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Recuperá lo que escribiste sobre los flamencos. La guarda contó en la orilla norte, siempre a las 8, el primer domingo de tres meses: 120, 140 y 130 este año; 90, 100 y 95 el anterior. (a) «Si contaste a horas distintas, no podés comparar.» (b) «Contaste solo la orilla norte.» ¿Cómo contestás cada una? ¿Por qué «conté muy despacio» no contesta la (b)?",
+      "tipo": "abierta",
+      "respuesta_modelo": "A la (a), con un dato: anotó la hora y las seis veces fueron las 8. Con la (b), acoto: «En la orilla norte, los domingos que conté, este invierno hubo más flamencos que el anterior». «Conté muy despacio» habla de cómo contó ahí. De la otra orilla sigue sin saberse nada.",
+      "explicacion": "El error más probable es defender la frase entera porque los números son buenos. Lo son, para esa orilla. Si además pusiste que fueron tres domingos por año, encontraste otra objeción. No hace falta sacar la frase: una parte está bien mostrada."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Escribiste: «El colchón inflable pierde aire. La pérdida está en la válvula». Lo inflaste a la noche y a la mañana estaba blando, con la válvula cerrada. Te dicen: «Eso muestra que pierde. No muestra por dónde». ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Dejo que pierde aire y saco que es por la válvula",
+        "Mantengo las dos: la válvula es lo que suele fallar",
+        "Saco las dos hasta encontrar por dónde pierde aire"
+      ],
+      "correcta": 0,
+      "explicacion": "La objeción tiene razón en una de las dos frases, y la otra queda en pie con tu prueba. El error más probable es la segunda. Que suela fallar es una buena razón para mirar ahí primero, y no muestra que esta vez sea eso. La tercera tira algo que sí viste, y que quien objeta también acepta."
+    }
+  ]
+}
