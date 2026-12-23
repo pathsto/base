@@ -1,0 +1,24 @@
+{
+  "original": "102cc931ffec",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Two programs complete “Today we train ___”. The first one counts the messages in a list every time it runs. In the second, someone wrote the results of that count in a dictionary: `{\"legs\": 3, \"arms\": 2, \"back\": 1}`. Today they show the same thing. A message that says “back” is added to the list and both are run. What score does each one give to “back”?",
+      "opciones": [
+        "The first one 2 and the second one 1",
+        "Both 2, because the dictionary came from that list",
+        "Both 1, because no function changed"
+      ],
+      "explicacion": "The first one, 2; the second one, 1. The first one goes through the list again. The second one has copied numbers: they came from a count, but nobody repeats it, so a new message does not move them. The fact that two programs show the same table today does not mean they build it the same way. You tell them apart by changing the examples."
+    },
+    "c3-2": {
+      "enunciado": "The gym from the reading, with its six examples (three of “legs”, two of “arms”, one of “back”) and `yesterday` equal to “back”. Write the four lines that come out. Why are there two scores at 0?",
+      "respuesta_modelo": "Out come `legs 3 3`, `arms 2 2`, `back 1 0` and `abs 0 0`. “Back” has one example and the rule takes it to 0. “Abs” has no rule: it gives 0 because it does not appear in the examples.",
+      "explicacion": "Out come `legs 3 3`, `arms 2 2`, `back 1 0` and `abs 0 0`. “Back” has one example and the rule takes it to 0. “Abs” has no rule: it gives 0 because it does not appear in the examples. If you put `back 0 0`, you applied the rule to the count as well. The function `count` does not know what was trained yesterday: only `score` receives that piece of data."
+    },
+    "c3-3": {
+      "enunciado": "In that gym someone proposes: “Let’s delete the rule. With more messages the program will figure out by itself not to repeat yesterday’s”. Will that happen with this calculation? What data is missing?",
+      "respuesta_modelo": "No. The calculation only looks at how many times each option appears. The messages do not keep what had been trained the day before, and the function would not use it either. With more messages of “legs”, that score also goes up on the day after training legs.",
+      "explicacion": "No. The calculation only looks at how many times each option appears. The messages do not keep what had been trained the day before, and the function would not use it either. With more messages of “legs”, that score also goes up on the day after training legs. It could be obtained from examples, but it would take other examples, with the previous day written down, and another calculation that uses it. More of the same data does not bring the data that is missing."
+    }
+  }
+}

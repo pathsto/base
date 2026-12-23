@@ -1,0 +1,24 @@
+{
+  "original": "cd014007f19a",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A row has `tea` 0.25, `coffee` 0.5 and `water` 0.25, in that order. The number drawn is 0.75. What comes out?",
+      "opciones": [
+        "`water`",
+        "`coffee`",
+        "`tea`"
+      ],
+      "explicacion": "`water`. The sums are 0.25, 0.75 and 1. The one for `coffee` is 0.75, which is not greater than 0.75, so the next one follows. Choosing `coffee` is giving the boundary to the option that ends there. It is the most likely error, because it is also the most frequent option. The size of an option says how many numbers it gets, not that it keeps them all."
+    },
+    "c2-2": {
+      "enunciado": "Finish the sentence from the reading with the numbers 0.10, 0.80 and 0.20, starting from `watches`. What comes out at each step? Is that sentence in the text with the six?",
+      "respuesta_modelo": "With 0.10 `the` comes out, because 0.75 is greater than 0.10. In the `the` row, 0.80 is exactly at the boundary and `rain` comes out. In the `rain` row, 0.20 is less than 0.5 and `<end>` comes out. You get “the cat sleeps and watches the rain”, which is not in the text.",
+      "explicacion": "With 0.10 `the` comes out, because 0.75 is greater than 0.10. In the `the` row, 0.80 is exactly at the boundary and `rain` comes out. In the `rain` row, 0.20 is less than 0.5 and `<end>` comes out. You get “the cat sleeps and watches the rain”, which is not in the text. The text has “the cat sleeps and watches the window” and “the cat watches the rain”. The program chained pairs it did see and put together a sentence that nobody wrote. If you got `window`, check the boundary: the sum for `window` is 0.8, which is not greater than 0.80."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. Someone runs a program like the one in this class with seed 5 and saves the sentence. Then they add two new sentences to the text, redo the table and use seed 5 again. What is certain to repeat and what may change?",
+      "respuesta_modelo": "The list of numbers repeats. The sentence may change, because the new counts move the boundaries or add options.",
+      "explicacion": "The list of numbers repeats. The sentence may change, because the new counts move the boundaries or add options. The most likely error is to think that the seed stores the sentence. It stores where the numbers start, and nothing else. The sentence may also come out the same, if no number fell on the other side of a boundary. You have to look; the seed does not ensure it."
+    }
+  }
+}

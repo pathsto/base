@@ -1,0 +1,32 @@
+{
+  "original": "852b9b4f2c9d",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case.\n\n```python\ndef times(items, wanted):\n    total = 0\n    for x in items:\n        if x == wanted:\n            total = total + 1\n    return total\nprint(times([\"sun\", \"moon\", \"sun\"], \"sun\"), times([], \"sun\"))\n```\n\nWhat comes out?",
+      "opciones": [
+        "`3 0`",
+        "`2 0`",
+        "`2 None`"
+      ],
+      "explicacion": "`2 0`. The function adds 1 only when the item is equal to the one wanted, and “sun” is there twice. Answering 3 is counting every item in the list. With the empty list the loop does not go around even once, but the function still reaches the `return` and gives back the 0 from the start, not `None`. You are going to use this same count in this class."
+    },
+    "rep-2": {
+      "enunciado": "A table gives each day a number: Monday 4, Tuesday 4, Wednesday 0. Is it a function from those three days to the integers?",
+      "opciones": [
+        "No, because Monday and Tuesday share the same number",
+        "No, because most of the numbers are left unused",
+        "Yes, because each of the days gets only one number"
+      ],
+      "explicacion": "Yes: each day gets a number, and only one. Two days sharing the 4 does not prevent it, and neither do the unused numbers. It would stop being a function if a day had no number or had two. The tables in this class are like that: they can have ties."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case.\n\n```python\nstock = {\"bread\": 3, \"milk\": 0}\nprint(stock[\"milk\"])\nprint(stock[\"cheese\"])\n```\n\nWhat happens?",
+      "opciones": [
+        "`0` comes out and then it stops with a `KeyError`",
+        "`0` comes out and then another `0` comes out",
+        "`0` comes out and then `None` comes out"
+      ],
+      "explicacion": "`0` comes out and then it stops with a `KeyError`. “Milk” is in the dictionary and its value is 0. “Cheese” is not there, so it has no value at all, not even 0. Having 0 and not being in the table are two different things, and in this class you are going to come across both."
+    }
+  }
+}

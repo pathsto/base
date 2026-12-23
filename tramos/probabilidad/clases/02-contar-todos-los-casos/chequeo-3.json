@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Se tiran dos monedas parejas y ninguna influye en la otra. ¿Cada cuánto sale una cara y una ceca, sin importar en qué moneda sale cada una?",
+      "opciones": [
+        "1 de cada 3 veces",
+        "1 de cada 2 veces",
+        "1 de cada 4 veces"
+      ],
+      "correcta": 1,
+      "explicacion": "Los casos que pesan igual son cuatro: cara y cara, cara y ceca, ceca y cara, ceca y ceca. Dos de los cuatro tienen una de cada una: 2/4, o 1 de cada 2. Si elegiste 1 de cada 3, contaste «dos caras, dos cecas o una de cada una» como si pesaran igual, y la última sale de dos casos. Si elegiste 1 de cada 4, contaste solo uno de los dos órdenes."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "El cartel de la feria dice que se gana con 2, 3, 4, 10, 11 o 12 al sumar dos dados. Si los dados son parejos y uno no influye en el otro, ¿cuál es la probabilidad de ganar? Escribí cuántas casillas aporta cada suma.",
+      "respuesta_modelo": "2, 3 y 4 aportan 1, 2 y 3 casillas; 10, 11 y 12 aportan 3, 2 y 1. Son 12 de 36, o sea 1 de cada 3, unas 33 de cada 100.",
+      "explicacion": "El cartel contó sumas: 6 de 11, unas 55 de cada 100. Las 11 sumas existen, pero las que ganan son justo las que salen de menos casillas. Las cinco que pierden, de 5 a 9, juntan 4 + 5 + 6 + 5 + 4 = 24. Comprobalo: 12 + 24 = 36. Si te conviene jugar depende también de cuánto cuesta y cuánto paga, que el cartel no dice."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Una alarma puede funcionar o estar rota. ¿Qué permite afirmar ese conteo de dos casos sobre la probabilidad de que esté rota?",
+      "opciones": [
+        "Que es de 1 en 2, porque uno de los dos casos es «rota»",
+        "Que es menor que 1 en 2, porque lo habitual es que funcione",
+        "Nada todavía: falta una razón para el peso de cada caso o un registro"
+      ],
+      "correcta": 2,
+      "explicacion": "Contar dos casos no dice cuánto pesa cada uno. Con un dado parejo hay una razón, sus caras son iguales; con «funciona o está rota» no la hay. Que sea menor que 1 en 2 puede ser cierto, pero eso no sale del conteo: sale de lo que ya sabés o suponés sobre las alarmas. Para afirmarlo harían falta datos, como un registro de revisiones."
+    }
+  ]
+}

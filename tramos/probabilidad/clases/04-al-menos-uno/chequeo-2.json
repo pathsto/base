@@ -1,0 +1,36 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Viajás con cuatro valijas. ¿Cuál es el complemento de «se pierde al menos una»?",
+      "opciones": [
+        "Llega al menos una",
+        "Se pierden las cuatro",
+        "Llegan todas"
+      ],
+      "correcta": 2,
+      "explicacion": "«Al menos una» cubre que se pierdan una, dos, tres o las cuatro. Lo único que queda afuera es que no se pierda ninguna, es decir, que lleguen todas. «Llega al menos una» no sirve: si se pierde una y llegan tres, pasan las dos cosas a la vez, y un complemento nunca pasa junto con lo que niega. «Se pierden las cuatro» es una parte de «se pierde al menos una»."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Un viaje ficticio usa dos trenes de empresas distintas. El primero sale tarde el 30 % de los días y el segundo, el 50 %. Suponé que son independientes. ¿Qué probabilidad hay de que al menos uno salga tarde?",
+      "opciones": [
+        "65 %",
+        "80 %",
+        "50 %",
+        "15 %"
+      ],
+      "correcta": 0,
+      "explicacion": "Ninguno sale tarde en 0,7 × 0,5 = 0,35 de los días, así que al menos uno sale tarde en el 65 %. El 80 % es la suma y cuenta dos veces los días en que se atrasan los dos. El 50 % es «exactamente uno»: 0,3 × 0,5 + 0,7 × 0,5. El 15 % es que se atrasen los dos: 0,3 × 0,5. En las dos entregas del 30 % de la lectura pasa lo mismo: los 9 de diferencia entre 60 y 51 son las mañanas en que fallan las dos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Un edificio ficticio anotó cuántas veces sonó la alarma cada noche, durante 500 noches: 400 noches no sonó, 80 sonó una vez, 15 sonó dos y 5 sonó tres. Un vecino dice que suena al menos una vez en el 16 % de las noches. ¿Qué calculó? ¿Cuánto da en realidad? Hacelo por dos caminos.",
+      "respuesta_modelo": "Calculó las noches en que sonó exactamente una vez. En realidad da el 20 %: 80 + 15 + 5 = 100 noches de 500, y también 1 − 400 ÷ 500 = 0,20.",
+      "explicacion": "80 ÷ 500 = 16 % es «exactamente una vez». «Al menos una» incluye también las noches con dos y con tres. Acá no hizo falta suponer que las noches son independientes: están contadas, y restar del total vale igual."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. La puerta de un club lee credenciales y se puede ajustar. Se probó con 100 socios y 100 personas ajenas. Ajuste A: rechaza a 3 socios y deja pasar a 9 ajenas. Ajuste B: rechaza a 8 socios y deja pasar a 1 ajena. ¿Cuál conviene?",
+      "tipo": "opcion",
+      "opciones": [
+        "El B, porque comete 9 errores en total y el A comete 12",
+        "Con esos datos no alcanza: falta cuánto cuesta cada error",
+        "El A, porque el club existe para sus socios y molesta a menos"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada ajuste gana en un error y pierde en el otro. Elegir el B porque suma menos errores supone que rechazar a un socio cuesta lo mismo que dejar pasar a una persona ajena, y nadie lo dijo. Elegir el A supone que rechazar a un socio es bastante peor. Puede ser cierto, pero es un costo que agregaste vos. También hace falta saber cuántas personas ajenas intentan entrar por cada socio."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Las bicicletas de la lectura, con 1 hora por cada error de cualquier tipo. Umbral 4: 3 falsos positivos y ningún falso negativo. Umbral 6: 1 y 1. Umbral 9: ninguno y 3. ¿Qué costo te dio cada uno y cuál elegís? ¿Por qué cambió la elección?",
+      "tipo": "abierta",
+      "respuesta_modelo": "3, 2 y 3 horas. Conviene el 6. Antes un falso negativo costaba 3 horas y convenía evitarlos todos con el 4. Ahora cuesta 1, y ya no vale la pena mandar tres bicicletas de más al taller para evitar uno.",
+      "explicacion": "La tabla de errores es la misma: lo único que cambió es un costo. El 6 gana también entre los diez umbrales. Si te dio 4 para el umbral 6, usaste el costo anterior."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Con un umbral hay 4 falsos positivos y 2 falsos negativos. Con otro hay 6 falsos positivos y 2 falsos negativos. No sabés los costos, pero ningún error es gratis. ¿Qué podés decidir?",
+      "tipo": "opcion",
+      "opciones": [
+        "Descartar el segundo",
+        "Nada, hasta tener los costos",
+        "Descartar el primero"
+      ],
+      "correcta": 0,
+      "explicacion": "El segundo tiene los mismos falsos negativos y más falsos positivos: cuesta más con cualquier costo. Para eso no hace falta saber cuánto. Si elegiste «nada», aplicaste de más una regla buena: los costos hacen falta cuando cada umbral gana en un error y pierde en el otro."
+    }
+  ]
+}

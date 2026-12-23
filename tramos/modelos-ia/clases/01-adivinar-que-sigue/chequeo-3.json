@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Dos programas completan «Hoy entrenamos ___». El primero cuenta los mensajes de una lista cada vez que corre. En el segundo, alguien escribió los resultados de esa cuenta en un diccionario: `{\"piernas\": 3, \"brazos\": 2, \"espalda\": 1}`. Hoy muestran lo mismo. Se agrega a la lista un mensaje que dice «espalda» y se corren los dos. ¿Qué puntaje le da cada uno a «espalda»?",
+      "tipo": "opcion",
+      "opciones": [
+        "El primero 2 y el segundo 1",
+        "Los dos 2, porque el diccionario salió de esa lista",
+        "Los dos 1, porque ninguna función cambió"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero, 2; el segundo, 1. El primero vuelve a recorrer la lista. El segundo tiene números copiados: salieron de una cuenta, pero nadie la repite, así que un mensaje nuevo no los mueve. Que dos programas muestren hoy la misma tabla no dice que la armen igual. Se distinguen cambiando los ejemplos."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "El gimnasio de la lectura, con sus seis ejemplos (tres de «piernas», dos de «brazos», uno de «espalda») y `ayer` igual a «espalda». Escribí las cuatro líneas que salen. ¿Por qué hay dos puntajes en 0?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen `piernas 3 3`, `brazos 2 2`, `espalda 1 0` y `abdominales 0 0`. «Espalda» tiene un ejemplo y la regla la lleva a 0. «Abdominales» no tiene regla: da 0 porque no aparece en los ejemplos.",
+      "explicacion": "Salen `piernas 3 3`, `brazos 2 2`, `espalda 1 0` y `abdominales 0 0`. «Espalda» tiene un ejemplo y la regla la lleva a 0. «Abdominales» no tiene regla: da 0 porque no aparece en los ejemplos. Si pusiste `espalda 0 0`, aplicaste la regla también a la cuenta. La función `contar` no sabe qué se entrenó ayer: solo `puntaje` recibe ese dato."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "En ese gimnasio alguien propone: «Borremos la regla. Con más mensajes el programa se va a dar cuenta solo de no repetir lo de ayer». ¿Va a pasar con esta cuenta? ¿Qué dato falta?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. La cuenta solo mira cuántas veces aparece cada opción. Los mensajes no guardan qué se había entrenado el día anterior, y la función tampoco lo usaría. Con más mensajes de «piernas», ese puntaje sube también al día siguiente de entrenar piernas.",
+      "explicacion": "No. La cuenta solo mira cuántas veces aparece cada opción. Los mensajes no guardan qué se había entrenado el día anterior, y la función tampoco lo usaría. Con más mensajes de «piernas», ese puntaje sube también al día siguiente de entrenar piernas. Se podría sacar de ejemplos, pero harían falta otros ejemplos, con el día anterior anotado, y otra cuenta que lo use. Más cantidad del mismo dato no trae el dato que falta."
+    }
+  ]
+}

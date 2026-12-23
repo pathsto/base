@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Un taller ficticio tiene 80 bicis. 20 son de carga. 16 tienen freno a disco, y 5 de esas 16 son de carga. Elegís una bici al azar y te dicen que es de carga. ¿Qué tan probable es que tenga freno a disco?",
+      "opciones": [
+        "5/80",
+        "5/20",
+        "5/16"
+      ],
+      "correcta": 1,
+      "explicacion": "El dato es «es de carga», así que el total son las 20 bicis de carga. De esas, 5 tienen freno a disco: 5/20 = 25 %. Con 5/80 calculaste la probabilidad de que cumpla las dos cosas sin saber nada. Con 5/16 usaste como total las que tienen freno a disco, que es lo que te preguntan y no lo que te dijeron."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En el mismo taller, ¿qué frase corresponde a P(A y B), con A «tiene freno a disco» y B «es de carga»?",
+      "opciones": [
+        "De las 80 bicis, 5 son de carga y tienen freno a disco",
+        "De las 20 bicis de carga, 5 tienen freno a disco",
+        "De las 16 con freno a disco, 5 son de carga"
+      ],
+      "correcta": 0,
+      "explicacion": "P(A y B) no da nada por sabido: el total son las 80 bicis, y da 5/80 ≈ 6,3 %. Las otras dos frases son condicionales, porque ya eligieron un grupo. La segunda es P(A | B) y la tercera, P(B | A). Las tres tienen el mismo 5: lo que las distingue es de cuántas bicis habla cada frase."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "En la oficina de la lectura, P(va en bici) es 20 % y P(va en bici | vive cerca) es 60 %. Alguien dice que una de las dos tiene que estar mal, porque es la misma oficina. ¿Qué le contestás?",
+      "respuesta_modelo": "Las dos están bien. La primera mira a las 200 personas: 40 van en bici. La segunda mira solo a las 60 que viven cerca: 36 van en bici. Cambió el grupo, no la oficina.",
+      "explicacion": "La respuesta está completa si nombra los dos totales. Decir «porque ahora sabemos más» va por buen camino, y le falta mostrar qué hace ese dato: descarta a las 140 personas que viven lejos. Cuando se cuenta con casos, una probabilidad es respecto de un grupo, y por eso puede haber más de una para la misma persona según lo que se sepa."
+    }
+  ]
+}

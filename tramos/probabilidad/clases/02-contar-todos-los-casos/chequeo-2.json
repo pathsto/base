@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "El vaso de la heladería lleva dos bochas de cuatro gustos posibles. Pueden ser del mismo gusto y no importa cuál va arriba. ¿Cuántos vasos distintos hay?",
+      "opciones": [
+        "8",
+        "6",
+        "10"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay 4 vasos con dos bochas iguales (AA, BB, CC y DD) y 6 con gustos distintos (AB, AC, AD, BC, BD y CD): 4 + 6 = 10. Si contestaste 8, dividiste 16 por 2, pero la diagonal aparece una sola vez en la tabla y no hay que partirla. Si contestaste 6, sacaste los vasos de un solo gusto, y acá se puede repetir."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "De un grupo de cinco personas se eligen dos distintas. ¿En cuál de estas situaciones NO importa el orden?",
+      "opciones": [
+        "Las dos reciben la misma beca, por el mismo monto y en la misma fecha",
+        "A una se la entrevista a las 9 y a la otra, a las 10 del mismo día",
+        "Una escribe el acta de la reunión y la otra la revisa antes de enviarla"
+      ],
+      "correcta": 0,
+      "explicacion": "Hacé la prueba: intercambialas. Con dos becas iguales, nada cambia. En la entrevista cambia quién va a las 9, y con el acta cambia quién escribe y quién revisa. Lo que decide no es la palabra «orden», que no aparece en ninguna, sino si las dos personas quedan en lugares distintos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "En un torneo ficticio de seis equipos, cada par de equipos juega un solo partido. ¿Cuántos partidos hay? Decí cómo comprobarías que no contaste ninguno dos veces.",
+      "respuesta_modelo": "15. Con 1, 2, 3, 4, 5 y 6: el 1 juega 5; el 2 suma 4 nuevos; el 3 suma 3; el 4, 2; el 5, 1. En total, 5 + 4 + 3 + 2 + 1 = 15. Para comprobarlo, escribo cada partido con el número menor primero: así 2-1 no puede aparecer si ya está 1-2.",
+      "explicacion": "Un equipo no juega contra sí mismo y 1 contra 2 es el mismo partido que 2 contra 1. La otra cuenta es 6 × 5 = 30 y 30 ÷ 2 = 15. Si contestaste 30, contaste cada partido una vez por equipo. Escribir siempre el menor primero le da a cada partido un solo lugar."
+    }
+  ]
+}

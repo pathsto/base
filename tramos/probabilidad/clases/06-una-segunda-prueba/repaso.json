@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "opcion",
+      "enunciado": "Club ficticio. De 100 socios, 20 nadan y 30 corren. Hay 10 que hacen las dos cosas. P(corre | nada) se lee «probabilidad de que corra dado que nada»: entre quienes nadan, cuántos corren. ¿Cuánto vale?",
+      "opciones": [
+        "10 de 30",
+        "10 de 100",
+        "10 de 20"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que va después de la barra dice a quiénes mirás: a los 20 que nadan. De ellos corren 10, así que es 50 %. El error más probable es 10 de 30, que es P(nada | corre), la pregunta al revés. Y 10 de 100 es P(nada y corre), sobre todo el club."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Un lector de boletos marca a todos los falsos y también a 1 de cada 10 buenos. Entran 1.000 boletos y 10 son falsos. Uno queda marcado: ¿cuántos de cada 100 marcados son falsos? ¿Y si los falsos fueran 100 de 1.000?",
+      "respuesta_modelo": "Con 10 falsos: marca 10 falsos y 99 buenos, 10 ÷ 109 = 9,2 %. Con 100 falsos: marca 100 falsos y 90 buenos, 100 ÷ 190 = 52,6 %.",
+      "explicacion": "El lector es el mismo en los dos casos. Cambia cuántos boletos falsos había de entrada. Cuando son pocos, el 10 % de los buenos pesa más que todos los falsos juntos. Si contestaste 100 % o 90 %, miraste cuánto acierta el lector y no cuántos marcados son falsos."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. En 50 noches, la alarma del portón sonó 12 y la del garaje, 9. En 5 noches sonaron las dos. ¿En cuántas noches no sonó ninguna?",
+      "opciones": [
+        "34",
+        "29",
+        "45"
+      ],
+      "correcta": 0,
+      "explicacion": "Sonó al menos una en 12 + 9 − 5 = 16 noches, porque las 5 en que sonaron las dos están en las dos cuentas. Quedan 50 − 16 = 34. Si te dio 29, contaste esas 5 noches dos veces. Las 45 son las noches en que no sonaron las dos juntas, que incluyen las noches en que sonó una sola."
+    }
+  ]
+}

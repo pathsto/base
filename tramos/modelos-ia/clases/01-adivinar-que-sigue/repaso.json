@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio.\n\n```python\ndef veces(lista, buscado):\n    total = 0\n    for x in lista:\n        if x == buscado:\n            total = total + 1\n    return total\nprint(veces([\"sol\", \"luna\", \"sol\"], \"sol\"), veces([], \"sol\"))\n```\n\n¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`3 0`",
+        "`2 0`",
+        "`2 None`"
+      ],
+      "correcta": 1,
+      "explicacion": "`2 0`. La función suma 1 solo cuando el elemento es igual al buscado, y «sol» está dos veces. Contestar 3 es contar todos los elementos de la lista. Con la lista vacía el bucle no da ninguna vuelta, pero la función llega igual al `return` y devuelve el 0 del principio, no `None`. En esta clase vas a usar esta misma cuenta."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Una tabla le da un número a cada día: lunes 4, martes 4, miércoles 0. ¿Es una función de esos tres días en los números enteros?",
+      "tipo": "opcion",
+      "opciones": [
+        "No, porque lunes y martes comparten el mismo número",
+        "No, porque la mayoría de los números quedan sin usar",
+        "Sí, porque a cada uno de los días le toca un solo número"
+      ],
+      "correcta": 2,
+      "explicacion": "Sí: a cada día le toca un número y solo uno. Que dos días compartan el 4 no lo impide, y tampoco que haya números sin usar. Dejaría de ser función si un día no tuviera número o tuviera dos. Las tablas de esta clase son así: pueden tener empates."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio.\n\n```python\nstock = {\"pan\": 3, \"leche\": 0}\nprint(stock[\"leche\"])\nprint(stock[\"queso\"])\n```\n\n¿Qué pasa?",
+      "tipo": "opcion",
+      "opciones": [
+        "Sale `0` y después se detiene con un `KeyError`",
+        "Sale `0` y después sale otro `0`",
+        "Sale `0` y después sale `None`"
+      ],
+      "correcta": 0,
+      "explicacion": "Sale `0` y después se detiene con un `KeyError`. «Leche» está en el diccionario y su valor es 0. «Queso» no está, así que no tiene ningún valor, ni siquiera 0. Tener 0 y no estar en la tabla son dos cosas distintas, y en esta clase vas a cruzarte con las dos."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Un teclado le da un puntaje a cada palabra que podría seguir a «Nos vemos el»: lunes 5, sábado 5, martes 4, jueves 1. La persona escribe «martes». ¿Qué muestra ese caso sobre la tabla?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que la tabla está mal, porque «martes» no era la primera",
+        "Que siguió una de las esperables: «martes» estaba cerca de las primeras",
+        "Que la tabla no sirve, porque un empate arriba no deja decidir nada"
+      ],
+      "correcta": 1,
+      "explicacion": "Siguió una de las esperables: «martes» tenía 4, a un punto de las primeras. Decir que la tabla está mal es tratarla como si hubiera dado una sola palabra. Un solo caso con una palabra de puntaje alto no la contradice. El empate tampoco es un defecto: dice que «lunes» y «sábado» se esperan igual, y que «jueves» se espera menos."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Sin mirar la lectura. Para «Buenas ___» y para «Ayer compré ___», armá una tabla de cuatro continuaciones con puntajes de 0 a 10. ¿En cuál hay menos duda? Señalá en los números cómo se nota.",
+      "tipo": "abierta",
+      "respuesta_modelo": "«Buenas»: tardes 9, noches 9, ideas 2, la 0. «Ayer compré»: un 6, una 6, pan 4, el 4. Hay menos duda en «Buenas»: dos quedan muy arriba y el resto, lejos. En «Ayer compré» las cuatro están cerca.",
+      "explicacion": "Un ejemplo posible: para «Buenas», tardes 9, noches 9, ideas 2, la 0; para «Ayer compré», un 6, una 6, pan 4, el 4. Hay menos duda en «Buenas», porque son pocas las que quedan arriba y el resto está lejos. Tus números pueden ser otros. Lo que tiene que coincidir es la razón: se nota en las distancias entre las filas, no en que el primer número sea alto. Una tabla con 9, 9, 9 y 9 tiene números altos y mucha duda."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. En una tabla para «La capital de mi país es», la primera continuación tiene 9 y las demás, 1 o menos. Alguien concluye: «Entonces esa ciudad es la capital». ¿Qué le contestás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 9 dice que esa continuación se espera mucho más que las otras después de ese texto. No dice que sea verdad. Para saberlo hay que mirar una fuente sobre las capitales, no la tabla.",
+      "explicacion": "El 9 dice que esa continuación se espera mucho más que las otras después de ese texto. No dice que sea verdad: para saberlo hay que mirar una fuente sobre las capitales. Lo esperable y lo verdadero coinciden muchas veces, y por eso es fácil confundirlos. La tabla compara continuaciones entre sí. Nadie la comparó con un mapa."
+    }
+  ]
+}
