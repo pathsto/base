@@ -78,7 +78,7 @@
     },
     "13": {
       "titulo": "An interval for a proportion",
-      "practica": "Follow §12.3 of Introduction to Modern Statistics and read how to word an interval in §15.6.2 of Irizarry's Introduction to Data Science. Build a 95% interval by resampling your own data and write what it claims and what it does not. Try the same method with 0 failures in 40 tests, see why it does not work there and use Wikipedia's “Rule of three”."
+      "practica": "Read how data are resampled in §8.5 of Poldrack's book and how to word an interval in §15.6.2 of Irizarry's Introduction to Data Science. §12.3 of Introduction to Modern Statistics has the method step by step. Build a 95% interval by resampling your own data and write what it claims and what it does not. Try the same method with 0 failures in 40 tests, see why it does not work there and use Wikipedia's “Rule of three”."
     },
     "14": {
       "titulo": "Could it have been chance?",

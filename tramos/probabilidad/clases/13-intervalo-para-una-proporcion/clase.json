@@ -1,0 +1,159 @@
+{
+  "id": "probabilidad/13",
+  "titulo": "Un intervalo para una proporción",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Pasar de «9 de 50» a 0,18 y a 18 %, y multiplicar un número por sí mismo varias veces con una calculadora común.",
+    "Contar y ordenar datos en una tabla. La hoja de cálculo se arma paso a paso en la práctica.",
+    "Qué quiere decir que dos cosas sean independientes. La clase lo recuerda en una frase."
+  ],
+  "entender": [
+    "Por qué el 95 % habla de cuántas veces acierta el método y no de la probabilidad de que el valor esté en tu intervalo.",
+    "Por qué 0 fallas en 40 pruebas no muestran que nada falle, y qué tope se puede dar."
+  ],
+  "construir": {
+    "que": "Un intervalo del 95 % para un porcentaje, hecho con 1000 remuestras en una hoja de cálculo o a partir de una tabla, con dos oraciones que digan qué afirma y qué no.",
+    "comprobar": "Con 12 casos en 40, el promedio de los 1000 conteos tiene que dar cerca de 12, y el intervalo, cerca de 17,5 % a 45 %. Después poné 0 casos: todos los conteos tienen que dar 0. Si no, la fórmula no está mirando la celda de los casos. Si el intervalo te da mucho más angosto, revisá que cada remuestra tenga 40 datos y que hayas dejado afuera 25 remuestras de cada punta."
+  },
+  "objetivos": [
+    "Armar un intervalo de confianza del 95 % para un porcentaje volviendo a muestrear los propios datos.",
+    "Explicar qué afirma el 95 % y corregir una frase que se lo atribuye al valor buscado.",
+    "Decidir si un valor propuesto es compatible con un intervalo.",
+    "Usar la regla del tres cuando hay cero casos y decir qué supone.",
+    "Señalar cuándo el intervalo no sirve: muestra mal elegida, pruebas que no son independientes o muy pocos casos."
+  ],
+  "requiere": [],
+  "minutos": 281,
+  "bibliografia": [
+    {
+      "ref": "ims-intervalos",
+      "grupo": "base",
+      "para_que": "En inglés. De §§12.1 y 12.3 sale el método: la bolsa con los propios datos, la remuestra del mismo tamaño y los percentiles 2,5 y 97,5."
+    },
+    {
+      "ref": "ims-confianza",
+      "grupo": "base",
+      "para_que": "En inglés. De §13.6.2 sale la frase sobre 1 de cada 20 intervalos, y §13.6.3 dice qué forma de hablar es incorrecta. Las fórmulas de antes se pueden saltear."
+    },
+    {
+      "ref": "irizarry-inferencia",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se lee el párrafo de §15.6.2: lo que cambia de una muestra a otra es el intervalo."
+    },
+    {
+      "ref": "poldrack-remuestreo",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. El segundo párrafo de §8.5.1 dice qué supone el método y por qué es más riesgoso con muestras chicas."
+    },
+    {
+      "ref": "regla-del-tres",
+      "grupo": "base",
+      "para_que": "En inglés. La introducción trae la regla, desde qué cantidad de pruebas es una buena aproximación y dos ejemplos."
+    },
+    {
+      "ref": "ayuda-calc-azar",
+      "grupo": "base",
+      "para_que": "La función ALEATORIO.ENTRE de la hoja de la práctica y cómo dejar fijos los números. Tiene edición en inglés."
+    },
+    {
+      "ref": "ayuda-calc-percentil",
+      "grupo": "base",
+      "para_que": "La función PERCENTIL, con la que la hoja busca los dos extremos del intervalo. Tiene edición en inglés."
+    },
+    {
+      "ref": "poldrack-efecto",
+      "grupo": "profundizar",
+      "para_que": "Solo enlace, con edición en inglés. En §10.1.4, el mismo método arma un intervalo para un promedio en vez de un porcentaje."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-3",
+    "pregunta": "c3-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Cuarenta termos de un lote · 7 min",
+      "texto": "Caso ficticio. Un comercio recibe un lote de 5000 termos. Sortea 40, los llena de agua y 6 pierden. Quien los vendió dice: «Entonces pierde el 15 % del lote». Sin buscar nada, escribí entre qué dos porcentajes creés que está el del lote entero y por qué. Después imaginá que de los 40 no hubiera perdido ninguno: ¿qué dirías de los otros 4960? Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Volver a muestrear tus propios datos · 10 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué afirma el 95 % · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 6 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuando no falló ninguno · 9 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Doce de cuarenta, y cero de cuarenta · 155 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de la biblioteca · 18 min",
+      "archivo": "error.md",
+      "pista": "Rehacé cada número del informe con la tabla o la calculadora. En las frases con un porcentaje, preguntate de qué es: de los préstamos, de los sorteos o del método.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu intervalo y lo que dice · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Un compañero preparó estas notas para estudiar. Hablan de la búsqueda de Lóg
 
 1. La terminación no necesita que el grafo no tenga ciclos: usa que cada llamada marca un nodo que no estaba marcado, que las marcas no se borran y que cada lista de adyacencia es finita.
 2. Sin marcas, la búsqueda también termina en cualquier grafo finito: cada lista tiene una cantidad finita de renglones, así que cada llamada termina de recorrer la suya.
-3. Que padre(w) → w sea una arista sale del pseudocódigo: padre(w) ← v se escribe solo dentro del lazo de buscar(v), que recorre las aristas v → w.
+3. Que padre(w) → w sea una arista sale del pseudocódigo: padre(w) ← v se escribe solo dentro del bucle de buscar(v), que recorre las aristas v → w.
 4. Subiendo de padre en padre desde un nodo marcado no se repite ningún nodo: cada padre se marcó antes que su hijo, así que la posición de marcado baja en cada paso.
 5. Todo nodo alcanzable desde u queda marcado: desde cada nodo marcado se sube por los padres hasta u, así que hay un camino de u hasta él, y eso es lo que significa ser alcanzable.
 6. En la demostración por contradicción sirve cualquier recorrido de u a z, aunque repita nodos: tiene una primera posición con un nodo sin marcar, y no es la de u.

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un cine quiere saber si al barrio le sirve la función de las 23. Pregunta a la salida de esa función y el 88 % dice que el horario le sirve. ¿Hacia dónde es más probable que esté corrido el 88 %, si se quiere hablar de todo el barrio?",
+      "opciones": [
+        "Hacia arriba: a quienes no les sirve el horario casi no estaban ahí",
+        "Hacia abajo: a esa hora la gente está cansada y contesta de mal humor",
+        "Hacia ningún lado: se le preguntó a todo el que salió de la función"
+      ],
+      "correcta": 0,
+      "explicacion": "Faltan quienes no van a las 23, y muchos no van justamente porque ese horario no les sirve. Preguntar a todos los que salieron cubre bien esa función, que no es el barrio. El cansancio podría cambiar alguna respuesta, pero es una razón mucho más débil que no haber estado."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una pileta pregunta solo a quienes nadan a las 7 de la mañana, y quiere hablar de todos sus socios. ¿En cuál de estas preguntas importa menos que falten los demás?",
+      "opciones": [
+        "¿A qué hora te acostás?",
+        "¿Te sirve el horario de apertura?",
+        "¿Escribís con la mano izquierda?"
+      ],
+      "correcta": 2,
+      "explicacion": "No hay una razón conocida para que quienes nadan temprano escriban más o menos con la izquierda. En cambio, la hora de acostarse y la opinión sobre el horario tienen mucho que ver con nadar a las 7. El sesgo depende de la pregunta y no solo de quién falta."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una tienda escribe a quienes compraron dos veces o más y les pregunta si volverían a comprar. El 96 % dice que sí. Quiere saber qué parte de **todos** sus clientes volvería. Decí de quién quiere hablar, quién falta y hacia dónde empuja eso el resultado.",
+      "respuesta_modelo": "Quiere hablar de todos los que compraron alguna vez. Faltan quienes compraron una sola vez, y entre los de dos o más, quienes no contestaron. Empuja hacia arriba: quien ya volvió una vez es más probable que diga que volvería.",
+      "explicacion": "La lista se armó con una condición muy parecida a la respuesta que se busca. Si solo dijiste «son pocos» o «no es confiable», falta la razón que une a los que no están con lo que dirían. Cuánto baja el 96 no se puede saber con estos datos."
+    }
+  ]
+}

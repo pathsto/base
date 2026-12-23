@@ -1,0 +1,28 @@
+{
+  "original": "9b75f2826008",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. A club drew 120 members at random to find out how many want to close later. The 95% interval was 36% to 54%. What does the 95% refer to?",
+      "opciones": [
+        "The probability that the real value is between 36% and 54%",
+        "How often the method gets it right, if the draw is repeated many times",
+        "How many members out of every 100 think something between those two numbers"
+      ],
+      "explicacion": "The percentage of members who want to close later is a fixed number: it's between 36 and 54 or it isn't. What changes with each draw is the interval, and about 95 out of every 100 contain it. The first option is the most common mix-up, because it uses almost the same words. The third takes the interval as if it were about each member."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. A courier company promised that no more than 25% of its parcels would arrive dented. It drew 200 at random and 46 were dented: 23%, with a 95% interval of 17.5% to 29%. What do these data show about the promise?",
+      "opciones": [
+        "That it was kept, because 23% is less than 25%",
+        "That it wasn't kept, because the interval reaches 29%",
+        "That this sample isn't enough to know whether it was kept"
+      ],
+      "explicacion": "The interval has values that keep the promise, such as 20%, and values that don't, such as 28%. The first option takes the sample's 23% as if it were that of all the parcels. The second looks at only one end. With more parcels drawn, the interval would be narrower and might end up on one side only."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A town council wants to know how many households sort their waste. It asked 500 households, all in apartment buildings downtown, and did the bootstrap calculation correctly: 58% to 66%. What do you object to and what would you ask for?",
+      "respuesta_modelo": "The interval is about the downtown buildings, not the whole town. I'd ask it to draw from all the households.",
+      "explicacion": "The resamples come from those 500 households, so none of them can show what the rest are like. There being so many makes the interval narrow and gives a false sense of security. Asking for more downtown households isn't enough either: it changes how many there are and not where they come from."
+    }
+  }
+}

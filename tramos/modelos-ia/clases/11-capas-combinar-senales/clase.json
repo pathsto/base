@@ -1,0 +1,129 @@
+{
+  "id": "modelos-ia/11",
+  "titulo": "Capas: combinar señales",
+  "version": "1.0.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Del tramo de Lógica, leé una tabla de verdad con dos entradas y distinguí «una o la otra» de «una o la otra, pero no las dos».",
+    "Del tramo de Programación, seguí una función con un `for`, un `if` y una lista.",
+    "No hace falta haber hecho las clases anteriores de este tramo ni saber de vectores: cada cuenta se presenta acá con un ejemplo."
+  ],
+  "entender": [
+    "Cómo una unidad combina señales: multiplica cada entrada por su peso, suma y se enciende si pasa un umbral.",
+    "Por qué ninguna unidad sola puede hacer «una o la otra, pero no las dos», con ningún número.",
+    "Cómo lo resuelven dos capas y hasta dónde llega el cambio de un peso."
+  ],
+  "construir": {
+    "que": "Un programa de Python, sin bibliotecas para instalar, que calcula unidades y una red de dos capas y muestra qué hace cada una en las cuatro filas.",
+    "comprobar": "Tu red tiene que dar 0, 1, 1 y 0 en las filas 0, 0; 0, 1; 1, 0 y 1, 1. No compares los pesos con los de la solución: hay más de una red correcta. Con pesos 1 y 1, y umbral 1, una unidad tiene que hacer «A y B». Una versión que enciende con «mayor o igual» hace «A o B» y falla."
+  },
+  "objetivos": [
+    "Calcular a mano cuándo se enciende una unidad, incluidas las sumas iguales al umbral.",
+    "Elegir pesos y umbral para una tabla y comprobarla en todas las filas.",
+    "Justificar con cuatro condiciones que una sola unidad no puede hacer una tabla.",
+    "Armar una red de dos capas para «una o la otra, pero no las dos».",
+    "Predecir qué filas cambian, en el medio y en la salida, al cambiar un peso."
+  ],
+  "requiere": [],
+  "minutos": 244,
+  "bibliografia": [
+    {
+      "ref": "d2l-capas",
+      "grupo": "base",
+      "para_que": "En inglés. En §4.1.1, compará su prueba con la tuya: suma condiciones de a dos y usa un sesgo en lugar de un umbral. En §4.1.2.3, seguí las cuatro filas de su red. Podés saltear las fórmulas con matrices y el código."
+    },
+    {
+      "ref": "slp3",
+      "grupo": "base",
+      "para_que": "En inglés, solo enlazado. En el capítulo 6, la figura 6.4 tiene pesos para «y» y para «o» con la misma regla de esta clase: mayor que 0 después de sumar el sesgo. Pasalos a pesos y umbral. ¿Coinciden con los de la primera lectura?"
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Puntos para dos palabras (5 min)",
+      "texto": "Caso ficticio. Un programa tiene que avisar si una frase es desfavorable. Le da puntos fijos a «no» y a «malo», suma los de las palabras que aparecen y avisa si el total es mayor que un umbral. Tiene que avisar con «es malo» y con «no es bueno». No tiene que avisar con «es bueno» ni con «no es malo». Proponé los puntos y el umbral, y probalos con las cuatro frases. ¿Funcionan? Si no, ¿es porque no encontraste los números o porque no existen? Anotá qué resultado te haría cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Una regla, una suma y un empujón (6 min)",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una unidad: sumar y comparar (8 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuándo se enciende (5 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Lo que una sola no puede (8 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro condiciones juntas (6 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Dos capas (10 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Hasta dónde llega un cambio (6 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "De una unidad a dos capas (125 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas sobre una red que mira acuerdos (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Cuatro pedidos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La red que armaste (20 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -7,7 +7,7 @@
       "url": "https://web.stanford.edu/~jurafsky/slp3/",
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
-      "por_que": "Para las clases 1 a 5 y 8 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con consulta, clave y valor), §7.3 (comparar todos los pares y la máscara), §7.4 (vector y posición), §7.6 (elegir el próximo token), §7.8 (guardar resultados para no recalcular y tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
+      "por_que": "Para las clases 1 a 14. Está en inglés y los capítulos se bajan gratis en PDF. Leé solo la sección que pide cada clase: §1.2.2 (adivinar qué sigue), §2.4 (tokens), §§3.1–3.6 (contar pares y medir), el comienzo de §3.7 (medir en bits), §§5.2–5.4 (vectores por conteo), §§6.1–6.2 (unidades y capas), §7.1 (atención, con query, key y value), §7.2 (el bloque completo), §7.3 (comparar todos los pares y la máscara), §7.4 (vector y posición), §7.5 (de un vector a un puntaje por token), §7.6 (elegir el próximo token), §7.8 (guardar resultados para no recalcular y tabla con tamaños y totales de parámetros) y §§8.1–8.3 (de completar a responder). Es un borrador: los números de sección pueden cambiar.",
       "tipo": "documento",
       "revisado": null
     },
@@ -293,7 +293,18 @@
       "url": "https://es.wikipedia.org/wiki/Similitud_coseno",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
-      "por_que": "Para la clase 9. Consultá la fórmula y qué significa que el resultado esté cerca de 1 o de 0.",
+      "por_que": "Para la clase 9. Consultá en el primer párrafo qué quieren decir los resultados 1, 0 y −1.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "opuestos",
+      "titulo": "Integrating Distributional Lexical Contrast into Word Embeddings for Antonym-Synonym Distinction (ACL 2016)",
+      "autor": "Kim Anh Nguyen, Sabine Schulte im Walde y Ngoc Thang Vu",
+      "url": "https://aclanthology.org/P16-2074/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 9. La introducción, en inglés, explica por qué las palabras de sentido contrario aparecen en lugares parecidos y por qué cuesta separarlas de los sinónimos. El resto, con el método que proponen, es optativo.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -309,13 +320,57 @@
       "revisado": null
     },
     {
+      "id": "d2l-puntajes",
+      "titulo": "Dive into Deep Learning · Attention Scoring and Masking",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_attention/attention-scoring.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. En inglés, muestra cómo se comparan dos vectores multiplicando posición por posición, por qué se dividen los puntajes por un número fijo y cómo se deja afuera lo que sigue. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "atencion-no-explica",
+      "titulo": "Attention is not Explanation (NAACL 2019)",
+      "autor": "Sarthak Jain y Byron C. Wallace",
+      "url": "https://aclanthology.org/N19-1357/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. El resumen, en inglés, cuenta que en los modelos que probaron los pesos de atención muchas veces no coincidían con otras medidas de qué palabra importaba.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "atencion-si-explica",
+      "titulo": "Attention is not not Explanation (EMNLP 2019)",
+      "autor": "Sarah Wiegreffe y Yuval Pinter",
+      "url": "https://aclanthology.org/D19-1002/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 10. El resumen, en inglés, responde al artículo anterior: depende de qué se llame explicación, y propone pruebas para decidirlo.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "d2l-posicion",
+      "titulo": "Dive into Deep Learning · Positional Information",
+      "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
+      "url": "https://d2l.ai/chapter_attention/positional-information.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 12. El comienzo de §10.4, en inglés, muestra que la atención sin posición da los mismos vectores aunque cambie el orden de las palabras, y tres maneras de agregar la posición. Usa matrices: alcanza con seguir la idea. El código usa bibliotecas externas: podés saltearlo.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "d2l-capas",
       "titulo": "Dive into Deep Learning · Multilayer Perceptrons",
       "autor": "Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola",
       "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
-      "por_que": "Para la clase 11. En §4.1, en inglés, mirá por qué una sola unidad no resuelve «una o la otra, pero no las dos» (ahí se llama XOR) y cómo se resuelve con dos. Sus unidades dejan pasar el número cuando es positivo, en lugar de encenderse o no. El código usa bibliotecas externas: podés saltearlo.",
+      "por_que": "Para las clases 11 y 12. En §4.1, en inglés, mirá por qué una sola unidad no resuelve «una o la otra, pero no las dos» (ahí se llama XOR) y cómo se resuelve con dos. Sus unidades dejan pasar el número cuando es positivo, en lugar de encenderse o no. El código usa bibliotecas externas: podés saltearlo.",
       "tipo": "documento",
       "revisado": null
     },
@@ -382,6 +437,50 @@
       "licencia": "sin-licencia-abierta",
       "idioma": "en",
       "por_que": "Para la clase 14. Leé el resumen y la introducción, en inglés: qué mejoró al entrenar con preferencias de personas y qué errores siguieron.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "plantillas-chat",
+      "titulo": "Plantillas de chat (Transformers)",
+      "autor": "Hugging Face",
+      "url": "https://huggingface.co/docs/transformers/es/chat_templating",
+      "licencia": "Apache-2.0",
+      "idioma": "es",
+      "por_que": "Para la clase 14. La introducción cuenta cómo una conversación se convierte en una sola secuencia de tokens, con marcas distintas según el modelo. El código usa bibliotecas externas: podés saltearlo. Edición en inglés: https://huggingface.co/docs/transformers/en/chat_templating",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "ncsc-inyeccion",
+      "titulo": "Prompt injection is not SQL injection (it may be worse)",
+      "autor": "National Cyber Security Centre (Reino Unido)",
+      "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+      "licencia": "OGL-3.0",
+      "idioma": "en",
+      "por_que": "Para la clase 14. Explica, en inglés, por qué adentro de un prompt no hay un límite entre instrucciones y datos, y por qué conviene limitar lo que el sistema puede hacer. Es de diciembre de 2025.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "owasp-agencia",
+      "titulo": "LLM06:2025 Agencia excesiva",
+      "autor": "OWASP",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/translations/es-ES/LLM06_ExcessiveAgency.md",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Para la clase 14. Muestra qué permisos sobran en un asistente que resume correos y qué acciones tiene que aprobar una persona. Edición en inglés: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM06_ExcessiveAgency.md",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "adulacion",
+      "titulo": "Towards Understanding Sycophancy in Language Models (ICLR 2024)",
+      "autor": "Mrinank Sharma, Meg Tong y otros",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "Para la clase 14. El resumen, en inglés, cuenta que las personas y los modelos que aprenden de sus preferencias a veces eligen una respuesta complaciente antes que la correcta. Mide modelos de 2023.",
       "tipo": "articulo",
       "revisado": null
     },

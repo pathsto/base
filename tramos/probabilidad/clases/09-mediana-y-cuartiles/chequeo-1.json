@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Siete colectivos llegaron con estos minutos de atraso, en el orden en que pasaron: 9, 2, 14, 3, 6, 2, 13. ¿Cuál es la mediana?",
+      "opciones": [
+        "3 minutos",
+        "6 minutos",
+        "7 minutos"
+      ],
+      "correcta": 1,
+      "explicacion": "Ordenados son 2, 2, 3, 6, 9, 13, 14, y el cuarto es 6. El 3 es el que está en el medio de la lista **sin ordenar**: es el error más común. El 7 es la media: 49 ÷ 7."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "En esa misma lista (9, 2, 14, 3, 6, 2, 13), uno de los dos colectivos anotados con 2 en realidad llegó 142 minutos tarde. ¿Cuánto valen ahora la media y la mediana? ¿Por qué esta vez la mediana sí se movió?",
+      "respuesta_modelo": "La media pasa de 7 a 27: 49 + 140 = 189, y 189 ÷ 7 = 27. La mediana pasa de 6 a 9, porque la lista ordenada es ahora 2, 3, 6, 9, 13, 14, 142. Se movió porque un dato que estaba debajo del medio pasó arriba.",
+      "explicacion": "La mediana avanzó un solo lugar, al valor de al lado. Daría lo mismo si el atraso fuera de 142 o de 1.000. La media, en cambio, seguiría subiendo. Decir «la mediana nunca cambia» es exagerado: lo que tiene es un tope."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En una peluquería, 12 turnos tuvieron media de 40 minutos y mediana de 40 minutos. Alguien dice: «Entonces la mayoría de los turnos dura unos 40». ¿Se puede asegurar? Si creés que no, inventá doce duraciones que lo muestren.",
+      "respuesta_modelo": "No se puede asegurar. Por ejemplo, seis turnos de 20 minutos y seis de 60: suman 480, la media es 480 ÷ 12 = 40 y la mediana es el promedio de 20 y 60, también 40. Ningún turno duró cerca de 40.",
+      "explicacion": "Que la media y la mediana coincidan no dice que los datos estén cerca de ese valor. Tu ejemplo sirve si cumple tres cosas: son doce, suman 480 y los dos del medio promedian 40. Para saber cómo son los turnos reales hay que mirar los datos."
+    }
+  ]
+}

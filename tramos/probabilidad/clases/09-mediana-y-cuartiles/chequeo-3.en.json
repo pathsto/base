@@ -1,0 +1,28 @@
+{
+  "original": "e49322f003e6",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A column has five cells: 6, 4, an empty one, 10 and 0. What does the `AVERAGE` function give for that range?",
+      "opciones": [
+        "4",
+        "5",
+        "6.67"
+      ],
+      "explicacion": "The numbers add up to 20 and there are four: 6, 4, 10 and 0. So 20 ÷ 4 = 5. You get 4 if you count the empty one as a zero, and 6.67 if you also leave out the zero. The zero is a data point and the empty cell isn't."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. The library's counter ran out of battery on Thursday and saved a 0, but the library opened as usual. What do you leave in the cell and what do you add next to the mean?",
+      "respuesta_modelo": "I leave it empty, because that 0 isn't a measurement. I add that the mean comes from the days when the counter worked, how many there were and that Thursday is missing.",
+      "explicacion": "People came in and nobody counted them. With the 0, the mean would drop because the device failed and not because fewer people came. If the library had been closed and you wanted the mean per day of the week, then the 0 would be right. Looking at the cell isn't enough: you have to know what happened."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. You entered 30 temperatures and the function that counts numbers says 28. The mean looks reasonable. What do you do first?",
+      "opciones": [
+        "Look for two empty or text cells in the range",
+        "Use the median, which changes less if data are missing",
+        "Carry on, because the mean is calculated anyway with 28"
+      ],
+      "explicacion": "Two data points didn't go in: there may be empty cells, a “21 °C” entered as text or a range that ends too early. The mean looking reasonable doesn't rule that out. The median skips the same cells. Once you've found them, you can decide whether to correct them or carry on with 28 and say so."
+    }
+  }
+}

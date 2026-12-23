@@ -83,22 +83,26 @@
     {
       "numero": 9,
       "titulo": "Palabras como vectores",
+      "carpeta": "09-palabras-como-vectores",
       "practica": "Representar cada palabra con un vector (una lista de números) que cuenta qué palabras aparecen cerca. Calcular a mano el parecido entre tres pares, comprobarlo con un programa, para el que se aprende a calcular una raíz cuadrada, y encontrar dos palabras cercanas que significan lo contrario."
     },
     {
       "numero": 10,
       "titulo": "Atención: qué mirar del contexto",
+      "carpeta": "10-atencion-que-mirar-del-contexto",
       "practica": "Calcular a mano la atención de una frase de tres tokens con vectores de dos números: comparar cada token consigo mismo y con los anteriores (multiplicar posición por posición y sumar), pasar los resultados a pesos que suman 1 y promediar. Cambiar el primer token y después el último, y predecir en cada caso qué resultados se mueven antes de correr el programa."
     },
     {
       "numero": 11,
       "titulo": "Capas: combinar señales",
-      "practica": "Armar unidades que suman entradas con pesos y se encienden si pasan un límite. Lograr «y» y «o» con una sola, justificar por qué una sola no alcanza para «una o la otra, pero no las dos» y resolverlo con dos capas. Cambiar un peso, predecir qué filas de la tabla cambian y comprobarlo."
+      "practica": "Armar unidades que suman entradas con pesos y se encienden si pasan un umbral. Lograr «y» y «o» con una sola, justificar por qué una sola no alcanza para «una o la otra, pero no las dos» y resolverlo con dos capas. Cambiar un peso, predecir qué filas de la tabla cambian y comprobarlo.",
+      "carpeta": "11-capas-combinar-senales"
     },
     {
       "numero": 12,
       "titulo": "El modelo completo y sus parámetros",
-      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una consulta (qué busca), una clave (con qué lo comparan) y un valor (qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla."
+      "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una query (consulta: qué busca), una key (clave: con qué lo comparan) y un value (valor: qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla.",
+      "carpeta": "12-el-modelo-completo-y-sus-parametros"
     },
     {
       "numero": 13,
@@ -109,6 +113,7 @@
     {
       "numero": 14,
       "titulo": "De completar a responder",
+      "carpeta": "14-de-completar-a-responder",
       "practica": "Escribir una conversación como el único texto que recibe el modelo, con marcas que indican quién habla, y pegar adentro un documento ajeno que trae una orden: señalar que las marcas son texto que el modelo aprendió a seguir, no una barrera. Volver a entrenar el modelo de pares con ejemplos de pregunta y respuesta, comparar qué genera antes y después, y mostrar con una tabla de votos cómo elegir la respuesta que más gusta puede premiar una falsa."
     },
     {

@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Una encuesta le llega a quien figura en la lista del club **y** tiene teléfono cargado. De 100 socios, 80 figuran en la lista, 70 tienen teléfono cargado y 60 cumplen las dos cosas. ¿Cuándo no le llega a alguien? ¿A cuántos no les llega?",
+      "respuesta_modelo": "No le llega a quien no figura en la lista **o** no tiene teléfono cargado. Son 100 − 60 = 40.",
+      "explicacion": "Al negar una «y» queda una «o»: alcanza con que falte una de las dos condiciones. Son los que quedan fuera de la intersección. Si sumás los 20 sin lista y los 30 sin teléfono te da 50, porque contás dos veces a los 10 que no tienen ninguna de las dos."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un taller, 300 personas van a la mañana y 100 a la tarde. Está conforme el 80 % de las de la mañana y el 40 % de las de la tarde. ¿Qué porcentaje de todo el taller está conforme?",
+      "respuesta_modelo": "El 70 %: 240 de la mañana y 40 de la tarde son 280 de 400.",
+      "explicacion": "Promediar 80 y 40 da 60, pero trata a los dos turnos como si tuvieran la misma cantidad de gente. Hay que contar personas y dividir por el total."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De un modelo de radio falla 1 de cada 20. Una persona compra 10 y no falla ninguna. Dice: «El 1 de cada 20 está mal». ¿Qué le contestás?",
+      "respuesta_modelo": "Que con 10 radios es común no ver ninguna falla aunque el 1 de cada 20 sea correcto. Pocos casos no alcanzan para descartarlo, y tampoco lo confirman.",
+      "explicacion": "Si las fallas son independientes, cada radio anda bien con probabilidad 0,95. Multiplicado por sí mismo 10 veces da cerca de 0,60: pasa en unas 60 de cada 100 compras de 10. Un grupo chico puede ser distinto del total solo por azar."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Se sortean 100 comercios de una lista completa y se les pregunta cuánto vendieron en el mes. Contestan 35. Entre los que faltan puede haber comercios con mucho trabajo y sin tiempo, y otros a los que les fue mal y prefieren no contarlo. No hay más datos. ¿Qué decís del promedio de los 35?",
+      "opciones": [
+        "Queda corrido hacia arriba, porque a quien le fue mal le cuesta contarlo",
+        "Puede estar corrido hacia cualquiera de los dos lados",
+        "Queda bien, porque los dos motivos se compensan"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay una razón para cada lado y ningún dato que diga cuál pesa más. Elegir «hacia arriba» toma una sola de las dos. Que se compensen es posible, pero sería una casualidad y nadie lo comprobó. En el gimnasio de la lectura sí hay una dirección: faltan sobre todo quienes no fueron, que contestarían un número más bajo, así que el promedio queda alto."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "El mismo caso ficticio: contestaron 35 de los 100 comercios sorteados. ¿Qué da una pista de si los otros 65 vendieron distinto?",
+      "opciones": [
+        "Escribir a 500 comercios nuevos con el mismo mensaje y sumar lo que contesten",
+        "Comparar el promedio de la mitad de los 35 con el de la otra mitad",
+        "Sortear 20 de los 65, visitarlos y comparar sus ventas con las de los 35"
+      ],
+      "correcta": 2,
+      "explicacion": "La pista tiene que venir de los que faltan. Con comercios nuevos y el mismo mensaje, es de esperar que falte el mismo tipo de comercio. Comparar dos mitades de los 35 solo habla de los 35. La visita tampoco lo cierra: algunos de los 20 pueden no contestar otra vez."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 100 personas sorteadas contestaron 30, y 18 dijeron que sí: el 60 %. Alguien dice: «Contestaron pocas, así que el 60 % está mal». ¿Es seguro? Usá a las 70 que faltan para explicarlo.",
+      "respuesta_modelo": "No es seguro. Si 42 de las 70 también dijeran que sí, serían 60 de 100 y el 60 % estaría bien. Si dijeran que sí 14, serían 32 de 100. Depende de qué contestarían las que faltan, y no se sabe.",
+      "explicacion": "Que falten muchas personas es un motivo para dudar. El sesgo aparece si las que faltan contestarían distinto. Vale cualquier par de ejemplos que muestre que el total puede quedar igual o cambiar."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "original": "4047ee94946c",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "With the two tables you completed: what does unit B give? What score and what power does `first` have? What probability does `tea` have?",
+      "respuesta_modelo": "B gives 0, because −3.5 + 2 − 1 = −2.5 and it does not go over the threshold. The score of `first` is −4 and its power, 1/16 = 0.0625. The total is 18.0625 and the probability of `tea`, 16 / 18.0625 = 0.886.",
+      "explicacion": "B gives 0, because −3.5 + 2 − 1 = −2.5 and it does not go over the threshold. The score of `first` is −4 and its power, 1/16 = 0.0625. The total is 18.0625 and the probability of `tea`, 16 / 18.0625 = 0.886. The most likely mistake is leaving B at −2.5: a unit that does not go over the threshold gives 0. With −2.5, `bread` would have score −2.5 instead of 0. If you got probability 0 for `first`, check the power: it is small, but it is not zero."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Another model has two units and reaches them with (0.5, 1). The first has weights 1 and 2 and threshold 3. The second, weights −1 and 2 and threshold 1. What do they give?",
+      "opciones": [
+        "The first gives 0 and the second, 0.5",
+        "The first gives 2.5 and the second, 1.5",
+        "The first gives −0.5 and the second, 0.5",
+        "The first gives 0 and the second, 1"
+      ],
+      "explicacion": "The first gives 0 and the second, 0.5. In the first, 0.5 + 2 = 2.5 does not reach 3. In the second, −0.5 + 2 = 1.5 goes over the threshold by 0.5. Giving 2.5 and 1.5 is forgetting the thresholds. Giving −0.5 is subtracting the threshold and not cutting at 0. Giving 1 is using the version that only says whether it switched on. Here what matters is how far it went over."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. After following `tea bread first`, someone says: “unit B gave 0, so it does nothing. If we take it out, the model stays the same and gets smaller”. Are they right?",
+      "respuesta_modelo": "No. With that sentence taking it out gives the same, because it gave 0. With another one that leans towards `bread` it can switch on, and without it the model would lose that.",
+      "explicacion": "No. With that sentence taking it out gives the same, because it gave 0. With another one that leans towards `bread` it can switch on, and without it the model would lose that. The mistake is going from one text to all of them. What a unit gives is calculated each time. To say it is not needed you would have to see what it gives with many texts. The output table also gives a clue: it is the only unit that raises the score of `bread`."
+    }
+  }
+}

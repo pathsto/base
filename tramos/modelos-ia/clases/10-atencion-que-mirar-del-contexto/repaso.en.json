@@ -1,0 +1,20 @@
+{
+  "original": "22d78643d1e9",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A model stores scores for three options: 5, 4 and 4. To get probabilities it raises 2 to each score and divides by the total. What probabilities does it give? And with scores 1, 0 and 0?",
+      "respuesta_modelo": "Both rows give 0.5, 0.25 and 0.25. In the first, the powers are 32, 16 and 16, over 64. In the second, 2, 1 and 1, over 4.",
+      "explicacion": "Both rows give 0.5, 0.25 and 0.25. In the first, the powers are 32, 16 and 16, over 64. In the second, 2, 1 and 1, over 4. What counts is the difference between scores, not their size: subtracting 4 from all three does not change the shares. The most likely mistake is giving 0 to the options with a score of 0. Raising 2 to 0 gives 1, and so they get their share. Today you will use the same calculation to share out something else."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A program counts how many times three words appeared near another one, always the same three and in the same order. It gives `open` the vector [4, 2, 0]; `closed`, [4, 2, 0]; `padlock`, [1, 0, 3]. Which two words are most alike for the program? Can you say they mean the same?",
+      "respuesta_modelo": "`open` and `closed`: they have the same counts. You cannot say they mean the same. They appeared near the same words, and in this case they mean the opposite.",
+      "explicacion": "`open` and `closed`: they have the same counts. You cannot say they mean the same. They appeared near the same words, and in this case they mean the opposite. The most likely mistake is reading “alike” as “synonym”. That vector summarizes where the word was used, not what it means. Today you will compare vectors too: it helps to remember which calculation was done before giving the number a meaning."
+    },
+    "rep-3": {
+      "enunciado": "What does this program show? Follow it by hand, turn by turn.\n\n```python\nweights = [1, 3, 4]\ntotal = 0\nfor weight in weights:\n    total = total + weight\n    print(weight / total)\n```\n\nDoes it make the three results add up to 1?",
+      "respuesta_modelo": "It shows `1.0`, `0.75` and `0.5`. It does not: they add up to 2.25. It divides before it has the complete total.",
+      "explicacion": "It shows `1.0`, `0.75` and `0.5`. It does not: they add up to 2.25. It divides before it has the complete total. On the first turn the total is 1; on the second, 4; only on the third is it 8. To make them add up to 1 you need the total before dividing. One way is two loops: one that builds the total and another that divides each weight by 8. That gives 0.125, 0.375 and 0.5. If you wrote those three, you read what the program should do and not what it does."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una escuela sorteó 60 familias y 21 van caminando. Para armar una remuestra, alguien saca los 60 papelitos de la bolsa sin devolver ninguno. ¿Qué obtiene?",
+      "opciones": [
+        "Siempre 21 que van caminando",
+        "Un conteo que cambia un poco cada vez",
+        "Una muestra nueva de 60 familias"
+      ],
+      "correcta": 0,
+      "explicacion": "Si no devuelve ninguno, saca todos los papelitos y los 21 marcados están siempre. Cambia el orden, no la cuenta. Para que el conteo varíe hay que devolver cada papelito antes de sacar el siguiente. Y ninguna de las dos formas consigue familias nuevas: la bolsa tiene solo las 60 que ya contestaron."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. De 100 lámparas sorteadas, 13 llegaron golpeadas. En 1000 remuestras, 21 dieron 6 golpeadas o menos y 26 dieron 7. En la otra punta, 12 dieron 21 o más y 19 dieron 20. ¿Qué intervalo del 95 % queda?",
+      "respuesta_modelo": "Del 7 % al 20 %.",
+      "explicacion": "Hay que sacar 25 de cada punta. Abajo, 21 no alcanzan y con las 26 que dan 7 se llega a 47: el corte cae en 7. Arriba, 12 no alcanzan y con las 19 que dan 20 se llega a 31: cae en 20. Como la muestra es de 100, 7 y 20 ya son porcentajes. Si sacaste 50 de cada punta, te quedaste con el 90 % del medio."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un gimnasio sorteó 50 personas y armó un intervalo con 1000 remuestras. Le parece ancho. ¿Qué lo haría más angosto sin prometer una precisión que no tiene?",
+      "opciones": [
+        "Hacer 100.000 remuestras de esas 50 personas",
+        "Hacer remuestras de 200 papelitos con esas 50 personas",
+        "Sortear 200 personas y armar el intervalo de nuevo"
+      ],
+      "correcta": 2,
+      "explicacion": "Un intervalo más angosto necesita más datos, y los datos son las personas consultadas. Con 100.000 remuestras los cortes se vuelven más estables, no más cercanos entre sí. Sacar 200 papelitos de una bolsa de 50 sí da un intervalo más angosto en el papel, pero es falso: hace de cuenta que se consultó a 200 personas. Por eso la remuestra tiene el tamaño de la muestra."
+    }
+  ]
+}

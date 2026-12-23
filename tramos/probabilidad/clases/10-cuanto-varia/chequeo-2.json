@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Dos colectivos tardan 30 minutos en promedio. El A tarda 28 en la mitad de los viajes y 32 en la otra mitad. El B tarda 20 en la mitad y 40 en la otra. Tenés que llegar en 35 minutos como mucho. ¿Cuál tomás?",
+      "opciones": [
+        "El A, porque se aparta poco de los 30",
+        "Cualquiera, porque el promedio es el mismo",
+        "El B, porque la mitad de las veces tarda 20"
+      ],
+      "correcta": 0,
+      "explicacion": "El desvío del A es de 2 minutos y el del B, de 10. El A nunca pasa de 32; el B llega tarde la mitad de las veces. El promedio solo no los distingue. El B puede servirle a alguien sin horario, pero acá hay un límite de 35."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Para las esperas en una guardería, el promedio de las distancias al cuadrado dio 16. Las esperas están en minutos. ¿Qué se puede decir?",
+      "opciones": [
+        "Una espera suele apartarse del promedio unos 16 minutos",
+        "Una espera suele apartarse del promedio unos 4 minutos",
+        "Ninguna espera se aparta del promedio más de 4 minutos"
+      ],
+      "correcta": 1,
+      "explicacion": "Falta la raíz: √16 = 4 minutos. El 16 está en minutos al cuadrado. Y el desvío es un tamaño típico, no un máximo: puede haber esperas que se aparten 10 minutos."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En 100 días, un comercio tuvo 0 reclamos en 90 y 10 reclamos en los otros 10. El promedio es 1. Calculá el desvío estándar. Alguien dice que en 68 de los 100 días los reclamos quedaron a un desvío o menos del promedio. ¿Es así?",
+      "respuesta_modelo": "Cuadrados: 90 × 1 + 10 × 81 = 900; dividido 100 da 9; la raíz es 3 reclamos. No es así: los 90 días con 0 reclamos quedan a 1 del promedio, menos que un desvío. Son 90 de 100, no 68.",
+      "explicacion": "El 68 % es para datos con forma de campana, y estos tienen un montón de ceros y unos pocos días malos. No hace falta ninguna regla: contás qué días caen entre −2 y 4 reclamos. Con el taller de la lectura pasa algo parecido: el desvío es √6, cerca de 2,4 personas, y solo las seis clases de 10 quedan a un desvío o menos."
+    }
+  ]
+}

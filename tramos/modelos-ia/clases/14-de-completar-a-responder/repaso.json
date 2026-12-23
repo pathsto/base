@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Un modelo escribe mirando solo la palabra anterior. En sus ejemplos, después de «buen» vino «día» 5 veces, «viaje» 3 y «provecho» 2. Una persona pide cien textos que empiecen con «buen» y le salen los cien con «día». Otra hace lo mismo, con el mismo modelo, y «día» le sale en 52. ¿Cómo puede ser?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Eligen distinto. La primera toma siempre la palabra más probable. La segunda sortea según las proporciones: 5 de 10 es la mitad, y 52 de 100 está cerca.",
+      "explicacion": "Eligen distinto. La primera toma siempre la palabra más probable. La segunda sortea según las proporciones: 5 de 10 es la mitad, y 52 de 100 está cerca. El modelo es el mismo y da los mismos números. El error más probable es pensar que uno de los dos está mal entrenado. Hoy vas a cambiar los números de una fila y a mirar qué pasa con cada manera de elegir."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio.\n\n```python\ndef sumar(cuentas, palabra):\n    if palabra not in cuentas:\n        cuentas[palabra] = 0\n    cuentas[palabra] = cuentas[palabra] + 1\n\nlunes = {}\nsumar(lunes, \"sol\")\nmartes = lunes\nsumar(martes, \"sol\")\nprint(lunes)\n```\n\n¿Qué sale? Si querés conservar las cuentas del lunes, ¿qué cambiarías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `{'sol': 2}`. Hay que armar otro diccionario para el martes, por ejemplo con `martes = {}` y volviendo a sumar lo del lunes.",
+      "explicacion": "Sale `{'sol': 2}`. Hay que armar otro diccionario para el martes, por ejemplo con `martes = {}` y volviendo a sumar lo del lunes. `martes = lunes` no copia: son dos nombres para el mismo diccionario, y `sumar` lo cambia por dentro. El error más probable es contestar `{'sol': 1}`. En la práctica vas a comparar una tabla de antes con una de después. Por eso se arman por separado. Para guardar una copia, también vale `martes = lunes.copy()`."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Un modelo se entrenó con 40 preguntas y sus respuestas. Después le hacen esas mismas 40 y contesta bien 38. El informe dice: «Acierta el 95 % de las preguntas de nuestros clientes». ¿Qué midieron? ¿Qué pedirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Midieron cuánto repite de lo que ya vio. Pediría preguntas de clientes que no estén en el entrenamiento, elegidas antes de mirar los resultados.",
+      "explicacion": "Midieron cuánto repite de lo que ya vio. Pediría preguntas de clientes que no estén en el entrenamiento, elegidas antes de mirar los resultados. 38 de 40 es 95 %, así que la cuenta está bien. Lo que falla es sobre qué se hizo. El error más probable es discutir si 40 son pocas: con 4000 preguntas repetidas del entrenamiento pasaría lo mismo."
+    }
+  ]
+}

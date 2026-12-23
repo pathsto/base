@@ -1,0 +1,20 @@
+{
+  "original": "ca3e259cc183",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. A model writes looking only at the previous word. In its examples, “good” was followed by “day” 5 times, “trip” 3 and “luck” 2. One person asks for a hundred texts that start with “good” and all hundred come out with “day”. Another does the same, with the same model, and “day” comes out in 52. How can that be?",
+      "respuesta_modelo": "They choose differently. The first always takes the most likely word. The second draws according to the proportions: 5 out of 10 is half, and 52 out of 100 is close to that.",
+      "explicacion": "They choose differently. The first always takes the most likely word. The second draws according to the proportions: 5 out of 10 is half, and 52 out of 100 is close to that. The model is the same and gives the same numbers. The most likely mistake is to think that one of the two is badly trained. Today you are going to change the numbers in a row and look at what happens with each way of choosing."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case.\n\n```python\ndef add(counts, word):\n    if word not in counts:\n        counts[word] = 0\n    counts[word] = counts[word] + 1\n\nmonday = {}\nadd(monday, \"sun\")\ntuesday = monday\nadd(tuesday, \"sun\")\nprint(monday)\n```\n\nWhat comes out? If you want to keep Monday's counts, what would you change?",
+      "respuesta_modelo": "`{'sun': 2}` comes out. You have to build another dictionary for Tuesday, for example with `tuesday = {}` and adding Monday's words again.",
+      "explicacion": "`{'sun': 2}` comes out. You have to build another dictionary for Tuesday, for example with `tuesday = {}` and adding Monday's words again. `tuesday = monday` does not copy: they are two names for the same dictionary, and `add` changes it from the inside. The most likely mistake is to answer `{'sun': 1}`. In the practice you are going to compare a table from before with one from after. That is why they are built separately. To keep a copy, `tuesday = monday.copy()` is also valid."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A model was trained with 40 questions and their answers. Then it is asked those same 40 and answers 38 correctly. The report says: “It gets 95% of our customers' questions right.” What did they measure? What would you ask for?",
+      "respuesta_modelo": "They measured how much it repeats of what it had already seen. I would ask for customers' questions that are not in the training, chosen before looking at the results.",
+      "explicacion": "They measured how much it repeats of what it had already seen. I would ask for customers' questions that are not in the training, chosen before looking at the results. 38 out of 40 is 95%, so the calculation is right. What fails is what it was done on. The most likely mistake is to argue about whether 40 are too few: with 4000 questions repeated from the training the same would happen."
+    }
+  }
+}

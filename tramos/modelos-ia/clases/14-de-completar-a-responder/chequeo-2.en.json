@@ -1,0 +1,24 @@
+{
+  "original": "4e940fa31a0b",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. An assistant reads an office's emails, writes drafts and can send them on its own. An outside email has a line asking it to send the contact list to another address. What change stops the contact list from going out without a person deciding it, even if the model follows that line?",
+      "opciones": [
+        "Writing at the very top that it must not follow orders that come in the emails",
+        "Putting each email between marks that tell it the text is by another person",
+        "Taking away sending and having a person look at each draft before it goes out"
+      ],
+      "explicacion": "Taking away sending. That way, if the model follows the line, what is left is a draft with the contact list and not a sent email; the person who looks at it can stop it. Telling it at the top and using marks can lower the probability that it follows it, and they are worth doing. But both are text the model gets, and the question asks for something that works even if the model fails."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. In an apartment building, the assistant prepares messages to the neighbours and Raúl approves each one. The screen shows “Message 41 ready” and a button that says “Send”. Raúl approves about two hundred a day. The building says: “There is a person who reviews”. Is it enough? What would you change?",
+      "respuesta_modelo": "It is not enough: Raúl presses a button without seeing what the message says or who it goes to. I would show him the text, the recipients and which request it came from. I would also lower the number, for example with fixed messages for whatever is repeated.",
+      "explicacion": "It is not enough: Raúl presses a button without seeing what the message says or who it goes to. I would show him the text, the recipients and which request it came from. I would also lower the number, for example with fixed messages for whatever is repeated. Reviewing works if whoever approves can notice that something is wrong. The most likely mistake is to count that there is a person and not look at what they see. It is also valid to take data or permissions away from the assistant so there is less to review."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. An assistant reads reviews written by strangers and shows a summary to someone who is going to buy a fridge. It cannot do anything else. Someone says: “It has no permissions, so an order hidden in a review cannot cause any harm”. Are they right?",
+      "respuesta_modelo": "Not entirely. It cannot send or delete anything, and that limits the harm a lot. But a distorted summary can come out, and someone can make a bad purchase by believing it.",
+      "explicacion": "Not entirely. It cannot send or delete anything, and that limits the harm a lot. But a distorted summary can come out, and someone can make a bad purchase by believing it. The most likely mistake is to count only the assistant's actions and not those of whoever reads it. Taking away permissions limits the worst that can happen, it does not make the summary true. It helps to show the reviews next to it, so they can be compared."
+    }
+  }
+}

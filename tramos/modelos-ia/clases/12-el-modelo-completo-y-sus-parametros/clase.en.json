@@ -1,0 +1,81 @@
+{
+  "original": "53c130b3d57d",
+  "titulo": "The whole model and its parameters",
+  "saber_antes": [
+    "From the Programming stage, follow a function with a `for`, an `if` and a dictionary. Reading a list by place is introduced in the practice.",
+    "From the Logic stage, compare how a count grows when the data doubles.",
+    "You do not need to have saved files from other classes: the table of pairs, attention, units and surprise are recalled here in one or two sentences."
+  ],
+  "entender": [
+    "What calculations lead from a text to the probabilities of the next token in a model with vectors, position, attention and a layer of units.",
+    "What the query, the key and the value of a token are for, separately.",
+    "Which numbers are parameters, which are calculated for each text and when the order of the words can change the result."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that follows the last token of a text through a model of 40 parameters and counts them table by table.",
+    "comprobar": "Redo `bread tea first` by hand: `bread` has to give 0.640. Without position, that sentence and `tea bread first` give the same in every decimal shown, with `tea` at 0.585 in both. The count by hand and the one from the program give 40. A version that counts the attention weights gives 43, and one that forgets the thresholds, 38. One that answers both sentences right can be wrong: test it also with the same item repeated."
+  },
+  "objetivos": [
+    "Calculate by hand the route of a token, from its vector to the probabilities of the next one.",
+    "Tell apart what the query, the key and the value do in a sentence.",
+    "Predict and check whether the result changes when two earlier words are swapped, with position and without it.",
+    "Count the parameters of a model table by table and separate them from what is calculated for each text.",
+    "Choose a test that uncovers a change that only looks correct."
+  ],
+  "bibliografia": {
+    "d2l-atencion": {
+      "para_que": "Read the start of §10.1 and figure 10.1.1: one query, three keys and three values. Redo the final average with the weights in the figure. There the comparison uses distances, not multiplying and adding: take the weights as given. You can skip the code."
+    },
+    "d2l-posicion": {
+      "para_que": "At the start of §10.4, before §10.4.1, look for the example of the two sentences with the same three words. In §10.4.2.1, what happens with places that did not appear during training. You can skip the proofs and the code."
+    },
+    "d2l-capas": {
+      "para_que": "In §4.1, look at the function that lets a number through when it is positive and gives 0 if it is not: it is the calculation of the units in this class, with the threshold already subtracted."
+    },
+    "d2l-parametros": {
+      "para_que": "Read only the start of §5.1.5.2 and redo the first term with a calculator. What is the 256 that is added at the end?"
+    },
+    "slp3": {
+      "para_que": "Link only. Compare the route in this class with figure 7.16 and write down which pieces are missing here. In §7.8, figure 7.24 has the sizes of GPT-2 XL."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Which one came first (8 min)",
+      "texto": "Fictional case. A program receives two items and the word “first”, and it has to say which one came before. With “tea bread first” the answer is tea. With “bread tea first”, bread. The program can only multiply, add and compare numbers, and it stores a list of numbers for each word, always the same one. What calculation would you make it do so that the two sentences give different results? Say which numbers it would have to store and which it would calculate each time it receives a sentence. Write down what result would make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Parts, thresholds and tables that grow (6 min)"
+    },
+    "lectura": {
+      "titulo": "Three roles for one word (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "What it looks for and what it contributes (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "From the average to the probabilities (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "A unit at zero (6 min)"
+    },
+    "lectura-3": {
+      "titulo": "Which numbers are adjusted (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Stored or calculated (7 min)"
+    },
+    "practica": {
+      "titulo": "One token from start to finish (155 min)"
+    },
+    "error": {
+      "titulo": "Notes on a model of colors (20 min)"
+    },
+    "final": {
+      "titulo": "Four new models (25 min)"
+    },
+    "entrega": {
+      "titulo": "The token you followed (20 min)"
+    }
+  }
+}

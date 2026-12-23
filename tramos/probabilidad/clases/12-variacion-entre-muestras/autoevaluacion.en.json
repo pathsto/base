@@ -1,0 +1,47 @@
+{
+  "original": "55076a1862f8",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. We want to estimate how many kilometres a week the public bicycles of two cities travel. One has 3,000 bicycles and the other, 60,000. The standard deviation is the same and 80 are drawn at random in each city. In which one does the mean change more from one sample to another?",
+      "opciones": [
+        "In the one with 60,000, because 80 is a smaller part",
+        "In the one with 3,000, because it has fewer bicycles",
+        "It changes almost the same in both"
+      ],
+      "explicacion": "The calculation uses the standard deviation of the data and the root of the sample size, and both are the same. That 80 is a smaller part of 60,000 hardly matters, because in both cities it's a tiny part. It would matter if the sample took a good share of the bicycles."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. With 40 bulbs drawn at random, the mean lifetime is estimated with a standard error of 6 hours. How many bulbs in total would it take for it to be 2 hours?",
+      "opciones": [
+        "120",
+        "360",
+        "160"
+      ],
+      "explicacion": "From 6 to 2 is a third. Since you divide by the root, it takes a sample 9 times as large, because √9 = 3: 40 × 9 = 360. With 120, three times as many, it would drop to about 3.5 hours. With 160, four times as many, to 3."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A club with 4,000 members has two random draws about minutes of training per week: 400 chosen from those who use a sports watch and 60 chosen from the full list. Everyone answered. The club wants the mean for its members. The watch brand wants the mean for those who use it at the club. Which sample suits each one?",
+      "opciones": [
+        "For the club, the 60; for the brand, the 400",
+        "For both, the 400, because their mean varies less",
+        "For both, the 60, because they come from the full list"
+      ],
+      "explicacion": "A sample isn't good or bad in itself: it depends on who you want to know about. Those who use a watch may train more than the rest, so the 400 give a firm mean of a different group when the club asks. For the brand, that group is exactly the one it's after. Among the 60 from the list there are members without a watch, who are of no interest to the brand."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. In a race, 100 runners are drawn at random. Their mean time is 52 minutes and the standard deviation, 8. Of the 100, 30 took more than 56. Someone writes: “The standard error is 0.8. So nearly all the runners took between 50.4 and 53.6 minutes”. Which part is right, which part is wrong and which fact shows it?",
+      "respuesta_modelo": "The standard error is right: 8 ÷ √100 = 0.8. Applying it to the runners is wrong: that number is about the mean. The times have a standard deviation of 8, and 30 of the 100 took more than 56, so nearly all of them can't be between 50.4 and 53.6.",
+      "explicacion": "The sentence calculates correctly and then gives the runners the spread of the mean. A runner tends to be 8 minutes from the mean, not 0.8, and the 30 who went over 56 confirm it. Between 50.4 and 53.6 there are two standard errors on each side: it's a reasonable range for thinking about the **mean** of everyone who ran, not about each runner."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. A company rents out printers. In a year 2 out of every 100 fail, and each repair costs it 600 pesos. The spending per printer has a standard deviation of 84 pesos. Calculate the expected spending per printer and the standard error of the mean spending with 100 printers and with 400. Then say what changes if all 400 have a part from the same batch and nobody knows whether that batch turned out good or bad.",
+      "respuesta_modelo": "Expected spending: 0.02 × 600 = 12 pesos. Standard error: 84 ÷ 10 = 8.4 with 100 and 84 ÷ 20 = 4.2 with 400. With a part from the same batch the failures aren't independent: if the batch is bad, many fail together. Dividing by the root isn't valid and the mean spending can be much further from 12. It's also correct to say that, if the batch is bad, the 2 out of every 100 no longer holds and another expected spending has to be calculated.",
+      "explicacion": "The expected value doesn't depend on how many printers there are. What changes is how close a year's average can be to it. That holds as long as one failure says nothing about the others. If they share a bad batch, many can break at once: 400 printers stop protecting you like 400 separate cases and the 4.2 is falsely reassuring."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A factory says on the box that its candles last 40 hours or more **on average**. It draws 36 at random: they last 47 on average, with a standard deviation of 9, and 8 of the 36 lasted less than 40. Someone suggests testing 108 more candles. Is that needed to decide whether to keep that sentence? And if the box said “every candle lasts 40 hours or more”? Justify it with numbers.",
+      "respuesta_modelo": "For the average it isn't needed: the standard error is 9 ÷ 6 = 1.5 and the mean is 7 hours above 40, more than four times that distance. “Every candle” is already false: 8 of the 36 lasted less than 40, and one was enough. Testing more candles doesn't change that.",
+      "explicacion": "More data help if they can change the decision. With 144 candles the standard error would drop to 0.75, and the average is already very far from 40. The second sentence is about every candle. Neither the mean nor the standard error helps there: you have to look at the candles one by one. The standard deviation of 9 warns that they don't all last the same, but on its own it doesn't prove that any lasts less than 40. If you wondered how the 36 were drawn, that's a good question: the calculation for the average assumes it was at random."
+    }
+  }
+}

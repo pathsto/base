@@ -3,14 +3,14 @@
     {
       "id": "c3-1",
       "tipo": "opcion",
-      "enunciado": "En el video de MIT OpenCourseWare, el profesor pone un lazo sobre todos los vértices, con una búsqueda adentro, y dice que uno podría imaginar un costo de «vértices por algún otro número». En el dominio de prueba, ¿cuántas llamadas hace el barrido total?",
+      "enunciado": "En el video de MIT OpenCourseWare, el profesor pone un bucle sobre todos los vértices, con una búsqueda adentro, y dice que uno podría imaginar un costo de «vértices por algún otro número». En el dominio de prueba, ¿cuántas llamadas hace el barrido total?",
       "opciones": [
-        "156: el lazo da 13 vueltas y cada búsqueda de adentro puede marcar hasta 12 nodos, como la de ana",
+        "156: el bucle da 13 vueltas y cada búsqueda de adentro puede marcar hasta 12 nodos, como la de ana",
         "13: las marcas no se borran entre búsquedas, así que cada nodo se marca una sola vez en todo el barrido",
         "90: el barrido suma lo que alcanza cada uno de los 13 nodos, 12 desde ana, 11 desde bruno, y así"
       ],
       "correcta": 1,
-      "explicacion": "El lazo revisa los 13 nodos, pero buscar empieza solo en los que no están marcados: en ana, que marca 12, y en pc-viejo, que marca 1. Cada nodo tiene una sola llamada en todo el barrido, 13 en total, y cada lista se recorre una vez, 14 aristas. La primera opción es el razonamiento que el video deja planteado: multiplicar vueltas por el costo de una búsqueda olvida que las búsquedas de adentro se detienen en lo ya marcado. La tercera es la cuenta de otra cosa: 13 búsquedas separadas, borrando las marcas antes de cada una, que es lo que hace falta para saber a dónde llega cada nodo.\n\nLo que plantea el video de MIT OpenCourseWare, que solo se enlaza, aplicado al dominio con la función WFSAll de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
+      "explicacion": "El bucle revisa los 13 nodos, pero buscar empieza solo en los que no están marcados: en ana, que marca 12, y en pc-viejo, que marca 1. Cada nodo tiene una sola llamada en todo el barrido, 13 en total, y cada lista se recorre una vez, 14 aristas. La primera opción es el razonamiento que el video deja planteado: multiplicar vueltas por el costo de una búsqueda olvida que las búsquedas de adentro se detienen en lo ya marcado. La tercera es la cuenta de otra cosa: 13 búsquedas separadas, borrando las marcas antes de cada una, que es lo que hace falta para saber a dónde llega cada nodo.\n\nLo que plantea el video de MIT OpenCourseWare, que solo se enlaza, aplicado al dominio con la función WFSAll de Jeff Erickson, [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf), §5.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)."
     },
     {
       "id": "c3-2",
@@ -28,8 +28,8 @@
       "id": "c3-3",
       "tipo": "abierta",
       "enunciado": "Resolvé el caso B de la lectura con n = 100: ¿cuántas llamadas hace el barrido total en la cadena de 100 nodos? ¿Cuántas suman las 100 búsquedas separadas, una desde cada nodo, borrando las marcas antes de cada una?",
-      "respuesta_modelo": "El barrido total hace 100 llamadas: la primera búsqueda empieza en el nodo 1 y marca los 100, y el lazo no empieza ninguna otra. Las búsquedas separadas suman 100 + 99 + … + 1 = 100 · 101 / 2 = 5050 llamadas, porque desde el nodo k se alcanzan los nodos k a 100, que son 101 − k. El compañero acierta que cada búsqueda puede hacer hasta 100 llamadas, pero el barrido no hace 100 · 100 = 10 000: las marcas se conservan.",
-      "explicacion": "El barrido y las búsquedas separadas contestan preguntas distintas y cuestan distinto. El barrido marca cada nodo una vez: n llamadas. Las separadas empiezan de cero cada vez y suman los alcanzables de cada origen; en la cadena eso es n(n + 1)/2, la suma de Lógica 07. 10 000 es una cota superior para las separadas, no la cuenta. El error más común es multiplicar las vueltas del lazo por la peor búsqueda sin mirar qué conserva el lazo entre una vuelta y la siguiente.\n\nCaso propio y ficticio."
+      "respuesta_modelo": "El barrido total hace 100 llamadas: la primera búsqueda empieza en el nodo 1 y marca los 100, y el bucle no empieza ninguna otra. Las búsquedas separadas suman 100 + 99 + … + 1 = 100 · 101 / 2 = 5050 llamadas, porque desde el nodo k se alcanzan los nodos k a 100, que son 101 − k. El compañero acierta que cada búsqueda puede hacer hasta 100 llamadas, pero el barrido no hace 100 · 100 = 10 000: las marcas se conservan.",
+      "explicacion": "El barrido y las búsquedas separadas contestan preguntas distintas y cuestan distinto. El barrido marca cada nodo una vez: n llamadas. Las separadas empiezan de cero cada vez y suman los alcanzables de cada origen; en la cadena eso es n(n + 1)/2, la suma de Lógica 07. 10 000 es una cota superior para las separadas, no la cuenta. El error más común es multiplicar las vueltas del bucle por la peor búsqueda sin mirar qué conserva el bucle entre una vuelta y la siguiente.\n\nCaso propio y ficticio."
     }
   ]
 }
