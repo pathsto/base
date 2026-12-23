@@ -22,7 +22,7 @@ No se suma por estilo, largo ni cantidad de cuentas. Un error chico de redondeo 
 
 Logrado:
 
-- [ ] Mostré la cuenta que lleva de la fila, o de los puntajes, a las probabilidades, y comprobé que suman 1, salvo redondeo.
+- [ ] Mostré la cuenta que lleva de la fila, o de los puntajes, a las probabilidades, dividiendo por el total.
 - [ ] Dije qué sale con la más probable y qué número lo decide.
 - [ ] Dije qué sale en el sorteo, con las sumas acumuladas y la primera que supera el número.
 
@@ -48,7 +48,7 @@ Logrado:
 
 - [ ] Dije qué partes del texto entran en la cuenta del modelo y cuáles no.
 - [ ] Hice la cuenta del caso (tokens, filas, pesos o unidades) paso por paso.
-- [ ] Decidí si la afirmación se sostiene, con un número mío o con la regla del modelo que lo muestra.
+- [ ] Decidí si la afirmación se sostiene o no, con un número mío o con la regla del modelo que lo muestra.
 
 Destacado:
 
@@ -84,7 +84,7 @@ Destacado:
 |---|---|
 | 1. Predecir el próximo token | 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token. Si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
 | 2. Medir el error | 5 · Medir cuánto se equivoca; 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
-| 3. Qué entra del contexto | 9 · Palabras como vectores; 10 · Atención: qué mirar del contexto; 11 · Capas: combinar señales; 12 · El modelo completo y sus parámetros; 13 · La ventana de contexto y su costo |
+| 3. Qué entra del contexto | 9 · Palabras como vectores; 10 · Atención: qué mirar del contexto; 11 · Capas: combinar señales; 12 · El modelo completo y sus parámetros; 13 · La ventana de contexto y su costo. Si fallaste en qué texto entra, 13. En los pesos o la suma de los values, 10 y 12. En las unidades, 11. Los vectores de vecinas (9) se preguntan solo en el examen |
 | 4. Causa y prueba | 13 · La ventana de contexto y su costo; 14 · De completar a responder; 15 · Por qué inventa |
 | 5. Decisión y predicción | 15 · Por qué inventa; 16 · Medir un modelo |
 

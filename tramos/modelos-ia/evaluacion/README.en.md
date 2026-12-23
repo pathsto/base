@@ -1,5 +1,5 @@
 ---
-original: 150602b568aa
+original: ea70e6b595f4
 ---
 
 # How AI models work assessment
@@ -11,7 +11,7 @@ Four pieces to check what you learned in the stage, without a teacher, plus this
 | [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case has the data of a small model and five questions, one per criterion, and at the end a piece of data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You or someone else |
-| [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
+| [`examinador.en.md`](examinador.en.md) | **Optional, and not tested yet.** A text to paste into the chat of your own AI assistant. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
 
 All of them use the same five criteria. They come from the objectives, the contents, what the project asks for and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
 
@@ -27,11 +27,11 @@ Class 17 reviews all five.
 
 1. **Recall.** Take the true-or-false exam until you pass it. If you don't make it, review the classes the result names and let at least one day go by before another attempt.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
-3. **Check against evidence.** Read “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. Then compare what you ticked with the confidence you wrote down.
+3. **Check against evidence.** First read only the new data, and write whether you were right and why. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
 5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a case someone else writes for you.
 
-The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
+The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything. **We have not tested it in any assistant yet.** It may skip a rule, give you a hint or get a calculation wrong: if something doesn't add up, redo the calculation and go by the checklist.
 
 ## When the stage counts as passed for you
 
@@ -49,14 +49,14 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 Passing the stage in the path takes:
 
 - **The four challenges** in the plan, passed. A challenge is a problem with no steps or hints that shows whether you have mastered a unit. None have been published yet, so nobody can pass the stage yet. When there are challenges, their automated tests will count towards “passed for you” too.
-- **The project:** a very small language model, trained on your machine, with its card and its report. Two peers who have passed the stage and the person who maintains the path have to review it.
+- **The project:** a very small language model, trained on your machine, with its card and its report. Two peers who have passed the stage and the person who maintains the path have to review it. Since nobody has passed the stage yet, there are no peers who can review the first projects. That is still unresolved.
 - **The oral exam without assistance**, with another person: solve part of a randomly chosen challenge with a new instance, explain a decision in the project, predict the effect of a change and check it. It includes questions from two stages you have already taken.
 
 ## What it doesn't cover and what it doesn't replace
 
 - **It does not replace the challenges, the project or the oral exam.** The cases are similar to the part of the assessment without assistance that asks you to predict with a new table, measure the error and propose a cause, and they are useful to prepare for it. Here you grade yourself.
 - **It doesn't ask you to program or train.** Everything is solved on paper. What you build with a program is shown in the project.
-- **One case and its variant don't ask about every class.** Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+- **One case and its variant don't ask about every class.** Cases A and A2 ask about the window; B and B2, about attention and units. If you can, do both. Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 - **The models in the cases are toys.** Their tables fit on a sheet of paper and the causes can be told apart with a short test. With a large model you often can't see the numbers or the training text, and there are causes that can't be told apart.
 - **Nobody checks your test for you.** You may accept one that gives the same with both causes. The checklist asks you to write both expected results so that it shows. If you can, ask someone else to read your answer.
 

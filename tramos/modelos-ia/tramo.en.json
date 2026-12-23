@@ -10,7 +10,7 @@
   "entender": [
     "What a language model does with a text: it splits it into tokens (pieces of text) and gives each possible continuation a probability. Then a separate rule picks one.",
     "How those numbers come from examples and why a model can be right very often on what it has already seen and fail on what is new.",
-    "Why it can write something false with complete fluency and how to measure how often it is wrong before trusting it."
+    "Why it can write something false with complete fluency and how to measure how wrong it is before trusting it."
   ],
   "construir": {
     "que": "A very small language model in Python, with no libraries to install, trained on a text of your own or in the public domain, and its card: what it predicts, how it was measured and where it fails.",

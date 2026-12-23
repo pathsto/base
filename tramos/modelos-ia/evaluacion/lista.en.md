@@ -1,5 +1,5 @@
 ---
-original: c3e3bd21a385
+original: 0e952f24573e
 ---
 
 # Checklist for How AI models work
@@ -26,7 +26,7 @@ Nothing is added for style, length or number of calculations. A small rounding d
 
 Achieved:
 
-- [ ] I showed the calculation that goes from the row, or from the scores, to the probabilities, and checked that they add up to 1, except for rounding.
+- [ ] I showed the calculation that goes from the row, or from the scores, to the probabilities, dividing by the total.
 - [ ] I said what comes out with the most-likely rule and which number decides it.
 - [ ] I said what comes out in the draw, with the running sums and the first one that is greater than the number.
 
@@ -52,7 +52,7 @@ Achieved:
 
 - [ ] I said which parts of the text get into the model's calculation and which don't.
 - [ ] I did the calculation in the case (tokens, rows, weights or units) step by step.
-- [ ] I decided whether the claim holds, with a number of mine or with the rule of the model that shows it.
+- [ ] I decided whether the claim holds or not, with a number of mine or with the rule of the model that shows it.
 
 Outstanding:
 
@@ -88,7 +88,7 @@ Outstanding:
 |---|---|
 | 1. Predict the next token | 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token. If you got stuck going from scores to probabilities, 7 · Training the table of pairs |
 | 2. Measure the error | 5 · Measuring how wrong it is; 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
-| 3. What gets in from the context | 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost |
+| 3. What gets in from the context | 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost. If you went wrong on which text gets in, 13. On the weights or the sum of the values, 10 and 12. On the units, 11. Vectors of neighbouring words (9) are asked only in the exam |
 | 4. Cause and test | 13 · The context window and its cost; 14 · From completing to answering; 15 · Why it makes things up |
 | 5. Decision and prediction | 15 · Why it makes things up; 16 · Measuring a model |
 
@@ -96,7 +96,7 @@ Class 17 · Integrative review mixes all five: use it to practise again before a
 
 ## Where it comes from
 
-- Criteria 1, 2 and 4 come from the assessment without help in [the stage plan](../tramo.json): predict the next token with a new table, calculate the error on an unseen case, and propose a cause and the test that would set it apart from another. Criterion 5 comes from the same assessment (predict the effect of a change and check it) and from the objective of measuring how often a model is wrong before trusting it. Criterion 3 comes from the contents: vectors, attention, layers and context window.
+- Criteria 1, 2 and 4 come from the assessment without help in [the stage plan](../tramo.json): predict the next token with a new table, calculate the error on an unseen case, and propose a cause and the test that would set it apart from another. Criterion 5 comes from the same assessment (predict the effect of a change and check it) and from the objective of measuring how wrong a model is before trusting it. Criterion 3 comes from the contents: vectors, attention, layers and context window.
 - The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5).
 - Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in that same guide, section 10.
 - Saying what was missing and what to review is a design decision. Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487), show that the effect of feedback depends on its type and on how it is given.

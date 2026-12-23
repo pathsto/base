@@ -7,7 +7,7 @@ Cuatro piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pág
 | [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada caso trae los datos de un modelo chico y cinco preguntas, una por criterio, y al final un dato para comprobar tu predicción. | Vos, con la lista |
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase o la cuenta tuya que la muestra. | Vos u otra persona |
-| [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Le pide que te tome un oral con casos nuevos, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
+| [`examinador.md`](examinador.md) | **Opcional, y todavía sin probar.** Un texto para pegar en el chat de tu propio asistente de IA. Le pide que te tome un oral con casos nuevos, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
 
 Todas usan los mismos cinco criterios. Salen de los objetivos, los contenidos, lo que pide el proyecto y la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
 
@@ -23,11 +23,11 @@ La clase 17 repasa los cinco.
 
 1. **Recuperar.** Hacé el examen de verdadero o falso hasta aprobarlo. Si no llegás, repasá las clases que nombra el resultado y dejá pasar al menos un día antes de otro intento.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes, con papel, calculadora y la [tabla de sorpresas](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
-3. **Cotejar con evidencia.** Leé «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con tu frase o tu cuenta copiada al lado. Después compará lo que marcaste con la confianza que habías anotado.
+3. **Cotejar con evidencia.** Leé primero solo el dato nuevo, y escribí si acertaste y por qué. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con tu frase o tu cuenta copiada al lado. Después compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
 5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso que te escriba otra persona.
 
-El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
+El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada. **Todavía no lo probamos en ningún asistente.** Puede saltearse una regla, darte una pista o equivocarse en una cuenta: si algo no te cierra, rehacé la cuenta y quedate con la lista.
 
 ## Cuándo el tramo cuenta como aprobado para vos
 
@@ -45,14 +45,14 @@ Los 16 puntos, el mínimo de 2 por criterio, el día de espera y que alcance con
 Para aprobar el tramo en el camino hacen falta:
 
 - **Los cuatro desafíos** del plan, aprobados. Un desafío es un problema sin pasos ni pistas que muestra si dominás una unidad. Todavía no hay ninguno publicado, así que hoy nadie puede aprobar todavía el tramo. Cuando haya desafíos, sus pruebas automáticas también van a contar para «aprobado para vos».
-- **El proyecto:** un modelo de lenguaje muy chico, entrenado en tu máquina, con su ficha y su informe. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino.
+- **El proyecto:** un modelo de lenguaje muy chico, entrenado en tu máquina, con su ficha y su informe. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino. Como todavía nadie aprobó el tramo, no hay pares que puedan revisar los primeros proyectos. Eso está sin resolver.
 - **El oral sin asistencia**, con otra persona: resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión del proyecto, predecir el efecto de un cambio y comprobarlo. Incluye preguntas de dos tramos ya cursados.
 
 ## Qué no cubre y qué no reemplaza
 
 - **No reemplaza los desafíos, el proyecto ni el oral.** Los casos se parecen a la parte de la evaluación sin asistencia que pide predecir con una tabla nueva, medir el error y proponer una causa, y sirven para prepararla. Acá te corregís vos.
 - **No pide programar ni entrenar.** Todo se resuelve en papel. Lo que construís con un programa se muestra en el proyecto.
-- **Un caso y su variante no preguntan por cada clase.** Partir un texto en tokens o comparar vectores de vecinas, por ejemplo, aparecen solo en el examen de verdadero o falso. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
+- **Un caso y su variante no preguntan por cada clase.** Los casos A y A2 preguntan por la ventana; B y B2, por la atención y las unidades. Si podés, hacé los dos. Partir un texto en tokens o comparar vectores de vecinas, por ejemplo, aparecen solo en el examen de verdadero o falso. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
 - **Los modelos de los casos son de juguete.** Sus tablas entran en una hoja y las causas se pueden separar con una prueba corta. Con un modelo grande muchas veces no se ven ni los números ni el entrenamiento, y hay causas que no se pueden separar.
 - **Nadie comprueba tu prueba por vos.** Podés dar por buena una que da lo mismo con las dos causas. La lista pide escribir los dos resultados esperados para que se note. Si podés, pedile a otra persona que lea tu respuesta.
 

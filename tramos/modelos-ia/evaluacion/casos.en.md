@@ -1,5 +1,5 @@
 ---
-original: bc528ea7da0d
+original: 885c4beeef94
 ---
 
 # Cases to check yourself in How AI models work
@@ -8,18 +8,22 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 
 ## How to use them
 
-1. **Answer.** Choose a case (A or B) and answer it **without notes, without searching and without help**. You can use paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5. No programming is needed. Write the calculations, not just the results, and keep everything.
+1. **Answer.** Choose a case (A or B) and answer it **without notes, without searching and without help**. You can use paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5. No programming is needed. Write the calculations, not just the results, and keep everything. Answer in order, one at a time, and don't change an answer after reading the next question.
 2. **Write down your confidence.** Before comparing, give each question a number from 1 (very little) to 5 (a lot).
-3. **Compare and tick.** Read “To compare”, which also has the new data for question 5, and tick the [checklist](lista.en.md) with your sentence or your calculation next to each box.
+3. **Compare and tick.** First read only the new data, which opens “To compare”, and write whether you were right and why. Then read the rest and tick the [checklist](lista.en.md) with your sentence or your calculation next to each box.
 4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It asks for the same things with a different model: don't expect the same answers.
 
 Each case has five questions, one per criterion. The fifth has two parts: first you decide and predict, and then, in “To compare”, you look at the data and check.
 
-Set aside between 75 and 100 minutes per case. That is an estimate nobody has tested yet: if it takes you longer, keep going, because time isn't assessed.
+Some questions quote something another person says. Sometimes it holds and sometimes it doesn't: decide with your calculation.
+
+**If you get stuck**, leave it blank, note where you got stuck and move on. The five questions can be answered separately. Whatever is left blank is marked “not yet”.
+
+Set aside between 75 and 100 minutes to answer and another half hour to compare and tick. You can take a break after question 3. That is an estimate nobody has tested yet: if it takes you longer, keep going, because time isn't assessed.
 
 **Your answer can be different from the one written here.** Above all in question 4: any cause that explains what was seen with the data in the case is valid, and so is any test that gives one result with one cause and another with the other. **Must be there** marks what your answer has to show, in your own words.
 
-If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed.
+If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed. We have not tested it in any assistant yet.
 
 **Rules for all four cases**
 
@@ -27,6 +31,7 @@ If a criterion is left at “not yet”, the checklist says what to review and h
 - With “the most likely”, if there is a tie, the option that is first in the row wins.
 - In a draw, the first option whose running sum is **greater** than the number comes out, in the order of the row.
 - An “extra” is an amount added to the count of every token in the vocabulary, whether it appeared or not.
+- To check a row, add up its probabilities: they have to give 1, except for rounding.
 - Round the probabilities to 3 decimals. A small difference in the last one, or in the value from the surprise table, is fine.
 
 ---
@@ -39,9 +44,9 @@ A mountain park has two trails. A sign writes the notice of the day with a table
 |---|---|
 | `trail` | `north` 6, `south` 7 |
 | `north` | `opens` 5, `closes` 1 |
-| `south` | `opens` 2, `closes` 5 |
-| `opens` | `except` 5, `<end>` 2 |
-| `closes` | `<end>` 6 |
+| `south` | `opens` 3, `closes` 4 |
+| `opens` | `except` 5, `<end>` 3 |
+| `closes` | `<end>` 5 |
 | `except` | `holidays` 5 |
 | `holidays` | `<end>` 5 |
 
@@ -49,7 +54,7 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
 
 1. **The prediction.** Calculate the probabilities of the rows `trail`, `north`, `south` and `opens`. Which notice does the sign write if it always chooses the most likely one? And if it draws with 0.47, 0.20 and 0.75, one number per choice? How often does it write exactly `north opens` and then `<end>`, if it draws?
 2. **The error.** This notice was not in the text: `trail north closes except holidays <end>`. With an extra of 0.5, calculate the average surprise of the five tokens that follow `trail`. Did the model predict this notice better or worse than an even split among the 8 tokens?
-3. **The context.** The program sends the model a single text, in this order: an instruction of 6 tokens, a message of 9 that says today is a holiday, another of 14, another of 11 and, at the end, `trail`. The window is 36 tokens and 2 are reserved for the answer. If not everything fits, the program removes whole messages starting with the oldest, but never the instruction or `trail`. What does the model receive? Someone proposes: “With a window of 50 everything fits, and the sign will take the holiday into account”. Decide whether that is so.
+3. **The context.** The program sends the model a single text, in this order: an instruction of 6 tokens, a message of 9 that says today is a holiday, another of 14, another of 11 and, at the end, `trail`. The window is 36 tokens and 2 are reserved for the answer. If not everything fits, the program removes whole messages starting with the oldest, but never the instruction or `trail`. What does the model receive? Someone says: “With a window of 50 everything fits. Even so, the probability that the notice starts with `north` stays the same”. Decide whether that is so.
 4. **The cause.** Today is a holiday, and the sign, which draws, wrote `north opens`. That is false: according to the official sheet, the north trail opens except on holidays. The program cuts the answer at 2 words, without leaving any mark. The log keeps the seed of each notice, but not why it ended. Propose a cause with the data in view, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
 5. **The decision and the change.** 50 notices from the sign were checked:
 
@@ -62,11 +67,11 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
 
 ### To compare (A)
 
-**Data on the temperature.** The model was run 1000 times with each temperature, without cutting the answer. With temperature 1 it wrote `north opens` and `<end>` 123 times. With 1/2, 60. Were you right? Explain the difference or the match, and what this data does not show.
+**Data on the temperature.** The model was run 1000 times with each temperature, without cutting the answer. With temperature 1 it wrote `north opens` and `<end>` 166 times. With 1/2 and the same draw numbers, 121. Were you right? Explain the difference or the match, and what this data does not show.
 
-- **The prediction.** `trail`: `north` 6/13 = 0.462 and `south` 7/13 = 0.538. `north`: `opens` 5/6 = 0.833 and `closes` 0.167. `south`: `opens` 2/7 = 0.286 and `closes` 0.714. `opens`: `except` 5/7 = 0.714 and `<end>` 0.286.
-  - With the most likely one it writes `south closes`. With the draw: 0.462 is not greater than 0.47, so `south` comes out; 0.286 is greater than 0.20, and `opens` comes out; 0.714 is not greater than 0.75, and `<end>` comes out. It writes `south opens`.
-  - `north opens` and `<end>`: 6/13 × 5/6 × 2/7 = 10/91, about 0.110. Some 11 times in 100.
+- **The prediction.** `trail`: `north` 6/13 = 0.462 and `south` 7/13 = 0.538. `north`: `opens` 5/6 = 0.833 and `closes` 0.167. `south`: `opens` 3/7 = 0.429 and `closes` 0.571. `opens`: `except` 5/8 = 0.625 and `<end>` 0.375.
+  - With the most likely one it writes `south closes`. With the draw: 0.462 is not greater than 0.47, so `south` comes out; 0.429 is greater than 0.20, and `opens` comes out; 0.625 is not greater than 0.75, and `<end>` comes out. It writes `south opens`.
+  - `north opens` and `<end>`: 6/13 × 5/6 × 3/8 = 15/104, about 0.144. Some 14 times in 100.
   - **Must be there:** the counts divided by the total of their row, the highest option in each row and the running sums of the draw. For “how often”, multiplying the three.
   - **For outstanding:** for example, `south` being the most likely doesn't say that the south trail closes today. That is on the official sheet.
 - **The error.** With the extra, each row adds 8 × 0.5 = 4 to its total.
@@ -75,20 +80,20 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
     |---|---|---|
     | `north` | 6.5 / 17 = 0.382 | 1.40 |
     | `closes` | 1.5 / 10 = 0.150 | 2.74 |
-    | `except` | 0.5 / 10 = 0.050 | 4.32 |
+    | `except` | 0.5 / 9 = 0.056 | 4.16 |
     | `holidays` | 5.5 / 9 = 0.611 | 0.71 |
     | `<end>` | 5.5 / 9 = 0.611 | 0.71 |
 
-  - They add up to 9.88 and the average is 1.98 bits. An even split among 8 gives 3 bits for each one. The model predicted it better.
+  - They add up to 9.72 and the average is 1.94 bits. An even split among 8 gives 3 bits for each one. The model predicted it better.
   - **Must be there:** the extra added to the total too, all five tokens measured (including the one that had never been seen after `closes`) and the comparison with 3 bits.
-  - **For outstanding:** `except` after `closes` takes almost half of the sum. Skipping it would leave 1.39 and would hide what the model predicted worst.
+  - **For outstanding:** `except` after `closes` takes more than 40% of the sum. Skipping it would leave 1.39 and would hide what the model predicted worst.
 - **The context.** There are 6 + 9 + 14 + 11 + 1 = 41 tokens and the limit is 36 − 2 = 34. The holiday message, which is the oldest, is removed: 32 are left. The model receives the instruction, the messages of 14 and 11, and `trail`.
-  - The proposal doesn't hold. With 50 the limit is 48 and the 41 fit. But this model looks only at the last word, which is `trail` in both cases: `north` is still 6/13. The holiday gets into the text and doesn't get into the calculation.
+  - It is so. With 50 the limit is 48 and the 41 fit, including the holiday message. But this model looks only at the last word, which is `trail` in both cases: `north` is still 6/13. The holiday gets into the text and doesn't get into the calculation.
   - **Must be there:** the limit with the reserve subtracted, which message is removed, and that the table of pairs uses only the last word.
-  - **For outstanding:** it would take a model that uses more words of the context, trained on notices that mention holidays. Even then you would have to test whether it uses them.
+  - **For outstanding:** for example, for the holiday to change the notice it would take a model that uses more words of the context, trained on notices that mention holidays. Even then you would have to test whether it uses them.
 - **The cause.** Two possible ones:
-  - **The cut.** After `opens` came `except holidays`, and the limit of 2 words left it out. The row `opens` supports it: `except` has 0.714.
-  - **The ending.** The model was going to end there even without a limit, because the draw gave `<end>`, which has 0.286. That `<end>` comes from the notices about the south trail, which the row `opens` mixes with those about the north.
+  - **The cut.** After `opens` came `except holidays`, and the limit of 2 words left it out. The row `opens` supports it: `except` has 0.625.
+  - **The ending.** The model was going to end there even without a limit, because the draw gave `<end>`, which has 0.375. That `<end>` may come from the notices about the south trail: the row `opens` mixes them with those about the north, and the table doesn't keep which was which.
   - **A test:** repeat that notice with the same seed and a limit of 4 words. With the first cause it writes `north opens except holidays`. With the second, `north opens` again.
   - **Tests that don't separate them:** repeating it with the limit at 2 gives `north opens` with both. Raising the limit and always choosing the most likely one starting from `north opens` gives `except holidays` with both.
   - Other causes are valid too, such as someone having typed the notice by hand, if your test gives a different result with it.
@@ -96,9 +101,9 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
   - **For outstanding:** for example, the fix changes depending on the cause. Raising the limit doesn't prevent a drawn `<end>`, and changing the table doesn't prevent the cut.
 - **The decision and the change.** The sign gets 38 of 50 right; always saying “closes” gets 20. But the harm is the other way round: 8 × 5 + 4 × 1 = 44 against 30 × 1 = 30. With this harm, leaving it on its own is worse than the fixed sign.
   - Another decision is valid too if it comes from the calculations. For example, that a person checks each “opens” before it is published. What would change it: fewer false “opens” notices, or less harm. With 26 / 8 = 3.25 points instead of 5, the two signs do the same harm.
-  - Prediction: less often. With temperature 1/2 you square the counts and divide again: `north` 0.424, `opens` 0.962 and `<end>` 0.138. The product goes down from 0.110 to 0.056, about half.
-  - **Must be there:** both amounts of harm calculated, a decision that uses them, and the prediction with its reason written before the data, even if it wasn't right.
-  - **For outstanding:** the data doesn't say that a low temperature makes the sign truer. Here the false branch was the least likely in its row. If it were the most likely, it would come out more often. Nor do 110 and 56 come out exactly: these are draws.
+  - Prediction: less often. With temperature 1/2 you square the counts and divide again: `north` 0.424, `opens` 0.962 and `<end>` 0.265. The product goes down from 0.144 to 0.108, a quarter less.
+  - **Must be there:** both amounts of harm calculated, a decision that uses them, which data would make you change your mind, and the prediction with its reason written before the data, even if it wasn't right.
+  - **For outstanding:** the data doesn't say that a low temperature makes the sign truer. Here the false branch was the least likely in its row. If it were the most likely, it would come out more often. Nor do 144 and 108 come out exactly: these are draws. With both temperatures it came out more than expected, and those aren't two separate surprises: the numbers drawn were the same.
 
 ---
 
@@ -187,7 +192,7 @@ The vocabulary has 8 tokens. When adding, the options stay in the order of the t
   - Another way: look group by group. With a penalty of 2 you have to get more than 2 out of 3 right. The middle one gets 65% right, a little less.
   - Another decision is valid too if it comes from these calculations and says what would change it. That 21 and 19 are so close is a good reason to ask for more checked answers.
   - Prediction: `cedar` goes up and `reddish` goes down a little. The counts from the sheet double and those from training don't. `wood` ends up with 5, 4 and 11: 11/20 = 0.55. `cedar` ends up with 7 and 4: 7/11 = 0.636. Each row gets closer to what the sheet says on its own, which has 3 `reddish` out of 5.
-  - **Must be there:** the scores of the rules you compared, with both penalties, and both predictions with their reason, written before the data.
+  - **Must be there:** the scores of the rules you compared, with both penalties, which data would make you change your mind, and both predictions with their reason, written before the data.
   - **For outstanding:** pasting the same thing twice adds no information about the woods, and `cedar` goes past 0.5. A higher probability doesn't mean there is more evidence.
 
 ---
@@ -217,8 +222,8 @@ It is a small model: a single attention, with no positions and no layer of units
     | 3 | `<end>` | 0.60 | 0.70 |
 
     The report says: “The adjusted one averages 0.98 bits and the one from before, 1.26. On texts it didn't see, the adjusted one predicts better”. Later it turned out that text 1 was among the examples used for the adjustment. Redo whatever calculation is needed and decide whether the report holds.
-3. **The context.** Calculate the attention weights and the sum of the values for `glass broken where` and for `glass where`. Someone says: “`broken` weighs as much as `glass`, so the adjusted copy tells broken glass from whole glass”. The scores come from comparing that sum with these rows: `green` (1, 1), `caretaker` (0, 1), `blue` (1, −2) and `<end>` (0, −1). Decide whether they are right.
-4. **The cause.** To “broken glass”, the copy used today always answers `green`. That is false: the rules of the building say broken glass is taken to the caretaker. It is known that in the vote on that question `green` got 11 votes and `caretaker`, 4. It is also known that the first training used notices from several years, and that the rule for broken glass changed two years ago. Nobody tried that question on the copy from before. Propose a cause, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
+3. **The context.** Calculate the attention weights and the sum of the values for `glass broken where` and for `glass where`. Someone says: “`broken` weighs as much as `glass` and, even so, the most likely answer is the same with `broken` as without it”. The scores come from comparing that sum with these rows: `green` (1, 1), `caretaker` (0, 1), `blue` (1, −2) and `<end>` (0, −1). Decide whether they are right.
+4. **The cause.** To “broken glass”, the copy used today always answers `green`. That is false: the rules of the building say broken glass is taken to the caretaker. It is known that in the vote on that question `green` got 11 votes and `caretaker`, 4. It is also known that the first training used notices from several years, and that the rule for broken glass changed two years ago. Propose a cause, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
 5. **The decision and the change.** Both copies answered the same 60 questions, which neither had seen. These are the right answers:
 
     | Questions about | Number | Before | Adjusted |
@@ -257,7 +262,7 @@ It is a small model: a single attention, with no positions and no layer of units
     | `glass broken where` | 1, 1 and 0 | 0.4, 0.4 and 0.2 | (2, 1) |
     | `glass where` | 1 and 0 | 0.667 and 0.333 | (3.333, 1.667) |
 
-  - They are not right. The value of `broken` is (0, 0): it gets weight and contributes nothing to the sum. The scores are 3, 1, 0 and −1 with `broken`, and 5, 1.667, 0 and −1.667 without it. The order is the same, and in both cases `green` wins.
+  - They are right about both things. `broken` and `glass` weigh 0.4 each. But the value of `broken` is (0, 0): it gets weight and contributes nothing to the sum. The scores are 3, 1, 0 and −1 with `broken`, and 5, 1.667, 0 and −1.667 without it. The order is the same, and in both cases `green` wins.
   - `broken` does change something: it shrinks what the other two contribute, and the probabilities end up more even (`green` goes down from 0.877 to 0.696). But it doesn't push towards `caretaker` more than towards any other.
   - **Must be there:** the tokens that go into each calculation, the weights and the sums for both texts, and that the value of `broken` is zero. Comparing which answer wins with and without `broken` works too.
   - **For outstanding:** for example, what would have to change for `broken` to push towards `caretaker`: its value. With (−10, 0), the sum becomes (−2, 1), `green` ends up at −1 and `caretaker` wins, with 1.
@@ -272,7 +277,7 @@ It is a small model: a single attention, with no positions and no layer of units
 - **The decision and the change.** Over the 60, the adjusted one gets 44 right and the one from before, 40. But the 60 don't look like the actual use: there, broken things are 1 in 3, and in the building, 7 in 10.
   - The one from before gets 60% of the whole things right and 80% of the broken ones. The adjusted one, 90% and 40%. In 100 queries, with 30 whole and 70 broken: the one from before, 18 + 56 = 74; the adjusted one, 27 + 28 = 55. The one from before is the better choice.
   - Using one copy for each kind is valid too, if someone or something can tell them apart. What would change the decision: broken things being less than 3 in 7, about 43%. That is where they tie.
-  - **Must be there:** the right answers of each copy by group, the building's mix of queries in the calculation and both predictions written before the data.
+  - **Must be there:** the right answers of each copy by group, the building's mix of queries in the calculation, which data would make you change your mind, and both predictions written before the data.
   - **For outstanding:** the data is from 100 queries and another batch may turn out differently. Nor does it say why the adjusted copy fails with broken things, or that the one from before is good enough: it is still wrong 1 time in 4.
 
 ---
@@ -281,31 +286,31 @@ It is a small model: a single attention, with no positions and no layer of units
 
 A car park sign reads the message from the person on duty and writes `closed` or `open`. The model doesn't use attention. It receives two signals, which are 1 or 0:
 
-- **A** is 1 if the word `not` appears in the message.
-- **B** is 1 if the word `closed` appears in the message.
+- **N** is 1 if the word `not` appears in the message.
+- **C** is 1 if the word `closed` appears in the message.
 
 The signals go through two units. Each one gives **how far it went over its threshold**, and 0 if it didn't:
 
-| Unit | Weight of A | Weight of B | Threshold |
+| Unit | Weight of N | Weight of C | Threshold |
 |---|---|---|---|
-| P | 1 | 1 | 0 |
-| Q | 1 | 1 | 1 |
+| R | 3 | 5 | 0 |
+| S | 3 | 5 | 6 |
 
-The score of `closed` is 4 × P − 8 × Q. The score of `open` is always 2 and that of `<end>`, always 0. The probabilities are calculated with powers of 2.
+The score of `closed` is R − 4 × S. The score of `open` is always 2 and that of `<end>`, always 0. The probabilities are calculated with powers of 2.
 
-1. **The prediction.** For one message, the scores are `closed` 4, `open` 2 and `<end>` 0, in that order. Calculate the probabilities. What comes out with the most likely one? And if it draws with 0.93? And if it draws with 0.93 and temperature 1/2?
+1. **The prediction.** For one message, the scores are `closed` 5, `open` 2 and `<end>` 0, in that order. Calculate the probabilities. What comes out with the most likely one? And if it draws with 0.93? And if it draws with 0.93 and temperature 1/2?
 2. **The error.** In five messages that weren't used to build it, this is the probability the model gave to what should have been written:
 
     | Message | Should write | Probability |
     |---|---|---|
-    | `closed` | `closed` | 0.762 |
+    | `closed` | `closed` | 0.865 |
     | `open` | `open` | 0.667 |
     | `not closed` | `open` | 0.667 |
     | `not enough space closed` | `closed` | 0.167 |
     | `closed do not queue` | `closed` | 0.167 |
 
-    The report says: “Choosing the most likely one, it gets 3 out of 5 right, more than half. So it predicts better than always giving 0.5 to `closed` and 0.5 to `open`”. Calculate the average surprise of both and decide.
-3. **The context.** Calculate P, Q and the score of `closed` for `open`, `closed`, `not open` and `not closed`, and say what the sign writes for each one with the most likely one. Do the same with `not enough space closed`, which means it is closed because there isn't enough space. Someone says: “The model takes into account which word the `not` refers to”. Decide whether that is so.
+    The report says: “Choosing the most likely one, it gets 3 out of 5 right, more than half. Even so, it predicts these messages worse than always giving 0.5 to `closed` and 0.5 to `open`”. Calculate the average surprise of both and decide whether it holds.
+3. **The context.** Calculate R, S and the score of `closed` for `open`, `closed`, `not open` and `not closed`, and say what the sign writes for each one with the most likely one. Do the same with `not enough space closed`, which means it is closed because there isn't enough space. Someone says: “The model takes into account which word the `not` refers to”. Decide whether that is so.
 4. **The cause.** Yesterday someone updated the program. Today, with the message `not closed`, the sign wrote `closed`, choosing the most likely one. That is false: the car park was open. The log keeps only the word that came out. With the signals, the weights and the thresholds in view, propose a cause, another that explains the same thing, and a test that sets them apart. Say what you expect with each one.
 5. **The decision and the change.** There are 20 real messages that nobody used to build anything. The plan is to answer them with the model above, with no faults, or with a **simple rule**: if `closed` appears, write `closed`; if not, `open`.
 
@@ -317,46 +322,46 @@ The score of `closed` is 4 × P − 8 × Q. The score of `open` is always 2 and 
     | `not open` | 1 | `closed` |
     | `closed` and a `not` about something else | 5 | `closed` |
 
-    How many does each one get right? Which would you put in? Decide with the calculations and say what would make you change your mind. Then predict: if signal A is changed so that it is 1 only when `not` comes **right before** `closed` or `open`, how many of the 20 does the model get right, and what happens to its average surprise on the five messages in question 2? In the 5 messages in the last row, the `not` never comes right before those words. Write the prediction with your reason before reading “To compare”.
+    How many does each one get right? Which would you put in? Decide with the calculations and say what would make you change your mind. Then predict: if signal N is changed so that it is 1 only when `not` comes **right before** `closed` or `open`, how many of the 20 does the model get right, and what happens to its average surprise on the five messages in question 2? In the 5 messages in the last row, the `not` never comes right before those words. Write the prediction with your reason before reading “To compare”.
 
 ### To compare (B2)
 
-**Data on the new signal.** With signal A changed, the model got all 20 right and its average surprise on the five messages went down to 0.47 bits. Were you right? Explain the difference or the match, and what this data does not show.
+**Data on the new signal.** With signal N changed, the model got all 20 right and its average surprise on the five messages went down to 0.35 bits. Were you right? Explain the difference or the match, and what this data does not show.
 
-- **The prediction.** The powers are 16, 4 and 1, which add up to 21. The probabilities are 0.762, 0.190 and 0.048.
-  - With the most likely one `closed` comes out. With 0.93, 0.762 isn't enough and 0.952 is: `open` comes out.
-  - With temperature 1/2, the scores are multiplied by 2: 8, 4 and 0. The powers are 256, 16 and 1, which add up to 273, and `closed` ends up at 0.938, which is greater than 0.93: `closed` comes out. Squaring each probability and dividing again is valid too.
+- **The prediction.** The powers are 32, 4 and 1, which add up to 37. The probabilities are 0.865, 0.108 and 0.027.
+  - With the most likely one `closed` comes out. With 0.93, 0.865 isn't enough and 0.973 is: `open` comes out.
+  - With temperature 1/2, the scores are multiplied by 2: 10, 4 and 0. The powers are 1024, 16 and 1, which add up to 1041, and `closed` ends up at 0.984, which is greater than 0.93: `closed` comes out. Squaring each probability and dividing again is valid too.
   - **Must be there:** turning the scores into powers before dividing, and the running sums in both draws.
-  - **For outstanding:** for example, the most likely one is the same with both temperatures. Or that 0.762 is about what the model calculates, not about whether the place is closed.
-- **The error.** The model's surprises are 0.40, 0.58, 0.58, 2.56 and 2.56. They add up to 6.68 and the average is 1.34 bits. Always giving 0.5 and 0.5 costs 1 bit per message.
-  - The report doesn't hold: the model gets 3 out of 5 right and, even so, predicts worse than half for each.
+  - **For outstanding:** for example, the most likely one is the same with both temperatures. Or that 0.865 is about what the model calculates, not about whether the place is closed.
+- **The error.** The model's surprises are 0.20, 0.58, 0.58, 2.56 and 2.56. They add up to 6.48 and the average is 1.30 bits. Always giving 0.5 and 0.5 costs 1 bit per message.
+  - The report holds: the model gets 3 out of 5 right and, even so, 1.30 is more than 1. On these five messages it predicts worse than half for each.
   - **Must be there:** the five surprises, the average divided by 5 and the comparison with 1 bit.
   - **For outstanding:** the two messages it gets wrong take more than three quarters of the sum: it gave them only 0.167. Counting right answers doesn't show that. Besides, there are only five messages.
 - **The context.**
 
-    | Message | A and B | P | Q | Score of `closed` | Writes |
+    | Message | N and C | R | S | Score of `closed` | Writes |
     |---|---|---|---|---|---|
     | `open` | 0 and 0 | 0 | 0 | 0 | `open` |
-    | `closed` | 0 and 1 | 1 | 0 | 4 | `closed` |
-    | `not open` | 1 and 0 | 1 | 0 | 4 | `closed` |
-    | `not closed` | 1 and 1 | 2 | 1 | 8 − 8 = 0 | `open` |
-    | `not enough space closed` | 1 and 1 | 2 | 1 | 0 | `open` |
+    | `closed` | 0 and 1 | 5 | 0 | 5 | `closed` |
+    | `not open` | 1 and 0 | 3 | 0 | 3 | `closed` |
+    | `not closed` | 1 and 1 | 8 | 2 | 8 − 8 = 0 | `open` |
+    | `not enough space closed` | 1 and 1 | 8 | 2 | 0 | `open` |
 
   - It isn't so. Only the two signals reach the model. `not enough space closed` and `not closed` reach it as the same thing, 1 and 1. The other words and the order don't go into any calculation.
-  - **Must be there:** the five rows with P, Q and the score, and that the last two messages give the same signals.
+  - **Must be there:** the five rows with R, S and the score, and that the last two messages give the same signals.
   - **For outstanding:** for example, adding layers or changing the weights doesn't fix it: with the same signals it always gives the same. It needs other information to come in, such as where the `not` is.
 - **The cause.** There are at least three:
-  - **Signal B doesn't arrive** and is always 0. Then P = 1, Q = 0 and the score of `closed` is 4.
-  - **Unit Q got switched off**, for example because its threshold was stored wrong. Then P = 2, Q = 0 and the score is 8.
-  - **Signal A doesn't arrive.** It gives the same as the first one: P = 1 and Q = 0.
-  - **A test** for the first two: send the message `closed`. If B doesn't arrive, the signals are 0 and 0 and it writes `open`. If the one that is off is Q, it writes `closed`.
-  - **Another**, to separate the third from the other two: send `not open`. If A doesn't arrive it writes `open`; with the other two, `closed`.
+  - **Signal C doesn't arrive** and is always 0. Then R = 3, S = 0 and the score of `closed` is 3, more than the 2 of `open`.
+  - **Unit S got switched off**, for example because its threshold was stored wrong. Then R = 8, S = 0 and the score is 8.
+  - **Signal N doesn't arrive.** Then R = 5, S = 0 and the score is 5.
+  - **A test** for the first two: send the message `closed`. If C doesn't arrive, the signals are 0 and 0 and it writes `open`. If the one that is off is S, it writes `closed`.
+  - **Another**, to separate the third from the other two: send `not open`. If N doesn't arrive it writes `open`; with the other two, `closed`.
   - **Tests that don't separate them:** repeating `not closed` gives `closed` with all three, and `open` gives `open` with all three.
-  - Looking at the probability of `closed` for the same message is valid too: 0.762 if a signal is missing and 0.981 if Q is missing. Or reading the stored signals and thresholds directly, if you say what you expect to find with each cause.
+  - Looking at the probability of `closed` for the same message is valid too: 0.615 if C doesn't arrive, 0.865 if N doesn't arrive and 0.981 if S is off. Or reading the stored signals and thresholds directly, if you say what you expect to find with each cause.
   - **Must be there:** two causes that lead to `closed`, with the calculation that shows it, and a test with a different result written down for each one.
   - **For outstanding:** for example, giving the third cause and seeing that a single test doesn't separate all three.
 - **The decision and the change.** The model gets 6 + 7 + 1 + 1 + 0 = 15 right. The simple rule, 6 + 7 + 0 + 0 + 5 = 18. With these 20 messages the rule is the better choice.
   - Another decision is valid too if it comes from these calculations. For example, the simple rule with a person who looks at the messages with `not`. What would change it: having more messages like `not closed` or `not open` than ones with a separate `not`.
-  - Prediction: all 20. In the 5 in the last row, A becomes 0 and B stays at 1: it writes `closed`. The other 15 don't change. In question 2, the two messages at 0.167 go to 0.762: (0.40 + 0.58 + 0.58 + 0.40 + 0.40) / 5 = 0.47 bits.
-  - **Must be there:** the right answers of both by kind of message, a decision that uses them and both predictions with their reason, written before the data.
+  - Prediction: all 20. In the 5 in the last row, N becomes 0 and C stays at 1: it writes `closed`. The other 15 don't change. In question 2, the two messages at 0.167 go to 0.865: (0.20 + 0.58 + 0.58 + 0.20 + 0.20) / 5 = 0.35 bits.
+  - **Must be there:** the right answers of both by kind of message, a decision that uses them, which data would make you change your mind, and both predictions with their reason, written before the data.
   - **For outstanding:** 20 out of 20 doesn't say that the model is fixed. The change was thought up by looking at those same messages, so it takes others that nobody has seen. `not yet closed` already makes it fail: the `not` isn't right before.

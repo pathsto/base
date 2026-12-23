@@ -22,7 +22,7 @@ El oral comprueba que puedo hacer esto sin ayuda:
 
 - Cada palabra es un token y `<fin>` marca el final. Un modelo de pares mira solo la última palabra.
 - Con «la más probable», un empate lo gana la opción que está primera en la fila. En un sorteo sale la primera opción cuya suma acumulada es **mayor** que el número.
-- Los puntajes pasan a probabilidades con potencias de 2: se eleva 2 a cada puntaje y se divide por la suma. Con otra temperatura, antes se dividen los puntajes por ella.
+- Los puntajes pasan a probabilidades con potencias de 2: se eleva 2 a cada puntaje y se divide por la suma. Con otra temperatura, antes se dividen los puntajes por ella. Si la fila tiene cuentas o probabilidades, con temperatura 1/2 se elevan al cuadrado y con 2 se saca la raíz; después se vuelve a dividir por la suma.
 - En una atención, los puntajes pasan a pesos con esa misma regla y el resultado es la suma de los values, cada uno por su peso. Una unidad suma sus entradas, cada una por su peso, y se enciende si el total es mayor que el umbral.
 - La sorpresa de una probabilidad p es cuántas veces hay que partir 1 al medio para llegar a p: 1/2 es 1 bit, 1/4 son 2 y 1/8 son 3.
 - La ventana es lo máximo que entra. El límite del pedido es la ventana menos lo reservado para la respuesta.
@@ -31,7 +31,7 @@ Cada criterio queda en uno de tres niveles:
 
 - **No demostrado:** falta lo que pide el criterio, lo dije sin mostrarlo en el caso, o no hay evidencia suficiente.
 - **Logrado:** lo hice en el caso, con una cuenta o un motivo que se puede comprobar, sin que me lo dieras.
-- **Destacado:** logrado, y además hice lo que dice «Destacado» en ese criterio, sin que me lo pidieras.
+- **Destacado:** logrado, y además hice lo que dice «Destacado» en ese criterio, sin que me lo pidieras. En el criterio 5 preguntame qué no demuestra el dato: ahí cuenta la respuesta.
 
 ## Cómo tomás el oral
 
