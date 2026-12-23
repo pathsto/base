@@ -1,0 +1,455 @@
+{
+  "original": "27932eb904aa",
+  "preguntas": {
+    "vf-pre-01": {
+      "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "`flute` comes out: its sum, 0.3, is the first one greater than 0.25. In a draw, what decides is the stretch the number falls in, not which option is most likely. Class 4."
+    },
+    "vf-pre-02": {
+      "enunciado": "In a table of pairs, the row `wind` has `strong` 8 and `light` 2. Drawing with temperature 1, `light` comes out after `wind` 1 time in 5, on average.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The row adds up to 10, and 2/10 is 1/5. It is an average: in a short run it may come out more or fewer times. Classes 3 and 4."
+    },
+    "vf-pre-03": {
+      "enunciado": "A model of pairs runs twice with the same program, the same table, the same beginning and the same seed. Both times it writes the same sentence, even though it draws.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The seed repeats the same draw numbers. With the same table and the same beginning, each number falls in the same stretch. Class 4."
+    },
+    "vf-pre-04": {
+      "enunciado": "In the row `house` of a table of pairs, `cat` has 7 counts and `key`, 3. So 7 out of every 10 times that `cat` appears, `house` came before it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "7/10 is the share of `cat` among what followed `house`. To know what came before `cat` you have to look at its counts in every row. Class 3."
+    },
+    "vf-pre-05": {
+      "enunciado": "A tokenizer applies the merge of `s` and `a` to the word `salsa`, which is split into letters. The word goes from 5 pieces to 3, because the pair appears twice.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It ends up as `sa`, `l`, `sa`. Each time the pair is merged there is one piece fewer. Class 2."
+    },
+    "vf-pre-06": {
+      "enunciado": "A program only counts the tickets sold for each destination. `beach` has 4 points and `hills`, 3. If another one is sold for `hills`, `beach` goes down to 3.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "`hills` goes up to 4 and `beach` stays at 4. Counting an example adds to one option and takes nothing away from the others. Class 1."
+    },
+    "vf-pre-07": {
+      "enunciado": "In `la la lo` you count the pairs of neighbouring characters, with the space as one more character. The pair that repeats most is `l` and `o`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "`l` and `o` appear together 1 time. `l` and `a` appear together 2 times, the same as `a` and the space, and as the space and `l`. Class 2."
+    },
+    "vf-pre-08": {
+      "enunciado": "A row has three options, with 0.6, 0.2 and 0.2. With temperature 1/2, the first one goes to about 0.82.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The squares are 0.36, 0.04 and 0.04, which add up to 0.44. 0.36 / 0.44 = 0.818. A temperature below 1 concentrates the split. Class 4."
+    },
+    "vf-pre-09": {
+      "enunciado": "When building a table of pairs, the same text is counted twice by mistake. Each count doubles, and each proportion does too.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Both the count and the total of its row double: 6 out of 10 says the same as 3 out of 5. The proportions stay the same. Class 3."
+    },
+    "vf-pre-10": {
+      "enunciado": "A program only counts examples, one point for each, with no other rule. If it receives the same examples in a different order, the scores stay the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Each example adds one point to its option, whether it comes earlier or later. The final count is the same. Class 1."
+    },
+    "vf-med-01": {
+      "enunciado": "The model gave 1/128 to the token that followed. The surprise of that token is 7 bits.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "You have to halve 1 seven times to get to 1/128: 1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. Class 5."
+    },
+    "vf-med-02": {
+      "enunciado": "The two tokens that followed had 1/4 and 1/64. The average surprise is that of 17/128, which is the average of those two probabilities.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The surprises are 2 and 6, and their average is 4 bits. That of 17/128, about 0.13, is less than 3. You average the surprises, not the probabilities. Class 5."
+    },
+    "vf-med-03": {
+      "enunciado": "Two different tokens followed a word. An adjustment of that row stopped because neither neighbour lowered the average surprise. That shows that the average surprise there is 0.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It stops at the lowest value it finds, and that value is greater than 0: if one of the two takes all the probability, the other is left with 0. Class 6."
+    },
+    "vf-med-04": {
+      "enunciado": "In the same text, the two-word row `climbs quickly` can't have more counts in total than the one-word row `quickly`.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Every time `climbs quickly` appears, `quickly` appears. With more words of context, each row is built from fewer examples or from the same ones. Class 8."
+    },
+    "vf-med-05": {
+      "enunciado": "The vocabulary is built from the training text and the test text. That gives the model no advantage, because the training counts stay the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The counts don't change, but the test words stop being unknown and the model keeps a place for them. It received something from the text that had to be set aside. Class 8."
+    },
+    "vf-med-06": {
+      "enunciado": "The surprises of 8 tokens add up to 24 bits, and one of them is 10. If someone skips it, the average goes down from 3 to 2, so a lower average may not show an improvement.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "24 / 8 = 3 and 14 / 7 = 2. The calculation changed, not the model: exactly the token it predicted worst was taken out. Class 5."
+    },
+    "vf-med-07": {
+      "enunciado": "A row has the scores 2, 2 and 3, and the token that followed was the first. If the third goes up to 4 and the other two don't change, the surprise of that token goes up.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The powers go from 4, 4 and 8 to 4, 4 and 16. The first goes down from 1/4 to 1/6, because the total grew, and its surprise goes from 2 bits to more than 2. Classes 5 and 7."
+    },
+    "vf-med-08": {
+      "enunciado": "A row has two options, with scores 3 and 0, and uses powers of 2 with temperature 1. The surprise of the second is three times that of the first.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The probabilities are 8/9 and 1/9. The first has less than 1 bit and the second, more than 3: 0.17 against 3.17. Classes 5 and 7."
+    },
+    "vf-med-09": {
+      "enunciado": "An adjustment moves a probability 0.05 at a time and stops when neither neighbour lowers the surprise. With two options, it stops 0.05 or less away from the counted proportion.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The average surprise goes down to the counted proportion and then goes up. If it stopped at p, the proportion is between p − 0.05 and p + 0.05. Class 6."
+    },
+    "vf-med-10": {
+      "enunciado": "One model uses 20 possible tokens and another, 2000. On the same text, the first one has a lower average surprise. So the first one predicts the words better.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The one with 20 may turn many words into `<unknown>`, which is easy to get right. You have to compare with the same vocabulary, or say how many unknown words each one had. Class 8."
+    },
+    "vf-ctx-01": {
+      "enunciado": "With a window of two words on each side, the vector of `branch` counts `leaf` 4 times, and that of `leaf` counts `branch` 1 time. Both counts can be right.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If `leaf` is two places or less from `branch`, `branch` is just as close to `leaf`. Both counts have to be the same. Class 9."
+    },
+    "vf-ctx-02": {
+      "enunciado": "With a window of one word on each side, in `my aunt paints the door` the vector of `paints` counts `aunt` once and `the` once.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The neighbours of `paints` are `aunt`, on the left, and `the`, on the right. `door` is two places away. Class 9."
+    },
+    "vf-ctx-03": {
+      "enunciado": "An attention averages two vectors. In the first place, one has 10 and the other, 20. If the result has 11 in that place, both weigh the same.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If they weighed the same, it would give 15. The 11 comes from the weights 0.9 and 0.1: 0.9 × 10 + 0.1 × 20 = 11. Class 10."
+    },
+    "vf-ctx-04": {
+      "enunciado": "The weights an attention uses to split between the tokens of a text are parameters: they are stored when training ends and are used unchanged with any text.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "What is stored is the tables they are calculated with. The weights come out again for each text. Class 12."
+    },
+    "vf-ctx-05": {
+      "enunciado": "An attention averages two vectors with weights 0.75 and 0.25. In the first place, one has 8 and the other, 4. The result has 7 in that place.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "0.75 × 8 + 0.25 × 4 = 6 + 1 = 7. It ends up closer to the 8, which is the one that weighs more. Class 10."
+    },
+    "vf-ctx-06": {
+      "enunciado": "A unit receives A with weight 3 and B with weight −1, and switches on if the sum is greater than 0. B alone doesn't switch it on, and doesn't switch it off if A is there.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "B alone adds up to −1, which is not greater than 0. With both it adds up to 3 − 1 = 2, which is. Class 11."
+    },
+    "vf-ctx-07": {
+      "enunciado": "A unit receives A and B, both with weight 5, and switches on if the sum is greater than 4. If both weights and that 4 are doubled, it no longer switches on with just one.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With just one, the sum goes from 5 to 10 and the threshold, from 4 to 8: 10 is greater than 8. If everything doubles, it switches on in the same cases. Class 11."
+    },
+    "vf-ctx-08": {
+      "enunciado": "In an attention with powers of 2, the scores of three tokens are 4, 1 and 1. Since their powers add up to 20, the first one gets a weight of 0.8.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The powers are 16, 2 and 2, which add up to 20. 16/20 = 0.8. Class 10."
+    },
+    "vf-ctx-09": {
+      "enunciado": "In an attention with a mask, token 10 of a text is compared with the same number of tokens as token 40.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Token 10 is compared with the 9 before it and with itself: 10. Token 40, with 40. That is why the pairs grow faster than the text. Class 13."
+    },
+    "vf-ctx-10": {
+      "enunciado": "The window is 300 tokens and 80 are reserved for the answer. A request of 240 tokens doesn't fit whole.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The request limit is 300 − 80 = 220, and 240 is more. Depending on the program, something gets cut or a warning appears. Class 13."
+    },
+    "vf-cau-01": {
+      "enunciado": "A model of pairs writes a sentence that wasn't in its training text, and it turns out to be true. That doesn't show that the model checked it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It does the same calculations for a true sentence and for a false one. It was another source that said it is true, not the model. Class 15."
+    },
+    "vf-cau-02": {
+      "enunciado": "With the most-likely rule, a model gives the same false answer with the current window and with another where the whole chat fits. So the cut is not enough to explain it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If the cut were the cause, the answer should change once everything fits. You have to look for another one, such as the training data. Classes 13 and 15."
+    },
+    "vf-cau-03": {
+      "enunciado": "An assistant always chooses the most likely one and, faced with the same question, gives the same date ten times. Those ten matches are a reason to believe it is true.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With that rule and the same text, the same thing comes out each time, true or false. The date has to be looked up in another source. Classes 4 and 15."
+    },
+    "vf-cau-04": {
+      "enunciado": "A failure may come from the window or from the training data. The window is made bigger and, at the same time, the data is corrected. The failure goes away, so it was the window.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Two things changed together, and either of them may have fixed it. You have to try one change at a time. Classes 13 and 15."
+    },
+    "vf-cau-05": {
+      "enunciado": "An assistant gets wrong a fact the person wrote three messages earlier. The program sending only the last message is enough to explain that failure.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The model receives only the text it is sent. If the fact doesn't travel in the request, it can't use it, even if it shows on the screen. Classes 13 and 14."
+    },
+    "vf-cau-06": {
+      "enunciado": "An assistant has permission to read files and nothing else. If it writes “Done, I deleted the files”, it is because the files were deleted.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Writing that it deleted them is text. Deleting them is an action, and the program didn't give it that permission. To find out, look at the files. Class 14."
+    },
+    "vf-cau-07": {
+      "enunciado": "The markers that separate a pasted email from the person's request can make the model less likely to follow an order in the email. They don't make it impossible.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The markers are text the model learned to follow, not a barrier. That is why it helps to limit what the assistant can do. Class 14."
+    },
+    "vf-cau-08": {
+      "enunciado": "An assistant gave a false price, and that price was in its training text. The request may have brought it some other data, but looking at it would add nothing.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The price being in the training text supports one cause and doesn't rule out the others. The request may have brought the false price, or not brought the right one. Classes 13 and 15."
+    },
+    "vf-cau-09": {
+      "enunciado": "Drawing, a model gave a false fact. Choosing the most likely one, it gives the true one. That proves there was no false sentence about the topic in its training text.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It proves that the false one wasn't the most likely. It still had some probability, which may have come from a false sentence or from a mix. Classes 4 and 15."
+    },
+    "vf-cau-10": {
+      "enunciado": "Two causes are proposed for a false answer, and both predict the same result in a test. If that result comes out, neither of them is ruled out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "A test sets two causes apart only if each one predicts something different. Here you need to look for another one. Class 15."
+    },
+    "vf-dec-01": {
+      "enunciado": "A model gets 90% of 10 questions on one topic right and 50% of 40 on another. On the 50 together it gets 70% right.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It gets 9 and 20 right, which is 29 out of 50: 58%. Averaging 90 and 50 gives a group of 10 the same weight as one of 40. Class 16."
+    },
+    "vf-dec-02": {
+      "enunciado": "In a test of 60 questions with four options each, a model gets 17 right. That is only a few more than you expect from answering at random.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "At random you get 1 in 4 right, about 15 out of 60. Without a baseline, 17 doesn't say whether the model adds anything. Classes 15 and 16."
+    },
+    "vf-dec-03": {
+      "enunciado": "When 40 cases of a test are drawn with repetition, each draw contains all 40 cases, each one just once and in a different order.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "You choose 40 times among the 40, and a case already chosen can come out again. In a draw, some are repeated and others are missing. That is why the result changes. Class 16."
+    },
+    "vf-dec-04": {
+      "enunciado": "A model can get more right than another in a whole test and, at the same time, get fewer right in one group of those questions.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It can gain a big lead in one group and lose narrowly in another. That is why you also look at each group that matters for the use. Class 16."
+    },
+    "vf-dec-05": {
+      "enunciado": "Two models answer the same 50 questions and each one gets 35 right. Even so, they may have failed on different questions.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The total doesn't say which ones each got right. For that you have to compare question by question, and look at the groups that matter for the use. Class 16."
+    },
+    "vf-dec-06": {
+      "enunciado": "One model got 6 out of 10 questions right and another, 600 out of 1000 of the same kind. Since both scored 60%, both results are equally solid.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 10 questions, a single one moves the result by 10 points; with 1000, by 0.1. The second would change much less in another batch. Class 16."
+    },
+    "vf-dec-07": {
+      "enunciado": "A right answer adds 1, a wrong one takes away 6 and “I don't know” adds 0. If someone gets half of what they answer right, answering more lowers their score, on average, because a wrong answer takes away more than a right one adds.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Every two answers they gain 1 and lose 6: −5. With 10 answers they end up at −25 and with 20, at −50. “I don't know” suits them better. Class 15."
+    },
+    "vf-dec-08": {
+      "enunciado": "Two models answer the same 40 questions. Each question that both get right widens the gap in right answers between them.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It adds 1 to each, so the gap stays the same. The ones that move it are the questions only one gets right. Class 16."
+    },
+    "vf-dec-09": {
+      "enunciado": "An assistant declared 95% confidence in 20 answers and 55% in another 20. It got 15 right in each group. It declared 75% on average and got 75% right: it is calibrated.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "In each group it got 15 out of 20 right, 75%: it declared too much in one and too little in the other. What is declared and what is right are compared group by group. Class 15."
+    },
+    "vf-dec-10": {
+      "enunciado": "A model card says “94% right” and doesn't say how much a fixed answer gets right in that test. With that figure alone you can't say whether the model adds anything.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If 95 out of every 100 right answers were “no”, always answering “no” would get more right. The baseline is missing. Class 16."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+---
+original: a21da2cc3ed3
+---
+
+# Checklist for How AI models work
+
+It is the stage's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), a practice with a new case or the [examiner](examinador.en.md), an optional practice oral with your own assistant that does not decide whether you passed:
+
+- **On your own:** from what you wrote.
+- **With someone else:** they give you a case you have not seen and tick the boxes based on what you wrote or explained.
+
+**How to tick.**
+
+1. Before comparing, write down your confidence from 1 (very little) to 5 (a lot) for each criterion.
+2. Tick a box only if you can copy, next to it on your sheet, **the sentence or calculation of yours that proves it**. A box without a sentence or a calculation does not count. Things said in general, without using the case, do not count either.
+3. If your answer is different from the one in “To compare”, look in yours for what **Must be there** says, in other words or by another route. It is valid if it comes from the data in the case. A different cause or a different test is just as valid if it meets the boxes in criterion 4.
+4. After ticking, compare with your confidence: where did you think you knew more than you showed?
+
+Nothing is added for style, length or number of calculations. A small rounding difference does not take a box away. A calculation set up wrongly does, even if the result is similar.
+
+**Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well. In criteria 1 to 4 it has to come from you, without being asked; in criterion 5 the case asks for it and your answer counts. If any “Achieved” box is missing, it is **not yet**.
+
+**All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+
+## 1. Predict the next token · essential
+
+Achieved:
+
+- [ ] I showed the calculation that goes from the row, or from the scores, to the probabilities, dividing by the total.
+- [ ] I said what comes out with the most-likely rule and which number decides it.
+- [ ] I said what comes out in the draw, with the running sums and the first one that is greater than the number.
+
+Outstanding:
+
+- [ ] Without being asked, I said what that probability does not guarantee, or which change would not move the answer and why.
+
+## 2. Measure the error on what it didn't see · essential
+
+Achieved:
+
+- [ ] I used the probability of each token that actually followed, with the same rule for all of them and without skipping any that had to be measured.
+- [ ] I looked up the surprise of each one and divided the sum by the number of tokens measured.
+- [ ] I compared the average with a baseline or with another model on the same tokens, and said which one predicts better.
+
+Outstanding:
+
+- [ ] Without being asked, I said which token decides the result, or what that measurement is not enough to show.
+
+## 3. Follow what gets in from the context and what the model does with it · essential
+
+Achieved:
+
+- [ ] I said which parts of the text get into the model's calculation and which don't, if any are left out.
+- [ ] I did the calculation in the case (tokens, rows, weights or units) step by step.
+- [ ] I decided whether the claim holds or not, with a number of mine or with the rule of the model that shows it.
+
+Outstanding:
+
+- [ ] Without being asked, I said what would have to change in the model, the window or the text for the result to be different.
+
+## 4. Propose a cause and a test that sets it apart · essential
+
+Achieved:
+
+- [ ] I proposed a cause that leads to the output that was seen and named the data in the case that supports it.
+- [ ] I proposed another cause that leads to the same output.
+- [ ] I described a test and wrote which result I expect with each cause. The two results are different.
+
+Outstanding:
+
+- [ ] Without being asked, I gave a third cause, a test that seems useful and doesn't separate them, or what is still unproven even if I get the result I expect.
+
+## 5. Decide with the measurement and predict a change · essential
+
+Achieved:
+
+- [ ] I decided with the calculations in the case and said which data would make me change my mind.
+- [ ] I wrote the prediction for the change, with my reason, **before** seeing the new data.
+- [ ] With the data, I said whether I was right and explained the difference or the match.
+
+Outstanding:
+
+- [ ] I said what the data does not show.
+
+## What to review if a criterion is “not yet”
+
+| Criterion | Classes in the stage |
+|---|---|
+| 1. Predict the next token | 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token. If you got stuck going from scores to probabilities, 7 · Training the table of pairs |
+| 2. Measure the error | 5 · Measuring how wrong it is; 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
+| 3. What gets in from the context | 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost. If you went wrong on which text gets in, 13. On the weights or the sum of the values, 10 and 12. On the units, 11. Vectors of neighbouring words (9) are asked only in the exam |
+| 4. Cause and test | 13 · The context window and its cost; 14 · From completing to answering; 15 · Why it makes things up |
+| 5. Decision and prediction | 15 · Why it makes things up; 16 · Measuring a model |
+
+Class 17 · Integrative review mixes all five: use it to practise again before another case.
+
+## Where it comes from
+
+- Criteria 1, 2 and 4 come from the assessment without help in [the stage plan](../tramo.json): predict the next token with a new table, calculate the error on an unseen case, and propose a cause and the test that would set it apart from another. Criterion 5 comes from the same assessment (predict the effect of a change and check it) and from the objective of measuring how wrong a model is before trusting it. Criterion 3 comes from the contents: vectors, attention, layers and context window.
+- The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5).
+- Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in that same guide, section 10.
+- Saying what was missing and what to review is a design decision. Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487), show that the effect of feedback depends on its type and on how it is given.

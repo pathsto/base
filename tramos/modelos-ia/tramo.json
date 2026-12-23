@@ -31,6 +31,80 @@
   "horas": 85,
   "proyecto": "Un modelo de lenguaje muy chico en Python, sin bibliotecas para instalar, entrenado en tu máquina con un texto propio o de dominio público. Entregá el programa, el texto con su origen y su licencia, y una ficha de una o dos páginas: qué predice el modelo, qué parte del texto quedó sin ver, cuánto se equivoca ahí comparado con una referencia simple, tres errores con su causa probable y la prueba que la apoya, y para qué no sirve. Publicá todo en un repositorio con un informe de verificación que detalle la evidencia de cada resultado y permita repetirlo. No hace falta cuenta, pago ni GPU (la placa que suele usarse para entrenar modelos grandes). Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo y quien mantiene el camino.",
   "evaluacion_sin_ia": "Sin asistencia, con papel, calculadora y la tabla de sorpresas de la clase 5: predecir el próximo token con una tabla nueva y calcular el error en un caso no visto. Proponer una causa para una respuesta falsa, con los datos del modelo a la vista, y decir qué prueba la distinguiría de otra causa posible. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión del proyecto, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos tramos ya cursados.",
+  "evaluacion": {
+    "carpeta": "evaluacion",
+    "examinador": "examinador.md",
+    "casos": {
+      "archivo": "casos.md",
+      "pares": [
+        {
+          "caso": "A",
+          "variante": "A2"
+        },
+        {
+          "caso": "B",
+          "variante": "B2"
+        }
+      ]
+    },
+    "lista": "lista.md",
+    "verdadero_falso": {
+      "archivo": "verdadero-falso.json",
+      "por_criterio": 4,
+      "aprueba": 16,
+      "minimo_por_criterio": 2,
+      "criterios": [
+        {
+          "prefijo": "vf-pre",
+          "nombre": "Predecir el próximo token",
+          "clases": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "prefijo": "vf-med",
+          "nombre": "Medir el error en lo que no vio",
+          "clases": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "prefijo": "vf-ctx",
+          "nombre": "Seguir qué entra del contexto y qué hace el modelo con eso",
+          "clases": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "prefijo": "vf-cau",
+          "nombre": "Proponer una causa y una prueba que la distinga",
+          "clases": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "prefijo": "vf-dec",
+          "nombre": "Decidir con la medida y predecir un cambio",
+          "clases": [
+            15,
+            16
+          ]
+        }
+      ]
+    }
+  },
   "clases": [
     {
       "numero": 1,

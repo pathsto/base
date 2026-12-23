@@ -1,0 +1,604 @@
+{
+  "preguntas": [
+    {
+      "id": "vf-pre-01",
+      "tipo": "opcion",
+      "enunciado": "Una fila tiene `flauta` 0,3, `tambor` 0,6 y `arpa` 0,1, en ese orden. Si en el sorteo toca 0,25, sale `tambor`, la opción con más probabilidad.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Sale `flauta`: su suma, 0,3, es la primera mayor que 0,25. En un sorteo decide en qué tramo cae el número, no cuál es la opción más probable. Clase 4."
+    },
+    {
+      "id": "vf-pre-02",
+      "tipo": "opcion",
+      "enunciado": "En una tabla de pares, la fila `viento` tiene `fuerte` 8 y `suave` 2. Sorteando con temperatura 1, después de `viento` sale `suave` 1 de cada 5 veces, en promedio.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La fila suma 10 y 2/10 es 1/5. Es un promedio: en una tanda corta puede salir más o menos veces. Clases 3 y 4."
+    },
+    {
+      "id": "vf-pre-03",
+      "tipo": "opcion",
+      "enunciado": "Un modelo de pares corre dos veces con el mismo programa, la misma tabla, el mismo comienzo y la misma semilla. Las dos veces escribe la misma frase, aunque sortee.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La semilla repite los mismos números de sorteo. Con la misma tabla y el mismo comienzo, cada número cae en el mismo tramo. Clase 4."
+    },
+    {
+      "id": "vf-pre-04",
+      "tipo": "opcion",
+      "enunciado": "En la fila `casa` de una tabla de pares, `vieja` tiene 7 cuentas y `nueva`, 3. Entonces, 7 de cada 10 veces que aparece `vieja`, antes vino `casa`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "7/10 es la parte de `vieja` entre lo que siguió a `casa`. Para saber qué vino antes de `vieja` hay que mirar sus cuentas en todas las filas. Clase 3."
+    },
+    {
+      "id": "vf-pre-05",
+      "tipo": "opcion",
+      "enunciado": "Un tokenizer aplica la unión de `s` y `a` a la palabra `salsa`, que está partida en letras. La palabra pasa de 5 pedazos a 3, porque el par aparece dos veces.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Queda `sa`, `l`, `sa`. Cada vez que se une el par hay un pedazo menos. Clase 2."
+    },
+    {
+      "id": "vf-pre-06",
+      "tipo": "opcion",
+      "enunciado": "Un programa solo cuenta los boletos vendidos por destino. `playa` tiene 4 puntos y `sierra`, 3. Si se vende otro a `sierra`, `playa` baja a 3.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "`sierra` sube a 4 y `playa` se queda en 4. Contar un ejemplo suma en una opción y no les saca nada a las demás. Clase 1."
+    },
+    {
+      "id": "vf-pre-07",
+      "tipo": "opcion",
+      "enunciado": "En `la la lo` se cuentan los pares de caracteres vecinos, con el espacio como un carácter más. El par que más se repite es `l` y `o`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "`l` y `o` aparecen juntas 1 vez. `l` y `a` aparecen juntas 2 veces, lo mismo que `a` y el espacio, y que el espacio y `l`. Clase 2."
+    },
+    {
+      "id": "vf-pre-08",
+      "tipo": "opcion",
+      "enunciado": "Una fila tiene tres opciones, con 0,6, 0,2 y 0,2. Con temperatura 1/2, la primera pasa a cerca de 0,82.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Los cuadrados son 0,36, 0,04 y 0,04, que suman 0,44. 0,36 / 0,44 = 0,818. Una temperatura menor que 1 concentra el reparto. Clase 4."
+    },
+    {
+      "id": "vf-pre-09",
+      "tipo": "opcion",
+      "enunciado": "Al armar una tabla de pares se cuenta dos veces el mismo texto, por error. Cada cuenta se duplica, y cada proporción también.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Se duplican la cuenta y el total de su fila: 6 de 10 dice lo mismo que 3 de 5. Las proporciones quedan iguales. Clase 3."
+    },
+    {
+      "id": "vf-pre-10",
+      "tipo": "opcion",
+      "enunciado": "Un programa solo cuenta ejemplos, un punto por cada uno, sin ninguna regla más. Si recibe los mismos ejemplos en otro orden, los puntajes quedan iguales.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada ejemplo suma un punto a su opción, llegue antes o después. La cuenta final es la misma. Clase 1."
+    },
+    {
+      "id": "vf-med-01",
+      "tipo": "opcion",
+      "enunciado": "El modelo le daba 1/128 al token que siguió. La sorpresa de ese token es de 7 bits.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay que partir 1 al medio 7 veces para llegar a 1/128: 1/2, 1/4, 1/8, 1/16, 1/32, 1/64, 1/128. Clase 5."
+    },
+    {
+      "id": "vf-med-02",
+      "tipo": "opcion",
+      "enunciado": "Los dos tokens que siguieron tenían 1/4 y 1/64. La sorpresa promedio es la de 17/128, que es el promedio de esas dos probabilidades.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Las sorpresas son 2 y 6, y su promedio es 4 bits. La de 17/128, cerca de 0,13, es menos de 3. Se promedian las sorpresas, no las probabilidades. Clase 5."
+    },
+    {
+      "id": "vf-med-03",
+      "tipo": "opcion",
+      "enunciado": "Después de una palabra siguieron dos tokens distintos. Un ajuste de esa fila frenó porque ningún vecino bajaba la sorpresa promedio. Eso muestra que ahí la sorpresa promedio es 0.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Frena en el valor más bajo que encuentra, y ese valor es mayor que 0: si uno de los dos se lleva toda la probabilidad, el otro queda en 0. Clase 6."
+    },
+    {
+      "id": "vf-med-04",
+      "tipo": "opcion",
+      "enunciado": "En un mismo texto, la fila de dos palabras `sube rápido` no puede tener más cuentas en total que la fila de una palabra `rápido`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada vez que aparece `sube rápido`, aparece `rápido`. Con más palabras de contexto, cada fila se arma con menos ejemplos o con los mismos. Clase 8."
+    },
+    {
+      "id": "vf-med-05",
+      "tipo": "opcion",
+      "enunciado": "El vocabulario se arma con el entrenamiento y con el texto de prueba. Eso no le da ninguna ventaja al modelo, porque las cuentas del entrenamiento quedan iguales.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Las cuentas no cambian, pero las palabras de la prueba dejan de ser desconocidas y el modelo les guarda un lugar. Recibió algo del texto que tenía que quedar aparte. Clase 8."
+    },
+    {
+      "id": "vf-med-06",
+      "tipo": "opcion",
+      "enunciado": "Las sorpresas de 8 tokens suman 24 bits, y una es de 10. Si alguien la saltea, el promedio baja de 3 a 2, así que un promedio más bajo puede no mostrar una mejora.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "24 / 8 = 3 y 14 / 7 = 2. Cambió la cuenta, no el modelo: se sacó justo el token que peor predijo. Clase 5."
+    },
+    {
+      "id": "vf-med-07",
+      "tipo": "opcion",
+      "enunciado": "Una fila tiene los puntajes 2, 2 y 3, y el token que siguió fue el primero. Si el tercero sube a 4 y los otros dos no cambian, la sorpresa de ese token sube.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las potencias pasan de 4, 4 y 8 a 4, 4 y 16. El primero baja de 1/4 a 1/6, porque creció el total, y su sorpresa pasa de 2 bits a más de 2. Clases 5 y 7."
+    },
+    {
+      "id": "vf-med-08",
+      "tipo": "opcion",
+      "enunciado": "Una fila tiene dos opciones, con puntajes 3 y 0, y se usan potencias de 2 con temperatura 1. La sorpresa de la segunda es el triple que la de la primera.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Las probabilidades son 8/9 y 1/9. La primera tiene menos de 1 bit y la segunda, más de 3: 0,17 contra 3,17. Clases 5 y 7."
+    },
+    {
+      "id": "vf-med-09",
+      "tipo": "opcion",
+      "enunciado": "Un ajuste mueve una probabilidad de a 0,05 y frena cuando ningún vecino baja la sorpresa. Con dos opciones, frena a 0,05 o menos de la proporción contada.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La sorpresa promedio baja hasta la proporción contada y después sube. Si frenó en p, la proporción está entre p − 0,05 y p + 0,05. Clase 6."
+    },
+    {
+      "id": "vf-med-10",
+      "tipo": "opcion",
+      "enunciado": "Un modelo usa 20 tokens posibles y otro, 2000. En el mismo texto, el primero tiene menos sorpresa promedio. Entonces, el primero predice mejor las palabras.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El de 20 puede convertir muchas palabras en `<desconocido>`, que es fácil de acertar. Hay que comparar con el mismo vocabulario, o decir cuántas desconocidas tuvo cada uno. Clase 8."
+    },
+    {
+      "id": "vf-ctx-01",
+      "tipo": "opcion",
+      "enunciado": "Con una ventana de dos palabras a cada lado, el vector de `rama` cuenta 4 veces a `hoja`, y el de `hoja`, 1 vez a `rama`. Las dos cuentas pueden estar bien.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Si `hoja` está a dos lugares o menos de `rama`, `rama` también lo está de `hoja`. Las dos cuentas tienen que dar lo mismo. Clase 9."
+    },
+    {
+      "id": "vf-ctx-02",
+      "tipo": "opcion",
+      "enunciado": "Con una ventana de una palabra a cada lado, en `la tía pinta la puerta` el vector de `pinta` cuenta una vez `tía` y una vez `la`.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las vecinas de `pinta` son `tía`, a la izquierda, y `la`, a la derecha. `puerta` queda a dos lugares. Clase 9."
+    },
+    {
+      "id": "vf-ctx-03",
+      "tipo": "opcion",
+      "enunciado": "Una atención promedia dos vectores. En el primer lugar, uno tiene 10 y el otro, 20. Si el resultado tiene 11 en ese lugar, los dos pesan lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Si pesaran lo mismo, daría 15. El 11 sale de los pesos 0,9 y 0,1: 0,9 × 10 + 0,1 × 20 = 11. Clase 10."
+    },
+    {
+      "id": "vf-ctx-04",
+      "tipo": "opcion",
+      "enunciado": "Los pesos con los que la atención reparte entre los tokens de un texto son parámetros: quedan guardados al terminar de entrenar y se usan iguales con cualquier texto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que se guarda son las tablas con las que se calculan. Los pesos salen de nuevo con cada texto. Clase 12."
+    },
+    {
+      "id": "vf-ctx-05",
+      "tipo": "opcion",
+      "enunciado": "Una atención promedia dos vectores con pesos 0,75 y 0,25. En el primer lugar, uno tiene 8 y el otro, 4. El resultado tiene 7 en ese lugar.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "0,75 × 8 + 0,25 × 4 = 6 + 1 = 7. Queda más cerca del 8, que es el que más pesa. Clase 10."
+    },
+    {
+      "id": "vf-ctx-06",
+      "tipo": "opcion",
+      "enunciado": "Una unidad recibe A con peso 3 y B con peso −1, y se enciende si la suma es mayor que 0. B sola no la enciende, y tampoco la apaga si está A.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "B sola suma −1, que no es mayor que 0. Con las dos suma 3 − 1 = 2, que sí lo es. Clase 11."
+    },
+    {
+      "id": "vf-ctx-07",
+      "tipo": "opcion",
+      "enunciado": "Una unidad recibe A y B, las dos con peso 5, y se enciende si la suma es mayor que 4. Si los dos pesos y ese 4 se duplican, deja de encenderse con una sola.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con una sola, la suma pasa de 5 a 10 y el umbral, de 4 a 8: 10 es mayor que 8. Si todo se duplica, se enciende en los mismos casos. Clase 11."
+    },
+    {
+      "id": "vf-ctx-08",
+      "tipo": "opcion",
+      "enunciado": "En una atención con potencias de 2, los puntajes de tres tokens son 4, 1 y 1. Como sus potencias suman 20, el primero recibe un peso de 0,8.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las potencias son 16, 2 y 2, que suman 20. 16/20 = 0,8. Clase 10."
+    },
+    {
+      "id": "vf-ctx-09",
+      "tipo": "opcion",
+      "enunciado": "En una atención con máscara, el token 10 de un texto se compara con la misma cantidad de tokens que el token 40.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El 10 se compara con los 9 anteriores y consigo mismo: 10. El 40, con 40. Por eso los pares crecen más rápido que el texto. Clase 13."
+    },
+    {
+      "id": "vf-ctx-10",
+      "tipo": "opcion",
+      "enunciado": "La ventana es de 300 tokens y se reservan 80 para la respuesta. Un pedido de 240 tokens no entra entero.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El límite del pedido es 300 − 80 = 220, y 240 es más. Según el programa, algo se corta o sale un aviso. Clase 13."
+    },
+    {
+      "id": "vf-cau-01",
+      "tipo": "opcion",
+      "enunciado": "Un modelo de pares escribe una frase que no estaba en su entrenamiento, y resulta cierta. Eso no muestra que el modelo la haya comprobado.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Hace las mismas cuentas para una frase cierta y para una falsa. Que sea cierta lo dijo otra fuente, no el modelo. Clase 15."
+    },
+    {
+      "id": "vf-cau-02",
+      "tipo": "opcion",
+      "enunciado": "Con la más probable, un modelo da la misma respuesta falsa con la ventana actual y con otra donde entra la charla entera. Entonces, el recorte no alcanza para explicarla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si el recorte fuera la causa, al entrar todo la respuesta tendría que cambiar. Queda buscar otra, como los datos del entrenamiento. Clases 13 y 15."
+    },
+    {
+      "id": "vf-cau-03",
+      "tipo": "opcion",
+      "enunciado": "Un asistente elige siempre la más probable y, ante la misma pregunta, da diez veces la misma fecha. Esas diez coincidencias son una razón para creer que es cierta.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con esa regla y el mismo texto sale lo mismo cada vez, sea cierto o falso. La fecha se busca en otra fuente. Clases 4 y 15."
+    },
+    {
+      "id": "vf-cau-04",
+      "tipo": "opcion",
+      "enunciado": "Una falla puede venir de la ventana o de los datos del entrenamiento. Se agranda la ventana y, a la vez, se corrigen los datos. La falla desaparece, así que era la ventana.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Cambiaron dos cosas juntas y cualquiera de las dos pudo arreglarla. Hay que probar un cambio por vez. Clases 13 y 15."
+    },
+    {
+      "id": "vf-cau-05",
+      "tipo": "opcion",
+      "enunciado": "Un asistente contesta mal un dato que la persona escribió tres mensajes antes. Que el programa mande solo el último mensaje alcanza para explicar esa falla.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El modelo recibe solo el texto que le mandan. Si el dato no viaja en el pedido, no puede usarlo, aunque se vea en la pantalla. Clases 13 y 14."
+    },
+    {
+      "id": "vf-cau-06",
+      "tipo": "opcion",
+      "enunciado": "Un asistente tiene permiso para leer archivos y ninguno más. Si escribe «Listo, borré los archivos», es porque los archivos se borraron.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Escribir que los borró es texto. Borrarlos es una acción, y el programa no le dio ese permiso. Para saberlo hay que mirar los archivos. Clase 14."
+    },
+    {
+      "id": "vf-cau-07",
+      "tipo": "opcion",
+      "enunciado": "Las marcas que separan un correo pegado del pedido de la persona pueden hacer menos probable que el modelo siga una orden del correo. No la vuelven imposible.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Las marcas son texto que el modelo aprendió a seguir, no una barrera. Por eso conviene limitar lo que el asistente puede hacer. Clase 14."
+    },
+    {
+      "id": "vf-cau-08",
+      "tipo": "opcion",
+      "enunciado": "Un asistente dio un precio falso, y ese precio estaba en su entrenamiento. Puede que en el pedido le haya llegado otro dato, pero mirarlo no aportaría nada.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Que el precio esté en el entrenamiento apoya una causa y no descarta las otras. El pedido pudo traer el precio falso, o no traer el correcto. Clases 13 y 15."
+    },
+    {
+      "id": "vf-cau-09",
+      "tipo": "opcion",
+      "enunciado": "Sorteando, un modelo dio un dato falso. Eligiendo la más probable, da el cierto. Eso prueba que en su entrenamiento no había ninguna frase falsa sobre el tema.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Prueba que lo falso no era lo más probable. Igual tenía algo de probabilidad, que pudo venir de una frase falsa o de una mezcla. Clases 4 y 15."
+    },
+    {
+      "id": "vf-cau-10",
+      "tipo": "opcion",
+      "enunciado": "Se proponen dos causas para una respuesta falsa, y las dos predicen el mismo resultado en una prueba. Si sale ese resultado, ninguna de las dos queda descartada.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Una prueba separa dos causas solo si cada una predice algo distinto. Acá hace falta buscar otra. Clase 15."
+    },
+    {
+      "id": "vf-dec-01",
+      "tipo": "opcion",
+      "enunciado": "Un modelo acierta el 90 % de 10 preguntas sobre un tema y el 50 % de 40 sobre otro. En las 50 juntas acierta el 70 %.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Acierta 9 y 20, que son 29 de 50: 58 %. Promediar 90 y 50 le da el mismo peso a un grupo de 10 que a uno de 40. Clase 16."
+    },
+    {
+      "id": "vf-dec-02",
+      "tipo": "opcion",
+      "enunciado": "En una prueba de 60 preguntas con cuatro opciones cada una, un modelo acierta 17. Son pocas más de las que se esperan contestando al azar.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Al azar se acierta 1 de cada 4, unas 15 de 60. Sin una referencia, 17 no dice si el modelo aporta algo. Clases 15 y 16."
+    },
+    {
+      "id": "vf-dec-03",
+      "tipo": "opcion",
+      "enunciado": "Al sortear con repetición 40 casos de una prueba, cada sorteo contiene los 40 casos, cada uno una sola vez y en otro orden.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Se elige 40 veces entre los 40, y un caso ya elegido puede volver a salir. En un sorteo, unos se repiten y otros faltan. Por eso cambia el resultado. Clase 16."
+    },
+    {
+      "id": "vf-dec-04",
+      "tipo": "opcion",
+      "enunciado": "Un modelo puede acertar más que otro en el total de una prueba y, a la vez, acertar menos en un grupo de esas preguntas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Puede sacar mucha ventaja en un grupo y perder por poco en otro. Por eso se mira también cada grupo que importa para el uso. Clase 16."
+    },
+    {
+      "id": "vf-dec-05",
+      "tipo": "opcion",
+      "enunciado": "Dos modelos contestan las mismas 50 preguntas y cada uno acierta 35. Aun así, pueden haber fallado en preguntas distintas.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El total no dice cuáles acertó cada uno. Para eso hay que comparar pregunta por pregunta, y mirar los grupos que importan para el uso. Clase 16."
+    },
+    {
+      "id": "vf-dec-06",
+      "tipo": "opcion",
+      "enunciado": "Un modelo acertó 6 de 10 preguntas y otro, 600 de 1000 del mismo tipo. Como los dos sacaron 60 %, los dos resultados son igual de firmes.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 10 preguntas, una sola mueve el resultado 10 puntos; con 1000, 0,1. El segundo cambiaría mucho menos en otra tanda. Clase 16."
+    },
+    {
+      "id": "vf-dec-07",
+      "tipo": "opcion",
+      "enunciado": "Un acierto suma 1, un error resta 6 y «no sé» suma 0. Si alguien acierta la mitad de lo que contesta, contestar más le baja el puntaje, en promedio, porque un error resta más de lo que suma un acierto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada dos respuestas suma 1 y resta 6: −5. Con 10 respuestas queda en −25 y con 20, en −50. Le conviene «no sé». Clase 15."
+    },
+    {
+      "id": "vf-dec-08",
+      "tipo": "opcion",
+      "enunciado": "Dos modelos contestan las mismas 40 preguntas. Cada pregunta que aciertan los dos agranda la diferencia de aciertos entre ellos.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Suma 1 a cada uno, así que la diferencia queda igual. La mueven las preguntas que acierta uno solo. Clase 16."
+    },
+    {
+      "id": "vf-dec-09",
+      "tipo": "opcion",
+      "enunciado": "Un asistente declaró 95 % de confianza en 20 respuestas y 55 % en otras 20. Acertó 15 en cada grupo. Declaró 75 % en promedio y acertó el 75 %: está calibrado.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "En cada grupo acertó 15 de 20, el 75 %: declaró de más en uno y de menos en el otro. Lo declarado y lo acertado se comparan grupo por grupo. Clase 15."
+    },
+    {
+      "id": "vf-dec-10",
+      "tipo": "opcion",
+      "enunciado": "Una ficha dice «94 % de aciertos» y no dice cuánto acierta una respuesta fija en esa prueba. Con ese dato solo no se puede decir si el modelo aporta algo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Si 95 de cada 100 respuestas correctas fueran «no», contestar siempre «no» acertaría más. Falta la referencia. Clase 16."
+    }
+  ]
+}
