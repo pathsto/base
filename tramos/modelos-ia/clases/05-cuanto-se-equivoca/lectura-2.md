@@ -16,7 +16,7 @@ Caso ficticio. Dos modelos leen «el perro come pan». El final del texto tambi�
 
 La **sorpresa promedio** es la suma dividida por la cantidad de tokens medidos. A tiene 5/4 = 1,25 bits por token. B tiene 6/4 = 1,5. **Con menos sorpresa promedio, el modelo predijo mejor ese texto.** Acá, A.
 
-En otros textos vas a ver este promedio con el nombre de *loss* o *cross-entropy*.
+En otros textos vas a ver este promedio con el nombre de *loss* o *cross-entropy*. Muchas veces está en otra unidad: no compares esos números con los tuyos sin mirar en qué se miden.
 
 ## Por qué no contar aciertos
 
@@ -50,4 +50,4 @@ Copiá en tu hoja y completá. A otro texto, dos modelos con una lista de 4 toke
 
 Vas a usar tus respuestas en el chequeo.
 
-> **Fuente:** el promedio de la sorpresa de lo que ocurrió y su nombre, *cross-entropy loss*, están adaptados de [Information Theory, §25.1.2.3](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html), en *Dive into Deep Learning*, de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, promedio en bits, y casos y cuentas propios. Para comparar por la probabilidad del texto entero, mirá §3.3 de [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace.
+> **Fuente:** el promedio de la sorpresa está adaptado de [Information Theory, §25.1.2.3](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html), y el nombre *cross-entropy loss*, de §25.1.3, en *Dive into Deep Learning*, de Aston Zhang, Zachary C. Lipton, Mu Li y Alexander J. Smola, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, promedio en bits, y casos y cuentas propios. Para comparar por la probabilidad del texto entero, mirá §3.3 de [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), de Dan Jurafsky y James H. Martin, en inglés. Solo enlace.

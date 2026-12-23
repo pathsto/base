@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "saber_antes": [
+    "De la clase 4 de este tramo, sorteá un token con una fila de proporciones y un número entre 0 y 1.",
     "De Programación, seguí una función con un bucle, una lista y un diccionario, y decí qué devuelve cuando no llega a un `return`.",
     "De Lógica, compará cómo crece una cuenta cuando se duplica el dato: el doble, uno más o mucho más.",
     "Dividí una cuenta por el total de su fila y pasala a decimales con una calculadora. No hace falta saber probabilidad ni logaritmos."
@@ -24,8 +25,10 @@
     "Completar y correr un programa que mide la sorpresa promedio, y explicar cada diferencia con la cuenta hecha a mano.",
     "Dictaminar sobre un informe que compara promedios sacados de tokens distintos."
   ],
-  "requiere": [],
-  "minutos": 282,
+  "requiere": [
+    "modelos-ia/04"
+  ],
+  "minutos": 285,
   "bibliografia": [
     {
       "ref": "d2l-sorpresa",
@@ -58,7 +61,7 @@
     {
       "id": "repaso",
       "tipo": "autoevaluacion",
-      "titulo": "Mitades, ceros y proporciones · 6 min",
+      "titulo": "Sorteos, ceros y proporciones · 6 min",
       "archivo": "repaso.json",
       "sin_ia": true
     },
@@ -131,7 +134,7 @@
     {
       "id": "final",
       "tipo": "autoevaluacion",
-      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "titulo": "Casos nuevos sin ayuda · 28 min",
       "archivo": "autoevaluacion.json",
       "sin_ia": true
     },

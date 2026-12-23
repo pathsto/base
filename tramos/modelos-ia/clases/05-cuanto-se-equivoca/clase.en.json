@@ -1,5 +1,5 @@
 {
-  "original": "08c70c6b62d3",
+  "original": "159bb97ea7bf",
   "titulo": "Measuring how wrong it is",
   "objetivos": [
     "Work out the surprise of a probability by counting halvings, say which whole numbers it falls between and look up the value in between in a table.",
@@ -9,6 +9,7 @@
     "Give a verdict on a report that compares averages taken from different tokens."
   ],
   "saber_antes": [
+    "From class 4 of this stage, draw a token with a row of proportions and a number between 0 and 1.",
     "From Programming, follow a function with a loop, a list and a dictionary, and say what it returns when it does not reach a `return`.",
     "From Logic, compare how a count grows when the data doubles: twice as much, one more or much more.",
     "Divide a count by the total of its row and turn it into decimals with a calculator. You do not need to know probability or logarithms."
@@ -39,7 +40,7 @@
       "texto": "Fictional case. Two keyboards suggest the next word. Each one had counted, on ten similar occasions, which word had followed. Someone had already typed “I think” and went on with “it rains here today”. This is what each keyboard had counted for the four words that really followed. Norte: “it”, 5 out of 10; “rains”, 4 out of 10; “here”, 0 out of 10; “today”, 5 out of 10. Sur, in the same order: 4 out of 10, 3 out of 10, 2 out of 10 and 4 out of 10. Invent a calculation that sums up in a single number how wrong each keyboard was on this message. Which one would you choose? What do you do with “here”, which Norte had never seen in that place? Write your calculation, the result for both and a doubt you are left with. There is no expected answer."
     },
     "repaso": {
-      "titulo": "Halves, zeros and proportions · 6 min"
+      "titulo": "Draws, zeros and proportions · 6 min"
     },
     "apertura": {
       "titulo": "A strip that folds · 5 min"
@@ -72,7 +73,7 @@
       "titulo": "Notes on three measurements · 20 min"
     },
     "final": {
-      "titulo": "New cases without help · 25 min"
+      "titulo": "New cases without help · 28 min"
     },
     "entrega": {
       "titulo": "The model you choose and why · 25 min"

@@ -219,14 +219,14 @@ print(average_skipping(stubborn, test, 0), average(stubborn, test, 1))
 
 ## 5. The report that arrived (20 min)
 
-A team has to choose a model that **completes messages and tells where they end**. The two candidates read “today I take bread over `<end>`”. They send you this table, with the probability they gave to what followed, and this report:
+A team has to choose a model that **completes messages and tells where they end**. The two candidates read “today I take bread home `<end>`”. They send you this table, with the probability they gave to what followed, and this report:
 
 | What followed | Model X | Model Y |
 | --- | --- | --- |
 | I | 1/2 | 1/4 |
 | take | 1/4 | 1/4 |
 | bread | 1/2 | 1/4 |
-| over | 1/4 | 1/4 |
+| home | 1/4 | 1/4 |
 | `<end>` | 1/32 | 1/2 |
 
 > Both models use the same list of tokens. We added 1 to all the counts in both before measuring, so no probability was left at 0. Model X: 6 bits in 4 tokens, average 1.5. Model Y: 9 bits in 5 tokens, average 1.8. The calculations were checked twice. We recommend model X.

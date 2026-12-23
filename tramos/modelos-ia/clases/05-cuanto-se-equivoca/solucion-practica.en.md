@@ -1,5 +1,5 @@
 ---
-original: 57600e31ca33
+original: a3fda36f05b3
 ---
 # What each calculation gives
 
@@ -44,7 +44,7 @@ It does not show: anything about a model. So far it is only the calculation.
 **The cat eats bread `<end>`:** only one token changes. In A, “bread” has 4/6 = 0.67: 0.58 bits. In B, 15/16 = 0.94: 0.09.
 
 5. A: 1.32 + 1 + 0.58 + 0 = 2.90, average **0.73**. B: 0.32 + 0.42 + 0.09 + 0 = 0.83, average **0.21**. B wins.
-6. Over the **eight** tokens. A: 3.92 + 2.90 = 6.82, average **0.85**. B: 4.74 + 0.83 = 5.57, average **0.70**. I would choose **B** for the two sentences together.
+6. Over the **eight** tokens. A: 3.92 + 2.90 = 6.82, average **0.85**. B: 4.74 + 0.83 = 5.57, average **0.70**. I would choose **B** for the two sentences together. The difference is 0.16 before rounding the averages: it is enough to decide with the table.
 
 With the first sentence alone, A was chosen. That is four tokens: one odd token is enough to turn the result around.
 
@@ -139,7 +139,7 @@ It does not show: that the program works with words that are not on the list. A 
 | I | 1 | 2 |
 | take | 2 | 2 |
 | bread | 1 | 2 |
-| over | 2 | 2 |
+| home | 2 | 2 |
 | `<end>` | 5 | 1 |
 | **Sum** | **11** | **9** |
 | **Average over 5 tokens** | **2.2** | **1.8** |

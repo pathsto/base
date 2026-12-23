@@ -1,5 +1,5 @@
 ---
-original: 6573b85317fe
+original: fd5a58dce0c4
 ---
 # One number for the whole text
 
@@ -19,7 +19,7 @@ Fictional case. Two models read “the dog eats bread”. The end of the text is
 
 The **average surprise** is the sum divided by the number of tokens measured. A has 5/4 = 1.25 bits per token. B has 6/4 = 1.5. **With less average surprise, the model predicted that text better.** Here, A.
 
-In other texts you will see this average under the name *loss* or *cross-entropy*.
+In other texts you will see this average under the name *loss* or *cross-entropy*. It is often in another unit: do not compare those numbers with yours without checking what they are measured in.
 
 ## Why not count hits
 
@@ -53,4 +53,4 @@ Copy onto your sheet and complete. To another text, two models with a list of 4 
 
 You will use your answers in the check.
 
-> **Source:** the average of the surprise of what happened and its name, *cross-entropy loss*, are adapted from [Information Theory, §25.1.2.3](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html), in *Dive into Deep Learning*, by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: rewording, average in bits, and our own cases and calculations. For comparing by the probability of the whole text, see §3.3 of [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), by Dan Jurafsky and James H. Martin. Link only.
+> **Source:** the average of the surprise is adapted from [Information Theory, §25.1.2.3](https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html), and the name *cross-entropy loss*, from §25.1.3, in *Dive into Deep Learning*, by Aston Zhang, Zachary C. Lipton, Mu Li and Alexander J. Smola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: rewording, average in bits, and our own cases and calculations. For comparing by the probability of the whole text, see §3.3 of [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), by Dan Jurafsky and James H. Martin. Link only.

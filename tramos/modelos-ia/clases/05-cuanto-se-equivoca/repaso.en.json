@@ -1,10 +1,10 @@
 {
-  "original": "885385ac789a",
+  "original": "330ccccb9d9f",
   "preguntas": {
     "rep-1": {
-      "enunciado": "You have a rope 32 meters long. You cut it in half, keep one half and repeat. How many cuts does it take to get to 1 meter? And if the rope were twice as long?",
-      "respuesta_modelo": "Five cuts: 32 → 16 → 8 → 4 → 2 → 1. With 64 meters, six: one more.",
-      "explicacion": "Five cuts: 32 → 16 → 8 → 4 → 2 → 1. With 64 meters, six: one more. The most common mistake is to expect twice the rope to need twice the cuts. The length doubles and the cuts go up one at a time. It is the same idea as in Logic and in Programming: before saying how a count grows, double the data and see what happens. Today you will count halves again, but starting from 1."
+      "enunciado": "Fictional case. A row has two options, in this order: “sun” 0.6 and “cloud” 0.4. The draw follows the rule from class 4. What comes out with the number 0.60? And with 0.59? What probability did the row give to what came out in each case?",
+      "respuesta_modelo": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6.",
+      "explicacion": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6. The proportions are accumulated: “sun” reaches up to 0.6 and “cloud”, up to 1. The first option whose running total is greater than the number comes out, and 0.6 is not greater than 0.60. The most likely mistake is to give the edge to “sun”. The less likely option coming out does not change the row: “cloud” still has 0.4. Today you will use that probability for something else."
     },
     "rep-2": {
       "enunciado": "Fictional case. This program counts which token followed “the”. A token is a piece of text; here, a word.\n\n```python\nrow = {\"cat\": 3, \"dog\": 1}\ndef count(token):\n    if token in row:\n        return row[token]\nprint(count(\"cat\"))\nprint(count(\"train\"))\n```\n\nWhat comes out? If “train” never followed, what should the function return and how do you fix it?",

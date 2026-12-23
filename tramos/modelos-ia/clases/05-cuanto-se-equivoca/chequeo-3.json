@@ -10,7 +10,7 @@
         "Sumar 1 a todas las cuentas de los dos y promediar los diez tokens"
       ],
       "correcta": 2,
-      "explicacion": "Sumar 1 a todas las cuentas de los dos y promediar los diez. Así cada token que un modelo daba por imposible aparece como una sorpresa grande: cuatro en A y una en B. La primera forma mide a A con seis tokens y a B con nueve, y a A le borra sus cuatro peores fallas. La segunda parece justa, porque usa los mismos tokens, pero esos seis son justo aquellos donde ninguno falló así: la diferencia que se busca quedó afuera."
+      "explicacion": "Sumar 1 a todas las cuentas de los dos y promediar los diez. Así cada token que un modelo daba por imposible entra en el promedio con su sorpresa: cuatro en A y uno en B. La primera forma mide a A con seis tokens y a B con nueve, y a A le borra sus cuatro peores fallas. La segunda parece justa, porque usa los mismos tokens, pero esos seis son justo aquellos donde ninguno falló así: la diferencia que se busca quedó afuera."
     },
     {
       "id": "c3-2",

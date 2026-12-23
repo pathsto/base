@@ -41,7 +41,7 @@ No demuestra: nada sobre un modelo. Hasta acá es solo la cuenta.
 **El gato come pan `<fin>`:** cambia un solo token. En A, «pan» tiene 4/6 = 0,67: 0,58 bits. En B, 15/16 = 0,94: 0,09.
 
 5. A: 1,32 + 1 + 0,58 + 0 = 2,90, promedio **0,73**. B: 0,32 + 0,42 + 0,09 + 0 = 0,83, promedio **0,21**. Gana B.
-6. Sobre los **ocho** tokens. A: 3,92 + 2,90 = 6,82, promedio **0,85**. B: 4,74 + 0,83 = 5,57, promedio **0,70**. Elegiría **B** para las dos frases juntas.
+6. Sobre los **ocho** tokens. A: 3,92 + 2,90 = 6,82, promedio **0,85**. B: 4,74 + 0,83 = 5,57, promedio **0,70**. Elegiría **B** para las dos frases juntas. La diferencia es de 0,16 antes de redondear los promedios: alcanza para decidir con la tabla.
 
 Con la primera frase sola se elegía A. Son cuatro tokens: alcanza uno raro para dar vuelta el resultado.
 

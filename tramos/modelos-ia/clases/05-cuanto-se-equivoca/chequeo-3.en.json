@@ -1,5 +1,5 @@
 {
-  "original": "e14b7bc757d4",
+  "original": "febba5424630",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case. In a test of ten tokens, model A gave probability 0 to four of the ones that followed. Model B, to only one, which was also one of those four. Which way of measuring shows that difference?",
@@ -8,7 +8,7 @@
         "Averaging, in both, only the six tokens that neither gave 0 to",
         "Adding 1 to all the counts in both and averaging the ten tokens"
       ],
-      "explicacion": "Adding 1 to all the counts in both and averaging the ten. That way each token a model took to be impossible shows up as a big surprise: four in A and one in B. The first way measures A on six tokens and B on nine, and it erases A’s four worst failures. The second one looks fair, because it uses the same tokens, but those six are exactly the ones where neither failed like that: the difference you are looking for was left out."
+      "explicacion": "Adding 1 to all the counts in both and averaging the ten. That way each token a model took to be impossible enters the average with its surprise: four in A and one in B. The first way measures A on six tokens and B on nine, and it erases A’s four worst failures. The second one looks fair, because it uses the same tokens, but those six are exactly the ones where neither failed like that: the difference you are looking for was left out."
     },
     "c3-2": {
       "enunciado": "Fictional case. A list has 6 tokens. The row for “moon” has these counts: full 5, new 5, and 0 in the other four. In the test “red” followed, which is on the list. Add 1 to each count. What probability do “red” and “full” have now? What is the surprise of “red”?",

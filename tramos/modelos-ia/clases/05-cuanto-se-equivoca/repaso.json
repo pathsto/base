@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Tenés una soga de 32 metros. La cortás al medio, te quedás con una mitad y repetís. ¿Cuántos cortes hacen falta para llegar a 1 metro? ¿Y si la soga midiera el doble?",
+      "enunciado": "Caso ficticio. Una fila tiene dos opciones, en este orden: «sol» 0,6 y «nube» 0,4. Se sortea con la regla de la clase 4. ¿Qué sale con el número 0,60? ¿Y con 0,59? ¿Qué probabilidad le daba la fila a lo que salió en cada caso?",
       "tipo": "abierta",
-      "respuesta_modelo": "Cinco cortes: 32 → 16 → 8 → 4 → 2 → 1. Con 64 metros, seis: uno más.",
-      "explicacion": "Cinco cortes: 32 → 16 → 8 → 4 → 2 → 1. Con 64 metros, seis: uno más. El error más común es esperar que el doble de soga pida el doble de cortes. El largo se duplica y los cortes suben de a uno. Es la misma idea de Lógica y de Programación: antes de decir cómo crece una cuenta, duplicá el dato y mirá qué pasa. Hoy vas a contar mitades otra vez, pero empezando en 1."
+      "respuesta_modelo": "Con 0,60 sale «nube», que tenía 0,4. Con 0,59 sale «sol», que tenía 0,6.",
+      "explicacion": "Con 0,60 sale «nube», que tenía 0,4. Con 0,59 sale «sol», que tenía 0,6. Se acumulan las proporciones: «sol» llega hasta 0,6 y «nube», hasta 1. Sale la primera opción cuyo acumulado es mayor que el número, y 0,6 no es mayor que 0,60. El error más probable es darle el borde a «sol». Que haya salido la opción menos probable no cambia la fila: «nube» sigue teniendo 0,4. Hoy vas a usar esa probabilidad para otra cosa."
     },
     {
       "id": "rep-2",
