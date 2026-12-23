@@ -1,0 +1,76 @@
+{
+  "original": "fd490d497d78",
+  "titulo": "Look at the data before summarizing",
+  "saber_antes": [
+    "Putting numbers in order from smallest to largest and calculating an average with a calculator.",
+    "Reading decimals and proportions, such as “11 out of every 15”.",
+    "Using a mouse and keyboard, opening a program and saving a file. You don't need to have used a spreadsheet."
+  ],
+  "entender": [
+    "Why a single huge value can move the mean a lot and the median only a little.",
+    "Why neither of the two is “the right one” until you know what has to be decided.",
+    "Why an empty cell and a zero give different results."
+  ],
+  "construir": {
+    "que": "A hand drawing of 15 waiting times and your first spreadsheet, with the mean, the median, the quartiles and a chart of those same data.",
+    "comprobar": "Compare the sheet with your calculations by hand: with the 15 times in the practice it has to give a mean of 14, a median of 13 and quartiles of 8.5 and 18.5. Then empty the cell that holds 21: the mean changes to 13.5. If you get 12.6, there's a zero there and not an empty cell."
+  },
+  "objetivos": [
+    "Draw a set of data and describe what you see before summarizing it.",
+    "Calculate the mean, median, quartiles and interquartile range of 15 data points, and say with which rule.",
+    "Choose one summary to promise a time and another to calculate a total, and justify it.",
+    "Build a spreadsheet that repeats those calculations and check it against the paper.",
+    "Predict what changes with an empty cell and what changes with a zero."
+  ],
+  "bibliografia": {
+    "irizarry-robustos": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. The practice uses §§12.1 to 12.4 of the English edition: one wrongly entered height changes the average and hardly changes the median. The code can be skipped."
+    },
+    "libreoffice-estadisticas": {
+      "para_que": "The official LibreOffice help, in both languages. It says what AVERAGE, MEDIAN and QUARTILE.INC do, and that the first two ignore text and empty cells."
+    },
+    "anscombe": {
+      "para_que": "In Spanish, with an English edition. Four sets with almost the same summaries and very different drawings. It uses measures we haven't seen: looking at the four charts is enough."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A sign for the repair shop · 6 min",
+      "texto": "Fictional case. A shop repairs cell phones while you wait. The last nine repairs took 20, 25, 25, 30, 30, 35, 40, 45 and 200 minutes. The 200 was a real repair, with a difficult part. The shop wants to put up a sign saying “Ready in ___ minutes” and, separately, to calculate how many minutes of work the next 100 repairs will take. Without looking anything up, write which number you'd put on the sign, which number you'd use for the 100 repairs and why. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Draw first, summarize later · 8 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-2": {
+      "titulo": "Quartiles, promises and totals · 9 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "What the sheet counts and what it skips · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 5 min"
+    },
+    "practica": {
+      "titulo": "Fifteen waits, by hand and in the sheet · 134 min"
+    },
+    "error": {
+      "titulo": "The report on the calls · 20 min",
+      "pista": "Write the ordered list that goes with each sentence and count how many data points it has before looking for the middle one."
+    },
+    "final": {
+      "titulo": "New cases without help · 23 min"
+    },
+    "entrega": {
+      "titulo": "Your summary and the decision it supports · 20 min"
+    }
+  }
+}

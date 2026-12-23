@@ -74,6 +74,7 @@
     {
       "numero": 9,
       "titulo": "Mirar los datos antes de resumirlos",
+      "carpeta": "09-mediana-y-cuartiles",
       "practica": "Leer los §§11.1 a 11.4 de Ciencia de datos, de Irizarry. Dibujar a mano 15 tiempos de espera ficticios, calcular media, mediana y rango intercuartil y cambiar un solo valor por uno enorme. Elegir qué resumen usar para prometer un horario y cuál para calcular el gasto total. Armar paso a paso la primera hoja de cálculo con esos datos: repetir las cuentas, hacer un gráfico y ver qué cambia con una celda vacía y con un cero."
     },
     {

@@ -1,0 +1,47 @@
+{
+  "original": "4a3036279d33",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. A collection received seven contributions, in pesos: 20, 10, 600, 15, 25, 10, 20. The person organizing it wants to (a) write in the next request how much a person in the middle of the group gives and (b) estimate how much would come in from 50 similar contributions. Which summary do you use in each case and what does it give? What would you add in (b)?",
+      "respuesta_modelo": "(a) The median: 10, 10, 15, 20, 20, 25, 600, and the fourth is 20 pesos. (b) The mean: 700 ÷ 7 = 100, and 50 × 100 = 5,000 pesos. I'd add that almost all of it comes from a single contribution of 600: if that isn't repeated in the same proportion, the total would be much lower.",
+      "explicacion": "Without the 600, the other six add up to 100 and their mean is about 17 pesos: 50 contributions like that would give about 830. The mean is the right summary for a total, but with seven data points it depends enormously on one. Using the median in (b) would give 1,000 and doesn't fix the problem: it also assumes something about the large contributions, and without saying so."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. A column holds the grades of 10 students. One cell is empty, because that person was absent and will take the exam another day. The sheet gives a mean of 7. Someone types a 0 in that cell. What mean appears?",
+      "opciones": [
+        "3.5",
+        "6.3",
+        "7"
+      ],
+      "explicacion": "The 7 came from 9 grades, which add up to 63. With the 0 there are 10 grades: 63 ÷ 10 = 6.3. You get 7 if you think the 0 doesn't count, and 3.5 if you average 7 and 0 as if they had the same weight. Besides, the 0 says something false: that person didn't get a zero, they haven't taken the exam yet."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A hardware store summarizes 40 shipments: Q1 of 2 days, a median of 3, Q3 of 6 and a mean of 5. It wants to write: “about half of the orders arrive in ___ days or less”. Which number goes there?",
+      "opciones": [
+        "3",
+        "4",
+        "5"
+      ],
+      "explicacion": "That's what the median says. The 5 is the mean: it's higher because some shipments took a long time, and it doesn't say how many arrived sooner. The 4 is the interquartile range, 6 − 2, which measures how much the ones in the middle vary. With “about three out of every four”, the number would be 6."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Two bus lines cover the same route. Over 60 trips on each, calculated with the same rule: line A had a median of 20 minutes and quartiles of 18 and 22; line B, a median of 17 and quartiles of 10 and 35. You have 25 minutes to get to an interview. Which one do you take and why? Who might be better off with the other?",
+      "respuesta_modelo": "A: about three out of every four trips took 22 minutes or less. On B, about one out of every four took 35 or more. B may be better for someone who has no fixed time and prefers half of their trips to take 17 or less.",
+      "explicacion": "Looking only at the median leads to B. What decides is how much it varies: the interquartile range of A is 4 and that of B, 25. There's no guarantee with A either, because the slowest quarter may go over 25 minutes and these numbers don't say by how much. Nor do they say which one takes less on average."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Out of 100 homes, 90 spent nothing on repairing the boiler this year and 10 spent 300 pesos each. A report says: “The spending in the middle is 0, so any insurance is a waste of money.” The insurance pays for the whole repair and costs 24. What do you reply?",
+      "respuesta_modelo": "The median is 0 and it's calculated correctly, but it doesn't see the infrequent repairs. The average spending is 10 × 300 ÷ 100 = 30 pesos per home, more than the 24 for the insurance. If next year is like this one, buying it costs less on average and also avoids an expense of 300.",
+      "explicacion": "It's an expected value: 0.10 × 300 = 30. The median would be 0 even if the repair cost 30,000, so it's no use for deciding about something expensive and uncommon. Someone who can easily pay 300 and thinks their boiler fails less often may choose not to buy it; what doesn't hold up is the report's reason."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. In 15 readings of a house's daily water use, one is ten times larger than the others. Before choosing a summary, what do you do with that value?",
+      "opciones": [
+        "I delete it: with a value like that, the mean doesn't describe any day",
+        "I find out what happened that day and say what I did with the value",
+        "I leave it without mentioning it: the median will hardly change"
+      ],
+      "explicacion": "It may be a reading error or a real water leak, and in that case it's the most important of the 15 data points. Deleting it without finding out may hide the leak. So may using the median and keeping quiet: the summary looks tidy and whoever reads it doesn't find out. If you can't find out, it's worth showing the result with that value and without it."
+    }
+  }
+}

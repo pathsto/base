@@ -1,0 +1,134 @@
+{
+  "id": "probabilidad/09",
+  "titulo": "Mirar los datos antes de resumirlos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Ordenar números de menor a mayor y calcular un promedio con calculadora.",
+    "Leer decimales y proporciones, como «11 de cada 15».",
+    "Usar mouse y teclado, abrir un programa y guardar un archivo. No hace falta haber usado una hoja de cálculo."
+  ],
+  "entender": [
+    "Por qué un solo valor enorme puede mover mucho la media y poco la mediana.",
+    "Por qué ninguna de las dos es «la correcta» hasta saber qué hay que decidir.",
+    "Por qué una celda vacía y un cero dan resultados distintos."
+  ],
+  "construir": {
+    "que": "Un dibujo a mano de 15 tiempos de espera y tu primera hoja de cálculo, con la media, la mediana, los cuartiles y un gráfico de esos mismos datos.",
+    "comprobar": "Compará la hoja con tus cuentas a mano: con los 15 tiempos de la práctica tiene que dar media 14, mediana 13 y cuartiles 8,5 y 18,5. Después vaciá la celda que tiene 21: la media pasa a 13,5. Si te da 12,6, ahí hay un cero y no una celda vacía."
+  },
+  "objetivos": [
+    "Dibujar un conjunto de datos y describir qué se ve antes de resumirlo.",
+    "Calcular media, mediana, cuartiles y rango intercuartil de 15 datos, y decir con qué regla.",
+    "Elegir un resumen para prometer un plazo y otro para calcular un total, y justificarlo.",
+    "Armar una hoja de cálculo que repita esas cuentas y comprobarla contra el papel.",
+    "Predecir qué cambia con una celda vacía y qué cambia con un cero."
+  ],
+  "minutos": 255,
+  "bibliografia": [
+    {
+      "ref": "irizarry-robustos",
+      "grupo": "base",
+      "para_que": "Solo enlace, con edición en inglés. En la práctica se leen los §§11.1 a 11.4: una altura mal cargada cambia el promedio y casi no la mediana. El código se puede saltear."
+    },
+    {
+      "ref": "libreoffice-estadisticas",
+      "grupo": "base",
+      "para_que": "La ayuda oficial de LibreOffice, en los dos idiomas. Dice qué hacen PROMEDIO, MEDIANA y CUARTIL.INC, y que las dos primeras ignoran el texto y las celdas vacías."
+    },
+    {
+      "ref": "anscombe",
+      "grupo": "profundizar",
+      "para_que": "Cuatro conjuntos con casi los mismos resúmenes y dibujos muy distintos. Usa medidas que no vimos: alcanza con mirar los cuatro gráficos."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un cartel para el taller · 6 min",
+      "texto": "Caso ficticio. Un taller arregla celulares en el momento. Los últimos nueve arreglos llevaron 20, 25, 25, 30, 30, 35, 40, 45 y 200 minutos. El de 200 fue un arreglo real, con una pieza difícil. El taller quiere poner un cartel que diga «Listo en ___ minutos» y, aparte, calcular cuántos minutos de trabajo van a llevar los próximos 100 arreglos. Sin buscar nada, escribí qué número pondrías en el cartel, qué número usarías para los 100 arreglos y por qué. Guardalo: lo vas a revisar al final.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Para entrar en tema · 8 min",
+      "archivo": "repaso.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Dibujar primero, resumir después · 8 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cuartiles, promesas y totales · 9 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 7 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Lo que la hoja cuenta y lo que saltea · 8 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin volver al texto · 5 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Quince esperas, a mano y en la hoja · 134 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "El informe de las llamadas · 20 min",
+      "archivo": "error.md",
+      "pista": "Escribí la lista ordenada que corresponde a cada frase y contá cuántos datos tiene antes de buscar el del medio.",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 23 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu resumen y la decisión que sostiene · 20 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

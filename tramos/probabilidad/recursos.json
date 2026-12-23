@@ -122,6 +122,17 @@
       "por_que": "Clase 9. En §§11.1 a 11.4, un solo dato mal cargado cambia el promedio y no la mediana. Solo enlace. Edición en inglés, §§12.1 a 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
     },
     {
+      "id": "libreoffice-estadisticas",
+      "titulo": "Ayuda de LibreOffice: Funciones estadísticas, cuarta parte",
+      "url": "https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html",
+      "tipo": "documento",
+      "autor": "Colaboradores de LibreOffice (The Document Foundation)",
+      "licencia": "MPL-2.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Clase 9. Buscá PROMEDIO, MEDIANA y CUARTIL.INC: cómo se escriben y que las dos primeras ignoran el texto y las celdas vacías. Al lado está CUARTIL.EXC, que hace otra cuenta. Algunas frases están sin traducir. Edición en inglés: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
+    },
+    {
       "id": "anscombe",
       "titulo": "Cuarteto de Anscombe",
       "url": "https://es.wikipedia.org/wiki/Cuarteto_de_Anscombe",

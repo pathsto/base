@@ -1,5 +1,5 @@
 {
-  "original": "a07bde029a33",
+  "original": "b0d7f7de7c8d",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -44,6 +44,10 @@
     "irizarry-robustos": {
       "titulo": "Introducción a la ciencia de datos, chapter 11: Robust summaries (in Spanish)",
       "por_que": "Class 9. In Spanish. In §§11.1 to 11.4, a single wrong entry changes the mean and not the median. Link only. English edition, §§12.1 to 12.4: https://rafalab.dfci.harvard.edu/dsbook/robust-summaries.html"
+    },
+    "libreoffice-estadisticas": {
+      "titulo": "LibreOffice Help: Statistical Functions Part Four (Spanish edition)",
+      "por_que": "Class 9. Look for AVERAGE, MEDIAN and QUARTILE.INC: how they are written, and that the first two ignore text and empty cells. Next to them is QUARTILE.EXC, which does a different calculation. In the Spanish edition some sentences are left untranslated. English edition: https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html"
     },
     "anscombe": {
       "titulo": "Anscombe's quartet (Spanish edition)",

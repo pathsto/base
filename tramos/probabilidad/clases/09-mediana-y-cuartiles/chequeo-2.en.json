@@ -1,0 +1,28 @@
+{
+  "original": "4a972222335b",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. An office paid for 15 taxi trips. Ordered by price, the one in the middle cost 20 pesos. The average was 32, because there were two very long trips. It expects to make another 15 similar ones, including how many are long. How much money should it plan for to pay for them?",
+      "opciones": [
+        "300 pesos: 15 trips at 20, because that's the price in the middle",
+        "480 pesos: 15 trips at 32, because the long ones also get paid",
+        "390 pesos: 15 trips at 26, a value in between the two"
+      ],
+      "explicacion": "The 15 trips cost 15 × 32 = 480, and if the next ones are similar, so is the total. With 300, exactly what the long trips cost would be missing. Averaging the two summaries doesn't answer any question: the 26 is neither the value in the middle nor the one that gives back the total. It's the same at the takeaway: 60 × 40 × 2 = 4,800 pesos, with the mean."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Seven people took these minutes to fill in a form: 5, 8, 10, 12, 15, 21, 30. Calculate the quartiles with the rule that puts the median in both halves, and the interquartile range. Someone else says that Q1 is 8 and Q3 is 21. Did they make a mistake?",
+      "respuesta_modelo": "The median is 12. Lower half: 5, 8, 10, 12, and Q1 = (8 + 10) ÷ 2 = 9. Upper half: 12, 15, 21, 30, and Q3 = (15 + 21) ÷ 2 = 18. The interquartile range is 9. The other person didn't make a mistake: they left the median out of both halves, which is another rule.",
+      "explicacion": "Without the 12, the halves are 5, 8, 10 and 15, 21, 30, with 8 and 21 in the middle. The interquartile range is 13 instead of 9 with the same data. That's why, before saying that one group varies more than another, you have to check that both were calculated with the same rule."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A photo lab summarizes 200 orders: Q1 is 1 day, the median is 3 and Q3 is 5. It wants to announce a time that is met in about three out of every four similar orders. Which one is best?",
+      "opciones": [
+        "3 days",
+        "4 days",
+        "5 days"
+      ],
+      "explicacion": "Q3 leaves more or less three quarters of the orders at 5 days or less. With 3, the median, it's met in about half. The 4 is the interquartile range, 5 − 1: it says how much the orders in the middle vary and isn't a delivery time."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Una oficina pagó 15 viajes en taxi. Ordenados por precio, el del medio costó 20 pesos. El promedio fue de 32, porque hubo dos viajes muy largos. Espera hacer otros 15 parecidos, también en cuántos son largos. ¿Cuánta plata conviene calcular para pagarlos?",
+      "opciones": [
+        "300 pesos: 15 viajes de 20, porque es el precio del medio",
+        "480 pesos: 15 viajes de 32, porque los largos también se pagan",
+        "390 pesos: 15 viajes de 26, un valor intermedio entre los dos"
+      ],
+      "correcta": 1,
+      "explicacion": "Los 15 viajes costaron 15 × 32 = 480, y si los próximos se parecen, el total también. Con 300 faltaría justamente lo de los viajes largos. Promediar los dos resúmenes no responde ninguna pregunta: el 26 no es ni el valor del medio ni el que devuelve el total. En la rotisería pasa lo mismo: 60 × 40 × 2 = 4.800 pesos, con la media."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. Siete personas tardaron estos minutos en completar un formulario: 5, 8, 10, 12, 15, 21, 30. Calculá los cuartiles con la regla que pone la mediana en las dos mitades, y el rango intercuartil. Otra persona dice que Q1 es 8 y Q3 es 21. ¿Se equivocó?",
+      "respuesta_modelo": "La mediana es 12. Mitad de abajo: 5, 8, 10, 12, y Q1 = (8 + 10) ÷ 2 = 9. Mitad de arriba: 12, 15, 21, 30, y Q3 = (15 + 21) ÷ 2 = 18. El rango intercuartil es 9. La otra persona no se equivocó: dejó la mediana afuera de las dos mitades, que es otra regla.",
+      "explicacion": "Sin el 12, las mitades son 5, 8, 10 y 15, 21, 30, con 8 y 21 en el medio. El rango intercuartil da 13 en vez de 9 con los mismos datos. Por eso, antes de decir que un grupo varía más que otro, hay que ver que los dos se hayan calculado con la misma regla."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un laboratorio de fotos resume 200 pedidos: Q1 es 1 día, la mediana es 3 y Q3 es 5. Quiere anunciar un plazo que se cumpla en unos tres de cada cuatro pedidos parecidos. ¿Cuál conviene?",
+      "opciones": [
+        "3 días",
+        "4 días",
+        "5 días"
+      ],
+      "correcta": 2,
+      "explicacion": "Q3 deja más o menos tres cuartos de los pedidos en 5 días o menos. Con 3, la mediana, se cumple en cerca de la mitad. El 4 es el rango intercuartil, 5 − 1: dice cuánto varían los pedidos del medio y no es un plazo."
+    }
+  ]
+}
