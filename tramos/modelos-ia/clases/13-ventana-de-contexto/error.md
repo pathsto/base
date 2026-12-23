@@ -1,6 +1,6 @@
 # El informe del vivero
 
-Caso ficticio. Un vivero probó un asistente en una charla de cinco turnos. En la pregunta 1, la persona dio la medida de su balcón. La respuesta 5 recomendó macetas que ahí no entran. El informe que sigue tiene **cuatro afirmaciones equivocadas**.
+Caso ficticio. Un vivero probó un asistente en una charla de cinco turnos. En la pregunta 1, la persona dio la medida de su balcón. Ningún otro mensaje la repite. La respuesta 5 recomendó macetas que ahí no entran. El informe que sigue tiene **cuatro afirmaciones equivocadas**.
 
 | Turno | Pregunta (tokens) | Respuesta (tokens) |
 | --- | --- | --- |
@@ -28,6 +28,6 @@ El informe dice:
 - **Q.** Los parámetros ocupan 5,2 GB. Aun así entran en los 5 GiB libres de la máquina, porque son 4,84 GiB.
 - **R.** Con 4 bytes por número, los mismos parámetros ocuparían cerca de 9,69 GiB y no entrarían en esa máquina.
 
-Anotá tu veredicto para cada afirmación antes de volver a las lecturas. Para cada error, citá el dato o la cuenta que lo refuta, decí con qué prueba mínima lo mostrarías y escribí una frase que sí firmarías. Para cada acierto, señalá qué lo respalda. Guardá tu dictamen antes de abrir la solución.
+Podés usar calculadora. Anotá tu veredicto para cada afirmación antes de volver a las lecturas. Para cada error, citá el dato o la cuenta que lo refuta, decí con qué prueba mínima lo mostrarías y escribí una frase que sí firmarías. Para cada acierto, señalá qué lo respalda. Guardá tu dictamen antes de abrir la solución.
 
 La charla y el informe son propios.

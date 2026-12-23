@@ -1,5 +1,5 @@
 ---
-original: 0b8e1dc23e6b
+original: 4245b848bac0
 ---
 # How many pairs are compared
 
@@ -35,8 +35,9 @@ Doubling the text does not double the pairs: it takes them to **almost four time
 
 ## How far the calculation goes
 
-- It is the count for **one** attention. A large model does many, in several layers. With the same model, they are all multiplied by the same fixed amount and the number of times does not change.
+- It is the count for **one** attention. A large model does many, in several layers: rounds of calculations, one after another. With the same model, they are all multiplied by the same fixed amount and the number of times does not change.
 - It counts pairs, not seconds or money. The model also does other calculations, and there are designs that compare fewer pairs.
+- It counts the pairs the mask leaves. A program may calculate the whole table, n × n, and then cover the rest. In that case, twice the tokens gives exactly four times as many calculations.
 - It depends on the tokens **that are sent**. A large window with a short request gives few pairs.
 
 > **Source:** that attention compares each pair and that the mask covers what comes later is explained in our own words from Jurafsky and Martin, [Speech and Language Processing, chapter 7, section 7.3](https://web.stanford.edu/~jurafsky/slp3/7.pdf). Link only. The tables are our own.

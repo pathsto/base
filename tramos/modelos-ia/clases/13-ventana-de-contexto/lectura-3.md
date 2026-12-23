@@ -32,8 +32,9 @@ Duplicar el texto no duplica los pares: los lleva a **casi cuatro veces**. Nunca
 
 ## Hasta dónde llega la cuenta
 
-- Es la cuenta de **una** atención. Un modelo grande hace muchas, en varias capas. Con el mismo modelo, todas se multiplican por la misma cantidad fija y las veces no cambian.
+- Es la cuenta de **una** atención. Un modelo grande hace muchas, en varias capas: etapas de cuentas, una después de otra. Con el mismo modelo, todas se multiplican por la misma cantidad fija y las veces no cambian.
 - Cuenta pares, no segundos ni plata. El modelo hace también otras cuentas, y hay diseños que comparan menos pares.
+- Cuenta los pares que la máscara deja. Un programa puede calcular la tabla entera, n × n, y después tapar lo que sobra. Ahí, con el doble de tokens hay exactamente cuatro veces las cuentas de antes.
 - Depende de los tokens **que se mandan**. Una ventana grande con un pedido corto da pocos pares.
 
 > **Fuente:** que la atención compara cada par y que la máscara tapa lo que viene después se explica con palabras propias a partir de Jurafsky y Martin, [Speech and Language Processing, capítulo 7, sección 7.3](https://web.stanford.edu/~jurafsky/slp3/7.pdf), en inglés. Solo enlace. Las tablas son propias.

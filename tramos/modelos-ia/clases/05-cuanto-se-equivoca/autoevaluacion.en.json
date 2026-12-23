@@ -1,0 +1,43 @@
+{
+  "original": "e9a834490a7d",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Two models read the same token. One gave it 0.02 and the other, 0.08. How do their surprises compare?",
+      "opciones": [
+        "The first one’s is 4 times the second one’s",
+        "The first one’s is 2 bits greater",
+        "The first one’s is 0.06 bits greater"
+      ],
+      "explicacion": "2 bits greater. From 0.08 to 0.02 there are two halvings: 0.08 → 0.04 → 0.02. The table confirms it: 3.64 and 5.64. The probability is indeed 4 times smaller, and that is where the mistake in the first option comes from: 5.64 is not 4 times 3.64. The third one subtracts probabilities and calls them bits."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. You can use the surprise table and a calculator. Two models use the same list of 6 tokens: elevator, rises, drops, opens, closes and `<end>`. These are their counts; what is not listed has 0.\n\n| After | Model M | Model N |\n| --- | --- | --- |\n| elevator | drops 4 | rises 6, drops 4 |\n| drops | opens 4 | closes 6, opens 4 |\n| opens | closes 14 | closes 6, `<end>` 4 |\n\nThe test is “elevator drops opens `<end>`”. Which one predicts this text better? Show the calculations and say what you decided before measuring.",
+      "respuesta_modelo": "M has a 0, so before measuring I add 1 to all the counts in both. M’s rows go to 10, 10 and 20. N’s, to 16. M: drops 5/10, opens 5/10, `<end>` 1/20: 1 + 1 + 4.32 = 6.32, average 2.11. N: 5/16 in all three, 0.31 with two decimal places: 1.69 × 3 = 5.07, average 1.69. N predicted better.",
+      "explicacion": "M has a 0, so before measuring I add 1 to all the counts in both. M’s rows go to 10, 10 and 20. N’s, to 16. M: drops 5/10, opens 5/10, `<end>` 1/20: 1 + 1 + 4.32 = 6.32, average 2.11. N: 5/16 in all three, 0.31 with two decimal places: 1.69 × 3 = 5.07, average 1.69. N predicted better. The test has three tokens measured: “elevator” is the first one and has no previous token. If you skipped the 0, M gave 0 bits over two tokens and looked perfect: the end, which it took to be impossible, was exactly what vanished. Counting hits also chose M, two out of three against none. Although N had no zeros, it pays for the addition too: otherwise they are not measured with the same rule. Sharing equally among 6 would give 0.17, about 2.56 bits with the table: both are below it. That is three tokens: it holds for this text."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. A model uses a list of 16 tokens. On a text of 200 tokens it averaged 4.4 bits, without skipping any. What can be claimed?",
+      "opciones": [
+        "On that text it predicted worse than giving 1/16 to each token",
+        "It was wrong on more than four out of every sixteen tokens",
+        "On any text it will predict worse than sharing equally"
+      ],
+      "explicacion": "On that text it predicted worse than giving 1/16 to each token. Sharing equally among 16 always gives 4 bits, and 4.4 is more. The second option reads the bits as if they counted failures: the average does not say how many times the most expected word was the one that followed. The third one goes from one text to all of them: on another, more like the one it used for counting, it may do well."
+    },
+    "final-6": {
+      "enunciado": "Fictional case. A model gives a probability to each token that can follow. To write, it chooses one by a draw: the more likely ones come up more often. After “here comes the”, it gives 0.6 to “train”, 0.3 to “bus” and 0.1 to “boat”. The draw gave “bus”. In the test text, “train” followed. Which probability do you use for the surprise? Does it change if you repeat the draw?",
+      "respuesta_modelo": "0.6, the one for what followed in the text: 0.74 bits. It does not change if the draw is repeated.",
+      "explicacion": "0.6, the one for what followed in the text: 0.74 bits. It does not change if the draw is repeated. The draw chooses what the model writes. Surprise measures the probability it already gave to what followed, and that table is the same in every draw. If you used 0.3, you measured what the model wrote and not the test text: with that calculation, the same model would have a different number on each try."
+    },
+    "final-4": {
+      "enunciado": "Fictional case. Two models were measured on the same two sentences and neither gave 0. In the first one 2 tokens were measured and in the second, 8.\n\n| Average | Model G | Model H |\n| --- | --- | --- |\n| Sentence 1 (2 tokens) | 3 | 1.6 |\n| Sentence 2 (8 tokens) | 1 | 1.6 |\n\nThe report says: “G averages (3 + 1) / 2 = 2. H averages 1.6. H predicts better”. Would you sign it?",
+      "respuesta_modelo": "No. You have to add up the bits and divide by the tokens. G: 2 × 3 + 8 × 1 = 14 bits in 10 tokens, 1.4. H: 1.6. On these two sentences G predicted better.",
+      "explicacion": "No. You have to add up the bits and divide by the tokens. G: 2 × 3 + 8 × 1 = 14 bits in 10 tokens, 1.4. H: 1.6. On these two sentences G predicted better. The average of the averages gives the same weight to 2 tokens as to 8, so the short sentence counts too much. To recover the sum of each sentence, multiply its average by its tokens. With H it does not show, because its two averages are equal. The tokens were the same and there were no zeros: checking only that was not enough."
+    },
+    "final-5": {
+      "enunciado": "Fictional case. Someone wrote a short version:\n\n```python\ndef quick_surprise(p):\n    rest = 1\n    times = 0\n    while rest > p:\n        rest = rest / 2\n        times = times + 1\n    return times\n```\n\nThe report says: “I tested it with 1, 1/2, 1/4 and 1/64. It gave 0, 1, 2 and 6. It calculates surprise correctly”. Find a counterexample and explain what the function really counts. With `p` at 0 it returns 1075: can that number be used?",
+      "respuesta_modelo": "With 1/3 it returns 2 and the surprise is about 1.58. It counts whole halvings and, if the last one goes too far, counts it anyway: it rounds up. The 1075 cannot be used. For 0 there is no number of halvings that is enough.",
+      "explicacion": "With 1/3 it returns 2 and the surprise is about 1.58. It counts whole halvings and, if the last one goes too far, counts it anyway: it rounds up. The 1075 cannot be used. For 0 there is no number of halvings that is enough. Any probability that does not come from cutting 1 in half works: with 0.6 it returns 1 and the table gives 0.74. The four tests were exactly the cases where the fault does not show, as in Programming when all the tests are far from the boundary. The 1075 appears because the computer stores numbers with limited precision: after many halvings, `rest` ends up at 0 and the loop finishes. It is about the machine, not about the model."
+    }
+  }
+}

@@ -29,7 +29,7 @@
         "No: la suma no se compara con ese máximo, así que todo entró"
       ],
       "correcta": 1,
-      "explicacion": "No se sabe. El máximo vale para cada pedido, no para la suma. Pudieron ser diez pedidos de 300, y entraron todos, o uno de 1400 y otros más chicos. La primera opción compara dos números que no van juntos. La tercera lo nota, pero de ahí no sale que todo haya entrado: falta mirar el pedido más largo."
+      "explicacion": "No se sabe. El máximo vale para cada pedido, no para la suma. Pudieron ser pedidos de 300, 450, 600, 750 y 900, y ninguno pasó de 1000, o de 500, 900 y 1600, y el último no entró. La primera opción compara dos números que no van juntos. La tercera lo nota, pero de ahí no sale que todo haya entrado: falta mirar el pedido más largo."
     }
   ]
 }

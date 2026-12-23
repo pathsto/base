@@ -12,11 +12,11 @@
       "enunciado": "Caso ficticio. En una charla larga, alguien escribió al principio que su local abre a las 9. Mucho después, el asistente propone un horario que empieza a las 7. ¿Qué mirarías primero para encontrar la causa?",
       "tipo": "opcion",
       "opciones": [
-        "El último pedido que se mandó, para ver si las 9 estaban ahí",
         "La cantidad de parámetros, para ver si el modelo es muy chico",
-        "La regla con que se eligió cada token, para ver si hubo sorteo"
+        "La regla con que se eligió cada token, para ver si hubo sorteo",
+        "El último pedido que se mandó, para ver si las 9 estaban ahí"
       ],
-      "correcta": 0,
+      "correcta": 2,
       "explicacion": "El último pedido. Si las 9 no estaban, el modelo no pudo tomarlas de ahí: lo que hay que cambiar es qué manda el programa. Si estaban, recién entonces tiene sentido buscar otra causa. El tamaño del modelo y el sorteo pueden influir en una respuesta, pero ninguno de los dos explica un dato que no llegó, y mirarlos primero no dice si llegó."
     },
     {

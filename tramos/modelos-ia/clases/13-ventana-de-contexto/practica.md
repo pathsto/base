@@ -4,7 +4,7 @@
 
 **Dónde se corre.** En tu computadora, con Python 3 y sin instalar bibliotecas. Guardá el programa en un archivo `ventana.py`. En una terminal abierta en esa carpeta, corré `python3 ventana.py`, o `py ventana.py` en Windows. **Si no podés correrlo**, hacé las partes 1, 2 y 6 en papel; en las partes 3, 4 y 5 predecí, hacé las cuentas con calculadora y compará con las salidas de la solución. Anotá que no lo corriste.
 
-**Redondeo.** Dos decimales en las memorias y tres en las veces. Una diferencia en el último vale. El programa usa punto y no escribe los ceros del final.
+**Redondeo.** Dos decimales en las memorias y tres en las veces. Una diferencia en el último vale. El programa usa punto y puede mostrar menos decimales: `3.98` es 3,980 y `28.0` es 28,00.
 
 **Podés hacerla en varias sesiones.** Los mejores cortes son al terminar la parte 2 y al terminar la parte 4.
 
@@ -28,6 +28,8 @@ Antes de contar, anotá una estimación: ¿la suma de los cinco pedidos va a ser
 4. Rehacé la suma por el otro camino: en cuántos pedidos va cada mensaje.
 5. Compará con tu estimación.
 
+**Si las dos sumas no coinciden**, rehacé los pedidos: cada uno es el anterior más la respuesta que volvió y la pregunta nueva. Si siguen distintas, contá de nuevo las palabras de cada mensaje.
+
 **Para retomar:** guardá la tabla con los tokens de cada mensaje. Se usa en las partes 2 y 3.
 
 ## 2. Se llena la ventana (20 min)
@@ -38,7 +40,9 @@ Ahora la ventana es de 70 tokens y la reserva para la respuesta, de 12.
 2. **Programa A: corta lo viejo.** Saca mensajes enteros, desde el más antiguo, hasta que el pedido entra. ¿Qué mensajes quedan afuera en el turno 5? ¿Cuánto mide el pedido? ¿Y la suma de los cinco?
 3. **Programa B: resume.** Cambia los turnos 1 y 2 por este texto: `fiesta el sábado con música y comida fría hasta las diez`. ¿Entra? Nombrá dos datos que ya no están.
 4. **Programa C: da error.** ¿Qué recibe el modelo en el turno 5?
-5. Con el programa A, la respuesta 5 habla de treinta personas. ¿Qué podés afirmar mirando el pedido? ¿Qué no sabés? Proponé una prueba.
+5. Con el programa A, la respuesta 5 habla de treinta personas. ¿Qué podés afirmar mirando el pedido? ¿Qué no sabés? Proponé una prueba y comprobá que el pedido entre.
+
+**Si dudás de dónde frenar**, después de sacar cada mensaje compará lo que queda con el límite, no con la ventana.
 
 **Para retomar:** guardá los números del programa A. Python tiene que dar lo mismo.
 
@@ -50,6 +54,9 @@ Estas son las piezas que usa. Probá las que no recuerdes.
 | --- | --- |
 | `"abrir la puerta".split()` | la lista `["abrir", "la", "puerta"]` |
 | `len(["abrir", "la", "puerta"])` | `3` |
+| `range(len(["abrir", "la", "puerta"]))` | los números 0, 1 y 2: un lugar de la lista por vuelta |
+| `mensajes[2][0]` | quién habla en el tercer mensaje: los lugares se cuentan desde 0 |
+| `round(2.3456, 2)` | `2.35`: redondea a dos decimales (se usa en las partes 4 y 5) |
 | `mensajes[2:]` | la lista sin los dos primeros |
 | `mensajes[:2]` | solo los dos primeros |
 | `mensaje[0]` y `mensaje[1]` | quién habla y qué dice |
@@ -134,6 +141,8 @@ for n in [5, 10, 100, 200, 400]:
 - `range(1, n + 1)` recorre los números de 1 a n. ¿Con cuántos se compara el token número 3?
 - Compará las primeras dos filas con tu grilla y tu cuenta, y las demás con `n * (n + 1) / 2`.
 - Alguien quiere bajar los pares a la mitad y propone mandar la mitad de los tokens. ¿Hace falta sacar tantos? Respondé con los números de 200 y 100.
+
+**Si una fila no coincide**, mirá la primera: si 5 no da 15, revisá el espacio que completaste. Si da 15, rehacé tu cuenta.
 
 **Para retomar:** guardá la salida con tu predicción al lado.
 

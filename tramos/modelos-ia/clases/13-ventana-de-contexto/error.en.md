@@ -1,9 +1,9 @@
 ---
-original: 8ee8c9eb4140
+original: 5771522181cc
 ---
 # The plant nursery report
 
-Fictional case. A plant nursery tested an assistant in a five-turn chat. In question 1, the person gave the size of their balcony. Reply 5 recommended pots that do not fit there. The report below has **four wrong statements**.
+Fictional case. A plant nursery tested an assistant in a five-turn chat. In question 1, the person gave the size of their balcony. No other message repeats it. Reply 5 recommended pots that do not fit there. The report below has **four wrong statements**.
 
 | Turn | Question (tokens) | Reply (tokens) |
 | --- | --- | --- |
@@ -31,6 +31,6 @@ The report says:
 - **Q.** The parameters take up 5.2 GB. Even so they fit in the machine’s 5 GiB free, because they are 4.84 GiB.
 - **R.** With 4 bytes per number, the same parameters would take up about 9.69 GiB and would not fit on that machine.
 
-Write your verdict for each statement before going back to the readings. For each error, quote the figure or the calculation that refutes it, say what minimal test would show it and write a sentence you would sign. For each correct one, point to what backs it. Keep your ruling before opening the solution.
+You can use a calculator. Write your verdict for each statement before going back to the readings. For each error, quote the figure or the calculation that refutes it, say what minimal test would show it and write a sentence you would sign. For each correct one, point to what backs it. Keep your ruling before opening the solution.
 
 The chat and the report are our own.

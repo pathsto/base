@@ -1,5 +1,5 @@
 ---
-original: dca8ded329d9
+original: 98f4370ac931
 ---
 # What was sent in each request
 
@@ -29,7 +29,7 @@ The sum is almost three times the last request. It is not a rule: it depends on 
 2. **Program A.** Without question 1 there are 64 left: still more than 58. Without reply 1 there are 56 left and it fits. Question 1 and reply 1 are left out. The sum goes down to 12 + 26 + 43 + 57 + 56 = 194.
 3. **Program B.** Turns 1 and 2 measure 36 and the summary, 11: 76 − 36 + 11 = 51. It fits. The twenty people, the two babies, the speakers in the closet and the fridge space are no longer there. Two of them are enough.
 4. **Program C.** Nothing: the fifth request is not sent. The person sees the error and knows they have to do something.
-5. The request in turn 5 starts at “we want music”. “Twenty people” is not there, so the model could not take it from there. It is not known where “thirty” comes from. A test: send the same request with and without question 1, several times each, and count in how many replies twenty appears. If it does not appear with the fact present either, the cut is not enough as an explanation.
+5. The request in turn 5 starts at “we want music”. “Twenty people” is not there, so the model could not take it from there. It is not known where “thirty” comes from. A test: add only “twenty people”, which is 2 tokens, to the request of 56. That gives 58, exactly the limit. Send the request with and without those two words several times, and count in how many replies twenty appears. Adding the whole of question 1 does not work: 56 + 12 = 68, and the program removes it again. Using a larger window, the same for both requests, is also fine. If it does not appear with the fact present either, the cut is not enough as an explanation.
 
 ## 3. The same calculation with a program
 
@@ -118,6 +118,8 @@ On the fifth, the program removes the oldest message, which is the rules. The re
 These are also fine, with their calculation: shortening the rules or using a larger window. Both only delay the problem if the cutting rule does not change. With a window of 8000 and the same reserve, the rules get lost on question 13, when the full request reaches 7900 and the limit is 7500.
 
 **The test:** read the fifth request that was sent and confirm that the rules are missing. Then repeat the same questions with the rules pinned. If the made-up deadlines are still there, there is another cause.
+
+**Authorizing with a condition is also fine:** change the model only if the made-up deadlines are still there once the rules are confirmed to be in the request, and if the new model reduces them on the same questions.
 
 **The limit:** the rules being in the request does not guarantee that the reply follows them. And with the rules pinned, old questions are lost: some other fact may be missing.
 

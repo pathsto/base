@@ -1,5 +1,5 @@
 ---
-original: f340a4c915cf
+original: f905cf4c000f
 ---
 # The party at the hall
 
@@ -7,7 +7,7 @@ original: f340a4c915cf
 
 **Where it runs.** On your computer, with Python 3 and without installing libraries. Save the program in a file called `window.py`. In a terminal open in that folder, run `python3 window.py`, or `py window.py` on Windows. **If you cannot run it**, do sections 1, 2 and 6 on paper; in sections 3, 4 and 5 predict, do the calculations with a calculator and compare with the outputs in the solution. Write down that you did not run it.
 
-**Rounding.** Two decimals for memory and three for the number of times. A difference in the last one is fine. The program does not write trailing zeros.
+**Rounding.** Two decimals for memory and three for the number of times. A difference in the last one is fine. The program may show fewer decimals: `3.98` is 3.980 and `28.0` is 28.00.
 
 **You can do it in several sessions.** The best breaks are at the end of section 2 and at the end of section 4.
 
@@ -31,6 +31,8 @@ Before counting, write down an estimate: will the sum of the five requests be si
 4. Redo the sum the other way: how many requests each message goes in.
 5. Compare with your estimate.
 
+**If the two sums do not match**, redo the requests: each one is the previous one plus the reply that came back and the new question. If they still differ, count the words in each message again.
+
 **To pick up again:** keep the table with the tokens in each message. It is used in sections 2 and 3.
 
 ## 2. The window fills up (20 min)
@@ -41,7 +43,9 @@ Now the window is 70 tokens and the reserve for the reply is 12.
 2. **Program A: cuts the old part.** It removes whole messages, starting with the oldest, until the request fits. Which messages are left out in turn 5? How big is the request? And the sum of the five?
 3. **Program B: summarizes.** It replaces turns 1 and 2 with this text: `saturday party with music and cold food that ends at ten`. Does it fit? Name two facts that are no longer there.
 4. **Program C: gives an error.** What does the model receive in turn 5?
-5. With program A, reply 5 talks about thirty people. What can you state by looking at the request? What do you not know? Propose a test.
+5. With program A, reply 5 talks about thirty people. What can you state by looking at the request? What do you not know? Propose a test and check that the request fits.
+
+**If you are not sure where to stop**, after removing each message compare what is left with the limit, not with the window.
 
 **To pick up again:** keep the numbers from program A. Python has to give the same.
 
@@ -53,6 +57,9 @@ These are the pieces it uses. Try the ones you do not remember.
 | --- | --- |
 | `"open the door".split()` | the list `["open", "the", "door"]` |
 | `len(["open", "the", "door"])` | `3` |
+| `range(len(["open", "the", "door"]))` | the numbers 0, 1 and 2: one place in the list per pass |
+| `messages[2][0]` | who is speaking in the third message: places are counted from 0 |
+| `round(2.3456, 2)` | `2.35`: rounds to two decimals (used in sections 4 and 5) |
 | `messages[2:]` | the list without the first two |
 | `messages[:2]` | only the first two |
 | `message[0]` and `message[1]` | who is speaking and what they say |
@@ -137,6 +144,8 @@ for n in [5, 10, 100, 200, 400]:
 - `range(1, n + 1)` goes through the numbers from 1 to n. How many is token number 3 compared with?
 - Compare the first two rows with your grid and your calculation, and the others with `n * (n + 1) / 2`.
 - Someone wants to bring the pairs down to half and suggests sending half the tokens. Is it necessary to remove that many? Answer with the numbers for 200 and 100.
+
+**If a row does not match**, look at the first one: if 5 does not give 15, check the blank you completed. If it does, redo your calculation.
 
 **To pick up again:** keep the output with your prediction next to it.
 

@@ -1,5 +1,5 @@
 {
-  "original": "3c357c528bf4",
+  "original": "ce7f7600cf38",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. In each request, a chat program sends a model the whole chat so far and the new question. Each question has 10 words and each reply, 90. How many words does the model receive with the fifth question?",
@@ -22,7 +22,7 @@
         "It is not known: you have to see how big each request was",
         "No: the sum is not compared with that maximum, so it all fitted"
       ],
-      "explicacion": "It is not known. The maximum applies to each request, not to the sum. There could have been ten requests of 300, and they all fitted, or one of 1400 and other smaller ones. The first option compares two numbers that do not go together. The third notices that, but it does not follow that everything fitted: you still have to look at the longest request."
+      "explicacion": "It is not known. The maximum applies to each request, not to the sum. They could have been requests of 300, 450, 600, 750 and 900, none of them over 1000, or of 500, 900 and 1600, and the last one did not fit. The first option compares two numbers that do not go together. The third notices that, but it does not follow that everything fitted: you still have to look at the longest request."
     }
   }
 }

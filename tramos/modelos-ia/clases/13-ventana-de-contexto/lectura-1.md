@@ -2,7 +2,7 @@
 
 Caso ficticio. Alguien le escribe a un asistente de una bicicletería: «mi bici hace ruido al frenar». El asistente contesta. Después pregunta: «¿y cuánto cuesta?». Leída sola, esa pregunta no dice qué hay que arreglar.
 
-El modelo del asistente recibe un texto y predice cómo sigue. No guarda la charla entre un pedido y el siguiente. La guarda el **programa de chat**, que arma cada pedido. En esta clase el programa hace siempre lo mismo: manda todos los mensajes anteriores, con sus respuestas, y al final la pregunta nueva.
+El modelo del asistente recibe un texto y predice cómo sigue. No guarda la charla entre un pedido y el siguiente. La guarda el **programa de chat**, que arma cada pedido. Al texto que recibe el modelo se lo suele llamar *prompt*. En esta clase el programa hace siempre lo mismo: manda todos los mensajes anteriores, con sus respuestas, y al final la pregunta nueva.
 
 ```text
 mi bici hace ruido al frenar revisá si las pastillas están gastadas y cuánto cuesta

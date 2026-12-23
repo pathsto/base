@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. La sorpresa cuenta cuántas veces hay que partir 1 al medio para llegar a una probabilidad. En dos lugares de un texto, el modelo A le daba 1/2 y 1/8 a la palabra que de verdad siguió. El modelo B le daba 1/4 y 1/2. ¿Cuál predijo mejor esos dos lugares? Mostrá la cuenta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "B. Las sorpresas de A son 1 y 3, promedio 2. Las de B son 2 y 1, promedio 1,5. Menos sorpresa promedio es mejor.",
+      "explicacion": "B. Las sorpresas de A son 1 y 3, promedio 2. Las de B son 2 y 1, promedio 1,5. Menos sorpresa promedio es mejor. El error más probable es leer la sorpresa al revés y elegir el número más grande. Una sorpresa alta quiere decir que el modelo le daba poca probabilidad a lo que pasó. Hoy vas a mover una probabilidad para bajar ese promedio."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio.\n\n```python\ncuentas = {\"buen\": {\"día\": 3, \"viaje\": 2}}\nfila = cuentas[\"buen\"]\nprint(fila[\"día\"] + fila[\"viaje\"])\nprint(cuentas[\"día\"])\n```\n\n¿Qué sale en cada `print`? ¿Qué proporción de las veces siguió «día» a «buen»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `5` y después el programa se detiene con `KeyError: 'día'`. La proporción es 3 de 5, o sea 0,6.",
+      "explicacion": "Sale `5` y después el programa se detiene con `KeyError: 'día'`. La proporción es 3 de 5, o sea 0,6. El diccionario de afuera tiene una sola clave, `\"buen\"`. `\"día\"` es una clave del de adentro, así que hay que pasar primero por la fila: `cuentas[\"buen\"][\"día\"]`. El error más probable en la proporción es dividir 3 por 2, las otras veces, en lugar de por el total de la fila."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio.\n\n```python\naltura = 5\nsigue = True\nwhile sigue:\n    if altura > 2:\n        altura = altura - 2\n    else:\n        sigue = False\nprint(altura)\n```\n\n¿Qué sale y cuántas veces se cumple el cuerpo del `while`?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sale `1`. El cuerpo se cumple 3 veces: en la primera `altura` pasa a 3, en la segunda a 1 y en la tercera `sigue` pasa a `False`.",
+      "explicacion": "Sale `1`. El cuerpo se cumple 3 veces: en la primera `altura` pasa a 3, en la segunda a 1 y en la tercera `sigue` pasa a `False`. El error más probable es contestar 2, porque `altura` cambió dos veces. La tercera vuelta no la cambia, pero es la que descubre que hay que frenar. El programa de hoy usa la misma forma."
+    }
+  ]
+}

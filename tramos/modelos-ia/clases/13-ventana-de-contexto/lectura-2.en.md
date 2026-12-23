@@ -1,5 +1,5 @@
 ---
-original: ec153c6b47c7
+original: 0876d21cb927
 ---
 # When not everything fits
 
@@ -35,7 +35,7 @@ With the first two there is a reply that can sound right even though a fact is m
 
 Suppose you enlarge the window and now everything fits. The fact is in the request. Is that enough for the reply to use it?
 
-It is not guaranteed. A study published in 2024 tested several models with long texts and moved the needed fact around. Many were right more often when the fact was at the beginning or the end, and less often when it was in the middle. Models change, and the result may be different in today’s. What is useful is the test: keep the same text, change where the fact is and count the right answers.
+It is not guaranteed. A study published in 2024 tested several models from 2023 with long texts and moved the needed fact around. Many were right more often when the fact was at the beginning or the end, and less often when it was in the middle. Models change, and the result may be different in today’s. What is useful is the test: keep the same text, change where the fact is and count the right answers.
 
 So, if a reply ignores something said earlier, there are two questions, in this order:
 

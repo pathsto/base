@@ -44,7 +44,7 @@
   "pasos": {
     "previa": {
       "titulo": "The shelf that does not fit (5 min)",
-      "texto": "Fictional case. In the first message you tell an assistant that your storeroom is 3 metres long. You go on chatting for quite a while. At the end you ask for a plan, and it suggests a shelf of 4 metres. Write two possible causes and what you would look at to tell one from the other. Would asking it again whether it remembers the length be enough?"
+      "texto": "Fictional case. In the first message you tell an assistant that your storeroom is 3 meters long. You go on chatting for quite a while. At the end you ask for a plan, and it suggests a shelf of 4 meters. Write two possible causes and what you would look at to tell one from the other. Would asking it again whether it remembers the length be enough?"
     },
     "repaso": {
       "titulo": "Two tables, a weight and a stack (7 min)"

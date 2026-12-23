@@ -1,11 +1,11 @@
 ---
-original: c07c0a982e37
+original: 5bf914896f25
 ---
 # Each request carries everything again
 
 Fictional case. Someone writes to the assistant of a bike shop: “my bike makes noise when braking”. The assistant answers. Then they ask: “and how much is it?”. Read on its own, that question does not say what has to be fixed.
 
-The assistant’s model receives a text and predicts how it goes on. It does not keep the chat between one request and the next. The **chat program**, which builds each request, keeps it. In this class the program always does the same thing: it sends all the earlier messages, with their replies, and the new question at the end.
+The assistant’s model receives a text and predicts how it goes on. It does not keep the chat between one request and the next. The **chat program**, which builds each request, keeps it. The text the model receives is usually called the prompt. In this class the program always does the same thing: it sends all the earlier messages, with their replies, and the new question at the end.
 
 ```text
 my bike makes noise when braking check whether the pads are worn and how much is it

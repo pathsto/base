@@ -1,5 +1,5 @@
 ---
-original: 619a697f3f5b
+original: 6db631098a0e
 ---
 # Where the parameters are stored
 
@@ -18,7 +18,7 @@ Two similar units measure different things:
 - **1 GB** (gigabyte) = 10⁹ bytes = 1,000,000,000.
 - **1 GiB** (gibibyte) = 2³⁰ bytes = 1,073,741,824.
 
-The GiB is about 7% larger. The same number of bytes gives a smaller number in GiB. Many programs and manufacturers write “GB” when they count in GiB: before comparing, find out which one it is and put everything in the same unit.
+The GiB is about 7% larger. The same number of bytes gives a smaller number in GiB. The same “GB” can mean either one: memory is usually counted in powers of 2, and disks in powers of 10. Before comparing, find out which one it is and put everything in the same unit.
 
 ## A worked case
 
@@ -42,13 +42,13 @@ And a longer conversation does not change this calculation. The parameters are t
 
 ## Decide before going on
 
-Fictional case. A model with 1200 million parameters is stored with 4 bytes per number. The machine has 4.6 GiB free. Do the parameters fit? What would you say about using it there? Keep your calculation for the check.
+Fictional case. A model with 1200 million parameters is stored with 4 bytes per number. The machine has 4.6 GiB free. Do the parameters fit? What would you say about using it there? You can use a calculator. Keep your calculation for the check.
 
 ## To take away
 
 - If the program resends the chat, each request carries everything that came before. The last request and the sum of the requests are two different numbers.
 - When the window fills up, what is left out depends on the program that builds the request. A fact fitting does not guarantee that the reply uses it.
-- When you double the tokens that are sent, the pairs of one attention go to almost four times as many.
+- When you double the tokens that are sent, the pairs that the mask leaves go to almost four times as many.
 - Parameters times bytes per number gives the memory to store them, and nothing else. Compare GB with GB and GiB with GiB.
 
 > **Sources:** the definitions of GB and GiB, and the confusion between the two, are in NIST, [Prefixes for binary multiples](https://physics.nist.gov/cuu/Units/binary.html). Link only. Multiplying parameters by bytes, and the four numbers per parameter in training, is an adaptation of Aston Zhang and colleagues, [Dive into Deep Learning, section 5.2](https://d2l.ai/chapter_builders-guide/parameters-state-memory.html), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary and other numbers.

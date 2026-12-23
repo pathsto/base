@@ -26,7 +26,7 @@ La suma es casi tres veces el último pedido. No es una regla: depende de cuánt
 2. **Programa A.** Sin la pregunta 1 quedan 64: todavía es más que 58. Sin la respuesta 1 quedan 56 y entra. Quedan afuera la pregunta 1 y la respuesta 1. La suma baja a 12 + 26 + 43 + 57 + 56 = 194.
 3. **Programa B.** Los turnos 1 y 2 miden 36 y el resumen, 11: 76 − 36 + 11 = 51. Entra. Ya no están las veinte personas, los dos bebés, los parlantes del armario ni el lugar en la heladera. Con dos de ellos alcanza.
 4. **Programa C.** Nada: el quinto pedido no se manda. La persona ve el error y sabe que tiene que hacer algo.
-5. El pedido del turno 5 empieza en «queremos poner música». «Veinte personas» no está, así que el modelo no pudo tomarlo de ahí. No se sabe de dónde sale «treinta». Una prueba: mandar el mismo pedido con y sin la pregunta 1, varias veces cada uno, y contar en cuántas respuestas aparece veinte. Si con el dato presente tampoco aparece, el corte no alcanza como explicación.
+5. El pedido del turno 5 empieza en «queremos poner música». «Veinte personas» no está, así que el modelo no pudo tomarlo de ahí. No se sabe de dónde sale «treinta». Una prueba: agregarle al pedido de 56 solo «veinte personas», que son 2 tokens. Da 58, justo el límite. Mandar varias veces el pedido con y sin esas dos palabras, y contar en cuántas respuestas aparece veinte. Agregar la pregunta 1 entera no sirve: 56 + 12 = 68, y el programa la vuelve a sacar. También vale usar una ventana más grande, la misma para los dos pedidos. Si con el dato presente tampoco aparece, el corte no alcanza como explicación.
 
 ## 3. La misma cuenta con un programa
 
@@ -115,6 +115,8 @@ En la quinta, el programa saca el mensaje más viejo, que es el reglamento. El p
 También valen, con su cuenta: acortar el reglamento o usar una ventana más grande. Las dos solo demoran el problema si la regla de corte no cambia. Con una ventana de 8000 y la misma reserva, el reglamento se pierde en la pregunta 13, cuando el pedido completo llega a 7900 y el límite es 7500.
 
 **La prueba:** leer el quinto pedido que se mandó y confirmar que el reglamento falta. Después, repetir las mismas preguntas con el reglamento fijo. Si los plazos inventados siguen, hay otra causa.
+
+**También vale autorizar con una condición:** cambiar de modelo solo si, con el reglamento comprobado en el pedido, los plazos inventados siguen, y si el modelo nuevo los reduce en las mismas preguntas.
 
 **El límite:** que el reglamento esté en el pedido no garantiza que la respuesta lo siga. Y con el reglamento fijo se pierden preguntas viejas: puede faltar otro dato.
 

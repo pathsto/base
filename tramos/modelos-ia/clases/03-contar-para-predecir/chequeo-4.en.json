@@ -1,0 +1,24 @@
+{
+  "original": "5e768427841c",
+  "preguntas": {
+    "c4-1": {
+      "enunciado": "Fictional case. A row has six different continuations, with 1 count each, and you counted them twice by hand. The program shows that its proportions add up to `0.9999999999999999` and that `share_sum == 1` is `False`. What do you do?",
+      "opciones": [
+        "I look for the missing count, because a complete row adds up to 1",
+        "I round each proportion to two decimals before adding them up",
+        "I compare the sum with 1 using a very small tolerance"
+      ],
+      "explicacion": "I compare with a tolerance. The sum is away from 1 in the sixteenth digit: that is what the computer loses when it stores each division. If one of the 6 counts had been skipped when dividing, it would be away by one sixth, about 0.17. Rounding first makes the sum worse here: six times 0.17 gives 1.02. In other rows it may give exactly 1 by chance, so it does not work as a check. This difference is no reason to look for a lost count, and you also counted them twice."
+    },
+    "c4-2": {
+      "enunciado": "Fictional case.\n\n```python\ncounts = {\"tea\": {\"leaves\": 3, \"time\": 1}, \"leaves\": {\"tea\": 3}, \"time\": {\"<end>\": 1}, \"<end>\": {}}\n\ndef proportion(current, following):\n    row = counts[current]\n    total = 0\n    for token in row:\n        total = total + row[token]\n    if following in row:\n        return row[following] / total\n    return 0 / total\n```\n\nWhat happens with `proportion(\"tea\", \"<end>\")`, with `proportion(\"<end>\", \"tea\")` and with `proportion(\"milk\", \"tea\")`? What does each result say about the text?",
+      "respuesta_modelo": "The first one returns `0.0`: “tea” had 4 continuations and none was `<end>`. The second one stops with a `ZeroDivisionError`: there was nothing after `<end>`. The third one stops with `KeyError: 'milk'`: “milk” is not in the text.",
+      "explicacion": "The first one returns `0.0`: “tea” had 4 continuations and none was `<end>`. The second one stops with a `ZeroDivisionError`: there was nothing after `<end>`. The third one stops with `KeyError: 'milk'`: “milk” is not in the text. All three seem to say “it did not appear”, and only the first one has a proportion. The most likely mistake is to expect 0 in all three. The `KeyError` comes out on the first line of the function, before it gets to divide."
+    },
+    "c4-3": {
+      "enunciado": "Fictional case. So that the check does not get in the way, someone uses a tolerance of 0.1: it accepts any sum between 0.9 and 1.1. Because of a mistake, the program loses one of the 20 counts in a row, but goes on dividing by 20. Does the check uncover it? And with the tolerance of one millionth?",
+      "respuesta_modelo": "With 0.1 it does not: the sum is 19/20 = 0.95 and it accepts it. With one millionth it does, because 0.95 is very far from 1.",
+      "explicacion": "With 0.1 it does not: the sum is 19/20 = 0.95 and it accepts it. With one millionth it does, because 0.95 is very far from 1. The tolerance has to be larger than the rounding error and smaller than the error you want to uncover. In a row of 20, losing a count moves the sum by 1/20 = 0.05. The most likely mistake is to believe that a wider tolerance is safer: it only lets more things through."
+    }
+  }
+}

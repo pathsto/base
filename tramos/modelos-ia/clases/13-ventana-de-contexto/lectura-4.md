@@ -15,7 +15,7 @@ Dos unidades parecidas miden cosas distintas:
 - **1 GB** (gigabyte) = 10⁹ bytes = 1.000.000.000.
 - **1 GiB** (gibibyte) = 2³⁰ bytes = 1.073.741.824.
 
-El GiB es cerca de un 7 % más grande. La misma cantidad de bytes da un número menor en GiB. Muchos programas y fabricantes escriben «GB» cuando cuentan en GiB: antes de comparar, averiguá cuál es y pasá todo a la misma unidad.
+El GiB es cerca de un 7 % más grande. La misma cantidad de bytes da un número menor en GiB. El mismo «GB» puede querer decir una u otra: al hablar de memoria se suele contar en potencias de 2, y al hablar de discos, en potencias de 10. Antes de comparar, averiguá cuál es y pasá todo a la misma unidad.
 
 ## Un caso resuelto
 
@@ -39,13 +39,13 @@ Y una conversación más larga no cambia esta cuenta. Los parámetros son los mi
 
 ## Decidí antes de seguir
 
-Caso ficticio. Un modelo de 1200 millones de parámetros se guarda con 4 bytes por número. La máquina tiene 4,6 GiB libres. ¿Entran los parámetros? ¿Qué dirías de usarlo ahí? Guardá tu cuenta para el chequeo.
+Caso ficticio. Un modelo de 1200 millones de parámetros se guarda con 4 bytes por número. La máquina tiene 4,6 GiB libres. ¿Entran los parámetros? ¿Qué dirías de usarlo ahí? Podés usar calculadora. Guardá tu cuenta para el chequeo.
 
 ## Para llevarte
 
 - Si el programa reenvía la charla, cada pedido lleva todo lo anterior. El último pedido y la suma de los pedidos son dos números distintos.
 - Al llenarse la ventana, lo que queda afuera depende del programa que arma el pedido. Que un dato entre no garantiza que la respuesta lo use.
-- Al duplicar los tokens que se mandan, los pares de una atención pasan a casi cuatro veces.
+- Al duplicar los tokens que se mandan, los pares que la máscara deja comparar pasan a casi cuatro veces.
 - Parámetros por bytes por número da la memoria para guardarlos, y nada más. Compará GB con GB y GiB con GiB.
 
 > **Fuentes:** las definiciones de GB y GiB, y la confusión entre las dos, están en NIST, [Prefixes for binary multiples](https://physics.nist.gov/cuu/Units/binary.html), en inglés. Solo enlace. Multiplicar parámetros por bytes, y los cuatro números por parámetro al entrenar, es una adaptación de Aston Zhang y colegas, [Dive into Deep Learning, sección 5.2](https://d2l.ai/chapter_builders-guide/parameters-state-memory.html), en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: traducción, resumen y otros números.

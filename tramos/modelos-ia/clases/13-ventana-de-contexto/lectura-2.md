@@ -32,7 +32,7 @@ Con las dos primeras hay una respuesta que puede sonar bien aunque falte un dato
 
 Supongamos que ampliás la ventana y ahora entra todo. El dato está en el pedido. ¿Alcanza para que la respuesta lo use?
 
-No está garantizado. Un trabajo publicado en 2024 probó varios modelos con textos largos y movió de lugar el dato que hacía falta. Muchos acertaban más cuando el dato estaba al principio o al final, y menos cuando estaba en el medio. Los modelos cambian y el resultado puede ser otro en los de hoy. Lo que sirve es la prueba: dejar el mismo texto, cambiar el dato de lugar y contar aciertos.
+No está garantizado. Un trabajo publicado en 2024 probó varios modelos de 2023 con textos largos y movió de lugar el dato que hacía falta. Muchos acertaban más cuando el dato estaba al principio o al final, y menos cuando estaba en el medio. Los modelos cambian y el resultado puede ser otro en los de hoy. Lo que sirve es la prueba: dejar el mismo texto, cambiar el dato de lugar y contar aciertos.
 
 Entonces, si una respuesta ignora algo que se dijo antes, hay dos preguntas, en este orden:
 
