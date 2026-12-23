@@ -4,9 +4,9 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 
 ## Cómo se usan
 
-1. **Respondé.** Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar, sin ayuda y sin correr código**. Alcanza con papel y lápiz. Escribí las respuestas completas y guardalas.
+1. **Respondé.** Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar, sin ayuda y sin correr código**. Alcanza con papel y lápiz. Respondé las preguntas en orden, sin leer la siguiente hasta terminar la anterior. Escribí las respuestas completas y guardalas.
 2. **Anotá tu confianza.** Antes de comparar, poné de 1 (muy poca) a 5 (mucha) en cada pregunta.
-3. **Mirá solo el dato nuevo.** Es el primer párrafo de «Para comparar». Tapá el resto. Escribí si acertaste y qué explica la coincidencia o la diferencia.
+3. **Mirá solo el dato nuevo.** Es el primer párrafo de «Para comparar». Tapá el resto. Escribí si acertaste y explicá, siguiendo las vueltas, de dónde sale ese resultado.
 4. **Compará y marcá.** Leé lo demás y marcá la [lista](lista.md) con tu frase, tu tabla o tu cuenta al lado de cada casilla.
 5. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 a 4. Mide lo mismo con otra regla: no esperes la misma respuesta.
 
@@ -45,8 +45,8 @@ def minutos_con_luz(pasadas):
     return total
 ```
 
-1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con `[0, 3, 12, 16]` y con la lista vacía. Mostrá la cuenta. Después escribí un plan en pasos, sin código, que sirva para cualquier lista. Decí qué hay que recordar o marcar mientras se recorre.
-2. **Seguir la función.** Seguí a mano `minutos_con_luz([3, 5, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `minuto`, `total` y `fin` al terminarla. Decí qué devuelve y si coincide con lo que pide la regla.
+1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con `[0, 3, 12, 16]` y con la lista vacía. Mostrá la cuenta y decí por qué la lista vacía da eso. Después escribí un plan en pasos, sin código, que sirva para cualquier lista. Decí qué hay que recordar o marcar mientras se recorre.
+2. **Seguir la función.** Seguí a mano `minutos_con_luz([3, 5, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `minuto`, `total` y `fin` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
 3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de pasadas con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos pasadas no puede fallar.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos listas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
@@ -55,13 +55,14 @@ def minutos_con_luz(pasadas):
 
 ### Para comparar (A)
 
-**El dato nuevo.** Con el cambio, `minutos_con_luz([10, 15, 18])` devuelve 15. Antes de seguir leyendo, escribí si acertaste y qué explica la coincidencia o la diferencia.
+**El dato nuevo.** Con el cambio, `minutos_con_luz([10, 15, 18])` devuelve 15. Antes de seguir leyendo, escribí si acertaste y explicá, siguiendo las vueltas, de dónde sale ese resultado.
 
 **1 · Entender y planear.** Con `[0, 3, 12, 16]` son **17**: del 0 al 8 son 8 minutos y del 12 al 21 son 9. Con la lista vacía es **0**, porque nadie prendió la luz.
 
 Un plan posible: «Por cada pasada, miro si la luz ya se apagó. Si se apagó, sumo 5. Si sigue prendida, sumo solo lo que se alarga. Anoto hasta cuándo queda prendida ahora». Otro: «Sumo 5 por la última pasada y, por cada una de las otras, lo que tarda en llegar la siguiente, con un tope de 5». Otro: «Dibujo una fila de minutos, marco los 5 de cada pasada sin marcar dos veces el mismo y cuento las marcas».
 
 - **No puede faltar:** qué se hace cuando una pasada llega con la luz prendida, y qué se recuerda: hasta cuándo dura, el minuto de la pasada anterior o los minutos ya marcados.
+- **Para destacado:** decir que los 12 metros no hacen falta: la luz depende solo de cuándo pasa alguien.
 
 **2 · Seguir la función.** Devuelve **12**.
 
@@ -120,6 +121,7 @@ La tuya tiene que dar esto en todas:
 | `[]` | 0 |
 | `[7]` | 5 |
 | `[0, 1]` | 6 |
+| `[0, 4]` | 9 |
 | `[0, 5]` | 10 |
 | `[0, 9]` | 10 |
 | `[2, 4, 6]` | 9 |
@@ -129,7 +131,7 @@ La tuya tiene que dar esto en todas:
 
 **5 · Defender y predecir.** Una defensa para la primera función: después de cada vuelta, `total` es lo que habrá estado prendida la luz si nadie más pasa, y `fin` es cuándo se apaga. Antes de empezar vale, con 0 y 0. En cada vuelta se conserva: si la luz estaba apagada se agregan 5 minutos enteros, y si estaba prendida se agrega solo lo que va de `fin` a `minuto + 5`. Después `fin` se actualiza. Al terminar, ya se vieron todas las pasadas y `total` es lo pedido. Para la segunda función vale otra frase, con `anterior` en lugar de `fin`.
 
-- **No puede faltar:** algo que valga en cualquier vuelta y con cualquier distancia, no una lista de pruebas.
+- **No puede faltar:** una razón que valga para cualquier lista permitida, no una lista de pruebas. Puede ser algo que es cierto al terminar cada vuelta u otro argumento que cubra todos los casos.
 
 El cambio da 15 y no 13. Con el 10, `total` queda en 5 y `fin` en 15. Con el 15, `15 > 15` es falso y se va por el `else`: suma 15 + 5 − 15 = 5, igual que antes, pero `fin` se queda en 15. Con el 18, `18 > 15` es verdadero y suma otros 5. Quien predijo 13 miró que en el empate se suma 5 de las dos maneras, y le faltó `fin`. Equivocarse no baja el criterio si explicás dónde.
 
@@ -139,7 +141,7 @@ El cambio da 15 y no 13. Con el 10, `total` queda en 5 y `fin` en 15. Con el 15,
 
 ## Caso A2 · El bebedero de la plaza (otro día)
 
-El bebedero de una plaza tiene un botón. Al tocarlo, sale agua durante 4 segundos. Si alguien lo toca mientras sale agua, no pasa nada: el agua no se alarga ni vuelve a empezar.
+El bebedero de una plaza está a 30 metros de la entrada y tiene un botón. Al tocarlo, sale agua durante 4 segundos. Si alguien lo toca mientras sale agua, no pasa nada: el agua no se alarga ni vuelve a empezar.
 
 Quien lo mantiene pide: **«Decime cuántos toques fueron de más»**, es decir, cuántos se hicieron mientras salía agua.
 
@@ -159,7 +161,7 @@ def toques_de_mas(toques):
 ```
 
 1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con `[1, 3, 8, 10, 15]` y con la lista vacía. Mostrá cómo lo sabés. Después escribí un plan en pasos, sin código, que sirva para cualquier lista. Decí qué hay que recordar o marcar mientras se recorre.
-2. **Seguir la función.** Seguí a mano `toques_de_mas([2, 5, 9, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `segundo`, `de_mas` y `anterior` al terminarla. Decí qué devuelve y si coincide con lo que pide la regla.
+2. **Seguir la función.** Seguí a mano `toques_de_mas([2, 5, 9, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `segundo`, `de_mas` y `anterior` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
 3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de toques con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos toques no puede fallar.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos listas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
@@ -168,13 +170,14 @@ def toques_de_mas(toques):
 
 ### Para comparar (A2)
 
-**El dato nuevo.** Con el cambio, `toques_de_mas([0, 4, 9, 13])` devuelve 3. Antes de seguir leyendo, escribí si acertaste y qué explica la coincidencia o la diferencia.
+**El dato nuevo.** Con el cambio, `toques_de_mas([0, 4, 9, 13])` devuelve 3. Antes de seguir leyendo, escribí si acertaste y explicá, siguiendo las vueltas, de dónde sale ese resultado.
 
 **1 · Entender y planear.** Con `[1, 3, 8, 10, 15]` son **2**. El toque del 1 da agua hasta el 5, así que el 3 es de más. El del 8 da agua hasta el 12, así que el 10 es de más. El 15 abre otra vez. Con la lista vacía es **0**: no hubo toques.
 
 Un plan posible: «Recuerdo cuándo fue el último toque que hizo salir agua. Si el toque nuevo llega antes de que pasen 4 segundos, lo cuento y no cambio lo que recuerdo. Si no, abre: lo recuerdo a él». Otro: «Anoto cuándo se corta el agua y comparo cada toque con ese segundo».
 
 - **No puede faltar:** qué se recuerda (el último toque que abrió, o cuándo se corta) y que un toque de más **no** lo cambia.
+- **Para destacado:** decir que los 30 metros no hacen falta: el agua depende solo de cuándo se toca el botón.
 
 **2 · Seguir la función.** Devuelve **1**.
 
@@ -233,6 +236,7 @@ La tuya tiene que dar esto en todas:
 | `[0]` | 0 |
 | `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
+| `[3, 4]` | 1 |
 | `[0, 3, 5]` | 1 |
 | `[0, 1, 2, 3]` | 3 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
@@ -241,7 +245,7 @@ La tuya tiene que dar esto en todas:
 
 **5 · Defender y predecir.** Una defensa para la primera función: después de cada vuelta, `abrio` es el último toque que hizo salir agua y `de_mas` es la cantidad de toques de más ya vistos. Antes de empezar no hubo ninguno, y el −4 hace que el primer toque abra aunque sea en el 0. En cada vuelta, si pasaron menos de 4 segundos desde `abrio`, sale agua: se cuenta y `abrio` queda igual. Si no, ya se cortó: ese toque abre y se lo recuerda. Al terminar se vieron todos.
 
-- **No puede faltar:** algo que valga en cualquier vuelta y con cualquier distancia, no una lista de pruebas.
+- **No puede faltar:** una razón que valga para cualquier lista permitida, no una lista de pruebas. Puede ser algo que es cierto al terminar cada vuelta u otro argumento que cubra todos los casos.
 
 El cambio da 3 y no 0. Con el 0, la resta es 0 − (−4) = 4, y `4 <= 4` es verdadero: hasta el primer toque se cuenta. Con el 4 da 4 y se cuenta. Con el 9 da 5 y no. Con el 13 da 4 y se cuenta. Quien predijo 2 vio las distancias entre toques y le faltó la del primero con el −4. Equivocarse no baja el criterio si explicás dónde.
 
@@ -269,7 +273,7 @@ def pares(izquierdos, derechos):
 ```
 
 1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con izquierdos `[6, 7, 9, 9]` y derechos `[9, 7, 8, 9]`, y también sin ningún izquierdo y con derechos `[8]`. Mostrá cómo lo sabés. Después escribí un plan en pasos, sin código, que sirva para cualquier par de listas. Decí qué hay que recordar o marcar mientras se recorre.
-2. **Seguir la función.** Seguí a mano `pares([6, 8, 9, 7], [7, 6, 5])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `talle`, la condición del `if` y `cuenta` al terminarla. Decí qué devuelve y si coincide con lo que pide la regla.
+2. **Seguir la función.** Seguí a mano `pares([6, 8, 9, 7], [7, 6, 5])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `talle`, la condición del `if` y `cuenta` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
 3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá dos listas con las que falle, con la menor cantidad posible de guantes entre las dos. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos guantes no puede fallar.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos entradas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
@@ -278,13 +282,14 @@ def pares(izquierdos, derechos):
 
 ### Para comparar (B)
 
-**El dato nuevo.** `pares([7, 8, 8, 8], [7, 7, 8])` devuelve 4. Antes de seguir leyendo, escribí si acertaste y qué explica la coincidencia o la diferencia.
+**El dato nuevo.** `pares([7, 8, 8, 8], [7, 7, 8])` devuelve 4. Antes de seguir leyendo, escribí si acertaste y explicá, siguiendo las vueltas, de dónde sale ese resultado.
 
 **1 · Entender y planear.** Con `[6, 7, 9, 9]` y `[9, 7, 8, 9]` son **3**: uno de talle 7 y dos de talle 9. El 6 y el 8 quedan sueltos. Sin izquierdos es **0**: a cada par le hace falta uno.
 
 Un plan posible: «Cuento cuántos derechos hay de cada talle. Por cada izquierdo, miro si queda alguno de su talle. Si queda, sumo un par y descuento ese derecho». Otro: «Por cada talle, cuento izquierdos y derechos, me quedo con la cantidad más chica y sumo». Otro: «Tacho un derecho cada vez que lo uso».
 
 - **No puede faltar:** que un guante usado ya no está disponible, o que de cada talle manda la cantidad más chica.
+- **Para destacado:** decir que el color no hace falta: todos son iguales en eso, y el par depende solo del talle y del lado.
 
 **2 · Seguir la función.** Devuelve **2**.
 
@@ -359,10 +364,11 @@ La tuya tiene que dar esto en todas:
 | `[6]` | `[7]` | 0 |
 | `[7, 7]` | `[7]` | 1 |
 | `[7]` | `[7, 7]` | 1 |
-| `[7, 7]` | `[7, 7]` | 2 |
+| `[6, 7]` | `[7, 6]` | 2 |
+| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 | `[6, 6, 7]` | `[6, 7, 7]` | 2 |
 
-- **Un arreglo que parece bueno y falla:** contar cada talle una sola vez. Con `[7, 7]` y `[7, 7]` da 1.
+- **Un arreglo que parece bueno y falla:** contar cada talle una sola vez. Con cuatro izquierdos y tres derechos de talle 7 da 1 en lugar de 3.
 
 **5 · Defender y predecir.** Una defensa para la primera función: después de cada vuelta del segundo bucle, `cuenta` es la cantidad de pares ya armados y `quedan` dice cuántos derechos de cada talle siguen libres. Antes de empezar vale: no hay pares y están todos libres. En cada vuelta, si queda uno del talle, se arma un par y se descuenta. Si no queda, ese izquierdo no puede ir con nadie. Un derecho solo sirve para su talle, así que usarlo no le quita nada a los otros talles, y por eso es el máximo.
 
@@ -398,7 +404,7 @@ def con_guia(guias, visitas):
 ```
 
 1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con guías `["portugués", "francés"]` y visitas `["francés", "inglés", "portugués", "francés", "francés"]`, y también sin guías y con visitas `["francés"]`. Mostrá cómo lo sabés. Después escribí un plan en pasos, sin código, que sirva para cualquier par de listas. Decí qué hay que recordar o marcar mientras se recorre.
-2. **Seguir la función.** Seguí a mano `con_guia(["francés", "inglés"], ["inglés", "italiano", "inglés", "francés", "inglés"])`. Hacé una tabla con una fila por vuelta del segundo bucle y anotá cuánto valen `idioma`, `cuenta` y cada lugar de `lugares` al terminarla. Decí qué devuelve y si coincide con lo que pide la regla.
+2. **Seguir la función.** Seguí a mano `con_guia(["francés", "inglés"], ["inglés", "italiano", "inglés", "francés", "inglés"])`. Hacé una tabla con una fila por vuelta del segundo bucle y anotá cuánto valen `idioma`, `cuenta` y cada lugar de `lugares` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
 3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá dos listas con las que falle, con la menor cantidad posible de personas entre las dos. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos personas no puede fallar.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos entradas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
@@ -407,13 +413,14 @@ def con_guia(guias, visitas):
 
 ### Para comparar (B2)
 
-**El dato nuevo.** Con el cambio, la función devuelve 4 con esas listas. Antes de seguir leyendo, escribí si acertaste y qué explica la coincidencia o la diferencia.
+**El dato nuevo.** Con el cambio, la función devuelve 4 con esas listas. Antes de seguir leyendo, escribí si acertaste y explicá, siguiendo las vueltas, de dónde sale ese resultado.
 
 **1 · Entender y planear.** Son **3**: dos de las tres que hablan francés y la que habla portugués. La que habla inglés no tiene guía. Sin guías es **0**: nadie puede llevar a nadie.
 
 Un plan posible: «Por cada guía, sumo 2 lugares a su idioma. Por cada visitante, miro si queda un lugar en su idioma. Si queda, cuento a esa persona y descuento el lugar». Otro: «Por cada idioma, comparo el doble de guías con la cantidad de visitantes, me quedo con lo más chico y sumo».
 
 - **No puede faltar:** que los lugares de un idioma son 2 por cada guía que lo habla, y que cada lugar se ocupa una sola vez.
+- **Para destacado:** decir que los 90 minutos no hacen falta: importan solo los idiomas y los dos lugares por guía.
 
 **2 · Seguir la función.** Devuelve **3**.
 
@@ -487,10 +494,11 @@ La tuya tiene que dar esto en todas:
 | `["francés"]` | `["inglés"]` | 0 |
 | `["francés"]` | tres veces `"francés"` | 2 |
 | `["francés", "francés"]` | tres veces `"francés"` | 3 |
-| `["francés", "francés"]` | cinco veces `"francés"` | 4 |
+| `["francés"]` | `["inglés", "francés"]` | 1 |
+| tres veces `"francés"` | siete veces `"francés"` | 6 |
 | `["francés", "inglés"]` | tres veces `"francés"` | 2 |
 
-- **Un arreglo que parece bueno y falla:** sumar 1 en lugar de 2 cuando el idioma ya estaba. Con dos guías y tres visitantes de francés da 3, que está bien, y con cinco visitantes da 3 en lugar de 4.
+- **Un arreglo que parece bueno y falla:** sumar 1 en lugar de 2 cuando el idioma ya estaba. Con dos guías y tres visitantes de francés da 3, que está bien, y con tres guías y siete visitantes da 4 en lugar de 6.
 
 **5 · Defender y predecir.** Una defensa para la primera función: al terminar el primer bucle, `lugares` tiene 2 por cada guía de ese idioma. Después de cada vuelta del segundo, `cuenta` es la cantidad de personas ya ubicadas y `lugares` dice cuántos quedan libres. En cada vuelta, si queda uno, esa persona lo ocupa y se descuenta. Si no queda, nadie más puede llevarla. Un lugar solo sirve para su idioma, así que ocuparlo no le quita nada a los otros, y por eso es el máximo.
 

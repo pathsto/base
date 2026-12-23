@@ -1,5 +1,5 @@
 ---
-original: 089c29930a93
+original: c0ef60022fb8
 ---
 
 # Problem solving and programming assessment
@@ -25,7 +25,7 @@ All of them use the same five criteria. They come from the objectives and the as
 
 1. **Recall.** Take the true-or-false exam until you pass it. If a criterion is flagged for review, that attempt does not pass: review those classes and take another one.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and without running code, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
-3. **Check against evidence.** Look first only at the new data and write whether you were right. Then read the rest of “To compare” and tick the [checklist](lista.en.md). At the end, compare what you ticked with the confidence you wrote down.
+3. **Check against evidence.** Look first only at the new data. Write whether you were right and where that result comes from. Then read the rest of “To compare” and tick the [checklist](lista.en.md). At the end, compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
 5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a problem someone else writes for you.
 
@@ -47,14 +47,14 @@ The 16 points out of 20, the minimum of 2 per criterion, the one-day wait and on
 
 It covers what you can show on your own with a small problem: understanding it, planning, tracing someone else's function, finding where it fails, writing one that works and defending it.
 
-**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and that one can't be met today. None of the challenges have been published yet, so nobody can pass the stage yet in the path. This kit does not replace it.
+**“Passed for you” and passing the stage in the path are two different things.** The first is the rule above: it tells you whether you are ready to move on, and you can meet it today. The second is the one described in the [challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) (in Spanish), section 1, and that one can't be met today. None of the challenges have been published yet, so nobody can pass the stage in the path yet. This kit does not replace it.
 
-Passing it in the path takes, according to [`tramo.json`](../tramo.json):
+Passing it in the path takes, according to [`tramo.json`](../tramo.json) and the challenge guide:
 
 - **The four challenges** in the plan, passed.
-- **The project:** a problem from the [shared list](../../../comun/problemas.en.md), with its plan, predictions, program and evidence. Two peers have to review it, and they need to have passed the stage first.
+- **The project:** a problem from the [shared list](../../../comun/problemas.en.md), with its plan, predictions, program and evidence. Two peers who have passed the stage and the person who maintains the path have to review it.
 - **The assessment without assistance:** explain the plan, trace someone else's code line by line by hand and write a variant.
-- **The oral exam without assistance**, with another person: solve part of a randomly chosen challenge, justify a decision and predict the effect of a change before checking it. If you have already passed at least two stages, it adds questions from two of them.
+- **The oral exam without assistance**, with another person: solve part of a randomly chosen challenge, with a new instance, justify a decision and predict the effect of a change before checking it. If you have already passed at least two stages, it adds questions from two of them.
 
 The cases are similar to those last two parts and are useful to prepare for them. They don't replace them: here you grade yourself, and nobody asks you follow-up questions. They don't touch every class either. Little Man Computer, for example, appears only in the exam.
 

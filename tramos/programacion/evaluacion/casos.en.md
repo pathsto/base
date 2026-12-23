@@ -1,5 +1,5 @@
 ---
-original: 90f58f866309
+original: 470d3b1c323b
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -8,9 +8,9 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 
 ## How to use them
 
-1. **Answer.** Choose a case (A or B) and answer it **without notes, without searching, without help and without running code**. Paper and a pencil are enough. Write the answers out in full and keep them.
+1. **Answer.** Choose a case (A or B) and answer it **without notes, without searching, without help and without running code**. Paper and a pencil are enough. Answer the questions in order, without reading the next one until you finish the one you are on. Write the answers out in full and keep them.
 2. **Write down your confidence.** Before comparing, give each question a number from 1 (very little) to 5 (a lot).
-3. **Look only at the new data.** It is the first paragraph of “To compare”. Cover the rest. Write whether you were right and what explains the match or the difference.
+3. **Look only at the new data.** It is the first paragraph of “To compare”. Cover the rest. Write whether you were right and explain, following the rounds, where that result comes from.
 4. **Compare and tick.** Read the rest and tick the [checklist](lista.en.md) with your sentence, your table or your calculation next to each box.
 5. **Another day, the variant.** Without looking at what you did before, solve the variant of the same case (A2 or B2) and repeat steps 2 to 4. It measures the same things with a different rule: don't expect the same answer.
 
@@ -49,8 +49,8 @@ def minutes_lit(passes):
     return total
 ```
 
-1. **Understand and plan.** Without looking at the function, work out the right answer for `[0, 3, 12, 16]` and for the empty list. Show the calculation. Then write a plan in steps, without code, that works for any list. Say what has to be remembered or marked while going through it.
-2. **Trace the function.** Trace `minutes_lit([3, 5, 20])` by hand. Make a table with one row per round and write down the values of `minute`, `total` and `end` when it finishes. Say what the function returns and whether it matches what the rule asks for.
+1. **Understand and plan.** Without looking at the function, work out the right answer for `[0, 3, 12, 16]` and for the empty list. Show the calculation and say why the empty list gives that. Then write a plan in steps, without code, that works for any list. Say what has to be remembered or marked while going through it.
+2. **Trace the function.** Trace `minutes_lit([3, 5, 20])` by hand. Make a table with one row per round and write down the values of `minute`, `total` and `end` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
 3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of passes for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer passes.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other lists, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
@@ -59,13 +59,14 @@ def minutes_lit(passes):
 
 ### To compare (A)
 
-**The new data.** With the change, `minutes_lit([10, 15, 18])` returns 15. Before reading on, write whether you were right and what explains the match or the difference.
+**The new data.** With the change, `minutes_lit([10, 15, 18])` returns 15. Before reading on, write whether you were right and explain, following the rounds, where that result comes from.
 
 **1 · Understand and plan.** For `[0, 3, 12, 16]` it is **17**: from 0 to 8 is 8 minutes and from 12 to 21 is 9. For the empty list it is **0**, because nobody turned the light on.
 
 One possible plan: “For each pass, I check whether the light has gone off. If it has, I add 5. If it is still on, I add only the extra time. I write down until when it stays on now”. Another: “I add 5 for the last pass and, for each of the others, the time until the next one, up to 5”. Another: “I draw a row of minutes, mark the 5 for each pass without marking the same one twice, and count the marks”.
 
 - **Must be there:** what is done when a pass arrives with the light on, and what is remembered: until when it lasts, the minute of the previous pass or the minutes already marked.
+- **For outstanding:** say that the 12 metres aren't needed: the light depends only on when someone walks by.
 
 **2 · Trace the function.** It returns **12**.
 
@@ -124,6 +125,7 @@ Yours has to give this for all of them:
 | `[]` | 0 |
 | `[7]` | 5 |
 | `[0, 1]` | 6 |
+| `[0, 4]` | 9 |
 | `[0, 5]` | 10 |
 | `[0, 9]` | 10 |
 | `[2, 4, 6]` | 9 |
@@ -133,7 +135,7 @@ Yours has to give this for all of them:
 
 **5 · Defend and predict.** A defense for the first function: after each round, `total` is how long the light will have been on if nobody else walks by, and `end` is when it goes off. It holds before starting, with 0 and 0. Each round preserves it: if the light was off, 5 whole minutes are added, and if it was on, only the time from `end` to `minute + 5` is added. Then `end` is updated. When it finishes, all the passes have been seen and `total` is what was asked for. For the second function another sentence holds, with `previous` instead of `end`.
 
-- **Must be there:** something that holds in any round and with any distance, not a list of tests.
+- **Must be there:** a reason that holds for any allowed list, not a list of tests. It can be something that is true at the end of every round or another argument that covers all the cases.
 
 The change gives 15 and not 13. With 10, `total` is left at 5 and `end` at 15. With 15, `15 > 15` is false and it goes to the `else`: it adds 15 + 5 − 15 = 5, the same as before, but `end` stays at 15. With 18, `18 > 15` is true and it adds another 5. Anyone who predicted 13 saw that in the tie 5 is added either way, and missed `end`. Being wrong doesn't lower the criterion if you explain where.
 
@@ -143,7 +145,7 @@ The change gives 15 and not 13. With 10, `total` is left at 5 and `end` at 15. W
 
 ## Case A2 · The drinking fountain in the square (another day)
 
-The drinking fountain in a square has a button. When someone presses it, water runs for 4 seconds. If someone presses it while water is running, nothing happens: the water doesn't last longer or start again.
+The drinking fountain in a square is 30 metres from the entrance and has a button. When someone presses it, water runs for 4 seconds. If someone presses it while water is running, nothing happens: the water doesn't last longer or start again.
 
 The person who maintains it asks for this: **“Tell me how many presses were unnecessary”**, that is, how many were made while water was running.
 
@@ -163,7 +165,7 @@ def extra_presses(presses):
 ```
 
 1. **Understand and plan.** Without looking at the function, work out the right answer for `[1, 3, 8, 10, 15]` and for the empty list. Show how you know. Then write a plan in steps, without code, that works for any list. Say what has to be remembered or marked while going through it.
-2. **Trace the function.** Trace `extra_presses([2, 5, 9, 20])` by hand. Make a table with one row per round and write down the values of `second`, `extra` and `previous` when it finishes. Say what the function returns and whether it matches what the rule asks for.
+2. **Trace the function.** Trace `extra_presses([2, 5, 9, 20])` by hand. Make a table with one row per round and write down the values of `second`, `extra` and `previous` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
 3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of presses for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer presses.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other lists, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
@@ -172,13 +174,14 @@ def extra_presses(presses):
 
 ### To compare (A2)
 
-**The new data.** With the change, `extra_presses([0, 4, 9, 13])` returns 3. Before reading on, write whether you were right and what explains the match or the difference.
+**The new data.** With the change, `extra_presses([0, 4, 9, 13])` returns 3. Before reading on, write whether you were right and explain, following the rounds, where that result comes from.
 
 **1 · Understand and plan.** For `[1, 3, 8, 10, 15]` it is **2**. The press at 1 gives water until 5, so the one at 3 is unnecessary. The one at 8 gives water until 12, so the one at 10 is unnecessary. The one at 15 starts it again. For the empty list it is **0**: there were no presses.
 
 One possible plan: “I remember when the last press that made water run was. If the new press comes before 4 seconds have gone by, I count it and don't change what I remember. If not, it starts the water: I remember that one”. Another: “I write down when the water stops and compare each press with that second”.
 
 - **Must be there:** what is remembered (the last press that started the water, or when it stops) and that an unnecessary press does **not** change it.
+- **For outstanding:** say that the 30 metres aren't needed: the water depends only on when the button is pressed.
 
 **2 · Trace the function.** It returns **1**.
 
@@ -237,6 +240,7 @@ Yours has to give this for all of them:
 | `[0]` | 0 |
 | `[0, 1]` | 1 |
 | `[0, 4]` | 0 |
+| `[3, 4]` | 1 |
 | `[0, 3, 5]` | 1 |
 | `[0, 1, 2, 3]` | 3 |
 | `[2, 3, 4, 5, 6, 7]` | 4 |
@@ -245,7 +249,7 @@ Yours has to give this for all of them:
 
 **5 · Defend and predict.** A defense for the first function: after each round, `started` is the last press that made water run and `extra` is the number of unnecessary presses seen so far. Before starting there were none, and the −4 makes the first press start the water even if it is at 0. In each round, if less than 4 seconds have gone by since `started`, water is running: the press is counted and `started` stays the same. If not, the water has stopped: that press starts it and is remembered. When it finishes, all of them have been seen.
 
-- **Must be there:** something that holds in any round and with any distance, not a list of tests.
+- **Must be there:** a reason that holds for any allowed list, not a list of tests. It can be something that is true at the end of every round or another argument that covers all the cases.
 
 The change gives 3 and not 0. With 0, the subtraction is 0 − (−4) = 4, and `4 <= 4` is true: even the first press is counted. With 4 it gives 4 and it is counted. With 9 it gives 5 and it isn't. With 13 it gives 4 and it is counted. Anyone who predicted 2 saw the distances between presses and missed the one between the first and −4. Being wrong doesn't lower the criterion if you explain where.
 
@@ -273,7 +277,7 @@ def pairs(left, right):
 ```
 
 1. **Understand and plan.** Without looking at the function, work out the right answer for left `[6, 7, 9, 9]` and right `[9, 7, 8, 9]`, and also for no left gloves and right `[8]`. Show how you know. Then write a plan in steps, without code, that works for any two lists. Say what has to be remembered or marked while going through them.
-2. **Trace the function.** Trace `pairs([6, 8, 9, 7], [7, 6, 5])` by hand. Make a table with one row per round and write down the values of `size`, the `if` condition and `count` when it finishes. Say what the function returns and whether it matches what the rule asks for.
+2. **Trace the function.** Trace `pairs([6, 8, 9, 7], [7, 6, 5])` by hand. Make a table with one row per round and write down the values of `size`, the `if` condition and `count` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
 3. **The shortest counterexample.** The function does not meet the request. Find two lists for which it fails, with the smallest possible number of gloves between them. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer gloves.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other inputs, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
@@ -282,13 +286,14 @@ def pairs(left, right):
 
 ### To compare (B)
 
-**The new data.** `pairs([7, 8, 8, 8], [7, 7, 8])` returns 4. Before reading on, write whether you were right and what explains the match or the difference.
+**The new data.** `pairs([7, 8, 8, 8], [7, 7, 8])` returns 4. Before reading on, write whether you were right and explain, following the rounds, where that result comes from.
 
 **1 · Understand and plan.** For `[6, 7, 9, 9]` and `[9, 7, 8, 9]` it is **3**: one of size 7 and two of size 9. The 6 and the 8 are left over. With no left gloves it is **0**: each pair needs one.
 
 One possible plan: “I count how many right gloves there are of each size. For each left one, I check whether any of its size remains. If so, I add a pair and take that right glove off the count”. Another: “For each size, I count left and right gloves, take the smaller number and add”. Another: “I cross out a right glove each time I use it”.
 
 - **Must be there:** that a used glove is no longer available, or that for each size the smaller number decides.
+- **For outstanding:** say that the colour isn't needed: it is the same for all of them, and a pair depends only on size and side.
 
 **2 · Trace the function.** It returns **2**.
 
@@ -363,10 +368,11 @@ Yours has to give this for all of them:
 | `[6]` | `[7]` | 0 |
 | `[7, 7]` | `[7]` | 1 |
 | `[7]` | `[7, 7]` | 1 |
-| `[7, 7]` | `[7, 7]` | 2 |
+| `[6, 7]` | `[7, 6]` | 2 |
+| `[7, 7, 7, 7]` | `[7, 7, 7]` | 3 |
 | `[6, 6, 7]` | `[6, 7, 7]` | 2 |
 
-- **A fix that looks good and fails:** counting each size only once. For `[7, 7]` and `[7, 7]` it gives 1.
+- **A fix that looks good and fails:** counting each size only once. For four left and three right gloves of size 7 it gives 1 instead of 3.
 
 **5 · Defend and predict.** A defense for the first function: after each round of the second loop, `count` is the number of pairs already made and `remaining` says how many right gloves of each size are still free. It holds before starting: there are no pairs and all of them are free. In each round, if one of that size remains, a pair is made and it is taken off. If none remains, that left glove can't go with any. A right glove only works for its own size, so using it takes nothing away from the other sizes, and that is why it is the maximum.
 
@@ -402,7 +408,7 @@ def with_guide(guides, visitors):
 ```
 
 1. **Understand and plan.** Without looking at the function, work out the right answer for guides `["Portuguese", "French"]` and visitors `["French", "English", "Portuguese", "French", "French"]`, and also for no guides and visitors `["French"]`. Show how you know. Then write a plan in steps, without code, that works for any two lists. Say what has to be remembered or marked while going through them.
-2. **Trace the function.** Trace `with_guide(["French", "English"], ["English", "Italian", "English", "French", "English"])` by hand. Make a table with one row per round of the second loop and write down the values of `language`, `count` and each entry in `places` when it finishes. Say what the function returns and whether it matches what the rule asks for.
+2. **Trace the function.** Trace `with_guide(["French", "English"], ["English", "Italian", "English", "French", "English"])` by hand. Make a table with one row per round of the second loop and write down the values of `language`, `count` and each entry in `places` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
 3. **The shortest counterexample.** The function does not meet the request. Find two lists for which it fails, with the smallest possible number of people between them. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer people.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other inputs, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
@@ -411,13 +417,14 @@ def with_guide(guides, visitors):
 
 ### To compare (B2)
 
-**The new data.** With the change, the function returns 4 for those lists. Before reading on, write whether you were right and what explains the match or the difference.
+**The new data.** With the change, the function returns 4 for those lists. Before reading on, write whether you were right and explain, following the rounds, where that result comes from.
 
 **1 · Understand and plan.** It is **3**: two of the three who speak French and the one who speaks Portuguese. The one who speaks English has no guide. With no guides it is **0**: there is nobody to take anyone.
 
 One possible plan: “For each guide, I add 2 places to their language. For each visitor, I check whether a place remains in their language. If so, I count that person and take the place off”. Another: “For each language, I compare twice the number of guides with the number of visitors, take the smaller and add”.
 
 - **Must be there:** that a language has 2 places for each guide who speaks it, and that each place is taken only once.
+- **For outstanding:** say that the 90 minutes aren't needed: only the languages and the two places per guide matter.
 
 **2 · Trace the function.** It returns **3**.
 
@@ -491,10 +498,11 @@ Yours has to give this for all of them:
 | `["French"]` | `["English"]` | 0 |
 | `["French"]` | `"French"` three times | 2 |
 | `["French", "French"]` | `"French"` three times | 3 |
-| `["French", "French"]` | `"French"` five times | 4 |
+| `["French"]` | `["English", "French"]` | 1 |
+| `"French"` three times | `"French"` seven times | 6 |
 | `["French", "English"]` | `"French"` three times | 2 |
 
-- **A fix that looks good and fails:** adding 1 instead of 2 when the language was already there. For two guides and three visitors who speak French it gives 3, which is right, and with five visitors it gives 3 instead of 4.
+- **A fix that looks good and fails:** adding 1 instead of 2 when the language was already there. For two guides and three visitors who speak French it gives 3, which is right, and for three guides and seven visitors it gives 4 instead of 6.
 
 **5 · Defend and predict.** A defense for the first function: when the first loop ends, `places` has 2 for each guide with that language. After each round of the second one, `count` is the number of people already placed and `places` says how many are still free. In each round, if one remains, that person takes it and it is taken off. If none remains, nobody else can take them. A place only works for its own language, so taking it takes nothing away from the others, and that is why it is the maximum.
 

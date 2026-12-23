@@ -21,7 +21,7 @@ Todas usan los mismos cinco criterios. Salen de los objetivos y de la evaluació
 
 1. **Recuperar.** Hacé el examen de verdadero o falso hasta aprobarlo. Si un criterio sale marcado para repasar, ese intento no aprueba: repasá esas clases y hacé otro.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
-3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo y escribí si acertaste. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
+3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo. Escribí si acertaste y de dónde sale ese resultado. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
 5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un problema que te escriba otra persona.
 
@@ -45,12 +45,12 @@ Cubre lo que podés mostrar por tu cuenta con un problema chico: entenderlo, pla
 
 **«Aprobado para vos» y aprobar el tramo en el camino son dos cosas distintas.** La primera es la regla de arriba: te dice si estás listo o lista para seguir, y hoy la podés cumplir. La segunda es la que describe la [guía de desafíos](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 1, y esa hoy no se puede cumplir. Todavía no hay ningún desafío publicado, así que hoy nadie puede aprobar todavía el tramo en el camino. Este kit no la reemplaza.
 
-Para aprobarlo en el camino hacen falta, según [`tramo.json`](../tramo.json):
+Para aprobarlo en el camino hacen falta, según [`tramo.json`](../tramo.json) y la guía de desafíos:
 
 - **Los cuatro desafíos** que prevé el plan, aprobados.
-- **El proyecto:** un problema de la [lista común](../../../comun/problemas.md), con su plan, sus predicciones, su programa y su evidencia. Lo tienen que revisar dos pares que hayan aprobado el tramo.
+- **El proyecto:** un problema de la [lista común](../../../comun/problemas.md), con su plan, sus predicciones, su programa y su evidencia. Lo tienen que revisar dos pares que hayan aprobado el tramo y quien mantiene el camino.
 - **La evaluación sin asistencia:** explicar el plan, trazar a mano código ajeno línea por línea y escribir una variante.
-- **El oral sin asistencia**, con otra persona: resolver parte de un desafío al azar, justificar una decisión y predecir el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
+- **El oral sin asistencia**, con otra persona: resolver parte de un desafío al azar, con una instancia nueva, justificar una decisión y predecir el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, suma preguntas de dos de ellos.
 
 Los casos se parecen a esas dos últimas partes y sirven para prepararlas. No las reemplazan: acá te corregís vos, y nadie te repregunta. Tampoco tocan todas las clases. Little Man Computer, por ejemplo, aparece solo en el examen.
 
