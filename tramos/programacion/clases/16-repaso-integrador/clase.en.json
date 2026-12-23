@@ -1,0 +1,91 @@
+{
+  "original": "4bbedd079fe5",
+  "titulo": "Integrative review: a new problem",
+  "saber_antes": [
+    "From programming class 15, compare what is expected with what you see at the end of each round and say where a fault starts.",
+    "From programming class 14, write the expected result from the request and find a counterexample.",
+    "From programming class 13, follow a call to a function and say what it returns.",
+    "From programming class 12, trace a loop over a list and say which sentence holds at the end of each round."
+  ],
+  "entender": [
+    "Why saying “it is the minimum” calls for two different proofs: that it is enough and that one less is not.",
+    "How a reason that starts and goes on speaks about the cases nobody tested, and how the work grows when there is more data.",
+    "What separates what you saw from what you conclude, and what is missing to pass the stage after this class."
+  ],
+  "construir": {
+    "que": "The plan, the tests, the correction and the defense of a function that says how many helmets a club has to open with, and an oral rehearsal with another case.",
+    "comprobar": "With `[4, -6, 3]` the expected result is 2 and with the empty list, 0. A function that adds up all the moves gives 0 with `[-2, 2]`, and 2 is expected. Your defense has to show that what the corrected one returns is enough and that one less is not."
+  },
+  "objetivos": [
+    "Plan a new case without help and show why a result is the minimum.",
+    "Trace someone else’s code, find a short counterexample and say which lists it fails with.",
+    "Predict the effect of a change before checking it and defend a correction for any list.",
+    "Compare the work of two ways of solving the same thing when the data grows.",
+    "Rehearse the oral and say what is missing to close the project."
+  ],
+  "bibliografia": {
+    "pasos": {
+      "para_que": "Read Pólya’s four steps, at the beginning. In which one did you look for the counterexample for the helmets?"
+    },
+    "induccion-es": {
+      "para_que": "In Spanish; the English edition is “Mathematical induction”. Read the introduction and look at the photo of the dominoes. Mark which part is “it starts” and which is “it goes on”."
+    },
+    "invariante-bucle": {
+      "para_que": "Read the introduction and the example about the maximum. Compare its invariant with the sentence in your defense."
+    },
+    "python-tutor": {
+      "para_que": "Run the practice tests only when you have written the expected results and your prediction."
+    },
+    "python-expresiones": {
+      "para_que": "In Spanish; the English page is linked in the workshop’s notes. Read only section 6.11, “Boolean operations”. When is the second part of an `and` not worked out? Use it in those notes."
+    },
+    "mit-testing": {
+      "para_que": "With examples in another language, TypeScript. Read “Why software testing is hard”. What does it say about testing every case?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "There was never a shortage of bags (7 min)",
+      "texto": "Fictional case. A cooperative collects bottles in bags. Ruth sends you a program that says how many bags to buy each week and writes: “It works out the minimum. We used it all month and we never ran short of bags. Shall we make it permanent?”. You have not seen the program yet. Write what that month shows and what it does not show. What would you ask for in order to believe that it is the minimum? Also write how confident you are in your answer, from 1 to 5."
+    },
+    "repaso": {
+      "titulo": "A test, two calls and a loop (8 min)"
+    },
+    "apertura": {
+      "titulo": "Folding a strip (6 min)"
+    },
+    "lectura": {
+      "titulo": "What you would have to show (10 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The two halves of the minimum (8 min)"
+    },
+    "lectura-2": {
+      "titulo": "One reason for all the cases (10 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Where the chain breaks (8 min)"
+    },
+    "lectura-3": {
+      "titulo": "How much you know and how you say it (10 min)"
+    },
+    "chequeo-3": {
+      "titulo": "What you saw and what you were told (6 min)"
+    },
+    "practica": {
+      "titulo": "The club’s helmets (115 min)"
+    },
+    "error": {
+      "titulo": "The workshop’s notes (20 min)"
+    },
+    "ensayo": {
+      "titulo": "The oral rehearsal (35 min)"
+    },
+    "final": {
+      "titulo": "Seven mixed cases (30 min)"
+    },
+    "entrega": {
+      "titulo": "Closing the stage (20 min)"
+    }
+  }
+}

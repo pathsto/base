@@ -1,0 +1,68 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. En una mesa hay 10 cintas sueltas. Una persona repite esto **mientras haya más de una**: toma dos, las ata por una punta y devuelve a la mesa la cinta que quedó. ¿Cuántas veces lo hace?",
+      "tipo": "opcion",
+      "opciones": [
+        "5, porque en cada vuelta usa dos de las diez",
+        "9, porque en cada vuelta queda una menos",
+        "10, porque cada cinta pasa una vez por sus manos"
+      ],
+      "correcta": 1,
+      "explicacion": "9. Toma dos y devuelve una, así que en la mesa queda una menos: 10, 9, 8 y así hasta 1. De 10 a 1 hay 9 pasos. Dividir por dos sería correcto si las cintas atadas no volvieran a la mesa. Y no pasan una sola vez por las manos: la que vuelve se puede tomar de nuevo. La cantidad que baja siempre también muestra que termina."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Una escuela tiene cuatro cursos, de una hora cada uno. Hay gente anotada en A y B, en A y C, en B y C, y en C y D. Dos cursos con gente en común no pueden ir a la misma hora. ¿Cuántos horarios distintos hacen falta, como mínimo? Dibujá, proponé un reparto y mostrá las **dos** mitades de tu respuesta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Tres. Alcanza: A a la primera hora, B a la segunda, C a la tercera y D otra vez a la primera, porque D solo choca con C. Con dos no alcanza: A, B y C chocan entre sí de a pares, así que cada uno necesita su propia hora.",
+      "explicacion": "Tres. Alcanza: A a la primera hora, B a la segunda, C a la tercera y D otra vez a la primera, porque D solo choca con C. Con dos no alcanza: A, B y C chocan entre sí de a pares, así que cada uno necesita su propia hora. D también puede ir con B. Lo que suele faltar es la segunda mitad. «Probé con dos y no me salió» muestra un intento, no que sea imposible. La razón mira tres cursos que chocan todos con todos. Contestar cuatro es dar un horario a cada curso: alcanza y no es el mínimo."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Hay dos maneras de archivar recibos. La manera A tarda 30 pasos en preparar las carpetas y después 1 por recibo. La B no prepara nada, y tarda 1 paso con el primer recibo, 2 con el segundo, 3 con el tercero, y así. Con 6 recibos, B hace 21 pasos y A, 36. Alguien dice: «B ahorra 15 pasos, así que conviene siempre». ¿Qué le contestás?",
+      "tipo": "opcion",
+      "opciones": [
+        "Es cierto: con 12 recibos B sigue haciendo 15 pasos menos que A",
+        "No: con 12 recibos empatan, porque las dos hacen 42 pasos",
+        "No: con 12 recibos A hace 42 pasos y B hace 78"
+      ],
+      "correcta": 2,
+      "explicacion": "A hace 42 y B, 78. A prepara las carpetas una sola vez: 30 + 12. B suma 1 + 2 + … + 12 = 78. El empate sale de duplicar los 21 pasos de B, y se olvida de que cada recibo nuevo cuesta más que los anteriores. La ventaja de 15 tampoco se mantiene, por la misma razón. Saber cuál conviene con pocos recibos no alcanza para decidir con muchos."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Un torneo pide: **«Recibís los puntajes. Son por lo menos dos, todos distintos y mayores que 0. Devolvé el segundo más alto»**.\n\n```python\ndef segundo(puntajes):\n    primero = 0\n    segundo = 0\n    for p in puntajes:\n        if p > primero:\n            segundo = primero\n            primero = p\n    return segundo\n```\n\nCon `[3, 7]` y con `[2, 5, 8]` da bien. Decí con qué listas falla, mostrá una de dos puntajes y corregila. Antes de comprobar, predecí qué va a devolver la función corregida con `[5, 9, 7]`.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[5, 9, 7]` predigo 7: el 9 deja `segundo` en 5 y el 7 lo reemplaza.",
+      "explicacion": "Con `[9, 5]` se espera 5 y devuelve 0. Falla cuando el segundo más alto aparece después del más alto: en esa vuelta el `if` da `False` y nadie lo guarda. Se corrige con dos líneas después del `if`: `elif p > segundo:` y, adentro, `segundo = p`. Con `[5, 9, 7]` predigo 7: el 9 deja `segundo` en 5 y el 7 lo reemplaza. La función original devuelve 5 con esa lista. Las dos pruebas que pasaban iban de menor a mayor, y así cada puntaje entra en el `if`. Escribir `if p > segundo:` en lugar de `elif` rompe lo que andaba: con `[3, 7]`, el 7 pasa a ser `primero` y también `segundo`. La frase que defiende la corrección es: al terminar cada vuelta, `primero` y `segundo` son los dos más altos de lo recorrido, con 0 donde todavía falta alguno."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Caso ficticio. Una oficina tiene 200 planillas del año, cargadas por varias personas. Alguien revisa las primeras 10. Son todas de enero y las cargó la misma persona. No encuentra errores y escribe: «Las planillas están bien». ¿Qué puede escribir con lo que vio? Con tiempo para revisar otras 10, ¿cuáles elegirías?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Puede escribir: «Revisé 10 planillas de enero, cargadas por la misma persona, y no encontré errores. No revisé las otras 190». Elegiría 10 de otros meses y de otras personas, sin mirarlas antes de elegir.",
+      "explicacion": "Puede escribir: «Revisé 10 planillas de enero, cargadas por la misma persona, y no encontré errores. No revisé las otras 190». Elegiría 10 de otros meses y de otras personas, sin mirarlas antes de elegir. Las 10 se parecen entre sí, así que dicen poco de las demás: otra persona u otro mes pueden traer errores que ahí no aparecen. Las próximas tampoco van a mostrar que las 200 estén bien, a menos que se revisen todas. Sirven para buscar donde todavía no se miró. «No encontré errores» también es más honesto que «no hay»: quien revisa puede pasar uno por alto."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "Caso ficticio. El ventilador de un aula está encendido cuando esta condición da `True` y apagado cuando da `False`:\n\n```python\ncalor and (gente or pedido)\n```\n\nEl ventilador funciona bien. Hay gente en el aula y está apagado. ¿Qué se puede asegurar?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que no hace calor",
+        "Que nadie lo pidió",
+        "Nada, ni del calor ni del pedido"
+      ],
+      "correcta": 0,
+      "explicacion": "No hace calor. Con gente en el aula, `gente or pedido` da `True`, lo hayan pedido o no. Si hiciera calor, el `and` también daría `True` y el ventilador estaría encendido. Del pedido no se sabe nada: el paréntesis ya daba `True` sin él. Los paréntesis se resuelven primero."
+    },
+    {
+      "id": "final-7",
+      "enunciado": "Caso ficticio. Para separar una soga en 6 pedazos, sin plegarla, hacen falta 5 cortes. Alguien razona: «Con un aro de soga también, porque cada corte agrega un pedazo». ¿Cuántos cortes necesita el aro? ¿Qué parte del razonamiento vale y cuál no? Usá «empieza» y «sigue».",
+      "tipo": "abierta",
+      "respuesta_modelo": "El aro necesita 6. «Sigue» vale una vez que el aro está abierto: cada corte agrega un pedazo. Lo que cambia es «empieza». El primer corte del aro lo abre y deja 1 solo pedazo, y la soga ya empieza con 1 pedazo sin ningún corte. En el aro hay tantos pedazos como cortes.",
+      "explicacion": "El aro necesita 6. «Sigue» vale una vez que el aro está abierto: cada corte agrega un pedazo. Lo que cambia es «empieza». El primer corte del aro lo abre y deja 1 solo pedazo, y la soga ya empieza con 1 pedazo sin ningún corte. En el aro hay tantos pedazos como cortes. Con dos cortes el aro queda en 2 pedazos y la soga, en 3. El error más común es revisar solo el paso «sigue», que acá es casi igual para los dos, y copiar el resultado. Comprobar el primer caso con un dibujo lleva diez segundos y lo muestra."
+    }
+  ]
+}

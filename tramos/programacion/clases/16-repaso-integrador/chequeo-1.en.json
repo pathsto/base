@@ -1,0 +1,24 @@
+{
+  "original": "22521f1e9447",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Nora stores 20 glasses in boxes that hold 6. Nora used 5 boxes, all the glasses fitted, and the note says: “The minimum is 5 boxes”. What is missing to know whether that is true?",
+      "opciones": [
+        "Nothing: the 20 glasses fitted, and that already shows that 5 boxes are enough",
+        "Seeing whether they fit in 4 boxes: if they do, the minimum is not 5",
+        "Seeing whether they fit in 6 boxes: if they do, it is confirmed that 5 is the minimum"
+      ],
+      "explicacion": "Testing with one box less is missing. 4 boxes hold 24 glasses, so the 20 fit and the minimum is not 5. 3 boxes hold 18 and 2 glasses are left over: the minimum is 4. The first option says something true, that 5 boxes are enough, and it is only half of what is needed. They also fit in 6 boxes, whatever the minimum is, so that test decides nothing."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The cars with 5 seats are back. Someone writes the condition with `<=`:\n\n```python\ndef cars(people):\n    seats = 0\n    how_many = 0\n    while seats <= people:\n        seats = seats + 5\n        how_many = how_many + 1\n    return how_many\n```\n\nWhat does it return with 17, with 5 and with 0? Which half of the minimum fails: “this is enough” or “one less is not enough”?",
+      "respuesta_modelo": "It returns 4, 2 and 1. With 17 it is right. With 5 the expected result is 1 and with 0 it is 0. The second half fails: one car less was also enough.",
+      "explicacion": "It returns 4, 2 and 1. With 17 it is right. With 5 the expected result is 1 and with 0 it is 0. The second half fails: one car less was also enough. The first half still stands: when the loop ends there are always seats to spare. That is why nobody is left behind and the mistake is hard to see. With 17 it goes unnoticed, because 17 is not a multiple of 5. The condition has to ask whether seats are **missing**, and with exactly enough seats none is missing."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. `gap(a, b)` has to return how much there is between two whole numbers, with no minus sign. You have not seen the code. You ran `gap(4, 9)` and it returned −5. Bea writes: “It does not meet the request”. Caro writes: “It always meets it when the first number is the larger one”. Which of the two sentences is shown by what you saw? What would the other one need?",
+      "respuesta_modelo": "Bea’s: 5 was expected and it returned −5, and one case is enough. Caro’s is neither shown nor ruled out. It speaks about infinitely many pairs, so it needs a reason that comes from reading the code.",
+      "explicacion": "Bea’s: 5 was expected and it returned −5, and one case is enough. Caro’s is neither shown nor ruled out. It speaks about infinitely many pairs, so it needs a reason that comes from reading the code. The −5 suggests that the function subtracts the second number from the first. If so, Caro would be right. But that is a suspicion about code you have not seen. The case of 4 and 9 does not refute the sentence, because there the first number is the smaller one. Testing with 9 and 4 does not show it either: if 5 comes out, that speaks about that pair. If anything else came out, that single case would rule it out."
+    }
+  }
+}

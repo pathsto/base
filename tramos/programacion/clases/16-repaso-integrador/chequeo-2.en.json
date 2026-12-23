@@ -1,0 +1,24 @@
+{
+  "original": "9103c5473caf",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "The paper strip has 15 creases after 4 folds in half, always in the same direction. How many does it have after the fifth?",
+      "opciones": [
+        "17: there are 2 new creases, one for each half that comes together",
+        "30: each of the 15 creases that were already there splits into 2",
+        "31: one for each of the 16 stretches is added to the 15 there were"
+      ],
+      "explicacion": "31. With 15 creases there are 16 stretches, and the new fold leaves a crease in the middle of each one: 15 + 16 = 31. “Add 2” is right from 1 to 3 creases and falls at the next fold. “Double” forgets that the old creases do not split: they stay where they were, and the new ones appear in the stretches, which are one more."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Iris has a jug that fills exactly 6 glasses. Iris says: “It is enough for one glass. And if it was enough for a few, it is enough for one more, because one glass is very little. So it is enough for as many as you like”. Which step fails, “it starts” or “it goes on”? Show the exact number where it breaks.",
+      "respuesta_modelo": "“It goes on” fails. It starts well: it is enough for 1. From 1 to 2, from 2 to 3 and up to from 5 to 6 it also holds. It breaks from 6 to 7: it is enough for 6 and not for 7.",
+      "explicacion": "“It goes on” fails. It starts well: it is enough for 1. From 1 to 2, from 2 to 3 and up to from 5 to 6 it also holds. It breaks from 6 to 7: it is enough for 6 and not for 7. The step has to hold from **any** number, and a single jump that fails breaks the chain. That one glass is very little is not a reason: you have to look at what is left in the jug, and after the sixth nothing is left. Saying only “the conclusion is absurd” is true, and it does not point to where the mistake is."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. The corridor is back: chair 1 goes 1 meter from the stack, chair 2 goes 2 meters away, and so on. You carry them one at a time and count only the way there. Someone calculates: “With 10 chairs I walked 55 meters. With 20 it will be 110”. How much do the 10 new chairs add up to? Why is it not 110?",
+      "respuesta_modelo": "The 10 new ones add up to 155 meters: they go from number 11, at 11 meters, to number 20, at 20 meters. In total it is 55 + 155 = 210. It is not 110 because each new chair is further away than any of the first 10.",
+      "explicacion": "The 10 new ones add up to 155 meters: they go from number 11, at 11 meters, to number 20, at 20 meters. In total it is 55 + 155 = 210. It is not 110 because each new chair is further away than any of the first 10. A short way to add them up: each new chair is 10 meters further away than its partner in the first batch, and there are 10 of them, so they add up to 55 + 100. The total is almost four times 55. Double would be right if every chair cost the same, like a trip that never changes. That calculation works for “once per item”, not for “starting over with each item”."
+    }
+  }
+}

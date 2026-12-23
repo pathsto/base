@@ -1,0 +1,20 @@
+{
+  "original": "55092c85d625",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. The request says: “You receive the amount of each sale. Tell me how many sales there were”. You suspect that the program adds up the amounts instead of counting the sales. Someone tests it with `[1, 1, 1]`: they expect 3 and 3 comes out. What does that test tell you about your suspicion? Write a list that lets you decide and what would come out in each case.",
+      "respuesta_modelo": "It tells you nothing: counting and adding both give 3 with that list. `[4]` works. If it counts, 1 comes out. If it adds, 4 comes out.",
+      "explicacion": "It tells you nothing: counting and adding both give 3 with that list. `[4]` works. If it counts, 1 comes out. If it adds, 4 comes out. Any other list where the number of sales and their sum are different also works. Writing “it is fine, it gave the expected result” is the most common answer: it is true for that list and does not rule out the suspicion. Adding more sales of 1 does not help either. Before choosing a test, work out what would come out if the program were wrong."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. \n\n```python\ndef left(total, used):\n    return total - used\nprint(left(left(20, 5), 4))\n```\n\nFollow the two calls in order. What comes out?",
+      "respuesta_modelo": "`11` comes out. First the inner call is worked out: `left(20, 5)` returns 15. Then `left(15, 4)` returns 11.",
+      "explicacion": "`11` comes out. First the inner call is worked out: `left(20, 5)` returns 15. Then `left(15, 4)` returns 11. Answering 19 is working out 20 − (5 − 4), as if the 4 were subtracted from the 5. What the inner call returns takes the place of `total` in the outer one. Write that 15 on your sheet and the second call reads itself."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. \n\n```python\nn = 3\nwhile n < 20:\n    n = n * 2\nprint(n)\n```\n\nWhat comes out? Then change the first line: with which whole numbers does this loop end and with which does it not?",
+      "respuesta_modelo": "`24` comes out: `n` goes through 3, 6, 12 and 24. It ends with whole numbers from 1 up. With 0 it does not end, because double 0 is 0. With negative numbers it does not end either: they get lower each time and are still less than 20.",
+      "explicacion": "`24` comes out: `n` goes through 3, 6, 12 and 24. It ends with whole numbers from 1 up. With 0 it does not end, because double 0 is 0. With negative numbers it does not end either: they get lower each time and are still less than 20. Answering 12 is stopping at the last value less than 20: the loop looks at the condition when the round starts, and with 12 it does one more round. To say that it ends, it is not enough for `n` to change. It has to get closer to 20."
+    }
+  }
+}

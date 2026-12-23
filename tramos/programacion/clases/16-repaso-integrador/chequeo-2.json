@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "La tira de papel tiene 15 marcas después de 4 dobleces por la mitad, siempre en el mismo sentido. ¿Cuántas tiene después del quinto?",
+      "tipo": "opcion",
+      "opciones": [
+        "17: las marcas nuevas son 2, una por cada mitad que se junta",
+        "30: cada una de las 15 marcas que ya estaban se parte en 2",
+        "31: a las 15 que había se suma una por cada uno de los 16 tramos"
+      ],
+      "correcta": 2,
+      "explicacion": "31. Con 15 marcas hay 16 tramos, y el doblez nuevo deja una marca en el medio de cada uno: 15 + 16 = 31. «Suma 2» acierta de 1 a 3 marcas y se cae en el doblez siguiente. «El doble» se olvida de que las marcas viejas no se parten: siguen donde estaban, y las nuevas aparecen en los tramos, que son uno más."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Iris tiene una jarra que llena justo 6 vasos. Dice: «Alcanza para un vaso. Y si alcanzó para unos cuantos, alcanza para uno más, porque un vaso es poquito. Entonces alcanza para todos los que quieras». ¿Cuál de los pasos falla, «empieza» o «sigue»? Mostrá el número exacto en el que se corta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Falla «sigue». Empieza bien: alcanza para 1. De 1 a 2, de 2 a 3 y hasta de 5 a 6 también vale. Se corta de 6 a 7: alcanza para 6 y no para 7.",
+      "explicacion": "Falla «sigue». Empieza bien: alcanza para 1. De 1 a 2, de 2 a 3 y hasta de 5 a 6 también vale. Se corta de 6 a 7: alcanza para 6 y no para 7. El paso tiene que valer desde **cualquier** cantidad, y un solo salto que falla rompe la cadena. Que un vaso sea poco no es una razón: hay que mirar lo que queda en la jarra, y después del sexto no queda nada. Decir solo «la conclusión es absurda» es cierto, y no señala dónde está el error."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Vuelve el pasillo: la silla 1 va a 1 metro de la pila, la 2 a 2 metros, y así. Las llevás de a una y contás solo la ida. Alguien calcula: «Con 10 sillas caminé 55 metros. Con 20 van a ser 110». ¿Cuánto suman las 10 sillas nuevas? ¿Por qué no da 110?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Las 10 nuevas suman 155 metros: van de la 11, a 11 metros, a la 20, a 20 metros. En total son 55 + 155 = 210. No da 110 porque cada silla nueva queda más lejos que cualquiera de las primeras 10.",
+      "explicacion": "Las 10 nuevas suman 155 metros: van de la 11, a 11 metros, a la 20, a 20 metros. En total son 55 + 155 = 210. No da 110 porque cada silla nueva queda más lejos que cualquiera de las primeras 10. Una manera corta de sumarlas: cada silla nueva está 10 metros más lejos que su par de la primera tanda, y son 10, así que suman 55 + 100. El total es casi el cuádruple de 55. El doble sería cierto si cada silla costara lo mismo, como un viaje siempre igual. Esa cuenta sirve para «una vez por dato», no para «volver a empezar con cada dato»."
+    }
+  ]
+}
