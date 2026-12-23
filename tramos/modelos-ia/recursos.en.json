@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "f32b1350df03",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -27,7 +27,7 @@
     },
     "python-random": {
       "titulo": "random: pseudo-random numbers in Python",
-      "por_que": "For classes 4 and 16. Look up `random.choices`, which draws with weights, and `random.seed`, which lets you repeat the same draw. In class 16, `random.choices` is used to draw the cases again. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/random.html"
+      "por_que": "For class 4, look at `random()`, `Random` and the notes on reproducibility. For class 16, `random.choices`, which is used to draw the cases again. The link opens the Spanish edition. English edition: https://docs.python.org/3.14/library/random.html"
     },
     "softmax": {
       "titulo": "Softmax function (in Spanish)",
