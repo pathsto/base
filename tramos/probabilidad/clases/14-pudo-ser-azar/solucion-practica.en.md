@@ -1,5 +1,5 @@
 ---
-original: d041bfc09942
+original: 50225093f7c3
 ---
 # To compare your calculations
 
@@ -46,9 +46,9 @@ The **exact value** comes from counting all the deals: 269,152 out of 2,704,156,
 | 20 shuffles | from 0 to 5: from 0% to 25% |
 | 1,000 shuffles | from 81 to 118: from 8.1% to 11.8% |
 
-Compare your five repetitions with the second row. They all come from the same 24 data points. What moves around is the approximation, not what the people did.
+Compare your five repetitions with the second row. Your predictions are there too: with 1,000 shuffles, the percentage changes less from one batch to the next than with 20. They all come from the same 24 data points. What moves around is the approximation, not what the people did.
 
-**If you got close to 50 out of 1,000**, you counted only the shuffles in favor of A. The exact value for a single side is 4.98%, half. Look at what happens if someone uses 5% as a border: with one side it “passes” and with both it doesn't, and the data are the same. That's why the side is decided beforehand.
+**If you got close to 50 out of 1,000**, you counted only the shuffles in favor of A. The exact value for a single side is 4.98%, half. Look at what happens if someone uses 5% as a cutoff: with one side it “passes” and with both it doesn't, and the data are the same. That's why the side is decided beforehand.
 
 **If you got close to 12 out of 1,000**, you used “greater than 5” and left out the ones that give exactly 5.
 

@@ -36,7 +36,7 @@ Caso **ficticio**. Una escuela pone un cartel en la entrada de primaria y otro e
 
 - Mezclar las tarjetas repite el sorteo como si el cartel no cambiara nada. Así se ve qué diferencias da el azar solo.
 - El valor p es la frecuencia de una diferencia igual o más grande, a favor de cualquiera, **si el cartel no cambia nada**. No es la probabilidad de que haya sido azar ni de que el cartel funcione.
-- Un valor alto no prueba que los carteles den lo mismo. Puede ser que falten personas. Ningún límite, tampoco el 5 %, separa por sí solo lo cierto de lo falso.
+- Un valor alto no prueba que los carteles den lo mismo. Puede ser que falten personas. Ningún umbral, tampoco el 5 %, separa por sí solo lo cierto de lo falso.
 - Más mezclas afinan el número. No agregan personas ni reemplazan un sorteo que no se hizo.
 
 > **Fuente:** que mezclar supone que las observaciones se pueden intercambiar, y que eso falla con familias, está contado con palabras propias a partir de [Statistical Thinking for the 21st Century, §9.3.5.4.1](https://statsthinking21.github.io/statsthinking21-core-spanish-site/hypothesis-testing.html), de Russell A. Poldrack, CC BY-NC 2.0. Solo enlace. Los casos y la tabla son propios.
