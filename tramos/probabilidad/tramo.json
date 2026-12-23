@@ -106,6 +106,7 @@
     {
       "numero": 14,
       "titulo": "¿Pudo ser azar?",
+      "carpeta": "14-pudo-ser-azar",
       "practica": "Leer el §9.3.5.4 del libro de Poldrack, que revuelve las etiquetas de dos grupos, o el §11.2 de Introduction to Modern Statistics, en inglés, que mezcla tarjetas. Comparar dos carteles ficticios con 24 tarjetas: mezclar los grupos 20 veces a mano y 1000 en la hoja de cálculo, y contar cuántas veces sale una diferencia igual o más grande, a favor de cualquiera de los dos carteles. Escribir qué significa esa proporción, el valor p, y qué no."
     },
     {

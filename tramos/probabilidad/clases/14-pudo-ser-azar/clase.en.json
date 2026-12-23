@@ -1,0 +1,74 @@
+{
+  "original": "69f0765cf6d5",
+  "titulo": "Could it have been chance?",
+  "saber_antes": [
+    "Turning “9 out of 12” into a percentage, and subtracting with negative numbers.",
+    "Deciding whether a number meets a condition with “or”, such as “5 or more, or −5 or less”.",
+    "You don't need to know how to program or to have used a spreadsheet: the steps are here and there's a paper alternative."
+  ],
+  "entender": [
+    "Why shuffling the groups shows which differences chance produces when the poster changes nothing.",
+    "Why the p-value isn't the probability that it was chance, and why a high value doesn't prove that there's no difference."
+  ],
+  "construir": {
+    "que": "A comparison of two posters with 20 shuffles by hand and 1,000 in a spreadsheet, and a paragraph saying what it lets you claim.",
+    "comprobar": "In every shuffle, the “yes” cards of the two groups add up to 13, so the difference is always odd. In the spreadsheet, the average of the 1,000 differences ends up close to 0. If it ends up close to 5, you aren't shuffling. If your count is close to 50 out of every 1,000 and not to 100, check whether you counted only one side."
+  },
+  "objetivos": [
+    "Simulate with cards which differences appear between two groups when the poster changes nothing.",
+    "Calculate an approximate p-value by counting the differences at least as large, in favor of either one.",
+    "Write what a p-value says and correct the readings that claim too much.",
+    "Explain what changes when you go from 20 to 1,000 shuffles and what doesn't."
+  ],
+  "bibliografia": {
+    "poldrack-azar": {
+      "para_que": "Link only, in Spanish; the English edition is linked in the readings. The practice uses §9.3.5.4, which scrambles the labels of two groups. Read §9.3.7 too: four things a p-value doesn't say."
+    },
+    "ims-azar": {
+      "para_que": "In English. §11.2 shuffles 150 cards into two stacks and repeats it 1,000 times. You can use it in the practice instead of the other one. §11.3 has the definition of p-value."
+    },
+    "sdw-valor-p": {
+      "para_que": "In English. It uses a hundred imaginary medications to show why a small p-value doesn't say how likely it is that the medication works."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Seven against four · 7 min",
+      "texto": "Fictional case. A club wants more people to let it know when they're going to miss their swimming class. It draws lots to split 20 people into two groups of 10 and sends each group a different message. With the first, 7 let the club know; with the second, 4. Without looking anything up, write which message you'd use from now on and why. Then imagine that the two messages came to the same and that the draw was repeated 100 times: in how many would there be a difference of 3 people or more, in favor of either one? Note a number even if you aren't sure. Keep it: you'll review it at the end."
+    },
+    "repaso": {
+      "titulo": "Getting started · 8 min"
+    },
+    "lectura": {
+      "titulo": "Repeating the draw · 9 min"
+    },
+    "chequeo-1": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "lectura-2": {
+      "titulo": "What the p-value says and what it doesn't · 10 min"
+    },
+    "chequeo-2": {
+      "titulo": "Without going back to the text · 7 min"
+    },
+    "lectura-3": {
+      "titulo": "More shuffles aren't more people · 8 min"
+    },
+    "chequeo-3": {
+      "titulo": "Without going back to the text · 6 min"
+    },
+    "practica": {
+      "titulo": "Two posters, twenty-four cards · 145 min"
+    },
+    "error": {
+      "titulo": "The staircase announcement · 18 min",
+      "pista": "Redo each calculation with the table. In the sentences without numbers, look at what is taken for granted and what is being counted."
+    },
+    "final": {
+      "titulo": "New cases without help · 28 min"
+    },
+    "entrega": {
+      "titulo": "What your comparison lets you say · 20 min"
+    }
+  }
+}

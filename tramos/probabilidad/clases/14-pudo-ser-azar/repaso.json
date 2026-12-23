@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un club de 40 personas, 20 van a la mañana y 10 hacen natación. De las 10 que nadan, 8 van a la mañana. ¿Qué parte de quienes nadan va a la mañana? ¿Y qué parte de quienes van a la mañana nada?",
+      "respuesta_modelo": "De quienes nadan, 8 de 10: el 80 %. De quienes van a la mañana, 8 de 20: el 40 %.",
+      "explicacion": "Las 8 personas son las mismas, pero cambia el grupo por el que se divide. P(mañana | nada) se lee «probabilidad de que vaya a la mañana dado que nada» y vale 0,80. Al revés, P(nada | mañana) vale 0,40. Si contestaste 80 % a las dos, diste vuelta la condición sin cambiar el total."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Tenés cuatro tarjetas: dos dicen «sí», S1 y S2, y dos dicen «no», N1 y N2. Las mezclás y ponés dos en la pila A; las otras dos van a la pila B. Escribí todas las pilas A posibles. ¿En cuántas quedan los dos «sí» juntos, en A o en B?",
+      "respuesta_modelo": "Hay seis pilas A: S1-S2, S1-N1, S1-N2, S2-N1, S2-N2 y N1-N2. Los dos «sí» quedan juntos en dos: S1-S2, con los dos en A, y N1-N2, con los dos en B.",
+      "explicacion": "Si las tarjetas están bien mezcladas, las seis son igual de probables. En 2 de 6, un tercio, las pilas quedan lo más distintas posible sin que nadie lo haya buscado. Si contaste solo S1-S2, te faltó mirar qué queda en la otra pila."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Dos personas tiran diez veces una moneda común. A una le salen 7 caras y a la otra, 4. ¿Alguna de las dos tandas muestra que la moneda está mal?",
+      "respuesta_modelo": "No. Con diez tiradas es normal alejarse de 5. Salen 7 caras o más en unas 17 de cada 100 tandas de una moneda pareja.",
+      "explicacion": "Se esperan 5 caras en promedio, y eso no obliga a que salgan 5 en cada tanda. La cuenta supone una moneda pareja y tiradas independientes. Tampoco se sigue que la moneda sea pareja: diez tiradas dicen poco en los dos sentidos."
+    }
+  ]
+}

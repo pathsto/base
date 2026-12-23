@@ -1,0 +1,28 @@
+{
+  "original": "ce80f273d969",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. A bakery drew lots to split 16 customers between two leaflets, and 9 came back that week. To see which differences chance produces, it makes 16 cards and shuffles them. What changes from one shuffle to the next?",
+      "opciones": [
+        "How many customers came back in total",
+        "Which cards end up in each group",
+        "How many cards each group gets"
+      ],
+      "explicacion": "The answers have already happened: there are 9 cards with “came back” in every shuffle, and the groups keep their size. The only thing repeated is the draw. If the number who came back changed in each shuffle, you'd be making up new customers."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Lots were drawn to split 40 people between two flyers, 20 and 20. With the first, 14 called; with the second, 8. A program shuffled 200 times and noted the difference, first minus second: −8 came up 4 times; −6, 7; −4, 16; −2, 44; 0, 51; 2, 48; 4, 22; 6, 5; 8, 2; and 10, once. Nobody had said beforehand which flyer was going to win. How many shuffles count toward the p-value?",
+      "opciones": [
+        "8",
+        "7",
+        "19"
+      ],
+      "explicacion": "The observed difference is 14 − 8 = 6. In favor of the first there are 5 + 2 + 1 = 8 and in favor of the second, 7 + 4 = 11: that's 19 out of 200, about 10 out of every 100. You get 8 if you look at only one side. You get 7 if you leave out the ones that gave exactly 6 or −6: “at least as large” includes them."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Someone tests two posters, sees that the red one won and only then says: “So I'll count only the shuffles where the red one wins”. Their p-value ends up being half as large. What do you answer?",
+      "respuesta_modelo": "That they chose the side after seeing the result. If the other poster had won, they would have counted that side. An equal advantage for either one would have caught their attention, so they have to count both.",
+      "explicacion": "Looking at only one side can make sense if it was decided beforehand and if an advantage for the other poster wouldn't change anything about what will be done. Deciding it afterwards makes the number smaller without any more evidence: the data are the same."
+    }
+  }
+}

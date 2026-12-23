@@ -1,0 +1,20 @@
+{
+  "original": "10e6a4e735a8",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. In a club of 40 people, 20 go in the morning and 10 swim. Of the 10 who swim, 8 go in the morning. What share of those who swim go in the morning? And what share of those who go in the morning swim?",
+      "respuesta_modelo": "Of those who swim, 8 out of 10: 80%. Of those who go in the morning, 8 out of 20: 40%.",
+      "explicacion": "The 8 people are the same, but the group you divide by changes. P(morning | swims) is read “probability of going in the morning given that the person swims” and is 0.80. The other way around, P(swims | morning) is 0.40. If you answered 80% to both, you reversed the condition without changing the total."
+    },
+    "rep-2": {
+      "enunciado": "You have four cards: two say “yes”, S1 and S2, and two say “no”, N1 and N2. You shuffle them and put two in pile A; the other two go to pile B. Write down all the possible A piles. In how many do the two “yes” cards end up together, in A or in B?",
+      "respuesta_modelo": "There are six A piles: S1-S2, S1-N1, S1-N2, S2-N1, S2-N2 and N1-N2. The two “yes” cards end up together in two: S1-S2, with both in A, and N1-N2, with both in B.",
+      "explicacion": "If the cards are well shuffled, all six are equally likely. In 2 out of 6, one third, the piles end up as different as possible without anyone having tried. If you counted only S1-S2, you didn't look at what's left in the other pile."
+    },
+    "rep-3": {
+      "enunciado": "Two people toss an ordinary coin ten times. One gets 7 heads and the other, 4. Does either batch show that the coin is off?",
+      "respuesta_modelo": "No. With ten tosses it's normal to be away from 5. A fair coin gives 7 heads or more in about 17 out of every 100 batches.",
+      "explicacion": "You expect 5 heads on average, and that doesn't force every batch to have 5. The calculation assumes a fair coin and independent tosses. It doesn't follow that the coin is fair, either: ten tosses say little in both directions."
+    }
+  }
+}
