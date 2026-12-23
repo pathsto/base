@@ -1,7 +1,7 @@
 ---
-original: 87e798727b24
+original: a4f5d05688c7
 ---
-# What comes in is text
+# What comes in is a string
 
 `5` is a number. `"5"` is a string that has one digit. With `print` both come out the same, but `+` treats them differently:
 
@@ -11,7 +11,7 @@ original: 87e798727b24
 
 ## Asking for a value
 
-`input` shows a question, waits for someone to type and returns what was typed. **It always returns it as text**, even if it is digits. `int` makes a whole number out of a string.
+`input` shows a question, waits for someone to type and returns what was typed. **It always returns it as a string**, even if it is digits. `int` makes a whole number out of a string.
 
 Fictional case. Someone types 4.
 
@@ -61,6 +61,6 @@ Write what comes out, whether the program reaches the end and what you would cha
 - In an assignment, the right side is worked out first. Then the name on the left comes to refer to the result.
 - A line that has been carried out is not done again. If you change a name, earlier results stay as they were.
 - Two names can refer to the same object. Assigning moves only one name.
-- `input` returns text. To do calculations, convert it with `int`.
+- `input` returns a string. To do calculations, convert it with `int`.
 
 The Python rules are explained in our own words from [Built-in Functions](https://docs.python.org/3.14/library/functions.html) and [The Python Tutorial, chapter 8](https://docs.python.org/3.14/tutorial/errors.html), by the Python Software Foundation. Link only. The error messages come from running those lines. The programs and examples are our own.

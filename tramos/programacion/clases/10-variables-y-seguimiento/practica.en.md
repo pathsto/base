@@ -1,5 +1,5 @@
 ---
-original: 6b0c342ed7db
+original: 689781735172
 ---
 # From the prediction to your program
 
@@ -8,16 +8,18 @@ original: 6b0c342ed7db
 **Where to run it.** On [Python Tutor](https://pythontutor.com/visualize.html), a free page that shows the program step by step. It does not ask for an account or for installing anything. It is in English.
 
 1. In *Write code in* leave Python 3.11. Type the program with no spaces at the beginning of the lines.
-2. Tick *show strings and numbers as objects*, to see the arrows.
-3. Press *Visualize Execution*. Each *Next* carries out one line. The green arrow marks the one that has just been carried out and the red one, the next.
+2. Make sure *show strings and numbers as objects* is ticked, to see the arrows. The page usually remembers it.
+3. Press *Visualize Execution*. Each *Next* carries out one line. The green arrow marks the one that has just been carried out and the red one, the next. If the program stops with an error, the page opens on that step and *Next* is disabled: press *First* and go on from there. If it is a `SyntaxError`, there are no steps and the message appears below the program.
 4. If the program has `input`, a box appears on reaching that line. Type the answer and press *Submit*. The question and your answer also stay in the output.
 5. To change something or try another answer, press *Edit this code*.
 
 The page has ads and sometimes opens a notice asking for donations: close it and go on. Your program is sent to its server, so do not type personal data.
 
-**If it does not open**, use the console at [python.org/shell](https://www.python.org/shell/), which does not ask for an account either. Type one line, press *Enter* and only then the next one. It does not show arrows. To start another program, reload the page. **If you cannot use either of them**, do everything on paper and compare with the solution, which has the tables and the outputs. Write down that you did not run it.
+**If it does not open**, use the console at [python.org/shell](https://www.python.org/shell/), which does not ask for an account either. Type one line, press *Enter* and only then the next one. It does not show arrows. If a line gives an error, stop there: a whole program would not go on. The line number in that message is not the one on your sheet. If three dots (`...`) appear, the line was left unfinished: press Ctrl+C and type it again. To start another program, type `exit()`, press *Enter* and reload the page. If you only reload it, the earlier names are still there. **If you cannot use either of them**, do everything on paper and compare with the solution, which has the tables and the outputs. Write down that you did not run it.
 
 **Before running** write the complete table, what you expect to come out and what would make you change your mind. **When comparing**, stop at the first difference, write what you had understood and do not erase your prediction. Close each part with something your tests do not show.
+
+**You can do the class in two sessions.** Stop when you finish part 2.
 
 ## 1. Predict and run (35 min)
 
@@ -43,7 +45,7 @@ Copy the table, fill in the blanks and go on until line 8.
 | 3 | 120 | 35 | ____ | |
 | 4 | 120 | 35 | ____ | ____ |
 
-- Run the program and compare after each *Next*.
+- Run the program and compare after each *Next*. If two arrows reach the same number, that is not enough to say that one name follows the other: look at what happens on the lines that come next.
 - Whoever wrote it expected to see 85, 35 and 35. What did they believe about line 5? Move a single line so that this comes out.
 - Go back to the original program. On line 4, take the quotes off `"Left"`. Predict what happens and what gets to come out. Then check it.
 
@@ -68,7 +70,7 @@ print(start, end)
 - Change line 1 to `start = "8"`. Predict which line it stops on and with which type of error.
 - Someone says: “In the original, line 5 also changes `end`, because `end` was worked out with `start`.” Correct the sentence.
 
-**To pick up again:** keep the drawing for line 2 and the one for line 3.
+**To pick up again:** keep the drawing for line 2 and the one for line 3. If you stop here, the next session starts with the strips in part 3.
 
 ## 3. Mixed lines (30 min)
 

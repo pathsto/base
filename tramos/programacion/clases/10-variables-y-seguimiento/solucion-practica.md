@@ -15,7 +15,7 @@ Casos ficticios. Las salidas y los mensajes salen de ejecutar cada programa con 
 | 7 | 120 | 85 | 35 | |
 | 8 | 120 | 85 | 35 | `Quedan 35` |
 
-En las filas 5 y 6, `usadas` y `quedan` valen 85 las dos. Es una coincidencia: 35 + 50 y 120 − 35.
+En las filas 5 y 6, `usadas` y `quedan` valen 85 las dos. Es una coincidencia: 35 + 50 y 120 − 35. Python Tutor puede dibujar las dos flechas hacia un mismo 85: Python puede volver a usar un número que ya tiene. Eso no ata los nombres. En la línea 7 se mueve solo `quedan`.
 
 **Lo que creyó:** que al cambiar `usadas` también cambia `quedan`. La línea 3 ya se cumplió. Para ver 85, 35 y 35, la línea 7 tiene que ir antes de la 6. Decir que la 6 va después de la 7 es el mismo programa. También sirve llevar la línea 4 abajo de la 7: la primera salida pasa a ser la de la 6.
 
@@ -35,7 +35,7 @@ No demuestra: que el programa sirva con otras cantidades. Con 100 hojas usadas e
 | 2 | ese 8 | ese mismo 8 |
 | 3 | un 12 | el 8 de antes |
 | 4 | ese 12 | un 20 |
-| 5 | el texto `"cerrado"` | ese 20 |
+| 5 | el string `"cerrado"` | ese 20 |
 
 Sale `cerrado 20`.
 
@@ -45,13 +45,13 @@ Sale `cerrado 20`.
 
 **Para que `fin` termine en 30** va un 13. Si la línea 1 da *n*, `inicio` pasa a *n* + 4 y `fin` termina en *n* + *n* + 4. Con 30, dos veces *n* es 26.
 
-**Con `inicio = "8"`** se detiene en la línea 3, la primera que mezcla ese texto con un número. No sale nada:
+**Con `inicio = "8"`** se detiene en la línea 3, la primera que mezcla ese string con un número. No sale nada:
 
 ```text
 TypeError: can only concatenate str (not "int") to str
 ```
 
-La línea 2 se cumple sin problemas: un nombre puede referirse a un texto.
+La línea 2 se cumple sin problemas: un nombre puede referirse a un string.
 
 **La frase corregida:** «La línea 5 mueve solo `inicio`. `fin` se refiere al 20 que calculó la línea 4, y nadie volvió a hacer esa cuenta».
 
@@ -77,7 +77,7 @@ print(segundos)
 | 4 | `"5"` | 15 | 900 | |
 | 5 | `"5"` | 15 | 900 | sale `900` |
 
-Sobra `minutos = texto + 10`. En lugar de la que tiene `int`, se detiene con `TypeError: can only concatenate str (not "int") to str`, porque `texto` es un texto.
+Sobra `minutos = texto + 10`. En lugar de la que tiene `int`, se detiene con `TypeError: can only concatenate str (not "int") to str`, porque `texto` es un string.
 
 Es el único que muestra `900`. Si la línea 4 va antes de la 3, el programa corre sin errores y sale `300`: multiplica antes de agregar la espera. Lo mismo pasa si `minutos = minutos + 10` queda al final de todo. Cualquier otro orden usa un nombre que todavía no existe y se detiene. Que un orden corra no quiere decir que cumpla.
 
@@ -118,7 +118,7 @@ No demuestra: que el juego A cumpla con cualquier entrada. Con `5 min` se detien
 
 **Con 0 personas** el original muestra `A pagar: -500` y la versión nueva, `A pagar: 0`. El problema es el primero: le debería plata a quien no compró nada. Una sola prueba con 3 no lo muestra.
 
-**El total de antes:** `print("Sin descuento:", total)` puede ir entre la 3 y la 4, o entre la 4 y la 5. Antes de la 3, `total` no existe. Después de la 5 ya es otro.
+**El total de antes:** `print("Sin descuento:", total)` puede ir entre la 3 y la 4, o entre la 4 y la 5. Antes de la 3, `total` no existe. Después de la 5, `total` ya es otro. También sirve volver a calcularlo: `total + descuento` después de la 5, o `precio * personas` en cualquier lugar después de la 2.
 
 **Una variante posible:**
 
@@ -143,6 +143,8 @@ print("Total:", total)
 | 7 | 19 | 7 | sale `Total: 19` | *a* + *b* | *b* |
 
 Con 0 y 5 salen `Total: 0` y `Total: 5`. También vale empezar sin el 0 y escribir `total = ronda` después de la primera entrada. No vale sumar la segunda ronda sin haber guardado antes la primera: cuando `ronda` pasa a 7, ya no hay cómo recuperar el 12.
+
+Después de la línea 3, `total` y `ronda` valen 12 y las dos flechas pueden llegar al mismo objeto. La línea 5 mueve solo `ronda`.
 
 La tabla con letras lo asegura para cualquier par de números enteros escritos con cifras. Las tres pruebas solas no.
 
@@ -169,8 +171,10 @@ Quedaron 8 entradas, que son 6400. La línea 3 calculó con las 10 de ese moment
 Se puede firmar cualquiera de estas tres, u otra que diga lo mismo:
 
 - «Rechazado. Con 10 y 2 muestra 8000 y quedaron 6400».
-- «Autorizado solo para funciones sin devoluciones».
-- «Autorizado cuando la línea 3 pase a ir después de la 5 y se vuelva a probar con devoluciones». Con ese cambio, 10 y 2 dan `Entradas: 8` y `Recaudado: 6400`. También sirve restar `devueltas * precio`. El programa entregado sigue sin autorización.
+- «Autorizado solo para funciones con entradas a 800 y sin devoluciones».
+- «Autorizado cuando la línea 3 pase a ir después de la 5 y se vuelva a probar con devoluciones, y solo con entradas a 800». Con ese cambio, 10 y 2 dan `Entradas: 8` y `Recaudado: 6400`. También sirve restar `devueltas * precio`. El programa entregado sigue sin autorización.
+
+El precio está fijo en la línea 2. También vale objetar «cualquier función» por eso, pero esa objeción sola no encuentra la falla de las devoluciones.
 
 No se sostiene aprobarlo porque la cantidad de entradas sale bien: el pedido tiene dos partes. Tampoco rechazarlo por las conversiones.
 

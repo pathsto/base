@@ -11,7 +11,7 @@
   "entender": [
     "Qué hace una asignación de Python, en qué orden, y qué deja igual.",
     "En qué se parece una variable a un casillero de la memoria y dónde se rompe la comparación.",
-    "Por qué un dato que entra es un texto y qué dice Python cuando se mezcla con un número."
+    "Por qué un dato que entra es un string y qué dice Python cuando se mezcla con un número."
   ],
   "construir": {
     "que": "Un programa corto de Python que recibe los puntos de dos rondas y muestra el acumulado después de cada una, con su tabla línea por línea.",
@@ -37,12 +37,12 @@
     {
       "ref": "python-objetos",
       "grupo": "base",
-      "para_que": "Después de la final, leé los primeros párrafos de la sección 3.1. ¿Qué tres cosas tiene cada objeto? ¿Cuáles no cambian nunca?"
+      "para_que": "Después de la final, leé los primeros párrafos de la sección 3.1. El primero está en inglés. ¿Qué tres cosas tiene cada objeto? ¿Cuáles no cambian nunca?"
     },
     {
       "ref": "python-funciones",
       "grupo": "base",
-      "para_que": "Buscá `input`, `int` y `print`. ¿Qué dice sobre el tipo de lo que devuelve `input`?"
+      "para_que": "Buscá `input`, `int` y `print`. En la edición en español, esas tres entradas están en inglés. ¿En qué tipo convierte `input` lo que lee?"
     },
     {
       "ref": "python-errores",
@@ -124,13 +124,13 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Lo que entra es texto (8 min)",
+      "titulo": "Lo que entra es un string (8 min)",
       "archivo": "lectura-3.md"
     },
     {
       "id": "chequeo-3",
       "tipo": "autoevaluacion",
-      "titulo": "Texto, número o error (5 min)",
+      "titulo": "String, número o error (5 min)",
       "archivo": "chequeo-3.json",
       "sin_ia": true
     },

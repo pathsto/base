@@ -1,5 +1,5 @@
 ---
-original: 1b54bfbf0912
+original: 951f796e8cba
 ---
 # What each line leaves
 
@@ -32,7 +32,7 @@ The `=` does not say that two things are equal. It is an order. Read line 3 like
 `print` shows something on the screen. It does not change any variable.
 
 - Between quotes goes a **string**, a piece of text. It comes out the same, without the quotes.
-- Without quotes goes a name. Its value comes out.
+- Without quotes goes a name or a calculation. Its value comes out.
 - With a comma both come out, separated by a space.
 
 ## The table

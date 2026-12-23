@@ -282,7 +282,7 @@
       "url": "https://docs.python.org/es/3.14/reference/datamodel.html",
       "licencia": "PSF-2.0",
       "idioma": "es",
-      "por_que": "La sección 3.1 distingue la identidad, el tipo y el valor de un objeto. Edición en inglés: https://docs.python.org/3.14/reference/datamodel.html",
+      "por_que": "La sección 3.1 distingue la identidad, el tipo y el valor de un objeto. El primer párrafo está en inglés. Edición en inglés: https://docs.python.org/3.14/reference/datamodel.html",
       "tipo": "documento",
       "revisado": null
     },

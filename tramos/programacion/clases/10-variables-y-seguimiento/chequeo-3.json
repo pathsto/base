@@ -10,14 +10,14 @@
         "`123 15`"
       ],
       "correcta": 2,
-      "explicacion": "`123 15`. `codigo` es un texto, así que la línea 3 pega el 3 y queda `\"123\"`. `numero` se refiere al 12 que hizo `int`, y 12 + 3 es 15. Elegir `15 15` supone que `int(codigo)` convirtió también a `codigo`. No lo toca: hace un número aparte. Elegir `123 126` supone que `numero` se actualiza cuando cambia `codigo`. Preguntá dos cosas por separado: de qué tipo es cada valor y cuándo se calculó."
+      "explicacion": "`123 15`. `codigo` es un string, así que la línea 3 pega el 3 y queda `\"123\"`. `numero` se refiere al 12 que hizo `int`, y 12 + 3 es 15. Elegir `15 15` supone que `int(codigo)` convirtió también a `codigo`. No lo toca: hace un número aparte. Elegir `123 126` supone que `numero` se actualiza cuando cambia `codigo`. Preguntá dos cosas por separado: de qué tipo es cada valor y cuándo se calculó."
     },
     {
       "id": "c3-2",
       "enunciado": "Caso ficticio. Alguien escribe 20.\n\n```python\nedad = input(\"Edad: \")\nprint(\"Este año:\", edad)\nprint(\"En un año:\", edad + 1)\n```\n\n¿Qué sale, dónde se detiene y qué cambiarías?",
       "tipo": "abierta",
-      "respuesta_modelo": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un texto y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`.",
-      "explicacion": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un texto y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`. La línea 2 muestra 20 y no avisa que es un texto. El mensaje es `TypeError: can only concatenate str (not \"int\") to str`: `str` quiere decir texto. También sirve escribir `int(edad) + 1` en la línea 3. No sirve cambiar el 1 por `\"1\"`: el error desaparece, pero sale `201`. Que un programa deje de quejarse no quiere decir que cumpla."
+      "respuesta_modelo": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un string y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`.",
+      "explicacion": "Sale `Este año: 20`. Se detiene en la línea 3 con un `TypeError`, porque `edad` es un string y se le quiere sumar un número. Cambiaría la línea 1 por `edad = int(input(\"Edad: \"))`. Entonces la última salida es `En un año: 21`. La línea 2 muestra 20 y no avisa que es un string. El mensaje es `TypeError: can only concatenate str (not \"int\") to str`: `str` quiere decir string. También sirve escribir `int(edad) + 1` en la línea 3. No sirve cambiar el 1 por `\"1\"`: el error desaparece, pero sale `201`. Que un programa deje de quejarse no quiere decir que cumpla."
     },
     {
       "id": "c3-3",

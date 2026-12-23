@@ -28,8 +28,8 @@ El `=` no dice que dos cosas sean iguales. Es una orden. Leé la línea 3 así: 
 
 `print` muestra algo en la pantalla. No cambia ninguna variable.
 
-- Entre comillas va un **texto** (*string*). Sale igual, sin las comillas.
-- Sin comillas va un nombre. Sale su valor.
+- Entre comillas va un **string**, un pedazo de texto. Sale igual, sin las comillas.
+- Sin comillas va un nombre o una cuenta. Sale su valor.
 - Con una coma salen los dos, separados por un espacio.
 
 ## La tabla

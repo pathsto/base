@@ -5,11 +5,11 @@
       "enunciado": "Caso ficticio. En un programa de Python, `puntos` vale 4. La línea siguiente dice `puntos = puntos + 1`. ¿Cuánto vale `puntos` después de esa línea?",
       "tipo": "opcion",
       "opciones": [
-        "4. El signo compara y comparar no cambia `puntos`",
         "5. Suma 1 al valor de ahora y lo deja en `puntos`",
+        "4. El signo compara y comparar no cambia `puntos`",
         "Ninguno. La igualdad es falsa y Python da un error"
       ],
-      "correcta": 1,
+      "correcta": 0,
       "explicacion": "5. Python calcula primero la derecha, 4 + 1, y después le da ese 5 al nombre de la izquierda. Las otras dos opciones leen el `=` como en matemática, donde afirma que dos cosas son iguales. Acá es una orden: «`puntos` pasa a ser lo que valía más 1». Si antes de leer elegiste otra, es lo esperable: el signo es el mismo y significa otra cosa."
     },
     {
@@ -17,7 +17,7 @@
       "enunciado": "Caso ficticio.\n\n```python\ntotal = 8\nprint(\"total\")\ntotal = total + 1\nprint(\"total\", total)\n```\n\n¿Qué sale en cada `print`?",
       "tipo": "abierta",
       "respuesta_modelo": "Primero sale `total`. Después sale `total 9`.",
-      "explicacion": "Primero sale `total`. Después sale `total 9`. Entre comillas, `\"total\"` es un texto y sale como está escrito. Python no mira si hay una variable que se llama igual. Sin comillas es el nombre, y sale su valor en ese momento. Contestar 8 en la primera salida es el error más común: las comillas cambian todo. Contestar 8 en la segunda es olvidar la línea 3."
+      "explicacion": "Primero sale `total`. Después sale `total 9`. Entre comillas, `\"total\"` es un string y sale como está escrito. Python no mira si hay una variable que se llama igual. Sin comillas es el nombre, y sale su valor en ese momento. Contestar 8 en la primera salida es el error más común: las comillas cambian todo. Contestar 8 en la segunda es olvidar la línea 3."
     },
     {
       "id": "c1-3",

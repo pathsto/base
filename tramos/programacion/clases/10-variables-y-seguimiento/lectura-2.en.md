@@ -1,5 +1,5 @@
 ---
-original: bf4d0cda61fd
+original: e321a2e9f6e9
 ---
 # A name is not a box
 
@@ -28,7 +28,7 @@ Line 2 does not make another 40 and does not tie the two names together either. 
 - **Copying.** In the machine, `LDA 20` and `STA 21` leave the number written twice, once in each mailbox. After `copy = bookings` there are two names and a single object.
 - **What can be there.** A mailbox holds a number. A name can refer to a number and later to a string. Being a number or a string belongs to the object, not to the name.
 
-With numbers and strings, imagining boxes leads to the same output, because those objects do not change on the inside: `+` always gives a result and leaves the originals as they were. Later on you will use values that can change on the inside, such as lists. There, imagining boxes could make you predict wrongly.
+With numbers and strings, if every name already has something assigned, imagining boxes leads to the same output. Those objects do not change on the inside: `+` gives another result and leaves the originals as they were. Later on you will use values that can change on the inside, such as lists. There, imagining boxes could make you predict wrongly.
 
 ## Complete the reason
 

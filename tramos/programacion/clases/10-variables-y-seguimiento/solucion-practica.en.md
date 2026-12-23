@@ -1,5 +1,5 @@
 ---
-original: b5c0aef43e7c
+original: ec236ac84f63
 ---
 # What changed on each line
 
@@ -18,7 +18,7 @@ Fictional cases. The outputs and messages come from running each program with Py
 | 7 | 120 | 85 | 35 | |
 | 8 | 120 | 85 | 35 | `Left 35` |
 
-On rows 5 and 6, `used` and `left` are both worth 85. It is a coincidence: 35 + 50 and 120 − 35.
+On rows 5 and 6, `used` and `left` are both worth 85. It is a coincidence: 35 + 50 and 120 − 35. Python Tutor may draw both arrows to the same 85: Python can reuse a number it already has. That does not tie the names together. On line 7 only `left` moves.
 
 **What they believed:** that changing `used` also changes `left`. Line 3 has already been carried out. To see 85, 35 and 35, line 7 has to go before 6. Saying that 6 goes after 7 is the same program. Taking line 4 below 7 also works: the first output is then the one from line 6.
 
@@ -121,7 +121,7 @@ It does not show: that set A does its job with any input. With `5 min` it stops 
 
 **With 0 people** the original shows `To pay: -500` and the new version, `To pay: 0`. The problem is the first one: it would owe money to someone who bought nothing. A single test with 3 does not show it.
 
-**The total before:** `print("Without discount:", total)` can go between 3 and 4, or between 4 and 5. Before 3, `total` does not exist. After 5 it is already a different one.
+**The total before:** `print("Without discount:", total)` can go between 3 and 4, or between 4 and 5. Before 3, `total` does not exist. After 5, `total` is already a different one. Working it out again is also valid: `total + discount` after 5, or `price * people` anywhere after 2.
 
 **One possible variant:**
 
@@ -146,6 +146,8 @@ print("Total:", total)
 | 7 | 19 | 7 | `Total: 19` comes out | *a* + *b* | *b* |
 
 With 0 and 5, `Total: 0` and `Total: 5` come out. Starting without the 0 and writing `total = points` after the first input is also valid. Adding the second round without having kept the first one is not: when `points` becomes 7, there is no way to get the 12 back.
+
+After line 3, `total` and `points` are both worth 12 and the two arrows may reach the same object. Line 5 moves only `points`.
 
 The table with letters guarantees it for any pair of whole numbers written with digits. The three tests alone do not.
 
@@ -172,8 +174,10 @@ I would not sign the report as it is. With 10 sold and 2 returned:
 Any of these three can be signed, or another one that says the same:
 
 - “Rejected. With 10 and 2 it shows 8000 and 6400 were left.”
-- “Authorized only for shows with no returns.”
-- “Authorized once line 3 goes after 5 and it is tested again with returns.” With that change, 10 and 2 give `Tickets: 8` and `Revenue: 6400`. Subtracting `returned * price` also works. The program that was handed in is still not authorized.
+- “Authorized only for shows with tickets at 800 and no returns.”
+- “Authorized once line 3 goes after 5 and it is tested again with returns, and only with tickets at 800.” With that change, 10 and 2 give `Tickets: 8` and `Revenue: 6400`. Subtracting `returned * price` also works. The program that was handed in is still not authorized.
+
+The price is fixed on line 2. Objecting to “any show” for that reason is also valid, but that objection alone does not find the fault with returns.
 
 Approving it because the number of tickets comes out right does not hold: the request has two parts. Neither does rejecting it because of the conversions.
 

@@ -1,5 +1,5 @@
 {
-  "original": "3c4d35c8032e",
+  "original": "ab3d723302f4",
   "preguntas": {
     "c3-1": {
       "enunciado": "Fictional case.\n\n```python\ncode = \"12\"\nnumber = int(code)\ncode = code + \"3\"\nprint(code, number + 3)\n```\n\nWhat comes out?",

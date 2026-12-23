@@ -30,9 +30,9 @@ Casos ficticios. Corregiría **L, M, N y Q**. Las salidas son de Python 3.14.3, 
 | 4 | `"4B"` | 4 | |
 | 5 | `"4B"` | 4 | `4B` |
 
-**K es correcta.** `print` saca las comillas. Para saber cuál es el texto hay que mirar la asignación o el dibujo.
+**K es correcta.** `print` saca las comillas. Para saber cuál es el string hay que mirar la asignación o el dibujo.
 
-**N es falsa.** `piso` es un texto y `puerta`, un número. `+` no los pega ni los suma. Después de mostrar `4 4`, el programa se detiene en la línea 4 y la 5 no se cumple:
+**N es falsa.** `piso` es un string y `puerta`, un número. `+` no los pega ni los suma. Después de mostrar `4 4`, el programa se detiene en la línea 4 y la 5 no se cumple:
 
 ```text
 TypeError: can only concatenate str (not "int") to str
@@ -40,7 +40,7 @@ TypeError: can only concatenate str (not "int") to str
 
 Firmaría: «Con `piso + puerta` se detiene en la línea 4». Saldría `44` si `puerta` fuera `"4"`.
 
-**Q es falsa.** `piso = 7` se cumple sin problemas. Ser texto es algo del objeto `"4B"`, no del nombre `piso`. Firmaría: «Después de `piso = 7`, `piso` se refiere a un número». La nota mezcla dos cosas parecidas: asignar un número está permitido, y sumarle un número a un texto no.
+**Q es falsa.** `piso = 7` se cumple sin problemas. Ser string es algo del objeto `"4B"`, no del nombre `piso`. Firmaría: «Después de `piso = 7`, `piso` se refiere a un número». La nota mezcla dos cosas parecidas: asignar un número está permitido, y sumarle un número a un string no.
 
 ## Balanza
 
@@ -52,7 +52,7 @@ Firmaría: «Con `piso + puerta` se detiene en la línea 4». Saldría `44` si `
 | 4 | `"30"` | 32 | |
 | 5 | `"30"` | 32 | sale `Con caja: 32` |
 
-**L es falsa.** `int(lectura)` arma un número nuevo y deja el texto como estaba. Firmaría: «`peso` se refiere a un número y `lectura`, a un texto». La salida de la línea 3 no lo delata, por lo mismo que en K. Si agregás al final `print(lectura + 2)`, el programa se detiene ahí con un `TypeError`.
+**L es falsa.** `int(lectura)` arma un número nuevo y deja el string como estaba. Firmaría: «`peso` se refiere a un número y `lectura`, a un string». La salida de la línea 3 no lo delata, por lo mismo que en K. Si agregás al final `print(lectura + 2)`, el programa se detiene ahí con un `TypeError`.
 
 **O es correcta.** `int` no puede leer `30 kg` como un entero:
 

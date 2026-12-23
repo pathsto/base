@@ -5,16 +5,18 @@
 **Dónde se corre.** En [Python Tutor](https://pythontutor.com/visualize.html), una página gratuita que muestra el programa paso a paso. No pide cuenta ni instalar nada. Está en inglés.
 
 1. En *Write code in* dejá Python 3.11. Escribí el programa sin espacios al principio de las líneas.
-2. Tildá *show strings and numbers as objects*, para ver las flechas.
-3. Apretá *Visualize Execution*. Cada *Next* cumple una línea. La flecha verde marca la que se acaba de cumplir y la roja, la próxima.
+2. Fijate que *show strings and numbers as objects* quede tildada, para ver las flechas. La página suele recordarla.
+3. Apretá *Visualize Execution*. Cada *Next* cumple una línea. La flecha verde marca la que se acaba de cumplir y la roja, la próxima. Si el programa se detiene con un error, la página abre en ese paso y *Next* queda apagado: apretá *First* y avanzá desde ahí. Si es un `SyntaxError`, no hay pasos y el mensaje sale debajo del programa.
 4. Si el programa tiene `input`, al llegar a esa línea aparece un recuadro. Escribí la respuesta y apretá *Submit*. La pregunta y tu respuesta también quedan en la salida.
 5. Para cambiar algo o probar otra respuesta, apretá *Edit this code*.
 
 La página tiene publicidad y a veces abre un aviso que pide donaciones: cerralo y seguí. Tu programa se envía a su servidor, así que no escribas datos personales.
 
-**Si no abre**, usá la consola de [python.org/shell](https://www.python.org/shell/), que tampoco pide cuenta. Escribí una línea, apretá *Enter* y recién después la siguiente. No muestra flechas. Para empezar otro programa, recargá la página. **Si no podés usar ninguna de las dos**, hacé todo en papel y compará con la solución, que trae las tablas y las salidas. Anotá que no lo corriste.
+**Si no abre**, usá la consola de [python.org/shell](https://www.python.org/shell/), que tampoco pide cuenta. Escribí una línea, apretá *Enter* y recién después la siguiente. No muestra flechas. Si una línea da un error, pará ahí: un programa entero no seguiría. El número de línea de ese mensaje no es el de tu hoja. Si aparecen tres puntos (`...`), la línea quedó sin terminar: apretá Ctrl+C y escribila de nuevo. Para empezar otro programa, escribí `exit()`, apretá *Enter* y recargá la página. Si solo la recargás, los nombres de antes siguen ahí. **Si no podés usar ninguna de las dos**, hacé todo en papel y compará con la solución, que trae las tablas y las salidas. Anotá que no lo corriste.
 
 **Antes de correr** escribí la tabla completa, lo que esperás que salga y qué te haría cambiar de idea. **Al comparar**, pará en la primera diferencia, escribí qué habías entendido y no borres tu predicción. Cerrá cada parte con algo que tus pruebas no demuestran.
+
+**Podés hacer la clase en dos sesiones.** Cortá al terminar la parte 2.
 
 ## 1. Predecí y corré (35 min)
 
@@ -40,7 +42,7 @@ Copiá la tabla, completá los espacios y seguí hasta la línea 8.
 | 3 | 120 | 35 | ____ | |
 | 4 | 120 | 35 | ____ | ____ |
 
-- Corré el programa y compará después de cada *Next*.
+- Corré el programa y compará después de cada *Next*. Si dos flechas llegan al mismo número, no alcanza para decir que un nombre sigue al otro: mirá qué pasa en las líneas que siguen.
 - Quien lo escribió esperaba ver 85, 35 y 35. ¿Qué creyó sobre la línea 5? Mové una sola línea para que salga eso.
 - Volvé al programa original. En la línea 4, sacale las comillas a `"Quedan"`. Predecí qué pasa y qué llega a salir. Después comprobalo.
 
@@ -65,7 +67,7 @@ print(inicio, fin)
 - Cambiá la línea 1 por `inicio = "8"`. Predecí en qué línea se detiene y con qué tipo de error.
 - Alguien dice: «En el original, la línea 5 cambia también a `fin`, porque `fin` se calculó con `inicio`». Corregí la frase.
 
-**Para retomar:** guardá el dibujo de la línea 2 y el de la línea 3.
+**Para retomar:** guardá el dibujo de la línea 2 y el de la línea 3. Si cortás acá, la próxima sesión empieza con las tiras de la parte 3.
 
 ## 3. Líneas mezcladas (30 min)
 

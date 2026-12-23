@@ -1,5 +1,5 @@
 {
-  "original": "41c4c8862635",
+  "original": "188aeb992d0b",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -103,7 +103,7 @@
     },
     "python-objetos": {
       "titulo": "The Python Language Reference (3.14) · Data model (in Spanish)",
-      "por_que": "Section 3.1 tells apart the identity, the type and the value of an object. English edition: https://docs.python.org/3.14/reference/datamodel.html"
+      "por_que": "Section 3.1 tells apart the identity, the type and the value of an object. The first paragraph is in English. English edition: https://docs.python.org/3.14/reference/datamodel.html"
     },
     "python-funciones": {
       "titulo": "The Python Standard Library (3.14) · Built-in Functions (in Spanish)",

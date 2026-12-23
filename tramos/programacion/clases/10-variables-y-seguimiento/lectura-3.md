@@ -1,14 +1,14 @@
-# Lo que entra es texto
+# Lo que entra es un string
 
-`5` es un número. `"5"` es un texto que tiene una cifra. Con `print` los dos salen iguales, pero `+` los trata distinto:
+`5` es un número. `"5"` es un string que tiene una cifra. Con `print` los dos salen iguales, pero `+` los trata distinto:
 
 - Entre dos números, suma. `5 + 3` da 8.
-- Entre dos textos, los pega. `"5" + "3"` da `"53"`.
-- Entre un texto y un número, Python se detiene con un error.
+- Entre dos strings, los pega. `"5" + "3"` da `"53"`.
+- Entre un string y un número, Python se detiene con un error.
 
 ## Pedir un dato
 
-`input` muestra una pregunta, espera que alguien escriba y devuelve lo escrito. **Siempre lo devuelve como texto**, aunque sean cifras. `int` arma un número entero a partir de un texto.
+`input` muestra una pregunta, espera que alguien escriba y devuelve lo escrito. **Siempre lo devuelve como string**, aunque sean cifras. `int` arma un número entero a partir de un string.
 
 Caso ficticio. Alguien escribe 4.
 
@@ -32,7 +32,7 @@ Empezá por la **última línea** del mensaje. Dice el tipo de error y qué pas�
 | `print(int("4 kg"))` | `ValueError: invalid literal for int() with base 10: '4 kg'` |
 | `print("Hola"` | `SyntaxError: '(' was never closed` |
 
-`str` es el tipo de los textos e `int`, el de los números enteros.
+`str` es el tipo de los strings e `int`, el de los números enteros.
 
 - Con un `SyntaxError`, Python no pudo leer el programa. No se cumplió **ninguna** línea.
 - Con los otros tres, las líneas de arriba ya se cumplieron. Lo que mostraron sigue en la pantalla.
@@ -58,6 +58,6 @@ Escribí qué sale, si el programa llega al final y qué cambiarías. Guardá tu
 - En una asignación, primero se calcula la derecha. Después, el nombre de la izquierda pasa a referirse al resultado.
 - Una línea ya cumplida no se vuelve a hacer. Si cambiás un nombre, los resultados anteriores quedan como estaban.
 - Dos nombres pueden referirse al mismo objeto. Asignar mueve un solo nombre.
-- `input` devuelve texto. Para hacer cuentas, convertí con `int`.
+- `input` devuelve un string. Para hacer cuentas, convertí con `int`.
 
 Las reglas de Python se explican con palabras propias a partir de [Funciones incorporadas](https://docs.python.org/es/3.14/library/functions.html) y [El tutorial de Python, capítulo 8](https://docs.python.org/es/3.14/tutorial/errors.html), de la Python Software Foundation. Solo enlace. Los mensajes de error salen de ejecutar esas líneas. Los programas y los ejemplos son propios.

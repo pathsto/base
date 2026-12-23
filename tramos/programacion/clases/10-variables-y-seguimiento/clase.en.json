@@ -1,5 +1,5 @@
 {
-  "original": "91b364a77767",
+  "original": "1f0d08669a75",
   "titulo": "Tracing variables",
   "saber_antes": [
     "From programming class 9, follow a Little Man Computer program with one row per instruction and point to the first difference with the simulator.",
@@ -9,7 +9,7 @@
   "entender": [
     "What a Python assignment does, in which order, and what it leaves the same.",
     "How a variable is like a mailbox in memory and where the comparison breaks down.",
-    "Why a value that comes in is text and what Python says when it is mixed with a number."
+    "Why a value that comes in is a string and what Python says when it is mixed with a number."
   ],
   "construir": {
     "que": "A short Python program that receives the points from two rounds and shows the accumulated total after each one, with its line-by-line table.",
@@ -27,10 +27,10 @@
       "para_que": "After the final check, read “Numbers” and “Text” in chapter 3. Look for what happens if you use a variable without having assigned anything to it."
     },
     "python-objetos": {
-      "para_que": "After the final check, read the first paragraphs of section 3.1. Which three things does each object have? Which ones never change?"
+      "para_que": "After the final check, read the first paragraphs of section 3.1. In the Spanish edition, the first one is in English. Which three things does each object have? Which ones never change?"
     },
     "python-funciones": {
-      "para_que": "Look up `input`, `int` and `print`. What does it say about the type of what `input` returns?"
+      "para_que": "Look up `input`, `int` and `print`. In the Spanish edition, those three entries are in English. Which type does `input` convert what it reads into?"
     },
     "python-errores": {
       "para_que": "After the final check, read sections 8.1 and 8.2. Compare the two types of error with the third case in the last check."
@@ -72,10 +72,10 @@
       "titulo": "What each name refers to (5 min)"
     },
     "lectura-3": {
-      "titulo": "What comes in is text (8 min)"
+      "titulo": "What comes in is a string (8 min)"
     },
     "chequeo-3": {
-      "titulo": "Text, number or error (5 min)"
+      "titulo": "String, number or error (5 min)"
     },
     "practica": {
       "titulo": "From the prediction to your program (150 min)"

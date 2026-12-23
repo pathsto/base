@@ -9,7 +9,7 @@ reserva = reserva + 5
 print(copia)
 ```
 
-En Python, cada valor es un **objeto** (*object*): este 40, aquel texto. Una asignación no mete el objeto adentro del nombre. Hace que el nombre **se refiera** a ese objeto, como una etiqueta de la apertura.
+En Python, cada valor es un **objeto** (*object*): este 40, aquel string. Una asignación no mete el objeto adentro del nombre. Hace que el nombre **se refiera** a ese objeto, como una etiqueta de la apertura.
 
 | Después de la línea | `reserva` se refiere a | `copia` se refiere a |
 | --- | --- | --- |
@@ -23,9 +23,9 @@ La línea 2 no hace otro 40 y tampoco ata los dos nombres. Busca a qué se refie
 
 - **Existir.** El casillero 20 está desde antes de empezar. Un nombre no existe hasta que se le asigna algo. Si lo usás antes, Python se detiene con un `NameError`. Las mayúsculas cuentan: `copia` y `Copia` son dos nombres distintos.
 - **Copiar.** En la máquina, `LDA 20` y `STA 21` dejan el número escrito dos veces, una en cada casillero. Después de `copia = reserva` hay dos nombres y un solo objeto.
-- **Qué puede haber.** Un casillero guarda un número. Un nombre puede referirse a un número y más tarde a un texto. Ser número o texto es algo del objeto, no del nombre.
+- **Qué puede haber.** Un casillero guarda un número. Un nombre puede referirse a un número y más tarde a un string. Ser número o string es algo del objeto, no del nombre.
 
-Con números y textos, imaginar cajas lleva a la misma salida, porque esos objetos no cambian por dentro: `+` siempre da un resultado y deja los originales como estaban. Más adelante vas a usar valores que sí pueden cambiar por dentro, como las listas. Ahí, imaginar cajas podría hacerte predecir mal.
+Con números y strings, si todos los nombres ya tienen algo asignado, imaginar cajas lleva a la misma salida. Esos objetos no cambian por dentro: `+` da otro resultado y deja los originales como estaban. Más adelante vas a usar valores que sí pueden cambiar por dentro, como las listas. Ahí, imaginar cajas podría hacerte predecir mal.
 
 ## Completá la razón
 
@@ -41,8 +41,8 @@ print(turno)
 Dibujá en papel los nombres y los objetos después de cada línea, con una flecha de cada nombre a su objeto. Después completá:
 
 - Después de la línea 2, `turno` y `aviso` se refieren a ____.
-- La línea 3 no cambia el texto `"mañana"`. Hace que ____.
-- La línea 5 se cumple sin problemas, aunque `turno` se refería a un texto, porque ____.
+- La línea 3 no cambia el string `"mañana"`. Hace que ____.
+- La línea 5 se cumple sin problemas, aunque `turno` se refería a un string, porque ____.
 
 Ahora tachá la línea 1. ¿Qué pasa? Guardá tu respuesta para el chequeo.
 
