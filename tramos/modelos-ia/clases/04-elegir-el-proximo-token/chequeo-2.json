@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Una fila tiene `té` 0,25, `café` 0,5 y `agua` 0,25, en ese orden. El número sorteado es 0,75. ¿Qué sale?",
+      "tipo": "opcion",
+      "opciones": [
+        "`agua`",
+        "`café`",
+        "`té`"
+      ],
+      "correcta": 0,
+      "explicacion": "`agua`. Las sumas son 0,25, 0,75 y 1. La de `café` es 0,75, que no es mayor que 0,75, así que sigue la próxima. Elegir `café` es darle el borde a la opción que termina ahí. Es el error más probable, porque además es la más frecuente. El tamaño de una opción dice cuántos números le tocan, no que se quede con todos."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Terminá la frase de la lectura con los números 0,10, 0,80 y 0,20, desde `mira`. ¿Qué sale en cada paso? ¿Esa frase está en el texto de las seis?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 0,10 sale `la`, porque 0,75 es mayor que 0,10. En la fila `la`, 0,80 está justo en el borde y sale `lluvia`. En la fila `lluvia`, 0,20 es menor que 0,5 y sale `<fin>`. Queda «la gata duerme y mira la lluvia», que no está en el texto.",
+      "explicacion": "Con 0,10 sale `la`, porque 0,75 es mayor que 0,10. En la fila `la`, 0,80 está justo en el borde y sale `lluvia`. En la fila `lluvia`, 0,20 es menor que 0,5 y sale `<fin>`. Queda «la gata duerme y mira la lluvia», que no está en el texto. El texto tiene «la gata duerme y mira la ventana» y «la gata mira la lluvia». El programa encadenó pares que sí vio y armó una frase que nadie escribió. Si te salió `ventana`, revisá el borde: la suma de `ventana` es 0,8, que no es mayor que 0,80."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Alguien corre un programa como el de la clase con la semilla 5 y guarda la frase. Después le agrega al texto dos frases nuevas, rehace la tabla y vuelve a usar la semilla 5. ¿Qué se repite seguro y qué puede cambiar?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Se repite la lista de números. La frase puede cambiar, porque las cuentas nuevas mueven los bordes o agregan opciones.",
+      "explicacion": "Se repite la lista de números. La frase puede cambiar, porque las cuentas nuevas mueven los bordes o agregan opciones. El error más probable es pensar que la semilla guarda la frase. Guarda desde dónde empiezan los números, y nada más. La frase también puede salir igual, si ningún número cayó del otro lado de un borde. Eso hay que mirarlo; la semilla no lo asegura."
+    }
+  ]
+}

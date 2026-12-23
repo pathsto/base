@@ -1,0 +1,24 @@
+{
+  "original": "f838e5b8729a",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A program completes “the workshop opens on…” by drawing according to what it read: 6 old notices said Monday and 3 new ones say Tuesday. Today the workshop opens on Tuesdays. They adjust it so that it varies less and prefers even more what it already preferred. What happens to the false answers?",
+      "opciones": [
+        "They come out less often, because the program takes fewer risks",
+        "They come out more often, because what it read most is false",
+        "They come out just as often, because it read the same notices"
+      ],
+      "explicacion": "They come out more often. `Monday` has 6/9, about 0.667. With temperature 1/2 the squares are in a proportion of 36 to 9, and `Monday` goes up to 0.8. The program varies less and is wrong more often. The first option confuses varying little with being right: they only match if what is repeated most is true. The third is right that the notices did not change, but temperature changes the proportions after they have been read."
+    },
+    "c3-2": {
+      "enunciado": "In the `the` row from the reading, with 0.5, 0.3 and 0.2, what do you get with temperature 2? What comes out with the number 0.45 at each of the three temperatures?",
+      "respuesta_modelo": "The roots are 0.707, 0.548 and 0.447. They add up to 1.702 and you get 0.415, 0.322 and 0.263. With 0.45 `cat` comes out with temperature 1/2 and with 1, because 0.658 and 0.5 are greater than 0.45. With temperature 2 `window` comes out: 0.415 is not enough and the next sum is 0.737.",
+      "explicacion": "The roots are 0.707, 0.548 and 0.447. They add up to 1.702 and you get 0.415, 0.322 and 0.263. With 0.45 `cat` comes out with temperature 1/2 and with 1, because 0.658 and 0.5 are greater than 0.45. With temperature 2 `window` comes out: 0.415 is not enough and the next sum is 0.737. If you ended up with 0.707, 0.548 and 0.447, dividing again was missing. You can tell because they add up to more than 1. If `cat` went up with temperature 2, you used the square."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A model of pairs learned from a text where `soup` is followed by `hot` 3 times and `cold` once. Someone wants it to write `soup thick` sometimes and raises the temperature to 2. Do they manage it? What changes in the row?",
+      "respuesta_modelo": "No. `thick` is not in the row: it is worth 0, and the root of 0 is 0. What changes is that `hot` goes down from 0.75 to 0.634 and `cold` goes up from 0.25 to 0.366.",
+      "explicacion": "No. `thick` is not in the row: it is worth 0, and the root of 0 is 0. What changes is that `hot` goes down from 0.75 to 0.634 and `cold` goes up from 0.25 to 0.366. Temperature shares things out again among the options that already have something. It does not add any. For `thick` to appear you need a text where it comes after `soup`, or another way of building the table. In this class, what was never seen is worth 0."
+    }
+  }
+}
