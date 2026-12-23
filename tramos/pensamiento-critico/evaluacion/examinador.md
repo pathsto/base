@@ -50,7 +50,7 @@ Escribila con esta forma:
 3. **Qué repasar**, según esos criterios:
    - Reconstruir: clase 2 (Premisas y conclusión).
    - Evaluar la justificación: clase 3 (Una conclusión que no se sigue).
-   - Evidencia y fuentes: clases 4 (Quién observó el incidente), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre) y 14 (Del dato a la conclusión).
+   - Evidencia y fuentes: clases 4 (Quién observó el incidente), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre), 13 (Las tres afirmaciones del dossier) y 14 (Del dato a la conclusión).
    - Sesgos y respuestas plausibles: clases 8 (Sesgo de confirmación), 9 (El anclaje en la primera cifra), 10 (Una respuesta convincente) y 11 (Qué dice en realidad la fuente).
    - Decidir, predecir y comprobar: clases 7 (Qué cambió entre dos versiones), 13 (Las tres afirmaciones del dossier) y 15 (Una objeción al dossier).
 4. **Tus dudas:** dónde no estás seguro de tu evaluación y qué errores tuyos son posibles (por ejemplo, si confundiste un sesgo con otro o si un caso tuyo tenía más de una respuesta razonable).

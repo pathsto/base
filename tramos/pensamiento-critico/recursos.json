@@ -254,6 +254,28 @@
       "revisado": null
     },
     {
+      "id": "noticia-computerweekly",
+      "titulo": "Cloudflare outage temporarily takes down hundreds of websites (21 de junio de 2022)",
+      "autor": "Caroline Donnelly, Computer Weekly",
+      "url": "https://www.computerweekly.com/news/252521789/Cloudflare-outage-temporarily-takes-down-hundreds-of-websites",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Fijate de dónde saca la hora de comienzo y qué falta para compararla con la del informe.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "noticia-itnews",
+      "titulo": "Cloudflare black-holed its own traffic for an hour (22 de junio de 2022)",
+      "autor": "Richard Chirgwin, iTnews",
+      "url": "https://www.itnews.com.au/news/cloudflare-black-holed-its-own-traffic-for-an-hour-581660",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Buscá si trae algún dato que no venga del informe de la empresa.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
       "id": "postmortem",
       "titulo": "Site Reliability Engineering (versión web de 2017)",
       "autor": "Betsy Beyer, Chris Jones, Jennifer Petoff y Niall Richard Murphy (eds.)",

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Recuperá tus veredictos sobre el observatorio: (A) «En julio abrimos 20 noches al público», con 17 noches en el libro de la puerta; (B) «Antes de julio limpiamos el telescopio», con una planilla de uso interno y un visitante que vio nítido; (C) «El 12 de julio vino un micro con más de 40 personas», con 46 pasajeros en la planilla de la empresa de micros. ¿Qué pusiste y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La A se descarta: el libro se llena cada noche que abren y tiene 17. No dice por qué fueron menos. La B no se pudo decidir: según el observatorio, lo limpiaron; la planilla la tienen ellos y no es pública. La C se sostiene: bajaron 46 del mismo coche ese día. No dice cuántas entraron.",
+      "explicacion": "La B es la que más se presta a la impresión. Que alguien haya visto nítido encaja con un telescopio limpio y también con uno que no hacía falta limpiar. En la A, el libro pesa porque no puede faltar una noche. Si se llenara cuando alguien se acuerda, las 17 no alcanzarían para descartarla."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. «En 1998 el coro cantó en la inauguración del puerto.» Buscaste en la página del coro y en el archivo del diario local de ese mes. No apareció nada. No le preguntaste a nadie. ¿Qué escribís?",
+      "tipo": "opcion",
+      "opciones": [
+        "«No se pudo decidir. La prueba no es pública: la tiene guardada el coro»",
+        "«No se pudo decidir. No la encontré en la página del coro ni en el diario»",
+        "«Se descarta. Una inauguración así tendría que haber salido en el diario»"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuenta lo que hiciste, y otra persona puede seguir desde ahí: preguntarle al coro o al puerto. El error más probable es la primera. Nadie te dijo que exista una prueba guardada. La tercera supone que el diario nombraba a todos los que actuaban, y eso no lo sabés."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. «El mural se pintó en junio y trabajaron 30 vecinos.» Hay dos fotos con fecha comprobada: el 1 de junio la pared está blanca y el 30 de junio el mural está terminado. No hay nada más. ¿Qué hacés?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pongo que se sostiene, porque las fotos muestran que la obra existió",
+        "Pongo que no se pudo decidir nada, porque falta una parte de la prueba",
+        "La separo: junio se sostiene y los 30 vecinos no se pudieron decidir"
+      ],
+      "correcta": 2,
+      "explicacion": "Son dos afirmaciones, y cada una lleva su veredicto. El error más probable es la primera: la parte comprobada le presta fuerza a la otra. La segunda tira un resultado que tenías. Para los 30 haría falta una lista, o fotos de las jornadas en las que se pueda contar."
+    }
+  ]
+}
