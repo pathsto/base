@@ -1,5 +1,5 @@
 {
-  "original": "5be9a27f93ab",
+  "original": "f2923d9cac82",
   "titulo": "Tests that seek counterexamples",
   "saber_antes": [
     "From programming class 13, follow a call to a function and say what it returns, also when it returns `None`.",
@@ -51,7 +51,7 @@
       "texto": "Fictional case. A water park asks for this: “Entry costs 1000. Children under 12 pay 500. From 12 to 64 years people pay the full price. From 65 up it is free”. Someone made a program and writes to you: “I tested it with 8, 30 and 70 years and it was right all three times. Shall we use it tomorrow?”. You have not seen the program yet. You can ask for up to four more ages. Write which ones, what has to come out for each and why you chose them. What result would make you say that it is wrong? Is there any result from those four that would make you say that it is right for all ages?"
     },
     "repaso": {
-      "titulo": "A path, a sum and a negation (6 min)"
+      "titulo": "A path, a count and a negation (6 min)"
     },
     "apertura": {
       "titulo": "Three cards and only one good one (5 min)"
@@ -75,7 +75,7 @@
       "titulo": "How far the report goes (7 min)"
     },
     "practica": {
-      "titulo": "From suspicion to report (150 min)"
+      "titulo": "From suspicion to report (160 min)"
     },
     "error": {
       "titulo": "Notes on three functions (20 min)"

@@ -16,7 +16,7 @@ Tu programa se envía a su servidor, así que no escribas datos personales. Si a
 
 **Antes de correr** completá dos columnas: lo **esperado**, que sale del pedido, y tu **predicción**, que sale de leer el código. No las borres después. Cerrá cada parte con algo que tus pruebas no demuestran.
 
-**Podés hacer la clase en dos sesiones.** Cortá al terminar la parte 2.
+**Podés hacer la clase en varias sesiones.** Los mejores lugares para cortar son tres: antes de empezar esta práctica, al terminar la parte 2 y al terminar la parte 5, antes del error plantado.
 
 ## 1. El límite y a cada lado (25 min)
 
@@ -136,18 +136,18 @@ print(recargo(10), 200)
 
 **Para retomar:** guardá los dos informes.
 
-## 4. Las pruebas primero (40 min)
+## 4. Las pruebas primero (50 min)
 
 Una biblioteca pide: **«Recibís una lista con los días de atraso de cada devolución. Hasta 3 días no hay multa. Después son 50 por cada día que pasa de 3, con un tope de 400 por devolución. Devolvé la multa total. Si no hubo devoluciones, es 0»**.
 
 1. **Pruebas.** Antes de escribir Python, armá dos juegos. Uno para `multa_una(dias)`, que devuelve la multa de una sola devolución. Otro para `multa_total(atrasos)`. Para cada prueba, anotá la entrada, lo esperado y por qué la elegiste. Buscá los **dos** límites del pedido.
-2. **Programas equivocados.** Cinco personas entendieron mal o escribieron distinto. Con lápiz, decí qué devolvería cada una en tus pruebas. Si ninguna prueba tuya la separa del pedido, agregá una.
+2. **Programas equivocados.** Cinco personas entendieron mal o escribieron distinto. Para cada una, buscá con lápiz **una** prueba tuya en la que devuelva algo distinto de lo esperado, y anotá qué devolvería. Si no tenés ninguna, probá agregar una. Con una de las cinco no la vas a encontrar: cuando te parezca que es esa, dejá de buscar y seguí.
    - Persona 1: si hay más de 3 días, cobra 50 por **todos** los días, con el tope de 400.
    - Persona 2: se olvida del tope.
    - Persona 3: aplica el tope de 400 una sola vez, a la suma.
    - Persona 4: cuenta solo la primera devolución de la lista.
    - Persona 5: con menos de 3 días devuelve 0. Con 3 o más hace la cuenta `(dias - 3) * 50`, con el tope por devolución.
-3. **Una de las cinco no la vas a poder separar.** ¿Cuál es y por qué?
+3. **La que no pudiste separar.** ¿Cuál es? Explicá con una cuenta por qué ninguna prueba correcta la separa. Si no encontraste la razón, anotá qué casos probaste.
 4. **Tu programa.** Escribí las dos funciones y corré tus pruebas. Si una no coincide, primero releé el pedido. Si el pedido confirma lo esperado, anotá el contraejemplo y seguí esa llamada con lápiz, línea por línea, antes de tocar nada. Si en diez minutos no aparece, dejalo escrito y mirá la solución.
 5. **Lo que queda.** Escribí dos cosas que no probaste y una pregunta para quien hizo el pedido.
 
@@ -172,6 +172,6 @@ El informe dice: «Corrí seis pruebas y escribí lo esperado antes. Típico: `[
 
 Autorizá, rechazá o poné una condición. Entregá lo que firmarías, con tu evidencia y su límite.
 
-**Para retomar:** guardá el dictamen antes de abrir las soluciones. Dejá escrito qué esperás que la solución confirme o contradiga.
+**Para retomar:** guardá el dictamen antes de abrir las soluciones. Si cortás acá, la próxima sesión empieza con el error plantado. Dejá escrito qué esperás que la solución confirme o contradiga.
 
 Los programas, pedidos, datos y encargos son propios. De Python Tutor, de Philip Guo, solo se describe el uso.

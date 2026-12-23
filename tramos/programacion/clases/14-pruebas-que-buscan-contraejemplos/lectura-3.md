@@ -26,11 +26,11 @@ Un contraejemplo dice **que** hay una falla. No dice en qué línea está. En es
 
 Escribí lo que probaste, no lo que te gustaría haber probado. Vuelve el museo, con la condición corregida:
 
-> Con 5, 19, 20, 21 y 30 personas devuelve lo pedido. Elegí esos casos por el cambio de precio en 20. No probé 0 personas: el pedido no dice qué hacer. No probé grupos de más de 30.
+> Con 5, 19, 20, 21 y 30 personas devuelve lo pedido. Elegí esos casos por el cambio de precio en 20. No probé las demás cantidades, ni entre esas ni de más de 30. Tampoco 0 personas: el pedido no dice qué hacer.
 
 Comparalo con «cinco pruebas, todas bien: aprobado». El número de pruebas no dice qué se buscó. Diez pruebas de 1 a 10 personas pasan con las tres versiones equivocadas de la lectura anterior.
 
-Para decir algo sobre **todos** los grupos hace falta otra cosa: leer el programa y dar una razón que valga para cualquiera, como el invariante de un bucle. Las pruebas y la razón se ayudan. Ninguna reemplaza a la otra.
+Para decir algo sobre **todos** los grupos hace falta otra cosa: leer el programa y dar una razón que valga para cualquiera, como el invariante de un bucle. Las pruebas y la razón se ayudan. Ninguna reemplaza a la otra. En la tarjeta A de la apertura, la razón es esta: después de cada comparación tenés el más alto de los números que ya miraste.
 
 ## Decidí antes de probar
 

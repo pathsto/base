@@ -2,7 +2,7 @@
   "preguntas": [
     {
       "id": "c1-1",
-      "enunciado": "Caso ficticio. Un programa tiene que contestar si una palabra está en una lista. Lo probaron buscando «sol» en «sol, mar, río» y «luna» en «luna, pan, té». Contestó «sí» las dos veces, como correspondía. Ana sospecha que contesta «sí» sin mirar la lista. ¿Qué prueba sirve para averiguarlo?",
+      "enunciado": "Caso ficticio. Un programa tiene que contestar si una palabra está en una lista. Lo probaron buscando «sol» en «sol, mar, río» y «luna» en «luna, pan, té». Contestó «sí» las dos veces, como correspondía. Ana sospecha que contesta «sí» siempre, con cualquier palabra y cualquier lista. ¿Qué prueba sirve para averiguarlo?",
       "tipo": "opcion",
       "opciones": [
         "Buscar «té» en una lista más larga: «té, pan, sal, uva, miel»",
@@ -10,14 +10,14 @@
         "Buscar otra vez «sol» en «sol, mar, río», para confirmar"
       ],
       "correcta": 1,
-      "explicacion": "Buscar «pan» donde no está. Es la única en la que el programa correcto y el que sospecha Ana contestan distinto. Si dice «no», Ana estaba equivocada. Si dice «sí», es un contraejemplo: el programa no cumple. En las otras dos se espera «sí», y un programa que siempre dice «sí» también las pasa. Una lista más larga parece una prueba más exigente, y lo sería si la sospecha fuera otra. Antes de elegir un caso, preguntate qué saldría si el programa estuviera mal."
+      "explicacion": "Buscar «pan» donde no está. Es la única en la que el programa correcto y el que sospecha Ana contestan distinto. Si dice «no», no contesta siempre «sí»: esa sospecha queda descartada. Eso no demuestra que el programa esté bien. Si dice «sí», es un contraejemplo: el programa no cumple. En las otras dos se espera «sí», y un programa que siempre dice «sí» también las pasa. Una lista más larga parece una prueba más exigente, y lo sería si la sospecha fuera otra. Antes de elegir un caso, preguntate qué saldría si el programa estuviera mal."
     },
     {
       "id": "c1-2",
       "enunciado": "Caso ficticio. Un pedido dice: «Desde los 65 años el boleto es gratis. El resto paga 300».\n\n```python\ndef boleto(edad):\n    if edad > 65:\n        return 0\n    return 300\n```\n\nAlguien corre `boleto(65)`, ve `300` y anota en su tabla: «65 años, esperado 300, devuelve 300, coincide». ¿Qué está mal en esa prueba? Escribila bien y decí qué muestra.",
       "tipo": "abierta",
       "respuesta_modelo": "Lo esperado salió del programa y no del pedido. «Desde los 65» incluye el 65, así que se espera 0. Devuelve 300: es un contraejemplo, y alcanza para decir que la función no cumple.",
-      "explicacion": "Lo esperado salió del programa y no del pedido. «Desde los 65» incluye el 65, así que se espera 0. Devuelve 300: es un contraejemplo, y alcanza para decir que la función no cumple. Una prueba escrita así no puede fallar nunca, porque copia lo que el programa hace. El orden ayuda: primero el pedido, después la cuenta en papel y recién entonces la ejecución. Con 64 y con 66 la función devuelve lo pedido."
+      "explicacion": "Lo esperado salió del programa y no del pedido. «Desde los 65» incluye el 65, así que se espera 0. Devuelve 300: es un contraejemplo, y alcanza para decir que la función no cumple. Una prueba escrita así no puede mostrar esta falla, porque copia lo que el programa hace. Y si alguien corrige la función, va a fallar justo cuando está bien. El orden ayuda: primero el pedido, después la cuenta en papel y recién entonces la ejecución. Con 64 y con 66 la función devuelve lo pedido."
     },
     {
       "id": "c1-3",

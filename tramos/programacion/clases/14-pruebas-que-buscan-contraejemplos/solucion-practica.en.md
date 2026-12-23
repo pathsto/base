@@ -1,5 +1,5 @@
 ---
-original: 7efac0503d88
+original: ce54a7d2391c
 ---
 # What each case uncovers
 
@@ -118,7 +118,7 @@ The request has two boundaries. One is written: 3 days. The other comes from a s
 | `[]` | 0 | empty |
 | `[5]` | 100 | just one |
 | `[5, 5]` | 200 | repeated: they are two different returns |
-| `[2, 5, 6]` | 250 | a mix: 0 + 100 + 150 |
+| `[5, 2, 6]` | 250 | a mix, with one without a fine in the middle: 100 + 0 + 150 |
 | `[20, 20]` | 800 | the cap twice |
 
 **What each person would return:**
@@ -133,7 +133,7 @@ The request has two boundaries. One is written: 3 days. The other comes from a s
 
 The 11 does not separate person 1 or person 2: both give 400. `[5, 5]` does not separate person 3, because the sum does not reach the cap.
 
-**Person 5 cannot be separated.** The only change is what happens with exactly 3 days: instead of returning 0, it works out (3 − 3) × 50, which is also 0. With any other number it does the same as the request. There is no counterexample because there is no mistake. It is another way of writing a program that meets the request, and no correct test has to reject it. Notice that this was found with a sum, not by running many tests.
+**Person 5 cannot be separated.** The only change is what happens with exactly 3 days: instead of returning 0, it works out (3 − 3) × 50, which is also 0. With any other number it does the same as the request. There is no counterexample because there is no mistake. It is another way of writing a program that meets the request, and no correct test has to reject it. If you tried several cases and wrote “I found none”, your answer is valid and says how far you got. What lets you go from “I found none” to “there is none” is the sum.
 
 **A possible program:**
 
@@ -152,17 +152,18 @@ def fine_total(delays):
     return total
 print(fine_one(3), 0)
 print(fine_one(4), 50)
+print(fine_one(10), 350)
 print(fine_one(11), 400)
 print(fine_one(12), 400)
 print(fine_total([]), 0)
-print(fine_total([2, 5, 6]), 250)
+print(fine_total([5, 2, 6]), 250)
 print(fine_total([20, 20]), 800)
 ```
 
 Yours can be different. To check your work:
 
 1. Each expected result is justified with a sentence from the request or with a sum.
-2. You have 3 and 4 days, and some case of 12 days or more.
+2. You have 3 and 4 days for the first boundary, and 10, 11 and 12 for the second. Without the 10, a program that charges the cap one day early is not uncovered.
 3. You have the empty list and one with two returns or more.
 4. You have a list whose total fine, according to the request, goes over 400. Without it, person 3 is not uncovered.
 5. Persons 1 to 4 fail in at least one of your tests, with the value you worked out.

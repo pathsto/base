@@ -1,5 +1,5 @@
 ---
-original: de1049a34d3d
+original: 33ffdbcfc10f
 ---
 # When it does not match and when everything matches
 
@@ -29,11 +29,11 @@ A counterexample says **that** there is a fault. It does not say which line it i
 
 Write what you tested, not what you would like to have tested. Back to the museum, with the condition corrected:
 
-> With 5, 19, 20, 21 and 30 people it returns what was asked. I chose those cases because of the change of price at 20. I did not test 0 people: the request does not say what to do. I did not test groups of more than 30.
+> With 5, 19, 20, 21 and 30 people it returns what was asked. I chose those cases because of the change of price at 20. I did not test the other numbers, either between those or above 30. Nor 0 people: the request does not say what to do.
 
 Compare it with “five tests, all fine: approved”. The number of tests does not say what was being looked for. Ten tests from 1 to 10 people pass with all three wrong versions from the previous reading.
 
-To say something about **all** groups you need something else: to read the program and give a reason that holds for any of them, like the invariant of a loop. Tests and reasons help each other. Neither replaces the other.
+To say something about **all** groups you need something else: to read the program and give a reason that holds for any of them, like the invariant of a loop. Tests and reasons help each other. Neither replaces the other. With card A in the opening, the reason is this: after each comparison you have the highest of the numbers you have already looked at.
 
 ## Decide before testing
 

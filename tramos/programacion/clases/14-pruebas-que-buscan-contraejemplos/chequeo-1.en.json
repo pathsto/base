@@ -1,19 +1,19 @@
 {
-  "original": "affac807b69d",
+  "original": "d22c82041c10",
   "preguntas": {
     "c1-1": {
-      "enunciado": "Fictional case. A program has to answer whether a word is in a list. It was tested by looking for “sun” in “sun, sea, river” and “moon” in “moon, bread, tea”. It answered “yes” both times, as it should. Ana suspects that it answers “yes” without looking at the list. Which test serves to find out?",
+      "enunciado": "Fictional case. A program has to answer whether a word is in a list. It was tested by looking for “sun” in “sun, sea, river” and “moon” in “moon, bread, tea”. It answered “yes” both times, as it should. Ana suspects that it always answers “yes”, with any word and any list. Which test serves to find out?",
       "opciones": [
         "Look for “tea” in a longer list: “tea, bread, salt, grape, honey”",
         "Look for “bread” in a list where it is not: “moon, sun, sea”",
         "Look for “sun” in “sun, sea, river” again, to confirm"
       ],
-      "explicacion": "Look for “bread” where it is not. It is the only one in which the correct program and the one Ana suspects answer differently. If it says “no”, Ana was wrong. If it says “yes”, it is a counterexample: the program does not meet the request. In the other two “yes” is expected, and a program that always says “yes” passes them too. A longer list looks like a more demanding test, and it would be if the suspicion were a different one. Before choosing a case, ask yourself what would come out if the program were wrong."
+      "explicacion": "Look for “bread” where it is not. It is the only one in which the correct program and the one Ana suspects answer differently. If it says “no”, it does not always answer “yes”: that suspicion is ruled out. That does not prove that the program is right. If it says “yes”, it is a counterexample: the program does not meet the request. In the other two “yes” is expected, and a program that always says “yes” passes them too. A longer list looks like a more demanding test, and it would be if the suspicion were a different one. Before choosing a case, ask yourself what would come out if the program were wrong."
     },
     "c1-2": {
       "enunciado": "Fictional case. A request says: “From 65 years of age the ticket is free. Everyone else pays 300”.\n\n```python\ndef bus_fare(age):\n    if age > 65:\n        return 0\n    return 300\n```\n\nSomeone runs `bus_fare(65)`, sees `300` and writes in their table: “65 years, expected 300, returns 300, matches”. What is wrong with that test? Write it properly and say what it shows.",
       "respuesta_modelo": "The expected result came from the program and not from the request. “From 65” includes 65, so 0 is expected. It returns 300: it is a counterexample, and it is enough to say that the function does not meet the request.",
-      "explicacion": "The expected result came from the program and not from the request. “From 65” includes 65, so 0 is expected. It returns 300: it is a counterexample, and it is enough to say that the function does not meet the request. A test written like that can never fail, because it copies what the program does. The order helps: first the request, then the sum on paper and only then the run. With 64 and with 66 the function returns what was asked."
+      "explicacion": "The expected result came from the program and not from the request. “From 65” includes 65, so 0 is expected. It returns 300: it is a counterexample, and it is enough to say that the function does not meet the request. A test written like that cannot show this fault, because it copies what the program does. And if someone corrects the function, it will fail just when the function is right. The order helps: first the request, then the sum on paper and only then the run. With 64 and with 66 the function returns what was asked."
     },
     "c1-3": {
       "enunciado": "Fictional case. A report says: “The function returns the price of a ticket according to age. I tested 40 different ages and all 40 were right. It is correct for any age”. A colleague finds an age with which it is wrong. The author answers: “It is 40 against 1. In general it works”. Who is right about the sentence “it is correct for any age”? Which sentence can the author support with those 40 tests?",

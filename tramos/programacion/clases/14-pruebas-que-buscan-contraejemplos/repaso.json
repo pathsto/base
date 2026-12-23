@@ -9,10 +9,10 @@
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. Este programa tiene que sumar una lista.\n\n```python\ntotal = 0\nfor n in [2, 0, 5]:\n    total = 0\n    total = total + n\nprint(total)\n```\n\n¿Qué sale y qué tendría que salir? Escribí una lista de tres números, no todos iguales a 0, con la que esta falla no se note.",
+      "enunciado": "Caso ficticio. Este programa tiene que contar los días sin ventas.\n\n```python\nceros = 0\nfor v in [0, 4, 0]:\n    if v == 0:\n        ceros = 1\nprint(ceros)\n```\n\n¿Qué sale y qué tendría que salir? Escribí una lista de tres números, con al menos un 0, con la que esta falla no se note.",
       "tipo": "abierta",
-      "respuesta_modelo": "Sale `5` y tendría que salir `7`. La primera línea del cuerpo borra la suma en cada vuelta y queda solo el último número. No se nota si los dos primeros suman 0, por ejemplo `[0, 0, 5]`.",
-      "explicacion": "Sale `5` y tendría que salir `7`. La primera línea del cuerpo borra la suma en cada vuelta y queda solo el último número. No se nota si los dos primeros suman 0, por ejemplo `[0, 0, 5]`. También sirve `[3, -3, 5]`. Con esas listas el programa equivocado y el correcto dan lo mismo, así que correrlas no te avisa nada. Que el resultado sea correcto una vez no dice que el programa lo sea."
+      "respuesta_modelo": "Sale `1` y tendría que salir `2`. La línea 4 deja `ceros` en 1 cada vez, en lugar de sumarle 1. No se nota si hay un solo 0, por ejemplo `[4, 0, 6]`.",
+      "explicacion": "Sale `1` y tendría que salir `2`. La línea 4 deja `ceros` en 1 cada vez, en lugar de sumarle 1. No se nota si hay un solo 0, por ejemplo `[4, 0, 6]`. Se corrige con `ceros = ceros + 1`. Con una lista sin ningún 0 tampoco se notaría. Con esas listas el programa equivocado y el correcto dan lo mismo, así que correrlas no te avisa nada. Que el resultado sea correcto una vez no dice que el programa lo sea."
     },
     {
       "id": "rep-3",

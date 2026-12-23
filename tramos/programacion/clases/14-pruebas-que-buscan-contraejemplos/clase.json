@@ -25,9 +25,9 @@
     "Redactar qué comprobaron las pruebas y qué quedó sin probar."
   ],
   "requiere": [
-    "programacion/12"
+    "programacion/13"
   ],
-  "minutos": 281,
+  "minutos": 291,
   "bibliografia": [
     {
       "ref": "mit-testing",
@@ -80,7 +80,7 @@
     {
       "id": "repaso",
       "tipo": "autoevaluacion",
-      "titulo": "Un camino, una suma y una negación (6 min)",
+      "titulo": "Un camino, un conteo y una negación (6 min)",
       "archivo": "repaso.json",
       "sin_ia": true
     },
@@ -132,7 +132,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "De la sospecha al informe (150 min)",
+      "titulo": "De la sospecha al informe (160 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

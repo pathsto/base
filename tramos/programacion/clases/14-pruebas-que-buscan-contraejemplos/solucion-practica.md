@@ -115,7 +115,7 @@ El pedido tiene dos límites. Uno está escrito: 3 días. El otro sale de una cu
 | `[]` | 0 | vacía |
 | `[5]` | 100 | una sola |
 | `[5, 5]` | 200 | repetidas: son dos devoluciones distintas |
-| `[2, 5, 6]` | 250 | mezcla: 0 + 100 + 150 |
+| `[5, 2, 6]` | 250 | mezcla, con una sin multa en el medio: 100 + 0 + 150 |
 | `[20, 20]` | 800 | dos veces el tope |
 
 **Qué devolvería cada persona:**
@@ -130,7 +130,7 @@ El pedido tiene dos límites. Uno está escrito: 3 días. El otro sale de una cu
 
 El 11 no separa a la persona 1 ni a la 2: las dos dan 400. `[5, 5]` no separa a la 3, porque la suma no llega al tope.
 
-**La persona 5 no se puede separar.** Solo cambia qué hace con 3 días justos: en lugar de devolver 0, calcula (3 − 3) × 50, que también es 0. Con cualquier otro número hace lo mismo que pide el pedido. No hay contraejemplo porque no hay error. Es otra manera de escribir un programa que cumple, y ninguna prueba correcta tiene que rechazarla. Fijate que esto se supo por una cuenta, no por correr muchas pruebas.
+**La persona 5 no se puede separar.** Solo cambia qué hace con 3 días justos: en lugar de devolver 0, calcula (3 − 3) × 50, que también es 0. Con cualquier otro número hace lo mismo que pide el pedido. No hay contraejemplo porque no hay error. Es otra manera de escribir un programa que cumple, y ninguna prueba correcta tiene que rechazarla. Si probaste varios casos y anotaste «no encontré ninguno», tu respuesta es válida y dice hasta dónde llegaste. Lo que permite pasar de «no encontré» a «no hay» es la cuenta.
 
 **Un programa posible:**
 
@@ -149,17 +149,18 @@ def multa_total(atrasos):
     return total
 print(multa_una(3), 0)
 print(multa_una(4), 50)
+print(multa_una(10), 350)
 print(multa_una(11), 400)
 print(multa_una(12), 400)
 print(multa_total([]), 0)
-print(multa_total([2, 5, 6]), 250)
+print(multa_total([5, 2, 6]), 250)
 print(multa_total([20, 20]), 800)
 ```
 
 El tuyo puede ser distinto. Para comprobar tu trabajo:
 
 1. Cada esperado se justifica con una frase del pedido o con una cuenta.
-2. Tenés 3 y 4 días, y algún caso de 12 días o más.
+2. Tenés 3 y 4 días para el primer límite, y 10, 11 y 12 para el segundo. Sin el 10, no se descubre un programa que cobra el tope un día antes.
 3. Tenés la lista vacía y una con dos devoluciones o más.
 4. Tenés una lista cuya multa total, según el pedido, pasa de 400. Sin eso, la persona 3 no se descubre.
 5. Las personas 1 a 4 fallan en al menos una prueba tuya, con el valor que calculaste.

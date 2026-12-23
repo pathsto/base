@@ -1,5 +1,5 @@
 ---
-original: 1e9b2c3ce632
+original: b3391cdb5fbf
 ---
 # From suspicion to report
 
@@ -19,7 +19,7 @@ Your program is sent to its server, so do not type personal data. If a notice as
 
 **Before running** complete two columns: the **expected result**, which comes from the request, and your **prediction**, which comes from reading the code. Do not erase them afterwards. Close each part with something your tests do not show.
 
-**You can do the class in two sessions.** Stop when you finish part 2.
+**You can do the class in several sessions.** The best places to stop are three: before starting this practice, when you finish part 2 and when you finish part 5, before the planted error.
 
 ## 1. The boundary and each side (25 min)
 
@@ -139,18 +139,18 @@ print(surcharge(10), 200)
 
 **To pick up again:** keep the two reports.
 
-## 4. Tests first (40 min)
+## 4. Tests first (50 min)
 
 A library asks for this: **“You receive a list with the days late of each return. Up to 3 days there is no fine. After that it is 50 for each day over 3, with a cap of 400 per return. Return the total fine. If there were no returns, it is 0”**.
 
 1. **Tests.** Before writing any Python, put together two sets. One for `fine_one(days)`, which returns the fine for a single return. Another for `fine_total(delays)`. For each test, write down the input, the expected result and why you chose it. Look for the **two** boundaries in the request.
-2. **Wrong programs.** Five people misunderstood or wrote it differently. With a pencil, say what each one would return in your tests. If none of your tests separates it from the request, add one.
+2. **Wrong programs.** Five people misunderstood or wrote it differently. For each one, use a pencil to look for **one** of your tests in which it returns something different from the expected result, and write down what it would return. If you have none, try adding one. For one of the five you will not find any: when you think you have reached that one, stop looking and go on.
    - Person 1: if there are more than 3 days, charges 50 for **all** the days, with the cap of 400.
    - Person 2: forgets the cap.
    - Person 3: applies the cap of 400 only once, to the sum.
    - Person 4: counts only the first return in the list.
    - Person 5: with fewer than 3 days returns 0. With 3 or more does the sum `(days - 3) * 50`, with the cap per return.
-3. **There is one of the five you will not be able to separate.** Which one is it and why?
+3. **The one you could not separate.** Which one is it? Explain with a sum why no correct test separates it. If you did not find the reason, write down which cases you tried.
 4. **Your program.** Write the two functions and run your tests. If one does not match, reread the request first. If the request confirms the expected result, write down the counterexample and follow that call with a pencil, line by line, before touching anything. If it does not turn up in ten minutes, leave it written down and look at the solution.
 5. **What is left.** Write two things you did not test and one question for whoever made the request.
 
@@ -175,6 +175,6 @@ The report says: “I ran six tests and wrote the expected results first. Typica
 
 Authorize, reject or set a condition. Hand in what you would sign, with your evidence and its limit.
 
-**To pick up again:** keep the ruling before opening the solutions. Leave in writing what you expect the solution to confirm or contradict.
+**To pick up again:** keep the ruling before opening the solutions. If you stop here, the next session starts with the planted error. Leave in writing what you expect the solution to confirm or contradict.
 
 The programs, requests, data and jobs are our own. Of Python Tutor, by Philip Guo, only the use is described.
