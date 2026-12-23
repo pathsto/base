@@ -1,0 +1,66 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Datos ficticios. Una jugadora convirtió 24 de los 30 penales que pateó esta temporada. Mañana patea uno. ¿Qué lectura del 80 % se sostiene?",
+      "tipo": "opcion",
+      "opciones": [
+        "En los próximos 10 penales va a convertir 8",
+        "Si ya convirtió 8 seguidos, ahora le toca errar",
+        "De cada 100 penales así, se esperan unos 80 goles"
+      ],
+      "correcta": 2,
+      "explicacion": "El número sale de un registro: 24 de 30 es 80 de cada 100, y supone que los próximos penales se parecen a los anotados (rivales, presión, estado físico). La primera opción convierte lo previsto en una promesa: en 10 penales puede convertir 6 o 10. La segunda espera una compensación."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Una chinche tirada al aire queda con la punta para arriba o de costado. Alguien la tiró 100 veces y quedó de costado en 62 (datos ficticios). Para la próxima tirada de esa misma chinche, ¿qué número tiene mejor apoyo para «de costado»?",
+      "tipo": "opcion",
+      "opciones": [
+        "50 %, porque puede caer de dos maneras",
+        "62 %, porque eso muestra el registro",
+        "38 %, porque de costado ya salió mucho"
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos posiciones no son simétricas, así que no hay razón para repartir mitad y mitad. El registro da 62 de cada 100, si se la tira igual, y es una estimación: otras 100 tiradas darían un número parecido, no idéntico. El 38 % es la frecuencia de «punta para arriba»; ponerlo acá es esperar que se empareje."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Datos ficticios. Un comercio anota, para cada venta, la probabilidad de que la devuelvan. De 20 ventas con «10 %» devolvieron 2. De 20 con «40 %» devolvieron 15. ¿Qué afirmación se sostiene?",
+      "tipo": "opcion",
+      "opciones": [
+        "Los «40 %» quedaron muy por debajo de lo que pasó",
+        "Los «10 %» fallaron en las dos ventas devueltas",
+        "Los «40 %» acertaron en las 15 ventas devueltas"
+      ],
+      "correcta": 0,
+      "explicacion": "Se compara cada grupo con su propio número. 2 de 20 es 10 de cada 100, igual a lo anunciado. 15 de 20 es 75 de cada 100, muy lejos de 40. Las otras dos opciones cuentan aciertos y fallas venta por venta, y un porcentaje no se juzga así: un 10 % ya prevé algunas devoluciones. Con 20 ventas conviene seguir anotando, pero la diferencia es grande."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "En 12 tiradas de un dado, el 4 no salió nunca. Una persona dice: «Ahora le toca». Otra dice: «Ese dado está cargado». Contestales a las dos.",
+      "tipo": "abierta",
+      "respuesta_modelo": "A la primera: el dado no lleva la cuenta. Si es parejo, en la próxima el 4 sigue siendo 1 de 6, unas 17 de cada 100. A la segunda: en 12 tiradas se prevén unos 2 cuatros, y no sacar ninguno puede pasar con un dado parejo. Harían falta más tiradas.",
+      "explicacion": "Las dos le piden demasiado a 12 tiradas. Con un dado parejo, unas 11 de cada 100 tandas de 12 no traen ningún 4: no es lo más común, pero pasa. No hacía falta calcular ese número; alcanza con decir que 12 son pocas y que lo que faltó no se compensa. Tampoco sirve asegurar que el dado es parejo: eso no lo sabemos.\n\nAdaptación de [Grado 7, unidad 8, lección 4](https://im.kendallhunt.com/MS_ES/students/2/8/4/index.html), de Illustrative Mathematics y Open Up Resources, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se reformuló la idea con un caso propio."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Ayer una app anunció 90 % de lluvia para tu barrio y no cayó una gota. Un vecino la desinstala: «No sirve». ¿Qué le contestás y qué dato le pedirías para juzgarla?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Un 90 % anuncia que unos 10 de cada 100 días como ese no llueve, y ayer pudo ser uno. Un día no alcanza. Le pediría todos los días en que esa app anunció 90 % para el barrio y en cuántos llovió, con lo que ella cuenta como lluvia.",
+      "explicacion": "Es el mismo criterio que con el 30 %, aunque acá el resultado sorprende más. Que sorprenda es un motivo para mirar los demás días, no una prueba. Tampoco se puede asegurar que la app sirva: si en los días de «90 %» llovió 60 de cada 100 veces, el vecino tendría razón, por otro motivo."
+    },
+    {
+      "id": "final-6",
+      "enunciado": "En un registro ficticio, 30 de cada 100 trenes llegan con más de 10 minutos de demora. ¿Qué se puede decir de los otros 70?",
+      "tipo": "opcion",
+      "opciones": [
+        "Que llegaron a la hora exacta",
+        "Que no pasaron los 10 minutos",
+        "Que llegaron antes de hora"
+      ],
+      "correcta": 1,
+      "explicacion": "Negar «más de 10 minutos de demora» da «10 minutos de demora o menos». Ahí entran los puntuales, los que se adelantaron y los que tardaron 4 o 10 minutos. El registro no dice cuántos hay de cada uno. Es la negación del tramo Lógica: lo contrario de «más de» no es «nada»."
+    }
+  ]
+}

@@ -33,6 +33,7 @@
     {
       "numero": 1,
       "titulo": "Qué quiere decir un 30 %",
+      "carpeta": "01-que-quiere-decir-un-30",
       "practica": "Revisar en Ciencia de datos, de Irizarry, el §13.1.1 (frecuencia relativa). Decir de dónde sale el número en tres casos (un dado, un registro de colectivos demorados y un pronóstico), reescribirlo como «tantas de cada cien» y nombrar qué se repite. Tirar un dado 20 veces y comparar con lo previsto."
     },
     {

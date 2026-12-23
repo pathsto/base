@@ -1,9 +1,25 @@
 {
-  "original": "3afd8a61f29f",
+  "original": "ee267bdd3d19",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
       "por_que": "Classes 1, 3 and 4. In Spanish. Read relative frequency in §13.1.1, independence and conditional probabilities in §§13.3 to 13.5.2 and the addition rule in §13.5.3. The code is in R and can be skipped. Link only. English edition: https://rafalab.dfci.harvard.edu/dsbook/probability.html"
+    },
+    "im-repetir": {
+      "titulo": "Grade 7, unit 8, lesson 4: estimating probabilities through repeated experiments (in Spanish)",
+      "por_que": "Class 1. In activity 4.2, a die is rolled 20 times and the frequency is written down after each roll. The summary says why a streak doesn't change the next roll. English edition: https://im.kendallhunt.com/MS/students/2/8/4/index.html"
+    },
+    "nws-lluvia": {
+      "titulo": "Precipitation Probability",
+      "por_que": "Class 1. A one-page document that says what amount counts as rain, where and in what period, and why a 40% is not about area or duration."
+    },
+    "aemet-lluvia": {
+      "titulo": "Forecast by municipality: help page (in Spanish)",
+      "por_que": "Class 1. Look for “Probabilidad de precipitación” (probability of precipitation): it counts any amount, unlike the U.S. service. Link only."
+    },
+    "puntuacion-brier": {
+      "titulo": "Brier score (Spanish edition)",
+      "por_que": "Class 1, further reading. The section on Murphy's decomposition groups the forecasts that share a percentage and compares them with what happened. The formulas can be skipped. English edition: https://en.wikipedia.org/wiki/Brier_score"
     },
     "im-casos": {
       "titulo": "Grade 7, unit 8, lesson 8: keeping track of all possible outcomes (in Spanish)",
