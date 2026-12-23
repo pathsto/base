@@ -21,8 +21,8 @@ El cuaderno tiene **cuatro notas equivocadas**.
 
 - **A.** En la fila `con`, `leche` le lleva 1 punto a `limón`. Por eso sale el doble de probable, aunque 4.1 no sea el doble de 3.1.
 - **B.** `té` después de `con` tiene probabilidad 0.0. Con temperatura 1, por más sorteos que se hagan, esta tabla no lo puede elegir.
-- **C.** Con la tabla contada, un texto nuevo donde `té` siga a `con` no tiene una sorpresa que se pueda calcular. En cambio, con la tabla entrenada sí la tiene.
-- **D.** Otra corrida empezó con todos los puntajes en 5 y dejó `limón` en 8.1. Le da a `limón` más probabilidad que la primera.
+- **C.** Con la tabla contada, si en un texto nuevo `té` sigue a `con`, la sorpresa promedio de ese texto no se puede calcular. En cambio, con la tabla entrenada sí se puede.
+- **D.** Otra corrida empezó con todo en 5 y dejó `leche` en 9.1, `limón` en 8.1 y los demás en −5.0. Le da más probabilidad a `limón` que la primera.
 - **E.** La fila `<fin>` le da 0.143 a cada token. No salió de ningún par del texto: es lo que dan siete puntajes iguales.
 - **F.** Si se usa temperatura 2, `limón` pasa de 3.1 a 1.55 puntos. Como el puntaje baja, su probabilidad en la fila `con` también baja.
 - **G.** Con 100 pasadas más, `té` después de `con` queda todavía más abajo, aunque la salida con 3 decimales muestre lo mismo.

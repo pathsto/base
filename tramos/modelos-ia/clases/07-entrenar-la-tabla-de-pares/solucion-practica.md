@@ -109,6 +109,7 @@ Los segundos dependen de tu máquina.
    - Con 10 pasadas, `gata` queda en 0.308 y `Después` es 1.634. Falta entrenar: con más pasadas mejora.
    - Con paso 0.5, `gata` queda en 0.586. Con 200 pasadas sigue en 0.586. El paso es demasiado grande: la diferencia entre puntajes frena en 0.5, y tanto 0 como 1 dan más sorpresa.
    - Con paso 0.5, `Después` da 0.774, igual que con 0.1. Con tres decimales, ese promedio no muestra la diferencia. Hay que mirar las filas.
+   - Si imprimiste los puntajes con paso 0.5, los nunca vistos quedan cerca de −46 y no en −50. En las cuentas exactas seguirían bajando. En la máquina, la mejora se vuelve tan chica que Python ya no la distingue. La probabilidad sigue siendo mayor que 0.
 
 No demuestra: que la tabla sirva para otro texto. Todo se midió en el mismo texto con el que se entrenó.
 
@@ -120,7 +121,7 @@ No demuestra: que la tabla sirva para otro texto. Todo se midió en el mismo tex
 | dos | 0.666 | 0.333 | 0.001 |
 | tres | 0.575 | 0.407 | 0.018 |
 
-**La primera afirmación es falsa.** El dos es el uno con 3 puntos menos en cada lugar. Reparten igual. Para esta fila, borrar uno no pierde nada, pero no porque haya aprendido menos.
+**El motivo de la primera no sirve.** El dos es el uno con 3 puntos menos en cada lugar, y en esta fila reparten igual. Que los puntajes sean más bajos no muestra que haya aprendido menos. Si aprendió menos en otras filas, con esta sola no se sabe.
 
 **La segunda no está probada.** Los puntajes del tres son los del uno divididos por 2: es lo que queda si alguien guarda el uno con temperatura 2. Eso no demuestra que haya sido así. También pudo salir de otro texto o de otro entrenamiento. La fila sola no permite distinguirlo.
 

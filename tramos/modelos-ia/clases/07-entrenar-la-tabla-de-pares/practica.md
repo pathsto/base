@@ -73,12 +73,15 @@ la gata mira la luna y la gata duerme y la luna mira la gata <fin>
 
 **Después completá (10 min).** Guardá este programa como `entrenar.py`. Faltan tres partes, marcadas con `____`. Algunas líneas que pueden ser nuevas:
 
-- `log2(p)`, que viene de `math`, calcula a qué número hay que elevar 2 para llegar a `p`. Con 1/4 da −2. Al restarlo se suma la sorpresa, 2.
+- `from math import log2` trae `log2` de `math`, que viene con Python. Va una vez, al principio. Con `perf_counter` pasa lo mismo.
+- `log2(p)` calcula a qué número hay que elevar 2 para llegar a `p`. Con 1/4 da −2. Al restarlo se suma la sorpresa, 2.
 - `texto.split()` parte el texto en palabras.
 - `for actual, siguiente in pares` toma los dos valores de cada par y les pone esos nombres.
 - `range(pasadas)` hace que el `for` dé esa cantidad de vueltas.
 - `round(x, 3)` redondea a 3 decimales.
 - `perf_counter()` lee un reloj, en segundos.
+- `entrenar` no tiene `return`: cambia por dentro el diccionario `puntajes` que recibe, y el cambio se ve afuera.
+- El bloque que empieza en `pares = []` recorre el texto una vez. `anterior` recuerda la palabra de la vuelta pasada, y así se arma cada par. Después, los dos `for`, uno adentro del otro, ponen el puntaje inicial en cada fila y columna.
 
 ```python
 from math import log2
@@ -156,12 +159,12 @@ for actual in puntajes:
 **Predecí y corré (25 min).** Escribí todas las predicciones antes de correr.
 
 1. ¿Qué fila no se va a mover? ¿Qué probabilidades va a mostrar?
-2. ¿Qué va a salir en la fila `la`? Correlo y compará cada fila con tu tabla contada. ¿Cuál es la mayor diferencia?
-3. Agregá al final `print(probabilidades(puntajes["la"])["mira"])`, sin redondear. Si el número termina en `e-05`, corré el punto cinco lugares a la izquierda: `3e-05` es 0.00003. ¿Qué le pasa con 200 pasadas? ¿Y a la probabilidad de ese par en tu tabla contada?
+2. ¿Qué va a salir en la fila `la`? Correlo y compará con tu tabla contada cada fila que tenga cuentas. ¿Cuál es la mayor diferencia?
+3. Agregá al final `print(probabilidades(puntajes["la"])["mira"])`, sin redondear. El número después de `e-` dice cuántos lugares correr el punto a la izquierda: `3e-05` es 0.00003. ¿Qué le pasa con 200 pasadas? ¿Y a la probabilidad de ese par en tu tabla contada?
 4. Volvé a 100 pasadas. Agregá al final `print(redondear(puntajes["la"]))` y corré con `inicio = 0` y con `inicio = 5`. ¿Qué cambió y qué quedó igual? Compará con lo que decidiste en la tercera lectura.
 5. Volvé a `inicio = 0`. Probá con `pasadas = 10`. Después, con 100 pasadas y `paso = 0.5`. En los dos casos, `gata` después de `la` queda más lejos de tu proporción contada que en la corrida del punto 2. ¿Es por la misma causa? Comprobalo cambiando una sola cosa por vez.
 
-**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Si `Después` no es menor que `Antes`,** mirá la segunda y la tercera parte: tienen que usar `original`. **Si a los diez minutos no te sale,** abrí las tres líneas completas en la solución, marcá cuál te faltaba y seguí con las predicciones.
+**Si sale `NameError: name '____' is not defined`,** queda una parte sin completar. **Con paso 0.1, 100 pasadas e inicio 0, `Después` tiene que dar 0.774.** Si da otro número, aunque sea menor que `Antes`, mirá la segunda y la tercera parte: tienen que usar `original`. **Si a los diez minutos no te sale,** abrí las tres líneas completas en la solución, marcá cuál te faltaba y seguí con las predicciones.
 
 **Para retomar:** guardá las salidas de cada corrida con su paso, sus pasadas y su inicio.
 

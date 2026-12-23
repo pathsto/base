@@ -1,5 +1,5 @@
 ---
-original: 9502d334b4cf
+original: d58638c4ae1a
 ---
 # Notes on a table about tea
 
@@ -24,8 +24,8 @@ The notebook has **four wrong notes**.
 
 - **A.** In the row `with`, `milk` is 1 point ahead of `lemon`. That is why it is twice as likely, even though 4.1 is not twice 3.1.
 - **B.** `tea` after `with` has probability 0.0. With temperature 1, no matter how many draws are made, this table cannot choose it.
-- **C.** With the counted table, a new text where `tea` follows `with` does not have a surprise that can be calculated. With the trained one, it does.
-- **D.** Another run started with every score at 5 and left `lemon` at 8.1. It gives `lemon` more probability than the first one.
+- **C.** With the counted table, if `tea` follows `with` in a new text, the average surprise of that text cannot be calculated. With the trained table, however, it can.
+- **D.** Another run started with everything at 5 and left `milk` at 9.1, `lemon` at 8.1 and the rest at −5.0. It gives `lemon` more probability than the first one.
 - **E.** The row `<end>` gives 0.143 to each token. That did not come from any pair in the text: it is what seven equal scores give.
 - **F.** If temperature 2 is used, `lemon` goes from 3.1 to 1.55 points. Since the score goes down, its probability in the row `with` also goes down.
 - **G.** With 100 more passes, `tea` after `with` ends up even lower, although the output to 3 decimals shows the same.

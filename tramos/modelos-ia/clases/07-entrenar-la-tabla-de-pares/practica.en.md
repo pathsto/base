@@ -1,5 +1,5 @@
 ---
-original: e9e657f81c0a
+original: 9b072268df81
 ---
 # From three scores to a trained table
 
@@ -76,12 +76,15 @@ the cat watches the moon and the cat sleeps and the moon watches the cat <end>
 
 **Then complete (10 min).** Save this program as `train.py`. Three parts are missing, marked with `____`. Some lines that may be new:
 
-- `log2(p)`, which comes from `math`, calculates which number you have to raise 2 to in order to reach `p`. With 1/4 it gives −2. Subtracting it adds the surprise, 2.
+- `from math import log2` brings in `log2` from `math`, which comes with Python. It goes once, at the top. `perf_counter` works the same way.
+- `log2(p)` calculates which number you have to raise 2 to in order to reach `p`. With 1/4 it gives −2. Subtracting it adds the surprise, 2.
 - `text.split()` splits the text into words.
 - `for current, following in pairs` takes the two values of each pair and gives them those names.
 - `range(passes)` makes the `for` go round that many times.
 - `round(x, 3)` rounds to 3 decimals.
 - `perf_counter()` reads a clock, in seconds.
+- `train` has no `return`: it changes the `scores` dictionary it receives from the inside, and the change shows outside.
+- The block that starts at `pairs = []` goes through the text once. `previous` remembers the word from the last round, and that is how each pair is built. Then the two `for` loops, one inside the other, put the starting score in every row and column.
 
 ```python
 from math import log2
@@ -159,12 +162,12 @@ for current in scores:
 **Predict and run (25 min).** Write all the predictions before running.
 
 1. Which row is not going to move? Which probabilities will it show?
-2. What will come out in the row `the`? Run it and compare each row with your counted table. What is the largest difference?
-3. Add at the end `print(probabilities(scores["the"])["watches"])`, without rounding. If the number ends in `e-05`, move the point five places to the left: `3e-05` is 0.00003. What happens to it with 200 passes? And to the probability of that pair in your counted table?
+2. What will come out in the row `the`? Run it and compare each row that has counts with your counted table. What is the largest difference?
+3. Add at the end `print(probabilities(scores["the"])["watches"])`, without rounding. The number after `e-` says how many places to move the point to the left: `3e-05` is 0.00003. What happens to it with 200 passes? And to the probability of that pair in your counted table?
 4. Go back to 100 passes. Add at the end `print(rounded(scores["the"]))` and run with `start = 0` and with `start = 5`. What changed and what stayed the same? Compare with what you decided in the third reading.
 5. Go back to `start = 0`. Try `passes = 10`. Then, with 100 passes, `step = 0.5`. In both cases, `cat` after `the` ends farther from your counted proportion than in the run from point 2. Is it for the same reason? Check it by changing one thing at a time.
 
-**If you get `NameError: name '____' is not defined`,** there is still a part to complete. **If `After` is not lower than `Before`,** look at the second and third parts: they have to use `original`. **If after ten minutes it does not work out,** open the three complete lines in the solution, mark which one you were missing and go on with the predictions.
+**If you get `NameError: name '____' is not defined`,** there is still a part to complete. **With step 0.1, 100 passes and start 0, `After` has to be 0.774.** If you get another number, even one lower than `Before`, look at the second and third parts: they have to use `original`. **If after ten minutes it does not work out,** open the three complete lines in the solution, mark which one you were missing and go on with the predictions.
 
 **To pick up later:** keep the output of each run with its step, passes and start.
 

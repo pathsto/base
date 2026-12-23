@@ -1,5 +1,5 @@
 ---
-original: af2d1aa9314e
+original: bcbca629c72c
 ---
 # What scores say and what they do not
 
@@ -11,7 +11,7 @@ I would correct **B, D, F and H**. The outputs are from Python 3.14.3.
 
 **C is correct.** In the counted table that pair is worth 0, and halving 1 never reaches 0. In the trained one it is worth more than 0, so the surprise is a large number. B and C talk about the same pair, and only C tells 0 from “almost 0”.
 
-**D is false.** That run left `milk` at 9.1 and `lemon` at 8.1. The difference is still 1 point, and the row gives 0.667 and 0.333 again. **Smallest test:** `start = 5` and look at the row `with`. I would sign: “Both runs give `lemon` the same probability. The scores differ by 5 because they started differently”.
+**D is false.** The seven scores of `with` are 5 points higher than in the first run. There is still 1 point between `milk` and `lemon`, and the row gives 0.667 and 0.333 again. **Smallest test:** calculate the row with the scores in the note, or run with `start = 5`. I would sign: “Both runs give `lemon` the same probability. The scores differ by 5 because they started differently”.
 
 **E is correct.** No pair starts with `<end>`, so no nudge changes the surprise and the seven scores stay equal. 1/7 is 0.143.
 

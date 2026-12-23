@@ -1,5 +1,5 @@
 {
-  "original": "d1b403d25731",
+  "original": "54ce153e31c9",
   "titulo": "Training the table of pairs",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, an `if` and a dictionary, and recognize when two names refer to the same dictionary.",
@@ -13,7 +13,7 @@
   ],
   "construir": {
     "que": "A Python program, with no libraries to install, that trains every score in a table of pairs and shows its probabilities.",
-    "comprobar": "Count by hand the pairs in the text from the practice and compare row by row: with step 0.1 and 100 passes, no probability is more than 0.003 away from the counted one. The average surprise goes down from 2.807 to 0.774. Then start with every score at 5: the probabilities have to be the same, even though the scores are not. A version that compares scores instead of probabilities says they are two different models."
+    "comprobar": "Count by hand the pairs in the text from the practice and compare the six rows that have counts: with step 0.1 and 100 passes, no probability is more than 0.003 away from the counted one. The `<end>` row has nothing to compare with: it stays as it started. The average surprise goes down from 2.807 to 0.774. Then start with every score at 5: the probabilities have to be the same, even though the scores are not. A version that compares scores instead of probabilities says they are two different models."
   },
   "objetivos": [
     "Calculate by hand the probabilities of a row of scores, also with negative scores or scores with decimals.",

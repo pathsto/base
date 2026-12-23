@@ -15,7 +15,7 @@
   ],
   "construir": {
     "que": "Un programa de Python, sin bibliotecas para instalar, que entrena todos los puntajes de una tabla de pares y muestra sus probabilidades.",
-    "comprobar": "Contá a mano los pares del texto de la práctica y compará fila por fila: con paso 0.1 y 100 pasadas, ninguna probabilidad se aparta más de 0.003 de la contada. La sorpresa promedio baja de 2.807 a 0.774. Después empezá con todos los puntajes en 5: las probabilidades tienen que ser las mismas, aunque los puntajes no. Una versión que compara puntajes en lugar de probabilidades dice que son dos modelos distintos."
+    "comprobar": "Contá a mano los pares del texto de la práctica y compará las seis filas que tienen cuentas: con paso 0.1 y 100 pasadas, ninguna probabilidad se aparta más de 0.003 de la contada. La de `<fin>` no tiene con qué compararse: queda como empezó. La sorpresa promedio baja de 2.807 a 0.774. Después empezá con todos los puntajes en 5: las probabilidades tienen que ser las mismas, aunque los puntajes no. Una versión que compara puntajes en lugar de probabilidades dice que son dos modelos distintos."
   },
   "objetivos": [
     "Calcular a mano las probabilidades de una fila de puntajes, también con puntajes negativos o con decimales.",

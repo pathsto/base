@@ -1,5 +1,5 @@
 ---
-original: 3f40c0db1721
+original: 76501773bb68
 ---
 # What each row learned
 
@@ -112,6 +112,7 @@ The seconds depend on your machine.
    - With 10 passes, `cat` ends at 0.308 and `After` is 1.634. It needs more training: with more passes it improves.
    - With step 0.5, `cat` ends at 0.586. With 200 passes it is still at 0.586. The step is too large: the difference between scores stops at 0.5, and both 0 and 1 give more surprise.
    - With step 0.5, `After` gives 0.774, the same as with 0.1. To three decimals, that average does not show the difference. You have to look at the rows.
+   - If you printed the scores with step 0.5, the never-seen ones end near −46 and not at −50. In the exact calculation they would keep going down. On the machine, the improvement becomes so small that Python can no longer tell it apart. The probability is still greater than 0.
 
 It does not show: that the table works for another text. Everything was measured on the same text it was trained on.
 
@@ -123,7 +124,7 @@ It does not show: that the table works for another text. Everything was measured
 | two | 0.666 | 0.333 | 0.001 |
 | three | 0.575 | 0.407 | 0.018 |
 
-**The first claim is false.** File two is file one with 3 points less in each place. They give the same shares. For this row, deleting one of them loses nothing, but not because it learned less.
+**The reason given for the first claim does not hold.** File two is file one with 3 points less in each place, and in this row they give the same shares. Lower scores do not show that it learned less. Whether it learned less in other rows cannot be known from this one alone.
 
 **The second is not proved.** The scores in file three are those in file one divided by 2: that is what you get if someone saves file one with temperature 2. That does not show it was done that way. It may also have come from another text or another training run. The row alone does not let you tell them apart.
 

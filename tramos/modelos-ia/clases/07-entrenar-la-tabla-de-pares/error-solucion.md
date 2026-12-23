@@ -8,7 +8,7 @@ Corregiría **B, D, F y H**. Las salidas son de Python 3.14.3.
 
 **C es correcta.** En la tabla contada ese par vale 0, y partiendo 1 al medio nunca se llega a 0. En la entrenada vale más que 0, así que la sorpresa es un número grande. B y C hablan del mismo par, y solo C distingue 0 de «casi 0».
 
-**D es falsa.** Esa corrida dejó `leche` en 9.1 y `limón` en 8.1. La diferencia sigue siendo 1 punto, y la fila vuelve a dar 0.667 y 0.333. **Prueba mínima:** `inicio = 5` y mirar la fila `con`. Firmaría: «Las dos corridas le dan a `limón` la misma probabilidad. Los puntajes difieren en 5 porque empezaron distinto».
+**D es falsa.** Los siete puntajes de `con` tienen 5 puntos más que en la primera corrida. Entre `leche` y `limón` sigue habiendo 1 punto, y la fila vuelve a dar 0.667 y 0.333. **Prueba mínima:** calcular la fila con los puntajes de la nota, o correr con `inicio = 5`. Firmaría: «Las dos corridas le dan a `limón` la misma probabilidad. Los puntajes difieren en 5 porque empezaron distinto».
 
 **E es correcta.** Ningún par empieza con `<fin>`, así que ningún empujón cambia la sorpresa y los siete puntajes quedan iguales. 1/7 es 0.143.
 

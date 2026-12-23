@@ -1,5 +1,5 @@
 ---
-original: 149916db4317
+original: 31ee001c01c2
 ---
 # Training the table without counting
 
@@ -58,7 +58,7 @@ else:
 
 ## Two cases that counting solves differently
 
-**A pair that never appeared.** When counting, its probability is exactly 0. When training, lowering its score leaves more room for the ones that did appear, and the surprise goes down a little. In the next pass it happens again. The score keeps going down and the probability gets close to 0, but does not reach it: no power of 2 is worth 0. If you round, the screen shows `0.0`.
+**A pair that never appeared.** When counting, its probability is exactly 0. When training, lowering its score leaves more room for the ones that did appear, and the surprise goes down a little. In the next pass it happens again. In the exact calculation, the score keeps going down and the probability gets close to 0, but does not reach it: no power of 2 is worth 0. If you round, the screen shows `0.0`.
 
 **A row with no pairs.** If a token never has another one after it, like the one that marks the end of the text, moving its scores does not change any surprise. It is not trained and stays as it started. With every score at 0, it gives equal shares. It did not learn that from any example.
 

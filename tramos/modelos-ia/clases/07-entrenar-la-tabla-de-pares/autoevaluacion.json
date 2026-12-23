@@ -2,30 +2,30 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Caso ficticio. Tres modelos guardan los puntajes de una misma fila para `rojo`, `azul` y `verde`.\n\n| Modelo | rojo | azul | verde |\n| --- | --- | --- | --- |\n| M | 6 | 5 | 5 |\n| N | 1 | 0 | 0 |\n| O | 3 | 2.5 | 2.5 |\n\nCon temperatura 1, ¿cuáles dan las mismas probabilidades?",
+      "enunciado": "Caso ficticio. Tres modelos guardan los puntajes de una misma fila para `rojo`, `azul` y `verde`.\n\n| Modelo | rojo | azul | verde |\n| --- | --- | --- | --- |\n| M | 5 | 4 | 2 |\n| N | 1 | 0 | −2 |\n| O | 10 | 8 | 4 |\n\nCon temperatura 1, ¿cuáles dan las mismas probabilidades?",
       "tipo": "opcion",
       "opciones": [
-        "M y O",
         "M y N",
+        "M y O",
         "N y O",
         "Los tres"
       ],
-      "correcta": 1,
-      "explicacion": "M y N: los dos dan 0.500, 0.250 y 0.250. N es M con 5 puntos menos en cada lugar, y las diferencias no cambian. O tiene la mitad de los puntajes de M, así que sus diferencias también son la mitad: da 0.414, 0.293 y 0.293, lo mismo que M con temperatura 2. Elegir M y O es pensar que multiplicar o dividir toda la fila no cambia nada. Eso vale para las proporciones, donde se divide por el total, pero no para los puntajes."
+      "correcta": 0,
+      "explicacion": "M y N: los dos dan 0.615, 0.308 y 0.077. N es M con 4 puntos menos en cada lugar, y las diferencias no cambian. O tiene el doble de los puntajes de M, así que sus diferencias también son el doble: da 0.790, 0.198 y 0.012, lo mismo que M con temperatura 1/2. Elegir M y O es pensar que multiplicar o dividir toda la fila no cambia nada. Eso vale para las proporciones, donde se divide por el total, pero no para los puntajes."
     },
     {
       "id": "final-2",
-      "enunciado": "Caso ficticio. Otro programa calcula las probabilidades con potencias de 4 en lugar de 2. Recibe tus puntajes, 0, 1 y 2, sin cambiarlos. ¿Qué probabilidades da? ¿A qué temperatura de tu modelo equivale? ¿Qué puntajes habría que pasarle para que dé las mismas probabilidades que el tuyo con temperatura 1?",
+      "enunciado": "Caso ficticio. Otro programa calcula las probabilidades con potencias de 4 en lugar de 2. Recibe tus puntajes, 1, 1 y 0, sin cambiarlos. ¿Qué probabilidades da? ¿A qué temperatura de tu modelo equivale? ¿Qué puntajes habría que pasarle para que dé las mismas probabilidades que el tuyo con temperatura 1?",
       "tipo": "abierta",
-      "respuesta_modelo": "Da 1/21, 4/21 y 16/21, o sea 0.048, 0.190 y 0.762. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0, 0.5 y 1.",
-      "explicacion": "Da 1/21, 4/21 y 16/21, o sea 0.048, 0.190 y 0.762. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0, 0.5 y 1. 4 es `2 ** 2`, así que elevar 4 a un puntaje es elevar 2 al doble de ese puntaje. Duplicar los puntajes es dividirlos por 1/2. Con 0, 0.5 y 1, las potencias de 4 son 1, 2 y 4, y vuelven 1/7, 2/7 y 4/7. También vale cualquier fila con esas mismas diferencias, como 1, 1.5 y 2. Cambiar la base cambia la escala de los puntajes, no lo que el modelo puede representar."
+      "respuesta_modelo": "Da 4/9, 4/9 y 1/9, o sea 0.444, 0.444 y 0.111. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0.5, 0.5 y 0.",
+      "explicacion": "Da 4/9, 4/9 y 1/9, o sea 0.444, 0.444 y 0.111. Equivale a temperatura 1/2. Para que dé lo mismo que el tuyo hay que pasarle la mitad: 0.5, 0.5 y 0. 4 es `2 ** 2`, así que elevar 4 a un puntaje es elevar 2 al doble de ese puntaje. Duplicar los puntajes es dividirlos por 1/2. Con 0.5, 0.5 y 0, las potencias de 4 son 2, 2 y 1, y salen 2/5, 2/5 y 1/5, como en tu modelo. También vale cualquier fila con esas mismas diferencias, como 1.5, 1.5 y 1. Cambiar la base cambia la escala de los puntajes, no lo que el modelo puede representar."
     },
     {
       "id": "final-3",
-      "enunciado": "Caso ficticio. En un texto, a `llueve` le siguió `mucho` 3 veces y `poco` 2. El programa, con paso 0.5, deja `mucho` en 0.586 después de 100 pasadas. Con 200 pasadas sigue en 0.586. Alguien propone 1000 pasadas para llegar a 0.600. ¿Qué harías y por qué?",
+      "enunciado": "Caso ficticio. En un texto, a `llueve` le siguió `mucho` 5 veces y `poco` 2. La fila tiene solo esas dos opciones, y los puntajes empiezan en 0. Dos personas anotan la probabilidad de `mucho`:\n\n| Corrida | Paso | 20 pasadas | 40 pasadas |\n| --- | --- | --- | --- |\n| Ana | 0.5 | 0.739 | 0.739 |\n| Luz | 0.01 | 0.569 | 0.635 |\n\nContando da 0.714. Las dos piensan correr más pasadas. ¿A quién le sirve? ¿Qué le dirías a la otra?",
       "tipo": "abierta",
-      "respuesta_modelo": "Achicaría el paso, por ejemplo a 0.1. Entre 100 y 200 pasadas no cambió: el entrenamiento ya frenó, y repetirlo no lo mueve. Con empujones de 0.5, la diferencia entre los dos puntajes quedó en 0.5 y las vecinas, 0 y 1, dan más sorpresa.",
-      "explicacion": "Achicaría el paso, por ejemplo a 0.1. Entre 100 y 200 pasadas no cambió: el entrenamiento ya frenó, y repetirlo no lo mueve. Con empujones de 0.5, la diferencia entre los dos puntajes quedó en 0.5 y las vecinas, 0 y 1, dan más sorpresa. El error más probable es pensar que más entrenamiento siempre acerca. Eso vale mientras algo se siga moviendo. Dos corridas con distintas pasadas y el mismo resultado son la pista. Con paso 0.1 la diferencia puede llegar a 0.6, y `mucho` queda en 0.602. Tampoco llega justo a 0.600, pero queda más cerca. Con más pasadas y el paso chico, solo siguen bajando los pares que nunca aparecieron."
+      "respuesta_modelo": "A Luz: entre 20 y 40 pasadas su número todavía se mueve hacia 0.714. A Ana no: ya frenó. Le conviene un paso más chico.",
+      "explicacion": "A Luz: entre 20 y 40 pasadas su número todavía se mueve hacia 0.714. A Ana no: ya frenó. Le conviene un paso más chico. Con empujones de 0.5, la diferencia entre los puntajes de Ana quedó en 1.5, y las vecinas, 1 y 2, dan más sorpresa. Para 5 a 2 haría falta una diferencia de cerca de 1.32. Con paso 0.1 puede llegar a 1.3, que da 0.711. El error más probable es darles el mismo consejo a las dos porque ninguna llegó a 0.714. Lo que las distingue es si el número sigue cambiando. También vale que Ana siga desde donde quedó, con un paso más chico."
     },
     {
       "id": "final-4",

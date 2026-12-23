@@ -20,6 +20,8 @@ La fila es la de antes: puntajes 0, 1 y 2, con probabilidades 1/7, 2/7 y 4/7.
 
 Los dos caminos dan lo mismo, y no es casualidad. Elevar 2 al doble de un puntaje es multiplicar la potencia por sí misma: `2 ** 4` es `2 ** 2` por `2 ** 2`. O sea, es su cuadrado. Con temperatura 2 pasa al revés: elevar 2 a la mitad de un puntaje da la raíz cuadrada de su potencia.
 
+Las proporciones son esas potencias divididas por 7. Al elevarlas al cuadrado, el 7 pasa a ser 49 en las tres. Como es el mismo número para toda la fila, se va al volver a dividir. Con cualquier otra temperatura pasa lo mismo: dividir los puntajes por ella equivale a elevar las proporciones a 1 dividido por la temperatura.
+
 ## Con temperatura 2: completá
 
 Copiá en tu hoja y completá. Usá `2 ** 0.5` = 1.414.
@@ -35,7 +37,7 @@ Guardá tus respuestas para el chequeo.
 
 - **Cambia cuánto se separan las opciones.** Una temperatura mayor que 1 achica las diferencias entre puntajes, y la fila queda más pareja. Una entre 0 y 1 las agranda, y la fila se concentra.
 - **No cambia el orden.** La opción con más puntaje sigue siendo la más probable.
-- **No es lo mismo que sumar.** Sumar 3 a toda la fila deja las diferencias como estaban. Dividir por 3 las cambia todas.
+- **No es lo mismo que sumar.** Sumar 3 a toda la fila deja las diferencias como estaban. Dividir por 3 achica a un tercio todas las que no son 0.
 - **No sirve la temperatura 0.** No se puede dividir por 0. «Elegir siempre la más probable» es otra regla, no una división.
 
 La temperatura tampoco cambia los puntajes guardados. Se aplica al elegir, y el modelo sigue siendo el mismo.

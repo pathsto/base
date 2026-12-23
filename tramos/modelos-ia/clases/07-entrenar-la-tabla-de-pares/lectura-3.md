@@ -55,7 +55,7 @@ else:
 
 ## Dos casos que contar resuelve distinto
 
-**Un par que nunca apareció.** Contando, su probabilidad es exactamente 0. Entrenando, bajar su puntaje deja más lugar para los que sí aparecieron, y la sorpresa baja un poco. En la pasada siguiente vuelve a pasar. El puntaje sigue bajando y la probabilidad se acerca a 0, pero no llega: ninguna potencia de 2 vale 0. Si redondeás, en la pantalla se ve `0.0`.
+**Un par que nunca apareció.** Contando, su probabilidad es exactamente 0. Entrenando, bajar su puntaje deja más lugar para los que sí aparecieron, y la sorpresa baja un poco. En la pasada siguiente vuelve a pasar. En las cuentas exactas, el puntaje sigue bajando y la probabilidad se acerca a 0, pero no llega: ninguna potencia de 2 vale 0. Si redondeás, en la pantalla se ve `0.0`.
 
 **Una fila sin ningún par.** Si un token nunca tiene otro detrás, como el que marca el final del texto, mover sus puntajes no cambia ninguna sorpresa. No se entrena y queda como empezó. Con todos los puntajes en 0, reparte en partes iguales. Eso no lo aprendió de ningún ejemplo.
 

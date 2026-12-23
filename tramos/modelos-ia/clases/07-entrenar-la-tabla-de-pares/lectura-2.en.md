@@ -1,5 +1,5 @@
 ---
-original: 0e0579877bf3
+original: d63a26639bda
 ---
 # Temperature divides the scores
 
@@ -23,6 +23,8 @@ The row is the one from before: scores 0, 1 and 2, with probabilities 1/7, 2/7 a
 
 Both ways give the same, and it is no accident. Raising 2 to twice a score is multiplying the power by itself: `2 ** 4` is `2 ** 2` times `2 ** 2`. In other words, it is its square. With temperature 2 it goes the other way: raising 2 to half a score gives the square root of its power.
 
+The proportions are those powers divided by 7. When you square them, the 7 becomes 49 in all three. Since it is the same number for the whole row, it goes away when you divide again. The same happens with any other temperature: dividing the scores by it is equivalent to raising the proportions to 1 divided by the temperature.
+
 ## With temperature 2: complete it
 
 Copy this onto your sheet and complete it. Use `2 ** 0.5` = 1.414.
@@ -38,7 +40,7 @@ Keep your answers for the check.
 
 - **How far apart the options are changes.** A temperature greater than 1 shrinks the differences between scores, and the row becomes more even. One between 0 and 1 widens them, and the row becomes more concentrated.
 - **The order does not change.** The option with the highest score is still the most likely.
-- **It is not the same as adding.** Adding 3 to the whole row leaves the differences as they were. Dividing by 3 changes them all.
+- **It is not the same as adding.** Adding 3 to the whole row leaves the differences as they were. Dividing by 3 shrinks to a third all those that are not 0.
 - **Temperature 0 does not work.** You cannot divide by 0. “Always choose the most likely” is a different rule, not a division.
 
 Temperature does not change the stored scores either. It is applied when choosing, and the model is still the same.
