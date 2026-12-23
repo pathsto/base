@@ -1,0 +1,44 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un programa pone al principio de cada pedido 200 tokens de instrucciones y después reenvía toda la charla. Cada pregunta mide 10 tokens y cada respuesta, 100. Un equipo quiere bajar la suma de los pedidos y duda entre dos cambios: instrucciones de 100 tokens o respuestas de 50. ¿Cuál baja más la suma en una charla de 4 preguntas? ¿Y en una de 6? Explicá por qué.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con 4 preguntas, los pedidos son 210, 320, 430 y 540: suman 1500. Con instrucciones de 100 la suma es 1100 y con respuestas de 50, 1200: conviene acortar las instrucciones. Con 6 preguntas la suma es 2910; con instrucciones de 100 queda en 2310 y con respuestas de 50, en 2160: conviene acortar las respuestas.",
+      "explicacion": "Con 4 preguntas, los pedidos son 210, 320, 430 y 540: suman 1500. Con instrucciones de 100 la suma es 1100 y con respuestas de 50, 1200: conviene acortar las instrucciones. Con 6 preguntas la suma es 2910; con instrucciones de 100 queda en 2310 y con respuestas de 50, en 2160: conviene acortar las respuestas. Las instrucciones van una vez en cada pedido: el ahorro es 100 por pregunta, 400 y 600. Cada respuesta vuelve en todos los pedidos que siguen: con 4 preguntas hay 3 + 2 + 1 = 6 reenvíos y con 6 hay 15, así que se ahorran 300 y 750. Si comparaste solo el último pedido, los dos cambios se cruzan antes, y esa es otra pregunta. Falta ver si las respuestas de 50 tokens siguen sirviendo."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Alguien pega un contrato de 3000 tokens y hace una pregunta. La ventana es de 8000, con una reserva de 1000. El programa guarda cada pedido y el contrato figura completo. La respuesta dice que el contrato no fija una multa, pero la cláusula 14, a mitad del texto, la fija. ¿Qué seguirías?",
+      "tipo": "opcion",
+      "opciones": [
+        "Pasar a una ventana de 16.000: la cláusula quedó afuera del pedido",
+        "Repetir el pedido con la cláusula en otro lugar y contar aciertos",
+        "Dar por probado que falla por estar en el medio: es lo que se midió"
+      ],
+      "correcta": 1,
+      "explicacion": "Repetir el pedido con la cláusula en otro lugar y contar aciertos. La cláusula estaba: el contrato y la pregunta entran en 7000 y el pedido guardado lo muestra. Una ventana más grande no agrega nada que falte. La tercera opción parte de algo que se vio en otros modelos y otros textos: es una buena sospecha, pero acá hay una sola respuesta. También puede ser que la cláusula use otra palabra para la multa. Comparar varios pedidos, cambiando solo el lugar, ayuda a distinguirlo."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Hay tres preguntas de 10 tokens sobre el mismo documento de 500. Forma 1: un solo pedido con el documento y las tres preguntas. Forma 2: tres pedidos sueltos, cada uno con el documento y una pregunta, sin reenviar respuestas. Calculá los tokens enviados y los pares de una atención en cada forma. ¿Cuál elegirías si la tercera pregunta usa la respuesta de la primera? ¿Qué no dicen tus cuentas?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Forma 1: 530 tokens y 530 × 531 / 2 = 140.715 pares. Forma 2: 3 × 510 = 1530 tokens y 3 × 510 × 511 / 2 = 390.915 pares. Elegiría la 1: en la 2, el pedido de la tercera pregunta no lleva la primera ni su respuesta. Las cuentas no dicen en cuál se responde mejor.",
+      "explicacion": "Forma 1: 530 tokens y 530 × 531 / 2 = 140.715 pares. Forma 2: 3 × 510 = 1530 tokens y 3 × 510 × 511 / 2 = 390.915 pares. Elegiría la 1: en la 2, el pedido de la tercera pregunta no lleva la primera ni su respuesta. Las cuentas no dicen en cuál se responde mejor. Partir un texto en pedazos baja los pares, pero acá no se partió: el documento se mandó tres veces. También vale una charla que reenvíe todo, si calculaste que manda más tokens que las otras dos. En la forma 1, la respuesta a la primera pregunta queda a la vista al escribir la tercera, si el modelo las contesta en orden. Para saber cuál responde mejor hay que probar las dos con preguntas de respuesta conocida."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "Caso ficticio. Una máquina tiene 25 GB libres, contados con 1 GB = 10⁹ bytes. Un modelo de 13 mil millones de parámetros se guarda con 2 bytes por número. Un informe dice: «Son 24,21 GiB, menos que 25: entra». ¿Lo firmarías? Proponé una forma de que los parámetros entren y decí qué habría que medir después.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Son 26 GB, y la máquina tiene 25: no entran. En GiB, 24,21 contra 23,28. Con 1 byte por número son 13 GB y entran. Después mediría cuánta memoria pide al responder con el pedido más largo y cómo cambian las respuestas.",
+      "explicacion": "No. Son 26 GB, y la máquina tiene 25: no entran. En GiB, 24,21 contra 23,28. Con 1 byte por número son 13 GB y entran. Después mediría cuánta memoria pide al responder con el pedido más largo y cómo cambian las respuestas. El informe hizo bien la conversión del modelo, pero dejó la máquina en GB. Mezclar unidades puede engañar para los dos lados: rechazar algo que entra o aceptar algo que no. También vale proponer una máquina con más memoria o un modelo con menos parámetros, si hacés la cuenta. Que entren los parámetros no prueba que alcance para responder."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Un modelo ya calculó una atención para un texto de 250 tokens, con máscara, y guardó los resultados. Se agrega un token al final. ¿Cuántos pares nuevos hay que comparar? ¿Cambian los resultados de los 250 anteriores? ¿Y si, en lugar de agregar uno al final, se cambia el primer token?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Hay 251 pares nuevos: el token agregado se compara con los 250 anteriores y consigo mismo. Los resultados anteriores no cambian, porque ninguno mira lo que viene después. Si se cambia el primero, pueden cambiar todos: todos lo miran.",
+      "explicacion": "Hay 251 pares nuevos: el token agregado se compara con los 250 anteriores y consigo mismo. Los resultados anteriores no cambian, porque ninguno mira lo que viene después. Si se cambia el primero, pueden cambiar todos: todos lo miran. Sin guardar nada habría que rehacer 251 × 252 / 2 = 31.626 pares. Por eso guardar ayuda cuando lo nuevo va al final, como en una charla que solo crece. Cortar mensajes del principio es distinto: cambia lo que miran todos los que quedan. Si dijiste que los anteriores cambian al agregar uno al final, les sacaste la máscara."
+    }
+  ]
+}

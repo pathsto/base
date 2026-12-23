@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c4-1",
+      "enunciado": "Un modelo se anuncia como «20B» y se guarda con 1 byte por número. ¿Cuánta memoria ocupan sus parámetros?",
+      "tipo": "opcion",
+      "opciones": [
+        "20 GB: son 20 mil millones de parámetros de 1 byte",
+        "20 bytes: la B del nombre dice cuántos bytes ocupa",
+        "20.000 GB: son 20 billones de parámetros de 1 byte"
+      ],
+      "correcta": 0,
+      "explicacion": "20 GB. La B viene del inglés *billion*, mil millones: 20.000.000.000 × 1 byte. En GiB son 18,63. Leer «billones» multiplica todo por mil. Leer «bytes» confunde la cantidad de números con lo que ocupan: con 2 bytes por número, el mismo 20B ocuparía 40 GB."
+    },
+    {
+      "id": "c4-2",
+      "enunciado": "Volvé al modelo de 1200 millones de parámetros con 4 bytes por número y la máquina con 4,6 GiB libres. ¿Entran los parámetros? ¿Qué dirías de usarlo ahí?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Son 4.800.000.000 bytes: 4,8 GB o 4,47 GiB. Entran en 4,6 GiB. Con eso solo no diría que funciona: quedan unos 0,13 GiB para los resultados intermedios y todo lo demás.",
+      "explicacion": "Son 4.800.000.000 bytes: 4,8 GB o 4,47 GiB. Entran en 4,6 GiB. Con eso solo no diría que funciona: quedan unos 0,13 GiB para los resultados intermedios y todo lo demás. Si dijiste que no entran, comparaste 4,8 GB con 4,6 GiB, que son unidades distintas. Si dijiste que funciona, tomaste la memoria de los parámetros como si fuera toda la que hace falta. Lo que sigue es probarlo con el pedido más largo que esperás, o guardarlo con menos bytes por número y medir cómo cambian las respuestas."
+    },
+    {
+      "id": "c4-3",
+      "enunciado": "Un modelo está cargado en una máquina y la charla se va haciendo más larga. ¿Qué pasa con la memoria que ocupan sus parámetros?",
+      "tipo": "opcion",
+      "opciones": [
+        "Crece con cada turno, porque el modelo guarda ahí la charla",
+        "Queda igual, porque la charla no agrega ni quita parámetros",
+        "Se achica con cada turno, porque la charla le ocupa el lugar"
+      ],
+      "correcta": 1,
+      "explicacion": "Queda igual. Los parámetros se fijaron al entrenar, y contestar no los cambia. La charla llega como texto en cada pedido. Lo que sí puede crecer es la memoria para los resultados intermedios, que se suma a la de los parámetros. Por eso un modelo que respondía bien puede quedarse sin memoria con un pedido más largo."
+    }
+  ]
+}

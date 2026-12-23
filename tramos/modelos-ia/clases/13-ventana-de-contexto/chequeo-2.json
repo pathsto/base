@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Volvé a la charla que completaste: ventana 100, reserva 30 y un pedido con mensajes de 25, 20, 15, 10 y 12 tokens, del más viejo al más nuevo. El programa corta lo viejo. ¿Cuál es el límite, qué queda afuera y cuánto mide el pedido que se manda?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El límite es 100 − 30 = 70. El pedido completo mide 82 y no entra. Sin el primer mensaje quedan 57, que entran. Queda afuera solo el de 25.",
+      "explicacion": "El límite es 100 − 30 = 70. El pedido completo mide 82 y no entra. Sin el primer mensaje quedan 57, que entran. Queda afuera solo el de 25. Quien dice que no hacía falta cortar compara 82 con 100 y se olvida de la reserva: quedarían 18 tokens para una respuesta que puede necesitar 30. Si sacaste también el de 20, seguiste cortando después de que ya entraba."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. En una charla larga, alguien escribió al principio que su local abre a las 9. Mucho después, el asistente propone un horario que empieza a las 7. ¿Qué mirarías primero para encontrar la causa?",
+      "tipo": "opcion",
+      "opciones": [
+        "El último pedido que se mandó, para ver si las 9 estaban ahí",
+        "La cantidad de parámetros, para ver si el modelo es muy chico",
+        "La regla con que se eligió cada token, para ver si hubo sorteo"
+      ],
+      "correcta": 0,
+      "explicacion": "El último pedido. Si las 9 no estaban, el modelo no pudo tomarlas de ahí: lo que hay que cambiar es qué manda el programa. Si estaban, recién entonces tiene sentido buscar otra causa. El tamaño del modelo y el sorteo pueden influir en una respuesta, pero ninguno de los dos explica un dato que no llegó, y mirarlos primero no dice si llegó."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un pedido no entra en la ventana. El programa X corta lo viejo y manda el resto. El programa Y avisa que hay un error. El programa Z manda un resumen de lo viejo y el resto completo. ¿Qué se puede afirmar con estos datos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Con Z no se pierde nada importante: el resumen conserva los datos",
+        "Y usa un modelo con una ventana más chica que la de X y la de Z",
+        "Con X y con Z puede haber una respuesta sin que se note qué faltó"
+      ],
+      "correcta": 2,
+      "explicacion": "Con X y con Z puede haber una respuesta sin que se note qué faltó. En X, lo cortado no llega; en Z, llega lo que el resumen haya conservado, y puede haber dejado afuera justo lo que hacía falta. Y puede usar el mismo modelo que los otros dos: lo que cambia es la regla del programa. Su aviso molesta más, pero no esconde el problema."
+    }
+  ]
+}

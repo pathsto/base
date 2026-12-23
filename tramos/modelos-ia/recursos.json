@@ -210,6 +210,17 @@
       "revisado": null
     },
     {
+      "id": "prefijos-binarios",
+      "titulo": "Definitions of the SI units: The binary prefixes",
+      "autor": "National Institute of Standards and Technology (NIST)",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "por_que": "Para la clase 13. La tabla, en inglés, da el valor exacto de un GiB y de un GB. Abajo cuenta de dónde viene la confusión entre las dos unidades.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "contexto-largo",
       "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",
       "autor": "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni y Percy Liang",

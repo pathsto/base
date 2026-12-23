@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "f24e591b276c",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -76,6 +76,10 @@
     "d2l-memoria": {
       "titulo": "Dive into Deep Learning · Parameters, State, and Memory",
       "por_que": "For class 13. Read the start of §5.2: it shows how much memory the parameters of an 8-billion-parameter model take up at 4 bytes per number. Training it takes more. The code uses external libraries: you can skip it."
+    },
+    "prefijos-binarios": {
+      "titulo": "Definitions of the SI units: The binary prefixes",
+      "por_que": "For class 13. The table gives the exact value of a GiB and of a GB. Below, it explains where the confusion between the two units comes from."
     },
     "contexto-largo": {
       "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",

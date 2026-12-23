@@ -1,0 +1,89 @@
+{
+  "original": "b88d876f6cc9",
+  "titulo": "The context window and its cost",
+  "saber_antes": [
+    "From programming class 12, go through a list with a `for` and keep a count in a variable.",
+    "From programming class 13, follow a program split into functions: what each one receives and what it returns.",
+    "From logic class 7, recall the sum 1 + 2 + ⋯ + n.",
+    "From logic classes 11 to 14, run with `python3` a program saved in a folder.",
+    "The rest is recalled here in a sentence or two: what a token is, what attention compares and what a parameter is."
+  ],
+  "entender": [
+    "Why the last request of a chat and the sum of all the requests are different numbers, and what each one is for.",
+    "Who decides what is left out when the window fills up, and why a fact fitting does not ensure that the reply uses it.",
+    "Why doubling the text takes the pairs in attention to almost four times as many and does not change the memory for the parameters."
+  ],
+  "construir": {
+    "que": "A Python program, with no libraries to install, that builds each request of a chat, cuts the old part when it does not fit and works out the pairs in attention and the memory for the parameters.",
+    "comprobar": "With the chat from the practice and no cutting, the requests are 12, 26, 43, 57 and 76, and add up to 214. With a window of 70 and a reserve of 12, the fifth is 56 and 2 messages are left out. A version that forgets the reserve gives 64 and fails."
+  },
+  "objetivos": [
+    "Work out the last request, the sum of the requests and the whole chat when each request resends what came before.",
+    "Point out what is left out when the window fills up under the program’s rule, counting the reserve for the reply.",
+    "Count the pairs in an attention with a mask and predict how much they grow when the tokens double.",
+    "Work out the memory to store the parameters in GB and in GiB, and say what that calculation does not prove.",
+    "Tell a fact that did not reach the model from one that did and was not used, and propose the test."
+  ],
+  "bibliografia": {
+    "contexto-largo": {
+      "para_que": "Read the abstract and figure 1. What did they keep the same and what did they move to find out whether the place of the fact mattered?"
+    },
+    "slp3": {
+      "para_que": "In chapter 7, look at figure 7.10 (the pairs with the mask) and, in section 7.8, at what is stored so as not to recalculate and at the table with the window and the parameters of several models."
+    },
+    "d2l-memoria": {
+      "para_que": "At the start of section 5.2, redo the calculation for the 8-billion model with 4 bytes. Why does training it take four times as much?"
+    },
+    "prefijos-binarios": {
+      "para_que": "Look in the table for the value of a GiB and of a GB, and read why “megabyte” came to have more than one meaning."
+    },
+    "tokens-idiomas": {
+      "para_que": "Read the three effects listed in the introduction. What changes in the window if the same text takes up more tokens in another language?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The shelf that does not fit (5 min)",
+      "texto": "Fictional case. In the first message you tell an assistant that your storeroom is 3 metres long. You go on chatting for quite a while. At the end you ask for a plan, and it suggests a shelf of 4 metres. Write two possible causes and what you would look at to tell one from the other. Would asking it again whether it remembers the length be enough?"
+    },
+    "repaso": {
+      "titulo": "Two tables, a weight and a stack (7 min)"
+    },
+    "lectura": {
+      "titulo": "Each request carries everything again (6 min)"
+    },
+    "chequeo-1": {
+      "titulo": "One request or the sum (6 min)"
+    },
+    "lectura-2": {
+      "titulo": "When not everything fits (8 min)"
+    },
+    "chequeo-2": {
+      "titulo": "What was left out (7 min)"
+    },
+    "lectura-3": {
+      "titulo": "How many pairs are compared (6 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Twice the text (6 min)"
+    },
+    "lectura-4": {
+      "titulo": "Where the parameters are stored (8 min)"
+    },
+    "chequeo-4": {
+      "titulo": "It fits, and then? (7 min)"
+    },
+    "practica": {
+      "titulo": "The party at the hall (135 min)"
+    },
+    "error": {
+      "titulo": "The plant nursery report (20 min)"
+    },
+    "final": {
+      "titulo": "Five new cases (28 min)"
+    },
+    "entrega": {
+      "titulo": "What reached the model (20 min)"
+    }
+  }
+}

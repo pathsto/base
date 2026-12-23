@@ -1,0 +1,28 @@
+{
+  "original": "3c357c528bf4",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. In each request, a chat program sends a model the whole chat so far and the new question. Each question has 10 words and each reply, 90. How many words does the model receive with the fifth question?",
+      "opciones": [
+        "10: those in the fifth question, because it already received the others",
+        "50: those in the five questions, because the replies are its own",
+        "410: those in the four earlier turns and those in the question"
+      ],
+      "explicacion": "410. Four turns of 100 words are 400, plus the 10 in the new question. Answering 10 assumes that the model keeps what it already received: the program keeps it, and that is why it sends it again. Answering 50 leaves out the replies. The model wrote them, but if they do not come back in the request, it does not have them in view."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. A chat has three turns. The questions measure 5, 8 and 6 tokens; the replies, 25, 12 and 10. Each request resends everything so far. Work out the last request, the sum of the requests and the whole chat.",
+      "respuesta_modelo": "The requests are 5, 5 + 25 + 8 = 38 and 38 + 12 + 6 = 56. The last one is 56, the sum is 99 and the whole chat, 56 + 10 = 66.",
+      "explicacion": "The requests are 5, 5 + 25 + 8 = 38 and 38 + 12 + 6 = 56. The last one is 56, the sum is 99 and the whole chat, 56 + 10 = 66. If your sum was 66, you counted each message only once and lost the resends. If your second request was 13, reply 1 was missing. If your last one was 66, you put in reply 3, which does not exist yet when that request is sent. Check per message: 5 × 3 + 25 × 2 + 8 × 2 + 12 + 6 = 99."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. The model in a chat can look at up to 1000 tokens in one go. When the chat ends, the sum of the requests is 3000. With that single piece of data, was there any request that did not fit?",
+      "opciones": [
+        "Yes: the sum of the requests is three times what it can look at",
+        "It is not known: you have to see how big each request was",
+        "No: the sum is not compared with that maximum, so it all fitted"
+      ],
+      "explicacion": "It is not known. The maximum applies to each request, not to the sum. There could have been ten requests of 300, and they all fitted, or one of 1400 and other smaller ones. The first option compares two numbers that do not go together. The third notices that, but it does not follow that everything fitted: you still have to look at the longest request."
+    }
+  }
+}
