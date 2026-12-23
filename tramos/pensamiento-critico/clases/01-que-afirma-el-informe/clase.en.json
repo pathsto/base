@@ -14,7 +14,7 @@
   },
   "objetivos": [
     "Classify a sentence as checkable or opinion according to what you'd have to look at to find out whether it's true.",
-    "Separate into parts a sentence that mixes a fact with a judgement.",
+    "Separate into parts a sentence that mixes a fact with a judgment.",
     "Distinguish what a report claims from what you checked for yourself."
   ],
   "bibliografia": {

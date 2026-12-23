@@ -1,5 +1,5 @@
 {
-  "original": "20658834d6ef",
+  "original": "60df5c191e93",
   "preguntas": {
     "final-1": {
       "enunciado": "For any integer n ≥ 2, which remainder class modulo n is −1 in?",
@@ -34,13 +34,13 @@
       "explicacion": "To be reflexive, a + a = 2a would have to be a multiple of 3 for every a, and with a = 1 it isn't. It isn't transitive either: 1 is related to 2, because 1 + 2 = 3, and 2 to 1, but 1 isn't related to 1. It's symmetric, but one property isn't enough. The first option confuses it with congruence, which uses the difference: a − a = 0 is always a multiple of 3. A change of sign changes the relation: before deciding, try the three properties with small numbers.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definitions 2.3 to 2.5, and §2.3, Definition 2.10, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     },
     "final-5": {
-      "enunciado": "It's true that, if a ≡ b (mod 10), then a ≡ b (mod 5). What happens with its converse and its contrapositive?",
+      "enunciado": "It's true that, if a ≡ b (mod 10), then a ≡ b (mod 5). What happens with its converse, \"if a ≡ b (mod 5), then a ≡ b (mod 10),\" and with its contrapositive, \"if a ≢ b (mod 5), then a ≢ b (mod 10)\"? The sign ≢ means that they aren't congruent.",
       "opciones": [
         "Both are true: if a conditional is true, its converse and its contrapositive are true too",
         "The converse is true and the contrapositive is false: since 5 divides 10, you can go back from 5 to 10",
         "The converse is false, with a = 5 and b = 0; the contrapositive is true, because it's equivalent to the original"
       ],
-      "explicacion": "The converse says: if a ≡ b (mod 5), then a ≡ b (mod 10). With a = 5 and b = 0, 5 − 0 = 5 is a multiple of 5 and not of 10. The contrapositive says: if a and b aren't congruent modulo 5, they aren't congruent modulo 10 either. It's true because it's equivalent to the original conditional, as in class 02. The first option takes for granted that the converse inherits the truth of the original. To refute the converse, one counterexample is enough.\n\nOur own case. The converse and the contrapositive are in Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html), *Related Statements*, which is only linked."
+      "explicacion": "The converse says: if a ≡ b (mod 5), then a ≡ b (mod 10). With a = 5 and b = 0, 5 − 0 = 5 is a multiple of 5 and not of 10. The contrapositive says: if a and b aren't congruent modulo 5, they aren't congruent modulo 10 either. It's true because it fails in exactly the same cases as the original conditional: when a and b are congruent modulo 10 and aren't congruent modulo 5. The first option takes for granted that the converse inherits the truth of the original. To refute the converse, one counterexample is enough.\n\nOur own case. The converse and the contrapositive are in Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html), *Related Statements*, which is only linked."
     }
   }
 }

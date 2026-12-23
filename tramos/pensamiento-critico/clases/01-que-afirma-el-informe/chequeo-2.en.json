@@ -13,16 +13,16 @@
         "Opinion: the first word judges what happened",
         "Checkable: it gives an exact duration in hours"
       ],
-      "explicacion": "It needs to be cut. The six hours can be checked with the start and end times. “Unfortunately” is a judgement: someone paid by the hour may not have thought it a pity. Labelling it all as opinion throws away a useful fact. Labelling it all as checkable lets the judgement through as if it had been measured."
+      "explicacion": "It needs to be cut. The six hours can be checked with the start and end times. “Unfortunately” is a judgment: someone paid by the hour may not have thought it a pity. Labeling it all as opinion throws away a useful fact. Labeling it all as checkable lets the judgment through as if it had been measured."
     },
     "c2-3": {
-      "enunciado": "Fictional case: “I waited a long time for the bus.” Which of these versions replaces “a long time” with something checkable, without adding a judgement?",
+      "enunciado": "Fictional case: “I waited a long time for the bus.” Which of these versions replaces “a long time” with something checkable, without adding a judgment?",
       "opciones": [
         "“I give that wait a 2 out of 10.”",
         "“I waited 35 minutes, which is unacceptable.”",
         "“I waited longer than the sign says.”"
       ],
-      "explicacion": "The one about the sign has no number at all and can still be checked: I compare my wait with the time it shows. The 2 out of 10 is a personal score. The 35 minutes can be measured, but “unacceptable” adds a judgement. A number isn't enough to make the whole sentence checkable."
+      "explicacion": "The one about the sign has no number at all and can still be checked: I compare my wait with the time it shows. The 2 out of 10 is a personal score. The 35 minutes can be measured, but “unacceptable” adds a judgment. A number isn't enough to make the whole sentence checkable."
     }
   }
 }

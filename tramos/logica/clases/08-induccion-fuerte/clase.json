@@ -2,7 +2,7 @@
   "id": "logica/08",
   "titulo": "Inducción fuerte",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 07, recuperá cómo es una demostración por inducción: el enunciado P(n), el caso base, la hipótesis inductiva para un k cualquiera y el paso de P(k) a P(k + 1).",
     "De Lógica 03, recuperá que un «para todo» sobre un conjunto vacío es verdadero, y de Lógica 02, cómo se demuestra un condicional suponiendo el antecedente."

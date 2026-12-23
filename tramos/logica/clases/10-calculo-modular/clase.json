@@ -1,8 +1,8 @@
 {
   "id": "logica/10",
   "titulo": "Cálculo modular",
-  "version": "0.1.0",
-  "estado": "borrador",
+  "version": "0.1.1",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 09, recuperá cómo se escribe la división entera a = q · n + r con 0 ≤ r < n, también con un a negativo, y que a ≡ b (mod n) quiere decir que n divide a a − b.",
     "De Lógica 07, recuperá cómo se arma una demostración por inducción: el caso base, la hipótesis para un k cualquiera y el renglón del paso donde se usa."

@@ -5,11 +5,11 @@ original: 6b74f852cde2
 
 **Allowed help: none for classifying.** To understand the English you can use the word table from the opening, a dictionary or a translator. The labels and the reasons are yours. Pencil and paper are enough, and you can take a break between one part and the next.
 
-## Read without labelling (15 min)
+## Read without labeling (15 min)
 
 Open the report [Cloudflare outage on June 21, 2022](https://blog.cloudflare.com/cloudflare-outage-on-june-21-2022/) and read only the introduction: the first three paragraphs, before “Background.” They have five, two and two sentences. Number them 1 to 9 on your sheet and write next to each, in your own words, what it says.
 
-Before classifying, write down your prediction: **in how many of the nine will you find an opinion or a judgement?**
+Before classifying, write down your prediction: **in how many of the nine will you find an opinion or a judgment?**
 
 **To pick up later:** keep the numbered list and the prediction.
 
@@ -24,7 +24,7 @@ Make a table with one row for each part. A sentence can take up two or three row
 - Under **What I'd look at**, you don't need to have access. Write which record, measurement or document would do.
 - Under **What I have**, write “the report says so” or “I checked it.”
 
-When you finish, count the sentences with an opinion or a judgement and compare with your prediction. If they don't match, note what made you expect something else.
+When you finish, count the sentences with an opinion or a judgment and compare with your prediction. If they don't match, note what made you expect something else.
 
 **To pick up later:** keep the table uncorrected. If you change a label afterwards, cross it out and leave both.
 

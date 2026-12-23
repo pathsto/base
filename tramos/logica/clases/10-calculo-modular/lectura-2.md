@@ -44,7 +44,7 @@ Para comprobarlo: 5284 = 9 · 587 + 1. Todo número es congruente módulo 9 con 
 
 Si a · b = c, los restos módulo 9 también cumplen la cuenta: el resto de a por el de b deja el mismo resto que c. Con 5284 · 7 = 36 988, los restos de los factores son 1 y 7, y 1 · 7 = 7; las cifras de 36 988 suman 34, y 34 ≡ 7. Coinciden.
 
-Fijate qué forma tiene la regla: «si la cuenta está bien, los restos coinciden». Lo que se puede concluir con seguridad es su contrarrecíproca, como en la clase 02: si los restos no coinciden, la cuenta está mal. Que coincidan no demuestra que esté bien.
+Fijate qué forma tiene la regla: «si la cuenta está bien, los restos coinciden». Lo que se puede concluir con seguridad es su contrarrecíproca, que falla en los mismos casos que la regla: si los restos no coinciden, la cuenta está mal. Que coincidan no demuestra que esté bien.
 
 Guardá tus respuestas antes del chequeo.
 

@@ -23,7 +23,7 @@ Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada cam
 
 Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
-Las clases están publicadas. Ninguna persona las revisó completas todavía; si encontrás un error, avisanos. · The classes are published. No one has reviewed them in full yet; if you find a mistake, let us know.
+Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos. · The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
 ## Cómo sumar un tramo a un camino
 

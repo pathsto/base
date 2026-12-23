@@ -2,7 +2,7 @@
   "original": "2109e10fa556",
   "preguntas": {
     "final-1": {
-      "enunciado": "Imagine a fair where one stall accepts $\\neg(P \\land Q)$ and another accepts $\\neg P \\land \\neg Q$. P and Q stand for two coupons. Which presentation tells the stalls apart?",
+      "enunciado": "Imagine a fair where one stall accepts $\\neg(P \\land Q)$ and another accepts $\\neg P \\land \\neg Q$. P and Q stand for two coupons. Which set of coupons tells the stalls apart?",
       "opciones": [
         "Both coupons",
         "Only coupon Q",

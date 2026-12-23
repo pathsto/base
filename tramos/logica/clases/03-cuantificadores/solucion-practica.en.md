@@ -56,7 +56,7 @@ The fourth person has to lack both H and M. They’re the counterexample to 11 a
 | 3 | {0} | P and Q are true of nothing | The first T, the second F |
 | D.1 | {0} | A and B are true of nothing | The premise T, the conclusion F |
 
-In pair 2 it doesn’t matter what you do with Q. The book makes Q true of 0 in pairs 2 and 3, and that works too. In all four interpretations the antecedent’s predicate is empty. That way the universal with an arrow holds vacuously, and the existential with an arrow holds thanks to an object left outside the antecedent. In these four cases a single object is enough.
+In pair 2 it doesn’t matter what you do with Q. The book makes Q true of 0 in pairs 2 and 3, and that works too. In all four interpretations the antecedent’s predicate is empty. That way the universal with an arrow holds without any object having to satisfy anything, and the existential with an arrow holds thanks to an object left outside the antecedent. In these four cases a single object is enough.
 
 ## A verdict on the account policy
 

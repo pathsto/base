@@ -1,8 +1,8 @@
 {
   "id": "logica/09",
   "titulo": "Restos y congruencias",
-  "version": "0.1.0",
-  "estado": "borrador",
+  "version": "0.1.1",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 08, recuperá por qué, si el paso de una inducción retrocede d lugares, hacen falta d casos base.",
     "De Lógica 05, recuperá qué es una relación reflexiva, simétrica y transitiva, y cómo una relación de equivalencia agrupa los elementos."

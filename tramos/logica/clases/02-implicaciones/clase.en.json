@@ -3,7 +3,7 @@
   "titulo": "Implications and counterexamples",
   "objetivos": [
     "Identify the antecedent and the consequent in sentences with “if” and “only if.”",
-    "Build an assignment that makes a conditional false, or explain why none exists.",
+    "Build a valuation that makes a conditional false, or explain why none exists.",
     "Tell a rule apart from its converse and from its negation."
   ],
   "saber_antes": [

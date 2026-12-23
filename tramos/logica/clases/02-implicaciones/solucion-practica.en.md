@@ -14,7 +14,7 @@ In 25, P triggers the requirement Q. In 26, *only if* introduces P as the requir
 | F | T | T | F |
 | F | F | T | T |
 
-Lyon realizes the third row. It disproves 26. The second row would disprove 25, but the map in the example rules it out. The table considers assignments without taking that geographical fact into account. That’s why the map can guarantee 25 even though its column contains an F.
+Lyon realizes the third row. It disproves 26. The second row would disprove 25, but the map in the example rules it out. The table considers valuations without taking that geographical fact into account. That’s why the map can guarantee 25 even though its column contains an F.
 
 ## When a letter repeats
 

@@ -1,5 +1,5 @@
 ---
-original: df393a92d2ef
+original: 7f742f7a7040
 ---
 # Powers, induction and the sum of the digits
 
@@ -47,7 +47,7 @@ To check it: 5284 = 9 · 587 + 1. Every number is congruent modulo 9 to the sum 
 
 If a · b = c, the remainders modulo 9 also satisfy the calculation: the remainder of a times that of b leaves the same remainder as c. With 5284 · 7 = 36 988, the remainders of the factors are 1 and 7, and 1 · 7 = 7; the digits of 36 988 add up to 34, and 34 ≡ 7. They match.
 
-Notice the form of the rule: "if the calculation is right, the remainders match." What you can safely conclude is its contrapositive, as in class 02: if the remainders don't match, the calculation is wrong. That they match doesn't prove it's right.
+Notice the form of the rule: "if the calculation is right, the remainders match." What you can safely conclude is its contrapositive, which fails in the same cases as the rule: if the remainders don't match, the calculation is wrong. That they match doesn't prove it's right.
 
 Save your answers before the check.
 
