@@ -1,5 +1,5 @@
 ---
-original: 61b894d6a8a0
+original: cc082657c73b
 ---
 # Answer an objection and choose your finding (130 min)
 
@@ -63,7 +63,7 @@ Take your three cards from class 14. If you don't have them, use these, which ar
 | Source | [Kentik's measurement](https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/), another company, with data from the networks it observes. | Report, below the timeline. | Report, timeline, 06:58 and 07:42. |
 | Passage | “Beginning at 6:29 UTC” | “impacted 50% of total requests” | “Work begins to revert”; “last of the reverts has been completed” |
 | Verdict | Supported, with a two-minute difference. | Couldn't be decided. According to the company, it was 50%. | Supported. |
-| Why | It puts the start two minutes later than the report, and measured it separately. | The number comes from the company. I didn't find the count. | From 06:58 to 07:42 there are 44 minutes. |
+| Why | It puts the start two minutes later than the report, and measured it separately. Before looking, I noted that I would accept a few minutes' difference. | The number comes from the company. I didn't find the count. | From 06:58 to 07:42 there are 44 minutes. |
 | How far it goes | Only the company gives the exact minute. It doesn't show each data center. | It doesn't say whether it's the worst moment or an average. | The times are the company's and have no seconds. |
 
 1. Choose the card you'd most like to tell. Write its premise, its evidence and its step, one line for each.

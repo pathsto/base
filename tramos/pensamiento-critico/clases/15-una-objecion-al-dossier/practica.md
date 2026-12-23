@@ -60,7 +60,7 @@ Tomá tus tres fichas de la clase 14. Si no las tenés, usá estas, que están c
 | Fuente | [Medición de Kentik](https://www.kentik.com/analysis/cloudflare-suffers-30-minute-outage/), otra empresa, con datos de las redes que observa. | Informe, debajo de la cronología. | Informe, cronología, 06:58 y 07:42. |
 | Pasaje | «Beginning at 6:29 UTC» | «impacted 50% of total requests» | «Work begins to revert»; «last of the reverts has been completed» |
 | Veredicto | Se sostiene, con dos minutos de diferencia. | No se pudo decidir. Según la empresa, fue el 50 %. | Se sostiene. |
-| Por qué | Ubica el comienzo dos minutos después que el informe, y lo midió por su lado. | El número lo da la empresa. No encontré la cuenta. | De 06:58 a 07:42 hay 44 minutos. |
+| Por qué | Ubica el comienzo dos minutos después que el informe, y lo midió por su lado. Antes de buscar anoté que aceptaba unos minutos de diferencia. | El número lo da la empresa. No encontré la cuenta. | De 06:58 a 07:42 hay 44 minutos. |
 | Hasta dónde llega | El minuto exacto lo da solo la empresa. No muestra cada *data center*. | No dice si es el peor momento o un promedio. | Las horas son de la empresa y no traen segundos. |
 
 1. Elegí la ficha que más te gustaría contar. Escribí su premisa, su prueba y su paso, un renglón para cada uno.
