@@ -2,7 +2,7 @@
   "id": "probabilidad/03",
   "titulo": "Cuando un dato cambia la probabilidad",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 04, reconocer qué casos están en dos grupos a la vez y contar una sola vez a los que se repiten.",
     "De Lógica 02, saber que una regla y su recíproca no dicen lo mismo.",

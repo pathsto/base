@@ -2,7 +2,7 @@
   "id": "logica/04",
   "titulo": "Conjuntos de elementos",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 03, recuperá cómo se niega un universal y por qué un universal con el antecedente vacío es verdadero.",
     "De Lógica 01 y 02, recuperá qué fila hace falsa una conjunción, una disyunción y una flecha, y por qué la recíproca de una flecha no dice lo mismo."

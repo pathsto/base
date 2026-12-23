@@ -2,7 +2,7 @@
   "id": "programacion/12",
   "titulo": "Bucles y contadores",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 11 de Programación, decí qué rama de un `if` con `else` se cumple, también con el valor justo del borde.",
     "De la clase 10 de Programación, distinguí un string de un número y decí a qué objeto se refiere cada nombre.",

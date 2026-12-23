@@ -12,7 +12,7 @@
     },
     "c3-2": {
       "enunciado": "Fictional case. The notebook keeps only J,S,J. Between J and S there is a single two-way bridge, f. Repeating is allowed. Is the copy enough to know whether the same bridge was used twice? Justify your decision.",
-      "respuesta_modelo": "Yes, f was repeated. To go from J to S and to come back from S to J you have to cross by f. The only possible list is f,f.",
+      "respuesta_modelo": "Yes, f was repeated. To go from J to S and to come back from S to J you have to cross over f. The only possible list is f,f.",
       "explicacion": "Yes. The first crossing requires f and so does the way back, so only f,f fits. What settles it is not coming back to the start, but that there is no other bridge for that stretch. In class 4, check which restriction forces the use of a stamp value.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: there and back over a single connection."
     },
     "c3-3": {

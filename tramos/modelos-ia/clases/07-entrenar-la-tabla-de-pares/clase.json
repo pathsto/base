@@ -2,7 +2,7 @@
   "id": "modelos-ia/07",
   "titulo": "Entrenar la tabla de pares",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `if` y un diccionario, y reconocé cuándo dos nombres se refieren al mismo diccionario.",
     "Del tramo de Lógica, compará cómo crece el trabajo cuando se duplican los datos.",

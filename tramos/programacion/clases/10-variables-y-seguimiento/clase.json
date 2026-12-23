@@ -2,7 +2,7 @@
   "id": "programacion/10",
   "titulo": "Variables y seguimiento",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 9 de Programación, seguí un programa de Little Man Computer con una fila por instrucción y señalá la primera diferencia con el simulador.",
     "De la clase 8 de Programación, distinguí un casillero de lo que guarda y decí cuándo se pierde un número.",

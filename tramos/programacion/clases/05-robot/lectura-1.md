@@ -16,7 +16,7 @@ Dibujá cinco columnas, de A a E de izquierda a derecha, y cinco filas, de 1 a 5
 
 Estas son las reglas propias de todas las pistas cuadradas de la clase:
 
-- **Avanzá**: mové la ficha una casilla hacia su punta sin cambiar el rumbo. No hay diagonales. Si saldría del tablero, dejala donde está, marcá esa orden como imposible y cortá la prueba. No vale como ruta cumplida.
+- **Avanzá**: mové la ficha una casilla hacia su punta sin cambiar el rumbo. No hay diagonales. Si fuera a salir del tablero, dejala donde está, marcá esa orden como imposible y cortá la prueba. No vale como ruta cumplida.
 - **Girá a tu derecha** o **girá a tu izquierda**: un cuarto de vuelta en el lugar. El lado es el de la ficha. Si apunta abajo, su derecha queda a la izquierda de quien mira la hoja. Para comprobarlo, apuntá la ficha hacia arriba, marcá su borde derecho con un punto y orientala hacia abajo. Mirá de qué lado quedó el punto.
 - Cumplí una orden por vez, en el orden escrito. Pasar por la meta no corta el viaje: hay que acabar la tira. Salvo que el pedido exija un rumbo final, solo importa la casilla de llegada.
 

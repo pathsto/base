@@ -17,9 +17,9 @@ From J I can only use e, f or g. Each row shows every second letter available wh
 
 | First arrival | Pairs of letters |
 | --- | --- |
-| N by e | ea, eb, ee |
-| S by f | fc, fd, ff |
-| I by g | ga, gb, gc, gd, gg |
+| N over e | ea, eb, ee |
+| S over f | fc, fd, ff |
+| I over g | ga, gb, gc, gd, gg |
 
 That makes 3 + 3 + 5 = 11. No pair can be in two rows because it starts with a single letter. In each row I used each next option once. The ones that repeat are ee, ff and gg. They are also the only ones that come back: from each first arrival there is a single bridge back to J. This match depends on the starting point.
 

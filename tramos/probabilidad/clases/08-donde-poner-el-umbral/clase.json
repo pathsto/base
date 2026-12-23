@@ -2,7 +2,7 @@
   "id": "probabilidad/08",
   "titulo": "Dónde poner el umbral",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 01 y 04, negar una condición y calcular la intersección y el complemento de dos grupos de casos.",
     "Calcular cuántos son «4 de cada 100» en una cantidad dada.",

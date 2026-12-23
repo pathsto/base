@@ -2,7 +2,7 @@
   "id": "escritura/03",
   "titulo": "Un aviso para dos públicos",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: ubicar producto, versión corregida e impacto en un aviso y copiar la condición que los limita.",
     "De la clase 2: nombrar los elementos de un resultado, además del total, y decir de qué fecha es el material."

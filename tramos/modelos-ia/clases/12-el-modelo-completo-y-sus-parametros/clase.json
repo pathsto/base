@@ -2,7 +2,7 @@
   "id": "modelos-ia/12",
   "titulo": "El modelo completo y sus parámetros",
   "version": "0.2.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Programación, seguí una función con un `for`, un `if` y un diccionario. Leer una lista por lugar se presenta en la práctica.",
     "Del tramo de Lógica, compará cómo crece una cuenta cuando se duplican los datos.",

@@ -2,7 +2,7 @@
   "id": "modelos-ia/01",
   "titulo": "Adivinar qué sigue",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Es la primera clase del tramo. De Programación, seguí a mano una función de Python que recorre una lista y cuenta cuántas veces aparece un valor.",
     "De Programación, buscá en un diccionario el número que le corresponde a una palabra.",

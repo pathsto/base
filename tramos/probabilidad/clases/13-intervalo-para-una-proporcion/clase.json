@@ -2,7 +2,7 @@
   "id": "probabilidad/13",
   "titulo": "Un intervalo para una proporción",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Pasar de «9 de 50» a 0,18 y a 18 %, y multiplicar un número por sí mismo varias veces con una calculadora común.",
     "Contar y ordenar datos en una tabla. La hoja de cálculo se arma paso a paso en la práctica.",

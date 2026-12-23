@@ -9,7 +9,7 @@ Copy your answer to the preliminary question and the notebook record from the op
 
 ## Select the evidence (14 min)
 
-Use this stage rubric. Mark each criterion as **supported**, **incomplete** or **contradicted** and quote a line of your work. A revised prediction error does not invalidate the proof.
+Use our own rubric. Mark each criterion as **supported**, **incomplete** or **contradicted** and quote a line of your work. A revised prediction error does not invalidate the proof.
 
 - Drawing: can you rebuild each connection and detect a wrong endpoint?
 - Coverage: does each requested walk appear once and is it continuous?

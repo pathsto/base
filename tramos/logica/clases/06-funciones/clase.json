@@ -2,7 +2,7 @@
   "id": "logica/06",
   "titulo": "Cuándo una relación es función",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 05, recuperá cómo se escribe una relación como conjunto de pares y cómo se arma su inversa dando vuelta cada par.",
     "De Lógica 04 y 03, recuperá qué elementos quedan afuera de una intersección y cómo se niega un universal que lleva adentro un existencial."

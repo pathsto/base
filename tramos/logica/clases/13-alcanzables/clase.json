@@ -2,7 +2,7 @@
   "id": "logica/13",
   "titulo": "Alcanzabilidad y ciclos",
   "version": "0.1.1",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 12, recuperá qué es un recorrido y qué es un camino, por qué el recorrido más corto entre dos nodos distintos es un camino y el programa camino.py, con los archivos nodos.csv y aristas.csv de Lógica 11.",
     "De Lógica 05, recuperá qué son una relación reflexiva, una simétrica y una transitiva."

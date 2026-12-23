@@ -2,7 +2,7 @@
   "id": "logica/11",
   "titulo": "Del dominio de prueba al grafo",
   "version": "0.1.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "De Lógica 05, recuperá qué es una relación en un conjunto: un conjunto de pares ordenados, y que en un par ordenado importa cuál va primero.",
     "De Lógica 10, recuperá cómo se calcula el resto de un producto, como 3k mod 7: el repaso arma un grafo con esa regla."

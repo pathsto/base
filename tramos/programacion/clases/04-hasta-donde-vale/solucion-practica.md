@@ -52,7 +52,7 @@ De 45 a 48 ambos entregan (9, 3) y (2, 6). El único pago no mixto de 45 usa sol
 | 1 | 6 | 45 |
 | 0 | 7 | 49 |
 
-Cada cantidad de sietes de cero a siete obliga a completar de una sola manera. El total 45 admite (1, 6), pero el sobre enviado también pudo ser (8, 3) o (15, 0) si nadie controló el requisito. Para certificar el envío guardaría la marca «exactamente siete: sí o no», comprobada al armarlo. No permite recuperar cualquier otra cantidad.
+Los totales van de 21 a 49 de cuatro en cuatro, así que el intervalo no se llena. Cada cantidad de sietes de cero a siete obliga a completar de una sola manera. El total 45 admite (1, 6), pero el sobre enviado también pudo ser (8, 3) o (15, 0) si nadie controló el requisito. Para certificar el envío guardaría la marca «exactamente siete: sí o no», comprobada al armarlo. No permite recuperar cualquier otra cantidad.
 
 Sumar un tres a (1, 6) conserva las piezas originales y da 48, pero ahora son ocho. La tabla descarta 48 con siete. Cambiar el único tres por un siete conserva la cantidad y da 49. El cambio requiere que quede un tres; en (0, 7) ya no puedo repetirlo.
 

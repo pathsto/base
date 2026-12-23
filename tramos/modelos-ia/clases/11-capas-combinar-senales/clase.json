@@ -2,7 +2,7 @@
   "id": "modelos-ia/11",
   "titulo": "Capas: combinar señales",
   "version": "1.0.0",
-  "estado": "borrador",
+  "estado": "publicada",
   "saber_antes": [
     "Del tramo de Lógica, leé una tabla de verdad con dos entradas y distinguí «una o la otra» de «una o la otra, pero no las dos».",
     "Del tramo de Programación, seguí una función con un `for`, un `if` y una lista.",

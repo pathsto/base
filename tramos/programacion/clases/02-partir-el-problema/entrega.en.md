@@ -9,7 +9,7 @@ Put together your answer to the preliminary question, the two rows from the coun
 
 ## Review the three final sheets (15 min)
 
-Stage rubric. For each criterion mark **supported**, **incomplete**, **contradicted** or **no evidence**. Quote the line on your sheet that shows it. Do not add points or count a carried-over error twice.
+Our own rubric. For each criterion mark **supported**, **incomplete**, **contradicted** or **no evidence**. Quote the line on your sheet that shows it. Do not add points or count a carried-over error twice.
 
 - **Tree (9 min).** Separate prediction and possible refutation, coverage of every decision, justification of the endings, reconstruction of the shipments and proof of one route per combination and one combination per success. Mark the limit you stated. A list of sums alone does not let you assess the drawing. Do not penalize a failed forecast if you revised it with evidence.
 - **Bags (3 min).** Find the ten predictions with units and how they vary, the calculation that identifies the bag and the arithmetic that reproduces the reading. A correct choice does not replace the check.
