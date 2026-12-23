@@ -70,6 +70,7 @@
     {
       "numero": 8,
       "titulo": "Memorizar no es aprender",
+      "carpeta": "08-memorizar-no-es-aprender",
       "practica": "Separar un texto en una parte para entrenar y otra que el modelo no ve. Decidir antes de medir qué hacer con una palabra que no estaba en el entrenamiento, por ejemplo reservar un token «desconocido», y contar cuántas hay. Medir la sorpresa en las dos partes mientras se alarga el contexto de una a tres palabras y señalar desde dónde el modelo repite en vez de aprender. Sumar una cantidad muy chica a cada cuenta para no dar 0 a lo nunca visto, y comparar con sumar 1, que tapa la señal. Probarlo después con un texto de otro tema."
     },
     {

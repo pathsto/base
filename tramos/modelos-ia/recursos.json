@@ -155,6 +155,17 @@
       "revisado": null
     },
     {
+      "id": "quijote",
+      "titulo": "Don Quijote",
+      "autor": "Miguel de Cervantes Saavedra",
+      "url": "https://www.gutenberg.org/ebooks/2000",
+      "licencia": "dominio-publico",
+      "idioma": "es",
+      "por_que": "Para la clase 8. Es el texto con el que se mide un modelo que cuenta palabras: diez capítulos para entrenar y dos que no ve. Edición en inglés, en la traducción de John Ormsby: https://www.gutenberg.org/ebooks/996",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
       "id": "coseno",
       "titulo": "Similitud coseno",
       "autor": "Colaboradores de Wikipedia",

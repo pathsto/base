@@ -1,5 +1,5 @@
 {
-  "original": "e310fcf196a1",
+  "original": "10639b3a7433",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -56,6 +56,10 @@
     "d2l-cambio": {
       "titulo": "Dive into Deep Learning · Environment and Distribution Shift",
       "por_que": "For classes 8 and 16. The examples at the start of section 3.6 show models that measured well and failed when the data changed. The code uses external libraries: you can skip it."
+    },
+    "quijote": {
+      "titulo": "Don Quixote (in Spanish)",
+      "por_que": "For class 8. It is the text used to measure a model that counts words: ten chapters for training and two it does not see. The link opens the Spanish edition. English edition, translated by John Ormsby: https://www.gutenberg.org/ebooks/996"
     },
     "coseno": {
       "titulo": "Cosine similarity (in Spanish)",
