@@ -1,5 +1,5 @@
 {
-  "original": "ecfd77d9a383",
+  "original": "ede268a73394",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. “Saturday's puppet show ended before 18:00.” Which result would rule it out?",
@@ -36,7 +36,7 @@
     "final-5": {
       "enunciado": "Fictional case. A carpentry workshop's annual report says: “The workshop changes many people's lives, although it sometimes takes years to show.” Explain why it isn't usable as it is. Write a version that is, with a result that would rule it out, and note which part you added.",
       "respuesta_modelo": "It isn't usable because “changes lives” doesn't say how it's measured and “takes years” always lets you wait a little longer. Version: “Of the 30 people who took the workshop in 2024, at least 10 were working as carpenters a year later.” It would be ruled out if it were 4. The measure, the number and the time limit are ours.",
-      "explicacion": "Your version can measure something else. It has to have a quantity, a group and a moment, and it can't bring another excuse. If your version turned out to be false, it wouldn't show that the workshop is no good: the report didn't say “work as carpenters.” If you answered that the original sentence is false, read it again: nothing shows that, and that's the problem."
+      "explicacion": "Your version can measure something else. It has to have a quantity, a group and a moment, and it can't bring another excuse. If your version turned out to be false, it wouldn't show that the workshop is no good: the report didn't say “work as carpenters.” If it turned out to be true, it wouldn't show that the workshop was the reason either. If you answered that the original sentence is false, read it again: nothing shows that, and that's the problem."
     },
     "final-6": {
       "enunciado": "Fictional case. A park says: “In May we inspected the merry-go-round.” You noted that May's report would be needed. You asked for it and they answered that it isn't public. You found nothing else. What do you write today?",
@@ -45,7 +45,7 @@
         "It wasn't inspected in May: if they had done it, the park would surely have shown us that report",
         "It was inspected in May, although, as with any fact, there could always be some small mistake in it"
       ],
-      "explicacion": "The first says who maintains it, what's missing and why. The most likely mistake is the second: their not showing you the report can have many reasons, and it rules nothing out. The third takes the inspection as done and adds a general doubt that's no use to anyone."
+      "explicacion": "The first says who claims it, what's missing and why. The most likely mistake is the second: their not showing you the report can have many reasons, and it rules nothing out. The third takes the inspection as done and adds a general doubt that's no use to anyone."
     }
   }
 }

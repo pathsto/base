@@ -53,7 +53,9 @@ Ahora elegí **tres** para el dossier:
 - Hablan de cosas distintas.
 - Son las que más cambiarían tu idea del corte si fueran falsas.
 
-Si podés, que la prueba de una la pueda tener alguien de afuera de la empresa. Si las tres dependen de datos internos, también vale: anotalo.
+Tratá de que una se pueda contrastar, aunque sea en parte, con algo público que no sea este informe. Las horas suelen servir: en la clase 7 viste una noticia con avisos de usuarios. No busques todavía.
+
+Si las tres dependen de datos internos, también vale: anotalo. El dossier sigue igual. En esas fichas vas a escribir qué dice la empresa, qué prueba falta y quién la tiene, sin darla por cierta ni por falsa.
 
 **Para retomar:** guardá las marcas y tus tres elegidas, con una línea que diga por qué cada una.
 
@@ -92,7 +94,7 @@ Caso **ficticio**. Vas a dejar tu bolso una semana en el guardaequipaje de una t
 Hay cuatro cosas para mirar:
 
 1. **El libro de quejas de enero.** Ya te lo mostraron y está vacío.
-2. **La planilla de bolsos de enero.** Cada bolso que entra recibe un número. Se anota cuándo entra y cuándo lo retiran, siempre. El 31 a la noche anotaron también los números que seguían guardados.
+2. **La planilla de bolsos de enero.** El 1 a la mañana no había ningún bolso guardado. Cada bolso que entra recibe un número. Se anota cuándo entra y cuándo lo retiran, siempre. El 31 a la noche anotaron también los números que seguían guardados.
 3. **El cartel de la puerta.** Dice «Abierto todos los días desde las 6».
 4. **El registro de la cerradura.** Guarda la fecha y la hora de cada apertura de la puerta, que es la única entrada.
 

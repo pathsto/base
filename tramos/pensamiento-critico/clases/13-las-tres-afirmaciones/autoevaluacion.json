@@ -48,7 +48,7 @@
       "enunciado": "Caso ficticio. La memoria de un taller de carpintería dice: «El taller le cambia la vida a mucha gente, aunque a veces tarde años en verse». Explicá por qué no sirve como está. Escribí una versión que sí, con un resultado que la descartaría, y anotá qué parte pusiste vos.",
       "tipo": "abierta",
       "respuesta_modelo": "No sirve porque «cambia la vida» no dice cómo se mide y «tarda años» deja esperar siempre un poco más. Versión: «De las 30 personas que hicieron el taller en 2024, al menos 10 trabajaban de carpinteras un año después». La descartaría que fueran 4. Pusimos nosotros la medida, el número y el plazo.",
-      "explicacion": "Tu versión puede medir otra cosa. Tiene que tener una cantidad, un grupo y un momento, y no puede traer otra excusa. Si tu versión resultara falsa, no mostraría que el taller no sirve: la memoria no dijo «trabajar de carpintera». Si contestaste que la frase original es falsa, volvé a leerla: no hay nada que lo muestre, y ese es el problema."
+      "explicacion": "Tu versión puede medir otra cosa. Tiene que tener una cantidad, un grupo y un momento, y no puede traer otra excusa. Si tu versión resultara falsa, no mostraría que el taller no sirve: la memoria no dijo «trabajar de carpintera». Si resultara cierta, tampoco mostraría que haya sido por el taller. Si contestaste que la frase original es falsa, volvé a leerla: no hay nada que lo muestre, y ese es el problema."
     },
     {
       "id": "final-6",
@@ -60,7 +60,7 @@
         "La revisaron en mayo, aunque como en todo dato podría haber un pequeño error"
       ],
       "correcta": 0,
-      "explicacion": "La primera dice quién lo sostiene, qué falta y por qué. El error más probable es la segunda: que no te muestren el parte puede tener muchas razones, y no descarta nada. La tercera da la revisión por hecha y agrega una duda general que no le sirve a nadie."
+      "explicacion": "La primera dice quién lo afirma, qué falta y por qué. El error más probable es la segunda: que no te muestren el parte puede tener muchas razones, y no descarta nada. La tercera da la revisión por hecha y agrega una duda general que no le sirve a nadie."
     }
   ]
 }

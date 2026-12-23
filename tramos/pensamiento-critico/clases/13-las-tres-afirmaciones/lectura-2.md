@@ -5,7 +5,7 @@ Hay hallazgos que parecen una prueba y dejan la afirmación como estaba. Para re
 1. **Si la afirmación fuera cierta, ¿podría ver esto?** Si no podrías, el resultado la descarta.
 2. **Si fuera falsa, ¿lo vería igual?** Si lo verías igual, el resultado no la sostiene.
 
-Cuando podés ver lo mismo en los dos casos, el resultado no decide. Hay tres formas comunes.
+Cuando esperás ver lo mismo en los dos casos, el resultado no decide. Hay tres formas comunes.
 
 ## Encaja con las dos
 
@@ -15,7 +15,7 @@ Un libro de la CIA sobre cómo analizar información trae este ejemplo: la fiebr
 
 ## Busqué y no encontré
 
-En el registro tampoco hay ninguna falla del martes. ¿Queda descartado el cartel? Depende de qué guarda ese registro:
+En el registro tampoco hay ninguna falla del martes. Supongamos ahora que no sabés cómo se anotan las fallas. ¿Queda descartado el cartel? Depende:
 
 - **Si la máquina guarda siempre lo que la deja sin andar** y el registro de ese día está completo, la falla del martes tendría que estar. Que falte descarta la afirmación.
 - **Si las fallas las anota alguien cuando se acuerda**, pudo haber una sin anotar. Que falte no decide.

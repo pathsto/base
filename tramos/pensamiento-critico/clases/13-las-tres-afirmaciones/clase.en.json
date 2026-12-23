@@ -1,5 +1,5 @@
 {
-  "original": "0e581f86a9e8",
+  "original": "3c30463d8760",
   "titulo": "The dossier's three claims",
   "saber_antes": [
     "From class 1, asking what you'd look at to find out whether a sentence is true and what you'd see if it were false.",
@@ -19,7 +19,7 @@
     "Choose claims in a report that some evidence could rule out.",
     "Write which result would support a claim and which would rule it out, before looking for it.",
     "Recognize results that don't decide: those that fit both possibilities, the evidence that didn't turn up and the same source repeated.",
-    "Rewrite or change a claim that nothing could rule out.",
+    "Make a vague claim precise, and rewrite or change one that nothing could rule out.",
     "State who would have the evidence and whether it's public."
   ],
   "bibliografia": {
@@ -57,7 +57,7 @@
       "titulo": "Without going back to the text · 6 min"
     },
     "lectura-3": {
-      "titulo": "When nothing can rule it out · 8 min"
+      "titulo": "When nothing can rule it out · 9 min"
     },
     "chequeo-3": {
       "titulo": "Without going back to the text · 6 min"

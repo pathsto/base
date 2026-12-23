@@ -21,13 +21,13 @@
     "Elegir en un informe afirmaciones que alguna prueba podría descartar.",
     "Escribir qué resultado sostendría y qué resultado descartaría una afirmación, antes de buscarlo.",
     "Reconocer resultados que no deciden: los que encajan con las dos posibilidades, la prueba que no apareció y la misma fuente repetida.",
-    "Reformular o cambiar una afirmación que nada podría descartar.",
+    "Precisar una afirmación vaga, y reformular o cambiar una que nada podría descartar.",
     "Indicar quién tendría la prueba y si es pública."
   ],
   "requiere": [
     "pensamiento-critico/12"
   ],
-  "minutos": 244,
+  "minutos": 245,
   "bibliografia": [
     {
       "ref": "incidente",
@@ -98,7 +98,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Cuando nada puede descartarla · 8 min",
+      "titulo": "Cuando nada puede descartarla · 9 min",
       "archivo": "lectura-3.md"
     },
     {

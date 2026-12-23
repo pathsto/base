@@ -4,7 +4,7 @@
       "id": "c3-1",
       "enunciado": "Recuperá tus decisiones sobre el préstamo de herramientas: (A) «En mayo prestamos 120 herramientas»; (B) «Prestar herramientas une al barrio, aunque muchos no se den cuenta»; (C) «El taladro azul ya estaba roto cuando lo devolvieron», sin foto ni anotación. ¿Qué hiciste con cada una?",
       "tipo": "abierta",
-      "respuesta_modelo": "La A sirve: la descartaría una lista de préstamos de mayo que sume otro número. La B no sirve como está: «une» no dice cómo se mide y el final trae la excusa. La reformularía, por ejemplo: «En mayo pidieron herramientas vecinos de más de 15 edificios» (medida mía), o la cambiaría. La C sirve: la descartaría un video de la devolución en el que el taladro anda. Anotaría que esa prueba no la tiene nadie.",
+      "respuesta_modelo": "La A sirve: la descartaría una lista de préstamos de mayo que sume otro número. La B no sirve como está: «une» no dice cómo se mide y el final trae la excusa. La reformularía, por ejemplo: «En mayo, al menos 10 vecinos conocieron a otro vecino al ir a buscar una herramienta» (medida mía), o la cambiaría. La C sirve: la descartaría un video de la devolución en el que el taladro anda. Anotaría que esa prueba no la tiene nadie.",
       "explicacion": "La C es la más engañosa, porque parece que no se puede hacer nada con ella. Podés decir qué prueba la decidiría, y eso la separa de la B. Si reformulaste la B de otra manera, fijate que tu versión tenga un resultado que la descarte y que hayas anotado que la medida es tuya. Si la cambiaste por otra, también está bien."
     },
     {
@@ -29,7 +29,7 @@
         "Sirve, y vale como cierta mientras nadie muestre algo en contra"
       ],
       "correcta": 0,
-      "explicacion": "Podés imaginar algo que la descarte: una foto de 1955 en la que el árbol ya esté grande. Con eso sirve, aunque la prueba sea difícil de conseguir. El error más probable es la segunda, que confunde difícil con imposible. La tercera convierte «nadie la descartó» en «es cierta»."
+      "explicacion": "Podés imaginar algo que la descarte: una foto de 1955 en la que el árbol ya esté grande en ese mismo lugar. Con eso sirve, aunque la prueba sea difícil de conseguir. El error más probable es la segunda, que confunde difícil con imposible. La tercera convierte «nadie la descartó» en «es cierta»."
     }
   ]
 }

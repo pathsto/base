@@ -2,7 +2,7 @@
 
 ## Antes y después
 
-- Recuperá lo que escribiste sobre la ludoteca. «Abrimos puntual, a las 10» se descarta con un registro que muestre que la puerta se abrió más tarde. «Vinieron más familias que cualquier otro sábado» se descarta con un solo sábado en el que hayan ido tantas o más. Que hoy haya mucha gente no decide ninguna de las dos.
+- Recuperá lo que escribiste sobre la ludoteca. «Abrimos puntual, a las 10» se descarta con un registro que muestre que la puerta se abrió más tarde. «Vinieron más familias que cualquier otro sábado» se descarta con un solo sábado anterior en el que hayan ido tantas o más. Que hoy haya mucha gente no decide ninguna de las dos.
 - Elegí **un renglón que cambies ahora**, en ese caso o en tus fichas. Escribí: antes puse… Ahora pongo… Lo que me hizo cambiarlo fue…
 - Si no cambiás ninguno, elegí el que más te costó y contá qué otra opción descartaste y por qué.
 

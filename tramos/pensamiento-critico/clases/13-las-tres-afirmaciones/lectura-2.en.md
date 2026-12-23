@@ -1,5 +1,5 @@
 ---
-original: dff384baea78
+original: 68b1909f7f4c
 ---
 # Results that don't decide (9 min)
 
@@ -8,7 +8,7 @@ Some findings look like evidence and leave the claim just as it was. To recogniz
 1. **If the claim were true, could I see this?** If you couldn't, the result rules it out.
 2. **If it were false, would I see it just the same?** If you would, the result doesn't support it.
 
-When you can see the same thing in both cases, the result doesn't decide. There are three common forms.
+When you'd expect to see the same thing in both cases, the result doesn't decide. There are three common forms.
 
 ## It fits both
 
@@ -18,7 +18,7 @@ A CIA book about how to analyze information gives this example: a fever shows th
 
 ## I looked and didn't find it
 
-There's no fault in the record for Tuesday either. Is the sign ruled out? It depends on what that record saves:
+There's no fault in the record for Tuesday either. Suppose now that you don't know how faults are recorded. Is the sign ruled out? It depends:
 
 - **If the machine always saves whatever stops it from working** and that day's record is complete, Tuesday's fault would have to be there. Its absence rules out the claim.
 - **If someone writes the faults down when they remember**, there may have been one that wasn't written down. Its absence doesn't decide.

@@ -1,10 +1,10 @@
 {
-  "original": "1c8015b2bd4a",
+  "original": "93218fb2e7fc",
   "preguntas": {
     "c2-1": {
       "enunciado": "Go back to your answer about the planetarium: “On Saturday, the show started at 20:00 sharp.” Why doesn't the ticket decide? What would the projector have to show to support it and to rule it out? Why doesn't the complaints book decide?",
       "respuesta_modelo": "The ticket doesn't decide because it was bought on Thursday: it says what time was planned. The sentence would be supported if the projector showed Saturday's start at 20:00 and ruled out if it showed, for example, 20:12. The book doesn't decide because there may have been a delay without anyone complaining.",
-      "explicacion": "The ticket is the easiest to get wrong, because it has the same time as the sentence. But you'd see it just the same even if the show had started late. If you put that the empty book supports the sentence, ask yourself the second question: if it had started ten minutes late, could it be empty all the same?"
+      "explicacion": "The ticket is the easiest to get wrong, because it has the same time as the sentence. But you'd see it just the same even if the show had started late. If you put that the empty book supports the sentence, ask yourself the second question: if it had started ten minutes late, would you expect it to be empty all the same?"
     },
     "c2-2": {
       "enunciado": "Fictional case. A club says on its page that its hall opened in 1950. A magazine and a tourist leaflet give the same year and cite that page. What support do you have for 1950?",

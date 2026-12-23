@@ -5,7 +5,7 @@
       "enunciado": "Recuperá tu respuesta sobre el planetario: «El sábado, la función empezó a las 20 en punto». ¿Por qué no decide la entrada? ¿Qué tendría que marcar el proyector para sostenerla y para descartarla? ¿Por qué no decide el libro de quejas?",
       "tipo": "abierta",
       "respuesta_modelo": "La entrada no decide porque se compró el jueves: dice a qué hora estaba prevista. La frase se sostendría si el proyector marcara el arranque del sábado a las 20:00 y se descartaría si marcara, por ejemplo, las 20:12. El libro no decide porque pudo haber una demora sin que nadie se quejara.",
-      "explicacion": "Lo más fácil de confundir es la entrada, porque trae la misma hora que la frase. Pero la verías igual aunque la función hubiera empezado tarde. Si pusiste que el libro vacío sostiene la frase, hacete la segunda pregunta: si hubiera empezado diez minutos tarde, ¿podría estar vacío igual?"
+      "explicacion": "Lo más fácil de confundir es la entrada, porque trae la misma hora que la frase. Pero la verías igual aunque la función hubiera empezado tarde. Si pusiste que el libro vacío sostiene la frase, hacete la segunda pregunta: si hubiera empezado diez minutos tarde, ¿lo esperarías vacío igual?"
     },
     {
       "id": "c2-2",

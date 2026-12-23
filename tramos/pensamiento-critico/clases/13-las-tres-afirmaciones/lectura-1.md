@@ -14,7 +14,7 @@ Esta es la **ficha de prueba**, escrita antes de mirar nada:
 | Dónde está | En el cartel del lavadero. |
 | La sostendría | Que la máquina haya guardado una falla ese martes, desde las 10 hasta las 14. |
 | La descartaría | Que haya guardado un lavado completo ese martes, de 11 a 11:40. |
-| No decidiría | Que el jueves ande bien. Pudieron arreglarla. |
+| No decidiría | Que el jueves ande bien. Pudieron arreglarlo. |
 | Quién tendría la prueba | El lavadero. No está publicada. Se la puedo pedir. |
 
 ## Renglón por renglón

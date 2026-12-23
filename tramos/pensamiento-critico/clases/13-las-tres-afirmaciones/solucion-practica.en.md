@@ -1,5 +1,5 @@
 ---
-original: 53d84eda5dbb
+original: 9257229db0cc
 ---
 # To review your three cards
 
@@ -12,18 +12,19 @@ You chose your own claims, so your cards will be different from these. Review th
 | Claim | It says one thing and goes no further than the passage. | It has an “and” that joins two facts, or adds something the report doesn't say. |
 | Where it is | With the section and the passage, someone else can find it. | The passage is missing, or you cut it short and changed what it says. |
 | Would support it | It names a record and what it would have to show. If the claim were false, you wouldn't expect to see it. | You put “that the report says so” or something you'd see just the same if it were false. |
-| Would rule it out | It's a result that can't be true along with the claim. | You put “that there's no data,” “that it's a lie” or something from another day or another place. |
+| Would rule it out | It's a result that can't be true along with the claim. | You put “that it's a lie,” something from another day or another place, or “that there's no data” without saying why it would have to be there. |
 | Wouldn't decide it | It explains why that result leaves everything the same. | That result, looked at closely, does rule it out. |
 | Who would have the evidence | It names someone and says whether it's public, or that you don't know yet. | It's empty, or you took its not being public as a sign that it's false. |
 
-If all three pieces of evidence are internal to Cloudflare, that's fine. A report about a failure tells many things that only the company could record.
+If all three pieces of evidence are internal to Cloudflare, that's fine. A report about a failure tells many things that only the company could record. The dossier goes on all the same: “according to the company, this happened; we didn't see that record, because it isn't public” is a result too.
 
 **Depending on what you chose:**
 
 - **A time or a duration.** The evidence is a record from that moment. A clearly different time, from a clock that's right, rules it out. If the measurement comes from outside, note what it takes as the beginning and the end.
 - **A quantity or a percentage.** You need the count, and to know what total it's out of. A clearly different number rules it out. Rounding doesn't.
-- **A cause.** One thing having happened after another isn't enough to support it. You need something that shows how one produced the other. It would be ruled out if the effect had begun before the cause.
-- **Something that didn't happen**, such as there being no attack. A single case rules it out. To support it, you have to go over the records where that case would have had to show up.
+- **A cause.** One thing having happened after another isn't enough to support it. You need something that shows how one produced the other. It would be ruled out if the effect had begun before the cause. “It wasn't the result of an attack” is about the cause too: an attack that same day doesn't rule it out. It would be ruled out by a record showing that an attacker made or triggered the change that took those data centers offline.
+- **Something that was done**, such as a test or a review. The evidence is a record of that step. Its not being listed rules the claim out only if that record always saves those steps and is complete.
+- **Something that didn't happen**, such as the change not affecting any data center at 03:56. A single data center affected by the change at that time rules it out. To support it, you have to go over the records where that case would have had to show up.
 - **What would have happened** (*would have*). There's no record of something that didn't happen. You can imagine a test: repeating the change on a trial network, with and without the improvement. It's hard. If you can't think of a test like that, change it.
 - **A promise.** It's about the future. It's better to change it.
 
@@ -32,7 +33,7 @@ If all three pieces of evidence are internal to Cloudflare, that's fine. A repor
 Two examples. Others work too, if you gave the reason.
 
 - **“We take availability very seriously,”** in “Remediation and follow-up steps.” It's a judgement about themselves. With outages or without them, they can go on saying it. It's better to change it.
-- **“Significant reliability improvements,”** in “Background.” It says the new design brought important improvements. How much and in what is missing. It can be rewritten: “Since they moved to the new design, those data centers have been out of service for fewer minutes a month than before” (my measure). It would be ruled out by a record with the same number of minutes or more. That brings down my version. The company may have had another measure in mind.
+- **“Significant reliability improvements,”** in “Background.” It says the new design brought important improvements. It's vague: it doesn't say how much or in what. It can be rewritten: “Since they moved to the new design, those data centers have been out of service for fewer minutes a month than before” (my measure). It would be ruled out by a record with the same number of minutes or more. That brings down my version. The company may have had another measure in mind. My version also says less: it doesn't show that the design was the reason.
 
 ## A sample dossier
 
@@ -42,7 +43,7 @@ Two examples. Others work too, if you gave the reason.
 |---|---|
 | Claim | The outage started at 06:27 UTC. |
 | Where it is | “Introduction”: “started at 06:27 UTC.” |
-| Would support it | The requests handled by each of the 19 data centers, minute by minute: normal until 06:26 and falling from 06:27. |
+| Would support it | The requests handled by each of the 19 data centers, minute by minute: normal until 06:26, and starting to fall at 06:27 or a very few minutes later. |
 | Would rule it out | That in that record all 19 are already down at 06:15, or go on handling requests as usual until 06:40. |
 | Wouldn't decide it | That the report's timeline also says 06:27. The same company wrote it. |
 | Who would have the evidence | Cloudflare, for each data center. It isn't public, as far as I know. Someone who measures traffic from outside might have a part of it. |
@@ -58,13 +59,16 @@ Two examples. Others work too, if you gave the reason.
 | Wouldn't decide it | The report's chart. It shows a drop, and the vertical axis has no numbers. |
 | Who would have the evidence | Cloudflare. It isn't public, as far as I know. |
 
-One question remains: the report doesn't say whether the 50% is the worst moment or an average. It's worth noting on the card.
+Two questions remain, and they're worth noting on the card:
+
+- **The report doesn't say whether the 50% is the worst moment or an average.** That's why the line that rules it out says “even at the worst moment”: that way it clashes with both readings.
+- **It doesn't say what counts as impacted either.** This card assumes requests that failed or didn't arrive. If delayed ones counted too, they'd have to be added to the count.
 
 **Card 3**
 
 | Line | What goes in it |
 |---|---|
-| Claim | The step-by-step plan left the data centers with the new design for the last step. |
+| Claim | The stepped rollout plan left the data centers with the new design for the last step. |
 | Where it is | “Remediation and follow-up steps,” under “Process”: “not include an MCP data center until the final step.” |
 | Would support it | The plan for the change, written before applying it, with those 19 data centers only in the last step. |
 | Would rule it out | That one of those data centers appears in an earlier step of the plan. |

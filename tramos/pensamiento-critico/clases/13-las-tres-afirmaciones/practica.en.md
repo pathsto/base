@@ -1,5 +1,5 @@
 ---
-original: 9fa74a825d09
+original: 80ed27c4ea7f
 ---
 # Choose the three claims for your dossier (120 min)
 
@@ -56,7 +56,9 @@ Now choose **three** for the dossier:
 - They're about different things.
 - They're the ones that would most change your idea of the outage if they were false.
 
-If you can, let one of them be a claim for which someone outside the company could have the evidence. If all three depend on internal data, that's fine too: note it.
+Try to have one that can be checked, at least in part, against something public other than this report. Times are often a good choice: in class 7 you saw a news story with user reports. Don't look for it yet.
+
+If all three depend on internal data, that's fine too: note it. The dossier goes on all the same. On those cards you'll write what the company says, what evidence is missing and who has it, without taking the claim as true or as false.
 
 **To pick up again:** keep the marks and your three choices, with a line saying why you chose each one.
 
@@ -95,7 +97,7 @@ If you get stuck on “Would rule it out,” suppose the report got that very se
 There are four things to look at:
 
 1. **The complaints book for January.** They've already shown it to you and it's empty.
-2. **The bag sheet for January.** Each bag that comes in gets a number. When it comes in and when it's collected are written down, always. On the night of the 31st they also wrote down the numbers that were still in storage.
+2. **The bag sheet for January.** On the morning of the 1st there were no bags in storage. Each bag that comes in gets a number. When it comes in and when it's collected are written down, always. On the night of the 31st they also wrote down the numbers that were still in storage.
 3. **The sign on the door.** It says “Open every day from 6:00.”
 4. **The lock's record.** It saves the date and time of every opening of the door, which is the only entrance.
 
