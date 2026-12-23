@@ -95,7 +95,7 @@ En lugar de las cinco repeticiones con F9, usá otras cinco tandas del mismo pro
 
 ## 4. El mismo método en un libro (15 min)
 
-Elegí **uno** de estos textos. Las fórmulas y el código se pueden saltear.
+Elegí **uno** de estos textos. El código y las fórmulas se pueden saltear, salvo una: en Poldrack, mirá el signo de `p(t > 8.01…)` para saber qué lados cuenta. Los dos libros llaman *hipótesis nula* (*null hypothesis*) a lo que acá es «el cartel no cambia nada». La *t* de Poldrack es otra forma de medir la diferencia.
 
 - En español, el [§9.3.5.4 del libro de Poldrack](https://statsthinking21.github.io/statsthinking21-core-spanish-site/hypothesis-testing.html), hasta antes de §9.3.5.4.1.
 - En inglés, los [§§11.2.2 y 11.2.3 de Introduction to Modern Statistics](https://openintro-ims.netlify.app/foundations-randomization).
@@ -126,4 +126,4 @@ Para cada informe, escribí qué se puede afirmar, qué no, y qué harías ahora
 
 En el sitio, pegá tus dos conteos, las cinco repeticiones, lo que escribiste en la parte 5 y tus respuestas de la 6. Marcá de cuál estás menos seguro o segura. Después abrí la resolución y compará.
 
-> **Fuente:** el método de mezclar tarjetas en dos pilas está adaptado de [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: otro caso, 24 tarjetas, cuenta hacia los dos lados y hoja de cálculo propia. El libro de Poldrack (CC BY-NC 2.0) solo se enlaza. Las funciones y el pegado especial están en la [ayuda de LibreOffice](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html). Los casos son propios.
+> **Fuente:** el método de mezclar tarjetas en dos pilas está adaptado de [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: otro caso, 24 tarjetas, cuenta hacia los dos lados y hoja de cálculo propia. El libro de Poldrack (CC BY-NC 2.0) solo se enlaza. En la ayuda de LibreOffice están [`ALEATORIO`, F9 y el pegado especial](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html), [`SUMA.PRODUCTO`](https://help.libreoffice.org/latest/es/text/scalc/01/04060107.html), [`CONTAR.SI`](https://help.libreoffice.org/latest/es/text/scalc/01/04060181.html), [`K.ESIMO.MENOR`](https://help.libreoffice.org/latest/es/text/scalc/01/04060183.html) y [`PROMEDIO`](https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html). Los casos son propios.

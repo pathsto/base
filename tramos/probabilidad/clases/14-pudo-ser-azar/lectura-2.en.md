@@ -1,5 +1,5 @@
 ---
-original: ad8142e9ae28
+original: 21f05da9ec15
 ---
 # What the p-value says and what it doesn't (10 min)
 
@@ -13,9 +13,9 @@ A program counted all the possible deals. If the invitation changes nothing, a d
 |---|---|
 | “If the invitations came to the same, a difference at least this large would come up in about 7 out of every 100 draws.” | Yes. It's what was counted. |
 | “There are 7 chances in 100 that the invitations come to the same, that is, that it was chance.” | No. It reverses the condition. |
-| “There are 93 chances in 100 that the first invitation works better.” | No. It's the previous sentence, subtracted from 100. |
+| “There are 93 chances in 100 that the first invitation works better.” | No. It subtracts the previous sentence, already wrong, from 100. Besides, if they didn't come to the same, the better one could be the second. |
 
-The second one is the most common confusion. The calculation **starts by assuming** that the invitations come to the same. It can't say afterwards how likely that is.
+The second one is a frequent confusion. The calculation **starts by assuming** that the invitations come to the same. It can't say afterwards how likely that is.
 
 ## Why it can't be reversed
 

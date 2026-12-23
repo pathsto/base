@@ -1,5 +1,5 @@
 {
-  "original": "446709335710",
+  "original": "73fba6b76c0b",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A pottery workshop draws lots to split 6 pieces between two glazes, 3 and 3. With the first, all 3 crack; with the second, none. There are 20 ways of splitting the 6 pieces into two groups of 3, counting which group gets each glaze. What is the p-value, if no side was chosen beforehand? What do you say to someone who wants to throw away the first glaze?",
@@ -7,13 +7,13 @@
       "explicacion": "With 6 pieces, 3 and 3, no result can give less than 10%. It isn't a fault in the glaze or in the calculation: there are very few possible splits. If you got 1 out of 20, you counted only one side. Not using it any more just in case can also be defended, if you say it's a precaution and not because it's proven."
     },
     "final-2": {
-      "enunciado": "Fictional case. In a test with 20 people per poster, the red one beat the blue one by 7. Someone sets up a spreadsheet with 1,000 shuffles, and almost all the differences end up between 5 and 9 in favor of the red one. What do you conclude?",
+      "enunciado": "Fictional case. In a test with 20 people per poster, the red one beat the blue one by 7. Someone sets up a spreadsheet with 1,000 shuffles, and almost all the differences end up between 1 and 13 in favor of the red one, around 7. What do you conclude?",
       "opciones": [
         "The red one works, because it wins in almost every shuffle",
         "The spreadsheet isn't shuffling the two groups together",
         "It needs more shuffles: with more, the average would get closer to 0"
       ],
-      "explicacion": "Shuffling erases the relationship between poster and answer, so the differences have to fall on both sides of 0. If they hover around 7, each answer is still with its poster; perhaps the spreadsheet draws within each group. More rounds would repeat the same mistake. And the red one “winning” there adds nothing: it's the original result again."
+      "explicacion": "Shuffling erases the relationship between poster and answer, so the differences have to fall on both sides of 0. If they hover around 7, each answer is still with its poster. That happens, for example, if the spreadsheet draws within each group and puts each card back. That's useful for another question, how much the difference can vary, and not for seeing what chance gives when the poster changes nothing. More rounds would repeat the same mistake. And the red one “winning” there adds nothing: it's the original result again."
     },
     "final-3": {
       "enunciado": "Fictional case. An online store draws lots to split 20,000 visits between two button colors, 10,000 and 10,000. With green, 5,100 buy; with gray, 4,900. The p-value is less than 1 out of every 100. Changing all the buttons is expensive. Which report is correct?",

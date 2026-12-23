@@ -10,9 +10,9 @@ Un programa contó todos los repartos posibles. Si la invitación no cambia nada
 |---|---|
 | «Si las invitaciones dieran lo mismo, una diferencia así o más grande saldría en unos 7 de cada 100 sorteos.» | Sí. Es lo que se contó. |
 | «Hay 7 de cada 100 de que las invitaciones den lo mismo, o sea, de que haya sido azar.» | No. Da vuelta la condición. |
-| «Hay 93 de cada 100 de que la primera invitación funcione mejor.» | No. Es la frase anterior, restada de 100. |
+| «Hay 93 de cada 100 de que la primera invitación funcione mejor.» | No. Resta de 100 la frase anterior, que ya estaba mal. Además, si no dieran lo mismo, la mejor podría ser la segunda. |
 
-La segunda es la confusión más común. La cuenta **empieza suponiendo** que las invitaciones dan lo mismo. No puede decir después qué tan probable es eso.
+La segunda es una confusión frecuente. La cuenta **empieza suponiendo** que las invitaciones dan lo mismo. No puede decir después qué tan probable es eso.
 
 ## Por qué no se puede dar vuelta
 

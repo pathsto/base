@@ -1,5 +1,5 @@
 ---
-original: 67a60a07ceb1
+original: d041bfc09942
 ---
 # To compare your calculations
 
@@ -58,7 +58,7 @@ The spreadsheet assumes that the random numbers are fair and independent. The ca
 
 ## 4. The book
 
-- **Poldrack** scrambles which group each of 10 simulated athletes belongs to, 5 and 5, and repeats it 10,000 times. It counts a single side, because its question was whether one group lifted **more** than the other. It compares with another measure, called *t*, instead of the difference.
+- **Poldrack** scrambles which group each of 10 simulated athletes belongs to, 5 and 5, and repeats it 10,000 times. It counts a single side: the `>` sign takes the values of *t* above 8.01 and leaves out the ones below −8.01. It does so because its question was whether one group lifted **more** than the other. It compares with another measure, called *t*, instead of the difference.
 - **Introduction to Modern Statistics** shuffles 150 cards into two stacks of 75 and repeats it 1,000 times. It also counts a single side: 6 of the 1,000 gave a difference of 20 points or more.
 
 In both, the answers are kept and who is in each group is drawn again, as in your bag. What's different is that here you counted both sides, because the library hadn't said which one was going to win.

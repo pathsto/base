@@ -1,5 +1,5 @@
 ---
-original: 43089682d693
+original: a224660f5fdf
 ---
 # Two posters, twenty-four cards (145 min)
 
@@ -98,7 +98,7 @@ Instead of the five repetitions with F9, use five other batches from the same pr
 
 ## 4. The same method in a book (15 min)
 
-Choose **one** of these texts. The formulas and the code can be skipped.
+Choose **one** of these texts. The code and the formulas can be skipped, except one: in Poldrack, look at the sign in `p(t > 8.01…)` to see which sides it counts. Both books use *null hypothesis* for what we call “the poster changes nothing”. Poldrack's *t* is another way of measuring the difference.
 
 - [§9.3.5.4 of Poldrack's book](https://statsthinking21.github.io/statsthinking21-core-site/hypothesis-testing.html), up to just before §9.3.5.4.1.
 - [§§11.2.2 and 11.2.3 of Introduction to Modern Statistics](https://openintro-ims.netlify.app/foundations-randomization).
@@ -129,4 +129,4 @@ For each report, write what can be claimed, what can't, and what you'd do now.
 
 On the site, paste your two counts, the five repetitions, what you wrote in part 5 and your answers from part 6. Mark the one you're least sure of. Then open the solution and compare.
 
-> **Source:** the method of shuffling cards into two stacks is adapted from [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: another case, 24 cards, counting in both directions and our own spreadsheet. Poldrack's book (CC BY-NC 2.0) is only linked. The functions and paste special are in the [LibreOffice help](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html). The cases are our own.
+> **Source:** the method of shuffling cards into two stacks is adapted from [Introduction to Modern Statistics, §11.2](https://openintro-ims.netlify.app/foundations-randomization), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: another case, 24 cards, counting in both directions and our own spreadsheet. Poldrack's book (CC BY-NC 2.0) is only linked. The LibreOffice help covers [`RAND`, F9 and paste special](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html), [`SUMPRODUCT`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060107.html), [`COUNTIF`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060181.html), [`SMALL`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060183.html) and [`AVERAGE`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html). The cases are our own.

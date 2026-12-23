@@ -1,5 +1,5 @@
 ---
-original: ea125b5be057
+original: 4b7453f89c66
 ---
 # Repeating the draw (9 min)
 
@@ -49,6 +49,8 @@ That number is called the **p-value**. It's how often a difference at least as l
 P(difference of 3 or more, in favor of either | the message changes nothing) ≈ 0.21
 
 The bar is read “given that”, and what's to its right is what is taken for granted.
+
+This method is called a **permutation test**. You'll also see it called a “randomization test”.
 
 In other words: even if the two messages were the same, one out of every five draws would give an advantage like this one. With 10 people, a 4 to 1 looks more impressive than it is as evidence.
 

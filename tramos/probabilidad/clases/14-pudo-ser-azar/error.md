@@ -14,7 +14,7 @@ Con eso, una persona escribió un informe de nueve frases. **Dos tienen un error
 
 1. En la prueba fueron por el fondo 5 personas más con el anuncio 1 que con el anuncio 2.
 2. Ninguna mezcla dio 0, y eso no indica un problema en el programa.
-3. En 90 mezclas, el anuncio 1 sacó una ventaja de 5 personas o más.
+3. El anuncio 1 quedó arriba en 521 de las 1000 mezclas, y eso no es una señal a su favor.
 4. Hacia los dos lados juntos, 45 mezclas superan la diferencia observada: el valor p aproximado es 4,5 %.
 5. Es de esperar que otras 1000 mezclas den un valor p parecido, aunque no idéntico.
 6. El valor p dice en qué parte de los sorteos sin efecto del anuncio saldría una diferencia así o más grande.

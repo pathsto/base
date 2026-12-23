@@ -1,5 +1,5 @@
 ---
-original: 8eef83108af3
+original: f706acd1de55
 ---
 # The staircase announcement (18 min)
 
@@ -17,7 +17,7 @@ With that, someone wrote a report of nine sentences. **Two have an error.**
 
 1. In the test, 5 more people went to the far end with announcement 1 than with announcement 2.
 2. No shuffle gave 0, and that doesn't point to a problem in the program.
-3. In 90 shuffles, announcement 1 had an advantage of 5 people or more.
+3. Announcement 1 came out ahead in 521 of the 1,000 shuffles, and that isn't a sign in its favor.
 4. In both directions together, 45 shuffles exceed the observed difference: the approximate p-value is 4.5%.
 5. Another 1,000 shuffles can be expected to give a similar p-value, though not an identical one.
 6. The p-value says in what share of the draws where the announcement has no effect a difference at least this large would come up.

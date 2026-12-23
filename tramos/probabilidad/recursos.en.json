@@ -1,5 +1,5 @@
 {
-  "original": "cd1e78d6267b",
+  "original": "5135befffc7e",
   "recursos": {
     "irizarry-probabilidad": {
       "titulo": "Introducción a la ciencia de datos, chapter 13: Probability (in Spanish)",
@@ -135,7 +135,7 @@
     },
     "sdw-valor-p": {
       "titulo": "Statistics Done Wrong: The p value and the base rate fallacy",
-      "por_que": "Class 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
+      "por_que": "Classes 14 and 16. The example of the hundred drugs links the base rate with the p-value: count how many of the findings are false."
     },
     "sdw-potencia": {
       "titulo": "Statistics Done Wrong: Statistical power and underpowered statistics",

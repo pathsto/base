@@ -55,7 +55,7 @@ La hoja supone que los números al azar son parejos e independientes. El caso su
 
 ## 4. El libro
 
-- **Poldrack** revuelve a qué grupo pertenece cada uno de 10 deportistas simulados, 5 y 5, y lo repite 10.000 veces. Cuenta un solo lado, porque su pregunta era si un grupo levantaba **más** que el otro. Compara con otra medida, llamada *t*, en lugar de la diferencia.
+- **Poldrack** revuelve a qué grupo pertenece cada uno de 10 deportistas simulados, 5 y 5, y lo repite 10.000 veces. Cuenta un solo lado: el signo `>` toma los valores de *t* que pasan de 8,01 y deja afuera los que bajan de −8,01. Lo hace porque su pregunta era si un grupo levantaba **más** que el otro. Compara con otra medida, llamada *t*, en lugar de la diferencia.
 - **Introduction to Modern Statistics** mezcla 150 tarjetas en dos pilas de 75 y lo repite 1000 veces. También cuenta un solo lado: 6 de las 1000 dieron una diferencia de 20 puntos o más.
 
 En los dos se mantienen las respuestas y se vuelve a sortear quién está en cada grupo, como en tu bolsa. Lo distinto es que acá contaste los dos lados, porque la biblioteca no había dicho cuál iba a ganar.

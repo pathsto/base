@@ -47,6 +47,8 @@ P(diferencia de 3 o más, a favor de cualquiera | el mensaje no cambia nada) ≈
 
 La barra se lee «dado que», y lo que está a su derecha es lo que se da por supuesto.
 
+Este método se llama **prueba de permutación** (*permutation test*). También vas a leer «prueba de aleatorización» (*randomization test*).
+
 O sea: aunque los dos mensajes fueran iguales, uno de cada cinco sorteos daría una ventaja como esta. Con 10 personas, un 4 a 1 impresiona más de lo que prueba.
 
 > **Fuente:** la idea de mezclar las respuestas y volver a repartirlas en dos grupos sigue el [§11.2 de Introduction to Modern Statistics](https://openintro-ims.netlify.app/foundations-randomization), de Mine Çetinkaya-Rundel y Johanna Hardin, en inglés, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: resumen, otro caso y cuenta hacia los dos lados. La biblioteca y sus números son propios.
