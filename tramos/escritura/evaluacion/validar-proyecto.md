@@ -10,7 +10,7 @@ Con tu asistente es así:
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
 
-Todavía no probamos este prompt en ningún asistente. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
+Probamos la versión corta en un solo asistente, con pocos trabajos de prueba: dio por logrados los correctos y encontró las fallas de los otros. El informe completo todavía no lo probamos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
 
 ## El prompt
 
@@ -147,6 +147,17 @@ te voy a pegar» y recordame que no pegue datos personales, contraseñas ni info
 
 Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una casilla solo si podés señalar **dónde** está lo que la muestra.
 
+**Si hiciste la versión corta:**
+
+- [ ] Leyendo solo la nota para quien administra se sabe qué hacer, en qué equipos y con qué condición.
+- [ ] Leyendo solo la nota para quien decide se sabe qué pasa, a quién alcanza y qué hay que decidir. Si recomiendo algo, se nota que es una recomendación.
+- [ ] Las versiones, las fechas, los equipos y las condiciones coinciden en las dos notas, en el aviso y en la lista de equipos.
+- [ ] Ninguna frase dice más que el aviso, y ninguna nota oculta un límite que podría cambiar la decisión.
+- [ ] Conté cómo comprobé las notas y qué ayuda tuve, o que no tuve.
+- [ ] No quedaron datos personales, contraseñas ni información confidencial.
+
+**Si hiciste el informe completo:**
+
 - [ ] Seguí los pasos de la versión técnica al pie de la letra, sin mirar el resultado, y llegué a lo mismo sin adivinar nada.
 - [ ] Leyendo solo la ejecutiva se sabe qué se encontró, qué cambia y para quién, y qué hay que decidir.
 - [ ] Los números, las fechas y el alcance coinciden en las dos versiones.
@@ -154,6 +165,6 @@ Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una
 - [ ] Cada resultado tiene su evidencia, y conté qué ayuda tuve o que no tuve.
 - [ ] No quedaron datos personales, contraseñas ni información confidencial, tampoco en versiones viejas de lo que publiqué.
 
-Si queda alguna sin marcar, corregí eso y volvé a mirar la lista entera. Si están todas, decidís vos si el proyecto está.
+Si queda alguna de tu versión sin marcar, corregí eso y volvé a mirar esa lista entera. Si están todas, decidís vos si el proyecto está.
 
 > **De dónde sale:** lo que pide el proyecto y los objetivos salen del [plan del tramo](../tramo.json). El prompt y la lista son propios.

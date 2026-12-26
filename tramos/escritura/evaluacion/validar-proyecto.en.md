@@ -1,5 +1,5 @@
 ---
-original: fc676b597127
+original: aabb2ad17205
 ---
 
 # Validate your Writing and technical communication project
@@ -14,7 +14,7 @@ With your assistant, it goes like this:
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
 
-We haven't tested this prompt in any assistant yet. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
+We tested the short version in a single assistant, with a few test pieces: it marked the correct ones as achieved and found the flaws in the others. We haven't tested the full report yet. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
 
 ## The prompt
 
@@ -154,6 +154,17 @@ Start now: if I haven't pasted my work yet, ask me in a single message for every
 
 Let a day go by and open your work as if it were someone else's. Tick a box only if you can point to **where** the thing that shows it is.
 
+**If you did the short version:**
+
+- [ ] From the note for whoever administers alone you can tell what to do, on which devices and under what condition.
+- [ ] From the note for whoever decides alone you can tell what is happening, whom it affects and what has to be decided. If I recommend something, it is clearly a recommendation.
+- [ ] The versions, dates, devices and conditions match in both notes, the advisory and the device list.
+- [ ] No sentence says more than the advisory, and neither note hides a limit that could change the decision.
+- [ ] I said how I checked the notes and what help I had, or that I had none.
+- [ ] No personal data, passwords or confidential information are left.
+
+**If you did the full report:**
+
 - [ ] I followed the steps in the technical version to the letter, without looking at the result, and reached the same one without guessing anything.
 - [ ] From the executive version alone you can tell what was found, what changes and for whom, and what has to be decided.
 - [ ] The numbers, dates and scope match in both versions.
@@ -161,6 +172,6 @@ Let a day go by and open your work as if it were someone else's. Tick a box only
 - [ ] Each result has its evidence, and I said what help I had or that I had none.
 - [ ] No personal data, passwords or confidential information are left, not even in old versions of what I published.
 
-If any box is left unticked, fix that and go over the whole list again. If they are all ticked, you decide whether the project is done.
+If any box for your version is left unticked, fix that and go over that whole list again. If they are all ticked, you decide whether the project is done.
 
 > **Where it comes from:** what the project asks for and the objectives come from the [stage plan](../tramo.json). The prompt and the checklist are our own.

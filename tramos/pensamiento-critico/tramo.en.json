@@ -1,5 +1,5 @@
 {
-  "original": "bf929b00eb89",
+  "original": "e343d420b8c1",
   "titulo": "Critical thinking and argumentation",
   "saber_antes": [
     "You can start here. Try reading a news story and saying what happened in your own words."
@@ -21,7 +21,7 @@
     "Plausible but false model answers",
     "How to express uncertainty"
   ],
-  "proyecto": "A dossier that checks three claims about a public incident against their primary sources. You can also do the short version, with a single claim: the other two and the objection from class 15 are optional. It is the same project as in Writing and technical communication, where a finding of your own from the dossier is reported. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
+  "proyecto": "A dossier that checks three claims about a public incident against their primary sources. You can also do the short version, with a single claim: the other two and the objection from class 15 are optional. It is the same project as in Writing and technical communication, where a finding of your own from the dossier is reported. Add a verification report that details the evidence for each result. If you do all three claims, publish everything in a repository; in the short version you do not need to. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "About 20 minutes without assistance, out loud or in writing: take apart a new argument, identify its premises and explain whether they justify the conclusion. Also explain a decision, predict the effect of a change and check it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {

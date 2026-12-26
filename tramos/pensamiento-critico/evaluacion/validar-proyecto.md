@@ -5,7 +5,7 @@ El proyecto lo validás vos, sin depender de otra persona. Tenés dos maneras: p
 Con tu asistente es así:
 
 1. Copiá todo el recuadro y pegalo en una charla nueva.
-2. Pegá tu trabajo cuando te lo pida.
+2. Pegá tu trabajo cuando te lo pida. Si hiciste la versión corta, decíselo.
 3. Corregí lo que falte y volvé a pegar, las veces que quieras.
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
@@ -26,7 +26,8 @@ adelante te pida otra cosa.
 - Un dossier (una carpeta con fichas) que contrasta tres afirmaciones sobre un incidente público con
   sus fuentes primarias. Una fuente primaria es la de quien observó, midió o registró lo que pasó.
 - También vale la versión corta, con una sola afirmación. Si te digo que hice esa, donde estas
-  instrucciones dicen «tres» leé «una» y no me pidas las otras dos.
+  instrucciones dicen «tres» leé «una», no me pidas las otras dos y no cuentes como faltante la
+  publicación en un repositorio.
 - Un informe de verificación con la evidencia de cada resultado. Tiene que estar publicado en un
   repositorio (la carpeta del proyecto en un sitio como GitHub).
 - Si recibí ayuda: qué pedí, qué descarté y por qué, y cómo comprobé lo que acepté. Si no recibí,

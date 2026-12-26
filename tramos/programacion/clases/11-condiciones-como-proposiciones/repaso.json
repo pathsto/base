@@ -9,7 +9,7 @@
     },
     {
       "id": "rep-2",
-      "enunciado": "Optativa: usa Little Man Computer, la máquina de las clases 8 y 9 de Programación. Si no las hiciste, salteala. Caso ficticio. En Little Man Computer, `BRP 07` salta a la línea 07 si el acumulador es 0 o positivo.\n\n```\n00  INP\n01  STA 21\n02  LDA 20\n03  SUB 21\n04  BRP 07\n05  LDA 22\n06  BRA 08\n07  LDA 23\n08  OUT\n09  HLT\n20  DAT 18\n21  DAT 0\n22  DAT 0\n23  DAT 1\n```\n\nEntra un número de 0 a 999. ¿Con cuáles sale 1? ¿Qué pasa con 18 justo?",
+      "enunciado": "Optativa: usa Little Man Computer, la máquina de las clases 8 y 9 de Programación. Si no las hiciste, escribí «no la hice», elegí «mal» y seguí: no cuenta como error. Caso ficticio. En Little Man Computer, `BRP 07` salta a la línea 07 si el acumulador es 0 o positivo.\n\n```\n00  INP\n01  STA 21\n02  LDA 20\n03  SUB 21\n04  BRP 07\n05  LDA 22\n06  BRA 08\n07  LDA 23\n08  OUT\n09  HLT\n20  DAT 18\n21  DAT 0\n22  DAT 0\n23  DAT 1\n```\n\nEntra un número de 0 a 999. ¿Con cuáles sale 1? ¿Qué pasa con 18 justo?",
       "tipo": "abierta",
       "respuesta_modelo": "Sale 1 con los números de 0 a 18. Con 18 el acumulador queda en 0, `BRP` salta y sale 1.",
       "explicacion": "Sale 1 con los números de 0 a 18. Con 18 el acumulador queda en 0, `BRP` salta y sale 1. La línea 03 hace 18 menos lo que entró. El resultado es 0 o positivo cuando entró 18 o menos. El error más probable es leer la resta al revés y contestar «desde 18». El otro es dejar afuera el 18: `BRP` también salta con 0. En esta clase, esa misma decisión se escribe en una sola línea y el valor justo sigue siendo el que hay que mirar."
