@@ -2,6 +2,8 @@
 
 Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
+**Usa clases para profundizar en todo el desafío:** la 1, la 2, la 3 y la 4. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Vas a armar a mano un modelo que inventa nombres de robots: partís siete nombres en tokens, contás los pares y predecís qué nombres escribe. Después agregás un solo nombre para que cambie lo que escribe. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 4 y una calculadora. El asistente entra recién para validar.

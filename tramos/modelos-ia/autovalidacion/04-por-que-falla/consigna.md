@@ -2,6 +2,8 @@
 
 Cubre las clases 14 a 16 y se resuelve con lo visto hasta la 16.
 
+**Alcanza con las clases esenciales.** La 16 ayuda, pero es para profundizar: no hace falta.
+
 Te llega el registro de un asistente que contesta cosas de más y cosas falsas, y un informe que propone dejarlo solo. Vas a buscar las causas, diseñar pruebas que las separen, rehacer la medida y decidir qué puede contestar. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 16 y una calculadora. El asistente entra recién para validar.

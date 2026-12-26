@@ -10,7 +10,7 @@ Con tu asistente es así:
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
 
-Probamos la versión corta en un solo asistente, con pocos trabajos de prueba: dio por logrados los correctos y encontró las fallas de los otros. El informe completo todavía no lo probamos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
+Probamos la versión corta en un solo asistente, con pocos trabajos de prueba: dio por logrados los correctos y encontró las fallas de los otros. El objetivo 5 de la corta y el informe completo todavía no los probamos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
 
 ## El prompt
 
@@ -23,7 +23,8 @@ proyecto», «Los objetivos», «Qué te voy a pegar» y los pasos por objetivo 
 
 - **Qué te pego:** dos notas sobre un mismo aviso de seguridad, una para quien administra los
   equipos y otra para quien decide; los pasajes del aviso, con su enlace; la lista de equipos, con su
-  fecha; y cómo comprobé las notas, con qué ayuda tuve o que no tuve.
+  fecha; cómo comprobé las notas, con qué ayuda tuve o que no tuve; y el archivo de la clase 2, con
+  un hallazgo, sus pasos, su resultado y la copia de su material.
 - **Objetivo 1.** Con su nota sola, quien administra sabe qué hacer, en qué equipos y con qué
   condición.
 - **Objetivo 2.** Con su nota sola, quien decide sabe qué pasa, a quién alcanza y qué tiene que
@@ -31,8 +32,10 @@ proyecto», «Los objetivos», «Qué te voy a pegar» y los pasos por objetivo 
 - **Objetivo 3.** Las dos notas coinciden entre sí, con el aviso y con la lista. Ninguna exagera ni
   oculta un límite que podría cambiar la decisión. Compará versiones, fechas, equipos y condiciones.
 - **Objetivo 4.** Está contado cómo comprobé que las notas coinciden con el aviso, y la ayuda.
-- **No cuentes como faltante** lo que es del informe: el hallazgo del dossier, la versión técnica, la
-  ejecutiva, los pasos para repetirlo ni la publicación en un repositorio.
+- **Objetivo 5.** El archivo de la clase 2 se puede repetir. Seguí sus pasos al pie de la letra sobre
+  su material: llegás al mismo resultado sin adivinar. Puede ser sobre otro tema que el aviso.
+- **No cuentes como faltante** lo que es del informe: la versión técnica, la ejecutiva ni la
+  publicación en un repositorio.
 
 Las demás reglas valen para las dos versiones.
 
@@ -154,6 +157,7 @@ Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una
 - [ ] Las versiones, las fechas, los equipos y las condiciones coinciden en las dos notas, en el aviso y en la lista de equipos.
 - [ ] Ninguna frase dice más que el aviso, y ninguna nota oculta un límite que podría cambiar la decisión.
 - [ ] Conté cómo comprobé las notas y qué ayuda tuve, o que no tuve.
+- [ ] Seguí los pasos de mi archivo de la clase 2 al pie de la letra, sobre su material y sin mirar el resultado, y llegué a lo mismo sin adivinar nada.
 - [ ] No quedaron datos personales, contraseñas ni información confidencial.
 
 **Si hiciste el informe completo:**
