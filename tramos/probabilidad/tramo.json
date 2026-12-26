@@ -2,6 +2,7 @@
   "id": "probabilidad",
   "titulo": "Probabilidad y estadística",
   "version": "0.1.0",
+  "niveles": "marcados",
   "saber_antes": [
     "Contar una sola vez a quien está en dos grupos, contar a quienes quedan afuera y negar una condición. Si querés repasarlo, está en el tramo Lógica y matemática discreta.",
     "Pasar de una fracción a un porcentaje y calcular un porcentaje de una cantidad.",

@@ -2,6 +2,7 @@
   "id": "pensamiento-critico",
   "titulo": "Pensamiento crítico y argumentación",
   "version": "0.1.0",
+  "niveles": "marcados",
   "saber_antes": [
     "Podés empezar acá. Al leer una noticia, intentá contar con tus palabras qué dice que pasó."
   ],

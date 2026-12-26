@@ -2,6 +2,7 @@
   "id": "escritura",
   "titulo": "Escritura y comunicación técnica",
   "version": "0.1.0",
+  "niveles": "marcados",
   "saber_antes": [
     "En Pensamiento crítico y argumentación, identificá qué fuente respalda un hallazgo de tu dossier y qué deja sin resolver."
   ],

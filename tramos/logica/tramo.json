@@ -2,6 +2,7 @@
   "id": "logica",
   "titulo": "Lógica y matemática discreta",
   "version": "0.1.0",
+  "niveles": "sin-cambios",
   "saber_antes": [
     "Podés empezar acá. Probá leer una regla con «si… entonces…» y señalar cuándo se aplica."
   ],

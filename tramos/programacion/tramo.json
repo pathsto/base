@@ -2,6 +2,7 @@
   "id": "programacion",
   "titulo": "Resolución de problemas y programación",
   "version": "0.3.0",
+  "niveles": "marcados",
   "saber_antes": [
     "Sumar, restar y comparar números enteros en papel.",
     "Python empieza en la clase 10. Si nunca programaste, te recomendamos hacer antes las clases 1 a 9. Es una sugerencia, no un requisito."
