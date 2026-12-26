@@ -10,6 +10,7 @@ Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la complet
 - Objetivo 2: igual que en la completa.
 - Objetivos 3 y 4: optativos. Son mayo y julio.
 - Qué te voy a pegar: solo la parte de la compra.
+- La última línea: si lo demás está en «logrado», decime que busque yo en las tablas solo las puntas del intervalo, sin el valor p.
 
 ## El caso
 

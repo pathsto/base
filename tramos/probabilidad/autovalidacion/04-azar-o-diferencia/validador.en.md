@@ -1,5 +1,5 @@
 ---
-original: 952ee23cee00
+original: 93655806c3ad
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -14,6 +14,7 @@ If that line is blank, ask me which one I did and wait. If I did the full one, t
 - Objective 2: same as in the full version.
 - Objectives 3 and 4: optional. They are May and July.
 - What I will paste: only the part about the purchase.
+- The last line: if the rest is “achieved”, tell me to look up only the ends of the interval in the tables myself, without the p-value.
 
 ## The case
 

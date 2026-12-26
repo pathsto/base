@@ -6,11 +6,12 @@ Versión que hice: ______ (escribí acá «esencial» o «completa»)
 
 Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la completa, el resto de esta sección no cambia nada. Si hice la esencial, la lista que sigue vale por encima de los objetivos, de las partes que te voy a pegar y de lo que me contestás. Lo que la lista marca como optativo va como **«no corresponde»**: no me lo pidas ni lo cuentes como faltante, y para la última línea mirá solo lo demás. Las otras reglas valen igual.
 
-- Objetivo 1: igual que en la completa. Mis reglas están en «De dónde sale cada regla».
+- Objetivo 1: igual que en la completa, pero compará mis reglas con el manual solo en las cocciones de la copia 1. No las pruebes con la copia 2 ni me hables de ella. Mis reglas están en «De dónde sale cada regla».
 - Objetivo 2: optativo. Son los pasos para Bettina, el control y que sirvan para las dos copias. En el recorrido de Bettina escribí «no corresponde».
 - Objetivo 3: de la copia 1, la cantidad, el total, los números de cocción y qué no demuestra. No mires si el resultado está separado de los pasos.
 - Objetivo 4: igual que en la completa. Compará la nota con el resultado que pego.
 - Qué te voy a pegar: el resultado con lo que no demuestra, «De dónde sale cada regla» y la nota para Oscar.
+- La última línea: si lo demás está en «logrado», decime que compruebe yo dos cocciones de la copia 1.
 
 ## El caso
 
