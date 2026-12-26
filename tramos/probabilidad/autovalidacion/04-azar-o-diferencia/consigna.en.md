@@ -1,10 +1,12 @@
 ---
-original: f655f35b0f18
+original: 6a5a353c1838
 ---
 
 # Challenge 4 · Decide whether a difference may be chance and what it does not let you conclude
 
 **Status: draft.** It covers classes 13 to 17 and can be solved with what you have seen up to class 17.
+
+**The whole challenge uses classes to go deeper:** 13, 14, 15, 16 and 17. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 A campsite wants to know whether a tarp keeps tents from getting wet. It has two trials with a draw, a record without one and a report with four conclusions. You decide what holds. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 

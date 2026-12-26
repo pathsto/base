@@ -1,10 +1,12 @@
 ---
-original: 4cea45c529e7
+original: e5dcdebee907
 ---
 
 # Challenge 4 · Test and debug loops and functions
 
 It covers classes 12 to 15 and can be solved with what you have seen up to class 15.
+
+**If you did only the essential classes, there is a shorter version.** Making your tests uncover each fault uses classes 14 and 15, to go deeper: you can skip it. Hand in the tests you wrote and your fixed program, and validate with “essential”.
 
 You get a short program that does not meet its request. You write tests that uncover its faults, you fix it, and you validate your work with an agent or with the cases for comparison. There is no written part and you do not have to wait for anyone.
 
@@ -73,8 +75,8 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button, which keeps the spaces in the code. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste your tests and your program, without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with a specific case. If something is missing, it gives you a hint and not the solution. Fix it, run all your tests again and paste your work once more.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste your tests and your program, without personal data.
+3. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version), with a specific case. If something is missing, it gives you a hint and not the solution. Fix it, run all your tests again and paste your work once more.
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it ran something it did not run, or approve too much. Do not believe it without looking:
 
@@ -94,7 +96,7 @@ Use [`comparar.en.md`](comparar.en.md). It has inputs with their results for you
 
 ## When it is complete
 
-You decide. It is complete when **all three objectives are “achieved”** and, for each one, you have the specific case that shows it and you have checked it. There is no averaging: if one is “not yet”, fix it and validate again.
+You decide. It is complete when **all three objectives are “achieved”** and, for each one, you have the specific case that shows it and you have checked it. There is no averaging: if one is “not yet”, fix it and validate again. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

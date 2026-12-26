@@ -1,10 +1,12 @@
 ---
-original: 233f4d288cda
+original: c0eb2d2eedc0
 ---
 
 # Challenge 1 · Report a technical finding another person can reproduce
 
 It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+
+**If you did only the essential classes, there is a shorter version.** The steps for Bettina, the check and making them work for both copies use classes 2 and 4, to go deeper: you can skip them. Hand in where each rule comes from, the result with what it does not show and the note for Oscar, and validate with “essential”.
 
 You get a log, a piece of a manual and a sentence nobody has checked. You write a report that another person can follow without asking you anything, and a short note for the person who decides. Then you validate your work with an agent, which acts as a new reader, or with the cases for comparison. You do not have to wait for anyone.
 
@@ -76,8 +78,8 @@ A single text with three parts:
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished:** it has the other copy of the log.
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste the three parts, without personal data.
-3. The agent plays Bettina: it follows your steps with both copies and tells you where it got stuck and what it reached. For each objective it answers **“achieved”** or **“not yet”**. If something is missing, it gives you a hint and not the solution. Fix it and paste your work again.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste the three parts, without personal data.
+3. The agent plays Bettina: it follows your steps with both copies and tells you where it got stuck and what it reached. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version). If something is missing, it gives you a hint and not the solution. Fix it and paste your work again.
 
 **The agent can be wrong**, even when it sounds sure. It can miscount, fill in something your steps do not say, or approve too much. Do not believe it without looking:
 
@@ -98,7 +100,7 @@ Use [`comparar.en.md`](comparar.en.md). It has the other copy of the log, the nu
 
 ## When it is complete
 
-You decide. It is complete when **all four objectives are “achieved”** and, for each one, you have checked the sentence or the firing that shows it. There is no averaging: if one is “not yet”, fix it and validate again. Style and length do not count.
+You decide. It is complete when **all four objectives are “achieved”** and, for each one, you have checked the sentence or the firing that shows it. There is no averaging: if one is “not yet”, fix it and validate again. Style and length do not count. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

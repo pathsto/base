@@ -1,10 +1,12 @@
 ---
-original: 0cee397caf9e
+original: 6b0ec429dfc2
 ---
 
 # Validate your How AI models work project
 
 You validate the project yourself, without depending on anyone else. There are two ways: paste this prompt (the text you give an AI assistant) into your assistant, or use the [short checklist](#without-an-agent) at the end. Either way, **the decision is yours**. The project isn't part of the “passed for you” rule, which is in the [stage assessment](README.en.md).
+
+**This project is optional:** it uses classes 1 to 12, which are to go deeper. If you did only the essential classes, you can skip it.
 
 With your assistant, it goes like this:
 

@@ -2,6 +2,8 @@
 
 Cubre las clases 7 a 10 y se resuelve con lo visto hasta ahí.
 
+**Usa clases para profundizar en todo el desafío:** la 7, la 8, la 9 y la 10. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Recibís dos congruencias que valen para todo n. Demostrás una por inducción y la otra por inducción fuerte, y revisás qué sostiene cada parte de tu demostración. Validás tu trabajo con un agente o con las soluciones para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases. El asistente entra recién para validar.

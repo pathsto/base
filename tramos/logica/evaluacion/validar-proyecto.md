@@ -2,6 +2,8 @@
 
 El proyecto lo validás vos, sin depender de otra persona. Tenés dos maneras: pegarle este prompt (el texto que le das a un asistente de IA) a tu asistente, o usar la [lista corta](#sin-agente) del final. Con cualquiera de las dos, **la decisión es tuya**. El proyecto no entra en la regla de «aprobado para vos», que está en la [evaluación del tramo](README.md).
 
+**Este proyecto es optativo:** usa las clases 11 a 15, que son para profundizar. Si hiciste solo las esenciales, podés saltearlo.
+
 Con tu asistente es así:
 
 1. Copiá todo el recuadro y pegalo en una charla nueva.

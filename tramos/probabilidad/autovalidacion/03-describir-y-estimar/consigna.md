@@ -2,6 +2,8 @@
 
 **Estado: borrador.** Cubre las clases 9 a 12 y se resuelve con lo visto hasta la 12.
 
+**Usa clases para profundizar en todo el desafío:** la 9, la 10, la 11 y la 12. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Recibís unos pocos pesos anotados en la salida de un parque. Los resumís, tomás dos decisiones con ellos y decís cuánto confiar en lo que estimaste. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién para validar.

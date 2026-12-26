@@ -1,10 +1,12 @@
 ---
-original: f220ec9d1d37
+original: 202ff6bfe65f
 ---
 
 # Challenge 2 · Decide whether a relation between sets is a function
 
 It covers classes 4 to 6 and can be solved with what you have seen up to there.
+
+**The whole challenge uses classes to go deeper:** 4, 5 and 6. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You get two lists that do not fully agree. You decide whether together they form a function, you build one that does and you correct a general rule that someone took for granted. You validate your work with an agent or with the solutions for comparison. You do not have to wait for anyone.
 

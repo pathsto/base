@@ -2,6 +2,8 @@
 
 Cubre las clases 4 a 6 y se resuelve con lo visto hasta ahí.
 
+**Usa clases para profundizar en todo el desafío:** la 4, la 5 y la 6. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Recibís dos planillas que no coinciden del todo. Decidís si juntas forman una función, armás una que sí lo sea y corregís una regla general que alguien dio por buena. Validás tu trabajo con un agente o con las soluciones para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases. El asistente entra recién para validar.

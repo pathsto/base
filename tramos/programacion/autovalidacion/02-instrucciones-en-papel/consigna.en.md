@@ -1,10 +1,12 @@
 ---
-original: 1fe2f9e0edc1
+original: fe5abb9d73c9
 ---
 
 # Challenge 2 · Write and justify instructions on paper
 
 It covers classes 5 to 7 and can be solved with what you have seen up to class 7.
+
+**The whole challenge uses classes to go deeper:** 5, 6 and 7. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You write a sheet of instructions for a new request, you follow it as if you were the machine and you explain why it always works. Then you validate your work with an agent or with the solution for comparison. You do not have to wait for anyone.
 

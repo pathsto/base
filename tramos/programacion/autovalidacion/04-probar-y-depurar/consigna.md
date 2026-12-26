@@ -2,6 +2,8 @@
 
 Cubre las clases 12 a 15 y se resuelve con lo visto hasta la 15.
 
+**Si hiciste solo las clases esenciales, hay una versión más corta.** Que tus pruebas descubran cada falla usa las clases 14 y 15, para profundizar: podés saltearlo. Entregá las pruebas que hayas escrito y tu programa arreglado, y validá con «esencial».
+
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas, lo arreglás y validás tu trabajo con un agente o con los casos para comparar. No hay parte escrita y no hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién para validar.
@@ -69,8 +71,8 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 ### Con un agente
 
 1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*, que conserva los espacios del código. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te pida el trabajo, pegá tus pruebas y tu programa, sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»**, con un caso concreto. Si falta algo, te da una pista y no la solución. Corregí, corré todas tus pruebas de nuevo y volvé a pegar tu trabajo.
+2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegá tus pruebas y tu programa, sin datos personales.
+3. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial), con un caso concreto. Si falta algo, te da una pista y no la solución. Corregí, corré todas tus pruebas de nuevo y volvé a pegar tu trabajo.
 
 **El agente puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que corrió algo que no corrió o aprobar de más. No le creas sin mirar:
 
@@ -90,7 +92,7 @@ Usá [`comparar.md`](comparar.md). Trae entradas con su resultado para tu progra
 
 ## Cuándo está cumplido
 
-Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y tenés, para cada uno, el caso concreto que lo muestra y que comprobaste. No se promedia: si uno queda en «todavía no», corregí y volvé a validar.
+Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y tenés, para cada uno, el caso concreto que lo muestra y que comprobaste. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
 
 ## Si te trabás
 

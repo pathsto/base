@@ -1,10 +1,12 @@
 ---
-original: 2bb33885a952
+original: 45a4dc8c1a82
 ---
 
 # Challenge 3 · Describe data and say how much an estimate can vary
 
 **Status: draft.** It covers classes 9 to 12 and can be solved with what you have seen up to class 12.
+
+**The whole challenge uses classes to go deeper:** 9, 10, 11 and 12. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You get a few weights written down at the exit of a park. You summarize them, make two decisions with them and say how far to trust what you estimated. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 

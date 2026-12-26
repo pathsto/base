@@ -1,10 +1,12 @@
 ---
-original: f0c2caac0621
+original: 440d546f0f2e
 ---
 
 # Challenge 3 · Justify a congruence by induction
 
 It covers classes 7 to 10 and can be solved with what you have seen up to there.
+
+**The whole challenge uses classes to go deeper:** 7, 8, 9 and 10. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You get two congruences that hold for every n. You prove one by induction and the other by strong induction, and you check what each part of your proof holds up. You validate your work with an agent or with the solutions for comparison. You do not have to wait for anyone.
 

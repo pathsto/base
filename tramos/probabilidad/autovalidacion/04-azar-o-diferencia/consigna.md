@@ -2,6 +2,8 @@
 
 **Estado: borrador.** Cubre las clases 13 a 17 y se resuelve con lo visto hasta la 17.
 
+**Usa clases para profundizar en todo el desafío:** la 13, la 14, la 15, la 16 y la 17. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Un campamento quiere saber si una lona evita que se mojen las carpas. Tiene dos pruebas con sorteo, un registro sin sorteo y un informe con cuatro conclusiones. Decidís qué se sostiene. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién para validar.

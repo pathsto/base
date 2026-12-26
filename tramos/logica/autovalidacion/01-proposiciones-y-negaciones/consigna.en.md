@@ -1,10 +1,12 @@
 ---
-original: e46a9b0a7b48
+original: fd4e9eed6f12
 ---
 
 # Challenge 1 · Check a proposition and negate a quantified statement
 
 It covers classes 1 to 3 and can be solved with what you have seen up to there.
+
+**The whole challenge uses classes to go deeper:** 2 and 3. Only the table for comparing comes from class 1, which is essential. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You get a rule with two versions and a report about several boat trips. You check whether the versions say the same, you negate the report and you put it to the test with logs. You validate your work with an agent or with the solutions for comparison. You do not have to wait for anyone.
 

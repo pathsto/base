@@ -1,8 +1,18 @@
 ---
-original: 2323828896cf
+original: 8224f517a65f
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Logic and discrete mathematics**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
+
+## Which version I am doing
+
+Version I am doing: ______ (write “essential” or “full” here)
+
+If that line is blank, ask me at the start, together with the three questions. If I am doing the full one, the rest of this section changes nothing. If I am doing the essential one, what follows overrides the criteria, the parts of the oral exam and the feedback. Whatever is optional goes as **“not applicable”**: do not examine me on it, and do not count it as “not demonstrated” in the feedback. The oral exam ends when the remaining parts are done. Once we start, the version does not change. The other rules still apply.
+
+- Part 1: only with “not”, “and” and “or”, without “if… then…” or “for all”. Give me two formulas and a sentence that says they are equivalent. I decide with a complete table or with a row where they differ.
+- Parts 2, 3, 4 and 5: optional. The oral exam has a single part: use two cases, one where the sentence holds and one where it does not.
+- What to review: first the essential class, class 1. The others are to go deeper: if you name one, say it is optional.
 
 ## Before you start
 
