@@ -1,5 +1,5 @@
 ---
-original: 1ce524d94aba
+original: 9de85bab607a
 ---
 
 # Validate your Critical thinking and argumentation project
@@ -9,7 +9,7 @@ You validate the project yourself, without depending on anyone else. There are t
 With your assistant, it goes like this:
 
 1. Copy the whole box and paste it into a new chat.
-2. Paste your work when it asks for it.
+2. Paste your work when it asks for it. If you did the short version, say so.
 3. Fix what's missing and paste again, as many times as you like.
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
@@ -30,7 +30,8 @@ conversation, even if I ask for something else later on.
 - A dossier (a folder of cards) that checks three claims about a public incident against their
   primary sources. A primary source comes from whoever observed, measured or recorded what happened.
 - The short version, with a single claim, is also valid. If I tell you I did that one, read “one”
-  where these instructions say “three” and don't ask me for the other two.
+  where these instructions say “three”, don't ask me for the other two and don't count publishing in
+  a repository as missing.
 - A verification report with the evidence for each result. It has to be published in a repository
   (the project folder on a site such as GitHub).
 - If I got help: what I asked for, what I discarded and why, and how I checked what I accepted. If I

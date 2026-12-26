@@ -1,8 +1,8 @@
 {
-  "original": "e62756c53971",
+  "original": "1568a85c4eff",
   "titulo": "Tracing variables",
   "saber_antes": [
-    "You can start here: Python is taught from scratch. It is enough to add, subtract and multiply whole numbers on paper.",
+    "You can start here: Python is taught from scratch. It is enough to add, subtract and multiply whole numbers on paper, and to use a letter, such as n, to talk about any number.",
     "Several tests that go well do not prove that a rule always holds: for that you need a reason.",
     "If you have never programmed, it is a good idea to do programming classes 1 to 9 first. It is a suggestion, not a requirement."
   ],

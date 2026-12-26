@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "estado": "publicada",
   "saber_antes": [
-    "Podés empezar acá: Python se ve desde cero. Alcanza con sumar, restar y multiplicar números enteros en papel.",
+    "Podés empezar acá: Python se ve desde cero. Alcanza con sumar, restar y multiplicar números enteros en papel, y con usar una letra, como n, para hablar de cualquier número.",
     "Que varias pruebas salgan bien no demuestra que una regla valga siempre: para eso hace falta una razón.",
     "Si nunca programaste, te conviene hacer antes las clases 1 a 9 de Programación. Es una sugerencia, no un requisito."
   ],

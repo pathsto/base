@@ -23,6 +23,7 @@
     "Corregir una conclusión que dice de más, que dice de menos o que avisa sin decir nada."
   ],
   "requiere": [
+    "pensamiento-critico/05",
     "pensamiento-critico/11"
   ],
   "minutos": 218,
