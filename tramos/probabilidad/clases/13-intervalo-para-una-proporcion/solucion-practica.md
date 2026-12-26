@@ -29,7 +29,7 @@ Si predijiste un intervalo mucho más angosto, no sos la única persona: 40 viaj
 2. No lo contradice: 25 % está dentro del intervalo. Tampoco lo confirma, porque también están adentro 20 % y 40 %.
 3. Que esta muestra apunta en contra: 50 % queda fuera del intervalo. No es una prueba, porque cerca de 5 de cada 100 intervalos no contienen el valor real.
 4. La respuesta pasa a hablar solo de los viajes de la mañana. De los de la tarde y la noche no hay datos. Con 10.000 remuestras se repiten los mismos 40 viajes, así que no se arregla: hay que sortear entre todos.
-5. Irizarry llama incorrecto a decir que *p* tiene un 95 % de probabilidad de estar entre dos números, porque *p* no cambia. Si escribiste «hay un 95 % de probabilidad de que el valor esté entre 17,5 % y 45 %», es esa frase. «Con un 95 % de confianza» es la forma usual, siempre que quede dicho que el 95 % es del método.
+5. La segunda lectura corrige la frase que dice que el valor real tiene un 95 % de probabilidad de estar entre dos números, porque ese valor no cambia. Si hiciste la optativa, es lo que Irizarry llama incorrecto. Si escribiste «hay un 95 % de probabilidad de que el valor esté entre 17,5 % y 45 %», es esa frase. «Con un 95 % de confianza» es la forma usual, siempre que quede dicho que el 95 % es del método.
 
 ## 4. Cero de cuarenta
 

@@ -1,13 +1,17 @@
 ---
-original: 140676a3c094
+original: 9cd5a8f4abad
 ---
-# Choose the threshold for a message filter (130 min)
+# Choose the threshold for a message filter (97 min)
+
+The essential part adds up to 97 minutes. Part 1 and a section at the end of part 4 are **optional** and add 33. You can do the rest of the class in full without them.
 
 **Allowed help: none, with paper and an ordinary calculator.** In part 1 you open an article, after writing down your answer. You can take a break between one part and the next.
 
 The messages, the scores, the costs and the rates are **fictional**.
 
-## 1. Which error you'd rather avoid (15 min)
+## 1. Optional: which error you'd rather avoid (15 min)
+
+**This part is optional.** If you skip it, you don't see two health examples where it's best to avoid different errors. The first and second readings already say how to decide: go to part 2.
 
 These two situations are summarized from the Spanish Wikipedia. They're examples for thinking about the threshold, not medical advice.
 
@@ -71,18 +75,25 @@ To test it, they gathered 10 scams and 10 legitimate messages. Two people read e
 
 **To pick up later:** keep the calculations.
 
-## 4. Changing the base rate (45 min)
+## 4. Changing the base rate (27 min)
 
 In the test, half were scams. The inbox gets **10 scams out of every 100 messages**. Go back to the costs of 5 and 40 minutes.
 
 1. Think of 1000 messages in the inbox. How many are scams and how many are legitimate? How many does each scam in the test stand for, and how many does each legitimate message?
 2. Work out the cost per 1000 messages with 30, 50 and 70. Choose.
-3. Check whether there's a better one among all the thresholds. Start with threshold 6, which alerts for all 20 messages, and work out its cost per 1000. Then move up to the next score on your list. If the message you left behind was legitimate, the cost goes down; if it was a scam, it goes up. By how much in each case? If you leave behind two messages with the same score, add both changes. Finish at 98, which never alerts.
-4. Check: when you reach 30, 50 and 70 you have to have the costs from point 2, and at 98, the cost of missing all 100 scams. If they don't match, review the last message you left behind.
-5. Another inbox gets 2 scams out of every 100 messages. Work out the cost per 1000 with 30, 50 and 70. Does the choice change?
-6. Write what this calculation assumes about the scores of the messages that arrive.
+3. Another inbox gets 2 scams out of every 100 messages. Work out the cost per 1000 with 30, 50 and 70. Does the choice change?
+4. Write what this calculation assumes about the scores of the messages that arrive.
 
-**To pick up later:** keep both choices and the list of costs.
+**To pick up later:** keep both choices.
+
+### Optional: go through all the thresholds (18 min)
+
+**This part is optional.** If you skip it, you compare only the three thresholds given, and you don't know whether there's a better one. What follows always uses given thresholds: go to part 5.
+
+1. Check whether there's a better one among all the thresholds. Start with threshold 6, which alerts for all 20 messages, and work out its cost per 1000. Then move up to the next score on your list. If the message you left behind was legitimate, the cost goes down; if it was a scam, it goes up. By how much in each case? If you leave behind two messages with the same score, add both changes. Finish at 98, which never alerts.
+2. Check: when you reach 30, 50 and 70 you have to have the costs you already worked out, and at 98, the cost of missing all 100 scams. If they don't match, review the last message you left behind.
+
+**To pick up later:** keep the list of costs.
 
 ## 5. A new case (20 min)
 

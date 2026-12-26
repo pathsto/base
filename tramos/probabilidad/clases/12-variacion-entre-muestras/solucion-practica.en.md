@@ -1,9 +1,9 @@
 ---
-original: ffb4c30da32f
+original: b5545aae578b
 ---
 # To compare your samples
 
-## 1. The cookies
+## 1. The cookies (optional)
 
 | | Smallest mean | Largest mean | Distance | Half a gram or less from 11.6 |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@ Now look at your prediction. If you wrote “from 5 to 22”, you were thinking 
 
 ## 3. The thousand samples
 
-The prediction is 4.47 divided by the root of the size. The last column is the program's batch, the same one as in the paper option:
+The prediction is 4.47 divided by the root of the size. The last column is the program's batch, the same one as in the instructions:
 
 | Samples of… | Prediction | Program's batch |
 |---|---|---|
@@ -61,13 +61,13 @@ The 4.47 appears twice in the last calculation by coincidence: this bag's standa
 
 **It drops to half between the row for 5 and the row for 20**, which has four times as many slips. Between 5 and 10 the spread drops to about seven tenths. If you predicted 0.5 for the samples of 20, you divided by four: it's the average of the squares that drops to a quarter.
 
-Your spreadsheet won't give exactly that. In about 95 out of every 100 spreadsheets like this one, the standard deviation of the means of 5 falls between 1.91 and 2.10; for 10, between 1.35 and 1.48, and for 20, between 0.95 and 1.05. With 200 rows, the one for 5 falls between 1.8 and 2.2.
+If you built the spreadsheet, it won't give exactly that. In about 95 out of every 100 spreadsheets like this one, the standard deviation of the means of 5 falls between 1.91 and 2.10; for 10, between 1.35 and 1.48, and for 20, between 0.95 and 1.05. With 200 rows, the one for 5 falls between 1.8 and 2.2.
 
-**How many means were from 10 to 14.** Also counting those that are exactly 14, the program's batch had 710 of the samples of 5 and 955 of those of 20. The expected numbers are close to 707 and 958. If you used the paper option, your sums are 692, 838 and 954: there, those that are exactly 14 are in the row below.
+**How many means were from 10 to 14.** Also counting those that are exactly 14, the program's batch had 710 of the samples of 5 and 955 of those of 20. The expected numbers are close to 707 and 958. With the table in the instructions, your sums are 692, 838 and 954: there, those that are exactly 14 are in the row below.
 
 More than a quarter of the samples of 5 were more than 2 minutes from 12, and their standard error is 2. That's why it isn't read as a limit.
 
-**What the spreadsheet shows and what it doesn't.** It shows how much the means change when you draw at random from this bag. It says nothing about how long people wait in a real bakery.
+**What the thousand samples show and what they don't.** They show how much the means change when you draw at random from this bag. They say nothing about how long people wait in a real bakery.
 
 ## 4. The cooperative
 

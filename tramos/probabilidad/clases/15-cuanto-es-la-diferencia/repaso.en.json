@@ -1,5 +1,5 @@
 {
-  "original": "25c0e7de6d15",
+  "original": "1cff2b6a67e1",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. Out of 80 deliveries drawn at random, 20 arrived with the box open. The 95% interval goes from 16% to 35%. Someone writes: “There's a 95% probability that the real percentage is between 16% and 35%”. How do you correct it?",
@@ -9,7 +9,7 @@
     "rep-2": {
       "enunciado": "Fictional case. Lots are drawn to show two posters to 24 people. If the posters did the same, a difference like the one that came up, or larger, would appear in 60 out of every 100 draws. Can you write “the posters work equally well”?",
       "respuesta_modelo": "No. A difference like that is common if they do the same, and it can also be common if one is somewhat better and there are few people.",
-      "explicacion": "The 60 is a p-value and it's calculated by assuming that the posters do the same, so it can't prove it. What can be written is that with 24 people they can't be told apart."
+      "explicacion": "The 60 is called a p-value: how often a difference like that or larger would come up if the posters did the same. It's calculated by assuming exactly that, so it can't prove it. What can be written is that with 24 people they can't be told apart."
     },
     "rep-3": {
       "enunciado": "Fictional case. Screen insurance costs 900 pesos. Repairing the screen costs 15,000, and it breaks on 4 out of every 100 phones a year. Looking only at the money, how much do you expect to spend a year without insurance? From what percentage of breakages would it be worth paying for it?",

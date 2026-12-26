@@ -1,24 +1,25 @@
-# De mil diferencias a una decisión (160 min)
+# De mil diferencias a una decisión (89 min)
+
+Lo esencial suma 89 minutos, en las partes 1, 2, 3, 6 y 7. Las partes 4 y 5 y una sección al final de la parte 3 son **optativas** y agregan 71. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra. Si la hacés en dos sesiones, un buen corte es el final de la parte 3.
 
-**Qué necesitás:** papel, dos bolsas y una hoja de cálculo. Usamos LibreOffice Calc, que es gratuita. Si no podés usar ninguna, las partes 3 y 4 tienen una salida en papel.
+**Qué necesitás:** papel y dos bolsas. La hoja de cálculo se usa solo en la sección optativa de la parte 3 y en la parte 4, que tiene además una salida en papel.
 
-## 1. Antes de los datos (17 min)
+## 1. Antes de los datos (14 min)
 
 Una empresa de alarmas atiende miles de casas. Muchas falsas alarmas son de personas que no saben apagarla a tiempo. Tiene dos maneras de enseñarlo: la explicación de siempre y una nueva, más larga. Quiere sortear cuál recibe cada casa y contar en cuántas hubo **alguna** falsa alarma durante el primer mes.
 
 - La explicación nueva cuesta 1500 pesos más por casa.
 - Cada casa con falsas alarmas le cuesta a la empresa 10.000 pesos ese mes.
 
-**No mires las partes 2 ni 4 todavía.**
+**No mires la parte 2 todavía.**
 
 1. ¿Cuántas casas con falsas alarmas tiene que evitar, de cada 100, para pagar el costo de la nueva? Escribí la cuenta: esa es la diferencia que importa.
 2. Anotá una razón que no sea la plata y que podría subir o bajar ese número.
 3. Escribí qué harías si el intervalo quedara entero por debajo de ese número y qué harías si lo tuviera adentro.
-4. Más adelante vas a comparar dos recorridos de una cadetería, el de siempre y uno nuevo. Escribí cuántos minutos de ahorro por envío te harían cambiar de recorrido y por qué. No hay un número correcto.
 
-**Para retomar:** guardá los dos números, sus criterios y las dos decisiones.
+**Para retomar:** guardá el número, su criterio y las dos decisiones.
 
 ## 2. Dos bolsas (25 min)
 
@@ -50,9 +51,27 @@ C nueva:   16  3  1  7  1 18  8 14 17 10  4 12  1  3  2 10 11 20 15 17
 
 **Para retomar:** guardá las tres diferencias y tu predicción.
 
-## 3. Mil diferencias en la hoja (45 min)
+## 3. Mil diferencias (20 min)
 
-Las celdas se nombran con la letra de la columna y el número de la fila: B1 está en la columna B, fila 1. Toda fórmula empieza con `=`. Las fórmulas en español llevan punto y coma entre los datos y coma decimal: `0,025`. Las que tienen los nombres en inglés llevan coma entre los datos y punto decimal: `0.025`. Según tu configuración, puede hacer falta la otra combinación.
+Un programa hizo 1000 diferencias como las tuyas y las ordenó. Sacá las 25 más bajas y las 25 más altas: lo que queda va de un extremo al otro del intervalo del 95 %.
+
+| Diferencia en puntos | 2 o menos | 3 | 4 | de 5 a 60 | 61 | 62 o más |
+|---|---|---|---|---|---|---|
+| Remuestras | 20 | 4 | 3 | 946 | 6 | 21 |
+
+Con tu intervalo, contestá para la empresa:
+
+1. ¿Contiene el 0? ¿Contiene la diferencia que habías fijado en la parte 1?
+2. ¿Qué le recomendás? Decí cuánto podría perder si te equivocás.
+3. Alguien propone este aviso: «La explicación nueva evita 34 casas con falsas alarmas de cada 100». Corregilo.
+
+**Para retomar:** guardá el intervalo y las tres respuestas.
+
+### Optativa: armar la hoja (25 min)
+
+**Esta parte es optativa.** Si la salteás, no sorteás tus propias mil diferencias. La tabla de arriba da el mismo intervalo: pasá a la parte 6, o a la 4 si querés hacerla.
+
+Usamos LibreOffice Calc, que es gratuita. Las celdas se nombran con la letra de la columna y el número de la fila: B1 está en la columna B, fila 1. Toda fórmula empieza con `=`. Las fórmulas en español llevan punto y coma entre los datos y coma decimal: `0,025`. Las que tienen los nombres en inglés llevan coma entre los datos y punto decimal: `0.025`. Según tu configuración, puede hacer falta la otra combinación.
 
 | Celda | Qué escribir | En inglés |
 |---|---|---|
@@ -81,32 +100,24 @@ D5 saca un papelito de la primera bolsa y escribe 1 si esa casa tuvo una falsa a
 6. D3 sirve de control: tiene que dar cerca de 34, entre 32 y 36. Si da cerca de 0 o de −34, revisá qué columnas suma A5 y en qué orden resta.
 7. D1 y D2 son los extremos del intervalo. Redondealos al punto.
 
-**Si algo falla.** Si la hoja no reconoce una función, probá con el nombre de la otra columna. Si marca error en la fórmula, cambiá los separadores. En Excel en español los nombres son los mismos, y para dejar fijos los números se usa Pegado especial ▸ Valores. Si después de 25 minutos no sale, seguí con la tabla.
+**Si algo falla.** Si la hoja no reconoce una función, probá con el nombre de la otra columna. Si marca error en la fórmula, cambiá los separadores. En Excel en español los nombres son los mismos, y para dejar fijos los números se usa Pegado especial ▸ Valores. Si después de 25 minutos no sale, dejala: ya tenés el intervalo de la tabla.
 
-**Sin hoja de cálculo.** Usá estas 1000 diferencias, que hizo un programa. Sacá las 25 más bajas y las 25 más altas:
+**Para retomar:** guardá la hoja y su intervalo. Comparalo con el de la tabla: puede cambiar unos puntos.
 
-| Diferencia en puntos | 2 o menos | 3 | 4 | de 5 a 60 | 61 | 62 o más |
-|---|---|---|---|---|---|---|
-| Remuestras | 20 | 4 | 3 | 946 | 6 | 21 |
+## 4. Optativa: dos promedios (31 min)
 
-Con tu intervalo, contestá para la empresa:
+**Esta parte es optativa.** Si la salteás, no ves el mismo método con promedios en lugar de porcentajes. La decisión se toma igual, y la vas a practicar en la parte 6: pasá a esa parte.
 
-8. ¿Contiene el 0? ¿Contiene la diferencia que habías fijado en la parte 1?
-9. ¿Qué le recomendás? Decí cuánto podría perder si te equivocás.
-10. Alguien propone este aviso: «La explicación nueva evita 34 casas con falsas alarmas de cada 100». Corregilo.
+**Antes de ver los datos.** Vas a comparar dos recorridos de una cadetería, el de siempre y uno nuevo. Escribí cuántos minutos de ahorro por envío te harían cambiar de recorrido y por qué. No hay un número correcto.
 
-**Para retomar:** guardá la hoja, el intervalo y las tres respuestas.
-
-## 4. Ahora, dos promedios (28 min)
-
-Una cadetería sorteó 30 envíos entre el recorrido de siempre y uno nuevo. Midió los minutos hasta la entrega:
+La cadetería sorteó 30 envíos entre los dos recorridos. Midió los minutos hasta la entrega:
 
 ```
 siempre: 22 23 24 25 26 27 28 29 30 32 33 35 37 38 41     promedio 30
 nuevo:   25 25 26 26 27 28 28 29 29 29 30 31 32 34 36     promedio 29
 ```
 
-1. Buscá los minutos que escribiste en la parte 1. Si ahora los cambiarías, anotá el número nuevo aparte y decí que lo elegiste después de ver los datos.
+1. Volvé a los minutos que escribiste recién. Si ahora los cambiarías, anotá el número nuevo aparte y decí que lo elegiste después de ver los datos.
 2. Abrí una hoja nueva. Escribí `siempre` en A1 y `nuevo` en B1. Poné los 15 tiempos de siempre en A2 a A16 y los 15 del nuevo en B2 a B16.
 3. Escribí estas fórmulas:
 
@@ -121,7 +132,7 @@ D2 elige un puesto al azar, del 1 al 15, y trae el tiempo que está en ese puest
 4. Pegá D2 en `D2:R1001`, S2 en `S2:AG1001` y C2 en `C2:C1001`.
 5. Dejá fija la columna C: copiá `C2:C1001` y hacé el pegado especial de números ahí mismo.
 6. En A19 poné `=PERCENTIL(C2:C1001;0,025)`; en A20, `=PERCENTIL(C2:C1001;0,975)`; en A21, `=PROMEDIO(C2:C1001)`, que tiene que dar cerca de 1.
-7. Escribí el intervalo con un decimal. ¿Qué dice un número negativo? ¿Dónde quedan el 0 y los minutos que escribiste en la parte 1? ¿Qué hacés?
+7. Escribí el intervalo con un decimal. ¿Qué dice un número negativo? ¿Dónde quedan el 0 y los minutos que escribiste? ¿Qué hacés?
 
 **Si algo falla.** Si al pegar avisa que ahí ya hay datos, aceptá. A21 tiene que dar entre 0,8 y 1,2. Si da cerca de −1, restaste al revés; si da cerca de 0, D2 y S2 miran la misma lista. Si después de 15 minutos no sale, seguí con las listas de abajo.
 
@@ -138,14 +149,16 @@ más altas:  6,73  6,20  6,07  6,07  6,00  5,93  5,87  5,73  5,53  5,33
 
 **Para retomar:** guardá tu número, el intervalo y la decisión.
 
-## 5. Qué hace falta para encontrar una diferencia (15 min)
+## 5. Optativa: qué hace falta para encontrar una diferencia (15 min)
+
+**Esta parte es optativa.** Si la salteás, no leés en otra fuente sobre el poder estadístico. La tercera lectura ya da la idea: pasá a la parte 6.
 
 Elegí **uno** de estos textos. El código y las fórmulas se pueden saltear.
 
 - En español, el [capítulo 10 del libro de Poldrack](https://statsthinking21.github.io/statsthinking21-core-spanish-site/ci-effect-size-power.html): el comienzo de §10.2, antes de §10.2.1, y §10.3 hasta la lista de tres factores.
 - En inglés, [«Statistical power» de Statistics Done Wrong](https://www.statisticsdonewrong.com/power.html), hasta antes de «The wrong turn on red». Dice que con 10 tiradas habría un 20 % de posibilidades de descubrir la moneda trucada. Ese número se acerca al que sale si la acusás con 8 caras o más, o con 2 o menos, algo que una moneda pareja hace en 11 de cada 100 tandas. Con el límite del 5 % que anuncia el texto hacen falta 9 o 10 caras, o 0 o 1, y la posibilidad baja a cerca de 5 %. La idea no cambia.
 
-Contestá: ¿qué hace más fácil encontrar una diferencia? ¿Qué dirías de alguien que lee tu intervalo de la parte 4 y concluye «los dos recorridos tardan lo mismo»? Si la página no abre, usá la tercera lectura.
+Contestá: ¿qué hace más fácil encontrar una diferencia? Un intervalo va de −2,5 a 4,4 minutos, como el de la parte 4. ¿Qué dirías de alguien que lo lee y concluye «los dos recorridos tardan lo mismo»? Si la página no abre, usá la tercera lectura.
 
 **Para retomar:** guardá las dos respuestas.
 
@@ -161,6 +174,6 @@ En los tres hubo sorteo y la diferencia que importa se escribió antes. Los inte
 
 ## 7. Contrastar (5 min)
 
-En el sitio, pegá las tres diferencias a mano, los dos intervalos, tus decisiones de las partes 3 y 4 y lo que escribiste en los tres informes. Marcá el informe del que estás menos seguro o segura y escribí por qué. Después abrí la resolución y compará.
+En el sitio, pegá las tres diferencias a mano, el intervalo y tu decisión de la parte 3 y lo que escribiste en los tres informes. Si hiciste la parte 4, sumá ese intervalo y esa decisión. Marcá el informe del que estás menos seguro o segura y escribí por qué. Después abrí la resolución y compará.
 
 > **Fuente:** el método de volver a muestrear cada grupo está adaptado de [Introduction to Modern Statistics, §§17.2 y 20.2](https://openintro-ims.netlify.app/inference-two-props), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: casos propios y hoja de cálculo propia. En la ayuda de LibreOffice están [`ALEATORIO.ENTRE`, `SUMA` y el pegado especial](https://help.libreoffice.org/latest/es/text/scalc/01/04060106.html), [`SI`](https://help.libreoffice.org/latest/es/text/scalc/01/04060105.html), [`K.ESIMO.MENOR`](https://help.libreoffice.org/latest/es/text/scalc/01/04060183.html) y [`PERCENTIL` y `PROMEDIO`](https://help.libreoffice.org/latest/es/text/scalc/01/04060184.html). Los casos y sus números son propios.

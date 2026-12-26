@@ -1,11 +1,11 @@
 {
   "id": "probabilidad/12",
   "titulo": "Cuánto cambia una estimación",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Calcular un promedio y usar la raíz cuadrada de una calculadora común.",
-    "Escribir una fórmula en una hoja de cálculo y copiarla a otras celdas. Si nunca usaste una, la práctica tiene una salida en papel."
+    "No hace falta saber usar una hoja de cálculo. Solo una sección optativa de la práctica pide escribir fórmulas y copiarlas."
   ],
   "entender": [
     "Por qué las medias de muchas muestras se dispersan menos que los datos.",
@@ -13,8 +13,8 @@
     "Por qué más datos de una muestra sesgada dan una respuesta más firme y no más cierta."
   ],
   "construir": {
-    "que": "Diez muestras de 5 papelitos sorteadas a mano, con el dibujo de sus medias, y una hoja de cálculo con 1.000 muestras de 5, de 10 y de 20.",
-    "comprobar": "El desvío estándar de los 10 números de la bolsa tiene que dar 4,47, y el de los 20.000 sorteados, cerca de eso. Con las 1.000 medias de 5 tiene que dar cerca de 2 y con las de 20, cerca de 1. Si con las de 20 te da cerca de 4,47, calculaste el desvío de los datos y no el de las medias."
+    "que": "Diez muestras de 5 papelitos sorteadas a mano, con el dibujo de sus medias, y tu predicción comparada con 1.000 muestras de 5, de 10 y de 20. En la sección optativa, una hoja de cálculo que las sortea.",
+    "comprobar": "El desvío estándar de los 10 números de la bolsa tiene que dar 4,47. Tu predicción para las medias de 5 tiene que dar cerca de 2 y para las de 20, cerca de 1. Si para las de 20 te da cerca de 4,47, calculaste el desvío de los datos y no el de las medias. Si armás la hoja, tiene que dar lo mismo, y los 20.000 sorteados, cerca de 4,47."
   },
   "objetivos": [
     "Distinguir la dispersión de los datos de la dispersión de las medias.",
@@ -22,12 +22,12 @@
     "Predecir cuánto se achica la dispersión de las medias con más datos y comprobarlo con 1.000 muestras.",
     "Decidir cuándo más datos mejoran una estimación y cuándo repiten el mismo sesgo."
   ],
-  "minutos": 242,
+  "minutos": 207,
   "bibliografia": [
     {
       "ref": "im-muestras",
       "grupo": "base",
-      "para_que": "Con edición en inglés. En la práctica se comparan sus dos diagramas: medias de muestras de 5 galletas y de 10."
+      "para_que": "Con edición en inglés. En la parte 1 de la práctica, que es optativa, se comparan sus dos diagramas: medias de muestras de 5 galletas y de 10."
     },
     {
       "ref": "irizarry-variables",
@@ -106,7 +106,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Diez muestras a mano, mil en la hoja · 120 min",
+      "titulo": "Diez muestras a mano y mil en una tabla · 85 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

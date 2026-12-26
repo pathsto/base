@@ -1,5 +1,5 @@
 {
-  "original": "eda13e8201e6",
+  "original": "32d6808e6ce3",
   "titulo": "An interval for a proportion",
   "saber_antes": [
     "Turning “9 out of 50” into 0.18 and 18%, and multiplying a number by itself several times with an ordinary calculator.",
@@ -29,10 +29,10 @@
       "para_que": "In English. The sentence about 1 in 20 intervals comes from §13.6.2, and §13.6.3 says which wording is incorrect. The formulas before that can be skipped."
     },
     "irizarry-inferencia": {
-      "para_que": "Link only, in Spanish; the English edition is linked in the practice, where you read the paragraph in §15.6.2: what changes from one sample to another is the interval."
+      "para_que": "Link only, in Spanish; the English edition is linked in the practice, where, as an optional part, you read the paragraph in §15.6.2: what changes from one sample to another is the interval."
     },
     "poldrack-remuestreo": {
-      "para_que": "Link only, in Spanish; the English edition is linked in the practice. The second paragraph of §8.5.1 says what the method assumes and why it's riskier with small samples."
+      "para_que": "Link only, in Spanish; the English edition is linked in the practice. Optional reading in the practice. The second paragraph of §8.5.1 says what the method assumes and why it's riskier with small samples."
     },
     "regla-del-tres": {
       "para_que": "In English. The introduction has the rule, from how many tests it's a good approximation and two examples."
@@ -74,7 +74,7 @@
       "titulo": "Without going back to the text · 7 min"
     },
     "practica": {
-      "titulo": "Twelve out of forty, and zero out of forty · 155 min"
+      "titulo": "Twelve out of forty, and zero out of forty · 145 min"
     },
     "error": {
       "titulo": "The library's report · 18 min",
