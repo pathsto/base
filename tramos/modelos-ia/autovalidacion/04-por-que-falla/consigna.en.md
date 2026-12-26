@@ -1,10 +1,12 @@
 ---
-original: 00ec3b48863d
+original: df11c1e16adf
 ---
 
 # Challenge 4 · Diagnose why a model fails from its answers
 
 It covers classes 14 to 16 and can be solved with what you have seen up to class 16.
+
+**The essential classes are enough.** Class 16 helps, but it is to go deeper: you do not need it.
 
 You get the record of an assistant that says things nobody asked for and things that are false, and a report that proposes leaving it on its own. You will look for the causes, design tests that tell them apart, redo the measurement and decide what it may answer. You validate it with an agent or with the page for comparison. You do not have to wait for anyone.
 
