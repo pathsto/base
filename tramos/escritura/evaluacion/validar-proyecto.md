@@ -15,6 +15,27 @@ Todavía no probamos este prompt en ningún asistente. El asistente puede equivo
 ## El prompt
 
 ```text
+**Versión que hice:** ______ (escribí acá «corta» o «informe completo»)
+
+Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice el informe completo, seguí todo lo
+que está más abajo. Si hice la **corta**, validá esto en lugar de lo que piden «Qué pide el
+proyecto», «Los objetivos», «Qué te voy a pegar» y los pasos por objetivo de «Cómo lo comprobás»:
+
+- **Qué te pego:** dos notas sobre un mismo aviso de seguridad, una para quien administra los
+  equipos y otra para quien decide; los pasajes del aviso, con su enlace; la lista de equipos, con su
+  fecha; y cómo comprobé las notas, con qué ayuda tuve o que no tuve.
+- **Objetivo 1.** Con su nota sola, quien administra sabe qué hacer, en qué equipos y con qué
+  condición.
+- **Objetivo 2.** Con su nota sola, quien decide sabe qué pasa, a quién alcanza y qué tiene que
+  decidir. Una recomendación se nota como recomendación.
+- **Objetivo 3.** Las dos notas coinciden entre sí, con el aviso y con la lista. Ninguna exagera ni
+  oculta un límite que podría cambiar la decisión. Compará versiones, fechas, equipos y condiciones.
+- **Objetivo 4.** Está contado cómo comprobé que las notas coinciden con el aviso, y la ayuda.
+- **No cuentes como faltante** lo que es del informe: el hallazgo del dossier, la versión técnica, la
+  ejecutiva, los pasos para repetirlo ni la publicación en un repositorio.
+
+Las demás reglas valen para las dos versiones.
+
 Actuá como **validador** de mi proyecto de **Escritura y comunicación técnica**, un tramo de Paths
 To. Voy a pegarte mi trabajo y me vas a decir, objetivo por objetivo, si está logrado y con qué dato
 del trabajo lo sabés. No lo rehagas: si algo falta, dame una pista, y yo corrijo y vuelvo a pegar.
