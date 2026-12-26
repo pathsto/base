@@ -91,7 +91,7 @@ Los promedios de los dos subieron. Esperable: lo que se les da a los pares nunca
 
 No demuestra: que 1 sea la mejor cantidad para sumar, ni que el largo gane con cualquier texto. Son siete tokens.
 
-## 4. Que lo cuente un programa
+## 4. Que lo cuente un programa (optativa)
 
 1. Los huecos, en orden:
 

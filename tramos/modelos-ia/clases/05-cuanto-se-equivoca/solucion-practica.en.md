@@ -1,5 +1,5 @@
 ---
-original: a3fda36f05b3
+original: f59df65a8afe
 ---
 # What each calculation gives
 
@@ -94,7 +94,7 @@ Both averages went up. That was to be expected: what is given to the pairs never
 
 It does not show: that 1 is the best amount to add, or that the long one wins with any text. That is seven tokens.
 
-## 4. Let a program count it
+## 4. Let a program count it (optional)
 
 1. The gaps, in order:
 
