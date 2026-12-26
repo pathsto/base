@@ -1,8 +1,4 @@
-# Para comparar · Probar y depurar bucles y funciones
-
-**Abrilo con tu trabajo terminado.** La parte 1 trae resultados. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae resultados. Desde la parte 2 aparece la solución. Alcanza para validarte sin un asistente. También sirve para revisar lo que te contestó uno.
 
 ## 1. Tu programa
 
@@ -126,6 +122,6 @@ Si el tuyo es distinto de los dos y pasa la parte 1, vale.
 
 - **Los tres objetivos en «logrado»:** el desafío está cumplido. Guardá tus pruebas y tu programa.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas de esta página. Si los dos coinciden con tu cuenta, se equivocó el agente.
+- **Si un asistente te dijo otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas que cumplen, el de la parte 2 y el de la parte 3. Si los dos coinciden con tu cuenta, se equivocó el asistente.
 
 > **Fuente:** los programas, las versiones y los casos son propios.

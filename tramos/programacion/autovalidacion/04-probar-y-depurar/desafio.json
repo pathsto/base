@@ -1,0 +1,14 @@
+{
+  "id": "programacion/desafio-04",
+  "titulo": "Probar y depurar bucles y funciones",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["programacion/12", "programacion/13", "programacion/14", "programacion/15"],
+  "objetivos": [
+    "Escribir pruebas en las que lo esperado sale de las cinco reglas del pedido",
+    "Descubrir con tus pruebas cada falla del programa, aunque las otras ya estén arregladas, y cualquier programa que rompa una de las cinco reglas",
+    "Arreglar el programa para que cumpla el pedido con cualquier entrada permitida, no solo con las que probaste"
+  ],
+  "minutos": 90
+}

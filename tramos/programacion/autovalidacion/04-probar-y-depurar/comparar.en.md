@@ -1,12 +1,8 @@
 ---
-original: 28c1a13b1cb7
+original: 6dc4b2244684
 ---
 
-# For comparison · Test and debug loops and functions
-
-**Open it once your work is finished.** Part 1 has results. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+Part 1 has results. The solution appears from part 2 on. It is enough to validate your work without an assistant. You can also use it to review what one told you.
 
 ## 1. Your program
 
@@ -130,6 +126,6 @@ If yours is different from both and passes part 1, it is valid.
 
 - **All three objectives “achieved”:** the challenge is complete. Keep your tests and your program.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** take its input, work out the expected result with the rules and run both programs on this page. If both match your calculation, the agent was wrong.
+- **If an assistant told you something else,** take its input, work out the expected result with the rules and run the two programs that meet the request, the one in part 2 and the one in part 3. If both match your calculation, the assistant was wrong.
 
 > **Source:** the programs, the versions and the cases are our own.
