@@ -1,8 +1,8 @@
 {
-  "original": "c2429a92a2d4",
+  "original": "8255ce789b34",
   "titulo": "Probability and statistics",
   "saber_antes": [
-    "Take unions, intersections and complements of sets, and negate a condition, as in the Logic and discrete mathematics stage.",
+    "Count someone who is in two groups only once, count those left out and negate a condition. If you want to review it, it is in the Logic and discrete mathematics stage.",
     "Turn a fraction into a percentage and compute a percentage of a quantity.",
     "You do not need to know how to program. The first spreadsheet is built step by step in class 9."
   ],
@@ -25,7 +25,7 @@
     "Each idea is practiced first with paper, dice or cards. From class 9 on, a free spreadsheet program such as LibreOffice Calc is used to repeat it many times. Python is optional.",
     "The examples come from health, transport, surveys, sports, retail and alarms."
   ],
-  "proyecto": "A report of up to two pages that answers a question with public data, for someone who has to decide something. Before computing, write the question, what difference would matter to you and which comparison you will make. The report says where the data come from and whom they represent, shows a chart, gives the difference you found with its interval, answers whether it could have been chance and proposes at least one alternative explanation. Use data that can be downloaded without an account and without information that identifies people. Publish the project in a repository with the spreadsheet or program and a verification report that details the evidence for each result and every comparison you tried, including those that showed nothing. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
+  "proyecto": "This project is optional: it uses the samples, intervals and tests of chance from classes 9 to 17. It is a report of up to two pages that answers a question with public data, for someone who has to decide something. Before computing, write the question, what difference would matter to you and which comparison you will make. The report says where the data come from and whom they represent, shows a chart, gives the difference you found with its interval, answers whether it could have been chance and proposes at least one alternative explanation. Use data that can be downloaded without an account and without information that identifies people. Publish the project in a repository with the spreadsheet or program and a verification report that details the evidence for each result and every comparison you tried, including those that showed nothing. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "Without assistance and with a basic calculator: build the table for an alert from the base rate, choose a threshold and defend it, read an interval and point out in a new report a conclusion that the data do not support. Then, out loud or in writing, explain a decision, predict the effect of a change (another base rate, another sample) and check it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {

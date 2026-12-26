@@ -6,8 +6,7 @@
   "saber_antes": [
     "De la clase 11 de Programación, decí qué rama de un `if` con `else` se cumple, también con el valor justo del borde.",
     "De la clase 10 de Programación, distinguí un string de un número y decí a qué objeto se refiere cada nombre.",
-    "De la clase 9 de Programación, seguí una repetición de Little Man Computer y decí con qué entradas se detiene.",
-    "De la clase 7 de Programación, defendé un invariante en tres pasos y señalá qué cantidad disminuye en cada vuelta."
+    "Para confiar en una repetición, preguntá qué sigue siendo cierto en cada vuelta y qué se va acercando al final."
   ],
   "entender": [
     "Qué líneas se repiten en un bucle, cuáles se cumplen una sola vez y por qué el contador empieza en 0 antes del bucle.",

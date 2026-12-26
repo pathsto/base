@@ -10,11 +10,32 @@ Con tu asistente es así:
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
 
-Todavía no probamos este prompt en ningún asistente. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
+Probamos la versión corta en un solo asistente, con pocos trabajos de prueba: dio por logrados los correctos y encontró las fallas de los otros. El informe completo todavía no lo probamos. En otro asistente puede responder distinto. El asistente puede equivocarse: si algo no te cierra, rehacé esa parte y quedate con lo que muestra tu trabajo.
 
 ## El prompt
 
 ```text
+**Versión que hice:** ______ (escribí acá «corta» o «informe completo»)
+
+Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice el informe completo, seguí todo lo
+que está más abajo. Si hice la **corta**, validá esto en lugar de lo que piden «Qué pide el
+proyecto», «Los objetivos», «Qué te voy a pegar» y los pasos por objetivo de «Cómo lo comprobás»:
+
+- **Qué te pego:** dos notas sobre un mismo aviso de seguridad, una para quien administra los
+  equipos y otra para quien decide; los pasajes del aviso, con su enlace; la lista de equipos, con su
+  fecha; y cómo comprobé las notas, con qué ayuda tuve o que no tuve.
+- **Objetivo 1.** Con su nota sola, quien administra sabe qué hacer, en qué equipos y con qué
+  condición.
+- **Objetivo 2.** Con su nota sola, quien decide sabe qué pasa, a quién alcanza y qué tiene que
+  decidir. Una recomendación se nota como recomendación.
+- **Objetivo 3.** Las dos notas coinciden entre sí, con el aviso y con la lista. Ninguna exagera ni
+  oculta un límite que podría cambiar la decisión. Compará versiones, fechas, equipos y condiciones.
+- **Objetivo 4.** Está contado cómo comprobé que las notas coinciden con el aviso, y la ayuda.
+- **No cuentes como faltante** lo que es del informe: el hallazgo del dossier, la versión técnica, la
+  ejecutiva, los pasos para repetirlo ni la publicación en un repositorio.
+
+Las demás reglas valen para las dos versiones.
+
 Actuá como **validador** de mi proyecto de **Escritura y comunicación técnica**, un tramo de Paths
 To. Voy a pegarte mi trabajo y me vas a decir, objetivo por objetivo, si está logrado y con qué dato
 del trabajo lo sabés. No lo rehagas: si algo falta, dame una pista, y yo corrijo y vuelvo a pegar.
@@ -23,8 +44,8 @@ pida otra cosa.
 
 ## Qué pide el proyecto
 
-- Un hallazgo propio, que sale de mi dossier del tramo Pensamiento crítico y argumentación: tres
-  afirmaciones sobre un incidente público, contrastadas con sus fuentes primarias.
+- Un hallazgo propio, que sale de mi dossier del tramo Pensamiento crítico y argumentación: una
+  o más afirmaciones sobre un incidente público, contrastadas con sus fuentes primarias.
 - El informe de ese hallazgo en dos versiones: una técnica y una ejecutiva (para quien tiene que
   decidir).
 - Un informe de verificación con la evidencia de cada resultado. Tiene que estar publicado en un
@@ -126,6 +147,17 @@ te voy a pegar» y recordame que no pegue datos personales, contraseñas ni info
 
 Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una casilla solo si podés señalar **dónde** está lo que la muestra.
 
+**Si hiciste la versión corta:**
+
+- [ ] Leyendo solo la nota para quien administra se sabe qué hacer, en qué equipos y con qué condición.
+- [ ] Leyendo solo la nota para quien decide se sabe qué pasa, a quién alcanza y qué hay que decidir. Si recomiendo algo, se nota que es una recomendación.
+- [ ] Las versiones, las fechas, los equipos y las condiciones coinciden en las dos notas, en el aviso y en la lista de equipos.
+- [ ] Ninguna frase dice más que el aviso, y ninguna nota oculta un límite que podría cambiar la decisión.
+- [ ] Conté cómo comprobé las notas y qué ayuda tuve, o que no tuve.
+- [ ] No quedaron datos personales, contraseñas ni información confidencial.
+
+**Si hiciste el informe completo:**
+
 - [ ] Seguí los pasos de la versión técnica al pie de la letra, sin mirar el resultado, y llegué a lo mismo sin adivinar nada.
 - [ ] Leyendo solo la ejecutiva se sabe qué se encontró, qué cambia y para quién, y qué hay que decidir.
 - [ ] Los números, las fechas y el alcance coinciden en las dos versiones.
@@ -133,6 +165,6 @@ Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una
 - [ ] Cada resultado tiene su evidencia, y conté qué ayuda tuve o que no tuve.
 - [ ] No quedaron datos personales, contraseñas ni información confidencial, tampoco en versiones viejas de lo que publiqué.
 
-Si queda alguna sin marcar, corregí eso y volvé a mirar la lista entera. Si están todas, decidís vos si el proyecto está.
+Si queda alguna de tu versión sin marcar, corregí eso y volvé a mirar esa lista entera. Si están todas, decidís vos si el proyecto está.
 
 > **De dónde sale:** lo que pide el proyecto y los objetivos salen del [plan del tramo](../tramo.json). El prompt y la lista son propios.

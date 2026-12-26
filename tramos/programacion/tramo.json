@@ -3,7 +3,8 @@
   "titulo": "Resolución de problemas y programación",
   "version": "0.3.0",
   "saber_antes": [
-    "Sumar, restar y comparar números enteros en papel."
+    "Sumar, restar y comparar números enteros en papel.",
+    "Python empieza en la clase 10. Si nunca programaste, te recomendamos hacer antes las clases 1 a 9. Es una sugerencia, no un requisito."
   ],
   "entender": [
     "Cómo pasar de un plan en papel a un programa y seguirlo línea por línea.",
@@ -24,7 +25,7 @@
     "Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esos tramos."
   ],
   "horas": 80,
-  "proyecto": "Sin ayuda, elegí un problema de la lista común, que está enlazada en la lista de abajo: obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Lo validás vos: abajo tenés una lista corta para hacerlo sin asistente y un prompt para pegarle al tuyo. Vos decidís si está. Si querés, también podés practicar cómo contribuir fuera de clase, con la terminal y Git en tu equipo: crear un archivo, hacer un commit, que registra una versión, y revisar el diff, que muestra lo que cambió. Es opcional.",
+  "proyecto": "Sin ayuda, elegí un problema de la lista común, que está enlazada en la lista de abajo: obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Alcanza con uno: si dudás, elegí el de comparar porciones. Los otros dos y las pruebas automáticas de la clase 14 son optativos. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Lo validás vos: abajo tenés una lista corta para hacerlo sin asistente y un prompt para pegarle al tuyo. Vos decidís si está. Si querés, también podés practicar cómo contribuir fuera de clase, con la terminal y Git en tu equipo: crear un archivo, hacer un commit, que registra una versión, y revisar el diff, que muestra lo que cambió. Es opcional.",
   "evaluacion_sin_ia": "Sin asistencia, explicá el plan, trazá a mano código ajeno línea por línea y escribí una variante. Después, en voz alta o por escrito, justificá una decisión y predecí el efecto de un cambio antes de comprobarlo. Usá uno de los casos prácticos de la página de evaluación y, otro día, su variante, y corregite con la «Lista para revisar tu respuesta» de esa misma página. El oral de práctica con tu asistente, que también está ahí, y los desafíos son optativos y no frenan lo que sigue.",
   "evaluacion": {
     "carpeta": "evaluacion",

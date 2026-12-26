@@ -1,5 +1,5 @@
 ---
-original: 8c5364dc11f2
+original: bff97e784aaa
 ---
 # Two mailboxes and two labels
 
@@ -23,6 +23,6 @@ Answer on paper:
 - At the end, which number goes with `a` and which with `b` in each version?
 - In which one did you have to erase a number?
 
-Keep the sheet. The memory of Little Man Computer is like the mailboxes. In the second reading you will decide which of the two versions Python is more like.
+Keep the sheet. The mailboxes are like the memory of Little Man Computer, a model of a computer made for teaching that you will see in the first reading. In the second reading you will decide which of the two versions Python is more like.
 
 Our own case.

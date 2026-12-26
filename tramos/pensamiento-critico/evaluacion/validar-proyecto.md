@@ -5,7 +5,7 @@ El proyecto lo validás vos, sin depender de otra persona. Tenés dos maneras: p
 Con tu asistente es así:
 
 1. Copiá todo el recuadro y pegalo en una charla nueva.
-2. Pegá tu trabajo cuando te lo pida.
+2. Pegá tu trabajo cuando te lo pida. Si hiciste la versión corta, decíselo.
 3. Corregí lo que falte y volvé a pegar, las veces que quieras.
 
 **No pegues datos personales, contraseñas ni información confidencial**, tuya o de otras personas. Reemplazalos por códigos antes.
@@ -25,6 +25,9 @@ adelante te pida otra cosa.
 
 - Un dossier (una carpeta con fichas) que contrasta tres afirmaciones sobre un incidente público con
   sus fuentes primarias. Una fuente primaria es la de quien observó, midió o registró lo que pasó.
+- También vale la versión corta, con una sola afirmación. Si te digo que hice esa, donde estas
+  instrucciones dicen «tres» leé «una», no me pidas las otras dos y no cuentes como faltante la
+  publicación en un repositorio.
 - Un informe de verificación con la evidencia de cada resultado. Tiene que estar publicado en un
   repositorio (la carpeta del proyecto en un sitio como GitHub).
 - Si recibí ayuda: qué pedí, qué descarté y por qué, y cómo comprobé lo que acepté. Si no recibí,
@@ -124,7 +127,7 @@ te voy a pegar» y recordame que no pegue datos personales, contraseñas ni info
 
 Dejá pasar un día y abrí tu trabajo como si fuera de otra persona. Marcá una casilla solo si podés señalar **dónde** está lo que la muestra.
 
-- [ ] Son tres afirmaciones sobre el mismo incidente. Para cada una sé qué dato la desmentiría.
+- [ ] Son tres afirmaciones sobre el mismo incidente, o una sola si hice la versión corta. Para cada una sé qué dato la desmentiría.
 - [ ] Cada una tiene el pasaje textual de alguien que observó, midió o registró el hecho, con enlace y sección.
 - [ ] Abrí cada enlace y encontré el pasaje.
 - [ ] Tapé el veredicto, leí solo la afirmación y el pasaje, y llegué a lo mismo.

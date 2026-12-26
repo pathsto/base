@@ -5,7 +5,7 @@
   "estado": "publicada",
   "saber_antes": [
     "De la clase 1 de este tramo: ubicar producto, versión corregida e impacto en un aviso y copiar la condición que los limita.",
-    "De la clase 2: nombrar los elementos de un resultado, además del total, y decir de qué fecha es el material."
+    "Al dar un resultado, decí qué se contó, además del total, y de qué fecha es."
   ],
   "entender": [
     "Por qué dos personas necesitan datos distintos del mismo aviso.",
@@ -21,7 +21,7 @@
     "Comprobar que dos notas sobre el mismo aviso no se contradigan."
   ],
   "requiere": [
-    "escritura/02"
+    "escritura/01"
   ],
   "minutos": 295,
   "bibliografia": [

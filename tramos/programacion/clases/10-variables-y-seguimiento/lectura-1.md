@@ -11,7 +11,7 @@ viaje = 300
 print("Quedan", saldo)
 ```
 
-En los programas de esta clase no hay saltos. Cada línea se cumple una vez, de arriba hacia abajo. La primera es la línea 1.
+En los programas de esta clase, cada línea se cumple una vez, de arriba hacia abajo, sin saltear ninguna ni volver atrás. La primera es la línea 1.
 
 ## Leer una asignación
 
@@ -50,6 +50,15 @@ En la línea 3, la cuenta usa el 900 y recién después `saldo` pasa a 650. Por 
 La línea 5 cambia `viaje` y nada más. La línea 3 ya se cumplió y Python no vuelve a hacerla. `saldo` guarda un resultado, no la cuenta que lo produjo.
 
 ## En qué se parece a la máquina
+
+**Little Man Computer** es un modelo de computadora hecho para enseñar. Su memoria son **casilleros** numerados, y cada uno guarda un número. El número de un casillero es su **dirección**. Las cuentas se hacen en un lugar aparte, el **acumulador**, que tiene un solo número por vez. Para esta clase alcanza con estas instrucciones, que se cumplen en orden, de a una:
+
+- `LDA 20` copia en el acumulador lo que hay en el casillero 20.
+- `STA 20` copia el acumulador en el casillero 20. Lo que había ahí se pierde.
+- `ADD 20` le suma al acumulador lo que hay en el casillero 20, y `SUB 20` se lo resta.
+- `HLT` para la máquina.
+
+`20  DAT 6` no es una orden: deja un 6 en el casillero 20 antes de empezar.
 
 | En Little Man Computer | En Python |
 | --- | --- |

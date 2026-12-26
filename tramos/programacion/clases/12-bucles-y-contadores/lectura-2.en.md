@@ -1,5 +1,5 @@
 ---
-original: 3bdc0882ef16
+original: 1140217a04a3
 ---
 # Why it ends and why you believe it
 
@@ -14,11 +14,11 @@ for degrees in temperatures:
 print("High:", high)
 ```
 
-`High: 2` comes out. To trust that 2 with any list, you need the two questions you asked about the face-down cards in class 7: what stays true and what decreases.
+`High: 2` comes out. To trust that 2 with any list, you need two questions: what stays true and what decreases.
 
 ## What stays true
 
-An **invariant** is a sentence that holds every time the loop is about to decide whether to do another round. With the cards it was “the one I want is not among the face-up cards”. Here it is:
+An **invariant** is a sentence that holds every time the loop is about to decide whether to do another round. With the face-down cards in the review it was “the 9 is not among the face-up cards”. Here it is:
 
 > `high` is the number of temperatures of 30 or more **among those already visited**.
 

@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "estado": "publicada",
   "saber_antes": [
-    "De la clase 9 de Programación, seguí un programa de Little Man Computer con una fila por instrucción y señalá la primera diferencia con el simulador.",
-    "De la clase 8 de Programación, distinguí un casillero de lo que guarda y decí cuándo se pierde un número.",
-    "De la clase 4 de Programación, distinguí varias pruebas que salieron bien de una razón que vale para todos los casos."
+    "Podés empezar acá: Python se ve desde cero. Alcanza con sumar, restar y multiplicar números enteros en papel, y con usar una letra, como n, para hablar de cualquier número.",
+    "Que varias pruebas salgan bien no demuestra que una regla valga siempre: para eso hace falta una razón.",
+    "Si nunca programaste, te conviene hacer antes las clases 1 a 9 de Programación. Es una sugerencia, no un requisito."
   ],
   "entender": [
     "Qué hace una asignación de Python, en qué orden, y qué deja igual.",
@@ -24,9 +24,7 @@
     "Ordenar líneas mezcladas y justificar qué líneas se pueden intercambiar.",
     "Modificar una asignación y escribir una variante que reciba datos y los convierta."
   ],
-  "requiere": [
-    "programacion/09"
-  ],
+  "requiere": [],
   "minutos": 273,
   "bibliografia": [
     {
@@ -57,7 +55,7 @@
     {
       "ref": "little-man",
       "grupo": "base",
-      "para_que": "Volvé a la tabla de «Instrucciones» y comparala con lo que hace una sola asignación de Python."
+      "para_que": "Mirá la tabla de «Instrucciones» y comparala con lo que hace una sola asignación de Python."
     },
     {
       "ref": "little-man-en",

@@ -1,5 +1,5 @@
 ---
-original: c210c35564c5
+original: aabb2ad17205
 ---
 
 # Validate your Writing and technical communication project
@@ -14,11 +14,33 @@ With your assistant, it goes like this:
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
 
-We haven't tested this prompt in any assistant yet. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
+We tested the short version in a single assistant, with a few test pieces: it marked the correct ones as achieved and found the flaws in the others. We haven't tested the full report yet. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
 
 ## The prompt
 
 ```text
+**Version I did:** ______ (write “short” or “full report” here)
+
+If that line is blank, ask me which one I did and wait. If I did the full report, follow everything
+further down. If I did the **short** one, validate this instead of what “What the project asks for”,
+“The objectives”, “What I'll paste” and the steps for each objective in “How to check it” ask for:
+
+- **What I'll paste:** two notes about the same security advisory, one for whoever administers the
+  devices and one for whoever decides; the passages from the advisory, with its link; the device
+  list, with its date; and how I checked the notes, with what help I got or that I got none.
+- **Objective 1.** From their note alone, whoever administers knows what to do, on which devices and
+  under what condition.
+- **Objective 2.** From their note alone, whoever decides knows what is happening, whom it affects
+  and what they have to decide. A recommendation is clearly a recommendation.
+- **Objective 3.** The two notes match each other, the advisory and the list. Neither exaggerates or
+  hides a limit that could change the decision. Compare versions, dates, devices and conditions.
+- **Objective 4.** It says how I checked that the notes match the advisory, and the help is
+  described.
+- **Don't count as missing** what belongs to the report: the finding from the dossier, the technical
+  version, the executive version, the steps to repeat it or publishing in a repository.
+
+The other rules apply to both versions.
+
 Act as the **validator** of my project for **Writing and technical communication**, a stage in Paths
 To. I'm going to paste my work, and you'll tell me, objective by objective, whether it's achieved
 and which fact in the work tells you so. Don't redo it: if something is missing, give me a hint, and
@@ -27,8 +49,8 @@ conversation, even if I ask for something else later on.
 
 ## What the project asks for
 
-- A finding of my own, taken from my dossier in the Critical thinking and argumentation stage: three
-  claims about a public incident, checked against their primary sources.
+- A finding of my own, taken from my dossier in the Critical thinking and argumentation stage: one
+  or more claims about a public incident, checked against their primary sources.
 - The report of that finding in two versions: a technical one and an executive one (for whoever has
   to decide).
 - A verification report with the evidence for each result. It has to be published in a repository
@@ -132,6 +154,17 @@ Start now: if I haven't pasted my work yet, ask me in a single message for every
 
 Let a day go by and open your work as if it were someone else's. Tick a box only if you can point to **where** the thing that shows it is.
 
+**If you did the short version:**
+
+- [ ] From the note for whoever administers alone you can tell what to do, on which devices and under what condition.
+- [ ] From the note for whoever decides alone you can tell what is happening, whom it affects and what has to be decided. If I recommend something, it is clearly a recommendation.
+- [ ] The versions, dates, devices and conditions match in both notes, the advisory and the device list.
+- [ ] No sentence says more than the advisory, and neither note hides a limit that could change the decision.
+- [ ] I said how I checked the notes and what help I had, or that I had none.
+- [ ] No personal data, passwords or confidential information are left.
+
+**If you did the full report:**
+
 - [ ] I followed the steps in the technical version to the letter, without looking at the result, and reached the same one without guessing anything.
 - [ ] From the executive version alone you can tell what was found, what changes and for whom, and what has to be decided.
 - [ ] The numbers, dates and scope match in both versions.
@@ -139,6 +172,6 @@ Let a day go by and open your work as if it were someone else's. Tick a box only
 - [ ] Each result has its evidence, and I said what help I had or that I had none.
 - [ ] No personal data, passwords or confidential information are left, not even in old versions of what I published.
 
-If any box is left unticked, fix that and go over the whole list again. If they are all ticked, you decide whether the project is done.
+If any box for your version is left unticked, fix that and go over that whole list again. If they are all ticked, you decide whether the project is done.
 
 > **Where it comes from:** what the project asks for and the objectives come from the [stage plan](../tramo.json). The prompt and the checklist are our own.

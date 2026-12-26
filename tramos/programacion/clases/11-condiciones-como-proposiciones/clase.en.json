@@ -1,10 +1,9 @@
 {
-  "original": "405d9d6c1e59",
+  "original": "9584a14e8140",
   "titulo": "Conditions as propositions",
   "saber_antes": [
     "From programming class 10, follow a Python program line by line and convert a value that comes in with `int`.",
-    "From programming class 9, say whether a branch is taken when the accumulator is negative, 0 or positive.",
-    "From programming class 6, follow a sheet with “If” and “If not” and point to which lines are carried out."
+    "On a sheet of instructions, “If” marks what to do when something holds and “If not”, what to do when it does not. The two parts are never both done."
   ],
   "entender": [
     "How a condition that gives `True` or `False` chooses which lines are carried out and what happens with the exact value at the boundary.",

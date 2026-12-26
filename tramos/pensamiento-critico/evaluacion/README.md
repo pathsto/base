@@ -41,7 +41,7 @@ Los 16 puntos de 20 y el mínimo de 2 por criterio son decisiones de diseño de 
 
 **Nadie más tiene que aprobarte.** La regla de arriba dice si podés seguir, y la cumplís por tu cuenta. El proyecto y la evaluación final de [`tramo.json`](../tramo.json) también los validás vos:
 
-- **El proyecto:** un dossier que contrasta tres afirmaciones sobre un incidente público con sus fuentes primarias, con su informe. Validalo con el prompt de [`validar-proyecto.md`](validar-proyecto.md), que le pegás a tu asistente, o con la lista corta de esa misma página. Después decidís vos si está. No entra en la regla de arriba.
+- **El proyecto:** un dossier que contrasta tres afirmaciones (o una sola, en la versión corta) sobre un incidente público con sus fuentes primarias, con su informe. Validalo con el prompt de [`validar-proyecto.md`](validar-proyecto.md), que le pegás a tu asistente, o con la lista corta de esa misma página. Después decidís vos si está. No entra en la regla de arriba.
 - **La evaluación final, sin ayuda:** desarmar un argumento que no viste, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Son los casos de este kit. Los hacés en voz alta o por escrito y te corregís con la [lista](lista.md).
 - **Los desafíos:** problemas sin pasos ni pistas, para practicar. También los validás vos. No frenan «aprobado para vos» ni lo que sigue.
 

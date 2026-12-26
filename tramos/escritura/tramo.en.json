@@ -1,5 +1,5 @@
 {
-  "original": "36bdb0eb1b49",
+  "original": "568320174da3",
   "titulo": "Writing and technical communication",
   "saber_antes": [
     "In Critical thinking and argumentation, identify the source behind a finding in your dossier and what it leaves unresolved."
@@ -21,7 +21,7 @@
     "Communicating risk without alarming",
     "Oral presentation"
   ],
-  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
+  "proyecto": "The report of a finding of your own in two versions, technical and executive. Both are part of the same project as the dossier in Critical thinking and argumentation. You can also do the short version: the two notes about the same advisory that you hand in for class 3, one for whoever administers and one for whoever decides. In that case, the technical report and the executive summary, covered in classes 2, 4 and 5, are optional. Gather the two notes, the passages from the advisory with its link, the device list with its date and how you checked the notes. If you use the prompt, write “short” in its first line. If you write both versions of the report, publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "Without assistance, write a report from evidence you have not seen. Then, out loud or in writing, explain a decision, predict the effect of a change and check it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {

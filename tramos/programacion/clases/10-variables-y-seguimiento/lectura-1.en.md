@@ -1,5 +1,5 @@
 ---
-original: 951f796e8cba
+original: 401309fe87ca
 ---
 # What each line leaves
 
@@ -14,7 +14,7 @@ fare = 300
 print("Left", balance)
 ```
 
-The programs in this class have no branches. Each line is carried out once, from top to bottom. The first one is line 1.
+In the programs of this class, each line is carried out once, from top to bottom, without skipping any or going back. The first one is line 1.
 
 ## Reading an assignment
 
@@ -53,6 +53,15 @@ On line 3, the calculation uses the 900 and only then does `balance` become 650.
 Line 5 changes `fare` and nothing else. Line 3 has already been carried out and Python does not do it again. `balance` keeps a result, not the calculation that produced it.
 
 ## How it is like the machine
+
+**Little Man Computer** is a model of a computer made for teaching. Its memory is a set of numbered **mailboxes**, and each one holds a number. The number of a mailbox is its **address**. Calculations are done in a separate place, the **accumulator**, which has a single number at a time. For this class these instructions are enough. They are carried out in order, one at a time:
+
+- `LDA 20` copies into the accumulator what is in mailbox 20.
+- `STA 20` copies the accumulator into mailbox 20. What was there is lost.
+- `ADD 20` adds what is in mailbox 20 to the accumulator, and `SUB 20` subtracts it.
+- `HLT` stops the machine.
+
+`20  DAT 6` is not an order: it leaves a 6 in mailbox 20 before starting.
 
 | In Little Man Computer | In Python |
 | --- | --- |

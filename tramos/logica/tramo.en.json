@@ -1,5 +1,5 @@
 {
-  "original": "da1ea8587d97",
+  "original": "bdff14708f36",
   "titulo": "Logic and discrete mathematics",
   "saber_antes": [
     "You can start here. Try reading an “if… then…” rule and pointing out when it applies."
@@ -21,7 +21,7 @@
     "Modular arithmetic",
     "Basic complexity"
   ],
-  "proyecto": "An algorithm that finds attack paths in a given graph of a test domain. You can present it in pseudocode with a hand trace or as a program. In both cases, prove why it works. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
+  "proyecto": "This project is optional: it uses the graphs and searches from classes 11 to 15. It is an algorithm that finds attack paths in a given graph of a test domain. You can present it in pseudocode with a hand trace or as a program. In both cases, prove why it works. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "Without assistance, prove or disprove in writing. Then, out loud or in writing, explain a decision, predict the effect of a change and check it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {
