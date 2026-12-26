@@ -2,8 +2,6 @@
 
 Cubre las clases 1 a 3 y se resuelve con lo visto hasta ahí.
 
-**Usa clases para profundizar en todo el desafío:** la 2 y la 3. De la clase 1, que es esencial, sale solo la tabla para comparar. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
-
 Recibís una regla con dos versiones y un informe sobre varias salidas de una lancha. Comprobás si las versiones dicen lo mismo, negás el informe y lo ponés a prueba con planillas. Validás tu trabajo con un agente o con las soluciones para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases. El asistente entra recién para validar.

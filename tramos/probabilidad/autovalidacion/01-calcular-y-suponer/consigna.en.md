@@ -1,12 +1,12 @@
 ---
-original: f0b41271b810
+original: 0503757e4d17
 ---
 
 # Challenge 1 · Calculate the probability of an event and say what the calculation assumes
 
 **Status: draft.** It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
 
-**If you did only the essential class, class 5, there is a shorter version.** Statements 1 and 4 use classes 3 and 4, to go deeper: you can skip them. Do 2 and 3 and validate with “essential”.
+**If you did only the essential classes, there is a shorter version.** Statements 1 and 4 use classes 3 and 4, to go deeper: you can skip them. Do 2 and 3 and validate with “essential”.
 
 You get a plan with four probability calculations. You redo them, test a multiplication against a record and say what each number assumes. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 

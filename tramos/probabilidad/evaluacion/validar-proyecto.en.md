@@ -1,12 +1,12 @@
 ---
-original: a204471b75a7
+original: 34de85ff88b5
 ---
 
 # Validate your Probability and statistics project
 
 You validate the project yourself, without depending on anyone else. There are two ways: paste this prompt (the text you give an AI assistant) into your assistant, or use the [short checklist](#without-an-agent) at the end. Either way, **the decision is yours**. The project isn't part of the “passed for you” rule, which is in the [stage assessment](README.en.md).
 
-**This project is optional:** it uses classes 9 to 17, which are to go deeper. If you did only the essential classes, you can skip it.
+**This project is optional:** it uses classes 9 to 17, and several are to go deeper. If you did only the essential classes, you can skip it.
 
 With your assistant, it goes like this:
 

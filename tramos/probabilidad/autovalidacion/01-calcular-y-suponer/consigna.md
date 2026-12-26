@@ -2,7 +2,7 @@
 
 **Estado: borrador.** Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
-**Si hiciste solo la clase esencial, la 5, hay una versión más corta.** La frase 1 y la 4 usan las clases 3 y 4, para profundizar: podés saltearlas. Hacé la 2 y la 3 y validá con «esencial».
+**Si hiciste solo las clases esenciales, hay una versión más corta.** La frase 1 y la 4 usan las clases 3 y 4, para profundizar: podés saltearlas. Hacé la 2 y la 3 y validá con «esencial».
 
 Recibís un plan con cuatro cuentas de probabilidad. Las rehacés, ponés a prueba una multiplicación con un registro y decís qué supone cada número. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 

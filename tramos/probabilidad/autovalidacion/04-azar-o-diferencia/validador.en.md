@@ -1,8 +1,19 @@
 ---
-original: 49d70d9e0e06
+original: 952ee23cee00
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
+
+## Which version I did
+
+Version I did: ______ (write “essential” or “full” here)
+
+If that line is blank, ask me which one I did and wait. If I did the full one, the rest of this section changes nothing. If I did the essential one, the list below overrides the objectives, the parts I will paste and what you answer. Whatever the list marks as optional goes as **“not applicable”**: do not ask me for it or count it as missing, and for the last line look only at the rest. The other rules still apply.
+
+- Objective 1: only the June difference, in tents and in points, and both ends of the interval. The p-value and its sentence are optional.
+- Objective 2: same as in the full version.
+- Objectives 3 and 4: optional. They are May and July.
+- What I will paste: only the part about the purchase.
 
 ## The case
 

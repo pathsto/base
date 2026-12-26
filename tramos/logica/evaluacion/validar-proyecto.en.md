@@ -1,12 +1,12 @@
 ---
-original: 75274d500edf
+original: cd260d96cdf8
 ---
 
 # Validate your Logic and discrete mathematics project
 
 You validate the project yourself, without depending on anyone else. There are two ways: paste this prompt (the text you give an AI assistant) into your assistant, or use the [short checklist](#without-an-agent) at the end. Either way, **the decision is yours**. The project isn't part of the “passed for you” rule, which is in the [stage assessment](README.en.md).
 
-**This project is optional:** it uses classes 11 to 15, which are to go deeper. If you did only the essential classes, you can skip it.
+**This project is optional:** it uses the graphs and searches from classes 11 to 15. You can skip it: it does not hold anything up.
 
 With your assistant, it goes like this:
 

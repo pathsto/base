@@ -2,7 +2,7 @@
 
 **Estado: borrador.** Cubre las clases 9 a 12 y se resuelve con lo visto hasta la 12.
 
-**Usa clases para profundizar en todo el desafío:** la 9, la 10, la 11 y la 12. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+**Si hiciste solo las clases esenciales, hay una versión más corta.** La mediana, los cuartiles y qué hacer con los datos raros usan la clase 9, que es para profundizar: podés saltearlos. En el resumen usá los 16 pesos medidos y calculá solo la media y el desvío estándar. Hacé completas las otras tres partes y validá con «esencial».
 
 Recibís unos pocos pesos anotados en la salida de un parque. Los resumís, tomás dos decisiones con ellos y decís cuánto confiar en lo que estimaste. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 
@@ -54,8 +54,8 @@ Un solo texto con cuatro partes:
 ### Con un agente
 
 1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te pida el trabajo, pegalo sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»**, con el dato de tu trabajo que lo muestra. Si falta algo, te da pistas y no la solución. Corregí y volvé a pegar tu trabajo entero.
+2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegalo sin datos personales.
+3. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial), con el dato de tu trabajo que lo muestra. Si falta algo, te da pistas y no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **El agente puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que calculó algo que no calculó o aprobar de más. No le creas sin mirar:
 
@@ -74,7 +74,7 @@ Usá [`comparar.md`](comparar.md). Trae los resultados, una respuesta posible y 
 
 ## Cuándo está cumplido
 
-Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. No se promedia: si uno queda en «todavía no», corregí y volvé a validar.
+Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
 
 ## Si te trabás
 

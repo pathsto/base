@@ -1,12 +1,12 @@
 ---
-original: 45a4dc8c1a82
+original: 1269cb3c6287
 ---
 
 # Challenge 3 · Describe data and say how much an estimate can vary
 
 **Status: draft.** It covers classes 9 to 12 and can be solved with what you have seen up to class 12.
 
-**The whole challenge uses classes to go deeper:** 9, 10, 11 and 12. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
+**If you did only the essential classes, there is a shorter version.** The median, the quartiles and what to do with odd data use class 9, which is to go deeper: you can skip them. In the summary, use the 16 measured weights and work out only the mean and the standard deviation. Do the other three parts in full and validate with “essential”.
 
 You get a few weights written down at the exit of a park. You summarize them, make two decisions with them and say how far to trust what you estimated. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 
@@ -58,8 +58,8 @@ A single text with four parts:
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste it without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste it without personal data.
+3. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version), with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it worked out something it did not, or approve too much. Do not believe it without looking:
 
@@ -78,7 +78,7 @@ Use [`comparar.en.md`](comparar.en.md). It has the results, one possible answer 
 
 ## When it is complete
 
-You decide. It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again.
+You decide. It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

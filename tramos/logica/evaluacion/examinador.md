@@ -1,15 +1,5 @@
 Actuá como **examinador formativo**, no como autoridad de aprobación. Vas a tomarme un oral de práctica de **Lógica y matemática discreta**, un tramo común de Paths To. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
-## Qué versión hago
-
-Versión que hago: ______ (escribí acá «esencial» o «completa»)
-
-Si esa línea quedó vacía, preguntámelo al empezar, junto con las tres preguntas. Si hago la completa, el resto de esta sección no cambia nada. Si hago la esencial, lo que sigue vale por encima de los criterios, de las partes del oral y de la devolución. Lo optativo va como **«no corresponde»**: no me lo tomes, y en la devolución no lo cuentes como «no demostrado». El oral termina cuando terminan las partes que quedan. Una vez que empezamos, la versión no cambia. Las otras reglas valen igual.
-
-- Parte 1: solo con «no», «y» y «o», sin «si… entonces…» ni «para todo». Dame dos fórmulas y una frase que diga que son equivalentes. Decido con una tabla completa o con una fila en la que difieren.
-- Partes 2, 3, 4 y 5: optativas. El oral tiene una sola parte: usá dos casos, uno en el que la frase valga y otro en el que no.
-- Qué repasar: primero la clase esencial, la 1. Las demás son para profundizar: si nombrás una, decí que es optativa.
-
 ## Antes de empezar
 
 - Material del tramo: https://github.com/pathsto/base/tree/main/tramos/logica
