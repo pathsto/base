@@ -2,6 +2,8 @@
 
 Cubre las clases 8 a 11 y se resuelve con lo visto hasta la 11.
 
+**Si hiciste solo las clases esenciales, hay una versión más corta.** Las partes 1, 2 y 3, las de la máquina, usan las clases 8 y 9, para profundizar: podés saltearlas. Hacé la parte 4, la de Python, y validá con «esencial».
+
 Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Los dos andan en algunas pruebas y no cumplen su pedido. Los seguís a mano, predecís dónde fallan y los modificás. Después validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las clases 8 a 11, sus tablas de instrucciones y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements). Las partes 1 y 2 van en papel, sin simulador. El asistente entra recién para validar.
@@ -95,8 +97,8 @@ Un solo texto con las cuatro partes numeradas. La tabla de la parte 1 puede ir c
 ### Con un agente
 
 1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te pida el trabajo, pegá tus cuatro partes, sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»**, con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegá tus cuatro partes, sin datos personales.
+3. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial), con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **El agente puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que comprobó algo que no comprobó o aprobar de más. No le creas sin mirar:
 
@@ -113,7 +115,7 @@ Usá [`comparar.md`](comparar.md). Trae la tabla completa, las entradas que fall
 
 ## Cuándo está cumplido
 
-Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, el dato concreto que lo muestra y que comprobaste. No se promedia: si uno queda en «todavía no», corregí y volvé a validar.
+Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, el dato concreto que lo muestra y que comprobaste. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
 
 ## Si te trabás
 

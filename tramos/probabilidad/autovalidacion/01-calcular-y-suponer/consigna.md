@@ -2,6 +2,8 @@
 
 **Estado: borrador.** Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
+**Si hiciste solo las clases esenciales, hay una versión más corta.** La frase 1 y la 4 usan las clases 3 y 4, para profundizar: podés saltearlas. Hacé la 2 y la 3 y validá con «esencial».
+
 Recibís un plan con cuatro cuentas de probabilidad. Las rehacés, ponés a prueba una multiplicación con un registro y decís qué supone cada número. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién para validar.
@@ -53,8 +55,8 @@ En la frase 4 sumá la comparación con el registro. El registro es de puestos c
 ### Con un agente
 
 1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te pida el trabajo, pegalo sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»**, con el dato de tu trabajo que lo muestra. Si falta algo, te da pistas y no la solución. Corregí y volvé a pegar tu trabajo entero.
+2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegalo sin datos personales.
+3. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial), con el dato de tu trabajo que lo muestra. Si falta algo, te da pistas y no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **El agente puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que calculó algo que no calculó o aprobar de más. No le creas sin mirar:
 
@@ -73,7 +75,7 @@ Usá [`comparar.md`](comparar.md). Trae los resultados, una respuesta posible y 
 
 ## Cuándo está cumplido
 
-Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. No se promedia: si uno queda en «todavía no», corregí y volvé a validar.
+Lo decidís vos. Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
 
 ## Si te trabás
 

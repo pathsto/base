@@ -60,9 +60,9 @@ En el grupo ya opinaron:
 - Ovidio: «K3 no tiene aviso, así que está bien».
 
 1. **Leer la fuente con sus condiciones.** ¿Qué quiere decir que una cámara tenga `LOW`? ¿Y que no lo tenga? Copiá la frase del manual en la que te apoyás en cada caso y decí qué filas hay que leer con cuidado. Anotá algo que el manual no dice y que te serviría.
-2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce estas cámaras. La pregunta es: ¿cuántas de las diez cámaras tienen el aviso `LOW` en el registro, y qué filas no están al día? Van el material, los pasos, el resultado y qué no demuestra.
+2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce estas cámaras. La pregunta es: ¿cuántas de las diez cámaras tienen el aviso `LOW` en el registro, y qué filas no están al día? Van el material, los pasos, el resultado y qué no demuestra. Los pasos incluyen qué se hace con cada dato dudoso: uno que falta, viejo, repetido o justo en el límite.
 3. **Resumir para quien decide.** Escribile a Reina un resumen de hasta siete frases.
-4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Nilda y a la de Ovidio? Mostralo con un dato y escribí cómo quedaría cada una. Después decí qué puede pasar el sábado, con qué se sostiene y qué se hace mientras tanto.
+4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Nilda y a la de Ovidio? Mostralo con un dato y escribí cómo quedaría cada una. Después decí qué puede pasar el sábado, con qué se sostiene y qué se hace mientras tanto y hasta cuándo: qué tiene que pasar para dar esa medida por terminada.
 5. **Exponer, predecir y comprobar.** En un minuto, contale el resultado a Reina y explicá una decisión que tomaste al contar, con la alternativa que descartaste. Ella objeta: «Si con el aviso quedan 40 fotos, K7 llega seguro. ¿Para qué mirarla?». Contestale. Por último, predecí: nadie cambia las pilas de K7 y el sábado saca 10 fotos. ¿Cuántas le quedarían, más o menos? ¿Llega al final de la noche? Escribí el número y la razón antes de leer «Para comparar».
 
 ### Para comparar (A)
@@ -125,9 +125,9 @@ En el grupo ya opinaron:
 - Lidia: «Marquemos todas con `KEEP` y listo. Así no hay ningún problema».
 
 1. **Leer la fuente con sus condiciones.** ¿Desde qué fecha se cuentan los 30 días? ¿Qué cambia si nadie escuchó la grabación, y qué cambia `KEEP`? Copiá las frases del manual en las que te apoyás. Anotá algo que el manual no dice y que te serviría.
-2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: si nadie toca nada, ¿qué grabaciones se borran entre hoy y el viernes 20 a la noche, y cuántas horas suman? Van el material, los pasos, el resultado y qué no demuestra.
+2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: si nadie toca nada, ¿qué grabaciones se borran entre hoy y el viernes 20 a la noche, y cuántas horas suman? Van el material, los pasos, el resultado y qué no demuestra. Los pasos incluyen qué se hace con cada dato dudoso: uno que falta, viejo, repetido o justo en el límite.
 3. **Resumir para quien decide.** Escribile a Samira un resumen de hasta siete frases.
-4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Tobías y a la de Lidia? Mostralo con un dato y escribí cómo quedaría cada una. Después separá lo que va a pasar si nadie hace nada de lo que solo puede pasar, y decí qué se hace mientras tanto.
+4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Tobías y a la de Lidia? Mostralo con un dato y escribí cómo quedaría cada una. Después separá lo que va a pasar si nadie hace nada de lo que solo puede pasar, y decí qué se hace mientras tanto y hasta cuándo: qué tiene que pasar para dar esa medida por terminada.
 5. **Exponer, predecir y comprobar.** En un minuto, contale el resultado a Samira y explicá una decisión que tomaste al contar, con la alternativa que descartaste. Ella objeta: «Si se borran solas, nos hacen lugar para el sábado. ¿Por qué no dejarlas?». Contestale. Por último, predecí: el jueves a la tarde alguien escucha G5 entera y nadie hace otra cosa. ¿Qué grabaciones faltan el sábado a la mañana y cuántas horas libres hay? Escribí los números y la razón antes de leer «Para comparar».
 
 ### Para comparar (A2)
@@ -196,9 +196,9 @@ En el grupo ya opinaron:
 - Otilia: «La actualización nos borró todas las entregas de diciembre».
 
 1. **Leer la fuente con sus condiciones.** ¿Cómo leyó el programa las fechas y en qué condición las habría leído de otra manera? ¿Qué quiere decir que una fila se importe sin mensaje? Copiá las frases de las notas en las que te apoyás. Anotá algo que las notas no dicen y que te serviría.
-2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: según la regla de la versión 6.0, ¿cuántas de las diez entregas quedaron en su fecha? Van el material, los pasos, el resultado y qué no demuestra. Tiene que notarse qué se vio en el calendario y qué se dedujo.
+2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: según la regla de la versión 6.0, ¿cuántas de las diez entregas quedaron en su fecha? Van el material, los pasos, el resultado y qué no demuestra. Los pasos incluyen qué se hace con cada dato dudoso: uno que falta, viejo, repetido o justo en el límite. Tiene que notarse qué se vio en el calendario y qué se dedujo.
 3. **Resumir para quien decide.** Escribile a Olinda un resumen de hasta siete frases.
-4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Efraín y a la de Otilia? Mostralo con un dato y escribí cómo quedaría cada una. Después decí qué puede pasar si se manda el enlace así, a quién, y qué se hace mientras tanto.
+4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Efraín y a la de Otilia? Mostralo con un dato y escribí cómo quedaría cada una. Después decí qué puede pasar si se manda el enlace así, a quién, y qué se hace mientras tanto y hasta cuándo: qué tiene que pasar para dar esa medida por terminada.
 5. **Exponer, predecir y comprobar.** En un minuto, contale el resultado a Olinda y explicá una decisión que tomaste al contar, con la alternativa que descartaste. Ella objeta: «El programa avisó de tres. De las otras siete no dijo nada. ¿No será que están bien?». Contestale. Por último, predecí: alguien activa *Day first* y vuelve a importar el mismo archivo, sin borrar nada. ¿Cuántas entradas muestra el calendario y cuántas están en su fecha? Contá también las repetidas. Escribí los números y la razón antes de leer «Para comparar».
 
 ### Para comparar (B)
@@ -261,9 +261,9 @@ En el grupo ya opinaron:
 - Noelia: «Son avisos menores y se imprime igual. Confirmá ya».
 
 1. **Leer la fuente con sus condiciones.** ¿Qué le pasa a una página con `WARN` y qué le pasa a una con `ERROR`? ¿Qué cuenta el 12 del final? Copiá las frases del manual en las que te apoyás. Anotá algo que el manual no dice y que te serviría.
-2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: ¿en cuántas de las 16 páginas hay algún mensaje, y cuántas van a salir en blanco? Van el material, los pasos, el resultado y qué no demuestra.
+2. **Escribir un hallazgo que se pueda reproducir.** Escribí el informe técnico para alguien que usa planillas y no conoce este programa. La pregunta es: ¿en cuántas de las 16 páginas hay algún mensaje, y cuántas van a salir en blanco? Van el material, los pasos, el resultado y qué no demuestra. Los pasos incluyen qué se hace con cada dato dudoso: uno que falta, viejo, repetido o justo en el límite.
 3. **Resumir para quien decide.** Escribile a Gladys un resumen de hasta siete frases.
-4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Hernán y a la de Noelia? Mostralo con un dato y escribí cómo quedaría cada una. Después separá lo que va a pasar si se confirma así de lo que solo puede pasar, y decí qué se hace mientras tanto.
+4. **Contar el riesgo sin exagerar ni tranquilizar de más.** ¿Qué le pasa a la frase de Hernán y a la de Noelia? Mostralo con un dato y escribí cómo quedaría cada una. Después separá lo que va a pasar si se confirma así de lo que solo puede pasar, y decí qué se hace mientras tanto y hasta cuándo: qué tiene que pasar para dar esa medida por terminada.
 5. **Exponer, predecir y comprobar.** En un minuto, contale el resultado a Gladys y explicá una decisión que tomaste al contar, con la alternativa que descartaste. Ella objeta: «Once de los doce mensajes no frenan la impresión. ¿Para qué perder tiempo en una prueba?». Contestale. Por último, predecí: se reemplaza la página 9 por una imagen y se pasa otra vez la revisión. ¿Cuántos `ERROR` y cuántos `WARN` da? Escribí los números y la razón antes de leer «Para comparar».
 
 ### Para comparar (B2)

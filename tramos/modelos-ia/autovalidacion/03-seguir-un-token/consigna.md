@@ -2,6 +2,8 @@
 
 Cubre las clases 9 a 13 y se resuelve con lo visto hasta la 13.
 
+**Usa clases para profundizar en todo el desafío:** la 10, la 12 y la 13. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Vas a seguir a mano un token por un modelo de juguete: qué texto le llega, a qué mira y qué contesta. Después cambiás una palabra para que se muevan los pesos y no la respuesta, y otra para que se mueva la respuesta. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 13 y una calculadora. El asistente entra recién para validar.

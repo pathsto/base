@@ -2,6 +2,8 @@
 
 Cubre las clases 5 a 7 y se resuelve con lo visto hasta la 7.
 
+**Usa clases para profundizar en todo el desafío:** la 5, la 6 y la 7. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Escribís una hoja de instrucciones para un pedido nuevo, la seguís como si fueras la máquina y explicás por qué sirve siempre. Después validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: tus clases.** Podés releer las clases 1 a 7. El asistente entra recién para validar.

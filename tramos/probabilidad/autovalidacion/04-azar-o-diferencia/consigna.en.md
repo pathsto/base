@@ -1,10 +1,12 @@
 ---
-original: f655f35b0f18
+original: dfc3164c7b74
 ---
 
 # Challenge 4 · Decide whether a difference may be chance and what it does not let you conclude
 
 **Status: draft.** It covers classes 13 to 17 and can be solved with what you have seen up to class 17.
+
+**If you did only the essential classes, there is a shorter version.** The p-value uses class 14; May, class 16; and July, class 17. They are to go deeper: you can skip them. Do only the purchase: the June difference, its interval and what you recommend to the campsite. Validate with “essential”.
 
 A campsite wants to know whether a tarp keeps tents from getting wet. It has two trials with a draw, a record without one and a report with four conclusions. You decide what holds. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 
@@ -82,8 +84,8 @@ You do not need to draw anything. If you want to repeat the thousand shuffles or
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste it without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste it without personal data.
+3. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version), with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it worked out something it did not, or approve too much. Do not believe it without looking:
 
@@ -103,7 +105,7 @@ Use [`comparar.en.md`](comparar.en.md). It has the results, one possible answer 
 
 ## When it is complete
 
-You decide. It is complete when **all four objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again.
+You decide. It is complete when **all four objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

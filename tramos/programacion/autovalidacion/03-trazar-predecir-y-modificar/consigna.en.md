@@ -1,10 +1,12 @@
 ---
-original: 1b0c3b2f17cc
+original: c11bbf305958
 ---
 
 # Challenge 3 · Trace the machine, predict and modify a program
 
 It covers classes 8 to 11 and can be solved with what you have seen up to class 11.
+
+**If you did only the essential classes, there is a shorter version.** Parts 1, 2 and 3, the ones about the machine, use classes 8 and 9, to go deeper: you can skip them. Do part 4, the Python one, and validate with “essential”.
 
 You get two short programs, one for Little Man Computer and one in Python. Both work in some tests and do not meet their request. You follow them by hand, predict where they fail and modify them. Then you validate your work with an agent or with the solution for comparison. You do not have to wait for anyone.
 
@@ -99,8 +101,8 @@ A single text with the four parts numbered. The table in part 1 can have one row
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste your four parts, without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with a specific detail from your work. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste your four parts, without personal data.
+3. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version), with a specific detail from your work. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it checked something it did not check, or approve too much. Do not believe it without looking:
 
@@ -117,7 +119,7 @@ Use [`comparar.en.md`](comparar.en.md). It has the complete table, the inputs th
 
 ## When it is complete
 
-You decide. It is complete when **all four objectives are “achieved”** and, for each one, you have the specific detail that shows it and you have checked it. There is no averaging: if one is “not yet”, fix it and validate again.
+You decide. It is complete when **all four objectives are “achieved”** and, for each one, you have the specific detail that shows it and you have checked it. There is no averaging: if one is “not yet”, fix it and validate again. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

@@ -2,6 +2,8 @@
 
 Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
+**Si hiciste solo las clases esenciales, hay una versión más corta.** Los pasos para Bettina, el control y que sirvan para las dos copias usan las clases 2 y 4, para profundizar: podés saltearlos. Entregá de dónde sale cada regla, el resultado con lo que no demuestra y la nota para Oscar, y validá con «esencial».
+
 Recibís un registro, un pedazo de manual en inglés y una frase que nadie comprobó. Escribís un informe que otra persona pueda seguir sin preguntarte nada y una nota corta para quien decide. Después validás tu trabajo con un agente, que hace de lector nuevo, o con los casos para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y un diccionario para palabras sueltas en inglés. El asistente entra recién para validar.
@@ -74,8 +76,8 @@ Un solo texto con tres partes:
 ### Con un agente
 
 1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado:** trae la otra copia del registro.
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te pida el trabajo, pegá las tres partes, sin datos personales.
-3. El agente hace de Bettina: sigue tus pasos con las dos copias y te dice dónde se trabó y a qué llegó. Por cada objetivo contesta **«logrado»** o **«todavía no»**. Si falta algo, te da una pista y no la solución. Corregí y volvé a pegar tu trabajo.
+2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegá las tres partes, sin datos personales.
+3. El agente hace de Bettina: sigue tus pasos con las dos copias y te dice dónde se trabó y a qué llegó. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial). Si falta algo, te da una pista y no la solución. Corregí y volvé a pegar tu trabajo.
 
 **El agente puede equivocarse**, también cuando suena seguro. Puede contar mal, completar por su cuenta algo que tus pasos no dicen o aprobar de más. No le creas sin mirar:
 
@@ -96,7 +98,7 @@ Usá [`comparar.md`](comparar.md). Trae la otra copia del registro, a qué núme
 
 ## Cuándo está cumplido
 
-Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y comprobaste, para cada uno, la frase o la cocción que lo muestra. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. No cuentan el estilo ni el largo.
+Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y comprobaste, para cada uno, la frase o la cocción que lo muestra. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. No cuentan el estilo ni el largo. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
 
 ## Si te trabás
 

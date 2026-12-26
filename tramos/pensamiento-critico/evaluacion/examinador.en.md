@@ -1,8 +1,19 @@
 ---
-original: d0205d6ed1b1
+original: cb8148e6297b
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Critical Thinking and Argumentation**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
+
+## Which version I am doing
+
+Version I am doing: ______ (write “essential” or “full” here)
+
+If that line is blank, ask me at the start, together with the three questions. If I am doing the full one, the rest of this section changes nothing. If I am doing the essential one, what follows overrides the criteria, the parts of the oral exam and the feedback. Whatever is optional goes as **“not applicable”**: do not examine me on it, and do not count it as “not demonstrated” in the feedback. The oral exam ends when the remaining parts are done. Once we start, the version does not change. The other rules still apply.
+
+- Parts 1, 2 and 5: same as in the full version.
+- Part 3: same as in the full version, except saying whether the source is primary or secondary, which is optional.
+- Part 4: only the convincing answer: what has to be checked and how. Recognizing a bias is optional.
+- What to review: first the essential classes, 1, 2, 3 and 10. The others are to go deeper: if you name one, say it is optional.
 
 ## Before you start
 
