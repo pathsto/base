@@ -1,5 +1,5 @@
 ---
-original: ab97d7357fba
+original: eccfa085ff9b
 ---
 # What the model took to be impossible
 
@@ -39,9 +39,9 @@ The row must still add up to 1: 4 + 2 + 6 × 1 = 12. That is why what the new pa
 
 - **It is decided before measuring**, without looking at which tokens followed.
 - **It is applied equally to both models**, in all the rows and with the same list of tokens, including `<end>`.
-- **It is stated in the report.** How much to add is a decision. Adding 1 is the simplest, and in rows with few counts it takes a lot away from the known pairs. If two models end up very close, the winner may change with another amount. How to choose it comes later in the stage.
+- **It is stated in the report.** How much to add is a decision. Adding 1 is the simplest, and in rows with few counts it takes a lot away from the known pairs. If two models end up very close, the winner may change with another amount. How to choose it is in class 8, if you want to go on.
 
-All this assumes that every token in the test is on the list. What to do with a word that is not there is also left for later.
+All this assumes that every token in the test is on the list. What to do with a word that is not there is also in that class.
 
 ## To take with you
 

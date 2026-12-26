@@ -1,17 +1,15 @@
 {
-  "original": "159bb97ea7bf",
+  "original": "6f0c5fa6004e",
   "titulo": "Measuring how wrong it is",
   "objetivos": [
     "Work out the surprise of a probability by counting halvings, say which whole numbers it falls between and look up the value in between in a table.",
     "Compare two models by their average surprise over the same tokens and explain why counting hits may choose the other one.",
     "Decide, before measuring, what to do with a pair that never appeared, and apply it equally to both models.",
-    "Complete and run a program that measures average surprise, and explain each difference from the calculation done by hand.",
+    "Optional: complete and run a program that measures average surprise, and explain each difference from the calculation done by hand.",
     "Give a verdict on a report that compares averages taken from different tokens."
   ],
   "saber_antes": [
-    "From class 4 of this stage, draw a token with a row of proportions and a number between 0 and 1.",
     "From Programming, follow a function with a loop, a list and a dictionary, and say what it returns when it does not reach a `return`.",
-    "From Logic, compare how a count grows when the data doubles: twice as much, one more or much more.",
     "Divide a count by the total of its row and turn it into decimals with a calculator. You do not need to know probability or logarithms."
   ],
   "entender": [
@@ -20,8 +18,8 @@
     "Why a probability of 0 cannot be skipped and what has to be decided before measuring."
   ],
   "construir": {
-    "que": "A comparison between two pair models on the same sentences, done by hand and with a short program, and a verdict that says which one predicted that text better.",
-    "comprobar": "With the sentences from part 3 and adding 1 to each count, the short model averages about 2.50 bits and the long one, 1.67. Also try a model that always expects the same token: if your measurement gives it 0.0, it is skipping what the model did not expect; with all seven tokens it must give about 3.03, worse than sharing equally."
+    "que": "A comparison between two pair models on the same sentences, done by hand, and a verdict that says which one predicted that text better. In the optional part, a short program that repeats the measurement.",
+    "comprobar": "With the sentences from part 3 and adding 1 to each count, the short model averages about 2.50 bits and the long one, 1.67; sharing equally gives 3. If you do the optional part, also try a model that always expects the same token: if your program gives it 0.0, it is skipping what the model did not expect; with all seven tokens it must give about 3.03, worse than sharing equally."
   },
   "bibliografia": {
     "d2l-sorpresa": {
@@ -67,7 +65,7 @@
       "titulo": "Measuring without skipping · 7 min"
     },
     "practica": {
-      "titulo": "From a row to a decision · 145 min"
+      "titulo": "From a row to a decision · 100 min"
     },
     "error": {
       "titulo": "Notes on three measurements · 20 min"
