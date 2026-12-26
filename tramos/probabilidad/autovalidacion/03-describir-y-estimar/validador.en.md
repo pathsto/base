@@ -1,8 +1,18 @@
 ---
-original: cd6f38825d72
+original: 8ac9288cb184
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
+
+## Which version I did
+
+Version I did: ______ (write “essential” or “full” here)
+
+If that line is blank, ask me which one I did and wait. If I did the full one, the rest of this section changes nothing. If I did the essential one, the list below overrides the objectives, the parts I will paste and what you answer. Whatever the list marks as optional goes as **“not applicable”**: do not ask me for it or count it as missing, and for the last line look only at the rest. The other rules still apply.
+
+- Objective 1: only how many data points go in, the mean and the standard deviation of the 16 measured weights, and where the standard deviation comes from. The median, Q1, Q3, the interquartile range and the explanation about the 0, the unweighed data point and the 550 are optional.
+- Objectives 2 and 3: same as in the full version.
+- What I will paste: all four parts. The summary has only those three numbers.
 
 ## The case
 

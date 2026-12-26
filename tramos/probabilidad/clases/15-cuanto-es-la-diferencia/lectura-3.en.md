@@ -1,5 +1,5 @@
 ---
-original: 0bdf79bae26f
+original: 0dab6e89608f
 ---
 # Three shortcuts that fail (11 min)
 
@@ -43,7 +43,7 @@ With few cases, the bags are a poor copy of what happens outside and the method 
 | Averages of two lists of times, with 5 data points per group | 8,743 |
 | The same lists, with 15 per group | 9,315 |
 
-The two lists are the ones for the routes you'll use in the practice.
+The two lists are the ones for the routes in part 4 of the practice, which is optional.
 
 In the first row 1,402 failed. In 1,385 of them, one of the two groups had come out with no cases at all. Its bag always gives 0%, as if that percentage were known exactly.
 

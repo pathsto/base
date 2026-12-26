@@ -12,7 +12,7 @@
       "tipo": "abierta",
       "enunciado": "Caso ficticio. Dos afiches se sortean entre 24 personas. Si los afiches dieran lo mismo, una diferencia como la que hubo, o más grande, saldría en 60 de cada 100 sorteos. ¿Se puede escribir «los afiches funcionan igual»?",
       "respuesta_modelo": "No. Una diferencia así es común si dan lo mismo, y también puede serlo si uno es algo mejor y hay pocas personas.",
-      "explicacion": "El 60 es un valor p y se calcula suponiendo que los afiches dan lo mismo, así que no puede probarlo. Se puede escribir que con 24 personas no se los distingue."
+      "explicacion": "El 60 se llama valor p: cada cuánto saldría una diferencia así o más grande si los afiches dieran lo mismo. Se calcula suponiendo justo eso, así que no puede probarlo. Se puede escribir que con 24 personas no se los distingue."
     },
     {
       "id": "rep-3",

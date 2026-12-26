@@ -1,31 +1,30 @@
 {
   "id": "probabilidad/15",
   "titulo": "Cuánto es la diferencia",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Pasar de «16 de 25» a 64 %, y restar con números negativos.",
     "Qué quiere decir un intervalo de confianza del 95 %, como en la clase 13. La primera lectura lo recuerda en dos frases.",
-    "Qué es un valor p y qué condición supone, como en la clase 14.",
-    "Seguir pasos en una hoja de cálculo. La de esta clase se arma desde cero y hay una salida en papel."
+    "No hace falta saber qué es un valor p ni usar una hoja de cálculo. Cuando aparece un valor p, se explica ahí, y la hoja es optativa."
   ],
   "entender": [
     "Por qué que el 0 quede adentro del intervalo no prueba que dos grupos den lo mismo.",
     "Por qué una diferencia puede existir y ser demasiado chica para cambiar una decisión."
   ],
   "construir": {
-    "que": "Dos intervalos del 95 %, uno para una diferencia de porcentajes y otro para una de promedios, cada uno con la diferencia que importaría escrita antes y una decisión.",
-    "comprobar": "Con 16 de 25 contra 6 de 20, el promedio de las 1000 diferencias tiene que dar cerca de 34, y el intervalo, cerca de 4 a 61 puntos: abajo puede salir de 1 a 10 y arriba, de 57 a 65. Después, en una copia de la hoja, poné 15, 25, 12 y 20 en B1 a B4: los dos grupos quedan en 60 %. La columna B está fija, así que volvé a copiar A5:A1004 y a pegar los números en B5. Ahora D3 tiene que quedar cerca de 0, entre −2 y 2. Si no, alguna columna está mirando la bolsa equivocada."
+    "que": "Un intervalo del 95 % para una diferencia de porcentajes, con la diferencia que importaría escrita antes y una decisión. En las partes optativas, la hoja de cálculo que lo arma y otro intervalo para una diferencia de promedios.",
+    "comprobar": "Con 16 de 25 contra 6 de 20, el intervalo de la tabla tiene que dar de 4 a 61 puntos. El 0 queda afuera y los 15 que se necesitan, adentro. Si te da otra cosa, contá otra vez las 25 que sacás de cada punta. Si armás la hoja, el promedio de las 1000 diferencias tiene que dar cerca de 34, y el intervalo, parecido: abajo puede salir de 1 a 10 y arriba, de 57 a 65. Después, en una copia de la hoja, poné 15, 25, 12 y 20 en B1 a B4: los dos grupos quedan en 60 %. La columna B está fija, así que volvé a copiar A5:A1004 y a pegar los números en B5. Ahora D3 tiene que quedar cerca de 0, entre −2 y 2. Si no, alguna columna está mirando la bolsa equivocada."
   },
   "objetivos": [
-    "Armar un intervalo del 95 % para la diferencia entre dos porcentajes o dos promedios, volviendo a muestrear cada grupo por separado.",
+    "Armar un intervalo del 95 % para la diferencia entre dos porcentajes, volviendo a muestrear cada grupo por separado. En la parte optativa, también entre dos promedios.",
     "Fijar qué diferencia importaría antes de mirar los datos y escribir con qué criterio.",
     "Decidir, según dónde caen el 0 y esa diferencia, si faltan datos, si la diferencia es demasiado chica o si hay más de una decisión razonable.",
     "Corregir una conclusión que compara a ojo los intervalos de cada grupo.",
     "Señalar cuándo el intervalo puede fallar más de lo que promete por tener pocos casos."
   ],
   "requiere": [],
-  "minutos": 293,
+  "minutos": 222,
   "bibliografia": [
     {
       "ref": "ims-dos-proporciones",
@@ -40,12 +39,12 @@
     {
       "ref": "poldrack-efecto",
       "grupo": "base",
-      "para_que": "Solo enlace, con edición en inglés. En la práctica se leen el comienzo de §10.2 y los tres factores de §10.3."
+      "para_que": "Solo enlace, con edición en inglés. En la parte 5 de la práctica, que es optativa, se leen el comienzo de §10.2 y los tres factores de §10.3."
     },
     {
       "ref": "sdw-potencia",
       "grupo": "base",
-      "para_que": "En inglés. La moneda trucada y el poder de una prueba. Podés usarlo en la práctica en lugar del anterior. El 20 % de las 10 tiradas usa un límite más flojo que el 5 % que anuncia; con ese 5 %, da cerca de 5 %."
+      "para_que": "En inglés. La moneda trucada y el poder de una prueba. Podés usarlo en la parte 5, optativa, en lugar del anterior. El 20 % de las 10 tiradas usa un límite más flojo que el 5 % que anuncia; con ese 5 %, da cerca de 5 %."
     },
     {
       "ref": "sdw-superposicion",
@@ -124,7 +123,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "De mil diferencias a una decisión · 160 min",
+      "titulo": "De mil diferencias a una decisión · 89 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

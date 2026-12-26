@@ -1,5 +1,5 @@
 ---
-original: 15de23aec179
+original: 8cb678a95b38
 ---
 
 # Cases to check yourself in Writing and technical communication
@@ -64,9 +64,9 @@ In the group chat, people have already given their opinion:
 - Ovidio: “K3 has no warning, so it's fine.”
 
 1. **Read the source with its conditions.** What does it mean for a camera to have `LOW`? And not to have it? Copy the sentence from the manual that backs you up in each case and say which rows need careful reading. Write down something the manual doesn't say that would help you.
-2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know these cameras. The question is: how many of the ten cameras have the `LOW` warning in the log, and which rows aren't up to date? Include the material, the steps, the result and what it doesn't show.
+2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know these cameras. The question is: how many of the ten cameras have the `LOW` warning in the log, and which rows aren't up to date? Include the material, the steps, the result and what it doesn't show. The steps include what to do with each doubtful item: one that is missing, old, repeated or right on the limit.
 3. **Summarize for whoever decides.** Write Reina a summary of up to seven sentences.
-4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Nilda's sentence and with Ovidio's? Show it with a fact and write how each one should read. Then say what could happen on Saturday, what backs that up and what to do in the meantime.
+4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Nilda's sentence and with Ovidio's? Show it with a fact and write how each one should read. Then say what could happen on Saturday, what backs that up and what to do in the meantime and until when: what has to happen for that measure to be over.
 5. **Present, predict and check.** In one minute, tell Reina the result and explain a decision you made while counting, with the alternative you ruled out. Reina objects: “If there are 40 photos left after the warning, K7 will make it for sure. Why check it?”. Answer. Finally, predict: nobody changes K7's batteries and on Saturday it takes 10 photos. Roughly how many would it have left? Does it last the night? Write the number and the reason before reading “To compare”.
 
 ### To compare (A)
@@ -129,9 +129,9 @@ In the group chat, people have already given their opinion:
 - Lidia: “Let's mark them all `KEEP` and be done. That way there's no problem at all.”
 
 1. **Read the source with its conditions.** From what date are the 30 days counted? What changes if nobody has played the recording, and what does `KEEP` change? Copy the sentences from the manual that back you up. Write down something the manual doesn't say that would help you.
-2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: if nobody touches anything, which recordings are deleted between today and the night of Friday the 20th, and how many hours do they add up to? Include the material, the steps, the result and what it doesn't show.
+2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: if nobody touches anything, which recordings are deleted between today and the night of Friday the 20th, and how many hours do they add up to? Include the material, the steps, the result and what it doesn't show. The steps include what to do with each doubtful item: one that is missing, old, repeated or right on the limit.
 3. **Summarize for whoever decides.** Write Samira a summary of up to seven sentences.
-4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Tobías's sentence and with Lidia's? Show it with a fact and write how each one should read. Then separate what will happen if nobody does anything from what only could happen, and say what to do in the meantime.
+4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Tobías's sentence and with Lidia's? Show it with a fact and write how each one should read. Then separate what will happen if nobody does anything from what only could happen, and say what to do in the meantime and until when: what has to happen for that measure to be over.
 5. **Present, predict and check.** In one minute, tell Samira the result and explain a decision you made while counting, with the alternative you ruled out. Samira objects: “If they delete themselves, they make room for Saturday. Why not let them go?”. Answer. Finally, predict: on Thursday afternoon someone plays the whole of G5 and nobody does anything else. Which recordings are missing on Saturday morning and how many hours are free? Write the numbers and the reason before reading “To compare”.
 
 ### To compare (A2)
@@ -200,9 +200,9 @@ In the group chat, people have already given their opinion:
 - Otilia: “The update deleted all our December deliveries.”
 
 1. **Read the source with its conditions.** How did the program read the dates, and under what condition would it have read them differently? What does it mean for a row to be imported without a message? Copy the sentences from the notes that back you up. Write down something the notes don't say that would help you.
-2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: according to the rule in version 6.0, how many of the ten deliveries ended up on their date? Include the material, the steps, the result and what it doesn't show. It has to be clear what was seen in the calendar and what was worked out.
+2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: according to the rule in version 6.0, how many of the ten deliveries ended up on their date? Include the material, the steps, the result and what it doesn't show. The steps include what to do with each doubtful item: one that is missing, old, repeated or right on the limit. It has to be clear what was seen in the calendar and what was worked out.
 3. **Summarize for whoever decides.** Write Olinda a summary of up to seven sentences.
-4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Efraín's sentence and with Otilia's? Show it with a fact and write how each one should read. Then say what could happen if the link is sent as it is, to whom, and what to do in the meantime.
+4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Efraín's sentence and with Otilia's? Show it with a fact and write how each one should read. Then say what could happen if the link is sent as it is, to whom, and what to do in the meantime and until when: what has to happen for that measure to be over.
 5. **Present, predict and check.** In one minute, tell Olinda the result and explain a decision you made while counting, with the alternative you ruled out. Olinda objects: “The program warned about three. It said nothing about the other seven. Couldn't they be fine?”. Answer. Finally, predict: someone turns on *Day first* and imports the same file again, without deleting anything. How many entries does the calendar show and how many are on their date? Count the repeated ones too. Write the numbers and the reason before reading “To compare”.
 
 ### To compare (B)
@@ -265,9 +265,9 @@ In the group chat, people have already given their opinion:
 - Noelia: “They're minor warnings and it prints anyway. Confirm it now.”
 
 1. **Read the source with its conditions.** What happens to a page with `WARN` and what happens to one with `ERROR`? What does the 12 at the end count? Copy the sentences from the manual that back you up. Write down something the manual doesn't say that would help you.
-2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: how many of the 16 pages have any message, and how many will come out blank? Include the material, the steps, the result and what it doesn't show.
+2. **Write a finding that can be reproduced.** Write the technical report for someone who uses spreadsheets and doesn't know this program. The question is: how many of the 16 pages have any message, and how many will come out blank? Include the material, the steps, the result and what it doesn't show. The steps include what to do with each doubtful item: one that is missing, old, repeated or right on the limit.
 3. **Summarize for whoever decides.** Write Gladys a summary of up to seven sentences.
-4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Hernán's sentence and with Noelia's? Show it with a fact and write how each one should read. Then separate what will happen if it's confirmed as it is from what only could happen, and say what to do in the meantime.
+4. **Describe the risk without exaggerating or falsely reassuring.** What's wrong with Hernán's sentence and with Noelia's? Show it with a fact and write how each one should read. Then separate what will happen if it's confirmed as it is from what only could happen, and say what to do in the meantime and until when: what has to happen for that measure to be over.
 5. **Present, predict and check.** In one minute, tell Gladys the result and explain a decision you made while counting, with the alternative you ruled out. Gladys objects: “Eleven of the twelve messages don't stop the printing. Why waste time on a test?”. Answer. Finally, predict: page 9 is replaced with an image and the check is run again. How many `ERROR` and how many `WARN` does it give? Write the numbers and the reason before reading “To compare”.
 
 ### To compare (B2)

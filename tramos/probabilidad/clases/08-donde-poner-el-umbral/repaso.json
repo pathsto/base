@@ -12,7 +12,7 @@
       "enunciado": "Caso ficticio. Un detector de humo estuvo encendido 20 noches. Hubo humo en 6. Sonó en 7. En 4 pasaron las dos cosas. ¿En cuántas sonó sin humo, en cuántas hubo humo y no sonó, y en cuántas no pasó nada?",
       "tipo": "abierta",
       "respuesta_modelo": "Sonó sin humo en 7 − 4 = 3. Hubo humo y no sonó en 6 − 4 = 2. No pasó nada en 20 − 4 − 3 − 2 = 11.",
-      "explicacion": "Las 4 noches son la intersección: están contadas en las 7 y también en las 6. Por eso se restan de cada grupo. Si te dio 20 − 7 − 6 = 7 noches sin nada, restaste esas 4 dos veces. Control: 4 + 3 + 2 + 11 = 20."
+      "explicacion": "En las 4 noches pasaron las dos cosas: están contadas en las 7 y también en las 6. Por eso se restan de cada grupo. Si te dio 20 − 7 − 6 = 7 noches sin nada, restaste esas 4 dos veces. Control: 4 + 3 + 2 + 11 = 20."
     },
     {
       "id": "rep-3",

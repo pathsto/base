@@ -1,4 +1,6 @@
-# Doce de cuarenta, y cero de cuarenta (155 min)
+# Doce de cuarenta, y cero de cuarenta (145 min)
+
+Lo esencial suma 145 minutos. Hay dos lecturas cortas **optativas**, al final de las partes 1 y 3, que agregan 10. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra. Si la hacés en dos sesiones, un buen corte es el final de la parte 2.
 
@@ -6,9 +8,9 @@
 
 **Qué necesitás:** papel, tijera, una bolsa y una hoja de cálculo. Usamos LibreOffice Calc, que es gratuita. Si no podés usar ninguna, la parte 2 tiene una salida en papel.
 
-## 1. Remuestras a mano (30 min)
+## 1. Remuestras a mano (25 min)
 
-Leé el segundo párrafo de la §8.5.1 de [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-spanish-site/resampling-and-simulation.html), de Poldrack. Anotá qué supone el método sobre la muestra. Si la página no abre, usá «Qué supone», de la primera lectura.
+Repasá «Qué supone», de la primera lectura, y anotá qué supone el método sobre la muestra.
 
 1. Numerá 40 papelitos del 1 al 40, uno por viaje. Los viajes 1 a 12 son los que llegaron tarde.
 2. **Antes de sacar**, anotá entre qué cantidades creés que van a caer tus conteos.
@@ -30,6 +32,12 @@ D: 16 26 26 32  6 11 29 26 36 18  9 28 36 18 27 23 25 15 10  6
 ```
 
 **Para retomar:** guardá los cuatro conteos y tu predicción.
+
+### Optativa: leer a Poldrack (5 min)
+
+**Esta parte es optativa.** Si la salteás, no ves contado por otra persona lo que supone el método. La primera lectura ya lo dice: pasá a la parte 2.
+
+Leé el segundo párrafo de la §8.5.1 de [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-spanish-site/resampling-and-simulation.html), de Poldrack. Compará lo que supone el método sobre la muestra con lo que anotaste al empezar esta parte.
 
 ## 2. Mil remuestras en la hoja (45 min)
 
@@ -73,15 +81,21 @@ Esta hoja sirve para muestras de 40. Con otra cantidad, además de B2, cambiá c
 
 **Para retomar:** guardá la hoja, los dos percentiles y el intervalo.
 
-## 3. Qué afirma y qué no (25 min)
+## 3. Qué afirma y qué no (20 min)
 
 1. Escribí en dos oraciones, para quien dirige la línea, qué se sabe del porcentaje de viajes que llegaron tarde en el mes. Una tiene que decir qué quiere decir el 95 %.
 2. La empresa publicó que en ese mes llegó tarde el 25 % de los viajes. ¿Tu muestra lo contradice?
 3. Un pasajero dice que llegó tarde más de la mitad. ¿Qué le contestás?
 4. Te enterás de que los 40 viajes se sortearon solo entre los de la mañana. ¿Qué cambia en tu primera respuesta? ¿Se arregla con 10.000 remuestras?
-5. Leé el párrafo de la §15.6.2 de la [Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/inference.html), de Irizarry. Allí *p* es el valor real. Compará con tus dos oraciones: ¿alguna dice lo que el autor llama incorrecto? Corregila y guardá las dos versiones. Si la página no abre, usá «Cómo decirlo», de la segunda lectura.
+5. Compará tus dos oraciones con «Cómo decirlo», de la segunda lectura. ¿Alguna dice algo que ahí está mal? Corregila y guardá las dos versiones.
 
 **Para retomar:** guardá las dos oraciones y tus respuestas.
+
+### Optativa: leer a Irizarry (5 min)
+
+**Esta parte es optativa.** Si la salteás, no ves la misma corrección en otro libro. La segunda lectura ya la explica: pasá a la parte 4.
+
+Leé el párrafo de la §15.6.2 de la [Introducción a la ciencia de datos](https://rafalab.dfci.harvard.edu/dslibro/inference.html), de Irizarry. Allí *p* es el valor real. ¿Alguna de tus dos oraciones, antes de corregirla, decía lo que el autor llama incorrecto?
 
 ## 4. Cero de cuarenta (20 min)
 

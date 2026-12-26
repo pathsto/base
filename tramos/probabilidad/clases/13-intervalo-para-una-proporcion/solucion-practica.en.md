@@ -1,5 +1,5 @@
 ---
-original: 22c4f33fb0eb
+original: dd6ec5cf3284
 ---
 # To compare your intervals
 
@@ -32,7 +32,7 @@ If you predicted a much narrower interval, you're not alone: 40 trips say less t
 2. It doesn't contradict it: 25% is inside the interval. It doesn't confirm it either, because 20% and 40% are inside too.
 3. That this sample points against it: 50% is outside the interval. It isn't proof, because about 5 out of every 100 intervals don't contain the real value.
 4. The answer becomes about morning trips only. There's no data on the afternoon and night ones. With 10,000 resamples the same 40 trips are repeated, so it isn't fixed: you have to draw from all of them.
-5. Irizarry calls it incorrect to say that *p* has a 95% probability of being between two numbers, because *p* doesn't change. If you wrote “there is a 95% probability that the value is between 17.5% and 45%”, it's that sentence. “With 95% confidence” is the usual wording, as long as you say that the 95% belongs to the method.
+5. The second reading corrects the sentence that says the real value has a 95% probability of being between two numbers, because that value doesn't change. If you did the optional reading, it's what Irizarry calls incorrect. If you wrote “there is a 95% probability that the value is between 17.5% and 45%”, it's that sentence. “With 95% confidence” is the usual wording, as long as you say that the 95% belongs to the method.
 
 ## 4. Zero out of forty
 

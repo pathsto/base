@@ -1,5 +1,5 @@
 {
-  "original": "55076a1862f8",
+  "original": "0587853f00af",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. We want to estimate how many kilometres a week the public bicycles of two cities travel. One has 3,000 bicycles and the other, 60,000. The standard deviation is the same and 80 are drawn at random in each city. In which one does the mean change more from one sample to another?",
@@ -34,7 +34,7 @@
       "explicacion": "The sentence calculates correctly and then gives the runners the spread of the mean. A runner tends to be 8 minutes from the mean, not 0.8, and the 30 who went over 56 confirm it. Between 50.4 and 53.6 there are two standard errors on each side: it's a reasonable range for thinking about the **mean** of everyone who ran, not about each runner."
     },
     "final-5": {
-      "enunciado": "Fictional case. A company rents out printers. In a year 2 out of every 100 fail, and each repair costs it 600 pesos. The spending per printer has a standard deviation of 84 pesos. Calculate the expected spending per printer and the standard error of the mean spending with 100 printers and with 400. Then say what changes if all 400 have a part from the same batch and nobody knows whether that batch turned out good or bad.",
+      "enunciado": "Fictional case. A company rents out printers. In a year 2 out of every 100 fail, and each repair costs it 600 pesos. The spending per printer has a standard deviation of 84 pesos. Calculate the expected spending per printer, which is the average you expect to spend on each one, and the standard error of the mean spending with 100 printers and with 400. Then say what changes if all 400 have a part from the same batch and nobody knows whether that batch turned out good or bad.",
       "respuesta_modelo": "Expected spending: 0.02 × 600 = 12 pesos. Standard error: 84 ÷ 10 = 8.4 with 100 and 84 ÷ 20 = 4.2 with 400. With a part from the same batch the failures aren't independent: if the batch is bad, many fail together. Dividing by the root isn't valid and the mean spending can be much further from 12. It's also correct to say that, if the batch is bad, the 2 out of every 100 no longer holds and another expected spending has to be calculated.",
       "explicacion": "The expected value doesn't depend on how many printers there are. What changes is how close a year's average can be to it. That holds as long as one failure says nothing about the others. If they share a bad batch, many can break at once: 400 printers stop protecting you like 400 separate cases and the 4.2 is falsely reassuring."
     },

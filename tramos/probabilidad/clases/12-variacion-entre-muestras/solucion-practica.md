@@ -1,6 +1,6 @@
 # Para comparar tus muestras
 
-## 1. Las galletas
+## 1. Las galletas (optativa)
 
 | | Media más chica | Media más grande | Distancia | A medio gramo o menos de 11,6 |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Mirá ahora tu predicción. Si anotaste «de 5 a 22», pensaste en los datos. Pa
 
 ## 3. Las mil muestras
 
-La predicción es 4,47 dividido por la raíz del tamaño. La última columna es la tanda del programa, la misma que está en la salida en papel:
+La predicción es 4,47 dividido por la raíz del tamaño. La última columna es la tanda del programa, la misma que está en la consigna:
 
 | Muestras de… | Predicción | Tanda del programa |
 |---|---|---|
@@ -58,13 +58,13 @@ El 4,47 aparece dos veces en la última cuenta por casualidad: el desvío de est
 
 **La mitad está entre la fila de 5 y la de 20**, que tiene cuatro veces más papelitos. Entre 5 y 10 la dispersión baja a cerca de siete décimos. Si predijiste 0,5 para las muestras de 20, dividiste por cuatro: es el promedio de los cuadrados el que baja a la cuarta parte.
 
-Tu hoja no va a dar justo eso. En unas 95 de cada 100 hojas como esta, el desvío de las medias de 5 cae entre 1,91 y 2,10; el de 10, entre 1,35 y 1,48, y el de 20, entre 0,95 y 1,05. Con 200 filas, el de 5 cae entre 1,8 y 2,2.
+Si armaste la hoja, no te va a dar justo eso. En unas 95 de cada 100 hojas como esta, el desvío de las medias de 5 cae entre 1,91 y 2,10; el de 10, entre 1,35 y 1,48, y el de 20, entre 0,95 y 1,05. Con 200 filas, el de 5 cae entre 1,8 y 2,2.
 
-**Cuántas medias quedaron de 10 a 14.** Contando también las que dan justo 14, la tanda del programa tuvo 710 de las muestras de 5 y 955 de las de 20. Lo esperado es cerca de 707 y 958. Si usaste la salida en papel, tus sumas son 692, 838 y 954: ahí las que dan justo 14 están en la fila de abajo.
+**Cuántas medias quedaron de 10 a 14.** Contando también las que dan justo 14, la tanda del programa tuvo 710 de las muestras de 5 y 955 de las de 20. Lo esperado es cerca de 707 y 958. Con la tabla de la consigna, tus sumas son 692, 838 y 954: ahí las que dan justo 14 están en la fila de abajo.
 
 Más de la cuarta parte de las muestras de 5 quedó a más de 2 minutos de 12, y su error estándar es 2. Por eso no se lee como un límite.
 
-**Qué muestra la hoja y qué no.** Muestra cuánto cambian las medias cuando se saca al azar de esta bolsa. No dice nada sobre cuánto se espera en una panadería real.
+**Qué muestran las mil muestras y qué no.** Muestran cuánto cambian las medias cuando se saca al azar de esta bolsa. No dicen nada sobre cuánto se espera en una panadería real.
 
 ## 4. La cooperativa
 

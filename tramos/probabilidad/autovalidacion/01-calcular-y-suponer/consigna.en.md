@@ -1,10 +1,12 @@
 ---
-original: 21d067a2343f
+original: 0503757e4d17
 ---
 
 # Challenge 1 · Calculate the probability of an event and say what the calculation assumes
 
 **Status: draft.** It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+
+**If you did only the essential classes, there is a shorter version.** Statements 1 and 4 use classes 3 and 4, to go deeper: you can skip them. Do 2 and 3 and validate with “essential”.
 
 You get a plan with four probability calculations. You redo them, test a multiplication against a record and say what each number assumes. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 
@@ -57,8 +59,8 @@ For statement 4, add the comparison with the record. The record is about posts w
 ### With an agent
 
 1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste it without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
+2. Paste it into the assistant you use. Fill in the line “Version I did” near the top. A free one will do. When it asks for your work, paste it without personal data.
+3. For each objective it answers **“achieved”** or **“not yet”** (or **“not applicable”**, if you did the essential version), with the detail of your work that shows it. If something is missing, it gives you hints and not the solution. Fix it and paste your whole work again.
 
 **The agent can be wrong**, even when it sounds sure: it can get a calculation wrong, say it worked out something it did not, or approve too much. Do not believe it without looking:
 
@@ -77,7 +79,7 @@ Use [`comparar.en.md`](comparar.en.md). It has the results, one possible answer 
 
 ## When it is complete
 
-You decide. It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again.
+You decide. It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. There is no averaging: if one is “not yet”, fix it and validate again. In the essential version, whatever is “not applicable” does not count.
 
 ## If you get stuck
 

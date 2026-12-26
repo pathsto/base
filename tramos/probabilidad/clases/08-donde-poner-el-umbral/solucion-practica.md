@@ -2,7 +2,7 @@
 
 Todas las cuentas son exactas, salvo donde dice «cerca de».
 
-## 1. Qué error preferís evitar
+## 1. Qué error preferís evitar (optativa)
 
 1. **A:** evitar el falso positivo, que sería operar a alguien que no lo necesita. Empuja el umbral hacia arriba. **B:** evitar el falso negativo, que sería dejar sin aislar a alguien que contagia. Empuja el umbral hacia abajo.
 2. Al subir el umbral crece la especificidad y baja la sensibilidad, o quedan igual: hay menos falsos positivos y más falsos negativos, o los mismos. Esa es la dirección para A; para B, es la contraria. El artículo lo dice con otras palabras: prueba muy específica para el primer caso y muy sensible para el segundo.
@@ -48,7 +48,16 @@ En los puntos 1 y 2, el ganador entre los tres gana también entre todos los umb
 | 70 | 0 | 5 × 10 = 50 | 50 × 40 = 2000 |
 
    Conviene el 50. En la prueba convenía el 30: con más mensajes legítimos, los avisos falsos pesan más.
-3. El umbral 6 avisa por los 20 mensajes: 10 falsos positivos y ningún falso negativo. Cuesta 10 × 90 × 5 = 4500. Dejar atrás un legítimo baja el costo 90 × 5 = 450. Dejar atrás una estafa lo sube 10 × 40 = 400.
+3. Con 2 de cada 100 hay 20 estafas y 980 legítimos. Cada una representa a 2 y a 98. Da 30: 588 × 5 = 2940. 50: 196 × 5 + 4 × 40 = 1140. 70: 10 × 40 = **400**. Conviene el 70, también entre todos. Deja pasar la mitad de las estafas y aun así cuesta menos.
+4. Supone que las estafas que llegan tienen puntajes repartidos como las 10 de la prueba, y los legítimos, como los otros 10. Si quienes estafan aprenden a escribir mensajes con puntaje bajo, deja de valer.
+
+Con estos costos y estos 20 mensajes, el 30 gana si las estafas son más de 20 de cada 100. El 50 gana entre cerca de 7,7 y 20 de cada 100. El 70 gana por debajo de eso. No hacía falta encontrarlo.
+
+Elegir con 20 mensajes tiene un límite: el que ganó acá puede no ganar con los próximos. Hay que compararlo con otros umbrales en mensajes nuevos ya clasificados.
+
+### Recorrer todos los umbrales (optativa)
+
+1. El umbral 6 avisa por los 20 mensajes: 10 falsos positivos y ningún falso negativo. Cuesta 10 × 90 × 5 = 4500. Dejar atrás un legítimo baja el costo 90 × 5 = 450. Dejar atrás una estafa lo sube 10 × 40 = 400.
 
 | Umbral | Costo | Umbral | Costo |
 |---|---|---|---|
@@ -65,13 +74,7 @@ En los puntos 1 y 2, el ganador entre los tres gana también entre todos los umb
 | | | 98 | 4000 |
 
    De 30 a 36 quedan atrás una estafa y un legítimo: 2700 + 400 − 450 = 2650.
-4. En 98 pasan las 100 estafas: 100 × 40 = 4000. El 50 gana entre todos.
-5. Con 2 de cada 100 hay 20 estafas y 980 legítimos. Cada una representa a 2 y a 98. Da 30: 588 × 5 = 2940. 50: 196 × 5 + 4 × 40 = 1140. 70: 10 × 40 = **400**. Conviene el 70, también entre todos. Deja pasar la mitad de las estafas y aun así cuesta menos.
-6. Supone que las estafas que llegan tienen puntajes repartidos como las 10 de la prueba, y los legítimos, como los otros 10. Si quienes estafan aprenden a escribir mensajes con puntaje bajo, deja de valer.
-
-Con estos costos y estos 20 mensajes, el 30 gana si las estafas son más de 20 de cada 100. El 50 gana entre cerca de 7,7 y 20 de cada 100. El 70 gana por debajo de eso. No hacía falta encontrarlo.
-
-Elegir con 20 mensajes tiene un límite: el que ganó acá puede no ganar con los próximos. Hay que compararlo con otros umbrales en mensajes nuevos ya clasificados.
+2. En 98 pasan las 100 estafas: 100 × 40 = 4000. El 50 gana entre todos.
 
 ## 5. El hotel
 

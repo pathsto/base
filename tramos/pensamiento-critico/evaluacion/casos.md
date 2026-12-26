@@ -25,8 +25,8 @@ El registro de ingresos de la guardia del hospital zonal anota los accidentes de
 
 1. **Reconstruir.** Escribí las premisas, la conclusión intermedia, la conclusión final y la premisa que la junta da por supuesta.
 2. **Justificación.** ¿Las premisas justifican la conclusión? Si hay falla, nombrala y mostrala con un dato del caso.
-3. **Evidencia.** Para «hay más accidentes desde el cambio de empresa»: ¿qué fuente del caso la sostiene?, ¿es primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en cómo la junta eligió sus números? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+3. **Evidencia.** Para «hay más accidentes desde el cambio de empresa»: ¿qué fuente del caso la sostiene?, ¿es primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy? Primaria es la fuente de quien observó, midió o registró el dato; secundaria, la que cuenta lo que observó otra.
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en cómo la junta eligió sus números? Puede ser de confirmación (buscar o aceptar solo lo que da la razón) o anclaje (quedarse cerca de la primera cifra que se vio). ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
 5. **Decidir, predecir y comprobar.** La junta tiene que decidir esta semana si pide volver a la empresa anterior. ¿Qué le recomendás y por qué? Después predecí: si en mayo reabren la avenida y la empresa sigue siendo la misma, ¿cuántos accidentes esperás, más o menos? Escribí la predicción antes de leer «Para comparar», que trae el dato.
 
 
@@ -57,8 +57,8 @@ El registro de reclamos de la cooperativa anota los reclamos por pérdidas de ca
 
 1. **Reconstruir.** Premisas, conclusión intermedia, conclusión final y premisa implícita.
 2. **Justificación.** ¿Las premisas justifican la conclusión? Si hay falla, nombrala y mostrala con el caso. Si no la hay, explicá qué hace que se siga y hasta dónde.
-3. **Evidencia.** Para «los caños nuevos redujeron las pérdidas en Belgrano»: ¿qué fuente del caso la sostiene?, ¿es primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la respuesta del socio? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+3. **Evidencia.** Para «los caños nuevos redujeron las pérdidas en Belgrano»: ¿qué fuente del caso la sostiene?, ¿es primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy? Primaria es la fuente de quien observó, midió o registró el dato; secundaria, la que cuenta lo que observó otra.
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la respuesta del socio? Puede ser de confirmación (buscar o aceptar solo lo que da la razón) o anclaje (quedarse cerca de la primera cifra que se vio). ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
 5. **Decidir, predecir y comprobar.** ¿Le recomendás a la cooperativa cambiar los caños de Sarmiento? Decidí y justificá con la tabla. Sarmiento tuvo 6 reclamos por mes en el último año. Predecí: si se cambian los caños, ¿cuántos reclamos esperás por mes en los dos meses siguientes, más o menos?
 
 
@@ -89,8 +89,8 @@ El registro de horarios del sistema muestra que las dos semanas de prueba coinci
 
 1. **Reconstruir.** Premisas, conclusión intermedia, conclusión final y premisa implícita.
 2. **Justificación.** ¿Se sigue la conclusión? Si hay fallas, nombralas y mostralas con el caso.
-3. **Evidencia.** Para «el sistema nuevo cansa más»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión sobre las renuncias? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+3. **Evidencia.** Para «el sistema nuevo cansa más»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy? Primaria es la fuente de quien observó, midió o registró el dato; secundaria, la que cuenta lo que observó otra.
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión sobre las renuncias? Puede ser de confirmación (buscar o aceptar solo lo que da la razón) o anclaje (quedarse cerca de la primera cifra que se vio). ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
 5. **Decidir, predecir y comprobar.** ¿Sacarías el sistema esta semana? Decidí y justificá con la tabla. Después predecí: termina la campaña, las horas vuelven a 38 en los dos equipos y se repite la encuesta a todo el equipo de la mañana. ¿Qué proporción esperás que diga estar más cansada?
 
 
@@ -123,8 +123,8 @@ En octubre, la sala infantil probó el plazo de tres semanas y la de adultos sig
 
 1. **Reconstruir.** Premisas, conclusión intermedia, conclusión final y premisa implícita.
 2. **Justificación.** ¿Las premisas de la presidenta justifican la conclusión? Si hay falla, nombrala y mostrala con el caso. Decí también si la conclusión podría ser cierta igual.
-3. **Evidencia.** Para «con tres semanas se devuelven más libros a tiempo»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión sobre los libros perdidos? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+3. **Evidencia.** Para «con tres semanas se devuelven más libros a tiempo»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy? Primaria es la fuente de quien observó, midió o registró el dato; secundaria, la que cuenta lo que observó otra.
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión sobre los libros perdidos? Puede ser de confirmación (buscar o aceptar solo lo que da la razón) o anclaje (quedarse cerca de la primera cifra que se vio). ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
 5. **Decidir, predecir y comprobar.** ¿Pasarías toda la biblioteca a tres semanas? Decidí y justificá con la tabla. Después predecí: en noviembre la sala de adultos prueba tres semanas. ¿Qué proporción de devoluciones a tiempo esperás, más o menos?
 
 

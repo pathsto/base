@@ -1,5 +1,5 @@
 ---
-original: 51674d490736
+original: 71a8b83c1bca
 ---
 # Your difference and what you decided (20 min)
 
@@ -14,8 +14,8 @@ original: 51674d490736
 ## Your evidence
 
 - Copy the three differences by hand and where they came from: slips of paper or the program's.
-- Copy the two intervals, the one for the alarms and the one for the routes, and in which order you subtracted.
-- Copy the two differences that mattered to you and the criterion for each. Underline what you wrote before seeing the data.
+- Copy the interval for the alarms and in which order you subtracted. If you did part 4, add the one for the routes.
+- Copy the difference that mattered to you for the alarms and its criterion, and the one for the routes if you did part 4. Underline what you wrote before seeing the data.
 - Write in one sentence why it isn't enough to look at whether 0 is inside.
 - Choose one of the three reports and write which data would change your mind.
 

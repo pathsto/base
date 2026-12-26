@@ -2,6 +2,8 @@
 
 Cubre las clases 8 a 12 y se resuelve con lo visto hasta la 12.
 
+**Usa clases para profundizar en todo el desafío:** la parte A usa la 8; la B, la 11; la C, la 9, y la D, la 12. En la B también ayuda la clase 10, que es esencial. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Tenés una explicación que te convence, una respuesta de un asistente que te da la razón y un informe para comprobarla. Terminás con una nota que otra gente va a usar para decidir. Después validás tu trabajo con un agente o con una respuesta para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: las lecturas de las clases 1 a 12 y una calculadora.** El asistente entra recién para validar.

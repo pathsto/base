@@ -46,7 +46,7 @@
     {
       "id": "final-5",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. Una empresa alquila impresoras. En un año fallan 2 de cada 100, y cada arreglo le cuesta 600 pesos. El gasto por impresora tiene un desvío estándar de 84 pesos. Calculá el gasto esperado por impresora y el error estándar del gasto medio con 100 impresoras y con 400. Después decí qué cambia si las 400 llevan una pieza del mismo lote y nadie sabe si ese lote salió bueno o malo.",
+      "enunciado": "Caso ficticio. Una empresa alquila impresoras. En un año fallan 2 de cada 100, y cada arreglo le cuesta 600 pesos. El gasto por impresora tiene un desvío estándar de 84 pesos. Calculá el gasto esperado por impresora, que es el promedio que se espera gastar por cada una, y el error estándar del gasto medio con 100 impresoras y con 400. Después decí qué cambia si las 400 llevan una pieza del mismo lote y nadie sabe si ese lote salió bueno o malo.",
       "respuesta_modelo": "Gasto esperado: 0,02 × 600 = 12 pesos. Error estándar: 84 ÷ 10 = 8,4 con 100 y 84 ÷ 20 = 4,2 con 400. Con la pieza del mismo lote las fallas no son independientes: si el lote salió malo, fallan muchas juntas. La división por la raíz no vale y el gasto medio puede quedar mucho más lejos de 12. También es correcto decir que, si el lote es malo, el 2 de cada 100 ya no sirve y hay que calcular otro gasto esperado.",
       "explicacion": "El valor esperado no depende de cuántas impresoras haya. Lo que cambia es qué tan cerca puede quedar el promedio de un año. Eso vale mientras una falla no diga nada de las otras. Si comparten un lote malo pueden romperse muchas juntas: 400 impresoras dejan de protegerte como 400 casos separados y el 4,2 da una tranquilidad falsa."
     },

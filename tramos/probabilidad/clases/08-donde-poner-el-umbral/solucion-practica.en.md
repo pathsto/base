@@ -1,11 +1,11 @@
 ---
-original: bcd377923cda
+original: cd478a807801
 ---
 # To compare your calculations
 
 All the calculations are exact, except where it says “about.”
 
-## 1. Which error you'd rather avoid
+## 1. Which error you'd rather avoid (optional)
 
 1. **A:** avoid the false positive, which would mean operating on someone who doesn't need it. It pushes the threshold up. **B:** avoid the false negative, which would mean not isolating someone who is infectious. It pushes the threshold down.
 2. When you raise the threshold, toward line B in the graph, specificity grows and sensitivity falls, or they stay the same: there are fewer false positives and more false negatives, or the same number. That's the direction for A; for B, it's the opposite. In other words: a very specific test for the first case and a very sensitive one for the second.
@@ -51,7 +51,16 @@ In points 1 and 2, the winner among the three also wins among all the thresholds
 | 70 | 0 | 5 × 10 = 50 | 50 × 40 = 2000 |
 
    Threshold 50 is best. In the test it was 30: with more legitimate messages, false alerts weigh more.
-3. Threshold 6 alerts for all 20 messages: 10 false positives and no false negatives. It costs 10 × 90 × 5 = 4500. Leaving a legitimate message behind lowers the cost by 90 × 5 = 450. Leaving a scam behind raises it by 10 × 40 = 400.
+3. With 2 out of every 100 there are 20 scams and 980 legitimate messages. Each one stands for 2 and for 98. The results are 30: 588 × 5 = 2940. 50: 196 × 5 + 4 × 40 = 1140. 70: 10 × 40 = **400**. Threshold 70 is best, also among all of them. It misses half the scams and still costs less.
+4. It assumes that the scams that arrive have scores spread out like the 10 in the test, and the legitimate messages, like the other 10. If scammers learn to write messages that get low scores, it no longer holds.
+
+With these costs and these 20 messages, 30 wins if scams are more than 20 out of every 100. 50 wins between about 7.7 and 20 out of every 100. 70 wins below that. You didn't have to find this.
+
+Choosing with 20 messages has a limit: the one that won here may not win with the next ones. You have to compare it with other thresholds on new messages that are already classified.
+
+### Going through all the thresholds (optional)
+
+1. Threshold 6 alerts for all 20 messages: 10 false positives and no false negatives. It costs 10 × 90 × 5 = 4500. Leaving a legitimate message behind lowers the cost by 90 × 5 = 450. Leaving a scam behind raises it by 10 × 40 = 400.
 
 | Threshold | Cost | Threshold | Cost |
 |---|---|---|---|
@@ -68,13 +77,7 @@ In points 1 and 2, the winner among the three also wins among all the thresholds
 | | | 98 | 4000 |
 
    From 30 to 36 you leave behind one scam and one legitimate message: 2700 + 400 − 450 = 2650.
-4. At 98 all 100 scams get through: 100 × 40 = 4000. Threshold 50 wins among all of them.
-5. With 2 out of every 100 there are 20 scams and 980 legitimate messages. Each one stands for 2 and for 98. The results are 30: 588 × 5 = 2940. 50: 196 × 5 + 4 × 40 = 1140. 70: 10 × 40 = **400**. Threshold 70 is best, also among all of them. It misses half the scams and still costs less.
-6. It assumes that the scams that arrive have scores spread out like the 10 in the test, and the legitimate messages, like the other 10. If scammers learn to write messages that get low scores, it no longer holds.
-
-With these costs and these 20 messages, 30 wins if scams are more than 20 out of every 100. 50 wins between about 7.7 and 20 out of every 100. 70 wins below that. You didn't have to find this.
-
-Choosing with 20 messages has a limit: the one that won here may not win with the next ones. You have to compare it with other thresholds on new messages that are already classified.
+2. At 98 all 100 scams get through: 100 × 40 = 4000. Threshold 50 wins among all of them.
 
 ## 5. The hotel
 

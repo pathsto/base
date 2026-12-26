@@ -1,6 +1,8 @@
 # De una fila a una decisión
 
-**Ayuda permitida: documentación.** Las tres lecturas, la tabla de sorpresas, una calculadora y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/index.html). Las predicciones van sin ayuda. No hace falta ningún asistente. Todos los casos son ficticios.
+Lo esencial de la práctica son las partes 1, 2, 3 y 5, y suma 100 minutos. La parte 4 es **optativa** y agrega 45. Lo demás de la clase se hace entero sin ella.
+
+**Ayuda permitida: documentación.** Las tres lecturas, la tabla de sorpresas, una calculadora y, para la parte 4, el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/index.html). Las predicciones van sin ayuda. No hace falta ningún asistente. Todos los casos son ficticios.
 
 **Decimales.** Buscá cada probabilidad como dice la tabla y anotá cada sorpresa con dos decimales. Redondeá el promedio a dos decimales, recién al final. El programa de la parte 4 no redondea la probabilidad, así que puede dar hasta 0,08 más o menos que la tabla. Una diferencia así vale.
 
@@ -86,9 +88,11 @@ La prueba tiene dos frases que no están en esa lista: **el gato duerme `<fin>`*
 
 Si una fila no suma 1, fijate si dividiste por el total nuevo, que es el total viejo más 8.
 
-**Para retomar:** guardá los cuatro promedios. El programa que sigue los rehace.
+**Para retomar:** guardá los cuatro promedios. Los vas a usar en la entrega.
 
-## 4. Que lo cuente un programa (45 min)
+## 4. Optativa: que lo cuente un programa (45 min)
+
+**Esta parte es optativa.** Si la salteás, no tenés un programa que repita la medición. Las cuentas de la parte 3 ya muestran lo mismo: pasá a la parte 5.
 
 Guardá esto en un archivo `medir.py`. Tiene cuatro huecos, marcados con `____`.
 

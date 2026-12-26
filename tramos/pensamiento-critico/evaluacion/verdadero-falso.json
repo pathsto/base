@@ -481,6 +481,30 @@
       "explicacion": "Un error en esas afirmaciones cambia la conclusión. Un detalle lateral equivocado, no tanto. Clases 10 y 11."
     },
     {
+      "id": "vf-ses-11",
+      "tipo": "opcion",
+      "enunciado": "Un asistente dice que una heladería cierra todo enero. Que suene raro no alcanza para decir que es falso.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Que algo suene raro habla de lo que esperabas, no de lo que pasa. Se sabe preguntando en la heladería. Clase 10."
+    },
+    {
+      "id": "vf-ses-12",
+      "tipo": "opcion",
+      "enunciado": "En una respuesta con cinco datos, comprobaste que uno es falso. Con eso queda demostrado que los otros cuatro también lo son.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Es una buena razón para revisar el resto, y no muestra que sea falso. Cada dato se comprueba por separado. Clase 10."
+    },
+    {
       "id": "vf-dec-01",
       "tipo": "opcion",
       "enunciado": "Anotar la predicción antes de ver el resultado sirve para no ajustar después la explicación a lo que pasó.",

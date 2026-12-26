@@ -1,5 +1,15 @@
 Actuá como **validador** de un ejercicio de programación. Voy a pegarte mis pruebas y mi programa, y me vas a decir, objetivo por objetivo, si está logrado y con qué caso concreto lo sabés. No me des la solución: si algo falla, mostrame el caso y dame una pista, y yo corrijo y vuelvo a pegar. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
+## Qué versión hice
+
+Versión que hice: ______ (escribí acá «esencial» o «completa»)
+
+Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la completa, el resto de esta sección no cambia nada. Si hice la esencial, la lista que sigue vale por encima de los objetivos, de las partes que te voy a pegar y de lo que me contestás. Lo que la lista marca como optativo va como **«no corresponde»**: no me lo pidas ni lo cuentes como faltante, y para la última línea mirá solo lo demás. Las otras reglas valen igual.
+
+- Objetivo 1: igual que en la completa, con las pruebas que pego. Alcanza con tres.
+- Objetivo 2: optativo. No me digas qué versiones falladas se escapan.
+- Objetivo 3: igual que en la completa.
+
 ## El pedido que hay que cumplir
 
 Caso ficticio. Un taller corta carteles de un rollo de papel.

@@ -1,13 +1,17 @@
 ---
-original: f079a8750370
+original: 5a1fc64cf7fe
 ---
-# Ten samples by hand, a thousand in the spreadsheet (120 min)
+# Ten samples by hand and a thousand in a table (85 min)
+
+The essential part adds up to 85 minutes. Part 1 and a section at the end of part 3 are **optional** and add 35. You can do the rest of the class in full without them.
 
 **Help allowed: no help to predict, calculate and decide.** You can use an ordinary calculator with a square root key and your spreadsheet's help pages. All the cases are **fictional**. You can take a break between parts.
 
-**What you need:** paper, a bag or a cup, a calculator and, for part 3, a spreadsheet. If you don't have a computer, part 3 has a paper option.
+**What you need:** paper, a bag or a cup and a calculator. You need a spreadsheet only for the optional section in part 3.
 
-## 1. The cookies (15 min)
+## 1. Optional: the cookies (15 min)
+
+**This part is optional.** If you skip it, you don't see the effect in an example that's already drawn. In part 2 you'll see it with your own samples: go to that part.
 
 In [lesson 17](https://im.kendallhunt.com/MS/students/2/8/17/index.html) of Illustrative Mathematics, scroll down to the **Summary**. There are three dot plots: the weight of 18 cookies, the means of 20 samples of 5 and the means of 20 samples of 10. The triangle marks the mean of the 18: 11.6 grams.
 
@@ -51,11 +55,11 @@ Each group of five numbers in a row is one sample: there are two per line.
 
 **To pick up again:** keep the 10 means and the drawing.
 
-## 3. A thousand samples (35 min)
+## 3. A thousand samples (15 min)
 
-**Before opening the spreadsheet**, complete the second column with the rule from the reading. It's your prediction:
+**Before looking at the results**, complete the second column with the rule from the reading. It's your prediction:
 
-| Samples of… | Standard deviation of the means: prediction | Result from the spreadsheet |
+| Samples of… | Standard deviation of the means: prediction | Result |
 |---|---|---|
 | 5 | | |
 | 10 | | |
@@ -63,7 +67,26 @@ Each group of five numbers in a row is one sample: there are two per line.
 
 Also write down how many out of 1,000 means of 5 you think will be between 10 and 14, and how many out of 1,000 means of 20.
 
-### One table for all three sizes
+A program drew 1,000 samples of each size from the same bag, and this is the first batch that came out. Each column shares out 1,000 means:
+
+| The mean landed in… | Samples of 5 | Samples of 10 | Samples of 20 |
+|---|---|---|---|
+| less than 8 | 9 | 0 | 0 |
+| 8 to less than 10 | 146 | 74 | 19 |
+| 10 to less than 12 | 365 | 433 | 496 |
+| 12 to less than 14 | 327 | 405 | 458 |
+| 14 to less than 16 | 121 | 83 | 27 |
+| 16 or more | 32 | 5 | 0 |
+
+Add up the two middle rows in each column and compare with what you wrote down. Means of exactly 14 are in the next row, so the sum is slightly below the number that go from 10 to 14. Then draw the columns for 5 and 20, with one small square for every 50 means.
+
+The standard deviations of those means were 2.02 with the samples of 5; 1.43 with those of 10, and 1.00 with those of 20. Put them in the last column of your table and compare them with your prediction. Between which two rows did it drop to half?
+
+**To pick up again:** keep the table of predictions and results.
+
+### Optional: build the spreadsheet (20 min)
+
+**This part is optional.** If you skip it, you don't draw a thousand samples of your own. The program's batch shows the same thing: go to part 4.
 
 To avoid filling one table per size, we draw 20 slips per row. The first 5 make up the sample of 5; the first 10, the sample of 10; all 20, the sample of 20. That's 1,000 rows and 20,000 draws. The three samples in a row share slips, but that's no problem: we compare columns, and within each column the 1,000 samples are independent.
 
@@ -93,22 +116,7 @@ If you use the program in Spanish and a name error appears with `ÍNDICE`, type 
 
 At the end, compare the three results with your prediction. Between which two rows did it drop to half?
 
-### If you can't use the spreadsheet
-
-A program did the same as the spreadsheet and this is the first batch that came out. Each column shares out 1,000 means:
-
-| The mean landed in… | Samples of 5 | Samples of 10 | Samples of 20 |
-|---|---|---|---|
-| less than 8 | 9 | 0 | 0 |
-| 8 to less than 10 | 146 | 74 | 19 |
-| 10 to less than 12 | 365 | 433 | 496 |
-| 12 to less than 14 | 327 | 405 | 458 |
-| 14 to less than 16 | 121 | 83 | 27 |
-| 16 or more | 32 | 5 | 0 |
-
-Add up the two middle rows in each column and compare with what you wrote down. Means of exactly 14 are in the next row, so the sum is slightly below what the spreadsheet would count. Then draw the columns for 5 and 20, with one small square for every 50 means. The solution has this batch's three standard deviations, to put in the table.
-
-**To pick up again:** keep the table of predictions and results.
+**To pick up again:** keep the three results from your spreadsheet.
 
 ## 4. A new case (30 min)
 

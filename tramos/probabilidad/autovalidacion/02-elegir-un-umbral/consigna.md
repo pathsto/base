@@ -2,6 +2,8 @@
 
 **Estado: borrador.** Cubre las clases 5 a 8 y se resuelve con lo visto hasta la 8.
 
+**Alcanza con las clases esenciales.** La 6 y la 7 también practican esto, pero son para profundizar: no hacen falta.
+
 Un micrófono avisa qué colmenas están por perder la mitad de sus abejas. Elegís desde qué puntaje conviene que avise en dos campos distintos y defendés la elección. Después validás tu trabajo con un agente o con los resultados para comparar. No hay parte escrita para corregir y no hace falta esperar a nadie.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién para validar.

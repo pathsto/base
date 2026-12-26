@@ -35,6 +35,8 @@ La comparación vale si los dos promedios salen de **los mismos tokens**. Un tex
 
 Con varias frases, sumá la sorpresa de todas y dividí por el total de tokens. Promediar los promedios de cada frase les da demasiado peso a los de las frases cortas.
 
+El texto de la prueba tampoco puede ser uno que se usó para armar el modelo. Una tabla que solo repite lo que ya contó saldría bien ahí y mal con un texto nuevo. Se aparta antes de empezar y no se usa para nada más, ni para hacer la lista de tokens.
+
 ## Una vara: repartir parejo
 
 ¿1,25 bits es poco? Compará con un modelo que no sabe nada y reparte en partes iguales. Con una lista de 8 tokens, cada uno recibe 1/8: siempre 3 bits. Un modelo que promedie más de 3 bits en ese texto predijo peor que repartir parejo.

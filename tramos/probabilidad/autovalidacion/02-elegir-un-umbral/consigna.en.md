@@ -1,10 +1,12 @@
 ---
-original: b5eaa16cfce6
+original: 38392fa527b3
 ---
 
 # Challenge 2 · Choose a threshold from the base rate and the cost of each error
 
 **Status: draft.** It covers classes 5 to 8 and can be solved with what you have seen up to class 8.
+
+**The essential classes are enough.** Classes 6 and 7 also practice this, but they are to go deeper: you do not need them.
 
 A microphone warns which beehives are about to lose half of their bees. You choose the score from which it should give an alert in two different fields and defend your choice. Then you validate your work with an agent or with the results for comparison. There is no written part for anyone to mark and you do not have to wait for anyone.
 

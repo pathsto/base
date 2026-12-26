@@ -1,7 +1,7 @@
 {
   "id": "probabilidad/13",
   "titulo": "Un intervalo para una proporción",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "estado": "publicada",
   "saber_antes": [
     "Pasar de «9 de 50» a 0,18 y a 18 %, y multiplicar un número por sí mismo varias veces con una calculadora común.",
@@ -24,7 +24,7 @@
     "Señalar cuándo el intervalo no sirve: muestra mal elegida, pruebas que no son independientes o muy pocos casos."
   ],
   "requiere": [],
-  "minutos": 281,
+  "minutos": 271,
   "bibliografia": [
     {
       "ref": "ims-intervalos",
@@ -39,12 +39,12 @@
     {
       "ref": "irizarry-inferencia",
       "grupo": "base",
-      "para_que": "Solo enlace, con edición en inglés. En la práctica se lee el párrafo de §15.6.2: lo que cambia de una muestra a otra es el intervalo."
+      "para_que": "Solo enlace, con edición en inglés. En la práctica, de forma optativa, se lee el párrafo de §15.6.2: lo que cambia de una muestra a otra es el intervalo."
     },
     {
       "ref": "poldrack-remuestreo",
       "grupo": "base",
-      "para_que": "Solo enlace, con edición en inglés. El segundo párrafo de §8.5.1 dice qué supone el método y por qué es más riesgoso con muestras chicas."
+      "para_que": "Solo enlace, con edición en inglés. De lectura optativa en la práctica. El segundo párrafo de §8.5.1 dice qué supone el método y por qué es más riesgoso con muestras chicas."
     },
     {
       "ref": "regla-del-tres",
@@ -128,7 +128,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Doce de cuarenta, y cero de cuarenta · 155 min",
+      "titulo": "Doce de cuarenta, y cero de cuarenta · 145 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
