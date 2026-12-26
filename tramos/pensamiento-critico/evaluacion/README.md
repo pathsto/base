@@ -4,7 +4,7 @@ Seis piezas para comprobar lo aprendido en el tramo, sin profesor. Ninguna exige
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
+| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 52 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada caso trae cinco preguntas, una por criterio, y al final un dato para comprobar tu predicción. | Vos, con la lista |
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase tuya que la muestra. | Vos |
 | [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Todavía no lo probamos en ningún asistente: puede saltear una regla o equivocarse. Te toma un oral con casos nuevos, repregunta y te da una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
@@ -79,7 +79,7 @@ El número más bajo vale cuando las que no sabés se juntan en la menor cantida
 
 **Cómo está escrito el banco.**
 
-- 25 afirmaciones verdaderas y 25 falsas, 5 y 5 en cada criterio.
+- 26 afirmaciones verdaderas y 26 falsas, mitad y mitad en cada criterio.
 - Cada una se apoya en un caso corto. Ninguna depende de una palabra como «siempre» o «nunca» para ser falsa, y hay verdaderas que dicen «alcanza» o «demuestra», para que no se respondan por la forma.
 - Las explicaciones dicen por qué y qué clase repasar, sin dar la respuesta de otra afirmación.
 

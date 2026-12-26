@@ -1,5 +1,5 @@
 ---
-original: 14cfc11b60e1
+original: 853d2500f84f
 ---
 
 # How AI models work assessment
@@ -8,7 +8,7 @@ Five pieces to check what you learned in the stage, without a teacher, plus this
 
 | Piece | What it is | Who grades |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 52 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case has the data of a small model and five questions, one per criterion, and at the end a piece of data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional, and not tested yet.** A text to paste into the chat of your own AI assistant. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
@@ -69,7 +69,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw. The bank has 10 statements per criterion: if you try again straight away, several are repeated and the result says less.
+- If you do not pass, review and try again with a new draw. The bank has between 10 and 12 statements per criterion: if you try again straight away, several are repeated and the result says less.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
@@ -92,7 +92,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 25 true and 25 false statements, 5 and 5 per criterion.
+- 26 true and 26 false statements, half and half in each criterion.
 - Each one gives the data needed to decide it and has a single defensible answer.
 - The explanations say why, with the calculation or the reason, and which class to review.
 
