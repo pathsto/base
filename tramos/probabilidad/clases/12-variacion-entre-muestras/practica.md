@@ -1,10 +1,14 @@
-# Diez muestras a mano, mil en la hoja (120 min)
+# Diez muestras a mano y mil en una tabla (85 min)
+
+Lo esencial suma 85 minutos. La parte 1 y una sección al final de la parte 3 son **optativas** y agregan 35. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para predecir, calcular y decidir.** Podés usar una calculadora común con raíz cuadrada y la ayuda de tu hoja de cálculo. Todos los casos son **ficticios**. Podés cortar entre una parte y otra.
 
-**Qué necesitás:** papel, una bolsa o una taza, calculadora y, para la parte 3, una hoja de cálculo. Si no tenés computadora, la parte 3 tiene una salida en papel.
+**Qué necesitás:** papel, una bolsa o una taza y calculadora. La hoja de cálculo hace falta solo para la sección optativa de la parte 3.
 
-## 1. Las galletas (15 min)
+## 1. Optativa: las galletas (15 min)
+
+**Esta parte es optativa.** Si la salteás, no ves el efecto en un ejemplo ya dibujado. En la parte 2 lo vas a ver con tus propias muestras: pasá a esa parte.
 
 En la [lección 17](https://im.kendallhunt.com/MS_ES/students/2/8/17/index.html) de Illustrative Mathematics, bajá hasta el **Resumen**. Hay tres diagramas de puntos: el peso de 18 galletas, las medias de 20 muestras de 5 y las medias de 20 muestras de 10. El triángulo marca la media de las 18: 11,6 gramos.
 
@@ -48,11 +52,11 @@ Cada grupo de cinco números seguidos es una muestra: hay dos por renglón.
 
 **Para retomar:** guardá las 10 medias y el dibujo.
 
-## 3. Mil muestras (35 min)
+## 3. Mil muestras (15 min)
 
-**Antes de abrir la hoja**, completá la segunda columna con la regla de la lectura. Es tu predicción:
+**Antes de mirar los resultados**, completá la segunda columna con la regla de la lectura. Es tu predicción:
 
-| Muestras de… | Desvío estándar de las medias: predicción | Resultado de la hoja |
+| Muestras de… | Desvío estándar de las medias: predicción | Resultado |
 |---|---|---|
 | 5 | | |
 | 10 | | |
@@ -60,7 +64,26 @@ Cada grupo de cinco números seguidos es una muestra: hay dos por renglón.
 
 Anotá también cuántas de 1.000 medias de 5 creés que van a quedar entre 10 y 14, y cuántas de 1.000 medias de 20.
 
-### Una sola tabla para los tres tamaños
+Un programa sacó 1.000 muestras de cada tamaño de la misma bolsa, y esta es la primera tanda que salió. Cada columna reparte 1.000 medias:
+
+| La media cayó en… | Muestras de 5 | Muestras de 10 | Muestras de 20 |
+|---|---|---|---|
+| menos de 8 | 9 | 0 | 0 |
+| 8 a menos de 10 | 146 | 74 | 19 |
+| 10 a menos de 12 | 365 | 433 | 496 |
+| 12 a menos de 14 | 327 | 405 | 458 |
+| 14 a menos de 16 | 121 | 83 | 27 |
+| 16 o más | 32 | 5 | 0 |
+
+Sumá las dos filas del medio en cada columna y compará con lo que anotaste. Las medias que dan justo 14 están en la fila siguiente, así que la suma queda apenas por debajo de la cantidad que va de 10 a 14. Después dibujá las columnas de 5 y de 20, con un cuadradito por cada 50 medias.
+
+Los desvíos estándar de esas medias dieron 2,02 con las muestras de 5; 1,43 con las de 10, y 1,00 con las de 20. Pasalos a la última columna de tu tabla y comparalos con tu predicción. ¿Entre qué dos filas quedó la mitad?
+
+**Para retomar:** guardá la tabla de predicciones y resultados.
+
+### Optativa: armar la hoja (20 min)
+
+**Esta parte es optativa.** Si la salteás, no sorteás tus propias mil muestras. La tanda del programa muestra lo mismo: pasá a la parte 4.
 
 Para no llenar una tabla por tamaño, sorteamos 20 papelitos por fila. Los primeros 5 forman la muestra de 5; los primeros 10, la de 10; los 20, la de 20. Son 1.000 filas y 20.000 sorteos. Las tres muestras de una fila comparten papelitos, pero no molesta: comparamos columnas, y dentro de cada columna las 1.000 muestras son independientes.
 
@@ -90,22 +113,7 @@ Si aparece un error de nombre con `ÍNDICE`, escribilo sin acento. Si pasa con `
 
 Al final, compará los tres resultados con tu predicción. ¿Entre qué dos filas quedó la mitad?
 
-### Si no podés usar la hoja
-
-Un programa hizo lo mismo que la hoja y esta es la primera tanda que salió. Cada columna reparte 1.000 medias:
-
-| La media cayó en… | Muestras de 5 | Muestras de 10 | Muestras de 20 |
-|---|---|---|---|
-| menos de 8 | 9 | 0 | 0 |
-| 8 a menos de 10 | 146 | 74 | 19 |
-| 10 a menos de 12 | 365 | 433 | 496 |
-| 12 a menos de 14 | 327 | 405 | 458 |
-| 14 a menos de 16 | 121 | 83 | 27 |
-| 16 o más | 32 | 5 | 0 |
-
-Sumá las dos filas del medio en cada columna y compará con lo que anotaste. Las medias que dan justo 14 están en la fila siguiente, así que la suma queda apenas por debajo de lo que contaría la hoja. Después dibujá las columnas de 5 y de 20, con un cuadradito por cada 50 medias. En la resolución están los tres desvíos de esta tanda, para poner en la tabla.
-
-**Para retomar:** guardá la tabla de predicciones y resultados.
+**Para retomar:** guardá los tres resultados de tu hoja.
 
 ## 4. Un caso nuevo (30 min)
 

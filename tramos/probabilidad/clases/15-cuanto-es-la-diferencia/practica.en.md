@@ -1,27 +1,28 @@
 ---
-original: 64e7553eef48
+original: 63d2e3d3c03a
 ---
-# From a thousand differences to a decision (160 min)
+# From a thousand differences to a decision (89 min)
+
+The essential part adds up to 89 minutes, in parts 1, 2, 3, 6 and 7. Parts 4 and 5 and a section at the end of part 3 are **optional** and add 71. You can do the rest of the class in full without them.
 
 **Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts. If you do it in two sessions, a good place to stop is the end of part 3.
 
-**What you need:** paper, two bags and a spreadsheet. We use LibreOffice Calc, which is free. If you can't use one, parts 3 and 4 have a way out on paper.
+**What you need:** paper and two bags. The spreadsheet is used only in the optional section in part 3 and in part 4, which also has a way out on paper.
 
-## 1. Before the data (17 min)
+## 1. Before the data (14 min)
 
 An alarm company looks after thousands of homes. Many false alarms come from people who don't know how to turn it off in time. It has two ways of teaching it: the usual explanation and a new, longer one. It wants to draw lots to decide which one each home gets and count in how many there was **any** false alarm during the first month.
 
 - The new explanation costs 1,500 pesos more per home.
 - Each home with false alarms costs the company 10,000 pesos that month.
 
-**Don't look at parts 2 or 4 yet.**
+**Don't look at part 2 yet.**
 
 1. How many homes with false alarms does it have to avoid, out of every 100, to pay for the new one? Write the calculation: that's the difference that matters.
 2. Note a reason that isn't money and that could raise or lower that number.
 3. Write what you'd do if the interval fell entirely below that number and what you'd do if the number were inside it.
-4. Later you'll compare two routes for a courier service, the usual one and a new one. Write how many minutes saved per delivery would make you change routes and why. There's no correct number.
 
-**To pick up later:** keep both numbers, their criteria and the two decisions.
+**To pick up later:** keep the number, its criterion and the two decisions.
 
 ## 2. Two bags (25 min)
 
@@ -53,9 +54,27 @@ C new:     16  3  1  7  1 18  8 14 17 10  4 12  1  3  2 10 11 20 15 17
 
 **To pick up later:** keep the three differences and your prediction.
 
-## 3. A thousand differences in the spreadsheet (45 min)
+## 3. A thousand differences (20 min)
 
-Cells are named with the column letter and the row number: B1 is in column B, row 1. Every formula starts with `=`. We write the formulas with commas between the arguments and a decimal point. Depending on your settings, you may need semicolons between the arguments and a decimal comma: `0,025`.
+A program made 1,000 differences like yours and sorted them. Remove the lowest 25 and the highest 25: what is left goes from one end of the 95% interval to the other.
+
+| Difference in points | 2 or less | 3 | 4 | 5 to 60 | 61 | 62 or more |
+|---|---|---|---|---|---|---|
+| Resamples | 20 | 4 | 3 | 946 | 6 | 21 |
+
+With your interval, answer for the company:
+
+1. Does it contain 0? Does it contain the difference you set in part 1?
+2. What do you recommend? Say how much it could lose if you're wrong.
+3. Someone proposes this notice: “The new explanation avoids 34 homes with false alarms out of every 100”. Correct it.
+
+**To pick up later:** keep the interval and the three answers.
+
+### Optional: build the spreadsheet (25 min)
+
+**This part is optional.** If you skip it, you don't draw a thousand differences of your own. The table above gives the same interval: go to part 6, or to part 4 if you want to do it.
+
+We use LibreOffice Calc, which is free. Cells are named with the column letter and the row number: B1 is in column B, row 1. Every formula starts with `=`. We write the formulas with commas between the arguments and a decimal point. Depending on your settings, you may need semicolons between the arguments and a decimal comma: `0,025`.
 
 | Cell | What to type |
 |---|---|
@@ -84,32 +103,24 @@ D5 draws a slip from the first bag and writes 1 if that home had a false alarm. 
 6. D3 is a control: it has to be close to 34, between 32 and 36. If it's close to 0 or to −34, check which columns A5 adds up and in which order it subtracts.
 7. D1 and D2 are the ends of the interval. Round them to the nearest point.
 
-**If something fails.** If the sheet doesn't recognize a function, your program may use names in another language: look for the function in its help. If it marks an error in the formula, change the separators. In Excel the names are the same, and to fix the numbers you use Paste Special ▸ Values. If it hasn't worked after 25 minutes, go on with the table.
+**If something fails.** If the sheet doesn't recognize a function, your program may use names in another language: look for the function in its help. If it marks an error in the formula, change the separators. In Excel the names are the same, and to fix the numbers you use Paste Special ▸ Values. If it hasn't worked after 25 minutes, leave it: you already have the interval from the table.
 
-**Without a spreadsheet.** Use these 1,000 differences, made by a program. Remove the lowest 25 and the highest 25:
+**To pick up later:** keep the spreadsheet and its interval. Compare it with the one from the table: it may differ by a few points.
 
-| Difference in points | 2 or less | 3 | 4 | 5 to 60 | 61 | 62 or more |
-|---|---|---|---|---|---|---|
-| Resamples | 20 | 4 | 3 | 946 | 6 | 21 |
+## 4. Optional: two averages (31 min)
 
-With your interval, answer for the company:
+**This part is optional.** If you skip it, you don't see the same method with averages instead of percentages. The decision is made the same way, and you'll practice it in part 6: go to that part.
 
-8. Does it contain 0? Does it contain the difference you set in part 1?
-9. What do you recommend? Say how much it could lose if you're wrong.
-10. Someone proposes this notice: “The new explanation avoids 34 homes with false alarms out of every 100”. Correct it.
+**Before you see the data.** You're going to compare two routes for a courier service, the usual one and a new one. Write how many minutes saved per delivery would make you change routes and why. There's no correct number.
 
-**To pick up later:** keep the spreadsheet, the interval and the three answers.
-
-## 4. Now, two averages (28 min)
-
-A courier service drew lots to split 30 deliveries between the usual route and a new one. It measured the minutes until delivery:
+The courier service drew lots to split 30 deliveries between the two routes. It measured the minutes until delivery:
 
 ```
 usual:   22 23 24 25 26 27 28 29 30 32 33 35 37 38 41     average 30
 new:     25 25 26 26 27 28 28 29 29 29 30 31 32 34 36     average 29
 ```
 
-1. Find the minutes you wrote in part 1. If you'd change them now, note the new number separately and say that you chose it after seeing the data.
+1. Go back to the minutes you just wrote. If you'd change them now, note the new number separately and say that you chose it after seeing the data.
 2. Open a new sheet. Type `usual` in A1 and `new` in B1. Put the 15 usual times in A2 to A16 and the 15 new ones in B2 to B16.
 3. Type these formulas:
 
@@ -124,7 +135,7 @@ D2 picks a position at random, from 1 to 15, and brings the time in that positio
 4. Paste D2 into `D2:R1001`, S2 into `S2:AG1001` and C2 into `C2:C1001`.
 5. Fix column C: copy `C2:C1001` and do the paste special of numbers right there.
 6. In A19 put `=PERCENTILE(C2:C1001,0.025)`; in A20, `=PERCENTILE(C2:C1001,0.975)`; in A21, `=AVERAGE(C2:C1001)`, which has to be close to 1.
-7. Write the interval with one decimal. What does a negative number say? Where do 0 and the minutes you wrote in part 1 fall? What do you do?
+7. Write the interval with one decimal. What does a negative number say? Where do 0 and the minutes you wrote fall? What do you do?
 
 **If something fails.** If it warns you when pasting that there's already data there, accept. A21 has to be between 0.8 and 1.2. If it's close to −1, you subtracted the other way round; if it's close to 0, D2 and S2 look at the same list. If it hasn't worked after 15 minutes, go on with the lists below.
 
@@ -141,14 +152,16 @@ highest:    6.73  6.20  6.07  6.07  6.00  5.93  5.87  5.73  5.53  5.33
 
 **To pick up later:** keep your number, the interval and the decision.
 
-## 5. What it takes to find a difference (15 min)
+## 5. Optional: what it takes to find a difference (15 min)
+
+**This part is optional.** If you skip it, you don't read about statistical power in another source. The third reading already gives the idea: go to part 6.
 
 Choose **one** of these texts. The code and the formulas can be skipped.
 
 - [Chapter 10 of Poldrack's book](https://statsthinking21.github.io/statsthinking21-core-site/ci-effect-size-power.html): the start of §10.2, before §10.2.1, and §10.3 up to the list of three factors.
 - [“Statistical power” from Statistics Done Wrong](https://www.statisticsdonewrong.com/power.html), up to just before “The wrong turn on red”. It says that with 10 tosses there would be a 20% chance of discovering the rigged coin. That number is close to what you get by calling it rigged with 8 heads or more, or with 2 or fewer, which a fair coin does in 11 out of every 100 batches. With the 5% limit the text announces, it takes 9 or 10 heads, or 0 or 1, and the chance drops to about 5%. The idea doesn't change.
 
-Answer: what makes it easier to find a difference? What would you say to someone who reads your interval from part 4 and concludes “both routes take the same time”? If the page doesn't open, use the third reading.
+Answer: what makes it easier to find a difference? An interval goes from −2.5 to 4.4 minutes, like the one in part 4. What would you say to someone who reads it and concludes “both routes take the same time”? If the page doesn't open, use the third reading.
 
 **To pick up later:** keep both answers.
 
@@ -164,6 +177,6 @@ In all three, lots were drawn and the difference that matters was written down b
 
 ## 7. Compare (5 min)
 
-On the site, paste the three differences by hand, the two intervals, your decisions from parts 3 and 4 and what you wrote about the three reports. Mark the report you're least sure about and write why. Then open the solution and compare.
+On the site, paste the three differences by hand, the interval and your decision from part 3 and what you wrote about the three reports. If you did part 4, add that interval and that decision. Mark the report you're least sure about and write why. Then open the solution and compare.
 
 > **Source:** the method of resampling each group is adapted from [Introduction to Modern Statistics, §§17.2 and 20.2](https://openintro-ims.netlify.app/inference-two-props), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: our own cases and our own spreadsheet. The LibreOffice help covers [`RANDBETWEEN`, `SUM` and paste special](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060106.html), [`IF`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060105.html), [`SMALL`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060183.html) and [`PERCENTILE` and `AVERAGE`](https://help.libreoffice.org/latest/en-US/text/scalc/01/04060184.html). The cases and their numbers are our own.

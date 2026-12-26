@@ -1,22 +1,21 @@
 {
-  "original": "4f86b82dbe06",
+  "original": "6990071957a2",
   "titulo": "How big the difference is",
   "saber_antes": [
     "Turning “16 out of 25” into 64%, and subtracting with negative numbers.",
     "What a 95% confidence interval means, as in class 13. The first reading recalls it in two sentences.",
-    "What a p-value is and which condition it assumes, as in class 14.",
-    "Following steps in a spreadsheet. This class's is built from scratch and there's a way out on paper."
+    "You don't need to know what a p-value is or how to use a spreadsheet. When a p-value appears it's explained there, and the spreadsheet is optional."
   ],
   "entender": [
     "Why 0 being inside the interval doesn't prove that two groups are the same.",
     "Why a difference can exist and be too small to change a decision."
   ],
   "construir": {
-    "que": "Two 95% intervals, one for a difference between percentages and another for one between averages, each with the difference that would matter written down beforehand and a decision.",
-    "comprobar": "With 16 out of 25 against 6 out of 20, the average of the 1,000 differences has to be close to 34, and the interval, close to 4 to 61 points: the bottom may come out from 1 to 10 and the top, from 57 to 65. Then, in a copy of the spreadsheet, put 15, 25, 12 and 20 in B1 to B4: both groups are now at 60%. Column B is fixed, so copy A5:A1004 again and paste the numbers into B5. Now D3 has to be close to 0, between −2 and 2. If it isn't, some column is looking at the wrong bag."
+    "que": "A 95% interval for a difference between percentages, with the difference that would matter written down beforehand and a decision. In the optional parts, the spreadsheet that builds it and another interval for a difference between averages.",
+    "comprobar": "With 16 out of 25 against 6 out of 20, the interval from the table has to go from 4 to 61 points. 0 is left outside and the 15 needed is inside. If you get something else, count again the 25 you remove from each end. If you build the spreadsheet, the average of the 1,000 differences has to be close to 34, and the interval, similar: the bottom may come out from 1 to 10 and the top, from 57 to 65. Then, in a copy of the spreadsheet, put 15, 25, 12 and 20 in B1 to B4: both groups are now at 60%. Column B is fixed, so copy A5:A1004 again and paste the numbers into B5. Now D3 has to be close to 0, between −2 and 2. If it isn't, some column is looking at the wrong bag."
   },
   "objetivos": [
-    "Build a 95% interval for the difference between two percentages or two averages, resampling each group separately.",
+    "Build a 95% interval for the difference between two percentages, resampling each group separately. In the optional part, also between two averages.",
     "Set which difference would matter before looking at the data and write down the criterion.",
     "Decide, according to where 0 and that difference fall, whether more data are needed, whether the difference is too small or whether there's more than one reasonable decision.",
     "Correct a conclusion that compares the intervals of each group by eye.",
@@ -30,10 +29,10 @@
       "para_que": "In English. The start of §20.2 applies the same method to two averages and says why five data points are almost never enough."
     },
     "poldrack-efecto": {
-      "para_que": "Link only, in Spanish, with an English edition. In the practice you read the start of §10.2 and the three factors in §10.3."
+      "para_que": "Link only, in Spanish, with an English edition. In part 5 of the practice, which is optional, you read the start of §10.2 and the three factors in §10.3."
     },
     "sdw-potencia": {
-      "para_que": "In English. The rigged coin and the power of a test. You can use it in the practice instead of the previous one. The 20% for the 10 tosses uses a looser limit than the 5% it announces; with that 5%, it gives about 5%."
+      "para_que": "In English. The rigged coin and the power of a test. You can use it in part 5, which is optional, instead of the previous one. The 20% for the 10 tosses uses a looser limit than the 5% it announces; with that 5%, it gives about 5%."
     },
     "sdw-superposicion": {
       "para_que": "In English. Two intervals that overlap even though there's a difference, and why “one did and the other didn't” compares nothing."
@@ -72,7 +71,7 @@
       "titulo": "Without going back to the text · 8 min"
     },
     "practica": {
-      "titulo": "From a thousand differences to a decision · 160 min"
+      "titulo": "From a thousand differences to a decision · 89 min"
     },
     "error": {
       "titulo": "The bicycle report · 18 min",

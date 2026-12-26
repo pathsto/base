@@ -1,10 +1,10 @@
 {
   "id": "probabilidad/08",
   "titulo": "Dónde poner el umbral",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
-    "De Lógica 01 y 04, negar una condición y calcular la intersección y el complemento de dos grupos de casos.",
+    "Separar casos según una condición: los que no llegan a «40 o más» son los de «menos de 40», y un caso que cumple dos condiciones se cuenta una sola vez.",
     "Calcular cuántos son «4 de cada 100» en una cantidad dada.",
     "No hace falta saber programar. Tasa base, falso positivo y falso negativo se explican acá."
   ],
@@ -18,17 +18,18 @@
   },
   "objetivos": [
     "Contar los falsos positivos y los falsos negativos de un umbral, también cuando hay empates.",
-    "Calcular el costo total de varios umbrales y elegir uno, comparándolo con todos los posibles.",
+    "Calcular el costo total de varios umbrales y elegir uno.",
+    "Optativo: comparar el elegido con todos los umbrales posibles.",
     "Repesar los casos de una prueba según la tasa base y decir qué supone la cuenta.",
     "Mostrar qué cambio de costo o de tasa base cambia la elección."
   ],
   "requiere": [],
-  "minutos": 256,
+  "minutos": 223,
   "bibliografia": [
     {
       "ref": "sensibilidad",
       "grupo": "base",
-      "para_que": "De acá salen las dos situaciones de la práctica. En «Punto de corte», leé cuándo se prefiere un error al otro. No cuenta costos: esa parte es propia de la clase."
+      "para_que": "De acá salen las dos situaciones de la parte 1 de la práctica, que es optativa. En «Punto de corte», leé cuándo se prefiere un error al otro. No cuenta costos: esa parte es propia de la clase."
     },
     {
       "ref": "google-umbral",
@@ -97,7 +98,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Elegí el umbral de un filtro de mensajes · 130 min",
+      "titulo": "Elegí el umbral de un filtro de mensajes · 97 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

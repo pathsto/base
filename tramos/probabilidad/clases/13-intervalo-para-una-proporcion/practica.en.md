@@ -1,7 +1,9 @@
 ---
-original: 250b40388dd8
+original: d0bea202c8e5
 ---
-# Twelve out of forty, and zero out of forty (155 min)
+# Twelve out of forty, and zero out of forty (145 min)
+
+The essential part adds up to 145 minutes. There are two short **optional** readings, at the end of parts 1 and 3, which add 10. You can do the rest of the class in full without them.
 
 **Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts. If you do it in two sessions, a good place to stop is the end of part 2.
 
@@ -9,9 +11,9 @@ original: 250b40388dd8
 
 **What you need:** paper, scissors, a bag and a spreadsheet. We use LibreOffice Calc, which is free. If you can't use one, part 2 has a way out on paper.
 
-## 1. Resamples by hand (30 min)
+## 1. Resamples by hand (25 min)
 
-Read the second paragraph of §8.5.1 of [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html), by Poldrack. Note what the method assumes about the sample. If the page doesn't open, use “What it assumes”, from the first reading.
+Go back to “What it assumes”, from the first reading, and note what the method assumes about the sample.
 
 1. Number 40 slips of paper from 1 to 40, one per trip. Trips 1 to 12 are the ones that arrived late.
 2. **Before drawing**, note between which numbers you think your counts will fall.
@@ -33,6 +35,12 @@ D: 16 26 26 32  6 11 29 26 36 18  9 28 36 18 27 23 25 15 10  6
 ```
 
 **To pick up later:** keep the four counts and your prediction.
+
+### Optional: read Poldrack (5 min)
+
+**This part is optional.** If you skip it, you don't see someone else explain what the method assumes. The first reading already says it: go to part 2.
+
+Read the second paragraph of §8.5.1 of [Statistical Thinking for the 21st Century](https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html), by Poldrack. Compare what the method assumes about the sample with what you noted at the start of this part.
 
 ## 2. A thousand resamples in the spreadsheet (45 min)
 
@@ -76,15 +84,21 @@ This sheet works for samples of 40. With another size, besides B2, change how ma
 
 **To pick up later:** keep the sheet, the two percentiles and the interval.
 
-## 3. What it claims and what it doesn't (25 min)
+## 3. What it claims and what it doesn't (20 min)
 
 1. Write in two sentences, for whoever runs the line, what is known about the percentage of trips that arrived late in the month. One has to say what the 95% means.
 2. The company published that 25% of that month's trips arrived late. Does your sample contradict it?
 3. A passenger says more than half arrived late. What do you answer?
 4. You find out that the 40 trips were drawn only from the morning ones. What changes in your first answer? Would 10,000 resamples fix it?
-5. Read the paragraph in §15.6.2 of [Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/inference.html), by Irizarry. There, *p* is the real value. Compare it with your two sentences: does either say what the author calls incorrect? Correct it and keep both versions. If the page doesn't open, use “How to say it”, from the second reading.
+5. Compare your two sentences with “How to say it”, from the second reading. Does either say something that's wrong according to it? Correct it and keep both versions.
 
 **To pick up later:** keep the two sentences and your answers.
+
+### Optional: read Irizarry (5 min)
+
+**This part is optional.** If you skip it, you don't see the same correction in another book. The second reading already explains it: go to part 4.
+
+Read the paragraph in §15.6.2 of [Introduction to Data Science](https://rafalab.dfci.harvard.edu/dsbook/inference.html), by Irizarry. There, *p* is the real value. Did either of your two sentences, before you corrected it, say what the author calls incorrect?
 
 ## 4. Zero out of forty (20 min)
 

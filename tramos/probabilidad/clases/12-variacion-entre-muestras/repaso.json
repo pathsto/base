@@ -17,8 +17,8 @@
     {
       "id": "rep-3",
       "tipo": "abierta",
-      "enunciado": "Caso ficticio. 20 de cada 100 días hay demoras en una autopista. Dos micros salen juntos y van por ahí. Alguien calcula la probabilidad de que los dos se demoren así: 0,20 × 0,20 = 0,04. ¿Qué está suponiendo y qué opinás de la cuenta?",
-      "respuesta_modelo": "Supone que las dos demoras son independientes. No lo son, porque los dos micros van por la misma autopista a la misma hora. La cuenta da un número demasiado bajo.",
+      "enunciado": "Dos cosas son **independientes** si saber qué pasó con una no cambia la probabilidad de la otra. Solo en ese caso la probabilidad de que pasen las dos sale de multiplicar. Caso ficticio: 20 de cada 100 días hay demoras en una autopista. Dos micros salen juntos y van por ahí. Alguien calcula la probabilidad de que los dos se demoren así: 0,20 × 0,20 = 0,04. ¿Vale la cuenta acá? ¿Por qué?",
+      "respuesta_modelo": "No vale: supone que las dos demoras son independientes, y no lo son, porque los dos micros van por la misma autopista a la misma hora. La cuenta da un número demasiado bajo.",
       "explicacion": "Multiplicar así vale si saber que un micro se demoró no cambia la probabilidad del otro. Acá comparten la autopista: si hay un choque, se demoran los dos. La probabilidad de que se demoren ambos está más cerca de 0,20 que de 0,04."
     }
   ]
