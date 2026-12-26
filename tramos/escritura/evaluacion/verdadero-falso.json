@@ -2,6 +2,7 @@
   "preguntas": [
     {
       "id": "vf-lec-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El manual de una estufa dice: «The fan stays off until the water is hot». Con el agua todavía fría, el ventilador está apagado.",
       "opciones": [
@@ -14,6 +15,7 @@
     },
     {
       "id": "vf-lec-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La ayuda de un programa dice: «Files over 20 MB are not attached; a link is sent instead». Quien recibe un archivo de 25 MB se queda sin manera de verlo.",
       "opciones": [
@@ -26,6 +28,7 @@
     },
     {
       "id": "vf-lec-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un aviso dice: «Some users may see duplicate entries». El resumen «A quienes usan el programa se les duplican las entradas» cuenta lo mismo.",
       "opciones": [
@@ -38,6 +41,7 @@
     },
     {
       "id": "vf-lec-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Unas notas de versión dicen: «The new limit applies to new accounts. Existing accounts keep their old limit». Una cuenta anterior al cambio conserva el límite que tenía.",
       "opciones": [
@@ -50,6 +54,7 @@
     },
     {
       "id": "vf-lec-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La documentación de un reloj de riego no menciona qué pasa si se corta la luz. En la ficha corresponde anotar: «Un corte de luz no lo afecta».",
       "opciones": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "vf-lec-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un manual dice: «The alarm sounds only if both doors are open». Con una sola puerta abierta, es normal que la alarma no suene.",
       "opciones": [
@@ -74,6 +80,7 @@
     },
     {
       "id": "vf-lec-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La ayuda de una impresora dice: «Empty the tray to resume printing». La nota «Para que siga imprimiendo, vaciá la bandeja» pierde un dato de esa frase.",
       "opciones": [
@@ -86,6 +93,7 @@
     },
     {
       "id": "vf-lec-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un aviso dice: «Restart the device after installing the update». La nota «Instalá la actualización» deja sin hacer un paso del aviso.",
       "opciones": [
@@ -98,6 +106,7 @@
     },
     {
       "id": "vf-lec-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un aviso dice «Fixed in: 3.4» y un teléfono tiene la 3.4 del mismo programa. Según ese aviso, el teléfono ya trae el arreglo.",
       "opciones": [
@@ -110,6 +119,7 @@
     },
     {
       "id": "vf-lec-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un manual dice: «Only administrators can delete a folder». Según esa frase, alguien que no administra puede borrar una carpeta si la creó.",
       "opciones": [
@@ -122,6 +132,7 @@
     },
     {
       "id": "vf-rep-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Dos personas miden el largo del mismo cuarto. Una anota 3 metros y la otra, 300 centímetros. La medida quedó sin reproducir.",
       "opciones": [
@@ -134,6 +145,7 @@
     },
     {
       "id": "vf-rep-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Al paso «Contá los días de mucho viento» le falta una regla: con la misma tabla de velocidades, dos personas pueden contar días distintos.",
       "opciones": [
@@ -146,6 +158,7 @@
     },
     {
       "id": "vf-rep-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un paso dice «Medí el patio con la cinta o contando pasos». Para que otra persona llegue al mismo número, hay que dejar una sola manera.",
       "opciones": [
@@ -158,6 +171,7 @@
     },
     {
       "id": "vf-rep-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un informe cuenta lo que decía una página web y trae una copia guardada, con su fecha. Como la página ya cambió, otra persona no puede repetir la cuenta.",
       "opciones": [
@@ -170,6 +184,7 @@
     },
     {
       "id": "vf-rep-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un informe pregunta cuántos recibos no tienen firma. El control «Tienen que quedarte 6 sin firma» le sirve a quien repite la cuenta sin influir en ella.",
       "opciones": [
@@ -182,6 +197,7 @@
     },
     {
       "id": "vf-rep-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un informe pide contar los árboles secos de un plano. El control «Tienen que verse 52 árboles» ayuda a notar si se abrió otro plano.",
       "opciones": [
@@ -194,6 +210,7 @@
     },
     {
       "id": "vf-rep-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El informe es para una vecina que no conoce el programa. Lo prueba quien lo instaló y llega al resultado. Eso muestra que a la vecina le alcanza el texto.",
       "opciones": [
@@ -206,6 +223,7 @@
     },
     {
       "id": "vf-rep-08",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Otra persona repite tu cuenta en una planilla de cálculo distinta, con la misma regla y el mismo archivo. Le dan los mismos códigos. Reprodujo el hallazgo.",
       "opciones": [
@@ -218,6 +236,7 @@
     },
     {
       "id": "vf-rep-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Repetir una cuenta sobre la misma planilla y llegar al mismo número deja sin comprobar que lo anotado en la planilla sea cierto.",
       "opciones": [
@@ -230,6 +249,7 @@
     },
     {
       "id": "vf-rep-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un informe para publicar trae una planilla con una columna de nombres. La ocultaste, y sigue en el archivo. Así ya se puede publicar.",
       "opciones": [
@@ -242,6 +262,7 @@
     },
     {
       "id": "vf-res-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La frase «Se compararon los precios de tres pinturerías con el mismo método» le cuenta a quien compra qué se encontró.",
       "opciones": [
@@ -254,6 +275,7 @@
     },
     {
       "id": "vf-res-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El ascensor de una escuela no anda, y no hay rampa. La frase «Quien usa silla de ruedas no puede llegar al aula del segundo piso» cuenta un impacto.",
       "opciones": [
@@ -266,6 +288,7 @@
     },
     {
       "id": "vf-res-03",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Un resumen ejecutivo dice que los pasos de la cuenta están en el informe técnico y no los copia. Le falta una parte.",
       "opciones": [
@@ -278,6 +301,7 @@
     },
     {
       "id": "vf-res-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Hoy se reserva un barco con lugar para 40 y no se sabe si viajan 35 o 45 personas. Esa duda tiene que estar en el resumen para quien lo reserva.",
       "opciones": [
@@ -290,6 +314,7 @@
     },
     {
       "id": "vf-res-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Hay que llevar 300 kilos en un viaje, y la camioneta carga 900 o 950: nadie se acuerda. Esa duda tiene que estar en el resumen para quien la alquila.",
       "opciones": [
@@ -302,6 +327,7 @@
     },
     {
       "id": "vf-res-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una falla alcanza solo a la versión 2 de un programa. Un club miró todos sus equipos: tienen la 3. El resumen puede decir que hoy no los alcanza.",
       "opciones": [
@@ -314,6 +340,7 @@
     },
     {
       "id": "vf-res-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El informe dice que faltan 8 sillas. El resumen agrega «Se las llevó el grupo del martes», y nadie lo averiguó. Esa frase cuenta parte del hallazgo.",
       "opciones": [
@@ -326,6 +353,7 @@
     },
     {
       "id": "vf-res-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un resumen no dice con qué programa se hizo la cuenta. Con cualquier otro daba lo mismo, y la decisión no cambia. Ese dato puede quedar afuera.",
       "opciones": [
@@ -338,6 +366,7 @@
     },
     {
       "id": "vf-res-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un resumen pide elegir entre dos salones y termina con «Avisame cuando puedas». La reserva de los dos vence el lunes. Falta un dato para decidir a tiempo.",
       "opciones": [
@@ -350,6 +379,7 @@
     },
     {
       "id": "vf-res-10",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "El alcance de un problema dice qué le pasa a la persona afectada. El impacto dice a cuántas personas les pasa.",
       "opciones": [
@@ -362,6 +392,7 @@
     },
     {
       "id": "vf-rie-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En una escalera hubo 2 caídas en un año, sobre unas 90.000 subidas. «Escalera peligrosa: ya hubo caídas» no cuenta cada cuánto pasa.",
       "opciones": [
@@ -374,6 +405,7 @@
     },
     {
       "id": "vf-rie-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Ayer se revisó una caldera y no tuvo fallas. La frase «La caldera no va a fallar esta semana» cuenta lo que mostró la revisión.",
       "opciones": [
@@ -386,6 +418,7 @@
     },
     {
       "id": "vf-rie-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un informe dice: «Se revisaron 10 de los 25 chalecos salvavidas y están sanos. De los otros 15 no sabemos». La última frase alarma sin motivo y conviene sacarla.",
       "opciones": [
@@ -398,6 +431,7 @@
     },
     {
       "id": "vf-rie-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un despertador sonó tarde en 3 de 12 pruebas. La frase «Sonó tarde en 3 de 12 pruebas» agranda el problema, porque no dice que en 9 sonó a tiempo.",
       "opciones": [
@@ -410,6 +444,7 @@
     },
     {
       "id": "vf-rie-05",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Un puente de madera tiene una tabla floja. «Crucen por el otro puente hasta que esta tabla se cambie y se pruebe» cumple lo que se le pide a una medida provisoria.",
       "opciones": [
@@ -422,6 +457,7 @@
     },
     {
       "id": "vf-rie-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un cartel pide cerrar bien una reja que falla. Agregar «con el cartel, la reja ya no es un problema» promete más de lo que se sabe.",
       "opciones": [
@@ -434,6 +470,7 @@
     },
     {
       "id": "vf-rie-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Nadie contó cada cuánto falla un timbre. Escribir «riesgo: 3 de 5» le da a quien decide una medida de cuánto falla.",
       "opciones": [
@@ -446,6 +483,7 @@
     },
     {
       "id": "vf-rie-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Mandaste un informe con 9 fallas. Al día siguiente ves que son 5: contaste cuatro dos veces. Aunque el número bajó, hay que corregir las dos versiones y avisar.",
       "opciones": [
@@ -458,6 +496,7 @@
     },
     {
       "id": "vf-rie-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La versión técnica dice que no se probó de noche. La ejecutiva lo omite, y el lugar se va a usar de noche. Sus frases son ciertas, y eso alcanza para que no tranquilice de más.",
       "opciones": [
@@ -470,6 +509,7 @@
     },
     {
       "id": "vf-rie-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Hoy se revisaron las 40 butacas de un cine y las 40 están firmes. La frase «Hoy las 40 butacas están firmes» tranquiliza y se queda en lo que se sabe.",
       "opciones": [
@@ -482,6 +522,7 @@
     },
     {
       "id": "vf-exp-01",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Dos barras marcan 96 y 98, con el eje desde 0, y se ven casi iguales. El gráfico engaña: para mostrarlo bien, el eje tendría que empezar en 95.",
       "opciones": [
@@ -494,6 +535,7 @@
     },
     {
       "id": "vf-exp-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un gráfico pone juntas las ventas de un quiosco por día y las de otro por semana. Para comparar las dos barras, primero hay que pasarlas al mismo período.",
       "opciones": [
@@ -506,6 +548,7 @@
     },
     {
       "id": "vf-exp-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En una feria, el puesto A vendió el 90 % de lo que llevó y el B, el 60 %. Con esos dos datos se sabe que A vendió más cosas.",
       "opciones": [
@@ -518,6 +561,7 @@
     },
     {
       "id": "vf-exp-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Tres líneas de un gráfico se distinguen por el color. Escribir el nombre al lado de cada una permite leerlo también impreso en gris.",
       "opciones": [
@@ -530,6 +574,7 @@
     },
     {
       "id": "vf-exp-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Te preguntan si tu cuenta incluye los feriados. Contestar «Sí, son las filas 12 y 13» responde sin volver a exponer todo.",
       "opciones": [
@@ -542,6 +587,7 @@
     },
     {
       "id": "vf-exp-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un gráfico muestra los libros prestados cada mes. La descripción «Doce barras con su título y sus meses» le dice a quien no lo ve qué hay que notar.",
       "opciones": [
@@ -554,6 +600,7 @@
     },
     {
       "id": "vf-exp-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Con el horario nuevo, algo va a cambiar en las ventas» es una predicción que se puede poner a prueba en el oral.",
       "opciones": [
@@ -566,6 +613,7 @@
     },
     {
       "id": "vf-exp-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En el oral, predecir 8, contar 11 y explicar qué quedó afuera muestra más que predecir 11 y acertar sin dar una razón.",
       "opciones": [
@@ -578,6 +626,7 @@
     },
     {
       "id": "vf-exp-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Contaste bien: brotaron 18 de 30 semillas. Alguien muestra que una bandeja quedó sin agua. Tu 18 pasa a ser falso y hay que sacarlo.",
       "opciones": [
@@ -590,6 +639,7 @@
     },
     {
       "id": "vf-exp-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Alguien objeta que a tu gráfico le falta la fecha, y tiene razón. Decirla en el momento y agregarla después contesta la objeción, y tu cuenta no cambia.",
       "opciones": [

@@ -50,96 +50,112 @@
     {
       "numero": 1,
       "titulo": "Cuatro pasos para un problema que no conocés",
+      "nivel": "profundizar",
       "practica": "Resolver acertijos con los pasos de Pólya. Contrastar el primer intento con una prueba que podría refutarlo.",
       "carpeta": "01-cuatro-pasos"
     },
     {
       "numero": 2,
       "titulo": "Partir el problema",
+      "nivel": "profundizar",
       "practica": "Descomponer el reparto de sellos en decisiones. Predecir casos chicos, dibujar las opciones y recomponer una solución.",
       "carpeta": "02-partir-el-problema"
     },
     {
       "numero": 3,
       "titulo": "Qué datos importan",
+      "nivel": "profundizar",
       "practica": "Dibujar como grafo una red de caminos en un acertijo tipo Bebras. Quitar un dato y buscar dos recorridos que ahora se confundan. Repaso de Lógica: puntos y conexiones.",
       "carpeta": "03-que-datos-importan"
     },
     {
       "numero": 4,
       "titulo": "Hasta dónde vale la respuesta",
+      "nivel": "profundizar",
       "practica": "Volver a los sellos: justificar los primeros casos y cómo pasar a otros sumando un sello (inducción, Lógica). Desde Pensamiento crítico, distinguir evidencia de conjetura y señalar qué sigue incierto.",
       "carpeta": "04-hasta-donde-vale"
     },
     {
       "numero": 5,
       "titulo": "Un robot que obedece al pie de la letra",
+      "nivel": "profundizar",
       "practica": "Escribir una ruta en papel al estilo de CS Unplugged. Predecir el destino, ejecutar cada orden con una ficha y corregir una ambigüedad.",
       "carpeta": "05-robot"
     },
     {
       "numero": 6,
       "titulo": "Elegir y repetir",
+      "nivel": "profundizar",
       "practica": "Expresar la ruta en pseudocódigo o diagrama: secuencia, decisión y repetición. Retomar el grafo y marcar dónde termina cada camino.",
       "carpeta": "06-elegir-y-repetir"
     },
     {
       "numero": 7,
       "titulo": "Buscar y ordenar cartas",
+      "nivel": "profundizar",
       "practica": "Buscar en un mazo y ordenarlo por inserción. Marcar qué queda ordenado tras cada paso (invariante) y qué disminuye hasta terminar. Repasar complejidad con Lógica: contar las comparaciones al duplicar el mazo.",
       "carpeta": "07-buscar-y-ordenar"
     },
     {
       "numero": 8,
       "titulo": "Una máquina de casilleros",
+      "nivel": "profundizar",
       "practica": "Seguir instrucciones de Little Man Computer de Wellingborough (wellingborough.github.io/LMC/). Antes de cada paso del simulador libre, completar una fila en papel: program counter (PC), instrucción, acumulador y memoria que cambia.",
       "carpeta": "08-maquina-de-casilleros"
     },
     {
       "numero": 9,
       "titulo": "Qué instrucción sigue",
+      "nivel": "profundizar",
       "practica": "Predecir a mano una traza con salto y otra sin tomarlo. Contrastar con el simulador y explicar la primera diferencia. Recuperar la condición de parada del robot.",
       "carpeta": "09-que-instruccion-sigue"
     },
     {
       "numero": 10,
       "titulo": "Variables y seguimiento",
+      "nivel": "esencial",
       "practica": "Predecir una traza de Python ajeno y correrlo. Investigar qué valor cambia, ordenar líneas mezcladas (Parsons), modificar una asignación y crear una variante. Comparar con la memoria de la máquina.",
       "carpeta": "10-variables-y-seguimiento"
     },
     {
       "numero": 11,
       "titulo": "Condiciones como proposiciones",
+      "nivel": "esencial",
       "practica": "Ordenar un if ajeno antes de escribir otro. Negar una condición compuesta con las leyes de De Morgan y contrastar las ramas con una tabla de verdad (Lógica).",
       "carpeta": "11-condiciones-como-proposiciones"
     },
     {
       "numero": 12,
       "titulo": "Bucles y contadores",
+      "nivel": "esencial",
       "practica": "Seguir un conteo ajeno en una lista, reordenar sus líneas y modificarlo para contar por categoría con un diccionario. Recuperar el invariante y la terminación de las cartas.",
       "carpeta": "12-bucles-y-contadores"
     },
     {
       "numero": 13,
       "titulo": "Funciones para descomponer",
+      "nivel": "esencial",
       "practica": "Reconstruir una función ajena antes de dividir el plan propio. Probar cada parte a mano y luego juntas. Repasar grafos de dependencias y costo de recorrer una lista dos veces (Lógica).",
       "carpeta": "13-funciones-para-descomponer"
     },
     {
       "numero": 14,
       "titulo": "Pruebas que buscan contraejemplos",
+      "nivel": "profundizar",
       "practica": "Poner en duda código ajeno o sugerido (Pensamiento crítico). Predecir salidas en un límite y a ambos lados, buscar un contraejemplo y anotar qué queda sin probar.",
       "carpeta": "14-pruebas-que-buscan-contraejemplos"
     },
     {
       "numero": 15,
       "titulo": "Depurar por hipótesis",
+      "nivel": "profundizar",
       "practica": "Localizar un error plantado: comparar la traza esperada con la real a mitad del tramo sospechoso y acotarlo por mitades. Registrar qué hipótesis descarta cada caso y repetir tras corregir.",
       "carpeta": "15-depurar-por-hipotesis"
     },
     {
       "numero": 16,
       "titulo": "Repaso integrador: un problema nuevo",
+      "nivel": "profundizar",
       "practica": "Sin ayuda, planear un caso inédito, trazar su programa, detectar un error con pruebas y defender la corrección. Retomar inducción y complejidad (Lógica), evidencia e incertidumbre (Pensamiento crítico). Predecir el efecto de un cambio antes de comprobarlo. Intercalar preguntas de las cuatro unidades y ensayar el oral con otra instancia.",
       "carpeta": "16-repaso-integrador"
     }

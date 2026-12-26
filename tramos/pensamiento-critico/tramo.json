@@ -48,96 +48,112 @@
     {
       "numero": 1,
       "titulo": "Qué afirma el informe",
+      "nivel": "esencial",
       "carpeta": "01-que-afirma-el-informe",
       "practica": "Leer en inglés la introducción del informe de Cloudflare del 21 de junio de 2022 y separar las afirmaciones comprobables de las opiniones."
     },
     {
       "numero": 2,
       "titulo": "Premisas y conclusión",
+      "nivel": "esencial",
       "carpeta": "02-premisas-y-conclusion",
       "practica": "Buscar «Root Causes» en el apéndice D de Site Reliability Engineering en inglés y reconstruir en papel las premisas y la conclusión del ejemplo ficticio."
     },
     {
       "numero": 3,
       "titulo": "Una conclusión que no se sigue",
+      "nivel": "esencial",
       "carpeta": "03-una-conclusion-que-no-se-sigue",
       "practica": "Leer en inglés «Post hoc ergo propter hoc» (§2.3) y «False Choice» (§2.4) de Fundamental Methods of Logic. Detectar una falacia en una explicación del incidente e indicar qué evidencia falta."
     },
     {
       "numero": 4,
       "titulo": "Quién observó el incidente",
+      "nivel": "profundizar",
       "carpeta": "04-quien-observo-el-incidente",
       "practica": "Comparar en inglés las definiciones de fuente primaria y secundaria de Choosing & Using Sources, de Ohio State, y de Wikipedia. Clasificar el informe y una noticia según la pregunta que se quiere responder."
     },
     {
       "numero": 5,
       "titulo": "Cómo leer un informe técnico",
+      "nivel": "profundizar",
       "carpeta": "05-leer-un-informe",
       "practica": "Distinguir impacto, causa y detección en el apéndice D de Site Reliability Engineering en inglés. Ubicar esos datos en un informe real."
     },
     {
       "numero": 6,
       "titulo": "La cronología como evidencia",
+      "nivel": "profundizar",
       "carpeta": "06-la-cronologia-como-evidencia",
       "practica": "Seguir «Incident timeline and impact» en el informe de Cloudflare en inglés. Ordenar los hechos en una tabla local y anotar la fuente de cada hora."
     },
     {
       "numero": 7,
       "titulo": "Qué cambió entre dos versiones",
+      "nivel": "profundizar",
       "carpeta": "07-que-cambio-entre-dos-versiones",
       "practica": "Contrastar una noticia con la cronología de Cloudflare en inglés y documentar una discrepancia o una coincidencia."
     },
     {
       "numero": 8,
       "titulo": "Sesgo de confirmación",
+      "nivel": "profundizar",
       "carpeta": "08-sesgo-de-confirmacion",
       "practica": "Leer «Biased search for information» en inglés en el artículo «Confirmation bias» de Wikipedia. Buscar un dato que contradiga la primera explicación del incidente."
     },
     {
       "numero": 9,
       "titulo": "El anclaje en la primera cifra",
+      "nivel": "profundizar",
       "carpeta": "09-anclaje-en-la-primera-cifra",
       "practica": "Leer «Anchoring» (§9.3) de Cognitive Psychology, de Andrade y Walker, en inglés, y contrastar uno de sus ejemplos con una réplica posterior. Revisar una primera estimación de impacto, ficticia, con el informe final de Cloudflare."
     },
     {
       "numero": 10,
       "titulo": "Una respuesta convincente",
+      "nivel": "esencial",
       "carpeta": "10-una-respuesta-convincente",
       "practica": "Leer el resumen de TruthfulQA en inglés y distinguir verosimilitud de veracidad. Marcar sin ayuda los datos que requieren prueba en una respuesta de modelo con errores plantados."
     },
     {
       "numero": 11,
       "titulo": "Qué dice en realidad la fuente",
+      "nivel": "profundizar",
       "carpeta": "11-que-dice-la-fuente",
       "practica": "Cotejar las citas de la respuesta con el informe de Cloudflare en inglés. Señalar el pasaje que refuta cada error."
     },
     {
       "numero": 12,
       "titulo": "Cómo expresar incertidumbre",
+      "nivel": "profundizar",
       "carpeta": "12-como-expresar-incertidumbre",
       "practica": "Leer «Being cautious when explaining results» de Academic Phrasebank en inglés y reescribir una conclusión para distinguir lo confirmado de lo incierto."
     },
     {
       "numero": 13,
       "titulo": "Las tres afirmaciones del dossier",
+      "nivel": "profundizar",
       "carpeta": "13-las-tres-afirmaciones",
       "practica": "Elegir tres afirmaciones del informe de Cloudflare en inglés y precisar qué prueba permitiría sostener o descartar cada una."
     },
     {
       "numero": 14,
       "titulo": "Del dato a la conclusión",
+      "nivel": "profundizar",
       "carpeta": "14-del-dato-a-la-conclusion",
       "practica": "Leer «The Details Are Tricky» en Choosing & Using Sources, de Ohio State, en inglés. Buscar pruebas públicas del corte y armar una ficha por afirmación con su fuente primaria, el pasaje y el veredicto."
     },
     {
       "numero": 15,
       "titulo": "Una objeción al dossier",
+      "nivel": "profundizar",
       "carpeta": "15-una-objecion-al-dossier",
       "practica": "Responder una objeción al dossier con datos de la cronología de Cloudflare en inglés y elegir el hallazgo que se comunicará en Escritura."
     },
     {
       "numero": 16,
       "titulo": "Repaso integrador",
+      "nivel": "profundizar",
       "carpeta": "16-repaso-integrador",
       "practica": "Distinguir causa y trigger (lo que puso en marcha la falla) en el apéndice D de Site Reliability Engineering en inglés. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }
