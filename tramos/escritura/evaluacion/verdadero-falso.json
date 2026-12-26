@@ -223,7 +223,7 @@
     },
     {
       "id": "vf-rep-08",
-      "nivel": "profundizar",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Otra persona repite tu cuenta en una planilla de cálculo distinta, con la misma regla y el mismo archivo. Le dan los mismos códigos. Reprodujo el hallazgo.",
       "opciones": [
