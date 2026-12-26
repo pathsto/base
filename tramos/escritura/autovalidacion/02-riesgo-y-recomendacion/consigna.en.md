@@ -1,10 +1,12 @@
 ---
-original: ed91d40ef094
+original: 618fb1df69b7
 ---
 
 # Challenge 2 · Explain the risk and defend the recommendation
 
 It covers classes 5 to 8 and uses what you have seen in the earlier ones.
+
+**The whole challenge uses classes to go deeper:** 5, 6, 7 and 8. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You get a technical report, some facts about the place and two opinions that do not agree. You write the version for the person who decides and you prepare your defense. Then someone objects with something you did not know, and you answer. An agent does that part. If you do not use one, you do it with `comparar.en.md`. You do not have to wait for anyone.
 

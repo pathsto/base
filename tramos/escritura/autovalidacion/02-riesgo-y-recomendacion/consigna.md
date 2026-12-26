@@ -2,6 +2,8 @@
 
 Cubre las clases 5 a 8 y usa lo visto en las anteriores.
 
+**Usa clases para profundizar en todo el desafío:** la 5, la 6, la 7 y la 8. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Recibís un informe técnico, algunos datos del lugar y dos opiniones que no coinciden. Escribís la versión para quien decide y preparás tu defensa. Después alguien te objeta con algo que no sabías, y contestás. Esa parte la hace un agente. Si no usás uno, la hacés con `comparar.md`. No hace falta esperar a nadie.
 
 - **Ayuda permitida: sin ayuda** para escribir y para contestar. Si te trabás, valen las lecturas de las clases. El asistente entra recién para validar.
