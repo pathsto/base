@@ -1,5 +1,5 @@
 {
-  "original": "27932eb904aa",
+  "original": "1589e248a4f6",
   "preguntas": {
     "vf-pre-01": {
       "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
@@ -180,6 +180,24 @@
         "I don't know"
       ],
       "explicacion": "The one with 20 may turn many words into `<unknown>`, which is easy to get right. You have to compare with the same vocabulary, or say how many unknown words each one had. Class 8."
+    },
+    "vf-med-11": {
+      "enunciado": "On the same 10 tokens, one model had what followed as its most likely option in 9, and another, in 6. The second may have a lower average surprise.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Counting hits doesn't look at how badly it misses. If the first one gave 1/4096 to the token it missed, that alone adds 12 bits; the second may have missed narrowly every time. Class 5."
+    },
+    "vf-med-12": {
+      "enunciado": "In a table of pairs, a row has the counts 6 and 2, and another four tokens at 0. When 1 is added to each count, the probability of the first one stays the same, because the same amount was added to all of them.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It goes down from 6/8 to 7/14, which is 1/2. The total grows by 6, one for each token in the list: what the ones at 0 gain, the others lose. Class 5."
     },
     "vf-ctx-01": {
       "enunciado": "With a window of two words on each side, the vector of `branch` counts `leaf` 4 times, and that of `leaf` counts `branch` 1 time. Both counts can be right.",
