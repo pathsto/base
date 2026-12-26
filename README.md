@@ -76,7 +76,7 @@ Para ver el tramo en el sitio con el camino que lo usa, cloná también el camin
 GitHub Actions, sin secretos y con permiso de solo lectura:
 
 - **Laboratorios**: lee todos los JSON, controla el plan de `base.json` (ids, correlativas sin ciclos, una carpeta por tramo de la base) y prueba cada laboratorio con su `probar.sh`, sin red y, si tiene `Dockerfile`, en Docker.
-- **Desafíos**: corre los controles de cada desafío (instancias, solución de referencia y trampas), sin red y en Docker.
+- **Desafíos**: corre los controles de cada desafío con pruebas (instancias, solución de referencia y trampas), sin red y en Docker. Uno con `"validacion": "agente"` en `desafio.json` no corre: se controla que estén sus archivos y se nombra en el resumen.
 
 El validador completo de la app corre en el CI de [pathsto/app](https://github.com/pathsto/app) sobre el `main` de este repo, y el build del sitio no se arma si algo no es válido.
 
