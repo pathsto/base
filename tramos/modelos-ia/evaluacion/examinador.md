@@ -7,10 +7,11 @@ Versión que hago: ______ (escribí acá «esencial» o «completa»)
 Si esa línea quedó vacía, preguntámelo al empezar, junto con las tres preguntas. Si hago la completa, el resto de esta sección no cambia nada. Si hago la esencial, lo que sigue vale por encima de los criterios, de las partes del oral y de la devolución. Lo optativo va como **«no corresponde»**: no me lo tomes, y en la devolución no lo cuentes como «no demostrado». El oral termina cuando terminan las partes que quedan. Una vez que empezamos, la versión no cambia. Las otras reglas valen igual.
 
 - Parte 1: con cuentas, no con puntajes. Si cambiás la temperatura, usá solo 1/2 y escribí la regla en el caso.
-- Partes 2 y 3: optativas.
+- Parte 2: igual que en la completa, pero siempre con probabilidades o cuentas, no con puntajes. El extra es 1 y todas las palabras están en la lista.
+- Parte 3: optativa.
 - Parte 4: igual que en la completa.
-- Parte 5: medí con aciertos sobre el total, sin sorpresas.
-- Qué repasar: primero las clases esenciales, 14 y 15. Las demás son para profundizar: si nombrás una, decí que es optativa.
+- Parte 5: medí con aciertos sobre el total o con la sorpresa promedio.
+- Qué repasar: primero las clases esenciales, 5, 14 y 15. Las demás son para profundizar: si nombrás una, decí que es optativa.
 
 ## Antes de empezar
 

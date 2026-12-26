@@ -2,7 +2,7 @@
 
 Cubre las clases 5 a 8 y se resuelve con lo visto hasta la 8.
 
-**Usa clases para profundizar en todo el desafío:** la 5, la 6 y la 8. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+**Usa clases para profundizar en todo el desafío:** la 6 y la 8. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
 
 Vas a entrenar un número con empujoncitos, medir dos modelos en pedidos que no vieron y escribir un pedido trampa: uno que delate al que memorizó. Lo validás con un agente o con la página para comparar. No hace falta esperar a nadie.
 
