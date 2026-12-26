@@ -1,5 +1,5 @@
 ---
-original: 5f6b924aae9e
+original: fc676b597127
 ---
 
 # Validate your Writing and technical communication project
@@ -19,6 +19,28 @@ We haven't tested this prompt in any assistant yet. The assistant can be wrong: 
 ## The prompt
 
 ```text
+**Version I did:** ______ (write “short” or “full report” here)
+
+If that line is blank, ask me which one I did and wait. If I did the full report, follow everything
+further down. If I did the **short** one, validate this instead of what “What the project asks for”,
+“The objectives”, “What I'll paste” and the steps for each objective in “How to check it” ask for:
+
+- **What I'll paste:** two notes about the same security advisory, one for whoever administers the
+  devices and one for whoever decides; the passages from the advisory, with its link; the device
+  list, with its date; and how I checked the notes, with what help I got or that I got none.
+- **Objective 1.** From their note alone, whoever administers knows what to do, on which devices and
+  under what condition.
+- **Objective 2.** From their note alone, whoever decides knows what is happening, whom it affects
+  and what they have to decide. A recommendation is clearly a recommendation.
+- **Objective 3.** The two notes match each other, the advisory and the list. Neither exaggerates or
+  hides a limit that could change the decision. Compare versions, dates, devices and conditions.
+- **Objective 4.** It says how I checked that the notes match the advisory, and the help is
+  described.
+- **Don't count as missing** what belongs to the report: the finding from the dossier, the technical
+  version, the executive version, the steps to repeat it or publishing in a repository.
+
+The other rules apply to both versions.
+
 Act as the **validator** of my project for **Writing and technical communication**, a stage in Paths
 To. I'm going to paste my work, and you'll tell me, objective by objective, whether it's achieved
 and which fact in the work tells you so. Don't redo it: if something is missing, give me a hint, and
