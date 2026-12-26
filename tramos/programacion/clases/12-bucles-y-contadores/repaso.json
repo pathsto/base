@@ -16,7 +16,7 @@
     },
     {
       "id": "rep-3",
-      "enunciado": "Caso ficticio. En el simulador de Little Man Computer de la clase 9, `BRZ 04` salta a la línea 04 solo si el acumulador es 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\n¿Se detiene si entra 15? ¿Y si entra 12?",
+      "enunciado": "Optativa: usa Little Man Computer, la máquina de las clases 8 y 9 de Programación. Si no las hiciste, salteala. Caso ficticio. En Little Man Computer, `BRZ 04` salta a la línea 04 solo si el acumulador es 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\n¿Se detiene si entra 15? ¿Y si entra 12?",
       "tipo": "abierta",
       "respuesta_modelo": "Con 15 se detiene: el acumulador pasa por 10, 5 y 0. Con 12 no: pasa por 7, 2 y −3, y nunca vale 0.",
       "explicacion": "Con 15 se detiene: el acumulador pasa por 10, 5 y 0. Con 12 no: pasa por 7, 2 y −3, y nunca vale 0. El error más probable es confundir «se acerca a 0» con «vale 0». En los dos casos el número baja en cada repetición. Lo que cambia es si llega justo al número donde se detiene. Cuando mires una repetición, buscá las dos cosas: qué baja y dónde para."

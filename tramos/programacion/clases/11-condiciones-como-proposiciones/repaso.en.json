@@ -1,5 +1,5 @@
 {
-  "original": "e2af7927e493",
+  "original": "d5c7b8e92843",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case.\n\n```python\ndays = input(\"Days: \")\nprint(days + days)\n```\n\nSomeone types 6. What comes out? What would you change so that it shows 12?",
@@ -7,7 +7,7 @@
       "explicacion": "`66` comes out. `input` returns a string and `+` joins strings together. For it to show 12 you have to convert: `days = int(input(\"Days: \"))`. Answering 12 assumes that Python recognizes the digits as a number. What comes in is a string until someone converts it. In this class you will compare values that come in, and there the type decides too."
     },
     "rep-2": {
-      "enunciado": "Fictional case. In Little Man Computer, `BRP 07` branches to line 07 if the accumulator is 0 or positive.\n\n```\n00  INP\n01  STA 21\n02  LDA 20\n03  SUB 21\n04  BRP 07\n05  LDA 22\n06  BRA 08\n07  LDA 23\n08  OUT\n09  HLT\n20  DAT 18\n21  DAT 0\n22  DAT 0\n23  DAT 1\n```\n\nA number from 0 to 999 comes in. With which ones does 1 come out? What happens with exactly 18?",
+      "enunciado": "Optional: it uses Little Man Computer, the machine from programming classes 8 and 9. If you have not done them, skip it. Fictional case. In Little Man Computer, `BRP 07` branches to line 07 if the accumulator is 0 or positive.\n\n```\n00  INP\n01  STA 21\n02  LDA 20\n03  SUB 21\n04  BRP 07\n05  LDA 22\n06  BRA 08\n07  LDA 23\n08  OUT\n09  HLT\n20  DAT 18\n21  DAT 0\n22  DAT 0\n23  DAT 1\n```\n\nA number from 0 to 999 comes in. With which ones does 1 come out? What happens with exactly 18?",
       "respuesta_modelo": "1 comes out with the numbers from 0 to 18. With 18 the accumulator is left at 0, `BRP` branches and 1 comes out.",
       "explicacion": "1 comes out with the numbers from 0 to 18. With 18 the accumulator is left at 0, `BRP` branches and 1 comes out. Line 03 works out 18 minus what came in. The result is 0 or positive when 18 or less came in. The most likely mistake is reading the subtraction backwards and answering “from 18 up”. The other is leaving 18 out: `BRP` also branches with 0. In this class, that same decision is written on a single line and the exact value is still the one to look at."
     },

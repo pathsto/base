@@ -2,14 +2,14 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Caso ficticio. En Little Man Computer, `BRP 09` salta a la línea 09 si el acumulador es 0 o positivo. En una tabla, después de la fila 05 `BRP 09` viene la fila 06. ¿Qué podés asegurar del acumulador en la fila 05?",
+      "enunciado": "Optativa: usa Little Man Computer, la máquina de las clases 8 y 9 de Programación. Si no las hiciste, salteala. Caso ficticio. En Little Man Computer, `BRP 09` salta a la línea 09 si el acumulador es 0 o positivo. En una tabla, después de la fila 05 `BRP 09` viene la fila 06. ¿Qué podés asegurar del acumulador en la fila 05?",
       "tipo": "abierta",
       "respuesta_modelo": "Que era negativo. Con 0 o con un positivo, la fila siguiente sería la 09.",
       "explicacion": "Que era negativo. Con 0 o con un positivo, la fila siguiente sería la 09. El error más probable es contestar «0 o negativo» y olvidar que `BRP` también salta con 0. La fila que sigue es la evidencia de lo que decidió el salto. En esta clase los programas no tienen saltos: después de cada línea viene siempre la de abajo."
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio.\n\n```\n00  LDA 30\n01  STA 31\n02  ADD 31\n03  STA 30\n04  HLT\n30  DAT 6\n31  DAT 1\n```\n\n¿Qué guardan los casilleros 30 y 31 al terminar? ¿Qué número se perdió primero y en qué fila?",
+      "enunciado": "Optativa: usa Little Man Computer, la máquina de las clases 8 y 9 de Programación. Si no las hiciste, salteala. Caso ficticio.\n\n```\n00  LDA 30\n01  STA 31\n02  ADD 31\n03  STA 30\n04  HLT\n30  DAT 6\n31  DAT 1\n```\n\n¿Qué guardan los casilleros 30 y 31 al terminar? ¿Qué número se perdió primero y en qué fila?",
       "tipo": "abierta",
       "respuesta_modelo": "El 30 guarda 12 y el 31, 6. El 1 se pierde en la fila 01, cuando `STA` lo pisa.",
       "explicacion": "El 30 guarda 12 y el 31, 6. El 1 se pierde en la fila 01, cuando `STA` lo pisa. Contestar 7 en el 30 es usar el 1 que el casillero 31 tenía al principio. Cuando llega `ADD 31`, ahí ya hay un 6. Antes de usar un lugar, buscá la última fila que escribió en él. En esta clase vas a hacer la misma pregunta con nombres."

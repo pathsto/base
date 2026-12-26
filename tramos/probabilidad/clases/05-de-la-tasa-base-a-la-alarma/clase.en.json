@@ -1,5 +1,5 @@
 {
-  "original": "7639f08b3a30",
+  "original": "6fc2761644d3",
   "titulo": "From the base rate to the alarm",
   "objetivos": [
     "Build a detector’s four-box table by counting people, from the base rate and its two percentages.",
@@ -8,7 +8,7 @@
     "Write down what the calculation assumes and what it can’t decide about using the detector."
   ],
   "saber_antes": [
-    "From the Logic and discrete mathematics stage: counting a union, an intersection and a complement (class 4), and knowing that the converse of “if A happens, B happens” is a different statement (class 2).",
+    "Someone in two groups is counted only once. And “if A happens, B happens” doesn’t say that if B happens, A happened.",
     "Computing a percentage of a quantity and turning a fraction into a percentage. You don’t need to know probability or how to program."
   ],
   "entender": [

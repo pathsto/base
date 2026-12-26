@@ -1,8 +1,9 @@
 {
-  "original": "590795284ea1",
+  "original": "69c190e1d2e5",
   "titulo": "Problem solving and programming",
   "saber_antes": [
-    "Add, subtract and compare integers on paper."
+    "Add, subtract and compare integers on paper.",
+    "Python starts in class 10. If you have never programmed, we recommend doing classes 1 to 9 first. It is a suggestion, not a requirement."
   ],
   "entender": [
     "How to turn a plan on paper into a program and trace it line by line.",
@@ -22,7 +23,7 @@
     "PRIMM: predict, run, investigate, modify and make. Read and reorder existing code before writing. Python limited to variables, if, loops, functions, lists and dictionaries.",
     "Spaced reviews of Logic and Critical thinking do not require you to have completed those stages."
   ],
-  "proyecto": "Without help, choose a problem from the shared list, which is linked in the checklist below: find the neighbors of a base-four number, compare individual shares including ties or erase digits without reordering to get the greatest value. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done. If you like, you can also practice contributing outside class, with the terminal and Git on your computer: create a file, make a commit, which records a version, and review the diff, which shows what changed. This is optional.",
+  "proyecto": "Without help, choose a problem from the shared list, which is linked in the checklist below: find the neighbors of a base-four number, compare individual shares including ties or erase digits without reordering to get the greatest value. One is enough: if you are not sure, choose the one about comparing shares. The other two and the automated tests from class 14 are optional. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done. If you like, you can also practice contributing outside class, with the terminal and Git on your computer: create a file, make a commit, which records a version, and review the diff, which shows what changed. This is optional.",
   "evaluacion_sin_ia": "Without assistance, explain the plan, trace someone else’s code line by line by hand and write a variant. Then, out loud or in writing, justify a decision and predict the effect of a change before checking it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {

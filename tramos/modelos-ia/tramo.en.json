@@ -1,9 +1,9 @@
 {
-  "original": "c4736b556046",
+  "original": "9bbb854ab4b8",
   "titulo": "How AI models work",
   "saber_antes": [
     "Write and test a short Python program with functions, lists and dictionaries, such as one that counts how many times each word appears.",
-    "Read a truth table, say whether a rule is a function and compare how the work grows when the data doubles.",
+    "Read a truth table, say whether a rule is a function and compare how the work grows when the data doubles. Several of classes 1 to 13 use this; classes 14 and 15 do not ask for it.",
     "You do not need to know probability, logarithms, derivatives or matrices: whatever is used gets built here, starting from counting and dividing.",
     "You do not need to know other parts of Python: dividing, reading a file, splitting a text, going through a dictionary, drawing at random and calculating powers, roots and logarithms are introduced in the class that uses them, with a worked example."
   ],
@@ -27,7 +27,7 @@
     "Made-up answers and confidence",
     "Evaluation, repeated cases and model cards"
   ],
-  "proyecto": "A very small language model in Python, with no libraries to install, trained on your machine on a text of your own or in the public domain. Submit the program, the text with its origin and license, and a card of one or two pages: what the model predicts, which part of the text it did not see, how wrong it is there compared with a simple baseline, three errors with their likely cause and the test that supports it, and what it is not good for. Publish everything in a repository with a verification report that details the evidence for each result and lets others repeat it. You do not need an account, a payment or a GPU (the card usually used to train large models). If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
+  "proyecto": "This project is optional: it uses what is built in classes 1 to 12. It is a very small language model in Python, with no libraries to install, trained on your machine on a text of your own or in the public domain. Submit the program, the text with its origin and license, and a card of one or two pages: what the model predicts, which part of the text it did not see, how wrong it is there compared with a simple baseline, three errors with their likely cause and the test that supports it, and what it is not good for. Publish everything in a repository with a verification report that details the evidence for each result and lets others repeat it. You do not need an account, a payment or a GPU (the card usually used to train large models). If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. You validate it yourself: below you have a short checklist to do it without an assistant and a prompt to paste into yours. You decide whether it is done.",
   "evaluacion_sin_ia": "Without assistance, with paper, a calculator and the surprise table from class 5: predict the next token with a new table and work out the error on an unseen case. Propose a cause for a false answer, with the model’s data in view, and say which test would tell it apart from another possible cause. Then, out loud or in writing, explain a decision, predict the effect of a change and check it. Use one of the practice cases on the assessment page and, on another day, its variant, and grade yourself with the “Checklist for your answer” on that same page. The practice oral exam with your assistant, also there, and the challenges are optional and do not hold back what comes next.",
   "evaluacion": {
     "verdadero_falso": {

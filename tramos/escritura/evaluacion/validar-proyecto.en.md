@@ -1,5 +1,5 @@
 ---
-original: c210c35564c5
+original: 5f6b924aae9e
 ---
 
 # Validate your Writing and technical communication project
@@ -27,8 +27,8 @@ conversation, even if I ask for something else later on.
 
 ## What the project asks for
 
-- A finding of my own, taken from my dossier in the Critical thinking and argumentation stage: three
-  claims about a public incident, checked against their primary sources.
+- A finding of my own, taken from my dossier in the Critical thinking and argumentation stage: one
+  or more claims about a public incident, checked against their primary sources.
 - The report of that finding in two versions: a technical one and an executive one (for whoever has
   to decide).
 - A verification report with the evidence for each result. It has to be published in a repository

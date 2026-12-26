@@ -21,6 +21,7 @@
     "Encontrar el primer paso ambiguo en el registro de un intento, corregirlo y decir qué falta volver a probar."
   ],
   "requiere": [
+    "escritura/02",
     "escritura/03"
   ],
   "minutos": 295,

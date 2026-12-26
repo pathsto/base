@@ -20,6 +20,6 @@ Contestá en papel:
 - Al terminar, ¿qué número le toca a `a` y cuál a `b` en cada versión?
 - ¿En cuál tuviste que borrar un número?
 
-Guardá la hoja. La memoria de Little Man Computer se parece a los casilleros. En la segunda lectura vas a decidir a cuál de las dos versiones se parece Python.
+Guardá la hoja. Los casilleros se parecen a la memoria de Little Man Computer, un modelo de computadora hecho para enseñar que vas a ver en la primera lectura. En la segunda lectura vas a decidir a cuál de las dos versiones se parece Python.
 
 Caso propio.

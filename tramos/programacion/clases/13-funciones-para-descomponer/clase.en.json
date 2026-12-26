@@ -1,11 +1,11 @@
 {
-  "original": "623721be1424",
+  "original": "9c374bd41bf8",
   "titulo": "Breaking problems into functions",
   "saber_antes": [
     "From programming class 12, follow a `for` with a counter and say what happens when two names refer to the same list.",
     "From programming class 11, follow an `if` with its `else` and test the exact value at the boundary.",
     "From programming class 10, draw which object each name refers to after an assignment.",
-    "From programming class 2, break a problem into parts that do not overlap and put them back together."
+    "Breaking a problem down means splitting it into parts that do not overlap and that, together, cover all of it."
   ],
   "entender": [
     "What happens when a function is defined and what happens when it is called, and which names exist inside and outside.",

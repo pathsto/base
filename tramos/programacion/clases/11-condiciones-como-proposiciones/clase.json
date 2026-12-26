@@ -5,8 +5,7 @@
   "estado": "publicada",
   "saber_antes": [
     "De la clase 10 de Programación, seguí un programa de Python línea por línea y convertí con `int` un dato que entra.",
-    "De la clase 9 de Programación, decí si un salto se toma cuando el acumulador es negativo, 0 o positivo.",
-    "De la clase 6 de Programación, seguí una hoja con «Si» y «Si no» y señalá qué renglones se cumplen."
+    "En una hoja de instrucciones, «Si» marca lo que se hace cuando algo se cumple y «Si no», lo que se hace cuando no se cumple. Nunca se hacen las dos partes."
   ],
   "entender": [
     "Cómo una condición que da `True` o `False` elige qué líneas se cumplen y qué pasa con el valor justo del borde.",

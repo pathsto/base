@@ -23,8 +23,8 @@ pida otra cosa.
 
 ## Qué pide el proyecto
 
-- Un hallazgo propio, que sale de mi dossier del tramo Pensamiento crítico y argumentación: tres
-  afirmaciones sobre un incidente público, contrastadas con sus fuentes primarias.
+- Un hallazgo propio, que sale de mi dossier del tramo Pensamiento crítico y argumentación: una
+  o más afirmaciones sobre un incidente público, contrastadas con sus fuentes primarias.
 - El informe de ese hallazgo en dos versiones: una técnica y una ejecutiva (para quien tiene que
   decidir).
 - Un informe de verificación con la evidencia de cada resultado. Tiene que estar publicado en un

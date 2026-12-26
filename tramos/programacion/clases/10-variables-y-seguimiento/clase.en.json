@@ -1,10 +1,10 @@
 {
-  "original": "1f0d08669a75",
+  "original": "e62756c53971",
   "titulo": "Tracing variables",
   "saber_antes": [
-    "From programming class 9, follow a Little Man Computer program with one row per instruction and point to the first difference with the simulator.",
-    "From programming class 8, tell a mailbox apart from what it holds and say when a number is lost.",
-    "From programming class 4, tell several tests that went well apart from a reason that holds for every case."
+    "You can start here: Python is taught from scratch. It is enough to add, subtract and multiply whole numbers on paper.",
+    "Several tests that go well do not prove that a rule always holds: for that you need a reason.",
+    "If you have never programmed, it is a good idea to do programming classes 1 to 9 first. It is a suggestion, not a requirement."
   ],
   "entender": [
     "What a Python assignment does, in which order, and what it leaves the same.",
@@ -39,7 +39,7 @@
       "para_que": "Run the practice programs step by step, only when you have the table written."
     },
     "little-man": {
-      "para_que": "In Spanish; the English edition is “Little Man Computer”. Go back to the table in “Instructions” and compare it with what a single Python assignment does."
+      "para_que": "In Spanish; the English edition is “Little Man Computer”. Look at the table in “Instructions” and compare it with what a single Python assignment does."
     },
     "little-man-en": {
       "para_que": "Look for what STA does with what was in the mailbox and compare it with assigning a name again."

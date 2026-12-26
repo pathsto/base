@@ -1,5 +1,5 @@
 ---
-original: 1abc66d56cbf
+original: 13cdbaf1c69e
 ---
 
 # Critical Thinking assessment
@@ -45,7 +45,7 @@ The 16 points out of 20 and the minimum of 2 per criterion are design decisions 
 
 **Nobody else has to pass you.** The rule above says whether you can move on, and you meet it on your own. You also validate the project and the final assessment in [`tramo.json`](../tramo.json) yourself:
 
-- **The project:** a dossier that checks three claims about a public incident against their primary sources, with its report. Validate it with the prompt in [`validar-proyecto.en.md`](validar-proyecto.en.md), which you paste into your assistant, or with the short checklist on that same page. Then you decide whether it's done. It isn't part of the rule above.
+- **The project:** a dossier that checks three claims (or just one, in the short version) about a public incident against their primary sources, with its report. Validate it with the prompt in [`validar-proyecto.en.md`](validar-proyecto.en.md), which you paste into your assistant, or with the short checklist on that same page. Then you decide whether it's done. It isn't part of the rule above.
 - **The final assessment, without help:** take apart an argument you haven't seen, explain a decision, predict the effect of a change and check it. Those are the cases in this kit. You do them out loud or in writing and grade yourself with the [checklist](lista.en.md).
 - **The challenges:** problems with no steps or hints, for practice. You validate them yourself too. They don't hold back “passed for you” or anything that comes next.
 

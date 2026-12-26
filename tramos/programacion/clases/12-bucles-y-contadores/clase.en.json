@@ -1,11 +1,10 @@
 {
-  "original": "fa45cc99e64f",
+  "original": "9b339fb3afef",
   "titulo": "Loops and counters",
   "saber_antes": [
     "From programming class 11, say which branch of an `if` with `else` is carried out, also with the exact value of the edge.",
     "From programming class 10, tell a string from a number and say which object each name refers to.",
-    "From programming class 9, follow a repetition in Little Man Computer and say with which inputs it stops.",
-    "From programming class 7, defend an invariant in three steps and point to which quantity decreases in each round."
+    "To trust a repetition, ask what stays true in each round and what keeps getting closer to the end."
   ],
   "entender": [
     "Which lines are repeated in a loop, which are carried out only once and why the counter starts at 0 before the loop.",

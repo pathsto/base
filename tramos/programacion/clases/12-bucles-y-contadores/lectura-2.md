@@ -11,11 +11,11 @@ for grados in temperaturas:
 print("Altas:", altas)
 ```
 
-Sale `Altas: 2`. Para confiar en ese 2 con cualquier lista, hacen falta las dos preguntas que hiciste con las cartas tapadas en la clase 7: qué sigue siendo cierto y qué disminuye.
+Sale `Altas: 2`. Para confiar en ese 2 con cualquier lista, hacen falta dos preguntas: qué sigue siendo cierto y qué disminuye.
 
 ## Qué sigue siendo cierto
 
-Un **invariante** es una frase que vale cada vez que el bucle está por decidir si da otra vuelta. Con las cartas era «la buscada no está entre las destapadas». Acá es:
+Un **invariante** es una frase que vale cada vez que el bucle está por decidir si da otra vuelta. Con las cartas tapadas del repaso era «el 9 no está entre las destapadas». Acá es:
 
 > `altas` es la cantidad de temperaturas de 30 o más **entre las ya recorridas**.
 

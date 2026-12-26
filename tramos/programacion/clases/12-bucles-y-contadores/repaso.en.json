@@ -1,5 +1,5 @@
 {
-  "original": "3fb040b19c75",
+  "original": "44475928eeda",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A club charges “Junior” up to age 17, “General” from 18 to 64 and “Senior” from 65.\n\n```python\nage = 70\nif age >= 18:\n    print(\"General\")\nelif age >= 65:\n    print(\"Senior\")\nelse:\n    print(\"Junior\")\n```\n\nWhat comes out? With which ages does “Senior” come out? What would you change?",
@@ -12,7 +12,7 @@
       "explicacion": "That the 9 is not among the four face-up cards. It will end because the face-down cards go down by one in each step and cannot be fewer than zero. You cannot claim that the 9 is in the row or that it is not: two cards have not been looked at yet. The most likely mistake is answering only one of the two questions. The sentence that stays true lets you trust the answer. The quantity that decreases guarantees that you will reach it. Both come back today, with programs."
     },
     "rep-3": {
-      "enunciado": "Fictional case. In the Little Man Computer simulator from class 9, `BRZ 04` jumps to line 04 only if the accumulator is 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\nDoes it stop if 15 comes in? And if 12 comes in?",
+      "enunciado": "Optional: it uses Little Man Computer, the machine from programming classes 8 and 9. If you have not done them, skip it. Fictional case. In Little Man Computer, `BRZ 04` jumps to line 04 only if the accumulator is 0.\n\n```\n00  INP\n01  SUB 10\n02  BRZ 04\n03  BRA 01\n04  HLT\n10  DAT 5\n```\n\nDoes it stop if 15 comes in? And if 12 comes in?",
       "respuesta_modelo": "With 15 it stops: the accumulator goes through 10, 5 and 0. With 12 it does not: it goes through 7, 2 and −3, and is never worth 0.",
       "explicacion": "With 15 it stops: the accumulator goes through 10, 5 and 0. With 12 it does not: it goes through 7, 2 and −3, and is never worth 0. The most likely mistake is confusing “it gets close to 0” with “it is worth 0”. In both cases the number goes down in each repetition. What changes is whether it lands exactly on the number where it stops. When you look at a repetition, look for both things: what goes down and where it stops."
     }

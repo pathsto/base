@@ -1,5 +1,5 @@
 ---
-original: 12cf1014c2d6
+original: 1ce524d94aba
 ---
 
 # Validate your Critical thinking and argumentation project
@@ -29,6 +29,8 @@ conversation, even if I ask for something else later on.
 
 - A dossier (a folder of cards) that checks three claims about a public incident against their
   primary sources. A primary source comes from whoever observed, measured or recorded what happened.
+- The short version, with a single claim, is also valid. If I tell you I did that one, read “one”
+  where these instructions say “three” and don't ask me for the other two.
 - A verification report with the evidence for each result. It has to be published in a repository
   (the project folder on a site such as GitHub).
 - If I got help: what I asked for, what I discarded and why, and how I checked what I accepted. If I
@@ -129,7 +131,7 @@ Start now: if I haven't pasted my work yet, ask me in a single message for every
 
 Let a day go by and open your work as if it were someone else's. Tick a box only if you can point to **where** the thing that shows it is.
 
-- [ ] There are three claims about the same incident. For each one I know which fact would disprove it.
+- [ ] There are three claims about the same incident, or just one if I did the short version. For each one I know which fact would disprove it.
 - [ ] Each one has the exact passage from someone who observed, measured or recorded the fact, with a link and section.
 - [ ] I opened each link and found the passage.
 - [ ] I covered the verdict, read only the claim and the passage, and reached the same one.

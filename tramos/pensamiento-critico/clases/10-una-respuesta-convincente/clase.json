@@ -21,7 +21,7 @@
     "Ordenar esos datos según lo que cambiaría en tu decisión si fueran falsos.",
     "Explicar qué muestra y qué no muestra un estudio publicado en 2022 sobre respuestas falsas de modelos."
   ],
-  "requiere": ["pensamiento-critico/06"],
+  "requiere": ["pensamiento-critico/02"],
   "minutos": 226,
   "bibliografia": [
     {
