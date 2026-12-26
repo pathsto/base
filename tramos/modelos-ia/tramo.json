@@ -109,102 +109,119 @@
     {
       "numero": 1,
       "titulo": "Adivinar qué sigue",
+      "nivel": "profundizar",
       "practica": "Tapar un texto y adivinar palabra por palabra qué sigue, anotando cuántos intentos hizo falta. Armar a mano una tabla con un puntaje para cada opción y separar qué partes son reglas que escribió una persona y qué partes son números sacados de ejemplos.",
       "carpeta": "01-adivinar-que-sigue"
     },
     {
       "numero": 2,
       "titulo": "Del texto a los tokens",
+      "nivel": "profundizar",
       "practica": "Partir un texto corto en tokens (los pedazos de texto con los que trabaja un modelo) uniendo a mano, una y otra vez, el par de pedazos vecinos que más se repite. Completar un programa a medio hacer que parte el texto, cuenta los pares y los une. Comprobar que al juntar los tokens vuelve el texto original y comparar cuántos tokens usa la misma frase en dos idiomas.",
       "carpeta": "02-texto-a-tokens"
     },
     {
       "numero": 3,
       "titulo": "Contar para predecir",
+      "nivel": "profundizar",
       "practica": "Contar en un texto chico qué token sigue a cada uno y pasar las cuentas a proporciones. Hacer la tabla a mano con doce palabras y después con un programa corto, para el que se aprende a leer un texto desde un archivo, a dividir y a guardar una fila por token. Marcar el final del texto con un token propio y comprobar que cada fila con al menos una cuenta suma 1.",
       "carpeta": "03-contar-para-predecir"
     },
     {
       "numero": 4,
       "titulo": "Elegir el próximo token",
+      "nivel": "profundizar",
       "practica": "Generar una frase con la tabla de la clase 3 y una lista de números al azar ya dada: primero siempre con la opción más probable y después por sorteo. Recalcular a mano una fila con temperatura (el número que hace el sorteo más parejo o más concentrado): elevar cada proporción al cuadrado o sacarle la raíz, y volver a dividir para que sumen 1. Predecir qué frase cambia y repetir el sorteo con un programa y una semilla fija (el número que permite repetir los mismos resultados).",
       "carpeta": "04-elegir-el-proximo-token"
     },
     {
       "numero": 5,
       "titulo": "Medir cuánto se equivoca",
+      "nivel": "profundizar",
       "carpeta": "05-cuanto-se-equivoca",
       "practica": "Medir la sorpresa de lo que de verdad siguió: cuántas veces hay que partir 1 al medio para llegar a la probabilidad que el modelo le daba. Empezar con 1/2, 1/4 y 1/8, estimar entre qué enteros cae 1/3 y buscar los valores intermedios en una tabla dada. Promediarla en dos modelos para decidir cuál predice mejor y resolver qué hacer con un par que nunca apareció."
     },
     {
       "numero": 6,
       "titulo": "Ajustar un número con el error",
+      "nivel": "profundizar",
       "carpeta": "06-ajustar-un-numero",
       "practica": "Ajustar una sola probabilidad a fuerza de empujoncitos: probar un poco más y un poco menos, y quedarse con lo que baja la sorpresa promedio. Hacer cinco pasos a mano con la tabla de sorpresas de la clase 5, seguir con un programa, para el que se aprende a calcular la sorpresa con el logaritmo en base 2 que trae Python, y comparar un paso grande, que frena lejos, con uno chico, que tarda más. Probar después un paso que se parte a la mitad cada vez que el ajuste frena. Contrastar el final con la proporción contada."
     },
     {
       "numero": 7,
       "titulo": "Entrenar la tabla de pares",
+      "nivel": "profundizar",
       "practica": "Pasar puntajes cualesquiera a probabilidades con potencias de 2 (los puntajes 0, 1 y 2 dan 1, 2 y 4, que se dividen por 7). Volver a la temperatura de la clase 4 y comprobar que equivale a dividir los puntajes. Entrenar con un programa todos los puntajes de la tabla de pares, sin contar, para lo que se aprende a elevar 2 a un número con decimales, y comprobar que se acerca a la tabla contada de la clase 3.",
       "carpeta": "07-entrenar-la-tabla-de-pares"
     },
     {
       "numero": 8,
       "titulo": "Memorizar no es aprender",
+      "nivel": "profundizar",
       "carpeta": "08-memorizar-no-es-aprender",
       "practica": "Separar un texto en una parte para entrenar y otra que el modelo no ve. Decidir antes de medir qué hacer con una palabra que no estaba en el entrenamiento, por ejemplo reservar un token «desconocido», y contar cuántas hay. Medir la sorpresa en las dos partes mientras se alarga el contexto de una a tres palabras y señalar desde dónde el modelo repite en vez de aprender. Sumar una cantidad muy chica a cada cuenta para no dar 0 a lo nunca visto, y comparar con sumar 1, que tapa la señal. Probarlo después con un texto de otro tema."
     },
     {
       "numero": 9,
       "titulo": "Palabras como vectores",
+      "nivel": "profundizar",
       "carpeta": "09-palabras-como-vectores",
       "practica": "Representar cada palabra con un vector (una lista de números) que cuenta qué palabras aparecen cerca. Calcular a mano el parecido entre tres pares, comprobarlo con un programa, para el que se aprende a calcular una raíz cuadrada, y encontrar dos palabras cercanas que significan lo contrario."
     },
     {
       "numero": 10,
       "titulo": "Atención: qué mirar del contexto",
+      "nivel": "profundizar",
       "carpeta": "10-atencion-que-mirar-del-contexto",
       "practica": "Calcular a mano la atención de una frase de tres tokens con vectores de dos números: comparar cada token consigo mismo y con los anteriores (multiplicar posición por posición y sumar), pasar los resultados a pesos que suman 1 y promediar. Cambiar el primer token y después el último, y predecir en cada caso qué resultados se mueven antes de correr el programa."
     },
     {
       "numero": 11,
       "titulo": "Capas: combinar señales",
+      "nivel": "profundizar",
       "practica": "Armar unidades que suman entradas con pesos y se encienden si pasan un umbral. Lograr «y» y «o» con una sola, justificar por qué una sola no alcanza para «una o la otra, pero no las dos» y resolverlo con dos capas. Cambiar un peso, predecir qué filas de la tabla cambian y comprobarlo.",
       "carpeta": "11-capas-combinar-senales"
     },
     {
       "numero": 12,
       "titulo": "El modelo completo y sus parámetros",
+      "nivel": "profundizar",
       "practica": "Seguir un token por un modelo de juguete ya armado: su vector, que ahora también se ajusta al entrenar, su posición, la atención, la capa de unidades y las probabilidades. Usar tres tablas chicas que dan a cada token una query (consulta: qué busca), una key (clave: con qué lo comparan) y un value (valor: qué aporta). Intercambiar dos palabras anteriores a la que se sigue, con y sin posición, y comparar. Contar los parámetros (los números que se ajustan al entrenar) tabla por tabla.",
       "carpeta": "12-el-modelo-completo-y-sus-parametros"
     },
     {
       "numero": 13,
       "titulo": "La ventana de contexto y su costo",
+      "nivel": "profundizar",
       "carpeta": "13-ventana-de-contexto",
       "practica": "Llevar la cuenta de tokens de una conversación de cinco turnos en la que cada pedido reenvía lo anterior y señalar qué queda afuera cuando se llena la ventana de contexto (lo máximo que el modelo puede mirar de una vez). Contar cuántos pares de tokens compara la atención al duplicar el texto. Calcular cuánta memoria hace falta solo para guardar los parámetros de un modelo, con los bytes por número como dato."
     },
     {
       "numero": 14,
       "titulo": "De completar a responder",
+      "nivel": "esencial",
       "carpeta": "14-de-completar-a-responder",
       "practica": "Escribir una conversación como el único texto que recibe el modelo, con marcas que indican quién habla, y pegar adentro un documento ajeno que trae una orden: señalar que las marcas son texto que el modelo aprendió a seguir, no una barrera. Volver a entrenar el modelo de pares con ejemplos de pregunta y respuesta, comparar qué genera antes y después, y mostrar con una tabla de votos cómo elegir la respuesta que más gusta puede premiar una falsa."
     },
     {
       "numero": 15,
       "titulo": "Por qué inventa",
+      "nivel": "esencial",
       "carpeta": "15-por-que-inventa",
       "practica": "Entrenar el modelo de pares solo con frases ciertas, listar todas las que puede generar con hasta ocho palabras y marcar las falsas. Calcular a mano cuándo conviene adivinar en un examen que no descuenta errores y en uno que sí. Comparar, en respuestas guardadas con modelo y fecha, la seguridad que declara un modelo con las veces que acierta."
     },
     {
       "numero": 16,
       "titulo": "Medir un modelo",
+      "nivel": "profundizar",
       "carpeta": "16-medir-un-modelo",
       "practica": "Evaluar respuestas guardadas de dos modelos, con modelo y fecha, contra una referencia simple. Descubrir qué casos ya estaban en el texto de entrenamiento, rehacer la cuenta sin ellos y por grupo, y sortear muchas veces los mismos casos, con repetición, para contar en cuántos sorteos el modelo que ganaba deja de ganar. Decidir con esa cuenta si alcanza para preferir uno, y qué no dice sobre casos de otro tipo. Leer la ficha de un modelo y anotar qué afirma, con qué prueba y en qué fecha."
     },
     {
       "numero": 17,
       "titulo": "Repaso integrador",
+      "nivel": "profundizar",
       "carpeta": "17-repaso-integrador",
       "practica": "Tomar un modelo chico ya entrenado y un texto nuevo, y seguir una predicción desde los tokens hasta la elección, con las cuentas a mano. Intercalar preguntas de las cuatro unidades, proponer la causa probable de tres errores y la prueba que la distinguiría de otra, y ensayar el oral sin ayuda con otra instancia."
     }

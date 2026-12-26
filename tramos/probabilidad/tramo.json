@@ -52,108 +52,126 @@
     {
       "numero": 1,
       "titulo": "Qué quiere decir un 30 %",
+      "nivel": "profundizar",
       "carpeta": "01-que-quiere-decir-un-30",
       "practica": "Revisar en Ciencia de datos, de Irizarry, el §13.1.1 (frecuencia relativa). Decir de dónde sale el número en tres casos (un dado, un registro de colectivos demorados y un pronóstico), reescribirlo como «tantas de cada cien» y nombrar qué se repite. Tirar un dado 20 veces y comparar con lo previsto."
     },
     {
       "numero": 2,
       "titulo": "Contar todos los casos",
+      "nivel": "profundizar",
       "carpeta": "02-contar-todos-los-casos",
       "practica": "Comparar la lista, la tabla y el árbol de la lección 8 de Illustrative Mathematics, grado 7, unidad 8. Contar a mano turnos y menús, primero cuando importa el orden y después cuando no. Buscar un caso contado dos veces y otro donde los resultados no son igual de probables."
     },
     {
       "numero": 3,
       "titulo": "Cuando un dato cambia la probabilidad",
+      "nivel": "profundizar",
       "carpeta": "03-cuando-un-dato-cambia",
       "practica": "Leer los §§13.3 a 13.5.2 de Ciencia de datos, de Irizarry, y ubicar dónde el ejemplo del juicio supone independencia. Armar una tabla de dos entradas con datos ficticios de lluvia y ausencias. Calcular las dos condicionales, la de A dado B y la de B dado A, y explicar por qué difieren. Multiplicar para obtener la probabilidad de que pasen las dos cosas y comprobarla en la tabla."
     },
     {
       "numero": 4,
       "titulo": "Al menos uno",
+      "nivel": "profundizar",
       "carpeta": "04-al-menos-uno",
       "practica": "Seguir la regla de la adición en Ciencia de datos, de Irizarry, §13.5.3, y el complemento en «Paradoja del cumpleaños» de Wikipedia. Con la multiplicación de la clase 3, calcular la probabilidad de que falle al menos una de tres entregas independientes y comprobarla con un árbol que tenga la probabilidad de cada rama. Marcar en un diagrama de conjuntos qué se contó dos veces y decir qué cambia si las entregas comparten camión."
     },
     {
       "numero": 5,
       "titulo": "De la tasa base a la alarma",
+      "nivel": "esencial",
       "carpeta": "05-de-la-tasa-base-a-la-alarma",
       "practica": "Rehacer con personas contadas, sin fórmula, el ejemplo de los alcoholímetros de «Falacia de la frecuencia base» de Wikipedia. Repetir la tabla con una alarma de humo ficticia: predecir cuántos avisos son ciertos, calcularlo y volver a calcularlo con una tasa base diez veces menor."
     },
     {
       "numero": 6,
       "titulo": "Una segunda prueba",
+      "nivel": "profundizar",
       "carpeta": "06-una-segunda-prueba",
       "practica": "Ubicar la probabilidad a priori y la a posteriori en «Teorema de Bayes» de Wikipedia. Leer en el §11.3 del libro de Poldrack cómo tres avisos de la misma máquina cambian la probabilidad y marcar dónde los da por independientes. Actualizar una tabla como las de la clase 5 con un segundo aviso: primero de un detector que falla por otros motivos y después del mismo detector repetido. Explicar por qué el segundo caso no permite multiplicar y rehacer la cuenta con una tasa base mínima y una máxima."
     },
     {
       "numero": 7,
       "titulo": "Cuánto se espera ganar o perder",
+      "nivel": "profundizar",
       "carpeta": "07-valor-esperado",
       "practica": "Leer el juego del dado en Introduction to Probability, de Grinstead y Snell, en inglés, §6.1. Calcular el valor esperado de una garantía extendida ficticia y simular 30 compras con dados o papelitos. Comparar el promedio con la peor pérdida y decir a quién le sirve cada dato."
     },
     {
       "numero": 8,
       "titulo": "Dónde poner el umbral",
+      "nivel": "profundizar",
       "carpeta": "08-donde-poner-el-umbral",
       "practica": "Leer «Punto de corte» en «Sensibilidad y especificidad» de Wikipedia. Con 20 mensajes ficticios ya clasificados y un puntaje para cada uno, contar los errores con tres umbrales. Asignar un costo a cada tipo de error, elegir un umbral y mostrar qué costo o qué tasa base cambiaría la elección."
     },
     {
       "numero": 9,
       "titulo": "Mirar los datos antes de resumirlos",
+      "nivel": "profundizar",
       "carpeta": "09-mediana-y-cuartiles",
       "practica": "Leer los §§11.1 a 11.4 de Ciencia de datos, de Irizarry. Dibujar a mano 15 tiempos de espera ficticios, calcular media, mediana y rango intercuartil y cambiar un solo valor por uno enorme. Elegir qué resumen usar para prometer un horario y cuál para calcular el gasto total. Armar paso a paso la primera hoja de cálculo con esos datos: repetir las cuentas, hacer un gráfico y ver qué cambia con una celda vacía y con un cero."
     },
     {
       "numero": 10,
       "titulo": "Cuánto varía lo que se repite",
+      "nivel": "profundizar",
       "carpeta": "10-cuanto-varia",
       "practica": "Mirar la distribución binomial en Introduction to Probability, de Grinstead y Snell, en inglés, §3.2. Calcular a mano las probabilidades de 0 a 4 aciertos en 4 intentos, con su media y su desvío estándar. En la hoja de la clase 9, sumar una columna de números al azar, repetir el experimento 200 veces y comparar con lo calculado."
     },
     {
       "numero": 11,
       "titulo": "A quién representa la muestra",
+      "nivel": "profundizar",
       "carpeta": "11-a-quien-representa-la-muestra",
       "practica": "Leer el resumen de la lección 14 de Illustrative Mathematics, grado 7, unidad 8, y, para profundizar en inglés, los §§2.1.1 a 2.1.4 de Introduction to Modern Statistics. En tres encuestas ficticias (un club, una app y un barrio), señalar quién no pudo contestar y hacia dónde empuja eso el resultado. Sortear 10 nombres de una lista y compararlos con los 10 primeros."
     },
     {
       "numero": 12,
       "titulo": "Cuánto cambia una estimación",
+      "nivel": "profundizar",
       "carpeta": "12-variacion-entre-muestras",
       "practica": "Comparar las medias de muestras de 5 y de 10 galletas en la lección 17 de Illustrative Mathematics, grado 7, unidad 8. Sacar a mano 10 muestras de 5 papelitos de una bolsa conocida, devolviendo cada papelito antes de sacar el siguiente, y dibujar sus medias. Predecir cuánto se achica la dispersión con cuatro veces más datos y comprobarlo en la hoja de cálculo con 1000 muestras de 5 y 1000 de 20."
     },
     {
       "numero": 13,
       "titulo": "Un intervalo para una proporción",
+      "nivel": "profundizar",
       "carpeta": "13-intervalo-para-una-proporcion",
       "practica": "Leer cómo se vuelve a muestrear en el §8.5 del libro de Poldrack y cómo se dice un intervalo en el §15.6.2 de Ciencia de datos, de Irizarry. El §12.3 de Introduction to Modern Statistics, en inglés, trae el método paso a paso. Armar un intervalo del 95 % volviendo a muestrear los propios datos y escribir qué afirma y qué no. Probar el mismo método con 0 fallas en 40 pruebas, ver por qué ahí no sirve y usar la regla del tres de Wikipedia, en inglés."
     },
     {
       "numero": 14,
       "titulo": "¿Pudo ser azar?",
+      "nivel": "profundizar",
       "carpeta": "14-pudo-ser-azar",
       "practica": "Leer el §9.3.5.4 del libro de Poldrack, que revuelve las etiquetas de dos grupos, o el §11.2 de Introduction to Modern Statistics, en inglés, que mezcla tarjetas. Comparar dos carteles ficticios con 24 tarjetas: mezclar los grupos 20 veces a mano y 1000 en la hoja de cálculo, y contar cuántas veces sale una diferencia igual o más grande, a favor de cualquiera de los dos carteles. Escribir qué significa esa proporción, el valor p, y qué no."
     },
     {
       "numero": 15,
       "titulo": "Cuánto es la diferencia",
+      "nivel": "profundizar",
       "carpeta": "15-cuanto-es-la-diferencia",
       "practica": "Seguir en inglés el §17.2 de Introduction to Modern Statistics y leer «Statistical power» de Statistics Done Wrong o, en español, los §§10.2 y 10.3 del libro de Poldrack. Volver a muestrear cada grupo por separado, armar en la hoja de cálculo el intervalo del 95 % de una diferencia de proporciones y repetirlo con una de promedios. Fijar antes qué diferencia importaría y decidir en tres informes ficticios si faltan datos, si la diferencia es demasiado chica para importar o si hay más de una decisión razonable."
     },
     {
       "numero": 16,
       "titulo": "Muchas comparaciones",
+      "nivel": "profundizar",
       "carpeta": "16-muchas-comparaciones",
       "practica": "Leer el §9.4 del libro de Poldrack o, en inglés, «The p value and the base rate fallacy» de Statistics Done Wrong, incluidas las comparaciones múltiples. Predecir cuántas de 20 comparaciones entre grupos sorteados, sin ninguna diferencia real, van a parecer un hallazgo; hacerlas y contarlas. Repetir la tanda varias veces: si cada comparación tiene un 5 % de parecer un hallazgo, en cerca de una de cada tres tandas no aparece ninguno. Reescribir un informe ficticio que contó solo la comparación más llamativa."
     },
     {
       "numero": 17,
       "titulo": "Se mueven juntos: ¿uno causa el otro?",
+      "nivel": "profundizar",
       "carpeta": "17-asociacion-y-causa",
       "practica": "Leer los §§19.3 y 19.4 de Ciencia de datos, de Irizarry, y la tabla de los cálculos de riñón en «Paradoja de Simpson» de Wikipedia. Rehacer una comparación ficticia separando por un tercer factor. En tres titulares ficticios, reconocer cuál se explica por un tercer factor, cuál por causa invertida y cuál por regresión a la media, y decir qué dato o qué sorteo lo mostraría."
     },
     {
       "numero": 18,
       "titulo": "Repaso integrador",
+      "nivel": "profundizar",
       "carpeta": "18-repaso-integrador",
       "practica": "Sin ayuda, resolver un informe nuevo que mezcla un aviso, una encuesta y una comparación, sin que diga qué método usar. Rehacer una cuenta con otra tasa base y otra con otra muestra, y predecir el resultado antes de calcularlo. Intercalar preguntas de todas las unidades y ensayar el oral con otra instancia."
     }

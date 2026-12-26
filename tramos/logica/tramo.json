@@ -48,96 +48,112 @@
     {
       "numero": 1,
       "titulo": "Proposiciones y conectores",
+      "nivel": "esencial",
       "carpeta": "01-proposiciones",
       "practica": "Revisar los conectores en la parte II de forall x: Calgary en inglés. Completar a mano una tabla de verdad de la parte III y contrastarla con la corrección automática."
     },
     {
       "numero": 2,
       "titulo": "Implicaciones y contraejemplos",
+      "nivel": "profundizar",
       "carpeta": "02-implicaciones",
       "practica": "Identificar el antecedente y el consecuente de un condicional en la parte II de forall x: Calgary en inglés y buscar una asignación que haga falsa la implicación."
     },
     {
       "numero": 3,
       "titulo": "Predicados y cuantificadores",
+      "nivel": "profundizar",
       "carpeta": "03-cuantificadores",
       "practica": "Leer las partes V y VI de forall x: Calgary en inglés para interpretar cuantificadores. Expresar una condición sobre un conjunto finito y escribir su negación."
     },
     {
       "numero": 4,
       "titulo": "Conjuntos de elementos",
+      "nivel": "profundizar",
       "carpeta": "04-conjuntos",
       "practica": "Reconocer la notación de conjuntos en Discrete Mathematics de Levin en inglés, §5.1. Calcular unión, intersección y diferencia de dos conjuntos de nodos."
     },
     {
       "numero": 5,
       "titulo": "Relaciones entre pares",
+      "nivel": "profundizar",
       "carpeta": "05-relaciones",
       "practica": "Consultar las propiedades de las relaciones en Discrete Mathematics de Levin en inglés, §2.6. Decidir si una relación es simétrica o transitiva y justificarlo con pares concretos."
     },
     {
       "numero": 6,
       "titulo": "Cuándo una relación es función",
+      "nivel": "profundizar",
       "carpeta": "06-funciones",
       "practica": "Buscar la definición de función en Discrete Mathematics de Levin en inglés, §5.2. Verificar que cada entrada tenga una única imagen y revisar el resultado con autocorrección."
     },
     {
       "numero": 7,
       "titulo": "El paso inductivo",
+      "nivel": "profundizar",
       "carpeta": "07-induccion",
       "practica": "Distinguir el caso base de la hipótesis en Discrete Mathematics de Levin en inglés, §4.5. Demostrar una identidad de sumas."
     },
     {
       "numero": 8,
       "titulo": "Inducción fuerte",
+      "nivel": "profundizar",
       "carpeta": "08-induccion-fuerte",
       "practica": "Comparar las dos formas de inducción en Discrete Mathematics de Levin en inglés, §§4.5–4.6. Señalar qué casos anteriores necesita una demostración incompleta."
     },
     {
       "numero": 9,
       "titulo": "Restos y congruencias",
+      "nivel": "profundizar",
       "carpeta": "09-restos",
       "practica": "Identificar «Remainder Classes» en Discrete Mathematics de Levin en inglés, §6.2. Agrupar números por su resto y verificar a mano las clases obtenidas."
     },
     {
       "numero": 10,
       "titulo": "Cálculo modular",
+      "nivel": "profundizar",
       "carpeta": "10-calculo-modular",
       "practica": "Consultar las operaciones modulares de Mathematics for Computer Science en inglés, §8.6. Resolver congruencias pequeñas con autocorrección y justificar una de ellas por inducción."
     },
     {
       "numero": 11,
       "titulo": "Del dominio de prueba al grafo",
+      "nivel": "profundizar",
       "carpeta": "11-grafo-del-dominio",
       "practica": "Revisar la notación de grafos dirigidos de Mathematics for Computer Science en inglés, capítulo 9. Leer en un archivo local el grafo de ataque dado del dominio de prueba e identificar nodos y aristas."
     },
     {
       "numero": 12,
       "titulo": "Qué cuenta como camino",
+      "nivel": "profundizar",
       "carpeta": "12-recorridos-y-caminos",
       "practica": "Distinguir recorrido y camino en Mathematics for Computer Science en inglés, §9.2. Comprobar dos secuencias de nodos y justificar dónde una deja de ser válida."
     },
     {
       "numero": 13,
       "titulo": "Alcanzabilidad y ciclos",
+      "nivel": "profundizar",
       "carpeta": "13-alcanzables",
       "practica": "Buscar la definición de alcanzabilidad en Algorithms en inglés, §4.2. Describir la búsqueda de caminos en pseudocódigo y hacer una traza a mano sobre el grafo dado. Probar qué pasa con un ciclo y con un nodo aislado."
     },
     {
       "numero": 14,
       "titulo": "Cuánto trabajo hace la búsqueda",
+      "nivel": "profundizar",
       "carpeta": "14-cuanto-trabajo",
       "practica": "Leer la notación asintótica en Mathematics for Computer Science en inglés, §13.7. Contar nodos y aristas examinados en dos grafos y comparar cómo crece el costo."
     },
     {
       "numero": 15,
       "titulo": "Por qué funciona la búsqueda",
+      "nivel": "profundizar",
       "carpeta": "15-por-que-funciona",
       "practica": "Releer en inglés el criterio de alcanzabilidad de Algorithms, §4.2. Demostrar que cada camino devuelto es válido, que se detectan los destinos alcanzables y que la búsqueda termina."
     },
     {
       "numero": 16,
       "titulo": "Repaso integrador",
+      "nivel": "profundizar",
       "carpeta": "16-repaso-integrador",
       "practica": "Reconocer la hipótesis de una demostración por inducción en Discrete Mathematics de Levin en inglés, §4.5. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }

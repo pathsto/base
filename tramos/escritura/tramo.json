@@ -54,48 +54,56 @@
     {
       "numero": 1,
       "titulo": "Cómo leer documentación en inglés",
+      "nivel": "esencial",
       "carpeta": "01-leer-documentacion",
       "practica": "Leer en inglés un aviso de Mozilla Foundation Security Advisories en dos pasadas: recorrer los encabezados para localizar producto y versión corregida y después cotejar el impacto con «Impact key»."
     },
     {
       "numero": 2,
       "titulo": "Qué necesita quien reproduce el hallazgo",
+      "nivel": "profundizar",
       "carpeta": "02-reproducir-hallazgo",
       "practica": "Leer en inglés el §7.6 de Technical Writing Essentials, edición de 2019, para ubicar las partes de un informe. Preparar un archivo local con las fuentes y los pasos para verificar un hallazgo propio del dossier."
     },
     {
       "numero": 3,
       "titulo": "Un aviso para dos públicos",
+      "nivel": "esencial",
       "carpeta": "03-dos-publicos",
       "practica": "Comparar las cabeceras de dos avisos de Mozilla Foundation Security Advisories en inglés. Reescribir cada aviso para quien administra el sistema y para quien decide qué hacer."
     },
     {
       "numero": 4,
       "titulo": "La versión técnica",
+      "nivel": "profundizar",
       "carpeta": "04-version-tecnica",
       "practica": "Identificar el conocimiento previo del lector con «Audience» de Technical Writing One en inglés. Repetir la verificación siguiendo el informe técnico al pie de la letra y corregir el primer paso ambiguo."
     },
     {
       "numero": 5,
       "titulo": "El resumen ejecutivo",
+      "nivel": "profundizar",
       "carpeta": "05-resumen-ejecutivo",
       "practica": "Distinguir los dos tipos de resumen en Technical Writing de Open Oregon en inglés, §10.3. Escribir la versión ejecutiva del hallazgo con el impacto, la decisión pendiente y la evidencia que la justifica."
     },
     {
       "numero": 6,
       "titulo": "Riesgo e incertidumbre",
+      "nivel": "profundizar",
       "carpeta": "06-riesgo-incertidumbre",
       "practica": "Leer «Messages and Audiences» del manual CERC en inglés. Comparar las dos versiones y corregir frases que exageren el riesgo u oculten una limitación."
     },
     {
       "numero": 7,
       "titulo": "La exposición oral",
+      "nivel": "profundizar",
       "carpeta": "07-exposicion-oral",
       "practica": "Leer «Using Visual Aids» de Technical Writing Essentials en inglés (§8.3). Preparar un gráfico o diagrama con la evidencia del hallazgo. Al exponerlo, señalar qué dato respalda la conclusión y responder una objeción."
     },
     {
       "numero": 8,
       "titulo": "Repaso integrador",
+      "nivel": "profundizar",
       "carpeta": "08-repaso-integrador",
       "practica": "Distinguir alcance e impacto en un nuevo aviso de Mozilla Foundation Security Advisories en inglés y resumirlo para dos públicos. Intercalar preguntas de todas las unidades con casos nuevos y ensayar el oral sin ayuda con otra instancia."
     }
