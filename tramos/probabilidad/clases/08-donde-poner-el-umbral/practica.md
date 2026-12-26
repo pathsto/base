@@ -1,10 +1,14 @@
-# Elegí el umbral de un filtro de mensajes (130 min)
+# Elegí el umbral de un filtro de mensajes (97 min)
+
+Lo esencial suma 97 minutos. La parte 1 y una sección al final de la parte 4 son **optativas** y agregan 33. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda, con papel y calculadora común.** En la parte 1 se abre un artículo, después de anotar tu respuesta. Podés cortar entre una parte y otra.
 
 Los mensajes, los puntajes, los costos y las tasas son **ficticios**.
 
-## 1. Qué error preferís evitar (15 min)
+## 1. Optativa: qué error preferís evitar (15 min)
+
+**Esta parte es optativa.** Si la salteás, no ves dos ejemplos de salud donde conviene evitar errores distintos. La primera y la segunda lectura ya dicen cómo se decide: pasá a la parte 2.
 
 Estas dos situaciones están resumidas de Wikipedia. Son ejemplos para pensar el umbral, no consejos médicos.
 
@@ -68,18 +72,25 @@ Para probarlo, juntaron 10 estafas y 10 mensajes legítimos. Dos personas leyero
 
 **Para retomar:** guardá las cuentas.
 
-## 4. Cambiar la tasa base (45 min)
+## 4. Cambiar la tasa base (27 min)
 
 En la prueba, la mitad eran estafas. En la casilla llegan **10 estafas de cada 100 mensajes**. Volvé a los costos de 5 y 40 minutos.
 
 1. Pensá en 1000 mensajes de la casilla. ¿Cuántas son estafas y cuántos, legítimos? ¿A cuántos representa cada estafa de la prueba, y a cuántos cada legítimo?
 2. Calculá el costo cada 1000 mensajes con 30, 50 y 70. Elegí.
-3. Revisá si entre todos los umbrales hay uno mejor. Empezá con umbral 6, que avisa por los 20 mensajes, y calculá su costo cada 1000. Después subí al puntaje siguiente de tu lista. Si el mensaje que dejaste atrás era legítimo, el costo baja; si era una estafa, sube. ¿Cuánto, en cada caso? Si dejás atrás dos mensajes con el mismo puntaje, sumá los dos cambios. Terminá en 98, que no avisa nunca.
-4. Control: al llegar a 30, 50 y 70 tenés que tener los costos del punto 2, y en 98, el costo de dejar pasar las 100 estafas. Si no coincide, revisá el último mensaje que dejaste atrás.
-5. En otra casilla llegan 2 estafas de cada 100 mensajes. Calculá el costo cada 1000 con 30, 50 y 70. ¿Cambia la elección?
-6. Escribí qué supone esta cuenta sobre los puntajes de los mensajes que llegan.
+3. En otra casilla llegan 2 estafas de cada 100 mensajes. Calculá el costo cada 1000 con 30, 50 y 70. ¿Cambia la elección?
+4. Escribí qué supone esta cuenta sobre los puntajes de los mensajes que llegan.
 
-**Para retomar:** guardá las dos elecciones y la lista de costos.
+**Para retomar:** guardá las dos elecciones.
+
+### Optativa: recorrer todos los umbrales (18 min)
+
+**Esta parte es optativa.** Si la salteás, comparás solo los tres umbrales dados, y no sabés si hay otro mejor. Lo que sigue usa siempre umbrales dados: pasá a la parte 5.
+
+1. Revisá si entre todos los umbrales hay uno mejor. Empezá con umbral 6, que avisa por los 20 mensajes, y calculá su costo cada 1000. Después subí al puntaje siguiente de tu lista. Si el mensaje que dejaste atrás era legítimo, el costo baja; si era una estafa, sube. ¿Cuánto, en cada caso? Si dejás atrás dos mensajes con el mismo puntaje, sumá los dos cambios. Terminá en 98, que no avisa nunca.
+2. Control: al llegar a 30, 50 y 70 tenés que tener los costos que ya calculaste, y en 98, el costo de dejar pasar las 100 estafas. Si no coincide, revisá el último mensaje que dejaste atrás.
+
+**Para retomar:** guardá la lista de costos.
 
 ## 5. Un caso nuevo (20 min)
 

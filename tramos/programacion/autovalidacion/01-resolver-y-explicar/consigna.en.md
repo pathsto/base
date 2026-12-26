@@ -1,10 +1,12 @@
 ---
-original: a156d2a54832
+original: f0a950b466bf
 ---
 
 # Challenge 1 · Solve and explain with the four steps
 
 It covers classes 1 to 4 and can be solved with what you have seen up to class 4.
+
+**The whole challenge uses classes to go deeper:** 1, 2, 3 and 4. The calculations are additions, so you can try it even if you did only the essential classes. If you get stuck looking for the general rule, leave it until you do those classes. It is for practice and does not hold anything up.
 
 You solve a new problem with Pólya’s four steps: understand, plan, carry out and look back. You write each answer with its reason and validate your work with an agent or with the solution for comparison. You do not have to wait for anyone.
 

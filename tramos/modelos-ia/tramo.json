@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "saber_antes": [
     "Escribir y probar un programa corto en Python con funciones, listas y diccionarios, por ejemplo uno que cuente cuántas veces aparece cada palabra.",
-    "Leer una tabla de verdad, decir si una regla es una función y comparar cómo crece el trabajo al duplicar los datos. Lo usan varias de las clases 1 a 13; la 14 y la 15 no lo piden.",
+    "Leer una tabla de verdad, decir si una regla es una función y comparar cómo crece el trabajo al duplicar los datos. Lo usan varias de las clases 1 a 13; la 5, la 14 y la 15 no lo piden.",
     "No hace falta saber probabilidad, logaritmos, derivadas ni matrices: lo que se usa se construye acá, desde contar y dividir.",
     "No hace falta conocer otras partes de Python: dividir, leer un archivo, partir un texto, recorrer un diccionario, sortear y calcular potencias, raíces y logaritmos se presentan en la clase que los usa, con un ejemplo resuelto."
   ],

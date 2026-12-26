@@ -5,7 +5,6 @@
 1. 1500 ÷ 10.000 = 0,15. La nueva se paga si evita **15 casas con falsas alarmas de cada 100**: 15 puntos.
 2. Varias valen. Lo bajan, por ejemplo, las molestias a los vecinos o que alguien deje de hacerle caso a la alarma. Lo sube que quienes enseñan tengan poco tiempo.
 3. Entero por debajo: no cambiar por esta razón, aunque la diferencia exista. Con el número adentro: no se sabe si llega, y la decisión depende de lo que cueste equivocarse.
-4. Sirve cualquier número con una razón. Por ejemplo: «3 minutos, porque en diez envíos se gana media hora».
 
 Si en el punto 1 pusiste otro número con un criterio que se entiende, usá el tuyo en lo que sigue.
 
@@ -25,26 +24,28 @@ Si en el punto 1 pusiste otro número con un criterio que se entiende, usá el t
 
 Que las tres hayan dado 15 en la primera bolsa es casualidad. Con estas bolsas, unas 95 de cada 100 diferencias caen entre 5 y 61. Una de afuera es rara, pero vale: revisá los conteos y dejala como está.
 
-## 3. Mil diferencias en la hoja
+## 3. Mil diferencias
 
 Con las 1000 diferencias de la tabla:
 
 - **Abajo:** 20 + 4 = 24, y con las 3 que dan 4 llegamos a 27. La primera que queda da **4**.
 - **Arriba:** 21 dan 62 o más, y con las 6 que dan 61 llegamos a 27. La última que queda da **61**.
 
-El intervalo va **de 4 a 61 puntos**. En tu hoja puede cambiar un poco. Repetimos las 1000 remuestras 20.000 veces: abajo salió casi siempre entre 1 y 10, y arriba, entre 57 y 65. Si te dio algo bastante afuera, revisá las fórmulas.
+El intervalo va **de 4 a 61 puntos**. Si armaste la hoja, puede cambiar un poco. Repetimos las 1000 remuestras 20.000 veces: abajo salió casi siempre entre 1 y 10, y arriba, entre 57 y 65. Si te dio algo bastante afuera, revisá las fórmulas.
 
-8. Deja afuera el 0 y contiene el 15.
-9. Es un caso del medio y valen dos respuestas:
+1. Deja afuera el 0 y contiene el 15.
+2. Es un caso del medio y valen dos respuestas:
    - **Usar la nueva y seguir midiendo.** Si la diferencia real fuera de 4 puntos, ahorraría 400 pesos por casa y gastaría 1500: perdería 1100. Si fuera de 34, ganaría 1900.
    - **Sortear más casas antes de cambiar.** Tiene sentido si el cambio es difícil de deshacer.
 
    No se sostiene «está comprobado que se paga», porque quedan valores menores que 15, ni «no sirve», porque el intervalo apunta a que hay una mejora.
-10. Una versión: «En la prueba, hubo falsas alarmas en 64 de cada 100 casas con la explicación de siempre y en 30 de cada 100 con la nueva. Con un 95 % de confianza, la nueva evita entre 4 y 61 casas con falsas alarmas de cada 100». El 34 es de estas 45 casas.
+3. Una versión: «En la prueba, hubo falsas alarmas en 64 de cada 100 casas con la explicación de siempre y en 30 de cada 100 con la nueva. Con un 95 % de confianza, la nueva evita entre 4 y 61 casas con falsas alarmas de cada 100». El 34 es de estas 45 casas.
 
 **¿Se puede confiar en el 95 % con 25 y 20 casas?** Un programa inventó un caso con 64 % y 30 % reales y repitió todo 10.000 veces. El intervalo contuvo la diferencia en 9412. Es un poco menos de 95 de cada 100, y acá alcanza para usarlo. Con menos casas, o con porcentajes cercanos a 0 % o 100 %, puede bajar más.
 
-## 4. Dos promedios
+## 4. Dos promedios (optativa)
+
+**Los minutos que te importaban.** Sirve cualquier número con una razón. Por ejemplo: «3 minutos, porque en diez envíos se gana media hora».
 
 Con las listas de la consigna, sacando 25 de cada punta, quedan −2,47 y 4,40: el intervalo va **de −2,5 a 4,4 minutos**. En tu hoja, abajo debería dar entre −2,8 y −1,7, y arriba, entre 3,8 y 4,8.
 
@@ -60,11 +61,11 @@ Los mismos datos llevan a decisiones distintas porque cambia lo que se necesita.
 
 Son 15 envíos por grupo. En la tercera lectura, con esa cantidad, el método acertó 9315 de 10.000 veces: conviene decirlo.
 
-## 5. Encontrar una diferencia
+## 5. Encontrar una diferencia (optativa)
 
 Ayuda tener más datos y que la diferencia real sea más grande. Poldrack agrega un tercer factor: cuántos falsos hallazgos se aceptan. Si se acepta menos riesgo de anunciar una diferencia que no existe, también se escapan más de las que existen.
 
-«Tardan lo mismo» no se sigue. En el intervalo de arriba están el 0, un ahorro de 4 minutos y una demora de 2. Se puede decir que con 30 envíos no se los distingue.
+«Tardan lo mismo» no se sigue. En ese intervalo están el 0, un ahorro de 4 minutos y una demora de 2. Se puede decir que con 30 envíos no se los distingue.
 
 ## 6. Tres informes
 

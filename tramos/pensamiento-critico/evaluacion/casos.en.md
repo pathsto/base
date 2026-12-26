@@ -1,5 +1,5 @@
 ---
-original: f442fc089710
+original: 946af61d4b9f
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -29,8 +29,8 @@ The admissions log of the local hospital's emergency room records the motorbike 
 
 1. **Reconstruct.** Write the premises, the intermediate conclusion, the final conclusion and the premise the association takes for granted.
 2. **Justification.** Do the premises justify the conclusion? If there is a flaw, name it and show it with data from the case.
-3. **Evidence.** For “there are more accidents since the company changed”: which source in the case supports it? Is it primary or secondary for that question? What evidence would rule it out? How much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in how the association chose its numbers? What needs to be checked in the assistant's answer, and how?
+3. **Evidence.** For “there are more accidents since the company changed”: which source in the case supports it? Is it primary or secondary for that question? What evidence would rule it out? How much certainty does it give today? A primary source comes from whoever observed, measured or recorded the fact; a secondary one tells what another source observed.
+4. **Biases and plausible answers.** What bias do you see in how the association chose its numbers? It can be confirmation bias (looking for or accepting only what proves you right) or anchoring (staying close to the first figure you saw). What needs to be checked in the assistant's answer, and how?
 5. **Decide, predict and check.** This week the association has to decide whether to ask to go back to the old company. What do you recommend, and why? Then predict: if the avenue reopens in May and the company stays the same, roughly how many accidents do you expect? Write the prediction before reading “To compare”, which has the data.
 
 
@@ -61,8 +61,8 @@ The cooperative's complaint log records leak complaints each month. The technica
 
 1. **Reconstruct.** Premises, intermediate conclusion, final conclusion and implicit premise.
 2. **Justification.** Do the premises justify the conclusion? If there is a flaw, name it and show it with the case. If there isn't, explain what makes it follow and how far.
-3. **Evidence.** For “the new pipes reduced leaks on Belgrano”: which source in the case supports it?, is it primary or secondary for that question?, what data would rule it out?, how much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in the member's reply? What has to be checked in the assistant's answer, and how?
+3. **Evidence.** For “the new pipes reduced leaks on Belgrano”: which source in the case supports it?, is it primary or secondary for that question?, what data would rule it out?, how much certainty does it give today? A primary source comes from whoever observed, measured or recorded the fact; a secondary one tells what another source observed.
+4. **Biases and plausible answers.** What bias do you see in the member's reply? It can be confirmation bias (looking for or accepting only what proves you right) or anchoring (staying close to the first figure you saw). What has to be checked in the assistant's answer, and how?
 5. **Decide, predict and check.** Do you recommend that the cooperative replace the pipes on Sarmiento? Decide and justify it with the table. Sarmiento had 6 complaints a month over the last year. Predict: if the pipes are replaced, how many complaints a month do you expect in the next two months, roughly?
 
 
@@ -93,8 +93,8 @@ The system's timesheet shows that the two test weeks coincided with the end-of-y
 
 1. **Reconstruct.** Premises, intermediate conclusion, final conclusion and implicit premise.
 2. **Justification.** Does the conclusion follow? If there are flaws, name them and show them with the case.
-3. **Evidence.** For “the new system is more tiring”: which source in the case is most useful? Primary or secondary for that question? What evidence would rule it out? How much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in the discussion about the resignations? What needs to be checked in the assistant's answer, and how?
+3. **Evidence.** For “the new system is more tiring”: which source in the case is most useful? Primary or secondary for that question? What evidence would rule it out? How much certainty does it give today? A primary source comes from whoever observed, measured or recorded the fact; a secondary one tells what another source observed.
+4. **Biases and plausible answers.** What bias do you see in the discussion about the resignations? It can be confirmation bias (looking for or accepting only what proves you right) or anchoring (staying close to the first figure you saw). What needs to be checked in the assistant's answer, and how?
 5. **Decide, predict and check.** Would you drop the system this week? Decide and justify it with the table. Then predict: the campaign ends, hours go back to 38 in both teams and the survey is repeated with the whole morning team. What proportion do you expect to say they are more tired?
 
 
@@ -127,8 +127,8 @@ In October, the children's room tried the three-week period and the adults' room
 
 1. **Reconstruct.** Premises, intermediate conclusion, final conclusion and implicit premise.
 2. **Justification.** Do the president's premises justify the conclusion? If there is a flaw, name it and show it with the case. Also say whether the conclusion could be true anyway.
-3. **Evidence.** For “with three weeks more books are returned on time”: which source in the case is most useful?, primary or secondary for that question?, what data would rule it out?, how much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in the discussion about lost books? What has to be checked in the assistant's answer, and how?
+3. **Evidence.** For “with three weeks more books are returned on time”: which source in the case is most useful?, primary or secondary for that question?, what data would rule it out?, how much certainty does it give today? A primary source comes from whoever observed, measured or recorded the fact; a secondary one tells what another source observed.
+4. **Biases and plausible answers.** What bias do you see in the discussion about lost books? It can be confirmation bias (looking for or accepting only what proves you right) or anchoring (staying close to the first figure you saw). What has to be checked in the assistant's answer, and how?
 5. **Decide, predict and check.** Would you move the whole library to three weeks? Decide and justify it with the table. Then predict: in November the adults' room tries three weeks. What share of on-time returns do you expect, roughly?
 
 

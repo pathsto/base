@@ -241,6 +241,30 @@
       "explicacion": "El de 20 puede convertir muchas palabras en `<desconocido>`, que es fácil de acertar. Hay que comparar con el mismo vocabulario, o decir cuántas desconocidas tuvo cada uno. Clase 8."
     },
     {
+      "id": "vf-med-11",
+      "tipo": "opcion",
+      "enunciado": "En los mismos 10 tokens, un modelo tenía como opción más probable la que siguió en 9, y otro, en 6. El segundo puede tener menos sorpresa promedio.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Contar aciertos no mira cuánto falla. Si el primero le daba 1/4096 al token que erró, solo ahí suma 12 bits; el segundo puede haber fallado siempre por poco. Clase 5."
+    },
+    {
+      "id": "vf-med-12",
+      "tipo": "opcion",
+      "enunciado": "En una tabla de pares, una fila tiene las cuentas 6 y 2, y otros cuatro tokens en 0. Al sumar 1 a cada cuenta, la probabilidad del primero queda igual, porque a todos se les sumó lo mismo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Baja de 6/8 a 7/14, que es 1/2. El total crece 6, uno por cada token de la lista: lo que ganan los que estaban en 0 lo pierden los otros. Clase 5."
+    },
+    {
       "id": "vf-ctx-01",
       "tipo": "opcion",
       "enunciado": "Con una ventana de dos palabras a cada lado, el vector de `rama` cuenta 4 veces a `hoja`, y el de `hoja`, 1 vez a `rama`. Las dos cuentas pueden estar bien.",

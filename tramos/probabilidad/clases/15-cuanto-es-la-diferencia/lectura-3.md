@@ -40,7 +40,7 @@ Con pocos casos, las bolsas copian mal lo que pasa afuera y el método acierta m
 | Promedios de dos listas de tiempos, con 5 datos por grupo | 8743 |
 | Las mismas listas, con 15 por grupo | 9315 |
 
-Las dos listas son las de los recorridos que vas a usar en la práctica.
+Las dos listas son las de los recorridos de la parte 4 de la práctica, que es optativa.
 
 En la primera fila fallaron 1402. En 1385 de ellas, uno de los dos grupos había salido sin ningún caso. Su bolsa da siempre 0 %, como si ese porcentaje se conociera con exactitud.
 

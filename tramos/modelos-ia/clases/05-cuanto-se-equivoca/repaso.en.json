@@ -1,8 +1,8 @@
 {
-  "original": "330ccccb9d9f",
+  "original": "e343b4fc1482",
   "preguntas": {
     "rep-1": {
-      "enunciado": "Fictional case. A row has two options, in this order: “sun” 0.6 and “cloud” 0.4. The draw follows the rule from class 4. What comes out with the number 0.60? And with 0.59? What probability did the row give to what came out in each case?",
+      "enunciado": "Fictional case. A row has two options, in this order: “sun” 0.6 and “cloud” 0.4. To draw, the proportions are added up in order and the first option that takes the sum past the number comes out. What comes out with the number 0.60? And with 0.59? What probability did the row give to what came out in each case?",
       "respuesta_modelo": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6.",
       "explicacion": "With 0.60 “cloud” comes out, which had 0.4. With 0.59 “sun” comes out, which had 0.6. The proportions are accumulated: “sun” reaches up to 0.6 and “cloud”, up to 1. The first option whose running total is greater than the number comes out, and 0.6 is not greater than 0.60. The most likely mistake is to give the edge to “sun”. The less likely option coming out does not change the row: “cloud” still has 0.4. Today you will use that probability for something else."
     },

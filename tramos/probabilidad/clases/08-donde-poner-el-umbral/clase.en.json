@@ -1,8 +1,8 @@
 {
-  "original": "436074e6e880",
+  "original": "ee912d11e86a",
   "titulo": "Where to set the threshold",
   "saber_antes": [
-    "From Logic 01 and 04, negating a condition and working out the intersection and the complement of two groups of cases.",
+    "Splitting cases by a condition: the ones that don't reach “40 or more” are the ones with “less than 40”, and a case that meets two conditions is counted only once.",
     "Working out how many “4 out of every 100” is for a given quantity.",
     "You don't need to know how to program. Base rate, false positive and false negative are explained here."
   ],
@@ -16,13 +16,14 @@
   },
   "objetivos": [
     "Count the false positives and the false negatives of a threshold, including when there are ties.",
-    "Work out the total cost of several thresholds and choose one, comparing it with all the possible ones.",
+    "Work out the total cost of several thresholds and choose one.",
+    "Optional: compare the chosen one with all the possible thresholds.",
     "Reweight the cases in a test according to the base rate and say what the calculation assumes.",
     "Show which change in a cost or in the base rate changes the choice."
   ],
   "bibliografia": {
     "sensibilidad": {
-      "para_que": "The two situations in the practice come from the Spanish edition, which says when one error is preferred to the other. It doesn't count costs: that part is our own. The practice opens the English edition, which shows what changes when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
+      "para_que": "The two situations in part 1 of the practice, which is optional, come from the Spanish edition, which says when one error is preferred to the other. It doesn't count costs: that part is our own. The practice opens the English edition, which shows what changes when the cutoff moves: https://en.wikipedia.org/wiki/Sensitivity_and_specificity"
     },
     "google-umbral": {
       "para_que": "The same problem with a spam filter and a control for moving the threshold. Careful: there, it alerts if the score is above the threshold, and it says that on a tie each program decides differently."
@@ -55,7 +56,7 @@
       "titulo": "With your calculation on paper · 6 min"
     },
     "practica": {
-      "titulo": "Choose the threshold for a message filter · 130 min"
+      "titulo": "Choose the threshold for a message filter · 97 min"
     },
     "error": {
       "titulo": "The checkout report · 20 min",

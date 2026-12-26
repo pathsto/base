@@ -2,6 +2,8 @@
 
 Cubre las clases 1 a 4 y se resuelve con lo visto hasta la 4.
 
+**Usa clases para profundizar en todo el desafío:** la 1, la 2, la 3 y la 4. Las cuentas son sumas, así que podés intentarlo aunque hayas hecho solo las esenciales. Si te trabás al buscar la regla general, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
+
 Resolvés un problema nuevo con los cuatro pasos de Pólya: entender, planear, ejecutar y mirar atrás. Escribís cada respuesta con su razón y validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
 
 - **Ayuda permitida: tus clases.** Podés releer las clases 1 a 4. El asistente entra recién para validar.

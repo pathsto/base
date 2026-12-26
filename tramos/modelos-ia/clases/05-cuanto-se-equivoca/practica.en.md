@@ -1,9 +1,11 @@
 ---
-original: 3a793117b51d
+original: 0d38cb89d6d0
 ---
 # From a row to a decision
 
-**Allowed help: documentation.** The three readings, the surprise table, a calculator and the [Python tutorial](https://docs.python.org/3.14/tutorial/index.html). Predictions are done without help. No assistant is needed. All the cases are fictional.
+The essential part of the practice is parts 1, 2, 3 and 5, and it adds up to 100 minutes. Part 4 is **optional** and adds 45. You can do the rest of the class in full without it.
+
+**Allowed help: documentation.** The three readings, the surprise table, a calculator and, for part 4, the [Python tutorial](https://docs.python.org/3.14/tutorial/index.html). Predictions are done without help. No assistant is needed. All the cases are fictional.
 
 **Decimals.** Look up each probability the way the table says and write each surprise with two decimal places. Round the average to two decimal places, only at the end. The program in part 4 does not round the probability, so it can give up to 0.08 more or less than the table. A difference like that is fine.
 
@@ -89,9 +91,11 @@ The test has two sentences that are not on that list: **the cat sleeps `<end>`**
 
 If a row does not add up to 1, check whether you divided by the new total, which is the old total plus 8.
 
-**To pick up again:** keep the four averages. The program that follows works them out again.
+**To pick up again:** keep the four averages. You will use them in what you hand in.
 
-## 4. Let a program count it (45 min)
+## 4. Optional: let a program count it (45 min)
+
+**This part is optional.** If you skip it, you do not have a program that repeats the measurement. The calculations in part 3 already show the same thing: go to part 5.
 
 Save this in a file called `measure.py`. It has four gaps, marked with `____`.
 

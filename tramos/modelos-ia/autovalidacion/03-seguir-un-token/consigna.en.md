@@ -1,10 +1,12 @@
 ---
-original: dade765c86eb
+original: 92f6e6678e7d
 ---
 
 # Challenge 3 · Follow a token through attention, layers and the context window
 
 It covers classes 9 to 13 and can be solved with what you have seen up to class 13.
+
+**The whole challenge uses classes to go deeper:** 10, 12 and 13. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You will follow a token by hand through a toy model: which text reaches it, what it looks at and what it answers. Then you change one word so that the weights move but the answer does not, and another so that the answer moves. You validate it with an agent or with the page for comparison. You do not have to wait for anyone.
 

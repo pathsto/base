@@ -1,5 +1,5 @@
 ---
-original: a1fb6719f274
+original: 30356c1590db
 ---
 # Resampling your own data (10 min)
 
@@ -48,6 +48,6 @@ Those two cutoffs are called the **2.5th percentile** and the **97.5th percentil
 
 The method treats the sample as if it were a small copy of all the orders. That's reasonable when the sample was drawn at random and isn't very small. If all 50 came from the same neighborhood, the resamples would repeat that neighborhood a thousand times and the interval wouldn't warn you.
 
-Making 10,000 resamples doesn't add information about the orders either: there are still 50 data points. It only makes the two cutoffs more stable.
+Making 10,000 resamples doesn't add information about the orders either: there are still 50 data points. It only makes the two cutoffs more stable. With four times as many orders drawn, though, the interval would be about half as wide, like the spread of the means in class 12.
 
 > **Source:** the bag method and the percentiles are adapted from [Introduction to Modern Statistics, §§12.1 and 12.3](https://openintro-ims.netlify.app/foundations-bootstrapping), by Mine Çetinkaya-Rundel and Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Changes: summary, with our own case and numbers. That the method fails more often with small samples is also stated by [Poldrack, §8.5](https://statsthinking21.github.io/statsthinking21-core-site/resampling-and-simulation.html), CC BY-NC 4.0, link only.

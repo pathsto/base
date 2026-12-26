@@ -36,9 +36,9 @@ La fila tiene que seguir sumando 1: 4 + 2 + 6 × 1 = 12. Por eso, lo que ganan l
 
 - **Se decide antes de medir**, sin mirar qué tokens siguieron.
 - **Se aplica igual a los dos modelos**, en todas las filas y con la misma lista de tokens, incluido `<fin>`.
-- **Se dice en el informe.** Cuánto sumar es una decisión. Sumar 1 es lo más simple, y en filas con pocas cuentas les saca mucho a los pares conocidos. Si dos modelos quedan muy cerca, el ganador puede cambiar con otra cantidad. Cómo elegirla se ve más adelante en el tramo.
+- **Se dice en el informe.** Cuánto sumar es una decisión. Si sumás 0,5 en lugar de 1, el total crece 0,5 por cada token de la lista: acá, 8 × 0,5 = 4. La fila pasa de 4 a 8, y «pan» queda en 0,5/8, que es 1/16. Sumar 1 es lo más simple, y en filas con pocas cuentas les saca mucho a los pares conocidos. Si dos modelos quedan muy cerca, el ganador puede cambiar con otra cantidad. Cómo elegirla se ve en la clase 8, si querés seguir.
 
-Todo esto supone que cada token de la prueba está en la lista. Qué hacer con una palabra que no está también queda para más adelante.
+Todo esto supone que cada token de la prueba está en la lista. Qué hacer con una palabra que no está también se ve en esa clase.
 
 ## Para llevarte
 

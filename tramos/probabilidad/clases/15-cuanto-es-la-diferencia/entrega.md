@@ -11,8 +11,8 @@
 ## Tu evidencia
 
 - Copiá las tres diferencias a mano y de dónde salieron: papelitos o las del programa.
-- Copiá los dos intervalos, el de las alarmas y el de los recorridos, y en qué orden restaste.
-- Copiá las dos diferencias que te importaban y el criterio de cada una. Subrayá lo que escribiste antes de ver los datos.
+- Copiá el intervalo de las alarmas y en qué orden restaste. Si hiciste la parte 4, sumá el de los recorridos.
+- Copiá la diferencia que te importaba en las alarmas y su criterio, y la de los recorridos si hiciste la parte 4. Subrayá lo que escribiste antes de ver los datos.
 - Escribí en una frase por qué no alcanza con mirar si el 0 está adentro.
 - Elegí uno de los tres informes y escribí qué dato te haría cambiar de idea.
 

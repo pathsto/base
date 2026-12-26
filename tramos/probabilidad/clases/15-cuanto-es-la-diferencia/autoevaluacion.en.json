@@ -1,5 +1,5 @@
 {
-  "original": "caeba0d712c2",
+  "original": "bf29e1da6dcd",
   "preguntas": {
     "final-1": {
       "enunciado": "Fictional case. A bicycle workshop drew lots between two ways of changing a tire and measured the minutes. It subtracted new minus old and the 95% interval went from −9 to −2. Beforehand it had written that saving at least 5 minutes mattered to it. Which way takes less time? What do we know about the saving?",
@@ -35,7 +35,7 @@
       "explicacion": "If the second glue failed on 20 out of every 100 parts, a sample of 12 with none unstuck would come up in about 7 out of every 100 tests: 0.8 multiplied by itself 12 times. It isn't impossible. That group's uncertainty didn't get into the interval for the difference."
     },
     "final-6": {
-      "enunciado": "Fictional case. A neighborhood cinema drew lots to announce a schedule change in two ways to 600 people, 300 and 300. With the new way 255 found out; with the old one, 234. The p-value is 3 out of every 100, the 95% interval for the difference goes from 1 to 13 points and beforehand they had written that 5 mattered to them. Write four or five sentences for the owner, who doesn't know statistics: what happened, what the 3 means, what the interval says and what you'd do.",
+      "enunciado": "Fictional case. A neighborhood cinema drew lots to announce a schedule change in two ways to 600 people, 300 and 300. With the new way 255 found out; with the old one, 234. If both ways did the same, a difference like that or larger would come up in 3 out of every 100 draws: that 3 is called the **p-value**. The 95% interval for the difference goes from 1 to 13 points, and beforehand they had written that 5 mattered to them. Write four or five sentences for the owner, who doesn't know statistics: what happened, what the 3 means, what the interval says and what you'd do.",
       "respuesta_modelo": "With the new way 85% found out and with the old one, 78%: 7 more people out of every 100. If both did the same, a difference like that or larger would come up in about 3 out of every 100 draws. With the data we have, the improvement may be from 1 to 13 people out of every 100, with 95% confidence. We don't know whether it reaches the 5 you were looking for. I'd use the new one if it costs about the same, and I'd keep counting.",
       "explicacion": "Check that the difference, the condition on the 3, both ends and the 5 are there. The p-value says that the data don't fit well with “they do the same”; the interval says how big the improvement may be. Neither decides on its own. Waiting for more data is also valid if the new way is expensive. If you wrote “there's a 97% probability that it works”, you reversed the condition."
     }

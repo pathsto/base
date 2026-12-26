@@ -45,6 +45,6 @@ Esos dos cortes se llaman **percentil 2,5** y **percentil 97,5**. El percentil 2
 
 El método trata a la muestra como si fuera una copia en chico de todos los pedidos. Es razonable cuando la muestra salió por sorteo y no es muy chica. Si los 50 fueran todos del mismo barrio, las remuestras repetirían ese barrio mil veces y el intervalo no avisaría nada.
 
-Hacer 10.000 remuestras tampoco agrega información sobre los pedidos: los datos siguen siendo 50. Solo hace más estables los dos cortes.
+Hacer 10.000 remuestras tampoco agrega información sobre los pedidos: los datos siguen siendo 50. Solo hace más estables los dos cortes. Con cuatro veces más pedidos sorteados, en cambio, el intervalo mediría cerca de la mitad, como la dispersión de las medias en la clase 12.
 
 > **Fuente:** el método de la bolsa y los percentiles está adaptado de [Introduction to Modern Statistics, §§12.1 y 12.3](https://openintro-ims.netlify.app/foundations-bootstrapping), de Mine Çetinkaya-Rundel y Johanna Hardin, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.es). Cambios: resumen en castellano, caso y números propios. Que el método falla más con muestras chicas lo dice también [Poldrack, §8.5](https://statsthinking21.github.io/statsthinking21-core-spanish-site/resampling-and-simulation.html), CC BY-NC 2.0, solo enlace.

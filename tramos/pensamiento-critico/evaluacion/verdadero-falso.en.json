@@ -1,5 +1,5 @@
 {
-  "original": "d2fb073f3f66",
+  "original": "2328d952ddda",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -360,6 +360,24 @@
         "I don't know"
       ],
       "explicacion": "An error in those claims changes the conclusion. A wrong side detail matters less. Classes 10 and 11."
+    },
+    "vf-ses-11": {
+      "enunciado": "An assistant says that an ice cream shop closes for the whole of its busiest month. That it sounds odd is not enough to say that it is false.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That something sounds odd is about what you expected, not about what happens. You find out by asking at the shop. Class 10."
+    },
+    "vf-ses-12": {
+      "enunciado": "In an answer with five facts, you checked that one is false. That proves that the other four are false too.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is a good reason to check the rest, and it doesn't show that the rest is false. Each fact is checked separately. Class 10."
     },
     "vf-dec-01": {
       "enunciado": "Writing the prediction down before seeing the result keeps you from adjusting the explanation to what happened.",

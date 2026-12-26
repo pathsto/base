@@ -1,5 +1,5 @@
 {
-  "original": "16855d9da1e6",
+  "original": "dd6b3f42d055",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional case. A library wants to know how many books a month people in the neighbourhood read. One Tuesday afternoon it asks every person in the reading room. Who does it leave out, and which way may that shift the result?",
@@ -12,8 +12,8 @@
       "explicacion": "The mean sums up where the centre is and doesn't say how far away the trips fall. On the first route, the other two are 1 minute from the mean; on the second, 15. If you answered “it's the same, because the mean is the same”, you didn't look at the spread."
     },
     "rep-3": {
-      "enunciado": "Fictional case. On 20 out of every 100 days there are delays on a motorway. Two coaches leave together and take it. Someone calculates the probability that both are delayed like this: 0.20 × 0.20 = 0.04. What are they assuming, and what do you think of the calculation?",
-      "respuesta_modelo": "They assume that the two delays are independent. They aren't, because both coaches take the same motorway at the same time. The calculation gives a number that's too low.",
+      "enunciado": "Two things are **independent** if knowing what happened with one doesn't change the other's probability. Only then can you multiply to get the probability of both. Fictional case: on 20 out of every 100 days there are delays on a motorway. Two coaches leave together and take it. Someone calculates the probability that both are delayed like this: 0.20 × 0.20 = 0.04. Is the calculation valid here? Why?",
+      "respuesta_modelo": "It isn't valid: it assumes that the two delays are independent, and they aren't, because both coaches take the same motorway at the same time. The calculation gives a number that's too low.",
       "explicacion": "Multiplying like that is valid if knowing that one coach was delayed doesn't change the other's probability. Here they share the motorway: if there's a crash, both are delayed. The probability of both being delayed is closer to 0.20 than to 0.04."
     }
   }

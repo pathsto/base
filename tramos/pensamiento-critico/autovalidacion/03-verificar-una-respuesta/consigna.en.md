@@ -1,10 +1,12 @@
 ---
-original: 941d7bc4c4fc
+original: 22584406be1e
 ---
 
 # Challenge 3 · Recognize biases and verify a plausible answer
 
 It covers classes 8 to 12 and can be solved with what you have seen up to class 12.
+
+**The whole challenge uses classes to go deeper:** part A uses 8; part B, 11; part C, 9; and part D, 12. Class 10, which is essential, also helps with part B. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
 
 You have an explanation that convinces you, an answer from an assistant that says you are right and a report to check it against. You end up with a note that other people will use to decide. Then you validate your work with an agent or with an answer for comparison. You do not have to wait for anyone.
 
