@@ -1,5 +1,5 @@
 ---
-original: fd5a58dce0c4
+original: d7d2e341ae8c
 ---
 # One number for the whole text
 
@@ -37,6 +37,8 @@ The sum of the surprises counts the halvings of the whole text. Counting hits lo
 The comparison is valid if the two averages come from **the same tokens**. A predictable text gives less surprise than an odd one, with any model. If you take a hard token away from one of them, you no longer know whether it is better or whether it had an easier test.
 
 With several sentences, add up the surprise of all of them and divide by the total number of tokens. Averaging the averages of each sentence gives too much weight to those of the short sentences.
+
+The test text can't be one that was used to build the model either. A table that only repeats what it already counted would do well there and badly on a new text. It is set aside before starting and is not used for anything else, not even to make the list of tokens.
 
 ## A yardstick: sharing equally
 

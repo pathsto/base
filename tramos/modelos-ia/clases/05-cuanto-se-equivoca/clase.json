@@ -24,7 +24,7 @@
     "Dictaminar sobre un informe que compara promedios sacados de tokens distintos."
   ],
   "requiere": [],
-  "minutos": 240,
+  "minutos": 242,
   "bibliografia": [
     {
       "ref": "d2l-sorpresa",
@@ -89,7 +89,7 @@
     {
       "id": "lectura-2",
       "tipo": "lectura",
-      "titulo": "Un número para todo el texto · 8 min",
+      "titulo": "Un número para todo el texto · 9 min",
       "archivo": "lectura-2.md"
     },
     {
@@ -102,7 +102,7 @@
     {
       "id": "lectura-3",
       "tipo": "lectura",
-      "titulo": "Lo que el modelo daba por imposible · 9 min",
+      "titulo": "Lo que el modelo daba por imposible · 10 min",
       "archivo": "lectura-3.md"
     },
     {
