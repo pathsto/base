@@ -36,6 +36,12 @@
       ]
     },
     "lista": "lista.md",
+    "lista_posiciones": {
+      "sin_version": "1",
+      "versiones": [
+        {"version": "1", "ids": ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20", "c21", "c22", "c23"], "criterios": [{"logrado": ["c01", "c02", "c03"], "destacado": ["c04"]},{"logrado": ["c05", "c06", "c07", "c08"], "destacado": ["c09"]},{"logrado": ["c10", "c11", "c12", "c13"], "destacado": ["c14"]},{"logrado": ["c15", "c16", "c17"], "destacado": ["c18"]},{"logrado": ["c19", "c20", "c21", "c22"], "destacado": ["c23"]}], "esenciales": [1,2,3,4,5], "pares": [{"caso": "A", "variante": "A2"},{"caso": "B", "variante": "B2"}], "prueba": {"total": 20, "aprueba": 16, "minimo_por_criterio": 2, "criterios": ["vf-lec", "vf-rep", "vf-res", "vf-rie", "vf-exp"], "clases": [1,2,3,4,5,6,7,8]}}
+      ]
+    },
     "verdadero_falso": {
       "archivo": "verdadero-falso.json",
       "por_criterio": 4,

@@ -26,61 +26,61 @@ No se suma por estilo, por largo ni por escribir una función más corta. Un sig
 
 Logrado:
 
-- [ ] Calculé a mano la respuesta de la entrada dada, con la cuenta a la vista, y es la que pide la regla.
-- [ ] Resolví también la entrada límite del caso y dije por qué da eso.
-- [ ] Escribí un plan en pasos, sin código, que dice qué se recuerda o se marca, y siguiéndolo se llega a los dos resultados.
+- [ ] Calculé a mano la respuesta de la entrada dada, con la cuenta a la vista, y es la que pide la regla. <!-- c01 -->
+- [ ] Resolví también la entrada límite del caso y dije por qué da eso. <!-- c02 -->
+- [ ] Escribí un plan en pasos, sin código, que dice qué se recuerda o se marca, y siguiéndolo se llega a los dos resultados. <!-- c03 -->
 
 Destacado:
 
-- [ ] Nombré un dato del enunciado que no hace falta y dije por qué la respuesta es la misma sin él.
+- [ ] Nombré un dato del enunciado que no hace falta y dije por qué la respuesta es la misma sin él. <!-- c04 -->
 
 ## 2. Seguir código ajeno y predecir la salida · esencial
 
 Logrado:
 
-- [ ] Hice por lo menos una fila por vuelta, sin saltear ninguna, con el valor de cada variable al terminarla, y todos los valores son correctos.
-- [ ] Dije qué devuelve, y es lo que sale de la última fila.
-- [ ] Calculé aparte lo que pide la regla y dije si coincide.
+- [ ] Hice por lo menos una fila por vuelta, sin saltear ninguna, con el valor de cada variable al terminarla, y todos los valores son correctos. <!-- c05 -->
+- [ ] Dije qué devuelve, y es lo que sale de la última fila. <!-- c06 -->
+- [ ] Calculé aparte lo que pide la regla y dije si coincide. <!-- c07 -->
 
 Destacado:
 
-- [ ] Expliqué qué tiene esa entrada para que el error de la función no se note.
+- [ ] Expliqué qué tiene esa entrada para que el error de la función no se note. <!-- c08 -->
 
 ## 3. Encontrar el contraejemplo más corto · esencial
 
 Logrado:
 
-- [ ] Di una entrada permitida con la que la función falla, con lo esperado según la regla y lo que devuelve. Las dos cuentas están bien y dan distinto.
-- [ ] Tiene el menor tamaño posible: el que dice «Para comparar» o, en otro problema, uno para el que ningún tamaño menor falla.
-- [ ] Expliqué por qué no falla con ninguna entrada más corta, con un motivo que cubre todos los tamaños menores.
+- [ ] Di una entrada permitida con la que la función falla, con lo esperado según la regla y lo que devuelve. Las dos cuentas están bien y dan distinto. <!-- c09 -->
+- [ ] Tiene el menor tamaño posible: el que dice «Para comparar» o, en otro problema, uno para el que ningún tamaño menor falla. <!-- c10 -->
+- [ ] Expliqué por qué no falla con ninguna entrada más corta, con un motivo que cubre todos los tamaños menores. <!-- c11 -->
 
 Destacado:
 
-- [ ] Dije qué tienen en común todas las entradas de ese tamaño que fallan, no solo la mía.
+- [ ] Dije qué tienen en común todas las entradas de ese tamaño que fallan, no solo la mía. <!-- c12 -->
 
 ## 4. Escribir o corregir una función corta · esencial
 
 Logrado:
 
-- [ ] Escribí la función entera. Tal como la escribí, da lo esperado en todas las pruebas de la tabla del caso, y no encontré una entrada permitida con la que falle.
-- [ ] La seguí a mano con mi contraejemplo, con las cuentas a la vista, y ahora da lo esperado.
-- [ ] La seguí con otras dos entradas, una de ellas límite, con lo esperado escrito antes, y coincide.
+- [ ] Escribí la función entera. Tal como la escribí, da lo esperado en todas las pruebas de la tabla del caso, y no encontré una entrada permitida con la que falle. <!-- c13 -->
+- [ ] La seguí a mano con mi contraejemplo, con las cuentas a la vista, y ahora da lo esperado. <!-- c14 -->
+- [ ] La seguí con otras dos entradas, una de ellas límite, con lo esperado escrito antes, y coincide. <!-- c15 -->
 
 Destacado:
 
-- [ ] Mostré un arreglo que parece bueno y falla, con una entrada que lo prueba.
+- [ ] Mostré un arreglo que parece bueno y falla, con una entrada que lo prueba. <!-- c16 -->
 
 ## 5. Defender por qué cumple y predecir un cambio · esencial
 
 Logrado:
 
-- [ ] Defendí la función con una razón que vale para cualquier entrada permitida: qué es cierto al empezar, por qué cada vuelta lo conserva y qué dice al terminar, u otro argumento que cubra todos los casos.
-- [ ] Escribí la predicción del cambio, con un resultado concreto y su motivo, **antes** de ver el dato nuevo.
-- [ ] Con el dato, antes de leer el resto, dije si acerté y expliqué, siguiendo las vueltas, de dónde sale ese resultado.
+- [ ] Defendí la función con una razón que vale para cualquier entrada permitida: qué es cierto al empezar, por qué cada vuelta lo conserva y qué dice al terminar, u otro argumento que cubra todos los casos. <!-- c17 -->
+- [ ] Escribí la predicción del cambio, con un resultado concreto y su motivo, **antes** de ver el dato nuevo. <!-- c18 -->
+- [ ] Con el dato, antes de leer el resto, dije si acerté y expliqué, siguiendo las vueltas, de dónde sale ese resultado. <!-- c19 -->
 
 Destacado:
 
-- [ ] Dije qué no muestra esa corrida: qué afirmación más general queda sin probar.
+- [ ] Dije qué no muestra esa corrida: qué afirmación más general queda sin probar. <!-- c20 -->
 
 Una predicción equivocada no baja el criterio si la explicación posterior encuentra dónde se separó de lo que pasa.
 
