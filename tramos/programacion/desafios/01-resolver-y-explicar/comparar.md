@@ -1,8 +1,4 @@
-# Para comparar · Resolver y explicar con los cuatro pasos
-
-**Abrilo con tu trabajo terminado.** Contiene la solución. Cada parte dice primero qué da y después cómo decidir si la tuya alcanza.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+Cada parte dice primero qué da y después cómo decidir si la tuya alcanza. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Entender y planear
 
@@ -41,7 +37,7 @@ Con más de 8 filas, la más chica usa todavía más latas. Ahí se puede frenar
 **El objetivo 2 queda en «logrado»** si se cumplen las tres:
 
 - Tenés esas tres pilas y ninguna más.
-- Tu razón dice por qué no sale ninguna con 2, con 6 y con 7 filas. Si separaste por la fila de arriba, dice qué pasa con cada comienzo, de 1 a 14.
+- Tu razón dice por qué no sale ninguna con 2, con 6 y con 7 filas. Si separaste por la fila de arriba, dice qué pasa con cada comienzo, de 1 a 14. Con otro plan, dice qué pasa con cada posibilidad que descartaste.
 - Tu razón dice por qué se puede dejar de buscar.
 
 ## 3. Cuatro filas
@@ -57,7 +53,7 @@ Con letras sale en una cuenta. Si la fila de arriba tiene *a* latas, el total es
 
 **El objetivo 3 queda en «logrado»** si se cumplen las tres:
 
-- Tu regla dice que sí a 10, 14, 26, 30 y 50, y que no a 6, 12, 16, 20 y 28.
+- Dijiste que el encargado no tiene razón, y tu regla dice que sí a 10, 14, 26, 30 y 50, y que no a 6, 12, 16, 20 y 28.
 - Explicás por qué se llega a todas las que decís, sin hacer una lista de pruebas.
 - Explicás por qué no hay otras. «12 no me salió» habla solo del 12.
 
@@ -78,6 +74,6 @@ Por ejemplo, con total 30 y 9 abajo: 9, 17, 24, 30. La pila es `6, 7, 8, 9`.
 
 - **Los cuatro objetivos en «logrado»:** el desafío está cumplido.
 - **Alguno en «todavía no»:** corregí esa parte y compará de nuevo. Si necesitaste leer la solución, cerrala y escribí tu razón otro día, sin mirar. Para probarte, usá 45 latas en la parte 2: son cinco pilas, `22, 23`, `14, 15, 16`, `7, 8, 9, 10, 11`, `5, 6, 7, 8, 9, 10` y `1, 2, 3, 4, 5, 6, 7, 8, 9`.
-- **Si un agente te dijo otra cosa,** sumá las filas y revisá la tabla de la parte 2. Si tu cuenta coincide con esta página, se equivocó el agente.
+- **Si un asistente te dijo otra cosa,** sumá las filas y revisá la tabla de la parte 2. Si tu cuenta coincide con esta solución, se equivocó el asistente.
 
 > **Fuente:** el caso, las tablas y las razones son propios.
