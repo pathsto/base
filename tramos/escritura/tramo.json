@@ -15,7 +15,7 @@
     "comprobar": "Dejá pasar unos días y repetí los pasos al pie de la letra, sin mirar el resultado, o pedile a tu asistente que los siga y diga dónde tuvo que adivinar. Cotejá con la evidencia original. Corregí el primer paso ambiguo y revisá si el resumen oculta algún límite del hallazgo."
   },
   "objetivo": "Escribir hallazgos que otra persona pueda reproducir y que quien decide entienda.",
-  "objetivo_con_niveles": "Con las clases esenciales: leer un aviso técnico en inglés y explicarlo a quien administra y a quien decide, y escribir un hallazgo que otra persona pueda repetir. Escribir el informe completo, contar el riesgo y defender el hallazgo en voz alta es para profundizar.",
+  "objetivo_con_niveles": "Con las clases esenciales: leer un aviso técnico en inglés y explicarlo a quien administra y a quien decide, escribir un hallazgo que otra persona pueda repetir, decir qué puede pasar sin agrandarlo ni achicarlo y contestar una objeción con un dato. Escribir el informe completo y preparar la exposición oral es para profundizar.",
   "contenidos": [
     "Lectura de documentación técnica en inglés",
     "Hallazgos reproducibles",
@@ -53,8 +53,8 @@
         { "prefijo": "vf-lec", "nombre": "Leer la fuente con sus condiciones", "clases": [1, 3] },
         { "prefijo": "vf-rep", "nombre": "Escribir un hallazgo que se pueda reproducir", "clases": [2, 4, 8] },
         { "prefijo": "vf-res", "nombre": "Resumir para quien decide", "clases": [3, 5, 8] },
-        { "prefijo": "vf-rie", "nombre": "Contar el riesgo sin exagerar ni tranquilizar de más", "clases": [6] },
-        { "prefijo": "vf-exp", "nombre": "Exponer, predecir y comprobar", "clases": [7, 8] }
+        { "prefijo": "vf-rie", "nombre": "Contar el riesgo sin exagerar ni tranquilizar de más", "clases": [2, 3, 6] },
+        { "prefijo": "vf-exp", "nombre": "Exponer, predecir y comprobar", "clases": [2, 7, 8] }
       ]
     }
   },

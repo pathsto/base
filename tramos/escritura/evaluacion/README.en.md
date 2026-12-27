@@ -1,5 +1,5 @@
 ---
-original: 21a4f2563a55
+original: e5f39bd5f76d
 ---
 
 # Writing and technical communication assessment
@@ -9,7 +9,7 @@ Six pieces to check what you learned in the stage, without a teacher. None of th
 | Piece | What it is | Who grades |
 |---|---|---|
 | This README | The rule: what is measured, in what order and when it's enough. | – |
-| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognize an idea, not whether you can write. | The site, on its own |
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 54 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognize an idea, not whether you can write. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case brings evidence you haven't seen and five tasks, one per criterion: read the source, write the report, summarize it, describe the risk and present. At the end there's a piece of data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as boxes you can observe. You tick a box only if you copy next to it your own sentence or count that shows it, and if it's correct. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get something wrong. It gives you an oral exam with a new case, asks follow-up questions and gives you feedback with quotes of yours. It doesn't decide whether you passed. | Your assistant, as a suggestion |
@@ -69,7 +69,7 @@ This kit doesn't show whether another person can repeat your steps. The closest 
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion, the classes to review and the explanation of each statement you got wrong or left as “I don't know”.
-- If you don't pass, review and try again with a new draw, ideally on another day. The bank has 10 statements per criterion, so in a back-to-back attempt you'll see several of them again.
+- If you don't pass, review and try again with a new draw, ideally on another day. The bank has between 10 and 14 statements per criterion, so in a back-to-back attempt you'll see several of them again.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
@@ -92,7 +92,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 25 true and 25 false statements, 5 and 5 per criterion.
+- 28 true and 26 false statements: 5 and 5 per criterion, except in the last one, which has 8 and 6.
 - Each one rests on a short case or a quoted sentence. None depends on a word such as “always” or “never”, and the true and false ones are similar in length, so they can't be answered by their form.
 - The explanations say why and which class to review.
 
