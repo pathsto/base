@@ -1,5 +1,5 @@
 ---
-original: 4e5c1a4e51c3
+original: 4ac7aa952777
 ---
 
 # Checklist for How AI models work
@@ -21,6 +21,8 @@ Nothing is added for style, length or number of calculations. A small rounding d
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well. In criteria 1 to 4 it has to come from you, without being asked; in criterion 5 the case asks for it and your answer counts. If any “Achieved” box is missing, it is **not yet**.
 
 **All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+
+**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
 
 **The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
@@ -88,11 +90,11 @@ Outstanding:
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Predict the next token | 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token. If you got stuck going from scores to probabilities, 7 · Training the table of pairs |
+| 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering; 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token. If you got stuck going from scores to probabilities, 7 · Training the table of pairs |
 | 2. Measure the error | 5 · Measuring how wrong it is; 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
 | 3. What gets in from the context | 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost. If you went wrong on which text gets in, 13. On the weights or the sum of the values, 10 and 12. On the units, 11. Vectors of neighbouring words (9) are asked only in the exam |
-| 4. Cause and test | 13 · The context window and its cost; 14 · From completing to answering; 15 · Why it makes things up |
-| 5. Decision and prediction | 15 · Why it makes things up; 16 · Measuring a model |
+| 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up; 13 · The context window and its cost |
+| 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up; 16 · Measuring a model |
 
 Class 17 · Integrative review mixes all five: use it to practise again before another case.
 

@@ -1,5 +1,5 @@
 ---
-original: 853d2500f84f
+original: bc044d38f396
 ---
 
 # How AI models work assessment
@@ -16,11 +16,11 @@ Five pieces to check what you learned in the stage, without a teacher, plus this
 
 All of them except the last one use the same five criteria. They come from the objectives, the contents, what the project asks for and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
 
-1. Predict the next token (classes 1 to 4).
+1. Predict the next token (classes 1 to 5 and 14).
 2. Measure the error on what it didn't see (classes 5 to 8).
 3. Follow what gets in from the context and what the model does with it (classes 9 to 13).
 4. Propose a cause and a test that sets it apart (classes 13 to 15).
-5. Decide with the measurement and predict a change (classes 15 and 16).
+5. Decide with the measurement and predict a change (classes 5, 15 and 16).
 
 Class 17 reviews all five.
 
@@ -30,7 +30,7 @@ Class 17 reviews all five.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** First read only the new data, and write whether you were right and why. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case straight after comparing it is good practice but doesn't count. If you've used all four, ask your assistant for a new case and its variant, with the same five criteria, or wait a few weeks and solve a pair again without looking at what you wrote. Either way counts.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case straight after comparing it is good practice but doesn't count. If you've used all four, ask your assistant for a new case and its variant, with the same five criteria, or wait a few weeks and solve a pair again without looking at what you wrote. Either way counts. If you are doing only the essential classes, do not use B and B2: ask your assistant for a new case and its variant on classes 5, 14 and 15, or wait a few weeks and solve A and A2 again.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything. **We have not tested it in any assistant yet.** It may skip a rule, give you a hint or get a calculation wrong: if something doesn't add up, redo the calculation and go by the checklist.
 
@@ -54,7 +54,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 ## What it doesn't cover
 
 - **It doesn't ask you to program or train.** Everything is solved on paper. What you build with a program is shown in the project.
-- **One case and its variant don't ask about every class.** Cases A and A2 ask about the window; B and B2, about attention and units. If you can, do both. Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+- **One case and its variant don't ask about every class.** Cases A and A2 ask about the window; B and B2, about attention and units. If you are doing the full version and can, do both. Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 - **The models in the cases are toys.** Their tables fit on a sheet of paper and the causes can be told apart with a short test. With a large model you often can't see the numbers or the training text, and there are causes that can't be told apart.
 - **Nobody checks your test for you.** You may accept one that gives the same with both causes. The checklist asks you to write both expected results so that it shows. Read it again another day before you accept it.
 

@@ -68,7 +68,9 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            14
           ]
         },
         {
@@ -105,6 +107,7 @@
           "prefijo": "vf-dec",
           "nombre": "Decidir con la medida y predecir un cambio",
           "clases": [
+            5,
             15,
             16
           ]

@@ -12,11 +12,11 @@ Cinco piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pági
 
 Todas menos la última usan los mismos cinco criterios. Salen de los objetivos, los contenidos, lo que pide el proyecto y la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
 
-1. Predecir el próximo token (clases 1 a 4).
+1. Predecir el próximo token (clases 1 a 5 y 14).
 2. Medir el error en lo que no vio (clases 5 a 8).
 3. Seguir qué entra del contexto y qué hace el modelo con eso (clases 9 a 13).
 4. Proponer una causa y una prueba que la distinga (clases 13 a 15).
-5. Decidir con la medida y predecir un cambio (clases 15 y 16).
+5. Decidir con la medida y predecir un cambio (clases 5, 15 y 16).
 
 La clase 17 repasa los cinco.
 
@@ -26,7 +26,7 @@ La clase 17 repasa los cinco.
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes, con papel, calculadora y la [tabla de sorpresas](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Leé primero solo el dato nuevo, y escribí si acertaste y por qué. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Una casilla cuenta solo con tu frase o tu cuenta copiada al lado. Después compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Para la regla de abajo hacen falta un caso y su variante, los dos con los cinco criterios: si uno falló, resolvé el otro par. Repetir enseguida un caso que ya comparaste sirve para practicar, pero no cuenta. Si ya usaste los cuatro, pedile a tu asistente un caso nuevo y su variante, con los mismos cinco criterios, o esperá unas semanas y volvé a resolver un par sin mirar lo que habías escrito. Las dos formas cuentan.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Para la regla de abajo hacen falta un caso y su variante, los dos con los cinco criterios: si uno falló, resolvé el otro par. Repetir enseguida un caso que ya comparaste sirve para practicar, pero no cuenta. Si ya usaste los cuatro, pedile a tu asistente un caso nuevo y su variante, con los mismos cinco criterios, o esperá unas semanas y volvé a resolver un par sin mirar lo que habías escrito. Las dos formas cuentan. Si hacés solo lo esencial, no uses B y B2: pedile a tu asistente un caso nuevo y su variante sobre las clases 5, 14 y 15, o esperá unas semanas y volvé a resolver A y A2.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada. **Todavía no lo probamos en ningún asistente.** Puede saltearse una regla, darte una pista o equivocarse en una cuenta: si algo no te cierra, rehacé la cuenta y quedate con la lista.
 
@@ -50,7 +50,7 @@ Los 16 puntos, el mínimo de 2 por criterio, el día de espera y que alcance con
 ## Qué no cubre
 
 - **No pide programar ni entrenar.** Todo se resuelve en papel. Lo que construís con un programa se muestra en el proyecto.
-- **Un caso y su variante no preguntan por cada clase.** Los casos A y A2 preguntan por la ventana; B y B2, por la atención y las unidades. Si podés, hacé los dos. Partir un texto en tokens o comparar vectores de vecinas, por ejemplo, aparecen solo en el examen de verdadero o falso. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
+- **Un caso y su variante no preguntan por cada clase.** Los casos A y A2 preguntan por la ventana; B y B2, por la atención y las unidades. Si hacés la versión completa y podés, hacé los dos. Partir un texto en tokens o comparar vectores de vecinas, por ejemplo, aparecen solo en el examen de verdadero o falso. Por eso el examen tiene un mínimo por criterio, y aun así un intento sortea 20 afirmaciones y no toca todo.
 - **Los modelos de los casos son de juguete.** Sus tablas entran en una hoja y las causas se pueden separar con una prueba corta. Con un modelo grande muchas veces no se ven ni los números ni el entrenamiento, y hay causas que no se pueden separar.
 - **Nadie comprueba tu prueba por vos.** Podés dar por buena una que da lo mismo con las dos causas. La lista pide escribir los dos resultados esperados para que se note. Volvé a leerla otro día antes de darla por buena.
 

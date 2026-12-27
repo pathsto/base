@@ -3,6 +3,7 @@
     {
       "id": "vf-pre-01",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Una fila tiene `flauta` 0,3, `tambor` 0,6 y `arpa` 0,1, en ese orden. Si en el sorteo toca 0,25, sale `tambor`, la opción con más probabilidad.",
       "opciones": [
@@ -11,11 +12,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Sale `flauta`: su suma, 0,3, es la primera mayor que 0,25. En un sorteo decide en qué tramo cae el número, no cuál es la opción más probable. Clase 4."
+      "explicacion": "Sale `flauta`: su suma, 0,3, es la primera mayor que 0,25. En un sorteo decide en qué tramo cae el número, no cuál es la opción más probable. Clase 14."
     },
     {
       "id": "vf-pre-02",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "En una tabla de pares, la fila `viento` tiene `fuerte` 8 y `suave` 2. Sorteando con temperatura 1, después de `viento` sale `suave` 1 de cada 5 veces, en promedio.",
       "opciones": [
@@ -24,11 +26,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "La fila suma 10 y 2/10 es 1/5. Es un promedio: en una tanda corta puede salir más o menos veces. Clases 3 y 4."
+      "explicacion": "La fila suma 10 y 2/10 es 1/5. Es un promedio: en una tanda corta puede salir más o menos veces. Clase 14."
     },
     {
       "id": "vf-pre-03",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Un modelo de pares corre dos veces con el mismo programa, la misma tabla, el mismo comienzo y la misma semilla. Las dos veces escribe la misma frase, aunque sortee.",
       "opciones": [
@@ -37,11 +40,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "La semilla repite los mismos números de sorteo. Con la misma tabla y el mismo comienzo, cada número cae en el mismo tramo. Clase 4."
+      "explicacion": "La semilla repite los mismos números de sorteo. Con la misma tabla y el mismo comienzo, cada número cae en el mismo tramo. Clase 14."
     },
     {
       "id": "vf-pre-04",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "En la fila `casa` de una tabla de pares, `vieja` tiene 7 cuentas y `nueva`, 3. Entonces, 7 de cada 10 veces que aparece `vieja`, antes vino `casa`.",
       "opciones": [
@@ -50,11 +54,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "7/10 es la parte de `vieja` entre lo que siguió a `casa`. Para saber qué vino antes de `vieja` hay que mirar sus cuentas en todas las filas. Clase 3."
+      "explicacion": "7/10 es la parte de `vieja` entre lo que siguió a `casa`. Para saber qué vino antes de `vieja` hay que mirar sus cuentas en todas las filas. Clase 5."
     },
     {
       "id": "vf-pre-05",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "Un tokenizer aplica la unión de `s` y `a` a la palabra `salsa`, que está partida en letras. La palabra pasa de 5 pedazos a 3, porque el par aparece dos veces.",
       "opciones": [
@@ -68,6 +73,7 @@
     {
       "id": "vf-pre-06",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Un programa solo cuenta los boletos vendidos por destino. `playa` tiene 4 puntos y `sierra`, 3. Si se vende otro a `sierra`, `playa` baja a 3.",
       "opciones": [
@@ -76,11 +82,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "`sierra` sube a 4 y `playa` se queda en 4. Contar un ejemplo suma en una opción y no les saca nada a las demás. Clase 1."
+      "explicacion": "`sierra` sube a 4 y `playa` se queda en 4. Contar un ejemplo suma en una opción y no les saca nada a las demás. Clase 14."
     },
     {
       "id": "vf-pre-07",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "En `la la lo` se cuentan los pares de caracteres vecinos, con el espacio como un carácter más. El par que más se repite es `l` y `o`.",
       "opciones": [
@@ -93,7 +100,8 @@
     },
     {
       "id": "vf-pre-08",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 4,
       "tipo": "opcion",
       "enunciado": "Una fila tiene tres opciones, con 0,6, 0,2 y 0,2. Con temperatura 1/2, la primera pasa a cerca de 0,82.",
       "opciones": [
@@ -107,6 +115,7 @@
     {
       "id": "vf-pre-09",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Al armar una tabla de pares se cuenta dos veces el mismo texto, por error. Cada cuenta se duplica, y cada proporción también.",
       "opciones": [
@@ -115,11 +124,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Se duplican la cuenta y el total de su fila: 6 de 10 dice lo mismo que 3 de 5. Las proporciones quedan iguales. Clase 3."
+      "explicacion": "Se duplican la cuenta y el total de su fila: 6 de 10 dice lo mismo que 3 de 5. Las proporciones quedan iguales. Clase 5."
     },
     {
       "id": "vf-pre-10",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 1,
       "tipo": "opcion",
       "enunciado": "Un programa solo cuenta ejemplos, un punto por cada uno, sin ninguna regla más. Si recibe los mismos ejemplos en otro orden, los puntajes quedan iguales.",
       "opciones": [
@@ -133,6 +143,7 @@
     {
       "id": "vf-med-01",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "El modelo le daba 1/128 al token que siguió. La sorpresa de ese token es de 7 bits.",
       "opciones": [
@@ -146,6 +157,7 @@
     {
       "id": "vf-med-02",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Los dos tokens que siguieron tenían 1/4 y 1/64. La sorpresa promedio es la de 17/128, que es el promedio de esas dos probabilidades.",
       "opciones": [
@@ -159,6 +171,7 @@
     {
       "id": "vf-med-03",
       "nivel": "profundizar",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Después de una palabra siguieron dos tokens distintos. Un ajuste de esa fila frenó porque ningún vecino bajaba la sorpresa promedio. Eso muestra que ahí la sorpresa promedio es 0.",
       "opciones": [
@@ -171,7 +184,8 @@
     },
     {
       "id": "vf-med-04",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 8,
       "tipo": "opcion",
       "enunciado": "En un mismo texto, la fila de dos palabras `sube rápido` no puede tener más cuentas en total que la fila de una palabra `rápido`.",
       "opciones": [
@@ -185,6 +199,7 @@
     {
       "id": "vf-med-05",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "El vocabulario se arma con el entrenamiento y con el texto de prueba. Eso no le da ninguna ventaja al modelo, porque las cuentas del entrenamiento quedan iguales.",
       "opciones": [
@@ -193,11 +208,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Las cuentas no cambian, pero las palabras de la prueba dejan de ser desconocidas y el modelo les guarda un lugar. Recibió algo del texto que tenía que quedar aparte. Clase 8."
+      "explicacion": "Las cuentas no cambian, pero las palabras de la prueba dejan de ser desconocidas y el modelo les guarda un lugar. Recibió algo del texto que tenía que quedar aparte. Clase 5."
     },
     {
       "id": "vf-med-06",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Las sorpresas de 8 tokens suman 24 bits, y una es de 10. Si alguien la saltea, el promedio baja de 3 a 2, así que un promedio más bajo puede no mostrar una mejora.",
       "opciones": [
@@ -211,6 +227,7 @@
     {
       "id": "vf-med-07",
       "nivel": "profundizar",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Una fila tiene los puntajes 2, 2 y 3, y el token que siguió fue el primero. Si el tercero sube a 4 y los otros dos no cambian, la sorpresa de ese token sube.",
       "opciones": [
@@ -224,6 +241,7 @@
     {
       "id": "vf-med-08",
       "nivel": "profundizar",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Una fila tiene dos opciones, con puntajes 3 y 0, y se usan potencias de 2 con temperatura 1. La sorpresa de la segunda es el triple que la de la primera.",
       "opciones": [
@@ -237,6 +255,7 @@
     {
       "id": "vf-med-09",
       "nivel": "profundizar",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Un ajuste mueve una probabilidad de a 0,05 y frena cuando ningún vecino baja la sorpresa. Con dos opciones, frena a 0,05 o menos de la proporción contada.",
       "opciones": [
@@ -250,6 +269,7 @@
     {
       "id": "vf-med-10",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Un modelo usa 20 tokens posibles y otro, 2000. En el mismo texto, el primero tiene menos sorpresa promedio. Entonces, el primero predice mejor las palabras.",
       "opciones": [
@@ -258,11 +278,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "El de 20 puede convertir muchas palabras en `<desconocido>`, que es fácil de acertar. Hay que comparar con el mismo vocabulario, o decir cuántas desconocidas tuvo cada uno. Clase 8."
+      "explicacion": "El de 20 puede convertir muchas palabras en `<desconocido>`, que es fácil de acertar. Hay que comparar con el mismo vocabulario, o decir cuántas desconocidas tuvo cada uno. Clase 5."
     },
     {
       "id": "vf-med-11",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "En los mismos 10 tokens, un modelo tenía como opción más probable la que siguió en 9, y otro, en 6. El segundo puede tener menos sorpresa promedio.",
       "opciones": [
@@ -276,6 +297,7 @@
     {
       "id": "vf-med-12",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "En una tabla de pares, una fila tiene las cuentas 6 y 2, y otros cuatro tokens en 0. Al sumar 1 a cada cuenta, la probabilidad del primero queda igual, porque a todos se les sumó lo mismo.",
       "opciones": [
@@ -419,6 +441,7 @@
     {
       "id": "vf-cau-01",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un modelo de pares escribe una frase que no estaba en su entrenamiento, y resulta cierta. Eso no muestra que el modelo la haya comprobado.",
       "opciones": [
@@ -432,6 +455,7 @@
     {
       "id": "vf-cau-02",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Con la más probable, un modelo da la misma respuesta falsa con la ventana actual y con otra donde entra la charla entera. Entonces, el recorte no alcanza para explicarla.",
       "opciones": [
@@ -445,6 +469,7 @@
     {
       "id": "vf-cau-03",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un asistente elige siempre la más probable y, ante la misma pregunta, da diez veces la misma fecha. Esas diez coincidencias son una razón para creer que es cierta.",
       "opciones": [
@@ -458,6 +483,7 @@
     {
       "id": "vf-cau-04",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Una falla puede venir de la ventana o de los datos del entrenamiento. Se agranda la ventana y, a la vez, se corrigen los datos. La falla desaparece, así que era la ventana.",
       "opciones": [
@@ -471,6 +497,7 @@
     {
       "id": "vf-cau-05",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Un asistente contesta mal un dato que la persona escribió tres mensajes antes. Que el programa mande solo el último mensaje alcanza para explicar esa falla.",
       "opciones": [
@@ -484,6 +511,7 @@
     {
       "id": "vf-cau-06",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Un asistente tiene permiso para leer archivos y ninguno más. Si escribe «Listo, borré los archivos», es porque los archivos se borraron.",
       "opciones": [
@@ -497,6 +525,7 @@
     {
       "id": "vf-cau-07",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Las marcas que separan un correo pegado del pedido de la persona pueden hacer menos probable que el modelo siga una orden del correo. No la vuelven imposible.",
       "opciones": [
@@ -510,6 +539,7 @@
     {
       "id": "vf-cau-08",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un asistente dio un precio falso, y ese precio estaba en su entrenamiento. Puede que en el pedido le haya llegado otro dato, pero mirarlo no aportaría nada.",
       "opciones": [
@@ -523,6 +553,7 @@
     {
       "id": "vf-cau-09",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Sorteando, un modelo dio un dato falso. Eligiendo la más probable, da el cierto. Eso prueba que en su entrenamiento no había ninguna frase falsa sobre el tema.",
       "opciones": [
@@ -536,6 +567,7 @@
     {
       "id": "vf-cau-10",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Se proponen dos causas para una respuesta falsa, y las dos predicen el mismo resultado en una prueba. Si sale ese resultado, ninguna de las dos queda descartada.",
       "opciones": [
@@ -549,6 +581,7 @@
     {
       "id": "vf-dec-01",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Un modelo acierta el 90 % de 10 preguntas sobre un tema y el 50 % de 40 sobre otro. En las 50 juntas acierta el 70 %.",
       "opciones": [
@@ -557,11 +590,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Acierta 9 y 20, que son 29 de 50: 58 %. Promediar 90 y 50 le da el mismo peso a un grupo de 10 que a uno de 40. Clase 16."
+      "explicacion": "Acierta 9 y 20, que son 29 de 50: 58 %. Promediar 90 y 50 le da el mismo peso a un grupo de 10 que a uno de 40. Clase 5."
     },
     {
       "id": "vf-dec-02",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "En una prueba de 60 preguntas con cuatro opciones cada una, un modelo acierta 17. Son pocas más de las que se esperan contestando al azar.",
       "opciones": [
@@ -574,7 +608,8 @@
     },
     {
       "id": "vf-dec-03",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 16,
       "tipo": "opcion",
       "enunciado": "Al sortear con repetición 40 casos de una prueba, cada sorteo contiene los 40 casos, cada uno una sola vez y en otro orden.",
       "opciones": [
@@ -588,6 +623,7 @@
     {
       "id": "vf-dec-04",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Un modelo puede acertar más que otro en el total de una prueba y, a la vez, acertar menos en un grupo de esas preguntas.",
       "opciones": [
@@ -596,11 +632,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Puede sacar mucha ventaja en un grupo y perder por poco en otro. Por eso se mira también cada grupo que importa para el uso. Clase 16."
+      "explicacion": "Puede sacar mucha ventaja en un grupo y perder por poco en otro. Por eso se mira también cada grupo que importa para el uso. Clase 5."
     },
     {
       "id": "vf-dec-05",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Dos modelos contestan las mismas 50 preguntas y cada uno acierta 35. Aun así, pueden haber fallado en preguntas distintas.",
       "opciones": [
@@ -609,11 +646,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El total no dice cuáles acertó cada uno. Para eso hay que comparar pregunta por pregunta, y mirar los grupos que importan para el uso. Clase 16."
+      "explicacion": "El total no dice cuáles acertó cada uno. Para eso hay que comparar pregunta por pregunta, y mirar los grupos que importan para el uso. Clase 5."
     },
     {
       "id": "vf-dec-06",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un modelo acertó 6 de 10 preguntas y otro, 600 de 1000 del mismo tipo. Como los dos sacaron 60 %, los dos resultados son igual de firmes.",
       "opciones": [
@@ -622,11 +660,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Con 10 preguntas, una sola mueve el resultado 10 puntos; con 1000, 0,1. El segundo cambiaría mucho menos en otra tanda. Clase 16."
+      "explicacion": "Con 10 preguntas, una sola mueve el resultado 10 puntos; con 1000, 0,1. El segundo cambiaría mucho menos en otra tanda. Clase 15."
     },
     {
       "id": "vf-dec-07",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un acierto suma 1, un error resta 6 y «no sé» suma 0. Si alguien acierta la mitad de lo que contesta, contestar más le baja el puntaje, en promedio, porque un error resta más de lo que suma un acierto.",
       "opciones": [
@@ -640,6 +679,7 @@
     {
       "id": "vf-dec-08",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Dos modelos contestan las mismas 40 preguntas. Cada pregunta que aciertan los dos agranda la diferencia de aciertos entre ellos.",
       "opciones": [
@@ -648,11 +688,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Suma 1 a cada uno, así que la diferencia queda igual. La mueven las preguntas que acierta uno solo. Clase 16."
+      "explicacion": "Suma 1 a cada uno, así que la diferencia queda igual. La mueven las preguntas que acierta uno solo. Clase 5."
     },
     {
       "id": "vf-dec-09",
       "nivel": "esencial",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Un asistente declaró 95 % de confianza en 20 respuestas y 55 % en otras 20. Acertó 15 en cada grupo. Declaró 75 % en promedio y acertó el 75 %: está calibrado.",
       "opciones": [
@@ -666,6 +707,7 @@
     {
       "id": "vf-dec-10",
       "nivel": "esencial",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Una ficha dice «94 % de aciertos» y no dice cuánto acierta una respuesta fija en esa prueba. Con ese dato solo no se puede decir si el modelo aporta algo.",
       "opciones": [
@@ -674,7 +716,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Si 95 de cada 100 respuestas correctas fueran «no», contestar siempre «no» acertaría más. Falta la referencia. Clase 16."
+      "explicacion": "Si 95 de cada 100 respuestas correctas fueran «no», contestar siempre «no» acertaría más. Falta la referencia. Clase 5."
     }
   ]
 }

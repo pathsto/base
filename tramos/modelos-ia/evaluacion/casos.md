@@ -9,6 +9,8 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 3. **Compará y marcá.** Leé primero solo el dato nuevo, que abre «Para comparar», y escribí si acertaste y por qué. Después leé el resto y marcá la [lista](lista.md) con tu frase o tu cuenta al lado de cada casilla.
 4. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3. Pide lo mismo con otro modelo: no esperes las mismas respuestas.
 
+**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+
 Cada caso trae cinco preguntas, una por criterio. La quinta tiene dos tiempos: primero decidís y predecís, y después, en «Para comparar», mirás el dato y comprobás.
 
 Algunas preguntas citan una frase de otra persona. A veces se sostiene y a veces no: decidilo con tu cuenta.
@@ -59,7 +61,7 @@ El vocabulario tiene 8 tokens: los siete de la primera columna y `<fin>`.
     | El cartel dijo que abría | 26 | 8 |
     | El cartel dijo que cerraba | 4 | 12 |
 
-    Para el parque, anunciar abierto un sendero cerrado hace 5 puntos de daño. Anunciar cerrado uno abierto hace 1. ¿Dejarías que el cartel escriba solo, o preferís que diga siempre que cierra? Decidí con las cuentas y decí qué te haría cambiar. Después predecí: si se sortea con temperatura 1/2 y sin cortar la respuesta, ¿`norte abre` seguido de `<fin>` sale más seguido, menos o igual que con temperatura 1? Escribí la predicción, con su motivo y un número aproximado, antes de leer «Para comparar».
+    Para el parque, anunciar abierto un sendero cerrado hace 5 puntos de daño. Anunciar cerrado uno abierto hace 1. ¿Dejarías que el cartel escriba solo, o preferís que diga siempre que cierra? Decidí con las cuentas y decí qué te haría cambiar. Con temperatura 1, las probabilidades quedan como están. Con 1/2, se eleva cada una al cuadrado y se divide por la suma de los cuadrados de su fila. Después predecí: si se sortea con temperatura 1/2 y sin cortar la respuesta, ¿`norte abre` seguido de `<fin>` sale más seguido, menos o igual que con temperatura 1? Escribí la predicción, con su motivo y un número aproximado, antes de leer «Para comparar».
 
 ### Para comparar (A)
 

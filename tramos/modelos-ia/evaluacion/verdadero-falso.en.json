@@ -1,5 +1,5 @@
 {
-  "original": "1589e248a4f6",
+  "original": "749a6a5c40de",
   "preguntas": {
     "vf-pre-01": {
       "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
@@ -8,7 +8,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "`flute` comes out: its sum, 0.3, is the first one greater than 0.25. In a draw, what decides is the stretch the number falls in, not which option is most likely. Class 4."
+      "explicacion": "`flute` comes out: its sum, 0.3, is the first one greater than 0.25. In a draw, what decides is the stretch the number falls in, not which option is most likely. Class 14."
     },
     "vf-pre-02": {
       "enunciado": "In a table of pairs, the row `wind` has `strong` 8 and `light` 2. Drawing with temperature 1, `light` comes out after `wind` 1 time in 5, on average.",
@@ -17,7 +17,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The row adds up to 10, and 2/10 is 1/5. It is an average: in a short run it may come out more or fewer times. Classes 3 and 4."
+      "explicacion": "The row adds up to 10, and 2/10 is 1/5. It is an average: in a short run it may come out more or fewer times. Class 14."
     },
     "vf-pre-03": {
       "enunciado": "A model of pairs runs twice with the same program, the same table, the same beginning and the same seed. Both times it writes the same sentence, even though it draws.",
@@ -26,7 +26,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The seed repeats the same draw numbers. With the same table and the same beginning, each number falls in the same stretch. Class 4."
+      "explicacion": "The seed repeats the same draw numbers. With the same table and the same beginning, each number falls in the same stretch. Class 14."
     },
     "vf-pre-04": {
       "enunciado": "In the row `house` of a table of pairs, `cat` has 7 counts and `key`, 3. So 7 out of every 10 times that `cat` appears, `house` came before it.",
@@ -35,7 +35,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "7/10 is the share of `cat` among what followed `house`. To know what came before `cat` you have to look at its counts in every row. Class 3."
+      "explicacion": "7/10 is the share of `cat` among what followed `house`. To know what came before `cat` you have to look at its counts in every row. Class 5."
     },
     "vf-pre-05": {
       "enunciado": "A tokenizer applies the merge of `s` and `a` to the word `salsa`, which is split into letters. The word goes from 5 pieces to 3, because the pair appears twice.",
@@ -53,7 +53,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "`hills` goes up to 4 and `beach` stays at 4. Counting an example adds to one option and takes nothing away from the others. Class 1."
+      "explicacion": "`hills` goes up to 4 and `beach` stays at 4. Counting an example adds to one option and takes nothing away from the others. Class 14."
     },
     "vf-pre-07": {
       "enunciado": "In `la la lo` you count the pairs of neighbouring characters, with the space as one more character. The pair that repeats most is `l` and `o`.",
@@ -80,7 +80,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Both the count and the total of its row double: 6 out of 10 says the same as 3 out of 5. The proportions stay the same. Class 3."
+      "explicacion": "Both the count and the total of its row double: 6 out of 10 says the same as 3 out of 5. The proportions stay the same. Class 5."
     },
     "vf-pre-10": {
       "enunciado": "A program only counts examples, one point for each, with no other rule. If it receives the same examples in a different order, the scores stay the same.",
@@ -134,7 +134,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The counts don't change, but the test words stop being unknown and the model keeps a place for them. It received something from the text that had to be set aside. Class 8."
+      "explicacion": "The counts don't change, but the test words stop being unknown and the model keeps a place for them. It received something from the text that had to be set aside. Class 5."
     },
     "vf-med-06": {
       "enunciado": "The surprises of 8 tokens add up to 24 bits, and one of them is 10. If someone skips it, the average goes down from 3 to 2, so a lower average may not show an improvement.",
@@ -179,7 +179,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The one with 20 may turn many words into `<unknown>`, which is easy to get right. You have to compare with the same vocabulary, or say how many unknown words each one had. Class 8."
+      "explicacion": "The one with 20 may turn many words into `<unknown>`, which is easy to get right. You have to compare with the same vocabulary, or say how many unknown words each one had. Class 5."
     },
     "vf-med-11": {
       "enunciado": "On the same 10 tokens, one model had what followed as its most likely option in 9, and another, in 6. The second may have a lower average surprise.",
@@ -386,7 +386,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It gets 9 and 20 right, which is 29 out of 50: 58%. Averaging 90 and 50 gives a group of 10 the same weight as one of 40. Class 16."
+      "explicacion": "It gets 9 and 20 right, which is 29 out of 50: 58%. Averaging 90 and 50 gives a group of 10 the same weight as one of 40. Class 5."
     },
     "vf-dec-02": {
       "enunciado": "In a test of 60 questions with four options each, a model gets 17 right. That is only a few more than you expect from answering at random.",
@@ -413,7 +413,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It can gain a big lead in one group and lose narrowly in another. That is why you also look at each group that matters for the use. Class 16."
+      "explicacion": "It can gain a big lead in one group and lose narrowly in another. That is why you also look at each group that matters for the use. Class 5."
     },
     "vf-dec-05": {
       "enunciado": "Two models answer the same 50 questions and each one gets 35 right. Even so, they may have failed on different questions.",
@@ -422,7 +422,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The total doesn't say which ones each got right. For that you have to compare question by question, and look at the groups that matter for the use. Class 16."
+      "explicacion": "The total doesn't say which ones each got right. For that you have to compare question by question, and look at the groups that matter for the use. Class 5."
     },
     "vf-dec-06": {
       "enunciado": "One model got 6 out of 10 questions right and another, 600 out of 1000 of the same kind. Since both scored 60%, both results are equally solid.",
@@ -431,7 +431,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With 10 questions, a single one moves the result by 10 points; with 1000, by 0.1. The second would change much less in another batch. Class 16."
+      "explicacion": "With 10 questions, a single one moves the result by 10 points; with 1000, by 0.1. The second would change much less in another batch. Class 15."
     },
     "vf-dec-07": {
       "enunciado": "A right answer adds 1, a wrong one takes away 6 and “I don't know” adds 0. If someone gets half of what they answer right, answering more lowers their score, on average, because a wrong answer takes away more than a right one adds.",
@@ -449,7 +449,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It adds 1 to each, so the gap stays the same. The ones that move it are the questions only one gets right. Class 16."
+      "explicacion": "It adds 1 to each, so the gap stays the same. The ones that move it are the questions only one gets right. Class 5."
     },
     "vf-dec-09": {
       "enunciado": "An assistant declared 95% confidence in 20 answers and 55% in another 20. It got 15 right in each group. It declared 75% on average and got 75% right: it is calibrated.",
@@ -467,7 +467,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If 95 out of every 100 right answers were “no”, always answering “no” would get more right. The baseline is missing. Class 16."
+      "explicacion": "If 95 out of every 100 right answers were “no”, always answering “no” would get more right. The baseline is missing. Class 5."
     }
   }
 }

@@ -1,5 +1,5 @@
 ---
-original: 605dc9fcee37
+original: aba3dc787e59
 ---
 
 # Cases to check yourself in How AI models work
@@ -12,6 +12,8 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 2. **Write down your confidence.** Before comparing, give each question a number from 1 (very little) to 5 (a lot).
 3. **Compare and tick.** First read only the new data, which opens “To compare”, and write whether you were right and why. Then read the rest and tick the [checklist](lista.en.md) with your sentence or your calculation next to each box.
 4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It asks for the same things with a different model: don't expect the same answers.
+
+**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
 
 Each case has five questions, one per criterion. The fifth has two parts: first you decide and predict, and then, in “To compare”, you look at the data and check.
 
@@ -63,7 +65,7 @@ The vocabulary has 8 tokens: the seven in the first column and `<end>`.
     | The sign said it opens | 26 | 8 |
     | The sign said it closes | 4 | 12 |
 
-    For the park, announcing that a closed trail is open does 5 points of harm. Announcing that an open one is closed does 1. Would you let the sign write on its own, or do you prefer that it always says the trail closes? Decide with the calculations and say what would make you change your mind. Then predict: if it draws with temperature 1/2 and without cutting the answer, does `north opens` followed by `<end>` come out more often, less often or as often as with temperature 1? Write the prediction, with your reason and an approximate number, before reading “To compare”.
+    For the park, announcing that a closed trail is open does 5 points of harm. Announcing that an open one is closed does 1. Would you let the sign write on its own, or do you prefer that it always says the trail closes? Decide with the calculations and say what would make you change your mind. With temperature 1, the probabilities stay as they are. With 1/2, you square each one and divide by the sum of the squares in its row. Then predict: if it draws with temperature 1/2 and without cutting the answer, does `north opens` followed by `<end>` come out more often, less often or as often as with temperature 1? Write the prediction, with your reason and an approximate number, before reading “To compare”.
 
 ### To compare (A)
 
