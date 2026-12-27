@@ -1,0 +1,14 @@
+{
+  "id": "logica/desafio-02",
+  "titulo": "Decidir si una relación entre conjuntos es una función",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["logica/04", "logica/05", "logica/06"],
+  "objetivos": [
+    "1. La relación está decidida: los conjuntos y los pares son los del caso, y están todas las piezas que impiden que R sea función, cada una con la condición que falla (punto 1)",
+    "2. La función está bien armada: H es el más grande posible, el arreglo cumple lo pedido con la menor cantidad de cambios, y cada afirmación nombra la pieza, la vitrina o la preimagen que la decide (puntos 2 y 3)",
+    "3. La nota corregida está demostrada: hay un contraejemplo de la original, una condición que la arregla y una demostración general de la existencia y la unicidad (punto 4)"
+  ],
+  "minutos": 90
+}

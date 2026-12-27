@@ -1,0 +1,14 @@
+{
+  "id": "logica/desafio-01",
+  "titulo": "Comprobar una proposición y negar un enunciado cuantificado",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["logica/01", "logica/02", "logica/03"],
+  "objetivos": [
+    "1. Las reglas están comprobadas: las tres fórmulas dicen lo que dicen las frases, y cada decisión sobre las notas tiene una evidencia que cubre todos los casos (punto 1)",
+    "2. La negación es exacta: es verdadera cuando el informe es falso, y falsa cuando es verdadero, en cualquier planilla. Está en palabras y en símbolos (punto 2)",
+    "3. Las planillas deciden: cada valor de los puntos 3, 4 y 5 es correcto y nombra las salidas que lo muestran"
+  ],
+  "minutos": 90
+}

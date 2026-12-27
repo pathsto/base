@@ -1,0 +1,9 @@
+{
+  "original": "d31261c8a420",
+  "titulo": "Justify a congruence by induction",
+  "objetivos": [
+    "1. The start is complete: in both proofs, P(n) is about a single n, and all the base cases the step needs are checked with numbers",
+    "2. The step uses the hypothesis: in both, the hypothesis is assumed for an arbitrary k, with the values it covers. It is used in a marked line, every calculation is correct and the step reaches P(k + 1)",
+    "3. The ending claims exactly what was proved: in both, the conclusion says from which n it holds and why what was done is enough. The test with numbers is correct, and so is the answer to point 4"
+  ]
+}

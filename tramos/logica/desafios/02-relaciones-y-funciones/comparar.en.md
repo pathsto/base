@@ -1,12 +1,8 @@
 ---
-original: 3ede261201ef
+original: eb14aca8fc2e
 ---
 
-# For comparison · Decide whether a relation between sets is a function
-
-**Open it once your work is finished.** Part 1 has checks without the solution. The solution starts in part 2.
-
-Use it to validate your work without an agent. Use it too to review what an agent told you.
+Part 1 has checks. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Checks
 
@@ -33,7 +29,7 @@ R has 4 + 3 − 1 = 6 pairs: (bell, 2) is in both lists and counts once.
 
 The bell does not prevent it: both lists say the same. Nor does the fact that the amphora and the bell share display case 2.
 
-**Objective 1 is “achieved”** if your sets and pairs are these, and you named the dagger and the lantern, each with its condition, and no other.
+**Objective 1 is “achieved”** if your sets and pairs are these, you decided that f and g are functions, and you named the dagger and the lantern, each with its condition, and no other.
 
 ## 3. The part that works and the repair
 
@@ -59,7 +55,7 @@ In both, the dagger and the lantern end up in display cases 3 and 4, one in each
 
 **No function from A to B is injective.** There are 6 pieces and 4 display cases: some display case gets two or more.
 
-**Objective 2 is “achieved”** if your H is this one, your repair is one of the two and each answer names the piece or the display case that decides it. Taking out a dagger pair and putting the lantern in display case 1 or 2 gives a function, but not a surjective one.
+**Objective 2 is “achieved”** if your H is this one, your repair is one of the two, you explained why a single change is not enough and each answer names the piece or the display case that decides it. Taking out a dagger pair and putting the lantern in display case 1 or 2 gives a function, but not a surjective one.
 
 ## 4. The note
 
@@ -77,7 +73,14 @@ In both, the dagger and the lantern end up in display cases 3 and 4, one in each
 
 **Another condition that works:** D ∩ E = ∅. The proof is the same, and the last case cannot happen: x would have to be in both sets. It is more demanding than the previous one, because it forbids both people from writing down the same piece.
 
-**Objective 3 is “achieved”** if you have all three things: a counterexample, a condition that repairs the note and a proof for any x, with both parts and with the line where you use the condition.
+**If yours is another one,** it has to be enough and keep within the two limits in point 4:
+
+- **It does not repeat the conclusion.** “That f ∪ g meets uniqueness” is not valid.
+- **It does not force f and g to be the same function.** “That D = E and f(x) = g(x) for all x in D” is not valid.
+
+To see whether it is enough, use it in the case of one pair in f and the other in g: your condition has to give you that y = z, or that this case cannot happen.
+
+**Objective 3 is “achieved”** if you have all three things: a counterexample, a condition that repairs the note and keeps within the two limits, and a proof for any x, with both parts and with the line where you use the condition.
 
 | Common mistake | What is missing |
 |---|---|
@@ -90,7 +93,7 @@ In both, the dagger and the lantern end up in display cases 3 and 4, one in each
 
 - **All three objectives “achieved”:** the challenge is complete. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** ask it for the piece and its pairs and look for them in the lists. If it is about the proof, ask it for the line and the missing case, and compare it with part 4.
+- **If you use an assistant and it tells you something else,** ask it for the piece and its pairs and look for them in the lists. If it is about the proof, ask it for the line and the missing case, and compare it with part 4.
 
 **To go further, if you like:** the first condition is the weakest possible. If f ∪ g is a function and x is in D ∩ E, then (x, f(x)) and (x, g(x)) are in f ∪ g, and uniqueness forces f(x) = g(x).
 

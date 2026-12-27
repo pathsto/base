@@ -1,5 +1,5 @@
 {
-  "original": "e21a536c0f6c",
+  "original": "e5cd1a80fa72",
   "preguntas": {
     "d3-1": {
       "enunciado": "Someone proves that 8n + 3 ≡ 3 (mod 4) for every n ≥ 0. They check n = 0: it gives 3. Then they write: “Let k ≥ 0. I assume it holds for k. Then 8(k + 1) + 3 = 4(2k + 2) + 3, which leaves remainder 3”. What is the right thing to say?",
@@ -22,14 +22,14 @@
       "explicacion": "**The step is correct and cannot be used.** It is a conditional: it says what happens if the two previous ones leave remainder 5. Reaching w(2) would need w(0) and w(1), and w(1) = 10 leaves remainder 4. **Holding for every n** fails at n = 1. **That w(2) leaves remainder 1** is true, but it does not contradict the step, because its antecedent is false there. **Holding from n = 2 on** is false: w(2) = 4 · 10 + 3 · 5 = 55 ≡ 1."
     },
     "d3-3": {
-      "enunciado": "In your proof you replaced 19 with 7 in a multiplication, modulo 12. An agent answers: “Not yet: 19 and 7 are not congruent, because 19 is not a multiple of 7”. What do you do first?",
+      "enunciado": "In your proof you replaced 19 with 7 in a multiplication, modulo 12. An assistant answers: “Not yet: 19 and 7 are not congruent, because 19 is not a multiple of 7”. What do you do first?",
       "opciones": [
-        "I put 19 back, because the agent found a mistake.",
+        "I put 19 back, because the assistant found a mistake.",
         "I ask it whether it is sure and, if it says yes, I change the line.",
         "I try the calculation with a single example and, if it works, I take the line as proved.",
         "I subtract: 19 − 7 = 12, which is a multiple of 12. The replacement is valid and I show it."
       ],
-      "explicacion": "**Subtract and see whether the modulus divides the difference.** That is what being congruent modulo 12 means, and it holds here. The agent applied another condition: whether one is a multiple of the other does not matter. **Putting 19 back** repairs nothing, because there was no mistake. **Asking whether it is sure** does not check the calculation. **An example that works** does not justify a line that always has to hold. The subtraction does, together with the product rule."
+      "explicacion": "**Subtract and see whether the modulus divides the difference.** That is what being congruent modulo 12 means, and it holds here. The assistant applied another condition: whether one is a multiple of the other does not matter. **Putting 19 back** repairs nothing, because there was no mistake. **Asking whether it is sure** does not check the calculation. **An example that works** does not justify a line that always has to hold. The subtraction does, together with the product rule."
     }
   }
 }

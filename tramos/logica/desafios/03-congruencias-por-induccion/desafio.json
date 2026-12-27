@@ -1,0 +1,14 @@
+{
+  "id": "logica/desafio-03",
+  "titulo": "Justificar una congruencia por inducción",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["logica/07", "logica/08", "logica/09", "logica/10"],
+  "objetivos": [
+    "1. El arranque está completo: en las dos demostraciones, P(n) habla de un solo n y están comprobados, con números, todos los casos base que el paso necesita",
+    "2. El paso usa la hipótesis: en las dos, la hipótesis se supone para un k cualquiera, con los valores que cubre. Se usa en un renglón marcado, cada cuenta es correcta y se llega a P(k + 1)",
+    "3. El cierre dice lo justo: en las dos, la conclusión dice desde qué n vale y por qué alcanza con lo hecho. La prueba con números es correcta, y también la respuesta del punto 4"
+  ],
+  "minutos": 90
+}
