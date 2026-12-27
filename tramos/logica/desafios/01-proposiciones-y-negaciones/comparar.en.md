@@ -1,5 +1,5 @@
 ---
-original: b7fa2fcb3466
+original: d04a4abf879d
 ---
 
 Part 1 has checks. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -12,7 +12,7 @@ Part 1 has checks. The solution appears from part 2 on. If you use an assistant,
 | Log | Trips | The report is |
 |---|---|---|
 | I | one: N = T, C = T, J = F | F |
-| II | two: the first with N = T, C = F, J = F; the second with N = F, C = T, J = F | F |
+| II | three: the first with N = T, C = T, J = T; the second with N = F, C = T, J = F; the third with N = F, C = F, J = T | F |
 | III | one: N = T, C = F, J = F | T |
 
 If one does not match, fix it before going on.

@@ -8,7 +8,7 @@ La parte 1 trae controles. Desde la parte 2 aparece la solución. Si usás un as
 | Planilla | Salidas | El informe vale |
 |---|---|---|
 | I | una: N = V, L = V, C = F | F |
-| II | dos: la primera con N = V, L = F, C = F; la segunda con N = F, L = V, C = F | F |
+| II | tres: la primera con N = V, L = V, C = V; la segunda con N = F, L = V, C = F; la tercera con N = F, L = F, C = V | F |
 | III | una: N = V, L = F, C = F | V |
 
 Si una no coincide, corregí antes de seguir.
