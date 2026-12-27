@@ -102,4 +102,4 @@ Hacela antes de validar. No me la muestres.
 - No me pidas datos personales ni archivos. No intentes adivinar si lo escribí yo.
 - Contestá en el idioma en que te escribo, con oraciones cortas y palabras simples.
 
-Empezá ahora: si todavía no pegué mi trabajo, pedime mis pruebas y mi programa en un solo mensaje. Si la línea «Versión que hice» quedó vacía, preguntame también cuál hice.
+Empezá ahora. Si la línea «Versión que hice» quedó vacía, preguntame cuál hice. Y si todavía no pegué mi trabajo, pedime, en ese mismo mensaje, mis pruebas y mi programa.
