@@ -24,61 +24,61 @@ No se suma por estilo, largo ni cantidad de símbolos.
 
 Logrado:
 
-- [ ] Escribí la regla con símbolos, o usé la fórmula dada, y dije qué significa cada letra en el caso.
-- [ ] Escribí qué tiene que pasar exactamente para que la regla falle.
-- [ ] Decidí y lo sostuve: si falla, con una fila o un ejemplo concreto y el valor de cada parte; si vale, con un argumento que cubre todos los casos.
+- [ ] Escribí la regla con símbolos, o usé la fórmula dada, y dije qué significa cada letra en el caso. <!-- c01 -->
+- [ ] Escribí qué tiene que pasar exactamente para que la regla falle. <!-- c02 -->
+- [ ] Decidí y lo sostuve: si falla, con una fila o un ejemplo concreto y el valor de cada parte; si vale, con un argumento que cubre todos los casos. <!-- c03 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, decidí una afirmación cercana (la recíproca, o la misma regla sin una hipótesis o con otro conector) y di el motivo.
+- [ ] Sin que me lo pidieran, decidí una afirmación cercana (la recíproca, o la misma regla sin una hipótesis o con otro conector) y di el motivo. <!-- c04 -->
 
 ## 2. Decidir sobre relaciones y funciones · esencial
 
 Logrado:
 
-- [ ] Escribí qué pide la definición de la propiedad que usé (por ejemplo, transitiva, inyectiva o sobreyectiva), aplicada al caso.
-- [ ] En lo que rechacé, di los elementos o los pares concretos y comprobé que mi ejemplo cumple todas las hipótesis.
-- [ ] En lo que acepté, partí de elementos cualesquiera y marqué en qué renglón uso cada hipótesis.
+- [ ] Escribí qué pide la definición de la propiedad que usé (por ejemplo, transitiva, inyectiva o sobreyectiva), aplicada al caso. <!-- c05 -->
+- [ ] En lo que rechacé, di los elementos o los pares concretos y comprobé que mi ejemplo cumple todas las hipótesis. <!-- c06 -->
+- [ ] En lo que acepté, partí de elementos cualesquiera y marqué en qué renglón uso cada hipótesis. <!-- c07 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, dije qué hipótesis no se puede sacar y mostré qué falla sin ella.
+- [ ] Sin que me lo pidieran, dije qué hipótesis no se puede sacar y mostré qué falla sin ella. <!-- c08 -->
 
 ## 3. Demostrar para todo n · esencial
 
 Logrado:
 
-- [ ] Escribí qué afirma la propiedad para un n cualquiera y a qué hay que llegar.
-- [ ] Comprobé todos los casos de partida que mi demostración necesita, o todas las clases de restos si fui por ahí.
-- [ ] Hice el paso para un k cualquiera y marqué el renglón en que uso la hipótesis, o di otro argumento que cubre todos los n.
+- [ ] Escribí qué afirma la propiedad para un n cualquiera y a qué hay que llegar. <!-- c09 -->
+- [ ] Comprobé todos los casos de partida que mi demostración necesita, o todas las clases de restos si fui por ahí. <!-- c10 -->
+- [ ] Hice el paso para un k cualquiera y marqué el renglón en que uso la hipótesis, o di otro argumento que cubre todos los n. <!-- c11 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, di una segunda demostración o cambié un número del enunciado y mostré si la afirmación sigue valiendo.
+- [ ] Sin que me lo pidieran, di una segunda demostración o cambié un número del enunciado y mostré si la afirmación sigue valiendo. <!-- c12 -->
 
 ## 4. Justificar a dónde se llega en un grafo · esencial
 
 Logrado:
 
-- [ ] Mostré un camino con sus aristas en el sentido correcto y dije su largo.
-- [ ] Decidí la afirmación con un argumento que cubre todos los recorridos o todos los pares de los que habla, no con una lista de intentos.
-- [ ] Nombré las aristas que revisé para sostener ese argumento.
+- [ ] Mostré un camino con sus aristas en el sentido correcto y dije su largo. <!-- c13 -->
+- [ ] Decidí la afirmación con un argumento que cubre todos los recorridos o todos los pares de los que habla, no con una lista de intentos. <!-- c14 -->
+- [ ] Nombré las aristas que revisé para sostener ese argumento. <!-- c15 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, dije qué arista agregada o quitada cambiaría mi respuesta, y por qué.
+- [ ] Sin que me lo pidieran, dije qué arista agregada o quitada cambiaría mi respuesta, y por qué. <!-- c16 -->
 
 ## 5. Defender una búsqueda y predecir un cambio · esencial
 
 Logrado:
 
-- [ ] Decidí si el programa cumple lo que se afirma y lo defendí con una traza que muestra dónde falla o con un argumento que cubre cualquier grafo.
-- [ ] Escribí la predicción del cambio, con su motivo, **antes** de ver el dato nuevo.
-- [ ] Con el dato, dije si acerté y expliqué la diferencia o la coincidencia.
+- [ ] Decidí si el programa cumple lo que se afirma y lo defendí con una traza que muestra dónde falla o con un argumento que cubre cualquier grafo. <!-- c17 -->
+- [ ] Escribí la predicción del cambio, con su motivo, **antes** de ver el dato nuevo. <!-- c18 -->
+- [ ] Con el dato, dije si acerté y expliqué la diferencia o la coincidencia. <!-- c19 -->
 
 Destacado:
 
-- [ ] Dije qué no demuestra el dato: por qué una corrida no alcanza para afirmarlo en cualquier grafo.
+- [ ] Dije qué no demuestra el dato: por qué una corrida no alcanza para afirmarlo en cualquier grafo. <!-- c20 -->
 
 ## Qué repasar si un criterio quedó en «todavía no»
 
