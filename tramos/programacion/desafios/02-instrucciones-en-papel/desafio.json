@@ -1,0 +1,15 @@
+{
+  "id": "programacion/desafio-02",
+  "titulo": "Escribir y justificar instrucciones en papel",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["programacion/05", "programacion/06", "programacion/07"],
+  "objetivos": [
+    "1. Escribir una hoja que cumpla con cualquier par de pilas permitido: llega a Fin sin nada imposible, con todas las fotos en la fila y en orden, y tus dos pruebas muestran lo que dice la hoja",
+    "2. Explicar por qué termina, con una cantidad que baja en cada vuelta",
+    "3. Explicar qué se conserva, y cómo sale de ahí que la fila final está ordenada y completa",
+    "4. Contar el trabajo: el mínimo y el máximo de comparaciones de tu hoja, con un par de pilas para cada uno y la razón de que no haya menos ni más"
+  ],
+  "minutos": 90
+}

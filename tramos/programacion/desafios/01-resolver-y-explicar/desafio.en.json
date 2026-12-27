@@ -1,0 +1,10 @@
+{
+  "original": "5107c88fae6a",
+  "titulo": "Solve and explain with Pólya",
+  "objetivos": [
+    "1. Understand and plan: say what is being looked for, which fact is not needed and how the possibilities are separated",
+    "2. Write and defend the list of stacks of 30 cans: they are all there, there are no extra ones, and your reason also covers the possibilities you ruled out",
+    "3. Give a rule for stacks of four rows that holds for any number: which numbers work, why those can be built and why the others cannot",
+    "4. Decide about the notebooks with proof: two stacks that show that one is not enough, or a reason that holds for any stack if it is"
+  ]
+}

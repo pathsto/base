@@ -1,8 +1,4 @@
-# Para comparar · Trazar la máquina, predecir y modificar un programa
-
-**Abrilo con tu trabajo terminado.** Contiene la solución. Si te trabaste en una parte, leé solo esa.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+Si hiciste la versión esencial, andá directo a la parte 4. Si te trabaste en una parte, leé solo esa. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. La tabla con 8
 
@@ -48,7 +44,7 @@ Sirve para validarte sin un agente. También para revisar lo que te contestó un
 
 **Por qué con 0.** El programa suma una cabina en las líneas 02 a 04, antes de preguntar si queda alguien. Con 0, la 06 deja −5 y la 08 no salta, pero la cabina ya se contó.
 
-**Por qué no con las otras.** Si la última cabina no se llena, el acumulador pasa de un número positivo a uno negativo sin valer 0. Se corta justo después de contar la última que hacía falta. El 8 y el 13 son de esos.
+**Por qué no con las otras.** Si la última cabina no se llena, el acumulador pasa de un número positivo a uno negativo sin valer 0. Con 1 a 4 ya es negativo la primera vez. Se corta justo después de contar la última que hacía falta. El 8 y el 13 son de esos.
 
 **El objetivo 2 queda en «logrado»** si tenés las siete entradas y ninguna más, dijiste qué sale, y tu razón nombra la línea 08 y el acumulador en 0. También tiene que explicar el 0, que falla por otro motivo. «Los múltiplos de 5, porque es el límite» no alcanza.
 
@@ -108,7 +104,7 @@ A la línea 02 se llega siempre con las personas que faltan en el acumulador. Si
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tiene que salir | 0 | 1 | 1 | 1 | 2 | 2 | 3 | 6 |
 
-**El objetivo 3 queda en «logrado»** si las ocho salidas coinciden, sale un solo número en cada una, la máquina para y podés decir cuánto vale el acumulador en cada salto cuando la última cabina se llena justo. Ocho pruebas no demuestran que sirva hasta 999: por eso importa la última condición.
+**El objetivo 3 queda en «logrado»** si las ocho salidas coinciden, sale un solo número en cada una, la máquina para, cada casillero de datos tiene su `DAT` y podés decir cuánto vale el acumulador en cada salto cuando la última cabina se llena justo. Ocho pruebas no demuestran que sirva hasta 999: por eso importa la última condición.
 
 ## 4. El cartel
 
@@ -150,8 +146,8 @@ Con tu línea 3, el programa tiene que dar esto:
 
 ## Cómo seguir
 
-- **Los cuatro objetivos en «logrado»:** el desafío está cumplido. Guardá tus programas.
+- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los cuatro en la completa, y el 4 en la esencial. Guardá tus programas.
 - **Alguno en «todavía no»:** corregí y repetí esa parte. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** tomá su entrada, calculá lo esperado con el pedido y seguí el programa en papel o en el simulador. Si coincide con esta página, se equivocó el agente.
+- **Si un asistente te dijo otra cosa,** tomá su entrada, calculá lo esperado con el pedido y seguí el programa en papel o en el simulador. Si coincide con esta solución, se equivocó el asistente.
 
 > **Fuente:** los programas, las tablas y las razones son propios. La máquina y sus instrucciones son una adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, programas y tablas propios.

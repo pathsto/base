@@ -1,0 +1,15 @@
+{
+  "id": "programacion/desafio-01",
+  "titulo": "Resolver y explicar con Pólya",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["programacion/01", "programacion/02", "programacion/03", "programacion/04"],
+  "objetivos": [
+    "1. Entender y planear: decir qué se busca, qué dato sobra y cómo se separan las posibilidades",
+    "2. Escribir y defender la lista de pilas de 30 latas: están todas, no hay ninguna de más y tu razón cubre también las posibilidades que descartaste",
+    "3. Dar una regla para las pilas de cuatro filas que valga para cualquier cantidad: qué cantidades sirven, por qué esas se pueden armar y por qué las otras no",
+    "4. Decidir sobre los cuadernos con una prueba: dos pilas que muestren que uno no alcanza, o una razón que valga para cualquier pila si alcanza"
+  ],
+  "minutos": 90
+}

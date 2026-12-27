@@ -1,12 +1,8 @@
 ---
-original: d7ddef3bcc79
+original: 55a3ca309a74
 ---
 
-# For comparison · Solve and explain with the four steps
-
-**Open it once your work is finished.** It contains the solution. Each part first says what the answer is and then how to decide whether yours is enough.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+Each part first says what the answer is and then how to decide whether yours is enough. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Understand and plan
 
@@ -45,7 +41,7 @@ With more than 8 rows, the smallest one uses even more cans. That is where you c
 **Objective 2 is “achieved”** if all three are true:
 
 - You have those three stacks and no others.
-- Your reason says why there is none with 2, 6 or 7 rows. If you separated by the top row, it says what happens with each start, from 1 to 14.
+- Your reason says why there is none with 2, 6 or 7 rows. If you separated by the top row, it says what happens with each start, from 1 to 14. With another plan, it says what happens with each possibility you ruled out.
 - Your reason says why it is safe to stop looking.
 
 ## 3. Four rows
@@ -61,7 +57,7 @@ With letters it takes one calculation. If the top row has *a* cans, the total is
 
 **Objective 3 is “achieved”** if all three are true:
 
-- Your rule says yes to 10, 14, 26, 30 and 50, and no to 6, 12, 16, 20 and 28.
+- You said that the manager is not right, and your rule says yes to 10, 14, 26, 30 and 50, and no to 6, 12, 16, 20 and 28.
 - You explain why all the ones you name can be reached, without making a list of trials.
 - You explain why there are no others. “I could not do 12” is only about 12.
 
@@ -82,6 +78,6 @@ For example, with a total of 30 and 9 at the bottom: 9, 17, 24, 30. The stack is
 
 - **All four objectives “achieved”:** the challenge is complete.
 - **Any of them “not yet”:** fix that part and compare again. If you needed to read the solution, close it and write your reason another day, without looking. To test yourself, use 45 cans in part 2: there are five stacks, `22, 23`, `14, 15, 16`, `7, 8, 9, 10, 11`, `5, 6, 7, 8, 9, 10` and `1, 2, 3, 4, 5, 6, 7, 8, 9`.
-- **If an agent told you something else,** add up the rows and go over the table in part 2. If your calculation matches this page, the agent was wrong.
+- **If an assistant told you something else,** add up the rows and go over the table in part 2. If your calculation matches this solution, the assistant was wrong.
 
 > **Source:** the case, the tables and the reasons are our own.
