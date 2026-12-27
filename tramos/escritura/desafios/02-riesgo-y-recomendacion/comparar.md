@@ -1,8 +1,4 @@
-# Para comparar · Explicar el riesgo y defender la recomendación
-
-**Abrilo con tu texto terminado.** La parte 1 trae una objeción para contestar antes de ver nada más. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae una objeción para contestar antes de ver nada más. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Una objeción al azar
 
@@ -37,7 +33,7 @@ Poné tu texto al lado de esta tabla. Al costado de cada frase tuya, anotá de d
 
 Lo que no puede faltar: qué puede pasar, los cinco chicos, 4 de 50, y que de las otras 100 no se sabe. El turno, la excursión del 9 y el porcentaje pueden quedar afuera. El color de las bandejas, también.
 
-**El objetivo 1 queda en «logrado»** si está todo eso y cada frase tuya tiene de dónde salir.
+**El objetivo 1 queda en «logrado»** si está todo eso, si cada frase tuya tiene de dónde salir y si el texto no pasa de nueve frases.
 
 ## 3. La recomendación
 
@@ -50,7 +46,7 @@ Las cuentas que deciden:
 | Medida | ¿Vale? |
 |---|---|
 | Cinco comidas aparte, pedidas antes del viernes a las 12 | Sí |
-| Para los cinco, viandas de las 46 revisadas que no lleven maní, separadas con su nombre | Sí. El caso no dice cuántas de esas hay: se mira en la planilla antes del viernes a las 12, para llegar a pedir comidas aparte si no alcanzan |
+| Para los cinco, viandas de las 46 revisadas que no lleven maní, separadas con su nombre | Sí. El caso no dice cuántas de esas hay: lo mirás vos en la planilla, antes del viernes a las 12, para llegar a pedir comidas aparte si no alcanzan |
 | Revisar por lo menos 29 más el viernes y repartir solo las revisadas | Sí. Tiene que decir qué se hace si aparecen otras con la etiqueta incompleta: en 120 minutos entran 60 |
 | Repartir solo las del turno de la mañana | No. De ese turno hay 56 sin revisar, y a uno de los cinco le puede tocar una |
 | Revisar las 100 antes del sábado | No entra en las dos horas |
@@ -84,7 +80,7 @@ Después compará con la fila que te tocó. No tiene que decir lo mismo: tiene q
 
 | Resto | Qué cambia | Una respuesta que alcanza |
 |---|---|---|
-| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, la del sábado sigue igual, pero cambia hasta cuándo dura: comparar con esa planilla ya no alcanza | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso» |
+| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, la del sábado sigue igual, pero cambia hasta cuándo dura: comparar con esa planilla ya no alcanza | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso. Hasta entonces seguimos con comida aparte, aunque las 100 estén comparadas con la planilla» |
 | 1 | Son tres para cuidar y no cinco. La medida sigue y necesita menos | «Bajo el pedido a tres comidas. Lo demás queda igual: de las 100 seguimos sin saber» |
 | 2 | Vuelve probable el riesgo que quedaba. La medida sola no alcanza | «La comida aparte sigue haciendo falta y no alcanza. Agrego que los cinco coman con alguien del equipo al lado» |
 | 3 | El 4 de 50 habla de las últimas guardadas. No se puede pasar a las de abajo. La medida para los cinco no dependía de eso | «Tenés razón: de las de abajo no sabemos nada, ni que estén mejor ni peor. Por eso los cinco no comen ninguna sin revisar» |
@@ -93,12 +89,12 @@ Después compará con la fila que te tocó. No tiene que decir lo mismo: tiene q
 
 Mantener la recomendación vale, si tu dato sigue respaldándola. Cambiarla también. Lo que no alcanza es «igual hay que tener cuidado», repetir el 4 de 50 más fuerte o contestar con algo que nadie comprobó.
 
-**El objetivo 3 queda en «logrado»** con las tres casillas marcadas. Si te faltó una, cerrá esta página y sacá otra objeción otro día.
+**El objetivo 3 queda en «logrado»** con las tres casillas marcadas y si lo que dijiste de tu recomendación coincide con lo que cambia en tu fila. Si pasaste a otra medida, también tiene que proteger a los chicos con alergia. Si te faltó algo, cerrá la solución y sacá otra objeción otro día. Si la objeción te la hizo tu asistente, no hay fila: usá las tres casillas y fijate vos qué parte de tu recomendación dependía del dato nuevo.
 
 ## 5. Cómo seguir
 
 - **Los tres objetivos en «logrado»:** el desafío está cumplido. Si la objeción cambió tu recomendación, corregí el texto para Greta.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** pedile el dato del caso y buscalo en las tablas de esta página. Si no está, se equivocó el agente.
+- **Si un asistente te dijo otra cosa,** pedile el dato del caso y buscalo en la consigna y en estas tablas. Si no está, se equivocó el asistente. El dato nuevo de su objeción es la excepción: ese lo inventa.
 
 > **Fuente:** el caso, los datos y los textos son propios. No es una guía para cuidar a alguien con alergia.

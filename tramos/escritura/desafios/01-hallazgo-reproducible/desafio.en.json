@@ -1,0 +1,10 @@
+{
+  "original": "47b15eecf34c",
+  "titulo": "Communicate a technical finding that another person can reproduce",
+  "objetivos": [
+    "1. Take your rules from the manual, without contradicting it: what counts as a firing of pieces, when it was left unfinished and what is done with each odd row",
+    "2. Write steps another person can follow on their own: anyone who follows them to the letter reaches a single result, with both copies of the log, without guessing anything",
+    "3. Give a result that can be checked and does not claim too much: it has the quantity, the total and the firing numbers, no step gives it away and you say what it does not show",
+    "4. Tell the same facts in the note for the person who decides: they can decide with it, it does not contradict the report and it is not missing the limit that could make them decide something else"
+  ]
+}
