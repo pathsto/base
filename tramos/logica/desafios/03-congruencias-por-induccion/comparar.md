@@ -1,8 +1,4 @@
-# Para comparar · Justificar una congruencia por inducción
-
-**Abrilo con tu trabajo terminado.** La parte 1 trae controles sin la solución. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae controles. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Controles
 
@@ -80,7 +76,9 @@ $$
 
 - **Objetivo 1:** P(n) sin «para todo» adentro, el caso 0 en la primera y los casos 0 y 1 en la segunda, con sus números.
 - **Objetivo 2:** en las dos, un k cualquiera, una hipótesis que cubre lo que usás, un renglón que no se puede tapar y cuentas correctas hasta P(k + 1).
-- **Objetivo 3:** en las dos, desde qué n vale y por qué; 77 y 59, con la cuenta; y «solo n = 0» en el punto 4, con el motivo.
+- **Objetivo 3:** en las dos, desde qué n vale y por qué; 77 y 59, con la cuenta (si comprobaste más casos base, el primero al que llega tu paso, que está en la tabla de la parte 1); y «solo n = 0» en el punto 4, con el motivo.
+
+**Si tu paso está escrito de otra manera,** revisalo renglón por renglón. Probá cada uno con un k chico: si falla, está mal. Si no falla, todavía tenés que decir qué regla lo justifica para cualquier k.
 
 | Error común | Qué falta |
 |---|---|
@@ -95,6 +93,6 @@ $$
 
 - **Los tres objetivos en «logrado»:** el desafío está cumplido. Guardá tu trabajo.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** pedile el renglón y un k chico que muestre el error, y hacé la cuenta. Si los dos lados son congruentes con ese k, el ejemplo no muestra nada: pedile otro o fijate si tu renglón se sigue de los anteriores.
+- **Si usás un asistente y te dice otra cosa,** pedile el renglón y un k chico que muestre el error, y hacé la cuenta. Si los dos lados son congruentes con ese k, el ejemplo no muestra nada: pedile otro o fijate si tu renglón se sigue de los anteriores.
 
 > **Fuente:** las afirmaciones y las demostraciones son propias.

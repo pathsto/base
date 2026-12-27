@@ -1,0 +1,9 @@
+{
+  "original": "81af08101542",
+  "titulo": "Check a proposition and negate a quantified statement",
+  "objetivos": [
+    "1. The rules are checked: the three formulas say what the sentences say, and each decision about the notes has evidence that covers every case (point 1)",
+    "2. The negation is exact: it is true when the report is false, and false when it is true, in any log. It is given in words and in symbols (point 2)",
+    "3. The logs decide: each value in points 3, 4 and 5 is correct and names the trips that show it"
+  ]
+}

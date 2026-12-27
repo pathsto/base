@@ -29,15 +29,15 @@
     {
       "id": "d3-3",
       "tipo": "opcion",
-      "enunciado": "En tu demostración cambiaste 19 por 7 en una multiplicación, módulo 12. Un agente contesta: «Todavía no: 19 y 7 no son congruentes, porque 19 no es múltiplo de 7». ¿Qué hacés primero?",
+      "enunciado": "En tu demostración cambiaste 19 por 7 en una multiplicación, módulo 12. Un asistente contesta: «Todavía no: 19 y 7 no son congruentes, porque 19 no es múltiplo de 7». ¿Qué hacés primero?",
       "opciones": [
-        "Vuelvo a poner 19, porque el agente encontró un error.",
+        "Vuelvo a poner 19, porque el asistente encontró un error.",
         "Le pregunto si está seguro y, si dice que sí, cambio el renglón.",
         "Pruebo la cuenta con un solo ejemplo y, si da bien, doy el renglón por demostrado.",
         "Resto: 19 − 7 = 12, que es múltiplo de 12. El cambio vale y se lo muestro."
       ],
       "correcta": 3,
-      "explicacion": "**Restar y mirar si el módulo divide la diferencia.** Eso es lo que quiere decir ser congruentes módulo 12, y acá se cumple. El agente aplicó otra condición: que uno sea múltiplo del otro no importa. **Volver a poner 19** no arregla nada, porque no había error. **Preguntarle si está seguro** no comprueba la cuenta. **Un ejemplo que da bien** no justifica un renglón que tiene que valer siempre. La resta sí, junto con la regla del producto."
+      "explicacion": "**Restar y mirar si el módulo divide la diferencia.** Eso es lo que quiere decir ser congruentes módulo 12, y acá se cumple. El asistente aplicó otra condición: que uno sea múltiplo del otro no importa. **Volver a poner 19** no arregla nada, porque no había error. **Preguntarle si está seguro** no comprueba la cuenta. **Un ejemplo que da bien** no justifica un renglón que tiene que valer siempre. La resta sí, junto con la regla del producto."
     }
   ]
 }

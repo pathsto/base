@@ -1,0 +1,9 @@
+{
+  "original": "8f0024907e05",
+  "titulo": "Decide whether a relation between sets is a function",
+  "objetivos": [
+    "1. The relation is decided: the sets and the pairs are those of the case, and all the pieces that prevent R from being a function are there, each with the condition that fails (point 1)",
+    "2. The function is well built: H is the largest possible, the repair does what is asked with the fewest changes, and each claim names the piece, the display case or the preimage that decides it (points 2 and 3)",
+    "3. The corrected note is proved: there is a counterexample to the original, a condition that repairs it and a general proof of existence and uniqueness (point 4)"
+  ]
+}

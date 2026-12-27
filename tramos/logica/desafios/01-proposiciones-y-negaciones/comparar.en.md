@@ -1,12 +1,8 @@
 ---
-original: d3d5c0efc4ac
+original: d04a4abf879d
 ---
 
-# For comparison · Check a proposition and negate a quantified statement
-
-**Open it once your work is finished.** Part 1 has checks without the solution. The solution starts in part 2.
-
-Use it to validate your work without an agent. Use it too to review what an agent told you.
+Part 1 has checks. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Checks
 
@@ -16,7 +12,7 @@ Use it to validate your work without an agent. Use it too to review what an agen
 | Log | Trips | The report is |
 |---|---|---|
 | I | one: N = T, C = T, J = F | F |
-| II | two: the first with N = T, C = F, J = F; the second with N = F, C = T, J = F | F |
+| II | three: the first with N = T, C = T, J = T; the second with N = F, C = T, J = F; the third with N = F, C = F, J = T | F |
 | III | one: N = T, C = F, J = F | T |
 
 If one does not match, fix it before going on.
@@ -54,6 +50,8 @@ What is in charge in the report is the arrow. An arrow fails when the antecedent
 
 **Objective 2 is “achieved”** if yours gives the opposite of the report in any log, has no ¬ in front of a quantifier or a parenthesis, and the words make it clear that the two trips may be different. Using x and y instead of x twice is the same.
 
+**If yours is written in another way,** it has to be T exactly when both things happen: there is a trip at night and there is one with passengers and without life jackets for everyone, that same one or another. Look for a log where that happens and yours is F, or where it does not happen and yours is T. If you find one, the objective is “not yet”.
+
 | Common mistake | Why it is not the negation |
 |---|---|
 | ∃x N(x) → ∃x (C(x) ∧ ¬J(x)) | With a single trip, by day, this sentence and the report are both T |
@@ -77,12 +75,12 @@ The negation is T: a was at night and b carried passengers without life jackets 
 
 **One trip cannot work.** Both sentences are then about the same trip, and both ask the same of it: at night, with passengers and without life jackets for everyone.
 
-**Objective 3 is “achieved”** if your values are these, you named the trips that decide them and your log in point 5 has two trips, with both values calculated.
+**Objective 3 is “achieved”** if your values are these, you named the trips that decide them and your log in point 5 has two trips, with both values calculated and the reason why a single one is not enough.
 
 ## 5. What to do next
 
 - **All three objectives “achieved”:** the challenge is complete. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** ask it for a specific row or log and calculate it with the formulas on this page. If your calculation does not give what it said, the agent was wrong.
+- **If you use an assistant and it tells you something else,** ask it for a specific row or log and calculate it with the formulas on this page. If your calculation does not give what it said, the assistant was wrong.
 
 > **Source:** the case, the tables and the logs are our own.
