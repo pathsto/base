@@ -15,6 +15,7 @@
     "comprobar": "Buscá en la cronología original la hora que da una noticia. Por ejemplo, si la noticia confunde el inicio con la detección, señalá qué dato contradice su versión."
   },
   "objetivo": "Evaluar afirmaciones y evidencia, incluidas las respuestas de un modelo.",
+  "objetivo_con_niveles": "Con las clases esenciales: separar lo que se puede comprobar de lo que es opinión, decidir si las razones alcanzan para una conclusión, decir qué evidencia falta y marcar qué hay que probar en la respuesta de un modelo. Comparar fuentes, reconocer sesgos, cotejar esa respuesta con la fuente y expresar lo incierto es para profundizar.",
   "contenidos": [
     "Argumentos y falacias",
     "Fuentes primarias y secundarias",
