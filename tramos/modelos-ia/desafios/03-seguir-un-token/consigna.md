@@ -81,6 +81,8 @@ Usá «Compará tu solución», más abajo en esta página. Alcanza sola: trae e
 
 Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y comprobaste un dato de cada uno. Lo decidís vos.
 
+Al final de la página hay tres preguntas optativas. Leelas cuando hayas terminado: nombran resultados del desafío. La primera usa el coseno, de la clase 9.
+
 **Para comprobar un dato:**
 
 - **Los pesos:** sumalos. Tienen que dar 1, con el redondeo.

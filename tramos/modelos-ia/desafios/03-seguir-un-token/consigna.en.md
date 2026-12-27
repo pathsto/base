@@ -1,5 +1,5 @@
 ---
-original: 8f5230755ed5
+original: 16777b3b9fa0
 ---
 
 You follow a token by hand through a toy model: which text reaches it, what it looks at and what it answers. Then you change one word so that the weights move but the answer does not, and another so that the answer moves.
@@ -84,6 +84,8 @@ Use “Compare your solution”, further down this page. It is enough on its own
 4. **If one is “not yet”,** fix it and compare again. There is no averaging.
 
 It is complete when **all four objectives are “achieved”** and you have checked one detail of each. You decide.
+
+At the end of the page there are three optional questions. Read them once you have finished: they mention results of the challenge. The first one uses cosine, from class 9.
 
 **To check a detail:**
 
