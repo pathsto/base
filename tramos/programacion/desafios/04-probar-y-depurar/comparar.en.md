@@ -1,8 +1,8 @@
 ---
-original: 69b843b0cb3d
+original: c9d4083441b4
 ---
 
-Part 1 has results. The solution appears from part 2 on. It is enough to validate your work without an assistant. If you use one, it also helps you review what it tells you.
+Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 If you ran `comprobar.en.py`, the calculations of parts 1 and 2 are already done, and you can go on to part 3. If you do not have Python on your machine, this is enough.
 

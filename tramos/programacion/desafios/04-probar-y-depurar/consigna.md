@@ -1,4 +1,4 @@
-**`comprobar.py` es para el final.** Compara tus pruebas y tu programa con el pedido. Cuando termines, descargalo desde «Archivos de trabajo» y seguí los pasos de «Comprobá tu trabajo».
+**`comprobar.py` es para el final.** Compara tus pruebas y tu programa con el pedido, y adentro trae una solución. Cuando termines, bajalo desde «Archivos de trabajo» y seguí los pasos de «Comprobá tu trabajo».
 
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas y lo arreglás.
 
@@ -58,7 +58,7 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 
 ## Comprobá tu trabajo
 
-Descargá `comprobar.py` desde «Archivos de trabajo». Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
+Bajá [`comprobar.py`](comprobar.py). Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
 
 1. **Abrilo cuando hayas terminado** y mirá solo la parte de arriba. Más abajo trae una solución y las versiones falladas: hay un aviso donde empiezan.
 2. **Completá** la versión que hiciste, tus pruebas y tu programa. Guardalo y corrélo.
@@ -79,7 +79,7 @@ El archivo muestra qué casos coinciden y no decide por vos si dominás el tema.
 
 ### Si querés ayuda de un asistente
 
-Es optativo. Te da pistas y te hace preguntas, y no decide si está bien.
+Es optativo. Te da pistas y te hace preguntas, y no decide si está bien. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo antes de abrir la solución.
 
 - **Cuando te pida el trabajo,** pegá en un solo mensaje tus pruebas, tu programa y lo que mostró `comprobar.py`. Si no lo pudiste correr, decíselo.
 - Si buscás una entrada y no te sale, decíselo: te la muestra y vos calculás lo esperado.

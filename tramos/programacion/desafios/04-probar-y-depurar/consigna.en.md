@@ -1,8 +1,8 @@
 ---
-original: 53439394a74e
+original: 164686562925
 ---
 
-**`comprobar.en.py` is for the end.** It compares your tests and your program with the request. When you finish, download it from “Working files” and follow the steps in “Check your work”.
+**`comprobar.en.py` is for the end.** It compares your tests and your program with the request, and it has a solution inside. When you finish, download it from “Working files” and follow the steps in “Check your work”.
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
 
@@ -62,7 +62,7 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 
 ## Check your work
 
-Download `comprobar.en.py` from “Working files”. It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
+Download [`comprobar.en.py`](comprobar.en.py). It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
 
 1. **Open it once you have finished** and look only at the top part. Further down it has a solution and the faulty versions: there is a notice where they start.
 2. **Fill in** the version you did, your tests and your program. Save it and run it.
@@ -83,7 +83,7 @@ The file shows which cases match and does not decide for you whether you master 
 
 ### If you want help from an assistant
 
-It is optional. It gives you hints and asks you questions, and it does not decide whether your work is right.
+It is optional. It gives you hints and asks you questions, and it does not decide whether your work is right. The text to copy is under “Ask your assistant for a review”. Use it before you open the solution.
 
 - **When it asks for your work,** paste your tests, your program and what `comprobar.en.py` showed in a single message. If you could not run it, say so.
 - If you look for an input and cannot find it, say so: it shows it to you and you work out the expected result.

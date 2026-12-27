@@ -1,4 +1,4 @@
-La parte 1 trae resultados. Desde la parte 2 aparece la solución. Alcanza para validarte sin un asistente. Si usás uno, también sirve para revisar lo que te conteste.
+La parte 1 trae resultados. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 Si corriste `comprobar.py`, ya tenés hechas las cuentas de las partes 1 y 2, y podés seguir en la 3. Si no tenés Python en tu máquina, con esto alcanza.
 
