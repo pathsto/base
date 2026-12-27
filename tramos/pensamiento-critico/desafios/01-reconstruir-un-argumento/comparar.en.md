@@ -1,12 +1,8 @@
 ---
-original: 11c13d7958fe
+original: 5e2d63390157
 ---
 
-# For comparison · Reconstruct an argument and detect a fallacy
-
-**Open it once your work is finished.** Part 1 is a list for reviewing it. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you. The whole case is **fictional**.
+Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Review it without seeing the answer
 
@@ -41,7 +37,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 
 “Another wasted afternoon!” is left out because it is a value judgment. That the badges are still coming out crooked is the fact to be explained: you can include it or not.
 
-**Objective 1 is “achieved”** if your card has the same pieces joined in the same way. The words, the numbers and the order can be different. P4 can also go straight to C, as another reason to throw them away: it is still irrelevant. The most common mistake is to write IC1 as a starting premise: the message gives two reasons to accept it.
+**Objective 1 is “achieved”** if your card has the same pieces joined in the same way, and what you added is marked. The words, the numbers and the order can be different. P4 can also go straight to C, as another reason to throw them away: it is still irrelevant. The most common mistake is to write IC1 as a starting premise: the message gives two reasons to accept it.
 
 **Objective 2 is “achieved”** with a premise like P5 and its test: if the badges came out crooked with other blanks too, throwing these away would fix nothing, and what Noelia said would still stand. These also count:
 
@@ -63,7 +59,7 @@ The names, if you want them: the second is a false dilemma and the third is an a
 
 **Objective 3 is “achieved”** if the verdicts match and each “it does not hold up” brings its case or the missing option. For the last arrow, “it does not hold up, because it depends on IC2” also counts. For the second one, “it follows, but the list is incomplete” also counts.
 
-**Be careful with this:** nobody showed that the blanks are fine. Maybe they are the cause. What fails is the argument.
+**Be careful with this:** nobody showed that the blanks are fine. Maybe they are the cause. What fails is the argument. If you wrote that the blanks are not the cause just because the argument fails, correct it before you count objective 3 as achieved.
 
 ## 4. A possible repair
 
@@ -74,9 +70,9 @@ The names, if you want them: the second is a false dilemma and the third is an a
 - **If they come out straight,** the new blanks do not bend them on their own. Suspicion moves to the new mold, or to using the two things together.
 - **If they come out crooked,** the new mold is not needed for it to happen. The new blanks gain support.
 
-The other way round also works: old blanks with the new mold. Doing both is better. Going back to the old blanks and the old mold at the same time does not help: two things change and you cannot tell which one it was.
+The other way round also works: old blanks with the new mold. If they come out straight, the new mold does not bend them on its own. If they come out crooked, the new blanks are not needed for it to happen, and the new mold gains support. Doing both is better. Going back to the old blanks and the old mold at the same time does not help: two things change and you cannot tell which one it was.
 
-**Objective 4 is “achieved”** if your message says what is known, leaves the cause open and does not propose throwing away the blanks, and if your test changes one thing only and says what you would conclude from each result.
+**Objective 4 is “achieved”** if your message says what is known, leaves the cause open and does not propose throwing away the blanks, and if your test uses what the club has, changes one thing only and says what you would conclude from each result, without claiming more than it proves.
 
 | If you wrote… | This is what happens |
 | --- | --- |
@@ -88,6 +84,6 @@ The other way round also works: old blanks with the new mold. Doing both is bett
 
 - **All four objectives “achieved”:** the challenge is complete. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** look in the notebook for the fact it relies on. If it is not there, or says something different, the agent was wrong.
+- **If you use an assistant and it tells you something else,** look in the notebook for the fact it relies on. If it is not there, or the notebook says something different, the assistant was wrong.
 
 > **Source:** the case and the answers are our own.

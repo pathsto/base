@@ -1,8 +1,4 @@
-# Para comparar · Reconstruir un argumento y detectar una falacia
-
-**Abrilo con tu trabajo terminado.** La parte 1 es una lista para revisarlo. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno. Todo el caso es **ficticio**.
+La parte 1 es una lista para revisar tu trabajo. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Revisá sin ver la respuesta
 
@@ -37,7 +33,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 
 «¡Otra tarde perdida!» queda afuera porque es una valoración. Que las chapitas siguen saliendo torcidas es el hecho que se quiere explicar: podés ponerlo o no.
 
-**El objetivo 1 queda en «logrado»** si tu ficha tiene las mismas piezas unidas de la misma manera. Las palabras, los números y el orden pueden ser otros. P4 también puede ir directo a C, como otro motivo para tirarlas: sigue sin tener que ver. El error más común es anotar CI1 como premisa de partida: el mensaje da dos razones para aceptarla.
+**El objetivo 1 queda en «logrado»** si tu ficha tiene las mismas piezas unidas de la misma manera, y está marcado lo que agregaste vos. Las palabras, los números y el orden pueden ser otros. P4 también puede ir directo a C, como otro motivo para tirarlas: sigue sin tener que ver. El error más común es anotar CI1 como premisa de partida: el mensaje da dos razones para aceptarla.
 
 **El objetivo 2 queda en «logrado»** con una premisa como P5 y su prueba: si las chapitas salieran torcidas también con otras bases, tirarlas no arreglaría nada, y lo que dijo Noelia seguiría en pie. También valen estas:
 
@@ -59,7 +55,7 @@ Los nombres, si los querés: la segunda es un falso dilema y la tercera, un ataq
 
 **El objetivo 3 queda en «logrado»** si coinciden los veredictos y cada «no se sostiene» trae su caso o la opción que falta. En la última flecha también vale «no se sostiene, porque depende de CI2». En la segunda también vale «se sigue, pero la lista está incompleta».
 
-**Cuidado con esto:** nadie mostró que las bases estén bien. Quizá son ellas. Lo que falla es el argumento.
+**Cuidado con esto:** nadie mostró que las bases estén bien. Quizá son ellas. Lo que falla es el argumento. Si escribiste que las bases no son la causa solo porque el argumento falla, corregilo antes de dar por logrado el objetivo 3.
 
 ## 4. Un arreglo posible
 
@@ -70,9 +66,9 @@ Los nombres, si los querés: la segunda es un falso dilema y la tercera, un ataq
 - **Si salen derechas,** las bases nuevas solas no las tuercen. La sospecha pasa al molde nuevo, o a usar las dos cosas juntas.
 - **Si salen torcidas,** el molde nuevo no hace falta para que pase. Las bases nuevas ganan apoyo.
 
-También vale al revés: bases anteriores con el molde nuevo. Hacer las dos es mejor. No sirve volver a las bases y al molde anteriores a la vez: cambian dos cosas y no se sabe cuál fue.
+También vale al revés: bases anteriores con el molde nuevo. Si salen derechas, el molde nuevo solo no las tuerce. Si salen torcidas, las bases nuevas no hacen falta para que pase, y el molde nuevo gana apoyo. Hacer las dos es mejor. No sirve volver a las bases y al molde anteriores a la vez: cambian dos cosas y no se sabe cuál fue.
 
-**El objetivo 4 queda en «logrado»** si tu mensaje cuenta lo que se sabe, deja abierta la causa y no propone tirar las bases, y si tu prueba cambia una sola cosa y dice qué concluirías con cada resultado.
+**El objetivo 4 queda en «logrado»** si tu mensaje cuenta lo que se sabe, deja abierta la causa y no propone tirar las bases, y si tu prueba usa lo que el club tiene, cambia una sola cosa y dice qué concluirías con cada resultado, sin dar por probado de más.
 
 | Si escribiste… | Le pasa esto |
 | --- | --- |
@@ -84,6 +80,6 @@ También vale al revés: bases anteriores con el molde nuevo. Hacer las dos es m
 
 - **Los cuatro objetivos en «logrado»:** el desafío está cumplido. Guardá tu trabajo.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** buscá en el cuaderno el dato en que se apoya. Si no está, o si dice otra cosa, se equivocó el agente.
+- **Si usás un asistente y te dice otra cosa,** buscá en el cuaderno el dato en que se apoya. Si no está, o si el cuaderno dice otra cosa, se equivocó el asistente.
 
 > **Fuente:** el caso y las respuestas son propios.

@@ -1,16 +1,14 @@
 ---
-original: c44a57055b3b
+original: 17194d13daed
 ---
 
-# For comparison · Contrast sources and reports about an incident
-
-**Open it once your work is finished.** Part 1 is a list for reviewing it. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you. The whole case is **fictional**.
+Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Review it without seeing the answer
 
 Answer with your work in front of you. If an answer is “no”, fix it before going on.
+
+**If you did the essential version,** answer only the last question and go on to part 5.
 
 - Do all the motor's times have both adjustments?
 - After adjusting them, can the time the motor stopped be compared with the one the company gives?
@@ -33,7 +31,7 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 | 12:35 | The motor starts running again | A. Also C and D | 15:31 − 3 h + 4 min |
 | 12:50 | They reopen the crossing | D | None |
 
-**Objective 1 is “achieved”** if you have these six times with their document. You may have added the checks on Sunday the 15th and the update on Tuesday the 17th, with their dates. The call Alma tells about goes without a time: it may be the one at 11:26, but no document says so.
+**Objective 1 is “achieved”** if you have these six times with their document, and no publication time appears as the time of an event. If several documents tell the same event, it is enough to have the one that recorded it. You may have added the checks on Sunday the 15th and the update on Tuesday the 17th, with their dates. The call Alma tells about goes without a time: it may be the one at 11:26, but no document says so.
 
 ## 3. The card
 
@@ -45,7 +43,14 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 
 11:33 does not fit with B: the company's own office had answered a report seven minutes earlier. Maybe D is talking about another person or another moment. It does not say.
 
-**Objective 2 is “achieved”** if your card has all three facts, names who observed each one and does not give 11:33 as the first report. Choosing 11:06, 11:24 or 11:26 is fine, if you said what was noticed at each one. Another label is also fine if your reason is correct: for example, that for the count the most direct source is the recording.
+**Objective 2 is “achieved”** if your card does all of this:
+
+- It has all three facts and names who observed each one.
+- For the impact, it says how long it lasted, and which number of vehicles is an estimate and which is a count.
+- It does not treat the cause as proven.
+- It does not give 11:33 as the first report.
+
+For detection, choosing 11:06, 11:24 or 11:26 is fine, if you said what was noticed at each one. Another label is also fine if your reason is correct: for example, that for the count the most direct source is the recording.
 
 ## 4. The difference
 
@@ -67,12 +72,12 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 | 4. More than an hour without moving | They support it | From 11:24 to 12:35 there are 71 minutes, according to A. |
 | 5. With a response to the first warning, it would not have got stuck | They aren't enough | There are 18 minutes between the warning and the failure. No document says what could be done or whether it would have been enough. |
 
-**Objective 4 is “achieved”** with the five answers and their reasons.
+**Objective 4 is “achieved”** with the five answers and their reasons: the document, the calculation or the fact that is missing. In the essential version, the calculation for 11:24 goes in sentence 2: 14:20 − 3 h + 4 min.
 
 ## 6. What to do next
 
-- **All four objectives “achieved”:** the challenge is complete. Keep your work.
+- **The objectives of your version “achieved”:** the challenge is complete. That is all four in the full version and objective 4 in the essential one. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** look for the line of the document it relies on and do the calculation again. If the document does not say it, the agent was wrong.
+- **If you use an assistant and it tells you something else,** look for the line of the document it relies on and do the calculation again. If the document does not say it, the assistant was wrong.
 
 > **Source:** the case, the documents and the answers are our own.

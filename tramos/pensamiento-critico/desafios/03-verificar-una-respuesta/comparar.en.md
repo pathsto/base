@@ -1,12 +1,8 @@
 ---
-original: 6f090eb3b31a
+original: aa557a545539
 ---
 
-# For comparison · Recognize biases and verify a plausible answer
-
-**Open it once your work is finished.** Part 1 is a list for reviewing it. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you. The whole case is **fictional**.
+Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Review it without seeing the answer
 
@@ -68,7 +64,7 @@ Both are fine. A range is fine too, such as “between 105 and 155”, if you sa
 
 **180 does not come from any fact.** It can only be explained by the radio's 190, which someone guessed at a glance from the entrance: it is a sign of anchoring. Besides, to reach 180 there would have to be 75 stalls in C, which had 50 in October.
 
-**Objective 3 is “achieved”** with one of the two figures and its calculation or its limit.
+**Objective 3 is “achieved”** in either of these two ways: an estimated total, with the calculation and what it assumes about section C, or what was counted as a minimum, with what is missing. If the figure comes from the radio or from averaging with it, it is “not yet”.
 
 ## 5. A possible note
 
@@ -77,10 +73,11 @@ Both are fine. A range is fine too, such as “between 105 and 155”, if you sa
 **Objective 4 is “achieved”** if your note does all of this:
 
 - It states the count without “maybe” and says where it comes from.
-- It has two doubts, each with its reason. Here they are the parking and the rent.
-- It says that section C is missing.
+- It has at least two doubts, each with its reason. Here they are the parking and the rent.
+- If it gives a figure for the whole large market, it says that it is an estimate or that section C is missing.
 - It does not give any cause as certain.
 - It asks for something that would help to decide.
+- It does not repeat any mistake from the assistant's answer.
 
 | If you wrote… | This is what happens |
 | --- | --- |
@@ -93,6 +90,6 @@ Both are fine. A range is fine too, such as “between 105 and 155”, if you sa
 
 - **All four objectives “achieved”:** the challenge is complete. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** do with its answer the same as with the assistant's: look for the passage in the report it relies on. If it is not there, the agent was wrong.
+- **If you use an assistant and it tells you something else,** do with its answer the same as with the one in the case: look for the passage in the report it relies on. If it is not there, your assistant was wrong.
 
 > **Source:** the case, the report and the answers are our own.

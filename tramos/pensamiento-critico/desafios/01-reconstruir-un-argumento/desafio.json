@@ -1,0 +1,15 @@
+{
+  "id": "pensamiento-critico/desafio-01",
+  "titulo": "Reconstruir un argumento y detectar una falacia",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["pensamiento-critico/01", "pensamiento-critico/02", "pensamiento-critico/03"],
+  "objetivos": [
+    "1. La ficha es fiel: están la conclusión final, las conclusiones intermedias y todas las razones que da el mensaje, escritas como afirmaciones y unidas con flechas. Lo que agregaste está marcado",
+    "2. Encontraste lo que no se dice: escribiste una premisa implícita del último paso y mostraste que el argumento depende de ella",
+    "3. Cada flecha tiene su veredicto: dijiste si se sostiene y por qué. Donde no, mostraste un caso posible según el cuaderno o la opción que falta",
+    "4. El arreglo llega justo: tu mensaje dice solo lo que las razones alcanzan a sostener, y tu prueba separa las explicaciones que quedan"
+  ],
+  "minutos": 90
+}

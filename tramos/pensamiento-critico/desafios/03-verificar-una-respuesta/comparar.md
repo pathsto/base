@@ -1,8 +1,4 @@
-# Para comparar · Reconocer sesgos y verificar una respuesta plausible
-
-**Abrilo con tu trabajo terminado.** La parte 1 es una lista para revisarlo. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno. Todo el caso es **ficticio**.
+La parte 1 es una lista para revisar tu trabajo. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Revisá sin ver la respuesta
 
@@ -64,7 +60,7 @@ Las dos valen. También vale un rango, como «entre 105 y 155», si decís que s
 
 **180 no sale de ningún dato.** Solo se explica por los 190 de la radio, que alguien calculó a ojo desde la entrada: es una señal de anclaje. Además, para llegar a 180 tendría que haber 75 puestos en C, que en octubre tenía 50.
 
-**El objetivo 3 queda en «logrado»** con una de las dos cifras y su cuenta o su límite.
+**El objetivo 3 queda en «logrado»** de cualquiera de estas dos maneras: un total estimado, con la cuenta y lo que supone del sector C, o lo contado como mínimo, con lo que falta. Si la cifra sale de la radio o de promediar con ella, queda en «todavía no».
 
 ## 5. Una nota posible
 
@@ -73,10 +69,11 @@ Las dos valen. También vale un rango, como «entre 105 y 155», si decís que s
 **El objetivo 4 queda en «logrado»** si tu nota cumple todo esto:
 
 - Afirma el conteo sin «quizás» y dice de dónde sale.
-- Tiene dos dudas, cada una con su porqué. Acá son el estacionamiento y el alquiler.
-- Dice que falta el sector C.
+- Tiene por lo menos dos dudas, cada una con su porqué. Acá son el estacionamiento y el alquiler.
+- Si da una cifra para todo el mercado grande, dice que es una estimación o que falta el sector C.
 - No da ninguna causa como segura.
 - Pide algo que ayudaría a decidir.
+- No repite ningún error de la respuesta del asistente.
 
 | Si escribiste… | Le pasa esto |
 | --- | --- |
@@ -89,6 +86,6 @@ Las dos valen. También vale un rango, como «entre 105 y 155», si decís que s
 
 - **Los cuatro objetivos en «logrado»:** el desafío está cumplido. Guardá tu trabajo.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** hacé con su respuesta lo mismo que con la del asistente: buscá el pasaje del informe en que se apoya. Si no está, se equivocó el agente.
+- **Si usás un asistente y te dice otra cosa,** hacé con su respuesta lo mismo que con la del caso: buscá el pasaje del informe en que se apoya. Si no está, se equivocó tu asistente.
 
 > **Fuente:** el caso, el informe y las respuestas son propios.
