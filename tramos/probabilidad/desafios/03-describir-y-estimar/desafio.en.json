@@ -1,0 +1,9 @@
+{
+  "original": "e246d945ff07",
+  "titulo": "Describe data and say how much an estimate can vary",
+  "objetivos": [
+    "1. The summary is calculated correctly: how many data points go in, mean, median, Q1, Q3, interquartile range and standard deviation, with their unit. You say what you did with the 0, with the missing weight and with the 550 (to go deeper: median, quartiles, interquartile range and odd data)",
+    "2. Each decision uses the number it needs: the bag comes from counting how many people it is enough for. The truck comes from an estimated total, with how far off that estimate usually is",
+    "3. You tell apart what improves with more data and what does not: you separate what is true from what is false in what Rita says and in what Omar says, with a reason from this case"
+  ]
+}
