@@ -33,13 +33,13 @@
     "lista_posiciones": {
       "sin_version": "1",
       "versiones": [
-        {"version": "1", "ids": ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20"], "criterios": [{"logrado": ["c01", "c02", "c03"], "destacado": ["c04"]},{"logrado": ["c05", "c06", "c07"], "destacado": ["c08"]},{"logrado": ["c09", "c10", "c11"], "destacado": ["c12"]},{"logrado": ["c13", "c14", "c15"], "destacado": ["c16"]},{"logrado": ["c17", "c18", "c19"], "destacado": ["c20"]}], "esenciales": [1,2,3,4,5], "pares": [{"caso": "A", "variante": "A2"},{"caso": "B", "variante": "B2"}], "prueba": {"total": 20, "aprueba": 16, "minimo_por_criterio": 2, "criterios": ["vf-reg", "vf-rel", "vf-ind", "vf-gra", "vf-bus"], "clases": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}}
+        {"version": "1", "ids": ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20"], "criterios": [{"logrado": ["c01", "c02", "c03"], "destacado": ["c04"]},{"logrado": ["c05", "c06", "c07"], "destacado": ["c08"]},{"logrado": ["c09", "c10", "c11"], "destacado": ["c12"]},{"logrado": ["c13", "c14", "c15"], "destacado": ["c16"]},{"logrado": ["c17", "c18", "c19"], "destacado": ["c20"]}], "esenciales": [1,2,3,4,5], "pares": [{"caso": "A", "variante": "A2"},{"caso": "B", "variante": "B2"}], "prueba": {"total": 20, "aprueba": 17, "minimo_por_criterio": 2, "criterios": ["vf-reg", "vf-rel", "vf-ind", "vf-gra", "vf-bus"], "clases": [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}}
       ]
     },
     "verdadero_falso": {
       "archivo": "verdadero-falso.json",
       "por_criterio": 4,
-      "aprueba": 16,
+      "aprueba": 17,
       "minimo_por_criterio": 2,
       "criterios": [
         { "prefijo": "vf-reg", "nombre": "Probar o refutar una regla", "clases": [1, 2, 3] },
