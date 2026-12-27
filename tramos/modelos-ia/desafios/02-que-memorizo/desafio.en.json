@@ -1,0 +1,9 @@
+{
+  "original": "7c6ac5f24957",
+  "titulo": "Train a model and detect what it memorized",
+  "objetivos": [
+    "1. The adjustment is followed and read correctly: the places, the two columns, where it stops, from which move on the unseen data gets worse and which value works for new tables",
+    "2. The measurement is clean: the notes that remain, the vocabulary, the unknown ones, the four averages and a conclusion that comes from them",
+    "3. Your order gives the memory away: it meets both conditions and the explanation names the rows and their counts"
+  ]
+}

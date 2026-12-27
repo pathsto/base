@@ -1,0 +1,10 @@
+{
+  "original": "42cc0ae05aab",
+  "titulo": "Follow a token through attention, layers and the context window",
+  "objetivos": [
+    "1. It is clear what the model receives: the limit, the tokens with their place, what was left out and the two numbers of pairs",
+    "2. The path is complete and right: comparisons, weights, sum, units, scores, probabilities and the answer",
+    "3. The two changes do what is asked, with the path of each one",
+    "4. The explanation separates weight and contribution, with the numbers of the path"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "modelos-ia/desafio-02",
+  "titulo": "Entrenar un modelo y detectar qué memorizó",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["modelos-ia/05", "modelos-ia/06", "modelos-ia/07", "modelos-ia/08"],
+  "objetivos": [
+    "1. El ajuste está bien seguido y bien leído: los lugares, las dos columnas, dónde frena, desde qué movimiento empeora lo no visto y qué valor sirve para mesas nuevas",
+    "2. La medición es limpia: las notas que quedan, el vocabulario, las desconocidas, los cuatro promedios y una conclusión que sale de ellos",
+    "3. Tu pedido delata la memoria: cumple las dos condiciones y la explicación nombra las filas y sus cuentas"
+  ],
+  "minutos": 90
+}
