@@ -1,15 +1,10 @@
-# Desafío 3 · Trazar la máquina, predecir y modificar un programa
+Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Los dos andan en algunas pruebas y no cumplen su pedido. Los seguís a mano, predecís dónde fallan y los modificás.
 
-Cubre las clases 8 a 11 y se resuelve con lo visto hasta la 11.
+**Si hiciste solo las clases esenciales, hay una versión más corta.** Las partes 1, 2 y 3, las de la máquina, usan las clases 8 y 9, para profundizar: podés saltearlas. Hacé la parte 4, la de Python, que es el objetivo 4. En esta página se la llama «esencial», y a la otra, «completa».
 
-**Si hiciste solo las clases esenciales, hay una versión más corta.** Las partes 1, 2 y 3, las de la máquina, usan las clases 8 y 9, para profundizar: podés saltearlas. Hacé la parte 4, la de Python, y validá con «esencial».
-
-Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Los dos andan en algunas pruebas y no cumplen su pedido. Los seguís a mano, predecís dónde fallan y los modificás. Después validás tu trabajo con un agente o con la solución para comparar. No hace falta esperar a nadie.
-
-- **Ayuda permitida: documentación.** Valen las clases 8 a 11, sus tablas de instrucciones y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements). Las partes 1 y 2 van en papel, sin simulador. El asistente entra recién para validar.
+- **Ayuda permitida: documentación.** Valen las clases 8 a 11, sus tablas de instrucciones y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements). Las partes 1 y 2 van en papel, sin simulador. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se prueba.** Después de predecir, podés usar el [simulador de LMC](https://wellingborough.github.io/LMC/LMC0.3.html) y [Python Tutor](https://pythontutor.com/visualize.html). Los dos son gratuitos, sin cuenta y sin instalar nada. Si no abren, alcanza con papel.
-- **Cuánto lleva.** Alrededor de una hora y media. Es una estimación: todavía no la medimos. Podés cortar al terminar cualquier parte y no hay límite de intentos.
-- **No bloquea nada.** Podés seguir con la clase 12 o con otro tramo aunque no lo hayas terminado.
+- **A tu ritmo.** Podés cortar al terminar cualquier parte y no hay límite de intentos.
 
 ## El caso
 
@@ -81,41 +76,35 @@ else:
 
 - Cambiá **solo la línea 3** para que el programa cumpla con todas las entradas permitidas. Las otras cinco líneas quedan igual.
 
-## Qué tenés que lograr
-
-1. **Tu tabla sigue la máquina.** Están todas las filas, en orden, con el acumulador, la memoria y cada salto como los deja el programa.
-2. **Tu predicción es exacta y tiene razón.** Dice todas las entradas de 0 a 30 que fallan, ninguna de más, y qué instrucción lo decide.
-3. **Tu programa de la máquina cumple el pedido** con cualquier entero de 0 a 999.
-4. **Predecís y corregís la condición en Python.** La tabla está bien y tu línea 3 cumple con todas las entradas permitidas.
-
 ## Qué entregás
 
-Un solo texto con las cuatro partes numeradas. La tabla de la parte 1 puede ir con una fila por renglón y comas: `00, INP, 8, , entra 8`. El programa de la máquina va entero. Del de Python alcanza con la línea 3.
+Un solo texto con las cuatro partes numeradas, o solo la 4 si hiciste la esencial. La tabla de la parte 1 puede ir con una fila por renglón y comas: `00, INP, 8, , entra 8`. El programa de la máquina va entero. Del de Python alcanza con la línea 3.
 
-## Validá tu trabajo
+## Comprobá tu trabajo
 
-### Con un agente
+Cuando termines, abrí «Compará tu solución», más abajo en esta página. Trae la tabla completa, las entradas que fallan, dos programas que cumplen y pruebas para los tuyos. No hace falta un asistente. Si querés que uno revise tu trabajo, hacelo antes de abrirla: está al final de esta sección.
 
-1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Completá al comienzo la línea «Versión que hice». Sirve uno gratuito. Cuando te pida el trabajo, pegá tus cuatro partes, sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»** (o **«no corresponde»**, si hiciste la esencial), con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+1. **Compará una parte por vez.** Cada una dice cuándo su objetivo queda en «logrado».
+2. **Buscá en tu trabajo el dato que lo muestra** y comprobalo. Una fila de la tabla la comprobás con las clases 8 y 9: qué hace esa instrucción con el acumulador que había en la fila de arriba. También en el simulador, con *Next*.
+3. **Corregí lo que falte** y volvé a comparar.
 
-**El agente puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que comprobó algo que no comprobó o aprobar de más. No le creas sin mirar:
+**Está cumplido cuando los objetivos de tu versión quedan en «logrado» y comprobaste un caso de cada uno.** Son los cuatro en la completa, y el 4 en la esencial. Lo decidís vos. No se promedia: si uno queda en «todavía no», corregí esa parte.
 
-- **Una fila de la tabla** la comprobás con las clases 8 y 9: qué hace esa instrucción con el acumulador que había en la fila de arriba. También en el simulador, con *Next*.
+### Si querés ayuda de un asistente
+
+Es optativo. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo con tu trabajo terminado y antes de abrir la solución. Sirve uno gratuito.
+
+- **Completá la línea «Versión que hice»,** cerca del comienzo del texto, antes de mandarlo.
+- **Cuando te pida el trabajo,** pegá en un solo mensaje tus cuatro partes, o solo la parte 4 si hiciste la esencial.
+- **Por cada objetivo contesta** «logrado» o «todavía no» (o «no corresponde», si hiciste la esencial), con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+
+**Puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que comprobó algo que no comprobó o dar por bueno algo que no lo está. No le creas sin mirar:
+
 - **Una entrada que falla** la comprobás en papel. Contá cuántas cabinas hacen falta y seguí el programa con ese número.
 - **Lo que diga de tus programas** lo comprobás corriendo esa entrada en el simulador o en Python Tutor.
 - Pedile la entrada concreta, lo esperado y lo que salió. Hacelo también cuando diga «logrado».
 - Si no coincide con lo que dijo, vale lo que comprobaste. Mostráselo y pedile que revise.
-- Si inventa reglas, te da la solución o sigue confundido, empezá un chat nuevo o validate sin agente.
-
-### Sin un agente
-
-Usá [`comparar.md`](comparar.md). Trae la tabla completa, las entradas que fallan, dos programas que cumplen y pruebas para los tuyos. Alcanza para cerrar el desafío. Contiene la solución, así que abrilo cuando tengas tu trabajo terminado.
-
-## Cuándo está cumplido
-
-Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, el dato concreto que lo muestra y que comprobaste. No se promedia: si uno queda en «todavía no», corregí y volvé a validar. En la versión esencial, lo que quedó como «no corresponde» no cuenta.
+- Si inventa reglas, te da la solución o sigue confundido, empezá un chat nuevo o seguí sin él.
 
 ## Si te trabás
 
@@ -124,6 +113,6 @@ Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «lograd
 - **Arreglaste unas entradas y otra sigue fallando.** Probá tu programa con 0, 1, 4, 5, 6 y 10, y anotá cuánto vale el acumulador cada vez que se decide un salto.
 - **Al agregar una línea dejó de andar.** Las líneas de abajo se corrieron. Revisá la dirección de cada salto.
 - **La condición de Python arregla un caso y rompe otro.** Escribí en palabras cuándo hay que esperar y hacé una fila por caso. Revisá los paréntesis. Volvé a la [lectura 3 de la clase 11](../../clases/11-condiciones-como-proposiciones/lectura-3.md).
-- **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí `comparar.md` y leé solo la parte en la que te trabaste.
+- **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí «Compará tu solución» y leé solo la parte en la que te trabaste.
 
 > **Fuente:** el caso y los programas son propios. La máquina y sus instrucciones son una adaptación de colaboradores de Wikipedia, [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), y [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), en inglés. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: resumen, programas y tablas propios. Que un modelo puede presentar con seguridad algo falso está en [NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1), sección 2.2, en inglés.

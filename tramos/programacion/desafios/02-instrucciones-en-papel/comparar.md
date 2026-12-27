@@ -1,8 +1,4 @@
-# Para comparar · Escribir y justificar instrucciones en papel
-
-**Abrilo con tu trabajo terminado.** La parte 1 trae pruebas para tu hoja. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae pruebas para tu hoja. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Probá tu hoja
 
@@ -80,7 +76,7 @@ Una prueba de la hoja 1, con azul 2, 6, 7 y roja 3, 6, 9:
 
 **Por qué termina.** La cantidad de fotos que quedan entre las dos pilas. En cada vuelta, de cualquier «Mientras», sale una y no entra ninguna. No puede haber menos de cero.
 
-**El objetivo 2 queda en «logrado»** si nombraste una cantidad que baja en **cada** vuelta de tu hoja. «Las fotos de la azul» no sirve para la hoja 1: hay vueltas en las que sale una roja. «Termina porque se acaban» no dice por qué se acaban.
+**El objetivo 2 queda en «logrado»** si nombraste una cantidad que baja en **cada** vuelta de tu hoja y dijiste por qué no puede bajar para siempre. «Las fotos de la azul» no sirve para la hoja 1: hay vueltas en las que sale una roja. «Termina porque se acaban» no dice por qué se acaban.
 
 **Qué se conserva.** «La fila está ordenada, tiene las fotos que ya salieron de las pilas, y ninguna de las que quedan es menor que la última de la fila».
 
@@ -103,7 +99,12 @@ Para las dos hojas, con 3 azules y 5 rojas: **mínimo 3, máximo 7**.
 - **Por qué no hay menos de 3.** Cada comparación pasa una sola foto. Se deja de comparar cuando una pila se vacía, y la más corta tiene 3.
 - **Por qué no hay más de 7.** Cada comparación pasa una foto y hay 8. La última que queda no se compara, porque la otra pila ya está vacía.
 
-Si tu hoja pregunta dos veces por el mismo par, por ejemplo «menor» y después «igual», tus números pueden ser más altos. Está bien, si son los de tu hoja: seguila con esos pares y contá.
+Si tu hoja pregunta dos veces por el mismo par, por ejemplo «menor» y después «igual», tus números pueden ser más altos, y otros los pares que llegan a ellos. Está bien, si son los de tu hoja. Anotá cuántas comparaciones hace para pasar una azul y cuántas para pasar una roja. Si cada vuelta pasa una sola foto, se comprueba así:
+
+- **El mínimo** es la cuenta más baja entre pasar las 3 azules sin ninguna roja y pasar las 5 rojas sin ninguna azul.
+- **El máximo** es la cuenta más alta entre pasar todas menos una azul y pasar todas menos una roja.
+
+Si lo que cuesta pasar una foto cambia según los números, usá lo más barato para el mínimo y lo más caro para el máximo. Tus dos pares tienen que llegar a esas cuentas.
 
 **El objetivo 4 queda en «logrado»** si tus dos números salen al seguir tu hoja con tus dos pares y explicaste las dos razones. «Probé varias y nunca pasó de 7» no es una razón.
 
@@ -111,6 +112,6 @@ Si tu hoja pregunta dos veces por el mismo par, por ejemplo «menor» y después
 
 - **Los cuatro objetivos en «logrado»:** el desafío está cumplido. Guardá tu hoja.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si cambiaste la hoja, volvé a hacer las siete pruebas y revisá tus razones. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** seguí tu hoja con las pilas que él use. Si el resultado es la fila ordenada y completa, se equivocó el agente.
+- **Si un asistente te dijo otra cosa,** seguí tu hoja con las pilas que él use. Si el resultado es la fila ordenada y completa, se equivocó el asistente.
 
 > **Fuente:** las hojas, las pruebas y las razones son propias. Juntar dos filas ordenadas adapta [Merge algorithm](https://en.wikipedia.org/w/index.php?title=Merge_algorithm&oldid=1378002457), «Merging two lists», de colaboradores de Wikipedia, en inglés, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cambios: fotos en lugar de listas, reglas para mirar solo la de arriba, segunda hoja, pruebas y cuentas propias.

@@ -1,0 +1,10 @@
+{
+  "original": "a347ea8884e6",
+  "titulo": "Write and justify instructions on paper",
+  "objetivos": [
+    "1. Write a sheet that works with any pair of piles allowed: it reaches End with nothing impossible, with all the photos in the row and in order, and your two tests show what the sheet says",
+    "2. Explain why it ends, with a quantity that goes down in each round",
+    "3. Explain what is preserved, and how it follows from there that the final row is in order and complete",
+    "4. Count the work: the minimum and the maximum number of comparisons your sheet makes, with a pair of piles for each one and the reason why there are no fewer and no more"
+  ]
+}

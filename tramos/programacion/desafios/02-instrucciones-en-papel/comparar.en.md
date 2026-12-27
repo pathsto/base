@@ -1,12 +1,8 @@
 ---
-original: 754561194377
+original: ff549deb81f8
 ---
 
-# For comparison · Write and justify instructions on paper
-
-**Open it once your work is finished.** Part 1 has tests for your sheet. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+Part 1 has tests for your sheet. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Test your sheet
 
@@ -84,7 +80,7 @@ A test of sheet 1, with blue 2, 6, 7 and red 3, 6, 9:
 
 **Why it ends.** The number of photos left between the two piles. In each round, of any “While”, one comes out and none go in. There cannot be fewer than zero.
 
-**Objective 2 is “achieved”** if you named a quantity that goes down in **each** round of your sheet. “The blue photos” does not work for sheet 1: there are rounds in which a red one comes out. “It ends because they run out” does not say why they run out.
+**Objective 2 is “achieved”** if you named a quantity that goes down in **each** round of your sheet and said why it cannot go down forever. “The blue photos” does not work for sheet 1: there are rounds in which a red one comes out. “It ends because they run out” does not say why they run out.
 
 **What is preserved.** “The row is in order, it has the photos that have already left the piles, and none of the ones left is smaller than the last one in the row”.
 
@@ -107,7 +103,12 @@ For both sheets, with 3 blue and 5 red: **minimum 3, maximum 7**.
 - **Why there are no fewer than 3.** Each comparison moves a single photo. The comparing stops when one pile runs out, and the shorter one has 3.
 - **Why there are no more than 7.** Each comparison moves one photo and there are 8. The last one left is not compared, because the other pile is already empty.
 
-If your sheet asks twice about the same pair, for example “less than” and then “equal to”, your numbers can be higher. That is fine, if they are those of your sheet: follow it with those pairs and count.
+If your sheet asks twice about the same pair, for example “less than” and then “equal to”, your numbers can be higher, and other pairs may be the ones that reach them. That is fine, if they are those of your sheet. Write down how many comparisons it makes to move a blue photo and how many to move a red one. If each round moves a single photo, check it like this:
+
+- **The minimum** is the lower count between moving the 3 blue ones without any red and moving the 5 red ones without any blue.
+- **The maximum** is the higher count between moving all but one blue and moving all but one red.
+
+If the cost of moving a photo changes with the numbers, use the cheapest for the minimum and the most expensive for the maximum. Your two pairs have to reach those counts.
 
 **Objective 4 is “achieved”** if your two numbers come out when you follow your sheet with your two pairs and you explained both reasons. “I tried several and it never went over 7” is not a reason.
 
@@ -115,6 +116,6 @@ If your sheet asks twice about the same pair, for example “less than” and th
 
 - **All four objectives “achieved”:** the challenge is complete. Keep your sheet.
 - **Any of them “not yet”:** fix it and repeat the part that applies. If you changed the sheet, do the seven tests again and go over your reasons. If you needed to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** follow your sheet with the piles it uses. If the result is the row in order and complete, the agent was wrong.
+- **If an assistant told you something else,** follow your sheet with the piles it uses. If the result is the row in order and complete, the assistant was wrong.
 
 > **Source:** the sheets, the tests and the reasons are our own. Joining two rows that are in order adapts [Merge algorithm](https://en.wikipedia.org/w/index.php?title=Merge_algorithm&oldid=1378002457), “Merging two lists”, by Wikipedia contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: photos instead of lists, rules for looking only at the top one, a second sheet, and our own tests and counts.

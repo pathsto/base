@@ -1,0 +1,15 @@
+{
+  "id": "programacion/desafio-03",
+  "titulo": "Trazar la máquina, predecir y modificar un programa",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["programacion/08", "programacion/09", "programacion/10", "programacion/11"],
+  "objetivos": [
+    "1. Seguir la máquina en una tabla: todas las filas, en orden, con el acumulador, la memoria y cada salto como los deja el programa",
+    "2. Predecir con exactitud y con una razón: todas las entradas de 0 a 30 que fallan, ninguna de más, qué sale con ellas y qué instrucción lo decide",
+    "3. Modificar el programa de la máquina para que cumpla el pedido con cualquier entero de 0 a 999",
+    "4. Predecir y corregir la condición en Python: la tabla está bien y tu línea 3 cumple con todas las entradas permitidas"
+  ],
+  "minutos": 90
+}

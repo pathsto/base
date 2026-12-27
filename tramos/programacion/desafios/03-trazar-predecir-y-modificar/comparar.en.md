@@ -1,12 +1,8 @@
 ---
-original: 7d7066cbf8ce
+original: 6f574b8776a6
 ---
 
-# For comparison · Trace the machine, predict and modify a program
-
-**Open it once your work is finished.** It contains the solution. If you got stuck in one part, read only that one.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+If you did the essential version, go straight to part 4. If you got stuck in one part, read only that one. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. The table with 8
 
@@ -52,7 +48,7 @@ Use it to validate your work without an agent, or to review what an agent told y
 
 **Why with 0.** The program adds a cabin in lines 02 to 04, before asking whether anyone is left. With 0, line 06 leaves −5 and 08 does not jump, but the cabin has already been counted.
 
-**Why not with the others.** If the last cabin does not fill up, the accumulator goes from a positive number to a negative one without ever holding 0. It stops right after counting the last one that was needed. 8 and 13 are like that.
+**Why not with the others.** If the last cabin does not fill up, the accumulator goes from a positive number to a negative one without ever holding 0. With 1 to 4 it is already negative the first time. It stops right after counting the last one that was needed. 8 and 13 are like that.
 
 **Objective 2 is “achieved”** if you have the seven inputs and no others, you said what goes out, and your reason names line 08 and the accumulator at 0. It also has to explain the 0, which fails for a different reason. “The multiples of 5, because it is the limit” is not enough.
 
@@ -112,7 +108,7 @@ Line 02 is always reached with the people still to be carried in the accumulator
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Has to go out | 0 | 1 | 1 | 1 | 2 | 2 | 3 | 6 |
 
-**Objective 3 is “achieved”** if all eight outputs match, a single number goes out each time, the machine stops and you can say what the accumulator holds at each jump when the last cabin fills up exactly. Eight tests do not prove that it works up to 999: that is why the last condition matters.
+**Objective 3 is “achieved”** if all eight outputs match, a single number goes out each time, the machine stops, each data mailbox has its `DAT` and you can say what the accumulator holds at each jump when the last cabin fills up exactly. Eight tests do not prove that it works up to 999: that is why the last condition matters.
 
 ## 4. The sign
 
@@ -154,8 +150,8 @@ With your line 3, the program has to give this:
 
 ## How to go on
 
-- **All four objectives “achieved”:** the challenge is complete. Keep your programs.
+- **The objectives of your version “achieved”:** the challenge is complete. That means all four in the full version, and objective 4 in the essential one. Keep your programs.
 - **Any of them “not yet”:** fix it and repeat that part. If you needed to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** take its input, work out the expected result from the request and follow the program on paper or in the simulator. If it matches this page, the agent was wrong.
+- **If an assistant told you something else,** take its input, work out the expected result from the request and follow the program on paper or in the simulator. If it matches this solution, the assistant was wrong.
 
 > **Source:** the programs, the tables and the reasons are our own. The machine and its instructions are an adaptation of [Little man computer](https://es.wikipedia.org/w/index.php?title=Little_man_computer&oldid=173327704), in Spanish, and [Little Man Computer](https://en.wikipedia.org/w/index.php?title=Little_Man_Computer&oldid=1390085751), by Wikipedia contributors. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changes: summary, our own programs and tables.
