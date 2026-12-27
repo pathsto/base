@@ -63,6 +63,7 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 3. **Leé el resultado por objetivo.** Cada caso muestra la entrada, lo esperado y lo que devolvió tu programa.
    - `NO COINCIDE`: hubo un resultado y es otro. Seguí ese caso en papel.
    - `ERROR`: el programa se detuvo o no terminó. No hubo resultado: arreglá eso primero.
+   - `FALTA`: los números pueden coincidir, pero tu programa muestra algo en la pantalla o modifica la lista que recibe.
    - `SE ESCAPA`, solo en la completa: ninguna prueba tuya nota esa versión fallada.
 4. **Corregí y corrélo de nuevo.** Un arreglo puede romper lo que andaba.
 

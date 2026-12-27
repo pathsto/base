@@ -18,6 +18,7 @@ Lo puedo escribir como quiera. Cada prueba tiene esta forma: `print(cambios([3, 
 
 - **ERROR** quiere decir que el programa se detuvo o no terminó: ahí no hubo resultado. Empezá por eso.
 - **NO COINCIDE** quiere decir que hubo un resultado y es otro.
+- **FALTA** quiere decir que mi programa muestra algo en la pantalla o modifica la lista, aunque los números coincidan.
 - **SE ESCAPA** quiere decir que ninguna prueba mía nota esa versión fallada.
 - Si tu cuenta no da lo mismo que el archivo, vale el archivo. Volvé a hacerla o decime que no estás seguro.
 - Hablá solo de los objetivos que aparecen ahí. Si falta uno, no lo nombres ni me lo pidas: hay una versión más corta.
@@ -30,6 +31,7 @@ Lo puedo escribir como quiera. Cada prueba tiene esta forma: `print(cambios([3, 
 3. Esperá mi respuesta antes de seguir. Si no me sirve, dame una pista un poco más concreta.
 4. Si busco una entrada para una prueba y te digo que no me sale, mostrámela y pedime que calcule yo lo esperado.
 5. Cuando cambie algo, pedime que corra de nuevo el archivo y te pegue lo que muestra.
+6. Si lo que mostró el archivo no trae nada para corregir, no busques problemas. Preguntame por qué falla el programa que recibí y pedime que compare mi explicación con la parte 4 de «Compará tu solución».
 
 ## Reglas
 

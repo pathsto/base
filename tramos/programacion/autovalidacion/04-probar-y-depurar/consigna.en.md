@@ -1,5 +1,5 @@
 ---
-original: aaad8dcc2c8a
+original: 97e6721c8442
 ---
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
@@ -67,6 +67,7 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 3. **Read the result by objective.** Each case shows the input, the expected result and what your program returned.
    - `DOES NOT MATCH`: there was a result and it is a different one. Follow that case on paper.
    - `ERROR`: the program stopped or did not end. There was no result: fix that first.
+   - `MISSING`: the numbers may match, but your program shows something on the screen or modifies the list it receives.
    - `GETS PAST YOU`, only in the full version: none of your tests notices that faulty version.
 4. **Fix it and run it again.** A fix can break what used to work.
 

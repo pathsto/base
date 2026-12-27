@@ -138,7 +138,7 @@ El programa recibido tiene tres causas distintas. Alcanza con explicar bien una:
 
 ## 5. Cómo seguir
 
-- **Los tres objetivos en «logrado»:** el desafío está cumplido. Guardá tus pruebas y tu programa.
+- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los tres en la completa, y el 1 y el 3 en la esencial. Guardá tus pruebas y tu programa.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
 - **Si un asistente te dijo otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas que cumplen, el de la parte 2 y el de la parte 3. Si los dos coinciden con tu cuenta, se equivocó el asistente.
 
