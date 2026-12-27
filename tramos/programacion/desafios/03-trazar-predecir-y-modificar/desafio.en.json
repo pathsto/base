@@ -1,10 +1,10 @@
 {
-  "original": "e7321db8e8a6",
+  "original": "6c7ea75181d0",
   "titulo": "Trace the machine, predict and modify a program",
   "objetivos": [
-    "1. Follow the machine in a table: all the rows, in order, with the accumulator, the memory and each jump as the program leaves them",
-    "2. Predict exactly and with a reason: all the inputs from 0 to 30 that fail, no extra ones, what goes out for them and which instruction decides it",
-    "3. Modify the machine program so that it meets the request for any whole number from 0 to 999",
+    "1. (to go deeper) Follow the machine in a table: all the rows, in order, with the accumulator, the memory and each jump as the program leaves them",
+    "2. (to go deeper) Predict exactly and with a reason: all the inputs from 0 to 30 that fail, no extra ones, what goes out for them and which instruction decides it",
+    "3. (to go deeper) Modify the machine program so that it meets the request for any whole number from 0 to 999",
     "4. Predict and fix the condition in Python: the table is right and your line 3 works for all the allowed inputs"
   ]
 }

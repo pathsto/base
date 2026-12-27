@@ -102,9 +102,11 @@ Para las dos hojas, con 3 azules y 5 rojas: **mínimo 3, máximo 7**.
 Si tu hoja pregunta dos veces por el mismo par, por ejemplo «menor» y después «igual», tus números pueden ser más altos, y otros los pares que llegan a ellos. Está bien, si son los de tu hoja. Anotá cuántas comparaciones hace para pasar una azul y cuántas para pasar una roja. Si cada vuelta pasa una sola foto, se comprueba así:
 
 - **El mínimo** es la cuenta más baja entre pasar las 3 azules sin ninguna roja y pasar las 5 rojas sin ninguna azul.
-- **El máximo** es la cuenta más alta entre pasar todas menos una azul y pasar todas menos una roja.
+- **El máximo** es la cuenta más alta entre pasar 2 azules y las 5 rojas, y pasar las 3 azules y 4 rojas. Siempre queda una foto sin comparar.
 
-Si lo que cuesta pasar una foto cambia según los números, usá lo más barato para el mínimo y lo más caro para el máximo. Tus dos pares tienen que llegar a esas cuentas.
+Si lo que cuesta pasar una foto cambia según los números, usá lo más barato para el mínimo y lo más caro para el máximo. Tus dos pares tienen que llegar a esas cuentas. Por ejemplo, si preguntás «menor» y después «igual», y con las dos pasás la azul, una azul cuesta 1 o 2 y una roja cuesta 2: mínimo 3 × 1 = 3, máximo 2 × 2 + 5 × 2 = 14.
+
+Si en una vuelta pasás dos fotos iguales juntas, esa cuenta no alcanza: contá aparte cuánto cuesta esa vuelta y cuántas de esas puede haber.
 
 **El objetivo 4 queda en «logrado»** si tus dos números salen al seguir tu hoja con tus dos pares y explicaste las dos razones. «Probé varias y nunca pasó de 7» no es una razón.
 

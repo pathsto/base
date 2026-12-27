@@ -1,5 +1,5 @@
 ---
-original: ff549deb81f8
+original: 3e60e11e6587
 ---
 
 Part 1 has tests for your sheet. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -106,9 +106,11 @@ For both sheets, with 3 blue and 5 red: **minimum 3, maximum 7**.
 If your sheet asks twice about the same pair, for example “less than” and then “equal to”, your numbers can be higher, and other pairs may be the ones that reach them. That is fine, if they are those of your sheet. Write down how many comparisons it makes to move a blue photo and how many to move a red one. If each round moves a single photo, check it like this:
 
 - **The minimum** is the lower count between moving the 3 blue ones without any red and moving the 5 red ones without any blue.
-- **The maximum** is the higher count between moving all but one blue and moving all but one red.
+- **The maximum** is the higher count between moving 2 blue ones and all 5 red ones, and moving all 3 blue ones and 4 red ones. One photo is always left without being compared.
 
-If the cost of moving a photo changes with the numbers, use the cheapest for the minimum and the most expensive for the maximum. Your two pairs have to reach those counts.
+If the cost of moving a photo changes with the numbers, use the cheapest for the minimum and the most expensive for the maximum. Your two pairs have to reach those counts. For example, if you ask “less than” and then “equal to”, and move blue for both, a blue one costs 1 or 2 and a red one costs 2: minimum 3 × 1 = 3, maximum 2 × 2 + 5 × 2 = 14.
+
+If one round moves two equal photos together, that count is not enough: work out separately what that round costs and how many of them there can be.
 
 **Objective 4 is “achieved”** if your two numbers come out when you follow your sheet with your two pairs and you explained both reasons. “I tried several and it never went over 7” is not a reason.
 
