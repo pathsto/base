@@ -27,62 +27,62 @@ Nothing is added for style, length or fluency.
 
 Achieved:
 
-- [ ] I wrote or said the argument's conclusion, separate from the premises.
-- [ ] I listed the explicit premises, each one separately.
-- [ ] I named at least one implicit premise: what the argument takes for granted to reach its conclusion.
+- [ ] I wrote or said the argument's conclusion, separate from the premises. <!-- c01 -->
+- [ ] I listed the explicit premises, each one separately. <!-- c02 -->
+- [ ] I named at least one implicit premise: what the argument takes for granted to reach its conclusion. <!-- c03 -->
 
 Outstanding:
 
-- [ ] I told an intermediate conclusion apart from the final one, or said which implicit premise is the weakest and why.
+- [ ] I told an intermediate conclusion apart from the final one, or said which implicit premise is the weakest and why. <!-- c04 -->
 
 ## 2. Judge whether the premises justify the conclusion · essential
 
 Achieved:
 
-- [ ] I said whether the conclusion follows from the premises, separately from whether the premises are true.
-- [ ] I named the flaw precisely (for example, mistaking correlation for cause, generalising from few cases, attacking the person) or explained why there is no flaw.
-- [ ] If there is a flaw, I showed it with a counterexample or a concrete case in which the premises hold and the conclusion does not.
+- [ ] I said whether the conclusion follows from the premises, separately from whether the premises are true. <!-- c05 -->
+- [ ] I named the flaw precisely (for example, mistaking correlation for cause, generalising from few cases, attacking the person) or explained why there is no flaw. <!-- c06 -->
+- [ ] If there is a flaw, I showed it with a counterexample or a concrete case in which the premises hold and the conclusion does not. <!-- c07 -->
 
 Outstanding:
 
-- [ ] I proposed which premise would have to be added, or which data would be needed, for the conclusion to follow.
+- [ ] I proposed which premise would have to be added, or which data would be needed, for the conclusion to follow. <!-- c08 -->
 
 ## 3. Weigh the evidence and the sources · essential
 
 Achieved:
 
-- [ ] In the case, I separated what can be checked from what is opinion.
-- [ ] For one claim, I said which source would support it and whether it is primary or secondary **for that question**.
-- [ ] I said what evidence would rule the claim out.
-- [ ] I said how much certainty the available evidence gives (for example, confirmed, probable, possible or no data) and justified it.
+- [ ] In the case, I separated what can be checked from what is opinion. <!-- c09 -->
+- [ ] For one claim, I said which source would support it and whether it is primary or secondary **for that question**. <!-- c10 -->
+- [ ] I said what evidence would rule the claim out. <!-- c11 -->
+- [ ] I said how much certainty the available evidence gives (for example, confirmed, probable, possible or no data) and justified it. <!-- c12 -->
 
 Outstanding:
 
-- [ ] I pointed out a limit of the source I proposed (who produced it, what it could not observe, when).
+- [ ] I pointed out a limit of the source I proposed (who produced it, what it could not observe, when). <!-- c13 -->
 
 ## 4. Spot biases and plausible but false answers · essential
 
 Achieved:
 
-- [ ] I recognised a confirmation or anchoring bias in the case and pointed out where it appears.
-- [ ] In a convincing answer (from a person or from an AI model), I marked at least one claim that must be checked before accepting it.
-- [ ] I said how to check it: with which source or which test.
+- [ ] I recognised a confirmation or anchoring bias in the case and pointed out where it appears. <!-- c14 -->
+- [ ] In a convincing answer (from a person or from an AI model), I marked at least one claim that must be checked before accepting it. <!-- c15 -->
+- [ ] I said how to check it: with which source or which test. <!-- c16 -->
 
 Outstanding:
 
-- [ ] I said what I would do to avoid falling for that same bias in my own answer.
+- [ ] I said what I would do to avoid falling for that same bias in my own answer. <!-- c17 -->
 
 ## 5. Decide, predict and check · essential
 
 Achieved:
 
-- [ ] I made a decision in the case and justified it with data from the case.
-- [ ] When a condition changed, I wrote or said my prediction **before** seeing the new data.
-- [ ] With the new data, I said whether I was right and explained the difference or the match.
+- [ ] I made a decision in the case and justified it with data from the case. <!-- c18 -->
+- [ ] When a condition changed, I wrote or said my prediction **before** seeing the new data. <!-- c19 -->
+- [ ] With the new data, I said whether I was right and explained the difference or the match. <!-- c20 -->
 
 Outstanding:
 
-- [ ] I said what the check does not show: which other explanation remains open.
+- [ ] I said what the check does not show: which other explanation remains open. <!-- c21 -->
 
 ## What to review if a criterion is “not yet”
 
