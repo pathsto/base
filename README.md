@@ -21,6 +21,8 @@ Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada cam
 | `probabilidad` · Probabilidad y estadística | Lógica | |
 | `modelos-ia` · Cómo funcionan los modelos de IA | Programación y Lógica | |
 
+En un camino con los niveles prendidos, Lógica es recomendada y no un requisito de Probabilidad ni de Modelos de IA: lo dice `requiere_con_niveles`, en `base.json`. Sigue en el plan y conserva su propio aprobado. Con los niveles apagados valen las correlativas de la tabla.
+
 Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos. · The classes are published. No one has reviewed them yet; if you find a mistake, let us know.

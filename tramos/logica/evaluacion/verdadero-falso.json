@@ -2,6 +2,7 @@
   "preguntas": [
     {
       "id": "vf-reg-01",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "La negación de P → Q tiene la misma tabla que P → ¬Q.",
       "opciones": [
@@ -14,6 +15,7 @@
     },
     {
       "id": "vf-reg-02",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "La regla es «el ascensor arranca solo si la puerta está cerrada». Un ascensor quieto con la puerta cerrada cumple la regla.",
       "opciones": [
@@ -26,6 +28,7 @@
     },
     {
       "id": "vf-reg-03",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "En una carpeta sin recibos, «todos los recibos de la carpeta están vencidos» es verdadera.",
       "opciones": [
@@ -38,6 +41,7 @@
     },
     {
       "id": "vf-reg-04",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "En un club de tres socios son verdaderas «hay un socio que nada» y «hay un socio que corre». Entonces hay un socio que nada y corre.",
       "opciones": [
@@ -50,6 +54,7 @@
     },
     {
       "id": "vf-reg-05",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "La fórmula (P → Q) ∨ (Q → P) da V en las cuatro filas de su tabla.",
       "opciones": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "vf-reg-06",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "Vale «si el horno está apagado, la luz está apagada», y el horno está encendido. Entonces la luz está encendida.",
       "opciones": [
@@ -74,6 +80,7 @@
     },
     {
       "id": "vf-reg-07",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "La negación de «hay una llave que abre las dos puertas» es «hay una llave que no abre ninguna de las dos».",
       "opciones": [
@@ -86,6 +93,7 @@
     },
     {
       "id": "vf-reg-08",
+      "clase": 1,
       "tipo": "opcion",
       "enunciado": "P ∧ (Q ∨ R) y (P ∧ Q) ∨ (P ∧ R) dan el mismo valor en las ocho filas de la tabla.",
       "opciones": [
@@ -98,6 +106,7 @@
     },
     {
       "id": "vf-reg-09",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "Una caja sin sellar y sin remito sirve para refutar «toda caja sellada tiene remito».",
       "opciones": [
@@ -110,6 +119,7 @@
     },
     {
       "id": "vf-reg-10",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "«Todos llevan casco y guantes» y «todos llevan casco y todos llevan guantes» tienen el mismo valor en cualquier grupo.",
       "opciones": [
@@ -121,7 +131,21 @@
       "explicacion": "Las dos fallan justo cuando hay alguien sin casco o sin guantes. Si nadie está en ese caso, las dos son verdaderas. Clase 3."
     },
     {
+      "id": "vf-reg-11",
+      "clase": 1,
+      "tipo": "opcion",
+      "enunciado": "C es «en la caja hay un clavo» y T, «en la caja hay un tornillo». «Hay un clavo o un tornillo, pero no los dos» se escribe ¬(C ∧ T).",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la caja vacía, ¬(C ∧ T) da V y la frase es falsa. Falta pedir que haya al menos uno: (C ∨ T) ∧ ¬(C ∧ T). Clase 1."
+    },
+    {
       "id": "vf-rel-01",
+      "clase": 4,
       "tipo": "opcion",
       "enunciado": "Si A \\ B = ∅, entonces A ⊆ B.",
       "opciones": [
@@ -134,6 +158,7 @@
     },
     {
       "id": "vf-rel-02",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "La relación {(a, b), (a, c)} no es transitiva, porque le falta un par entre b y c.",
       "opciones": [
@@ -146,6 +171,7 @@
     },
     {
       "id": "vf-rel-03",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "En {1, 2, 3}, la relación {(1, 1), (2, 2), (3, 3)} es simétrica y transitiva.",
       "opciones": [
@@ -158,6 +184,7 @@
     },
     {
       "id": "vf-rel-04",
+      "clase": 4,
       "tipo": "opcion",
       "enunciado": "Si A ∩ B = A ∩ C, entonces B = C.",
       "opciones": [
@@ -170,6 +197,7 @@
     },
     {
       "id": "vf-rel-05",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "En el conjunto {1, 2, 3, 4}, «x es el doble de y» es una función de ese conjunto en sí mismo.",
       "opciones": [
@@ -182,6 +210,7 @@
     },
     {
       "id": "vf-rel-06",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Una función inyectiva de un conjunto de 3 elementos en otro de 3 elementos también es sobreyectiva.",
       "opciones": [
@@ -194,6 +223,7 @@
     },
     {
       "id": "vf-rel-07",
+      "clase": 4,
       "tipo": "opcion",
       "enunciado": "{3} ∈ {1, 2, 3} y {3} ⊆ {1, 2, 3} son verdaderas las dos.",
       "opciones": [
@@ -206,6 +236,7 @@
     },
     {
       "id": "vf-rel-08",
+      "clase": 4,
       "tipo": "opcion",
       "enunciado": "A tiene 7 elementos, B tiene 4 y A \\ B tiene 5. Entonces A ∪ B tiene 9.",
       "opciones": [
@@ -218,6 +249,7 @@
     },
     {
       "id": "vf-rel-09",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Sea f una función y sean y, z dos elementos distintos del codominio. Las preimágenes f⁻¹(y) y f⁻¹(z) no comparten elementos.",
       "opciones": [
@@ -230,6 +262,7 @@
     },
     {
       "id": "vf-rel-10",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "En un conjunto de 3 elementos, toda relación de equivalencia tiene 3 pares o 9.",
       "opciones": [
@@ -242,6 +275,7 @@
     },
     {
       "id": "vf-ind-01",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Se demostró P(1) y también que P(k) → P(k + 1) para todo k ≥ 5. Con eso queda demostrada P(n) para todo n ≥ 5.",
       "opciones": [
@@ -254,6 +288,7 @@
     },
     {
       "id": "vf-ind-02",
+      "clase": 8,
       "tipo": "opcion",
       "enunciado": "Se demostró P(0) y también que P(k) → P(k + 3) para todo k ≥ 0. Con eso queda demostrada P(12).",
       "opciones": [
@@ -266,6 +301,7 @@
     },
     {
       "id": "vf-ind-03",
+      "clase": 8,
       "tipo": "opcion",
       "enunciado": "El paso demuestra P(k + 1) a partir de P(k) y P(k − 1) para todo k ≥ 5, y se quiere P(n) para todo n ≥ 4. Hace falta comprobar aparte P(4) y P(5).",
       "opciones": [
@@ -278,6 +314,7 @@
     },
     {
       "id": "vf-ind-04",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Para 2 + 4 + ⋯ + 2n = n² + n + 1, suponer la igualdad para k permite llegar a la de k + 1. Con eso queda demostrada para todo n ≥ 1.",
       "opciones": [
@@ -290,6 +327,7 @@
     },
     {
       "id": "vf-ind-05",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "Si a · b ≡ 0 (mod 12), entonces a ≡ 0 (mod 12) o b ≡ 0 (mod 12).",
       "opciones": [
@@ -302,6 +340,7 @@
     },
     {
       "id": "vf-ind-06",
+      "clase": 9,
       "tipo": "opcion",
       "enunciado": "Si n deja resto 4 al dividirlo por 6, entonces −n deja resto 2.",
       "opciones": [
@@ -314,6 +353,7 @@
     },
     {
       "id": "vf-ind-07",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "Si a ≡ 3 (mod 4) y b ≡ 2 (mod 4), entonces a · b ≡ 1 (mod 4).",
       "opciones": [
@@ -326,6 +366,7 @@
     },
     {
       "id": "vf-ind-08",
+      "clase": 9,
       "tipo": "opcion",
       "enunciado": "Todo entero que deja resto 5 al dividirlo por 8 deja resto 1 al dividirlo por 4.",
       "opciones": [
@@ -338,6 +379,7 @@
     },
     {
       "id": "vf-ind-09",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Para refutar «P(n) vale para todo n ≥ 1» hace falta mostrar que el paso P(k) → P(k + 1) falla para algún k.",
       "opciones": [
@@ -350,6 +392,7 @@
     },
     {
       "id": "vf-ind-10",
+      "clase": 9,
       "tipo": "opcion",
       "enunciado": "La suma de cuatro enteros consecutivos deja resto 2 al dividirla por 4.",
       "opciones": [
@@ -362,6 +405,7 @@
     },
     {
       "id": "vf-gra-01",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Un grafo tiene las aristas a → b, b → c y c → b. La secuencia a, b, c, b es un recorrido de largo 3.",
       "opciones": [
@@ -374,6 +418,7 @@
     },
     {
       "id": "vf-gra-02",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Un grafo dirigido con 4 nodos y 4 aristas distintas tiene un ciclo.",
       "opciones": [
@@ -386,6 +431,7 @@
     },
     {
       "id": "vf-gra-03",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "Si a y b están en un conjunto del que no sale ninguna arista, entonces desde a se llega a b.",
       "opciones": [
@@ -398,6 +444,7 @@
     },
     {
       "id": "vf-gra-04",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "A un nodo no le llega ninguna arista. Entonces el único nodo desde el que se lo alcanza es él mismo.",
       "opciones": [
@@ -410,6 +457,7 @@
     },
     {
       "id": "vf-gra-05",
+      "clase": 11,
       "tipo": "opcion",
       "enunciado": "Un grafo dirigido tiene un nodo aislado. Los grados de salida pueden sumar 9 y los de entrada, 8.",
       "opciones": [
@@ -422,6 +470,7 @@
     },
     {
       "id": "vf-gra-06",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "La distancia de u a w es 5 y hay una arista u → v. Entonces ningún recorrido de v a w tiene largo 3.",
       "opciones": [
@@ -434,6 +483,7 @@
     },
     {
       "id": "vf-gra-07",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Un grafo tiene las aristas a → b, b → c, c → a y c → d. La distancia de a a d es 4.",
       "opciones": [
@@ -446,6 +496,7 @@
     },
     {
       "id": "vf-gra-08",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Hay un recorrido de u a v de largo 4 y otro de v a w de largo 3. Entonces hay uno de u a w de largo 7.",
       "opciones": [
@@ -458,6 +509,7 @@
     },
     {
       "id": "vf-gra-09",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "Si se invierten todas las aristas de un grafo, cada nodo alcanza a los mismos nodos que antes.",
       "opciones": [
@@ -470,6 +522,7 @@
     },
     {
       "id": "vf-gra-10",
+      "clase": 11,
       "tipo": "opcion",
       "enunciado": "Si cada arista u → z se lee «quien controla u consigue el control de z», «la cuenta sol administra pc-9» es la arista sol → pc-9.",
       "opciones": [
@@ -482,6 +535,7 @@
     },
     {
       "id": "vf-bus-01",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Un programa da O(n) pasos. Correrlo n veces seguidas con la misma entrada da O(n²) pasos en total.",
       "opciones": [
@@ -494,6 +548,7 @@
     },
     {
       "id": "vf-bus-02",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "La búsqueda desde u y la búsqueda desde z marcan los mismos nodos. Entonces hay una arista u → z.",
       "opciones": [
@@ -506,6 +561,7 @@
     },
     {
       "id": "vf-bus-03",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "Cambiar el orden de los renglones puede cambiar los padres que anota la búsqueda, pero no los nodos que marca.",
       "opciones": [
@@ -518,6 +574,7 @@
     },
     {
       "id": "vf-bus-04",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Una búsqueda lee las aristas de una matriz y otra las lee de listas. Desde el mismo nodo, la de la matriz hace más llamadas.",
       "opciones": [
@@ -530,6 +587,7 @@
     },
     {
       "id": "vf-bus-05",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Si una cantidad de pasos es O(n²), entonces no es O(n).",
       "opciones": [
@@ -542,6 +600,7 @@
     },
     {
       "id": "vf-bus-06",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "La búsqueda desde un nodo sin aristas de salida termina después de una sola llamada, porque no tiene ninguna arista para mirar, aunque el resto del grafo tenga ciclos.",
       "opciones": [
@@ -554,6 +613,7 @@
     },
     {
       "id": "vf-bus-07",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Para demostrar que la búsqueda con marcas termina hace falta que el grafo no tenga ciclos.",
       "opciones": [
@@ -566,6 +626,7 @@
     },
     {
       "id": "vf-bus-08",
+      "clase": 15,
       "tipo": "opcion",
       "enunciado": "Al terminar la búsqueda con marcas, z está marcado y el grafo tiene la arista z → t. Entonces t está marcado.",
       "opciones": [
@@ -578,6 +639,7 @@
     },
     {
       "id": "vf-bus-09",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "Se agrega una arista entre dos nodos que la búsqueda ya marcaba. La búsqueda hace una llamada más que antes.",
       "opciones": [
@@ -590,6 +652,7 @@
     },
     {
       "id": "vf-bus-10",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "n² + 5n es O(n²): con c = 6 y n₀ = 1 se cumple la definición.",
       "opciones": [

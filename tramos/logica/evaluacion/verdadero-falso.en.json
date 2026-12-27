@@ -1,5 +1,5 @@
 {
-  "original": "18dcc056ba33",
+  "original": "9dfc9eefe626",
   "preguntas": {
     "vf-reg-01": {
       "enunciado": "The negation of P → Q has the same truth table as P → ¬Q.",
@@ -90,6 +90,15 @@
         "I don't know"
       ],
       "explicacion": "Both fail exactly when someone has no helmet or no gloves. If nobody is in that situation, both are true. Class 3."
+    },
+    "vf-reg-11": {
+      "enunciado": "C is “there is a nail in the box” and T, “there is a screw in the box”. “There is a nail or a screw, but not both” is written ¬(C ∧ T).",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With the box empty, ¬(C ∧ T) is T and the sentence is false. It also has to ask for at least one: (C ∨ T) ∧ ¬(C ∧ T). Class 1."
     },
     "vf-rel-01": {
       "enunciado": "If A \\ B = ∅, then A ⊆ B.",
