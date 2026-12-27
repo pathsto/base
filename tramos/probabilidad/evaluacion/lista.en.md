@@ -30,64 +30,64 @@ Nothing is added for style, length or using formulas.
 
 Achieved:
 
-- [ ] I built the alert table with its four cells, starting from how many cases there are, and each row and each column adds up to its total.
-- [ ] I computed the percentage the question asks for by dividing by the right group, and said which group that is.
-- [ ] I replied to the sentence in the case with that number and said which part holds and which part is wrong, if any.
-- [ ] I wrote down something the calculation assumes about the place or the time where it will be used.
+- [ ] I built the alert table with its four cells, starting from how many cases there are, and each row and each column adds up to its total. <!-- c01 -->
+- [ ] I computed the percentage the question asks for by dividing by the right group, and said which group that is. <!-- c02 -->
+- [ ] I replied to the sentence in the case with that number and said which part holds and which part is wrong, if any. <!-- c03 -->
+- [ ] I wrote down something the calculation assumes about the place or the time where it will be used. <!-- c04 -->
 
 Outstanding:
 
-- [ ] I computed another percentage from the same table and said which other question it answers.
+- [ ] I computed another percentage from the same table and said which other question it answers. <!-- c05 -->
 
 ## 2. Choose a threshold and defend it · essential
 
 Achieved:
 
-- [ ] For each threshold, I counted the false alerts and the cases with no alert there would be where it will be used.
-- [ ] I worked out the cost of each threshold with both errors and chose the one that costs least.
-- [ ] I replied to the sentence in the case with a number from my table.
-- [ ] I said which figure would have to change, and in which direction, for me to choose another.
+- [ ] For each threshold, I counted the false alerts and the cases with no alert there would be where it will be used. <!-- c06 -->
+- [ ] I worked out the cost of each threshold with both errors and chose the one that costs least. <!-- c07 -->
+- [ ] I replied to the sentence in the case with a number from my table. <!-- c08 -->
+- [ ] I said which figure would have to change, and in which direction, for me to choose another. <!-- c09 -->
 
 Outstanding:
 
-- [ ] I also compared with not using the alert or with checking everything, with the calculation.
+- [ ] I also compared with not using the alert or with checking everything, with the calculation. <!-- c10 -->
 
 ## 3. Read an interval · essential
 
 Achieved:
 
-- [ ] I wrote between which values it lies, with what confidence and what it is about: the whole group or a difference, not just the cases drawn.
-- [ ] I said where the number that mattered beforehand falls and, if it is a difference, also where 0 falls.
-- [ ] I replied to the sentence in the case: what can be decided with that interval and what can't.
+- [ ] I wrote between which values it lies, with what confidence and what it is about: the whole group or a difference, not just the cases drawn. <!-- c11 -->
+- [ ] I said where the number that mattered beforehand falls and, if it is a difference, also where 0 falls. <!-- c12 -->
+- [ ] I replied to the sentence in the case: what can be decided with that interval and what can't. <!-- c13 -->
 
 Outstanding:
 
-- [ ] I said something the interval doesn't tell, such as whom or which situation the sample leaves out, or explained that the 95% describes the method.
+- [ ] I said something the interval doesn't tell, such as whom or which situation the sample leaves out, or explained that the 95% describes the method. <!-- c14 -->
 
 ## 4. Separate what a report supports from what it doesn't · essential
 
 Achieved:
 
-- [ ] I copied one conclusion the data support, with the figure or the calculation that shows it.
-- [ ] I copied one that isn't supported and showed why with a figure from the case, not with a suspicion.
-- [ ] I rewrote that conclusion in a form the data support.
-- [ ] I said which comparison, random draw or count would be needed to find out whether it is true.
+- [ ] I copied one conclusion the data support, with the figure or the calculation that shows it. <!-- c15 -->
+- [ ] I copied one that isn't supported and showed why with a figure from the case, not with a suspicion. <!-- c16 -->
+- [ ] I rewrote that conclusion in a form the data support. <!-- c17 -->
+- [ ] I said which comparison, random draw or count would be needed to find out whether it is true. <!-- c18 -->
 
 Outstanding:
 
-- [ ] I said which result of that test would make me accept the conclusion I rejected.
+- [ ] I said which result of that test would make me accept the conclusion I rejected. <!-- c19 -->
 
 ## 5. Predict a change and check it · essential
 
 Achieved:
 
-- [ ] I wrote the prediction **before** calculating, with the direction, an approximate size and the reason.
-- [ ] I then did the calculation, or said between which values I expected the new interval, and compared it with my prediction.
-- [ ] With the new data, before reading the rest, I said whether it fits and explained where the difference or the match comes from.
+- [ ] I wrote the prediction **before** calculating, with the direction, an approximate size and the reason. <!-- c20 -->
+- [ ] I then did the calculation, or said between which values I expected the new interval, and compared it with my prediction. <!-- c21 -->
+- [ ] With the new data, before reading the rest, I said whether it fits and explained where the difference or the match comes from. <!-- c22 -->
 
 Outstanding:
 
-- [ ] I said what had to stay put with that change, or what the new data doesn't show.
+- [ ] I said what had to stay put with that change, or what the new data doesn't show. <!-- c23 -->
 
 A wrong prediction does not lower the criterion if your explanation finds what you had left out.
 

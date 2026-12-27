@@ -73,12 +73,15 @@ Para ver el tramo en el sitio con el camino que lo usa, cloná también el camin
 
 ## Qué corre en cada pull request
 
-GitHub Actions, sin secretos y con permiso de solo lectura:
+GitHub Actions, sin secretos y con permiso de solo lectura, con el workflow [Validación](.github/workflows/validacion.yml):
 
+- **Contenido**: corre el validador completo de [pathsto/app](https://github.com/pathsto/app), con su `main`, y controla que no cambie ni se borre una versión de una evaluación ya publicada.
 - **Laboratorios**: lee todos los JSON, controla el plan de `base.json` (ids, correlativas sin ciclos, una carpeta por tramo de la base) y prueba cada laboratorio con su `probar.sh`, sin red y, si tiene `Dockerfile`, en Docker.
-- **Desafíos**: corre los controles de cada desafío (instancias, solución de referencia y trampas), sin red y en Docker.
+- **Desafíos**: corre los controles de cada desafío con pruebas (instancias, solución de referencia y trampas), sin red y en Docker. Uno con `"validacion": "agente"` en `desafio.json` no corre: se controla que estén sus archivos y se nombra en el resumen.
 
-El validador completo de la app corre en el CI de [pathsto/app](https://github.com/pathsto/app) sobre el `main` de este repo, y el build del sitio no se arma si algo no es válido.
+En cada push a `main` corre lo mismo y, si pasa todo, el último trabajo le pide a Cloudflare que rearme pathsto.org. También se puede pedir a mano, sin correr las pruebas: Actions → [Avisar al sitio](.github/workflows/avisar-al-sitio.yml) → Run workflow, en `main`.
+
+El CI de [pathsto/app](https://github.com/pathsto/app) también valida el `main` de este repo, y el build del sitio no se arma si algo no es válido.
 
 ## Reglas
 

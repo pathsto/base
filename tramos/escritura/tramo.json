@@ -23,7 +23,7 @@
     "Exposición oral"
   ],
   "horas": 40,
-  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. También podés hacer la versión corta: las dos notas sobre un mismo aviso que entregás en la clase 3, una para quien administra y otra para quien decide. En ese caso, el informe técnico y el ejecutivo, que se trabajan en las clases 2, 4 y 5, son optativos. Juntá las dos notas, los pasajes del aviso con su enlace, la lista de equipos con su fecha y cómo comprobaste las notas. Si usás el prompt, escribí «corta» en su primera línea. Si escribís las dos versiones del informe, publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo validás vos: abajo tenés una lista corta para hacerlo sin asistente y un prompt para pegarle al tuyo. Vos decidís si está.",
+  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. También podés hacer la versión corta: el archivo que entregás en la clase 2, con un hallazgo que otra persona pueda repetir, y las dos notas sobre un mismo aviso que entregás en la clase 3, una para quien administra y otra para quien decide. En ese caso, el informe técnico y el ejecutivo, que se trabajan en las clases 4 y 5, son optativos. Juntá el archivo con la copia de su material, las dos notas, los pasajes del aviso con su enlace, la lista de equipos con su fecha y cómo comprobaste las notas. Si usás el prompt, escribí «corta» en su primera línea. Si escribís las dos versiones del informe, publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo validás vos: abajo tenés una lista corta para hacerlo sin asistente y un prompt para pegarle al tuyo. Vos decidís si está.",
   "evaluacion_sin_ia": "Sin asistencia, escribir un informe a partir de evidencia que no viste. Después, en voz alta o por escrito, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Usá uno de los casos prácticos de la página de evaluación y, otro día, su variante, y corregite con la «Lista para revisar tu respuesta» de esa misma página. El oral de práctica con tu asistente, que también está ahí, y los desafíos son optativos y no frenan lo que sigue.",
   "evaluacion": {
     "carpeta": "evaluacion",
@@ -36,6 +36,12 @@
       ]
     },
     "lista": "lista.md",
+    "lista_posiciones": {
+      "sin_version": "1",
+      "versiones": [
+        {"version": "1", "ids": ["c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c19", "c20", "c21", "c22", "c23"], "criterios": [{"logrado": ["c01", "c02", "c03"], "destacado": ["c04"]},{"logrado": ["c05", "c06", "c07", "c08"], "destacado": ["c09"]},{"logrado": ["c10", "c11", "c12", "c13"], "destacado": ["c14"]},{"logrado": ["c15", "c16", "c17"], "destacado": ["c18"]},{"logrado": ["c19", "c20", "c21", "c22"], "destacado": ["c23"]}], "esenciales": [1,2,3,4,5], "pares": [{"caso": "A", "variante": "A2"},{"caso": "B", "variante": "B2"}], "prueba": {"total": 20, "aprueba": 16, "minimo_por_criterio": 2, "criterios": ["vf-lec", "vf-rep", "vf-res", "vf-rie", "vf-exp"], "clases": [1,2,3,4,5,6,7,8]}}
+      ]
+    },
     "verdadero_falso": {
       "archivo": "verdadero-falso.json",
       "por_criterio": 4,

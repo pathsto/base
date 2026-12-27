@@ -28,64 +28,64 @@ Style, length and fluency don't add anything. A text with spelling mistakes or c
 
 Achieved:
 
-- [ ] I copied from the documentation the sentence that decides how to read the case and explained it in my own words, with its condition.
-- [ ] I said which rows, pages or items in the case that sentence applies to, and which it doesn't or which need careful reading.
-- [ ] I named something the documentation doesn't say that would be needed to count or to decide, and didn't fill it in with an assumption.
+- [ ] I copied from the documentation the sentence that decides how to read the case and explained it in my own words, with its condition. <!-- c01 -->
+- [ ] I said which rows, pages or items in the case that sentence applies to, and which it doesn't or which need careful reading. <!-- c02 -->
+- [ ] I named something the documentation doesn't say that would be needed to count or to decide, and didn't fill it in with an assumption. <!-- c03 -->
 
 Outstanding:
 
-- [ ] I showed what wrong result someone would get by reading the sentence without its condition.
+- [ ] I showed what wrong result someone would get by reading the sentence without its condition. <!-- c04 -->
 
 ## 2. Write a finding that can be reproduced · essential
 
 Achieved:
 
-- [ ] I wrote what is being verified as a question answered by counting, and with what material, with its date.
-- [ ] I wrote in the steps the rule that decides what counts, including the doubtful case (a missing, old, repeated or impossible value, or one right on the limit).
-- [ ] I gave the result with the number, the total and the codes or numbers of what I counted, and it matches what the evidence gives when the source is applied correctly. If I used another rule, the source allows it, it's written down and the count follows from it.
-- [ ] I said separately what that result doesn't show.
+- [ ] I wrote what is being verified as a question answered by counting, and with what material, with its date. <!-- c05 -->
+- [ ] I wrote in the steps the rule that decides what counts, including the doubtful case (a missing, old, repeated or impossible value, or one right on the limit). <!-- c06 -->
+- [ ] I gave the result with the number, the total and the codes or numbers of what I counted, and it matches what the evidence gives when the source is applied correctly. If I used another rule, the source allows it, it's written down and the count follows from it. <!-- c07 -->
+- [ ] I said separately what that result doesn't show. <!-- c08 -->
 
 Outstanding:
 
-- [ ] I put a check in one step that warns if something went wrong, without giving away the number being looked for.
+- [ ] I put a check in one step that warns if something went wrong, without giving away the number being looked for. <!-- c09 -->
 
 ## 3. Summarize for whoever decides · essential
 
 Achieved:
 
-- [ ] I wrote what that person has to decide and by when, with at least one concrete option or recommendation.
-- [ ] I told what was found with the same number as in the technical report.
-- [ ] I joined the finding with a fact about the place to say what changes and for whom.
-- [ ] I wrote what isn't known yet that could change the decision.
+- [ ] I wrote what that person has to decide and by when, with at least one concrete option or recommendation. <!-- c10 -->
+- [ ] I told what was found with the same number as in the technical report. <!-- c11 -->
+- [ ] I joined the finding with a fact about the place to say what changes and for whom. <!-- c12 -->
+- [ ] I wrote what isn't known yet that could change the decision. <!-- c13 -->
 
 Outstanding:
 
-- [ ] I noted a fact I left out and why the decision would be the same if it were different.
+- [ ] I noted a fact I left out and why the decision would be the same if it were different. <!-- c14 -->
 
 ## 4. Describe the risk without exaggerating or falsely reassuring · essential
 
 Achieved:
 
-- [ ] For each sentence I was given, I said whether it makes the problem bigger or smaller and copied the fact that shows it.
-- [ ] I wrote what could happen and to whom or to what, apart from what has already happened or what will happen if nobody does anything.
-- [ ] I proposed a measure that can be taken with what is already known, and said when it ends or what has to be checked to end it.
+- [ ] For each sentence I was given, I said whether it makes the problem bigger or smaller and copied the fact that shows it. <!-- c15 -->
+- [ ] I wrote what could happen and to whom or to what, apart from what has already happened or what will happen if nobody does anything. <!-- c16 -->
+- [ ] I proposed a measure that can be taken with what is already known, and said when it ends or what has to be checked to end it. <!-- c17 -->
 
 Outstanding:
 
-- [ ] I said what risk remains even if the measure works.
+- [ ] I said what risk remains even if the measure works. <!-- c18 -->
 
 ## 5. Present, predict and check · essential
 
 Achieved:
 
-- [ ] I explained a decision I made while counting and named the alternative I ruled out.
-- [ ] I answered the objection with a fact, with a limitation or with “I don't know” and a way to find out.
-- [ ] I wrote the prediction, with a number and its reason, **before** seeing the new data.
-- [ ] With the new data, I said whether I got it right and what explains the match or the difference.
+- [ ] I explained a decision I made while counting and named the alternative I ruled out. <!-- c19 -->
+- [ ] I answered the objection with a fact, with a limitation or with “I don't know” and a way to find out. <!-- c20 -->
+- [ ] I wrote the prediction, with a number and its reason, **before** seeing the new data. <!-- c21 -->
+- [ ] With the new data, I said whether I got it right and what explains the match or the difference. <!-- c22 -->
 
 Outstanding:
 
-- [ ] I said what the new data doesn't show.
+- [ ] I said what the new data doesn't show. <!-- c23 -->
 
 ## What to review if a criterion ended up as “not yet”
 

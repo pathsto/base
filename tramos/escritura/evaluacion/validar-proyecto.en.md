@@ -1,5 +1,5 @@
 ---
-original: aabb2ad17205
+original: 72cf89271118
 ---
 
 # Validate your Writing and technical communication project
@@ -14,7 +14,7 @@ With your assistant, it goes like this:
 
 **Don't paste personal data, passwords or confidential information**, yours or anyone else's. Replace them with codes first.
 
-We tested the short version in a single assistant, with a few test pieces: it marked the correct ones as achieved and found the flaws in the others. We haven't tested the full report yet. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
+We tested the short version in a single assistant, with a few test pieces: it marked the correct ones as achieved and found the flaws in the others. We haven't tested objective 5 of the short version or the full report yet. Another assistant may answer differently. The assistant can be wrong: if something doesn't add up, redo that part and go by what your work shows.
 
 ## The prompt
 
@@ -27,7 +27,8 @@ further down. If I did the **short** one, validate this instead of what “What 
 
 - **What I'll paste:** two notes about the same security advisory, one for whoever administers the
   devices and one for whoever decides; the passages from the advisory, with its link; the device
-  list, with its date; and how I checked the notes, with what help I got or that I got none.
+  list, with its date; how I checked the notes, with what help I got or that I got none; and the file
+  from class 2, with a finding, its steps, its result and the copy of its material.
 - **Objective 1.** From their note alone, whoever administers knows what to do, on which devices and
   under what condition.
 - **Objective 2.** From their note alone, whoever decides knows what is happening, whom it affects
@@ -36,8 +37,11 @@ further down. If I did the **short** one, validate this instead of what “What 
   hides a limit that could change the decision. Compare versions, dates, devices and conditions.
 - **Objective 4.** It says how I checked that the notes match the advisory, and the help is
   described.
-- **Don't count as missing** what belongs to the report: the finding from the dossier, the technical
-  version, the executive version, the steps to repeat it or publishing in a repository.
+- **Objective 5.** The file from class 2 can be repeated. Follow its steps to the letter on its
+  material: you reach the same result without guessing. It can be about something other than the
+  advisory.
+- **Don't count as missing** what belongs to the report: the technical version, the executive version
+  or publishing in a repository.
 
 The other rules apply to both versions.
 
@@ -161,6 +165,7 @@ Let a day go by and open your work as if it were someone else's. Tick a box only
 - [ ] The versions, dates, devices and conditions match in both notes, the advisory and the device list.
 - [ ] No sentence says more than the advisory, and neither note hides a limit that could change the decision.
 - [ ] I said how I checked the notes and what help I had, or that I had none.
+- [ ] I followed the steps in my file from class 2 to the letter, on its material and without looking at the result, and I got the same thing without guessing anything.
 - [ ] No personal data, passwords or confidential information are left.
 
 **If you did the full report:**

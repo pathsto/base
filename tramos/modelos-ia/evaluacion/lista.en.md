@@ -28,61 +28,61 @@ Nothing is added for style, length or number of calculations. A small rounding d
 
 Achieved:
 
-- [ ] I showed the calculation that goes from the row, or from the scores, to the probabilities, dividing by the total.
-- [ ] I said what comes out with the most-likely rule and which number decides it.
-- [ ] I said what comes out in the draw, with the running sums and the first one that is greater than the number.
+- [ ] I showed the calculation that goes from the row, or from the scores, to the probabilities, dividing by the total. <!-- c01 -->
+- [ ] I said what comes out with the most-likely rule and which number decides it. <!-- c02 -->
+- [ ] I said what comes out in the draw, with the running sums and the first one that is greater than the number. <!-- c03 -->
 
 Outstanding:
 
-- [ ] Without being asked, I said what that probability does not guarantee, or which change would not move the answer and why.
+- [ ] Without being asked, I said what that probability does not guarantee, or which change would not move the answer and why. <!-- c04 -->
 
 ## 2. Measure the error on what it didn't see · essential
 
 Achieved:
 
-- [ ] I used the probability of each token that actually followed, with the same rule for all of them and without skipping any that had to be measured.
-- [ ] I looked up the surprise of each one and divided the sum by the number of tokens measured.
-- [ ] I compared the average with a baseline or with another model on the same tokens, and said which one predicts better.
+- [ ] I used the probability of each token that actually followed, with the same rule for all of them and without skipping any that had to be measured. <!-- c05 -->
+- [ ] I looked up the surprise of each one and divided the sum by the number of tokens measured. <!-- c06 -->
+- [ ] I compared the average with a baseline or with another model on the same tokens, and said which one predicts better. <!-- c07 -->
 
 Outstanding:
 
-- [ ] Without being asked, I said which token decides the result, or what that measurement is not enough to show.
+- [ ] Without being asked, I said which token decides the result, or what that measurement is not enough to show. <!-- c08 -->
 
 ## 3. Follow what gets in from the context and what the model does with it · essential
 
 Achieved:
 
-- [ ] I said which parts of the text get into the model's calculation and which don't, if any are left out.
-- [ ] I did the calculation in the case (tokens, rows, weights or units) step by step.
-- [ ] I decided whether the claim holds or not, with a number of mine or with the rule of the model that shows it.
+- [ ] I said which parts of the text get into the model's calculation and which don't, if any are left out. <!-- c09 -->
+- [ ] I did the calculation in the case (tokens, rows, weights or units) step by step. <!-- c10 -->
+- [ ] I decided whether the claim holds or not, with a number of mine or with the rule of the model that shows it. <!-- c11 -->
 
 Outstanding:
 
-- [ ] Without being asked, I said what would have to change in the model, the window or the text for the result to be different.
+- [ ] Without being asked, I said what would have to change in the model, the window or the text for the result to be different. <!-- c12 -->
 
 ## 4. Propose a cause and a test that sets it apart · essential
 
 Achieved:
 
-- [ ] I proposed a cause that leads to the output that was seen and named the data in the case that supports it.
-- [ ] I proposed another cause that leads to the same output.
-- [ ] I described a test and wrote which result I expect with each cause. The two results are different.
+- [ ] I proposed a cause that leads to the output that was seen and named the data in the case that supports it. <!-- c13 -->
+- [ ] I proposed another cause that leads to the same output. <!-- c14 -->
+- [ ] I described a test and wrote which result I expect with each cause. The two results are different. <!-- c15 -->
 
 Outstanding:
 
-- [ ] Without being asked, I gave a third cause, a test that seems useful and doesn't separate them, or what is still unproven even if I get the result I expect.
+- [ ] Without being asked, I gave a third cause, a test that seems useful and doesn't separate them, or what is still unproven even if I get the result I expect. <!-- c16 -->
 
 ## 5. Decide with the measurement and predict a change · essential
 
 Achieved:
 
-- [ ] I decided with the calculations in the case and said which data would make me change my mind.
-- [ ] I wrote the prediction for the change, with my reason, **before** seeing the new data.
-- [ ] With the data, I said whether I was right and explained the difference or the match.
+- [ ] I decided with the calculations in the case and said which data would make me change my mind. <!-- c17 -->
+- [ ] I wrote the prediction for the change, with my reason, **before** seeing the new data. <!-- c18 -->
+- [ ] With the data, I said whether I was right and explained the difference or the match. <!-- c19 -->
 
 Outstanding:
 
-- [ ] I said what the data does not show.
+- [ ] I said what the data does not show. <!-- c20 -->
 
 ## What to review if a criterion is “not yet”
 
