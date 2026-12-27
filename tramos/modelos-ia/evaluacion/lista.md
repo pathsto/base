@@ -24,61 +24,61 @@ No se suma por estilo, largo ni cantidad de cuentas. Un error chico de redondeo 
 
 Logrado:
 
-- [ ] Mostré la cuenta que lleva de la fila, o de los puntajes, a las probabilidades, dividiendo por el total.
-- [ ] Dije qué sale con la más probable y qué número lo decide.
-- [ ] Dije qué sale en el sorteo, con las sumas acumuladas y la primera que supera el número.
+- [ ] Mostré la cuenta que lleva de la fila, o de los puntajes, a las probabilidades, dividiendo por el total. <!-- c01 -->
+- [ ] Dije qué sale con la más probable y qué número lo decide. <!-- c02 -->
+- [ ] Dije qué sale en el sorteo, con las sumas acumuladas y la primera que supera el número. <!-- c03 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, dije qué no asegura esa probabilidad, o qué cambio no movería la respuesta y por qué.
+- [ ] Sin que me lo pidieran, dije qué no asegura esa probabilidad, o qué cambio no movería la respuesta y por qué. <!-- c04 -->
 
 ## 2. Medir el error en lo que no vio · esencial
 
 Logrado:
 
-- [ ] Usé la probabilidad que tenía cada token que de verdad siguió, con la misma regla para todos y sin saltear ninguno de los que correspondía medir.
-- [ ] Busqué la sorpresa de cada uno y dividí la suma por la cantidad de tokens medidos.
-- [ ] Comparé el promedio con una referencia o con otro modelo en los mismos tokens, y dije cuál predice mejor.
+- [ ] Usé la probabilidad que tenía cada token que de verdad siguió, con la misma regla para todos y sin saltear ninguno de los que correspondía medir. <!-- c05 -->
+- [ ] Busqué la sorpresa de cada uno y dividí la suma por la cantidad de tokens medidos. <!-- c06 -->
+- [ ] Comparé el promedio con una referencia o con otro modelo en los mismos tokens, y dije cuál predice mejor. <!-- c07 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, dije qué token decide el resultado, o qué no alcanza a mostrar esa medida.
+- [ ] Sin que me lo pidieran, dije qué token decide el resultado, o qué no alcanza a mostrar esa medida. <!-- c08 -->
 
 ## 3. Seguir qué entra del contexto y qué hace el modelo con eso · esencial
 
 Logrado:
 
-- [ ] Dije qué partes del texto entran en la cuenta del modelo y cuáles no, si alguna queda afuera.
-- [ ] Hice la cuenta del caso (tokens, filas, pesos o unidades) paso por paso.
-- [ ] Decidí si la afirmación se sostiene o no, con un número mío o con la regla del modelo que lo muestra.
+- [ ] Dije qué partes del texto entran en la cuenta del modelo y cuáles no, si alguna queda afuera. <!-- c09 -->
+- [ ] Hice la cuenta del caso (tokens, filas, pesos o unidades) paso por paso. <!-- c10 -->
+- [ ] Decidí si la afirmación se sostiene o no, con un número mío o con la regla del modelo que lo muestra. <!-- c11 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, dije qué tendría que cambiar en el modelo, en la ventana o en el texto para que el resultado fuera otro.
+- [ ] Sin que me lo pidieran, dije qué tendría que cambiar en el modelo, en la ventana o en el texto para que el resultado fuera otro. <!-- c12 -->
 
 ## 4. Proponer una causa y una prueba que la distinga · esencial
 
 Logrado:
 
-- [ ] Propuse una causa que lleva a la salida que se vio y nombré el dato del caso que la apoya.
-- [ ] Propuse otra causa que lleva a la misma salida.
-- [ ] Describí una prueba y escribí qué resultado espero con cada causa. Los dos resultados son distintos.
+- [ ] Propuse una causa que lleva a la salida que se vio y nombré el dato del caso que la apoya. <!-- c13 -->
+- [ ] Propuse otra causa que lleva a la misma salida. <!-- c14 -->
+- [ ] Describí una prueba y escribí qué resultado espero con cada causa. Los dos resultados son distintos. <!-- c15 -->
 
 Destacado:
 
-- [ ] Sin que me lo pidieran, di una tercera causa, una prueba que parece servir y no las separa, o lo que queda sin probar aunque salga lo que espero.
+- [ ] Sin que me lo pidieran, di una tercera causa, una prueba que parece servir y no las separa, o lo que queda sin probar aunque salga lo que espero. <!-- c16 -->
 
 ## 5. Decidir con la medida y predecir un cambio · esencial
 
 Logrado:
 
-- [ ] Decidí con las cuentas del caso y dije qué dato me haría cambiar.
-- [ ] Escribí la predicción del cambio, con su motivo, **antes** de ver el dato nuevo.
-- [ ] Con el dato, dije si acerté y expliqué la diferencia o la coincidencia.
+- [ ] Decidí con las cuentas del caso y dije qué dato me haría cambiar. <!-- c17 -->
+- [ ] Escribí la predicción del cambio, con su motivo, **antes** de ver el dato nuevo. <!-- c18 -->
+- [ ] Con el dato, dije si acerté y expliqué la diferencia o la coincidencia. <!-- c19 -->
 
 Destacado:
 
-- [ ] Dije qué no demuestra el dato.
+- [ ] Dije qué no demuestra el dato. <!-- c20 -->
 
 ## Qué repasar si un criterio quedó en «todavía no»
 

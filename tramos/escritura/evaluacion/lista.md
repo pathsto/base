@@ -24,64 +24,64 @@ No se suma por estilo, largo ni fluidez. Un texto con errores de ortografía o f
 
 Logrado:
 
-- [ ] Copié de la documentación la frase que decide cómo se lee el caso y la expliqué con mis palabras, con su condición.
-- [ ] Dije a qué filas, páginas o elementos del caso se aplica esa frase, y a cuáles no o cuáles hay que leer con cuidado.
-- [ ] Nombré algo que la documentación no dice y que haría falta para contar o para decidir, y no lo completé con una suposición.
+- [ ] Copié de la documentación la frase que decide cómo se lee el caso y la expliqué con mis palabras, con su condición. <!-- c01 -->
+- [ ] Dije a qué filas, páginas o elementos del caso se aplica esa frase, y a cuáles no o cuáles hay que leer con cuidado. <!-- c02 -->
+- [ ] Nombré algo que la documentación no dice y que haría falta para contar o para decidir, y no lo completé con una suposición. <!-- c03 -->
 
 Destacado:
 
-- [ ] Mostré qué resultado equivocado le daría a quien lee la frase sin su condición.
+- [ ] Mostré qué resultado equivocado le daría a quien lee la frase sin su condición. <!-- c04 -->
 
 ## 2. Escribir un hallazgo que se pueda reproducir · esencial
 
 Logrado:
 
-- [ ] Escribí qué se verifica como una pregunta que se contesta contando, y con qué material, con su fecha.
-- [ ] Escribí en los pasos la regla que decide qué se cuenta, incluido el caso dudoso (un valor que falta, viejo, repetido o imposible, o uno justo en el límite).
-- [ ] Di el resultado con la cantidad, el total y los códigos o números de lo que conté, y coincide con lo que da la evidencia al aplicar bien la fuente. Si usé otra regla, la fuente la permite, está escrita y la cuenta sale de ella.
-- [ ] Dije aparte qué no demuestra ese resultado.
+- [ ] Escribí qué se verifica como una pregunta que se contesta contando, y con qué material, con su fecha. <!-- c05 -->
+- [ ] Escribí en los pasos la regla que decide qué se cuenta, incluido el caso dudoso (un valor que falta, viejo, repetido o imposible, o uno justo en el límite). <!-- c06 -->
+- [ ] Di el resultado con la cantidad, el total y los códigos o números de lo que conté, y coincide con lo que da la evidencia al aplicar bien la fuente. Si usé otra regla, la fuente la permite, está escrita y la cuenta sale de ella. <!-- c07 -->
+- [ ] Dije aparte qué no demuestra ese resultado. <!-- c08 -->
 
 Destacado:
 
-- [ ] Puse en un paso un control que avisa si algo salió mal, sin adelantar el número que se busca.
+- [ ] Puse en un paso un control que avisa si algo salió mal, sin adelantar el número que se busca. <!-- c09 -->
 
 ## 3. Resumir para quien decide · esencial
 
 Logrado:
 
-- [ ] Escribí qué tiene que decidir esa persona y hasta cuándo, con al menos una opción o recomendación concreta.
-- [ ] Conté lo que se encontró con el mismo número que en el informe técnico.
-- [ ] Uní el hallazgo con un dato del lugar para decir qué cambia y para quién.
-- [ ] Escribí qué falta saber que podría cambiar la decisión.
+- [ ] Escribí qué tiene que decidir esa persona y hasta cuándo, con al menos una opción o recomendación concreta. <!-- c10 -->
+- [ ] Conté lo que se encontró con el mismo número que en el informe técnico. <!-- c11 -->
+- [ ] Uní el hallazgo con un dato del lugar para decir qué cambia y para quién. <!-- c12 -->
+- [ ] Escribí qué falta saber que podría cambiar la decisión. <!-- c13 -->
 
 Destacado:
 
-- [ ] Anoté un dato que dejé afuera y por qué la decisión sería la misma si fuera otro.
+- [ ] Anoté un dato que dejé afuera y por qué la decisión sería la misma si fuera otro. <!-- c14 -->
 
 ## 4. Contar el riesgo sin exagerar ni tranquilizar de más · esencial
 
 Logrado:
 
-- [ ] De cada frase que me dieron, dije si agranda o achica el problema y copié el dato que lo muestra.
-- [ ] Escribí qué puede pasar y a quién o a qué, separado de lo que ya pasó o de lo que va a pasar si nadie hace nada.
-- [ ] Propuse una medida que se puede hacer con lo que ya se sabe, y dije cuándo termina o qué hay que mirar para darla por terminada.
+- [ ] De cada frase que me dieron, dije si agranda o achica el problema y copié el dato que lo muestra. <!-- c15 -->
+- [ ] Escribí qué puede pasar y a quién o a qué, separado de lo que ya pasó o de lo que va a pasar si nadie hace nada. <!-- c16 -->
+- [ ] Propuse una medida que se puede hacer con lo que ya se sabe, y dije cuándo termina o qué hay que mirar para darla por terminada. <!-- c17 -->
 
 Destacado:
 
-- [ ] Dije qué riesgo queda aunque la medida funcione.
+- [ ] Dije qué riesgo queda aunque la medida funcione. <!-- c18 -->
 
 ## 5. Exponer, predecir y comprobar · esencial
 
 Logrado:
 
-- [ ] Expliqué una decisión que tomé al contar y nombré la alternativa que descarté.
-- [ ] Contesté la objeción con un dato, con un límite o con un «no lo sé» y la manera de averiguarlo.
-- [ ] Escribí la predicción, con un número y su razón, **antes** de ver el dato nuevo.
-- [ ] Con el dato nuevo, dije si acerté y qué explica la coincidencia o la diferencia.
+- [ ] Expliqué una decisión que tomé al contar y nombré la alternativa que descarté. <!-- c19 -->
+- [ ] Contesté la objeción con un dato, con un límite o con un «no lo sé» y la manera de averiguarlo. <!-- c20 -->
+- [ ] Escribí la predicción, con un número y su razón, **antes** de ver el dato nuevo. <!-- c21 -->
+- [ ] Con el dato nuevo, dije si acerté y qué explica la coincidencia o la diferencia. <!-- c22 -->
 
 Destacado:
 
-- [ ] Dije qué no demuestra el dato nuevo.
+- [ ] Dije qué no demuestra el dato nuevo. <!-- c23 -->
 
 ## Qué repasar si un criterio quedó en «todavía no»
 

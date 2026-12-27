@@ -26,64 +26,64 @@ No se suma por estilo, por largo ni por usar fórmulas.
 
 Logrado:
 
-- [ ] Armé la tabla del aviso con sus cuatro casillas, a partir de cuántos casos hay, y cada fila y cada columna suma su total.
-- [ ] Calculé el porcentaje que pide la pregunta dividiendo por el grupo que corresponde, y dije cuál es ese grupo.
-- [ ] Contesté la frase del caso con ese número y dije qué parte se sostiene y qué parte falla, si falla alguna.
-- [ ] Escribí algo que la cuenta supone sobre el lugar o el momento donde se va a usar.
+- [ ] Armé la tabla del aviso con sus cuatro casillas, a partir de cuántos casos hay, y cada fila y cada columna suma su total. <!-- c01 -->
+- [ ] Calculé el porcentaje que pide la pregunta dividiendo por el grupo que corresponde, y dije cuál es ese grupo. <!-- c02 -->
+- [ ] Contesté la frase del caso con ese número y dije qué parte se sostiene y qué parte falla, si falla alguna. <!-- c03 -->
+- [ ] Escribí algo que la cuenta supone sobre el lugar o el momento donde se va a usar. <!-- c04 -->
 
 Destacado:
 
-- [ ] Calculé otro porcentaje de la misma tabla y dije qué otra pregunta contesta.
+- [ ] Calculé otro porcentaje de la misma tabla y dije qué otra pregunta contesta. <!-- c05 -->
 
 ## 2. Elegir un umbral y defenderlo · esencial
 
 Logrado:
 
-- [ ] Conté, para cada umbral, los avisos falsos y los casos sin aviso que habría donde se va a usar.
-- [ ] Calculé el costo de cada umbral con los dos errores y elegí el que menos cuesta.
-- [ ] Contesté la frase del caso con un número de mi tabla.
-- [ ] Dije qué dato tendría que cambiar, y hacia dónde, para que eligiera otro.
+- [ ] Conté, para cada umbral, los avisos falsos y los casos sin aviso que habría donde se va a usar. <!-- c06 -->
+- [ ] Calculé el costo de cada umbral con los dos errores y elegí el que menos cuesta. <!-- c07 -->
+- [ ] Contesté la frase del caso con un número de mi tabla. <!-- c08 -->
+- [ ] Dije qué dato tendría que cambiar, y hacia dónde, para que eligiera otro. <!-- c09 -->
 
 Destacado:
 
-- [ ] Comparé también con no usar el aviso o con revisar todo, con la cuenta.
+- [ ] Comparé también con no usar el aviso o con revisar todo, con la cuenta. <!-- c10 -->
 
 ## 3. Leer un intervalo · esencial
 
 Logrado:
 
-- [ ] Escribí entre qué valores está, con qué confianza y de qué habla: de todo el grupo o de una diferencia, no solo de los casos sorteados.
-- [ ] Dije dónde cae el número que importaba antes de empezar y, si es una diferencia, también dónde cae el 0.
-- [ ] Contesté la frase del caso: qué se puede decidir con ese intervalo y qué no.
+- [ ] Escribí entre qué valores está, con qué confianza y de qué habla: de todo el grupo o de una diferencia, no solo de los casos sorteados. <!-- c11 -->
+- [ ] Dije dónde cae el número que importaba antes de empezar y, si es una diferencia, también dónde cae el 0. <!-- c12 -->
+- [ ] Contesté la frase del caso: qué se puede decidir con ese intervalo y qué no. <!-- c13 -->
 
 Destacado:
 
-- [ ] Dije algo que el intervalo no cuenta, como a quién o a qué situación deja afuera la muestra, o expliqué que el 95 % describe al método.
+- [ ] Dije algo que el intervalo no cuenta, como a quién o a qué situación deja afuera la muestra, o expliqué que el 95 % describe al método. <!-- c14 -->
 
 ## 4. Separar lo que un informe sostiene de lo que no · esencial
 
 Logrado:
 
-- [ ] Copié una conclusión que los datos sostienen, con el dato o la cuenta que lo muestra.
-- [ ] Copié una que no se sostiene y mostré por qué con un dato del caso, no con una sospecha.
-- [ ] Reescribí esa conclusión de una forma que los datos sostienen.
-- [ ] Dije qué comparación, sorteo o conteo haría falta para saber si es cierta.
+- [ ] Copié una conclusión que los datos sostienen, con el dato o la cuenta que lo muestra. <!-- c15 -->
+- [ ] Copié una que no se sostiene y mostré por qué con un dato del caso, no con una sospecha. <!-- c16 -->
+- [ ] Reescribí esa conclusión de una forma que los datos sostienen. <!-- c17 -->
+- [ ] Dije qué comparación, sorteo o conteo haría falta para saber si es cierta. <!-- c18 -->
 
 Destacado:
 
-- [ ] Dije qué resultado de esa prueba me haría aceptar la conclusión que rechacé.
+- [ ] Dije qué resultado de esa prueba me haría aceptar la conclusión que rechacé. <!-- c19 -->
 
 ## 5. Predecir un cambio y comprobarlo · esencial
 
 Logrado:
 
-- [ ] Escribí la predicción **antes** de calcular, con el lado, un tamaño aproximado y el motivo.
-- [ ] Hice después la cuenta, o dije entre qué valores esperaba el intervalo nuevo, y la comparé con mi predicción.
-- [ ] Con el dato nuevo, antes de leer el resto, dije si encaja y expliqué de dónde sale la diferencia o la coincidencia.
+- [ ] Escribí la predicción **antes** de calcular, con el lado, un tamaño aproximado y el motivo. <!-- c20 -->
+- [ ] Hice después la cuenta, o dije entre qué valores esperaba el intervalo nuevo, y la comparé con mi predicción. <!-- c21 -->
+- [ ] Con el dato nuevo, antes de leer el resto, dije si encaja y expliqué de dónde sale la diferencia o la coincidencia. <!-- c22 -->
 
 Destacado:
 
-- [ ] Dije qué tenía que quedar quieto con ese cambio, o qué no muestra el dato nuevo.
+- [ ] Dije qué tenía que quedar quieto con ese cambio, o qué no muestra el dato nuevo. <!-- c23 -->
 
 Una predicción equivocada no baja el criterio si tu explicación encuentra qué habías dejado afuera.
 

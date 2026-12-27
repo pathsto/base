@@ -28,61 +28,61 @@ Nothing is added for style, length or number of symbols.
 
 Achieved:
 
-- [ ] I wrote the rule in symbols, or used the formula given, and said what each letter means in the case.
-- [ ] I wrote exactly what has to happen for the rule to fail.
-- [ ] I decided and backed it up: if it fails, with a row or a concrete example and the value of each part; if it holds, with an argument that covers all the cases.
+- [ ] I wrote the rule in symbols, or used the formula given, and said what each letter means in the case. <!-- c01 -->
+- [ ] I wrote exactly what has to happen for the rule to fail. <!-- c02 -->
+- [ ] I decided and backed it up: if it fails, with a row or a concrete example and the value of each part; if it holds, with an argument that covers all the cases. <!-- c03 -->
 
 Outstanding:
 
-- [ ] Without being asked, I decided a nearby claim (the converse, or the same rule without a hypothesis or with another connective) and gave the reason.
+- [ ] Without being asked, I decided a nearby claim (the converse, or the same rule without a hypothesis or with another connective) and gave the reason. <!-- c04 -->
 
 ## 2. Decide about relations and functions · essential
 
 Achieved:
 
-- [ ] I wrote what the definition of the property I used asks for (for example, transitive, injective or surjective), applied to the case.
-- [ ] For what I rejected, I gave the concrete elements or pairs and checked that my example meets all the hypotheses.
-- [ ] For what I accepted, I started from arbitrary elements and marked in which line I use each hypothesis.
+- [ ] I wrote what the definition of the property I used asks for (for example, transitive, injective or surjective), applied to the case. <!-- c05 -->
+- [ ] For what I rejected, I gave the concrete elements or pairs and checked that my example meets all the hypotheses. <!-- c06 -->
+- [ ] For what I accepted, I started from arbitrary elements and marked in which line I use each hypothesis. <!-- c07 -->
 
 Outstanding:
 
-- [ ] Without being asked, I said which hypothesis can't be dropped and showed what fails without it.
+- [ ] Without being asked, I said which hypothesis can't be dropped and showed what fails without it. <!-- c08 -->
 
 ## 3. Prove it for every n · essential
 
 Achieved:
 
-- [ ] I wrote what the property claims for an arbitrary n and what has to be reached.
-- [ ] I checked all the starting cases my proof needs, or all the classes of remainders if I went that way.
-- [ ] I did the step for an arbitrary k and marked the line in which I use the hypothesis, or gave another argument that covers every n.
+- [ ] I wrote what the property claims for an arbitrary n and what has to be reached. <!-- c09 -->
+- [ ] I checked all the starting cases my proof needs, or all the classes of remainders if I went that way. <!-- c10 -->
+- [ ] I did the step for an arbitrary k and marked the line in which I use the hypothesis, or gave another argument that covers every n. <!-- c11 -->
 
 Outstanding:
 
-- [ ] Without being asked, I gave a second proof, or changed a number in the question and showed whether the claim still holds.
+- [ ] Without being asked, I gave a second proof, or changed a number in the question and showed whether the claim still holds. <!-- c12 -->
 
 ## 4. Justify what can be reached in a graph · essential
 
 Achieved:
 
-- [ ] I showed a path with its edges in the right direction and gave its length.
-- [ ] I decided the claim with an argument that covers all the walks or all the pairs it talks about, not with a list of attempts.
-- [ ] I named the edges I checked to support that argument.
+- [ ] I showed a path with its edges in the right direction and gave its length. <!-- c13 -->
+- [ ] I decided the claim with an argument that covers all the walks or all the pairs it talks about, not with a list of attempts. <!-- c14 -->
+- [ ] I named the edges I checked to support that argument. <!-- c15 -->
 
 Outstanding:
 
-- [ ] Without being asked, I said which edge, added or removed, would change my answer, and why.
+- [ ] Without being asked, I said which edge, added or removed, would change my answer, and why. <!-- c16 -->
 
 ## 5. Defend a search and predict a change · essential
 
 Achieved:
 
-- [ ] I decided whether the program does what is claimed and defended it with a trace that shows where it fails or with an argument that covers any graph.
-- [ ] I wrote the prediction for the change, with my reason, **before** seeing the new data.
-- [ ] With the data, I said whether I was right and explained the difference or the match.
+- [ ] I decided whether the program does what is claimed and defended it with a trace that shows where it fails or with an argument that covers any graph. <!-- c17 -->
+- [ ] I wrote the prediction for the change, with my reason, **before** seeing the new data. <!-- c18 -->
+- [ ] With the data, I said whether I was right and explained the difference or the match. <!-- c19 -->
 
 Outstanding:
 
-- [ ] I said what the data does not show: why one run is not enough to claim it for any graph.
+- [ ] I said what the data does not show: why one run is not enough to claim it for any graph. <!-- c20 -->
 
 ## What to review if a criterion is “not yet”
 

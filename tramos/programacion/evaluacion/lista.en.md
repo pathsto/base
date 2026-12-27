@@ -30,61 +30,61 @@ Nothing is added for style, for length or for writing a shorter function. A sign
 
 Achieved:
 
-- [ ] I worked out by hand the answer for the given input, with the calculation in view, and it is what the rule asks for.
-- [ ] I also solved the case's boundary input and said why it gives that.
-- [ ] I wrote a plan in steps, without code, that says what is remembered or marked, and following it leads to both results.
+- [ ] I worked out by hand the answer for the given input, with the calculation in view, and it is what the rule asks for. <!-- c01 -->
+- [ ] I also solved the case's boundary input and said why it gives that. <!-- c02 -->
+- [ ] I wrote a plan in steps, without code, that says what is remembered or marked, and following it leads to both results. <!-- c03 -->
 
 Outstanding:
 
-- [ ] I named a fact in the request that isn't needed and said why the answer is the same without it.
+- [ ] I named a fact in the request that isn't needed and said why the answer is the same without it. <!-- c04 -->
 
 ## 2. Trace someone else's code and predict the output · essential
 
 Achieved:
 
-- [ ] I wrote at least one row per round, without skipping any, with the value of each variable when it finishes, and all the values are correct.
-- [ ] I said what it returns, and it is what comes out of the last row.
-- [ ] I worked out separately what the rule asks for and said whether it matches.
+- [ ] I wrote at least one row per round, without skipping any, with the value of each variable when it finishes, and all the values are correct. <!-- c05 -->
+- [ ] I said what it returns, and it is what comes out of the last row. <!-- c06 -->
+- [ ] I worked out separately what the rule asks for and said whether it matches. <!-- c07 -->
 
 Outstanding:
 
-- [ ] I explained what it is about that input that keeps the function's error from showing.
+- [ ] I explained what it is about that input that keeps the function's error from showing. <!-- c08 -->
 
 ## 3. Find the shortest counterexample · essential
 
 Achieved:
 
-- [ ] I gave an allowed input for which the function fails, with the expected result according to the rule and what it returns. Both calculations are right and they give different results.
-- [ ] It has the smallest possible size: the one in “To compare” or, in another problem, one for which no smaller size fails.
-- [ ] I explained why it doesn't fail for any shorter input, with a reason that covers all the smaller sizes.
+- [ ] I gave an allowed input for which the function fails, with the expected result according to the rule and what it returns. Both calculations are right and they give different results. <!-- c09 -->
+- [ ] It has the smallest possible size: the one in “To compare” or, in another problem, one for which no smaller size fails. <!-- c10 -->
+- [ ] I explained why it doesn't fail for any shorter input, with a reason that covers all the smaller sizes. <!-- c11 -->
 
 Outstanding:
 
-- [ ] I said what all the failing inputs of that size have in common, not only mine.
+- [ ] I said what all the failing inputs of that size have in common, not only mine. <!-- c12 -->
 
 ## 4. Write or fix a short function · essential
 
 Achieved:
 
-- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and I didn't find an allowed input for which it fails.
-- [ ] I traced it by hand with my counterexample, with the calculations in view, and now it gives the expected result.
-- [ ] I traced it with two other inputs, one of them a boundary, with the expected result written beforehand, and it matches.
+- [ ] I wrote the whole function. Just as I wrote it, it gives the expected result in all the tests in the case's table, and I didn't find an allowed input for which it fails. <!-- c13 -->
+- [ ] I traced it by hand with my counterexample, with the calculations in view, and now it gives the expected result. <!-- c14 -->
+- [ ] I traced it with two other inputs, one of them a boundary, with the expected result written beforehand, and it matches. <!-- c15 -->
 
 Outstanding:
 
-- [ ] I showed a fix that looks good and fails, with an input that proves it.
+- [ ] I showed a fix that looks good and fails, with an input that proves it. <!-- c16 -->
 
 ## 5. Defend why it works and predict a change · essential
 
 Achieved:
 
-- [ ] I defended the function with a reason that holds for any allowed input: what is true at the start, why each round preserves it and what it says at the end, or another argument that covers all the cases.
-- [ ] I wrote the prediction for the change, with a specific result and my reason, **before** seeing the new data.
-- [ ] With the data, before reading the rest, I said whether I was right and explained, following the rounds, where that result comes from.
+- [ ] I defended the function with a reason that holds for any allowed input: what is true at the start, why each round preserves it and what it says at the end, or another argument that covers all the cases. <!-- c17 -->
+- [ ] I wrote the prediction for the change, with a specific result and my reason, **before** seeing the new data. <!-- c18 -->
+- [ ] With the data, before reading the rest, I said whether I was right and explained, following the rounds, where that result comes from. <!-- c19 -->
 
 Outstanding:
 
-- [ ] I said what that run doesn't show: which more general claim is still unproved.
+- [ ] I said what that run doesn't show: which more general claim is still unproved. <!-- c20 -->
 
 A wrong prediction doesn't lower the criterion if the explanation afterwards finds where it parted from what happens.
 
