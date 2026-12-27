@@ -23,62 +23,62 @@ No se suma por estilo, largo ni fluidez.
 
 Logrado:
 
-- [ ] Escribí o dije la conclusión del argumento, separada de las premisas.
-- [ ] Enumeré las premisas explícitas, cada una por separado.
-- [ ] Nombré al menos una premisa implícita: lo que el argumento da por supuesto para llegar a la conclusión.
+- [ ] Escribí o dije la conclusión del argumento, separada de las premisas. <!-- c01 -->
+- [ ] Enumeré las premisas explícitas, cada una por separado. <!-- c02 -->
+- [ ] Nombré al menos una premisa implícita: lo que el argumento da por supuesto para llegar a la conclusión. <!-- c03 -->
 
 Destacado:
 
-- [ ] Distinguí una conclusión intermedia de la final, o dije cuál premisa implícita es la más débil y por qué.
+- [ ] Distinguí una conclusión intermedia de la final, o dije cuál premisa implícita es la más débil y por qué. <!-- c04 -->
 
 ## 2. Evaluar si las premisas justifican la conclusión · esencial
 
 Logrado:
 
-- [ ] Dije si la conclusión se sigue de las premisas, aparte de si las premisas son verdaderas.
-- [ ] Nombré la falla con precisión (por ejemplo, confundir correlación con causa, generalizar desde pocos casos, atacar a la persona) o expliqué por qué no hay falla.
-- [ ] Si hay falla, la mostré con un contraejemplo o un caso concreto en el que las premisas valen y la conclusión no.
+- [ ] Dije si la conclusión se sigue de las premisas, aparte de si las premisas son verdaderas. <!-- c05 -->
+- [ ] Nombré la falla con precisión (por ejemplo, confundir correlación con causa, generalizar desde pocos casos, atacar a la persona) o expliqué por qué no hay falla. <!-- c06 -->
+- [ ] Si hay falla, la mostré con un contraejemplo o un caso concreto en el que las premisas valen y la conclusión no. <!-- c07 -->
 
 Destacado:
 
-- [ ] Propuse qué premisa habría que agregar o qué dato haría falta para que la conclusión sí se siga.
+- [ ] Propuse qué premisa habría que agregar o qué dato haría falta para que la conclusión sí se siga. <!-- c08 -->
 
 ## 3. Pesar la evidencia y las fuentes · esencial
 
 Logrado:
 
-- [ ] Separé en el caso lo que se puede comprobar de lo que es opinión.
-- [ ] Para una afirmación, dije qué fuente la sostendría y si es primaria o secundaria **para esa pregunta**.
-- [ ] Dije qué dato descartaría la afirmación.
-- [ ] Dije cuánta certeza da la evidencia disponible (por ejemplo, confirmado, probable, posible o sin datos) y lo justifiqué.
+- [ ] Separé en el caso lo que se puede comprobar de lo que es opinión. <!-- c09 -->
+- [ ] Para una afirmación, dije qué fuente la sostendría y si es primaria o secundaria **para esa pregunta**. <!-- c10 -->
+- [ ] Dije qué dato descartaría la afirmación. <!-- c11 -->
+- [ ] Dije cuánta certeza da la evidencia disponible (por ejemplo, confirmado, probable, posible o sin datos) y lo justifiqué. <!-- c12 -->
 
 Destacado:
 
-- [ ] Señalé un límite de la fuente que propuse (quién la produjo, qué no pudo observar, cuándo).
+- [ ] Señalé un límite de la fuente que propuse (quién la produjo, qué no pudo observar, cuándo). <!-- c13 -->
 
 ## 4. Detectar sesgos y respuestas plausibles pero falsas · esencial
 
 Logrado:
 
-- [ ] Reconocí en el caso un sesgo de confirmación o de anclaje y señalé dónde aparece.
-- [ ] En una respuesta convincente (de una persona o de un modelo de IA), marqué al menos una afirmación que hay que comprobar antes de aceptarla.
-- [ ] Dije cómo comprobarla: con qué fuente o qué prueba.
+- [ ] Reconocí en el caso un sesgo de confirmación o de anclaje y señalé dónde aparece. <!-- c14 -->
+- [ ] En una respuesta convincente (de una persona o de un modelo de IA), marqué al menos una afirmación que hay que comprobar antes de aceptarla. <!-- c15 -->
+- [ ] Dije cómo comprobarla: con qué fuente o qué prueba. <!-- c16 -->
 
 Destacado:
 
-- [ ] Dije qué haría yo para no caer en ese mismo sesgo en mi propia respuesta.
+- [ ] Dije qué haría yo para no caer en ese mismo sesgo en mi propia respuesta. <!-- c17 -->
 
 ## 5. Decidir, predecir y comprobar · esencial
 
 Logrado:
 
-- [ ] Tomé una decisión en el caso y la justifiqué con datos del caso.
-- [ ] Ante una condición cambiada, escribí o dije la predicción **antes** de ver los datos nuevos.
-- [ ] Con los datos nuevos, dije si acerté y expliqué la diferencia o la coincidencia.
+- [ ] Tomé una decisión en el caso y la justifiqué con datos del caso. <!-- c18 -->
+- [ ] Ante una condición cambiada, escribí o dije la predicción **antes** de ver los datos nuevos. <!-- c19 -->
+- [ ] Con los datos nuevos, dije si acerté y expliqué la diferencia o la coincidencia. <!-- c20 -->
 
 Destacado:
 
-- [ ] Dije qué no demuestra la comprobación: qué otra explicación sigue abierta.
+- [ ] Dije qué no demuestra la comprobación: qué otra explicación sigue abierta. <!-- c21 -->
 
 ## Qué repasar si un criterio quedó en «todavía no»
 
