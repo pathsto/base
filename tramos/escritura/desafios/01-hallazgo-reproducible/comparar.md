@@ -1,12 +1,8 @@
-# Para comparar · Comunicar un hallazgo que otra persona pueda reproducir
-
-**Abrilo con tu trabajo terminado.** La parte 1 trae la otra copia del registro. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae la otra copia del registro. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Hacé de Bettina
 
-Tomate un descanso, un día si podés. Después cerrá todo, dejá a la vista solo tus pasos y seguilos al pie de la letra: primero con `cocciones.csv` y después con esta otra copia, hecha el domingo 29 de noviembre de 2026 a las 20:00. Si un control nombra una cantidad de filas, acá son 13.
+Tomate un descanso, un día si podés. Después dejá a la vista solo tus pasos y la tabla que toque, y seguilos al pie de la letra: primero con `cocciones.csv` y después con esta otra copia, hecha el domingo 29 de noviembre de 2026 a las 20:00. Si un control nombra una cantidad de filas, acá son 13.
 
 | Fila | Cocción | Día | Inicio | Programa | Estado |
 |---|---|---|---|---|---|
@@ -93,7 +89,7 @@ El tuyo puede tener otro orden y otras palabras. Por ejemplo, puede apartar las 
 
 **El objetivo 3 queda en «logrado»** si se cumple todo esto:
 
-- Diste la cantidad, el total y los números de cocción, separados de los pasos.
+- Diste la cantidad, el total y los números de cocción, separados de los pasos, y coinciden con la parte 2.
 - Ningún control dice cuántas quedaron sin terminar. «Tienen que verse 16 filas» no lo adelanta.
 - Escribiste algo que el registro de verdad no muestra. «Puede haber errores» no dice nada de este caso.
 - No diste una causa. El manual dice «for any reason». Sí podés decir que hubo cortes de luz en 302, 306 y 308: siguieron, y el manual cuenta que eso pasa cuando vuelve la luz. No muestra por qué la 308 no terminó.
@@ -102,13 +98,13 @@ El tuyo puede tener otro orden y otras palabras. Por ejemplo, puede apartar las 
 
 > Oscar, necesito que decidas a más tardar el martes 24 a las 12 si pedimos la visita de un técnico. En la semana del 16 al 22, 3 de las 10 cocciones que ya habían cerrado quedaron sin terminar. No sabemos por qué: el registro no distingue si alguien frenó el horno, si se cortó la luz o si falló. Recomiendo preguntar hoy a quienes hicieron esas tres antes de pedirla.
 
-**El objetivo 4 queda en «logrado»** si la nota dice qué decide y hasta cuándo, 3 de 10 y que no se sabe por qué. Recomendar es optativo, y puede ser otra cosa: pedir la visita también se defiende. No tiene que hablar de `STOP`, de filas ni del manual. Si dice «la mitad» o «está roto», contradice el informe.
+**El objetivo 4 queda en «logrado»** si la nota dice qué decide y hasta cuándo, los mismos números que tu informe y que no se sabe por qué, en hasta cuatro frases que se entienden sin conocer el registro. Recomendar es optativo, y puede ser otra cosa: pedir la visita también se defiende. No tiene que hablar de `STOP`, de filas ni del manual. Si dice «la mitad» o «está roto», contradice el informe.
 
 ## 5. Cómo seguir
 
 - **Los cuatro objetivos en «logrado»:** el desafío está cumplido. Guardá tu texto.
 - **Alguno en «todavía no»:** corregí y volvé a seguir tus pasos con las dos copias. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** tomá la cocción que nombró y decidila con el manual. Si coincide con la tabla de la parte 2, se equivocó el agente.
-- **Validarte a solas tiene un límite:** ya sabés qué quisiste decir. La tabla de la parte 1 ayuda a encontrar huecos y puede dejar alguno.
+- **Si un asistente te dijo otra cosa,** tomá la cocción que nombró y decidila con el manual. Si coincide con la tabla de la parte 2, se equivocó el asistente.
+- **Comprobarlo a solas tiene un límite:** ya sabés qué quisiste decir. La tabla de la parte 1 ayuda a encontrar huecos y puede dejar alguno.
 
 > **Fuente:** el caso, los registros y los textos son propios.

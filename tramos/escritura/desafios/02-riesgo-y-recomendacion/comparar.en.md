@@ -1,12 +1,8 @@
 ---
-original: 21b21556290d
+original: 5574f34c3770
 ---
 
-# For comparison · Explain the risk and defend the recommendation
-
-**Open it once your text is finished.** Part 1 has an objection to answer before you see anything else. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+Part 1 has an objection to answer before you see anything else. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. An objection at random
 
@@ -41,7 +37,7 @@ Put your text next to this table. Beside each sentence of yours, write down wher
 
 What cannot be missing: what can happen, the five children, 4 of 50, and that nothing is known about the other 100. The shift, the trip on the 9th and the percentage can be left out. So can the color of the trays.
 
-**Objective 1 is “achieved”** if all of that is there and every sentence of yours has something to back it up.
+**Objective 1 is “achieved”** if all of that is there, if every sentence of yours has something to back it up and if the text does not go over nine sentences.
 
 ## 3. The recommendation
 
@@ -54,7 +50,7 @@ The calculations that decide:
 | Measure | Valid? |
 |---|---|
 | Five separate meals, ordered before Friday at 12:00 | Yes |
-| For the five, lunches from the 46 checked ones that contain no peanuts, set aside with their names | Yes. The case does not say how many of those there are: look at the sheet before Friday at 12:00, in time to order separate meals if there are not enough |
+| For the five, lunches from the 46 checked ones that contain no peanuts, set aside with their names | Yes. The case does not say how many of those there are: you look at the sheet yourself, before Friday at 12:00, in time to order separate meals if there are not enough |
 | Check at least 29 more on Friday and give out only the checked ones | Yes. It has to say what is done if more incomplete labels turn up: 60 can be checked in 120 minutes |
 | Give out only the ones from the morning shift | No. 56 from that shift were not checked, and one of the five could get one |
 | Check all 100 before Saturday | It does not fit in the two hours |
@@ -97,12 +93,12 @@ Then compare with the row you got. Yours does not have to say the same: the fact
 
 Keeping the recommendation is valid, if your data still supports it. So is changing it. What is not enough is “we still have to be careful”, repeating the 4 of 50 more forcefully, or answering with something nobody checked.
 
-**Objective 3 is “achieved”** with the three boxes marked. If you missed one, close this page and draw another objection another day.
+**Objective 3 is “achieved”** with the three boxes marked and if what you said about your recommendation matches what changes in your row. If you switched to another measure, it also has to protect the children with the allergy. If you missed something, close the solution and draw another objection another day.
 
 ## 5. What to do next
 
 - **All three objectives “achieved”:** the challenge is complete. If the objection changed your recommendation, fix the text for Greta.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** ask it for the fact of the case and look for it in the tables on this page. If it is not there, the agent was wrong.
+- **If an assistant told you something else,** ask it for the fact of the case and look for it in the instructions and in these tables. If it is not there, the assistant was wrong. The new fact in its objection is the exception: it makes that one up.
 
 > **Source:** the case, the facts and the texts are our own. It is not a guide to caring for someone with an allergy.
