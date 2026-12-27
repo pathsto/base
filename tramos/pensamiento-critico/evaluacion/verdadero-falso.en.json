@@ -1,5 +1,5 @@
 {
-  "original": "2328d952ddda",
+  "original": "6a6d824e176a",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -224,7 +224,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "One unchecked testimony does not confirm. Saying how much certainty the evidence gives is part of the answer. Class 12."
+      "explicacion": "One unchecked testimony does not confirm. Saying how much certainty the evidence gives is part of the answer. Class 1."
     },
     "vf-evi-06": {
       "enunciado": "If many web pages repeat the same figure, it is confirmed, even if they all copied it from the same article.",
@@ -233,7 +233,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If they all come from the same article, there is one source repeated. You need to find the origin. Classes 4, 11 and 14."
+      "explicacion": "If they all come from the same article, there is one source repeated. You need to find the origin. Class 1."
     },
     "vf-evi-07": {
       "enunciado": "When assessing a claim, it helps to say in advance what evidence would rule it out.",
@@ -242,7 +242,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "That way you know what to look for and do not bend the conclusion to whatever turns up. Classes 13 and 14."
+      "explicacion": "That way you know what to look for and do not bend the conclusion to whatever turns up. Class 1."
     },
     "vf-evi-08": {
       "enunciado": "A timeline with times taken from logs proves the order of events better than a witness's memory days later.",
@@ -251,7 +251,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The log was written at the time. Memory is rebuilt and can mix up the order. Class 6."
+      "explicacion": "The log was written at the time. Memory is rebuilt and can mix up the order. Class 1."
     },
     "vf-evi-09": {
       "enunciado": "If the primary source does not mention an event, that shows the event did not happen.",
@@ -260,7 +260,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "“Not recorded” is not “did not happen”. The source may simply not have recorded it. Classes 6 and 13."
+      "explicacion": "“Not recorded” is not “did not happen”. The source may simply not have recorded it. Class 3."
     },
     "vf-evi-10": {
       "enunciado": "“The update may have caused the outage” expresses more certainty than “the update caused the outage”.",
@@ -269,7 +269,16 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It is the other way round: “may have” marks a possible explanation, not a proven cause. Class 12."
+      "explicacion": "It is the other way round: “may have” marks a possible explanation, not a proven cause. Class 3."
+    },
+    "vf-evi-11": {
+      "enunciado": "A leaflet says a bridge is 40 metres long. You measure it and it is 36. Since the sentence was false, you should write it down as an opinion.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It could be measured, and that is how the mistake was found. A statement you can check may be false; measuring does not settle an opinion. Class 1."
     },
     "vf-ses-01": {
       "enunciado": "Looking only for data that confirm your first explanation of a problem is an example of confirmation bias.",
@@ -314,7 +323,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The model may simply repeat the claim. Check it in the original source. Class 11."
+      "explicacion": "The model may simply repeat the claim. Check it in the original source. Class 10."
     },
     "vf-ses-06": {
       "enunciado": "Deliberately looking for the evidence that would refute your own hypothesis helps counter confirmation bias.",
@@ -395,7 +404,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The decision may have been reasonable with the data available. The miss tells you which assumption to revisit, not that deciding that way was wrong. Class 15."
+      "explicacion": "The decision may have been reasonable with the data available. The miss tells you which assumption to revisit, not that deciding that way was wrong. Class 3."
     },
     "vf-dec-03": {
       "enunciado": "A team won 3 of 4 matches with a new formation. That is enough to predict confidently that it will win the next one.",
@@ -404,7 +413,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Four matches are few and we do not know who the opponents were. You can predict with low confidence, not with certainty. Classes 3 and 12."
+      "explicacion": "Four matches are few and we do not know who the opponents were. You can predict with low confidence, not with certainty. Class 3."
     },
     "vf-dec-04": {
       "enunciado": "When a condition in the case changes, a good prediction states the expected result and the data it rests on.",
@@ -422,7 +431,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Other explanations may predict the same thing. A hit supports the explanation but does not prove it. Class 15."
+      "explicacion": "Other explanations may predict the same thing. A hit supports the explanation but does not prove it. Class 3."
     },
     "vf-dec-06": {
       "enunciado": "If two situations differ in only one condition and the result changes, that is better evidence that the condition matters than comparing situations that differ in many ways.",
@@ -431,7 +440,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With only one difference there are fewer possible explanations for the change. Class 7."
+      "explicacion": "With only one difference there are fewer possible explanations for the change. Class 3."
     },
     "vf-dec-07": {
       "enunciado": "A decision made with little data can be reasonable if it states how much confidence it carries and what evidence would change it.",
@@ -440,7 +449,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Sometimes you have to decide before you have everything. What makes it reasonable is not presenting it as more certain than it is. Classes 12 and 15."
+      "explicacion": "Sometimes you have to decide before you have everything. What makes it reasonable is not presenting it as more certain than it is. Class 3."
     },
     "vf-dec-08": {
       "enunciado": "“Complaints fell from 40 to 30 a week after the change.” This proves the change reduced complaints.",
@@ -467,7 +476,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Picking one supplier's best month favours that supplier. Compare the same period for both. Class 7."
+      "explicacion": "Picking one supplier's best month favours that supplier. Compare the same period for both. Class 3."
     }
   }
 }

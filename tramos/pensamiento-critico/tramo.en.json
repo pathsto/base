@@ -1,5 +1,5 @@
 {
-  "original": "056e4a035409",
+  "original": "443d61505373",
   "titulo": "Critical thinking and argumentation",
   "saber_antes": [
     "You can start here. Try reading a news story and saying what happened in your own words."
@@ -13,7 +13,7 @@
     "comprobar": "Look up the time reported in a news story in the original timeline. For example, if the story confuses when the incident began with when it was detected, point to the entry that contradicts it."
   },
   "objetivo": "Evaluate claims and evidence, including a model's answers.",
-  "objetivo_con_niveles": "With the essential classes: separate what can be checked from what is opinion, reconstruct an argument, decide whether its reasons are enough for the conclusion, say what evidence is missing and mark what needs proof in a model's answer. Comparing sources, recognizing biases, checking that answer against the source and expressing uncertainty are for going deeper.",
+  "objetivo_con_niveles": "With the essential classes: separate what can be checked from what is opinion, reconstruct an argument, decide whether its reasons are enough for the conclusion, say what evidence is missing and how much certainty the available evidence gives, mark what needs proof in a model's answer and, with the definition in front of you, recognize a primary source and a bias. Comparing several sources, checking that answer against the original source and reconstructing a timeline are for going deeper.",
   "contenidos": [
     "Arguments and fallacies",
     "Primary and secondary sources",

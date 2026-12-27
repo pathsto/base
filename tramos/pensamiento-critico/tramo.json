@@ -15,7 +15,7 @@
     "comprobar": "Buscá en la cronología original la hora que da una noticia. Por ejemplo, si la noticia confunde el inicio con la detección, señalá qué dato contradice su versión."
   },
   "objetivo": "Evaluar afirmaciones y evidencia, incluidas las respuestas de un modelo.",
-  "objetivo_con_niveles": "Con las clases esenciales: separar lo que se puede comprobar de lo que es opinión, reconstruir un argumento, decidir si sus razones alcanzan para la conclusión, decir qué evidencia falta y marcar qué hay que probar en la respuesta de un modelo. Comparar fuentes, reconocer sesgos, cotejar esa respuesta con la fuente y expresar lo incierto es para profundizar.",
+  "objetivo_con_niveles": "Con las clases esenciales: separar lo que se puede comprobar de lo que es opinión, reconstruir un argumento, decidir si sus razones alcanzan para la conclusión, decir qué evidencia falta y cuánta certeza da la que hay, marcar qué hay que probar en la respuesta de un modelo y, con la definición a la vista, reconocer una fuente primaria y un sesgo. Comparar varias fuentes, cotejar esa respuesta con la fuente original y reconstruir una cronología es para profundizar.",
   "contenidos": [
     "Argumentos y falacias",
     "Fuentes primarias y secundarias",
@@ -47,9 +47,9 @@
       "criterios": [
         { "prefijo": "vf-rec", "nombre": "Reconstruir un argumento", "clases": [2] },
         { "prefijo": "vf-jus", "nombre": "Evaluar si las premisas justifican la conclusión", "clases": [3] },
-        { "prefijo": "vf-evi", "nombre": "Pesar la evidencia y las fuentes", "clases": [1, 4, 5, 6, 12, 13, 14] },
+        { "prefijo": "vf-evi", "nombre": "Pesar la evidencia y las fuentes", "clases": [1, 3, 4, 5, 6, 12, 13, 14] },
         { "prefijo": "vf-ses", "nombre": "Detectar sesgos y respuestas plausibles pero falsas", "clases": [8, 9, 10, 11] },
-        { "prefijo": "vf-dec", "nombre": "Decidir, predecir y comprobar", "clases": [7, 13, 15] }
+        { "prefijo": "vf-dec", "nombre": "Decidir, predecir y comprobar", "clases": [3, 7, 13, 15] }
       ]
     }
   },

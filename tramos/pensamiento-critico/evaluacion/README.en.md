@@ -1,5 +1,5 @@
 ---
-original: 2b76544a1fb0
+original: 039dddd8c65d
 ---
 
 # Critical Thinking assessment
@@ -8,7 +8,7 @@ Six pieces to check what you learned in the stage, without a teacher. None of th
 
 | Piece | What it is | Who grades |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 52 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 53 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case has five questions, one per criterion, and at the end a piece of data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence of yours that shows it. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get something wrong. It gives you an oral exam with new cases, asks follow-up questions and gives you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
@@ -83,7 +83,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 26 true and 26 false statements, half and half in each criterion.
+- 26 true and 27 false statements: half and half in each criterion, except in the third one, which has one more false statement.
 - Each one rests on a short case. None depends on a word such as “always” or “never” to be false, and some true ones say “is enough” or “shows”, so they cannot be answered by their form.
 - The explanations say why and which class to review, without giving away the answer to another statement.
 
