@@ -21,7 +21,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 | P2 | La mesa nueva se trajo el 10 de junio. |
 | CI1 | La mesa nueva no empezó el problema. |
 | P3 | El problema viene de la mesa o de las bases nuevas. |
-| P4 | Las bases las eligió Ramiro, que nunca llega a horario. |
+| P4 | Las bases las eligió Ramiro, que siempre deja la cocina sucia. |
 | CI2 | El problema viene de las bases nuevas. |
 | P5 [implícita] | Si no usan esas bases, el pedido va a salir bien. |
 | C | Conviene tirar las bases nuevas antes del 28. |
@@ -48,7 +48,7 @@ No vale «las bases son nuevas», que ya está dicho, ni «la máquina es manual
 | --- | --- | --- |
 | P1 + P2 → CI1 | Se sostiene | Nada empieza algo que ya pasaba. El orden no alcanza para elegir una causa, pero sí para descartar que la mesa haya empezado esto. |
 | CI1 + P3 → CI2 | No se sostiene | Falla la lista de P3. El 20 de mayo estrenaron también el molde. Si el molde tuerce las chapitas, la mesa queda descartada igual y las bases no tienen nada que ver. |
-| P4 → CI2 | No se sostiene | Que Ramiro llegue tarde no dice nada de las bases. Pudo elegir bien y llegar tarde. |
+| P4 → CI2 | No se sostiene | Que Ramiro deje la cocina sucia no dice nada de las bases. Pudo elegirlas bien igual. |
 | CI2 + P5 → C | Llega sin apoyo | Si las bases fueran la causa y P5 fuera cierta, tendría sentido no usarlas. Pero nadie mostró lo primero. |
 
 Los nombres, si los querés: la segunda es un falso dilema y la tercera, un ataque a la persona. La primera se parece a «después de esto, entonces por esto» y no lo es, porque usa el orden para descartar.

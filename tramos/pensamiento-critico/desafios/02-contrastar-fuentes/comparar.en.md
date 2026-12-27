@@ -1,5 +1,5 @@
 ---
-original: 17194d13daed
+original: 28cc514ffaf5
 ---
 
 Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -46,6 +46,7 @@ Each of the motor's times has two adjustments: subtract 3 hours and add 4 minute
 **Objective 2 is “achieved”** if your card does all of this:
 
 - It has all three facts and names who observed each one.
+- For each fact, it says how it is known and whether the document is primary or secondary, with the reason.
 - For the impact, it says how long it lasted, and which number of vehicles is an estimate and which is a count.
 - It does not treat the cause as proven.
 - It does not give 11:33 as the first report.

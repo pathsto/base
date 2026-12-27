@@ -1,5 +1,5 @@
 ---
-original: 5e2d63390157
+original: 603dc768f1ed
 ---
 
 Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -25,7 +25,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 | P2 | The new table was brought in on June 10. |
 | IC1 | The new table did not start the problem. |
 | P3 | The problem comes from the table or from the new blanks. |
-| P4 | The blanks were chosen by Ramiro, who is never on time. |
+| P4 | The blanks were chosen by Ramiro, who always leaves the kitchen dirty. |
 | IC2 | The problem comes from the new blanks. |
 | P5 [implicit] | If they do not use those blanks, the order will come out right. |
 | C | It makes sense to throw away the new blanks before the 28th. |
@@ -52,7 +52,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 | --- | --- | --- |
 | P1 + P2 → IC1 | It holds up | Nothing starts something that was already happening. The order is not enough to choose a cause, but it is enough to rule out that the table started this. |
 | IC1 + P3 → IC2 | It does not hold up | The list in P3 fails. On May 20 they also started using the new mold. If the mold bends the badges, the table is still ruled out and the blanks have nothing to do with it. |
-| P4 → IC2 | It does not hold up | Ramiro being late says nothing about the blanks. He could choose well and arrive late. |
+| P4 → IC2 | It does not hold up | Ramiro leaving the kitchen dirty says nothing about the blanks. The choice could still be a good one. |
 | IC2 + P5 → C | It arrives without support | If the blanks were the cause and P5 were true, it would make sense not to use them. But nobody showed the first part. |
 
 The names, if you want them: the second is a false dilemma and the third is an attack on the person. The first looks like “after this, therefore because of this” and it is not, because it uses the order to rule something out.

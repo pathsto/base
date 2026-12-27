@@ -24,7 +24,7 @@ Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de
 
 | | La puestera | El vecino |
 | --- | --- | --- |
-| De dónde sale | De su propio puesto. La causa la supone. | De su memoria. No muestra ningún registro. |
+| De dónde sale | De su propio puesto. La causa la supone. | No lo dice. No muestra ningún registro. |
 | Cuántos casos | Un puesto, un sábado. | Dice «todos los noviembres» y no da ningún número. |
 | ¿Habla de la cantidad de puestos? | No: habla de sus ventas. | Sí, pero sin contarlos. |
 

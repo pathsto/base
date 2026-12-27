@@ -42,6 +42,7 @@ Las 11:33 no encajan con B: la oficina de la propia empresa había atendido un a
 **El objetivo 2 queda en «logrado»** si tu ficha cumple todo esto:
 
 - Tiene los tres datos y nombra quién observó cada uno.
+- Dice, para cada dato, cómo se sabe y si el documento es primario o secundario, con la razón.
 - En el impacto dice cuánto duró, y qué número de vehículos es una estimación y cuál un recuento.
 - No da la causa por comprobada.
 - No da las 11:33 como primer aviso.

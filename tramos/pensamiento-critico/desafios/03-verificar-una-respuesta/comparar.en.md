@@ -1,5 +1,5 @@
 ---
-original: aa557a545539
+original: 95b164934c6a
 ---
 
 Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -28,7 +28,7 @@ Answer with your work in front of you. If an answer is “no”, fix it before g
 
 | | The stallholder | The neighbor |
 | --- | --- | --- |
-| Where it comes from | From her own stall. She assumes the cause. | From memory. No record is shown. |
+| Where it comes from | From her own stall. She assumes the cause. | It does not say. No record is shown. |
 | How many cases | One stall, one Saturday. | Says “every November” and gives no number. |
 | Is it about the number of stalls? | No: it is about her sales. | Yes, but without counting them. |
 

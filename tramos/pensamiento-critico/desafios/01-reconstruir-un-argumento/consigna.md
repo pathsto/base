@@ -9,7 +9,7 @@ Todo es **ficticio**: el club, las personas, el mensaje y el cuaderno.
 
 Un club hace chapitas con una máquina manual: se pone una base de metal en el molde y se baja una palanca. Las chapitas salen torcidas. Noelia escribe en el grupo:
 
-> (1) ¡Otra tarde perdida! (2) Las chapitas siguen saliendo torcidas. (3) La mesa nueva no empezó el problema: la trajimos el 10 de junio y las chapitas del 3 ya habían salido torcidas. (4) O era la mesa o son las bases que estrenamos en mayo. (5) Así que son las bases. (6) Además, las eligió Ramiro, que nunca llega a horario. (7) Tirémoslas antes de empezar el pedido grande, el 28.
+> (1) ¡Otra tarde perdida! (2) Las chapitas siguen saliendo torcidas. (3) La mesa nueva no empezó el problema: la trajimos el 10 de junio y las chapitas del 3 ya habían salido torcidas. (4) O era la mesa o son las bases que estrenamos en mayo. (5) Así que son las bases. (6) Además, las eligió Ramiro, que siempre deja la cocina sucia. (7) Tirémoslas antes de empezar el pedido grande, el 28.
 
 El cuaderno del club se escribe todos los días. Tomalo como cierto:
 

@@ -1,5 +1,5 @@
 ---
-original: e831a68e6be5
+original: 88d6c590c7a8
 ---
 
 Act as the **validator** of a critical thinking exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence of mine shows it. Do not give me the solution: if something is missing, tell me where to look, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -8,7 +8,7 @@ Act as the **validator** of a critical thinking exercise. I am going to paste my
 
 Everything is fictional. A club makes badges with a hand machine: you put a metal blank in the mold and pull down a lever. The badges are coming out crooked. Noelia writes in the group chat:
 
-> (1) Another wasted afternoon! (2) The badges are still coming out crooked. (3) The new table did not start the problem: we brought it in on June 10 and the badges from June 3 had already come out crooked. (4) Either it was the table or it is the blanks we started using in May. (5) So it is the blanks. (6) Besides, they were chosen by Ramiro, who is never on time. (7) Let's throw them away before we start the big order on the 28th.
+> (1) Another wasted afternoon! (2) The badges are still coming out crooked. (3) The new table did not start the problem: we brought it in on June 10 and the badges from June 3 had already come out crooked. (4) Either it was the table or it is the blanks we started using in May. (5) So it is the blanks. (6) Besides, they were chosen by Ramiro, who always leaves the kitchen dirty. (7) Let's throw them away before we start the big order on the 28th.
 
 The club's notebook is written up every day. Take it as true:
 
