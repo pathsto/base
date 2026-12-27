@@ -1,0 +1,15 @@
+{
+  "id": "modelos-ia/desafio-04",
+  "titulo": "Diagnosticar por qué falla un modelo a partir de sus respuestas",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["modelos-ia/14", "modelos-ia/15", "modelos-ia/16"],
+  "objetivos": [
+    "1. La falla A queda diagnosticada: dos causas que nombran qué pasó, con su dato, y una prueba con dos resultados distintos",
+    "2. La falla B queda diagnosticada de la misma manera",
+    "3. La medida es limpia: los números son los que corresponden y la conclusión respeta la regla",
+    "4. La decisión sale de las cuentas y dice su límite"
+  ],
+  "minutos": 90
+}

@@ -1,0 +1,10 @@
+{
+  "original": "94f972865214",
+  "titulo": "Diagnose why a model fails from its answers",
+  "objetivos": [
+    "1. Failure A is diagnosed: two causes that name what happened, with their fact, and a test with two different results",
+    "2. Failure B is diagnosed in the same way",
+    "3. The measurement is clean: the numbers are the right ones and the conclusion respects the rule",
+    "4. The decision comes from the calculations and states its limit"
+  ]
+}

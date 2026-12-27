@@ -219,6 +219,7 @@
     {
       "numero": 1,
       "titulo": "Armar un modelo que cuenta y predecir qué va a escribir",
+      "carpeta": "01-modelo-que-cuenta",
       "clases": [
         1,
         2,
@@ -229,6 +230,7 @@
     {
       "numero": 2,
       "titulo": "Entrenar un modelo y detectar qué memorizó",
+      "carpeta": "02-que-memorizo",
       "clases": [
         5,
         6,
@@ -239,6 +241,7 @@
     {
       "numero": 3,
       "titulo": "Seguir un token por la atención, las capas y la ventana de contexto",
+      "carpeta": "03-seguir-un-token",
       "clases": [
         9,
         10,
@@ -250,6 +253,7 @@
     {
       "numero": 4,
       "titulo": "Diagnosticar por qué falla un modelo a partir de sus respuestas",
+      "carpeta": "04-por-que-falla",
       "clases": [
         14,
         15,
