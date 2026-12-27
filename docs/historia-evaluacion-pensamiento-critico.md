@@ -33,14 +33,23 @@ Las citas, en los dos idiomas:
 
 No es otra regla que se pueda aplicar: las 21 casillas, los cinco criterios, la prueba y lo que se pedía para aprobar no cambiaron. Las casillas conservan su significado. Pero que un intento diga A2 o B2 no prueba que la persona haya resuelto el caso de hoy: pudo haber resuelto el anterior.
 
-## Un cambio que no lleva versión
+Por eso, en `tramo.json` el par de A lleva `"consigna_incierta": ["A2"]` y el de B, `"consigna_incierta": ["B2"]`. Con esa marca, el sitio avisa que no quedó registrado qué texto se resolvió, si el intento no guarda la huella del caso. Es solo un aviso: no cambia aprobados ni puntajes. A y B no la llevan porque ahí no se cambió un caso por otro.
+
+## Cambios que no llevan versión
 
 El commit `a2113327236c4f9885a9059fdf72092709b2325a` (23/12/2026 01:19:21 UTC) cambió, dentro de la evaluación, solo qué clases repasar. Sumó la clase 13 al criterio de evidencia y corrigió las clases que nombran tres explicaciones de la prueba. Las afirmaciones, las respuestas, las casillas, los casos y los puntajes siguieron iguales.
+
+Tampoco llevan versión estos cambios, porque no cambian lo que pide cada casilla ni los puntos para aprobar:
+
+- `17b6e457c63666704902f49211efb98179ef11e9` (23/12/2026 01:24:25 UTC): una afirmación de la prueba pasó a decir «el log (registro técnico)» en español.
+- `340a1eb82965951e5ad097b3caa48460407744ec` (23/12/2026 01:41:40 UTC): la casilla c12 decía «(confirmado, probable o sin datos)» y pasó a «(por ejemplo, confirmado, probable, posible o sin datos)».
+- `147ed61d5282bc4c52e911636ec3c5ccb3ee65e5` (23/12/2026 13:25:14 UTC): la regla dejó de nombrar las pruebas automáticas de los desafíos. Este tramo no tenía ninguna.
+- `10df15b15a0eed82fcdbd770ab1cc4ba4444acbc` (26/12/2026 21:48:23 UTC): el banco pasó de 50 a 52 afirmaciones, y los cuatro casos suman qué es una fuente primaria o secundaria y qué es confirmación o anclaje.
 
 ## Qué no se sabe
 
 - Qué versión del contenido estuvo publicada en cada momento de diciembre: no hay un registro que lo muestre.
-- Qué mínimo por criterio aplicaba la app en cada momento.
+- Qué mínimo por criterio aplicaba el sitio publicado en cada momento. En el código de la app, el mínimo de 1 está desde `0d840ce5b9bb55e9ead499a7c992649e45185b0b` (15/12/2026 17:32:20 UTC); antes no había ninguno. No hay registro de cuándo se publicó.
 - Cuándo salió por primera vez pathsto.org.
 
 Por eso, la fecha de un intento no alcanza para saber qué consigna se resolvió.
