@@ -1,19 +1,13 @@
 ---
-original: 22584406be1e
+original: dd25157517d6
 ---
 
-# Challenge 3 · Recognize biases and verify a plausible answer
+You have an explanation that convinces you, an answer from an assistant that says you are right and a report to check it against. You end up with a note that other people will use to decide.
 
-It covers classes 8 to 12 and can be solved with what you have seen up to class 12.
+**The whole challenge uses classes to go deeper:** part A uses 8; part B, 11; part C, 9; and part D, 12. Class 10, which is essential, also helps with part B. If you did only the essential classes, leave it until you do those.
 
-**The whole challenge uses classes to go deeper:** part A uses 8; part B, 11; part C, 9; and part D, 12. Class 10, which is essential, also helps with part B. If you did only the essential classes, leave it until you do those. It is for practice and does not hold anything up.
-
-You have an explanation that convinces you, an answer from an assistant that says you are right and a report to check it against. You end up with a note that other people will use to decide. Then you validate your work with an agent or with an answer for comparison. You do not have to wait for anyone.
-
-- **Allowed help: the readings of classes 1 to 12 and a calculator.** The assistant only comes in to validate.
-- **Where to do it.** On paper or in a file of your own. If you are going to use an agent, a file is better, so that you can paste it.
-- **How long it takes.** About an hour and a half. This is an estimate: we have not measured it yet. You can stop between one part and the next, and there is no limit on attempts.
-- **It does not block anything.** You can go on to class 13 or to another stage even if you have not finished it.
+- **Allowed help: the readings of classes 1 to 12 and a calculator.** Your assistant only comes in once you have finished, if you want hints.
+- **Where to do it.** On paper or in a file of your own. If you are going to use an assistant, a file is better, so that you can paste it.
 
 ## The case
 
@@ -53,13 +47,6 @@ You belong to a cooperative of stallholders. In November there are fewer stalls 
 
 **Two figures for the large market in November.** A radio station said: “At a glance, from the entrance, there must be about 190 stalls left”. A colleague suggests: “Let's put 180, a bit less than the radio”.
 
-## What you have to achieve
-
-1. **You looked where it would show that you are wrong.** You found the fact in the report that tests your first explanation, decided what to do with it and asked the two messages the same questions.
-2. **You checked the answer against the source.** Each sentence has its mark and its passage, and you found which important fact in the report the assistant left out.
-3. **Your figure comes from the count.** It shows the calculation and what it assumes, or says how far what was counted goes.
-4. **The note separates what is confirmed from what is in doubt.** Whoever reads it knows what is confirmed, what the doubts are about and why.
-
 ## What you hand in
 
 A single text with four parts:
@@ -71,35 +58,36 @@ A single text with four parts:
 
 Start with part A. If you first read the assistant's answer as if it were true, it is easier to look only for what says you are right.
 
-## Validate your work
+## Check your work
 
-### With an agent
+Use “Compare your solution”, further down this page. It is enough on its own: it has a list for reviewing your work, your explanation put to the test, the check, the figure and a possible note, and it says what each objective needs to be “achieved”.
 
-1. Open [`validador.en.md`](validador.en.md) and copy the whole text. On GitHub, use the *Copy raw file* button. If the copy starts with a line that says `original`, you can leave it. **Do this once your work is finished.**
-2. Paste it into the assistant you use. A free one will do. When it asks for your work, paste your four parts in a single message, without personal data.
-3. For each objective it answers **“achieved”** or **“not yet”**, with the sentence of yours that shows it. The first time, it names everything that is missing, with hints and without the solution. Fix it and paste the four parts again.
+1. **Open it once your work is finished:** it contains the solution. If you want an assistant to review your work, do that first.
+2. **Start with part 1,** which is a list for reviewing your work without seeing the answer. If something fails, fix it before going on.
+3. **Go objective by objective.** Find the sentence of yours that shows each one and, in the case, the fact it relies on.
+4. **If one is “not yet”,** fix it and compare again. There is no averaging.
 
-**The agent can be wrong**, even when it sounds sure: it can misread a fact, make up a sentence or approve too much. Do not believe it without looking:
+It is complete when **all four objectives are “achieved”** and, for each one, you have the sentence of yours and the fact in the case that show it. You decide.
+
+**To check a detail:**
+
+- **A mark:** read the whole section of the report, not only the words you quoted.
+- **A figure:** do the calculation again with the table in section 2.
+- **The note:** count the words. Your assistant does not do it.
+
+### If you want a review from your assistant
+
+It is optional. It gives you hints, and it does not decide whether you did it, nor does it approve the stage. The text to copy is under “Ask your assistant for a review”. Use it before you open the solution. A free one will do.
+
+- **When it asks for your work,** paste your four parts in a single message.
+- **For each objective it answers** “achieved” or “not yet”, with the sentence of yours that shows it. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
+
+**It can be wrong**, even when it sounds sure: it can misread a fact, make up a sentence or call something achieved when it is not. Do not believe it without looking:
 
 - Ask it for two things: **your exact sentence** and **the exact fact in the case** it relies on. Do that when it says “achieved” too.
-- Look for both. If one of them is not in your work or on this page, that part of its answer does not count.
-- You check **a mark** by reading the whole section of the report, not only the words the agent quotes.
-- You check **a figure** by doing the calculation again with the table in section 2.
-- You count **the words** in the note yourself: the agent does not do it.
-- If it does not match what the agent said, what you checked is what counts. Show it the fact and ask it to review its answer. If it changes its mind only because you insisted, that proves nothing.
-- If it makes up facts, gives you the solution or stays confused, start a new chat or validate without an agent.
-
-### Without an agent
-
-Use [`comparar.en.md`](comparar.en.md). It has a list for reviewing your work and then an explained answer. It is enough to complete the challenge, with no account and nothing to pay. It contains the solution, so open it once your work is finished.
-
-### Three more questions, if you like
-
-[`autoevaluacion.en.json`](autoevaluacion.en.json) has three multiple choice questions about other cases. They are optional. The site does not show them yet: the file has the options and an `explicacion` (explanation) that says what happens with each one.
-
-## When it is complete
-
-You decide. It is complete when **all four objectives are “achieved”** and, for each one, you have the sentence of yours and the fact in the case that show it. There is no averaging: if one is “not yet”, fix it and validate again.
+- Look for both. If one of them is not in your work or in the case, that part of its answer does not count.
+- Check what it says with the list above. If it does not match, what you checked is what counts. Show it the fact and ask it to review its answer. If it changes its mind only because you insisted, that proves nothing.
+- If it makes up facts, gives you the solution or stays confused, start a new chat or go on without it.
 
 ## If you get stuck
 
@@ -107,6 +95,6 @@ You decide. It is complete when **all four objectives are “achieved”** and, 
 - **You do not know whether a sentence is “contradicts it” or “doesn't say it”.** Ask whether the sentence and the report can both be true. Go back to [reading 1 of class 11](../../clases/11-que-dice-la-fuente/lectura-1.en.md).
 - **You do not know how to work out what was not counted.** See how much the part that was counted changed, and write down what you are assuming. Go back to [reading 1 of class 9](../../clases/09-anclaje-en-la-primera-cifra/lectura-1.en.md).
 - **Your note is full of “maybe”, or has no doubts at all.** Do the reading test in [reading 3 of class 12](../../clases/12-como-expresar-incertidumbre/lectura-3.en.md).
-- **Twenty minutes have gone by and you are not moving forward.** Leave it and come back another day, or open `comparar.en.md` and read only the first part.
+- **Twenty minutes have gone by and you are not moving forward.** Leave it and come back another day, or open “Compare your solution” and read only part 1.
 
 > **Source:** the case, the report, the answer and the questions are our own. The marks and the steps are those of classes 8 to 12, which name their sources.

@@ -1,0 +1,10 @@
+{
+  "original": "ce8663dc4512",
+  "titulo": "Recognize biases and verify a plausible answer",
+  "objetivos": [
+    "1. (to go deeper) You looked where it would show that you are wrong: you found the fact in the report that tests your first explanation, decided what to do with it and asked the two messages the same questions",
+    "2. (to go deeper) You checked the answer against the source: each sentence has its mark and its passage, and you found which important fact in the report the assistant left out",
+    "3. (to go deeper) Your figure comes from the count: it shows the calculation and what it assumes, or says how far what was counted goes",
+    "4. (to go deeper) The note separates what is confirmed from what is in doubt: whoever reads it knows what is confirmed, what the doubts are about and why"
+  ]
+}

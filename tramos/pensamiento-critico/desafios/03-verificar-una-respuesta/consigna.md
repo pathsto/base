@@ -1,15 +1,9 @@
-# Desafío 3 · Reconocer sesgos y verificar una respuesta plausible
+Tenés una explicación que te convence, una respuesta de un asistente que te da la razón y un informe para comprobarla. Terminás con una nota que otra gente va a usar para decidir.
 
-Cubre las clases 8 a 12 y se resuelve con lo visto hasta la 12.
+**Usa clases para profundizar en todo el desafío:** la parte A usa la 8; la B, la 11; la C, la 9, y la D, la 12. En la B también ayuda la clase 10, que es esencial. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
 
-**Usa clases para profundizar en todo el desafío:** la parte A usa la 8; la B, la 11; la C, la 9, y la D, la 12. En la B también ayuda la clase 10, que es esencial. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases. Es para practicar y no frena nada.
-
-Tenés una explicación que te convence, una respuesta de un asistente que te da la razón y un informe para comprobarla. Terminás con una nota que otra gente va a usar para decidir. Después validás tu trabajo con un agente o con una respuesta para comparar. No hace falta esperar a nadie.
-
-- **Ayuda permitida: las lecturas de las clases 1 a 12 y una calculadora.** El asistente entra recién para validar.
-- **Dónde se hace.** En papel o en un archivo tuyo. Si vas a usar un agente, conviene un archivo, para poder pegarlo.
-- **Cuánto lleva.** Alrededor de una hora y media. Es una estimación: todavía no la medimos. Podés cortar entre una parte y otra, y no hay límite de intentos.
-- **No bloquea nada.** Podés seguir con la clase 13 o con otro tramo aunque no lo hayas terminado.
+- **Ayuda permitida: las lecturas de las clases 1 a 12 y una calculadora.** Tu asistente entra recién cuando terminaste, si querés pistas.
+- **Dónde se hace.** En papel o en un archivo tuyo. Si vas a usar un asistente, conviene un archivo, para poder pegarlo.
 
 ## El caso
 
@@ -49,13 +43,6 @@ Sos parte de una cooperativa de puesteros. En noviembre hay menos puestos en el 
 
 **Dos cifras para el mercado grande en noviembre.** Una radio dijo: «A ojo, desde la entrada, quedarán unos 190 puestos». Una compañera propone: «Pongamos 180, un poco menos que la radio».
 
-## Qué tenés que lograr
-
-1. **Buscaste donde se notaría que te equivocás.** Encontraste el dato del informe que pone a prueba tu primera explicación, decidiste qué hacer con ella y les hiciste las mismas preguntas a los dos mensajes.
-2. **Cotejaste la respuesta con la fuente.** Cada frase tiene su marca y su pasaje, y encontraste qué dato importante del informe dejó afuera el asistente.
-3. **Tu cifra sale del conteo.** Muestra la cuenta y lo que supone, o dice hasta dónde llega lo contado.
-4. **La nota separa lo confirmado de lo dudoso.** Quien la lee sabe qué está confirmado, sobre qué hay dudas y por qué.
-
 ## Qué entregás
 
 Un solo texto con cuatro partes:
@@ -67,35 +54,36 @@ Un solo texto con cuatro partes:
 
 Empezá por la parte A. Si primero leés la respuesta del asistente como si fuera cierta, es más fácil buscar solo lo que te da la razón.
 
-## Validá tu trabajo
+## Comprobá tu trabajo
 
-### Con un agente
+Usá «Compará tu solución», más abajo en esta página. Alcanza sola: trae una lista para revisar, tu explicación puesta a prueba, el cotejo, la cifra y una nota posible, y dice qué hace falta para que cada objetivo quede en «logrado».
 
-1. Abrí [`validador.md`](validador.md) y copiá el texto entero. En GitHub, usá el botón *Copy raw file*. **Hacelo cuando tengas tu trabajo terminado.**
-2. Pegalo en el asistente que uses. Sirve uno gratuito. Cuando te lo pida, pegá tus cuatro partes en un solo mensaje, sin datos personales.
-3. Por cada objetivo contesta **«logrado»** o **«todavía no»**, con la frase tuya que lo muestra. La primera vez te nombra todo lo que falta, con pistas y sin la solución. Corregí y volvé a pegar las cuatro partes.
+1. **Abrila con tu trabajo terminado:** contiene la solución. Si querés que un asistente lo revise, hacelo antes.
+2. **Empezá por la parte 1,** que es una lista para revisar tu trabajo sin ver la respuesta. Si algo falla, corregí antes de seguir.
+3. **Seguí objetivo por objetivo.** Buscá en tu trabajo la frase que muestra cada uno y, en el caso, el dato en que se apoya.
+4. **Si uno queda en «todavía no»,** corregí y volvé a comparar. No se promedia.
 
-**El agente puede equivocarse**, también cuando suena seguro: puede leer mal un dato, inventar una frase o aprobar de más. No le creas sin mirar:
+Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, la frase tuya y el dato del caso que lo muestran. Lo decidís vos.
+
+**Para comprobar un dato:**
+
+- **Una marca:** leé la sección entera del informe, no solo las palabras que citaste.
+- **Una cifra:** hacé la cuenta de nuevo con la tabla de la sección 2.
+- **La nota:** contá las palabras. Tu asistente no lo hace.
+
+### Si querés una revisión de tu asistente
+
+Es optativa. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo antes de abrir la solución. Sirve uno gratuito.
+
+- **Cuando te pida el trabajo,** pegá tus cuatro partes en un solo mensaje.
+- **Por cada objetivo contesta** «logrado» o «todavía no», con la frase tuya que lo muestra. Si falta algo, nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+
+**Puede equivocarse**, también cuando suena seguro: puede leer mal un dato, inventar una frase o dar por logrado algo que no lo está. No le creas sin mirar:
 
 - Pedile dos cosas: **tu frase exacta** y **el dato exacto del caso** en que se apoya. Hacelo también cuando diga «logrado».
-- Buscá las dos. Si una no está en tu trabajo o en esta página, esa parte de su respuesta no vale.
-- **Una marca** la comprobás leyendo la sección entera del informe, no solo las palabras que cita el agente.
-- **Una cifra** la comprobás haciendo la cuenta de nuevo con la tabla de la sección 2.
-- **Las palabras** de la nota las contás vos: el agente no lo hace.
-- Si no coincide con lo que dijo, vale lo que comprobaste. Mostrale el dato y pedile que revise. Que cambie de opinión solo porque insististe no prueba nada.
-- Si inventa datos, te da la solución o sigue confundido, empezá un chat nuevo o validate sin agente.
-
-### Sin un agente
-
-Usá [`comparar.md`](comparar.md). Trae una lista para revisar tu trabajo y después una respuesta explicada. Alcanza para cerrar el desafío, sin cuenta y sin pagar. Contiene la solución, así que abrilo cuando tengas tu trabajo terminado.
-
-### Tres preguntas más, si querés
-
-[`autoevaluacion.json`](autoevaluacion.json) trae tres preguntas de opción múltiple sobre otros casos. Son optativas. Por ahora el sitio no las muestra: en el archivo, `correcta` es la posición de la respuesta, contando desde 0, y `explicacion` dice qué pasa con cada opción.
-
-## Cuándo está cumplido
-
-Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, la frase tuya y el dato del caso que lo muestran. No se promedia: si uno queda en «todavía no», corregí y volvé a validar.
+- Buscá las dos. Si una no está en tu trabajo o en el caso, esa parte de su respuesta no vale.
+- Comprobá lo que diga con la lista de arriba. Si no coincide, vale lo que comprobaste. Mostrale el dato y pedile que revise. Que cambie de opinión solo porque insististe no prueba nada.
+- Si inventa datos, te da la solución o sigue confundido, empezá un chat nuevo o seguí sin él.
 
 ## Si te trabás
 
@@ -103,6 +91,6 @@ Lo decidís vos. Está cumplido cuando **los cuatro objetivos quedan en «lograd
 - **No sabés si una frase es «lo contradice» o «no lo dice».** Preguntá si la frase y el informe pueden ser ciertos a la vez. Volvé a la [lectura 1 de la clase 11](../../clases/11-que-dice-la-fuente/lectura-1.md).
 - **No sabés cómo calcular lo que no se contó.** Mirá cuánto cambió lo que sí se contó, y escribí qué estás suponiendo. Volvé a la [lectura 1 de la clase 9](../../clases/09-anclaje-en-la-primera-cifra/lectura-1.md).
 - **La nota te queda llena de «quizás», o sin ninguna duda.** Hacé la prueba de lectura de la [lectura 3 de la clase 12](../../clases/12-como-expresar-incertidumbre/lectura-3.md).
-- **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí `comparar.md` y leé solo la primera parte.
+- **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí «Compará tu solución» y leé solo la parte 1.
 
 > **Fuente:** el caso, el informe, la respuesta y las preguntas son propios. Las marcas y los pasos son los de las clases 8 a 12, que nombran sus fuentes.

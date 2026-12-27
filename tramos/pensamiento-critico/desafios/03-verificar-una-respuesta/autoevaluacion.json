@@ -16,9 +16,9 @@
     {
       "id": "d3-2",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Le pegás tu nota a un agente para que la valide. Contesta: «¡Excelente trabajo! Los cuatro objetivos están logrados. Tu nota es clara y equilibrada». No agrega nada más. ¿Qué sabés?",
+      "enunciado": "Caso ficticio. Le pegás tu nota a un asistente para que la valide. Contesta: «¡Excelente trabajo! Los cuatro objetivos están logrados. Tu nota es clara y equilibrada». No agrega nada más. ¿Qué sabés?",
       "opciones": [
-        "Que la nota está bien, porque un agente no tiene motivos para elogiar de más.",
+        "Que la nota está bien, porque un asistente no tiene motivos para elogiar de más.",
         "Que la nota está mal, porque los elogios suelen tapar un problema.",
         "Que la nota está bien escrita, aunque falte revisar los datos.",
         "Nada que puedas comprobar todavía: falta qué frase tuya cumple cada objetivo y con qué dato la comparó."

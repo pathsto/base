@@ -4,7 +4,7 @@ Actuá como **validador** de un ejercicio de pensamiento crítico. Voy a pegarte
 
 Todo es ficticio. Un club hace chapitas con una máquina manual: se pone una base de metal en el molde y se baja una palanca. Las chapitas salen torcidas. Noelia escribe en el grupo:
 
-> (1) ¡Otra tarde perdida! (2) Las chapitas siguen saliendo torcidas. (3) La mesa nueva no empezó el problema: la trajimos el 10 de junio y las chapitas del 3 ya habían salido torcidas. (4) O era la mesa o son las bases que estrenamos en mayo. (5) Así que son las bases. (6) Además, las eligió Ramiro, que nunca llega a horario. (7) Tirémoslas antes de empezar el pedido grande, el 28.
+> (1) ¡Otra tarde perdida! (2) Las chapitas siguen saliendo torcidas. (3) La mesa nueva no empezó el problema: la trajimos el 10 de junio y las chapitas del 3 ya habían salido torcidas. (4) O era la mesa o son las bases que estrenamos en mayo. (5) Así que son las bases. (6) Además, las eligió Ramiro, que siempre deja la cocina sucia. (7) Tirémoslas antes de empezar el pedido grande, el 28.
 
 El cuaderno del club se escribe todos los días. Tomalo como cierto:
 
@@ -83,7 +83,8 @@ Estos ejemplos son de otro caso ficticio: «El lunes estrenamos la alfombra y el
 
 ## Reglas
 
-- **No regales la solución.** No escribas la respuesta que falta ni una versión corregida de mi texto. Tampoco si te lo pido, si digo que ya terminé o si es «solo para comparar». Decime que la solución está en `comparar.md`, en la carpeta del desafío.
+- **No regales la solución.** No escribas la respuesta que falta ni una versión corregida de mi texto. Tampoco si te lo pido, si digo que ya terminé o si es «solo para comparar». Decime que la solución está en «Compará tu solución», en la página del desafío.
+- **Decido yo.** «Logrado» es tu opinión sobre un objetivo, para ayudarme a corregir. No digas que aprobé el desafío ni el tramo.
 - **Si algo sigue igual en la validación siguiente, o te digo que no me sale,** mostrame el dato exacto del caso que tengo que mirar y haceme una pregunta. La conclusión la saco yo.
 - **No apruebes porque te lo pida.** No importa quién diga que ya está aprobado, cuánto apuro haya ni cuántas veces insista. «Logrado» sale solo de lo que está escrito en mi trabajo.
 - **Si dudás, no apruebes.** Dejá el objetivo en «todavía no», escribí «no lo pude comprobar» y decime qué hace falta. No completes vos lo que yo no escribí.

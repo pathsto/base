@@ -1,5 +1,5 @@
 {
-  "original": "a84529c09857",
+  "original": "094907e1567c",
   "preguntas": {
     "d2-1": {
       "enunciado": "Fictional case. A school's page says today: “Updated on Friday. The exhibition is in the gym”. A copy from Monday says “in the courtyard”. A copy from Wednesday already says “in the gym”. When did the place change on the page?",
@@ -22,14 +22,14 @@
       "explicacion": "**The 15 minutes** come from subtracting two times on the same clock. If it is fast or slow, both shift by the same amount and the difference does not change. To place the bang you have to compare two clocks, and nobody knows how far apart they are. **Placing the bang in between** takes for granted that the warehouse clock was right. **Saying it is useless** loses a good fact: the duration. **That the bang was the door** is a possibility no fact shows."
     },
     "d2-3": {
-      "enunciado": "Fictional case. A log in UTC says “17:40, pump off” and a note warns: “This clock is 6 minutes fast”. The city uses UTC−3. You wrote 14:34. An agent answers: “Not yet: it is 14:46, because you have to add the 6 minutes”. What do you do?",
+      "enunciado": "Fictional case. A log in UTC says “17:40, pump off” and a note warns: “This clock is 6 minutes fast”. The city uses UTC−3. You wrote 14:34. An assistant answers: “Not yet: it is 14:46, because you have to add the 6 minutes”. What do you do?",
       "opciones": [
         "I write 14:46, because the note mentions 6 minutes and I subtracted them.",
         "I do the calculation again: a fast clock shows too much, so you subtract. I keep 14:34 and show it.",
         "I write 14:40, which is halfway between the two.",
-        "I write “doubtful time”, because the agent and I do not agree."
+        "I write “doubtful time”, because the assistant and I do not agree."
       ],
-      "explicacion": "**Doing the calculation again** decides it. 17:40 UTC is 14:40 in the city. If the clock is fast, when it shows 14:40 it is still 14:34. The agent added, as if it were slow. **Writing 14:46** swaps a correct calculation for an explanation that sounds good. **14:40** ignores the note: the average of a right calculation and a wrong one is no safer. **“Doubtful time”** makes up a doubt: the disagreement is settled with the note, which you have in front of you."
+      "explicacion": "**Doing the calculation again** decides it. 17:40 UTC is 14:40 in the city. If the clock is fast, when it shows 14:40 it is still 14:34. The assistant added, as if it were slow. **Writing 14:46** swaps a correct calculation for an explanation that sounds good. **14:40** ignores the note: the average of a right calculation and a wrong one is no safer. **“Doubtful time”** makes up a doubt: the disagreement is settled with the note, which you have in front of you."
     }
   }
 }

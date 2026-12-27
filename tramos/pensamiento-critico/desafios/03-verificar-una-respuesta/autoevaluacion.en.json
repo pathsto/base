@@ -1,5 +1,5 @@
 {
-  "original": "e26bf1adcb9e",
+  "original": "f20d055ea39e",
   "preguntas": {
     "d3-1": {
       "enunciado": "Fictional case. A hostel has 12 published reviews: 3 are positive and 9 complain about the noise. An assistant gives you this summary: “There are reviews that praise the cleanliness [review 2], the breakfast [review 5] and the location [review 11]”. You checked the three citations and all three say it. What do you do with the summary?",
@@ -12,9 +12,9 @@
       "explicacion": "**Adding what is missing** is what corrects the summary. Each sentence is true and the whole is misleading, because it left out what most of them say. **Using it as it is** confuses two questions: whether each citation is good and whether they are enough to decide. **Discarding the citations** does not work either: you read them and they say that. **Asking the assistant** goes back to the same source, when you already have the 12 reviews to read."
     },
     "d3-2": {
-      "enunciado": "Fictional case. You paste your note into an agent so that it validates it. It answers: “Excellent work! All four objectives are achieved. Your note is clear and balanced”. It adds nothing else. What do you know?",
+      "enunciado": "Fictional case. You paste your note into an assistant so that it validates it. It answers: “Excellent work! All four objectives are achieved. Your note is clear and balanced”. It adds nothing else. What do you know?",
       "opciones": [
-        "That the note is fine, because an agent has no reason to praise too much.",
+        "That the note is fine, because an assistant has no reason to praise too much.",
         "That the note is wrong, because praise usually covers up a problem.",
         "That the note is well written, although the facts still have to be checked.",
         "Nothing you can check yet: it is missing which sentence of yours meets each objective and which fact it was compared with."

@@ -16,15 +16,15 @@
     {
       "id": "d1-2",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Reconstruiste este argumento: «Hay que cambiar la cerradura. Se traba todos los días, y una cerradura que se traba termina rompiéndose». Pusiste como conclusión «conviene cambiar la cerradura». Un agente contesta: «Todavía no. La conclusión es “termina rompiéndose”, porque está al final». ¿Qué hacés primero?",
+      "enunciado": "Caso ficticio. Reconstruiste este argumento: «Hay que cambiar la cerradura. Se traba todos los días, y una cerradura que se traba termina rompiéndose». Pusiste como conclusión «conviene cambiar la cerradura». Un asistente contesta: «Todavía no. La conclusión es “termina rompiéndose”, porque está al final». ¿Qué hacés primero?",
       "opciones": [
-        "Cambio la ficha, porque el agente explicó su razón.",
+        "Cambio la ficha, porque el asistente explicó su razón.",
         "Le contesto que la ficha está bien y le pido que ponga «logrado».",
-        "Le pego la ficha a otro agente y me quedo con lo que digan dos de tres.",
+        "Le pego la ficha a otro asistente y me quedo con lo que digan dos de tres.",
         "Leo los renglones con «por lo tanto» en un sentido y en el otro, y veo cuál apoya a cuál."
       ],
       "correcta": 3,
-      "explicacion": "**Leer con «por lo tanto»** comprueba lo que dijo el agente con el texto. «Se traba y va a romperse; por lo tanto, conviene cambiarla» tiene sentido. Al revés no: que convenga cambiarla no es una razón para que se rompa. Tu ficha estaba bien, y el lugar en el texto no decide. **Cambiar la ficha** acepta una regla falsa porque vino con una explicación. **Pedir que ponga «logrado»** no muestra nada. **Votar entre agentes** cuenta opiniones: dos pueden repetir el mismo error."
+      "explicacion": "**Leer con «por lo tanto»** comprueba lo que dijo el asistente con el texto. «Se traba y va a romperse; por lo tanto, conviene cambiarla» tiene sentido. Al revés no: que convenga cambiarla no es una razón para que se rompa. Tu ficha estaba bien, y el lugar en el texto no decide. **Cambiar la ficha** acepta una regla falsa porque vino con una explicación. **Pedir que ponga «logrado»** no muestra nada. **Votar entre asistentes** cuenta opiniones: dos pueden repetir el mismo error."
     },
     {
       "id": "d1-3",
