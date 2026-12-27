@@ -1,0 +1,15 @@
+{
+  "id": "escritura/desafio-01",
+  "titulo": "Comunicar un hallazgo técnico que otra persona pueda reproducir",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["escritura/01", "escritura/02", "escritura/03", "escritura/04"],
+  "objetivos": [
+    "1. Sacar tus reglas del manual, sin contradecirlo: qué cuenta como una cocción de piezas, cuándo quedó sin terminar y qué se hace con cada fila rara",
+    "2. Escribir pasos que otra persona pueda seguir sola: quien los sigue al pie de la letra llega a un solo resultado, con las dos copias del registro, sin adivinar nada",
+    "3. Dar un resultado que se pueda comprobar y que no diga de más: trae la cantidad, el total y los números de cocción, ningún paso lo adelanta y decís qué no demuestra",
+    "4. Contar lo mismo en la nota para quien decide: puede decidir con ella, no contradice el informe y no le falta el límite que podría hacerle decidir otra cosa"
+  ],
+  "minutos": 90
+}

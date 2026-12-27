@@ -110,12 +110,14 @@
     {
       "numero": 1,
       "titulo": "Comunicar un hallazgo técnico que otra persona pueda reproducir",
-      "clases": [1, 2, 3, 4]
+      "clases": [1, 2, 3, 4],
+      "carpeta": "01-hallazgo-reproducible"
     },
     {
       "numero": 2,
       "titulo": "Explicar el riesgo por escrito y defender la recomendación en voz alta",
-      "clases": [5, 6, 7, 8]
+      "clases": [5, 6, 7, 8],
+      "carpeta": "02-riesgo-y-recomendacion"
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "id": "escritura/desafio-02",
+  "titulo": "Explicar el riesgo por escrito y defender la recomendación en voz alta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["escritura/05", "escritura/06", "escritura/07", "escritura/08"],
+  "objetivos": [
+    "1. Contar el riesgo con el tamaño que muestran los datos: se entiende qué puede pasar, a quién, con qué se sostiene y qué no se sabe, y ninguna frase lo agranda, lo achica ni dice algo que nadie comprobó",
+    "2. Recomendar algo que se pueda decidir y hacer: quien decide sabe qué elige y hasta cuándo, y la medida protege a quien puede salir perjudicado, entra en el tiempo y las manos que hay y dice hasta cuándo dura",
+    "3. Defender la recomendación ante una objeción que no conocías: respondés con un dato, con un límite o con «no lo sé, y se averigua así», y decís qué pasa con ella, de acuerdo con lo que la objeción cambia"
+  ],
+  "minutos": 75
+}
