@@ -1,0 +1,15 @@
+{
+  "id": "probabilidad/desafio-04",
+  "titulo": "Decidir si una diferencia puede ser azar y qué no permite concluir",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["probabilidad/13", "probabilidad/14", "probabilidad/15", "probabilidad/16", "probabilidad/17"],
+  "objetivos": [
+    "1. Junio está bien leído: la diferencia, el valor p contado en las mezclas (para profundizar) y el intervalo del 95 % sacado de las remuestras. Una frase dice qué significa ese valor p, sin darlo vuelta",
+    "2. La decisión sale del intervalo: decís qué lugar ocupan el 0 y el 10 respecto del intervalo, qué se puede afirmar de los 22 puntos y qué harías con la compra",
+    "3. (para profundizar) Mayo se lee completo: contás cuántas ideas se probaron, qué se esperaría si ninguna sirviera, y qué lugar le queda a la lona después de mayo y de junio",
+    "4. (para profundizar) Julio no se lee por el total: mostrás con porcentajes por qué el total engaña, qué factor hay detrás, y qué sigue sin poder concluirse de julio aunque separes"
+  ],
+  "minutos": 90
+}

@@ -1,0 +1,9 @@
+{
+  "original": "ad1437f3517e",
+  "titulo": "Choose a threshold from the base rate and the cost of each error",
+  "objetivos": [
+    "1. The errors are counted and scaled to each field: for the seven thresholds, the false positives and false negatives of the trial. Then the weekly cost of each threshold in the hills and on the plain",
+    "2. The decision comes from the costs: you say which threshold is best in each field, whether it is worth having two different ones and what you answer Nadia, with numbers",
+    "3. You say what would change it and what it assumes: one specific change in a cost or a base rate that would move your choice, with the calculation that shows it. And something that has to be true for the trial to be useful in the fields"
+  ]
+}

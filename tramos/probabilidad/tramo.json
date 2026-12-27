@@ -173,7 +173,8 @@
         2,
         3,
         4
-      ]
+      ],
+      "carpeta": "01-calcular-y-suponer"
     },
     {
       "numero": 2,
@@ -183,7 +184,8 @@
         6,
         7,
         8
-      ]
+      ],
+      "carpeta": "02-elegir-un-umbral"
     },
     {
       "numero": 3,
@@ -193,7 +195,8 @@
         10,
         11,
         12
-      ]
+      ],
+      "carpeta": "03-describir-y-estimar"
     },
     {
       "numero": 4,
@@ -204,7 +207,8 @@
         15,
         16,
         17
-      ]
+      ],
+      "carpeta": "04-azar-o-diferencia"
     }
   ]
 }
