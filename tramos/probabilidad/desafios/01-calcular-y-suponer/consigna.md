@@ -70,7 +70,7 @@ Es optativa. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El te
 ## Si te trabás
 
 - **No sabés por dónde empezar la frase 1.** Hacé un árbol con la primera caja y la segunda. Cuando sacaste una, ¿cuántas quedan? Volvé a la [lectura 2 de la clase 4](../../clases/04-al-menos-uno/lectura-2.md).
-- **En la 2 te da el mismo 35.** Fijate qué puestos quedaron abajo en tu fracción. Volvé a la [lectura 2 de la clase 3](../../clases/03-cuando-un-dato-cambia/lectura-2.md).
+- **En la 2 te da el mismo 35.** Fijate qué puestos quedaron abajo en tu fracción. Volvé a la [lectura 1 de la clase 1](../../clases/01-que-quiere-decir-un-30/lectura-1.md) o, si hiciste la clase 3, a su [lectura 2](../../clases/03-cuando-un-dato-cambia/lectura-2.md).
 - **En la 3 te da 20.** ¿Qué parte de los puestos del año pasado tenía velas viejas? ¿Y qué parte va a tenerlas este año?
 - **En la 4 no sabés qué hacer sin el dato de tres faroles.** Imaginá un puesto del registro y agregale un farol. ¿Qué puestos pueden cambiar y cuáles no? La [lectura 3 de la clase 4](../../clases/04-al-menos-uno/lectura-3.md) muestra cómo se arma un rango.
 - **Pasaron veinte minutos y no avanzás.** Dejalo y volvé otro día, o abrí «Compará tu solución» y leé solo la parte 1.

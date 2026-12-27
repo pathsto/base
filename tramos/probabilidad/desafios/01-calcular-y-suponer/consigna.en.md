@@ -1,5 +1,5 @@
 ---
-original: b21ef9669d86
+original: 475d2e2d4968
 ---
 
 You get a plan with four probability calculations. You redo them, test a multiplication against a record and say what each number assumes.
@@ -74,7 +74,7 @@ It is optional. It gives you hints, and it does not decide whether you did it, n
 ## If you get stuck
 
 - **You do not know where to start with statement 1.** Draw a tree with the first box and the second. Once you have taken one, how many are left? Go back to [reading 2 of class 4](../../clases/04-al-menos-uno/lectura-2.en.md).
-- **In statement 2 you get the same 35.** Look at which posts ended up at the bottom of your fraction. Go back to [reading 2 of class 3](../../clases/03-cuando-un-dato-cambia/lectura-2.en.md).
+- **In statement 2 you get the same 35.** Look at which posts ended up at the bottom of your fraction. Go back to [reading 1 of class 1](../../clases/01-que-quiere-decir-un-30/lectura-1.en.md) or, if you did class 3, to its [reading 2](../../clases/03-cuando-un-dato-cambia/lectura-2.en.md).
 - **In statement 3 you get 20.** What share of last year’s posts had old candles? And what share will have them this year?
 - **In statement 4 you do not know what to do without data on three lanterns.** Picture a post from the record and add a lantern to it. Which posts can change and which cannot? [Reading 3 of class 4](../../clases/04-al-menos-uno/lectura-3.en.md) shows how to build a range.
 - **Twenty minutes have gone by and you are not moving forward.** Leave it and come back another day, or open “Compare your solution” and read only part 1.

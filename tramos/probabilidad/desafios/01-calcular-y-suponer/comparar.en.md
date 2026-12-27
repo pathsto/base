@@ -1,5 +1,5 @@
 ---
-original: 7371242474c9
+original: ea7ecf5fc890
 ---
 
 Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -55,7 +55,7 @@ These are examples. Yours can be different if it names something in the case and
 ## 4. How to decide
 
 - **Objective 1, achieved:** the three numbers match, the fractions or the steps are written down and you can say which total each one comes from.
-- **Objective 2, achieved:** you compared 4 with 10 of every 100 (or 5 with 12 posts), you said that the two candles do not go out independently and your range is 90 to 100, with the reason for each end.
+- **Objective 2, achieved:** you compared 4 with 10 of every 100 (or 5 with 12 posts), or saw that when one new candle went out the other one did too in 24 of 48 cases, not in 20 of every 100; you said that the two candles do not go out independently and your range is 90 to 100, with the reason for each end.
 - **Objective 3, achieved:** you have four assumptions and each one answers “what about this walk might not be so?” and “which way would the number move?”. For statement 2 you can also say what it would take to use the number for another walk.
 
 **If you did the essential version,** look only at statements 2 and 3: that is two numbers in objective 1 and two assumptions in objective 3. Objective 2 is about statement 4 and does not count.
