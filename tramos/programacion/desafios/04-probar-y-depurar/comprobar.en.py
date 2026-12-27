@@ -323,7 +323,7 @@ def objective_2(good):
                 print("  uncovered      version %s, with %s: expected %s, returns %s" % (letter, write_call(p["cuts"], p["length"]), p["right"], returns))
                 break
         else:
-            print("  GETS PAST YOU  version %s: it breaks rule %s%s" % (letter, rule, ". It is a fault of the program you got" if what is None else "; " + what))
+            print("  GETS PAST YOU  version %s: it breaks %s %s%s" % (letter, "rules" if " " in rule else "rule", rule, ". It is a fault of the program you got" if what is None else "; " + what))
     print("  Uncovered: %d of %d faulty versions." % (uncovered, len(FAULTS)))
 
 

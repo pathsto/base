@@ -323,7 +323,7 @@ def objetivo_2(bien):
                 print("  descubierta   versión %s, con %s: esperado %s, devuelve %s" % (letra, escribir(p["cortes"], p["largo"]), p["corresponde"], devuelve))
                 break
         else:
-            print("  SE ESCAPA     versión %s: rompe la regla %s%s" % (letra, regla, ". Es una falla del programa recibido" if que is None else "; " + que))
+            print("  SE ESCAPA     versión %s: rompe %s %s%s" % (letra, "las reglas" if " " in regla else "la regla", regla, ". Es una falla del programa recibido" if que is None else "; " + que))
     print("  Descubiertas: %d de %d versiones falladas." % (descubiertas, len(FALLAS)))
 
 
