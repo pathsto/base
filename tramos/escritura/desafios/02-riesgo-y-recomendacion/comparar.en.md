@@ -1,5 +1,5 @@
 ---
-original: 5574f34c3770
+original: 6d5fe44e4a54
 ---
 
 Part 1 has an objection to answer before you see anything else. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -84,7 +84,7 @@ Then compare with the row you got. Yours does not have to say the same: the fact
 
 | Remainder | What changes | An answer that is enough |
 |---|---|---|
-| 0 | The check relies on the sheet. An afternoon lunch that matches is no longer safe. If you were giving them checked lunches, that part changes. With separate meals, Saturday's measure stays the same, but how long it lasts changes: comparing with that sheet is no longer enough | “Then I can't call the afternoon ones good, even if they were checked. For the five, a separate meal. I don't know how many more may be wrong: we have to ask each cook what they put in” |
+| 0 | The check relies on the sheet. An afternoon lunch that matches is no longer safe. If you were giving them checked lunches, that part changes. With separate meals, Saturday's measure stays the same, but how long it lasts changes: comparing with that sheet is no longer enough | “Then I can't call the afternoon ones good, even if they were checked. For the five, a separate meal. I don't know how many more may be wrong: we have to ask each cook what they put in. Until then we keep the separate meals, even if the 100 have been compared with the sheet” |
 | 1 | There are three to look after and not five. The measure stays and needs less | “I'm bringing the order down to three meals. The rest stays the same: we still don't know about the 100” |
 | 2 | It makes the risk that was left likely. The measure alone is not enough | “The separate meal is still needed and it is not enough. I'm adding that the five eat with someone from the team next to them” |
 | 3 | The 4 of 50 is about the last ones that were put in. It cannot be passed on to the ones underneath. The measure for the five did not depend on that | “You're right: we know nothing about the ones underneath, neither better nor worse. That is why the five don't eat any that hasn't been checked” |
@@ -93,7 +93,7 @@ Then compare with the row you got. Yours does not have to say the same: the fact
 
 Keeping the recommendation is valid, if your data still supports it. So is changing it. What is not enough is “we still have to be careful”, repeating the 4 of 50 more forcefully, or answering with something nobody checked.
 
-**Objective 3 is “achieved”** with the three boxes marked and if what you said about your recommendation matches what changes in your row. If you switched to another measure, it also has to protect the children with the allergy. If you missed something, close the solution and draw another objection another day.
+**Objective 3 is “achieved”** with the three boxes marked and if what you said about your recommendation matches what changes in your row. If you switched to another measure, it also has to protect the children with the allergy. If you missed something, close the solution and draw another objection another day. If your assistant raised the objection, there is no row: use the three boxes and work out yourself which part of your recommendation depended on the new fact.
 
 ## 5. What to do next
 

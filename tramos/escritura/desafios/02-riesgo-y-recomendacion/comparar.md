@@ -80,7 +80,7 @@ Después compará con la fila que te tocó. No tiene que decir lo mismo: tiene q
 
 | Resto | Qué cambia | Una respuesta que alcanza |
 |---|---|---|
-| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, la del sábado sigue igual, pero cambia hasta cuándo dura: comparar con esa planilla ya no alcanza | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso» |
+| 0 | La revisión se apoya en la planilla. Una vianda de la tarde que coincide ya no es segura. Si les dabas viandas revisadas, cambia esa parte. Con comidas aparte, la del sábado sigue igual, pero cambia hasta cuándo dura: comparar con esa planilla ya no alcanza | «Entonces no puedo dar por buenas las de la tarde, aunque estén revisadas. Para los cinco, comida aparte. No sé cuántas más pueden estar mal: hay que preguntarle a cada cocinero qué puso. Hasta entonces seguimos con comida aparte, aunque las 100 estén comparadas con la planilla» |
 | 1 | Son tres para cuidar y no cinco. La medida sigue y necesita menos | «Bajo el pedido a tres comidas. Lo demás queda igual: de las 100 seguimos sin saber» |
 | 2 | Vuelve probable el riesgo que quedaba. La medida sola no alcanza | «La comida aparte sigue haciendo falta y no alcanza. Agrego que los cinco coman con alguien del equipo al lado» |
 | 3 | El 4 de 50 habla de las últimas guardadas. No se puede pasar a las de abajo. La medida para los cinco no dependía de eso | «Tenés razón: de las de abajo no sabemos nada, ni que estén mejor ni peor. Por eso los cinco no comen ninguna sin revisar» |
@@ -89,7 +89,7 @@ Después compará con la fila que te tocó. No tiene que decir lo mismo: tiene q
 
 Mantener la recomendación vale, si tu dato sigue respaldándola. Cambiarla también. Lo que no alcanza es «igual hay que tener cuidado», repetir el 4 de 50 más fuerte o contestar con algo que nadie comprobó.
 
-**El objetivo 3 queda en «logrado»** con las tres casillas marcadas y si lo que dijiste de tu recomendación coincide con lo que cambia en tu fila. Si pasaste a otra medida, también tiene que proteger a los chicos con alergia. Si te faltó algo, cerrá la solución y sacá otra objeción otro día.
+**El objetivo 3 queda en «logrado»** con las tres casillas marcadas y si lo que dijiste de tu recomendación coincide con lo que cambia en tu fila. Si pasaste a otra medida, también tiene que proteger a los chicos con alergia. Si te faltó algo, cerrá la solución y sacá otra objeción otro día. Si la objeción te la hizo tu asistente, no hay fila: usá las tres casillas y fijate vos qué parte de tu recomendación dependía del dato nuevo.
 
 ## 5. Cómo seguir
 
