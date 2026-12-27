@@ -1,0 +1,10 @@
+{
+  "original": "eec78d75b751",
+  "titulo": "Rebuild an argument and detect a fallacy",
+  "objetivos": [
+    "1. The card is faithful: it has the final conclusion, the intermediate conclusions and all the reasons the message gives, written as statements and joined by arrows. What you added is marked",
+    "2. You found what is left unsaid: you wrote an implicit premise of the last step and showed that the argument depends on it",
+    "3. Each arrow has its verdict: you said whether it holds up and why. Where it does not, you showed a case that is possible according to the notebook, or the option that is missing",
+    "4. The repair goes just far enough: your message says only what the reasons can support, and your test separates the explanations that are left"
+  ]
+}

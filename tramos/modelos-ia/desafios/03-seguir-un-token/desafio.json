@@ -1,0 +1,15 @@
+{
+  "id": "modelos-ia/desafio-03",
+  "titulo": "Seguir un token por la atención, las capas y la ventana de contexto",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["modelos-ia/09", "modelos-ia/10", "modelos-ia/11", "modelos-ia/12", "modelos-ia/13"],
+  "objetivos": [
+    "1. Está claro qué recibe el modelo: el límite, los tokens con su lugar, lo que quedó afuera y las dos cantidades de pares",
+    "2. El recorrido está completo y bien: comparaciones, pesos, suma, unidades, puntajes, probabilidades y la respuesta",
+    "3. Los dos cambios hacen lo que se pide, con el recorrido de cada uno",
+    "4. La explicación separa peso y aporte, con los números del recorrido"
+  ],
+  "minutos": 90
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pensamiento-critico/desafio-03",
+  "titulo": "Reconocer sesgos y verificar una respuesta plausible",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["pensamiento-critico/08", "pensamiento-critico/09", "pensamiento-critico/10", "pensamiento-critico/11", "pensamiento-critico/12"],
+  "objetivos": [
+    "1. (para profundizar) Buscaste donde se notaría que te equivocás: encontraste el dato del informe que pone a prueba tu primera explicación, decidiste qué hacer con ella y les hiciste las mismas preguntas a los dos mensajes",
+    "2. (para profundizar) Cotejaste la respuesta con la fuente: cada frase tiene su marca y su pasaje, y encontraste qué dato importante del informe dejó afuera el asistente",
+    "3. (para profundizar) Tu cifra sale del conteo: muestra la cuenta y lo que supone, o dice hasta dónde llega lo contado",
+    "4. (para profundizar) La nota separa lo confirmado de lo dudoso: quien la lee sabe qué está confirmado, sobre qué hay dudas y por qué"
+  ],
+  "minutos": 90
+}

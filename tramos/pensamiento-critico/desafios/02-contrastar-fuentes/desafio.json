@@ -1,0 +1,15 @@
+{
+  "id": "pensamiento-critico/desafio-02",
+  "titulo": "Contrastar fuentes e informes de un incidente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["pensamiento-critico/04", "pensamiento-critico/05", "pensamiento-critico/06", "pensamiento-critico/07"],
+  "objetivos": [
+    "1. (para profundizar) La cronología está en una sola hora: todas las horas del incidente están en hora local y ajustadas, cada una con su documento. Ninguna hora de publicación figura como hora de un hecho",
+    "2. (para profundizar) La ficha distingue quién lo sabe y cómo: impacto, causa y detección tienen su dato, de dónde sale y si ese documento es una fuente primaria para ese dato",
+    "3. (para profundizar) La diferencia está contada sin adivinar: comparaste la causa que daba la página el sábado con la que da hoy, con dos explicaciones posibles y lo que no se sabe",
+    "4. Las cinco frases tienen su respuesta: cada una está sostenida, contradicha o sin datos que alcancen, con el documento que lo muestra"
+  ],
+  "minutos": 90
+}

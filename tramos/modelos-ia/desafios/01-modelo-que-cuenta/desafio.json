@@ -1,0 +1,15 @@
+{
+  "id": "modelos-ia/desafio-01",
+  "titulo": "Armar un modelo que cuenta y predecir qué va a escribir",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["modelos-ia/01", "modelos-ia/02", "modelos-ia/03", "modelos-ia/04"],
+  "objetivos": [
+    "1. Los tokens están bien: las tres uniones, en orden, los siete nombres partidos y «lukamikat»",
+    "2. La tabla está bien: todas las filas, con sus cuentas y proporciones, y cada fila suma 1",
+    "3. Las cinco predicciones salen de la tabla: cada paso muestra la fila, las sumas acumuladas si hay sorteo y lo que sale",
+    "4. Tu nombre cambia lo que escribe el modelo: con las filas nuevas a la vista, desde «t» sale «tumika» y termina ahí"
+  ],
+  "minutos": 90
+}
