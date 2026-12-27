@@ -1,0 +1,14 @@
+{
+  "id": "probabilidad/desafio-02",
+  "titulo": "Elegir un umbral según la tasa base y el costo de cada error",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["probabilidad/05", "probabilidad/06", "probabilidad/07", "probabilidad/08"],
+  "objetivos": [
+    "1. Los errores están contados y pasados a cada campo: para los siete umbrales, los falsos positivos y los falsos negativos de la prueba. Después, el costo semanal de cada umbral en el monte y en la llanura",
+    "2. La decisión sale de los costos: decís qué umbral conviene en cada campo, si vale la pena tener dos distintos y qué le contestás a Nadia, con números",
+    "3. Decís qué la haría cambiar y qué supone: un cambio concreto en un costo o en una tasa base que movería tu elección, con la cuenta que lo muestra. Y algo que tiene que ser cierto para que la prueba sirva en los campos"
+  ],
+  "minutos": 90
+}

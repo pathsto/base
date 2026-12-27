@@ -1,0 +1,14 @@
+{
+  "id": "probabilidad/desafio-03",
+  "titulo": "Describir datos y decir cuánto puede variar una estimación",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "validacion": "agente",
+  "clases": ["probabilidad/09", "probabilidad/10", "probabilidad/11", "probabilidad/12"],
+  "objetivos": [
+    "1. El resumen está bien calculado: cuántos datos entran, media, mediana, Q1, Q3, rango intercuartil y desvío estándar, con su unidad. Decís qué hiciste con el 0, con el dato sin pesar y con el 550 (para profundizar: mediana, cuartiles, rango intercuartil y datos raros)",
+    "2. Cada decisión usa el número que le corresponde: la bolsa sale de contar a cuántas personas les alcanza. El camión sale de un total estimado, con cuánto suele errar esa estimación",
+    "3. Distinguís qué mejora con más datos y qué no: separás lo cierto de lo falso en lo que dice Rita y en lo que dice Omar, con una razón de este caso"
+  ],
+  "minutos": 90
+}
