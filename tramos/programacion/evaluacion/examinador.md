@@ -6,7 +6,8 @@ Versión que hago: ______ (escribí acá «esencial» o «completa»)
 
 Si esa línea quedó vacía, preguntámelo al empezar, junto con las tres preguntas. Si hago la completa, el resto de esta sección no cambia nada. Si hago la esencial, lo que sigue vale por encima de los criterios, de las partes del oral y de la devolución. Lo optativo va como **«no corresponde»**: no me lo tomes, y en la devolución no lo cuentes como «no demostrado». El oral termina cuando terminan las partes que quedan. Una vez que empezamos, la versión no cambia. Las otras reglas valen igual.
 
-- Las cinco partes: igual que en la completa. En la 1, el plan puede ser corto y sin los nombres de los cuatro pasos.
+- Partes 1, 2, 4 y 5: igual que en la completa. En la 1, el plan puede ser corto y sin los nombres de los cuatro pasos.
+- Parte 3: usá un problema cuyo contraejemplo más corto tenga 3 elementos. Al pedírmelo, dame esta ayuda, que no cuenta como pista: «Probá en orden, desde el tamaño más chico, y explicá por qué cada tamaño anterior no puede fallar. Con dos, mirá qué caminos del `if` puede tomar la segunda vuelta».
 - Qué repasar: primero las clases esenciales, 10, 11, 12 y 13. Las demás son para profundizar: si nombrás una, decí que es optativa.
 
 ## Antes de empezar

@@ -1,5 +1,5 @@
 {
-  "original": "53fa5da57425",
+  "original": "cd88847bba54",
   "preguntas": {
     "vf-pla-01": {
       "enunciado": "In a race, Uma finished before Leo, and Pía finished after Leo. Those two facts are enough to know who finished first, Uma or Pía.",
@@ -98,7 +98,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The accumulator becomes 4 and then 8, and `STA` writes it in the mailbox. Class 8."
+      "explicacion": "The accumulator becomes 4 and then 8, and `STA` writes it in the mailbox. Class 10."
     },
     "vf-tra-02": {
       "enunciado": "In Little Man Computer, the accumulator holds 9 and `STA 30` and `OUT` are carried out. What comes out is 0: the 9 went to mailbox 30.",
@@ -181,6 +181,15 @@
       ],
       "explicacion": "With 3 the condition is false and it is not added. 5 and 8 go in, in that order. Class 12."
     },
+    "vf-tra-11": {
+      "enunciado": "The function `f(x)` has two lines inside: `x = x + 1` and `return x`. A program runs `x = 3`, `f(x)` and `print(x)`, in that order. It prints 4.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It prints 3. The `x` inside is another name and the one outside does not change. The 4 came back through `return`, but nobody kept it. Class 13."
+    },
     "vf-con-01": {
       "enunciado": "Someone looks at 3, 23 and 43 and claims: “Every number that ends in 3 is prime”. 13, which was left out of that check, is a counterexample to that sentence.",
       "opciones": [
@@ -188,7 +197,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "13 ends in 3 and is prime: it fits. A counterexample is 33, which is 3 × 11. Class 14."
+      "explicacion": "13 ends in 3 and is prime: it fits. A counterexample is 33, which is 3 × 11. Class 12."
     },
     "vf-con-02": {
       "enunciado": "Someone claims: “Every number greater than 10 has two digits”, and gives twenty correct examples. 100 is enough to reject the sentence.",
@@ -197,7 +206,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It is greater than 10 and has three digits. The sentence is about all of them, so a single one makes it false. Class 14."
+      "explicacion": "It is greater than 10 and has three digits. The sentence is about all of them, so a single one makes it false. Class 12."
     },
     "vf-con-03": {
       "enunciado": "A function has to return the smaller of two numbers and it returns the first one, without comparing them. The input 2, 7 is enough to show the error.",
@@ -206,7 +215,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With 2, 7 it returns 2, which is what was asked for. The error shows when the smaller one goes second, as in 7, 2. Class 14."
+      "explicacion": "With 2, 7 it returns 2, which is what was asked for. The error shows when the smaller one goes second, as in 7, 2. Class 11."
     },
     "vf-con-04": {
       "enunciado": "A game gives another turn with fewer than 3 points and with more than 20. The program gives it if `p < 3 or p > 17`. The only whole scores where they contradict each other are 18, 19 and 20.",
@@ -233,7 +242,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "There are two allowed inputs and both were tested. None is left out. Class 14."
+      "explicacion": "There are two allowed inputs and both were tested. None is left out. Class 11."
     },
     "vf-con-07": {
       "enunciado": "A function receives a list with at least one number and has to say whether two are equal. It only compares the first one with each of the others. The shortest list it fails on has 3 numbers.",
@@ -269,7 +278,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With one 2 coin, 1 is missing, and the 5 coin is too much. 3 is among the promised amounts and cannot be paid. Class 4."
+      "explicacion": "With one 2 coin, 1 is missing, and the 5 coin is too much. 3 is among the promised amounts and cannot be paid. Class 12."
     },
     "vf-fun-01": {
       "enunciado": "A function multiplies all the numbers in a list and keeps the result in `r`. If `r` starts at 0, it returns 0 for any list.",
@@ -287,7 +296,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With `[6]` the expected result is 1 and now it gives 0. The fix stopped counting 5 and also 6. It should be `n > 5`. Class 15."
+      "explicacion": "With `[6]` the expected result is 1 and now it gives 0. The fix stopped counting 5 and also 6. It should be `n > 5`. Class 11."
     },
     "vf-fun-03": {
       "enunciado": "The request is twice the sum of `a` and `b`, and the function returns `a + b * 2`. Changing it to `(a + b) * 2` fixes the result for 1 and 3.",
@@ -296,7 +305,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The first one multiplies only `b` and gives 7. The second gives 8, which is twice 4. Class 15."
+      "explicacion": "The first one multiplies only `b` and gives 7. The second gives 8, which is twice 4. Class 13."
     },
     "vf-fun-04": {
       "enunciado": "To count words, a loop carries out `if p in c: c[p] = c[p] + 1`, with no `else`, and `c` starts empty. With the list `[\"echo\", \"echo\"]`, `c` ends up as `{\"echo\": 1}`.",
@@ -368,7 +377,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Each round adds one to the pages read and takes one from the pages left. The total does not change: it is an invariant. Class 7."
+      "explicacion": "Each round adds one to the pages read and takes one from the pages left. The total does not change: it is an invariant. Class 12."
     },
     "vf-def-02": {
       "enunciado": "A loop goes on while there is more than one token, and in each round someone takes one or two, as they like. With 12 tokens it can go round without end.",
@@ -377,7 +386,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "After each round there is at least one fewer. With 12 tokens there are at most 11 rounds. Class 7."
+      "explicacion": "After each round there is at least one fewer. With 12 tokens there are at most 11 rounds. Class 12."
     },
     "vf-def-03": {
       "enunciado": "There is a 100 on a sheet of paper. While it is not 0, in each round it is replaced by half of it, rounded down. That repetition ends.",
@@ -386,7 +395,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It goes through 50, 25, 12, 6, 3, 1 and 0. Each round leaves a smaller whole number, which does not go below 0. Class 7."
+      "explicacion": "It goes through 50, 25, 12, 6, 3, 1 and 0. Each round leaves a smaller whole number, which does not go below 0. Class 12."
     },
     "vf-def-04": {
       "enunciado": "A square patio is covered with identical square tiles. One with 8 tiles per side takes twice as many as one with 4 per side.",
@@ -404,7 +413,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "A number greater than 10 is still greater after doubling, so none stops counting. Some, such as 6, may join in. Class 16."
+      "explicacion": "A number greater than 10 is still greater after doubling, so none stops counting. Some, such as 6, may join in. Class 12."
     },
     "vf-def-06": {
       "enunciado": "A loop goes through a list and keeps in `u` each number greater than 10, replacing the one before. For any list, if it is reversed, `u` ends up the same.",
@@ -413,7 +422,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With `[12, 20]` it ends at 20, and with `[20, 12]`, at 12. The last one to pass is kept, and that depends on the order. Class 16."
+      "explicacion": "With `[12, 20]` it ends at 20, and with `[20, 12]`, at 12. The last one to pass is kept, and that depends on the order. Class 12."
     },
     "vf-def-07": {
       "enunciado": "A function adds up the numbers in a list of whole numbers, one at a time. If the list is reversed, it returns the same.",
@@ -422,7 +431,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It adds the same numbers in another order, and the total does not depend on the order. Class 16."
+      "explicacion": "It adds the same numbers in another order, and the total does not depend on the order. Class 12."
     },
     "vf-def-08": {
       "enunciado": "A function adds up the numbers in a list in `total`, which starts at 0. If it started at 5, the result for any list would be five times as large.",
@@ -431,7 +440,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It would be 5 more, not five times as much. With `[1, 2]` it goes from 3 to 8. Class 16."
+      "explicacion": "It would be 5 more, not five times as much. With `[1, 2]` it goes from 3 to 8. Class 12."
     },
     "vf-def-09": {
       "enunciado": "A loop goes through a whole list and adds each number to `total`. The sentence “`total` is the sum of the ones already visited” holds at the start and each round preserves it. That is enough to prove that at the end `total` is the sum of the list.",
@@ -440,7 +449,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "At the end, the ones already visited are all of them, so the sentence is about the whole list. Class 7."
+      "explicacion": "At the end, the ones already visited are all of them, so the sentence is about the whole list. Class 12."
     },
     "vf-def-10": {
       "enunciado": "A row of chairs grows two at a time. That fact proves that the number of chairs is even.",
@@ -449,7 +458,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The start is missing. If there was 1, then 3, 5 and 7 follow. The step preserves whatever parity there was. Class 4."
+      "explicacion": "The start is missing. If there was 1, then 3, 5 and 7 follow. The step preserves whatever parity there was. Class 12."
     }
   }
 }

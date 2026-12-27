@@ -47,9 +47,9 @@
       "criterios": [
         { "prefijo": "vf-pla", "nombre": "Entender el problema y planear", "clases": [1, 2, 3, 5, 6] },
         { "prefijo": "vf-tra", "nombre": "Seguir código ajeno y predecir la salida", "clases": [8, 9, 10, 12, 13] },
-        { "prefijo": "vf-con", "nombre": "Encontrar el contraejemplo más corto", "clases": [4, 11, 14] },
+        { "prefijo": "vf-con", "nombre": "Encontrar el contraejemplo más corto", "clases": [4, 11, 12, 14] },
         { "prefijo": "vf-fun", "nombre": "Escribir o corregir una función corta", "clases": [11, 12, 13, 15] },
-        { "prefijo": "vf-def", "nombre": "Defender por qué cumple y predecir un cambio", "clases": [4, 7, 16] }
+        { "prefijo": "vf-def", "nombre": "Defender por qué cumple y predecir un cambio", "clases": [4, 7, 12, 16] }
       ]
     }
   },

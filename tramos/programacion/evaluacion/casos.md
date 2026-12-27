@@ -10,6 +10,8 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 4. **Compará y marcá.** Leé lo demás y marcá la [lista](lista.md) con tu frase, tu tabla o tu cuenta al lado de cada casilla.
 5. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 a 4. Mide lo mismo con otra regla: no esperes la misma respuesta.
 
+**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+
 Calculá alrededor de una hora y cuarto para responder y media hora más para comparar y marcar. Podés hacer un corte entre las dos. Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual, porque el tiempo no se evalúa.
 
 **Tu función y tu plan pueden ser distintos de los que están escritos acá.** Valen si cumplen el pedido con todas las entradas permitidas. En papel, un signo olvidado no cuenta como error si se entiende qué hace cada línea y qué depende de qué.
@@ -47,7 +49,7 @@ def minutos_con_luz(pasadas):
 
 1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con `[0, 3, 12, 16]` y con la lista vacía. Mostrá la cuenta y decí por qué la lista vacía da eso. Después escribí un plan en pasos, sin código, que sirva para cualquier lista. Decí qué hay que recordar o marcar mientras se recorre.
 2. **Seguir la función.** Seguí a mano `minutos_con_luz([3, 5, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `minuto`, `total` y `fin` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
-3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de pasadas con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos pasadas no puede fallar.
+3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de pasadas con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos pasadas no puede fallar. Si hacés solo lo esencial: probá en orden, primero el tamaño más chico permitido, después uno más, y así hasta que falle. Para cada tamaño anterior, explicá por qué no puede fallar. Con dos, no alcanza con probar listas: fijate qué caminos del `if` puede tomar la segunda vuelta y explicá qué pasa en cada uno.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos listas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
    - Explicá por qué tu función cumple con **cualquier** lista permitida, no solo con las que probaste.
@@ -158,7 +160,7 @@ def toques_de_mas(toques):
 
 1. **Entender y planear.** Sin mirar la función, calculá qué hay que responder con `[1, 3, 8, 10, 15]` y con la lista vacía. Mostrá cómo lo sabés. Después escribí un plan en pasos, sin código, que sirva para cualquier lista. Decí qué hay que recordar o marcar mientras se recorre.
 2. **Seguir la función.** Seguí a mano `toques_de_mas([2, 5, 9, 20])`. Hacé una tabla con una fila por vuelta y anotá cuánto valen `segundo`, `de_mas` y `anterior` al terminarla. Decí qué devuelve. Calculá aparte lo que pide la regla, con la cuenta a la vista, y decí si coincide.
-3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de toques con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos toques no puede fallar.
+3. **El contraejemplo más corto.** La función no cumple el pedido. Encontrá una lista con la menor cantidad posible de toques con la que falle. Escribí lo esperado y lo que devuelve, con las cuentas. Explicá por qué con menos toques no puede fallar. Si hacés solo lo esencial: probá en orden, primero el tamaño más chico permitido, después uno más, y así hasta que falle. Para cada tamaño anterior, explicá por qué no puede fallar. Con dos, no alcanza con probar listas: fijate qué caminos del `if` puede tomar la segunda vuelta y explicá qué pasa en cada uno.
 4. **Escribir o corregir.** Escribí entera una función que cumpla el pedido: puede ser esta corregida u otra. Seguila a mano con tu contraejemplo y con otras dos listas, una de ellas límite. Anotá lo esperado antes de seguirla.
 5. **Defender y predecir.** Tiene dos partes:
    - Explicá por qué tu función cumple con **cualquier** lista permitida, no solo con las que probaste.

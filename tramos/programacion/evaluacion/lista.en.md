@@ -1,5 +1,5 @@
 ---
-original: d123dbb7684d
+original: 4b7067b32444
 ---
 
 # Checklist for Problem solving and programming
@@ -23,6 +23,8 @@ Nothing is added for style, for length or for writing a shorter function. A sign
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well, done without being asked. If any “Achieved” box is missing, it is **not yet**.
 
 **All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+
+**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
 
 **The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
@@ -94,9 +96,9 @@ A wrong prediction doesn't lower the criterion if the explanation afterwards fin
 |---|---|
 | 1. Understand and plan | 1 · Four steps for an unfamiliar problem; 2 · Breaking a problem down; 3 · Which data matter; 5 · A robot that follows instructions literally; 6 · Choosing and repeating |
 | 2. Trace someone else's code | 8 · A machine made of mailboxes; 9 · Which instruction comes next; 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions |
-| 3. The shortest counterexample | 4 · How far the answer holds; 11 · Conditions as propositions; 14 · Tests that seek counterexamples |
+| 3. The shortest counterexample | 4 · How far the answer holds; 11 · Conditions as propositions; 12 · Loops and counters; 14 · Tests that seek counterexamples |
 | 4. Write or fix | 11 · Conditions as propositions; 12 · Loops and counters; 13 · Breaking problems into functions; 15 · Debugging with hypotheses |
-| 5. Defend and predict | 4 · How far the answer holds; 7 · Searching and sorting cards; 16 · Integrative review: a new problem |
+| 5. Defend and predict | 4 · How far the answer holds; 7 · Searching and sorting cards; 12 · Loops and counters; 16 · Integrative review: a new problem |
 
 Class 16 mixes all five: use it to practise again before another case.
 

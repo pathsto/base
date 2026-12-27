@@ -1,5 +1,5 @@
 ---
-original: 628af401e1d2
+original: d6da91570a9a
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Problem solving and programming**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -10,7 +10,8 @@ Version I am doing: ______ (write “essential” or “full” here)
 
 If that line is blank, ask me at the start, together with the three questions. If I am doing the full one, the rest of this section changes nothing. If I am doing the essential one, what follows overrides the criteria, the parts of the oral exam and the feedback. Whatever is optional goes as **“not applicable”**: do not examine me on it, and do not count it as “not demonstrated” in the feedback. The oral exam ends when the remaining parts are done. Once we start, the version does not change. The other rules still apply.
 
-- All five parts: same as in the full version. In part 1, the plan can be short and without the names of the four steps.
+- Parts 1, 2, 4 and 5: same as in the full version. In part 1, the plan can be short and without the names of the four steps.
+- Part 3: use a problem whose shortest counterexample has 3 items. When you ask me for it, give me this help, which does not count as a hint: “Try them in order, from the smallest size, and explain why each smaller size cannot fail. With two, see which ways the `if` can go in the second pass”.
 - What to review: first the essential classes, 10, 11, 12 and 13. The others are to go deeper: if you name one, say it is optional.
 
 ## Before you start
