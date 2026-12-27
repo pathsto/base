@@ -2,6 +2,7 @@
   "preguntas": [
     {
       "id": "vf-cal-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una ruleta tiene tres colores que ocupan lo mismo, y se gira dos veces. Que salgan dos colores distintos es el doble de probable que ver dos veces el mismo.",
       "opciones": [
@@ -14,6 +15,7 @@
     },
     {
       "id": "vf-cal-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Encuentro el primer semáforo en rojo el 40 % de las veces y el segundo, el 30 %. Son independientes, así que encuentro al menos uno en rojo el 70 % de las veces.",
       "opciones": [
@@ -26,6 +28,7 @@
     },
     {
       "id": "vf-cal-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El 30 % de los departamentos de un edificio tiene balcón, y el 12 % tiene balcón y parrilla. Entonces tiene parrilla el 40 % de los que tienen balcón.",
       "opciones": [
@@ -38,6 +41,7 @@
     },
     {
       "id": "vf-cal-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En una planta, 10 de cada 100 botellas tienen la tapa floja. Un control marca 90 de cada 100 flojas y 10 de cada 100 firmes. Si marca una botella, tiene la tapa floja 9 de cada 10 veces.",
       "opciones": [
@@ -50,6 +54,7 @@
     },
     {
       "id": "vf-cal-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un control marcó 30 de 500 piezas y 24 de esas 30 estaban falladas. En total había 40 falladas. Entre las que no marcó, están falladas cerca de 3 de cada 100.",
       "opciones": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "vf-cal-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Tienen una falla 2 de cada 100 motores y, entre los que marcó un control, 20 de cada 100. Para sumar un segundo control a los marcados, se parte de 20 de cada 100.",
       "opciones": [
@@ -74,6 +80,7 @@
     },
     {
       "id": "vf-cal-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un taller les dijo a 40 clientes: «Hay un 90 % de probabilidad de que esté listo el martes». Estuvieron listos 36. Los 4 atrasos alcanzan para decir que ese 90 % estaba mal puesto.",
       "opciones": [
@@ -86,6 +93,7 @@
     },
     {
       "id": "vf-cal-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un envío pasa por cuatro oficinas y en cada una se demora 5 de cada 100 veces, sin relación entre ellas. Tiene al menos una demora en menos de 20 de cada 100 envíos.",
       "opciones": [
@@ -98,6 +106,7 @@
     },
     {
       "id": "vf-cal-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En un conservatorio hay 30 personas zurdas, y 6 de ellas tocan el chelo. En total tocan el chelo 24. Entonces es zurda 1 de cada 5 personas que tocan el chelo.",
       "opciones": [
@@ -110,6 +119,7 @@
     },
     {
       "id": "vf-cal-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Entre 8 personas se eligen 2 para la misma tarea. Se pueden formar 56 parejas distintas.",
       "opciones": [
@@ -122,6 +132,7 @@
     },
     {
       "id": "vf-umb-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un aviso falso cuesta 2 pesos y una falla sin aviso, 30. El umbral que da 40 avisos falsos y deja pasar 1 falla cuesta menos que el que da 5 y deja pasar 4.",
       "opciones": [
@@ -134,6 +145,7 @@
     },
     {
       "id": "vf-umb-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El umbral A da 8 falsos positivos y 2 falsos negativos. El B, 2 y 4. Si un falso negativo cuesta diez veces lo que un falso positivo, conviene el B.",
       "opciones": [
@@ -146,6 +158,7 @@
     },
     {
       "id": "vf-umb-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un pasaje con cambio de fecha incluido cuesta 50 pesos más. Sin eso, cambiar la fecha cuesta 300, y hace falta en 1 de cada 10 viajes. En promedio, sale más barato comprar siempre el que lo incluye.",
       "opciones": [
@@ -158,6 +171,7 @@
     },
     {
       "id": "vf-umb-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un sensor avisa si el puntaje es mayor o igual a 7. Si el umbral baja a 5, sigue avisando en todos los casos en que ya avisaba.",
       "opciones": [
@@ -170,6 +184,7 @@
     },
     {
       "id": "vf-umb-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Al subir el umbral de 40 a 60, un detector dio menos avisos falsos. Con ese mismo cambio también se le escapan menos casos.",
       "opciones": [
@@ -182,6 +197,7 @@
     },
     {
       "id": "vf-umb-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un puesto gana 100 pesos en 6 de cada 10 ferias y pierde 50 en las otras 4. En promedio gana 40 pesos por feria, y en ninguna gana justo 40.",
       "opciones": [
@@ -194,6 +210,7 @@
     },
     {
       "id": "vf-umb-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un detector se probó con 50 casos con falla y 50 sin falla. En la calle tienen falla 10 de cada 100. Al pasar los errores a la calle, cada falso positivo de la prueba pesa más que cada falso negativo.",
       "opciones": [
@@ -206,6 +223,7 @@
     },
     {
       "id": "vf-umb-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una lavandería usa el umbral que menos cuesta. Cada aviso falso pasa a costar el triple, y nada más cambia. El umbral que ahora conviene es más bajo que el de antes.",
       "opciones": [
@@ -218,6 +236,7 @@
     },
     {
       "id": "vf-umb-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El umbral A da 6 falsos positivos y 3 falsos negativos. El B, 5 y 4. Si ningún error es gratis, no hace falta conocer los costos para descartar el B.",
       "opciones": [
@@ -230,6 +249,7 @@
     },
     {
       "id": "vf-umb-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una familia gasta en arreglos 60 pesos por mes en promedio. Con ese dato solo no se sabe si 500 pesos ahorrados alcanzan para los arreglos del mes que viene.",
       "opciones": [
@@ -242,6 +262,7 @@
     },
     {
       "id": "vf-int-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "El intervalo del 95 % de una diferencia va de −3 a 9 puntos. Eso muestra que en los dos grupos pasa lo mismo.",
       "opciones": [
@@ -254,6 +275,7 @@
     },
     {
       "id": "vf-int-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En un pueblo se sortearon 200 familias. Con un 95 % de confianza, tiene huerta entre el 52 % y el 66 %. Con eso no se puede afirmar, con esa confianza, que sea más de la mitad.",
       "opciones": [
@@ -266,6 +288,7 @@
     },
     {
       "id": "vf-int-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Antes de un sorteo se escribió que importaban 10 puntos. El intervalo del 95 % de la diferencia va de 1 a 4. Los datos señalan una diferencia que no llega a lo que importaba.",
       "opciones": [
@@ -278,6 +301,7 @@
     },
     {
       "id": "vf-int-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "De un coro muy grande se sortean 80 integrantes. El intervalo del 95 % para la edad media va de 38 a 44 años. Entonces 95 de cada 100 integrantes tienen entre 38 y 44.",
       "opciones": [
@@ -290,6 +314,7 @@
     },
     {
       "id": "vf-int-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "De miles de sobres se sortearon 600 y ninguno estaba abierto. Con un 95 % de confianza, están abiertos como mucho cerca de 1 de cada 200.",
       "opciones": [
@@ -302,6 +327,7 @@
     },
     {
       "id": "vf-int-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Con 1000 remuestras, el intervalo va de 20 % a 40 %. Si se hacen 4000 remuestras de los mismos datos, el ancho baja a cerca de la mitad.",
       "opciones": [
@@ -314,6 +340,7 @@
     },
     {
       "id": "vf-int-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Dos equipos sortean, cada uno por su lado, 300 árboles del mismo bosque. El intervalo del 95 % de los que tienen hongos va de 22 % a 32 % para uno y de 26 % a 37 % para el otro. Los dos pueden haber hecho bien la cuenta.",
       "opciones": [
@@ -326,6 +353,7 @@
     },
     {
       "id": "vf-int-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un hotel sorteó a 150 de sus huéspedes de enero, y contestaron todos. El intervalo del 95 % de los que volverían va de 69 % a 83 %. Con esa confianza, volvería entre el 69 % y el 83 % de los huéspedes del año.",
       "opciones": [
@@ -338,6 +366,7 @@
     },
     {
       "id": "vf-int-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En dos sorteos separados, el intervalo del 95 % de un grupo va de 50 % a 60 % y el del otro, de 59 % a 69 %. Se superponen, y el de la diferencia deja afuera el 0.",
       "opciones": [
@@ -350,6 +379,7 @@
     },
     {
       "id": "vf-int-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un negocio hace la misma pregunta a 90 clientes sorteados y después, aparte, a otros 360. Es de esperar que el segundo intervalo mida cerca de la mitad que el primero.",
       "opciones": [
@@ -362,6 +392,7 @@
     },
     {
       "id": "vf-inf-01",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Se sortearon dos abonos entre 80 rosales, y el valor p dio 4 de cada 100. Eso quiere decir que, si la prueba se repite 100 veces, el abono que ganó vuelve a ganar en 96.",
       "opciones": [
@@ -374,6 +405,7 @@
     },
     {
       "id": "vf-inf-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un sorteo repartió dos recetas entre 60 panes. Si dieran lo mismo, una diferencia así o más grande saldría en 30 de cada 100 sorteos. El azar alcanza para explicarla.",
       "opciones": [
@@ -386,6 +418,7 @@
     },
     {
       "id": "vf-inf-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En un registro de 90 plazas, las que tienen más fuentes tienen también más palomas. Con ese dato alcanza para esperar más palomas en una plaza donde se agregue una fuente.",
       "opciones": [
@@ -398,6 +431,7 @@
     },
     {
       "id": "vf-inf-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una fábrica probó 80 aromas de jabón, cada uno con su sorteo y una regla que deja pasar 5 de cada 100 aromas que no cambian nada. Encontró 4. Si ningún aroma cambia nada, en promedio se esperan justo esos.",
       "opciones": [
@@ -410,6 +444,7 @@
     },
     {
       "id": "vf-inf-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La mitad de quienes empezaron un curso lo dejó. Entre quienes lo terminaron, el 90 % lo recomienda. Eso permite estimar en cerca del 90 % la parte de quienes lo empezaron que lo recomienda.",
       "opciones": [
@@ -422,6 +457,7 @@
     },
     {
       "id": "vf-inf-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un sorteo decidió a qué clientes se les mandaba un recordatorio. Con él pagó a tiempo una parte mayor: el intervalo del 95 % va de 6 a 24 puntos. Esa diferencia se le puede atribuir.",
       "opciones": [
@@ -434,6 +470,7 @@
     },
     {
       "id": "vf-inf-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En mayo, las 10 personas con más errores de una oficina hicieron un curso. En junio esas mismas personas tuvieron, en promedio, la mitad de errores. Esa baja se le puede atribuir al curso.",
       "opciones": [
@@ -446,6 +483,7 @@
     },
     {
       "id": "vf-inf-08",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Un informe muestra solo el mejor de 25 volantes, con un valor p de 3 de cada 100. Saber que se probaron 25 cambia cuánto llama la atención ese 3.",
       "opciones": [
@@ -458,6 +496,7 @@
     },
     {
       "id": "vf-inf-09",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Se probaron 12 cambios y, con la corrección de Bonferroni, ninguno quedó como hallazgo. Con eso queda mostrado que los 12 dan lo mismo que no cambiar nada.",
       "opciones": [
@@ -470,6 +509,7 @@
     },
     {
       "id": "vf-inf-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "De la lista completa de 800 socios se sortean 50, y contestan los 50. Eso permite estimar qué opina el club, aunque a 750 no se les haya preguntado.",
       "opciones": [
@@ -482,6 +522,7 @@
     },
     {
       "id": "vf-cam-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Donde hay 20 casos de cada 100, son ciertos 60 de cada 100 avisos. El mismo detector pasa a un lugar con 2 casos de cada 100. Ahí esa parte no cambia: son ciertos cerca de 60 de cada 100.",
       "opciones": [
@@ -494,6 +535,7 @@
     },
     {
       "id": "vf-cam-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Lo que busca un detector se vuelve el doble de común y el detector no cambia. Sube la parte de sus avisos que es cierta y queda igual la parte de los casos que reconoce.",
       "opciones": [
@@ -506,6 +548,7 @@
     },
     {
       "id": "vf-cam-03",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Cinco viajes costaron 10, 12, 13, 15 y 20 pesos. Si el de 20 pasa a costar 200, la mediana sigue en 13 y la media sube 36.",
       "opciones": [
@@ -518,6 +561,7 @@
     },
     {
       "id": "vf-cam-04",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Nueve personas esperaron 10 minutos y otra esperó 110. Si se saca a la que esperó 110, la mediana baja más que la media.",
       "opciones": [
@@ -530,6 +574,7 @@
     },
     {
       "id": "vf-cam-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una máquina falla 1 de cada 10 veces y cada uso es independiente. En los próximos 100 usos hay 13 fallas. Eso solo no alcanza para decir que empeoró.",
       "opciones": [
@@ -542,6 +587,7 @@
     },
     {
       "id": "vf-cam-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Con 225 personas sorteadas, el error estándar de una media es de 2 minutos. Con solo 25 personas de la misma lista, sería de cerca de 18.",
       "opciones": [
@@ -554,6 +600,7 @@
     },
     {
       "id": "vf-cam-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una balanza marca 1 kilo de más en cada pesada. Sortear 400 cajones en lugar de 100 achica la variación de la media y deja ese kilo de más.",
       "opciones": [
@@ -566,6 +613,7 @@
     },
     {
       "id": "vf-cam-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se tira una moneda pareja 10 veces y después otras 1000. Que salga cara en 70 de cada 100 tiradas o más es igual de probable en las dos tandas.",
       "opciones": [
@@ -578,6 +626,7 @@
     },
     {
       "id": "vf-cam-09",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Cada intento sale bien la mitad de las veces y no depende de los otros. Al pasar de 100 a 200 intentos, el desvío estándar del conteo crece menos del doble.",
       "opciones": [
@@ -590,6 +639,7 @@
     },
     {
       "id": "vf-cam-10",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Una hoja promedia la lluvia de 8 días y da 15 milímetros. Si se vacía la celda de un día que tenía 36, el promedio pasa a 10,5, porque la suma se sigue dividiendo por 8.",
       "opciones": [

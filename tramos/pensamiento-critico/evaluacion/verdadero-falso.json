@@ -2,6 +2,7 @@
   "preguntas": [
     {
       "id": "vf-rec-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Como llovió toda la noche, la cancha va a estar embarrada; así que el partido se suspende.» La conclusión final es «la cancha va a estar embarrada».",
       "opciones": [
@@ -14,6 +15,7 @@
     },
     {
       "id": "vf-rec-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Juan es médico, así que sabe de nutrición.» Una premisa implícita es que los médicos saben de nutrición.",
       "opciones": [
@@ -26,6 +28,7 @@
     },
     {
       "id": "vf-rec-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«El informe lo firmó la gerente, por lo tanto es correcto.» Este argumento no tiene premisas implícitas: todo lo que necesita está dicho.",
       "opciones": [
@@ -38,6 +41,7 @@
     },
     {
       "id": "vf-rec-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En «Bajó la temperatura y por eso se congeló la cañería», «bajó la temperatura» funciona como premisa.",
       "opciones": [
@@ -50,6 +54,7 @@
     },
     {
       "id": "vf-rec-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Si el servidor responde, la red funciona. La red funciona. Entonces el servidor responde.» Para reconstruir este argumento alcanza con copiar las tres oraciones en orden, sin marcar cuál es la conclusión.",
       "opciones": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "vf-rec-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una pregunta retórica, como «¿Quién va a confiar en alguien que llegó tarde?», puede funcionar como premisa o conclusión de un argumento.",
       "opciones": [
@@ -74,6 +80,7 @@
     },
     {
       "id": "vf-rec-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Las ventas subieron después de la campaña. Por eso la campaña funcionó.» La premisa implícita es que las ventas subieron.",
       "opciones": [
@@ -86,6 +93,7 @@
     },
     {
       "id": "vf-rec-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Encontrar la premisa implícita sirve para saber qué hay que comprobar, porque el argumento depende de ella aunque no la diga.",
       "opciones": [
@@ -98,6 +106,7 @@
     },
     {
       "id": "vf-rec-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Todos los empleados nuevos recibieron la capacitación. Ana es una empleada nueva.» Estas dos premisas alcanzan para concluir que Ana recibió la capacitación.",
       "opciones": [
@@ -110,6 +119,7 @@
     },
     {
       "id": "vf-rec-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Faltaron tres jugadores, por lo tanto no hay recambio; por lo tanto conviene pedir la postergación.» Las dos partes que empiezan con «por lo tanto» son conclusiones finales.",
       "opciones": [
@@ -122,6 +132,7 @@
     },
     {
       "id": "vf-jus-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un argumento puede tener una conclusión que se sigue de las premisas y aun así tener una premisa falsa.",
       "opciones": [
@@ -134,6 +145,7 @@
     },
     {
       "id": "vf-jus-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si todas las premisas de un argumento son verdaderas, la conclusión está justificada.",
       "opciones": [
@@ -146,6 +158,7 @@
     },
     {
       "id": "vf-jus-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«La concejala propone bajar la velocidad máxima, pero ella choca el auto seguido, así que la propuesta es mala.» Esto ataca a la persona en lugar de su argumento.",
       "opciones": [
@@ -158,6 +171,7 @@
     },
     {
       "id": "vf-jus-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Tres clientes se quejaron del producto nuevo, así que el producto nuevo es peor que el anterior.» Si las tres quejas son reales, la conclusión está bien justificada.",
       "opciones": [
@@ -170,6 +184,7 @@
     },
     {
       "id": "vf-jus-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un solo contraejemplo bien armado alcanza: demuestra que la conclusión no se sigue de las premisas.",
       "opciones": [
@@ -182,6 +197,7 @@
     },
     {
       "id": "vf-jus-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Si llueve, la calle se moja. La calle está mojada. Entonces llovió.» La conclusión se sigue de las premisas.",
       "opciones": [
@@ -194,6 +210,7 @@
     },
     {
       "id": "vf-jus-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«O cerramos el local o quebramos.» Si hay otras opciones, como reducir el horario o mudarse, el argumento presenta un falso dilema.",
       "opciones": [
@@ -206,6 +223,7 @@
     },
     {
       "id": "vf-jus-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Que la conclusión de un argumento sea verdadera demuestra que el argumento es bueno.",
       "opciones": [
@@ -218,6 +236,7 @@
     },
     {
       "id": "vf-jus-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Desde que usamos el sistema nuevo hay menos errores, así que el sistema redujo los errores.» Para que la conclusión se siga, falta descartar otros cambios del mismo período.",
       "opciones": [
@@ -230,6 +249,7 @@
     },
     {
       "id": "vf-jus-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Nadie demostró que el método no funciona, así que funciona.» La falta de prueba en contra sostiene la conclusión.",
       "opciones": [
@@ -242,6 +262,7 @@
     },
     {
       "id": "vf-evi-01",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Para responder «¿a qué hora se cortó el servicio?», el log (registro técnico) del sistema es una fuente primaria.",
       "opciones": [
@@ -254,6 +275,7 @@
     },
     {
       "id": "vf-evi-02",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Una nota periodística que cuenta lo que dijo la empresa es una fuente primaria para saber a qué hora se cortó el servicio.",
       "opciones": [
@@ -266,6 +288,7 @@
     },
     {
       "id": "vf-evi-03",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Una misma fuente puede ser primaria para una pregunta y secundaria para otra.",
       "opciones": [
@@ -278,6 +301,7 @@
     },
     {
       "id": "vf-evi-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«El nuevo horario empieza a las 8» y «el nuevo horario es más cómodo» son afirmaciones igual de comprobables.",
       "opciones": [
@@ -290,6 +314,7 @@
     },
     {
       "id": "vf-evi-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si una afirmación tiene un solo testimonio y nada que lo contradiga, es más preciso decir que es probable o que faltan datos que decir que está confirmada.",
       "opciones": [
@@ -302,6 +327,7 @@
     },
     {
       "id": "vf-evi-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si muchas páginas repiten el mismo dato, el dato está confirmado, aunque todas lo hayan copiado de la misma nota.",
       "opciones": [
@@ -314,6 +340,7 @@
     },
     {
       "id": "vf-evi-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Para evaluar una afirmación conviene decir de antemano qué dato la descartaría.",
       "opciones": [
@@ -326,6 +353,7 @@
     },
     {
       "id": "vf-evi-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una cronología con horas tomadas de los registros prueba mejor el orden de los hechos que el recuerdo de un testigo días después.",
       "opciones": [
@@ -338,6 +366,7 @@
     },
     {
       "id": "vf-evi-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si la fuente primaria no menciona un hecho, eso demuestra que el hecho no ocurrió.",
       "opciones": [
@@ -350,6 +379,7 @@
     },
     {
       "id": "vf-evi-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Puede que la actualización haya causado el corte» expresa más certeza que «la actualización causó el corte».",
       "opciones": [
@@ -362,6 +392,7 @@
     },
     {
       "id": "vf-ses-01",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Buscar solo los datos que confirman la primera explicación de un problema es un ejemplo de sesgo de confirmación.",
       "opciones": [
@@ -374,6 +405,7 @@
     },
     {
       "id": "vf-ses-02",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Una tienda muestra «antes $10.000, ahora $6.000». Si eso hace que $6.000 parezca barato sin comparar con otras tiendas, hay un efecto de anclaje.",
       "opciones": [
@@ -386,6 +418,7 @@
     },
     {
       "id": "vf-ses-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si una respuesta de un modelo de IA cita autores, fechas y cifras precisas, se puede aceptar sin comprobarla.",
       "opciones": [
@@ -398,6 +431,7 @@
     },
     {
       "id": "vf-ses-04",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "El sesgo de anclaje consiste en recordar mejor lo último que se leyó.",
       "opciones": [
@@ -410,6 +444,7 @@
     },
     {
       "id": "vf-ses-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Para comprobar una cita que dio un modelo, alcanza con preguntarle al mismo modelo si la cita es real.",
       "opciones": [
@@ -422,6 +457,7 @@
     },
     {
       "id": "vf-ses-06",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Buscar a propósito la evidencia que refutaría la propia hipótesis ayuda a contrarrestar el sesgo de confirmación.",
       "opciones": [
@@ -434,6 +470,7 @@
     },
     {
       "id": "vf-ses-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una respuesta puede sonar segura y estar bien escrita y aun así ser falsa: lo convincente y lo verdadero se evalúan por separado.",
       "opciones": [
@@ -446,6 +483,7 @@
     },
     {
       "id": "vf-ses-08",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Si una estimación inicial de impacto resultó exagerada, corregirla con el informe final es caer en el anclaje.",
       "opciones": [
@@ -458,6 +496,7 @@
     },
     {
       "id": "vf-ses-09",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "Saber que existe el sesgo de confirmación alcanza para no caer en él.",
       "opciones": [
@@ -470,6 +509,7 @@
     },
     {
       "id": "vf-ses-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Al revisar la respuesta de un modelo, conviene empezar por las afirmaciones de las que depende la conclusión.",
       "opciones": [
@@ -482,6 +522,7 @@
     },
     {
       "id": "vf-ses-11",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un asistente dice que una heladería cierra todo enero. Que suene raro no alcanza para decir que es falso.",
       "opciones": [
@@ -494,6 +535,7 @@
     },
     {
       "id": "vf-ses-12",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En una respuesta con cinco datos, comprobaste que uno es falso. Con eso queda demostrado que los otros cuatro también lo son.",
       "opciones": [
@@ -506,6 +548,7 @@
     },
     {
       "id": "vf-dec-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Anotar la predicción antes de ver el resultado sirve para no ajustar después la explicación a lo que pasó.",
       "opciones": [
@@ -518,6 +561,7 @@
     },
     {
       "id": "vf-dec-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si una predicción falla, eso demuestra que la decisión tomada antes fue mala.",
       "opciones": [
@@ -530,6 +574,7 @@
     },
     {
       "id": "vf-dec-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un equipo ganó 3 de 4 partidos con un esquema nuevo. Con eso se puede predecir con seguridad que ganará el próximo.",
       "opciones": [
@@ -542,6 +587,7 @@
     },
     {
       "id": "vf-dec-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Cuando cambia una condición del caso, una buena predicción dice qué resultado se espera y en qué dato se basa.",
       "opciones": [
@@ -554,6 +600,7 @@
     },
     {
       "id": "vf-dec-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si una predicción acierta, la explicación que la generó queda demostrada.",
       "opciones": [
@@ -566,6 +613,7 @@
     },
     {
       "id": "vf-dec-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si dos situaciones difieren en una sola condición y el resultado cambia, eso es mejor evidencia de que esa condición importa que comparar situaciones que difieren en muchas cosas.",
       "opciones": [
@@ -578,6 +626,7 @@
     },
     {
       "id": "vf-dec-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una decisión con pocos datos puede ser razonable si dice cuánta confianza da y qué dato la haría cambiar.",
       "opciones": [
@@ -590,6 +639,7 @@
     },
     {
       "id": "vf-dec-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "«Las quejas bajaron de 40 a 30 por semana después del cambio.» Esto prueba que el cambio redujo las quejas.",
       "opciones": [
@@ -602,6 +652,7 @@
     },
     {
       "id": "vf-dec-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Si al comprobar el resultado no coincide con lo predicho, eso indica que algún supuesto o la medición falló, y conviene explicar cuál en lugar de descartar el dato.",
       "opciones": [
@@ -614,6 +665,7 @@
     },
     {
       "id": "vf-dec-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Para elegir entre dos proveedores, comparar solo el mes en que uno de ellos tuvo su mejor resultado es una comparación justa.",
       "opciones": [

@@ -2,6 +2,7 @@
   "preguntas": [
     {
       "id": "vf-pla-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En una carrera, Uma llegó antes que Leo, y Pía llegó después que Leo. Esos dos datos alcanzan para saber quién llegó antes, Uma o Pía.",
       "opciones": [
@@ -14,6 +15,7 @@
     },
     {
       "id": "vf-pla-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Dos trenes salen a la misma hora de la misma estación y mantienen su velocidad. Con esas dos velocidades alcanza para saber a qué distancia están uno del otro una hora después.",
       "opciones": [
@@ -26,6 +28,7 @@
     },
     {
       "id": "vf-pla-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se reparten 17 caramelos en bolsas de 5. La respuesta «3 bolsas llenas y sobran 2» se puede comprobar yendo para atrás: 3 × 5 + 2.",
       "opciones": [
@@ -38,6 +41,7 @@
     },
     {
       "id": "vf-pla-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Para contar los números del 10 al 99 que tienen algún 7, alguien suma los que terminan en 7 y los que empiezan con 7. Ese plan cuenta cada número una sola vez.",
       "opciones": [
@@ -50,6 +54,7 @@
     },
     {
       "id": "vf-pla-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un candado lleva una letra, A, B o C, y después un 1 o un 2. Un dibujo con tres ramas, una por letra, y dos ramas al final de cada una llega a todas las claves.",
       "opciones": [
@@ -62,6 +67,7 @@
     },
     {
       "id": "vf-pla-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Varias personas reciben una hoja rectangular igual. La orden «Doblala una vez por la mitad» deja el doblez en el mismo lugar en todas las hojas.",
       "opciones": [
@@ -74,6 +80,7 @@
     },
     {
       "id": "vf-pla-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una jarra ya está llena. Con «Mientras no esté llena, echá un vaso» no se echa ninguno. Con «Echá un vaso y repetí hasta que esté llena» se echa uno.",
       "opciones": [
@@ -86,6 +93,7 @@
     },
     {
       "id": "vf-pla-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se empieza con 5. «Multiplicá por 2 y después sumá 3» y «Sumá 3 y después multiplicá por 2» terminan en el mismo número.",
       "opciones": [
@@ -98,6 +106,7 @@
     },
     {
       "id": "vf-pla-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En un teatro están reservadas las filas 7 a 18, con las dos incluidas. Probar antes con las filas 7 a 9 ayuda a ver que a la resta hay que sumarle 1.",
       "opciones": [
@@ -110,6 +119,7 @@
     },
     {
       "id": "vf-pla-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un tren sale vacío. Una planilla dice cuántas personas subieron en cada estación, y no tiene más datos. Con ella se sabe cuántas viajan al salir de la tercera.",
       "opciones": [
@@ -122,6 +132,7 @@
     },
     {
       "id": "vf-tra-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En Little Man Computer, el casillero 15 guarda 4. Se cumplen `LDA 15`, `ADD 15` y `STA 15`, en ese orden. El casillero 15 termina con un 8.",
       "opciones": [
@@ -134,6 +145,7 @@
     },
     {
       "id": "vf-tra-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En Little Man Computer, el acumulador tiene 9 y se cumplen `STA 30` y `OUT`. Lo que sale es 0: el 9 pasó al casillero 30.",
       "opciones": [
@@ -146,6 +158,7 @@
     },
     {
       "id": "vf-tra-03",
+      "nivel": "profundizar",
       "tipo": "opcion",
       "enunciado": "En Little Man Computer, el acumulador tiene 4 y el casillero 30 guarda 1. Siguen `SUB 30`, `BRZ 15` y `BRP 20`. Después, la próxima instrucción se lee del casillero 20.",
       "opciones": [
@@ -158,6 +171,7 @@
     },
     {
       "id": "vf-tra-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un programa cumple `a = 3`, `b = a + 1` y `a = 10`, en ese orden. Al final, `b` vale 11.",
       "opciones": [
@@ -170,6 +184,7 @@
     },
     {
       "id": "vf-tra-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un programa cumple `x = 2`, `y = 9`, `x = y` y `y = x`, en ese orden. Al final, `x` vale 9 y `y` también.",
       "opciones": [
@@ -182,6 +197,7 @@
     },
     {
       "id": "vf-tra-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "`n` empieza en 1. Un bucle recorre la lista `[2, 3]` con el nombre `k` y en cada vuelta cumple `n = n * k + 1`. Al terminar, `n` vale 10.",
       "opciones": [
@@ -194,6 +210,7 @@
     },
     {
       "id": "vf-tra-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "`cuenta` empieza en 0. Un bucle recorre `[8, 3, 8, 5]` y suma 1 a `cuenta` cuando el número es menor que 8. Al terminar, `cuenta` vale 3.",
       "opciones": [
@@ -206,6 +223,7 @@
     },
     {
       "id": "vf-tra-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La función `f(a, b)` tiene una sola línea adentro: `return a - b`. Un programa cumple `a = 2`, `b = 9` y `print(f(b, a))`. Sale −7.",
       "opciones": [
@@ -218,6 +236,7 @@
     },
     {
       "id": "vf-tra-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un programa cumple `d = {\"sur\": 1}`, `d[\"sur\"] = 5` y `d[\"este\"] = 5`, en ese orden. Al final, `d` tiene tres claves.",
       "opciones": [
@@ -230,6 +249,7 @@
     },
     {
       "id": "vf-tra-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "`a` empieza en `[]`. Un bucle recorre `[3, 5, 8]` con el nombre `k` y cumple `a.append(k)` cuando `k` es mayor que 4. Al terminar, `a` es `[5, 8]`.",
       "opciones": [
@@ -242,6 +262,7 @@
     },
     {
       "id": "vf-con-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Alguien mira el 3, el 23 y el 43 y afirma: «Todo número que termina en 3 es primo». El 13, que quedó afuera de esa prueba, es un contraejemplo de esa frase.",
       "opciones": [
@@ -254,6 +275,7 @@
     },
     {
       "id": "vf-con-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Alguien afirma: «Todo número mayor que 10 tiene dos cifras», y da veinte ejemplos correctos. El 100 alcanza para rechazar la frase.",
       "opciones": [
@@ -266,6 +288,7 @@
     },
     {
       "id": "vf-con-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función tiene que devolver el menor de dos números y devuelve el primero de los dos, sin compararlos. La entrada 2, 7 alcanza para mostrar el error.",
       "opciones": [
@@ -278,6 +301,7 @@
     },
     {
       "id": "vf-con-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un juego da otra tirada con menos de 3 puntos y con más de 20. El programa la da si `p < 3 or p > 17`. Los únicos puntajes enteros en que se contradicen son 18, 19 y 20.",
       "opciones": [
@@ -290,6 +314,7 @@
     },
     {
       "id": "vf-con-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función dice que un número entero es par si termina en 2, 4, 6 u 8, y que los demás son impares. El menor número mayor que 0 con el que falla es el 20.",
       "opciones": [
@@ -302,6 +327,7 @@
     },
     {
       "id": "vf-con-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función solo puede recibir `\"s\"` o `\"n\"`, y con cada una devuelve lo pedido. Con esas dos pruebas queda comprobada para todas sus entradas.",
       "opciones": [
@@ -314,6 +340,7 @@
     },
     {
       "id": "vf-con-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función recibe una lista con al menos un número y tiene que decir si hay dos iguales. Solo compara el primero con cada uno de los demás. La lista más corta con la que falla tiene 3 números.",
       "opciones": [
@@ -326,6 +353,7 @@
     },
     {
       "id": "vf-con-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función recibe una lista con al menos un número y tiene que devolver el más grande. Devuelve el último. La lista más corta con la que falla tiene 3 números.",
       "opciones": [
@@ -338,6 +366,7 @@
     },
     {
       "id": "vf-con-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "`a` es `True` y `b` es `False`. Con esos valores, `not (a and b)` y `not a and not b` dan lo mismo.",
       "opciones": [
@@ -350,6 +379,7 @@
     },
     {
       "id": "vf-con-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Hay monedas de 2 y de 5, todas las que hagan falta, y no hay vuelto. El 3 demuestra que es falsa la frase «Se puede pagar cualquier importe entero desde 2».",
       "opciones": [
@@ -362,6 +392,7 @@
     },
     {
       "id": "vf-fun-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función multiplica todos los números de una lista y guarda la cuenta en `r`. Si `r` empieza en 0, devuelve 0 con cualquier lista.",
       "opciones": [
@@ -374,6 +405,7 @@
     },
     {
       "id": "vf-fun-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se pide contar los números mayores que 5 de una lista de enteros, y la función pregunta `if n >= 5`. Cambiar esa condición por `n > 6` la corrige para cualquier lista.",
       "opciones": [
@@ -386,6 +418,7 @@
     },
     {
       "id": "vf-fun-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se pide el doble de la suma de `a` y `b`, y la función devuelve `a + b * 2`. Cambiarla por `(a + b) * 2` corrige el resultado con 1 y 3.",
       "opciones": [
@@ -398,6 +431,7 @@
     },
     {
       "id": "vf-fun-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Para contar palabras, un bucle cumple `if p in c: c[p] = c[p] + 1`, sin `else`, y `c` empieza vacío. Con la lista `[\"eco\", \"eco\"]`, `c` queda en `{\"eco\": 1}`.",
       "opciones": [
@@ -410,6 +444,7 @@
     },
     {
       "id": "vf-fun-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Dos funciones se diferencian en esto: una pregunta `if q > 5` y la otra, `if q <= 5`, y tienen los dos `return` cambiados de lugar. Devuelven lo mismo con cualquier entero.",
       "opciones": [
@@ -422,6 +457,7 @@
     },
     {
       "id": "vf-fun-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se pide decir si `n` está entre 10 y 20, con los dos incluidos. La línea `return n >= 10 or n <= 20` hace lo pedido con cualquier número.",
       "opciones": [
@@ -434,6 +470,7 @@
     },
     {
       "id": "vf-fun-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función busca si hay algún 0 en una lista. `hay` empieza en `False` y pasa a `True` al encontrar uno. Agregar un `else` que la ponga en `False` hace que falle con `[0, 5]`.",
       "opciones": [
@@ -446,6 +483,7 @@
     },
     {
       "id": "vf-fun-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En la función `def g(n)`, la única línea de adentro es `return n * 3`. Si se cambia solo la primera línea por `def g(numero)`, `g(2)` sigue dando 6. No hay otra variable `n`.",
       "opciones": [
@@ -458,6 +496,7 @@
     },
     {
       "id": "vf-fun-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "La función `cabe(alto, tope)` tiene una sola línea adentro: `return alto <= 200`. Con esa línea, `cabe(210, 230)` devuelve `True`.",
       "opciones": [
@@ -470,6 +509,7 @@
     },
     {
       "id": "vf-fun-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Se pide una función que devuelva `True` si `n` es mayor que 10 y `False` si no lo es. La línea `return n > 10`, sin ningún `if`, hace lo pedido.",
       "opciones": [
@@ -482,6 +522,7 @@
     },
     {
       "id": "vf-def-01",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Alguien lee un libro de a una página por vuelta. La frase «Las páginas leídas más las que faltan suman lo mismo que al principio» vale después de cada vuelta.",
       "opciones": [
@@ -494,6 +535,7 @@
     },
     {
       "id": "vf-def-02",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un bucle sigue mientras haya más de una ficha, y en cada vuelta alguien saca una o dos, como quiera. Con 12 fichas puede dar vueltas sin fin.",
       "opciones": [
@@ -506,6 +548,7 @@
     },
     {
       "id": "vf-def-03",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "En un papel hay un 100. Mientras no sea 0, en cada vuelta se lo cambia por su mitad, redondeada para abajo. Esa repetición termina.",
       "opciones": [
@@ -518,6 +561,7 @@
     },
     {
       "id": "vf-def-04",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un patio cuadrado se cubre con baldosas iguales, también cuadradas. Uno con 8 baldosas por lado lleva el doble que uno con 4 por lado.",
       "opciones": [
@@ -530,6 +574,7 @@
     },
     {
       "id": "vf-def-05",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función devuelve cuántos números de una lista son mayores que 10. Si antes se duplica cada número de la lista, el resultado queda igual o sube.",
       "opciones": [
@@ -542,6 +587,7 @@
     },
     {
       "id": "vf-def-06",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un bucle recorre una lista y guarda en `u` cada número mayor que 10, en lugar del que había. Con cualquier lista, si se la da vuelta, `u` termina igual.",
       "opciones": [
@@ -554,6 +600,7 @@
     },
     {
       "id": "vf-def-07",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función suma los números de una lista de enteros, de a uno. Si se da vuelta la lista, devuelve lo mismo.",
       "opciones": [
@@ -566,6 +613,7 @@
     },
     {
       "id": "vf-def-08",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una función suma los números de una lista en `total`, que empieza en 0. Si empezara en 5, el resultado con cualquier lista sería cinco veces mayor.",
       "opciones": [
@@ -578,6 +626,7 @@
     },
     {
       "id": "vf-def-09",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Un bucle recorre una lista entera y suma cada número en `total`. La frase «`total` es la suma de los ya recorridos» vale al empezar y cada vuelta la conserva. Con eso alcanza para demostrar que al final `total` es la suma de la lista.",
       "opciones": [
@@ -590,6 +639,7 @@
     },
     {
       "id": "vf-def-10",
+      "nivel": "esencial",
       "tipo": "opcion",
       "enunciado": "Una fila de sillas crece de a dos por vez. Con ese dato queda demostrado que la cantidad de sillas es par.",
       "opciones": [

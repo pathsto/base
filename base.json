@@ -31,12 +31,14 @@
     {
       "id": "probabilidad",
       "titulo": "Probabilidad y estadística",
-      "requiere": ["logica"]
+      "requiere": ["logica"],
+      "requiere_con_niveles": []
     },
     {
       "id": "modelos-ia",
       "titulo": "Cómo funcionan los modelos de IA",
-      "requiere": ["programacion", "logica"]
+      "requiere": ["programacion", "logica"],
+      "requiere_con_niveles": ["programacion"]
     }
   ]
 }
