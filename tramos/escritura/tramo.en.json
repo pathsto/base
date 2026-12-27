@@ -13,7 +13,7 @@
     "comprobar": "Let a few days go by and repeat the steps to the letter, without looking at the result, or ask your assistant to follow them and say where it had to guess. Compare with the original evidence. Fix the first ambiguous step and check whether the summary hides a limitation of the finding."
   },
   "objetivo": "Write findings that another person can reproduce and that whoever decides understands.",
-  "objetivo_con_niveles": "With the essential classes: read a technical advisory in English and explain it to whoever administers and whoever decides, and write a finding someone else can repeat. The full report, conveying the risk and defending it out loud are for going deeper.",
+  "objetivo_con_niveles": "With the essential classes: read a technical advisory in English and explain it to whoever administers and whoever decides, and write a finding someone else can repeat. Writing the full report, conveying the risk and defending the finding out loud are for going deeper.",
   "contenidos": [
     "Reading technical documentation",
     "Reproducible findings",

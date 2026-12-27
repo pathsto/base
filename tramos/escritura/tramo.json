@@ -15,7 +15,7 @@
     "comprobar": "Dejá pasar unos días y repetí los pasos al pie de la letra, sin mirar el resultado, o pedile a tu asistente que los siga y diga dónde tuvo que adivinar. Cotejá con la evidencia original. Corregí el primer paso ambiguo y revisá si el resumen oculta algún límite del hallazgo."
   },
   "objetivo": "Escribir hallazgos que otra persona pueda reproducir y que quien decide entienda.",
-  "objetivo_con_niveles": "Con las clases esenciales: leer un aviso técnico en inglés y explicarlo a quien administra y a quien decide, y escribir un hallazgo que otra persona pueda repetir. El informe completo, contar el riesgo y defenderlo en voz alta es para profundizar.",
+  "objetivo_con_niveles": "Con las clases esenciales: leer un aviso técnico en inglés y explicarlo a quien administra y a quien decide, y escribir un hallazgo que otra persona pueda repetir. Escribir el informe completo, contar el riesgo y defender el hallazgo en voz alta es para profundizar.",
   "contenidos": [
     "Lectura de documentación técnica en inglés",
     "Hallazgos reproducibles",
