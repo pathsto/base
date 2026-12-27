@@ -47,10 +47,10 @@
       "aprueba": 16,
       "minimo_por_criterio": 2,
       "criterios": [
-        { "prefijo": "vf-cal", "nombre": "Calcular una probabilidad y decir qué supone", "clases": [1, 2, 3, 4, 5, 6] },
+        { "prefijo": "vf-cal", "nombre": "Calcular una probabilidad y decir qué supone", "clases": [1, 2, 3, 4, 5, 6, 12, 13] },
         { "prefijo": "vf-umb", "nombre": "Elegir un umbral y defenderlo", "clases": [7, 8] },
         { "prefijo": "vf-int", "nombre": "Leer un intervalo", "clases": [12, 13, 15] },
-        { "prefijo": "vf-inf", "nombre": "Separar lo que un informe sostiene de lo que no", "clases": [11, 14, 16, 17] },
+        { "prefijo": "vf-inf", "nombre": "Separar lo que un informe sostiene de lo que no", "clases": [11, 12, 13, 14, 15, 16, 17] },
         { "prefijo": "vf-cam", "nombre": "Predecir un cambio y comprobarlo", "clases": [5, 9, 10, 12] }
       ]
     }

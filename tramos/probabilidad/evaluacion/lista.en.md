@@ -1,5 +1,5 @@
 ---
-original: 1b8093d87f6b
+original: 50c785be5e81
 ---
 
 # Checklist for Probability and statistics
@@ -98,17 +98,17 @@ A wrong prediction does not lower the criterion if your explanation finds what y
 | 1. Compute a probability | 1 · What a 30% means; 2 · Counting every case; 3 · When a fact changes the probability; 4 · At least one; 5 · From the base rate to the alarm; 6 · A second test |
 | 2. Choose a threshold | 7 · How much you expect to gain or lose; 8 · Where to set the threshold |
 | 3. Read an interval | 12 · How much an estimate changes; 13 · An interval for a proportion; 15 · How big the difference is |
-| 4. What a report supports | 11 · Who the sample represents; 14 · Could it have been chance?; 16 · Many comparisons; 17 · They move together: does one cause the other? |
+| 4. What a report supports | 5 · From the base rate to the alarm; 11 · Who the sample represents; 12 · How much an estimate changes; 13 · An interval for a proportion; 14 · Could it have been chance?; 15 · How big the difference is; 16 · Many comparisons; 17 · They move together: does one cause the other? |
 | 5. Predict a change | 5 · From the base rate to the alarm; 9 · Look at the data before summarizing; 10 · How much a repeated result varies; 12 · How much an estimate changes |
 
 **To start with what was missing:**
 
 - The table: class 5.
-- Which group to divide by, in the report too: class 3.
-- What the calculation assumes: classes 1 and 4.
+- Which group to divide by, in the report too: classes 5 and 3.
+- What the calculation assumes: classes 5, 1 and 4.
 - Carrying the errors from the test over to the place of use: class 8.
 - The interval for one group: class 13. For a difference: class 15.
-- Two groups that were already different, or someone picked for being the best: class 17. The best out of many: class 16.
+- Two groups that were already different: classes 15 and 17. Someone picked for being the best: class 17. The best out of many: class 16.
 - Predicting with another base rate: class 5. With another sample: class 12.
 
 Class 18 · Integrative review mixes all five criteria: use it to practice again before another case.

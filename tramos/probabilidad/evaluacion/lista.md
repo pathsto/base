@@ -94,17 +94,17 @@ Una predicción equivocada no baja el criterio si tu explicación encuentra qué
 | 1. Calcular una probabilidad | 1 · Qué quiere decir un 30 %; 2 · Contar todos los casos; 3 · Cuando un dato cambia la probabilidad; 4 · Al menos uno; 5 · De la tasa base a la alarma; 6 · Una segunda prueba |
 | 2. Elegir un umbral | 7 · Cuánto se espera ganar o perder; 8 · Dónde poner el umbral |
 | 3. Leer un intervalo | 12 · Cuánto cambia una estimación; 13 · Un intervalo para una proporción; 15 · Cuánto es la diferencia |
-| 4. Qué sostiene un informe | 11 · A quién representa la muestra; 14 · ¿Pudo ser azar?; 16 · Muchas comparaciones; 17 · Se mueven juntos: ¿uno causa el otro? |
+| 4. Qué sostiene un informe | 5 · De la tasa base a la alarma; 11 · A quién representa la muestra; 12 · Cuánto cambia una estimación; 13 · Un intervalo para una proporción; 14 · ¿Pudo ser azar?; 15 · Cuánto es la diferencia; 16 · Muchas comparaciones; 17 · Se mueven juntos: ¿uno causa el otro? |
 | 5. Predecir un cambio | 5 · De la tasa base a la alarma; 9 · Mirar los datos antes de resumirlos; 10 · Cuánto varía lo que se repite; 12 · Cuánto cambia una estimación |
 
 **Para empezar por lo que faltó:**
 
 - La tabla: clase 5.
-- Por qué grupo dividir, también en el informe: clase 3.
-- Qué supone la cuenta: clases 1 y 4.
+- Por qué grupo dividir, también en el informe: clases 5 y 3.
+- Qué supone la cuenta: clases 5, 1 y 4.
 - Pasar los errores de la prueba al lugar de uso: clase 8.
 - El intervalo de un grupo: clase 13. El de una diferencia: clase 15.
-- Dos grupos que ya eran distintos, o alguien elegido por ser el mejor: clase 17. El mejor entre muchos: clase 16.
+- Dos grupos que ya eran distintos: clases 15 y 17. Alguien elegido por ser el mejor: clase 17. El mejor entre muchos: clase 16.
 - Predecir con otra tasa base: clase 5. Con otra muestra: clase 12.
 
 La clase 18 · Repaso integrador mezcla los cinco criterios: sirve para volver a practicar antes de otro caso.

@@ -15,14 +15,14 @@
     {
       "id": "rep-2",
       "tipo": "abierta",
-      "enunciado": "El mismo club ficticio tiene 200 personas. 50 van a natación, 40 usan lentes y 10 hacen las dos cosas. ¿Cuántas van a natación sin usar lentes? ¿Cuántas no hacen ninguna de las dos cosas?",
+      "enunciado": "Para contar a quienes están en al menos uno de dos grupos, sumá los dos y restá a quienes están en ambos: los habías contado dos veces. El mismo club ficticio tiene 200 personas. 50 van a natación, 40 usan lentes y 10 hacen las dos cosas. ¿Cuántas van a natación sin usar lentes? ¿Cuántas no hacen ninguna de las dos cosas?",
       "respuesta_modelo": "40 van a natación sin usar lentes. 120 no hacen ninguna de las dos cosas.",
       "explicacion": "Natación sin lentes es una diferencia: 50 − 10 = 40. Para «ninguna de las dos», primero contá la unión: 50 + 40 − 10 = 80. El resto es el complemento: 200 − 80 = 120. Si te dio 110, sumaste 50 + 40 y contaste dos veces a las 10 personas que hacen ambas cosas."
     },
     {
       "id": "rep-3",
       "tipo": "opcion",
-      "enunciado": "Regla ficticia de una oficina: «Si a la impresora le falta papel, se enciende la luz roja». La luz roja está encendida. ¿Qué podés concluir, solo con la regla?",
+      "enunciado": "Una regla «si pasa A, pasa B» no dice que, si pasó B, haya pasado A. Regla ficticia de una oficina: «Si a la impresora le falta papel, se enciende la luz roja». La luz roja está encendida. ¿Qué podés concluir, solo con la regla?",
       "opciones": [
         "Que le falta papel",
         "Que no le falta papel",

@@ -1,7 +1,7 @@
 {
   "id": "probabilidad/05",
   "titulo": "De la tasa base a la alarma",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "publicada",
   "saber_antes": [
     "Quien está en dos grupos se cuenta una sola vez. Y «si pasa A, pasa B» no dice que, si pasa B, haya pasado A.",
