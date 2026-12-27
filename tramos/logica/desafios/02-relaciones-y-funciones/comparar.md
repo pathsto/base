@@ -1,8 +1,4 @@
-# Para comparar · Decidir si una relación entre conjuntos es una función
-
-**Abrilo con tu trabajo terminado.** La parte 1 trae controles sin la solución. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+La parte 1 trae controles. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. Controles
 
@@ -29,7 +25,7 @@ R tiene 4 + 3 − 1 = 6 pares: (campana, 2) está en las dos planillas y cuenta 
 
 La campana no lo impide: las dos planillas dicen lo mismo. Tampoco lo impide que el ánfora y la campana compartan la vitrina 2.
 
-**El objetivo 1 queda en «logrado»** si tus conjuntos y pares son estos, y nombraste la daga y el farol, cada una con su condición, y ninguna otra.
+**El objetivo 1 queda en «logrado»** si tus conjuntos y pares son estos, decidiste que f y g sí son funciones y nombraste la daga y el farol, cada una con su condición, y ninguna otra.
 
 ## 3. La parte que sirve y el arreglo
 
@@ -55,7 +51,7 @@ En las dos, la daga y el farol quedan en las vitrinas 3 y 4, una en cada una, y 
 
 **Ninguna función de A en B es inyectiva.** Son 6 piezas y 4 vitrinas: alguna vitrina recibe dos o más.
 
-**El objetivo 2 queda en «logrado»** si tu H es este, tu arreglo es uno de los dos y cada respuesta nombra la pieza o la vitrina que la decide. Sacar un par de la daga y poner el farol en la vitrina 1 o en la 2 da una función, pero no sobreyectiva.
+**El objetivo 2 queda en «logrado»** si tu H es este, tu arreglo es uno de los dos, explicaste por qué un solo cambio no alcanza y cada respuesta nombra la pieza o la vitrina que la decide. Sacar un par de la daga y poner el farol en la vitrina 1 o en la 2 da una función, pero no sobreyectiva.
 
 ## 4. La nota
 
@@ -73,7 +69,14 @@ En las dos, la daga y el farol quedan en las vitrinas 3 y 4, una en cada una, y 
 
 **Otra condición que sirve:** D ∩ E = ∅. La demostración es la misma, y el último caso no puede pasar: x tendría que estar en los dos conjuntos. Es más exigente que la anterior, porque prohíbe que las dos personas anoten la misma pieza.
 
-**El objetivo 3 queda en «logrado»** si tenés las tres cosas: un contraejemplo, una condición que arregla la nota y una demostración para un x cualquiera, con las dos partes y con el renglón donde usás la condición.
+**Si la tuya es otra,** tiene que alcanzar y respetar los dos límites del punto 4:
+
+- **No repite la conclusión.** «Que f ∪ g cumpla la unicidad» no vale.
+- **No obliga a que f y g sean la misma función.** «Que D = E y f(x) = g(x) para todo x de D» no vale.
+
+Para ver si alcanza, usala en el caso de un par en f y el otro en g: de tu condición tiene que salir que y = z, o que ese caso no puede pasar.
+
+**El objetivo 3 queda en «logrado»** si tenés las tres cosas: un contraejemplo, una condición que arregla la nota y respeta los dos límites, y una demostración para un x cualquiera, con las dos partes y con el renglón donde usás la condición.
 
 | Error común | Qué falta |
 |---|---|
@@ -86,7 +89,7 @@ En las dos, la daga y el farol quedan en las vitrinas 3 y 4, una en cada una, y 
 
 - **Los tres objetivos en «logrado»:** el desafío está cumplido. Guardá tu trabajo.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** pedile la pieza y sus pares y buscalos en las planillas. Si habla de la demostración, pedile el renglón y el caso que falta, y comparalo con la parte 4.
+- **Si usás un asistente y te dice otra cosa,** pedile la pieza y sus pares y buscalos en las planillas. Si habla de la demostración, pedile el renglón y el caso que falta, y comparalo con la parte 4.
 
 **Para ir más lejos, si querés:** la primera condición es la más débil posible. Si f ∪ g es función y x está en D ∩ E, entonces (x, f(x)) y (x, g(x)) están en f ∪ g, y la unicidad obliga a que f(x) = g(x).
 

@@ -16,7 +16,7 @@
     {
       "id": "d1-2",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. Escribiste la negación de una afirmación sobre un grupo de bicicletas. Un agente contesta: «Todavía no. Con una sola bicicleta, roja y sin luz, la afirmación original vale V y tu negación vale F». Hacés la cuenta y los dos valores son esos. ¿Qué muestra ese caso?",
+      "enunciado": "Caso ficticio. Escribiste la negación de una afirmación sobre un grupo de bicicletas. Un asistente contesta: «Todavía no. Con una sola bicicleta, roja y sin luz, la afirmación original vale V y tu negación vale F». Hacés la cuenta y los dos valores son esos. ¿Qué muestra ese caso?",
       "opciones": [
         "No muestra ningún error: ahí tu negación da lo opuesto, como tiene que ser.",
         "Que tu negación está mal, porque da F.",
@@ -24,7 +24,7 @@
         "Que la afirmación original es verdadera en cualquier grupo."
       ],
       "correcta": 0,
-      "explicacion": "**No muestra ningún error.** Una negación tiene que valer F cuando la original vale V. Para mostrar que la tuya está mal, el agente tendría que dar un grupo en el que las dos valgan lo mismo. **Que dé F** no es una falla: es lo que corresponde ahí. **Que esté bien siempre** tampoco sale de un solo grupo: puede fallar en otro. **Que la original sea verdadera siempre** tampoco: el caso habla de una bicicleta."
+      "explicacion": "**No muestra ningún error.** Una negación tiene que valer F cuando la original vale V. Para mostrar que la tuya está mal, el asistente tendría que dar un grupo en el que las dos valgan lo mismo. **Que dé F** no es una falla: es lo que corresponde ahí. **Que esté bien siempre** tampoco sale de un solo grupo: puede fallar en otro. **Que la original sea verdadera siempre** tampoco: el caso habla de una bicicleta."
     },
     {
       "id": "d1-3",

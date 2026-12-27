@@ -1,12 +1,8 @@
 ---
-original: 372fe40c5481
+original: 5adf61af5afd
 ---
 
-# For comparison · Justify a congruence by induction
-
-**Open it once your work is finished.** Part 1 has checks without the solution. The solution starts in part 2.
-
-Use it to validate your work without an agent. Use it too to review what an agent told you.
+Part 1 has checks. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. Checks
 
@@ -84,7 +80,9 @@ $$
 
 - **Objective 1:** P(n) with no “for every” inside, case 0 in the first proof and cases 0 and 1 in the second, with their numbers.
 - **Objective 2:** in both, an arbitrary k, a hypothesis that covers what you use, a line that cannot be covered up and correct calculations all the way to P(k + 1).
-- **Objective 3:** in both, from which n it holds and why; 77 and 59, with the calculation; and “only n = 0” in point 4, with the reason.
+- **Objective 3:** in both, from which n it holds and why; 77 and 59, with the calculation (if you checked more base cases, the first one your step reaches, which is in the table in part 1); and “only n = 0” in point 4, with the reason.
+
+**If your step is written in another way,** check it line by line. Try each line with a small k: if it fails, the line is wrong. If it does not fail, you still have to say which rule justifies it for any k.
 
 | Common mistake | What is missing |
 |---|---|
@@ -99,6 +97,6 @@ $$
 
 - **All three objectives “achieved”:** the challenge is complete. Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** ask it for the line and a small k that shows the mistake, and do the calculation. If both sides are congruent for that k, the example shows nothing: ask for another one, or see whether your line follows from the previous ones.
+- **If you use an assistant and it tells you something else,** ask it for the line and a small k that shows the mistake, and do the calculation. If both sides are congruent for that k, the example shows nothing: ask for another one, or see whether your line follows from the previous ones.
 
 > **Source:** the claims and the proofs are our own.
