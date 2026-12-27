@@ -1,10 +1,12 @@
 ---
-original: 97e6721c8442
+original: 53439394a74e
 ---
+
+**`comprobar.en.py` is for the end.** It compares your tests and your program with the request. When you finish, download it from “Working files” and follow the steps in “Check your work”.
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
 
-**If you did only the essential classes, there is a shorter version.** Making your tests uncover each fault uses classes 14 and 15, to go deeper: you can skip it. Hand in the tests you wrote and your fixed program, and choose “essential” when you check.
+**If you did only the essential classes, do objectives 1 and 3;** objective 2 uses classes 14 and 15, to go deeper. Hand in the tests you wrote and your fixed program, and choose “essential” when you check.
 
 - **Allowed help: documentation.** The class readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html) are fine. The assistant only comes in after you check, if you want hints.
 - **Where to do it.** On [Python Tutor](https://pythontutor.com/visualize.html), with Python 3.11, free, with no account and nothing to install. If it does not open, use the console at [python.org/shell](https://www.python.org/shell/) or follow the calls with a pencil.
@@ -60,7 +62,7 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 
 ## Check your work
 
-`comprobar.en.py` is under “Working files”. The link opens GitHub: download it with the “Download raw file” button. It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
+Download `comprobar.en.py` from “Working files”. It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
 
 1. **Open it once you have finished** and look only at the top part. Further down it has a solution and the faulty versions: there is a notice where they start.
 2. **Fill in** the version you did, your tests and your program. Save it and run it.

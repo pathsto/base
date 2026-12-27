@@ -1,6 +1,8 @@
+**`comprobar.py` es para el final.** Compara tus pruebas y tu programa con el pedido. Cuando termines, descargalo desde «Archivos de trabajo» y seguí los pasos de «Comprobá tu trabajo».
+
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas y lo arreglás.
 
-**Si hiciste solo las clases esenciales, hay una versión más corta.** Que tus pruebas descubran cada falla usa las clases 14 y 15, para profundizar: podés saltearlo. Entregá las pruebas que hayas escrito y tu programa arreglado, y elegí «esencial» al comprobar.
+**Si hiciste solo las clases esenciales, hacé los objetivos 1 y 3;** el 2 usa las clases 14 y 15, para profundizar. Entregá las pruebas que hayas escrito y tu programa arreglado, y elegí «esencial» al comprobar.
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién después de comprobar, si querés pistas.
 - **Dónde se hace.** En [Python Tutor](https://pythontutor.com/visualize.html), con Python 3.11, gratis, sin cuenta y sin instalar nada. Si no abre, usá la consola de [python.org/shell](https://www.python.org/shell/) o seguí las llamadas con lápiz.
@@ -56,7 +58,7 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 
 ## Comprobá tu trabajo
 
-`comprobar.py` está en «Archivos de trabajo». El enlace abre GitHub: bajalo con el botón «Download raw file». Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
+Descargá `comprobar.py` desde «Archivos de trabajo». Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
 
 1. **Abrilo cuando hayas terminado** y mirá solo la parte de arriba. Más abajo trae una solución y las versiones falladas: hay un aviso donde empiezan.
 2. **Completá** la versión que hiciste, tus pruebas y tu programa. Guardalo y corrélo.

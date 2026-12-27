@@ -1,8 +1,8 @@
 ---
-original: fc22971cd111
+original: 69b843b0cb3d
 ---
 
-Part 1 has results. The solution appears from part 2 on. It is enough to validate your work without an assistant. You can also use it to review what one told you.
+Part 1 has results. The solution appears from part 2 on. It is enough to validate your work without an assistant. If you use one, it also helps you review what it tells you.
 
 If you ran `comprobar.en.py`, the calculations of parts 1 and 2 are already done, and you can go on to part 3. If you do not have Python on your machine, this is enough.
 
@@ -144,6 +144,6 @@ The program you got has three different causes. Explaining one of them well is e
 
 - **The objectives of your version “achieved”:** the challenge is complete. That means all three in the full version, and 1 and 3 in the essential one. Keep your tests and your program.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an assistant told you something else,** take its input, work out the expected result with the rules and run the two programs that meet the request, the one in part 2 and the one in part 3. If both match your calculation, the assistant was wrong.
+- **If you use an assistant and it tells you something else,** take its input, work out the expected result with the rules and run the two programs that meet the request, the one in part 2 and the one in part 3. If both match your calculation, the assistant was wrong.
 
 > **Source:** the programs, the versions and the cases are our own.
