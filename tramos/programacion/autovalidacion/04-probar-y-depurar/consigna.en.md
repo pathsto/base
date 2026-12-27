@@ -1,5 +1,5 @@
 ---
-original: 4940f217e0b2
+original: ad35287d34ff
 ---
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
@@ -60,7 +60,8 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 
 ## If you validate with an assistant
 
-- **Before you send it the text,** fill in the line “Version I did”, near the top: “essential” or “full”.
+- **Copy the text once your work is finished, and without reading it all:** it has the faults and several results.
+- **Before you send it,** fill in the line “Version I did”, near the top: “essential” or “full”.
 - **When it asks for your work,** paste your tests and your program in a single message.
 - **For each objective it answers** “achieved” or “not yet”, with a specific case. In the essential version, objective 2 goes as “not applicable” and does not count.
 - **If something is missing,** it gives you a hint and not the solution. Fix it, run all your tests again and paste your whole work once more.

@@ -48,7 +48,7 @@ def cambios(cortes, largo):
     return veces
 ```
 
-**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas.
+**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas. Si hiciste la versión esencial, con esto terminás: lo que sigue de esta parte es del objetivo 2.
 
 **Después hacé estos cambios de a uno.** Corré tus pruebas y volvé al programa correcto antes del siguiente. Con cada cambio, por lo menos una prueba tuya **no** tiene que coincidir. Las tres primeras son las fallas del programa que recibiste, cada una sola.
 

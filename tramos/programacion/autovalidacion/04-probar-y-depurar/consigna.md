@@ -56,7 +56,8 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 
 ## Si validás con un asistente
 
-- **Antes de mandarle el texto,** completá la línea «Versión que hice», que está al comienzo: «esencial» o «completa».
+- **Copiá el texto con tu trabajo terminado y sin leerlo entero:** trae las fallas y varios resultados.
+- **Antes de mandarlo,** completá la línea «Versión que hice», que está al comienzo: «esencial» o «completa».
 - **Cuando te pida el trabajo,** pegá tus pruebas y tu programa en un solo mensaje.
 - **Por cada objetivo contesta** «logrado» o «todavía no», con un caso concreto. En la versión esencial, el objetivo 2 va como «no corresponde» y no cuenta.
 - **Si falta algo,** te da una pista y no la solución. Corregí, corré todas tus pruebas de nuevo y volvé a pegar tu trabajo entero.

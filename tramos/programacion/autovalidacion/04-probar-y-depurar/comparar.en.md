@@ -1,5 +1,5 @@
 ---
-original: 6dc4b2244684
+original: ec3f139a47ed
 ---
 
 Part 1 has results. The solution appears from part 2 on. It is enough to validate your work without an assistant. You can also use it to review what one told you.
@@ -52,7 +52,7 @@ def changes(cuts, length):
     return times
 ```
 
-**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match.
+**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match. If you did the essential version, you finish here: the rest of this part belongs to objective 2.
 
 **Then make these changes one at a time.** Run your tests and go back to the correct program before the next one. With each change, at least one of your tests must **not** match. The first three are the faults of the program you got, each on its own.
 
