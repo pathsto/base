@@ -1,7 +1,7 @@
 // Controles del plan de la base que no necesitan la app: base.json se lee y tiene lo que pide, los ids no se repiten,
 // las correlativas apuntan a tramos de la base y no forman ciclos, y cada carpeta de tramos/ es un tramo de la
 // base con su tramo.json del mismo id. El validador completo (esquemas, clases, laboratorios, desafíos, traducciones)
-// es el de la app, pathsto/app: su CI valida el main de este repo, y se corre a mano con npm run validar -- ../base.
+// es el de la app, pathsto/app: corre en el mismo trabajo (validacion.yml), y a mano con npm run validar -- ../base.
 // Uso: node .github/validar-base.mjs
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
