@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "estado": "borrador",
   "validacion": "agente",
+  "archivos": ["comprobar.py"],
   "clases": ["programacion/12", "programacion/13", "programacion/14", "programacion/15"],
   "objetivos": [
     "Escribir pruebas en las que lo esperado sale de las cinco reglas del pedido",

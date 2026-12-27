@@ -1,8 +1,8 @@
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas y lo arreglás.
 
-**Si hiciste solo las clases esenciales, hay una versión más corta.** Que tus pruebas descubran cada falla usa las clases 14 y 15, para profundizar: podés saltearlo. Entregá las pruebas que hayas escrito y tu programa arreglado, y validá con «esencial».
+**Si hiciste solo las clases esenciales, hay una versión más corta.** Que tus pruebas descubran cada falla usa las clases 14 y 15, para profundizar: podés saltearlo. Entregá las pruebas que hayas escrito y tu programa arreglado, y elegí «esencial» al comprobar.
 
-- **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién para validar.
+- **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién después de comprobar, si querés pistas.
 - **Dónde se hace.** En [Python Tutor](https://pythontutor.com/visualize.html), con Python 3.11, gratis, sin cuenta y sin instalar nada. Si no abre, usá la consola de [python.org/shell](https://www.python.org/shell/) o seguí las llamadas con lápiz.
 
 ## El pedido
@@ -54,16 +54,34 @@ Un solo texto con dos partes:
 
 Guardá también una copia del programa recibido. Tus pruebas tienen que servir para los dos.
 
-## Si validás con un asistente
+## Comprobá tu trabajo
 
-- **Copiá el texto con tu trabajo terminado y sin leerlo entero:** trae las fallas y varios resultados.
-- **Antes de mandarlo,** completá la línea «Versión que hice», que está al comienzo: «esencial» o «completa».
-- **Cuando te pida el trabajo,** pegá tus pruebas y tu programa en un solo mensaje.
-- **Por cada objetivo contesta** «logrado» o «todavía no», con un caso concreto. En la versión esencial, el objetivo 2 va como «no corresponde» y no cuenta.
-- **Si falta algo,** te da una pista y no la solución. Corregí, corré todas tus pruebas de nuevo y volvé a pegar tu trabajo entero.
+`comprobar.py` está en «Archivos de trabajo». El enlace abre GitHub: bajalo con el botón «Download raw file». Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
+
+1. **Abrilo cuando hayas terminado** y mirá solo la parte de arriba. Más abajo trae una solución y las versiones falladas: hay un aviso donde empiezan.
+2. **Completá** la versión que hiciste, tus pruebas y tu programa. Guardalo y corrélo.
+3. **Leé el resultado por objetivo.** Cada caso muestra la entrada, lo esperado y lo que devolvió tu programa.
+   - `NO COINCIDE`: hubo un resultado y es otro. Seguí ese caso en papel.
+   - `ERROR`: el programa se detuvo o no terminó. No hubo resultado: arreglá eso primero.
+   - `SE ESCAPA`, solo en la completa: ninguna prueba tuya nota esa versión fallada.
+4. **Corregí y corrélo de nuevo.** Un arreglo puede romper lo que andaba.
+
+El archivo muestra qué casos coinciden y no decide por vos si dominás el tema. Muchos casos que coinciden tampoco lo demuestran para cualquier lista.
+
+**Si no tenés Python en tu máquina,** usá «Compará tu solución»: alcanza sola, con Python Tutor o con lápiz.
+
+### Con tus palabras
+
+**¿Por qué falla en el objetivo 3 el programa que recibiste?** Si el tuyo todavía no coincide en algún caso, contestá sobre el tuyo. Escribí dos o tres oraciones con una entrada, la vuelta en la que se aparta de las reglas y la causa. Después comparala con la parte 4 de «Compará tu solución».
+
+### Si querés ayuda de un asistente
+
+Es optativo. Te da pistas y te hace preguntas, y no decide si está bien.
+
+- **Cuando te pida el trabajo,** pegá en un solo mensaje tus pruebas, tu programa y lo que mostró `comprobar.py`. Si no lo pudiste correr, decíselo.
 - Si buscás una entrada y no te sale, decíselo: te la muestra y vos calculás lo esperado.
-- **Para comprobar un caso,** calculá lo esperado en papel, con las reglas del pedido, y corré esa llamada en Python Tutor. Si no coincide con lo que dijo, vale lo que comprobaste: mostráselo y pedile que revise.
-- **Si inventa reglas, te da la solución o sigue confundido,** empezá un chat nuevo o validate con «Compará tu solución».
+- **Si dice algo distinto de lo que ves,** calculá ese caso en papel, con las reglas del pedido, y corré la llamada. Vale lo que comprobaste.
+- **Si inventa reglas, te da la solución o sigue confundido,** empezá un chat nuevo o seguí sin él.
 
 ## Si te trabás
 

@@ -1,12 +1,12 @@
 ---
-original: ad35287d34ff
+original: aaad8dcc2c8a
 ---
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
 
-**If you did only the essential classes, there is a shorter version.** Making your tests uncover each fault uses classes 14 and 15, to go deeper: you can skip it. Hand in the tests you wrote and your fixed program, and validate with “essential”.
+**If you did only the essential classes, there is a shorter version.** Making your tests uncover each fault uses classes 14 and 15, to go deeper: you can skip it. Hand in the tests you wrote and your fixed program, and choose “essential” when you check.
 
-- **Allowed help: documentation.** The class readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html) are fine. The assistant only comes in to validate.
+- **Allowed help: documentation.** The class readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html) are fine. The assistant only comes in after you check, if you want hints.
 - **Where to do it.** On [Python Tutor](https://pythontutor.com/visualize.html), with Python 3.11, free, with no account and nothing to install. If it does not open, use the console at [python.org/shell](https://www.python.org/shell/) or follow the calls with a pencil.
 
 ## The request
@@ -58,16 +58,34 @@ A single text with two parts:
 
 Keep a copy of the program you got as well. Your tests have to work with both.
 
-## If you validate with an assistant
+## Check your work
 
-- **Copy the text once your work is finished, and without reading it all:** it has the faults and several results.
-- **Before you send it,** fill in the line “Version I did”, near the top: “essential” or “full”.
-- **When it asks for your work,** paste your tests and your program in a single message.
-- **For each objective it answers** “achieved” or “not yet”, with a specific case. In the essential version, objective 2 goes as “not applicable” and does not count.
-- **If something is missing,** it gives you a hint and not the solution. Fix it, run all your tests again and paste your whole work once more.
+`comprobar.en.py` is under “Working files”. The link opens GitHub: download it with the “Download raw file” button. It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
+
+1. **Open it once you have finished** and look only at the top part. Further down it has a solution and the faulty versions: there is a notice where they start.
+2. **Fill in** the version you did, your tests and your program. Save it and run it.
+3. **Read the result by objective.** Each case shows the input, the expected result and what your program returned.
+   - `DOES NOT MATCH`: there was a result and it is a different one. Follow that case on paper.
+   - `ERROR`: the program stopped or did not end. There was no result: fix that first.
+   - `GETS PAST YOU`, only in the full version: none of your tests notices that faulty version.
+4. **Fix it and run it again.** A fix can break what used to work.
+
+The file shows which cases match and does not decide for you whether you master the topic. Many matching cases do not prove it for any list either.
+
+**If you do not have Python on your machine,** use “Compare your solution”: it is enough on its own, with Python Tutor or with a pencil.
+
+### In your own words
+
+**Why does the program you got fail objective 3?** If yours still does not match in some case, answer about yours. Write two or three sentences with an input, the round in which it departs from the rules and the cause. Then compare it with part 4 of “Compare your solution”.
+
+### If you want help from an assistant
+
+It is optional. It gives you hints and asks you questions, and it does not decide whether your work is right.
+
+- **When it asks for your work,** paste your tests, your program and what `comprobar.en.py` showed in a single message. If you could not run it, say so.
 - If you look for an input and cannot find it, say so: it shows it to you and you work out the expected result.
-- **To check a case,** work out the expected result on paper, with the rules of the request, and run that call on Python Tutor. If it does not match what the assistant said, what you checked is what counts: show it and ask it to review its answer.
-- **If it makes up rules, gives you the solution or stays confused,** start a new chat or validate with “Compare your solution”.
+- **If it says something different from what you see,** work out that case on paper, with the rules of the request, and run the call. What you checked is what counts.
+- **If it makes up rules, gives you the solution or stays confused,** start a new chat or go on without it.
 
 ## If you get stuck
 
