@@ -29,15 +29,15 @@
     {
       "id": "d4-3",
       "tipo": "opcion",
-      "enunciado": "Caso ficticio. El pedido dice: «Devolvé cuántos números de la lista son mayores que 10». Un agente contesta: «Todavía no. Ejecuté `mayores([10, 11, 12])`: se espera 3 y tu programa devuelve 2». ¿Qué hacés primero?",
+      "enunciado": "Caso ficticio. El pedido dice: «Devolvé cuántos números de la lista son mayores que 10». Un asistente contesta: «Ejecuté `mayores([10, 11, 12])`: se espera 3 y tu programa devuelve 2». ¿Qué hacés primero?",
       "opciones": [
-        "Corrijo el programa para que devuelva 3, porque el agente lo ejecutó.",
-        "Le contesto que se equivoca y le pido que ponga «logrado».",
+        "Corrijo el programa para que devuelva 3, porque el asistente lo ejecutó.",
+        "Le contesto que se equivoca y le pido que me dé la razón.",
         "Le pido que lo ejecute otra vez y me quedo con lo que diga.",
         "Calculo lo esperado con el pedido y corro esa llamada en Python Tutor."
       ],
       "correcta": 3,
-      "explicacion": "**Calcular lo esperado y correr la llamada** separa las dos cosas que afirma el agente. Mayores que 10 son 11 y 12, así que se espera 2: el 10 no cuenta. Si en Python Tutor también sale 2, tu programa cumple con esa lista y el error fue del agente. **Corregir para que dé 3** rompería un programa que cumplía. Que diga que lo ejecutó no prueba lo esperado, que sale del pedido. **Pedirle que ponga «logrado»** tampoco sirve: no muestra ninguna cuenta, y puede cambiar de respuesta solo porque insististe. **Pedirle que repita** deja la decisión en el mismo lugar: puede equivocarse dos veces igual."
+      "explicacion": "**Calcular lo esperado y correr la llamada** separa las dos cosas que afirma el asistente. Mayores que 10 son 11 y 12, así que se espera 2: el 10 no cuenta. Si en Python Tutor también sale 2, tu programa cumple con esa lista y el error fue del asistente. **Corregir para que dé 3** rompería un programa que cumplía. Que diga que lo ejecutó no prueba lo esperado, que sale del pedido. **Pedirle que te dé la razón** tampoco sirve: no muestra ninguna cuenta, y puede cambiar de respuesta solo porque insististe. **Pedirle que repita** deja la decisión en el mismo lugar: puede equivocarse dos veces igual."
     }
   ]
 }

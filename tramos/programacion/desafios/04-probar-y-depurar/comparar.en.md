@@ -1,12 +1,10 @@
 ---
-original: 28c1a13b1cb7
+original: c9d4083441b4
 ---
 
-# For comparison · Test and debug loops and functions
+Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
 
-**Open it once your work is finished.** Part 1 has results. The solution appears from part 2 on.
-
-Use it to validate your work without an agent, or to review what an agent told you.
+If you ran `comprobar.en.py`, the calculations of parts 1 and 2 are already done, and you can go on to part 3. If you do not have Python on your machine, this is enough.
 
 ## 1. Your program
 
@@ -56,7 +54,7 @@ def changes(cuts, length):
     return times
 ```
 
-**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match.
+**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match. If you did the essential version, you finish here: the rest of this part belongs to objective 2.
 
 **Then make these changes one at a time.** Run your tests and go back to the correct program before the next one. With each change, at least one of your tests must **not** match. The first three are the faults of the program you got, each on its own.
 
@@ -126,10 +124,26 @@ If yours is different from both and passes part 1, it is valid.
 
 **A reason for any list.** At the end of each round, `left` is the number of meters on the roll in place and `times` is the number of changes made so far. It holds at the start, by rule 1. In each round, a cut that does not fit needs 0 and changes nothing. If one that fits does not have enough, a change is added and the roll is whole again. In both cases what it needs is subtracted. On leaving the loop, the cuts covered are all of them.
 
-## 4. What to do next
+## 4. Your explanation
 
-- **All three objectives “achieved”:** the challenge is complete. Keep your tests and your program.
+This is to compare what you wrote in “In your own words”. You do not need to use the same words or the same input. Check whether these three things are there:
+
+- **An allowed input** for which the program returns a different number, with the expected result and what it returns.
+- **The round** in which it departs, with what `left` is at that moment and the rule that should apply.
+- **The cause:** which line decides wrongly or what it fails to do. “It gives 1 and it should give 0” says what happened, and not why.
+
+The program you got has three different causes. Explaining one of them well is enough:
+
+- **With `[4, 6]` and `length` 10,** in the second round there are 6 meters left and the cut needs 6. It is exactly enough, but `>=` is also true when the two are equal, and it counts a change. 0 is expected and it returns 1.
+- **With `[6, 6, 6]` and `length` 10,** in the second round it changes the roll correctly, but it does not subtract the 6 meters of that cut. `left` is 10 instead of 4, so in the third round it finds enough paper. 2 is expected and it returns 1.
+- **With `[11]` and `length` 10,** in the first round the cut cannot be made and had to be skipped. The program compares the 11 meters with the 10 that are left before checking whether it fits, and counts a change. 0 is expected and it returns 1.
+
+**If you wrote about your own program,** test your cause: change only that and run the same input. If it still does not match, the cause is another one or there is more than one.
+
+## 5. What to do next
+
+- **The objectives of your version “achieved”:** the challenge is complete. That means all three in the full version, and 1 and 3 in the essential one. Keep your tests and your program.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
-- **If an agent told you something else,** take its input, work out the expected result with the rules and run both programs on this page. If both match your calculation, the agent was wrong.
+- **If you use an assistant and it tells you something else,** take its input, work out the expected result with the rules and run the two programs that meet the request, the one in part 2 and the one in part 3. If both match your calculation, the assistant was wrong.
 
 > **Source:** the programs, the versions and the cases are our own.

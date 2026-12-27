@@ -1,8 +1,6 @@
-# Para comparar · Probar y depurar bucles y funciones
+La parte 1 trae resultados. Desde la parte 2 aparece la solución. Si usás un asistente, también sirve para revisar lo que te conteste.
 
-**Abrilo con tu trabajo terminado.** La parte 1 trae resultados. Desde la parte 2 aparece la solución.
-
-Sirve para validarte sin un agente. También para revisar lo que te contestó uno.
+Si corriste `comprobar.py`, ya tenés hechas las cuentas de las partes 1 y 2, y podés seguir en la 3. Si no tenés Python en tu máquina, con esto alcanza.
 
 ## 1. Tu programa
 
@@ -52,7 +50,7 @@ def cambios(cortes, largo):
     return veces
 ```
 
-**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas.
+**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas. Si hiciste la versión esencial, con esto terminás: lo que sigue de esta parte es del objetivo 2.
 
 **Después hacé estos cambios de a uno.** Corré tus pruebas y volvé al programa correcto antes del siguiente. Con cada cambio, por lo menos una prueba tuya **no** tiene que coincidir. Las tres primeras son las fallas del programa que recibiste, cada una sola.
 
@@ -122,10 +120,26 @@ Si el tuyo es distinto de los dos y pasa la parte 1, vale.
 
 **Una razón para cualquier lista.** Al terminar cada vuelta, `queda` son los metros del rollo puesto y `veces`, los cambios hechos hasta ahí. Al empezar vale, por la regla 1. En cada vuelta, un corte que no entra pide 0 y no cambia nada. Si el que entra no alcanza, se suma un cambio y el rollo vuelve a estar entero. En los dos casos se descuenta lo que pide. Al salir, los cortes recorridos son todos.
 
-## 4. Cómo seguir
+## 4. Tu explicación
 
-- **Los tres objetivos en «logrado»:** el desafío está cumplido. Guardá tus pruebas y tu programa.
+Es para comparar lo que escribiste en «Con tus palabras». No hace falta que uses las mismas palabras ni la misma entrada. Fijate si están estas tres cosas:
+
+- **Una entrada permitida** en la que el programa devuelve otro número, con lo esperado y lo que devuelve.
+- **La vuelta** en la que se aparta, con lo que vale `queda` en ese momento y la regla que tendría que aplicarse.
+- **La causa:** qué línea decide mal o qué le falta hacer. «Da 1 y tenía que dar 0» dice qué pasó, y no por qué.
+
+El programa recibido tiene tres causas distintas. Alcanza con explicar bien una:
+
+- **Con `[4, 6]` y `largo` 10,** en la segunda vuelta quedan 6 metros y el corte pide 6. Alcanza justo, pero `>=` también es cierto cuando los dos son iguales, y cuenta un cambio. Se espera 0 y devuelve 1.
+- **Con `[6, 6, 6]` y `largo` 10,** en la segunda vuelta cambia bien, pero no descuenta los 6 metros de ese corte. `queda` vale 10 en vez de 4, así que en la tercera encuentra papel de sobra. Se espera 2 y devuelve 1.
+- **Con `[11]` y `largo` 10,** en la primera vuelta el corte no se puede hacer y había que saltearlo. El programa compara los 11 metros con los 10 que quedan antes de mirar si entra, y cuenta un cambio. Se espera 0 y devuelve 1.
+
+**Si escribiste sobre tu programa,** probá tu causa: cambiá solo eso y corré la misma entrada. Si sigue sin coincidir, la causa es otra o hay más de una.
+
+## 5. Cómo seguir
+
+- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los tres en la completa, y el 1 y el 3 en la esencial. Guardá tus pruebas y tu programa.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
-- **Si un agente te dijo otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas de esta página. Si los dos coinciden con tu cuenta, se equivocó el agente.
+- **Si usás un asistente y te dice otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas que cumplen, el de la parte 2 y el de la parte 3. Si los dos coinciden con tu cuenta, se equivocó el asistente.
 
 > **Fuente:** los programas, las versiones y los casos son propios.
