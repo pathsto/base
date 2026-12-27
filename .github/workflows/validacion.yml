@@ -30,14 +30,17 @@ jobs:
       - name: Leer todos los JSON
         run: |
           git ls-files -z '*.json' | xargs -0 -r node -e '
+            // Los nombres y los errores citan texto del pull request: van en una línea y sin
+            // la marca con la que GitHub Actions reconoce una orden.
+            const mostrar = (texto) => JSON.stringify(texto).replaceAll("##[", "# #[")
             let fallas = 0
             for (const archivo of process.argv.slice(1)) {
               try {
                 JSON.parse(require("fs").readFileSync(archivo, "utf8"))
-                console.log("bien  " + archivo)
+                console.log("bien  " + mostrar(archivo))
               } catch (e) {
                 fallas++
-                console.log("MAL   " + archivo + ": " + e.message)
+                console.log("MAL   " + mostrar(archivo) + ": " + mostrar(e.message))
               }
             }
             process.exit(fallas ? 1 : 0)
@@ -67,6 +70,10 @@ jobs:
         id: node
         if: ${{ !cancelled() && steps.app.outcome == 'success' }}
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        env:
+          # setup-node corre «yarn --version» en la carpeta del repo: que no ejecute el yarn-path de un .yarnrc del
+          # pull request.
+          YARN_IGNORE_PATH: "1"
         with:
           node-version: ${{ steps.app.outputs.node }}
           package-manager-cache: false
