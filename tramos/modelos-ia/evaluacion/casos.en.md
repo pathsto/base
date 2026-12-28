@@ -1,5 +1,5 @@
 ---
-original: fe8539e56745
+original: 7362403d5564
 ---
 
 # Cases to check yourself in How AI models work
@@ -14,7 +14,7 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It asks for the same things with a different model: don't expect the same answers.
 
 <!-- con-niveles
-**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version. If something is left at “not yet”, don't go on to B: review, and ask your assistant for a new case and its variant on classes 5, 14 and 15, with the same five criteria. Or wait a few weeks and solve A and A2 again without looking at what you wrote. Either way counts, as long as the case and its variant are done on different days.
 -->
 
 Each case has five questions, one per criterion. The fifth has two parts: first you decide and predict, and then, in “To compare”, you look at the data and check.

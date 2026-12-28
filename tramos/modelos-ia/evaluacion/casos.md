@@ -10,7 +10,7 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 4. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3. Pide lo mismo con otro modelo: no esperes las mismas respuestas.
 
 <!-- con-niveles
-**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa. Si algo queda en «todavía no», no sigas con B: repasá y pedile a tu asistente un caso nuevo y su variante sobre las clases 5, 14 y 15, con los mismos cinco criterios. O esperá unas semanas y volvé a resolver A y A2 sin mirar lo que habías escrito. Las dos formas cuentan, siempre que el caso y su variante sean en días distintos.
 -->
 
 Cada caso trae cinco preguntas, una por criterio. La quinta tiene dos tiempos: primero decidís y predecís, y después, en «Para comparar», mirás el dato y comprobás.

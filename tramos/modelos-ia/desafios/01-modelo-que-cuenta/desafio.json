@@ -11,5 +11,6 @@
     "3. Las cinco predicciones salen de la tabla: cada paso muestra la fila, las sumas acumuladas si hay sorteo y lo que sale",
     "4. Tu nombre cambia lo que escribe el modelo: con las filas nuevas a la vista, desde «t» sale «tumika» y termina ahí"
   ],
+  "objetivos_para_profundizar": [1, 2, 3, 4],
   "minutos": 90
 }
