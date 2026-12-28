@@ -71,13 +71,13 @@ Antes de escribirla, volvé a resolver cada caso y releé mis respuestas. Si enc
 1. **Una tabla** con los cinco criterios. Para cada uno: el nivel, **una cita textual mía** que lo justifique, la sección del material o de la lista en que te basás (si pudiste leerla) y qué faltó para el nivel siguiente.
 2. **Qué no demostré:** los criterios en «no demostrado», con lo que faltó en una línea cada uno.
 3. **Qué repasar**, según esos criterios:
-   - Calcular una probabilidad: clases 1 (Qué quiere decir un 30 %), 2 (Contar todos los casos), 3 (Cuando un dato cambia la probabilidad), 4 (Al menos uno), 5 (De la tasa base a la alarma) y 6 (Una segunda prueba).
-   - Elegir un umbral: clases 7 (Cuánto se espera ganar o perder) y 8 (Dónde poner el umbral).
+   - Calcular una probabilidad: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación) y 13 (Un intervalo para una proporción). Para profundizar: 1 (Qué quiere decir un 30 %), 2 (Contar todos los casos), 3 (Cuando un dato cambia la probabilidad), 4 (Al menos uno) y 6 (Una segunda prueba).
+   - Elegir un umbral: clase 8 (Dónde poner el umbral). Para profundizar: 7 (Cuánto se espera ganar o perder).
    - Leer un intervalo: clases 12 (Cuánto cambia una estimación), 13 (Un intervalo para una proporción) y 15 (Cuánto es la diferencia).
-   - Qué sostiene un informe: clases 11 (A quién representa la muestra), 14 (¿Pudo ser azar?), 16 (Muchas comparaciones) y 17 (Se mueven juntos: ¿uno causa el otro?).
-   - Predecir un cambio: clases 5 (De la tasa base a la alarma), 9 (Mirar los datos antes de resumirlos), 10 (Cuánto varía lo que se repite) y 12 (Cuánto cambia una estimación).
+   - Qué sostiene un informe: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación), 13 (Un intervalo para una proporción) y 15 (Cuánto es la diferencia). Para profundizar: 11 (A quién representa la muestra), 14 (¿Pudo ser azar?), 16 (Muchas comparaciones) y 17 (Se mueven juntos: ¿uno causa el otro?).
+   - Predecir un cambio: clases 5 (De la tasa base a la alarma) y 12 (Cuánto cambia una estimación). Para profundizar: 9 (Mirar los datos antes de resumirlos) y 10 (Cuánto varía lo que se repite).
 
-   Decime primero la clase de lo que me faltó: la tabla, 5; por qué grupo dividir, 3, también en el informe; qué supone la cuenta, 1 y 4; pasar los errores de la prueba al lugar de uso, 8; el intervalo de un grupo, 13, y el de una diferencia, 15; dos grupos que ya eran distintos o alguien elegido por ser el mejor, 17; el mejor entre muchos, 16; predecir con otra tasa base, 5, y con otra muestra, 12.
+   Decime primero la clase de lo que me faltó: la tabla, 5; por qué grupo dividir, también en el informe, 5 y, para profundizar, 3; qué supone la cuenta, 5 y, para profundizar, 1 y 4; pasar los errores de la prueba al lugar de uso, 8; el intervalo de un grupo, 13, y el de una diferencia, 15; dos grupos que ya eran distintos, 15 y, para profundizar, 17; alguien elegido por ser el mejor, para profundizar, 17; el mejor entre muchos, para profundizar, 16; predecir con otra tasa base, 5, y con otra muestra, 12.
 4. **Tus dudas:** dónde no estás seguro o segura de tu evaluación y qué errores tuyos son posibles (por ejemplo, una cuenta mal hecha, un caso con dos lecturas o una respuesta mía que no supiste seguir).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

@@ -1,5 +1,5 @@
 ---
-original: dbe3758d6408
+original: 386a63e50237
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Probability and statistics**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -75,13 +75,13 @@ Before writing it, solve each case again and reread my answers. If you find an e
 1. **A table** with the five criteria. For each: the level, **a verbatim quote of mine** that justifies it, the section of the material or of the checklist you base it on (if you could read it) and what was missing for the next level.
 2. **What I did not demonstrate:** the criteria at “not demonstrated”, with what was missing in one line each.
 3. **What to review**, according to those criteria:
-   - Compute a probability: classes 1 (What a 30% means), 2 (Counting every case), 3 (When a fact changes the probability), 4 (At least one), 5 (From the base rate to the alarm) and 6 (A second test).
-   - Choose a threshold: classes 7 (How much you expect to gain or lose) and 8 (Where to set the threshold).
+   - Compute a probability: classes 5 (From the base rate to the alarm), 12 (How much an estimate changes) and 13 (An interval for a proportion). To go deeper: 1 (What a 30% means), 2 (Counting every case), 3 (When a fact changes the probability), 4 (At least one) and 6 (A second test).
+   - Choose a threshold: class 8 (Where to set the threshold). To go deeper: 7 (How much you expect to gain or lose).
    - Read an interval: classes 12 (How much an estimate changes), 13 (An interval for a proportion) and 15 (How big the difference is).
-   - What a report supports: classes 11 (Who the sample represents), 14 (Could it have been chance?), 16 (Many comparisons) and 17 (They move together: does one cause the other?).
-   - Predict a change: classes 5 (From the base rate to the alarm), 9 (Look at the data before summarizing), 10 (How much a repeated result varies) and 12 (How much an estimate changes).
+   - What a report supports: classes 5 (From the base rate to the alarm), 12 (How much an estimate changes), 13 (An interval for a proportion) and 15 (How big the difference is). To go deeper: 11 (Who the sample represents), 14 (Could it have been chance?), 16 (Many comparisons) and 17 (They move together: does one cause the other?).
+   - Predict a change: classes 5 (From the base rate to the alarm) and 12 (How much an estimate changes). To go deeper: 9 (Look at the data before summarizing) and 10 (How much a repeated result varies).
 
-   Tell me first the class for what I was missing: the table, 5; which group to divide by, 3, in the report too; what the calculation assumes, 1 and 4; carrying the errors from the test over to the place of use, 8; the interval for one group, 13, and for a difference, 15; two groups that were already different or someone picked for being the best, 17; the best out of many, 16; predicting with another base rate, 5, and with another sample, 12.
+   Tell me first the class for what I was missing: the table, 5; which group to divide by, in the report too, 5 and, to go deeper, 3; what the calculation assumes, 5 and, to go deeper, 1 and 4; carrying the errors from the test over to the place of use, 8; the interval for one group, 13, and for a difference, 15; two groups that were already different, 15 and, to go deeper, 17; someone picked for being the best, to go deeper, 17; the best out of many, to go deeper, 16; predicting with another base rate, 5, and with another sample, 12.
 4. **Your doubts:** where you are not sure of your assessment and which mistakes of yours are possible (for example, a wrong calculation, a case that can be read in two ways or an answer of mine that you could not follow).
 5. **At the very end, on the last line:** that this feedback is a suggestion and does not decide whether I passed; that I should compare it with the stage's checklist and with the material; and that the rule for counting the stage as passed is on the stage's assessment page, on the site.
 

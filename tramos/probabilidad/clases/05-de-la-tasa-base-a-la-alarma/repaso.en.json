@@ -1,5 +1,5 @@
 {
-  "original": "496019bf60a0",
+  "original": "b882ce9441f7",
   "preguntas": {
     "rep-1": {
       "enunciado": "Fictional club. 50 people go swimming, 40 wear glasses and 10 do both. Among those who wear glasses, what part goes swimming?",
@@ -16,7 +16,7 @@
       "explicacion": "Swimming without glasses is a difference: 50 − 10 = 40. For “neither,” first count the union: 50 + 40 − 10 = 80. The rest is the complement: 200 − 80 = 120. If you got 110, you added 50 + 40 and counted twice the 10 people who do both."
     },
     "rep-3": {
-      "enunciado": "A rule “if A happens, B happens” does not say that, if B happened, A happened. Fictional office rule: “If the printer is out of paper, the red light goes on.” The red light is on. What can you conclude from the rule alone?",
+      "enunciado": "Fictional office rule: “If the printer is out of paper, the red light goes on.” The red light is on. What can you conclude from the rule alone?",
       "opciones": [
         "That it’s out of paper",
         "That it isn’t out of paper",

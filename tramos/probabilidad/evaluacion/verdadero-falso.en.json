@@ -1,5 +1,5 @@
 {
-  "original": "31bc258b7b8e",
+  "original": "493b90da1e9a",
   "preguntas": {
     "vf-cal-01": {
       "enunciado": "A spinner has three colors that take up the same space, and it is spun twice. Getting two different colors is twice as likely as seeing the same one twice.",
@@ -53,7 +53,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "What you know after the first piece of data is the starting point for the second. The 2 out of every 100 describes all the engines, and now you only look at the flagged ones. Class 5."
+      "explicacion": "What you know after the first piece of data is the starting point for the second. The 2 out of every 100 describes all the engines, and now you only look at the flagged ones. Class 6."
     },
     "vf-cal-07": {
       "enunciado": "A repair shop told 40 customers: “There is a 90% chance that it will be ready on Tuesday”. For 36 of them it was. The 4 delays are enough to say that the 90% was off.",

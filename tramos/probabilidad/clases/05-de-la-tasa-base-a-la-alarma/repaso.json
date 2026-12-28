@@ -22,7 +22,7 @@
     {
       "id": "rep-3",
       "tipo": "opcion",
-      "enunciado": "Una regla «si pasa A, pasa B» no dice que, si pasó B, haya pasado A. Regla ficticia de una oficina: «Si a la impresora le falta papel, se enciende la luz roja». La luz roja está encendida. ¿Qué podés concluir, solo con la regla?",
+      "enunciado": "Regla ficticia de una oficina: «Si a la impresora le falta papel, se enciende la luz roja». La luz roja está encendida. ¿Qué podés concluir, solo con la regla?",
       "opciones": [
         "Que le falta papel",
         "Que no le falta papel",

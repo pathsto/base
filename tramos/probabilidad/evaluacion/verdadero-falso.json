@@ -72,8 +72,8 @@
     },
     {
       "id": "vf-cal-06",
-      "nivel": "esencial",
-      "clase": 5,
+      "nivel": "profundizar",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Tienen una falla 2 de cada 100 motores y, entre los que marcó un control, 20 de cada 100. Para sumar un segundo control a los marcados, se parte de 20 de cada 100.",
       "opciones": [
@@ -82,7 +82,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Lo que se sabe después del primer dato es el punto de partida del segundo. El 2 de cada 100 describe a todos los motores, y ahora solo se miran los marcados. Clase 5."
+      "explicacion": "Lo que se sabe después del primer dato es el punto de partida del segundo. El 2 de cada 100 describe a todos los motores, y ahora solo se miran los marcados. Clase 6."
     },
     {
       "id": "vf-cal-07",
