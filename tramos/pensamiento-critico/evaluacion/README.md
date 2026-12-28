@@ -56,7 +56,7 @@ Los 16 puntos de 20 y el mínimo de 2 por criterio son decisiones de diseño de 
 - Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
 - Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
 - Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
-- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo.
+- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo. Si hacés solo lo esencial, el examen pregunta solo por las clases 1, 2, 3 y 10, y hay entre 6 y 10 afirmaciones por criterio: en el segundo intento ya viste, en promedio, entre el 40 % y el 67 % de las que te tocan, y en el tercero, entre el 64 % y el 89 %. Por eso conviene que esperes más de un día.
 
 **¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
 

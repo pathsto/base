@@ -86,9 +86,9 @@ Destacado:
 |---|---|
 | 1. Reconstruir | 2 · Premisas y conclusión |
 | 2. Evaluar la justificación | 3 · Una conclusión que no se sigue |
-| 3. Evidencia y fuentes | 1 · Qué afirma el informe; 3 · Una conclusión que no se sigue; 4 · Quién observó el incidente; 5 · Cómo leer un informe técnico; 6 · La cronología como evidencia; 12 · Cómo expresar incertidumbre; 13 · Las tres afirmaciones del dossier; 14 · Del dato a la conclusión. La consigna trae las definiciones: releelas y buscá en el caso el dato que las muestra. Las clases 4, 8 y 9 son para profundizar. |
-| 4. Sesgos y respuestas plausibles | 8 · Sesgo de confirmación; 9 · El anclaje en la primera cifra; 10 · Una respuesta convincente; 11 · Qué dice en realidad la fuente. La consigna trae las definiciones: releelas y buscá en el caso el dato que las muestra. Las clases 4, 8 y 9 son para profundizar. |
-| 5. Decidir, predecir y comprobar | 3 · Una conclusión que no se sigue; 7 · Qué cambió entre dos versiones; 13 · Las tres afirmaciones del dossier; 15 · Una objeción al dossier |
+| 3. Evidencia y fuentes | 1 · Qué afirma el informe; 3 · Una conclusión que no se sigue. Para profundizar: 4 · Quién observó el incidente; 5 · Cómo leer un informe técnico; 6 · La cronología como evidencia; 12 · Cómo expresar incertidumbre; 13 · Las tres afirmaciones del dossier; 14 · Del dato a la conclusión. La consigna trae las definiciones: releelas y buscá en el caso el dato que las muestra. Las clases 4, 8 y 9 son para profundizar. |
+| 4. Sesgos y respuestas plausibles | 10 · Una respuesta convincente. Para profundizar: 8 · Sesgo de confirmación; 9 · El anclaje en la primera cifra; 11 · Qué dice en realidad la fuente. La consigna trae las definiciones: releelas y buscá en el caso el dato que las muestra. Las clases 4, 8 y 9 son para profundizar. |
+| 5. Decidir, predecir y comprobar | 3 · Una conclusión que no se sigue. Para profundizar: 7 · Qué cambió entre dos versiones; 13 · Las tres afirmaciones del dossier; 15 · Una objeción al dossier |
 
 ## De dónde sale
 
