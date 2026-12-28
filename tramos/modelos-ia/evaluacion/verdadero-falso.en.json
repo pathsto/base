@@ -1,5 +1,5 @@
 {
-  "original": "497f61ab165e",
+  "original": "e62ae888548b",
   "preguntas": {
     "vf-pre-01": {
       "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
@@ -179,7 +179,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The one with 20 may turn many words into `<unknown>`, which is easy to get right. You have to compare with the same vocabulary, or say how many unknown words each one had. Class 5."
+      "explicacion": "With different lists, they are not measured on the same tokens: the one with 20 may lump many words into one option, which is easy to get right. You have to compare with the same list. Class 5."
     },
     "vf-med-11": {
       "enunciado": "On the same 10 tokens, one model had what followed as its most likely option in 9, and another, in 6. The second may have a lower average surprise.",
@@ -395,7 +395,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If the cut were the cause, the answer should change once everything fits. You have to look for another one, such as the training data. Classes 13 and 15."
+      "explicacion": "If the cut were the cause, the answer should change once everything fits. You have to look for another one, such as the training data. Classes 14 and 15."
     },
     "vf-cau-03": {
       "enunciado": "An assistant always chooses the most likely one and, faced with the same question, gives the same date ten times. Those ten matches are a reason to believe it is true.",
@@ -404,7 +404,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "With that rule and the same text, the same thing comes out each time, true or false. The date has to be looked up in another source. Classes 4 and 15."
+      "explicacion": "With that rule and the same text, the same thing comes out each time, true or false. The date has to be looked up in another source. Classes 14 and 15."
     },
     "vf-cau-04": {
       "enunciado": "A failure may come from the window or from the training data. The window is made bigger and, at the same time, the data is corrected. The failure goes away, so it was the window.",
@@ -413,7 +413,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Two things changed together, and either of them may have fixed it. You have to try one change at a time. Classes 13 and 15."
+      "explicacion": "Two things changed together, and either of them may have fixed it. You have to try one change at a time. Classes 14 and 15."
     },
     "vf-cau-05": {
       "enunciado": "An assistant gets wrong a fact the person wrote three messages earlier. The program sending only the last message is enough to explain that failure.",
@@ -422,7 +422,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The model receives only the text it is sent. If the fact doesn't travel in the request, it can't use it, even if it shows on the screen. Classes 13 and 14."
+      "explicacion": "The model receives only the text it is sent. If the fact doesn't travel in the request, it can't use it, even if it shows on the screen. Class 14."
     },
     "vf-cau-06": {
       "enunciado": "An assistant has permission to read files and nothing else. If it writes “Done, I deleted the files”, it is because the files were deleted.",
@@ -449,7 +449,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The price being in the training text supports one cause and doesn't rule out the others. The request may have brought the false price, or not brought the right one. Classes 13 and 15."
+      "explicacion": "The price being in the training text supports one cause and doesn't rule out the others. The request may have brought the false price, or not brought the right one. Classes 14 and 15."
     },
     "vf-cau-09": {
       "enunciado": "Drawing, a model gave a false fact. Choosing the most likely one, it gives the true one. That proves there was no false sentence about the topic in its training text.",
@@ -458,7 +458,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "It proves that the false one wasn't the most likely. It still had some probability, which may have come from a false sentence or from a mix. Classes 4 and 15."
+      "explicacion": "It proves that the false one wasn't the most likely. It still had some probability, which may have come from a false sentence or from a mix. Classes 14 and 15."
     },
     "vf-cau-10": {
       "enunciado": "Two causes are proposed for a false answer, and both predict the same result in a test. If that result comes out, neither of them is ruled out.",
@@ -485,7 +485,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "At random you get 1 in 4 right, about 15 out of 60. Without a baseline, 17 doesn't say whether the model adds anything. Classes 15 and 16."
+      "explicacion": "At random you get 1 in 4 right, about 15 out of 60. Without a baseline, 17 doesn't say whether the model adds anything. Class 15."
     },
     "vf-dec-03": {
       "enunciado": "When 40 cases of a test are drawn with repetition, each draw contains all 40 cases, each one just once and in a different order.",

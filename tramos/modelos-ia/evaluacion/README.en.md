@@ -1,5 +1,5 @@
 ---
-original: e50b6eacf190
+original: c1cbc3f35734
 ---
 
 # How AI models work assessment
@@ -69,7 +69,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw. The bank has between 10 and 20 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 5, 14 and 15, and there are between 6 and 11 statements per criterion: on the second attempt you have already seen, on average, between 36% and 67% of the ones you get, and on the third, between 60% and 89%. That is why it is better to wait more than a day.
+- If you do not pass, review and try again with a new draw. The bank has between 10 and 20 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 5, 14 and 15, and there are between 6 and 11 statements per criterion: on the second attempt you have already seen, on average, between 39% and 67% of the ones you get, and on the third, between 61% and 89%. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 

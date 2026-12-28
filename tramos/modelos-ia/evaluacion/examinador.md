@@ -72,11 +72,11 @@ Antes de escribirla, volvé a resolver cada caso y releé mis respuestas. Si enc
 1. **Una tabla** con los cinco criterios. Para cada uno: el nivel, **una cita textual mía** que lo justifique, la sección del material o de la lista en que te basás (si pudiste leerla) y qué faltó para el nivel siguiente.
 2. **Qué no demostré:** los criterios en «no demostrado», con lo que faltó en una línea cada uno.
 3. **Qué repasar**, según esos criterios:
-   - Predecir el próximo token: clases 1 (Adivinar qué sigue), 2 (Del texto a los tokens), 3 (Contar para predecir) y 4 (Elegir el próximo token). Si fallé al pasar de puntajes a probabilidades, 7 (Entrenar la tabla de pares).
-   - Medir el error: clases 5 (Medir cuánto se equivoca), 6 (Ajustar un número con el error), 7 (Entrenar la tabla de pares) y 8 (Memorizar no es aprender).
-   - Qué entra del contexto: clases 9 (Palabras como vectores), 10 (Atención: qué mirar del contexto), 11 (Capas: combinar señales), 12 (El modelo completo y sus parámetros) y 13 (La ventana de contexto y su costo).
-   - Causa y prueba: clases 13 (La ventana de contexto y su costo), 14 (De completar a responder) y 15 (Por qué inventa).
-   - Decisión y predicción: clases 15 (Por qué inventa) y 16 (Medir un modelo).
+   - Predecir el próximo token: clases 5 (Medir cuánto se equivoca) y 14 (De completar a responder). Para profundizar: 1 (Adivinar qué sigue), 2 (Del texto a los tokens), 3 (Contar para predecir), 4 (Elegir el próximo token) y, si fallé al pasar de puntajes a probabilidades, 7 (Entrenar la tabla de pares).
+   - Medir el error: clase 5 (Medir cuánto se equivoca). Para profundizar: 6 (Ajustar un número con el error), 7 (Entrenar la tabla de pares) y 8 (Memorizar no es aprender).
+   - Qué entra del contexto: clases 14 (De completar a responder) y 15 (Por qué inventa). Para profundizar: 13 (La ventana de contexto y su costo), 10 (Atención: qué mirar del contexto), 12 (El modelo completo y sus parámetros), 11 (Capas: combinar señales) y 9 (Palabras como vectores).
+   - Causa y prueba: clases 14 (De completar a responder) y 15 (Por qué inventa). Para profundizar: 13 (La ventana de contexto y su costo).
+   - Decisión y predicción: clases 5 (Medir cuánto se equivoca) y 15 (Por qué inventa). Para profundizar: 16 (Medir un modelo).
 4. **Tus dudas:** dónde no estás seguro o segura de tu evaluación y qué errores tuyos son posibles (por ejemplo, una cuenta mal hecha, un caso con dos lecturas o una causa mía que descartaste sin probarla).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

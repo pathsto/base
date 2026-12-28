@@ -1,5 +1,5 @@
 ---
-original: d23272031898
+original: f83b2492787e
 ---
 # The club's assistant
 

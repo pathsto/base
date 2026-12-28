@@ -19,11 +19,11 @@
     "comprobar": "Hacé a mano la fila `?` con 0, 2 y 4 ejemplos y comparala con la del programa. Después hacé las tres preguntas de la práctica y compará cada respuesta con la de los ejemplos. Una prueba que solo mira si contesta con forma de respuesta da por buenas también las falsas."
   },
   "objetivos": [
-    "Escribir una conversación como el único texto que recibe el modelo y señalar quién escribió cada parte. Calcular cuánto entra en un pedido y decir qué deja afuera la regla del programa.",
+    "Escribir una conversación como el único texto que recibe el modelo y señalar quién escribió cada parte.",
+    "Calcular cuánto entra en un pedido y decir qué deja afuera la regla del programa.",
     "Decidir qué permisos sacar y qué acciones revisar cuando un asistente lee documentos ajenos.",
     "Predecir qué proporciones de una tabla de pares se mueven al sumar ejemplos de respuesta, y comprobarlo con un programa.",
-    "Distinguir una respuesta con buena forma de una respuesta cierta.",
-    "Separar qué mide un voto de qué dice la fuente."
+    "Distinguir una respuesta con buena forma de una respuesta cierta, y lo que mide un voto de lo que dice la fuente."
   ],
   "requiere": [],
   "minutos": 294,

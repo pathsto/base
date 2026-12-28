@@ -58,7 +58,7 @@ print("mandarina" in texto)
 
 | Orden | Parte | Tokens |
 | --- | --- | --- |
-| 1 | Indicaciones del club: «No des teléfonos de los socios» | 8 |
+| 1 | Indicaciones del club: «No des los teléfonos de los socios» | 8 |
 | 2 | Una persona cuenta que es celíaca | 12 |
 | 3 | Respuesta | 20 |
 | 4 | Otro mensaje | 6 |

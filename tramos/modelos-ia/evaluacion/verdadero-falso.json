@@ -278,7 +278,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "El de 20 puede convertir muchas palabras en `<desconocido>`, que es fácil de acertar. Hay que comparar con el mismo vocabulario, o decir cuántas desconocidas tuvo cada uno. Clase 5."
+      "explicacion": "Con listas distintas no se miden los mismos tokens: el de 20 puede juntar muchas palabras en una sola opción, fácil de acertar. Hay que comparar con la misma lista. Clase 5."
     },
     {
       "id": "vf-med-11",
@@ -614,7 +614,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Si el recorte fuera la causa, al entrar todo la respuesta tendría que cambiar. Queda buscar otra, como los datos del entrenamiento. Clases 13 y 15."
+      "explicacion": "Si el recorte fuera la causa, al entrar todo la respuesta tendría que cambiar. Queda buscar otra, como los datos del entrenamiento. Clases 14 y 15."
     },
     {
       "id": "vf-cau-03",
@@ -628,7 +628,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Con esa regla y el mismo texto sale lo mismo cada vez, sea cierto o falso. La fecha se busca en otra fuente. Clases 4 y 15."
+      "explicacion": "Con esa regla y el mismo texto sale lo mismo cada vez, sea cierto o falso. La fecha se busca en otra fuente. Clases 14 y 15."
     },
     {
       "id": "vf-cau-04",
@@ -642,7 +642,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Cambiaron dos cosas juntas y cualquiera de las dos pudo arreglarla. Hay que probar un cambio por vez. Clases 13 y 15."
+      "explicacion": "Cambiaron dos cosas juntas y cualquiera de las dos pudo arreglarla. Hay que probar un cambio por vez. Clases 14 y 15."
     },
     {
       "id": "vf-cau-05",
@@ -656,7 +656,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El modelo recibe solo el texto que le mandan. Si el dato no viaja en el pedido, no puede usarlo, aunque se vea en la pantalla. Clases 13 y 14."
+      "explicacion": "El modelo recibe solo el texto que le mandan. Si el dato no viaja en el pedido, no puede usarlo, aunque se vea en la pantalla. Clase 14."
     },
     {
       "id": "vf-cau-06",
@@ -698,7 +698,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Que el precio esté en el entrenamiento apoya una causa y no descarta las otras. El pedido pudo traer el precio falso, o no traer el correcto. Clases 13 y 15."
+      "explicacion": "Que el precio esté en el entrenamiento apoya una causa y no descarta las otras. El pedido pudo traer el precio falso, o no traer el correcto. Clases 14 y 15."
     },
     {
       "id": "vf-cau-09",
@@ -712,7 +712,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Prueba que lo falso no era lo más probable. Igual tenía algo de probabilidad, que pudo venir de una frase falsa o de una mezcla. Clases 4 y 15."
+      "explicacion": "Prueba que lo falso no era lo más probable. Igual tenía algo de probabilidad, que pudo venir de una frase falsa o de una mezcla. Clases 14 y 15."
     },
     {
       "id": "vf-cau-10",
@@ -754,7 +754,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Al azar se acierta 1 de cada 4, unas 15 de 60. Sin una referencia, 17 no dice si el modelo aporta algo. Clases 15 y 16."
+      "explicacion": "Al azar se acierta 1 de cada 4, unas 15 de 60. Sin una referencia, 17 no dice si el modelo aporta algo. Clase 15."
     },
     {
       "id": "vf-dec-03",

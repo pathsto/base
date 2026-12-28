@@ -1,5 +1,5 @@
 {
-  "original": "127070c9d85d",
+  "original": "ab1667971df5",
   "titulo": "From completing to answering",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, a `while` and a dictionary, and recognize when two names refer to the same dictionary.",
@@ -17,11 +17,11 @@
     "comprobar": "Make the `?` row by hand with 0, 2 and 4 examples and compare it with the one from the program. Then ask the three questions in the practice and compare each answer with the one in the examples. A test that only looks at whether it answers with the form of an answer also accepts the false ones."
   },
   "objetivos": [
-    "Write a conversation as the single text the model gets and point out who wrote each part. Work out how much fits in a request and say what the program's rule leaves out.",
+    "Write a conversation as the single text the model gets and point out who wrote each part.",
+    "Work out how much fits in a request and say what the program's rule leaves out.",
     "Decide which permissions to take away and which actions to review when an assistant reads outside documents.",
     "Predict which proportions of a table of pairs move when examples of answers are added, and check it with a program.",
-    "Tell an answer with a good form from a true answer.",
-    "Separate what a vote measures from what the source says."
+    "Tell an answer with a good form from a true answer, and what a vote measures from what the source says."
   ],
   "bibliografia": {
     "plantillas-chat": {
