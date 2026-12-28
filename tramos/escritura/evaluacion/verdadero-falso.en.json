@@ -1,5 +1,5 @@
 {
-  "original": "12683d4ac652",
+  "original": "e0775c7312a8",
   "preguntas": {
     "vf-lec-01": {
       "enunciado": "The manual for a heater says: “The fan stays off until the water is hot”. While the water is still cold, the fan is off.",
@@ -170,7 +170,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If someone wrote down a wrong value, both counts carry it along. The count was checked, not the spreadsheet. Classes 2 and 8."
+      "explicacion": "If someone wrote down a wrong value, both counts carry it along. The count was checked, not the spreadsheet. Class 2."
     },
     "vf-rep-10": {
       "enunciado": "A report to be published comes with a spreadsheet that has a column of names. You hid it, and it's still in the file. It can now be published.",

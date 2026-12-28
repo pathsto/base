@@ -62,10 +62,10 @@ Escribila con esta forma:
 2. **Qué no demostré:** los criterios en «no demostrado», con lo que faltó en una línea cada uno.
 3. **Qué repasar**, según esos criterios:
    - Leer la fuente: clases 1 (Cómo leer documentación en inglés) y 3 (Un aviso para dos públicos).
-   - Hallazgo reproducible: clases 2 (Qué necesita quien reproduce el hallazgo), 4 (La versión técnica) y 8 (Repaso integrador).
-   - Resumir para quien decide: clases 3 (Un aviso para dos públicos), 5 (El resumen ejecutivo) y 8 (Repaso integrador).
-   - Riesgo: clase 6 (Riesgo e incertidumbre).
-   - Exponer, predecir y comprobar: clases 7 (La exposición oral) y 8 (Repaso integrador).
+   - Hallazgo reproducible: clase 2 (Qué necesita quien reproduce el hallazgo). Para profundizar: 4 (La versión técnica) y 8 (Repaso integrador).
+   - Resumir para quien decide: clase 3 (Un aviso para dos públicos). Para profundizar: 5 (El resumen ejecutivo) y 8 (Repaso integrador).
+   - Riesgo: clases 2 (Qué necesita quien reproduce el hallazgo) y 3 (Un aviso para dos públicos). Para profundizar: 6 (Riesgo e incertidumbre).
+   - Exponer, predecir y comprobar: clase 2 (Qué necesita quien reproduce el hallazgo). Para profundizar: 7 (La exposición oral) y 8 (Repaso integrador).
 4. **Tus dudas:** dónde no estás seguro de tu evaluación y qué errores tuyos son posibles (por ejemplo, si una recomendación mía distinta de la tuya también se podía defender).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

@@ -1,5 +1,5 @@
 ---
-original: e821480ff31f
+original: e7b958849b8e
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Writing and technical communication**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -66,10 +66,10 @@ Write it in this form:
 2. **What I didn't demonstrate:** the criteria at “not demonstrated”, with what was missing in one line each.
 3. **What to review**, according to those criteria:
    - Read the source: classes 1 (How to read technical documentation) and 3 (One advisory for two audiences).
-   - Reproducible finding: classes 2 (What someone needs to reproduce the finding), 4 (The technical version) and 8 (Integrative review).
-   - Summarize for whoever decides: classes 3 (One advisory for two audiences), 5 (The executive summary) and 8 (Integrative review).
-   - Risk: class 6 (Risk and uncertainty).
-   - Present, predict and check: classes 7 (The oral presentation) and 8 (Integrative review).
+   - Reproducible finding: class 2 (What someone needs to reproduce the finding). To go deeper: 4 (The technical version) and 8 (Integrative review).
+   - Summarize for whoever decides: class 3 (One advisory for two audiences). To go deeper: 5 (The executive summary) and 8 (Integrative review).
+   - Risk: classes 2 (What someone needs to reproduce the finding) and 3 (One advisory for two audiences). To go deeper: 6 (Risk and uncertainty).
+   - Present, predict and check: class 2 (What someone needs to reproduce the finding). To go deeper: 7 (The oral presentation) and 8 (Integrative review).
 4. **Your doubts:** where you aren't sure of your assessment and which mistakes of yours are possible (for example, if a recommendation of mine that differs from yours could also be defended).
 5. **At the very end, on the last line:** that this feedback is a suggestion and doesn't decide whether I passed; that I should compare it with the stage's checklist and with the material; and that the rule for counting the stage as passed is on the stage's assessment page, on the site.
 
