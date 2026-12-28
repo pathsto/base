@@ -136,14 +136,16 @@
       "id": "lectura-4",
       "tipo": "lectura",
       "titulo": "Dibujá y achicá antes de escribir (7 min)",
-      "archivo": "lectura-4.md"
+      "archivo": "lectura-4.md",
+      "agregado": "1.1.0"
     },
     {
       "id": "chequeo-4",
       "tipo": "autoevaluacion",
       "titulo": "Un caso más chico y una línea (5 min)",
       "archivo": "chequeo-4.json",
-      "sin_ia": true
+      "sin_ia": true,
+      "agregado": "1.1.0"
     },
     {
       "id": "practica",
