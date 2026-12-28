@@ -4,7 +4,7 @@ Cinco piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pági
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 52 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
+| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 53 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada uno trae un aviso, un sorteo y un informe, con cinco preguntas, una por criterio. Al final hay un dato para comprobar tu predicción. | Vos, con la lista |
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase o la cuenta tuya que la muestra. | Vos |
 | [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Todavía no lo probamos en ningún asistente: puede saltear una regla o equivocarse en una cuenta. Le pide que te tome un oral con casos nuevos, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
@@ -66,7 +66,7 @@ Los casos no tocan todas las clases. Contar casos, «al menos uno», la segunda 
 - Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
 - Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
 - Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
-- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo. El banco tiene 10 u 11 afirmaciones por criterio: si repetís enseguida, varias se repiten y el resultado dice menos. Si hacés solo lo esencial, el examen pregunta solo por las clases 5, 8, 12, 13 y 15, y hay entre 5 y 11 afirmaciones por criterio: en el segundo intento ya viste, en promedio, entre el 39 % y el 80 % de las que te tocan, y en el tercero, entre el 62 % y el 96 %. Por eso conviene que esperes más de un día.
+- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo. El banco tiene 10 u 11 afirmaciones por criterio: si repetís enseguida, varias se repiten y el resultado dice menos. Si hacés solo lo esencial, el examen pregunta solo por las clases 5, 8, 12, 13 y 15, y hay entre 6 y 11 afirmaciones por criterio: en el segundo intento ya viste, en promedio, entre el 39 % y el 67 % de las que te tocan, y en el tercero, entre el 62 % y el 89 %. Por eso conviene que esperes más de un día.
 
 **¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
 
@@ -89,7 +89,7 @@ El número más bajo vale cuando las que no sabés se juntan en la menor cantida
 
 **Cómo está escrito el banco.**
 
-- 25 afirmaciones verdaderas y 27 falsas: 5 y 5 en cada criterio, salvo en el primero y en el tercero, que tienen una falsa más. En promedio, unas y otras tienen un largo parecido.
+- 26 afirmaciones verdaderas y 27 falsas: 5 y 5 en cada criterio, salvo en el primero y en el tercero, que tienen una falsa más, y en el quinto, que tiene una verdadera más. En promedio, unas y otras tienen un largo parecido.
 - Cada una trae los datos que hacen falta para decidirla y tiene una sola respuesta defendible. Podés usar papel y calculadora.
 - Las explicaciones dicen por qué, con la cuenta o la razón, y qué clase repasar.
 

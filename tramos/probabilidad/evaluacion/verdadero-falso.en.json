@@ -1,5 +1,5 @@
 {
-  "original": "493b90da1e9a",
+  "original": "05884c69c031",
   "preguntas": {
     "vf-cal-01": {
       "enunciado": "A spinner has three colors that take up the same space, and it is spun twice. Getting two different colors is twice as likely as seeing the same one twice.",
@@ -468,6 +468,15 @@
         "I don't know"
       ],
       "explicacion": "The empty cell isn't counted: the spreadsheet divides 120 − 36 = 84 by 7 and gives 12. It would give 10.5 if there were a 0 in that cell. Class 9."
+    },
+    "vf-cam-11": {
+      "enunciado": "In a plant nursery, a detector gave an alert for 40 pots: 10 had a pest and 30 were healthy. It is adjusted and, when everything is checked again, it gives an alert only for the same 10 and for a third of those 30. The share of its alerts that are true goes from 1 out of every 4 to 1 out of every 2.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Before, 10 out of 40 were true. The false ones drop from 30 to 10, so now 10 out of 20 are true. The share doesn't triple, because the true alerts also count in the total. Class 5."
     }
   }
 }

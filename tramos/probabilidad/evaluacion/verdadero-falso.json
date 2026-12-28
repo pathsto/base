@@ -727,6 +727,20 @@
       ],
       "correcta": 1,
       "explicacion": "La celda vacía no se cuenta: la hoja divide 120 − 36 = 84 por 7 y da 12. Daría 10,5 si en esa celda hubiera un 0. Clase 9."
+    },
+    {
+      "id": "vf-cam-11",
+      "nivel": "esencial",
+      "clase": 5,
+      "tipo": "opcion",
+      "enunciado": "En un vivero, un detector avisó en 40 macetas: 10 tenían plaga y 30 estaban sanas. Lo ajustan y, al revisar todo otra vez, avisa solo en las mismas 10 y en la tercera parte de esas 30. La parte de sus avisos que es cierta pasa de 1 de cada 4 a 1 de cada 2.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Antes eran ciertos 10 de 40. Los falsos bajan de 30 a 10, así que ahora son ciertos 10 de 20. No se triplica, porque los avisos ciertos también cuentan en el total. Clase 5."
     }
   ]
 }
