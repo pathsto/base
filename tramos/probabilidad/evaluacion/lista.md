@@ -91,23 +91,23 @@ Una predicción equivocada no baja el criterio si tu explicación encuentra qué
 
 | Criterio | Clases del tramo |
 |---|---|
-| 1. Calcular una probabilidad | 1 · Qué quiere decir un 30 %; 2 · Contar todos los casos; 3 · Cuando un dato cambia la probabilidad; 4 · Al menos uno; 5 · De la tasa base a la alarma; 6 · Una segunda prueba |
-| 2. Elegir un umbral | 7 · Cuánto se espera ganar o perder; 8 · Dónde poner el umbral |
+| 1. Calcular una probabilidad | 5 · De la tasa base a la alarma. Para profundizar: 1 · Qué quiere decir un 30 %; 2 · Contar todos los casos; 3 · Cuando un dato cambia la probabilidad; 4 · Al menos uno; 6 · Una segunda prueba |
+| 2. Elegir un umbral | 8 · Dónde poner el umbral. Para profundizar: 7 · Cuánto se espera ganar o perder |
 | 3. Leer un intervalo | 12 · Cuánto cambia una estimación; 13 · Un intervalo para una proporción; 15 · Cuánto es la diferencia |
-| 4. Qué sostiene un informe | 5 · De la tasa base a la alarma; 11 · A quién representa la muestra; 12 · Cuánto cambia una estimación; 13 · Un intervalo para una proporción; 14 · ¿Pudo ser azar?; 15 · Cuánto es la diferencia; 16 · Muchas comparaciones; 17 · Se mueven juntos: ¿uno causa el otro? |
-| 5. Predecir un cambio | 5 · De la tasa base a la alarma; 9 · Mirar los datos antes de resumirlos; 10 · Cuánto varía lo que se repite; 12 · Cuánto cambia una estimación |
+| 4. Qué sostiene un informe | 5 · De la tasa base a la alarma; 12 · Cuánto cambia una estimación; 13 · Un intervalo para una proporción; 15 · Cuánto es la diferencia. Para profundizar: 11 · A quién representa la muestra; 14 · ¿Pudo ser azar?; 16 · Muchas comparaciones; 17 · Se mueven juntos: ¿uno causa el otro? |
+| 5. Predecir un cambio | 5 · De la tasa base a la alarma; 12 · Cuánto cambia una estimación. Para profundizar: 9 · Mirar los datos antes de resumirlos; 10 · Cuánto varía lo que se repite |
 
 **Para empezar por lo que faltó:**
 
 - La tabla: clase 5.
-- Por qué grupo dividir, también en el informe: clases 5 y 3.
-- Qué supone la cuenta: clases 5, 1 y 4.
+- Por qué grupo dividir, también en el informe: clase 5. Para profundizar: 3.
+- Qué supone la cuenta: clase 5. Para profundizar: 1 y 4.
 - Pasar los errores de la prueba al lugar de uso: clase 8.
 - El intervalo de un grupo: clase 13. El de una diferencia: clase 15.
-- Dos grupos que ya eran distintos: clases 15 y 17. Alguien elegido por ser el mejor: clase 17. El mejor entre muchos: clase 16.
+- Dos grupos que ya eran distintos: clase 15. Para profundizar: 17, que trae también a alguien elegido por ser el mejor, y 16, el mejor entre muchos.
 - Predecir con otra tasa base: clase 5. Con otra muestra: clase 12.
 
-La clase 18 · Repaso integrador mezcla los cinco criterios: sirve para volver a practicar antes de otro caso.
+Para profundizar: la clase 18 · Repaso integrador mezcla los cinco criterios: sirve para volver a practicar antes de otro caso.
 
 ## De dónde sale
 
