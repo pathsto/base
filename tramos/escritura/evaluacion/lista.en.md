@@ -1,5 +1,5 @@
 ---
-original: 50f858918177
+original: 83c89e35bed4
 ---
 
 # Checklist for Writing and technical communication
@@ -92,10 +92,10 @@ Outstanding:
 | Criterion | Classes in the stage |
 |---|---|
 | 1. Read the source | 1 · How to read technical documentation; 3 · One advisory for two audiences |
-| 2. Reproducible finding | 2 · What someone needs to reproduce the finding; 4 · The technical version; 8, “Closing a report” |
-| 3. Summarize for whoever decides | 3 · One advisory for two audiences; 5 · The executive summary; 8, “Scope and impact” |
-| 4. Risk | 2 · What someone needs to reproduce the finding; 3 · One advisory for two audiences; 6 · Risk and uncertainty |
-| 5. Present, predict and check | 2 · What someone needs to reproduce the finding; 7 · The oral presentation; 8, “With the evidence in your hands” |
+| 2. Reproducible finding | 2 · What someone needs to reproduce the finding. To go deeper: 4 · The technical version; 8, “Closing a report” |
+| 3. Summarize for whoever decides | 3 · One advisory for two audiences. To go deeper: 5 · The executive summary; 8, “Scope and impact” |
+| 4. Risk | 2 · What someone needs to reproduce the finding; 3 · One advisory for two audiences. To go deeper: 6 · Risk and uncertainty |
+| 5. Present, predict and check | 2 · What someone needs to reproduce the finding. To go deeper: 7 · The oral presentation; 8, “With the evidence in your hands” |
 
 One wrong prediction doesn't lower the fifth criterion. What counts is whether the prediction could fail and whether you explained the difference.
 

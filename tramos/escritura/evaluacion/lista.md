@@ -88,10 +88,10 @@ Destacado:
 | Criterio | Clases del tramo |
 |---|---|
 | 1. Leer la fuente | 1 · Cómo leer documentación en inglés; 3 · Un aviso para dos públicos |
-| 2. Hallazgo reproducible | 2 · Qué necesita quien reproduce el hallazgo; 4 · La versión técnica; 8, «Cerrar un informe» |
-| 3. Resumir para quien decide | 3 · Un aviso para dos públicos; 5 · El resumen ejecutivo; 8, «Alcance e impacto» |
-| 4. Riesgo | 2 · Qué necesita quien reproduce el hallazgo; 3 · Un aviso para dos públicos; 6 · Riesgo e incertidumbre |
-| 5. Exponer, predecir y comprobar | 2 · Qué necesita quien reproduce el hallazgo; 7 · La exposición oral; 8, «Con la evidencia en la mano» |
+| 2. Hallazgo reproducible | 2 · Qué necesita quien reproduce el hallazgo. Para profundizar: 4 · La versión técnica; 8, «Cerrar un informe» |
+| 3. Resumir para quien decide | 3 · Un aviso para dos públicos. Para profundizar: 5 · El resumen ejecutivo; 8, «Alcance e impacto» |
+| 4. Riesgo | 2 · Qué necesita quien reproduce el hallazgo; 3 · Un aviso para dos públicos. Para profundizar: 6 · Riesgo e incertidumbre |
+| 5. Exponer, predecir y comprobar | 2 · Qué necesita quien reproduce el hallazgo. Para profundizar: 7 · La exposición oral; 8, «Con la evidencia en la mano» |
 
 Predecir una vez mal no baja el quinto criterio. Lo que se mira es si la predicción podía fallar y si explicaste la diferencia.
 
