@@ -1,9 +1,9 @@
 ---
-original: 63d2e3d3c03a
+original: a5d44766a71b
 ---
 # From a thousand differences to a decision (89 min)
 
-The essential part adds up to 89 minutes, in parts 1, 2, 3, 6 and 7. Parts 4 and 5 and a section at the end of part 3 are **optional** and add 71. You can do the rest of the class in full without them.
+Without the optional parts, the practice adds up to 89 minutes, in parts 1, 2, 3, 6 and 7. Parts 4 and 5 and a section at the end of part 3 are **optional** and add 71. You can do the rest of the class in full without them.
 
 **Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts. If you do it in two sessions, a good place to stop is the end of part 3.
 

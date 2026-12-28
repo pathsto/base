@@ -1,5 +1,5 @@
 ---
-original: e7f116ea6a90
+original: 485e6fee91fa
 ---
 
 # Checklist for Probability and statistics
@@ -108,7 +108,7 @@ A wrong prediction does not lower the criterion if your explanation finds what y
 - What the calculation assumes: class 5. To go deeper: 1 and 4.
 - Carrying the errors from the test over to the place of use: class 8.
 - The interval for one group: class 13. For a difference: class 15.
-- Two groups that were already different: class 15. To go deeper: 17, which also has someone picked for being the best, and 16, the best out of many.
+- Two groups that were already different: class 15. To go deeper: 17, which has someone picked for being the best, and 16, the best out of many.
 - Predicting with another base rate: class 5. With another sample: class 12.
 
 To go deeper: class 18 · Integrative review mixes all five criteria: use it to practice again before another case.

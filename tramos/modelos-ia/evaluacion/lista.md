@@ -88,7 +88,7 @@ Destacado:
 |---|---|
 | 1. Predecir el próximo token | 5 · Medir cuánto se equivoca; 14 · De completar a responder. Para profundizar: 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token; y, si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
 | 2. Medir el error | 5 · Medir cuánto se equivoca. Para profundizar: 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
-| 3. Qué entra del contexto | 14 · De completar a responder, sobre todo si fallaste en qué texto entra; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo, también sobre qué texto entra; 10 · Atención: qué mirar del contexto y 12 · El modelo completo y sus parámetros, si fallaste en los pesos o la suma de los values; 11 · Capas: combinar señales, si fallaste en las unidades; 9 · Palabras como vectores, que se pregunta solo en el examen |
+| 3. Qué entra del contexto | 14 · De completar a responder, sobre todo si fallaste en qué texto entra; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo, si fallaste en qué texto entra; 10 · Atención: qué mirar del contexto y 12 · El modelo completo y sus parámetros, si fallaste en los pesos o la suma de los values; 11 · Capas: combinar señales, si fallaste en las unidades; 9 · Palabras como vectores, que se pregunta solo en el examen |
 | 4. Causa y prueba | 14 · De completar a responder; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo |
 | 5. Decisión y predicción | 5 · Medir cuánto se equivoca; 15 · Por qué inventa. Para profundizar: 16 · Medir un modelo |
 

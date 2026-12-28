@@ -1,9 +1,9 @@
 ---
-original: d0bea202c8e5
+original: a68419e959d4
 ---
 # Twelve out of forty, and zero out of forty (145 min)
 
-The essential part adds up to 145 minutes. There are two short **optional** readings, at the end of parts 1 and 3, which add 10. You can do the rest of the class in full without them.
+Without the optional readings, the practice adds up to 145 minutes. There are two short **optional** readings, at the end of parts 1 and 3, which add 10. You can do the rest of the class in full without them.
 
 **Help allowed: no help to calculate, decide and write.** You can use a calculator and look things up in your spreadsheet's documentation. If you read a source in another language, a dictionary or a translator is fine. All the cases are **fictional**. You can take a break between parts. If you do it in two sessions, a good place to stop is the end of part 2.
 

@@ -1,9 +1,9 @@
 ---
-original: 5a1fc64cf7fe
+original: 594bf5958964
 ---
 # Ten samples by hand and a thousand in a table (85 min)
 
-The essential part adds up to 85 minutes. Part 1 and a section at the end of part 3 are **optional** and add 35. You can do the rest of the class in full without them.
+Without the optional parts, the practice adds up to 85 minutes. Part 1 and a section at the end of part 3 are **optional** and add 35. You can do the rest of the class in full without them.
 
 **Help allowed: no help to predict, calculate and decide.** You can use an ordinary calculator with a square root key and your spreadsheet's help pages. All the cases are **fictional**. You can take a break between parts.
 

@@ -1,13 +1,13 @@
 # Check your tests and your program · Programming 4
 #
-# 1. Choose the version you did.
-# 2. Paste your tests and your program between the quotes.
-# 3. Save this file and run it:  python3 comprobar.en.py   (on Windows:  py comprobar.en.py)
+# 1. Paste your tests and your program between the quotes.
+# 2. Save this file and run it:  python3 comprobar.en.py   (on Windows:  py comprobar.en.py)
 #
 # It says which cases match and which do not. It does not say whether you master the topic: you decide that.
 # It uses Python 3.9 or later. It installs nothing and does not use the internet. It runs your program on your machine.
 
-VERSION = ""  # write "essential" or "full"
+# Leave this line as it is, unless the instructions ask you to write "essential".
+VERSION = ""
 
 # One test per line, like:  print(changes([3, 4], 10), 0)
 TESTS = r'''
@@ -37,7 +37,7 @@ WAIT = 5  # seconds a call can take before it is stopped
 LIMIT = 20  # seconds in total: after that, no more inputs are run
 FUNCTION = "changes"
 PARAMETERS = ("cuts", "length")
-VERSIONS = {"essential": False, "full": True}
+VERSIONS = {"": True, "essential": False, "full": True}
 
 # Eight inputs to test the program.
 INPUTS = [
@@ -393,7 +393,7 @@ def main():
     version = VERSION.strip().lower()
     pending = []
     if version not in VERSIONS:
-        pending.append('choose the version: VERSION = "essential" or VERSION = "full"')
+        pending.append('in VERSION, write "essential" or leave the quotes empty')
     if not TESTS.strip():
         pending.append("paste your tests in TESTS")
     if not PROGRAM.strip():
@@ -405,7 +405,7 @@ def main():
         return
     program = clean(PROGRAM)
     tests, notes = read_tests(clean(TESTS))
-    print("Version: %s. This shows which cases match. It is not a grade." % version)
+    print(("Version: %s. " % version if version else "") + "This shows which cases match. It is not a grade.")
     for kind, text in notes:
         if kind == "error":
             print("\n*** ERROR IN YOUR TESTS ***\n  " + text)

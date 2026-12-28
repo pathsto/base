@@ -104,7 +104,7 @@ Una predicción equivocada no baja el criterio si tu explicación encuentra qué
 - Qué supone la cuenta: clase 5. Para profundizar: 1 y 4.
 - Pasar los errores de la prueba al lugar de uso: clase 8.
 - El intervalo de un grupo: clase 13. El de una diferencia: clase 15.
-- Dos grupos que ya eran distintos: clase 15. Para profundizar: 17, que trae también a alguien elegido por ser el mejor, y 16, el mejor entre muchos.
+- Dos grupos que ya eran distintos: clase 15. Para profundizar: 17, que trae a alguien elegido por ser el mejor, y 16, el mejor entre muchos.
 - Predecir con otra tasa base: clase 5. Con otra muestra: clase 12.
 
 Para profundizar: la clase 18 · Repaso integrador mezcla los cinco criterios: sirve para volver a practicar antes de otro caso.

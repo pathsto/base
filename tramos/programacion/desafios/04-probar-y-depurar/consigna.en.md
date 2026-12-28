@@ -1,12 +1,12 @@
 ---
-original: 164686562925
+original: 589008aabc56
 ---
 
 **`comprobar.en.py` is for the end.** It compares your tests and your program with the request, and it has a solution inside. When you finish, download it from “Working files” and follow the steps in “Check your work”.
 
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
 
-**If you did only the essential classes, do objectives 1 and 3;** objective 2 uses classes 14 and 15, to go deeper. Hand in the tests you wrote and your fixed program, and choose “essential” when you check.
+**If you did only the essential classes, do objectives 1 and 3;** objective 2 uses classes 14 and 15, to go deeper. Hand in the tests you wrote and your fixed program, and write “essential” in `VERSION` when you check.
 
 - **Allowed help: documentation.** The class readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html) are fine. The assistant only comes in after you check, if you want hints.
 - **Where to do it.** On [Python Tutor](https://pythontutor.com/visualize.html), with Python 3.11, free, with no account and nothing to install. If it does not open, use the console at [python.org/shell](https://www.python.org/shell/) or follow the calls with a pencil.
@@ -65,7 +65,7 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 Download [`comprobar.en.py`](comprobar.en.py). It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
 
 1. **Open it once you have finished** and look only at the top part. Further down it has a solution and the faulty versions: there is a notice where they start.
-2. **Fill in** the version you did, your tests and your program. Save it and run it.
+2. **Fill in** your tests and your program. Save it and run it.
 3. **Read the result by objective.** Each case shows the input, the expected result and what your program returned.
    - `DOES NOT MATCH`: there was a result and it is a different one. Follow that case on paper.
    - `ERROR`: the program stopped or did not end. There was no result: fix that first.

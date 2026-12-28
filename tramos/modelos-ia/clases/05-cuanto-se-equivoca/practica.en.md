@@ -1,9 +1,9 @@
 ---
-original: 0d38cb89d6d0
+original: 47e6344db110
 ---
 # From a row to a decision
 
-The essential part of the practice is parts 1, 2, 3 and 5, and it adds up to 100 minutes. Part 4 is **optional** and adds 45. You can do the rest of the class in full without it.
+Without the optional part, the practice adds up to 100 minutes, in parts 1, 2, 3 and 5. Part 4 is **optional** and adds 45. You can do the rest of the class in full without it.
 
 **Allowed help: documentation.** The three readings, the surprise table, a calculator and, for part 4, the [Python tutorial](https://docs.python.org/3.14/tutorial/index.html). Predictions are done without help. No assistant is needed. All the cases are fictional.
 
