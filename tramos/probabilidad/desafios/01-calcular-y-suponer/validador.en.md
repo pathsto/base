@@ -1,9 +1,10 @@
 ---
-original: 4c23dd61fe33
+original: 0ab6777e8262
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
 
+<!-- con-niveles
 ## Which version I did
 
 Version I did: ______ (write “essential” or “full” here)
@@ -14,6 +15,7 @@ If that line is blank, ask me which one I did and wait. If I did the full one, t
 - Objective 2: optional. It is statement 4.
 - Objective 3: only the assumptions of statements 2 and 3.
 - What I will paste: the parts for statements 2 and 3.
+-->
 
 ## The case
 

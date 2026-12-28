@@ -60,7 +60,9 @@ Una advertencia más: con 16 datos y un 550, el propio desvío está estimado co
 - **Objetivo 2, logrado:** elegiste 150 con el conteo de personas, y tu decisión sobre el camión usa los 240 kg y también los 60 kg de error.
 - **Objetivo 3, logrado:** a Rita le aceptás el error y no la bolsa, porque los pesos de las personas no se juntan al medir a más. A Omar le decís por qué esas 400 personas bajan con menos basura, hacia dónde corre eso el resultado y que un error más chico no lo arregla.
 
+<!-- con-niveles
 **Si hiciste la esencial,** en el objetivo 1 mirá solo tres números: 16 datos, la media y el desvío, y de dónde sale el desvío. Los objetivos 2 y 3 van completos.
+-->
 
 **Si alguno queda en «todavía no»,** corregí esa parte. Si necesitaste copiar, cerrá la solución y rehacela otro día, sin mirar.
 

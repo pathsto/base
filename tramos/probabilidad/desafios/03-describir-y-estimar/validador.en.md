@@ -1,9 +1,10 @@
 ---
-original: b29db61bed04
+original: dd51b709eac8
 ---
 
 Act as the **validator** of a probability and statistics exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which detail of my work shows it. Do not give me the solution: if something fails, give me a hint, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
 
+<!-- con-niveles
 ## Which version I did
 
 Version I did: ______ (write “essential” or “full” here)
@@ -13,6 +14,7 @@ If that line is blank, ask me which one I did and wait. If I did the full one, t
 - Objective 1: only how many data points go in, the mean and the standard deviation of the 16 measured weights, and where the standard deviation comes from. The median, Q1, Q3, the interquartile range and the explanation about the 0, the unweighed data point and the 550 are optional.
 - Objectives 2 and 3: same as in the full version.
 - What I will paste: all four parts. The summary has only those three numbers.
+-->
 
 ## The case
 

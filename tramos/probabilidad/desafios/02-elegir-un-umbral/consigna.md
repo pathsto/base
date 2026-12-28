@@ -1,6 +1,8 @@
 Un micrófono avisa qué colmenas están por perder la mitad de sus abejas. Elegís desde qué puntaje conviene que avise en dos campos distintos y defendés la elección.
 
+<!-- con-niveles
 **Alcanza con las clases esenciales.** La 6 y la 7 también practican esto, pero son para profundizar: no hacen falta.
+-->
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién cuando terminaste, si querés pistas.
 - **Dónde se hace.** Con papel y calculadora alcanza. Si preferís, usá una hoja de cálculo o la consola de [python.org/shell](https://www.python.org/shell/), que es gratis y no pide cuenta.

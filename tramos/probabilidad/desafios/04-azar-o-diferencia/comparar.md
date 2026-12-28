@@ -50,7 +50,9 @@ Hay más de una decisión razonable. Comprar una parte y seguir sorteando es una
 - **Objetivo 3, logrado:** aparecen las seis ideas, 0,3 y 26 o 27 de cada 100, y decís que mayo dejó una pista y por qué junio pesa más.
 - **Objetivo 4, logrado:** comparaste porcentajes dentro de cada terreno, dijiste por qué el total se da vuelta (el terreno estaba antes, importa para mojarse y la mayoría de las lonas estaba en el bajo) y nombraste algo que julio no demuestra.
 
+<!-- con-niveles
 **Si hiciste la esencial,** mirá solo la compra: la diferencia y el intervalo en el objetivo 1, sin el valor p ni su frase, y el objetivo 2 completo. El 3 y el 4 no cuentan.
+-->
 
 **No alcanza** escribir «correlación no es causa» o «puede ser azar» sin un dato del caso.
 

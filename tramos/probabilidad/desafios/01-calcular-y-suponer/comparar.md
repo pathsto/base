@@ -54,7 +54,9 @@ Estos son ejemplos. El tuyo puede ser otro si nombra algo del caso y dice qué c
 - **Objetivo 2, logrado:** comparaste 4 con 10 de cada 100 (o 5 con 12 puestos), o viste que, si una vela nueva se apagó, la otra también se apagó en 24 de 48 casos y no en 20 de cada 100; dijiste que las dos velas no se apagan de forma independiente y tu rango es 90 a 100, con la razón de cada punta.
 - **Objetivo 3, logrado:** tenés cuatro supuestos y cada uno contesta «¿qué cosa de esta caminata podría no ser así?» y «¿hacia dónde se movería el número?». En la frase 2 también vale decir qué haría falta para usar el número en otra caminata.
 
+<!-- con-niveles
 **Si hiciste la esencial,** mirá solo las frases 2 y 3: son dos números en el objetivo 1 y dos supuestos en el 3. El objetivo 2 es de la frase 4 y no cuenta.
+-->
 
 **Si alguno queda en «todavía no»,** corregí esa parte. Si necesitaste copiar, cerrá la solución y escribila de nuevo otro día, sin mirar.
 

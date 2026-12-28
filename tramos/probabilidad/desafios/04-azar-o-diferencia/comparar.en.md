@@ -1,5 +1,5 @@
 ---
-original: 3e9ba7a0c730
+original: ed8d83fd146a
 ---
 
 Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -54,7 +54,9 @@ There is more than one reasonable decision. Buying some and going on with draws 
 - **Objective 3, achieved:** the six ideas, 0.3 and 26 or 27 in 100 are there, and you say that May left a lead and why June counts for more.
 - **Objective 4, achieved:** you compared percentages within each kind of ground, said why the total is reversed (the ground was there first, it matters for getting wet and most of the tarps were on low ground) and named something July does not prove.
 
+<!-- con-niveles
 **If you did the essential version,** look only at the purchase: the difference and the interval in objective 1, without the p-value or its sentence, and objective 2 in full. Objectives 3 and 4 do not count.
+-->
 
 Writing “correlation is not causation” or “it may be chance” without a detail from the case is **not enough**.
 

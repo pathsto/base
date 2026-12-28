@@ -1,5 +1,5 @@
 ---
-original: e7f116ea6a90
+original: c623028de914
 ---
 
 # Checklist for Probability and statistics
@@ -95,23 +95,23 @@ A wrong prediction does not lower the criterion if your explanation finds what y
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Compute a probability | 5 · From the base rate to the alarm; 12 · How much an estimate changes; 13 · An interval for a proportion. To go deeper: 1 · What a 30% means; 2 · Counting every case; 3 · When a fact changes the probability; 4 · At least one; 6 · A second test |
-| 2. Choose a threshold | 8 · Where to set the threshold. To go deeper: 7 · How much you expect to gain or lose |
+| 1. Compute a probability | 5 · From the base rate to the alarm; 12 · How much an estimate changes; 13 · An interval for a proportion. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 · What a 30% means; 2 · Counting every case; 3 · When a fact changes the probability; 4 · At least one; 6 · A second test |
+| 2. Choose a threshold | 8 · Where to set the threshold. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 7 · How much you expect to gain or lose |
 | 3. Read an interval | 12 · How much an estimate changes; 13 · An interval for a proportion; 15 · How big the difference is |
-| 4. What a report supports | 5 · From the base rate to the alarm; 12 · How much an estimate changes; 13 · An interval for a proportion; 15 · How big the difference is. To go deeper: 11 · Who the sample represents; 14 · Could it have been chance?; 16 · Many comparisons; 17 · They move together: does one cause the other? |
-| 5. Predict a change | 5 · From the base rate to the alarm; 12 · How much an estimate changes. To go deeper: 9 · Look at the data before summarizing; 10 · How much a repeated result varies |
+| 4. What a report supports | 5 · From the base rate to the alarm; 12 · How much an estimate changes; 13 · An interval for a proportion; 15 · How big the difference is. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 11 · Who the sample represents; 14 · Could it have been chance?; 16 · Many comparisons; 17 · They move together: does one cause the other? |
+| 5. Predict a change | 5 · From the base rate to the alarm; 12 · How much an estimate changes. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 9 · Look at the data before summarizing; 10 · How much a repeated result varies |
 
 **To start with what was missing:**
 
 - The table: class 5.
-- Which group to divide by, in the report too: class 5. To go deeper: 3.
-- What the calculation assumes: class 5. To go deeper: 1 and 4.
+- Which group to divide by, in the report too: class 5. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 3.
+- What the calculation assumes: class 5. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 and 4.
 - Carrying the errors from the test over to the place of use: class 8.
 - The interval for one group: class 13. For a difference: class 15.
-- Two groups that were already different: class 15. To go deeper: 17, which also has someone picked for being the best, and 16, the best out of many.
+- Two groups that were already different: class 15. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 17, which also has someone picked for being the best, and 16, the best out of many.
 - Predicting with another base rate: class 5. With another sample: class 12.
 
-To go deeper: class 18 · Integrative review mixes all five criteria: use it to practice again before another case.
+<!-- con-niveles To go deeper: class--><!-- sin-niveles -->Class<!-- /sin-niveles --> 18 · Integrative review mixes all five criteria: use it to practice again before another case.
 
 ## Where it comes from
 

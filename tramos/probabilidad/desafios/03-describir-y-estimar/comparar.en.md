@@ -1,5 +1,5 @@
 ---
-original: 7109d4761ec8
+original: de07ca72b2a8
 ---
 
 Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -64,7 +64,9 @@ One more warning: with 16 data points and a 550, the standard deviation itself i
 - **Objective 2, achieved:** you chose 150 by counting people, and your decision about the truck uses the 240 kg and also the 60 kg of error.
 - **Objective 3, achieved:** from Rita you accept the error and not the bag, because people’s weights do not get closer together when more people are measured. You tell Omar why those 400 people come down with less trash, which way that pushes the result and that a smaller error does not fix it.
 
+<!-- con-niveles
 **If you did the essential version,** look at only three numbers in objective 1: 16 data points, the mean and the standard deviation, and where the standard deviation comes from. Objectives 2 and 3 are done in full.
+-->
 
 **If any is “not yet”,** fix that part. If you needed to copy, close the solution and redo it another day, without looking.
 

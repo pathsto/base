@@ -1,10 +1,12 @@
 ---
-original: 3eb8ec0faffc
+original: dfed55a9881e
 ---
 
 You get a few weights written down at the exit of a park. You summarize them, make two decisions with them and say how far to trust what you estimated.
 
+<!-- con-niveles
 **If you did only the essential classes, there is a shorter version.** The median, the quartiles and what to do with odd data use class 9, which is to go deeper: you can skip them. In the summary, use the 16 measured weights and work out only the mean and the standard deviation. Do the other three parts in full. This page calls it “essential” and calls the other one “full”.
+-->
 
 - **Allowed help: documentation.** The class readings and the help pages of your spreadsheet are fine. The assistant only comes in once you have finished, if you want hints.
 - **Where to do it.** Paper and a calculator are enough. If you prefer, use a spreadsheet or the console at [python.org/shell](https://www.python.org/shell/), which is free and needs no account. The standard deviation by hand is the longest part.
@@ -50,7 +52,7 @@ Use “Compare your solution”, further down this page. It is enough on its own
 3. **Go objective by objective.** Find the detail of your work that shows each one and check it.
 4. **If one is “not yet”,** fix it and compare again. There is no averaging.
 
-It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. You decide. In the essential version it is all three as well; from objective 1, only the number of data points, the mean and the standard deviation count.
+It is complete when **all three objectives are “achieved”** and you have checked at least one detail of each. You decide. <!-- con-niveles In the essential version it is all three as well; from objective 1, only the number of data points, the mean and the standard deviation count.-->
 
 **To check a detail:**
 
@@ -60,9 +62,9 @@ It is complete when **all three objectives are “achieved”** and you have che
 
 It is optional. It gives you hints, and it does not decide whether you did it, nor does it approve the stage. The text to copy is under “Ask your assistant for a review”. Use it before you open the solution. A free one will do.
 
-- **Fill in the line “Version I did”,** near the top of the text, before you send it.
+<!-- con-niveles - **Fill in the line “Version I did”,** near the top of the text, before you send it.-->
 - **When it asks for your work,** paste your four parts in a single message.
-- **For each objective it answers** “achieved” or “not yet” (or “not applicable”, if you did the essential version), with the detail of your work that shows it. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
+- **For each objective it answers** “achieved” or <!-- con-niveles “not yet” (or “not applicable”, if you did the essential version),--><!-- sin-niveles -->“not yet”,<!-- /sin-niveles --> with the detail of your work that shows it. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
 
 **It can be wrong**, even when it sounds sure: it can get a calculation wrong, say it worked out something it did not, or call something achieved when it is not. Do not believe it without looking:
 

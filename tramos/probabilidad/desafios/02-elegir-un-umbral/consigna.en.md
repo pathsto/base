@@ -1,10 +1,12 @@
 ---
-original: fd8a030cabda
+original: 15d445c4357c
 ---
 
 A microphone warns which beehives are about to lose half of their bees. You choose the score from which it should give an alert in two different fields and defend your choice.
 
+<!-- con-niveles
 **The essential classes are enough.** Classes 6 and 7 also practice this, but they are to go deeper: you do not need them.
+-->
 
 - **Allowed help: documentation.** The class readings and the help pages of your spreadsheet are fine. The assistant only comes in once you have finished, if you want hints.
 - **Where to do it.** Paper and a calculator are enough. If you prefer, use a spreadsheet or the console at [python.org/shell](https://www.python.org/shell/), which is free and needs no account.

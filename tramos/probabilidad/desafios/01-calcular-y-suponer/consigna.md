@@ -1,6 +1,8 @@
 Recibís un plan con cuatro cuentas de probabilidad. Las rehacés, ponés a prueba una multiplicación con un registro y decís qué supone cada número.
 
+<!-- con-niveles
 **Si hiciste solo las clases esenciales, hay una versión más corta.** La frase 1 y la 4 usan las clases 3 y 4, para profundizar: podés saltearlas. Hacé la 2 y la 3. En esta página se la llama «esencial», y a la otra, «completa».
+-->
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y la ayuda de tu hoja de cálculo. El asistente entra recién cuando terminaste, si querés pistas.
 - **Dónde se hace.** Con papel y calculadora alcanza. Si preferís, usá una hoja de cálculo o la consola de [python.org/shell](https://www.python.org/shell/), que es gratis y no pide cuenta.
@@ -47,7 +49,7 @@ Usá «Compará tu solución», más abajo en esta página. Alcanza sola: trae l
 3. **Seguí objetivo por objetivo.** Buscá en tu trabajo el dato que muestra cada uno y comprobalo.
 4. **Si uno queda en «todavía no»,** corregí y volvé a comparar. No se promedia.
 
-Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. Lo decidís vos. En la esencial son dos: el 1 y el 3, con las frases 2 y 3.
+Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste al menos un dato de cada uno. Lo decidís vos. <!-- con-niveles En la esencial son dos: el 1 y el 3, con las frases 2 y 3.-->
 
 **Para comprobar un dato:**
 
@@ -57,9 +59,9 @@ Está cumplido cuando **los tres objetivos quedan en «logrado»** y comprobaste
 
 Es optativa. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo antes de abrir la solución. Sirve uno gratuito.
 
-- **Completá la línea «Versión que hice»,** cerca del comienzo del texto, antes de mandarlo.
-- **Cuando te pida el trabajo,** pegá tus cuatro partes, o solo las de las frases 2 y 3 si hiciste la esencial, en un solo mensaje.
-- **Por cada objetivo contesta** «logrado» o «todavía no» (o «no corresponde», si hiciste la esencial), con el dato de tu trabajo que lo muestra. Si falta algo, nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+<!-- con-niveles - **Completá la línea «Versión que hice»,** cerca del comienzo del texto, antes de mandarlo.-->
+- **Cuando te pida el trabajo,** pegá tus cuatro partes<!-- con-niveles , o solo las de las frases 2 y 3 si hiciste la esencial,--> en un solo mensaje.
+- **Por cada objetivo contesta** «logrado» o <!-- con-niveles «todavía no» (o «no corresponde», si hiciste la esencial),--><!-- sin-niveles -->«todavía no»,<!-- /sin-niveles --> con el dato de tu trabajo que lo muestra. Si falta algo, nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **Puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que calculó algo que no calculó o dar por logrado algo que no lo está. No le creas sin mirar:
 

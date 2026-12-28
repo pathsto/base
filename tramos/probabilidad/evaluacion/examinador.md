@@ -1,5 +1,6 @@
 Actuá como **examinador formativo**, no como autoridad de aprobación. Vas a tomarme un oral de práctica de **Probabilidad y estadística**, un tramo común de Paths To. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
+<!-- con-niveles
 ## Qué versión hago
 
 Versión que hago: ______ (escribí acá «esencial» o «completa»)
@@ -9,6 +10,7 @@ Si esa línea quedó vacía, preguntámelo al empezar, junto con las tres pregun
 - Partes 1, 2, 3 y 5: igual que en la completa.
 - Parte 4: con un informe que se decida mirando qué grupo se cuenta, sobre qué total o qué dice un intervalo. No uses valores p, muchas comparaciones ni causas.
 - Qué repasar: primero las clases esenciales, 5, 8, 12, 13 y 15. Las demás son para profundizar: si nombrás una, decí que es optativa.
+-->
 
 ## Antes de empezar
 
@@ -71,13 +73,13 @@ Antes de escribirla, volvé a resolver cada caso y releé mis respuestas. Si enc
 1. **Una tabla** con los cinco criterios. Para cada uno: el nivel, **una cita textual mía** que lo justifique, la sección del material o de la lista en que te basás (si pudiste leerla) y qué faltó para el nivel siguiente.
 2. **Qué no demostré:** los criterios en «no demostrado», con lo que faltó en una línea cada uno.
 3. **Qué repasar**, según esos criterios:
-   - Calcular una probabilidad: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación) y 13 (Un intervalo para una proporción). Para profundizar: 1 (Qué quiere decir un 30 %), 2 (Contar todos los casos), 3 (Cuando un dato cambia la probabilidad), 4 (Al menos uno) y 6 (Una segunda prueba).
-   - Elegir un umbral: clase 8 (Dónde poner el umbral). Para profundizar: 7 (Cuánto se espera ganar o perder).
+   - Calcular una probabilidad: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación) y 13 (Un intervalo para una proporción). <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 1 (Qué quiere decir un 30 %), 2 (Contar todos los casos), 3 (Cuando un dato cambia la probabilidad), 4 (Al menos uno) y 6 (Una segunda prueba).
+   - Elegir un umbral: clase 8 (Dónde poner el umbral). <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 7 (Cuánto se espera ganar o perder).
    - Leer un intervalo: clases 12 (Cuánto cambia una estimación), 13 (Un intervalo para una proporción) y 15 (Cuánto es la diferencia).
-   - Qué sostiene un informe: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación), 13 (Un intervalo para una proporción) y 15 (Cuánto es la diferencia). Para profundizar: 11 (A quién representa la muestra), 14 (¿Pudo ser azar?), 16 (Muchas comparaciones) y 17 (Se mueven juntos: ¿uno causa el otro?).
-   - Predecir un cambio: clases 5 (De la tasa base a la alarma) y 12 (Cuánto cambia una estimación). Para profundizar: 9 (Mirar los datos antes de resumirlos) y 10 (Cuánto varía lo que se repite).
+   - Qué sostiene un informe: clases 5 (De la tasa base a la alarma), 12 (Cuánto cambia una estimación), 13 (Un intervalo para una proporción) y 15 (Cuánto es la diferencia). <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 11 (A quién representa la muestra), 14 (¿Pudo ser azar?), 16 (Muchas comparaciones) y 17 (Se mueven juntos: ¿uno causa el otro?).
+   - Predecir un cambio: clases 5 (De la tasa base a la alarma) y 12 (Cuánto cambia una estimación). <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 9 (Mirar los datos antes de resumirlos) y 10 (Cuánto varía lo que se repite).
 
-   Decime primero la clase de lo que me faltó: la tabla, 5; por qué grupo dividir, también en el informe, 5 y, para profundizar, 3; qué supone la cuenta, 5 y, para profundizar, 1 y 4; pasar los errores de la prueba al lugar de uso, 8; el intervalo de un grupo, 13, y el de una diferencia, 15; dos grupos que ya eran distintos, 15 y, para profundizar, 17; alguien elegido por ser el mejor, para profundizar, 17; el mejor entre muchos, para profundizar, 16; predecir con otra tasa base, 5, y con otra muestra, 12.
+   Decime primero la clase de lo que me faltó: la tabla, 5; por qué grupo dividir, también en el informe, 5 <!-- con-niveles y, para profundizar,--><!-- sin-niveles -->y también<!-- /sin-niveles --> 3; qué supone la cuenta, 5 <!-- con-niveles y, para profundizar,--><!-- sin-niveles -->y también<!-- /sin-niveles --> 1 y 4; pasar los errores de la prueba al lugar de uso, 8; el intervalo de un grupo, 13, y el de una diferencia, 15; dos grupos que ya eran distintos, 15 <!-- con-niveles y, para profundizar,--><!-- sin-niveles -->y también<!-- /sin-niveles --> 17; alguien elegido por ser el mejor<!-- con-niveles , para profundizar-->, 17; el mejor entre muchos<!-- con-niveles , para profundizar-->, 16; predecir con otra tasa base, 5, y con otra muestra, 12.
 4. **Tus dudas:** dónde no estás seguro o segura de tu evaluación y qué errores tuyos son posibles (por ejemplo, una cuenta mal hecha, un caso con dos lecturas o una respuesta mía que no supiste seguir).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

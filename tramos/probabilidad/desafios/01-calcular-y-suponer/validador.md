@@ -1,5 +1,6 @@
 Actuá como **validador** de un ejercicio de probabilidad y estadística. Voy a pegarte mi trabajo y me vas a decir, objetivo por objetivo, si está logrado y qué dato de mi trabajo lo muestra. No me des la solución: si algo falla, dame una pista, y yo corrijo y vuelvo a pegar. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
+<!-- con-niveles
 ## Qué versión hice
 
 Versión que hice: ______ (escribí acá «esencial» o «completa»)
@@ -10,6 +11,7 @@ Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la complet
 - Objetivo 2: optativo. Es la frase 4.
 - Objetivo 3: solo los supuestos de las frases 2 y 3.
 - Qué te voy a pegar: las partes de las frases 2 y 3.
+-->
 
 ## El caso
 

@@ -1,10 +1,10 @@
 {
-  "original": "3329cf54ca16",
+  "original": "eef2d4c8a406",
   "titulo": "Decide whether a difference could be chance and what it does not allow you to conclude",
   "objetivos": [
-    "1. June is read correctly: the difference, the p-value counted in the shuffles (to go deeper) and the 95% interval taken from the resamples. One sentence says what that p-value means, without turning it around",
+    "1. June is read correctly: the difference, the p-value counted in the shuffles and the 95% interval taken from the resamples. One sentence says what that p-value means, without turning it around",
     "2. The decision comes from the interval: you say where 0 and 10 fall in relation to the interval, what can be claimed about the 22 points and what you would do about the purchase",
-    "3. (to go deeper) May is read in full: you say how many ideas were tried, what would be expected if none of them worked, and where that leaves the tarp after May and after June",
-    "4. (to go deeper) July is not read from the total: you show with percentages why the total is misleading, which factor is behind it, and what still cannot be concluded from July even if you separate"
+    "3. May is read in full: you say how many ideas were tried, what would be expected if none of them worked, and where that leaves the tarp after May and after June",
+    "4. July is not read from the total: you show with percentages why the total is misleading, which factor is behind it, and what still cannot be concluded from July even if you separate"
   ]
 }

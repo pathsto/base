@@ -1,5 +1,6 @@
 Actuá como **validador** de un ejercicio de probabilidad y estadística. Voy a pegarte mi trabajo y me vas a decir, objetivo por objetivo, si está logrado y qué dato de mi trabajo lo muestra. No me des la solución: si algo falla, dame una pista, y yo corrijo y vuelvo a pegar. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
+<!-- con-niveles
 ## Qué versión hice
 
 Versión que hice: ______ (escribí acá «esencial» o «completa»)
@@ -11,6 +12,7 @@ Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la complet
 - Objetivos 3 y 4: optativos. Son mayo y julio.
 - Qué te voy a pegar: solo la parte de la compra.
 - La última línea: si lo demás está en «logrado», decime que busque yo en las tablas solo las puntas del intervalo, sin el valor p.
+-->
 
 ## El caso
 
