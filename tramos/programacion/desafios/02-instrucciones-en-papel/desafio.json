@@ -11,5 +11,6 @@
     "3. Explicar qué se conserva, y cómo sale de ahí que la fila final está ordenada y completa",
     "4. Contar el trabajo: el mínimo y el máximo de comparaciones de tu hoja, con un par de pilas para cada uno y la razón de que no haya menos ni más"
   ],
+  "objetivos_para_profundizar": [1, 2, 3, 4],
   "minutos": 90
 }

@@ -11,5 +11,6 @@
     "3. Dar una regla para las pilas de cuatro filas que valga para cualquier cantidad: qué cantidades sirven, por qué esas se pueden armar y por qué las otras no",
     "4. Decidir sobre los cuadernos con una prueba: dos pilas que muestren que uno no alcanza, o una razón que valga para cualquier pila si alcanza"
   ],
+  "objetivos_para_profundizar": [1, 2, 3, 4],
   "minutos": 90
 }

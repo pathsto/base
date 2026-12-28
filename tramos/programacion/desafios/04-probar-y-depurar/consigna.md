@@ -63,7 +63,7 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 Bajá [`comprobar.py`](comprobar.py). Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
 
 1. **Abrilo cuando hayas terminado** y mirá solo la parte de arriba. Más abajo trae una solución y las versiones falladas: hay un aviso donde empiezan.
-2. **Completá** <!-- con-niveles la versión que hiciste--><!-- sin-niveles -->la versión (escribí «completa»)<!-- /sin-niveles -->, tus pruebas y tu programa. Guardalo y corrélo.
+2. **Completá** tus pruebas y tu programa. <!-- con-niveles Si hiciste solo los objetivos 1 y 3, escribí «esencial» entre las comillas de `VERSION`.--> Guardalo y corrélo.
 3. **Leé el resultado por objetivo.** Cada caso muestra la entrada, lo esperado y lo que devolvió tu programa.
    - `NO COINCIDE`: hubo un resultado y es otro. Seguí ese caso en papel.
    - `ERROR`: el programa se detuvo o no terminó. No hubo resultado: arreglá eso primero.

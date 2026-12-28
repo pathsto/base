@@ -1,5 +1,5 @@
 ---
-original: 8be30d36697a
+original: c315d9e392ab
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -15,7 +15,7 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 5. **Another day, the variant.** Without looking at what you did before, solve the variant of the same case (A2 or B2) and repeat steps 2 to 4. It measures the same things with a different rule: don't expect the same answer.
 
 <!-- con-niveles
-**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+**If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version. If something is left at “not yet”, don't go on to B: review, and ask your assistant for a new case and its variant on classes 10 to 13, with the same five criteria. Or wait a few weeks and solve A and A2 again without looking at what you wrote. Either way counts, as long as the case and its variant are done on different days.
 -->
 
 Allow about an hour and a quarter to answer and another half hour to compare and tick. You can take a break between the two. That is an estimate: we haven't measured it with students yet. If it takes you longer, finish anyway, because time isn't assessed.
@@ -29,7 +29,7 @@ If you have Python at hand afterwards, you can run your function with the tests 
 If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new problems and does not decide whether you passed. We haven't tested it in any assistant yet.
 
 <!-- con-niveles
-**For question 3 of cases A and A2.** If you don't know where to start, try the sizes in order: first the smallest one allowed, then one more, and so on until it fails. To explain why a size cannot fail, trying some lists is not enough: see which ways the `if` can go in each pass, and explain what happens in each one.
+**Help for question 3 of cases A and A2: come back here when you reach that question.** If you don't know where to start, try the lists by number of items: first the shortest one allowed, then those with one more item, and so on until the function fails. To explain why a number of items cannot fail, trying some lists is not enough: see which ways the `if` can go in each pass, and explain what happens in each one.
 -->
 
 ---

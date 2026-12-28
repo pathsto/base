@@ -11,7 +11,7 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 5. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 a 4. Mide lo mismo con otra regla: no esperes la misma respuesta.
 
 <!-- con-niveles
-**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+**Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa. Si algo queda en «todavía no», no sigas con B: repasá y pedile a tu asistente un caso nuevo y su variante sobre las clases 10 a 13, con los mismos cinco criterios. O esperá unas semanas y volvé a resolver A y A2 sin mirar lo que habías escrito. Las dos formas cuentan, siempre que el caso y su variante sean en días distintos.
 -->
 
 Calculá alrededor de una hora y cuarto para responder y media hora más para comparar y marcar. Podés hacer un corte entre las dos. Es una estimación: todavía no la medimos con estudiantes. Si tardás más, terminá igual, porque el tiempo no se evalúa.
@@ -25,7 +25,7 @@ Si después tenés Python a mano, podés correr tu función con las pruebas de �
 Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con problemas nuevos y no decide si aprobaste. Todavía no lo probamos en ningún asistente.
 
 <!-- con-niveles
-**Para la pregunta 3 de los casos A y A2.** Si no sabés por dónde empezar, probá en orden: primero el tamaño más chico permitido, después uno más, y así hasta que falle. Para explicar por qué un tamaño no puede fallar, no alcanza con probar algunas listas: fijate qué caminos del `if` puede tomar cada vuelta y explicá qué pasa en cada uno.
+**Ayuda para la pregunta 3 de los casos A y A2: volvé acá cuando llegues a esa pregunta.** Si no sabés por dónde empezar, probá las listas por cantidad de datos: primero la más corta permitida, después las de un dato más, y así hasta que la función falle. Para explicar por qué una cantidad no puede fallar, no alcanza con probar algunas listas: fijate qué caminos del `if` puede tomar cada vuelta y explicá qué pasa en cada uno.
 -->
 
 ---

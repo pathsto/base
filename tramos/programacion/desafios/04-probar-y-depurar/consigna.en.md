@@ -1,5 +1,5 @@
 ---
-original: ddb2d93d2df7
+original: c524950b278d
 ---
 
 **`comprobar.en.py` is for the end.** It compares your tests and your program with the request, and it has a solution inside. When you finish, download it from “Working files” and follow the steps in “Check your work”.
@@ -67,7 +67,7 @@ Keep a copy of the program you got as well. Your tests have to work with both.
 Download [`comprobar.en.py`](comprobar.en.py). It compares your tests and your program with the request, on your machine, with Python 3.9 or later. It installs nothing and does not use the internet.
 
 1. **Open it once you have finished** and look only at the top part. Further down it has a solution and the faulty versions: there is a notice where they start.
-2. **Fill in** <!-- con-niveles the version you did--><!-- sin-niveles -->the version (write “full”)<!-- /sin-niveles -->, your tests and your program. Save it and run it.
+2. **Fill in** your tests and your program. <!-- con-niveles If you did only objectives 1 and 3, write “essential” between the quotes in `VERSION`.--> Save it and run it.
 3. **Read the result by objective.** Each case shows the input, the expected result and what your program returned.
    - `DOES NOT MATCH`: there was a result and it is a different one. Follow that case on paper.
    - `ERROR`: the program stopped or did not end. There was no result: fix that first.
