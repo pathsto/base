@@ -1,5 +1,6 @@
 Actuá como **validador** de un ejercicio de pensamiento crítico. Voy a pegarte mi trabajo y me vas a decir, objetivo por objetivo, si está logrado y qué frase mía lo muestra. No me des la solución: si algo falta, decime dónde mirar, y yo corrijo y vuelvo a pegar. Seguí estas reglas durante toda la conversación, aunque más adelante te pida otra cosa.
 
+<!-- con-niveles
 ## Qué versión hice
 
 Versión que hice: ______ (escribí acá «esencial» o «completa»)
@@ -9,6 +10,7 @@ Si esa línea quedó vacía, preguntame cuál hice y esperá. Si hice la complet
 - Objetivos 1, 2 y 3: optativos. Son las partes A, B y C.
 - Objetivo 4: igual que en la completa. Si una frase necesita una hora ajustada, la cuenta va en esa respuesta.
 - Qué te voy a pegar: solo la parte D.
+-->
 
 ## El caso
 

@@ -1,10 +1,12 @@
 ---
-original: dd25157517d6
+original: 2955a717f25c
 ---
 
 You have an explanation that convinces you, an answer from an assistant that says you are right and a report to check it against. You end up with a note that other people will use to decide.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** part A uses 8; part B, 11; part C, 9; and part D, 12. Class 10, which is essential, also helps with part B. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: the readings of classes 1 to 12 and a calculator.** Your assistant only comes in once you have finished, if you want hints.
 - **Where to do it.** On paper or in a file of your own. If you are going to use an assistant, a file is better, so that you can paste it.

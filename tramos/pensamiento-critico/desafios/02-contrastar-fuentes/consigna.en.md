@@ -1,10 +1,12 @@
 ---
-original: 26b93479a599
+original: 2cb67f3d65ea
 ---
 
 You get five documents about the same incident. They do not use the same clock, they do not tell the same story and one of them changed. You build the timeline, the card and the comparison.
 
+<!-- con-niveles
 **If you did only the essential classes, there is a shorter version: do only objective 4,** which is part D, with the five sentences. Part A uses class 6; part B, classes 4 and 5; and part C, class 7. All four are to go deeper: you can skip those parts.
+-->
 
 - **Allowed help: the readings of classes 1 to 7.** The assistant only comes in once you have finished, if you want hints.
 - **Where to do it.** On paper or in a file of your own. If you are going to use an assistant, a file is better, so that you can paste it.
@@ -64,7 +66,7 @@ Use “Compare your solution”, further down this page. It is enough on its own
 3. **Go objective by objective.** Find the sentence of yours that shows each one and, in the case, the fact it relies on.
 4. **If one is “not yet”,** fix it and compare again. There is no averaging.
 
-It is complete when **all four objectives are “achieved”** and, for each one, you have the sentence of yours and the fact in the case that show it. You decide. In the essential version there is only one: objective 4.
+It is complete when **all four objectives are “achieved”** and, for each one, you have the sentence of yours and the fact in the case that show it. You decide. <!-- con-niveles In the essential version there is only one: objective 4.-->
 
 **To check a detail:**
 
@@ -75,9 +77,9 @@ It is complete when **all four objectives are “achieved”** and, for each one
 
 It is optional. It gives you hints, and it does not decide whether you did it, nor does it approve the stage. The text to copy is under “Ask your assistant for a review”. Use it before you open the solution. A free one will do.
 
-- **Fill in the line “Version I did”,** near the top of the text, before you send it.
-- **When it asks for your work,** paste your four parts in a single message, or only part D if you did the essential version.
-- **For each objective it answers** “achieved” or “not yet” (or “not applicable”, if you did the essential version), with the sentence of yours that shows it. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
+<!-- con-niveles - **Fill in the line “Version I did”,** near the top of the text, before you send it.-->
+- **When it asks for your work,** paste your four parts in a single message<!-- con-niveles , or only part D if you did the essential version-->.
+- **For each objective it answers** “achieved” or <!-- con-niveles “not yet” (or “not applicable”, if you did the essential version),--><!-- sin-niveles -->“not yet”,<!-- /sin-niveles --> with the sentence of yours that shows it. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
 
 **It can be wrong**, even when it sounds sure: it can misread a fact, make up a sentence or call something achieved when it is not. Do not believe it without looking:
 

@@ -1,6 +1,8 @@
 Recibís cinco documentos sobre un mismo incidente. No usan el mismo reloj, no cuentan lo mismo y uno cambió. Armás la cronología, la ficha y la comparación.
 
+<!-- con-niveles
 **Si hiciste solo las clases esenciales, hay una versión más corta: hacé solo el objetivo 4,** que es la parte D, con las cinco frases. La parte A usa la clase 6; la B, las clases 4 y 5, y la C, la 7. Las cuatro son para profundizar: podés saltear esas partes.
+-->
 
 - **Ayuda permitida: las lecturas de las clases 1 a 7.** El asistente entra recién cuando terminaste, si querés pistas.
 - **Dónde se hace.** En papel o en un archivo tuyo. Si vas a usar un asistente, conviene un archivo, para poder pegarlo.
@@ -60,7 +62,7 @@ Usá «Compará tu solución», más abajo en esta página. Alcanza sola: trae u
 3. **Seguí objetivo por objetivo.** Buscá en tu trabajo la frase que muestra cada uno y, en el caso, el dato en que se apoya.
 4. **Si uno queda en «todavía no»,** corregí y volvé a comparar. No se promedia.
 
-Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, la frase tuya y el dato del caso que lo muestran. Lo decidís vos. En la versión esencial es uno solo: el 4.
+Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, para cada uno, la frase tuya y el dato del caso que lo muestran. Lo decidís vos. <!-- con-niveles En la versión esencial es uno solo: el 4.-->
 
 **Para comprobar un dato:**
 
@@ -71,9 +73,9 @@ Está cumplido cuando **los cuatro objetivos quedan en «logrado»** y tenés, p
 
 Es optativa. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo antes de abrir la solución. Sirve uno gratuito.
 
-- **Completá la línea «Versión que hice»,** al comienzo del texto, antes de mandarlo.
-- **Cuando te pida el trabajo,** pegá en un solo mensaje tus cuatro partes, o solo la D si hiciste la esencial.
-- **Por cada objetivo contesta** «logrado» o «todavía no» (o «no corresponde», si hiciste la esencial), con la frase tuya que lo muestra. Si falta algo, nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+<!-- con-niveles - **Completá la línea «Versión que hice»,** al comienzo del texto, antes de mandarlo.-->
+- **Cuando te pida el trabajo,** pegá en un solo mensaje tus cuatro partes<!-- con-niveles , o solo la D si hiciste la esencial-->.
+- **Por cada objetivo contesta** «logrado» o <!-- con-niveles «todavía no» (o «no corresponde», si hiciste la esencial),--><!-- sin-niveles -->«todavía no»,<!-- /sin-niveles --> con la frase tuya que lo muestra. Si falta algo, nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **Puede equivocarse**, también cuando suena seguro: puede leer mal un dato, inventar una frase o dar por logrado algo que no lo está. No le creas sin mirar:
 

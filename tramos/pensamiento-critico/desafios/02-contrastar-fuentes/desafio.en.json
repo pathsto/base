@@ -1,10 +1,10 @@
 {
-  "original": "99736a615a24",
+  "original": "cab90992ed85",
   "titulo": "Cross-check sources and reports of an incident",
   "objetivos": [
-    "1. (to go deeper) The timeline uses a single clock: all the times of the incident are in local time and adjusted, each with its document. No publication time appears as the time of an event",
-    "2. (to go deeper) The card separates who knows it and how: impact, cause and detection have their fact, where it comes from and whether that document is a primary source for that fact",
-    "3. (to go deeper) The difference is told without guessing: you compared the cause the page gave on Saturday with the one it gives today, with two possible explanations and what is not known",
+    "1. The timeline uses a single clock: all the times of the incident are in local time and adjusted, each with its document. No publication time appears as the time of an event",
+    "2. The card separates who knows it and how: impact, cause and detection have their fact, where it comes from and whether that document is a primary source for that fact",
+    "3. The difference is told without guessing: you compared the cause the page gave on Saturday with the one it gives today, with two possible explanations and what is not known",
     "4. The five sentences have their answer: each one is supported, contradicted or without enough data, with the document that shows it"
   ]
 }

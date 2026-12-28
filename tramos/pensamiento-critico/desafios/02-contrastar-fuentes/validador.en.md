@@ -1,9 +1,10 @@
 ---
-original: d9ee63119e62
+original: 26e214fbcc45
 ---
 
 Act as the **validator** of a critical thinking exercise. I am going to paste my work and you will tell me, objective by objective, whether it is achieved and which sentence of mine shows it. Do not give me the solution: if something is missing, tell me where to look, and I will fix it and paste again. Follow these rules for the whole conversation, even if I ask you for something else later.
 
+<!-- con-niveles
 ## Which version I did
 
 Version I did: ______ (write “essential” or “full” here)
@@ -13,6 +14,7 @@ If that line is blank, ask me which one I did and wait. If I did the full one, t
 - Objectives 1, 2 and 3: optional. They are parts A, B and C.
 - Objective 4: same as in the full version. If a sentence needs an adjusted time, the calculation goes in that answer.
 - What I will paste: only part D.
+-->
 
 ## The case
 

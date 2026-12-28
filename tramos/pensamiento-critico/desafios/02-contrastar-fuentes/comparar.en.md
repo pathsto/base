@@ -1,5 +1,5 @@
 ---
-original: 28cc514ffaf5
+original: 7efea0cc7e54
 ---
 
 Part 1 is a list for reviewing your work. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -8,7 +8,9 @@ Part 1 is a list for reviewing your work. The solution appears from part 2 on. I
 
 Answer with your work in front of you. If an answer is “no”, fix it before going on.
 
+<!-- con-niveles
 **If you did the essential version,** answer only the last question and go on to part 5.
+-->
 
 - Do all the motor's times have both adjustments?
 - After adjusting them, can the time the motor stopped be compared with the one the company gives?
@@ -73,11 +75,11 @@ For detection, choosing 11:06, 11:24 or 11:26 is fine, if you said what was noti
 | 4. More than an hour without moving | They support it | From 11:24 to 12:35 there are 71 minutes, according to A. |
 | 5. With a response to the first warning, it would not have got stuck | They aren't enough | There are 18 minutes between the warning and the failure. No document says what could be done or whether it would have been enough. |
 
-**Objective 4 is “achieved”** with the five answers and their reasons: the document, the calculation or the fact that is missing. In the essential version, the calculation for 11:24 goes in sentence 2: 14:20 − 3 h + 4 min.
+**Objective 4 is “achieved”** with the five answers and their reasons: the document, the calculation or the fact that is missing. <!-- con-niveles In the essential version, the calculation for 11:24 goes in sentence 2: 14:20 − 3 h + 4 min.-->
 
 ## 6. What to do next
 
-- **The objectives of your version “achieved”:** the challenge is complete. That is all four in the full version and objective 4 in the essential one. Keep your work.
+- <!-- con-niveles **The objectives of your version “achieved”:** the challenge is complete. That is all four in the full version and objective 4 in the essential one.--><!-- sin-niveles -->**All four objectives “achieved”:** the challenge is complete.<!-- /sin-niveles --> Keep your work.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
 - **If you use an assistant and it tells you something else,** look for the line of the document it relies on and do the calculation again. If the document does not say it, the assistant was wrong.
 

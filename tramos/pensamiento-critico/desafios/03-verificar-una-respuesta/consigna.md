@@ -1,6 +1,8 @@
 Tenés una explicación que te convence, una respuesta de un asistente que te da la razón y un informe para comprobarla. Terminás con una nota que otra gente va a usar para decidir.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la parte A usa la 8; la B, la 11; la C, la 9, y la D, la 12. En la B también ayuda la clase 10, que es esencial. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: las lecturas de las clases 1 a 12 y una calculadora.** Tu asistente entra recién cuando terminaste, si querés pistas.
 - **Dónde se hace.** En papel o en un archivo tuyo. Si vas a usar un asistente, conviene un archivo, para poder pegarlo.

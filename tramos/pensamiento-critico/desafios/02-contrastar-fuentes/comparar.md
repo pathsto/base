@@ -4,7 +4,9 @@ La parte 1 es una lista para revisar tu trabajo. Desde la parte 2 aparece la sol
 
 Contestá con tu trabajo adelante. Si una respuesta es «no», corregí antes de seguir.
 
+<!-- con-niveles
 **Si hiciste la versión esencial,** contestá solo la última pregunta y seguí en la parte 5.
+-->
 
 - ¿Todas las horas del motor tienen los dos ajustes?
 - Después de ajustarlas, ¿la hora del motor detenido se puede comparar con la que da la empresa?
@@ -69,11 +71,11 @@ En la detección, vale elegir las 11:06, las 11:24 o las 11:26, si dijiste qué 
 | 4. Más de una hora sin moverse | La sostienen | De 11:24 a 12:35 van 71 minutos, según A. |
 | 5. Con el primer aviso atendido, no se trababa | No alcanzan | Entre el aviso y la falla hay 18 minutos. Ningún documento dice qué se podía hacer ni si alcanzaba. |
 
-**El objetivo 4 queda en «logrado»** con las cinco respuestas y su porqué: el documento, la cuenta o el dato que falta. En la versión esencial, la cuenta de las 11:24 va en la frase 2: 14:20 − 3 h + 4 min.
+**El objetivo 4 queda en «logrado»** con las cinco respuestas y su porqué: el documento, la cuenta o el dato que falta. <!-- con-niveles En la versión esencial, la cuenta de las 11:24 va en la frase 2: 14:20 − 3 h + 4 min.-->
 
 ## 6. Cómo seguir
 
-- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los cuatro en la completa y el 4 en la esencial. Guardá tu trabajo.
+- <!-- con-niveles **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los cuatro en la completa y el 4 en la esencial.--><!-- sin-niveles -->**Los cuatro objetivos en «logrado»:** el desafío está cumplido.<!-- /sin-niveles --> Guardá tu trabajo.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
 - **Si usás un asistente y te dice otra cosa,** buscá el renglón del documento en que se apoya y rehacé la cuenta. Si el documento no lo dice, se equivocó el asistente.
 
