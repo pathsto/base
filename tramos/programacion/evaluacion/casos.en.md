@@ -1,5 +1,5 @@
 ---
-original: 9e50e4a90658
+original: 8be30d36697a
 ---
 
 # Cases to check yourself in Problem solving and programming
@@ -14,7 +14,9 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 4. **Compare and tick.** Read the rest and tick the [checklist](lista.en.md) with your sentence, your table or your calculation next to each box.
 5. **Another day, the variant.** Without looking at what you did before, solve the variant of the same case (A2 or B2) and repeat steps 2 to 4. It measures the same things with a different rule: don't expect the same answer.
 
+<!-- con-niveles
 **If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+-->
 
 Allow about an hour and a quarter to answer and another half hour to compare and tick. You can take a break between the two. That is an estimate: we haven't measured it with students yet. If it takes you longer, finish anyway, because time isn't assessed.
 
@@ -25,6 +27,10 @@ Allow about an hour and a quarter to answer and another half hour to compare and
 If you have Python at hand afterwards, you can run your function with the tests in “To compare”. You don't need to.
 
 If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new problems and does not decide whether you passed. We haven't tested it in any assistant yet.
+
+<!-- con-niveles
+**For question 3 of cases A and A2.** If you don't know where to start, try the sizes in order: first the smallest one allowed, then one more, and so on until it fails. To explain why a size cannot fail, trying some lists is not enough: see which ways the `if` can go in each pass, and explain what happens in each one.
+-->
 
 ---
 
@@ -53,7 +59,7 @@ def minutes_lit(passes):
 
 1. **Understand and plan.** Without looking at the function, work out the right answer for `[0, 3, 12, 16]` and for the empty list. Show the calculation and say why the empty list gives that. Then write a plan in steps, without code, that works for any list. Say what has to be remembered or marked while going through it.
 2. **Trace the function.** Trace `minutes_lit([3, 5, 20])` by hand. Make a table with one row per round and write down the values of `minute`, `total` and `end` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
-3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of passes for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer passes. If you are doing only the essential classes: try them in order, first the smallest size allowed, then one more, and so on until it fails. For each smaller size, explain why it cannot fail. With two, trying lists is not enough: see which ways the `if` can go in the second pass, and explain what happens in each one.
+3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of passes for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer passes.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other lists, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
    - Explain why your function meets the request for **any** allowed list, not only for the ones you tested.
@@ -164,7 +170,7 @@ def extra_presses(presses):
 
 1. **Understand and plan.** Without looking at the function, work out the right answer for `[1, 3, 8, 10, 15]` and for the empty list. Show how you know. Then write a plan in steps, without code, that works for any list. Say what has to be remembered or marked while going through it.
 2. **Trace the function.** Trace `extra_presses([2, 5, 9, 20])` by hand. Make a table with one row per round and write down the values of `second`, `extra` and `previous` when it finishes. Say what the function returns. Work out separately what the rule asks for, with the calculation in view, and say whether it matches.
-3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of presses for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer presses. If you are doing only the essential classes: try them in order, first the smallest size allowed, then one more, and so on until it fails. For each smaller size, explain why it cannot fail. With two, trying lists is not enough: see which ways the `if` can go in the second pass, and explain what happens in each one.
+3. **The shortest counterexample.** The function does not meet the request. Find a list with the smallest possible number of presses for which it fails. Write the expected result and what it returns, with the calculations. Explain why it can't fail with fewer presses.
 4. **Write or fix.** Write out in full a function that meets the request: it can be this one, fixed, or another. Trace it by hand with your counterexample and with two other lists, one of them a boundary. Write down the expected result before tracing it.
 5. **Defend and predict.** It has two parts:
    - Explain why your function meets the request for **any** allowed list, not only for the ones you tested.

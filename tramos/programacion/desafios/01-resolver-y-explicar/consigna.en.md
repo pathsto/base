@@ -1,10 +1,12 @@
 ---
-original: b338c99a0f9c
+original: 912c6faec37b
 ---
 
 You solve a new problem with Pólya’s four steps: understand, plan, carry out and look back. You write each answer with its reason.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 1, 2, 3 and 4. The calculations are additions, so you can try it even if you did only the essential classes. If you get stuck looking for the general rule, leave it until you do those classes.
+-->
 
 - **Allowed help: your classes.** You can reread classes 1 to 4. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper. If you want an assistant to review it, you will have to type up your work.

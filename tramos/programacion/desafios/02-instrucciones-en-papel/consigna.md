@@ -1,6 +1,8 @@
 Escribís una hoja de instrucciones para un pedido nuevo, la seguís como si fueras la máquina y explicás por qué sirve siempre.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 5, la 6 y la 7. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: tus clases.** Podés releer las clases 1 a 7. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel. Ayuda recortar 16 papelitos y escribirles un número. Si querés que un asistente lo revise, vas a tener que pasar tu trabajo a texto.

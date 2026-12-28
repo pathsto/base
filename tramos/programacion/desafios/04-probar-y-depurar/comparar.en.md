@@ -1,5 +1,5 @@
 ---
-original: c9d4083441b4
+original: c7945ee4b89f
 ---
 
 Part 1 has results. The solution appears from part 2 on. If you use an assistant, it also helps you review what it tells you.
@@ -54,7 +54,7 @@ def changes(cuts, length):
     return times
 ```
 
-**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match. If you did the essential version, you finish here: the rest of this part belongs to objective 2.
+**First run your tests with it.** If one does not match, its expected result is wrong: do the calculation again with the rules. **Objective 1 is “achieved”** when they all match. <!-- con-niveles If you did the essential version, you finish here: the rest of this part belongs to objective 2.-->
 
 **Then make these changes one at a time.** Run your tests and go back to the correct program before the next one. With each change, at least one of your tests must **not** match. The first three are the faults of the program you got, each on its own.
 
@@ -142,7 +142,7 @@ The program you got has three different causes. Explaining one of them well is e
 
 ## 5. What to do next
 
-- **The objectives of your version “achieved”:** the challenge is complete. That means all three in the full version, and 1 and 3 in the essential one. Keep your tests and your program.
+- <!-- con-niveles **The objectives of your version “achieved”:** the challenge is complete. That means all three in the full version, and 1 and 3 in the essential one.--><!-- sin-niveles -->**All three objectives “achieved”:** the challenge is complete.<!-- /sin-niveles --> Keep your tests and your program.
 - **Any of them “not yet”:** fix it and repeat the part it belongs to. If you had to copy the solution, close it and write it again another day, without looking.
 - **If you use an assistant and it tells you something else,** take its input, work out the expected result with the rules and run the two programs that meet the request, the one in part 2 and the one in part 3. If both match your calculation, the assistant was wrong.
 

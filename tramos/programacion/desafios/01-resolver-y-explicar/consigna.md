@@ -1,6 +1,8 @@
 Resolvés un problema nuevo con los cuatro pasos de Pólya: entender, planear, ejecutar y mirar atrás. Escribís cada respuesta con su razón.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 1, la 2, la 3 y la 4. Las cuentas son sumas, así que podés intentarlo aunque hayas hecho solo las esenciales. Si te trabás al buscar la regla general, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: tus clases.** Podés releer las clases 1 a 4. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel. Si querés que un asistente lo revise, vas a tener que pasar tu trabajo a texto.

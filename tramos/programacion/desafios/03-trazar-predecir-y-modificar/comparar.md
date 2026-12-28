@@ -1,4 +1,8 @@
-Si hiciste la versión esencial, andá directo a la parte 4. Si te trabaste en una parte, leé solo esa. Si usás un asistente, también sirve para revisar lo que te conteste.
+<!-- con-niveles
+Si hiciste la versión esencial, andá directo a la parte 4.
+-->
+
+Si te trabaste en una parte, leé solo esa. Si usás un asistente, también sirve para revisar lo que te conteste.
 
 ## 1. La tabla con 8
 
@@ -146,7 +150,7 @@ Con tu línea 3, el programa tiene que dar esto:
 
 ## Cómo seguir
 
-- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los cuatro en la completa, y el 4 en la esencial. Guardá tus programas.
+- <!-- con-niveles **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los cuatro en la completa, y el 4 en la esencial.--><!-- sin-niveles -->**Los cuatro objetivos en «logrado»:** el desafío está cumplido.<!-- /sin-niveles --> Guardá tus programas.
 - **Alguno en «todavía no»:** corregí y repetí esa parte. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
 - **Si un asistente te dijo otra cosa,** tomá su entrada, calculá lo esperado con el pedido y seguí el programa en papel o en el simulador. Si coincide con esta solución, se equivocó el asistente.
 

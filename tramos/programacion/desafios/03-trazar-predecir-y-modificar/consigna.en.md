@@ -1,10 +1,12 @@
 ---
-original: 8c3cf05abf12
+original: e35ee3eb7c1e
 ---
 
 You get two short programs, one for Little Man Computer and one in Python. Both work in some tests and do not meet their request. You follow them by hand, predict where they fail and modify them.
 
+<!-- con-niveles
 **If you did only the essential classes, there is a shorter version.** Parts 1, 2 and 3, the ones about the machine, use classes 8 and 9, to go deeper: you can skip them. Do part 4, the Python one, which is objective 4. This page calls it “essential” and calls the other one “full”.
+-->
 
 - **Allowed help: documentation.** Classes 8 to 11, their instruction tables and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html#if-statements) are fine. Parts 1 and 2 are done on paper, without a simulator. The assistant is optional and only comes in once you have finished.
 - **Where to test.** After predicting, you can use the [LMC simulator](https://wellingborough.github.io/LMC/LMC0.3.html) and [Python Tutor](https://pythontutor.com/visualize.html). Both are free, with no account and nothing to install. If they do not open, paper is enough.
@@ -82,7 +84,7 @@ else:
 
 ## What you hand in
 
-A single text with the four parts numbered, or only part 4 if you did the essential version. The table in part 1 can have one row per line, with commas: `00, INP, 8, , 8 comes in`. Write the machine program out in full. For the Python one, line 3 is enough.
+A single text with the four parts numbered<!-- con-niveles , or only part 4 if you did the essential version-->. The table in part 1 can have one row per line, with commas: `00, INP, 8, , 8 comes in`. Write the machine program out in full. For the Python one, line 3 is enough.
 
 ## Check your work
 
@@ -92,15 +94,15 @@ When you finish, open “Compare your solution”, further down this page. It ha
 2. **Look in your work for the detail that shows it** and check it. You check a row of the table with classes 8 and 9: what that instruction does with the accumulator from the row above. Also in the simulator, with *Next*.
 3. **Fix whatever is missing** and compare again.
 
-**It is complete when the objectives of your version are “achieved” and you have checked one case of each.** That means all four in the full version, and objective 4 in the essential one. You decide. There is no averaging: if one is “not yet”, fix that part.
+<!-- con-niveles **It is complete when the objectives of your version are “achieved” and you have checked one case of each.** That means all four in the full version, and objective 4 in the essential one.--><!-- sin-niveles -->**It is complete when all four objectives are “achieved” and you have checked one case of each.**<!-- /sin-niveles --> You decide. There is no averaging: if one is “not yet”, fix that part.
 
 ### If you want help from an assistant
 
 It is optional. It gives you hints, and it does not decide whether you did it, nor does it approve the stage. The text to copy is under “Ask your assistant for a review”. Use it once your work is finished and before you open the solution. A free one will do.
 
-- **Fill in the line “Version I did”,** near the top of the text, before you send it.
-- **When it asks for your work,** paste your four parts in a single message, or only part 4 if you did the essential version.
-- **For each objective it answers** “achieved” or “not yet” (or “not applicable”, if you did the essential version), with a specific detail from your work. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
+<!-- con-niveles - **Fill in the line “Version I did”,** near the top of the text, before you send it.-->
+- **When it asks for your work,** paste your four parts in a single message<!-- con-niveles , or only part 4 if you did the essential version-->.
+- **For each objective it answers** “achieved” or <!-- con-niveles “not yet” (or “not applicable”, if you did the essential version),--><!-- sin-niveles -->“not yet”,<!-- /sin-niveles --> with a specific detail from your work. If something is missing, it names everything that is missing and gives you hints, not the solution. Fix it and paste your whole work again.
 
 **It can be wrong**, even when it sounds sure: it can get a calculation wrong, say it checked something it did not check, or accept something that is not right. Do not believe it without looking:
 

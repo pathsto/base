@@ -1,6 +1,8 @@
 Recibís dos programas cortos, uno para Little Man Computer y otro en Python. Los dos andan en algunas pruebas y no cumplen su pedido. Los seguís a mano, predecís dónde fallan y los modificás.
 
+<!-- con-niveles
 **Si hiciste solo las clases esenciales, hay una versión más corta.** Las partes 1, 2 y 3, las de la máquina, usan las clases 8 y 9, para profundizar: podés saltearlas. Hacé la parte 4, la de Python, que es el objetivo 4. En esta página se la llama «esencial», y a la otra, «completa».
+-->
 
 - **Ayuda permitida: documentación.** Valen las clases 8 a 11, sus tablas de instrucciones y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html#if-statements). Las partes 1 y 2 van en papel, sin simulador. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se prueba.** Después de predecir, podés usar el [simulador de LMC](https://wellingborough.github.io/LMC/LMC0.3.html) y [Python Tutor](https://pythontutor.com/visualize.html). Los dos son gratuitos, sin cuenta y sin instalar nada. Si no abren, alcanza con papel.
@@ -78,7 +80,7 @@ else:
 
 ## Qué entregás
 
-Un solo texto con las cuatro partes numeradas, o solo la 4 si hiciste la esencial. La tabla de la parte 1 puede ir con una fila por renglón y comas: `00, INP, 8, , entra 8`. El programa de la máquina va entero. Del de Python alcanza con la línea 3.
+Un solo texto con las cuatro partes numeradas<!-- con-niveles , o solo la 4 si hiciste la esencial-->. La tabla de la parte 1 puede ir con una fila por renglón y comas: `00, INP, 8, , entra 8`. El programa de la máquina va entero. Del de Python alcanza con la línea 3.
 
 ## Comprobá tu trabajo
 
@@ -88,15 +90,15 @@ Cuando termines, abrí «Compará tu solución», más abajo en esta página. Tr
 2. **Buscá en tu trabajo el dato que lo muestra** y comprobalo. Una fila de la tabla la comprobás con las clases 8 y 9: qué hace esa instrucción con el acumulador que había en la fila de arriba. También en el simulador, con *Next*.
 3. **Corregí lo que falte** y volvé a comparar.
 
-**Está cumplido cuando los objetivos de tu versión quedan en «logrado» y comprobaste un caso de cada uno.** Son los cuatro en la completa, y el 4 en la esencial. Lo decidís vos. No se promedia: si uno queda en «todavía no», corregí esa parte.
+<!-- con-niveles **Está cumplido cuando los objetivos de tu versión quedan en «logrado» y comprobaste un caso de cada uno.** Son los cuatro en la completa, y el 4 en la esencial.--><!-- sin-niveles -->**Está cumplido cuando los cuatro objetivos quedan en «logrado» y comprobaste un caso de cada uno.**<!-- /sin-niveles --> Lo decidís vos. No se promedia: si uno queda en «todavía no», corregí esa parte.
 
 ### Si querés ayuda de un asistente
 
 Es optativo. Te da pistas, y no decide si lo lograste ni aprueba el tramo. El texto para copiar está en «Pedile una revisión a tu asistente». Usalo con tu trabajo terminado y antes de abrir la solución. Sirve uno gratuito.
 
-- **Completá la línea «Versión que hice»,** cerca del comienzo del texto, antes de mandarlo.
-- **Cuando te pida el trabajo,** pegá en un solo mensaje tus cuatro partes, o solo la parte 4 si hiciste la esencial.
-- **Por cada objetivo contesta** «logrado» o «todavía no» (o «no corresponde», si hiciste la esencial), con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
+<!-- con-niveles - **Completá la línea «Versión que hice»,** cerca del comienzo del texto, antes de mandarlo.-->
+- **Cuando te pida el trabajo,** pegá en un solo mensaje tus cuatro partes<!-- con-niveles , o solo la parte 4 si hiciste la esencial-->.
+- **Por cada objetivo contesta** «logrado» o <!-- con-niveles «todavía no» (o «no corresponde», si hiciste la esencial),--><!-- sin-niveles -->«todavía no»,<!-- /sin-niveles --> con un dato concreto de tu trabajo. Si falta algo, te nombra todo lo que falta y te da pistas, no la solución. Corregí y volvé a pegar tu trabajo entero.
 
 **Puede equivocarse**, también cuando suena seguro: puede hacer mal una cuenta, decir que comprobó algo que no comprobó o dar por bueno algo que no lo está. No le creas sin mirar:
 

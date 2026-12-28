@@ -8,8 +8,9 @@
   "clases": ["programacion/12", "programacion/13", "programacion/14", "programacion/15"],
   "objetivos": [
     "1. Escribir pruebas en las que lo esperado sale de las cinco reglas del pedido",
-    "2. (para profundizar) Descubrir con tus pruebas cada falla del programa, aunque las otras ya estén arregladas, y cualquier programa que rompa una de las cinco reglas",
+    "2. Descubrir con tus pruebas cada falla del programa, aunque las otras ya estén arregladas, y cualquier programa que rompa una de las cinco reglas",
     "3. Arreglar el programa para que cumpla el pedido con cualquier entrada permitida, no solo con las que probaste"
   ],
+  "objetivos_para_profundizar": [2],
   "minutos": 90
 }

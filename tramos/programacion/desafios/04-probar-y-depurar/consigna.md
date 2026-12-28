@@ -2,7 +2,9 @@
 
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas y lo arreglás.
 
+<!-- con-niveles
 **Si hiciste solo las clases esenciales, hacé los objetivos 1 y 3;** el 2 usa las clases 14 y 15, para profundizar. Entregá las pruebas que hayas escrito y tu programa arreglado, y elegí «esencial» al comprobar.
+-->
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién después de comprobar, si querés pistas.
 - **Dónde se hace.** En [Python Tutor](https://pythontutor.com/visualize.html), con Python 3.11, gratis, sin cuenta y sin instalar nada. Si no abre, usá la consola de [python.org/shell](https://www.python.org/shell/) o seguí las llamadas con lápiz.
@@ -61,12 +63,12 @@ Guardá también una copia del programa recibido. Tus pruebas tienen que servir 
 Bajá [`comprobar.py`](comprobar.py). Compara tus pruebas y tu programa con el pedido, en tu máquina, con Python 3.9 o posterior. No instala nada ni usa internet.
 
 1. **Abrilo cuando hayas terminado** y mirá solo la parte de arriba. Más abajo trae una solución y las versiones falladas: hay un aviso donde empiezan.
-2. **Completá** la versión que hiciste, tus pruebas y tu programa. Guardalo y corrélo.
+2. **Completá** <!-- con-niveles la versión que hiciste--><!-- sin-niveles -->la versión (escribí «completa»)<!-- /sin-niveles -->, tus pruebas y tu programa. Guardalo y corrélo.
 3. **Leé el resultado por objetivo.** Cada caso muestra la entrada, lo esperado y lo que devolvió tu programa.
    - `NO COINCIDE`: hubo un resultado y es otro. Seguí ese caso en papel.
    - `ERROR`: el programa se detuvo o no terminó. No hubo resultado: arreglá eso primero.
    - `FALTA`: los números pueden coincidir, pero tu programa muestra algo en la pantalla o modifica la lista que recibe.
-   - `SE ESCAPA`, solo en la completa: ninguna prueba tuya nota esa versión fallada.
+   - `SE ESCAPA`<!-- con-niveles , solo en la completa-->: ninguna prueba tuya nota esa versión fallada.
 4. **Corregí y corrélo de nuevo.** Un arreglo puede romper lo que andaba.
 
 El archivo muestra qué casos coinciden y no decide por vos si dominás el tema. Muchos casos que coinciden tampoco lo demuestran para cualquier lista.

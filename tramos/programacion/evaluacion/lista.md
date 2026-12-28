@@ -20,7 +20,9 @@ No se suma por estilo, por largo ni por escribir una función más corta. Un sig
 
 **Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
 
+<!-- con-niveles
 **Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+-->
 
 **El proyecto va aparte.** Lo validás vos con [este prompt o su lista corta](validar-proyecto.md), y decidís vos. Los desafíos son para practicar: no frenan esta regla.
 
@@ -90,13 +92,13 @@ Una predicción equivocada no baja el criterio si la explicación posterior encu
 
 | Criterio | Clases del tramo |
 |---|---|
-| 1. Entender y planear | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 1 · Cuatro pasos para un problema que no conocés; 2 · Partir el problema; 3 · Qué datos importan; 5 · Un robot que obedece al pie de la letra; 6 · Elegir y repetir |
-| 2. Seguir código ajeno | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 8 · Una máquina de casilleros; 9 · Qué instrucción sigue |
-| 3. El contraejemplo más corto | 11 · Condiciones como proposiciones; 12 · Bucles y contadores. Para profundizar: 4 · Hasta dónde vale la respuesta; 14 · Pruebas que buscan contraejemplos |
-| 4. Escribir o corregir | 11 · Condiciones como proposiciones; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 15 · Depurar por hipótesis |
-| 5. Defender y predecir | 12 · Bucles y contadores. Para profundizar: 4 · Hasta dónde vale la respuesta; 7 · Buscar y ordenar cartas; 16 · Repaso integrador: un problema nuevo |
+| 1. Entender y planear | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 1 · Cuatro pasos para un problema que no conocés; 2 · Partir el problema; 3 · Qué datos importan; 5 · Un robot que obedece al pie de la letra; 6 · Elegir y repetir |
+| 2. Seguir código ajeno | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 8 · Una máquina de casilleros; 9 · Qué instrucción sigue |
+| 3. El contraejemplo más corto | 11 · Condiciones como proposiciones; 12 · Bucles y contadores. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 4 · Hasta dónde vale la respuesta; 14 · Pruebas que buscan contraejemplos |
+| 4. Escribir o corregir | 11 · Condiciones como proposiciones; 12 · Bucles y contadores; 13 · Funciones para descomponer. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 15 · Depurar por hipótesis |
+| 5. Defender y predecir | 12 · Bucles y contadores. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 4 · Hasta dónde vale la respuesta; 7 · Buscar y ordenar cartas; 16 · Repaso integrador: un problema nuevo |
 
-Para profundizar: la clase 16 mezcla los cinco: sirve para volver a practicar antes de otro caso.
+<!-- con-niveles Para profundizar: la--><!-- sin-niveles -->La<!-- /sin-niveles --> clase 16 mezcla los cinco: sirve para volver a practicar antes de otro caso.
 
 ## De dónde sale
 

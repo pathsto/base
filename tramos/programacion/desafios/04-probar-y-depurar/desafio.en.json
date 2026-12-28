@@ -1,9 +1,9 @@
 {
-  "original": "2ea3932f4854",
+  "original": "3b69c409849b",
   "titulo": "Test and debug loops and functions",
   "objetivos": [
     "1. Write tests whose expected results come from the five rules of the request",
-    "2. (to go deeper) Uncover with your tests each fault in the program, even when the others are already fixed, and any program that breaks one of the five rules",
+    "2. Uncover with your tests each fault in the program, even when the others are already fixed, and any program that breaks one of the five rules",
     "3. Fix the program so that it meets the request for any allowed input, not only for the ones you tested"
   ]
 }

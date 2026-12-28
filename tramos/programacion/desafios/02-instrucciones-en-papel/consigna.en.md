@@ -1,10 +1,12 @@
 ---
-original: 7a134bfc2c80
+original: 3a1a88c658f8
 ---
 
 You write a sheet of instructions for a new request, you follow it as if you were the machine and you explain why it always works.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 5, 6 and 7. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: your classes.** You can reread classes 1 to 7. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper. It helps to cut out 16 slips and write a number on them. If you want an assistant to review it, you will have to type up your work.

@@ -1,8 +1,12 @@
 ---
-original: 6f574b8776a6
+original: f423c09b8193
 ---
 
-If you did the essential version, go straight to part 4. If you got stuck in one part, read only that one. If you use an assistant, it also helps you review what it tells you.
+<!-- con-niveles
+If you did the essential version, go straight to part 4.
+-->
+
+If you got stuck in one part, read only that one. If you use an assistant, it also helps you review what it tells you.
 
 ## 1. The table with 8
 
@@ -150,7 +154,7 @@ With your line 3, the program has to give this:
 
 ## How to go on
 
-- **The objectives of your version “achieved”:** the challenge is complete. That means all four in the full version, and objective 4 in the essential one. Keep your programs.
+- <!-- con-niveles **The objectives of your version “achieved”:** the challenge is complete. That means all four in the full version, and objective 4 in the essential one.--><!-- sin-niveles -->**All four objectives “achieved”:** the challenge is complete.<!-- /sin-niveles --> Keep your programs.
 - **Any of them “not yet”:** fix it and repeat that part. If you needed to copy the solution, close it and write it again another day, without looking.
 - **If an assistant told you something else,** take its input, work out the expected result from the request and follow the program on paper or in the simulator. If it matches this solution, the assistant was wrong.
 

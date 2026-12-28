@@ -50,7 +50,7 @@ def cambios(cortes, largo):
     return veces
 ```
 
-**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas. Si hiciste la versión esencial, con esto terminás: lo que sigue de esta parte es del objetivo 2.
+**Primero corré tus pruebas con él.** Si una no coincide, lo esperado está mal: volvé a hacer la cuenta con las reglas. **El objetivo 1 queda en «logrado»** cuando coinciden todas. <!-- con-niveles Si hiciste la versión esencial, con esto terminás: lo que sigue de esta parte es del objetivo 2.-->
 
 **Después hacé estos cambios de a uno.** Corré tus pruebas y volvé al programa correcto antes del siguiente. Con cada cambio, por lo menos una prueba tuya **no** tiene que coincidir. Las tres primeras son las fallas del programa que recibiste, cada una sola.
 
@@ -138,7 +138,7 @@ El programa recibido tiene tres causas distintas. Alcanza con explicar bien una:
 
 ## 5. Cómo seguir
 
-- **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los tres en la completa, y el 1 y el 3 en la esencial. Guardá tus pruebas y tu programa.
+- <!-- con-niveles **Los objetivos de tu versión en «logrado»:** el desafío está cumplido. Son los tres en la completa, y el 1 y el 3 en la esencial.--><!-- sin-niveles -->**Los tres objetivos en «logrado»:** el desafío está cumplido.<!-- /sin-niveles --> Guardá tus pruebas y tu programa.
 - **Alguno en «todavía no»:** corregí y repetí la parte que corresponde. Si necesitaste copiar la solución, cerrala y escribila de nuevo otro día, sin mirar.
 - **Si usás un asistente y te dice otra cosa,** tomá su entrada, calculá lo esperado con las reglas y corré los dos programas que cumplen, el de la parte 2 y el de la parte 3. Si los dos coinciden con tu cuenta, se equivocó el asistente.
 

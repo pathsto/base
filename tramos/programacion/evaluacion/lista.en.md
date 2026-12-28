@@ -1,5 +1,5 @@
 ---
-original: 598bd57cc8f7
+original: ca78530908f5
 ---
 
 # Checklist for Problem solving and programming
@@ -24,7 +24,9 @@ Nothing is added for style, for length or for writing a shorter function. A sign
 
 **All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
 
+<!-- con-niveles
 **If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+-->
 
 **The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
@@ -94,13 +96,13 @@ A wrong prediction doesn't lower the criterion if the explanation afterwards fin
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Understand and plan | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 1 · Four steps for an unfamiliar problem; 2 · Breaking a problem down; 3 · Which data matter; 5 · A robot that follows instructions literally; 6 · Choosing and repeating |
-| 2. Trace someone else's code | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 8 · A machine made of mailboxes; 9 · Which instruction comes next |
-| 3. The shortest counterexample | 11 · Conditions as propositions; 12 · Loops and counters. To go deeper: 4 · How far the answer holds; 14 · Tests that seek counterexamples |
-| 4. Write or fix | 11 · Conditions as propositions; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 15 · Debugging with hypotheses |
-| 5. Defend and predict | 12 · Loops and counters. To go deeper: 4 · How far the answer holds; 7 · Searching and sorting cards; 16 · Integrative review: a new problem |
+| 1. Understand and plan | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 · Four steps for an unfamiliar problem; 2 · Breaking a problem down; 3 · Which data matter; 5 · A robot that follows instructions literally; 6 · Choosing and repeating |
+| 2. Trace someone else's code | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 8 · A machine made of mailboxes; 9 · Which instruction comes next |
+| 3. The shortest counterexample | 11 · Conditions as propositions; 12 · Loops and counters. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 4 · How far the answer holds; 14 · Tests that seek counterexamples |
+| 4. Write or fix | 11 · Conditions as propositions; 12 · Loops and counters; 13 · Breaking problems into functions. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 15 · Debugging with hypotheses |
+| 5. Defend and predict | 12 · Loops and counters. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 4 · How far the answer holds; 7 · Searching and sorting cards; 16 · Integrative review: a new problem |
 
-To go deeper: class 16 mixes all five: use it to practise again before another case.
+<!-- con-niveles To go deeper: class--><!-- sin-niveles -->Class<!-- /sin-niveles --> 16 mixes all five: use it to practise again before another case.
 
 ## Where it comes from
 
