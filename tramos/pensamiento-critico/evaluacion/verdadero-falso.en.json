@@ -1,5 +1,5 @@
 {
-  "original": "6a6d824e176a",
+  "original": "f1a3d3bb727b",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -170,7 +170,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "If something else changed in the same period (more staff, less work), it could explain the drop. Classes 3 and 7."
+      "explicacion": "If something else changed in the same period (more staff, less work), it could explain the drop. Class 3."
     },
     "vf-jus-10": {
       "enunciado": "“Nobody has shown that the method does not work, so it works.” The lack of evidence against it supports the conclusion.",
@@ -251,7 +251,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The log was written at the time. Memory is rebuilt and can mix up the order. Class 1."
+      "explicacion": "The log was written at the time. Memory is rebuilt and can mix up the order. Class 6."
     },
     "vf-evi-09": {
       "enunciado": "If the primary source does not mention an event, that shows the event did not happen.",
@@ -305,7 +305,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Precise details make an answer sound credible, but a model can make them up. Check them against the source. Classes 10 and 11."
+      "explicacion": "Precise details make an answer sound credible, but a model can make them up. Check them against the source. Class 10."
     },
     "vf-ses-04": {
       "enunciado": "Anchoring bias means remembering best whatever you read last.",
@@ -368,7 +368,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "An error in those claims changes the conclusion. A wrong side detail matters less. Classes 10 and 11."
+      "explicacion": "An error in those claims changes the conclusion. A wrong side detail matters less. Class 10."
     },
     "vf-ses-11": {
       "enunciado": "An assistant says that an ice cream shop closes for the whole of its busiest month. That it sounds odd is not enough to say that it is false.",
@@ -458,7 +458,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "We still need to know whether complaints were already falling, whether something else changed, or whether it was an unusual week. Classes 3 and 7."
+      "explicacion": "We still need to know whether complaints were already falling, whether something else changed, or whether it was an unusual week. Class 3."
     },
     "vf-dec-09": {
       "enunciado": "If, when you check, the result does not match the prediction, that indicates that some assumption or the measurement failed, and it is better to explain which one than to discard the data.",
@@ -476,7 +476,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "Picking one supplier's best month favours that supplier. Compare the same period for both. Class 3."
+      "explicacion": "Picking one supplier's best month favours that supplier. Compare the same period for both. Class 7."
     }
   }
 }

@@ -61,9 +61,9 @@ Escribila con esta forma:
 3. **Qué repasar**, según esos criterios:
    - Reconstruir: clase 2 (Premisas y conclusión).
    - Evaluar la justificación: clase 3 (Una conclusión que no se sigue).
-   - Evidencia y fuentes: clases 1 (Qué afirma el informe), 4 (Quién observó el incidente), 5 (Cómo leer un informe técnico), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre), 13 (Las tres afirmaciones del dossier) y 14 (Del dato a la conclusión).
-   - Sesgos y respuestas plausibles: clases 8 (Sesgo de confirmación), 9 (El anclaje en la primera cifra), 10 (Una respuesta convincente) y 11 (Qué dice en realidad la fuente).
-   - Decidir, predecir y comprobar: clases 7 (Qué cambió entre dos versiones), 13 (Las tres afirmaciones del dossier) y 15 (Una objeción al dossier).
+   - Evidencia y fuentes: clases 1 (Qué afirma el informe) y 3 (Una conclusión que no se sigue). Para profundizar: 4 (Quién observó el incidente), 5 (Cómo leer un informe técnico), 6 (La cronología como evidencia), 12 (Cómo expresar incertidumbre), 13 (Las tres afirmaciones del dossier) y 14 (Del dato a la conclusión).
+   - Sesgos y respuestas plausibles: clase 10 (Una respuesta convincente). Para profundizar: 8 (Sesgo de confirmación), 9 (El anclaje en la primera cifra) y 11 (Qué dice en realidad la fuente).
+   - Decidir, predecir y comprobar: clase 3 (Una conclusión que no se sigue). Para profundizar: 7 (Qué cambió entre dos versiones), 13 (Las tres afirmaciones del dossier) y 15 (Una objeción al dossier).
 4. **Tus dudas:** dónde no estás seguro de tu evaluación y qué errores tuyos son posibles (por ejemplo, si confundiste un sesgo con otro o si un caso tuyo tenía más de una respuesta razonable).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

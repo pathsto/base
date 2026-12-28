@@ -1,5 +1,5 @@
 ---
-original: e13b1391e37f
+original: 2cf70f016c8d
 ---
 
 # Checklist for Critical Thinking
@@ -90,8 +90,8 @@ Outstanding:
 |---|---|
 | 1. Reconstruct | 2 · Premises and conclusion |
 | 2. Judge the justification | 3 · A conclusion that does not follow |
-| 3. Evidence and sources | 1 · What the report claims; 3 · A conclusion that does not follow. To go deeper: 4 · Who observed the incident; 5 · How to read a technical report; 6 · The timeline as evidence; 12 · How to express uncertainty; 13 · The three claims in the dossier; 14 · From the data to the conclusion. The question gives the definitions: reread them and look in the case for the detail that shows them. Classes 4, 8 and 9 are for going deeper. |
-| 4. Biases and plausible answers | 10 · A convincing answer. To go deeper: 8 · Confirmation bias; 9 · Anchoring on the first figure; 11 · What the source actually says. The question gives the definitions: reread them and look in the case for the detail that shows them. Classes 4, 8 and 9 are for going deeper. |
+| 3. Evidence and sources | 1 · What the report claims; 3 · A conclusion that does not follow. The question gives the definitions: reread them and look in the case for the detail that shows them. To go deeper: 4 · Who observed the incident; 5 · How to read a technical report; 6 · The timeline as evidence; 12 · How to express uncertainty; 13 · The three claims in the dossier; 14 · From the data to the conclusion |
+| 4. Biases and plausible answers | 10 · A convincing answer. The question gives the definitions: reread them and look in the case for the detail that shows them. To go deeper: 8 · Confirmation bias; 9 · Anchoring on the first figure; 11 · What the source actually says |
 | 5. Decide, predict and check | 3 · A conclusion that does not follow. To go deeper: 7 · What changed between two versions; 13 · The three claims in the dossier; 15 · An objection to the dossier |
 
 ## Where it comes from

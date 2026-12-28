@@ -1,5 +1,5 @@
 ---
-original: e7c737f0fb39
+original: 7b13f9af7b01
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **Critical Thinking and Argumentation**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
@@ -65,9 +65,9 @@ Write it in this form:
 3. **What to review**, according to those criteria:
    - Reconstruct: class 2 (Premises and conclusion).
    - Judge the justification: class 3 (A conclusion that does not follow).
-   - Evidence and sources: classes 1 (What the report claims), 4 (Who observed the incident), 5 (How to read a technical report), 6 (The timeline as evidence), 12 (How to express uncertainty), 13 (The three claims in the dossier) and 14 (From the data to the conclusion).
-   - Biases and plausible answers: classes 8 (Confirmation bias), 9 (Anchoring on the first figure), 10 (A convincing answer) and 11 (What the source actually says).
-   - Decide, predict and check: classes 7 (What changed between two versions), 13 (The three claims in the dossier) and 15 (An objection to the dossier).
+   - Evidence and sources: classes 1 (What the report claims) and 3 (A conclusion that does not follow). To go deeper: 4 (Who observed the incident), 5 (How to read a technical report), 6 (The timeline as evidence), 12 (How to express uncertainty), 13 (The three claims in the dossier) and 14 (From the data to the conclusion).
+   - Biases and plausible answers: class 10 (A convincing answer). To go deeper: 8 (Confirmation bias), 9 (Anchoring on the first figure) and 11 (What the source actually says).
+   - Decide, predict and check: class 3 (A conclusion that does not follow). To go deeper: 7 (What changed between two versions), 13 (The three claims in the dossier) and 15 (An objection to the dossier).
 4. **Your doubts:** where you are not sure of your assessment and which mistakes of yours are possible (for example, if you confused one bias with another or if one of your cases had more than one reasonable answer).
 5. **At the very end, on the last line:** that this feedback is a suggestion and does not decide whether I passed; that I should compare it with the stage's checklist and with the material; and that the rule for counting the stage as passed is on the stage's assessment page, on the site.
 

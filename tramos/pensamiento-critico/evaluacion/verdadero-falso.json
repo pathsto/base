@@ -264,7 +264,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Si en el mismo período cambió otra cosa (más personal, menos trabajo), esa podría explicar la baja. Clases 3 y 7."
+      "explicacion": "Si en el mismo período cambió otra cosa (más personal, menos trabajo), esa podría explicar la baja. Clase 3."
     },
     {
       "id": "vf-jus-10",
@@ -380,8 +380,8 @@
     },
     {
       "id": "vf-evi-08",
-      "nivel": "esencial",
-      "clase": 1,
+      "nivel": "profundizar",
+      "clase": 6,
       "tipo": "opcion",
       "enunciado": "Una cronología con horas tomadas de los registros prueba mejor el orden de los hechos que el recuerdo de un testigo días después.",
       "opciones": [
@@ -390,7 +390,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El registro se hizo en el momento. El recuerdo se reconstruye y puede mezclar el orden. Clase 1."
+      "explicacion": "El registro se hizo en el momento. El recuerdo se reconstruye y puede mezclar el orden. Clase 6."
     },
     {
       "id": "vf-evi-09",
@@ -474,7 +474,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Los detalles precisos hacen sonar creíble una respuesta, pero un modelo puede inventarlos. Se comprueban en la fuente. Clases 10 y 11."
+      "explicacion": "Los detalles precisos hacen sonar creíble una respuesta, pero un modelo puede inventarlos. Se comprueban en la fuente. Clase 10."
     },
     {
       "id": "vf-ses-04",
@@ -572,7 +572,7 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "Un error en esas afirmaciones cambia la conclusión. Un detalle lateral equivocado, no tanto. Clases 10 y 11."
+      "explicacion": "Un error en esas afirmaciones cambia la conclusión. Un detalle lateral equivocado, no tanto. Clase 10."
     },
     {
       "id": "vf-ses-11",
@@ -712,7 +712,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Falta saber si las quejas ya venían bajando, si cambió otra cosa o si fue una semana atípica. Clases 3 y 7."
+      "explicacion": "Falta saber si las quejas ya venían bajando, si cambió otra cosa o si fue una semana atípica. Clase 3."
     },
     {
       "id": "vf-dec-09",
@@ -730,8 +730,8 @@
     },
     {
       "id": "vf-dec-10",
-      "nivel": "esencial",
-      "clase": 3,
+      "nivel": "profundizar",
+      "clase": 7,
       "tipo": "opcion",
       "enunciado": "Para elegir entre dos proveedores, comparar solo el mes en que uno de ellos tuvo su mejor resultado es una comparación justa.",
       "opciones": [
@@ -740,7 +740,7 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Elegir el mejor mes de uno favorece a ese proveedor. Hay que comparar el mismo período para los dos. Clase 3."
+      "explicacion": "Elegir el mejor mes de uno favorece a ese proveedor. Hay que comparar el mismo período para los dos. Clase 7."
     }
   ]
 }
