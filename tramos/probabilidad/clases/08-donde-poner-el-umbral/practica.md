@@ -1,6 +1,6 @@
 # Elegí el umbral de un filtro de mensajes (97 min)
 
-Lo esencial suma 97 minutos. La parte 1 y una sección al final de la parte 4 son **optativas** y agregan 33. Lo demás de la clase se hace entero sin ellas.
+Sin las partes optativas, la práctica suma 97 minutos. La parte 1 y una sección al final de la parte 4 son **optativas** y agregan 33. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda, con papel y calculadora común.** En la parte 1 se abre un artículo, después de anotar tu respuesta. Podés cortar entre una parte y otra.
 

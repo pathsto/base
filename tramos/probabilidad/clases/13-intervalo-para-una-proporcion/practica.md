@@ -1,6 +1,6 @@
 # Doce de cuarenta, y cero de cuarenta (145 min)
 
-Lo esencial suma 145 minutos. Hay dos lecturas cortas **optativas**, al final de las partes 1 y 3, que agregan 10. Lo demás de la clase se hace entero sin ellas.
+Sin las lecturas optativas, la práctica suma 145 minutos. Hay dos lecturas cortas **optativas**, al final de las partes 1 y 3, que agregan 10. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra. Si la hacés en dos sesiones, un buen corte es el final de la parte 2.
 

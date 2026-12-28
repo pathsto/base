@@ -1,6 +1,6 @@
 # Diez muestras a mano y mil en una tabla (85 min)
 
-Lo esencial suma 85 minutos. La parte 1 y una sección al final de la parte 3 son **optativas** y agregan 35. Lo demás de la clase se hace entero sin ellas.
+Sin las partes optativas, la práctica suma 85 minutos. La parte 1 y una sección al final de la parte 3 son **optativas** y agregan 35. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para predecir, calcular y decidir.** Podés usar una calculadora común con raíz cuadrada y la ayuda de tu hoja de cálculo. Todos los casos son **ficticios**. Podés cortar entre una parte y otra.
 

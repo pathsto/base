@@ -53,7 +53,7 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "revisado": null,
-      "por_que": "Clase 1, para profundizar. «Descomposición de Murphy» agrupa los pronósticos con el mismo porcentaje y los compara con lo que pasó. Las fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Brier_score"
+      "por_que": "Clase 1, lectura optativa. «Descomposición de Murphy» agrupa los pronósticos con el mismo porcentaje y los compara con lo que pasó. Las fórmulas se pueden saltear. Edición en inglés: https://en.wikipedia.org/wiki/Brier_score"
     },
     {
       "id": "probabilidad-condicional",
