@@ -1,5 +1,5 @@
 ---
-original: 4939c02d2230
+original: 17191455ea15
 ---
 
 # Writing and technical communication assessment
@@ -69,7 +69,7 @@ This kit doesn't show whether another person can repeat your steps. The closest 
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion, the classes to review and the explanation of each statement you got wrong or left as “I don't know”.
-- If you don't pass, review and try again with a new draw, ideally on another day. The bank has between 10 and 14 statements per criterion, so in a back-to-back attempt you'll see several of them again. If you're doing only the essential classes, the test asks only about classes 1, 2 and 3, and there are between 6 and 10 statements per criterion: on the second attempt you have already seen, on average, between 40% and 67% of the ones you get, and on the third, between 64% and 89%. That is why it is better to wait more than a day.
+- If you don't pass, review and try again with a new draw, ideally on another day. The bank has between 10 and 14 statements per criterion, so in a back-to-back attempt you'll see several of them again. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
