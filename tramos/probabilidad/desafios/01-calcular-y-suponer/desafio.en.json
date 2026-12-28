@@ -1,9 +1,9 @@
 {
-  "original": "1a7aeca08950",
+  "original": "b30172737137",
   "titulo": "Compute the probability of an event and state what the calculation assumes",
   "objetivos": [
-    "1. The first three calculations are right: statements 1 (to go deeper), 2 and 3 have a corrected number, with the fraction or the steps, and it is clear which total it comes from",
+    "1. The first three calculations are right: statements 1, 2 and 3 have a corrected number, with the fraction or the steps, and it is clear which total it comes from",
     "2. (to go deeper) The multiplication in statement 4 was put to the test: you use the record to show whether the two candles of a post go out independently. Then you give the narrowest range the record supports for three lanterns",
-    "3. Each number has its assumption: for each of the four statements (1 and 4, to go deeper) you say one specific thing that has to be true for your number to hold, and what would happen if it were not"
+    "3. Each number has its assumption: for each of the four statements you say one specific thing that has to be true for your number to hold, and what would happen if it were not"
   ]
 }

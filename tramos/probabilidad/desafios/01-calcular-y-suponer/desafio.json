@@ -6,9 +6,9 @@
   "validacion": "agente",
   "clases": ["probabilidad/01", "probabilidad/02", "probabilidad/03", "probabilidad/04"],
   "objetivos": [
-    "1. Las tres primeras cuentas están bien: para las frases 1 (para profundizar), 2 y 3 hay un número corregido, con la fracción o los pasos, y se entiende de qué total sale",
+    "1. Las tres primeras cuentas están bien: para las frases 1, 2 y 3 hay un número corregido, con la fracción o los pasos, y se entiende de qué total sale",
     "2. (para profundizar) La multiplicación de la frase 4 se puso a prueba: mostrás con el registro si las dos velas de un puesto se apagan de forma independiente. Después das el rango más angosto que el registro permite sostener para tres faroles",
-    "3. Cada número lleva su supuesto: para cada una de las cuatro frases (la 1 y la 4, para profundizar) decís una cosa concreta que tiene que ser cierta para que tu número valga, y qué pasaría si no lo fuera"
+    "3. Cada número lleva su supuesto: para cada una de las cuatro frases decís una cosa concreta que tiene que ser cierta para que tu número valga, y qué pasaría si no lo fuera"
   ],
   "minutos": 90
 }
