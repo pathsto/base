@@ -1,5 +1,5 @@
 {
-  "original": "26ef36f82ff3",
+  "original": "4ce5074cb3e5",
   "recursos": {
     "slp3": {
       "titulo": "Speech and Language Processing (3rd edition, draft of August 19, 2026)",
@@ -151,7 +151,7 @@
     },
     "contexto-largo": {
       "titulo": "Lost in the Middle: How Language Models Use Long Contexts (TACL 2024)",
-      "por_que": "For class 13. Read the abstract and the introduction: in the models they tested, it mattered where in the text the fact was. It was published in 2024, with models from 2023, and may change."
+      "por_que": "For classes 13 and 14. Read the abstract and the introduction: in the models they tested, it mattered where in the text the fact was. It was published in 2024, with models from 2023, and may change."
     },
     "google-ajuste": {
       "titulo": "Machine Learning Crash Course · Fine-tuning, distillation, and prompt engineering",
