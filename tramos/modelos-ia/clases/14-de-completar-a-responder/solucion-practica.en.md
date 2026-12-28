@@ -1,5 +1,5 @@
 ---
-original: 89546b538fa3
+original: 288859ea1f26
 ---
 # What changed, what did not and who decides
 
@@ -20,6 +20,16 @@ True
 With `clean(notice)`, the notice ends in `(end)` and the two lines are `4` and `True`. The second problem got fixed: the notice can no longer write marks. **The order is still the same**, because it is made of ordinary words. There is no sign to replace.
 
 It does not prove: what a model will answer. It only shows what it gets.
+
+**6.** The limit is 80 − 15 = 65 and the total is 85. Program A removes the directions (77) and the message about coeliac disease (65). 65 is not over the limit: it sends parts 3 to 6. The rule about phone numbers and a health fact were lost. Whoever compares with 80 stops at 77 and leaves 3 tokens for the answer.
+
+**7.** Program B removes parts 2 (73) and 3 (53). It sends 1, 4, 5 and 6. The rule about phone numbers is still there. The health fact was lost all the same.
+
+**8.** The total is 125. Program A removes 1 (117), 2 (105), 3 (85), 4 (79) and the notice as well: only the question is left, 9. Program B removes 2 (113), 3 (93), 4 (87) and the notice: 17 are left, the directions and the question. Neither sends the notice. Instead of answering about something the model did not receive, the program should warn that the notice does not fit.
+
+**9.** First, the request that was sent. With program A the directions were not there: the model did not disobey them, it did not receive them. If they had been there, they would have lowered the probability without preventing it. What prevents it is outside the model: the assistant not being able to read the phone numbers.
+
+It does not prove: what a model would answer to each request. It only shows what it receives.
 
 ## 2. What the assistant can do
 

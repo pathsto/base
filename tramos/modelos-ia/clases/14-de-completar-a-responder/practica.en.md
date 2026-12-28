@@ -1,5 +1,5 @@
 ---
-original: 93fb22f4ae73
+original: d23272031898
 ---
 # The club's assistant
 
@@ -13,7 +13,7 @@ original: 93fb22f4ae73
 
 **You can do it in two sessions.** Stop at the end of part 3.
 
-## 1. Build the text (25 min)
+## 1. Build the text (37 min)
 
 A person asks the club's assistant to summarize this notice, which someone exported from another program:
 
@@ -57,7 +57,25 @@ print("tangerine" in text)
 
 **If you get one mark too many or too few,** look for each `<` in the output and write down who put it there.
 
-**To pick up again:** keep your text by hand and the two outputs.
+**Now, how much fits. On paper.** The window is 80 tokens and 15 are reserved for the answer. The request has these parts, with their marks already counted:
+
+| Order | Part | Tokens |
+| --- | --- | --- |
+| 1 | The club's directions: “Do not give out members' phone numbers” | 8 |
+| 2 | A person says they have coeliac disease | 12 |
+| 3 | Answer | 20 |
+| 4 | Another message | 6 |
+| 5 | A pasted notice | 30 |
+| 6 | New question | 9 |
+
+6. Work out the limit and the total. **Program A** removes whole parts starting with the oldest, with no exceptions, until it fits. What does it send? What was lost?
+7. **Program B** does the same, but never removes the directions or the new question. What does it send? What was lost?
+8. Change the notice for one of 70 tokens. What does each program send? What should program B do instead of answering anyway?
+9. With program A, the assistant gave out a phone number. Someone says: “The model disobeyed”. What would you look at first? If the directions had been there, would that have been enough to prevent it?
+
+**If it does not add up,** write down the total after removing each part and stop the first time it is not over the limit.
+
+**To pick up again:** keep your text by hand, the two outputs and what each program sends.
 
 ## 2. What the assistant can do (20 min)
 

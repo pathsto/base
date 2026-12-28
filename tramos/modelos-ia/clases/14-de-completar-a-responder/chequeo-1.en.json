@@ -1,5 +1,5 @@
 {
-  "original": "d2c46115c35b",
+  "original": "3f46da8b8436",
   "preguntas": {
     "c1-1": {
       "enunciado": "Fictional case. In a chat app, a person's messages appear in green, the assistant's in grey and the company's directions are not shown. With the latest green message, the application builds what it sends to the model. What does the model get?",
@@ -19,6 +19,15 @@
       "enunciado": "Fictional case. Yesterday Inés told an assistant that she has coeliac disease. Today she opens a new chat and asks for dinner ideas. The model is the same, and the application builds each chat from scratch. What does the model get? What would the application have to do for that detail to count?",
       "respuesta_modelo": "It gets the application's directions and today's request, with their marks. What was said yesterday is not there. The application would have to store that detail and add it to today's text.",
       "explicacion": "It gets the application's directions and today's request, with their marks. What was said yesterday is not there. The application would have to store that detail and add it to today's text. The most likely mistake is to think that the model learned something about Inés by talking. Its numbers stayed the same. What looks like memory is text the application puts in again. As long as it does not, Inés should write it again."
+    },
+    "c1-4": {
+      "enunciado": "Fictional case. The window is 100 tokens and 20 are reserved for the answer. The request has, in order: directions, 10; a message, 30; its answer, 25; the new question, 20. If it does not fit, the program removes whole messages starting with the oldest, and never the directions or the new question. What does the model receive?",
+      "opciones": [
+        "The directions, the answer and the new question: 55",
+        "All four parts: 85, which is less than 100",
+        "The message, its answer and the new question: 75"
+      ],
+      "explicacion": "The limit is 100 − 20 = 80 and the request is 85. The message of 30 goes and 55 are left. Sending all four parts forgets the reserve. Sending 75 removes the directions, which are the oldest part, but this program's rule protects them. The answer is left without the message it replied to: whoever reads that request may not understand it."
     }
   }
 }

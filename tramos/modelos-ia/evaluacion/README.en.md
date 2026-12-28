@@ -1,5 +1,5 @@
 ---
-original: bc044d38f396
+original: e50b6eacf190
 ---
 
 # How AI models work assessment
@@ -8,7 +8,7 @@ Five pieces to check what you learned in the stage, without a teacher, plus this
 
 | Piece | What it is | Who grades |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 52 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 62 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each case has the data of a small model and five questions, one per criterion, and at the end a piece of data to check your prediction. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence or calculation of yours that shows it. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional, and not tested yet.** A text to paste into the chat of your own AI assistant. It asks the assistant to give you an oral exam with new cases, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
@@ -18,7 +18,7 @@ All of them except the last one use the same five criteria. They come from the o
 
 1. Predict the next token (classes 1 to 5 and 14).
 2. Measure the error on what it didn't see (classes 5 to 8).
-3. Follow what gets in from the context and what the model does with it (classes 9 to 13).
+3. Follow what gets in from the context and what the model does with it (classes 9 to 15).
 4. Propose a cause and a test that sets it apart (classes 13 to 15).
 5. Decide with the measurement and predict a change (classes 5, 15 and 16).
 
@@ -69,7 +69,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw. The bank has between 10 and 12 statements per criterion: if you try again straight away, several are repeated and the result says less.
+- If you do not pass, review and try again with a new draw. The bank has between 10 and 20 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 5, 14 and 15, and there are between 6 and 11 statements per criterion: on the second attempt you have already seen, on average, between 36% and 67% of the ones you get, and on the third, between 60% and 89%. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
@@ -92,7 +92,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 26 true and 26 false statements, half and half in each criterion.
+- 30 true and 32 false statements: half and half in each criterion, except in the third one, which has 9 and 11.
 - Each one gives the data needed to decide it and has a single defensible answer.
 - The explanations say why, with the calculation or the reason, and which class to review.
 

@@ -10,7 +10,7 @@
 
 **Podés hacerla en dos sesiones.** Cortá al terminar la parte 3.
 
-## 1. Armá el texto (25 min)
+## 1. Armá el texto (37 min)
 
 Una persona le pide al asistente del club que resuma este aviso, que alguien exportó de otro programa:
 
@@ -54,7 +54,25 @@ print("mandarina" in texto)
 
 **Si te da una marca de más o de menos,** buscá en la salida cada `<` y anotá quién lo puso.
 
-**Para retomar:** guardá tu texto a mano y las dos salidas.
+**Ahora, cuánto entra. En papel.** La ventana es de 80 tokens y se reservan 15 para la respuesta. El pedido trae estas partes, con sus marcas ya contadas:
+
+| Orden | Parte | Tokens |
+| --- | --- | --- |
+| 1 | Indicaciones del club: «No des teléfonos de los socios» | 8 |
+| 2 | Una persona cuenta que es celíaca | 12 |
+| 3 | Respuesta | 20 |
+| 4 | Otro mensaje | 6 |
+| 5 | Un aviso pegado | 30 |
+| 6 | Pregunta nueva | 9 |
+
+6. Calculá el límite y el total. Con el **programa A**, que saca partes enteras desde la más vieja, sin excepción, hasta que entre, ¿qué manda? ¿Qué se perdió?
+7. El **programa B** hace lo mismo, pero nunca saca las indicaciones ni la pregunta nueva. ¿Qué manda? ¿Qué se perdió?
+8. Cambiá el aviso por uno de 70 tokens. ¿Qué manda cada programa? ¿Qué tendría que hacer el programa B en lugar de contestar igual?
+9. Con el programa A, el asistente dio un teléfono. Alguien dice: «El modelo desobedeció». ¿Qué mirarías primero? Si la indicación hubiera estado, ¿alcanzaba para impedirlo?
+
+**Si no te cierra,** anotá el total después de sacar cada parte y pará en la primera vez que no pase el límite.
+
+**Para retomar:** guardá tu texto a mano, las dos salidas y lo que manda cada programa.
 
 ## 2. Qué puede hacer el asistente (20 min)
 

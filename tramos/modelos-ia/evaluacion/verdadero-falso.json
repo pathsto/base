@@ -311,6 +311,7 @@
     {
       "id": "vf-ctx-01",
       "nivel": "profundizar",
+      "clase": 9,
       "tipo": "opcion",
       "enunciado": "Con una ventana de dos palabras a cada lado, el vector de `rama` cuenta 4 veces a `hoja`, y el de `hoja`, 1 vez a `rama`. Las dos cuentas pueden estar bien.",
       "opciones": [
@@ -323,7 +324,8 @@
     },
     {
       "id": "vf-ctx-02",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 9,
       "tipo": "opcion",
       "enunciado": "Con una ventana de una palabra a cada lado, en `la tía pinta la puerta` el vector de `pinta` cuenta una vez `tía` y una vez `la`.",
       "opciones": [
@@ -336,7 +338,8 @@
     },
     {
       "id": "vf-ctx-03",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "Una atención promedia dos vectores. En el primer lugar, uno tiene 10 y el otro, 20. Si el resultado tiene 11 en ese lugar, los dos pesan lo mismo.",
       "opciones": [
@@ -350,6 +353,7 @@
     {
       "id": "vf-ctx-04",
       "nivel": "profundizar",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Los pesos con los que la atención reparte entre los tokens de un texto son parámetros: quedan guardados al terminar de entrenar y se usan iguales con cualquier texto.",
       "opciones": [
@@ -362,7 +366,8 @@
     },
     {
       "id": "vf-ctx-05",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "Una atención promedia dos vectores con pesos 0,75 y 0,25. En el primer lugar, uno tiene 8 y el otro, 4. El resultado tiene 7 en ese lugar.",
       "opciones": [
@@ -375,7 +380,8 @@
     },
     {
       "id": "vf-ctx-06",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 11,
       "tipo": "opcion",
       "enunciado": "Una unidad recibe A con peso 3 y B con peso −1, y se enciende si la suma es mayor que 0. B sola no la enciende, y tampoco la apaga si está A.",
       "opciones": [
@@ -388,7 +394,8 @@
     },
     {
       "id": "vf-ctx-07",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 11,
       "tipo": "opcion",
       "enunciado": "Una unidad recibe A y B, las dos con peso 5, y se enciende si la suma es mayor que 4. Si los dos pesos y ese 4 se duplican, deja de encenderse con una sola.",
       "opciones": [
@@ -401,7 +408,8 @@
     },
     {
       "id": "vf-ctx-08",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "En una atención con potencias de 2, los puntajes de tres tokens son 4, 1 y 1. Como sus potencias suman 20, el primero recibe un peso de 0,8.",
       "opciones": [
@@ -415,6 +423,7 @@
     {
       "id": "vf-ctx-09",
       "nivel": "profundizar",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "En una atención con máscara, el token 10 de un texto se compara con la misma cantidad de tokens que el token 40.",
       "opciones": [
@@ -428,6 +437,7 @@
     {
       "id": "vf-ctx-10",
       "nivel": "esencial",
+      "clase": 14,
       "tipo": "opcion",
       "enunciado": "La ventana es de 300 tokens y se reservan 80 para la respuesta. Un pedido de 240 tokens no entra entero.",
       "opciones": [
@@ -436,7 +446,147 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El límite del pedido es 300 − 80 = 220, y 240 es más. Según el programa, algo se corta o sale un aviso. Clase 13."
+      "explicacion": "El límite del pedido es 300 − 80 = 220, y 240 es más. Según el programa, algo se corta o sale un aviso. Clase 14."
+    },
+    {
+      "id": "vf-ctx-11",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Una aplicación arma cada chat desde cero. El lunes le contaste al asistente que viajás en silla de ruedas. El martes abrís otro chat y pedís una ruta. Como el modelo es el mismo, recibe también lo que escribiste el lunes.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Recibe solo el texto que arma la aplicación, y lo del lunes no está ahí. Para que cuente, la aplicación tiene que agregarlo o vos tenés que escribirlo otra vez. Clase 14."
+    },
+    {
+      "id": "vf-ctx-12",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Una tabla de pares sigue el texto `la gata negra duerme`. Si cambiás `gata` por `perra` y dejás igual lo demás, cambian las probabilidades de la palabra que sigue.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La tabla de pares mira solo el último token, que es `duerme` en los dos textos. Usa la misma fila y da las mismas probabilidades. Clase 14."
+    },
+    {
+      "id": "vf-ctx-13",
+      "nivel": "esencial",
+      "clase": 15,
+      "tipo": "opcion",
+      "enunciado": "Un modelo mira la última palabra y otro mira las dos últimas. Hay que seguir `el tren llega` y `el micro llega`. El primero da lo mismo para los dos textos; el segundo puede dar algo distinto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "El primero usa la fila `llega` en los dos casos. El segundo tiene una fila para `tren llega` y otra para `micro llega`. Clase 15."
+    },
+    {
+      "id": "vf-ctx-14",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "La aplicación pone la marca `<documento>` antes de un aviso pegado. Esa marca queda en la aplicación: al modelo le llega solo el aviso.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Las marcas son parte del mismo texto que recibe el modelo. Son lo único que le queda para saber quién escribió cada parte. Clase 14."
+    },
+    {
+      "id": "vf-ctx-15",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Una empresa le da a su asistente unas indicaciones que no se ven en la pantalla del chat. Esas indicaciones entran en el mismo texto que tu pregunta.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La aplicación arma un solo texto, con las indicaciones, los mensajes y las marcas. Que no se muestre algo en la pantalla no lo saca de ese texto. Clase 14."
+    },
+    {
+      "id": "vf-ctx-16",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Mientras conversás, los números del modelo quedan iguales. Si usa algo de tu primer mensaje, es porque la aplicación se lo volvió a mandar.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que parece memoria es texto que la aplicación vuelve a mandar. Si no lo manda, el modelo no lo recibe. Clase 14."
+    },
+    {
+      "id": "vf-ctx-17",
+      "nivel": "esencial",
+      "clase": 15,
+      "tipo": "opcion",
+      "enunciado": "Un modelo chico se arma contando qué palabra sigue a otras en un texto corto. Si pasa de mirar la última palabra a mirar las tres últimas, puede escribir más frases que no estaban en el texto.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Es al revés: cada fila junta menos casos y quedan menos caminos. En la práctica se pasó de 32 frases posibles a 4, que eran las del texto. Clase 15."
+    },
+    {
+      "id": "vf-ctx-18",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Las indicaciones de una empresa van al principio de cada pedido. Cuando la charla no entra, el programa saca primero lo más viejo, sin excepciones. Como las escribió la empresa, las indicaciones siguen llegando.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Son lo primero del texto y salen antes que nada. Quién las escribió no las protege: hace falta una regla del programa que no las saque. Clase 14."
+    },
+    {
+      "id": "vf-ctx-19",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Una charla tiene 40 mensajes en la pantalla y el programa manda los últimos 12. Al modelo le falta el primero, aunque vos lo estés leyendo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La pantalla y el pedido son dos cosas distintas. El modelo recibe solo los 12 que se mandaron. Clase 14."
+    },
+    {
+      "id": "vf-ctx-20",
+      "nivel": "esencial",
+      "clase": 14,
+      "tipo": "opcion",
+      "enunciado": "Una respuesta ignora la fecha que diste. Leés el pedido que se mandó y la fecha está. La causa, entonces, es que la ventana quedó chica y la fecha no entró.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Si está en el pedido que se mandó, entró. El modelo la recibió y no la usó. Por qué no la usó hay que probarlo. Clase 14."
     },
     {
       "id": "vf-cau-01",

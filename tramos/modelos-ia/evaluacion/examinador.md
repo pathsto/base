@@ -8,7 +8,7 @@ Si esa línea quedó vacía, preguntámelo al empezar, junto con las tres pregun
 
 - Parte 1: con cuentas, no con puntajes. Si cambiás la temperatura, usá solo 1/2 y escribí la regla en el caso.
 - Parte 2: igual que en la completa, pero siempre con probabilidades o cuentas, no con puntajes. El extra es 1 y todas las palabras están en la lista.
-- Parte 3: optativa.
+- Parte 3: igual que en la completa, con una tabla que mira la última palabra o las dos últimas, sin atención, pesos ni unidades. Preguntá qué mensajes, indicaciones y marcas le llegan al modelo y si eso cambia la cuenta. Usá siempre una ventana, y decí en el caso cuánto mide, cuánto se reserva para la respuesta y qué saca primero el programa.
 - Parte 4: igual que en la completa.
 - Parte 5: medí con aciertos sobre el total o con la sorpresa promedio.
 - Qué repasar: primero las clases esenciales, 5, 14 y 15. Las demás son para profundizar: si nombrás una, decí que es optativa.

@@ -86,13 +86,13 @@ Destacado:
 
 | Criterio | Clases del tramo |
 |---|---|
-| 1. Predecir el próximo token | 5 · Medir cuánto se equivoca; 14 · De completar a responder; 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token. Si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
-| 2. Medir el error | 5 · Medir cuánto se equivoca; 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
-| 3. Qué entra del contexto | 9 · Palabras como vectores; 10 · Atención: qué mirar del contexto; 11 · Capas: combinar señales; 12 · El modelo completo y sus parámetros; 13 · La ventana de contexto y su costo. Si fallaste en qué texto entra, 13. En los pesos o la suma de los values, 10 y 12. En las unidades, 11. Los vectores de vecinas (9) se preguntan solo en el examen |
-| 4. Causa y prueba | 14 · De completar a responder; 15 · Por qué inventa; 13 · La ventana de contexto y su costo |
-| 5. Decisión y predicción | 5 · Medir cuánto se equivoca; 15 · Por qué inventa; 16 · Medir un modelo |
+| 1. Predecir el próximo token | 5 · Medir cuánto se equivoca; 14 · De completar a responder. Para profundizar: 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token; y, si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
+| 2. Medir el error | 5 · Medir cuánto se equivoca. Para profundizar: 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
+| 3. Qué entra del contexto | 14 · De completar a responder; 15 · Por qué inventa. Para profundizar: 9 · Palabras como vectores; 10 · Atención: qué mirar del contexto; 11 · Capas: combinar señales; 12 · El modelo completo y sus parámetros; 13 · La ventana de contexto y su costo. Si fallaste en qué texto entra, 14 y 13. En los pesos o la suma de los values, 10 y 12. En las unidades, 11. Los vectores de vecinas (9) se preguntan solo en el examen |
+| 4. Causa y prueba | 14 · De completar a responder; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo |
+| 5. Decisión y predicción | 5 · Medir cuánto se equivoca; 15 · Por qué inventa. Para profundizar: 16 · Medir un modelo |
 
-La clase 17 · Repaso integrador mezcla los cinco: sirve para volver a practicar antes de otro caso.
+Para profundizar: la clase 17 · Repaso integrador mezcla los cinco: sirve para volver a practicar antes de otro caso.
 
 ## De dónde sale
 

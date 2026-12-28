@@ -1,5 +1,5 @@
 {
-  "original": "749a6a5c40de",
+  "original": "497f61ab165e",
   "preguntas": {
     "vf-pre-01": {
       "enunciado": "A row has `flute` 0.3, `drum` 0.6 and `harp` 0.1, in that order. If the draw gives 0.25, `drum` comes out, the option with the highest probability.",
@@ -287,7 +287,97 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The request limit is 300 − 80 = 220, and 240 is more. Depending on the program, something gets cut or a warning appears. Class 13."
+      "explicacion": "The request limit is 300 − 80 = 220, and 240 is more. Depending on the program, something gets cut or a warning appears. Class 14."
+    },
+    "vf-ctx-11": {
+      "enunciado": "An app builds each chat from scratch. On Monday you told the assistant that you use a wheelchair. On Tuesday you open another chat and ask for a route. Since the model is the same, it also receives what you wrote on Monday.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It receives only the text the app builds, and Monday’s message is not in it. For it to count, the app has to add it or you have to write it again. Class 14."
+    },
+    "vf-ctx-12": {
+      "enunciado": "A table of pairs continues the text `the black cat sleeps`. If you change `cat` to `dog` and leave the rest as it is, the probabilities of the next word change.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The table of pairs looks only at the last token, which is `sleeps` in both texts. It uses the same row and gives the same probabilities. Class 14."
+    },
+    "vf-ctx-13": {
+      "enunciado": "One model looks at the last word and another looks at the last two. They have to continue `the train arrives` and `the bus arrives`. The first gives the same result for both texts; the second may give different ones.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first uses the row `arrives` both times. The second has one row for `train arrives` and another for `bus arrives`. Class 15."
+    },
+    "vf-ctx-14": {
+      "enunciado": "The app puts the mark `<document>` before a pasted notice. That mark stays in the app: only the notice reaches the model.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The marks are part of the same text the model receives. They are all it has to tell who wrote each part. Class 14."
+    },
+    "vf-ctx-15": {
+      "enunciado": "A company gives its assistant some directions that do not appear on the chat screen. Those directions go into the same text as your question.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The app builds a single text, with the directions, the messages and the marks. Not showing something on the screen does not take it out of that text. Class 14."
+    },
+    "vf-ctx-16": {
+      "enunciado": "While you chat, the model’s numbers stay the same. If it uses something from your first message, it is because the app sent it again.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "What looks like memory is text the app sends again. If the app does not send it, the model does not receive it. Class 14."
+    },
+    "vf-ctx-17": {
+      "enunciado": "A small model is built by counting which word follows others in a short text. If it goes from looking at the last word to looking at the last three, it can write more sentences that were not in the text.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is the other way round: each row gathers fewer cases and fewer paths are left. In the practice it went from 32 possible sentences to 4, the ones in the text. Class 15."
+    },
+    "vf-ctx-18": {
+      "enunciado": "A company's directions go at the start of each request. When the chat does not fit, the program removes the oldest part first, with no exceptions. Since the company wrote them, the directions still reach the model.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "They come first in the text, so they go before anything else. Who wrote them does not protect them: the program needs a rule that does not remove them. Class 14."
+    },
+    "vf-ctx-19": {
+      "enunciado": "A chat has 40 messages on the screen and the program sends the last 12. The model is missing the first one, even though you are reading it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The screen and the request are two different things. The model receives only the 12 that were sent. Class 14."
+    },
+    "vf-ctx-20": {
+      "enunciado": "An answer ignores the date you gave. You read the request that was sent and the date is there. The cause, then, is that the window was too small and the date did not fit.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If it is in the request that was sent, it fitted. The model received it and did not use it. Why it was not used has to be tested. Class 14."
     },
     "vf-cau-01": {
       "enunciado": "A model of pairs writes a sentence that wasn't in its training text, and it turns out to be true. That doesn't show that the model checked it.",

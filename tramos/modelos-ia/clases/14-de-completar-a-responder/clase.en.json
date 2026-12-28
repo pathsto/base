@@ -1,5 +1,5 @@
 {
-  "original": "f16143d546eb",
+  "original": "127070c9d85d",
   "titulo": "From completing to answering",
   "saber_antes": [
     "From the Programming stage, follow a function with a `for`, a `while` and a dictionary, and recognize when two names refer to the same dictionary.",
@@ -17,7 +17,7 @@
     "comprobar": "Make the `?` row by hand with 0, 2 and 4 examples and compare it with the one from the program. Then ask the three questions in the practice and compare each answer with the one in the examples. A test that only looks at whether it answers with the form of an answer also accepts the false ones."
   },
   "objetivos": [
-    "Write a conversation as the single text the model gets and point out who wrote each part.",
+    "Write a conversation as the single text the model gets and point out who wrote each part. Work out how much fits in a request and say what the program's rule leaves out.",
     "Decide which permissions to take away and which actions to review when an assistant reads outside documents.",
     "Predict which proportions of a table of pairs move when examples of answers are added, and check it with a program.",
     "Tell an answer with a good form from a true answer.",
@@ -55,10 +55,10 @@
       "titulo": "A hundred texts, two names and a 95% (6 min)"
     },
     "lectura": {
-      "titulo": "One conversation, a single text (6 min)"
+      "titulo": "One conversation, a single text (10 min)"
     },
     "chequeo-1": {
-      "titulo": "What you see and what arrives (6 min)"
+      "titulo": "What you see and what arrives (9 min)"
     },
     "lectura-2": {
       "titulo": "A document that carries an order (7 min)"
@@ -79,7 +79,7 @@
       "titulo": "What a vote says (6 min)"
     },
     "practica": {
-      "titulo": "The club's assistant (140 min)"
+      "titulo": "The club's assistant (152 min)"
     },
     "error": {
       "titulo": "Notes on a plant nursery's assistant (25 min)"

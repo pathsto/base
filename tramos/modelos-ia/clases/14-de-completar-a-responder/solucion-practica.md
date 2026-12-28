@@ -18,6 +18,16 @@ Con `limpiar(aviso)`, el aviso termina en `(fin)` y los dos renglones son `4` y 
 
 No demuestra: qué va a contestar un modelo. Solo muestra qué recibe.
 
+**6.** El límite es 80 − 15 = 65 y el total, 85. El programa A saca las indicaciones (77) y el mensaje sobre la celiaquía (65). 65 no pasa el límite: manda las partes 3 a 6. Se perdieron la regla de los teléfonos y un dato de salud. Quien compara con 80 frena en 77 y deja 3 tokens para la respuesta.
+
+**7.** El programa B saca las partes 2 (73) y 3 (53). Manda la 1, la 4, la 5 y la 6. La regla de los teléfonos sigue. El dato de salud se perdió igual.
+
+**8.** El total es 125. El programa A saca la 1 (117), la 2 (105), la 3 (85), la 4 (79) y también el aviso: queda la pregunta sola, 9. El programa B saca la 2 (113), la 3 (93), la 4 (87) y el aviso: quedan 17, las indicaciones y la pregunta. Ninguno manda el aviso. En lugar de contestar sobre algo que el modelo no recibió, el programa tendría que avisar que el aviso no entra.
+
+**9.** Primero, el pedido que se mandó. Con el programa A la indicación no estaba: el modelo no la desobedeció, no la recibió. Si hubiera estado, bajaba la probabilidad y no lo impedía. Lo que lo impide está afuera del modelo: que el asistente no pueda leer los teléfonos.
+
+No demuestra: qué contestaría un modelo con cada pedido. Solo muestra qué recibe.
+
 ## 2. Qué puede hacer el asistente
 
 Esta es una tabla posible:

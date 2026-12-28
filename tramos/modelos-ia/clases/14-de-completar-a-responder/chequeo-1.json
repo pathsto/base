@@ -25,6 +25,18 @@
       "tipo": "abierta",
       "respuesta_modelo": "Recibe las indicaciones de la aplicación y el pedido de hoy, con sus marcas. Lo de ayer no está. La aplicación tendría que guardar ese dato y agregarlo al texto de hoy.",
       "explicacion": "Recibe las indicaciones de la aplicación y el pedido de hoy, con sus marcas. Lo de ayer no está. La aplicación tendría que guardar ese dato y agregarlo al texto de hoy. El error más probable es pensar que el modelo aprendió algo de Inés al conversar. Sus números quedaron iguales. Lo que parece memoria es texto que la aplicación vuelve a poner. Mientras no lo haga, conviene que Inés lo escriba otra vez."
+    },
+    {
+      "id": "c1-4",
+      "enunciado": "Caso ficticio. La ventana es de 100 tokens y se reservan 20 para la respuesta. El pedido trae, en orden: indicaciones, 10; un mensaje, 30; su respuesta, 25; la pregunta nueva, 20. Si no entra, el programa saca mensajes enteros desde el más viejo, y nunca las indicaciones ni la pregunta nueva. ¿Qué recibe el modelo?",
+      "tipo": "opcion",
+      "opciones": [
+        "Las indicaciones, la respuesta y la pregunta nueva: 55",
+        "Las cuatro partes: 85, que es menos que 100",
+        "El mensaje, su respuesta y la pregunta nueva: 75"
+      ],
+      "correcta": 0,
+      "explicacion": "El límite es 100 − 20 = 80 y el pedido mide 85. Sale el mensaje de 30 y quedan 55. Mandar las cuatro partes es olvidarse de la reserva. Mandar 75 saca las indicaciones, que son lo más viejo, pero la regla de este programa las cuida. La respuesta queda sin el mensaje que contestaba: quien lea ese pedido puede no entenderla."
     }
   ]
 }

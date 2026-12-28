@@ -1,5 +1,5 @@
 ---
-original: 4ac7aa952777
+original: 2aebaf6a5d32
 ---
 
 # Checklist for How AI models work
@@ -90,13 +90,13 @@ Outstanding:
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering; 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token. If you got stuck going from scores to probabilities, 7 · Training the table of pairs |
-| 2. Measure the error | 5 · Measuring how wrong it is; 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
-| 3. What gets in from the context | 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost. If you went wrong on which text gets in, 13. On the weights or the sum of the values, 10 and 12. On the units, 11. Vectors of neighbouring words (9) are asked only in the exam |
-| 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up; 13 · The context window and its cost |
-| 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up; 16 · Measuring a model |
+| 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering. To go deeper: 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token; and, if you got stuck going from scores to probabilities, 7 · Training the table of pairs |
+| 2. Measure the error | 5 · Measuring how wrong it is. To go deeper: 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
+| 3. What gets in from the context | 14 · From completing to answering; 15 · Why it makes things up. To go deeper: 9 · Words as vectors; 10 · Attention: what to look at in the context; 11 · Layers: combining signals; 12 · The whole model and its parameters; 13 · The context window and its cost. If you went wrong on which text gets in, 14 and 13. On the weights or the sum of the values, 10 and 12. On the units, 11. Vectors of neighbouring words (9) are asked only in the exam |
+| 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up. To go deeper: 13 · The context window and its cost |
+| 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up. To go deeper: 16 · Measuring a model |
 
-Class 17 · Integrative review mixes all five: use it to practise again before another case.
+To go deeper: class 17 · Integrative review mixes all five: use it to practise again before another case.
 
 ## Where it comes from
 

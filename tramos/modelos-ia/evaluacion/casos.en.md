@@ -1,5 +1,5 @@
 ---
-original: aba3dc787e59
+original: c6cdf6cab1e6
 ---
 
 # Cases to check yourself in How AI models work
@@ -32,6 +32,7 @@ If a criterion is left at “not yet”, the checklist says what to review and h
 - Each word is a token. `<end>` marks where a text ends, and it is predicted too.
 - With “the most likely”, if there is a tie, the option that is first in the row wins.
 - In a draw, the first option whose running sum is **greater** than the number comes out, in the order of the row.
+- The window is the most that fits. The request limit is the window minus what is reserved for the answer.
 - An “extra” is an amount added to the count of every token in the vocabulary, whether it appeared or not.
 - To check a row, add up its probabilities: they have to give 1, except for rounding.
 - Round the probabilities to 3 decimals. A small difference in the last one, or in the value from the surprise table, is fine.

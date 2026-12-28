@@ -28,6 +28,7 @@ Si un criterio queda en «todavía no», la lista dice qué repasar y cómo segu
 - Cada palabra es un token. `<fin>` marca dónde termina un texto y también se predice.
 - Con «la más probable», si hay empate gana la opción que está primera en la fila.
 - En un sorteo sale la primera opción cuya suma acumulada sea **mayor** que el número, en el orden de la fila.
+- La ventana es lo máximo que entra. El límite del pedido es la ventana menos lo reservado para la respuesta.
 - Un «extra» es una cantidad que se suma a la cuenta de cada token del vocabulario, haya aparecido o no.
 - Para controlar una fila, sumá sus probabilidades: tienen que dar 1, salvo redondeo.
 - Redondeá las probabilidades a 3 decimales. Una diferencia chica en el último, o en el valor de la tabla de sorpresas, vale.
