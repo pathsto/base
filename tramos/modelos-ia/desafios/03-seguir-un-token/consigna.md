@@ -1,6 +1,8 @@
 Seguís a mano un token por un modelo de juguete: qué texto le llega, a qué mira y qué contesta. Después cambiás una palabra para que se muevan los pesos y no la respuesta, y otra para que se mueva la respuesta.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 10, la 12 y la 13. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 13 y una calculadora. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel o en un archivo de texto. No hace falta programar, instalar nada ni tener una cuenta.

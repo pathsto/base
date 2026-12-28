@@ -9,7 +9,9 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale de l
 3. **Compará y marcá.** Leé primero solo el dato nuevo, que abre «Para comparar», y escribí si acertaste y por qué. Después leé el resto y marcá la [lista](lista.md) con tu frase o tu cuenta al lado de cada casilla.
 4. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3. Pide lo mismo con otro modelo: no esperes las mismas respuestas.
 
+<!-- con-niveles
 **Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+-->
 
 Cada caso trae cinco preguntas, una por criterio. La quinta tiene dos tiempos: primero decidís y predecís, y después, en «Para comparar», mirás el dato y comprobás.
 

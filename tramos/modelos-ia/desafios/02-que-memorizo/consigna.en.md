@@ -1,10 +1,12 @@
 ---
-original: 893801a2446d
+original: 699ccab09ac9
 ---
 
 You train a number with small nudges, measure two models on orders they have not seen and write a trick order: one that gives away the model that memorized.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 6 and 8. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: documentation.** Classes 1 to 8, a calculator and the [surprise table](../../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5 are fine. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper. Part 2 can also be done with the program further down, with Python 3 on your machine and no libraries to install. Both ways are equally valid; by hand it takes a little longer.

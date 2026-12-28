@@ -1,10 +1,12 @@
 ---
-original: 16777b3b9fa0
+original: 615f523393c8
 ---
 
 You follow a token by hand through a toy model: which text reaches it, what it looks at and what it answers. Then you change one word so that the weights move but the answer does not, and another so that the answer moves.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 10, 12 and 13. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: documentation.** Classes 1 to 13 and a calculator are fine. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper or in a text file. You do not need to program, install anything or have an account.

@@ -1,10 +1,12 @@
 ---
-original: 7083cb48ce6b
+original: 93ed899eaaca
 ---
 
 You get the record of an assistant that says things nobody asked for and things that are false, and a report that proposes leaving it on its own. You look for the causes, design tests that tell them apart, redo the measurement and decide what it may answer.
 
+<!-- con-niveles
 **The essential classes are enough.** Class 16 helps, but it is to go deeper: you do not need it.
+-->
 
 - **Allowed help: documentation.** Classes 1 to 16 and a calculator are fine. Your assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper or in a text file. You do not need to program, install anything or have an account. You design the tests: you do not run them.

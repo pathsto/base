@@ -1,6 +1,8 @@
 Te llega el registro de un asistente que contesta cosas de más y cosas falsas, y un informe que propone dejarlo solo. Buscás las causas, diseñás pruebas que las separen, rehacés la medida y decidís qué puede contestar.
 
+<!-- con-niveles
 **Alcanza con las clases esenciales.** La 16 ayuda, pero es para profundizar: no hace falta.
+-->
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 16 y una calculadora. Tu asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel o en un archivo de texto. No hace falta programar, instalar nada ni tener una cuenta. Las pruebas se diseñan: no se corren.

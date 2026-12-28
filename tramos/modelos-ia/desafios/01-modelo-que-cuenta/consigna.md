@@ -1,6 +1,8 @@
 Armás a mano un modelo que inventa nombres de robots: partís siete nombres en tokens, contás los pares y predecís qué nombres escribe. Después agregás un solo nombre para que cambie lo que escribe.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 1, la 2, la 3 y la 4. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 4 y una calculadora. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel o en un archivo de texto. No hace falta programar, instalar nada ni tener una cuenta.

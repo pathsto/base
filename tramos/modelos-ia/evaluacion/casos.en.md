@@ -1,5 +1,5 @@
 ---
-original: c6cdf6cab1e6
+original: fe8539e56745
 ---
 
 # Cases to check yourself in How AI models work
@@ -13,7 +13,9 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 3. **Compare and tick.** First read only the new data, which opens “To compare”, and write whether you were right and why. Then read the rest and tick the [checklist](lista.en.md) with your sentence or your calculation next to each box.
 4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It asks for the same things with a different model: don't expect the same answers.
 
+<!-- con-niveles
 **If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+-->
 
 Each case has five questions, one per criterion. The fifth has two parts: first you decide and predict, and then, in “To compare”, you look at the data and check.
 

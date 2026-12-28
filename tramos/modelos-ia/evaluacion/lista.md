@@ -18,7 +18,9 @@ No se suma por estilo, largo ni cantidad de cuentas. Un error chico de redondeo 
 
 **Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con el examen de verdadero o falso, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
 
+<!-- con-niveles
 **Si hacés solo lo esencial, usá el caso A y su variante, A2.** B y B2 piden también clases para profundizar: son para la versión completa.
+-->
 
 **El proyecto va aparte.** Lo validás vos con [este prompt o su lista corta](validar-proyecto.md), y decidís vos. Los desafíos son para practicar: no frenan esta regla.
 
@@ -86,13 +88,13 @@ Destacado:
 
 | Criterio | Clases del tramo |
 |---|---|
-| 1. Predecir el próximo token | 5 · Medir cuánto se equivoca; 14 · De completar a responder. Para profundizar: 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token; y, si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
-| 2. Medir el error | 5 · Medir cuánto se equivoca. Para profundizar: 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
-| 3. Qué entra del contexto | 14 · De completar a responder, sobre todo si fallaste en qué texto entra; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo, también sobre qué texto entra; 10 · Atención: qué mirar del contexto y 12 · El modelo completo y sus parámetros, si fallaste en los pesos o la suma de los values; 11 · Capas: combinar señales, si fallaste en las unidades; 9 · Palabras como vectores, que se pregunta solo en el examen |
-| 4. Causa y prueba | 14 · De completar a responder; 15 · Por qué inventa. Para profundizar: 13 · La ventana de contexto y su costo |
-| 5. Decisión y predicción | 5 · Medir cuánto se equivoca; 15 · Por qué inventa. Para profundizar: 16 · Medir un modelo |
+| 1. Predecir el próximo token | 5 · Medir cuánto se equivoca; 14 · De completar a responder. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 1 · Adivinar qué sigue; 2 · Del texto a los tokens; 3 · Contar para predecir; 4 · Elegir el próximo token; y, si te trabaste al pasar de puntajes a probabilidades, 7 · Entrenar la tabla de pares |
+| 2. Medir el error | 5 · Medir cuánto se equivoca. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 6 · Ajustar un número con el error; 7 · Entrenar la tabla de pares; 8 · Memorizar no es aprender |
+| 3. Qué entra del contexto | 14 · De completar a responder, sobre todo si fallaste en qué texto entra; 15 · Por qué inventa. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 13 · La ventana de contexto y su costo, también sobre qué texto entra; 10 · Atención: qué mirar del contexto y 12 · El modelo completo y sus parámetros, si fallaste en los pesos o la suma de los values; 11 · Capas: combinar señales, si fallaste en las unidades; 9 · Palabras como vectores, que se pregunta solo en el examen |
+| 4. Causa y prueba | 14 · De completar a responder; 15 · Por qué inventa. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 13 · La ventana de contexto y su costo |
+| 5. Decisión y predicción | 5 · Medir cuánto se equivoca; 15 · Por qué inventa. <!-- con-niveles Para profundizar:--><!-- sin-niveles -->También:<!-- /sin-niveles --> 16 · Medir un modelo |
 
-Para profundizar: la clase 17 · Repaso integrador mezcla los cinco: sirve para volver a practicar antes de otro caso.
+<!-- con-niveles Para profundizar: la--><!-- sin-niveles -->La<!-- /sin-niveles --> clase 17 · Repaso integrador mezcla los cinco: sirve para volver a practicar antes de otro caso.
 
 ## De dónde sale
 

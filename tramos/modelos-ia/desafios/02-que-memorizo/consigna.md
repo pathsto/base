@@ -1,6 +1,8 @@
 Entrenás un número con empujoncitos, medís dos modelos en pedidos que no vieron y escribís un pedido trampa: uno que delate al que memorizó.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 6 y la 8. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: documentación.** Valen las clases 1 a 8, una calculadora y la [tabla de sorpresas](../../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.md) de la clase 5. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel. La parte 2 se puede hacer también con el programa de más abajo, con Python 3 en tu máquina y sin instalar bibliotecas. Las dos maneras valen igual; a mano lleva un poco más.

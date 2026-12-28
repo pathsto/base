@@ -1,5 +1,5 @@
 ---
-original: 1d2d1634d4f3
+original: 3f78e5d928c7
 ---
 
 # Checklist for How AI models work
@@ -22,7 +22,9 @@ Nothing is added for style, length or number of calculations. A small rounding d
 
 **All five criteria are essential.** For the stage to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the true-or-false exam, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
 
+<!-- con-niveles
 **If you are doing only the essential classes, use case A and its variant, A2.** B and B2 also ask for classes for going deeper: they are for the full version.
+-->
 
 **The project is separate.** You validate it yourself with [this prompt or its short checklist](validar-proyecto.en.md), and you decide. The challenges are for practice: they don't hold back this rule.
 
@@ -90,13 +92,13 @@ Outstanding:
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering. To go deeper: 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token; and, if you got stuck going from scores to probabilities, 7 · Training the table of pairs |
-| 2. Measure the error | 5 · Measuring how wrong it is. To go deeper: 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
-| 3. What gets in from the context | 14 · From completing to answering, especially if you went wrong on which text gets in; 15 · Why it makes things up. To go deeper: 13 · The context window and its cost, also on which text gets in; 10 · Attention: what to look at in the context and 12 · The whole model and its parameters, if you went wrong on the weights or the sum of the values; 11 · Layers: combining signals, if you went wrong on the units; 9 · Words as vectors, which is asked only in the exam |
-| 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up. To go deeper: 13 · The context window and its cost |
-| 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up. To go deeper: 16 · Measuring a model |
+| 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token; and, if you got stuck going from scores to probabilities, 7 · Training the table of pairs |
+| 2. Measure the error | 5 · Measuring how wrong it is. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
+| 3. What gets in from the context | 14 · From completing to answering, especially if you went wrong on which text gets in; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 · The context window and its cost, also on which text gets in; 10 · Attention: what to look at in the context and 12 · The whole model and its parameters, if you went wrong on the weights or the sum of the values; 11 · Layers: combining signals, if you went wrong on the units; 9 · Words as vectors, which is asked only in the exam |
+| 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 · The context window and its cost |
+| 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 16 · Measuring a model |
 
-To go deeper: class 17 · Integrative review mixes all five: use it to practise again before another case.
+<!-- con-niveles To go deeper: class--><!-- sin-niveles -->Class<!-- /sin-niveles --> 17 · Integrative review mixes all five: use it to practise again before another case.
 
 ## Where it comes from
 

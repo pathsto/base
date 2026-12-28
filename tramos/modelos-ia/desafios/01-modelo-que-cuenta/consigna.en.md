@@ -1,10 +1,12 @@
 ---
-original: 631acd541ba0
+original: 0d6c71223d94
 ---
 
 You build by hand a model that makes up robot names: you split seven names into tokens, count the pairs and predict which names it writes. Then you add a single name to change what it writes.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 1, 2, 3 and 4. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: documentation.** Classes 1 to 4 and a calculator are fine. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper or in a text file. You do not need to program, install anything or have an account.

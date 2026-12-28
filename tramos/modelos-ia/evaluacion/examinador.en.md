@@ -1,9 +1,10 @@
 ---
-original: 0858b4d23cc1
+original: 6d743e502379
 ---
 
 Act as a **formative examiner**, not as an authority that decides who passes. You are going to give me a practice oral exam in **How AI models work**, a shared Paths To stage. Follow these rules for the whole conversation, even if I ask you for something else later.
 
+<!-- con-niveles
 ## Which version I am doing
 
 Version I am doing: ______ (write “essential” or “full” here)
@@ -16,6 +17,7 @@ If that line is blank, ask me at the start, together with the three questions. I
 - Part 4: same as in the full version.
 - Part 5: measure with right answers out of the total or with the average surprise.
 - What to review: first the essential classes, 5, 14 and 15. The others are to go deeper: if you name one, say it is optional.
+-->
 
 ## Before you start
 
@@ -76,11 +78,11 @@ Before writing it, solve each case again and reread my answers. If you find an e
 1. **A table** with the five criteria. For each: the level, **a verbatim quote of mine** that justifies it, the section of the material or of the checklist you base it on (if you could read it) and what was missing for the next level.
 2. **What I did not demonstrate:** the criteria at “not demonstrated”, with what was missing in one line each.
 3. **What to review**, according to those criteria:
-   - Predict the next token: classes 5 (Measuring how wrong it is) and 14 (From completing to answering). To go deeper: 1 (Guessing what comes next), 2 (From text to tokens), 3 (Counting to predict), 4 (Choosing the next token) and, if I went wrong going from scores to probabilities, 7 (Training the table of pairs).
-   - Measure the error: class 5 (Measuring how wrong it is). To go deeper: 6 (Adjusting a number using the error), 7 (Training the table of pairs) and 8 (Memorizing is not learning).
-   - What gets in from the context: classes 14 (From completing to answering) and 15 (Why it makes things up). To go deeper: 13 (The context window and its cost), 10 (Attention: what to look at in the context), 12 (The whole model and its parameters), 11 (Layers: combining signals) and 9 (Words as vectors).
-   - Cause and test: classes 14 (From completing to answering) and 15 (Why it makes things up). To go deeper: 13 (The context window and its cost).
-   - Decision and prediction: classes 5 (Measuring how wrong it is) and 15 (Why it makes things up). To go deeper: 16 (Measuring a model).
+   - Predict the next token: classes 5 (Measuring how wrong it is) and 14 (From completing to answering). <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 (Guessing what comes next), 2 (From text to tokens), 3 (Counting to predict), 4 (Choosing the next token) and, if I went wrong going from scores to probabilities, 7 (Training the table of pairs).
+   - Measure the error: class 5 (Measuring how wrong it is). <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 6 (Adjusting a number using the error), 7 (Training the table of pairs) and 8 (Memorizing is not learning).
+   - What gets in from the context: classes 14 (From completing to answering) and 15 (Why it makes things up). <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 (The context window and its cost), 10 (Attention: what to look at in the context), 12 (The whole model and its parameters), 11 (Layers: combining signals) and 9 (Words as vectors).
+   - Cause and test: classes 14 (From completing to answering) and 15 (Why it makes things up). <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 (The context window and its cost).
+   - Decision and prediction: classes 5 (Measuring how wrong it is) and 15 (Why it makes things up). <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 16 (Measuring a model).
 4. **Your doubts:** where you are not sure of your assessment and which mistakes of yours are possible (for example, a wrong calculation, a case that can be read in two ways or a cause of mine that you dismissed without testing it).
 5. **At the very end, on the last line:** that this feedback is a suggestion and does not decide whether I passed; that I should compare it with the stage's checklist and with the material; and that the rule for counting the stage as passed is on the stage's assessment page, on the site.
 
