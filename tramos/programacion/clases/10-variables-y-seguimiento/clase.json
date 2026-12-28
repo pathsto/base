@@ -18,11 +18,11 @@
     "comprobar": "Correlo en Python y compará línea por línea. Con 12 y 7 muestra 12 y 19; con 0 y 5, 0 y 5. Una versión que pisa la primera ronda sin haberla sumado muestra 7 al final, y con 0 y 5 no se nota la falla."
   },
   "objetivos": [
-    "Predecir a mano la traza de un programa ajeno de Python con una fila por línea y compararla con la ejecución.",
-    "Señalar qué nombre cambia en cada asignación y cuáles quedan igual.",
+    "Predecir a mano la traza de un programa ajeno de Python, con una fila por línea, señalar qué nombre cambia en cada una y compararla con la ejecución.",
     "Comparar una variable con un casillero y mostrar con evidencia dónde la comparación se rompe.",
     "Ordenar líneas mezcladas y justificar qué líneas se pueden intercambiar.",
-    "Modificar una asignación y escribir una variante que reciba datos y los convierta. Dibujar los datos que una pregunta necesita y resolver un caso más chico antes de escribir el programa."
+    "Dibujar los datos que una pregunta necesita y resolver un caso más chico antes de escribir el programa.",
+    "Modificar una asignación y escribir una variante que reciba datos y los convierta."
   ],
   "requiere": [],
   "minutos": 300,

@@ -1,5 +1,5 @@
 {
-  "original": "a7035f63d20e",
+  "original": "8d4eb81b85df",
   "titulo": "Tracing variables",
   "saber_antes": [
     "You can start here: Python is taught from scratch. It is enough to add, subtract and multiply whole numbers on paper, and to use a letter, such as n, to talk about any number.",
@@ -16,11 +16,11 @@
     "comprobar": "Run it in Python and compare line by line. With 12 and 7 it shows 12 and 19; with 0 and 5, 0 and 5. A version that overwrites the first round without having added it shows 7 at the end, and with 0 and 5 the fault does not show."
   },
   "objetivos": [
-    "Predict by hand the trace of someone else’s Python program with one row per line and compare it with the run.",
-    "Point to which name changes in each assignment and which ones stay the same.",
+    "Predict by hand the trace of someone else's Python program, with one row per line, point to which name changes in each one and compare it with the run.",
     "Compare a variable with a mailbox and show with evidence where the comparison breaks down.",
     "Put mixed lines in order and justify which lines can be swapped.",
-    "Modify an assignment and write a variant that receives values and converts them. Draw the facts a question needs and solve a smaller case before writing the program."
+    "Draw the facts a question needs and solve a smaller case before writing the program.",
+    "Modify an assignment and write a variant that receives values and converts them."
   ],
   "bibliografia": {
     "python": {

@@ -65,11 +65,11 @@ Antes de escribirla, volvé a resolver el problema, seguí mi función línea po
 1. **Una tabla** con los cinco criterios. Para cada uno: el nivel, **una cita textual mía** que lo justifique, la sección del material o de la lista en que te basás (si pudiste leerla) y qué faltó para el nivel siguiente.
 2. **Qué no demostré:** los criterios en «no demostrado», con lo que faltó en una línea cada uno.
 3. **Qué repasar**, según esos criterios:
-   - Entender y planear: clases 1 (Cuatro pasos para un problema que no conocés), 2 (Partir el problema), 3 (Qué datos importan), 5 (Un robot que obedece al pie de la letra) y 6 (Elegir y repetir).
-   - Seguir código ajeno: clases 8 (Una máquina de casilleros), 9 (Qué instrucción sigue), 10 (Variables y seguimiento), 12 (Bucles y contadores) y 13 (Funciones para descomponer).
-   - El contraejemplo más corto: clases 4 (Hasta dónde vale la respuesta), 11 (Condiciones como proposiciones) y 14 (Pruebas que buscan contraejemplos).
-   - Escribir o corregir: clases 11 (Condiciones como proposiciones), 12 (Bucles y contadores), 13 (Funciones para descomponer) y 15 (Depurar por hipótesis).
-   - Defender y predecir: clases 4 (Hasta dónde vale la respuesta), 7 (Buscar y ordenar cartas) y 16 (Repaso integrador: un problema nuevo).
+   - Entender y planear: clases 10 (Variables y seguimiento), 12 (Bucles y contadores) y 13 (Funciones para descomponer). Para profundizar: 1 (Cuatro pasos para un problema que no conocés), 2 (Partir el problema), 3 (Qué datos importan), 5 (Un robot que obedece al pie de la letra) y 6 (Elegir y repetir).
+   - Seguir código ajeno: clases 10 (Variables y seguimiento), 12 (Bucles y contadores) y 13 (Funciones para descomponer). Para profundizar: 8 (Una máquina de casilleros) y 9 (Qué instrucción sigue).
+   - El contraejemplo más corto: clases 11 (Condiciones como proposiciones) y 12 (Bucles y contadores). Para profundizar: 4 (Hasta dónde vale la respuesta) y 14 (Pruebas que buscan contraejemplos).
+   - Escribir o corregir: clases 11 (Condiciones como proposiciones), 12 (Bucles y contadores) y 13 (Funciones para descomponer). Para profundizar: 15 (Depurar por hipótesis).
+   - Defender y predecir: clase 12 (Bucles y contadores). Para profundizar: 4 (Hasta dónde vale la respuesta), 7 (Buscar y ordenar cartas) y 16 (Repaso integrador: un problema nuevo).
 4. **Tus dudas:** dónde no estás seguro o segura de tu evaluación y qué errores tuyos son posibles (por ejemplo, una cuenta mal hecha, un pedido con dos lecturas o una función mía que no supiste seguir).
 5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista del tramo y con el material; y que la regla para dar el tramo por aprobado está en la página de la evaluación del tramo, en el sitio.
 

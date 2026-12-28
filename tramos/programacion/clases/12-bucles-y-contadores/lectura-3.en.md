@@ -1,5 +1,5 @@
 ---
-original: 31bbeb882105
+original: f231366d16e6
 ---
 # One counter per category
 
@@ -78,5 +78,6 @@ print(guests)
 - A `for` over a list that does not change does one round per element and leaves. With the empty list it does none.
 - Before adding in a dictionary, the key has to exist.
 - Two names can refer to the same list. If it changes on the inside, it is seen through both.
+- An allowed case that makes a statement about all cases false is called a **counterexample**. One is enough.
 
 The Python rules are explained in our own words from [The Python Tutorial, section 5.5](https://docs.python.org/3.14/tutorial/datastructures.html#dictionaries) and [section 3.1.3](https://docs.python.org/3.14/tutorial/introduction.html#lists), by the Python Software Foundation. Link only. The programs, the table and the examples are our own.

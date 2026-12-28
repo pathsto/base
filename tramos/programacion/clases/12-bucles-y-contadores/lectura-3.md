@@ -75,5 +75,6 @@ Sale dos veces `['Ana', 'Luz', 'Teo']`.
 - Un `for` sobre una lista que no cambia da una vuelta por elemento y sale. Con la lista vacía no da ninguna.
 - Antes de sumar en un diccionario, la clave tiene que existir.
 - Dos nombres pueden referirse a una misma lista. Si cambia por dentro, se ve por los dos.
+- Un caso permitido que hace falsa una frase sobre todos los casos se llama **contraejemplo** (*counterexample*). Alcanza con uno.
 
 Las reglas de Python se explican con palabras propias a partir de [El tutorial de Python, sección 5.5](https://docs.python.org/es/3.14/tutorial/datastructures.html#dictionaries) y [sección 3.1.3](https://docs.python.org/es/3.14/tutorial/introduction.html#lists), de la Python Software Foundation. Solo enlace. Los programas, la tabla y los ejemplos son propios.
