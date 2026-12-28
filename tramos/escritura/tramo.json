@@ -54,7 +54,7 @@
         { "prefijo": "vf-rep", "nombre": "Escribir un hallazgo que se pueda reproducir", "clases": [2, 4, 8] },
         { "prefijo": "vf-res", "nombre": "Resumir para quien decide", "clases": [3, 5, 8] },
         { "prefijo": "vf-rie", "nombre": "Contar el riesgo sin exagerar ni tranquilizar de más", "clases": [2, 3, 6] },
-        { "prefijo": "vf-exp", "nombre": "Exponer, predecir y comprobar", "clases": [2, 7, 8] }
+        { "prefijo": "vf-exp", "nombre": "Exponer, predecir y comprobar", "clases": [2, 7, 8], "revision": 2 }
       ]
     }
   },
