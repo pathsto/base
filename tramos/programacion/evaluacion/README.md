@@ -24,7 +24,7 @@ Todas menos la última usan los mismos cinco criterios. Salen de los objetivos y
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo. Escribí si acertaste y de dónde sale ese resultado. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Si hacés solo lo esencial, no uses B y B2: pedile a tu asistente un caso nuevo y su variante sobre las clases 10 a 13, con los mismos cinco criterios, o esperá unas semanas y volvé a resolver A y A2 sin mirar lo que habías escrito. Las dos formas cuentan, siempre que el caso y su variante sean en días distintos.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 
@@ -62,7 +62,7 @@ Los casos no tocan todas las clases. Little Man Computer, por ejemplo, aparece s
 - Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
 - Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
 - Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
-- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo, mejor otro día. El banco tiene entre 10 y 16 afirmaciones por criterio: en un intento seguido se repiten varias y el resultado dice menos. Si hacés solo lo esencial, el examen pregunta solo por las clases 10, 11, 12 y 13, y hay entre 7 y 11 afirmaciones por criterio: en el segundo intento ya viste, en promedio, entre el 37 % y el 57 % de las que te tocan, y en el tercero, entre el 60 % y el 82 %. Por eso conviene que esperes más de un día.
+- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo, mejor otro día. El banco tiene entre 10 y 16 afirmaciones por criterio: en un intento seguido se repiten varias y el resultado dice menos. Por eso conviene que esperes más de un día.
 
 **¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
 

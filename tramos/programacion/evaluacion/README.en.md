@@ -1,5 +1,5 @@
 ---
-original: 0e4a21cb4e8e
+original: 1570b1dcb485
 ---
 
 # Problem solving and programming assessment
@@ -28,7 +28,7 @@ All of them except the last one use the same five criteria. They come from the o
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and without running code, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** Look first only at the new data. Write whether you were right and where that result comes from. Then read the rest of “To compare” and tick the [checklist](lista.en.md). At the end, compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. If you are doing only the essential classes, do not use B and B2: ask your assistant for a new case and its variant on classes 10 to 13, with the same five criteria, or wait a few weeks and solve A and A2 again without looking at what you wrote. Either way counts, as long as the case and its variant are done on different days.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
@@ -66,7 +66,7 @@ The cases don't touch every class. Little Man Computer, for example, appears onl
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw, preferably on another day. The bank has between 10 and 16 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 10, 11, 12 and 13, and there are between 7 and 11 statements per criterion: on the second attempt you have already seen, on average, between 37% and 57% of the ones you get, and on the third, between 60% and 82%. That is why it is better to wait more than a day.
+- If you do not pass, review and try again with a new draw, preferably on another day. The bank has between 10 and 16 statements per criterion: if you try again straight away, several are repeated and the result says less. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
