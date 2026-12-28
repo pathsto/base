@@ -1,5 +1,5 @@
 ---
-original: 1570b1dcb485
+original: 06ab06295631
 ---
 
 # Problem solving and programming assessment
@@ -28,7 +28,7 @@ All of them except the last one use the same five criteria. They come from the o
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and without running code, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** Look first only at the new data. Write whether you were right and where that result comes from. Then read the rest of “To compare” and tick the [checklist](lista.en.md). At the end, compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. If the other case uses classes you didn't do, ask your assistant for a new case and its variant on the ones you did, with the same five criteria, or wait a few weeks and solve the pair you already did again without looking at what you wrote. Either way counts, as long as the case and its variant are done on different days.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 

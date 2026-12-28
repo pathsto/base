@@ -1,9 +1,9 @@
 ---
-original: 9cd5a8f4abad
+original: 32e6825ef726
 ---
 # Choose the threshold for a message filter (97 min)
 
-The essential part adds up to 97 minutes. Part 1 and a section at the end of part 4 are **optional** and add 33. You can do the rest of the class in full without them.
+Without the optional parts, the practice adds up to 97 minutes. Part 1 and a section at the end of part 4 are **optional** and add 33. You can do the rest of the class in full without them.
 
 **Allowed help: none, with paper and an ordinary calculator.** In part 1 you open an article, after writing down your answer. You can take a break between one part and the next.
 

@@ -1,6 +1,6 @@
 # De una fila a una decisión
 
-Lo esencial de la práctica son las partes 1, 2, 3 y 5, y suma 100 minutos. La parte 4 es **optativa** y agrega 45. Lo demás de la clase se hace entero sin ella.
+Sin la parte optativa, la práctica suma 100 minutos, en las partes 1, 2, 3 y 5. La parte 4 es **optativa** y agrega 45. Lo demás de la clase se hace entero sin ella.
 
 **Ayuda permitida: documentación.** Las tres lecturas, la tabla de sorpresas, una calculadora y, para la parte 4, el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/index.html). Las predicciones van sin ayuda. No hace falta ningún asistente. Todos los casos son ficticios.
 

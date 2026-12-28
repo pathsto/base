@@ -3,7 +3,7 @@
 Recibís un programa corto que no cumple su pedido. Escribís pruebas que descubran las fallas y lo arreglás.
 
 <!-- con-niveles
-**Si hiciste solo las clases esenciales, hacé los objetivos 1 y 3;** el 2 usa las clases 14 y 15, para profundizar. Entregá las pruebas que hayas escrito y tu programa arreglado, y elegí «esencial» al comprobar.
+**Si hiciste solo las clases esenciales, hacé los objetivos 1 y 3;** el 2 usa las clases 14 y 15, para profundizar. Entregá las pruebas que hayas escrito y tu programa arreglado, y escribí «esencial» en `VERSION` al comprobar.
 -->
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/controlflow.html). El asistente entra recién después de comprobar, si querés pistas.

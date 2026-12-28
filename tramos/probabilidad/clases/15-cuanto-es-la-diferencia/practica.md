@@ -1,6 +1,6 @@
 # De mil diferencias a una decisión (89 min)
 
-Lo esencial suma 89 minutos, en las partes 1, 2, 3, 6 y 7. Las partes 4 y 5 y una sección al final de la parte 3 son **optativas** y agregan 71. Lo demás de la clase se hace entero sin ellas.
+Sin las partes optativas, la práctica suma 89 minutos, en las partes 1, 2, 3, 6 y 7. Las partes 4 y 5 y una sección al final de la parte 3 son **optativas** y agregan 71. Lo demás de la clase se hace entero sin ellas.
 
 **Ayuda permitida: sin ayuda para calcular, decidir y escribir.** Podés usar calculadora y consultar la documentación de tu hoja de cálculo. Si leés una fuente en inglés, vale un diccionario o un traductor. Todos los casos son **ficticios**. Podés cortar entre una parte y otra. Si la hacés en dos sesiones, un buen corte es el final de la parte 3.
 

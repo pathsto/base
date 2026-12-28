@@ -1,5 +1,5 @@
 ---
-original: 889b9410b745
+original: eea800633c3d
 ---
 
 # Checklist for How AI models work
@@ -94,7 +94,7 @@ Outstanding:
 |---|---|
 | 1. Predict the next token | 5 · Measuring how wrong it is; 14 · From completing to answering. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 1 · Guessing what comes next; 2 · From text to tokens; 3 · Counting to predict; 4 · Choosing the next token; and, if you got stuck going from scores to probabilities, 7 · Training the table of pairs |
 | 2. Measure the error | 5 · Measuring how wrong it is. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 6 · Adjusting a number using the error; 7 · Training the table of pairs; 8 · Memorizing is not learning |
-| 3. What gets in from the context | 14 · From completing to answering, especially if you went wrong on which text gets in; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 · The context window and its cost, also on which text gets in; 10 · Attention: what to look at in the context and 12 · The whole model and its parameters, if you went wrong on the weights or the sum of the values; 11 · Layers: combining signals, if you went wrong on the units; 9 · Words as vectors, which is asked only in the exam |
+| 3. What gets in from the context | 14 · From completing to answering, especially if you went wrong on which text gets in; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 · The context window and its cost, if you went wrong on which text gets in; 10 · Attention: what to look at in the context and 12 · The whole model and its parameters, if you went wrong on the weights or the sum of the values; 11 · Layers: combining signals, if you went wrong on the units; 9 · Words as vectors, which is asked only in the exam |
 | 4. Cause and test | 14 · From completing to answering; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 13 · The context window and its cost |
 | 5. Decision and prediction | 5 · Measuring how wrong it is; 15 · Why it makes things up. <!-- con-niveles To go deeper:--><!-- sin-niveles -->Also:<!-- /sin-niveles --> 16 · Measuring a model |
 

@@ -24,7 +24,7 @@ Todas menos la última usan los mismos cinco criterios. Salen de los objetivos y
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo. Escribí si acertaste y de dónde sale ese resultado. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Si el otro caso usa clases que no hiciste, pedile a tu asistente un caso nuevo y su variante sobre las que sí hiciste, con los mismos cinco criterios, o esperá unas semanas y volvé a resolver el par que ya hiciste sin mirar lo que habías escrito. Las dos formas cuentan, siempre que el caso y su variante sean en días distintos.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 

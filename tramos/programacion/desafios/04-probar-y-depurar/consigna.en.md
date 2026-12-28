@@ -1,5 +1,5 @@
 ---
-original: c524950b278d
+original: 3516c9ab2b49
 ---
 
 **`comprobar.en.py` is for the end.** It compares your tests and your program with the request, and it has a solution inside. When you finish, download it from “Working files” and follow the steps in “Check your work”.
@@ -7,7 +7,7 @@ original: c524950b278d
 You get a short program that does not meet its request. You write tests that uncover its faults and you fix it.
 
 <!-- con-niveles
-**If you did only the essential classes, do objectives 1 and 3;** objective 2 uses classes 14 and 15, to go deeper. Hand in the tests you wrote and your fixed program, and choose “essential” when you check.
+**If you did only the essential classes, do objectives 1 and 3;** objective 2 uses classes 14 and 15, to go deeper. Hand in the tests you wrote and your fixed program, and write “essential” in `VERSION` when you check.
 -->
 
 - **Allowed help: documentation.** The class readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/controlflow.html) are fine. The assistant only comes in after you check, if you want hints.
