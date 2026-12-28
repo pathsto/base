@@ -103,7 +103,27 @@ El otro empieza con `cantidad = 3` y sigue con `precio = 200`. Ninguna de esas d
 
 No demuestra: que el juego A cumpla con cualquier entrada. Con `5 min` se detiene con un `ValueError`.
 
-## 4. Modificá y creá
+## 4. Dibujá, modificá y creá
+
+**Dibujá y achicá.**
+
+| Mesas | 1 | 2 | 3 | 4 | 25 |
+| --- | --- | --- | --- | --- | --- |
+| Personas | 4 | 6 | 8 | 10 | 52 |
+
+**El dibujo que lo contradice** es el de 3 mesas: entran 8, no 9. El de 1 también: entran 4, no 3. Con 2 mesas coincide por casualidad.
+
+**La regla:** 2 personas por mesa, más 2. Cada mesa tiene un lugar de cada lado largo de la fila, y las dos puntas suman uno cada una. Multiplicar 4 por 25 da 100 y cuenta lados donde las mesas se tocan.
+
+```python
+mesas = int(input("Mesas: "))
+personas = mesas * 2 + 2
+print("Personas:", personas)
+```
+
+Con 3 muestra `Personas: 8` y con 25, `Personas: 52`. Con 0 muestra `Personas: 2`, y está mal: sin mesas no hay puntas. La regla vale desde 1 mesa.
+
+No demuestra: qué pasa si las mesas se juntan de otra forma, por ejemplo en dos filas.
 
 | Línea | `precio` | `personas` | `total` | `descuento` | Entra o sale |
 | --- | --- | --- | --- | --- | --- |

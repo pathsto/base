@@ -1,5 +1,5 @@
 {
-  "original": "1568a85c4eff",
+  "original": "a7035f63d20e",
   "titulo": "Tracing variables",
   "saber_antes": [
     "You can start here: Python is taught from scratch. It is enough to add, subtract and multiply whole numbers on paper, and to use a letter, such as n, to talk about any number.",
@@ -20,7 +20,7 @@
     "Point to which name changes in each assignment and which ones stay the same.",
     "Compare a variable with a mailbox and show with evidence where the comparison breaks down.",
     "Put mixed lines in order and justify which lines can be swapped.",
-    "Modify an assignment and write a variant that receives values and converts them."
+    "Modify an assignment and write a variant that receives values and converts them. Draw the facts a question needs and solve a smaller case before writing the program."
   ],
   "bibliografia": {
     "python": {
@@ -77,8 +77,14 @@
     "chequeo-3": {
       "titulo": "String, number or error (5 min)"
     },
+    "lectura-4": {
+      "titulo": "Draw it and shrink it before you write (7 min)"
+    },
+    "chequeo-4": {
+      "titulo": "A smaller case and a line (5 min)"
+    },
     "practica": {
-      "titulo": "From the prediction to your program (150 min)"
+      "titulo": "From the prediction to your program (165 min)"
     },
     "error": {
       "titulo": "Notes on three programs (20 min)"

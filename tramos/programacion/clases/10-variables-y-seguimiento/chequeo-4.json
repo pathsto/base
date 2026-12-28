@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c4-1",
+      "enunciado": "Caso ficticio. Un tren tiene 14 vagones en fila, con un enganche entre cada dos vecinos. ¿Qué caso ayuda más a encontrar cuántos enganches hay?",
+      "tipo": "opcion",
+      "opciones": [
+        "28 vagones, el doble, y al final dividir el resultado por dos",
+        "3 y 4 vagones, dibujados con sus enganches",
+        "14 vagones, pero anotando solo el primero y el último"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 3 vagones hay 2 enganches y con 4 hay 3. El dibujo muestra la razón: cada vagón, salvo el primero, se engancha al de adelante. Con 14 son 13. El caso de 28 es más grande, y dividir por dos tampoco sirve: da 27, y la mitad es 13,5. El último no guarda los enganches, que es lo que hay que contar."
+    },
+    {
+      "id": "c4-2",
+      "enunciado": "Caso ficticio. La caja roja pesa 4 kilos más que la azul. La verde pesa 1 kilo menos que la roja. Dibujalas en una línea. ¿Cuál pesa menos? ¿Cuánto más pesa la verde que la azul? ¿Qué no se puede saber?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con la azul en 0, la verde queda en 3 y la roja en 4. La que menos pesa es la azul, y la verde pesa 3 kilos más. No se puede saber cuánto pesa cada una: los datos son diferencias.",
+      "explicacion": "Con la azul en 0, la verde queda en 3 y la roja en 4. La que menos pesa es la azul, y la verde pesa 3 kilos más. No se puede saber cuánto pesa cada una: los datos son diferencias. El 0 de la línea es un punto de partida que elegiste, no el peso de la azul."
+    },
+    {
+      "id": "c4-3",
+      "enunciado": "Caso ficticio. Un pasillo mide 40 metros. Hay una lámpara cada 10 metros: la primera está justo al comienzo, y al final no hay ninguna. ¿Cuántas lámparas hay?",
+      "tipo": "opcion",
+      "opciones": [
+        "5, una más que los tramos",
+        "3, una menos que los tramos",
+        "4, una por tramo"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 10 metros hay 1 lámpara y con 20 hay 2. Cada tramo tiene la suya al comienzo, y al final no se agrega otra. Con 40 metros son 4 tramos y 4 lámparas. Contestar 5 usa el «más uno» de las macetas, que tenían una en cada punta. Contestar 3 también saca la del comienzo, que sí está."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-original: a48c62535f97
+original: 801bda607819
 ---
 
 # Problem solving and programming assessment
@@ -8,7 +8,7 @@ Five pieces to check what you learned in the stage, without a teacher, plus this
 
 | Piece | What it is | Who grades |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 51 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
+| [`verdadero-falso.json`](verdadero-falso.json) | A bank of 57 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. It measures whether you recognise an idea, not whether you can use it. | The site, on its own |
 | [`casos.en.md`](casos.en.md) | Two new cases, each with a variant for another day. Each one has a request, a function that doesn't meet it and five questions, one per criterion. At the end there is a piece of data to check your prediction and a table to test your function. | You, with the checklist |
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence, row or calculation of yours that shows it, and it is right. | You |
 | [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (it is written so that a free one is enough). We haven't tested it in any assistant yet: it may skip a rule or get something wrong. It asks the assistant to give you an oral exam with a new problem, ask follow-up questions and give you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
@@ -16,7 +16,7 @@ Five pieces to check what you learned in the stage, without a teacher, plus this
 
 All of them except the last one use the same five criteria. They come from the objectives and the assessment without help in [`tramo.json`](../tramo.json); the [checklist](lista.en.md) says where each one comes from. All five are **essential**:
 
-1. Understand the problem and plan (classes 1, 2, 3, 5 and 6).
+1. Understand the problem and plan (classes 1, 2, 3, 5, 6, 10, 12 and 13).
 2. Trace someone else's code and predict the output (classes 8, 9, 10, 12 and 13).
 3. Find the shortest counterexample (classes 4, 11, 12 and 14).
 4. Write or fix a short function (classes 11, 12, 13 and 15).
@@ -28,7 +28,7 @@ All of them except the last one use the same five criteria. They come from the o
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes and without running code, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** Look first only at the new data. Write whether you were right and where that result comes from. Then read the rest of “To compare” and tick the [checklist](lista.en.md). At the end, compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. If you are doing only the essential classes, do not use B and B2: ask your assistant for a new case and its variant on classes 10 to 13, or wait a few weeks and solve A and A2 again.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. If you are doing only the essential classes, do not use B and B2: ask your assistant for a new case and its variant on classes 10 to 13, with the same five criteria, or wait a few weeks and solve A and A2 again without looking at what you wrote. Either way counts, as long as the case and its variant are done on different days.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
@@ -66,7 +66,7 @@ The cases don't touch every class. Little Man Computer, for example, appears onl
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw, preferably on another day. The bank has 10 or 11 statements per criterion: if you try again straight away, several are repeated and the result says less.
+- If you do not pass, review and try again with a new draw, preferably on another day. The bank has between 10 and 16 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 10, 11, 12 and 13, and there are between 7 and 11 statements per criterion: on the second attempt you have already seen, on average, between 36% and 57% of the ones you get, and on the third, between 60% and 82%. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 
@@ -89,7 +89,7 @@ The lower number applies when the statements you do not know fall in as few crit
 
 **How the bank is written.**
 
-- 25 true and 26 false statements, of similar length: 5 and 5 per criterion, except in the second one, which has one more false statement.
+- 27 true and 30 false statements, of similar length: 5 and 5 per criterion, except in the first one, which has 7 and 9, and in the second, which has 5 and 6.
 - Each one gives the data needed to decide it. Some true ones and some false ones say “enough” or “prove”, so they cannot be answered by their form.
 - The explanations say why, with the calculation or the value, and which class to review.
 

@@ -4,7 +4,7 @@ Cinco piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pági
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
-| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 51 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
+| [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 57 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. Mide si reconocés una idea, no si la sabés usar. | El sitio, solo |
 | [`casos.md`](casos.md) | Dos casos nuevos, cada uno con una variante para otro día. Cada uno trae un pedido, una función que no lo cumple y cinco preguntas, una por criterio. Al final hay un dato para comprobar tu predicción y una tabla para probar tu función. | Vos, con la lista |
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase, la fila o la cuenta tuya que la muestra, y está bien. | Vos |
 | [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (está escrito para que alcance con uno gratuito). Todavía no lo probamos en ningún asistente: puede saltear una regla o equivocarse. Le pide que te tome un oral con un problema nuevo, repregunte y te dé una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
@@ -12,7 +12,7 @@ Cinco piezas para comprobar lo aprendido en el tramo, sin profesor, y esta pági
 
 Todas menos la última usan los mismos cinco criterios. Salen de los objetivos y de la evaluación sin ayuda de [`tramo.json`](../tramo.json); la [lista](lista.md) dice de dónde sale cada uno. Los cinco son **esenciales**:
 
-1. Entender el problema y planear (clases 1, 2, 3, 5 y 6).
+1. Entender el problema y planear (clases 1, 2, 3, 5, 6, 10, 12 y 13).
 2. Seguir código ajeno y predecir la salida (clases 8, 9, 10, 12 y 13).
 3. Encontrar el contraejemplo más corto (clases 4, 11, 12 y 14).
 4. Escribir o corregir una función corta (clases 11, 12, 13 y 15).
@@ -24,7 +24,7 @@ Todas menos la última usan los mismos cinco criterios. Salen de los objetivos y
 2. **Caso nuevo.** Resolvé un caso de [`casos.md`](casos.md) sin apuntes y sin correr código, y guardá lo que escribiste. Anotá cuánta confianza tenés en cada respuesta (de 1 a 5) antes de comparar.
 3. **Cotejar con evidencia.** Mirá primero solo el dato nuevo. Escribí si acertaste y de dónde sale ese resultado. Después leé el resto de «Para comparar» y marcá la [lista](lista.md). Al final, compará lo que marcaste con la confianza que habías anotado.
 4. **Variante, otro día.** Al menos un día después, resolvé la variante del mismo caso y volvé a cotejar con una lista nueva.
-5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Si hacés solo lo esencial, no uses B y B2: pedile a tu asistente un caso nuevo y su variante sobre las clases 10 a 13, o esperá unas semanas y volvé a resolver A y A2.
+5. **Si algo quedó en «todavía no».** Repasá las clases que nombra la lista y probá con el otro caso, con el examinador o con un caso nuevo que le pidas a tu asistente. Si hacés solo lo esencial, no uses B y B2: pedile a tu asistente un caso nuevo y su variante sobre las clases 10 a 13, con los mismos cinco criterios, o esperá unas semanas y volvé a resolver A y A2 sin mirar lo que habías escrito. Las dos formas cuentan, siempre que el caso y su variante sean en días distintos.
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 
@@ -62,7 +62,7 @@ Los casos no tocan todas las clases. Little Man Computer, por ejemplo, aparece s
 - Puntaje: **+1** por acierto, **−1** por error, **0** por «No sé».
 - Se aprueba con **16 puntos o más de 20 y al menos 2 puntos en cada criterio**. Por ejemplo, con las 4 afirmaciones bien en cuatro criterios y, en el quinto, 1 bien y 3 en «No sé», sumás 17. Llegás al total, pero ese criterio queda en 1 y el intento no aprueba.
 - Al cerrar el intento se muestran el puntaje por criterio y la respuesta y la explicación de cada afirmación que erraste o contestaste con «No sé». Las explicaciones nombran la clase para repasar. Un criterio con menos de 2 puntos se marca para repasar, y alcanza con uno para que el intento no apruebe.
-- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo, mejor otro día. El banco tiene 10 u 11 afirmaciones por criterio: en un intento seguido se repiten varias y el resultado dice menos.
+- Si no se aprueba, se repasa y se vuelve a intentar con otro sorteo, mejor otro día. El banco tiene entre 10 y 16 afirmaciones por criterio: en un intento seguido se repiten varias y el resultado dice menos. Si hacés solo lo esencial, el examen pregunta solo por las clases 10, 11, 12 y 13, y hay entre 7 y 11 afirmaciones por criterio: en el segundo intento ya viste, en promedio, entre el 36 % y el 57 % de las que te tocan, y en el tercero, entre el 60 % y el 82 %. Por eso conviene que esperes más de un día.
 
 **¿Conviene adivinar o decir «No sé»?** Un acierto suma 1, un error resta 1 y «No sé» suma 0. Adivinar suma 0 en promedio.
 
@@ -85,7 +85,7 @@ El número más bajo vale cuando las que no sabés se juntan en la menor cantida
 
 **Cómo está escrito el banco.**
 
-- 25 afirmaciones verdaderas y 26 falsas, de largo parecido: 5 y 5 en cada criterio, salvo en el segundo, que tiene una falsa más.
+- 27 afirmaciones verdaderas y 30 falsas, de largo parecido: 5 y 5 en cada criterio, salvo en el primero, que tiene 7 y 9, y en el segundo, que tiene 5 y 6.
 - Cada una trae los datos que hacen falta para decidirla. Hay verdaderas y falsas que dicen «alcanza» o «demuestra», para que no se respondan por la forma.
 - Las explicaciones dicen por qué, con la cuenta o el valor, y qué clase repasar.
 

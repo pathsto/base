@@ -3,6 +3,7 @@
     {
       "id": "vf-pla-01",
       "nivel": "esencial",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "En una carrera, Uma llegó antes que Leo, y Pía llegó después que Leo. Esos dos datos alcanzan para saber quién llegó antes, Uma o Pía.",
       "opciones": [
@@ -11,11 +12,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "El dibujo es Uma, Leo, Pía. Leo une los dos datos: Uma llegó antes. Clase 1."
+      "explicacion": "El dibujo es Uma, Leo, Pía. Leo une los dos datos: Uma llegó antes. Clase 10."
     },
     {
       "id": "vf-pla-02",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "Dos trenes salen a la misma hora de la misma estación y mantienen su velocidad. Con esas dos velocidades alcanza para saber a qué distancia están uno del otro una hora después.",
       "opciones": [
@@ -28,7 +30,8 @@
     },
     {
       "id": "vf-pla-03",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 1,
       "tipo": "opcion",
       "enunciado": "Se reparten 17 caramelos en bolsas de 5. La respuesta «3 bolsas llenas y sobran 2» se puede comprobar yendo para atrás: 3 × 5 + 2.",
       "opciones": [
@@ -41,7 +44,8 @@
     },
     {
       "id": "vf-pla-04",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 3,
       "tipo": "opcion",
       "enunciado": "Para contar los números del 10 al 99 que tienen algún 7, alguien suma los que terminan en 7 y los que empiezan con 7. Ese plan cuenta cada número una sola vez.",
       "opciones": [
@@ -54,7 +58,8 @@
     },
     {
       "id": "vf-pla-05",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 2,
       "tipo": "opcion",
       "enunciado": "Un candado lleva una letra, A, B o C, y después un 1 o un 2. Un dibujo con tres ramas, una por letra, y dos ramas al final de cada una llega a todas las claves.",
       "opciones": [
@@ -67,7 +72,8 @@
     },
     {
       "id": "vf-pla-06",
-      "nivel": "esencial",
+      "nivel": "profundizar",
+      "clase": 5,
       "tipo": "opcion",
       "enunciado": "Varias personas reciben una hoja rectangular igual. La orden «Doblala una vez por la mitad» deja el doblez en el mismo lugar en todas las hojas.",
       "opciones": [
@@ -81,6 +87,7 @@
     {
       "id": "vf-pla-07",
       "nivel": "esencial",
+      "clase": 12,
       "tipo": "opcion",
       "enunciado": "Una jarra ya está llena. Con «Mientras no esté llena, echá un vaso» no se echa ninguno. Con «Echá un vaso y repetí hasta que esté llena» se echa uno.",
       "opciones": [
@@ -89,11 +96,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "La primera pregunta antes y no echa nada. La segunda echa un vaso y recién después pregunta. Clase 6."
+      "explicacion": "La primera pregunta antes y no echa nada. La segunda echa un vaso y recién después pregunta. Clase 12."
     },
     {
       "id": "vf-pla-08",
       "nivel": "esencial",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "Se empieza con 5. «Multiplicá por 2 y después sumá 3» y «Sumá 3 y después multiplicá por 2» terminan en el mismo número.",
       "opciones": [
@@ -102,11 +110,12 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "La primera da 13 y la segunda, 16. Son las mismas órdenes y el orden cambia el resultado. Clase 5."
+      "explicacion": "La primera da 13 y la segunda, 16. Son las mismas órdenes y el orden cambia el resultado. Clase 13."
     },
     {
       "id": "vf-pla-09",
       "nivel": "esencial",
+      "clase": 10,
       "tipo": "opcion",
       "enunciado": "En un teatro están reservadas las filas 7 a 18, con las dos incluidas. Probar antes con las filas 7 a 9 ayuda a ver que a la resta hay que sumarle 1.",
       "opciones": [
@@ -115,11 +124,12 @@
         "No sé"
       ],
       "correcta": 0,
-      "explicacion": "De la 7 a la 9 hay 3 filas y 9 − 7 da 2. Con 18 − 7 + 1 son 12. Clase 1."
+      "explicacion": "De la 7 a la 9 hay 3 filas y 9 − 7 da 2. Con 18 − 7 + 1 son 12. Clase 10."
     },
     {
       "id": "vf-pla-10",
       "nivel": "esencial",
+      "clase": 13,
       "tipo": "opcion",
       "enunciado": "Un tren sale vacío. Una planilla dice cuántas personas subieron en cada estación, y no tiene más datos. Con ella se sabe cuántas viajan al salir de la tercera.",
       "opciones": [
@@ -128,7 +138,91 @@
         "No sé"
       ],
       "correcta": 1,
-      "explicacion": "Falta cuántas bajaron. Si subieron 10, 5 y 5, pueden viajar 20 o menos. Clase 3."
+      "explicacion": "Falta cuántas bajaron. Si subieron 10, 5 y 5, pueden viajar 20 o menos. Clase 13."
+    },
+    {
+      "id": "vf-pla-11",
+      "nivel": "esencial",
+      "clase": 13,
+      "tipo": "opcion",
+      "enunciado": "En un plan, una parte suma los puntos y otra recibe esa suma y da un premio desde 50. La segunda se puede probar con 49 y con 50 aunque la primera todavía no esté hecha.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La segunda recibe un número y no le importa quién lo calculó. Por eso se puede probar sola, justo en el borde. Clase 13."
+    },
+    {
+      "id": "vf-pla-12",
+      "nivel": "esencial",
+      "clase": 12,
+      "tipo": "opcion",
+      "enunciado": "Un plan para contar los días de lluvia de un mes dice: «Por cada día, poné la cuenta en 0 y, si llovió, sumá 1». Al terminar, la cuenta dice cuántos días llovió.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "La cuenta vuelve a 0 con cada día y se pierde lo anterior. Al final dice solo si llovió el último. El 0 va una vez, antes de empezar. Clase 12."
+    },
+    {
+      "id": "vf-pla-13",
+      "nivel": "esencial",
+      "clase": 13,
+      "tipo": "opcion",
+      "enunciado": "Una parte del plan suma los puntos de un equipo y le quita 10 si pasan de 100. Otra parte recibe solo el resultado. Si le llega un 95, puede saber si hubo que quitar 10.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El 95 puede ser una suma de 95 o una de 105 con los 10 ya quitados. Lo que recibe no alcanza para decidir: hay que pasarle también la suma. Clase 13."
+    },
+    {
+      "id": "vf-pla-14",
+      "nivel": "esencial",
+      "clase": 12,
+      "tipo": "opcion",
+      "enunciado": "Hay que contar cuántos votos sacó cada plato, y nadie sabe qué platos van a aparecer. El plan tiene que decir qué hacer la primera vez que sale un plato nuevo.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 0,
+      "explicacion": "La cuenta de ese plato todavía no existe y no se le puede sumar 1. La primera vez se crea con 1; las siguientes, se le suma 1. Clase 12."
+    },
+    {
+      "id": "vf-pla-15",
+      "nivel": "esencial",
+      "clase": 10,
+      "tipo": "opcion",
+      "enunciado": "Un dibujo muestra las paradas de un colectivo en orden y se hizo sin medir nada. Mirando qué paradas quedaron más juntas en el papel se sabe cuáles están más cerca en la calle.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "El dibujo guarda el orden y nada más. Lo que separa a dos paradas en el papel no es un dato: para eso hay que anotar las distancias. Clase 10."
+    },
+    {
+      "id": "vf-pla-16",
+      "nivel": "esencial",
+      "clase": 10,
+      "tipo": "opcion",
+      "enunciado": "Para partir una soga estirada en 2 pedazos alcanza con 1 corte. De ahí sale que para partirla en 20 pedazos hacen falta 10 cortes, la mitad.",
+      "opciones": [
+        "Verdadero",
+        "Falso",
+        "No sé"
+      ],
+      "correcta": 1,
+      "explicacion": "Con 3 pedazos son 2 cortes, y la mitad de 3 no es 2. Cada corte agrega un pedazo: para 20 hacen falta 19. Clase 10."
     },
     {
       "id": "vf-tra-01",

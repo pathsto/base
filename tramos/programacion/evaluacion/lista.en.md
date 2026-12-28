@@ -1,5 +1,5 @@
 ---
-original: 4b7067b32444
+original: 598bd57cc8f7
 ---
 
 # Checklist for Problem solving and programming
@@ -94,13 +94,13 @@ A wrong prediction doesn't lower the criterion if the explanation afterwards fin
 
 | Criterion | Classes in the stage |
 |---|---|
-| 1. Understand and plan | 1 · Four steps for an unfamiliar problem; 2 · Breaking a problem down; 3 · Which data matter; 5 · A robot that follows instructions literally; 6 · Choosing and repeating |
-| 2. Trace someone else's code | 8 · A machine made of mailboxes; 9 · Which instruction comes next; 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions |
-| 3. The shortest counterexample | 4 · How far the answer holds; 11 · Conditions as propositions; 12 · Loops and counters; 14 · Tests that seek counterexamples |
-| 4. Write or fix | 11 · Conditions as propositions; 12 · Loops and counters; 13 · Breaking problems into functions; 15 · Debugging with hypotheses |
-| 5. Defend and predict | 4 · How far the answer holds; 7 · Searching and sorting cards; 12 · Loops and counters; 16 · Integrative review: a new problem |
+| 1. Understand and plan | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 1 · Four steps for an unfamiliar problem; 2 · Breaking a problem down; 3 · Which data matter; 5 · A robot that follows instructions literally; 6 · Choosing and repeating |
+| 2. Trace someone else's code | 10 · Tracing variables; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 8 · A machine made of mailboxes; 9 · Which instruction comes next |
+| 3. The shortest counterexample | 11 · Conditions as propositions; 12 · Loops and counters. To go deeper: 4 · How far the answer holds; 14 · Tests that seek counterexamples |
+| 4. Write or fix | 11 · Conditions as propositions; 12 · Loops and counters; 13 · Breaking problems into functions. To go deeper: 15 · Debugging with hypotheses |
+| 5. Defend and predict | 12 · Loops and counters. To go deeper: 4 · How far the answer holds; 7 · Searching and sorting cards; 16 · Integrative review: a new problem |
 
-Class 16 mixes all five: use it to practise again before another case.
+To go deeper: class 16 mixes all five: use it to practise again before another case.
 
 ## Where it comes from
 

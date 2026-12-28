@@ -1,6 +1,6 @@
 # De la predicción a tu programa
 
-**Ayuda permitida: documentación.** Las tres lecturas y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/introduction.html). Las predicciones van sin ayuda. Todos los casos son ficticios. Numerá las líneas de cada programa en tu hoja, desde el 1.
+**Ayuda permitida: documentación.** Las cuatro lecturas y el [tutorial de Python](https://docs.python.org/es/3.14/tutorial/introduction.html). Las predicciones van sin ayuda. Todos los casos son ficticios. Numerá las líneas de cada programa en tu hoja, desde el 1.
 
 **Dónde se corre.** En [Python Tutor](https://pythontutor.com/visualize.html), una página gratuita que muestra el programa paso a paso. No pide cuenta ni instalar nada. Está en inglés.
 
@@ -101,7 +101,17 @@ precio = 200
 
 **Para retomar:** pegá o copiá los órdenes que sirvieron.
 
-## 4. Modificá y creá (35 min)
+## 4. Dibujá, modificá y creá (50 min)
+
+**Dibujá y achicá.** Un salón junta mesas cuadradas en una sola fila. En una mesa sola entran 4 personas, una por lado. Donde dos mesas se tocan no se sienta nadie. ¿Cuántas personas entran con 25 mesas?
+
+1. En papel, dibujá 1, 2 y 3 mesas y anotá cuántas personas entran en cada caso.
+2. Alguien dibujó solo 2 mesas y dice: «Son 3 personas por mesa». ¿Cuál de tus dibujos lo contradice?
+3. Escribí una regla y su razón, señalando los lugares en el dibujo. Predecí con ella 4 mesas y después dibujalas. Contestá para 25.
+4. Escribí el programa: recibe la cantidad de mesas y muestra las personas. Probalo con 3 y con 25.
+5. ¿Qué muestra con 0? ¿Está bien? Decí desde qué cantidad vale tu regla.
+
+Si la regla no aparece, marcá con un color los lugares de los costados largos de la fila y con otro los de las dos puntas.
 
 Una boletería hace un descuento fijo de 500 por compra.
 

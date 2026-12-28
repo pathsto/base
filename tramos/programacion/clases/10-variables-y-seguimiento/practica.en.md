@@ -1,9 +1,9 @@
 ---
-original: 689781735172
+original: 6cb28d7fc72a
 ---
 # From the prediction to your program
 
-**Allowed help: documentation.** The three readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/introduction.html). Predictions are done without help. All cases are fictional. Number the lines of each program on your sheet, starting from 1.
+**Allowed help: documentation.** The four readings and the [Python tutorial](https://docs.python.org/3.14/tutorial/introduction.html). Predictions are done without help. All cases are fictional. Number the lines of each program on your sheet, starting from 1.
 
 **Where to run it.** On [Python Tutor](https://pythontutor.com/visualize.html), a free page that shows the program step by step. It does not ask for an account or for installing anything. It is in English.
 
@@ -104,7 +104,17 @@ price = 200
 
 **To pick up again:** stick or copy the orders that worked.
 
-## 4. Modify and create (35 min)
+## 4. Draw, modify and create (50 min)
+
+**Draw it and shrink it.** A hall puts square tables together in a single row. One table alone seats 4 people, one per side. Nobody sits where two tables touch. How many people fit with 25 tables?
+
+1. On paper, draw 1, 2 and 3 tables and write down how many people fit each time.
+2. Someone drew only 2 tables and says: “It is 3 people per table”. Which of your drawings contradicts it?
+3. Write a rule and its reason, pointing to the seats in the drawing. Use it to predict 4 tables and then draw them. Answer for 25.
+4. Write the program: it receives the number of tables and shows the people. Try it with 3 and with 25.
+5. What does it show with 0? Is that right? Say from what number your rule holds.
+
+If the rule does not appear, mark the seats along the long sides of the row in one colour and the ones at the two ends in another.
 
 A box office takes a fixed discount of 500 off each purchase.
 

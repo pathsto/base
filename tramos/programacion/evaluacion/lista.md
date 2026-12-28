@@ -90,13 +90,13 @@ Una predicción equivocada no baja el criterio si la explicación posterior encu
 
 | Criterio | Clases del tramo |
 |---|---|
-| 1. Entender y planear | 1 · Cuatro pasos para un problema que no conocés; 2 · Partir el problema; 3 · Qué datos importan; 5 · Un robot que obedece al pie de la letra; 6 · Elegir y repetir |
-| 2. Seguir código ajeno | 8 · Una máquina de casilleros; 9 · Qué instrucción sigue; 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer |
-| 3. El contraejemplo más corto | 4 · Hasta dónde vale la respuesta; 11 · Condiciones como proposiciones; 12 · Bucles y contadores; 14 · Pruebas que buscan contraejemplos |
-| 4. Escribir o corregir | 11 · Condiciones como proposiciones; 12 · Bucles y contadores; 13 · Funciones para descomponer; 15 · Depurar por hipótesis |
-| 5. Defender y predecir | 4 · Hasta dónde vale la respuesta; 7 · Buscar y ordenar cartas; 12 · Bucles y contadores; 16 · Repaso integrador: un problema nuevo |
+| 1. Entender y planear | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 1 · Cuatro pasos para un problema que no conocés; 2 · Partir el problema; 3 · Qué datos importan; 5 · Un robot que obedece al pie de la letra; 6 · Elegir y repetir |
+| 2. Seguir código ajeno | 10 · Variables y seguimiento; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 8 · Una máquina de casilleros; 9 · Qué instrucción sigue |
+| 3. El contraejemplo más corto | 11 · Condiciones como proposiciones; 12 · Bucles y contadores. Para profundizar: 4 · Hasta dónde vale la respuesta; 14 · Pruebas que buscan contraejemplos |
+| 4. Escribir o corregir | 11 · Condiciones como proposiciones; 12 · Bucles y contadores; 13 · Funciones para descomponer. Para profundizar: 15 · Depurar por hipótesis |
+| 5. Defender y predecir | 12 · Bucles y contadores. Para profundizar: 4 · Hasta dónde vale la respuesta; 7 · Buscar y ordenar cartas; 16 · Repaso integrador: un problema nuevo |
 
-La clase 16 mezcla los cinco: sirve para volver a practicar antes de otro caso.
+Para profundizar: la clase 16 mezcla los cinco: sirve para volver a practicar antes de otro caso.
 
 ## De dónde sale
 

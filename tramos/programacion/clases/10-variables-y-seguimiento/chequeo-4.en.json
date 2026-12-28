@@ -1,0 +1,28 @@
+{
+  "original": "55681396b2f9",
+  "preguntas": {
+    "c4-1": {
+      "enunciado": "Fictional case. A train has 14 cars in a row, with one coupling between each two neighbours. Which case helps most to find how many couplings there are?",
+      "opciones": [
+        "28 cars, twice as many, and then divide the result by two",
+        "3 and 4 cars, drawn with their couplings",
+        "14 cars, but writing down only the first and the last"
+      ],
+      "explicacion": "With 3 cars there are 2 couplings and with 4 there are 3. The drawing shows the reason: each car except the first is coupled to the one in front. With 14 there are 13. The case of 28 is bigger, and dividing by two does not work either: it gives 27, and half of that is 13.5. The last one does not keep the couplings, which are what you have to count."
+    },
+    "c4-2": {
+      "enunciado": "Fictional case. The red box weighs 4 kilos more than the blue one. The green one weighs 1 kilo less than the red one. Draw them on a line. Which one weighs least? How much more does the green one weigh than the blue one? What cannot be known?",
+      "respuesta_modelo": "With the blue one at 0, the green one is at 3 and the red one at 4. The blue one weighs least, and the green one weighs 3 kilos more. How much each one weighs cannot be known: the facts are differences.",
+      "explicacion": "With the blue one at 0, the green one is at 3 and the red one at 4. The blue one weighs least, and the green one weighs 3 kilos more. How much each one weighs cannot be known: the facts are differences. The 0 on the line is a starting point you chose, not the weight of the blue box."
+    },
+    "c4-3": {
+      "enunciado": "Fictional case. A corridor is 40 metres long. There is a lamp every 10 metres: the first is right at the start, and there is none at the end. How many lamps are there?",
+      "opciones": [
+        "5, one more than the gaps",
+        "3, one fewer than the gaps",
+        "4, one per gap"
+      ],
+      "explicacion": "With 10 metres there is 1 lamp and with 20 there are 2. Each gap has its own at the start, and no other is added at the end. With 40 metres there are 4 gaps and 4 lamps. Answering 5 uses the “plus one” of the pots, which had one at each end. Answering 3 also removes the one at the start, which is there."
+    }
+  }
+}

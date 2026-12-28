@@ -1,7 +1,7 @@
 {
   "id": "programacion/10",
   "titulo": "Variables y seguimiento",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "estado": "publicada",
   "saber_antes": [
     "Podés empezar acá: Python se ve desde cero. Alcanza con sumar, restar y multiplicar números enteros en papel, y con usar una letra, como n, para hablar de cualquier número.",
@@ -22,10 +22,10 @@
     "Señalar qué nombre cambia en cada asignación y cuáles quedan igual.",
     "Comparar una variable con un casillero y mostrar con evidencia dónde la comparación se rompe.",
     "Ordenar líneas mezcladas y justificar qué líneas se pueden intercambiar.",
-    "Modificar una asignación y escribir una variante que reciba datos y los convierta."
+    "Modificar una asignación y escribir una variante que reciba datos y los convierta. Dibujar los datos que una pregunta necesita y resolver un caso más chico antes de escribir el programa."
   ],
   "requiere": [],
-  "minutos": 273,
+  "minutos": 300,
   "bibliografia": [
     {
       "ref": "python",
@@ -133,9 +133,22 @@
       "sin_ia": true
     },
     {
+      "id": "lectura-4",
+      "tipo": "lectura",
+      "titulo": "Dibujá y achicá antes de escribir (7 min)",
+      "archivo": "lectura-4.md"
+    },
+    {
+      "id": "chequeo-4",
+      "tipo": "autoevaluacion",
+      "titulo": "Un caso más chico y una línea (5 min)",
+      "archivo": "chequeo-4.json",
+      "sin_ia": true
+    },
+    {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "De la predicción a tu programa (150 min)",
+      "titulo": "De la predicción a tu programa (165 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

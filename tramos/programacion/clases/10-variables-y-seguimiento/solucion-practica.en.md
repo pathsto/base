@@ -1,5 +1,5 @@
 ---
-original: ec236ac84f63
+original: 32b7c0eedfba
 ---
 # What changed on each line
 
@@ -106,7 +106,27 @@ The other one starts with `quantity = 3` and goes on with `price = 200`. Neither
 
 It does not show: that set A does its job with any input. With `5 min` it stops with a `ValueError`.
 
-## 4. Modify and create
+## 4. Draw, modify and create
+
+**Draw it and shrink it.**
+
+| Tables | 1 | 2 | 3 | 4 | 25 |
+| --- | --- | --- | --- | --- | --- |
+| People | 4 | 6 | 8 | 10 | 52 |
+
+**The drawing that contradicts it** is the one with 3 tables: 8 people fit, not 9. So does the one with 1: 4 fit, not 3. With 2 tables it matches by chance.
+
+**The rule:** 2 people per table, plus 2. Each table has one seat on each long side of the row, and the two ends add one each. Multiplying 4 by 25 gives 100 and counts sides where the tables touch.
+
+```python
+tables = int(input("Tables: "))
+people = tables * 2 + 2
+print("People:", people)
+```
+
+With 3 it shows `People: 8` and with 25, `People: 52`. With 0 it shows `People: 2`, and that is wrong: with no tables there are no ends. The rule holds from 1 table.
+
+It does not prove: what happens if the tables are put together in another way, for example in two rows.
 
 | Line | `price` | `people` | `total` | `discount` | In or out |
 | --- | --- | --- | --- | --- | --- |

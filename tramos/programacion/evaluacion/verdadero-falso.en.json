@@ -1,5 +1,5 @@
 {
-  "original": "cd88847bba54",
+  "original": "d5ba522c6dd6",
   "preguntas": {
     "vf-pla-01": {
       "enunciado": "In a race, Uma finished before Leo, and Pía finished after Leo. Those two facts are enough to know who finished first, Uma or Pía.",
@@ -8,7 +8,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The drawing is Uma, Leo, Pía. Leo links the two facts: Uma finished first. Class 1."
+      "explicacion": "The drawing is Uma, Leo, Pía. Leo links the two facts: Uma finished first. Class 10."
     },
     "vf-pla-02": {
       "enunciado": "Two trains leave the same station at the same time and keep their speed. Those two speeds are enough to know how far apart they are one hour later.",
@@ -62,7 +62,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The first one asks before and pours nothing. The second one pours a glass and only then asks. Class 6."
+      "explicacion": "The first one asks before and pours nothing. The second one pours a glass and only then asks. Class 12."
     },
     "vf-pla-08": {
       "enunciado": "You start with 5. “Multiply by 2 and then add 3” and “Add 3 and then multiply by 2” end at the same number.",
@@ -71,7 +71,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "The first gives 13 and the second, 16. The instructions are the same and the order changes the result. Class 5."
+      "explicacion": "The first gives 13 and the second, 16. The instructions are the same and the order changes the result. Class 13."
     },
     "vf-pla-09": {
       "enunciado": "In a theatre, rows 7 to 18 are reserved, both included. Trying first with rows 7 to 9 helps to see that 1 has to be added to the subtraction.",
@@ -80,7 +80,7 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "From 7 to 9 there are 3 rows and 9 − 7 gives 2. With 18 − 7 + 1 there are 12. Class 1."
+      "explicacion": "From 7 to 9 there are 3 rows and 9 − 7 gives 2. With 18 − 7 + 1 there are 12. Class 10."
     },
     "vf-pla-10": {
       "enunciado": "A train starts empty. A sheet says how many people got on at each station, and has no other data. It tells you how many are on board when it leaves the third one.",
@@ -89,7 +89,61 @@
         "False",
         "I don't know"
       ],
-      "explicacion": "How many got off is missing. If 10, 5 and 5 got on, there may be 20 on board or fewer. Class 3."
+      "explicacion": "How many got off is missing. If 10, 5 and 5 got on, there may be 20 on board or fewer. Class 13."
+    },
+    "vf-pla-11": {
+      "enunciado": "In a plan, one part adds up the points and another receives that sum and gives a prize from 50 up. The second can be tested with 49 and with 50 even if the first is not done yet.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The second receives a number and does not care who worked it out. That is why it can be tested alone, right at the edge. Class 13."
+    },
+    "vf-pla-12": {
+      "enunciado": "A plan to count the rainy days in a month says: “For each day, set the count to 0 and, if it rained, add 1”. At the end, the count says how many days it rained.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The count goes back to 0 every day and what came before is lost. At the end it only says whether it rained on the last day. The 0 goes once, before you start. Class 12."
+    },
+    "vf-pla-13": {
+      "enunciado": "One part of the plan adds up a team’s points and takes away 10 if they go over 100. Another part receives only the result. If it gets 95, it can tell whether 10 had to be taken away.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The 95 may be a sum of 95, or one of 105 with the 10 already taken away. What it receives is not enough to decide: it needs the sum as well. Class 13."
+    },
+    "vf-pla-14": {
+      "enunciado": "You have to count how many votes each dish got, and nobody knows which dishes will come up. The plan has to say what to do the first time a new dish appears.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The count for that dish does not exist yet, so you cannot add 1 to it. The first time, it is created with 1; after that, you add 1. Class 12."
+    },
+    "vf-pla-15": {
+      "enunciado": "A drawing shows the stops of a bus in order, and it was made without measuring anything. By looking at which stops ended up closest on the paper, you know which ones are closest on the street.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The drawing keeps the order and nothing else. The space between two stops on the paper is not a fact: for that, the distances have to be written down. Class 10."
+    },
+    "vf-pla-16": {
+      "enunciado": "To split a stretched rope into 2 pieces, 1 cut is enough. It follows that splitting it into 20 pieces takes 10 cuts, half as many.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With 3 pieces it is 2 cuts, and half of 3 is not 2. Each cut adds one piece: 20 pieces take 19. Class 10."
     },
     "vf-tra-01": {
       "enunciado": "In Little Man Computer, mailbox 15 holds 4. `LDA 15`, `ADD 15` and `STA 15` are carried out, in that order. Mailbox 15 ends up holding an 8.",
