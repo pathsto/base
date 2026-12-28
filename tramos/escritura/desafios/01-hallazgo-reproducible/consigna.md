@@ -1,6 +1,8 @@
 Recibís un registro, un pedazo de manual en inglés y una frase que nadie comprobó. Escribís un informe que otra persona pueda seguir sin preguntarte nada y una nota corta para quien decide.
 
+<!-- con-niveles
 **Alcanza con las clases esenciales.** Se resuelve con lo visto hasta la 3; la 4 ayuda, pero es para profundizar.
+-->
 
 - **Ayuda permitida: documentación.** Valen las lecturas de las clases y un diccionario para palabras sueltas en inglés. El asistente es optativo y entra recién cuando terminaste.
 - **Dónde se hace.** En papel o en un archivo de texto. Sin cuenta y sin instalar nada. Si querés que un asistente lo revise, vas a tener que pasar tu trabajo a texto.

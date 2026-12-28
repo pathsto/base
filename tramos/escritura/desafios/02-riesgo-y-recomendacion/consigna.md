@@ -1,6 +1,8 @@
 Recibís un informe técnico, algunos datos del lugar y dos opiniones que no coinciden. Escribís la versión para quien decide y preparás tu defensa. Después contestás una objeción que trae algo que no sabías.
 
+<!-- con-niveles
 **Usa clases para profundizar en todo el desafío:** la 5, la 6, la 7 y la 8. Si hiciste solo las esenciales, dejalo para cuando hagas esas clases.
+-->
 
 - **Ayuda permitida: sin ayuda** para escribir y para contestar. Si te trabás, valen las lecturas de las clases. El asistente es optativo y entra recién cuando terminaste tu texto.
 - **Dónde se hace.** En papel o en un archivo de texto. Sin cuenta y sin instalar nada. Si querés que un asistente lo revise, vas a tener que pasar tu trabajo a texto.

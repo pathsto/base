@@ -1,10 +1,12 @@
 ---
-original: 8043a4d6080d
+original: d66c71729a3e
 ---
 
 You get a technical report, some facts about the place and two opinions that do not agree. You write the version for the person who decides and you prepare your defense. Then you answer an objection that brings something you did not know.
 
+<!-- con-niveles
 **The whole challenge uses classes to go deeper:** 5, 6, 7 and 8. If you did only the essential classes, leave it until you do those.
+-->
 
 - **Allowed help: no help** to write or to answer. If you get stuck, the class readings are fine. The assistant is optional and only comes in once your text is finished.
 - **Where to do it.** On paper or in a text file. No account and nothing to install. If you want an assistant to review it, you will have to type up your work.

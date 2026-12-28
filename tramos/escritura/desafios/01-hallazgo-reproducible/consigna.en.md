@@ -1,10 +1,12 @@
 ---
-original: b0313d5c01a1
+original: 7ec35169ed9e
 ---
 
 You get a log, a piece of a manual and a sentence nobody has checked. You write a report that another person can follow without asking you anything, and a short note for the person who decides.
 
+<!-- con-niveles
 **The essential classes are enough.** It can be solved with what you have seen up to class 3; class 4 helps, but it is to go deeper.
+-->
 
 - **Allowed help: documentation.** The class readings and a dictionary for single words are fine. The assistant is optional and only comes in once you have finished.
 - **Where to do it.** On paper or in a text file. No account and nothing to install. If you want an assistant to review it, you will have to type up your work.
