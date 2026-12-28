@@ -1,5 +1,5 @@
 {
-  "original": "9d662e33baaf",
+  "original": "74e4e450bddf",
   "titulo": "Logic and discrete mathematics",
   "saber_antes": [
     "You can start here. Try reading an “if… then…” rule and pointing out when it applies."
@@ -13,7 +13,7 @@
     "comprobar": "Trace the search by hand and check each step against the arrows in the graph. Make sure the search stops even with a cycle and never reports an isolated node as reachable from another node."
   },
   "objetivo": "Reason precisely and handle the mathematics that cryptography and networks use.",
-  "objetivo_con_niveles": "The essential classes, 1 to 15, cover the whole objective; class 16 is a review for going deeper. This stage is recommended and has its own pass: the other shared stages do not require it before you start them. If you are going to do the full version of Probability or How AI models work, it is a good idea to do it first.",
+  "objetivo_con_niveles": "The essential classes, 1 to 15, cover the whole objective; class 16 is a review for going deeper. This stage is recommended and has its own pass. It does not hold back the other shared stages: you can start and pass them without having done this one. If you are going to do the full version of Probability or How AI models work, it is a good idea to do it first.",
   "contenidos": [
     "Propositional and predicate logic",
     "Sets, relations and functions",

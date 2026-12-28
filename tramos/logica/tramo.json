@@ -15,7 +15,7 @@
     "comprobar": "Seguí la búsqueda a mano y cotejá cada paso con las flechas del grafo. Verificá que termine ante un ciclo y que no dé por alcanzable un nodo aislado desde otro nodo."
   },
   "objetivo": "Razonar con precisión y manejar la matemática que usan la criptografía y las redes.",
-  "objetivo_con_niveles": "Con las clases esenciales, de la 1 a la 15, se llega a todo el objetivo; la 16 es un repaso para profundizar. Este tramo es recomendado y tiene su propio aprobado: los otros tramos comunes no lo piden para empezar. Si vas a hacer la versión completa de Probabilidad o de Modelos de IA, conviene hacerlo antes.",
+  "objetivo_con_niveles": "Con las clases esenciales, de la 1 a la 15, se llega a todo el objetivo; la 16 es un repaso para profundizar. Este tramo es recomendado y tiene su propio aprobado. No frena a los otros tramos comunes: podés empezarlos y aprobarlos sin haber hecho este. Si vas a hacer la versión completa de Probabilidad o de Modelos de IA, conviene hacerlo antes.",
   "contenidos": [
     "Lógica proposicional y de predicados",
     "Conjuntos, relaciones y funciones",

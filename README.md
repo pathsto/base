@@ -21,9 +21,9 @@ Esta base reúne los tramos comunes de [Paths To](https://pathsto.org). Cada cam
 | `probabilidad` · Probabilidad y estadística | Lógica | |
 | `modelos-ia` · Cómo funcionan los modelos de IA | Programación y Lógica | |
 
-En un camino con los niveles prendidos, Lógica es recomendada y no un requisito de Probabilidad ni de Modelos de IA: lo dice `requiere_con_niveles`, en `base.json`. Sigue en el plan y conserva su propio aprobado. Con los niveles apagados valen las correlativas de la tabla.
+En un camino con los niveles prendidos, Lógica es recomendada: no es requisito de Probabilidad ni de Modelos de IA, y no frena a ninguno de los dos. Lo dice `requiere_con_niveles`, en `base.json`. Sigue en el plan y conserva su propio aprobado. Con los niveles apagados valen las correlativas de la tabla. · In a path with levels turned on, Logic is recommended: it is not required for Probability or How AI models work, and it holds back neither of them. `requiere_con_niveles`, in `base.json`, says so. It stays in the plan and keeps its own pass. With levels turned off, the prerequisites in the table apply.
 
-Los cuatro primeros vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
+Los cuatro primeros tramos de la tabla vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 Las clases están publicadas. Ninguna persona las revisó todavía; si encontrás un error, avisanos. · The classes are published. No one has reviewed them yet; if you find a mistake, let us know.
 
