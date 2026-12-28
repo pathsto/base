@@ -1,5 +1,5 @@
 ---
-original: 03fade9bb8e7
+original: 8736392bbcf9
 ---
 # One conversation, a single text
 
@@ -76,7 +76,7 @@ Fictional case. The window is 50 tokens and the reserve is 10. The limit is 40. 
 
 ## Fitting is not the same as being used
 
-With what did fit, the model works out how much each part weighs in choosing what comes next. This is called **attention**. The calculation is in classes 10 and 12, for going deeper. Two ideas are enough here:
+With what did fit, the model works out how much each part weighs in choosing what comes next. This is called **attention**. The calculation is in classes 10 and 12. Two ideas are enough here:
 
 - It can use any part of what fitted, whoever wrote it.
 - Being there does not guarantee that something is used.

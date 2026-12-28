@@ -1,5 +1,5 @@
 ---
-original: c1cbc3f35734
+original: 5396592064ec
 ---
 
 # How AI models work assessment
@@ -30,7 +30,7 @@ Class 17 reviews all five.
 2. **New case.** Solve a case from [`casos.en.md`](casos.en.md) without notes, with paper, a calculator and the [surprise table](../clases/05-cuanto-se-equivoca/tabla-de-sorpresas.en.md) from class 5, and keep what you wrote. Write down how confident you are in each answer (from 1 to 5) before comparing.
 3. **Check against evidence.** First read only the new data, and write whether you were right and why. Then read the rest of “To compare” and tick the [checklist](lista.en.md). A box counts only with your sentence or your calculation copied next to it. Then compare what you ticked with the confidence you wrote down.
 4. **Variant, another day.** At least one day later, solve the variant of the same case and check again with a new checklist.
-5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case straight after comparing it is good practice but doesn't count. If you've used all four, ask your assistant for a new case and its variant, with the same five criteria, or wait a few weeks and solve a pair again without looking at what you wrote. Either way counts. If you are doing only the essential classes, do not use B and B2: ask your assistant for a new case and its variant on classes 5, 14 and 15, or wait a few weeks and solve A and A2 again.
+5. **If something was left at “not yet”.** Review the classes the checklist names and try the other case, the examiner or a new case you ask your assistant for. The rule below needs a case and its variant, both with all five criteria: if one failed, solve the other pair. Repeating a case straight after comparing it is good practice but doesn't count. If you've used all four, ask your assistant for a new case and its variant, with the same five criteria, or wait a few weeks and solve a pair again without looking at what you wrote. Either way counts.
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything. **We have not tested it in any assistant yet.** It may skip a rule, give you a hint or get a calculation wrong: if something doesn't add up, redo the calculation and go by the checklist.
 
@@ -54,7 +54,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 ## What it doesn't cover
 
 - **It doesn't ask you to program or train.** Everything is solved on paper. What you build with a program is shown in the project.
-- **One case and its variant don't ask about every class.** Cases A and A2 ask about the window; B and B2, about attention and units. If you are doing the full version and can, do both. Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
+- **One case and its variant don't ask about every class.** Cases A and A2 ask about the window; B and B2, about attention and units. If you can, do both. Splitting a text into tokens or comparing vectors of neighbouring words, for example, appear only in the true-or-false exam. That is why the exam has a minimum per criterion, and even so an attempt draws 20 statements and doesn't touch everything.
 - **The models in the cases are toys.** Their tables fit on a sheet of paper and the causes can be told apart with a short test. With a large model you often can't see the numbers or the training text, and there are causes that can't be told apart.
 - **Nobody checks your test for you.** You may accept one that gives the same with both causes. The checklist asks you to write both expected results so that it shows. Read it again another day before you accept it.
 
@@ -69,7 +69,7 @@ The 16 points, the minimum of 2 per criterion, the one-day wait and one case plu
 - Score: **+1** for a correct answer, **−1** for a wrong one, **0** for “I don't know”.
 - You pass with **16 points or more out of 20 and at least 2 points in each criterion**. For example, with all 4 statements right in four criteria and, in the fifth, 1 right and 3 at “I don't know”, you score 17. You reach the total, but that criterion is left at 1 and the attempt does not pass.
 - When the attempt is closed, the site shows the score per criterion and the answer and explanation of each statement you got wrong or answered with “I don't know”. The explanations name the class to review. A criterion with fewer than 2 points is flagged for review, and one is enough for the attempt not to pass.
-- If you do not pass, review and try again with a new draw. The bank has between 10 and 20 statements per criterion: if you try again straight away, several are repeated and the result says less. If you're doing only the essential classes, the test asks only about classes 5, 14 and 15, and there are between 6 and 11 statements per criterion: on the second attempt you have already seen, on average, between 39% and 67% of the ones you get, and on the third, between 61% and 89%. That is why it is better to wait more than a day.
+- If you do not pass, review and try again with a new draw. The bank has between 10 and 20 statements per criterion: if you try again straight away, several are repeated and the result says less. That is why it is better to wait more than a day.
 
 **Should you guess or say “I don't know”?** A right answer adds 1, a wrong one takes away 1 and “I don't know” adds 0. Guessing adds 0 on average.
 

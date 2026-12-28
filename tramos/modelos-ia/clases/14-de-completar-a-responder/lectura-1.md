@@ -73,7 +73,7 @@ Caso ficticio. La ventana es de 50 tokens y la reserva, de 10. El límite es 40.
 
 ## Entrar no es lo mismo que usarse
 
-Con lo que sí entró, el modelo calcula cuánto pesa cada parte para elegir lo que sigue. A eso se le dice **atención** (*attention*). La cuenta está en las clases 10 y 12, para profundizar. Acá alcanza con dos ideas:
+Con lo que sí entró, el modelo calcula cuánto pesa cada parte para elegir lo que sigue. A eso se le dice **atención** (*attention*). La cuenta está en las clases 10 y 12. Acá alcanza con dos ideas:
 
 - Puede usar cualquier parte de lo que entró, la haya escrito quien la haya escrito.
 - Que algo esté no asegura que se use.
