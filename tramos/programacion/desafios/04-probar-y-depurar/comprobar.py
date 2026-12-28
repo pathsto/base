@@ -1,13 +1,13 @@
 # Comprobá tus pruebas y tu programa · Programación 4
 #
-# 1. Elegí la versión que hiciste.
-# 2. Pegá tus pruebas y tu programa entre las comillas.
-# 3. Guardá este archivo y corrélo:  python3 comprobar.py   (en Windows:  py comprobar.py)
+# 1. Pegá tus pruebas y tu programa entre las comillas.
+# 2. Guardá este archivo y corrélo:  python3 comprobar.py   (en Windows:  py comprobar.py)
 #
 # Dice qué casos coinciden y cuáles no. No dice si dominás el tema: eso lo decidís vos.
 # Usa Python 3.9 o posterior. No instala nada ni usa internet. Corre tu programa en tu máquina.
 
-VERSION = ""  # escribí "esencial" o "completa"
+# Dejá esta línea como está, salvo que la consigna te pida escribir "esencial".
+VERSION = ""
 
 # Una prueba por renglón, como:  print(cambios([3, 4], 10), 0)
 PRUEBAS = r'''
@@ -37,7 +37,7 @@ ESPERA = 5  # segundos que puede tardar una llamada antes de cortarla
 LIMITE = 20  # segundos en total: después no se corren más entradas
 FUNCION = "cambios"
 PARAMETROS = ("cortes", "largo")
-VERSIONES = {"esencial": False, "completa": True}
+VERSIONES = {"": True, "esencial": False, "completa": True}
 
 # Ocho entradas para probar el programa.
 ENTRADAS = [
@@ -393,7 +393,7 @@ def main():
     version = VERSION.strip().lower()
     faltan = []
     if version not in VERSIONES:
-        faltan.append('elegí la versión: VERSION = "esencial" o VERSION = "completa"')
+        faltan.append('en VERSION, escribí "esencial" o dejá las comillas vacías')
     if not PRUEBAS.strip():
         faltan.append("pegá tus pruebas en PRUEBAS")
     if not PROGRAMA.strip():
@@ -405,7 +405,7 @@ def main():
         return
     programa = limpiar(PROGRAMA)
     pruebas, avisos = leer_pruebas(limpiar(PRUEBAS))
-    print("Versión %s. Esto muestra qué casos coinciden. No es una nota." % version)
+    print(("Versión %s. " % version if version else "") + "Esto muestra qué casos coinciden. No es una nota.")
     for tipo, texto in avisos:
         if tipo == "error":
             print("\n*** ERROR EN TUS PRUEBAS ***\n  " + texto)
